@@ -46,6 +46,11 @@ for sub,o in ST.items():
     for m,g in o.items():
         for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
             if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
+ST2={'BFM':{'B':'1','C':'2'}}   # the mended modules once more, by the other Gemini
+for sub,o in ST2.items():
+    for m,g in o.items():
+        for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT2_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
+            if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:
     import subprocess

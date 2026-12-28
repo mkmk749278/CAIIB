@@ -113,7 +113,7 @@ N037 · Second: a retail exporter books a six-month plain-vanilla dollar-rupee f
 N038 · No. Plain-vanilla forex forwards up to thirteen months are exempt.
 > 1 N: "✓ Exempt (≤ 13 months)" [F11]
 
-N039 · Hold the first part in one line: classify the user, protect the retail user, and remember the thirteen-month exemption for plain-vanilla forex forwards and European options.
+N039 · So classify the user, protect the retail user, and remember the thirteen-month exemption for plain-vanilla forex forwards and European options.
 > 1 B: underline "classify · protect · 13-month exempt" · M: add node "Derivatives: rules"
 
 ## Chapter 2 · Documents, Market Bodies, and Milestones (~2.6 min)
@@ -187,7 +187,7 @@ N059 · Second: which body dates from nineteen fifty-eight, and which publishes 
 N060 · FEDAI dates from nineteen fifty-eight, and FBIL publishes the reference rate.
 > 1 N: "✓ FEDAI (1958) · FBIL (USD-INR Reference Rate)" [F18, F20]
 
-N061 · Hold the middle parts in one line: the Confirmation wins its trade, FEDAI is nineteen fifty-eight, FIMMDA nineteen ninety-eight, and FBIL runs the benchmarks.
+N061 · The Confirmation wins its trade, FEDAI is nineteen fifty-eight, FIMMDA nineteen ninety-eight, and FBIL runs the benchmarks.
 > 1 B: underline "Confirmation · 1958 · 1998 · benchmarks"
 
 ## Chapter 3 · The 2025–2026 RBI Changes and FERR (~4.5 min)
@@ -288,7 +288,7 @@ N090 · Commonest slip: still using October's two-million-dollar line. For deals
 N091 · Check it another way: twenty percent of three million is six lakh dollars; times eighty-six, again five crore sixteen lakh.
 > 1 N: "Check: 3000000 × 20 % = 600000 × 86 = 51600000 ✓"
 
-N092 · Your turn: an importer buys four million dollars at eighty-five fifty for a current-account import. What is the FERR reserve? Your calculator, your pace; pause whenever you need to.
+N092 · Your turn: an importer buys four million dollars at eighty-five fifty for a current-account import. What is the FERR reserve?
 > 1 N: "Your turn: importer buys USD 4 m @ ₹85.50 · current account · not MSE · FERR = ?" · H: 12 s
 
 N093 · Thirty-four crore twenty lakh notional, so the reserve is six crore eighty-four lakh rupees.
@@ -309,7 +309,7 @@ N093d · Step one: between the large importer, the micro and small enterprise, t
 N093e · A and D, three million dollars. A is a buyer of dollars, booked after the third of December, so any size counts. B is a small enterprise, exempt. C sells dollars, outside it. D is the bank's own balance-sheet hedge, which carries it. The capital-account exclusion is for users, not for the bank's own hedges.
 > 1 N: "A + D = $3 m ✓ · B MSE exempt · C sells $ · D: bank's own hedge carries FERR (user exclusion ≠ own hedge)" [F30, F31, F32]
 
-N093f · Step two: what is the rupee FERR reserve? Press it through yourself first, and pause me if you're mid-way.
+N093f · Step two: what is the rupee FERR reserve?
 > 1 N: "Reserve?" · H: 10 s
 
 N093g · Three million times eighty-six fifty is twenty-five crore ninety-five lakh rupees. Twenty percent of that is five crore nineteen lakh rupees, kept from the next working day.
@@ -330,7 +330,7 @@ N097 · Second: can two group companies novate a swap directly between themselve
 N098 · No. Novation moves a deal from one market-maker to another, never from user to user.
 > 1 N: "✓ No (market-maker to market-maker only)" [F35]
 
-N099 · Hold the twenty twenty-six changes in one line: no rebooking, five million dollars without proof, twenty percent FERR on import-side hedges of any size except MSEs, and no PV zero one cap.
+N099 · All that changed in twenty twenty-six, then: no rebooking, five million dollars without proof, twenty percent FERR on import-side hedges of any size except MSEs, and no PV zero one cap.
 > 1 B: underline "no rebooking · USD 5 m · 20 % FERR (any size, not MSE) · PV01 gone" · M: add node "2026 changes"
 
 ## Close
@@ -353,7 +353,7 @@ N106e · Question three: all of these are outside FERR except one. An exporter s
 N106f · The large company's import hedge. After the third of December, every size counts.
 > 1 N: "Large co. import ✓ (any size after 3 Dec)" [F30]
 
-N106g · Question four, no options: on eighteenth December, a large importer buys two point two million dollars forward at eighty-five. What is the FERR reserve, in crore? Run the keys once on your own; I can wait if you pause.
+N106g · Question four, no options: on eighteenth December, a large importer buys two point two million dollars forward at eighty-five. What is the FERR reserve, in crore?
 > 1 N: "$2.2 m @ 85 · reserve in ₹ cr?" [F30] · H: 12 s
 
 N106h · Three point seven four crore rupees. Two point two million times eighty-five is eighteen crore seventy lakh, and twenty percent of that is three crore seventy-four lakh.
@@ -365,7 +365,7 @@ N106i · Question five, three statements. One: under the ISDA master agreement, 
 N106j · Only three. The Confirmation wins for its own trade, and nineteen fifty-eight is FEDAI.
 > 1 N: "Only 3 ✓" [F17, F18]
 
-N107 · Two final branches close out Module C tonight. Name them to yourself before checking mine.
+N107 · Two last parts, and Module C is taught. What did we cover on benchmarks and bodies, and on twenty twenty-six?
 > 1 M: blank branch on the Module C map · H: 5 s
 
 N108 · First, derivative rules: user classes, the thirteen-month exemption, ISDA precedence, and FEDAI, FIMMDA, and FBIL.
@@ -380,8 +380,8 @@ N110 · You can now answer questions on Indian market developments and RBI's der
 N111 · One practice sum before the next module: a large importer buys one point five million dollars at eighty-seven in late December. Work out whether FERR applies and how much.
 > 1 C: homework card "Import hedge USD 1.5 m @ ₹87 · booked late Dec 2026 · not MSE · FERR?" · H: 5 s
 
-N112 · Next class opens Module D on balance-sheet management by checking whether customer deposits sit on the asset side or the liability side.
-> 1 S: preview card "Next: the bank's balance sheet · deposits: asset or liability?"
+N112 · Next class, we don't start anything new. We go through the whole of Module C in one sitting.
+> 1 S: preview card "Next: Module C in one sitting"
 
-N113 · Rulebook read, and our treasury module is complete. Take a proper break; a fresh module is waiting for you on OfficerOS.
+N113 · That was the last new class of treasury. Take a proper break. That FERR sum gets its answer when Module D opens.
 > 1 S: rulebook closes on the desk; end card "See you in the next class"

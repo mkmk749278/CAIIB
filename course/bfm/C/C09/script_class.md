@@ -102,7 +102,7 @@ N032 · Second: can you exercise an Indian exchange dollar-rupee call ten days b
 N033 · No, because Indian exchange currency options are European and exercise only on expiry day.
 > 1 N: "2. No — European style ✓" [F6, F7]
 
-N034 · Hold the first rule in one line: the buyer holds the right with capped loss, the seller carries the obligation, and India's exchange options are European.
+N034 · So the buyer holds the right with capped loss, the seller carries the obligation, and India's exchange options are European.
 > 1 G: Ch 1 summary strip
 
 ## Chapter 2 · Moneyness and the Two Halves of Premium
@@ -212,7 +212,7 @@ N056 · Second: an Out-of-the-Money call trades at nine rupees. What is its intr
 N057 · Zero, because intrinsic value never goes below zero; all nine rupees are time value.
 > 1 N: "2. ₹0 (all ₹9 is time value) ✓" [F12]
 
-N060 · Keep the moneyness rule crisp: puts flip moneyness, intrinsic value stops at zero, and higher volatility lifts both calls and puts.
+N060 · Puts flip moneyness, intrinsic value stops at zero, and higher volatility lifts both calls and puts.
 > 1 G: Ch 2 summary strip
 
 ## Chapter 3 · Payoff, Profit, and the Four Positions
@@ -298,7 +298,7 @@ N084 · Second: which single option position carries theoretically unlimited los
 N085 · A naked short call, because underlying prices have no ceiling.
 > 1 N: "2. Naked Short Call ✓" [F20]
 
-N086 · Hold the payoff rule in one line: net profit always counts the premium, and a naked call writer's risk has no ceiling.
+N086 · Net profit always counts the premium. And a naked call writer's risk has no ceiling.
 > 1 G: Ch 3 summary strip
 
 ## Chapter 4 · Hedging, Vanilla vs Structured, and Embedded Options
@@ -440,7 +440,7 @@ N109s · Question five, no options: a dealer buys a call on two hundred shares a
 N109t · One thousand eight hundred rupees. Twenty-two times two hundred is four thousand four hundred, less the total premium once.
 > 1 N: "22 × 200 = 4,400 − 2,600 = ₹1,800 ✓"
 
-N110 · Four branches grew on our options map tonight. Name them to yourself before checking mine.
+N110 · We built this class in four steps. What were they?
 > 1 M: blank Options branch · H: 5 s
 
 N110a · One: calls, puts, and European style. Two: moneyness and premium split. Three: payoffs and profit. Four: hedging strategies and RBI's vanilla-versus-structured rule.
@@ -458,5 +458,5 @@ N112a · Work out his net result if the shares fall to four hundred fifty at exp
 N113 · Next class opens RBI's derivative rulebook to test whether a bank may rebook an exporter's cancelled forward in November twenty twenty-six.
 > 1 C: next-class teaser "Forward cancelled, Nov 2026: rebook allowed or barred?"
 
-N114 · Every right has its price, and you can count it now. Keep that thought; next class on OfficerOS, we open the rulebook behind it.
+N114 · Do that protective put for Mr. Iqbal before the next class. After that, we read RBI's rules on who may sell him one.
 > 1 S: end card "See you in the next class"

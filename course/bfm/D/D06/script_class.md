@@ -151,7 +151,7 @@ N032 · The duration gap formula, with its weight, came more than once in the Ju
 > 1 C: past-exam badge "Jun 2026: D-Gap formula and cases" · 2 N: "Both printed + durations given with total A / L → recalled key used L ÷ A" [F31]
 
 
-N033 · Your turn. RSA eight thousand crore, MDA two point eight zero; RSL seven thousand two hundred, MDL one point two zero. What is the duration gap? Work it on your own first; the pause button is yours.
+N033 · Your turn. RSA eight thousand crore, MDA two point eight zero; RSL seven thousand two hundred, MDL one point two zero. What is the duration gap?
 > 1 C: card "RSA 8,000 · MDA 2.80 · RSL 7,200 · MDL 1.20 → MDG?" · 2 H: 15 s · H: 12 s
 
 

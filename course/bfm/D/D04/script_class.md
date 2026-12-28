@@ -341,7 +341,7 @@ N062 · LGD belongs to the coming ECL system from April twenty twenty-seven. Exa
 > 1 N: "ECL (1 Apr 2027): stages 1 / 2 / 3, PD × LGD × EAD" [F19]
 
 
-N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent ECGC cover. Work out the provision. Work it on your own first; the pause button is yours.
+N063 · Your turn. Eastern Spices: fifty lakh, two lakh in interest suspense, D-one, realisable security eighteen lakh, fifty per cent ECGC cover. Work out the provision.
 > 1 C: card "Eastern Spices (illustrative) · ₹50 L · suspense ₹2 L · D-one · security ₹18 L · ECGC 50 % · provision?" · 2 H: 15 s · H: 12 s
 
 
@@ -569,13 +569,13 @@ N093j · Step four: find gross NPA, net NPA, and PCR. Try it on the calculator; 
 N093k · Gross seventy crore. Net, seventy minus forty-six, twenty-four crore; the one point eight five of standard provision stays out. PCR: forty-six, divide, seventy, times one hundred, sixty-five point seven one per cent.
 > 1 N: "Gross 70 · net 24 · PCR 46 ÷ 70 = 65.71 % ✓" [F13]
 
-N093m · Then five, all from Divya's kind of files. First, no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, ECGC cover sixty per cent. What is the total provision? Your calculator, your pace; pause whenever you need to.
+N093m · Then five, all from Divya's kind of files. First, no options: an export loan of ninety lakh, interest suspense six lakh, doubtful for nine months, security thirty-four lakh, ECGC cover sixty per cent. What is the total provision?
 > 1 N: "Q1: export loan 90 L · suspense 6 · D1 · security 34 · ECGC 60 % → provision?" · H: 14 s
 
 N093n · Twenty-eight and a half lakh. Suspense off: eighty-four. Security off: fifty unsecured. Cover takes sixty per cent, thirty, leaving twenty at one hundred per cent. Plus thirty-four times twenty-five per cent, eight and a half.
 > 1 N: "84 − 34 = 50 · cover 30 → 20 @ 100 % + 34 × 25 % = 8.5 → 28.5 L ✓" [F15, F16, F36]
 
-N093o · Two, no options: an MSME loan of forty lakh, interest suspense four lakh, CGTMSE cover seventy-five per cent, security now worth three lakh. What is the provision? Press it through yourself first, and pause me if you're mid-way.
+N093o · Two, no options: an MSME loan of forty lakh, interest suspense four lakh, CGTMSE cover seventy-five per cent, security now worth three lakh. What is the provision?
 > 1 N: "Q2: MSME 40 L · suspense 4 · CGTMSE 75 % · security 3 L → provision?" · H: 14 s
 
 N093p · Nine lakh. Three lakh is under ten per cent of the loan, so it is a loss asset and the security is ignored. Thirty-six after suspense; the cover takes twenty-seven; nine is provided in full.

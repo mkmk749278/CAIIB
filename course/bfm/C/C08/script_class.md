@@ -240,7 +240,7 @@ N079 · Does the importer pay or receive, and how much?
 N080 · It pays two hundred rupees. A buyer loses when the dollar falls: twenty paise times one thousand dollars.
 > 1 S: keys "84.5000 − 84.3000 = 0.2000" · "0.2000 × 1000 = 200" · 2 N: "Buyer pays ₹200 (USD ↓) ✓" [F12, F23]
 
-N081 · Hold the exchange rule in one line: OTC is custom with counterparty risk and no daily cash, while an exchange is standard, cleared by a CCP, with daily cash on T plus one.
+N081 · OTC is custom, with counterparty risk and no daily cash. An exchange is standard, cleared by a CCP, with daily cash on T plus one.
 
 N082 · Imran now puts the two contracts side by side, a bank forward and an exchange future, to show how each one ends.
 > 1 S: two contracts on the desk, "Forward" and "Future"
@@ -430,14 +430,14 @@ N140 · Or the deal can simply be settled in cash.
 
 N141 · And bonds held to cover a forward sale still count for the bank's SLR, the Statutory Liquidity Ratio, and can still be pledged in repo to borrow overnight cash.
 
-N142 · So the bank's liquidity buffer stays intact. Hold the bond-hedge rule in one line: when rates rise, protect a bond book by selling Interest Rate Futures short.
+N142 · So the bank's liquidity buffer stays intact. And the direction to remember: when rates rise, protect a bond book by selling Interest Rate Futures short.
 > 1 N: "Cover G-secs remain SLR & repo eligible ✓" [F25]
 
 N143 · So Imran's clients and Meera have all locked their prices, and you can work out who pays in each case.
 
 ## Exam cards
 
-N144 · That is the story. Before Farhan's audit, three questions clients really ask, each answered by an RBI rule your exam tests.
+N144 · That is the story. Before Farhan's audit, four questions clients really ask, each answered by an RBI rule your exam tests.
 > 1 S: chapter title "Exam cards" · three cards on the page
 
 N145 · Your exam follows the rules in force on thirty-one December twenty twenty-six.
@@ -571,7 +571,7 @@ N169i · Question five: spot the false statement among these three. One: a retai
 N169j · The first. A retail user may only hedge a real exposure.
 > 1 N: "Retail without exposure ✗ · hedge only"
 
-N170 · Now say three things to yourself before I read them back: what derivatives protect, how an exchange differs from OTC, and how Meera protects her bonds.
+N170 · Could you explain today to a colleague? Try three things: what derivatives protect, how an exchange differs from OTC, and how Meera protects her bonds.
 > H: 6 s
 
 N172 · Here is how I would say it. Derivatives protect against market risk only, for the bank's own book, for clients, and for trading.
@@ -592,5 +592,5 @@ N176 · The next day, it settles at eighty-four point nine five. Work out whethe
 N177 · Today each deal locked one price for one date. Next class, a bank trades a whole stream of interest payments, floating for fixed.
 > 1 S: preview card "Next class: trading a stream of interest payments"
 
-N178 · Both sides of the see-saw now sit on your map. Well done for staying the course; next on OfficerOS, we swap the risk.
+N178 · The exporter, the importer and Meera are all covered now. Well done for staying the course; next class, we swap the risk.
 > 1 S: full branch glows; fade out

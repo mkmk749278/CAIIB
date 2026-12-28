@@ -84,7 +84,7 @@ N014 · Further down the sheet sit four more lines that we will sort with their 
 N015 · Finally, check the bar and the ask: we are testing both the minimums and the capital conservation buffer, and we need all three capital ratios plus the maximum equity dividend allowed.
 > 1 S: orange "minimums + buffer" and yellow "three ratios · dividend?" marks
 
-N017 · Keep one plain pre-flight line in mind before every case: four checks before touching a key; capital and its layer, RWA or charge, which bar applies, and what is asked; multiply only a charge by twelve point five.
+N017 · So before you touch a key in any case, read four things: capital and its layer, RWA or charge, which bar applies, and what is asked. And multiply only a charge by twelve point five.
 > 1 S: the four colours glow once · 2 M: lesson-map node 1 "read the page · four colours · charge × 12.5" · H: 1 s
 
 ## Chapter 2 · Five answers, one after another
@@ -170,7 +170,7 @@ N041 · Keep the two payout tables cleanly apart: the conservation buffer restri
 N042 · Quick sanity check before we stress-test Godavari: can extra Tier Two capital rescue a bank that is short on Tier One?
 > 1 S: a Tier 2 brick hovering over the Tier 1 gap · H: 4 s
 
-N043 · No, because the seven percent Tier One bar requires common equity and Additional Tier One. Hold one clean rule for building the layers: goodwill out of common equity, specific provisions out of Tier Two, general provisions capped at one point two five percent of credit RWA, and last-five-year bonds discounted twenty percent per year.
+N043 · No, because the seven percent Tier One bar requires common equity and Additional Tier One. Look back at how we built the layers: goodwill out of common equity, specific provisions out of Tier Two, general provisions capped at one point two five percent of credit RWA, and last-five-year bonds discounted twenty percent per year.
 > 1 S: the brick bounces off; answer box "no" [F2, F3] · 2 M: node 2 "five answers · Tier 2 cap and discount · buffer = C-E-T 1 left · dividend band" · H: 1 s
 
 ## Chapter 3 · The same bank, pushed
@@ -247,7 +247,7 @@ N065 · Recall the three Indian banks carrying that surcharge today: State Bank 
 N066 · December twenty twenty-six tested D-SIB surcharges in the same exam as an RWA and capital-ratio case, so be ready to combine both on one sheet.
 > 1 C: past-exam tag "Dec 2026 · D-S-I-B and an R-W-A / C-A-R case"
 
-N067 · One quick audit check. A colleague's worksheet for Godavari shows total RWA of twelve thousand two hundred and twenty-two crore, Tier Two of four hundred and ninety crore, and a row labelled Tier Three capital nil. What three slips did your colleague make? Press it through yourself first, and pause me if you're mid-way.
+N067 · One quick audit check. A colleague's worksheet for Godavari shows total RWA of twelve thousand two hundred and twenty-two crore, Tier Two of four hundred and ninety crore, and a row labelled Tier Three capital nil. What three slips did your colleague make?
 > 1 C: variant card "D · the colleague's sheet: R-W-A 12,222 · Tier 2 490 · 'Tier 3: nil'" · H: 12 s
 
 N068 · First, twelve thousand two hundred and twenty-two came from dividing the charges by nine percent instead of multiplying by twelve point five, which gives twelve thousand five hundred. Second, four hundred and ninety counted all three Tier Two items at face value instead of two hundred and seventy-five. Third, Tier Three was abolished under Basel Three and has no place on the sheet.
@@ -256,7 +256,7 @@ N068 · First, twelve thousand two hundred and twenty-two came from dividing the
 N069 · Step back and compare our three pushes, twenty percent growth, the one percent Pillar Two add-on, and the bucket-two D-SIB surcharge: which one demanded the most fresh capital, and how much?
 > 1 S: three variant cards side by side · H: 10 s
 
-N070 · Growth by far: one hundred and seventy-five crore of common equity, against twelve point five crore for Pillar Two and twenty-five crore for the D-SIB bucket. Keep one line for stress pushes: when RWA grows or a Pillar Two or D-SIB bar rises, price every shortfall in rupees; the largest gap governs, and a buffer gap takes only common equity.
+N070 · Growth by far: one hundred and seventy-five crore of common equity, against twelve point five crore for Pillar Two and twenty-five crore for the D-SIB bucket. When RWA grows or a Pillar Two or D-SIB bar rises, price every shortfall in rupees; the largest gap governs, and a buffer gap takes only common equity.
 > 1 S: answer box "growth ₹175 cr C-E-T 1 · Pillar 2 ₹12.5 cr · D-S-I-B ₹25 cr" · 2 M: node 3 "push it: R-W-A growth · Pillar 2 add-on · D-S-I-B · largest gap in C-E-T 1" · H: 1 s
 
 ## Chapter 4 · The second ruler, and what neither ruler sees
@@ -321,7 +321,7 @@ N087a · Read the polarity word twice, whether it asks well captured or not capt
 N088 · Final check before the exam round: in the leverage ratio, which capital sits on top and what sits below?
 > 1 S: the plain ruler, both ends blank · H: 4 s
 
-N089 · Tier One on top, unweighted exposure below. Keep this closing rule crisp: leverage is Tier One over unweighted exposure, four percent for D-SIBs and three and a half for others; Pillar One covers only credit, market, and operational, leaving settlement and strategic in Pillar Two.
+N089 · Tier One on top, unweighted exposure below. That is leverage: four percent for D-SIBs and three and a half for others. And Pillar One covers only credit, market, and operational, leaving settlement and strategic in Pillar Two.
 > 1 S: the ruler fills · 2 M: node 4 "leverage both ways · Pillar 1's three risks · the rest in Pillar 2" · H: 1 s
 
 ## Past-exam round
@@ -350,12 +350,12 @@ N096 · Up to twenty percent of adjusted profit: bucket one sets zed at zero poi
 N097 · Common equity is one thousand three hundred and fifty minus two hundred and seventy, which is one thousand and eighty crore; total RWA is one thousand three hundred and fifty divided by zero point zero nine, or fifteen thousand crore, ignoring the total-assets decoy. Last one, question eight: total capital is one thousand one hundred and fifty crore. What is the maximum RWA the bank can carry while holding eleven and a half percent?
 > 1 S: ✓ Q7 "CET1 1,350 − 270 = 1,080 · RWA 1,350 ÷ 9 % = 15,000 · total assets ✗" · 2 S: Q8 · H: 10 s
 
-N098 · Ten thousand crore, from one thousand one hundred and fifty divided by zero point one one five. Tally your score; any miss points straight to the step to revisit, whether Tier Two caps, shortfall gaps, or leverage.
+N098 · Ten thousand crore, from one thousand one hundred and fifty divided by zero point one one five. If a question went wrong, replay only its step: Tier Two caps, shortfall gaps, or leverage.
 > 1 S: ✓ Q8 "1150 ÷ 11.5 % = 10000" · 2 N: "Tier 2 → ch 2 · shortfall → ch 3 · leverage / band → ch 4"
 
 ## The page from memory
 
-N099 · From memory first. Say each rule before I say it. Before you calculate, what four things do you read on the sheet?
+N099 · Without looking at the sheet now: before you calculate, what four things do you read on it?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
 N100 · Every capital line and its layer, ready RWA versus capital charges, which bar applies, and what is asked; then multiply only the charges by twelve point five. What keeps the layers clean?
@@ -381,5 +381,5 @@ N105 · One quick number to bring to next class. Suppose a bank holds a bond por
 N106 · Next class we step inside the dealing room: how Value at Risk measures that bad day, who watches the dealers, and the limits that stop one bad session turning into a disaster.
 > 1 S: a dealing-room door, half open
 
-N107 · One full capital page rehearsed, five linked answers locked in, and every trap spotted. Sleep on it; the dealing room opens in the next OfficerOS class.
+N107 · That was one full capital page with five linked answers. Sleep on it; next class, we walk into the dealing room.
 > 1 S: the exam page closes; the notebook page turns

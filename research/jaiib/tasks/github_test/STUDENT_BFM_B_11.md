@@ -82,7 +82,8 @@ N024: Higher is safer. If you leaned toward lower, remember core deposits are th
 N025a: One more before we move on: a bank's temporary assets divided by volatile liabilities is zero point seven five. Is its liquid cover strong or strained?
 (pause 4 seconds)
 N025b: Strained, because any reading below one point zero means liquid assets cannot fully cover volatile short-term liabilities.
-N025c: Keep one short line for stock rules: core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
+N025c: Core and temporary assets up, volatile and illiquid down. Cover below one flashes red. Inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
+[MIND MAP ON SCREEN: lesson-map node 1 "stock ratios · IBL 200 / 300 %"]
 
 **Chapter 2 · Structural Liquidity Statement, Tolerance Limits & Broad Norms (6:00 – 9:15)**
 N026: Before we leave balance-sheet snapshots and open forward cash flows, name the two borrowings kept outside that domestic inter-bank ceiling.
@@ -114,7 +115,8 @@ N038: Cumulatively from day one. The tolerance limit always applies to the net c
 N039a: Try a quick cumulative sum, and give the keys a go yourself before I go on. Next day has outflows of three hundred crore and a gap of minus twelve crore; days two to seven have outflows of nine hundred crore and a gap of minus eighty-four crore. Is the seven-day cumulative mismatch within the ten percent cap?
 (pause 12 seconds)
 N039b: Yes, it sits inside the cap. Add the crore gaps first: twelve plus eighty-four gives ninety-six crore. Add the crore outflows: three hundred plus nine hundred gives one thousand two hundred crore. Ninety-six divided by one thousand two hundred is eight percent, safely under ten percent. Always add the crore gaps and crore outflows, never the two percentages.
-N039c: Carry this chant for the ladder: five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium.
+N039c: Say it with me: five, ten, fifteen, twenty, on cumulative outflows across thirty days. Overseas: caps at ten years, seventy long, eighty long plus medium.
+[MIND MAP ON SCREEN: node 2 "ladder 5 · 10 · 15 · 20 | overseas 10 y · 70 · 80"]
 
 **Chapter 3 · Currencies, Overseas Operations & Foreign Banks (9:15 – 11:45)**
 N040: Now let us cross borders into currency rules and overseas offices. One check from the broad norms: what minimum share of long-term assets must long-term resources cover?
@@ -129,7 +131,8 @@ N047: Foreign bank branches operating in India must likewise stay self-reliant f
 N048: Back to our Dubai branch opener: can a bank net a US dollar maturity deficit against a rupee surplus?
 (pause 4 seconds)
 N049: No. Inter-currency netting is strictly disallowed, because convertibility can vanish in stress.
-N050: Keep this line for cross-border liquidity: ten percent currency gets its own tank, zero netting across currencies, stricter of host or home, and subsidiaries plus foreign branches in India stay self-reliant.
+N050: So a ten percent currency gets its own tank, with zero netting across currencies. The stricter of host or home applies. And subsidiaries plus foreign branches in India stay self-reliant.
+[MIND MAP ON SCREEN: node 3 "currencies ≥ 10 % · stricter of host / home"]
 
 **Chapter 4 · MIS, Five SLS Parts, Due Dates & Controls (11:45 – 14:15)**
 N051: Now let us see how all of these numbers reach RBI on time, and who audits them behind the scenes.
@@ -158,7 +161,8 @@ N066d: No. Foreign bank branches in India must remain self-reliant and model par
 N066e: Third: within how many days must Part A one be filed with RBI?
 (pause 4 seconds)
 N066f: Within seven days from the fifteenth or the last day of the month.
-N066g: Hold this calendar chant: Indian A one, A two, A three fortnightly in seven; overseas Part B monthly in fifteen; consolidated Part C quarterly in twenty-one.
+N066g: Indian A one, A two, A three: fortnightly, in seven days. Overseas Part B: monthly, in fifteen. Consolidated Part C: quarterly, in twenty-one.
+[MIND MAP ON SCREEN: node 4 "A1–A3 · 7 d | B · 15 d | C · 21 d"]
 
 **Practice, Map Recap & Homework (14:15 – 15:45)**
 N034a: Now let us work through a full three-bucket rupee cash-flow case step by step, deriving every intermediate figure as you would in the exam.
@@ -172,7 +176,7 @@ N034f: Four percent, which sits safely within the five percent Day one cap.
 N034g: Step three, roll into Days two to seven: inflows are eight hundred and forty crore and outflows are one thousand crore, giving a standalone mismatch of minus one hundred and sixty crore. Add the two negative gaps, twenty plus one hundred and sixty, and add the two outflows, five hundred plus one thousand.
 (pause 5 seconds)
 N034h: Cumulative seven-day negative mismatch is one hundred and eighty crore on cumulative outflows of one thousand five hundred crore.
-N034i: Step four, test the two-to-seven-day cap: divide one hundred and eighty by one thousand five hundred, and multiply by one hundred. Take a moment with it; pause me if you need. Does it breach the ten percent limit?
+N034i: Step four, test the two-to-seven-day cap: divide one hundred and eighty by one thousand five hundred, and multiply by one hundred. Does it breach the ten percent limit?
 (pause 12 seconds)
 N034j: Yes: twelve percent, breaching the ten percent tolerance limit by two percentage points and requiring ALCO action.
 N034k: Step five, roll forward to Days eight to fourteen: inflows are seven hundred and fifty crore and outflows are nine hundred crore, which is a standalone gap of minus one hundred and fifty crore. Adding that to our seven-day running totals gives a cumulative gap of three hundred and thirty crore on cumulative outflows of two thousand four hundred crore.
@@ -195,20 +199,27 @@ N072c: One and two. Statement three is false, because inter-currency netting of 
 N072d: Question five, no options, and feel free to pause for the sum. Day one has outflows of four hundred crore and a negative mismatch of sixteen crore; Days two to seven have outflows of six hundred crore and a negative mismatch of ninety-four crore. What is the cumulative seven-day negative mismatch percentage, and does it breach RBI's limit?
 (pause 16 seconds)
 N072e: Eleven percent, breaching the ten percent two-to-seven-day cap by one percentage point. Cumulative negative mismatch is sixteen plus ninety-four, or one hundred and ten crore, divided by cumulative outflows of one thousand crore, giving eleven percent.
-N072f: Question six, a branch case. A bank has a Net Worth of five hundred crore and a CRAR of twelve percent. It has borrowed one thousand two hundred crore from other domestic banks, and two hundred crore more through collateralised TREPS. Is it within RBI's inter-bank liability cap? Think it through; the pause button is yours.
+N072f: Question six, a branch case. A bank has a Net Worth of five hundred crore and a CRAR of twelve percent. It has borrowed one thousand two hundred crore from other domestic banks, and two hundred crore more through collateralised TREPS. Is it within RBI's inter-bank liability cap?
 (pause 15 seconds)
 N072g: Yes. Because CRAR is at or above eleven point two five percent, the ceiling is three hundred percent of Net Worth, or one thousand five hundred crore. Collateralised TREPS is excluded, leaving one thousand two hundred crore safely inside the cap.
 N072h: Question seven: under RBI structural liquidity guidelines, what is the maximum cumulative negative mismatch allowed in the fifteen-to-thirty-day bucket, and which time bucket immediately follows fifteen to thirty days on the maturity ladder?
 (pause 6 seconds)
 N072i: Twenty percent of cumulative cash outflows, and the next time bucket is thirty-one days to two months.
-N072j: Before we close, try the chants from memory first: the stock ratios, the ladder, the cross-border rules, and the returns. Can you say each one before I do?
+N072j: Now four boxes, no notes. The stock ratios: which way is good for each, and where does inter-bank borrowing stop?
+[MIND MAP ON SCREEN: the lesson-map skeleton, four empty boxes]
 (pause 8 seconds)
-N073: Stock ratios: core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR.
-N073a: Maturity ladder: five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium.
-N073b: Cross-border and returns: ten percent currency gets its own tank with zero netting, stricter of host or home, subsidiaries and foreign branches stay self-reliant; Indian A one, A two, A three fortnightly in seven, overseas Part B monthly in fifteen, consolidated Part C quarterly in twenty-one.
+N073: Core and temporary assets up, volatile and illiquid down; cover below one flashes red; inter-bank borrowing caps at two hundred percent of Net Worth, or three hundred at eleven point two five CRAR. The ladder's four caps?
+[MIND MAP ON SCREEN: node 1 fills]
+(pause 5 seconds)
+N073a: Five, ten, fifteen, twenty on cumulative outflows across thirty days; overseas caps at ten years, seventy long, eighty long plus medium. And the last two: currencies, and returns?
+[MIND MAP ON SCREEN: node 2 fills]
+(pause 5 seconds)
+N073b: A ten percent currency gets its own tank with zero netting, stricter of host or home, and subsidiaries and foreign branches stay self-reliant. Returns: Indian A one, A two, A three fortnightly in seven, overseas Part B monthly in fifteen, consolidated Part C quarterly in twenty-one.
+[MIND MAP ON SCREEN: node 3 fills, then node 4 on "Returns"; the whole map glows once; the Module B map's branch 8 adds "RBI's ratios · ladder · returns"]
+(pause 1 seconds)
 N074: Next class, we move to Basel Three's thirty-day survival test: the Liquidity Coverage Ratio and the April twenty twenty-six run-off changes.
 N075: One short exercise to carry into next class: write out the four cumulative mismatch limits and the periodicity of all five SLS parts from memory.
-N076: That wraps up RBI's quantitative liquidity rulebook from stock snapshots to supervisory returns. Put the ratios away for the evening; next on OfficerOS, we face the thirty-day survival test.
+N076: These were dry numbers, and you stayed with them. Put the ratios away for the evening; next class, we see if a bank can survive thirty bad days.
 
 ### Class B14
 
@@ -248,7 +259,8 @@ N017: No. Once pledged, it is encumbered, and only unencumbered securities quali
 N018a: One quick inflow-cap test before we open the HQLA tiers: gross outflows are one thousand crore and expected inflows are nine hundred crore. What is thirty-day net cash outflow?
 (pause 8 seconds)
 N018b: Two hundred and fifty crore. If you got one hundred crore, remember inflows cap at seventy-five percent of gross outflows, or seven hundred and fifty crore, so one thousand minus seven hundred and fifty leaves two hundred and fifty crore.
-N018c: Hold this line for the LCR frame: thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
+N018c: Thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
+[MIND MAP ON SCREEN: lesson-map node 1 "LCR: 30 days · 100 % · inflow cap 75 %"]
 
 **Chapter 2 · HQLA Levels, Haircuts, Caps & FALLCR/MSF (5:15 – 9:30)**
 N019: Now let us sort HQLA into its three regulatory tiers. First, name any three qualifying features that make an asset high-quality and liquid.
@@ -286,7 +298,8 @@ N034b: No. FALLCR is a sixteen percent SLR carve-out counted inside Level one HQ
 N034c: Third check: a bank holds four thousand crore of mandatory CRR and two hundred crore of excess CRR. How much enters Level one HQLA?
 (pause 8 seconds)
 N034d: Only two hundred crore of excess CRR. Mandatory CRR is excluded completely.
-N034e: Keep this chant for HQLA tiers: only excess CRR plus eighteen percent SLR carve-out enter Level one; haircuts run zero, fifteen, fifty; Level two caps at forty percent and Level two-B at fifteen percent.
+N034e: Only excess CRR plus eighteen percent SLR carve-out enter Level one. Haircuts run zero, fifteen, fifty. Level two caps at forty percent and Level two-B at fifteen percent.
+[MIND MAP ON SCREEN: node 2 "HQLA: 0 · 15 · 50 % | caps 40 · 15 %"]
 
 **Chapter 3 · Run-off Rates (1 Apr 2026) & 75% Inflow Cap (9:30 – 13:00)**
 N035: Now we move to the denominator: thirty-day cash outflows and inflows. Before we open the run-off table, what haircut applies to Level two-A assets?
@@ -308,7 +321,8 @@ N047a: And if a large non-SBC corporate trust places one hundred crore of unsecu
 (pause 5 seconds)
 N047b: Forty percent, or forty crore, down from the old one hundred percent rate.
 N047p: And money that a company must keep with the bank for its clearing, custody or cash management does not run so easily. These operational deposits take twenty-five percent, or only five percent if they are insured.
-N047j: Carry this chant for the denominator: April twenty twenty-six adds two point five for digital retail to seven point five and twelve point five, cuts non-financial entities from one hundred to forty, and caps inflows at seventy-five percent.
+N047j: April twenty twenty-six changed the denominator in two places. Digital retail pays two point five more, so seven point five and twelve point five. Non-financial entities come down from one hundred to forty. And inflows still cap at seventy-five percent.
+[MIND MAP ON SCREEN: node 3 "run-offs 1 Apr 2026: 7.5 · 12.5 · 40 %"]
 N048: Now let us cover stress breaches, FALLCR pricing, foreign-currency LCR, and key exam traps.
 N050: First, can a bank dip below one hundred percent LCR during genuine liquidity stress?
 (pause 4 seconds)
@@ -337,7 +351,8 @@ N062d: RBI's Department of Supervision, together with a restoration plan.
 N062e: Third: under the April twenty twenty-six rules, how is a non-callable fixed deposit treated for LCR if it is pledged as loan collateral?
 (pause 4 seconds)
 N062f: Treated as callable for LCR purposes.
-N062u: Keep this final chant for governance and traps: spend HQLA in stress but report immediately to RBI's Department of Supervision with a restoration plan, watch the five percent foreign-currency LCR trigger, and treat pledged non-callable FDs as callable.
+N062u: So a bank may spend its HQLA in stress, but it must report immediately to RBI's Department of Supervision with a restoration plan. Watch the five percent foreign-currency LCR trigger, and treat pledged non-callable FDs as callable.
+[MIND MAP ON SCREEN: node 4 "breach → report at once + plan"]
 N047c: Now let us work a complete balance-sheet case for South Bank step by step. Feel free to jot figures down or pause whenever you want.
 (pause 8 seconds)
 N047k: Step one, Level one HQLA: South Bank holds one thousand crore cash, two thousand five hundred crore mandatory CRR, six hundred crore excess CRR, and two thousand four hundred crore excess SLR already adjusted for margin haircuts. Drop mandatory CRR completely, and Level one totals one thousand plus six hundred plus two thousand four hundred, or four thousand crore.
@@ -346,7 +361,7 @@ N047l: Now add Level two: South Bank also holds two thousand crore of double A m
 N047d: Six thousand crore. Level two-A takes a fifteen percent haircut, so multiply two thousand by zero point eight five to get one thousand seven hundred crore. Level two-B takes a fifty percent haircut, so multiply six hundred by zero point five zero to get three hundred crore. Total Level two is two thousand crore, well inside two-thirds of four thousand, and Level two-B at three hundred is well inside fifteen percent of six thousand, giving six thousand crore total HQLA.
 N047e: Step two, thirty-day gross outflows under the first of April, twenty twenty-six rules. First, retail: South Bank has forty thousand crore of IMB-enabled stable retail deposits and forty thousand crore of IMB-enabled less stable retail deposits.
 (pause 8 seconds)
-N047m: Second, wholesale: ten thousand crore of unsecured deposits from non-financial trusts, plus thirteen thousand crore of maturing unsecured wholesale funding at one hundred percent run-off. Give it a few seconds; pause if it helps. What are total gross cash outflows?
+N047m: Second, wholesale: ten thousand crore of unsecured deposits from non-financial trusts, plus thirteen thousand crore of maturing unsecured wholesale funding at one hundred percent run-off. What are total gross cash outflows?
 (pause 18 seconds)
 N047f: Twenty-five thousand crore. Forty thousand times zero point zero seven five gives three thousand crore; forty thousand times zero point one two five gives five thousand crore; ten thousand times zero point four zero gives four thousand crore; plus thirteen thousand crore wholesale gives twenty-five thousand crore gross outflows.
 N047g: Now apply the seventy-five percent inflow cap: South Bank expects nineteen thousand five hundred crore of performing thirty-day inflows. Seventy-five percent of twenty-five thousand crore is twenty-five thousand times zero point seven five, or eighteen thousand seven hundred and fifty crore. Because nineteen thousand five hundred exceeds that cap, cap inflows at eighteen thousand seven hundred and fifty crore. Subtracting eighteen thousand seven hundred and fifty from twenty-five thousand leaves six thousand two hundred and fifty crore of net cash outflows.
@@ -370,19 +385,27 @@ N062n: Seven point five crore rupees.
 N062o: Question five is a small case. A bank holds three thousand two hundred crore of Level one assets, one thousand two hundred crore of Level two-A bonds, and four hundred crore of Level two-B bonds, all before haircuts. Its thirty-day net cash outflows are four thousand crore. What is its LCR? Take your calculator, and pause the video if you need longer.
 (pause 18 seconds)
 N062p: One hundred and ten point five percent. Level two-A after its fifteen percent haircut is one thousand two hundred times zero point eight five, or one thousand and twenty crore; Level two-B after its fifty percent haircut is two hundred crore. Adding three thousand two hundred gives four thousand four hundred and twenty crore of eligible HQLA, well within both caps. Dividing four thousand four hundred and twenty by four thousand times one hundred gives one hundred and ten point five percent.
-N062q: Question six, April twenty twenty-six run-off check: a bank holds five hundred crore of IMB-enabled less stable retail deposits and three hundred crore of unsecured deposits from a non-financial partnership firm. What is the combined thirty-day cash outflow? Your calculator, your pace; pause whenever you need to.
+N062q: Question six, April twenty twenty-six run-off check: a bank holds five hundred crore of IMB-enabled less stable retail deposits and three hundred crore of unsecured deposits from a non-financial partnership firm. What is the combined thirty-day cash outflow?
 (pause 16 seconds)
 N062r: One hundred and eighty-two point five crore. Five hundred times zero point one two five gives sixty-two point five crore, plus three hundred times zero point four zero gives one hundred and twenty crore, totalling one hundred and eighty-two point five crore.
 N062s: Question seven: a bank with eighty thousand crore in total liabilities holds four thousand four hundred crore in Euro-denominated liabilities. Must it monitor a separate Euro LCR, and what is the threshold?
 (pause 10 seconds)
 N062t: Yes. Four thousand four hundred divided by eighty thousand times one hundred is five point five percent, which crosses the five percent significant-currency threshold.
-N062v: Before we close, say tonight's chants to yourself first: the LCR frame, the tiers and run-offs, and the governance rules. Can you get each one out before I do?
+N062v: One last look, from memory. The formula first: how many days, what floor, and which cap on inflows?
+[MIND MAP ON SCREEN: the lesson-map skeleton, four empty boxes]
 (pause 8 seconds)
 
 **Practice, Map Recap & Homework (15:00 – 16:30)**
-N069: Frame: thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows.
-N069a: Tiers and run-offs: only excess CRR plus eighteen percent SLR carve-out enter Level one, haircuts run zero, fifteen, fifty, Level two caps at forty and Level two-B at fifteen; April twenty twenty-six moves digital retail to seven point five and twelve point five and cuts non-financial entities to forty percent.
-N069b: Governance: spend HQLA in stress but report immediately to RBI's Department of Supervision with a restoration plan, track any foreign currency at five percent of total liabilities, and treat pledged non-callable FDs as callable.
+N069: Thirty calendar days, one hundred percent floor, unencumbered HQLA on top, and inflows capped at seventy-five percent of gross outflows. Then the tiers and the new run-offs?
+[MIND MAP ON SCREEN: node 1 fills]
+(pause 5 seconds)
+N069a: Only excess CRR plus eighteen percent SLR carve-out enter Level one, haircuts run zero, fifteen, fifty, Level two caps at forty and Level two-B at fifteen. April twenty twenty-six moves digital retail to seven point five and twelve point five and cuts non-financial entities to forty percent. And if the ratio breaks?
+[MIND MAP ON SCREEN: node 2 "tiers" fills, then node 3 "run-offs 1 Apr 2026: 7.5 · 12.5 · 40 %" on "April"]
+(pause 4 seconds)
+N069b: Spend HQLA in stress but report immediately to RBI's Department of Supervision with a restoration plan. Track any foreign currency at five percent of total liabilities, and treat pledged non-callable FDs as callable.
+[MIND MAP ON SCREEN: node 4 "breach → report at once + plan" fills; the whole map glows once; the Module B map's branch 8 adds "LCR"]
+(pause 1 seconds)
 N070: Next class finishes liquidity and Module B with the one-year Net Stable Funding Ratio, the five Basel monitoring tools, and the Basel Three liquidity returns.
 N071: One short exercise to carry into next class: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory.
-N072: Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in; the next OfficerOS class is Module B's last page.
+N072: Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in; the next class is Module B's last page.
+

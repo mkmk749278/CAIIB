@@ -18,7 +18,7 @@
 
 ## Warm-up
 
-N001 · Six forty-five on a Thursday evening at a Mumbai treasury desk. Dealer Raghav watches the overnight call-money screen climb to six point one five percent, fifteen basis points above RBI's six percent policy repo rate.
+N001 · Six forty-five on a Thursday evening. Dealer Raghav watches the overnight call-money screen climb to six point one five percent, fifteen basis points above RBI's six percent policy repo rate.
 > 1 S: notebook page opens; rule-version card ("as at 31 December 2026") · 2 N: title "RBI's liquidity tools and global links"
 
 N002 · Cash is tight across the market. Which RBI window puts a hard ceiling on how high Raghav's overnight borrowing cost can climb tonight?
@@ -127,7 +127,7 @@ N037 · SLR only, never CRR. Last check here: can a Standalone Primary Dealer bo
 N038 · No. Standalone Primary Dealers access SDF and repo auctions, not MSF.
 > 1 N: "Q3: No (SDF & repo only) ✓" [F11, F20]
 
-N039 · Keep the corridor in one clean line: SDF is the collateral-free floor at repo minus twenty-five, and MSF is the two-percent SLR ceiling at repo plus twenty-five.
+N039 · SDF is the collateral-free floor at repo minus twenty-five, and MSF is the two-percent SLR ceiling at repo plus twenty-five. The call rate should stay between them.
 > 1 S: chapter 1 summary bar locks
 
 ## Chapter 2 · The revised liquidity framework and auctions
@@ -201,7 +201,7 @@ N060 · The lowest bids, because RBI pays less interest when absorbing cash. Now
 N061 · Open Market Operations, long-term VRR or VRRR beyond a fortnight, and forex swap auctions.
 > 1 N: "Q2: OMOs, LT VRR/VRRR, FX swaps ✓" [F15]
 
-N062 · Hold the auction rule in one line: seven-day auctions lead transient liquidity, and multiple-price means highest wins VRR while lowest wins VRRR.
+N062 · So seven-day auctions lead transient liquidity. And with multiple-price, the highest bid wins VRR while the lowest bid wins VRRR.
 > 1 S: chapter 2 summary bar locks
 
 N062a · Now let us work a linked desk case the way recent papers build one. A commercial bank in Mumbai is short of cash on a Friday evening. Its NDTL at the end of the second preceding fortnight is thirty-six thousand crore rupees. Repo is six percent, SDF five point seven five, and MSF six point two five.
@@ -266,7 +266,7 @@ N072 · Bridge three covers banks and equities. A bank's overseas borrowing cap 
 N073 · Borrowing above fifty percent of Tier One requires a Board policy, twelve percent Capital to Risk-weighted Assets Ratio, CRAR, and at least three-year maturity. Export-credit borrowings sit outside this cap.
 > 1 N: ">50% Tier I → 12% CRAR + 3-yr min · export credit excluded" [F27, F28]
 
-N074 · Quick sum. A bank's Tier One capital is four hundred twenty crore rupees at eighty-four rupees per dollar. Since one crore equals ten million, key four hundred twenty times ten, divided by eighty-four. Your calculator, your pace; pause whenever you need to.
+N074 · Quick sum. A bank's Tier One capital is four hundred twenty crore rupees at eighty-four rupees per dollar. Since one crore equals ten million, key four hundred twenty times ten, divided by eighty-four.
 > 1 S: calculator pad "Tier I ₹420 cr · ₹84/USD" · H: 10 s
 
 N075 · Fifty million dollars. Fifty million beats ten million, so fifty million dollars is the borrowing ceiling.
@@ -284,7 +284,7 @@ N077a · The Indian share climbs six percent to nine hundred one rupees, but the
 N078 · Key nine hundred one divided by ninety-one, times one hundred: nine hundred ninety dollars and eleven cents. She takes a dollar loss even though the share rose in Mumbai.
 > 1 N: keys "901 ÷ 91 × 100 = USD 990.11 (loss USD 9.89)" [F42]
 
-N079 · And back on the domestic side, bank treasuries classify debt and equity across Held to Maturity, Available for Sale, and Fair Value Through Profit or Loss, including Held for Trading.
+N079 · One reminder on the bank's own books: whatever debt and equity a treasury buys sits in Held to Maturity, Available for Sale, or Fair Value Through Profit or Loss, which includes Held for Trading.
 > 1 N: "Treasury books: HTM · AFS · FVTPL (incl. HFT)" [F31]
 
 N080 · Recognised stock exchanges supply active-market price discovery, liquidity, and mandatory fifteen-minute reporting for over-the-counter corporate bond trades.
@@ -299,7 +299,7 @@ N082 · The Fully Accessible Route, FAR. Next: does overseas borrowing for expor
 N083 · No. Export-credit borrowings sit outside that ceiling.
 > 1 N: "Q2: Outside ceiling ✓" [F27]
 
-N084 · Keep the global bridges in one line: FAR has no cap on specified G-secs, corporate bonds use the Single Access Route, and ADR holders bear the rupee risk.
+N084 · FAR has no cap on specified G-secs, corporate bonds use the Single Access Route, and ADR holders bear the rupee risk. Three different routes, three different rules.
 > 1 S: chapter 3 summary bar locks
 
 ## Chapter 4 · Benchmarks
@@ -361,7 +361,7 @@ N098 · SOFR, secured by US Treasury repo. And which secured rupee benchmark did
 N099 · SORR, the Secured Overnight Rupee Rate.
 > 1 N: "Q2: SORR ✓" [F37]
 
-N100 · Keep the benchmark map in one line: LIBOR and MIFOR are gone; SOFR leads dollars, Modified MIFOR leads dollar-rupee swaps, and FBIL runs six significant benchmarks plus SORR.
+N100 · LIBOR and MIFOR are gone. SOFR leads dollars, Modified MIFOR leads dollar-rupee swaps, and FBIL runs six significant benchmarks plus SORR.
 > 1 S: chapter 4 summary bar locks
 
 N101 · Quick mixed drill across the whole class. First: what is the SDF rate when policy repo is six percent?
@@ -412,5 +412,5 @@ N106 · All four pieces sit cleanly on the money-market map now: the corridor, t
 N107 · One practice sum to try before next class: compute one day's interest on one hundred crore rupees at SDF, five point seven five percent, versus MSF, six point two five percent. Next time we turn a Treasury Bill price into its annualised yield.
 > 1 C: homework "₹100 cr × 1 day: SDF vs MSF" · next-class teaser "91-day T-Bill price → yield"
 
-N108 · Close the notebook for tonight, and bring that interest gap with you when OfficerOS opens the government auction board.
+N108 · Close the notebook for tonight. Keep that interest gap; the next class starts with it, and then the government's auction.
 > 1 S: trading desk light dims

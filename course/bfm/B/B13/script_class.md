@@ -14,12 +14,12 @@ N001 · Last class we wrapped up operational risk; tonight we face a risk that c
 > [S | Title card: "Liquidity Risk: Part 1" + Rule Cut-off 31 Dec 2026 | —]
 
 
-N002 · First, a quick spoken check of last class's seven Basel operational risk event types.
+N002 · First, the seven Basel operational risk event types from last class. How many can you name?
 > [S | Homework checklist card: 7 Basel Operational Risk Event Types | —]
 
 
-N003 · First three, people and conduct: internal fraud like rogue trading, external fraud like forged cheques, and employment disputes.
-> [S | Reveal 7 pairs: Internal fraud, External fraud, Employment practices, Clients/products, Physical damage, System failure, Execution/delivery | —]
+N003 · Three are about people and conduct: internal fraud like rogue trading, external fraud like forged cheques, and employment disputes.
+> [S | Reveal the first three of seven as spoken: Internal fraud, External fraud, Employment practices; the other four stay empty | —]
 
 N003a · Next four, business and systems: client mis-selling, physical asset damage like branch fires, system failures like ATM outages, and execution errors like duplicate transfers.
 > 1 N: "Next four business and systems"
@@ -42,7 +42,7 @@ N007 · Running out of cash at the counter. Solvency means total assets exceed t
 > [N | Side-by-side card: Solvency (Assets > Liabilities) vs Liquidity (Cash to pay today) | F1]
 
 
-N008 · Hold that distinction steady: a profitable, solvent bank can still fail if it runs out of cash when depositors line up.
+N008 · So a profitable, solvent bank can still fail if it runs out of cash when depositors line up.
 > [N | Trap callout: "A profitable, solvent bank CAN fail from illiquidity" | F1]
 
 ## Chapter 1 · Forms, Basel Split & Drivers (2:30 – 5:45)
@@ -158,8 +158,8 @@ N024a · Second, a customer suddenly invokes a bank guarantee issued by your bra
 N024b · Call risk, because a contingent liability has crystallised into an immediate cash outflow.
 > 1 N: "Call risk: contingent → payment today"
 
-N024c · Solvency is positive net worth while liquidity is ready cash today; operationally, deposit outflows bring funding risk, delayed loan inflows bring time risk, and invoked guarantees or commitments bring call risk, alongside Basel's funding, market, and intraday liquidity split.
-> 1 N: "Solvency is positive net worth"
+N024c · Solvency is positive net worth; liquidity is ready cash today. In daily work, deposit outflows bring funding risk, delayed loan inflows bring time risk, and invoked guarantees or commitments bring call risk. Basel splits it another way: funding, market, and intraday liquidity.
+> 1 M: lesson-map node 1 "forms: funding · time · call | Basel: funding · market · intraday"
 
 
 ## Chapter 2 · BCBS Sound Principles & Four Governance Tiers (5:45 – 9:00)
@@ -201,7 +201,7 @@ N033a · Specifically, ALCO enforces the Board-approved risk tolerance limits an
 N033b · ALCO responsibilities and Board-approved liquidity risk tolerance appeared in past exams in June twenty twenty-three and December twenty twenty-four.
 > 1 C: badge "Asked: Jun 2023 · Dec 2024"
 
-N033c · Keep the division of labour crisp for statement questions: the Board sets and approves the policy and risk tolerance, whereas ALCO implements the strategy and enforces those Board limits.
+N033c · Statement questions like to swap these two: the Board sets and approves the policy and risk tolerance, whereas ALCO implements the strategy and enforces those Board limits.
 > 1 C: trap card "Board approves · ALCO implements"
 
 
@@ -245,8 +245,8 @@ N041a · Second, out of Basel's seventeen Sound Principles, how many apply speci
 N041b · Four principles, principles fourteen through seventeen.
 > [N | Answer: Principles 14 to 17 (4 principles) | F6]
 
-N041c · Liquidity governance pairs Basel's seventeen Sound Principles, thirteen for banks and four for supervisors, with RBI's four tiers where the Board approves policy and minimum survival horizon annually, ALCO headed by the CEO, CMD, or Executive Director enforces limits, and behavioural assumptions are checked every six months.
-> 1 N: "Liquidity governance pairs Basel's seventeen"
+N041c · Basel has seventeen Sound Principles, thirteen for banks and four for supervisors. RBI has four tiers. The Board approves policy and minimum survival horizon annually, ALCO headed by the CEO, CMD, or Executive Director enforces limits, and behavioural assumptions are checked every six months.
+> 1 M: node 2 "17 principles (13 + 4) · Board · RMC · ALCO · desk · 6-monthly"
 
 
 ## Chapter 3 · The Flow Approach & Net Funding Requirement (9:00 – 12:30)
@@ -303,6 +303,7 @@ N055 · No, lenders invoke that clause and withdraw the line at the exact moment
 
 
 N056 · In short, the flow approach projects Net Funding Requirement across going-concern, bank-specific, and general market scenarios using behavioural maturity ladders, diversified funding sources, and unencumbered buffers while excluding credit lines with Material Adverse Change clauses.
+> 1 M: node 3 "flow: NFR in 3 scenarios"
 > [B | Takeaway banner: "Flow = NFR + Market Access + CFP; MAC credit lines vanish in stress" | F9–F11]
 
 ## Chapter 4 · Stress Testing & Contingency Funding Plan (12:30 – 15:00)
@@ -354,7 +355,7 @@ N067f · At least annually, alongside regular operational drills.
 > [N | Answer: At least annually | F14]
 
 N067g · Stress tests must span at least five business days for bank-specific stress and one calendar month for market-wide or combined stress, with vulnerabilities reported to the Board and immediately to RBI's Department of Supervision alongside a regularly tested, annually reviewed Contingency Funding Plan.
-> 1 N: "Stress tests must span at"
+> 1 M: node 4 "stress: 5 business days · 1 month · CFP yearly"
 
 
 ## Practice, Map Recap & Homework (15:00 – 16:30)
@@ -455,18 +456,18 @@ N075m · Question seven: a bank's Board sets a minimum survival horizon. What do
 N075n · The number of days the bank can meet its obligations without fresh unsecured market funding.
 > 1 N: "days without fresh unsecured funding"
 
-N075o · Before we close, four layers of liquidity risk wait on tonight's map. Can you name them before I fill them in?
-> 1 N: "Before we close four layers" · H: 6 s
+N075o · Go back to that Monday morning queue. What kinds of liquidity risk were at work in it?
+> 1 M: the lesson-map skeleton, four empty boxes · H: 6 s
 
 
-N076 · Solvency differs from liquidity, with funding, time, and call risk alongside Basel's funding, market, and intraday split.
-> [B | Mind-map B branch 9 complete: Forms, Drivers, 17 Principles, 4 Tiers, Flow NFR, Stress Tests, CFP | —]
+N076 · Funding, time, and call risk, alongside Basel's funding, market, and intraday split. And remember, solvency differs from liquidity. Next: who governs it, and what does the ladder measure?
+> 1 M: node 1 fills · H: 5 s
 
-N076a · Governance links Basel's seventeen Sound Principles to RBI's four tiers and six-monthly behavioural checks, backed by three-scenario maturity ladders and diversified funding.
-> 1 N: "Governance links Basel's seventeen Sound"
+N076a · Basel's seventeen Sound Principles, RBI's four tiers and six-monthly behavioural checks. The maturity ladder measures the net funding requirement in three scenarios, with diversified funding behind it. And how long must a stress test run?
+> 1 M: node 2 fills, then node 3 on "ladder" · H: 4 s
 
-N076b · And stress tests span five business days for bank-specific stress and one calendar month for market-wide or combined stress, backed by immediate reporting to RBI's Department of Supervision and an annually reviewed Contingency Funding Plan.
-> 1 N: "And stress tests span five"
+N076b · Five business days for bank-specific stress and one calendar month for market-wide or combined stress, backed by immediate reporting to RBI's Department of Supervision and an annually reviewed Contingency Funding Plan.
+> 1 M: node 4 fills; the whole map glows once; the Module B map gets branch 8 "Liquidity: managing it" · H: 1 s
 
 
 N077 · Next class we open RBI's quantitative liquidity rulebook: the seven stock ratios, structural liquidity buckets, broad norms, and currency-wise rules.
@@ -477,5 +478,5 @@ N078 · One short exercise to carry to next class: jot down the three stress-tes
 > [S | Homework card | —]
 
 
-N079 · That completes liquidity fundamentals from branch queues to contingency funding plans. Give the ladders a rest; in the next OfficerOS class, RBI's liquidity rulebook opens.
+N079 · Queues, ladders, stress, and a plan for the worst week. Enough for tonight; next class, RBI puts numbers on all of it.
 > [S | Goodbye card | —]

@@ -22,7 +22,7 @@ N001 · Last class we measured credit risk on paper; tonight we walk into the br
 > 1 C: Rule-version card (as at 31 Dec 2026) · 2 S: notebook page; title "Credit risk controlled"
 
 
-N002 · First, the Altman Zed-score from last class. Multiply each of those five ratios by its weight and add them up. What total do you get?
+N002 · First, the Altman Zed-score from last class. The five ratios were zero point zero five, zero point one zero, zero point zero five, zero point five zero and zero point nine zero. Multiply each by its weight and add them up. What total do you get?
 > 1 S: calculator icon; homework data "X1=0.05 · X2=0.10 · X3=0.05 · X4=0.50 · X5=0.90" · H: 6 s
 
 N002a · The five products are zero point zero six, zero point one four, zero point one six five, zero point three, and zero point nine, and together they make one point five six five.
@@ -153,7 +153,7 @@ N031 · No, that CRMD officer must have zero volume and zero profit targets.
 > 1 N: "3. No — zero volume/profit targets ✓" [F5]
 
 
-N032 · Put the single-loan gate in one pocket before we disburse: appraise independently, require a twenty-digit LEI at five crore and above, seat a target-free CRMD officer on the Approval Grid, and review internal ratings quarterly or half-yearly delinked from renewal.
+N032 · Before the money goes out, then: appraise independently, require a twenty-digit LEI at five crore and above, seat a target-free CRMD officer on the Approval Grid, and review internal ratings quarterly or half-yearly delinked from renewal.
 > 1 C: summary bar "Independent appraisal · target-free CRMD · delinked ratings"
 
 
@@ -256,7 +256,7 @@ N053 · None, because cash credit has no SMA-zero bucket; SMA-one begins only af
 > 1 N: "3. Not yet SMA (no SMA-0 for CC/OD) ✓" [F15]
 
 
-N054 · Hold that post-sanction rhythm steady: stock statements stay within three months, EWS alerts get examined within thirty days, RFAs at three crore go to CRILC within seven days, monthly CRILC reporting starts at five crore, and revolving cash credit has no SMA-zero.
+N054 · After the money goes out: stock statements stay within three months, EWS alerts get examined within thirty days, RFAs at three crore go to CRILC within seven days, monthly CRILC reporting starts at five crore, and revolving cash credit has no SMA-zero.
 > 1 C: summary bar "Stock ≤3m · EWS ≤30d · RFA 7d · CC/OD has no SMA-0"
 
 
@@ -322,7 +322,7 @@ N066a · Does the limit apply to everybody? Think of the biggest borrower in the
 N066b · Money that banks lend each other within the day is outside too, and so are food credit and the deposits kept with NABARD or SIDBI for a priority sector shortfall.
 > 1 N: "Also outside: intra-day interbank · food credit · PSL shortfall deposits (NABARD, NHB, SIDBI, MUDRA)" [CRM-C25 para 8]
 
-N066c · And a finance company, an NBFC? It is inside, and RBI holds one company to twenty percent. A gold loan company is much tighter: seven point five percent of capital funds.
+N066c · And a finance company, an NBFC? It is inside, and RBI holds one company to twenty percent of Tier One capital. A gold loan company is much tighter, seven point five percent, and that one rule is still written on capital funds.
 > 1 C: "One NBFC: 20 % · gold loan NBFC: 7.5 % of capital funds" [CRM-C25 paras 79-80]
 
 N066d · Check yourself. One company borrows with a full guarantee of the Government of India. Does it eat into the bank's large exposure limit?
@@ -371,7 +371,7 @@ N076 · No, shared macro drivers like government capex or interest rates can pul
 > 1 N: "3. No — shared macro drivers create correlation ✓" [F21]
 
 
-N077 · Keep the portfolio picture clear: track rating migration, cap single counterparties at twenty percent and connected groups at twenty-five percent of Tier One capital, never old fifteen or forty percent of capital funds, and watch for shared macro correlation.
+N077 · For the whole book: track rating migration, and watch for shared macro correlation. Cap single counterparties at twenty percent and connected groups at twenty-five percent of Tier One capital, never old fifteen or forty percent of capital funds.
 > 1 C: summary bar "Migration · 20% single / 25% group (Tier 1) · Credit VaR · active PM"
 
 N077a · Now work a four-step Large Exposures branch case where you derive every number step by step. Take a bank with paid-up equity capital of four thousand two hundred crore, statutory and free reserves of two thousand eight hundred crore, and Tier Two capital of two thousand five hundred crore.
@@ -386,7 +386,7 @@ N077c · Step one: derive the bank's Tier One capital base for Large Exposures l
 N077d · Four thousand two hundred plus two thousand eight hundred equals seven thousand crore of Tier One capital; ignore the two thousand five hundred crore of Tier Two capital completely.
 > 1 S: "4,200 + 2,800 = 7,000"
 
-N077e · Step two: Alpha Steel has a one thousand one hundred crore term loan plus four hundred and fifty crore of guarantee exposure after conversion factors. Find Alpha Steel's total exposure and compare it with the normal twenty percent limit on seven thousand crore Tier One. Work it on your own first; the pause button is yours.
+N077e · Step two: Alpha Steel has a one thousand one hundred crore term loan plus four hundred and fifty crore of guarantee exposure after conversion factors. Find Alpha Steel's total exposure and compare it with the normal twenty percent limit on seven thousand crore Tier One.
 > 1 C: card "Step 2: Alpha vs 20 %?" · H: 15 s
 
 N077f · Alpha Steel's total exposure is one thousand one hundred plus four hundred and fifty, or one thousand five hundred and fifty crore. Twenty percent of seven thousand is one thousand four hundred crore, so Alpha Steel sits one hundred and fifty crore above the normal limit, needing exceptional Board approval while staying inside the twenty-five percent maximum of one thousand seven hundred and fifty crore.
@@ -542,7 +542,7 @@ N097 · SMA-one, since cash credit skips SMA-zero and enters SMA-one after thirt
 > 1 N: "1. SMA-1 (31–60d) ✓" · 2 S: card "2. Single counterparty LEF cap?" · H: 3 s [F15]
 
 
-N099 · Before we close the file, four layers of credit control wait on tonight's map. Can you name them in order before I fill them in?
+N099 · The file has four parts now, and the map is empty. Which part comes first, and what is in it?
 > 1 N: "3. 5–10% ✓" · 2 S: blank mind map with 4 empty boxes [F26] · H: 6 s
 
 
@@ -571,6 +571,6 @@ N103 · Next class we learn how banks pass credit risk on, through collateral, s
 > 1 S: preview card "Next class: CRM, securitisation & credit derivatives"
 
 
-N104 · That completes credit risk control from a single branch file to the whole portfolio. Close the file for now; in the next OfficerOS class, we hand some of that risk to others.
+N104 · From one branch file to the whole portfolio: that is how a bank controls credit risk. Close the file for now; next class, we hand some of that risk to others.
 > 1 S: closing card; map stays visible
 

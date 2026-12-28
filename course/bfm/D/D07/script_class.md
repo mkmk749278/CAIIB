@@ -365,7 +365,7 @@ N079a · Desk A, corporate: exposure five hundred crore, PD two per cent, LGD fi
 > 1 N: "A: EAD 500 · PD 2 % · LGD 50 % · EC 45 | B: EAD 400 · PD 1.5 % · LGD 40 % · EC 60 | G-secs 100 (0 % RW)" [F24, F30]
 
 
-N079b · Step one: find total expected loss. Your calculator, your pace; pause whenever you need to.
+N079b · Step one: find total expected loss.
 > 1 C: step card "1. EL of A + B?" · 2 H: 12 s · H: 14 s
 
 

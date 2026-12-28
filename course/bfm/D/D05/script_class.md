@@ -627,7 +627,7 @@ N120a · Now one full case, built the way today's papers set it: every middle fi
 N120b · Coastal Bank has a total balance sheet of fifteen thousand crore. Items not rate-sensitive: two thousand two hundred crore of assets, sixteen hundred crore of liabilities.
 > 1 N: "Total ₹15,000 cr · non-sensitive assets ₹2,200 cr · non-sensitive liabilities ₹1,600 cr"
 
-N120c · Step one: work out RSA, RSL, and the gap. Run the keys once on your own; I can wait if you pause.
+N120c · Step one: work out RSA, RSL, and the gap.
 > 1 C: step card "1. RSA · RSL · Gap?" · 2 H: 8 s · H: 12 s
 
 N120d · Fifteen thousand minus two thousand two hundred: twelve thousand eight hundred crore of RSA. Fifteen thousand minus sixteen hundred: thirteen thousand four hundred of RSL. The gap is minus six hundred crore.
@@ -693,7 +693,7 @@ N120w · Six: gap analysis ignores all of these except one, timing inside a buck
 N120x · Mismatches between buckets. That is what a gap table measures; the other three it cannot see.
 > 1 N: "Mismatch between buckets ✓ (what the gap measures)" [F27]
 
-N120y · Seven: a positive gap of five hundred crore, starting NII two hundred fifty crore, rates up one per cent for the year. What is the change in NII, in per cent? Take the time you need on the calculator, and pause me if it helps.
+N120y · Seven: a positive gap of five hundred crore, starting NII two hundred fifty crore, rates up one per cent for the year. What is the change in NII, in per cent?
 > 1 C: card "+Gap ₹500 cr · NII ₹250 cr · Δr +1 % → % change in NII?" · 2 H: 8 s · H: 12 s
 
 N120z · Plus two per cent. NII rises five crore, and five over two hundred fifty, times one hundred, is two.

@@ -383,7 +383,7 @@ N064b · Question one, no options: a demand export bill for fifty thousand US do
 N064c · Eighty-three point three one seven five. A demand bill adds no forward premium; spot buying eighty-three point four zero less zero point one zero per cent gives eighty-three point three one six six, which rounds to eighty-three point three one seven five.
 > 1 N: "83.40 × 0.999 = 83.3166 → 83.3175"
 
-N064d · Question two, no options: a negotiated export bill for eighty thousand US dollars remains unpaid and is crystallised when spot is eighty-four point nine zero, eighty-five point zero zero and selling margin is zero point two five per cent. Stop the video if you want a few more seconds.
+N064d · Question two, no options: a negotiated export bill for eighty thousand US dollars remains unpaid and is crystallised when spot is eighty-four point nine zero, eighty-five point zero zero and selling margin is zero point two five per cent. How many rupees does the customer owe the bank now? Stop the video if you want a few more seconds.
 > 1 S: Q2 card "$80,000 crystallised · 84.90 / 85.00 · sell margin 0.25 %" · H: 12 s
 
 N064e · Sixty-eight lakh seventeen thousand rupees. Crystallisation uses TT selling, so take eighty-five point zero zero plus zero point two five per cent to get eighty-five point two one two five, times eighty thousand.

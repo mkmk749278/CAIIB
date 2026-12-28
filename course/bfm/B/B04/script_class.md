@@ -249,7 +249,7 @@ N070 · Their own internal models. Basel Two carried that idea to credit risk to
 N071 · Basel Two stands on three pillars. Pillar One, minimum capital. Pillar Two, supervisory review: the bank assesses its own capital, and the supervisor checks it. Pillar Three, disclosure, so the market can judge the bank.
 > 1 S: three pillars holding a roof "safe bank" · 2 S: labels "1 minimum capital · 2 supervisory review · 3 disclosure, market discipline" [F19]
 
-N072 · The three pillars came up in December twenty twenty-four and again in June twenty twenty-six. Learn the order: capital, review, disclosure.
+N072 · Capital, review, disclosure: learn them in that order. The three pillars came up in December twenty twenty-four and again in June twenty twenty-six.
 > 1 C: past-exam tags "Dec 2024 · Jun 2026" · 2 B: number the pillars 1 · 2 · 3
 
 N073 · Pillar One now covers three risks. Credit risk, market risk from nineteen ninety-six, and a new one: operational risk, the risk from failed processes, people, systems or outside events, which, as you saw in our first class, leaves out strategic and reputational risk.
@@ -381,7 +381,7 @@ N112 · Four times three point two is twelve point eight crore, higher than nine
 N113 · C, because Basel Three removed Tier Three. Last, question nine, and read the word except. The Basel definition of operational risk covers all of these except two: failed internal processes, outside events, strategic risk, reputational risk. Which two are left out?
 > 1 S: ✓ Q8 "C" · 2 S: Q9 "op risk leaves out: ?" · H: 6 s
 
-N113a · Strategic risk and reputational risk. Seven or more right means the Basel timeline is yours; fewer tells you which chapter to replay.
+N113a · Strategic risk and reputational risk. If you got seven or more right, you have the Basel timeline down; otherwise replay the chapter you missed.
 > 1 S: "strategic · reputational" ticked as left out · 2 N: "7–9: the road is yours · fewer: replay that chapter" [F22]
 
 ## The map, from memory
@@ -399,11 +399,11 @@ N117 · Market risk joins: the higher of yesterday's VaR or the sixty-day averag
 > 1 M: milestone 1996 fills · H: 4 s
 
 N118 · Two thousand four brings Basel Two with three pillars and operational risk, reaching India in two thousand eight and nine at nine per cent; and two thousand ten brings Basel Three after the crisis, keeping the pillars while adding stronger capital, leverage, buffers, and liquidity, reaching India from twenty thirteen.
-> 1 M: milestone 2004 fills · H: 4 s
+> 1 M: milestone 2004 fills on "Two thousand four", milestone 2010 on "two thousand ten" · 2 M: the whole road glows once; the Module B map gets branch 3 "The rulebook: Basel 1 · 2 · 3" · H: 1 s
 
 ## Close
 
-N120 · You can now explain why banks are regulated, what each Basel accord added and why, when each reached India, and how to work a Basel One CRAR and a nineteen ninety-six market-risk charge on a basic calculator.
+N120 · That covers why banks are regulated, what each Basel accord added and why, when each reached India, and how to work a Basel One CRAR and a nineteen ninety-six market-risk charge on a basic calculator.
 > 1 C: "you can now" list "why regulate · each accord and its failure · India's dates · C-R-A-R with the Tier 2 cap · the 1996 charge" (B3.1–B3.6, D2.1)
 
 N121 · One thinking exercise before next class: Pillar One holds capital for three risks. Name them, then name one risk your own branch faces that none of the three covers.
@@ -412,5 +412,5 @@ N121 · One thinking exercise before next class: Pillar One holds capital for th
 N122 · And carry one question with you until then: if the bank assesses its own capital, who checks the bank's check?
 > 1 S: two mirrors facing each other · 2 S: the question written large · H: 4 s
 
-N123 · That's fifty years of Basel on one road. Let the timeline settle; next class on OfficerOS, we open Pillars Two and Three.
+N123 · That's fifty years of Basel in one stretch. Let the timeline settle, and in the next class we'll open Pillars Two and Three.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3 and 5 lit

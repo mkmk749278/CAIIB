@@ -43,10 +43,10 @@ N006 · The Standing Deposit Facility, or SDF, twenty-five basis points below re
 N007 · Reserve assets appeared in four of seven recent exam cycles, often as linked multi-part cases.
 > 1 C: exam-signal badge "4 of 7 cycles · linked cases" [F38]
 
-N008 · By the close, NDTL, CRR, SLR, shortfall penalties, and monetary policy will all sit cleanly on one mental board.
+N008 · By the end you'll be able to strip NDTL down, work out CRR and SLR and what a shortfall costs, and answer the monetary policy questions.
 > 1 N: goal line "NDTL → CRR & SLR → 90 % daily floor → MPC & M3"
 
-N011 · Picture a jar of deposits with two statutory scoops taken out before the bank lends.
+N011 · Think of the bank's deposits as one pool. RBI takes out two parts before the bank lends.
 > 1 S: deposit jar with two scoops labelled "CRR → RBI" and "SLR → Bank holds" [F18, F22]
 
 ## Chapter 1 · NDTL: what is in, and what is out
@@ -102,7 +102,7 @@ N023b · Exclusion lists like this came up in February twenty twenty-two, July t
 N024 · Group two is third-party claims and tax: net income-tax provision, pending DICGC, ECGC, and National Credit Guarantee Trustee Company, NCGTC, claim receipts, Court Receiver funds, and ad-hoc insurance receipts.
 > 1 N: "OUT (2): Net tax prov, DICGC/ECGC/NCGTC, Court Receiver" [F9]
 
-N025 · Group three is special items: Bankers Acceptance Facility liabilities, short-term trade bills accepted by banks, NABARD rural godown subsidy, zero-percent government subsidy deposits, paper mark-to-market gains on trading derivatives, advance fees, and rediscounted bills.
+N025 · Group three is special items. From the Government and NABARD: the rural godown subsidy, and zero-percent government subsidy deposits. From bills: Bankers Acceptance Facility liabilities, short-term trade bills accepted by banks, and rediscounted bills. And two more: advance fees, and paper mark-to-market gains on trading derivatives.
 > 1 N: "OUT (3): BAF, govt/NABARD subsidy, unrealised derivs, rediscounted bills" [F9] · H: 2 s
 
 N026 · Next come exempted categories under paragraph twenty: Asian Clearing Union, ACU, regional trade dollar balances and Offshore Banking Unit, OBU, liabilities are exempt from CRR; GIFT City International Financial Services Centre, IFSC, Banking Unit, IBU, liabilities and G-sec repo are exempt from both CRR and SLR.
@@ -138,7 +138,7 @@ N035 · Third: a bank has two thousand five hundred crore rupees of infrastructu
 N036 · Two thousand crore rupees, always the lower of Eligible Credit and Long-Term Bonds.
 > 1 N: "Q3: Min(2,000, 2,500) = ₹2,000 cr ✓" [F14]
 
-N037 · Keep NDTL in one line: strip own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds, and never let net inter-bank go below zero.
+N037 · So to reach NDTL: strip own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds, and never let net inter-bank go below zero.
 > 1 B: box around NDTL formula on notebook page [F8, F9, F14]
 
 ## Chapter 2 · CRR, SLR, the new fortnight, and the 90% daily floor
@@ -206,7 +206,7 @@ N051 · Day one penal interest is Bank Rate plus three percent. With Bank Rate a
 N052 · Key forty crore as four zero followed by seven zeros, times zero point zero nine two five, divided by three hundred sixty-five: Day one penal interest is one lakh one thousand three hundred sixty-nine rupees eighty-six paise.
 > 1 S: calculator 400000000 × 9.25 % ÷ 365 = 101369.86 · N: "Day 1 penalty = ₹1,01,369.86" [F30]
 
-N053 · Your turn. Hit Stop the video if you want a few more seconds. That forty crore shortfall continues on Day two. Compute Day two's penal interest.
+N053 · Your turn. That forty crore shortfall continues on Day two. Compute Day two's penal interest.
 > 1 S: "Your turn · Day 2 shortfall ₹40 cr · Bank Rate 6.25%" · H: 15 s
 
 N054 · On Day two, penal interest jumps to Bank Rate plus five percent, eleven point two five percent. Key forty crore times zero point one one two five, divided by three hundred sixty-five: one lakh twenty-three thousand two hundred eighty-seven rupees sixty-seven paise.
@@ -263,7 +263,7 @@ N068 · Third: does five hundred crore rupees parked in SDF help CRR or SLR?
 N069 · SLR only. SDF balances are eligible for SLR in Form Eight, never for CRR in Form A.
 > 1 N: "Q3: SLR only, never CRR ✓" [F24]
 
-N070 · Hold the reserve rules in one line: CRR is three percent with a ninety percent daily floor, SLR is eighteen percent, and shortfalls cost nine point two five percent then eleven point two five percent.
+N070 · CRR is three percent with a ninety percent daily floor. SLR is eighteen percent. Shortfalls cost nine point two five percent, then eleven point two five percent.
 > 1 B: box around CRR 3%/90% and SLR 18% summary [F18, F20, F22, F30]
 
 ## Chapter 3 · Monetary policy, MPC, M3, and the money multiplier
@@ -411,7 +411,7 @@ N098d · Question two, pick the false statement today: A, CRR has had no statuto
 N098e · Option C. Only CRR held above the requirement counts toward SLR.
 > 1 N: "Q2 → C"
 
-N098f · Question three, no options: adjusted NDTL is eighty thousand crore rupees, CRR three percent, repo six percent, and today's RBI balance two thousand one hundred crore rupees. What is the shortfall below the daily floor, in crore rupees? Take the time you need on the calculator, and pause me if it helps.
+N098f · Question three, no options: adjusted NDTL is eighty thousand crore rupees, CRR three percent, repo six percent, and today's RBI balance two thousand one hundred crore rupees. What is the shortfall below the daily floor, in crore rupees?
 > 1 C: "Q3 · typed · NDTL ₹80,000 cr · CRR 3% · repo 6% · balance ₹2,100 cr" · H: 12 s
 
 N098g · Sixty crore rupees. Required CRR is two thousand four hundred crore, the ninety percent floor is two thousand one hundred sixty crore, and two thousand one hundred sixty minus two thousand one hundred is sixty. Repo plays no part.
@@ -437,11 +437,11 @@ N098m · Both fall, because more cash sits idle with RBI earning zero interest.
 
 ## Close
 
-N099 · Back to Deccan Commercial Bank's liability whiteboard: strip own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds before scooping out three percent CRR and eighteen percent SLR.
+N099 · Back to Deccan Commercial Bank's liability whiteboard. Four things came out of it today. What must be stripped before you reach NDTL, and what are the two reserves?
 > 1 M: blank mind map branch "Reserves and payments" (4 empty boxes) · H: 5 s
 
-N100 · Keep all four blocks together: NDTL exclusions and the lower-of-two infrastructure bond cap, CRR at three percent with a ninety percent daily floor, SLR at eighteen percent across cash, gold, and unencumbered sovereign securities, and the six-member MPC steering four percent CPI inflation and M-three.
-> 1 M: fill nodes 1 "NDTL" and 2 "CRR" [F1, F18, F20]
+N100 · Out go own funds, DFI refinance, pending claims, and the lower of eligible credit or long-term bonds. Then CRR at three percent with a ninety percent daily floor, and SLR at eighteen percent across cash, gold, and unencumbered sovereign securities. And above them the six-member MPC, steering four percent CPI inflation, with M-three beside it.
+> 1 M: fill nodes 1 "NDTL", 2 "CRR 3 % · floor 90 %", 3 "SLR 18 %", 4 "MPC 6 · CPI 4 % · M3", each on its word; the whole map glows once [F1, F18, F20]
 
 N103 · Liquidity Adjustment Facility auctions were covered earlier; payment and settlement plumbing comes next.
 > 1 C: scope card "Earlier: LAF auctions · Next class: RTGS, NEFT, CCIL, NDS-OM"
@@ -452,5 +452,5 @@ N104 · One practice sum before next time: on fifty thousand crore rupees of NDT
 N105 · Carry one teaser into next class: at four fifty-five in the afternoon, your treasury pays three hundred crore rupees for a bond, and we will trace which payment pipe settles it and when.
 > 1 S: preview card "4:55 p.m. · ₹300 cr G-sec trade · Which pipe? When final?"
 
-N106 · That closes reserves and monetary policy. Take a breather, and bring that three-hundred-crore question with you; OfficerOS answers it next.
+N106 · That closes reserves and monetary policy. Take a breather, and think about that three-hundred-crore question; we answer it first thing next class.
 > 1 S: notebook closes gently

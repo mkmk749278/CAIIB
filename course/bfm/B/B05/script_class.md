@@ -37,7 +37,7 @@
 N001 · Picture two Indian banks with the exact same twelve per cent capital ratio and healthy profits, yet RBI lets only one of them pay out freely to its shareholders. By the middle of this class, you'll calculate why.
 > 1 S: notebook page opens; the rule-version card · 2 S: two bank buildings side by side, each with "C-R-A-R 12 %" on the door · 3 N: "Module B · class 6"
 
-N002 · That starts with last class's closing prompt: Basel One's Tier One mixed equity, preference shares and disclosed reserves. Which single piece does Basel Three value most?
+N002 · Last class ended on this: Basel One's Tier One mixed equity, preference shares and disclosed reserves. Which single piece does Basel Three value most?
 > 1 S: homework card "Tier 1 under Basel One → which part does Basel Three want most?" · H: 4 s
 
 N003 · Common equity: paid-up equity shares and the reserves kept back from profits. It comes first because it absorbs losses immediately on any ordinary day, and the bank never has to repay it.
@@ -111,7 +111,7 @@ N020 · That fifty-five per cent discount came up in December twenty twenty-six.
 N021 · And one leftover from nineteen ninety-six: Tier Three short-term bonds for market risk no longer exist. Basel Three eliminated Tier Three completely.
 > 1 S: a faded brick "Tier 3" crossed out [F12, B04 F18]
 
-N024 · So hold the stack in one line: Tier One is going-concern capital while the bank runs; Tier Two is gone-concern capital in liquidation; goodwill and losses come out of common equity, and property revaluation counts at forty-five per cent.
+N024 · Tier One is going-concern capital while the bank runs; Tier Two is gone-concern capital in liquidation. Goodwill and losses come out of common equity, and property revaluation counts at forty-five per cent.
 > 1 S: answer "✓ deducted" · 2 M: lesson-map node 1 "layers: C-E-T 1 · A-T 1 · Tier 2 · deductions" · H: 1 s
 
 N024a · Two old textbook words, so they don't surprise you. Undisclosed reserves were a Tier Two item in the first Basel rules; under today's RBI rules you do not count them. And risk-weighted assets divided by total assets is called risk-weight density: it tells you how risky the average rupee of the bank is.
@@ -161,7 +161,7 @@ N035 · It is called a buffer rather than a minimum because a bank is allowed to
 N036 · So RBI puts a conservation tap on all distributions: dividends, share buybacks, discretionary staff bonuses, and AT one coupons. The deeper common equity falls inside the buffer, the larger the share of earnings the bank must retain.
 > 1 S: the pipe "dividends · buybacks · staff bonuses · A-T 1 payments" with a tap [F18]
 
-N037 · Here is the easy way to remember the five bands: start at five point five and step up by zero point six two five each time, to six point one two five, six point seven five, seven point three seven five, and eight. Retention starts at one hundred per cent and drops twenty points a band down to forty, then falls to zero above eight. So from five point five to six point one two five, retain one hundred per cent; up to six point seven five, eighty; up to seven point three seven five, sixty; up to eight, forty; and above eight, no restriction.
+N037 · You can build the five bands yourself. Start at five point five and step up by zero point six two five each time, to six point one two five, six point seven five, seven point three seven five, and eight. Retention starts at one hundred per cent and drops twenty points a band, eighty, sixty, forty, and then zero above eight.
 > 1 S: the payout table on a card "5.5–6.125: keep 100 % · –6.75: 80 % · –7.375: 60 % · –8.0: 40 % · above 8: 0 %" [F19] · 2 S: the tap closes a notch at each band
 
 N039 · Now solve our opening puzzle. Bank Two has common equity of seven and a half per cent. Which band is it in, and what share of earnings must it keep back?
@@ -244,8 +244,11 @@ N058 · State Bank of India in bucket four at zero point eight zero per cent, HD
 N059 · Watch older study notes that list SBI at zero point six zero and HDFC Bank at zero point two zero: those applied only until March twenty twenty-five, before the move to buckets four and two took effect on the first of April, twenty twenty-five.
 > 1 C: trap card "S-B-I 0.60 %, H-D-F-C 0.20 % = up to 31 Mar 2025 · from 1 Apr 2025: 0.80 %, 0.40 %" [F33]
 
-N060 · Because the D-SIB surcharge sits on top of the conservation buffer in common equity, just add it to eight per cent: State Bank of India needs eight point eight per cent common equity to clear all buffer limits, HDFC Bank needs eight point four, and ICICI Bank needs eight point two.
+N060 · The D-SIB surcharge sits on top of the conservation buffer, in common equity, so just add it to eight per cent. State Bank of India, HDFC Bank, ICICI Bank: how much common equity does each one need to clear all its buffers?
 > 1 S: the stack: C-E-T 1 5.5 + C-C-B 2.5 + D-S-I-B brick · try card "S-B-I: C-E-T 1 needed?" · H: 12 s
+
+N060a · State Bank of India needs eight point eight per cent, HDFC Bank eight point four, and ICICI Bank eight point two.
+> 1 S: the three bricks land on 8: "SBI 8.8 · HDFC Bank 8.4 · ICICI Bank 8.2" · H: 1 s
 
 N062 · Now for a foreign global bank working in India: if it runs as branches here, it carries its home global surcharge in proportion to its Indian risk-weighted assets, or the higher figure if RBI also names it a D-SIB. If it incorporates here as a wholly owned subsidiary, RBI treats it like a domestic Indian bank with no global surcharge.
 > 1 C: card "G-S-I-B branch: home surcharge × India's share of R-W-A · also a D-S-I-B → the higher · wholly owned subsidiary → no G-S-I-B surcharge" [F35]
@@ -270,7 +273,7 @@ N069 · No risk weights, no netting a loan against a deposit, no collateral take
 N070 · India's minimums are four per cent for D-SIBs and three and a half per cent for all other banks. Banks disclose it at each quarter end, yet must comply every single day.
 > 1 C: rule card "leverage ratio: D-S-I-B ≥ 4 % · others ≥ 3.5 % · disclosed quarterly · met at all times" [F37] · 2 B: circle "4 · 3.5"
 
-N071 · Try it forward first: a bank has Tier One of six thousand three hundred crore and an exposure measure of one lakh fifty thousand crore. What is its leverage ratio? Your calculator, your pace; pause whenever you need to.
+N071 · Try it forward first: a bank has Tier One of six thousand three hundred crore and an exposure measure of one lakh fifty thousand crore. What is its leverage ratio?
 > 1 S: try card "Tier 1 ₹6,300 cr · exposure ₹1,50,000 cr · leverage ratio?" · H: 10 s
 
 N072 · Six thousand three hundred divided by one lakh fifty thousand is zero point zero four two, or four point two per cent, comfortably above both minimums.
@@ -285,7 +288,7 @@ N074 · Divide Tier One by zero point zero three five: four thousand two hundred
 N075 · If that same bank were a D-SIB at four per cent, its cap would be tighter: four thousand two hundred divided by four, times one hundred, gives one lakh five thousand crore.
 > 1 S: the calculator "4200 ÷ 4 = 1050 · × 100 = 105000" · 2 S: answer box "D-S-I-B: ₹1,05,000 cr"
 
-N076 · The leverage ratio minimums are the most frequently asked item in this lesson, appearing in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four and June twenty twenty-six, often working backward from Tier One to maximum exposure.
+N076 · Of everything in this class, the leverage ratio minimums are asked most: June twenty twenty-three, December twenty twenty-three, December twenty twenty-four and June twenty twenty-six, often working backward from Tier One to maximum exposure.
 > 1 C: past-exam tag "Jun 2023 · Dec 2023 · Dec 2024 · Jun 2026 · leverage 4 / 3.5 · exposure from Tier 1"
 
 N077 · From April twenty twenty-seven, RBI brings in Basel's twenty seventeen gross exposure measure and an extra leverage buffer for foreign G-SIB branches, while the minimums stay at four per cent for D-SIBs and three and a half per cent for every other bank. Keep that second ruler sharp: Tier One over total unweighted exposure.
@@ -329,7 +332,7 @@ N089 · Step two: Harbour Bank wants to pay a dividend and staff bonuses. At sev
 N090 · AT one is one point five per cent and Tier Two is two per cent, so common equity fills no gaps. At seven per cent CET one, between six point seven five and seven point three seven five, it must retain sixty per cent, capping all distributions at forty per cent. For the dividend itself, since seven is at or below eight per cent, the twenty twenty-six rules allow zero dividend. To reach eight per cent and clear the buffer, it needs one per cent more of fifty thousand crore, which is five hundred crore.
 > 1 S: the bank's stack against the payout table, the tap at "keep 60 %" [F19, F20, F42] · 2 S: the calculator "50000 × 1 % = 500" · 3 S: answer box "keep 60 % · payouts ≤ 40 % · dividend: nil (C-E-T 1 ≤ 8 %) · ₹500 cr more C-E-T 1 fills the buffer"
 
-N091 · Step three: now bring in its unweighted exposure measure of one lakh fifteen thousand crore. With Tier One of four thousand two hundred and fifty crore, does Harbour Bank pass the leverage ratio today, and would it pass as a D-SIB? Press it through yourself first, and pause me if you're mid-way.
+N091 · Step three: now bring in its unweighted exposure measure of one lakh fifteen thousand crore. With Tier One of four thousand two hundred and fifty crore, does Harbour Bank pass the leverage ratio today, and would it pass as a D-SIB?
 > 1 S: step card "3 · leverage ratio? · as a D-S-I-B?" · H: 10 s
 
 N092 · Four thousand two hundred and fifty divided by one lakh fifteen thousand is about three point seven zero per cent. That passes the three and a half per cent non-D-SIB minimum, though it would fail the four per cent D-SIB bar.
@@ -340,7 +343,7 @@ N093 · Watch the two slips in that case: using total capital instead of Tier On
 
 ## Past-exam round
 
-N094 · Now ten short exam-style questions on the capital stack. Tally your score as you go. Question one: a bank revalues its premises and creates a reserve of six hundred crore. How much counts as capital?
+N094 · Now ten short exam-style questions on the capital stack. Question one: a bank revalues its premises and creates a reserve of six hundred crore. How much counts as capital?
 > 1 C: practice card "Past-exam round · 10" · 2 S: Q1 · H: 5 s
 
 N095 · Two hundred and seventy crore, because forty-five per cent of six hundred counts after the fifty-five per cent discount. Next, question two, spot the one false statement. First: minimum CET one is five point five per cent. Second: the conservation buffer is two point five per cent. Third: minimum Tier One is nine per cent. Which statement is false?
@@ -375,7 +378,7 @@ N102b · Two thousand eight hundred, divided by eight, times one hundred: thirty
 
 ## Building it back
 
-N103 · Now put the whole stack back up from memory. Say each part before I say it. The layers, bottom to top, and what comes out?
+N103 · Now put the whole stack back up without me. The layers, bottom to top, and what comes out?
 > 1 M: the lesson-map skeleton, four empty nodes · H: 4 s
 
 N104 · At the base sits going-concern Tier One, led by common equity and backed by AT one, with gone-concern Tier Two on top; goodwill and losses come straight out of common equity, while qualifying property revaluation counts at forty-five per cent. The minimums and the buffer?
@@ -392,7 +395,7 @@ N107 · Beside the whole stack stands the unweighted leverage ratio, Tier One ov
 
 ## Close
 
-N108 · You can now name every layer of capital and what is deducted from it, state India's minimums and buffers, work out a payout limit, name the D-SIBs with their charges, and calculate the leverage ratio both ways.
+N108 · That covers every layer of capital and its deductions, India's minimums and buffers, payout limits, D-SIB surcharges, and the leverage ratio both ways.
 > 1 C: "you can now" list "layers + deductions · 5.5 / 7 / 9 / 8 / 11.5 · payout band · D-S-I-Bs · leverage both ways" (B3.13–B3.16, D2.1–D2.2)
 
 N109 · One quick calculation to carry into next class: a loan of one hundred crore requires eleven and a half per cent capital on its risk-weighted amount. Work out how much capital it needs at a one hundred per cent risk weight, and how much at a fifty per cent risk weight.
@@ -401,5 +404,5 @@ N109 · One quick calculation to carry into next class: a loan of one hundred cr
 N110 · Coming up: where those risk weights come from, loan by loan, and the items that never sit on the balance sheet at all.
 > 1 S: a scale with loans on one pan and weights on the other
 
-N111 · That's the whole stack, brick by brick, with the ruler beside it. Give your mind a rest; the next OfficerOS class weighs the loans themselves.
+N111 · That wraps up the capital stack and the leverage ratio. Take a break, and next class we'll see how loans themselves get risk weights.
 > 1 N: "that's our class" · 2 S: the page closes; map B with branches 1, 2, 3 and 5 lit

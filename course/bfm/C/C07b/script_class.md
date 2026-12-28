@@ -19,10 +19,10 @@
 
 ## Warm-up
 
-N001 · April first, the start of a new financial year. A bank's bond prices have fallen sharply, and a manager asks: can we shift those falling bonds into our Held-to-Maturity book every April so the loss disappears from this year's profit?
+N001 · April first, a new financial year. A bank's bond prices have fallen sharply, and a manager asks: can we shift those falling bonds into our Held-to-Maturity book every April so the loss disappears from this year's profit?
 > 0 C: rule-version card (as at 31 Dec 2026) · 1 S: notebook page; title "Every Bond in Its Bucket" · H: 4 s
 
-N002 · Keep your guess in mind. First, last class's broker-cap sum: the bank's brokered deals totalled four thousand crore rupees in a year. What is the most one ordinary broker may get?
+N002 · Hold on to your answer. First, last class's broker-cap sum: the bank's brokered deals totalled four thousand crore rupees in a year. What is the most one ordinary broker may get?
 > H: 4 s
 
 N004 · Two hundred crore rupees, five percent of four thousand.
@@ -134,7 +134,7 @@ N044 · For example, selling to RBI when it buys in the market, into a governmen
 N044a · But a sale because the bank needs cash still counts.
 > 1 C: card "Not counted: RBI market purchases · Government buybacks · issuer calls · non-SLR sales after a downgrade or default · stressed-asset resolution · RBI-permitted · repo is not a sale" [F29]
 
-N044b · The full list of seven excluded sales falls into two quick groups. First, official sales: RBI's market purchases, Central Government buybacks or switches, State Government buybacks or switches, and any sale RBI specifically permits. Second, issuer or stress events: an issuer calling or buying back a corporate bond, selling a corporate bond after a downgrade or default, and a sale under a stressed-loan resolution plan.
+N044b · Seven sales are excluded, in two groups. Four are official: RBI's market purchases, Central Government buybacks or switches, State Government buybacks or switches, and any sale RBI specifically permits. Three come from the issuer or from stress: an issuer calling or buying back a corporate bond, selling a corporate bond after a downgrade or default, and a sale under a stressed-loan resolution plan.
 > 1 C: card "7 exclusions: RBI OMO · GoI buyback/switch · State buyback/switch · issuer call · downgrade / default sale · resolution-plan sale · RBI-permitted" [F29]
 
 N044c · And a repo using HTM bonds is not a sale at all, because the bonds come right back.
@@ -234,7 +234,7 @@ N077 · If an option says the trading book is HFT plus AFS, that is the old rule
 
 N078 · The capital kept for the bonds and shares in that drawer is called the capital charge for market risk.
 
-N079 · Hold the bucket map in one line: HTM stays at cost, AFS parks swings in its reserve, and FVTPL with its daily HFT trading drawer hits profit straight away.
+N079 · So HTM stays at cost, AFS parks swings in its reserve, and FVTPL, with its daily HFT trading drawer, hits profit straight away.
 
 ## Exam cards
 
@@ -365,7 +365,7 @@ N100p · Fifty thousand rupees, one rupee a unit.
 
 ## Close
 
-N101 · Say three things to yourself before closing: the three buckets, where a fall in each one goes, and what the trading book is. Stay on it a moment; stop me if you need longer.
+N101 · Without your notes: the three buckets, where a fall in each one goes, and what the trading book is.
 > H: 5 s
 
 N103 · Here is the crisp map. Keep is HTM, at cost.
@@ -387,5 +387,5 @@ N108 · This year it has already sold three hundred crore rupees of HTM bonds, n
 N109 · Bring next time the exact rupee amount it can still sell this year without RBI's approval.
 > 1 C: homework card adds "→ how much more without RBI approval?"
 
-N110 · Every bond now has its bucket, and the trading drawer has its capital behind it. Enjoy the evening; next class on OfficerOS, the bank starts using derivatives.
+N110 · The manager's April question has its answer: no, he can't hide the loss. Enjoy the evening; next class, the bank starts using derivatives.
 > 1 S: full branch glows; fade out

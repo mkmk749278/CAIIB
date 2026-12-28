@@ -238,13 +238,13 @@ N057 · Now try the shorthand method and RBI's regulatory cap. Suppose a bank ha
 N058 · Its end-of-day positions in crore rupees are: dollar long one hundred and eighty, euro long seventy, pound short one hundred and forty, and yen short one hundred and sixty.
 > 1 N: "USD +180 · EUR +70 · GBP −140 · JPY −160 (₹ cr)" [F17]
 
-N059 · Hit Take a moment with it; pause me if you need.
+N059 · Two things to find: the overall net open position by the shorthand method, and the highest limit the Board may set for it. Write both down.
 > 1 C: "Your Turn: Overall NOP & Max 25% NOOPL" · H: 15 s
 
 N060 · Add longs together: one hundred and eighty plus seventy gives two hundred and fifty crore. Add shorts together: one hundred and forty plus one hundred and sixty gives three hundred crore. Shorthand never nets longs against shorts.
 > 1 N: "Longs = ₹250 cr · Shorts = ₹300 cr → Higher = ₹300 cr" [F17]
 
-N061 · Take the higher of the two sides: three hundred crore rupees. Since RBI caps Net Overnight Open Position Limit at twenty-five percent of total capital, twenty-five percent of two thousand crore is five hundred crore, so the bank sits comfortably inside the cap.
+N061 · Take the higher of the two sides: three hundred crore rupees. RBI caps the Net Overnight Open Position Limit, NOOPL, at twenty-five percent of total capital. Twenty-five percent of two thousand crore is five hundred crore, so the bank sits comfortably inside the cap.
 > 1 B: box "Overall NOP = ₹300 cr · Max NOOPL (25%) = ₹500 cr ✓" [F16, F17]
 
 N062 · Keep the authority clear: the bank's Board, not RBI case by case, fixes dealer limits, and reports the net overnight open position limit and the Aggregate Gap Limit, or AGL, to RBI through CIMS, RBI's Centralised Information Management System.
@@ -310,7 +310,7 @@ N076 · The bank's Board fixes it, capped at twenty-five percent of total capita
 N076a · Third, after how many years do unreconciled Nostro debits require full provision?
 > 1 N: "Third after how many years" · H: 4 s
 
-N077 · Over two years, while credits over three years move to Blocked Account. Keep that cluster together: Board sets N O O P L within twenty-five percent and AGL within six times capital, onshore rupee open position caps at one hundred million dollars, and unreconciled Nostro debits over two years take full provision while credits over three years go to Blocked Account.
+N077 · Over two years, while credits over three years move to Blocked Account. So the Board sets NOOPL within twenty-five percent and AGL within six times capital. The onshore rupee open position caps at one hundred million dollars. And unreconciled Nostro debits over two years take full provision, while credits over three years go to Blocked Account.
 > 1 N: "Q3: >2 years ✓" · B: box "Board sets within RBI caps · daily controls" [F14, F16, F19, F31]
 
 N077a · Now let us work a full dealing-room case in recent exam style. Kaveri Commercial Bank has total capital of one thousand six hundred crore rupees and a specialised treasury branch in Mumbai. Chief dealer Mohan heads its Front Office; Mid Office reports to the Chief Risk Officer; Back Office handles confirmations and Nostro reconciliation.
@@ -325,13 +325,13 @@ N077l · In two other currencies, the desk closes oversold three million euros a
 N077c · Just before close, a dealer breaches his dollar stop-loss by twelve lakh rupees, and asks Mohan to sign the counterparty confirmation himself so the deal settles before the cut-off.
 > 1 C: "Stop-loss breach ₹12 lakh · dealer asks chief dealer to sign confirmation"
 
-N077d · Step one: find the closing dollar position in million dollars, and convert it into crore rupees. Run the keys once on your own; I can wait if you pause.
+N077d · Step one: find the closing dollar position in million dollars, and convert it into crore rupees.
 > 1 N: "Step 1: closing USD position? in crore?" · H: 12 s
 
 N077e · Six plus fourteen minus eleven minus five gives plus four million dollars, overbought. Multiply four by eighty-five and divide by ten, because ten million make one crore, giving thirty-four crore rupees. Remember the forward sale always counts.
 > 1 N: "6 + 14 − 11 − 5 = +4 m · × 85 ÷ 10 = ₹34 cr"
 
-N077f · Step two: find the overall net open position by the shorthand method, the Board's maximum N O O P L cap, and the nine percent forex capital charge. Hit Think it through; the pause button is yours.
+N077f · Step two: find the overall net open position by the shorthand method, the Board's maximum N O O P L cap, and the nine percent forex capital charge.
 > 1 N: "Step 2: shorthand NOOP · cap · 9% charge?" · H: 15 s
 
 N077g · Longs are thirty-four crore in dollars. Shorts are three times ninety over ten, twenty-seven crore in euros, plus two times one hundred and ten over ten, twenty-two crore in pounds, totalling forty-nine crore.
@@ -433,7 +433,7 @@ N097a · Second, a dealer skips annual leave for two full years. Which internal 
 N098 · The mandatory continuous annual leave of at least two weeks under RBI's Internal Control Guidelines, backed by dealer rotation, designed to uncover concealed positions.
 > 1 N: "2: Compulsory 2-week continuous leave breached ✓" [F24, F27]
 
-N098a · Before we close, let us run a five-question past-exam round in fresh words: statements, negative-wording questions, and a typed numerical.
+N098a · Five questions now, the way recent papers ask them: statements, negative wording, and a typed numerical.
 > 1 C: "Past-exam round"
 
 N098b · Question one, three statements. One: the Front Office executes trades within delegated limits. Two: the Mid Office monitors risk, compliance, and stop-loss limits. Three: the Back Office confirms, settles, and reconciles Nostros. Which statements are correct?
@@ -454,7 +454,7 @@ N098f · Question three, pick the item that is not part of the Mid Office's job:
 N098g · Option C. Confirming deals belongs strictly to the Back Office; the Mid Office watches risk, limits, and compliance.
 > 1 N: "Q3 → C (Back Office confirms)"
 
-N098h · Question four, no options, and hit Give it a few seconds; pause if it helps. A bank with total capital of one thousand two hundred crore rupees closes long ninety-five crore in dollars and long forty-five crore in Swiss francs, and short one hundred and ten crore in euros and short sixty-five crore in yen. What are its shorthand open position and its maximum Board limit, in crore?
+N098h · Question four, no options. A bank with total capital of one thousand two hundred crore rupees closes long ninety-five crore in dollars and long forty-five crore in Swiss francs, and short one hundred and ten crore in euros and short sixty-five crore in yen. What are its shorthand open position and its maximum Board limit, in crore?
 > 1 C: "Q4 · typed · capital ₹1,200 cr · USD +95 · CHF +45 · EUR −110 · JPY −65" · H: 15 s
 
 N098i · One hundred and seventy-five crore, and three hundred crore. Longs total one hundred and forty crore, shorts total one hundred and seventy-five crore, so the higher side is one hundred and seventy-five; twenty-five percent of one thousand two hundred crore is three hundred crore.
@@ -493,5 +493,5 @@ N101a · Add euro short four million at ninety-two rupees, and pound short three
 N102 · And one thought to carry into our next class: when a bank's treasury needs overnight rupee cash at four p.m., which money-market instruments can it tap within minutes?
 > 1 C: Next-class teaser "Overnight rupee cash at 4 p.m. — which instruments?" · H: 3 s
 
-N103 · That is the dealing room mapped and guarded. Rest well tonight; on OfficerOS next, we open the money market.
+N103 · So nobody in that room can hide a trade any more. Rest well; next class, we go into the money market.
 > 1 S: end card "Next class: Money-market instruments"

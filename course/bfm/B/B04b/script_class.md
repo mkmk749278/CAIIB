@@ -80,7 +80,7 @@ N014 · Principle four: the supervisor should step in early, before capital fall
 N015 · Here is a clean way to remember them, using RBI's own split: Principles One and Three are what is expected of the bank, while Principles Two and Four are the supervisor's job.
 > 1 S: slots 1 and 3 tinted "bank" · slots 2 and 4 tinted "supervisor" [F18] · 2 B: brackets "1 + 3 → bank · 2 + 4 → supervisor"
 
-N016 · Those four principles came up in two shapes in past papers: how many principles there are, in December twenty twenty-three, and which option is not one of them, in June twenty twenty-three.
+N016 · In June twenty twenty-three the paper asked which option is not one of these four principles. In December twenty twenty-three it simply asked how many there are.
 > 1 C: past-exam tags "Dec 2023 · how many?" · "Jun 2023 · which is NOT?"
 
 N017 · Under Principle Three, banks run above the minimum because ratios move as business moves, raising fresh capital in a hurry is costly, and dropping below the line is serious. A cushion is simply practical sense.
@@ -109,7 +109,7 @@ N023 · The Internal Capital Adequacy Assessment Process, ICAAP. Say the full fo
 N024 · Under it, the bank makes its own assessment of all its risks and holds enough capital for them, on top of its Pillar One calculation.
 > 1 C: rule card "ICAAP = the bank's own assessment of all its risks · capital in addition to Pillar 1" [F17]
 
-N025 · ICAAP questions came up in every shift of July twenty twenty-four, and again in December twenty twenty-six, especially on who approves it and on the ICAAP document itself.
+N025 · ICAAP was asked in every shift of July twenty twenty-four, and again in December twenty twenty-six, mostly who approves it and what goes into the document.
 > 1 C: past-exam tags "Jul 2024 · every shift" · "Dec 2026 · who approves · the document"
 
 N026 · Every bank must maintain an ICAAP at two levels: solo, for each banking entity in the group, and consolidated, for the group as a whole. Even a foreign bank operating in branch mode here must prepare one for its Indian business.
@@ -151,7 +151,7 @@ N036 · Then comes the paper itself. The Board-approved ICAAP document goes to R
 N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
-N037c · Let us walk through the eight once, like a story. A short summary. The background of the bank. Where it stands today and where it wants to go. How much capital that needs. What could go wrong. How the risks add up. Who has tested it. And how the bank really uses it.
+N037c · It reads like a story. A summary, and the background of the bank. Where it stands today and where it wants to go. How much capital that needs. What could go wrong, and how the risks add up. Who has tested it. And how the bank really uses it.
 > 1 C: "ICAAP document: 1 Executive summary · 2 Background · 3 Current and projected positions · 4 Capital adequacy · 5 Key sensitivities and future scenarios · 6 Aggregation and diversification · 7 Testing and adoption · 8 Use of the ICAAP" [CA25, Chapter V D]
 
 N037d · The last one has a name of its own, the use test. If nobody opens the paper before giving a big loan, the bank has failed the use test.
@@ -285,7 +285,7 @@ N073 · Watch the two slips in that case: dividing by one thousand instead of on
 
 ## Past-exam round
 
-N074 · Now twelve exam-style questions on Pillars Two and Three. Tally your score as you go. Question one: what is the full form of ICAAP?
+N074 · Now twelve exam-style questions on Pillars Two and Three. Question one: what is the full form of ICAAP?
 > 1 C: practice card "Past-exam round · 12" · 2 S: Q1 · H: 4 s
 
 N075 · Internal Capital Adequacy Assessment Process. Question two: how many key principles did Basel set for the supervisory review process?
@@ -321,7 +321,7 @@ N082b · The complex model. A small bank can have a serious ICAAP without one. Q
 N082c · DF thirteen, and at once. Last, question twelve, a sum to type without options. Risk-weighted assets are sixty thousand crore and total capital is seven thousand eight hundred crore. After its review, RBI asks for two percentage points over the usual eleven point five per cent. What is the ratio now, and how much more capital does the bank need?
 > 1 S: ✓ Q11 "DF-13 · on issue" · 2 C: Q12 "RWA 60,000 · capital 7,800 · need 11.5 + 2" · H: 25 s [F30, F17]
 
-N082d · Seven thousand eight hundred divided by sixty thousand is thirteen per cent. The new line is thirteen point five, so half a per cent is missing. Half a per cent of sixty thousand is three hundred crore. Nine or more right means both mirrors and the shop window are clear; fewer tells you which chapter to replay.
+N082d · Seven thousand eight hundred divided by sixty thousand is thirteen per cent. The new line is thirteen point five, so half a per cent is missing. Half a per cent of sixty thousand is three hundred crore. If you got nine or more right, Pillars Two and Three are ready for the exam; if not, replay the chapter that slipped.
 > 1 C: keys "7800 ÷ 60000 × 100 = 13" · "60000 × 0.5 ÷ 100 = 300" · 2 N: "9–12: clear · fewer: replay that chapter" [F17]
 
 ## Rebuilding it
@@ -333,10 +333,10 @@ N084 · Pillar Two reaches beyond Pillar One to cover every material risk: princ
 > 1 M: node 1 fills · H: 4 s
 
 N085 · Through ICAAP, the Board steers a forward-looking self-assessment at solo and consolidated levels and sends the document to RBI by the end of June; through SREP, RBI examines that work and can require an extra capital add-on. And the shop window?
-> 1 M: node 2 fills · H: 4 s
+> 1 M: node 2 "ICAAP" fills, then node 3 "SREP" on its word · H: 4 s
 
 N086 · Pillar Three: market discipline through disclosure under five guiding principles, at least every half year, with tables DF two, three and four every quarter. That's the map.
-> 1 M: node 3 fills · H: 4 s
+> 1 M: node 4 "Pillar Three" fills; the whole map glows once; the Module B map's branch 3 adds "ICAAP · SREP · disclosure" · H: 1 s
 
 ## Close
 

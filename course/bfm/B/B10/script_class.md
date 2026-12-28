@@ -116,7 +116,7 @@ N022 · The Board holds overall responsibility, approves the credit risk strateg
 > 1 N: "Board: strategy, appetite, policy, aggregate limits" [F7]
 
 
-N023 · Tier two is the Risk Management Committee of the Board, RMCB, which must have a majority of non-executive directors and meet at least quarterly with a quorum of three members.
+N023 · Tier two is the Risk Management Committee of the Board, RMCB, which must have a majority of non-executive directors and meet at least quarterly with a quorum of three members. You met it in the market risk class; here is who sits on it.
 > 1 S: tier 2 lights "RMCB (Board sub-committee)" [F8]
 
 
@@ -164,7 +164,7 @@ N034 · No. RBI strictly prohibits dual hatting for the CRO.
 > 1 N: "3. No — dual hatting barred ✓" [F12]
 
 
-N035 · Anchor this first block cleanly: credit risk spans loans, guarantees, treasury, settlements, and cross-border transfers, through default or downgrade; the Board sets appetite, RMCB coordinates, CRMC sets prudential limits, CRMD enforces independently, and the CRO never wears a second hat.
+N035 · Credit risk spans loans, guarantees, treasury, settlements, and cross-border transfers, through default or downgrade. And from top to bottom: the Board sets appetite, RMCB coordinates, CRMC sets prudential limits, CRMD enforces independently, and the CRO never wears a second hat.
 > 1 C: summary bar "Beyond loans · Board → RMCB → CRMC (limits) → CRMD (enforces)"
 
 ## Chapter 2 · Identifying and rating the borrower
@@ -241,7 +241,7 @@ N053 · No, assigning and approving ratings must always be segregated.
 > 1 N: "3. No — segregated ✓" [F18]
 
 
-N054 · Keep this second rule steady: rate all exposures on an internal scale distinct from external agency grades, separate who assigns a rating from who approves it, weigh financial, business, industry, and management risk for corporates, use credit scoring standalone for retail, and track migration.
+N054 · So rate all exposures on an internal scale, distinct from external agency grades, and separate who assigns a rating from who approves it. For corporates, weigh financial, business, industry, and management risk. For retail, use credit scoring standalone. And track migration.
 > 1 C: summary bar "All exposures · 4 families · Rating ≠ Scoring · Track migration"
 
 ## Chapter 3 · Expected Loss, Unexpected Loss, and Risk-Based Pricing
@@ -389,7 +389,7 @@ N077 · Note one regulatory timeline: on twenty-seven April twenty twenty-six, R
 > 1 C: card "ISSUED, COMING (1 Apr 2027): 3-stage ECL (PD/LGD/EAD) & new Credit Risk SA" [F39, F40]
 
 
-N078 · Both take effect on first April twenty twenty-seven, so as at thirty-first December twenty twenty-six they are issued and coming, while current asset-classification and capital rules still govern.
+N078 · Both take effect on first April twenty twenty-seven. A May or June twenty twenty-seven paper follows the rules of the thirty-first of December twenty twenty-six, so these are issued and coming, while current asset-classification and capital rules still govern.
 > 1 N: "Rule date 31 Dec 2026: IRACP 2025 & CA 2025 still govern" [F39, F40] · 2 M: node "Credit risk: EL/UL"
 
 
@@ -409,7 +409,7 @@ N082 · No; credit risk premium rises only when the borrower's own credit risk p
 > 1 N: "3. No — only on credit deterioration ✓" [F30]
 
 
-N083 · Carry this third rule with you: Expected Loss is PD times LGD times EAD, where LGD is one minus recovery and EAD adds undrawn commitments times CCF; pricing and provisions absorb Expected Loss, while bank capital absorbs Unexpected Loss.
+N083 · Expected Loss is PD times LGD times EAD, where LGD is one minus recovery and EAD adds undrawn commitments times CCF. Pricing and provisions absorb Expected Loss; bank capital absorbs Unexpected Loss.
 > 1 C: summary bar "EL = PD × LGD × EAD (pricing/provisions) · UL (capital)"
 
 ## Chapter 4 · Credit Risk Models: CreditMetrics, KMV, and Altman Z-Score
@@ -535,7 +535,7 @@ N107 · The Distress Zone, since one point six zero is below one point eight one
 > 1 N: "3. Distress Zone (< 1.81) ✓" [F37]
 
 
-N108 · Lock this fourth rule down: CreditMetrics tracks rating migration through a transition matrix, KMV treats equity as a call option for Distance to Default, and Altman's five-ratio Zed-score puts higher scores in the safe zone above two point nine nine and distress below one point eight one.
+N108 · Three models, three ideas. CreditMetrics tracks rating migration through a transition matrix. KMV treats equity as a call option for Distance to Default. And Altman's five-ratio Zed-score puts higher scores in the safe zone above two point nine nine and distress below one point eight one.
 > 1 C: summary bar "CreditMetrics = migration · KMV = call option · Altman Zed = higher is safer"
 
 N108a · Six fresh questions now, set the way the paper sets them. Question one, no options: a term loan has EAD of eighty crore, PD of four percent, and a recovery rate of seventy-five percent. Find Expected Loss in lakh rupees.
@@ -562,7 +562,7 @@ N108g · Question four: how many ratios does Altman's Zed-score use, and is it b
 N108h · Five ratios, and no: it scores companies from their financial statements and market value, not individuals.
 > 1 S: answer "✓ 5 ratios · companies only"
 
-N108i · Question five, no options: a cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty percent CCF, PD of three percent, and LGD of fifty percent. Stop the video if you want a few more seconds.
+N108i · Question five, no options: a cash credit facility has thirty crore drawn, twenty crore undrawn at a fifty percent CCF, PD of three percent, and LGD of fifty percent. What is the expected loss, in lakh rupees?
 > 1 C: card "Q5: CC 30 + 20 × 50 % · PD 3 % · LGD 50 %" · H: 15 s
 
 N108j · Sixty lakh rupees. EAD is thirty drawn plus half of twenty, which is forty crore; forty times three percent times fifty percent equals zero point six zero crore, or sixty lakh.
@@ -584,7 +584,7 @@ N110 · EAD, by turning undrawn commitments into exposure.
 > 1 N: "1. EAD ✓" · 2 S: card "2. Prudential limits: CRMC or Credit Dept?" · H: 3 s
 
 
-N112 · Before we close the credit desk, four boxes wait on tonight's map. Can you name all four before I fill them in?
+N112 · The credit desk in four boxes. You start: who governs credit risk, from the top down?
 > 1 N: "3. KMV ✓" [F34] · 2 S: blank mind map with 4 empty boxes · H: 6 s
 
 
@@ -607,5 +607,5 @@ N116 · Next class we move from measuring credit risk to controlling it after sa
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · That wraps up credit governance, Expected Loss, and credit models. Leave that Zed-score sum on your desk for the morning; next class on OfficerOS, we open the post-sanction loan files.
+N117 · You can now measure a borrower before he defaults. Leave that Zed-score sum on your desk for the morning; next class, we open the files after the loan is given.
 > 1 S: closing card; map stays visible

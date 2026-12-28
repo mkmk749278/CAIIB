@@ -17,7 +17,7 @@ N001 · Last class we controlled loans inside the branch; tonight we see how a b
 > 1 S: notebook page; title card "B11b · Credit risk passed on" · 2 N: rule-version badge "RBI Rules as at 31 December 2026"
 
 
-N002 · First, checking the Large Exposures number from last class: a bank has ten thousand crore of Tier One capital and lends two thousand one hundred crore to one borrower.
+N002 · First, the Large Exposures question from last class: a bank has ten thousand crore of Tier One capital and lends two thousand one hundred crore to one borrower. Is it allowed?
 > 1 S: homework check card "Tier 1 = ₹10,000 cr · Exposure = ₹2,100 cr"
 
 
@@ -84,7 +84,7 @@ N015 · Quick two-part check before we open securitisation. First, what are the 
 > 1 S: card "Q1: Two levels of CRM?" · H: 4 s
 
 
-N016 · Transaction level and portfolio level. Second, a borrower defaults and pledged shares fall forty percent before sale. Which residual risk just hit?
+N016 · Transaction level and portfolio level. Second, a borrower defaults and the bonds he pledged fall forty percent before sale. Which residual risk just hit?
 > 1 N: "Transaction & Portfolio ✓" · 2 S: card "Q2: Collateral falls 40% before sale?" · H: 4 s
 
 
@@ -92,8 +92,8 @@ N017 · Market risk, along with liquidity risk if the bank cannot sell quickly.
 > 1 N: "Market risk (+ Liquidity risk) ✓"
 
 
-N018 · Carry this first principle forward: credit risk mitigation works at transaction and portfolio levels, cutting credit risk while leaving four Pillar Two residual risks behind: legal, operational, liquidity, and market risk.
-> 1 S: chapter card "CRM = 2 levels · 4 residual risks (Pillar 2)"
+N018 · So credit risk mitigation works at transaction and portfolio levels. It cuts credit risk, and leaves four Pillar Two residual risks behind: legal, operational, liquidity, and market risk.
+> 1 M: lesson-map node 1 "mitigation: transaction · portfolio · 4 residual risks" · 2 S: chapter card "CRM = 2 levels · 4 residual risks (Pillar 2)"
 
 ## Chapter 2 · Securitisation, MRR, MHP, and two sums
 
@@ -155,7 +155,7 @@ N030 · A bank may also provide a short-term liquidity facility strictly for tim
 > 1 N: "Liquidity facility drawn > 90 days → NPA + 100% provision" [F9]
 
 
-N031 · If the bank assigns standard loans directly instead of securitising, it must wait out the Minimum Holding Period, MHP.
+N031 · A bank can't sell a loan the day after giving it. It must hold the loan first, for the Minimum Holding Period, MHP, whether it securitises standard loans or assigns them directly.
 > 1 S: MHP card "Direct loan transfer (Assignment / Novation / Participation)" [F10]
 
 
@@ -227,8 +227,8 @@ N039 · Ten crore, which is five percent because eighteen months is within twent
 > 1 N: "₹10 crore (5%) ✓" · 2 S: card "Q2: MHP for 3-year loan?" · H: 4 s
 
 
-N040 · Six months. Keep the whole securitisation rule in one pocket: Minimum Retention Requirement is five percent up to twenty-four months or for any residential mortgage pool, ten percent above twenty-four months or for bullet-principal loans, with total originator exposure capped at twenty percent and Minimum Holding Period for direct transfers at three or six months.
-> 1 N: "6 months ✓" · 2 S: chapter card "MRR: 5% (≤24m or RMBS) · 10% (>24m/bullet) · MHP: 3m / 6m"
+N040 · Six months. Now both rules together. Minimum Retention Requirement is five percent up to twenty-four months or for any residential mortgage pool, ten percent above twenty-four months or for bullet-principal loans, with total originator exposure capped at twenty percent. Minimum Holding Period is three or six months.
+> 1 N: "6 months ✓" · 2 M: node 2 "securitisation: MRR 5 / 10 % · cap 20 % · MHP 3 / 6 m" · 3 S: chapter card "MRR: 5% (≤24m or RMBS) · 10% (>24m/bullet) · MHP: 3m / 6m"
 
 ## Chapter 3 · CDS, TRS, CLN, and Credit Spread Options
 
@@ -280,7 +280,7 @@ N050 · Know the CLN structure for the exam even though it is less common in Ind
 N050a · Credit Linked Notes and how they differ from an unfunded CDS have appeared in past exams, including June twenty nineteen and December twenty twenty-six.
 > 1 C: badge "Asked: Jun 2019 · Dec 2026"
 
-N050b · Keep the contrast crisp: an unfunded CDS uses periodic basis-point fees and exposes the seller only to the reference entity, whereas a funded CLN takes cash upfront and exposes the investor to both the note issuer and the reference entity.
+N050b · See the difference: an unfunded CDS uses periodic basis-point fees and exposes the seller only to the reference entity, whereas a funded CLN takes cash upfront and exposes the investor to both the note issuer and the reference entity.
 > 1 N: "CDS unfunded · CLN funded, double risk"
 
 
@@ -304,8 +304,8 @@ N055 · TRS. Second, why does a Credit Linked Note investor carry more risk than
 > 1 N: "TRS ✓" · 2 S: card "Q2: Extra risk in CLN?" · H: 4 s
 
 
-N056 · Because the note investor faces the issuer's default on top of the reference entity's default. Hold these four instruments cleanly apart: a Credit Default Swap transfers credit risk alone while keeping the bond on the books, a Total Return Swap transfers both credit and market risk, a Credit Linked Note adds issuer risk upfront, and a Credit Spread Option pays on spread widening without default.
-> 1 N: "Issuer counterparty risk + Reference risk ✓" · 2 S: chapter card "CDS = credit · TRS = credit + market · CLN = funded (double risk)"
+N056 · Because the note investor faces the issuer's default on top of the reference entity's default. So, four instruments. A Credit Default Swap transfers credit risk alone while keeping the bond on the books. A Total Return Swap transfers both credit and market risk. A Credit Linked Note adds issuer risk upfront. And a Credit Spread Option pays on spread widening without default.
+> 1 N: "Issuer counterparty risk + Reference risk ✓" · 2 M: node 3 "CDS · TRS · CLN · CSO" · 3 S: chapter card "CDS = credit · TRS = credit + market · CLN = funded (double risk)"
 
 ## Chapter 4 · Who may deal under the 2026 rules
 
@@ -371,12 +371,12 @@ N068a · Watch two common question traps on India's twenty twenty-six rules: not
 N068b · Always check whether a corporate bond in the question is callable or convertible: callable and puttable corporate bonds are eligible, while convertible bonds, Asset-Backed Securities, ABS, and Mortgage-Backed Securities, MBS, are strictly barred.
 > 1 N: "Callable ✓ · convertible, ABS, MBS ✗"
 
-N069 · That thirty-minute CCIL reporting clock runs faster than a branch tea break.
+N069 · Thirty minutes. The deal must reach CCIL almost before the dealer finishes his tea.
 > 1 S: clock icon "30 min → CCIL"
 
 
-N070 · Keep India's rulebook crisp: under India's twenty twenty-six credit derivatives rules, individuals are barred, Small Finance Banks, Payment Banks, Local Area Banks, and Regional Rural Banks cannot be market-makers, asset-backed and convertible bonds are excluded as reference assets, and OTC trades report to CCIL within thirty minutes.
-> 1 S: chapter card "No individuals · No SFB market-makers · No ABS/convertibles"
+N070 · Under India's twenty twenty-six credit derivatives rules, individuals are barred. Small Finance Banks, Payment Banks, Local Area Banks, and Regional Rural Banks cannot be market-makers. Asset-backed and convertible bonds are excluded as reference assets. And OTC trades report to CCIL within thirty minutes.
+> 1 M: node 4 "India 2026: who may deal · report in 30 min" · 2 S: chapter card "No individuals · No SFB market-makers · No ABS/convertibles"
 
 ## Trap Cards & Practice
 
@@ -444,21 +444,21 @@ N077n · Statement two is false: revolving lines such as cash credit and credit-
 > 1 S: answer "✓ cash credit can be securitised ✗"
 
 
-N078 · Before we wrap up, four branches of tonight's map are still empty: mitigation, securitisation, the four instruments, and India's rulebook. Can you fill each one from memory before I do?
-> 1 S: full mind map B11b · H: 8 s
+N078 · Four boxes on the board: mitigation, securitisation, the four instruments, and India's rules. Start with the first two. What does each one leave with the bank?
+> 1 M: the lesson-map skeleton, four empty boxes · H: 8 s
 
 N079 · CRM works at transaction and portfolio levels yet always leaves legal, operational, liquidity, and market risk for Pillar Two.
-> 1 G: branches 1 & 2 glow
+> 1 M: node 1 fills
 
-N079a · Securitisation runs through a bankruptcy-remote SPE with five percent MRR up to twenty-four months or for RMBS, ten percent above or for bullet principal, a twenty percent originator cap, and three or six months MHP on direct transfers.
-> 1 N: "Securitisation runs through a bankruptcy-remote"
+N079a · Securitisation runs through a bankruptcy-remote SPE with five percent MRR up to twenty-four months or for RMBS, ten percent above or for bullet principal, a twenty percent originator cap, and three or six months MHP. And the four instruments?
+> 1 M: node 2 fills: "MRR 5 / 10 % · originator cap 20 % · MHP 3 / 6 m" · H: 5 s
 
 
-N080 · Among credit derivatives, CDS moves credit risk alone, TRS moves credit plus market risk, CLN adds issuer risk upfront, and a Credit Spread Option pays on spread widening.
-> 1 G: branches 3 & 4 glow
+N080 · CDS moves credit risk alone, TRS moves credit plus market risk, CLN adds issuer risk upfront, and a Credit Spread Option pays on spread widening. Last box: who may deal, and in what?
+> 1 M: node 3 fills: "CDS credit · TRS credit + market · CLN + issuer · CSO spread" · H: 4 s
 
-N080a · Under India's twenty twenty-six rules, both CDS and TRS are permitted, individuals are barred, SFBs and Payment Banks cannot be market-makers, ABS and convertibles are excluded as reference assets, and OTC trades report to CCIL within thirty minutes.
-> 1 N: "Under India's twenty twenty-six rules"
+N080a · Both CDS and TRS are permitted, individuals are barred, SFBs and Payment Banks cannot be market-makers, ABS and convertibles are excluded as reference assets, and OTC trades report to CCIL within thirty minutes.
+> 1 M: node 4 fills; the whole map glows once; the Module B map gets branch 6 "Credit risk: measure · control · pass on" · H: 1 s
 
 
 N081 · One short exercise to carry to next class: sketch a four-row note comparing CDS, TRS, CLN, and Credit Spread Options on what risk each transfers and whether it is funded.
@@ -469,7 +469,7 @@ N082 · Next class we shift from credit risk to operational risk, from a forged 
 > 1 N: next-class teaser "Next: Operational Risk (7 event types, 8 business lines)"
 
 
-N083 · That completes credit risk passed on and the residual pieces that stay behind. Let those four instruments settle; next on OfficerOS, a forged cheque opens the door to operational risk.
+N083 · The bank can pass its credit risk on, but never all of it. Let those four instruments settle; next class, a forged cheque takes us into operational risk.
 > 1 S: close card "B11b complete"
 
 
