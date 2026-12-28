@@ -155,7 +155,7 @@ N072: The Karta. And the last. What comes first, the security, or whether he can
 (pause 5 seconds)
 N073: Whether he can repay. Always.
 N074: So Gowri turns the file around and writes six words down the side. Will it come back, and when? What do we earn, and what is it for? Do we have too many bakers? And only at the bottom, the house.
-[MIND MAP ON SCREEN: centre "B01: before we lend" · "6 principles: safety, liquidity, profitability, purpose, diversification, security (never a substitute)" · "5 Cs: character, capacity, capital, collateral, conditions" · "Risks: credit, liquidity, interest rate, concentration (one borrower max 20 % of Tier 1)" · "Minor: void · HUF: Karta unlimited · firm: joint and several · LLP: take personal guarantees" · "Company: inside the memoran]
+[MIND MAP ON SCREEN: centre "B01: before we lend" · "6 principles: safety, liquidity, profitability, purpose, diversification, security (never a substitute)" · "5 Cs: character, capacity, capital, collateral, conditions" · "Risks: credit, liquidity, interest rate, concentration (one borrower max 20 % of Tier 1)" · "Minor: void · HUF: Karta unlimited · firm: joint and several · LLP: take personal guarantees" · "Company: inside the memorandum · LEI from Rs 5 crore"]
 N075: And Rudresh? He needs an oven that stays for ten years, and he needs flour every week. Is it the same loan for both? Think about it, when you buy bread tomorrow.
 N076: He leaves a paper bag on the desk. Inside are three warm buns, and no bribe, he says, only an argument.
 
@@ -269,7 +269,7 @@ N072: The lessor. And the last. How much of a very large working capital limit m
 (pause 5 seconds)
 N073: Sixty per cent, from one hundred and fifty crore onwards.
 N074: Rudresh says it over to himself while he brushes the file clean. The oven gets the long loan, a piece of it goes back each month. The flour gets the wheel, and once a year they look at it. The lady with the helmet gets only a signature. And my cousin's mixer belongs to somebody else.
-[MIND MAP ON SCREEN: centre "B01b: which loan for what?" · "Term loan: fixed assets, 3–10 years, instalments, moratorium, from profit + depreciation, not renewable" · "Working capital: current assets, 1 year, revolving, CC / OD · from Rs 150 crore: 60 % loan" · "Demand loan: on demand, up to 1 year" · "Fund based: money goes out · non-fund: guarantee, LC, co-acceptance" · "Lease: lessor owns, lessee pays rent = expense · operating: short]
+[MIND MAP ON SCREEN: centre "B01b: which loan for what?" · "Term loan: fixed assets, 3–10 years, instalments, moratorium, from profit + depreciation, not renewable" · "Working capital: current assets, 1 year, revolving, CC / OD · from Rs 150 crore: 60 % loan" · "Demand loan: on demand, up to 1 year" · "Fund based: money goes out · non-fund: guarantee, LC, co-acceptance" · "Lease: lessor owns, lessee pays rent = expense · operating: short · finance: long, no cancelling" · "Match long with long, short with short"]
 N075: Now it is about the hotel. It pays him only after ninety days, and he has forty bills in a drawer. They are money, but he cannot buy flour with them. What could he do with a drawer full of bills?
 N076: Sharanamma has put her helmet on again, inside the bank. Habit, she says, and she waves with the guarantee.
 
@@ -382,7 +382,7 @@ N068: Pre-shipment, or packing credit. And the last. Does E-C-G-C insure exports
 (pause 6 seconds)
 N069: Fix the interest.
 N070: Rudresh sums it up for his wife on the phone. I sold the bills, eighty now and the rest later. If the hotel fails to pay, it is not my loss. For big export machines there is the brother with the French name, forfaiting, and he pays the whole amount, less the interest. The lady with the tables gets money for the stone before she has polished it.
-[MIND MAP ON SCREEN: centre "B01c: other ways to money" · "Factoring: short bills, about 80 % now, with or without recourse, fund based" · "Two-factor: export factor pays, import factor takes the risk and collects" · "Forfaiting: exports, long, 100 % less discount, always without recourse" · "Export credit: pre-shipment (packing), post-shipment · ECGC insures, does not fix interest" · "CP: Rs 5 lakh, 7 days – 1 year, A3, no Rs 4 crore ru]
+[MIND MAP ON SCREEN: centre "B01c: other ways to money" · "Factoring: short bills, about 80 % now, with or without recourse, fund based" · "Two-factor: export factor pays, import factor takes the risk and collects" · "Forfaiting: exports, long, 100 % less discount, always without recourse" · "Export credit: pre-shipment (packing), post-shipment · ECGC insures, does not fix interest" · "CP: Rs 5 lakh, 7 days – 1 year, A3, no Rs 4 crore rule" · "PCE: part of a bond of HFC / NBFC · acquisition finance: non-financial companies · app loan: cooling-off"]
 N071: Now he has an oven loan, a flour limit and an empty drawer. But how did Gowri find out that three lakh was the right limit? Not two, and not five? How would you find it out?
 N072: He forgets the drawer. For weeks it stays on the shelf, and our clerk Thimmaiah keeps his biscuits in it.
 
@@ -489,7 +489,7 @@ N065: Ninety. And the last. Name the four forms of working capital.
 (pause 10 seconds)
 N066: Cash credit, overdraft, a working capital loan, and bills.
 N067: Rudresh calls back, and this time he is not shouting. So I count my flour, he says, and take off what I have not paid. I add the hotel's bills, and I leave a quarter for you. The answer is what I can draw, but never more than my limit. And I pay only for what I use.
-[MIND MAP ON SCREEN: centre "B02: money that turns" · "Working capital: stock + receivables · from the bank" · "Cash credit: running, debit balance, stock and bills" · "Drawing power = (paid stock + receivables) less margin · lower of limit and DP · statement max 3 months" · "Overdraft: current account, FDR / property / shares, on demand · 90 days: out of order" · "Interest on the amount used" · "Bills: money now · packing credit: before]
+[MIND MAP ON SCREEN: centre "B02: money that turns" · "Working capital: stock + receivables · from the bank" · "Cash credit: running, debit balance, stock and bills" · "Drawing power = (paid stock + receivables) less margin · lower of limit and DP · statement max 3 months" · "Overdraft: current account, FDR / property / shares, on demand · 90 days: out of order" · "Interest on the amount used" · "Bills: money now · packing credit: before shipment · red clause: advance · green: + storage"]
 N068: Tomorrow somebody new is coming, and we know nothing about him. He wants forty lakh. Whom would you ask, and what would you look at, before you said yes?
 N069: At closing time a boy brings a warm loaf to the bank. There is a paper stuck to it, and it says: stock statement.
 
@@ -603,6 +603,7 @@ N068: Stock and bills. And the last. In what order: sanction, appraisal, disburs
 (pause 9 seconds)
 N069: Application, appraisal, sanction, disbursement. And then we watch.
 N070: Imtiaz repeats it, as if he were the banker. Can I make it, can I sell it, can I pay you, and can I run it? Four companies tell you how I paid before. My figures tell you if I can pay this year. You add up all my business with you. And my uncle's land comes last.
-[MIND MAP ON SCREEN: centre "B02b: checking a stranger" · "Stages: application, appraisal, sanction, disbursement, monitoring" · "4 tests: technical, commercial, financial, management" · "7 Cs = 5 + cash flow, creditworthiness · NOT commitment, constitution · CAMPARI" · "4 CICs: CIBIL, Equifax, Experian, CRIF · join all · Rs 10,000 once, Rs 5,000 a year" · "Rating agencies: CRISIL, ICRA, CARE · not IFCI" · "Current ratio 1.33 · cash rati]
+[MIND MAP ON SCREEN: centre "B02b: checking a stranger" · "Stages: application, appraisal, sanction, disbursement, monitoring" · "4 tests: technical, commercial, financial, management" · "7 Cs = 5 + cash flow, creditworthiness · NOT commitment, constitution · CAMPARI" · "4 CICs: CIBIL, Equifax, Experian, CRIF · join all · Rs 10,000 once, Rs 5,000 a year" · "Rating agencies: CRISIL, ICRA, CARE · not IFCI" · "Current ratio 1.33 · cash ratio: cash only" · "CPA: whole customer"]
 N071: Three of Gowri's four questions have a yes. The one about the money still needs figures. His factory costs fifty-three lakh, and he has thirteen. How do you find out if the cups can carry a loan of forty lakh?
 N072: On his way out he hangs the jacket over his arm. Underneath, his shirt is torn at the elbow, and Gowri likes him better for it.
+

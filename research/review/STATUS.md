@@ -29,3 +29,5 @@ Module A videos are public: a changed class A goes into the app, and to YouTube 
 ## RBWM, PPB, AFM, 28 Dec 2026: the same frame in every class
 Counted over all classes: RBWM asked "let us check three things from memory" and said "And the last one" in 107 of 107 classes, and opened its quiz with five stock sentences; PPB opened its quiz with "Five from the paper" in 93 and "five short ones, as the paper asks them" in 25 of 147; AFM said "Now let us test you" in 56 and "the way the paper asks them" in 43 of 105.
 All varied (`research/review/vary.py`, 535 lines, only the opening words; no question, figure or answer touched): about 40 quiz openers and 26 recall openers, none more than three or four times in a subject, never in neighbouring classes. IE & IFS, ABM, ABFM, BRBL have no such frame in most classes. These three may be recorded now as far as this fault goes; the student's review of each subject still follows.
+
+- **"Truncated mind map" in STUDENT_PPB_A and STUDENT_RBWM_A answers is not a fault of the scripts:** the job file cut each map after 420 characters (`student_review.py`, mended 28 Dec 2026). Never apply those "restore the map" fixes.

@@ -164,7 +164,7 @@ N080: Waiter, kitchen, store room. That is screen, rules, and database. And the 
 (pause 4 seconds)
 N081: The online one.
 N082: Pampapati stands up slowly. So my book is now in another city, he says, and once more in a third one. The girl in front only asks. The rules sit in the middle. And you have a box under the stairs, so that she can go on asking when it is dark. We had candles.
-[MIND MAP ON SCREEN: centre "C01: from ledger to core banking" · "Aims: service, housekeeping, decisions, productivity · not fewer staff" · "Rangarajan 1983: counters, MICR · 1988: full branch, networks" · "ALPM → mini-computer → TBA → CBS" · "UPS: rectifier + inverter · offline, line-interactive, online (zero gap)" · "CORE = Centralised Online Real-time Exchange · 3 tiers · DC + DR in another seismic zone" · "Finacle, BaNCS, Flexcube · ]
+[MIND MAP ON SCREEN: centre "C01: from ledger to core banking" · "Aims: service, housekeeping, decisions, productivity · not fewer staff" · "Rangarajan 1983: counters, MICR · 1988: full branch, networks" · "ALPM → mini-computer → TBA → CBS" · "UPS: rectifier + inverter · offline, line-interactive, online (zero gap)" · "CORE = Centralised Online Real-time Exchange · 3 tiers · DC + DR in another seismic zone" · "Finacle, BaNCS, Flexcube · e-mail is not CBS"]
 N083: But one thing he does not believe. If she types a wrong number, one zero too many, who notices it? I had a head clerk for that.
 N084: He takes his umbrella, although it is not raining. For the transformer, he says.
 
@@ -643,3 +643,4 @@ N074: Hemlatha tells it to the goat, because nobody else is there. If they ever 
 [MIND MAP ON SCREEN: centre "C03: how data travels" · "Guided: twisted pair (UTP, STP) · coaxial · optical fibre (light, immune to EMI, highest bandwidth)" · "Unguided: radio (all directions) · microwave (line of sight, towers, satellite) · VSAT" · "Simplex one way · half-duplex in turns · full-duplex both at once" · "Multiplexer: many on one line · message switch: store and forward" · "Leased line · MPLS · WAP"]
 N075: There is one thing that she wants to know. All banks have such lines. Do they all have their own? Or is there one network where only banks may come in?
 N076: The goat has eaten the end of Praveen's copper cable. It has not touched the glass.
+

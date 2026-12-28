@@ -903,3 +903,4 @@ N091: Poornima calls back. Forty-one, she says. And the voice says, thank you, a
 [MIND MAP ON SCREEN: centre "B21: MIS" · "Data → information: right, in time, relevant" · "Hardware, software, data, procedures, people" · "Levels: day, budget, trend · mainly senior management" · "Exception reporting · Simon: 4 steps" · "Bank: RBI returns, index monitoring, ALM, SMA" · "Silos, no participation, little control → MIS committee"]
 N092: Eight hundred and fifty-nine good loans. They will bring money for years. But Poornima needs money today, for new ones. Can she sell them?
 N093: Rahmath carries the folder back. It weighs four kilos, she says, and the button weighs nothing.
+

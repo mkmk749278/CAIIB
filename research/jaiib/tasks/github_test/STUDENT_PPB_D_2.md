@@ -411,7 +411,7 @@ N080: Pressure, opportunity, and rationalisation, an excuse. And the last. What 
 (pause 5 seconds)
 N081: You do not follow it.
 N082: Vinayaka asks if he must go now. No, says Gowri. We have talked with you for three months, and only about numbers. That was our mistake. But you have to give that hour back. He stays until six, and helps Halamma with the server room. And he sees for the first time how much dirt there is, where nobody looks.
-[MIND MAP ON SCREEN: centre "D05: work ethics" · "Punctual, honest, competent, team, secrecy, care of property · unseen too" · "Time theft · credit stealing" · "Causes: no known code, no fear, unrealistic targets · triangle: pressure, opportunity, excuse" · "Sort by severity, proportionate, root cause, confidence · train everybody" · "Only legal and ethical orders" · "Banker: stewardship, secrecy, merit, clear charges · polite front desk]
+[MIND MAP ON SCREEN: centre "D05: work ethics" · "Punctual, honest, competent, team, secrecy, care of property · unseen too" · "Time theft · credit stealing" · "Causes: no known code, no fear, unrealistic targets · triangle: pressure, opportunity, excuse" · "Sort by severity, proportionate, root cause, confidence · train everybody" · "Only legal and ethical orders" · "Banker: stewardship, secrecy, merit, clear charges · polite front desk"]
 N083: In the server room Vinayaka has seen something. On an open screen there were all the customers, with name, number and balance. He took no photo. But he could have.
 N084: You have bought the tiger, by the way. After six, says Vinayaka, and gives you a receipt.
 
@@ -541,7 +541,7 @@ N083: Everybody. And the last one. Who does the data belong to?
 (pause 4 seconds)
 N084: The customer.
 N085: Vinayaka has put a small paper on the server, written by hand. Four thousand people sleep in here. Please shut the door quietly. Gowri reads it, and she leaves it there.
-[MIND MAP ON SCREEN: centre "D06: ethics and technology" · "IT staff: see all, know the attacks · training for ALL" · "Data belong to the customer, no sharing without consent" · "Srikrishna 2017 → DPDP Act 2023: 250 crore safeguards, 200 crore not reported, from May 2027" · "IP: industrial property (patent, trademark, design, GI) + copyright" · "Patent 20 from filing · trademark 10 renewable · design 10 + 5 · copyright life + 60" · "Comp]
+[MIND MAP ON SCREEN: centre "D06: ethics and technology" · "IT staff: see all, know the attacks · training for ALL" · "Data belong to the customer, no sharing without consent" · "Srikrishna 2017 → DPDP Act 2023: 250 crore safeguards, 200 crore not reported, from May 2027" · "IP: industrial property (patent, trademark, design, GI) + copyright" · "Patent 20 from filing · trademark 10 renewable · design 10 + 5 · copyright life + 60" · "Computer decides ✗ people responsible"]
 N086: And with that the road is at its end. You came in as a visitor, and you have counted money, judged loans, looked into machines, and into people. If a new officer asks you tomorrow what makes a good banker, what do you say?
 N087: Halamma turns off the light. The machines go on talking.
 
@@ -675,7 +675,8 @@ N074: Everybody.
 **The shutter**
 N075: It is half past five. Ashwini has filled eleven pages. She asks if it is hard.
 N076: Gowri says, the money you learn in a year. The law you can look up. And the rest you already know when you walk in. You just must not forget it here.
-[MIND MAP ON SCREEN: centre "DR: the good banker" · "Values, ethics, norms, beliefs · dignity · trusteeship · Kohlberg 3" · "Code of ethics, code of conduct · Uday Kotak 2017" · "Enron, 2008, Satyam · whistleblower: RBI, CVC" · "Dilemma ≠ temptation · ends, rule, care · 4P · sunlight test" · "Insider trading SEBI · disclose + recuse · AS 18 · Internal Committee 10" · "Legal and ethical orders only · sort lapses" · "Consent · DPDP 2023 · ]
+[MIND MAP ON SCREEN: centre "DR: the good banker" · "Values, ethics, norms, beliefs · dignity · trusteeship · Kohlberg 3" · "Code of ethics, code of conduct · Uday Kotak 2017" · "Enron, 2008, Satyam · whistleblower: RBI, CVC" · "Dilemma ≠ temptation · ends, rule, care · 4P · sunlight test" · "Insider trading SEBI · disclose + recuse · AS 18 · Internal Committee 10" · "Legal and ethical orders only · sort lapses" · "Consent · DPDP 2023 · patent 20 years"]
 N077: And you? You came in on a Monday, as a visitor, and you sat down next to Keerthana. Since then you have counted, judged, checked, and sometimes you were wrong. That was the best part.
 N078: Before the paper, do one thing. Do not read everything again. Take the four revision classes, answer aloud, and revise only the parts where you went silent.
 N079: Halamma has washed your cup, and she puts it on the shelf with the others. It has a place there now.
+

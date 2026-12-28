@@ -784,3 +784,4 @@ N077: Purushottam lets go of the ribbon. Now you have my balcony, he says. Only 
 [MIND MAP ON SCREEN: centre "D12: mortgage" · "Interest in immovable property, S. 58" · "Simple: deed, registered, sale" · "Equitable: debt, deeds, intention, notified towns, 2 letters" · "Conditional sale: foreclosure" · "First in time · pari passu = equal" · "Redemption · 12 and 30 years"]
 N078: But how can another bank find out that this house is already mortgaged to us?
 N079: In the safe it smells of ink now.
+

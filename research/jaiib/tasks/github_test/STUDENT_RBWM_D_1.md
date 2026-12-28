@@ -787,3 +787,4 @@ N086: Shalini has filled in her S-I-P form, for the fifth of each month. Then sh
 [MIND MAP ON SCREEN: centre "D03b: mutual funds" · "One pot, spread risk, no guarantee" · "NAV = (assets − debts) ÷ units" · "Open: any day · close-ended: exchange · interval" · "Equity, debt, hybrid, money market, sector, index, ELSS 3 years" · "SIP in, SWP out" · "REIT: SEBI, rent"]
 N087: If your money grows by eight per cent a year, asks Mr Hegde, in how many years will it double? You can do that in your head.
 N088: The balloon is red, and it is tied to the chair where Shalini sat.
+

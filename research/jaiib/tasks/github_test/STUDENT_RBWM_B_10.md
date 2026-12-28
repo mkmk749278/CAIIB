@@ -192,3 +192,4 @@ N097: Eshwarappa has kept one branch for himself, by the way. The lowest. So tha
 [MIND MAP ON SCREEN: centre "B22: securitisation" · "Originator → SPE → investors · obligor pays · servicer collects" · "SPE: bankruptcy remote, no shares, no similar name" · "At least 2 tranches · enhancement" · "In: home, auto, personal · Out: cards, under 365 days, bullet" · "MHP · MRR 5 %: up to 24 months, homes · 10 %: longer, bullet" · "Keep at most 20 % · ticket Rs 1 crore"]
 N098: With this our module on retail loans and payments is done. We can do a great deal now. But why should anyone come to us?
 N099: The dealer from Hubballi has sent a man with a rope. He counts the blossoms, and gives up.
+

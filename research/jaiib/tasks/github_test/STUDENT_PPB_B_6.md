@@ -331,7 +331,7 @@ N055: He signs a written acknowledgement that he owes it, or makes a part paymen
 (pause 7 seconds)
 N056: Three, twelve, and thirty years.
 N057: Suma explains it to her grandfather, and he nods at each point. Here we shake hands, and nobody can undo it. If you had waited three years without a signature, they could do nothing with the note. But you are honest, you signed. And they could still have gone after our house for twelve years.
-[MIND MAP ON SCREEN: centre "B13b: Lok Adalat and limitation" · "Lok Adalat, Act of 1987: State, district, taluk · pending + pre-litigation · bank loans up to Rs 20 lakh · no non-compoundable offences · award = decree, final, no appeal · permanent: public utilities" · "Limitation 1963: loan 3 yrs · mortgage sale 12 · foreclosure 30 · late suit dismissed anyway (s. 3)" · "Fresh period: signed acknowledgement s. 18, part payment s. 19, bef]
+[MIND MAP ON SCREEN: centre "B13b: Lok Adalat and limitation" · "Lok Adalat, Act of 1987: State, district, taluk · pending + pre-litigation · bank loans up to Rs 20 lakh · no non-compoundable offences · award = decree, final, no appeal · permanent: public utilities" · "Limitation 1963: loan 3 yrs · mortgage sale 12 · foreclosure 30 · late suit dismissed anyway (s. 3)" · "Fresh period: signed acknowledgement s. 18, part payment s. 19, before expiry" · "Appeal: High Court 90 days, other 30 · consumer 2 years · Ombudsman 90 days"]
 N058: At the next table somebody shouts. I only said that my friend is a good man, and now I must pay for him? What did he sign? And is a promise to pay for a friend the same as a promise to make good a loss?
 N059: Eranna gives the judge a small clay cup. For your tea, he says. It is worth more than it looks, but please do not write that down.
 
@@ -637,3 +637,4 @@ N065: He holds the chain up to the window and sums it up for Manohari. I paid al
 [MIND MAP ON SCREEN: centre "B15: the surety" · "Rights: subrogation s. 140 (full payment) · securities s. 141 · indemnity s. 145" · "Co-sureties: equal s. 146–147 · release of one does not free others s. 138" · "Continuing s. 129: notice s. 130, death s. 131, future only → rule off" · "Discharged: variance s. 133 · release s. 134 · time by contract s. 135 · lost security (value)" · "Not: mere waiting s. 137 · insolvency"]
 N066: All these sureties were people. But can the bank itself be one? A contractor wants to build a bridge, and the State says, I do not know you. Bring me a promise from your bank. What would you write into that promise, and what never?
 N067: Gurunath does not sell the chain. He hangs it in his paint shop, next to the price list. For the next friend who asks, he says.
+

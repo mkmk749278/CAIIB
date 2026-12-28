@@ -168,7 +168,7 @@ N080: The same respect for everybody. And the last. Which myth about ethics do y
 (pause 6 seconds)
 N081: That good people preach to bad people. Or that it cannot be managed.
 N082: On the envelope Gowri writes, excess, the date, and a name with a question mark. Then she says, if she had lost only two rupees, it would be the same envelope. It is not the sum. It is not the law either. It is what we want to be, and what the people out there may expect from us.
-[MIND MAP ON SCREEN: centre "D01: ethics and values" · "Values: inner, personal · ethics: shared rules, how we ought to act" · "Ethics goes beyond the law" · "Dignity equal respect · fairness same rules · honesty truth" · "Internal: conscience, culture · external: customers, regulator, society" · "Business values: customer focus, stewardship · not profit alone" · "Gandhi: trusteeship = selfless work + non-possession" · "Myths: sermons, c]
+[MIND MAP ON SCREEN: centre "D01: ethics and values" · "Values: inner, personal · ethics: shared rules, how we ought to act" · "Ethics goes beyond the law" · "Dignity equal respect · fairness same rules · honesty truth" · "Internal: conscience, culture · external: customers, regulator, society" · "Business values: customer focus, stewardship · not profit alone" · "Gandhi: trusteeship = selfless work + non-possession" · "Myths: sermons, cannot be managed"]
 N083: In the morning Shivamma is at the door before the shutter is up. She has not slept. She counts, and she cries a little. And she asks, is it written somewhere, that you must give it back?
 N084: She leaves us a broom. It is not allowed to accept it, says Thimmaiah, and sweeps with it.
 
@@ -402,7 +402,7 @@ N079: One is not paid out, the other one is taken back. And the last. Must a whi
 (pause 4 seconds)
 N080: Yes, and it is kept secret.
 N081: Rudrappa takes the frame down, and wipes the dust from the glass. I shall leave it there, he says. Not as an asset. It tells my grandson something. The house fell because all who knew it were polite.
-[MIND MAP ON SCREEN: centre "D02: trust, and three falls" · "Bank = fiduciary · lost trust → contagion" · "Enron 2001: debts off the books, Arthur Andersen → SOX 2002" · "2007-08: subprime, opaque parcels, bought ratings, bonus · Fannie, Freddie not prudent · malus, clawback" · "Satyam 2009: Raju, false cash, top level, auditors failed → rotation 5 / 10 years" · "Whistleblower: CVC for PSBs, RBI for private and foreign, name needed, kept]
+[MIND MAP ON SCREEN: centre "D02: trust, and three falls" · "Bank = fiduciary · lost trust → contagion" · "Enron 2001: debts off the books, Arthur Andersen → SOX 2002" · "2007-08: subprime, opaque parcels, bought ratings, bonus · Fannie, Freddie not prudent · malus, clawback" · "Satyam 2009: Raju, false cash, top level, auditors failed → rotation 5 / 10 years" · "Whistleblower: CVC for PSBs, RBI for private and foreign, name needed, kept secret"]
 N082: But what makes the one speak, and the other one stay silent? They work at the same desk, they read the same rules.
 N083: Thimmaiah asks if he may blow a whistle too. Somebody, he says, eats my biscuits.
 
@@ -669,3 +669,4 @@ N086: Halamma asks only one thing. Did you write the truth? Yes, says Gowri. Goo
 [MIND MAP ON SCREEN: centre "D03b: how to decide" · "Dilemma: right ↔ right · temptation: right ↔ wrong" · "Truth ↔ loyalty · individual ↔ community · short ↔ long term · justice ↔ mercy" · "Ends-based · rule-based (deontology) · care-based (Golden Rule)" · "Facts, affected people and law, options, decide + newspaper test, review" · "4P: purpose, principle, people = all stakeholders, power" · "Crisis: before, during, after"]
 N087: In the evening somebody calls Keerthana. An old school friend. You work in the bank of that sugar mill, he says. Will it be sold? You need not say yes. Just cough.
 N088: The fan blows the sheet from the desk. Thimmaiah puts his cup on it.
+

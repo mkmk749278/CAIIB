@@ -154,7 +154,7 @@ N072: Five thousand, ten thousand, twenty-five thousand. And the last. U-P-I to 
 (pause 6 seconds)
 N073: One, and five.
 N074: Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call. If a stranger did it, call within three days, and you lose nothing. If only a machine failed, wait five days, and after that you get one hundred rupees a day. So the telephone is your best lock.
-[MIND MAP ON SCREEN: centre "C05c: when money goes wrong" · "Bank's fault: zero · customer's fault: loss until reported · third party: time decides" · "3 working days zero · 4-7: basic 5,000, savings 10,000, others 25,000 · later Board policy" · "Refund in 10 working days · solved in 90 days" · "From 1 January 2027: 5 calendar days, 45 days" · "Failed: ATM, PoS, UPI to shop T + 5 · to a person, IMPS, card to card T + 1 · Rs 100 a day, by]
+[MIND MAP ON SCREEN: centre "C05c: when money goes wrong" · "Bank's fault: zero · customer's fault: loss until reported · third party: time decides" · "3 working days zero · 4-7: basic 5,000, savings 10,000, others 25,000 · later Board policy" · "Refund in 10 working days · solved in 90 days" · "From 1 January 2027: 5 calendar days, 45 days" · "Failed: ATM, PoS, UPI to shop T + 5 · to a person, IMPS, card to card T + 1 · Rs 100 a day, by itself"]
 N075: Vidya has her four thousand back, on paper at least. Then she takes out a cheque from her uncle in Mysuru. And this here, she asks, must it travel by train?
 N076: The rest of the cake has survived everything. Nobody has claimed it, says our clerk Thimmaiah, and calls it a third-party breach.
 
@@ -749,3 +749,4 @@ N078: Lingaraju says it to his nephew on the phone, and quite loudly. Yours has 
 [MIND MAP ON SCREEN: centre "C08: digital money" · "CBDC / e₹: RBI's liability, legal tender, 1 : 1, no interest, complements cash, managed anonymity" · "Retail: token, 1 Dec 2022 · wholesale: account, 1 Nov 2022" · "Bitcoin 2009, Satoshi Nakamoto, 21 million, not legal tender · Ripple, Litecoin private" · "Sand Dollar Bahamas · eNaira Nigeria" · "Sandbox: net worth Rs 10 lakh, 9 months, 6 months cooling"]
 N079: The nephew does not answer. A friendly voice does, that says, please press one. Is that a man?
 N080: Thimmaiah has found out what the two have in common, his note and his phone. Neither of them, he says, ever stays with me.
+

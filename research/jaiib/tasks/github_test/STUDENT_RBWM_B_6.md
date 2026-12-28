@@ -853,3 +853,4 @@ N090: While we talked, Mallanna's son has called. The money is here, father. Lok
 [MIND MAP ON SCREEN: centre "B13: roads of money" · "PSS Act 2007: RBI permits, directs; s. 25 no funds = offence" · "NPCI: RBI + IBA, 2008, not-for-profit: UPI, IMPS, RuPay, NACH; NEFT and RTGS = RBI" · "IFSC 11 · MICR 9 · SWIFT 8/11 · MMID 7 · RRN 12 · LEI 20" · "DD: bank = debtor, 3 months, cash < Rs 50,000" · "CTS 2008 image · IMPS 2010 · UPI 2016" · "Loss: bank's fault 0 · own fault till reported · third party 3 working days"]
 N091: How did Lokesh do it so fast? Watch yourself the next time you pay with your phone. Which banks take part in it, although you only see one?
 N092: The red line stays on the map. Next to Pune, Mallanna writes the time.
+

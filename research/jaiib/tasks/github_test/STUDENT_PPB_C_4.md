@@ -168,7 +168,7 @@ N082: Infrastructure, platform, software. And the last one. Which kind of blockc
 (pause 5 seconds)
 N083: A permissioned one.
 N084: Puttamma explains it to her goat on the way home. The voice was a machine, and it has learned from people. In the bank another one compares lists, and it has no arms. The notebook that all have cannot lie. And their computers are perhaps not even theirs. But the money is, she says, I have asked.
-[MIND MAP ON SCREEN: centre "C08b: new machines" · "Chatbot: rule-based or AI · Siri, Alexa, Cortana" · "AI: machine learning, NLP, computer vision, voice · not remote learning, not crypto" · "FREE-AI 2025: 7 sutras, 26 recommendations · RPA: software bots" · "Blockchain: immutable, transparent, peer-to-peer · permissioned for banks · part of DLT" · "Cloud: IaaS, PaaS, SaaS · public, private, community, hybrid · data security" · "Wearabl]
+[MIND MAP ON SCREEN: centre "C08b: new machines" · "Chatbot: rule-based or AI · Siri, Alexa, Cortana" · "AI: machine learning, NLP, computer vision, voice · not remote learning, not crypto" · "FREE-AI 2025: 7 sutras, 26 recommendations · RPA: software bots" · "Blockchain: immutable, transparent, peer-to-peer · permissioned for banks · part of DLT" · "Cloud: IaaS, PaaS, SaaS · public, private, community, hybrid · data security" · "Wearables: NFC + token"]
 N085: One thing makes her think. The machine knew when she buys, and where, and what. How much does this bank know about me, and may others see it?
 N086: At eleven at night the phone rings at Thimmaiah's. It is Kaveri. She wants to know if he was satisfied.
 
@@ -648,3 +648,4 @@ N079: Praveen explains it to our clerk Thimmaiah with a teacup. If somebody drin
 [MIND MAP ON SCREEN: centre "C10b: attacks on machines" · "CIA: confidentiality, integrity, availability" · "DoS one source · DDoS botnet, disrupts service" · "Virus file · worm alone · Trojan gift · ransomware locks · spyware watches" · "Preventive: firewall · detective: IDS · corrective: backup · load balancer is no guard" · "Encryption key · checksum errors · masking hides · VA 6 months, PT 12 months"]
 N080: But who looks if we really do all this? We say, our doors are locked. Who comes and rattles at them?
 N081: Thimmaiah has understood it with the salt. He drinks the tea all the same.
+

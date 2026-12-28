@@ -152,7 +152,7 @@ N066: The old ones, the disputed ones, and those of relatives' firms. And the la
 (pause 7 seconds)
 N067: If the sanction was followed, if the papers are right, and if trouble is coming.
 N068: Rohini and Veeranna leave together, and he explains it to her. First they give you a page with the real price. Then your money goes to the dealer. Every month they count your wood, and once a year they look at everything again. And when you pay the last rupee, you get your house back, without any judge.
-[MIND MAP ON SCREEN: centre "B04c: the life of a loan" · "Before: acknowledgement, KFS (3 working days / 1), APR = all charges, copy of agreement, charge registered, pay the seller" · "Monthly: drawing power, separate margins, no debts over 90 days" · "Review within 3 months · loan review mechanism, independent" · "CRILC: Rs 5 crore +, monthly · default: Friday" · "Books: accrual only for standard, Schedule 5 provision, Schedule 14 penal]
+[MIND MAP ON SCREEN: centre "B04c: the life of a loan" · "Before: acknowledgement, KFS (3 working days / 1), APR = all charges, copy of agreement, charge registered, pay the seller" · "Monthly: drawing power, separate margins, no debts over 90 days" · "Review within 3 months · loan review mechanism, independent" · "CRILC: Rs 5 crore +, monthly · default: Friday" · "Books: accrual only for standard, Schedule 5 provision, Schedule 14 penal charges" · "Closed: papers + no-objection letter, no court"]
 N069: There is one thing in her loan that she did not like. In the papers there is a man called recovery agent. What may such a man do, if she cannot pay one day? May he come at midnight?
 N070: Veeranna has left one sweet on the safe, in the dent. So there is a dent after all, says our clerk Thimmaiah.
 
@@ -256,7 +256,7 @@ N062: Maker and checker. And the last. Name two things that a recovery agent may
 (pause 9 seconds)
 N063: Threaten somebody, for example, or tell the neighbours. Call the family is right too.
 N064: Thimmaiah practises on the stairs what he will say to Doddappa. We are sorry. From now on nobody comes before eight or after seven. Nobody shouts, and nobody talks to your neighbours. What that man did, we did. And if we ever change something on your loan, you hear it before, not after.
-[MIND MAP ON SCREEN: centre "B05: fair to the end" · "Recovery: 8 AM to 7 PM · no threats, no shame, no family, no anonymous calls · bank responsible" · "Fair Practices Code: all-in cost on the form, acknowledgement, written reasons for every refusal, changes only for the future, takeover answer in 21 days" · "Fee not in KFS: no" · "DSA: 3 months' peace" · "Manual: powers, checklists, maker–checker, stock list by the 10th, system marks N]
+[MIND MAP ON SCREEN: centre "B05: fair to the end" · "Recovery: 8 AM to 7 PM · no threats, no shame, no family, no anonymous calls · bank responsible" · "Fair Practices Code: all-in cost on the form, acknowledgement, written reasons for every refusal, changes only for the future, takeover answer in 21 days" · "Fee not in KFS: no" · "DSA: 3 months' peace" · "Manual: powers, checklists, maker–checker, stock list by the 10th, system marks NPA"]
 N065: At the door a girl with a letter almost runs into him. She has a place at a college in Pune, and her father drives a bus. Can she get a loan without a house, without gold, and without one rupee of her own?
 N066: In the evening Doddappa's children have made a drawing. There is a bank on it, and in front of it a very small man with a very big umbrella.
 
@@ -375,7 +375,7 @@ N072: Ninety, eighty, seventy-five. And the last. What can a family choose, when
 (pause 7 seconds)
 N073: A bigger instalment, or more years. Or both, or pay back a part.
 N074: Chaitra explains it to her father between two stops of the bus. They looked at my marks and at the college, not at our house. I bring thirty thousand, and the scholarship pays that. I learn four years, I look for work one year, and then I pay for up to fifteen. And you, father, only had to write your name.
-[MIND MAP ON SCREEN: centre "B05b: a girl and a house" · "Education loan: recognised college, marks, future income · not salary, not service area" · "Indian: here and abroad · PIO / OCI: India only · foreigner: no" · "Own part: nil to 4 lakh, then 5 % / 15 % · scholarship counts" · "Security only above 7.5 lakh · moratorium course + 1 year · up to 15 years" · "Home loan LTV: 90 % to 30 lakh, 80 % to 75 lakh, 75 % above" · "Reset: EMI, te]
+[MIND MAP ON SCREEN: centre "B05b: a girl and a house" · "Education loan: recognised college, marks, future income · not salary, not service area" · "Indian: here and abroad · PIO / OCI: India only · foreigner: no" · "Own part: nil to 4 lakh, then 5 % / 15 % · scholarship counts" · "Security only above 7.5 lakh · moratorium course + 1 year · up to 15 years" · "Home loan LTV: 90 % to 30 lakh, 80 % to 75 lakh, 75 % above" · "Reset: EMI, tenor, both, prepay · no negative amortisation · quarterly statement"]
 N075: Mr Hegde asks one more thing. You say, the house is your security. But I live in it, and it is mine. So what exactly do you have in your hands? A key? A paper?
 N076: On the bus everybody claps for Chaitra. An old man in the last row does not know why, but he claps the longest.
 
@@ -485,7 +485,7 @@ N067: Fifty crore. And the last. What is the difference between pledge and hypot
 (pause 8 seconds)
 N068: In a pledge the bank has the goods. In hypothecation the borrower keeps them.
 N069: In the evening she tells it to her neighbour over the wall. They did not want my key. They have a right in my house, that is a mortgage. In Rohini's saw they have a right too, but she keeps it. If they had taken the saw with them, it would be a pledge. And my uncle's promise is kind, but for them it is no security.
-[MIND MAP ON SCREEN: centre "B06: what does the bank hold?" · "Primary = bought with the loan · collateral = extra" · "Tangible = thing · personal = promise (does not count for RBI)" · "Unsecured: security up to 10 %" · "Good: clear title, easy value, stable, saleable" · "Land: mortgage · value rises, slow to sell · encumbrance certificate, independent valuer, 2 reports from Rs 50 crore" · "Goods: with bank = pledge · with borrower = hyp]
+[MIND MAP ON SCREEN: centre "B06: what does the bank hold?" · "Primary = bought with the loan · collateral = extra" · "Tangible = thing · personal = promise (does not count for RBI)" · "Unsecured: security up to 10 %" · "Good: clear title, easy value, stable, saleable" · "Land: mortgage · value rises, slow to sell · encumbrance certificate, independent valuer, 2 reports from Rs 50 crore" · "Goods: with bank = pledge · with borrower = hypothecation (car too)" · "Insurance: full value + bank clause"]
 N070: A farmer comes with a single sheet of paper. My maize is in a store in Gadag, he says, two hundred bags. Here is the receipt. Can the bank lend on a sheet of paper?
 N071: At eight o'clock Mrs Hegde rings Gowri once more. The key fits, she says.
 
@@ -591,7 +591,7 @@ N065: Ninety lakh. And the last. Which book debts do we leave out?
 (pause 8 seconds)
 N066: The old ones, the disputed ones, and those of the family's firms.
 N067: Sharanappa tells the bus driver about it. My maize sleeps in Gadag, and my paper sleeps in the bank. Whoever has the paper has the bags. When the price is good, they lend me the paper back, but the money from the sale goes to them first. And the lady with the benches has no bags at all, only a letter to the government.
-[MIND MAP ON SCREEN: centre "B06b: papers that stand for goods" · "Document of title: right, transferable, delivery · bill of lading, railway receipt, warehouse receipt · NOT post parcel, airway bill" · "Paper pledged = constructive possession · bank = pledgee (without loan: agent)" · "Warehouse receipt: negotiable, WDRA, own name, Grade I, inspect · to shelf life · Rs 90 / 60 lakh" · "Trust receipt: goods back, money held for the bank" ]
+[MIND MAP ON SCREEN: centre "B06b: papers that stand for goods" · "Document of title: right, transferable, delivery · bill of lading, railway receipt, warehouse receipt · NOT post parcel, airway bill" · "Paper pledged = constructive possession · bank = pledgee (without loan: agent)" · "Warehouse receipt: negotiable, WDRA, own name, Grade I, inspect · to shelf life · Rs 90 / 60 lakh" · "Trust receipt: goods back, money held for the bank" · "Book debts: assignment in writing or hypothecation, CERSAI, not over 90 days" · "Supply bill: actionable claim · inspection note, power of attorney, margin 20–30 %"]
 N068: The next man has something that you can lose in your pocket. A life insurance policy, twelve shares, and his wife's bangles. On which of them would you lend first?
 N069: That night it rains in Gadag. Sharanappa sleeps well. The bags are dry, and the fees are paid.
 
@@ -700,6 +700,7 @@ N068: It can lapse, and there may be a bad clause in it. And the last. Which of 
 (pause 7 seconds)
 N069: The gold loan.
 N070: On the way out she explains it to him, and not the other way round. For your policy they ask what it is worth today, not when you are dead. On our own deposit they lend at once, on another bank's deposit never. And my bangles are not sold. They sleep here for some months, and I have written down the weight.
-[MIND MAP ON SCREEN: centre "B07: policy, deposit, gold" · "Life policy: assignment, registered · surrender value · dangers: lapse, clauses, age · insurable interest" · "Own deposit: easy, no benchmark, no NPA while covered · another bank's: no · minor: no" · "Gold: pledge · only the gold counts · 85 / 80 / 75 % (2.5 and 5 lakh) · 1 kg, coins 50 g · bullet 12 months · can be NPA · sale after notice" · "Director: only policy, own FD, Gove]
+[MIND MAP ON SCREEN: centre "B07: policy, deposit, gold" · "Life policy: assignment, registered · surrender value · dangers: lapse, clauses, age · insurable interest" · "Own deposit: easy, no benchmark, no NPA while covered · another bank's: no · minor: no" · "Gold: pledge · only the gold counts · 85 / 80 / 75 % (2.5 and 5 lakh) · 1 kg, coins 50 g · bullet 12 months · can be NPA · sale after notice" · "Director: only policy, own FD, Government securities"]
 N071: The twelve shares are still on the counter. My cousin says they will be worth double in a year, says Fakkirappa. Would you lend on them as easily as on the bangles? What could happen to them before next Friday?
 N072: Kashamma puts her sleeves down over her bare arms. It is quite cold without them, she says to our clerk Thimmaiah, and it is thirty-six degrees outside.
+

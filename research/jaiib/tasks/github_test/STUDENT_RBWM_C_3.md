@@ -426,3 +426,4 @@ N083: Chethan has a question for her. How do you know about the wedding on Thurs
 [MIND MAP ON SCREEN: centre "C07: the flower woman's book" · "Collect, process, analyse, store, pass on" · "Internal records: results · intelligence: happenings · research: one problem · decision support: what if" · "Unified, timely, right" · "Not an agency: CSO" · "Weak: implementation, control"]
 N084: With this our module on marketing is finished. The next one is about people who have more money than they need for the month. What should they do with it first?
 N085: Chethan has bought a garland from Gangamma. Of course he wrote it down, she says, and I did too.
+

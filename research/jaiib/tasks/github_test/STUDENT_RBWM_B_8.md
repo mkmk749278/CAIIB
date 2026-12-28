@@ -782,3 +782,4 @@ N076: Farida gets a payment break of three months. She signs with her left hand,
 [MIND MAP ON SCREEN: centre "B18: paying back" · "EMI: interest first · step-up, step-down, bullet" · "4 risks; fraud = operational" · "SMA-0: 30 · SMA-1: 60 · SMA-2: 90 · CC / OD without 0" · "Rescheduling: genuine, temporary" · "Waiting for a waiver = wilful"]
 N077: And if the ninety days are over, and still nothing has come? What happens on the ninety-first?
 N078: Rahmath cooks the cauliflower that evening. Junaid had asked for a receipt for it.
+
