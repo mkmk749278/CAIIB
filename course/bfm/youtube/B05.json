@@ -1,0 +1,68 @@
+{
+ "title": "CAIIB BFM Module B, Class 6: CET1, AT1, Tier 2, CCB, D-SIB Buffers and Leverage Ratio with Sums",
+ "intro": "Two banks both report 12% capital and good profits. RBI lets only one of them pay out freely to its shareholders. Work out why.\n\nInside this class:\n• What counts as CET1, AT1 and Tier 2, and what is deducted\n• The 55% discount on revaluation reserves, read the right way round\n• RBI's minimums, and the capital conservation buffer that sits on top\n• The payout table: how much profit a bank must keep\n• The countercyclical buffer, and the D-SIB list with its surcharges\n• The leverage ratio, forward and backward\n• Four RBI changes of 2026 that make old notes wrong\n• The Harbour Bank case, then ten exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Two banks at 12%"
+  ],
+  [
+   "Chapter 1",
+   "What counts as capital"
+  ],
+  [
+   "Chapter 2",
+   "Minimums and the conservation buffer"
+  ],
+  [
+   "Chapter 3",
+   "CCyB and the D-SIBs"
+  ],
+  [
+   "Chapter 4",
+   "Leverage ratio and the 2026 changes"
+  ],
+  [
+   "A branch case",
+   "Harbour Bank"
+  ],
+  [
+   "Past-exam round",
+   "Ten questions"
+  ],
+  [
+   "Building it back",
+   "The stack from memory"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam; changes already issued for April 2027 are named as coming. Harbour Bank, Bank One and Bank Two are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or the Basel Committee.\n\nThe Basel story itself is in Class 4 of the Module B playlist.\n\n#CAIIB #BFM #CapitalAdequacy",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "CET1 AT1 Tier 2",
+  "capital conservation buffer",
+  "countercyclical buffer",
+  "D-SIB list",
+  "leverage ratio",
+  "capital adequacy ratio India",
+  "Basel 3 RBI",
+  "CRAR numericals",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "A bank that is not a D-SIB has Tier 1 capital of ₹4,200 crore. What is the largest exposure it can carry under the leverage ratio? Show your steps.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Both at 12%.\nWho pays less?",
+  "hand": "look inside the stack",
+  "art": "CET1",
+  "artsub": "the layer that decides",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 6"
+  ]
+ }
+}
