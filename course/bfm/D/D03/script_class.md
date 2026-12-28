@@ -45,7 +45,7 @@ N008a · A reserve is different: profit kept back after profit is worked out. Pr
 > 1 C: refresher card ("Provision = P&L charge · Reserve = profit appropriation")
 
 
-N009 · By the end, you will price every loan, healthy or bad, and read a bank's coverage ratio.
+N009 · Today every loan gets its price, healthy or bad, and at the end we read a bank's coverage ratio.
 > 1 N: 4 chapter headers on the margin · 2 C: exam-signal badge ("Tested Dec 2023, Jul 2024, Jun 2025, Dec 2025, Jun 2026")
 
 ## Opening · Prakash's next file
@@ -130,7 +130,7 @@ N026 · Once interest and principal repayments begin, the operational phase: one
 > 1 N: "Operational: 1.00% / 0.75% / 0.40%" [F9]
 
 
-N027 · A loan rescued after a flood or drought under RBI's calamity rules carries five per cent extra from July twenty twenty-six.
+N027 · And when RBI's calamity rules let a bank restructure a loan after a flood or drought, that loan carries five per cent extra, from July twenty twenty-six.
 > 1 N: "Calamity resolution plan (from 1 Jul 2026): +5% additional specific" [F10] · 2 C: trap card "Older books: 5% standard provision, calamity-restructured (2018 MD) ✗ → now 5% additional specific, IRACP 84A (1 Jul 2026)" [F47]
 
 
@@ -170,7 +170,7 @@ N032a · A basis point is one-hundredth of one per cent, so eighty basis points 
 > 1 C: card "1 bp = 0.01% · 80 bps = 0.80%"
 
 
-N033 · Here are the four EBID bands in order. Up to fifteen per cent adds nothing. Above fifteen up to thirty per cent adds twenty basis points. Above thirty up to fifty adds forty. And above fifty up to seventy-five adds sixty basis points.
+N033 · Four EBID bands, and each step adds twenty basis points. Up to fifteen per cent adds nothing. Above fifteen up to thirty per cent adds twenty basis points. Above thirty up to fifty adds forty. And above fifty up to seventy-five adds sixty basis points.
 > 1 N: "≤15%: 0 · 15–30%: 20 · 30–50%: 40 · 50–75%: 60 · >75%: 80 bps" [F15]
 
 
@@ -680,7 +680,7 @@ N092x · One hundred seventy-five crore. Twenty per cent after the first hundred
 
 ## Close
 
-N093 · Four new boxes joined the asset-quality branch today. Name them for Sahana before checking mine.
+N093 · The asset-quality branch has four new boxes. Name them for Sahana.
 > 1 S: Module D mind map, asset-quality branch with 4 empty boxes · 2 H: 5 s · H: 5 s
 
 

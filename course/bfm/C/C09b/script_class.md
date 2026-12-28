@@ -19,7 +19,7 @@
 
 ## Warm-up
 
-N001 · One November morning at South Bank's dealing desk in Chennai, exporter Mr. Thomas cancels his dollar-rupee forward after the rupee moves his way, and immediately asks Meera to book a fresh forward at the better rate.
+N001 · One November morning at South Bank's dealing desk in Chennai, exporter Mr. Thomas cancels his dollar-rupee forward after the rupee moves his way, and immediately asks Imran to book a fresh forward at the better rate.
 > 1 C: rule-version card "RBI MD – Risk Management and Inter-Bank Dealings (updated 3 Dec 2026) · A.P. (DIR) Circulars 07 (20 Apr 2026), 25 & 26 (10 Oct 2026), 27 (12 Oct 2026), 30 (3 Dec 2026, FERR amendment) · RBI FERR FAQs (15 Oct 2026) · RBI MD – Market-makers in OTC Derivatives 2021 (updated 21 Feb 2025) · RBI MD – Rupee IRD Directions 2025 (updated 22 Sep 2026) · RBI MD – Credit Derivatives 2026 (updated 22 Sep 2026) · RBI MD – Unique Identifiers 2026 · Novation circular RBI/2026-27/263 (22 Sep 2026) · RBI/2026-27/294 (19 Oct 2026) · as at 31 December 2026" · S: notebook page; title "RBI's derivative rulebook"
 
 N002 · Can South Bank rebook that cancelled forward under RBI's October twenty twenty-six rule?
@@ -37,7 +37,7 @@ N005 · And from the futures class: when is a resident company a non-retail user
 N006 · Five hundred crore net worth, or one thousand crore turnover. And five million dollars without proof, with a separate limit on the exchanges.
 > 1 N: "Non-retail: ≥ ₹500 cr net worth OR ≥ ₹1,000 cr turnover (RMIBD 2.1(ii)) · no-proof limit USD 5 m: OTC across all ADs; exchanges, a separate USD 5 m across all exchanges (A.P. (DIR) 25, 10 Oct 2026) ✓" [F4, F28] · H: 3 s
 
-N007 · Why this rulebook matters: in one recent full paper, treasury carried twenty-seven of one hundred questions, including when currency futures began.
+N007 · In one recent full paper, treasury carried twenty-seven of one hundred questions, and one of them was simply when currency futures began.
 > 1 C: exam-signal card "Dec 2025 memory-based full paper: Module C 27 / 100 · Q93: currency futures commenced in…"
 
 N008 · And RBI rewrote several of these rules in late twenty twenty-six, the last one in December. Each change gives a clean exam answer.
@@ -113,12 +113,12 @@ N037 · Second: a retail exporter books a six-month plain-vanilla dollar-rupee f
 N038 · No. Plain-vanilla forex forwards up to thirteen months are exempt.
 > 1 N: "✓ Exempt (≤ 13 months)" [F11]
 
-N039 · So classify the user, protect the retail user, and remember the thirteen-month exemption for plain-vanilla forex forwards and European options.
+N039 · So classify the user, check that the product suits a retail user, and remember the thirteen-month exemption for plain-vanilla forex forwards and European options.
 > 1 B: underline "classify · protect · 13-month exempt" · M: add node "Derivatives: rules"
 
 ## Chapter 2 · Documents, Market Bodies, and Milestones (~2.6 min)
 
-N040 · Next, parts three and four. Quick bridge: can an individual take a credit default swap?
+N040 · The papers and the market bodies are next. First, though: can an individual take a credit default swap?
 > 1 S: recall card "Individual + CDS?" · H: 4 s
 
 N041 · No. Market-makers cannot offer credit default swaps, or total return swaps that pass on a bond's full return and price risk, to individuals.
@@ -192,10 +192,10 @@ N061 · The Confirmation wins its trade, FEDAI is nineteen fifty-eight, FIMMDA n
 
 ## Chapter 3 · The 2025–2026 RBI Changes and FERR (~4.5 min)
 
-N062 · Part five: the twenty twenty-six rule changes. Quick bridge: which three bodies set up FBIL?
+N062 · Now the twenty twenty-six rule changes. And which three bodies set up FBIL?
 > 1 S: tab 5 "2026 changes" · H: 4 s
 
-N063 · FIMMDA, FEDAI, and the Indian Banks' Association. Now back to Mr. Thomas at Meera's desk.
+N063 · FIMMDA, FEDAI, and the Indian Banks' Association. Now back to Mr. Thomas at Imran's desk.
 > 1 N: "Recall ✓ FIMMDA + FEDAI + IBA" [F20]
 
 N064 · He cancelled that forward in November, and now he wants to rebook at a better rate.
@@ -204,7 +204,7 @@ N064 · He cancelled that forward in November, and now he wants to rebook at a b
 N065 · On tenth October twenty twenty-six, RBI barred banks from letting users rebook any cancelled rupee forex derivative, deliverable or non-deliverable.
 > 1 N: "A.P. (DIR) 25, 10 Oct 2026: NO rebooking of a cancelled INR FX derivative, with any AD (RMIBD 2.4(ii))" · B: strike "YES" [F27]
 
-N066 · So Meera has to say no. What's still allowed is rolling a contract over on maturity.
+N066 · So Imran has to say no. What's still allowed is rolling a contract over on maturity.
 > 1 C: trap card "Rebook after cancelling = BARRED, with any AD · rollover on maturity = ALLOWED (RMIBD 2.4(ii))" [F27]
 
 N067 · The same circular set the no-proof limit at five million dollars, not a hundred million, and added an undertaking against double hedging.
@@ -330,7 +330,7 @@ N097 · Second: can two group companies novate a swap directly between themselve
 N098 · No. Novation moves a deal from one market-maker to another, never from user to user.
 > 1 N: "✓ No (market-maker to market-maker only)" [F35]
 
-N099 · All that changed in twenty twenty-six, then: no rebooking, five million dollars without proof, twenty percent FERR on import-side hedges of any size except MSEs, and no PV zero one cap.
+N099 · So twenty twenty-six changed four things: no rebooking, five million dollars without proof, twenty percent FERR on import-side hedges of any size except MSEs, and no PV zero one cap.
 > 1 B: underline "no rebooking · USD 5 m · 20 % FERR (any size, not MSE) · PV01 gone" · M: add node "2026 changes"
 
 ## Close
@@ -374,7 +374,7 @@ N108 · First, derivative rules: user classes, the thirteen-month exemption, ISD
 N109 · Second, the twenty twenty-six changes: no rebooking, five million dollars, FERR, related parties, novation, LEI and UTI, and no PV zero one cap.
 > 1 M: fill node "2026 changes"
 
-N110 · You can now answer questions on Indian market developments and RBI's derivative rules as at thirty-first December twenty twenty-six.
+N110 · You're now up to date on India's derivative market bodies and RBI's rules as of thirty-first December twenty twenty-six.
 > 1 C: "You can now" card "C6.5 · scope: rules, bodies, milestones & 2026 changes (pricing and payoffs: earlier classes)"
 
 N111 · One practice sum before the next module: a large importer buys one point five million dollars at eighty-seven in late December. Work out whether FERR applies and how much.

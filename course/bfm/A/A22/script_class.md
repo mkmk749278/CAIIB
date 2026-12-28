@@ -199,7 +199,7 @@ N042 · RBI's June twenty twenty-six TReDS Directions need an operator net worth
 > 1 N: "Min net worth: ₹25 cr · Sellers, buyers, financiers, insurers, CGFSF" [F19]
 
 
-N043 · Watch this rule closely: Factoring Units discounted on TReDS are strictly without recourse to MSME sellers, with assignments filed on the central registry, CERSAI. Without recourse: that protects the small seller.
+N043 · Watch this rule closely: Factoring Units discounted on TReDS are strictly without recourse to MSME sellers, with assignments filed on the central registry, CERSAI. Without recourse: that protects the small seller. And if the financier insures the deal, the premium is his own cost; the seller never pays it.
 > 1 C: card "TReDS: without recourse to seller · no buyer set-offs · CERSAI filing" [F20]
 
 

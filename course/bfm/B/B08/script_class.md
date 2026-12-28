@@ -34,7 +34,7 @@
 
 ## Warm-up
 
-N001 · In the CAIIB exam hall, the screen opens on one bank's full capital sheet packed with a dozen numbers, followed by five linked questions where a single slip in step one spoils the rest of the set. Tonight we rehearse that exact page from top to bottom.
+N001 · In the exam, the screen opens on one bank's full capital sheet with a dozen numbers, and then five linked questions, where a single slip in step one spoils the rest. Take a pen and your calculator. Tonight we work that page from top to bottom.
 > 1 S: notebook page opens; the rule-version card · 2 S: a blank exam page, "Godavari Bank · figures illustrative" · 3 N: "Module B · class 10"
 
 N002 · First, check the bank you carried home from last class: total capital of one thousand one hundred crore on risk-weighted assets, RWA, of ten thousand crore. If RWA grows by twenty-five percent while capital stands still, what is the new total capital ratio?
@@ -46,7 +46,7 @@ N003 · Ten thousand plus twenty-five percent is twelve thousand five hundred cr
 N004 · In rupees, nine percent of twelve thousand five hundred is one thousand one hundred and twenty-five crore, leaving the bank twenty-five crore short. Notice the bank suffered no loss at all; rapid loan growth alone eats capital ratios.
 > 1 S: the calculator "12500 × 9 % = 1125 · 1125 − 1100 = 25" · 2 S: answer box "short ₹25 cr" · 3 B: underline "grew"
 
-N005 · Four classes built our toolkit: the capital stack, credit RWA, the market-risk charge, and the operational-risk charge. Tonight all four meet on one page, Godavari Bank's year-end sheet.
+N005 · We have built four tools so far: the capital stack, credit RWA, the market-risk charge, and the operational-risk charge. Tonight all four meet on one page, Godavari Bank's year-end sheet.
 > 1 S: four small tiles "stack · credit · market · operational" slide onto the exam page · 2 C: goal card "read the page · five answers · variants · leverage both ways"
 
 ## Chapter 1 · Reading the page before any sum
@@ -60,7 +60,7 @@ N007 · Sort the page with four quick checks. First, every capital item and whic
 N008 · That second check, RWA versus capital charge, saves the most marks in the exam. A figure labelled RWA enters the total as it stands. A figure labelled a capital charge gets multiplied by twelve point five first. Same rupees, different label, and the paper deliberately mixes both.
 > 1 C: rule card "R-W-A → add as it is · capital charge → × 12.5, then add" [F7] · 2 B: circle "R-W-A" and "charge"
 
-N009 · Read Godavari Bank's risk side first: credit RWA is ten thousand crore, the market-risk charge, already scaled up so do not scale it again, is eighty crore, and the operational-risk charge is one hundred and twenty crore. What is Godavari's total RWA?
+N009 · Read Godavari Bank's risk side first: credit RWA is ten thousand crore, the final market-risk capital charge is eighty crore, and the operational-risk capital charge is one hundred and twenty crore. What is Godavari's total RWA?
 > 1 S: blue marks on "credit R-W-A ₹10,000 · market charge ₹80 · operational charge ₹120" · H: 10 s
 
 N010 · Add the two charges first: eighty plus one hundred and twenty is two hundred crore. Multiply two hundred by twelve point five to get two thousand five hundred crore. Add credit RWA of ten thousand, and total RWA is twelve thousand five hundred crore. June twenty twenty-six set this exact style of case, combining credit RWA, a market charge, and three years of gross income on one page.
@@ -244,7 +244,7 @@ N064 · Zero dividend allowed. Exact same bank, exact same profit, yet being a b
 N065 · Recall the three Indian banks carrying that surcharge today: State Bank of India at zero point eight percent, HDFC Bank at zero point four percent, and ICICI Bank at zero point two percent.
 > 1 C: card "D-S-I-Bs (list of 23 Nov 2026): SBI 0.80 · HDFC Bank 0.40 · ICICI Bank 0.20" [F12]
 
-N066 · December twenty twenty-six tested D-SIB surcharges in the same exam as an RWA and capital-ratio case, so be ready to combine both on one sheet.
+N066 · December twenty twenty-six set D-SIB surcharges in the same exam as an RWA and capital-ratio case, so be ready to combine both on one sheet.
 > 1 C: past-exam tag "Dec 2026 · D-S-I-B and an R-W-A / C-A-R case"
 
 N067 · One quick audit check. A colleague's worksheet for Godavari shows total RWA of twelve thousand two hundred and twenty-two crore, Tier Two of four hundred and ninety crore, and a row labelled Tier Three capital nil. What three slips did your colleague make?
@@ -372,14 +372,14 @@ N103 · Leverage is Tier One over unweighted exposure, four percent for D-SIBs a
 
 ## Close
 
-N104 · With those four checks, you can walk into any full capital case study on exam day, build every layer cleanly, price shortfalls in rupees, and work the leverage and dividend bands without getting caught.
+N104 · Do those four checks in that order, and a full capital case becomes routine: clean layers, shortfalls in rupees, the leverage ratio, and the dividend bands.
 > 1 C: "you can now" list "four colours · layers and caps · ratios with the buffer · shortfall in rupees · dividend with z · leverage both ways" (D2.2)
 
-N105 · One quick number to bring to next class. Suppose a bank holds a bond portfolio worth five hundred crore with a daily volatility of one percent. If a bad day sits two point three three standard deviations away, work out roughly how many crore it could lose on that single bad day.
+N105 · One number for the way home. A bank holds a bond portfolio worth five hundred crore with a daily volatility of one percent. If a bad day sits two point three three standard deviations away, roughly how many crore could it lose on that single bad day?
 > 1 S: homework card "₹500 cr · daily volatility 1 % · 2.33 standard deviations · loss on a bad day?"
 
 N106 · Next class we step inside the dealing room: how Value at Risk measures that bad day, who watches the dealers, and the limits that stop one bad session turning into a disaster.
 > 1 S: a dealing-room door, half open
 
-N107 · That was one full capital page with five linked answers. Sleep on it; next class, we walk into the dealing room.
+N107 · That was one full capital page with five linked answers. Sleep on it. Tomorrow's scene is the dealing room.
 > 1 S: the exam page closes; the notebook page turns

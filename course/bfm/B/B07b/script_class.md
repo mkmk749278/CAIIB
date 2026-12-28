@@ -57,7 +57,7 @@ N004 · We have already priced two Pillar One buckets: credit risk from loans, a
 N005 · Start with RBI's exact definition of operational risk: the risk of loss from inadequate or failed internal processes, people, and systems, or from external events.
 > 1 C: definition card "loss from failed processes · people · systems · or external events" [F1]
 
-N006 · Picture everyday branch reality: a teller paying the wrong account, an internal staff fraud, a server crash during month-end, or a fire or flood in a branch. None of those has a market price or a borrower, yet each one costs the bank money.
+N006 · Think of an ordinary week: an internal staff fraud, a fire or a flood in a branch, and the wrong payment and server crash we just spoke of. None of those has a market price or a borrower, yet each one costs the bank money.
 > 1 S: four small pictures "wrong payment · insider fraud · server crash · flood" [F1]
 
 N007 · Notice one sharp boundary: one risk sits inside operational risk, and two sit outside. Fines, penalties, and lawsuits, which are legal risk, sit inside. What about losing customers because of bad press: is reputational risk inside operational risk too?
@@ -66,7 +66,7 @@ N007 · Notice one sharp boundary: one risk sits inside operational risk, and tw
 N008 · No. Reputational risk is excluded, and so is strategic risk, meaning a poor business decision. Neither gets an operational-risk capital charge.
 > 1 C: card "operational risk includes legal risk · excludes strategic and reputational risk" [F1] · 2 B: circle "excludes"
 
-N008a · Before you calculate anything, though, what does the Basel paper want a bank to look at? A recalled question gave three things: how big and complex the bank is, what its risk profile looks like, and how good its internal controls are.
+N008a · Before you calculate anything, though, what does the Basel paper want a bank to look at? Three things: how big and complex the bank is, what its risk profile looks like, and how good its internal controls are.
 > 1 C: card "Size and complexity · risk profile · internal controls"
 
 N009 · Sizing operational risk poses a puzzle because there is no loan amount or bond value to weigh. Basel's practical answer is that the bigger a bank's day-to-day business, the more can go wrong, so it measures bank size through gross income.
@@ -305,7 +305,7 @@ N073 · Step three: does this bank clear the minimums, and does it clear the cap
 N074 · It clears all three minimums comfortably: seven and a half beats five and a half, nine beats seven, and eleven beats nine. With the buffer, however, every single ratio is half a percent short of eight, nine and a half, and eleven and a half. Half a percent of ten thousand crore is fifty crore of common equity needed. Here all three gaps match because additional Tier One and Tier Two are already full; when one ratio lags further behind than the others, the biggest gap sets how much capital the bank must raise, which we drill next class.
 > 1 S: the ruler "7.5 vs 8 · 9 vs 9.5 · 11 vs 11.5" · 2 S: the calculator "10000 × 0.5 % = 50" · 3 S: answer box "minimums met · buffer short by 0.5 % · ₹50 cr of C-E-T 1" [F18, F19]
 
-N075 · Two traps sit in this case: seeing eleven percent total capital, thinking it is safely above nine, and stopping without checking the eleven and a half buffer; and trying to plug a buffer gap with Tier Two instead of common equity.
+N075 · Don't stop just because eleven percent is above nine. Always check the eleven and a half with the buffer. And a buffer gap is filled with common equity, never with Tier Two.
 > 1 C: trap card "stop at 9 % ✗ · fill the buffer with Tier 2 ✗"
 
 ## Past-exam round
@@ -362,10 +362,10 @@ N089 · Credit is RWA already; multiply only the market and operational charges 
 
 ## Close
 
-N090 · With those four lines, you can pull gross income straight from a bank's profit and loss statement, handle a bad year under BIA, and compute all three capital adequacy ratios cleanly.
+N090 · So now you can take gross income straight from a bank's profit and loss statement, handle a loss year under BIA, and work out all three capital ratios.
 > 1 C: "you can now" list "gross income · B-I-A with a bad year · T-S-A betas · A-M-A · the 2027 slabs · total R-W-A and the ratios" (B3.10, B6.4, D2.2)
 
-N091 · One quick sum to carry into next class. Take tonight's year-end bank: total capital of one thousand one hundred crore on total RWA of ten thousand crore. Suppose next year its total RWA grows by twenty-five percent while its capital does not change. Work out its new total capital ratio and check whether it still clears nine percent.
+N091 · One sum until we meet again. Take tonight's year-end bank: total capital of one thousand one hundred crore on total RWA of ten thousand crore. Suppose next year its total RWA grows by twenty-five percent while its capital does not change. Work out its new total capital ratio and check whether it still clears nine percent.
 > 1 S: homework card "capital ₹1,100 cr · R-W-A ₹10,000 cr → +25 % · capital unchanged · new ratio? ≥ 9 %?" · 2 N: "answers next class"
 
 N092 · Next class we put one complete bank on a single page and work five full exam-style questions in a row, combining every capital trap from these last four classes.

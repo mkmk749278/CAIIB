@@ -37,7 +37,7 @@
 
 ## Warm-up
 
-N001 · Last class we audited Godavari Bank's year-end capital sheet; tonight we walk straight onto its dealing floor, where prices and risk move every minute.
+N001 · Last class we finished Godavari Bank's year-end capital sheet. Tonight we step onto its dealing floor, where prices and risk move every minute.
 > 1 S: notebook page opens; the rule-version card · 2 S: Godavari Bank's treasury floor plan, lights coming on · 3 N: "Module B · class 11"
 
 N002 · First, check the number you carried home from last class: a bond book worth five hundred crore, daily volatility of one percent, and a bad day sitting two point three three standard deviations out. Roughly how many crore could that book lose on such a day?
@@ -113,7 +113,7 @@ N020 · RBI issued a fresh Guidance Note on Market Risk Management on twenty-eig
 N021 · The ideal governance structure runs four tiers from top to bottom: the Board, the Risk Management Committee, the Asset Liability Management Committee, ALCO, and the market risk group, or middle office. Which of these four tiers sets the bank's overall risk limits?
 > 1 S: the four steps fill "Board · R-M-C · ALCO · market risk group / middle office" [F6] · H: 4 s
 
-N022 · The Board. It holds overall responsibility, decides the risk management policy, and sets the limits for liquidity, interest rate, foreign exchange, and equity price risks, along with review, reporting, and audit standards.
+N022 · The Board. It holds overall responsibility, decides the risk management policy, sets the overall limits for liquidity, interest rate, foreign exchange, and equity price risks, and lays down the review, reporting, and audit standards.
 > 1 C: rule card "Board: overall responsibility · risk policy · limits for liquidity, rates, FX, equity" [F7]
 
 N023 · Right below sits the Risk Management Committee, RMC, a Board-level sub-committee that may include the CEO, the Chief Risk Officer, and the heads of credit, market, and operational risk. The Board sets the big limits; the RMC reviews and approves the working limits under them, including triggers and stop-losses for both books. It also sets measurement and reporting policies, oversees robust models, and ensures independent market risk managers are appointed.
@@ -131,7 +131,7 @@ N026 · Now step onto the treasury floor itself, split into three separate rooms
 N027 · Never Kiran. The back office issues and receives every trade confirmation. If a dealer could confirm his own trades, he could easily hide a losing deal. That is why the back office is the primary control framework, segregated from the dealing room by separate reporting lines, separate physical space, and separate system access.
 > 1 C: rule card "back office: all confirmations in and out" [F13] · 2 S: the locked door between front and back
 
-N028 · The back office also owns two vital checks on accounts and prices: timely reconciliation of nostro and vostro accounts, meaning our accounts abroad and foreign banks' rupee accounts here, escalating material breaks to top management; and sourcing market rates independently of the dealing room, including for VaR.
+N028 · The back office also owns two vital checks. First, reconciling nostro and vostro accounts, our accounts abroad and foreign banks' rupee accounts here, on time, and escalating any material break to top management. Second, sourcing market rates independently of the dealing room, including for VaR.
 > 1 C: list card "back office: confirmations · nostro and vostro reconciliation · independent rates · limit reports · payments under dual control" [F13]
 
 N028a · It also checks limit usage independently from settlement records alongside the middle office's daily risk watch, and clears every payment under at least dual control, meaning two pairs of hands.
@@ -140,7 +140,7 @@ N028a · It also checks limit usage independently from settlement records alongs
 N029 · Dealers in the front office sign a written undertaking to obey the dealing-room manual, starting with the codes of conduct of FEDAI, the Foreign Exchange Dealers' Association of India, and FIMMDA, the Fixed Income Money Market and Derivatives Association, plus all internal and RBI limits.
 > 1 C: card "dealer's undertaking: FEDAI and FIMMDA codes · limits · approved brokers · no gifts · hours" [F12]
 
-N029c · That manual also binds dealers to use only brokers from the RMC-approved panel, accept no gifts from brokers, respect dealing hours and overnight cut-offs, and keep deals confidential.
+N029c · The dealing-room manual also sets basic discipline: use only RMC-approved brokers, take no gifts from them, stick to dealing hours and overnight cut-offs, and keep every deal confidential.
 > 1 N: "That manual also binds dealers"
 
 N029a · Watch three broker rules that exam statements like to twist: a broker acts only as an intermediary and never deals as a principal, broker notes must reach the back office the same day, and brokerage is paid only by the back office.
@@ -170,7 +170,7 @@ N035 · What if Kiran wants to trade a brand-new product whose full product prog
 N036 · It may run temporarily on a Product Transaction Memorandum, a PTM, carrying the minimum procedures, limits, and controls until the full Market Risk Product Programme is ready.
 > 1 C: rule card "new product → P-T-M (temporary) → full programme" [F14] · 2 C: trap card "P-T-M = permanent ✗"
 
-N036a · The middle office's exact duties were tested in December twenty twenty-six: independent monitoring and measurement, limit-usage checks, simulations, and reporting to ALCO. Any option that has the middle office reporting to the treasury head or confirming trades is the planted wrong answer.
+N036a · December twenty twenty-six asked these exact middle-office duties: independent monitoring and measurement, limit-usage checks, simulations, and reporting to ALCO. An option that has the middle office reporting to the treasury head, or confirming trades, is the planted wrong answer.
 > 1 C: past-exam tag "Dec 2026 · middle-office functions" · 2 C: trap card "middle office → treasury head ✗ · confirms deals ✗"
 
 N037 · Quick check on segregation: why must the back office, rather than the dealer, issue and receive trade confirmations?
@@ -194,7 +194,7 @@ N041a · Now let us look at the limits themselves. What kinds of limits would yo
 N042 · Three core kinds. First, a sensitivity limit, such as basis point value, capping how much the book loses for a one-hundredth of a percent rate move. Second, a VaR limit, capping how large a bad day may be. Third, a stop-loss or action trigger, forcing a cut once losses reach a preset amount. Extra limits like basis-risk limits sit inside the product programme.
 > 1 C: limits board fills "sensitivity (B-P-V) · VaR · stop-loss" [F15] · 2 N: "B-P-V: Module C later; VaR: next class"
 
-N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, with trades booked on systems that compute sensitivities every day. Desks also need operational stop-loss or action triggers. Top management approves those, inside the overall limits the Risk Management Committee has approved.
+N043 · RBI's twenty twenty-five note makes sensitivity limits and VaR limits mandatory for every marked-to-market trading activity, on systems that compute sensitivities every day. And who approves what? The Board, the overall limits. The Risk Management Committee, the working limits under them. Top management, each desk's own stop-loss or action triggers, inside those limits.
 > 1 C: rule card "compulsory: sensitivity + VaR limits · measured daily · stop-loss on every M-T-M activity, approved by top management" [F15]
 
 N044 · Limit requests go annually to the Risk Management Committee, which judges the front office's capacity, internal controls, audit ratings, and past revenues before approving them.
@@ -244,10 +244,10 @@ N056 · That locks in the limits, models, and reports. Now look at a risk that s
 N057 · Imagine Kiran must sell a bond in a hurry, and almost nobody is bidding. His screen shows one price, yet the deal he can actually close is far worse. What is that risk called?
 > 1 S: the crowded market hall empties · H: 4 s
 
-N058 · Market liquidity risk. RBI defines it as the risk that a bank cannot easily offset or eliminate a position at the prevailing market price because of inadequate market depth or market disruption.
+N058 · Market liquidity risk. That is the risk that a bank cannot easily offset or exit a position at the prevailing market price because the market lacks depth or is disrupted.
 > 1 C: definition card "market liquidity risk: can't offset or eliminate a position at the market price · thin market or disruption" [F20]
 
-N059 · Keep it cleanly apart from funding liquidity risk, which is the risk of not meeting expected and unexpected cash flows and collateral needs efficiently without hurting daily operations or financial condition. Funding liquidity belongs to our later liquidity classes; tonight's focus is exiting a trading position.
+N059 · Keep that separate from funding liquidity risk, which is not being able to meet expected and unexpected cash flows and collateral needs efficiently without hurting daily operations or financial condition. We will cover funding liquidity in the liquidity classes; tonight is about exiting a trading position.
 > 1 S: two doors "market liquidity: selling the position" · "funding liquidity: paying the bills (B13)" [F20]
 
 N060 · Market liquidity risk comes in two shapes. Sometimes only one odd, thinly traded bond is stuck while the rest of the market trades smoothly: that is asset-specific liquidity risk. Other times the entire market freezes in a crisis: that is market-wide liquidity risk.
@@ -369,14 +369,14 @@ N094 · Market liquidity is asset-specific or market-wide, while funding liquidi
 
 ## Close
 
-N095 · With that floor map in place, you can spot credit risk inside a trading book, place every role from the Board to the back office, catch old two thousand two note traps, read limit breaches properly, and match every risk to its control.
+N095 · Walk that floor once more in your mind. Now you can place every role from the Board to the back office, spot the old two thousand two note traps, read limit breaches properly, and match every market risk to its control.
 > 1 C: "you can now" list "four factors · price risk · downgrade and positive M-T-M · Board to back office · limits and breaches · report qualities · trading liquidity · hedges" (B4.1–B4.5)
 
-N096 · One quick number to carry to next class. A trading desk's one-day VaR is two crore. Using the square-root-of-time rule from our statistics class, work out roughly what its ten-day VaR will be.
+N096 · Until next class, one sum. A trading desk's one-day VaR is two crore. Using the square-root-of-time rule from our statistics class, roughly what is its ten-day VaR?
 > 1 S: homework card "1-day VaR ₹2 cr → 10-day?"
 
 N097 · Next class we open the VaR engine itself: three ways to build it, how a bank back-tests whether its model told the truth, and how stress testing steps in on extreme days.
 > 1 S: the bell curve returns, the tail shaded
 
-N098 · That wraps up who trades, who watches, and who verifies on the dealing floor. Switch off for tonight; next class we calculate Value at Risk three different ways.
+N098 · So now you know who trades, who watches, and who settles on the dealing floor. Switch off for tonight. Next class we calculate Value at Risk in three ways.
 > 1 S: the floor lights dim; the notebook page turns

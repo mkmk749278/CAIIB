@@ -40,7 +40,7 @@ N005 · Eighteen percent of NDTL, in cash, gold, excess CRR, Standing Deposit Fa
 N007 · Bonds keep returning across exam cycles: bond cases in December twenty twenty-three, current-yield sums in July twenty twenty-four, and full blocks on G-secs and STRIPS in June and December twenty twenty-six.
 > 1 C: exam-signal badge "Recalled: bond case (Dec 2023) · yield curve (Jul 2024) · bond & yield (Jun 2025) · Dec 2025 paper: 8 Qs on duration / VaR / bonds"
 
-N008 · Tonight we map the bond family, price bonds on a basic calculator, and untangle current yield, YTM, dirty price, and the yield curve.
+N008 · Tonight we cover the types of bonds, price them on a basic calculator, and work through current yield, YTM, dirty price, and the yield curve.
 > 1 N: goal bar "Family → Price → Yield → Curve"
 
 ## Opening Branch Moment
@@ -98,7 +98,7 @@ N025a · The reverse step is reconstitution: reassembling the stripped pieces ba
 N025c · How many pieces do you get? A five-year bond pays ten half-yearly coupons. So ten coupon pieces, and one more for the principal. Eleven. And RBI does not auction them. They are only cut out of a bond that already exists.
 > 1 B: one bond cut into ten small blocks and one big block, "10 coupon STRIPS + 1 principal STRIP = 11" · 2 C: "Not auctioned: made from an existing bond" [G-Sec Primer 1.2 viii]
 
-N025b · A bank may strip eligible G-secs held in its available-for-sale or trading portfolios, AFS or FVTPL, which we unpack in a moment, and stripping itself books no profit or loss.
+N025b · A bank may strip eligible G-secs held in its available-for-sale or trading portfolios, the AFS and FVTPL of our first class, and stripping itself books no profit or loss.
 > 1 N: "Strip from AFS or FVTPL (incl. HFT) · no P&L on stripping" [F8]
 
 N026 · Now the last three varieties, which add special features. Fifth, callable bonds let the issuer redeem early when rates fall, while putable bonds let the investor exit early when rates rise.
@@ -113,7 +113,7 @@ N029 · Now separate SLR from non-SLR. Approved SLR securities are unencumbered 
 N030 · Corporate bonds, debentures, and special securities such as oil or fertiliser bonds are non-SLR.
 > 1 B: strike "Corporate / Special bonds = SLR" → "Non-SLR only" [F13, F15] · then 1 N: "G-Secs = SLR compliance + trading & liquidity income" [F16] · then 1 N: "e-Kuber: yield (new), price (re-issue), 5% NCB (10% SGS)" [F17]
 
-N033 · Banks must hold every security, whether G-sec or corporate debt, listed or privately placed, strictly in dematerialised form.
+N033 · Banks must hold every security in electronic form, whether G-sec or corporate debt, listed or privately placed. G-secs sit in RBI's SGL account, corporate debt in a demat account.
 > 1 N: "Mandatory demat-only holding (SGL / CSGL / NSDL / CDSL)" [F18]
 
 N034 · Break one major outdated trap: old books still teach three equal buckets of HTM, AFS, and HFT.
@@ -145,7 +145,7 @@ N044 · Now let us solve Meera's opening puzzle. Quick bridge: what are today's 
 N045 · HTM, AFS, and FVTPL, with HFT inside FVTPL.
 > 1 N: "HTM · AFS · FVTPL (HFT inside FVTPL) ✓" [F20, F21]
 
-N046 · A bond's fair price equals the present value of all future cash flows, discounted at its Yield to Maturity, or YTM.
+N046 · A bond's fair price equals the present value of all future cash flows, discounted at its Yield to Maturity, or YTM. That is the yearly return you get if you buy today and keep the bond to the end.
 > 1 N: "Price = Sum of PV of coupons + PV of face value (at YTM)" [F24]
 
 N047 · To discount on an ordinary basic calculator without a power key, simply divide repeatedly by one plus the periodic rate.
@@ -217,7 +217,7 @@ N067 · At par. Second: for a five-year semi-annual bond yielding nine percent, 
 N068 · Four point five percent across ten half-yearly periods.
 > 1 N: "1. Par · 2. 4.5% for 10 periods" [F25, F26]
 
-N069 · Price and yield sit on a see-saw. And semi-annual means halve the rate and double the periods; most wrong answers come from forgetting one of the two.
+N069 · Price and yield sit on a see-saw. And semi-annual means halve the rate and double the periods. Most wrong answers come from forgetting one of the two.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Price" [F25, F26]
 
 ## Chapter 3 · Yields, Accrued Interest, Clean vs Dirty Price, and Spreads
@@ -228,7 +228,7 @@ N070 · Now yield measures and dirty price. Quick bridge: for a premium bond, is
 N071 · Lower, because paying above par creates a redemption loss at maturity that pulls total return below coupon.
 > 1 N: "Premium → YTM < Current Yield < Coupon ✓" [F26, F28]
 
-N072 · Separate all three yield measures cleanly.
+N072 · Now three yields that people mix up.
 > 1 S: Three Yields Card (Coupon · Current · YTM) [F27, F28]
 
 N073 · Coupon yield is annual coupon over face value. Current yield is annual coupon over market price, ignoring any capital gain or loss at maturity.
@@ -306,7 +306,7 @@ N089 · RBI's accounting rule: charge that seven lakh rupees of broken-period in
 N090 · Corporate bonds yield more than equivalent G-secs; that extra gap is the credit spread for default and liquidity risk.
 > 1 N: "Credit Spread = Corporate Yield − Equivalent G-Sec Yield" [F32]
 
-N091 · Unquoted rated corporate bonds take at least fifty basis points over the equivalent G-sec yield. And remember: FBIL, Financial Benchmarks India Private Limited, publishes G-sec valuation prices today, not FIMMDA, the fixed-income market association.
+N091 · RBI also sets a floor for corporate bonds that nobody quotes: if they are rated, at least fifty basis points over the equivalent G-sec yield. And remember: FBIL, Financial Benchmarks India Private Limited, publishes G-sec valuation prices today, not FIMMDA, the fixed-income market association.
 > 1 N: "Unquoted rated corp bond: ≥ 50 bps over G-sec YTM (INV25 para 78) · G-sec / SDL valuation: FBIL since 31 Mar 2018 ✓ · 'FIMMDA publishes G-sec prices' ✗ (book, pre-2018)" [F32, F35]
 
 N092 · Quick check on clean and dirty price. First: which price is quoted on NDS-OM, clean or dirty?
@@ -321,7 +321,7 @@ N094 · Thirty over three hundred sixty. Third: should a bank capitalise broken-
 N095 · No, RBI requires broken-period interest to be expensed to Profit and Loss.
 > 1 N: "1. Clean · 2. 30/360 · 3. No (expense to P&L)" [F29, F30, F31]
 
-N096 · Quote clean, settle dirty on thirty over three sixty for G-secs, and expense broken-period interest to Profit and Loss.
+N096 · So on G-secs, quote the clean price, settle at the dirty price using thirty over three sixty, and charge broken-period interest to Profit and Loss.
 > 1 M: Mind Map C (6 o'clock) → "Bonds → Yield (CY, YTM, Clean/Dirty, Spread)" [F29, F30, F31]
 
 ## Chapter 4 · Yield Curve Shapes and Bond Risks
@@ -430,10 +430,10 @@ N108v · One hundred four rupees. Nine times sixty divided by three hundred sixt
 
 ## Close
 
-N111 · Back to Meera's rate-hike afternoon: higher rates push prices down, semi-annual bonds halve rates and double periods, and G-secs quote clean but settle dirty on thirty over three sixty.
+N111 · Back to Meera's rate-hike afternoon: higher yields push prices down, semi-annual bonds halve rates and double periods, and G-secs quote clean but settle dirty on thirty over three sixty.
 > 1 M: blank 6 o'clock branch of Mind Map C · H: 8 s
 
-N112 · All three pillars are now in place: the seven bond varieties and SLR rules, present-value and dirty-price calculations, and current yield, YTM, and the yield curve.
+N112 · That covers all three parts: the seven bond varieties and SLR rules, present-value and dirty-price calculations, and current yield, YTM, and the yield curve.
 > 1 M: completed 6 o'clock branch (Bonds: Varieties, Price, Yield) [F1–F37]
 
 N113a · Duration and Basis Point Value, BPV, which measure exactly how far a price swings, come next.

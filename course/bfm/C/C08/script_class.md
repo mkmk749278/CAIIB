@@ -40,7 +40,7 @@ N003a · Five percent of eight thousand is four hundred crore, so one hundred cr
 N005 · Selling bonds is one way to handle a rate move. Tonight we meet the other way: lock the price in advance with a derivative.
 > 1 B: underline "derivative"
 
-N006 · Derivatives came up in June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, and December twenty twenty-six, often as a block of questions, with eight in one full paper.
+N006 · Derivatives come in almost every sitting, June twenty twenty-three, July twenty twenty-four, December twenty twenty-five, December twenty twenty-six, often as a block of questions, with eight in one full paper.
 > 1 C: badge "Derivatives: 4/7 cycles · 8 questions in Dec 2025 paper"
 
 N007 · Imran is the forex dealer exporters and importers call at South Bank, while Farhan audits the day's deals from Mid-Office at close.
@@ -285,7 +285,7 @@ N095 · One dollar-rupee lot is one thousand dollars. The smallest price step, t
 N096 · Trading stops two working days before the last working day of the month. Older notes say the last Wednesday; that is outdated.
 > 1 C: card "Last trading day: 2 working days before month's last business day · 'last Wednesday' ✗ old" [F22]
 
-N097 · The final settlement price is RBI's daily reference rate, published by Financial Benchmarks India Limited, the FBIL rate.
+N097 · The final settlement price is RBI's daily reference rate, published by Financial Benchmarks India Private Limited, the FBIL rate.
 > 1 N: "Final settlement price = FBIL Reference Rate" [F23]
 
 N098 · Daily mark-to-market cash moves on T plus one. The final settlement at expiry moves on T plus two. Two different clocks.
@@ -398,7 +398,7 @@ N130 · Two thousand five hundred times five hundred lots: twelve lakh fifty tho
 N130a · Meera's five hundred lots worked because her bonds and the future moved by the same amount. Usually they do not. Say her ten crore of bonds has Modified Duration four point five, but the bond behind the future has seven point five. The future moves more. So does she need more lots, or fewer?
 > 1 S: two see-saws, small swing "4.5" and big swing "7.5" · 2 C: "More lots or fewer?" · H: 5 s
 
-N130b · Fewer. Multiply each side by its own duration. Ten crore times four point five, divided by two lakh times seven point five. Three hundred lots.
+N130b · Fewer, because one lot moves more than her bonds do. Bond value times bond duration, divided by one lot times its own duration. Ten crore times four point five, divided by two lakh times seven point five. Three hundred lots.
 > 1 B: calculator "10,00,00,000 × 4.5 = 45,00,00,000 · 2,00,000 × 7.5 = 15,00,000 · 45,00,00,000 ÷ 15,00,000 = 300 lots"
 
 N131 · That evening, a pension fund client calls Meera.
@@ -437,7 +437,7 @@ N143 · So Imran's clients and Meera have all locked their prices, and you can w
 
 ## Exam cards
 
-N144 · That is the story. Before Farhan's audit, four questions clients really ask, each answered by an RBI rule your exam tests.
+N144 · Farhan will audit these deals in the evening. Before that, four questions clients really ask, each answered by an RBI rule your exam tests.
 > 1 S: chapter title "Exam cards" · three cards on the page
 
 N145 · Your exam follows the rules in force on thirty-one December twenty twenty-six.
@@ -455,7 +455,7 @@ N148 · That five million is counted once across all its banks together, and onc
 N149 · Older notes say one hundred million dollars. That limit is gone.
 > 1 C: trap card "'USD 100 million' ✗ old · USD 5 m ✓" [F15]
 
-N150 · Also, if a client cancels a rupee forex hedge, the bank may not book it again.
+N150 · Also, if a client cancels a rupee forex hedge, the bank may not book it again. Otherwise a hedge could be opened and closed all day like a bet.
 
 N151 · It may only roll a contract over, meaning extend it to a fresh maturity date when the old one matures.
 > 1 N: "No rebooking of cancelled INR FX derivatives · rollover at maturity OK · undertaking + records 2 years" [F16]
@@ -571,7 +571,7 @@ N169i · Question five: spot the false statement among these three. One: a retai
 N169j · The first. A retail user may only hedge a real exposure.
 > 1 N: "Retail without exposure ✗ · hedge only"
 
-N170 · Could you explain today to a colleague? Try three things: what derivatives protect, how an exchange differs from OTC, and how Meera protects her bonds.
+N170 · Could you explain it to a colleague now? What derivatives protect, how an exchange differs from OTC, and how Meera protects her bonds.
 > H: 6 s
 
 N172 · Here is how I would say it. Derivatives protect against market risk only, for the bank's own book, for clients, and for trading.
@@ -592,5 +592,5 @@ N176 · The next day, it settles at eighty-four point nine five. Work out whethe
 N177 · Today each deal locked one price for one date. Next class, a bank trades a whole stream of interest payments, floating for fixed.
 > 1 S: preview card "Next class: trading a stream of interest payments"
 
-N178 · The exporter, the importer and Meera are all covered now. Well done for staying the course; next class, we swap the risk.
+N178 · That covers forwards, futures, and IRFs for the exporter, the importer, and Meera. Take a break; next class we look at FRAs and swaps.
 > 1 S: full branch glows; fade out

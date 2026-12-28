@@ -149,7 +149,7 @@ N032 · An aggressive bank takes a view. Expecting a rise, it widens a positive 
 > 1 C: card "Aggressive: rates ↑ → widen +gap · rates ↓ → widen −gap" [F5]
 
 
-N033 · Put together, that gives four clear combinations of the gap's sign against the expected rate move. Positive gap with rising rates gains automatically, while positive gap with falling rates needs protection; negative gap with falling rates gains automatically, while negative gap with rising rates must defend.
+N033 · Four combinations, then. A positive gap gains when rates rise and needs protection when they fall. A negative gap gains when rates fall and must defend when they rise.
 > 1 B: 2 × 2 table "+gap & ↑: gain · +gap & ↓: defend · −gap & ↑: defend · −gap & ↓: gain" [F6]
 
 
@@ -175,7 +175,7 @@ N038 · At the top, the Board: it owns the strategy, the policies, the risk appe
 > 1 S: rung 1 "Board: strategy · policy · appetite · limits" [F11]
 
 
-N039 · Next, the Risk Management Committee, which reports to the Board. It looks at each risk and how risks feed each other.
+N039 · Next, the executive Risk Management Committee, which reports to the Board. It looks at each risk and how risks feed each other.
 > 1 S: rung 2 "Risk Management Committee (of the Board)" [F11]
 
 
@@ -199,7 +199,7 @@ N044 · Should the dealers who take rate positions also measure and report their
 > 1 C: card "Dealers measure their own risk?" · 2 H: 3 s · H: 5 s
 
 
-N045 · No. That is marking your own exam paper. The unit that measures and controls rate risk stays independent and reports straight to senior management and the Board.
+N045 · No, the same desk cannot take the risk and measure its own performance. The risk-control unit stays independent and reports straight to senior management and the Board.
 > 1 C: card "Position-takers ≠ risk measurers · independent unit → senior management / Board" [F14]
 
 
@@ -347,7 +347,7 @@ N072h · Two slips cost marks: dividing by assets instead of equity, and keying 
 > 1 C: trap card "÷ equity ✓ · ÷ assets ✗ · 200 bps = 2 % ✓" [F22]
 
 
-N073 · Now six questions to finish: a which-is-not, statements to judge, and a sum with no options.
+N073 · Six questions to finish, and one is a sum with no options.
 > 1 C: round card "Past-paper round · 6 questions" · H: 3 s
 
 
@@ -399,7 +399,7 @@ N085 · One and three. The coming rupee parallel shock is two hundred fifty; two
 > 1 N: "(i) ✓ (iii) ✓ · (ii) ✗ (250 bps)" [F26, F27, F29]
 
 
-N086 · Three pillars hold up today's class. Say them in order, with one line each, before the board does.
+N086 · Today's class stands on three pillars. Say them in order, with one line each.
 > 1 M: branch "Strategies · Controls · IRRBB" with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 
@@ -415,5 +415,5 @@ N089 · And for next class: two branches report the same profit, but one made it
 > 1 C: preview card "Same profit · one from treasury gains → which to plan on?" · H: 4 s
 
 
-N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. But was the profit it earned worth the risk? That is next class.
+N090 · That is how a bank reshapes, hedges, and controls its rate risk. Next class, we ask whether the profit it earned was actually worth the risk.
 > 1 S: notebook closes

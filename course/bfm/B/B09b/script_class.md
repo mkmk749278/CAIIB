@@ -17,7 +17,7 @@
 
 ## Warm-up
 
-N001 · Last class we mapped the people and guardrails on Godavari Bank's trading floor; tonight we open the engine that puts a single rupee number on a bad day, Value at Risk, VaR.
+N001 · Last class we met the people and the guardrails on Godavari Bank's trading floor. Tonight we work out the number they watch every day, Value at Risk, VaR. You will want the calculator for it.
 > 1 S: notebook page; opening rule-version card "as at 31 Dec 2026" [F11, F12, F13] · 2 N: title "VaR, back-testing and stress tests"
 
 
@@ -27,7 +27,7 @@ N002 · First, check the quick number from last class: a desk's one-day VaR is t
 N003 · Multiply two by the square root of ten. On a basic calculator, press ten, square root, giving three point one six two three; multiply by two, and you get about six point three two crore. Never multiply by ten to get twenty, because days always go under the square root.
 > 1 S: keys "10 √ = 3.1623 · 3.1623 × 2 = 6.3246" · 2 C: trap card "× 10 = ₹20 cr ✗ · × √10 ≈ ₹6.32 cr ✓"
 
-N004 · VaR questions, both theory and sums, appear in almost every recent exam cycle. By the end of tonight's class you will solve four kinds of VaR calculation on a basic calculator and explain clearly what VaR misses.
+N004 · Theory or sums, VaR comes in almost every recent paper. Tonight you will solve four kinds of VaR calculation on a basic calculator and see clearly what VaR misses.
 > 1 C: exam-signal badge "VaR: almost every recent cycle" · 2 N: goal line "4 VaR sums + what VaR misses"
 
 
@@ -156,7 +156,7 @@ N032 · Third, Monte Carlo simulation. You specify a statistical model with vola
 N033 · Monte Carlo handles complex non-linear instruments like options very well, yet it demands heavy computing power and carries model-specification risk if your chosen model is wrong.
 > 1 N: "Trade-off: high computing cost & model risk" [F19] · 2 M: node "Three VaR methods"
 
-N033a · Monte Carlo's random-path definition came up in past exams, including July twenty twenty-four.
+N033a · July twenty twenty-four tested that exact random-path definition of Monte Carlo.
 > 1 C: badge "Asked: Jul 2024"
 
 N033b · Watch a subtle naming trap: examiners sometimes attach Monte Carlo's random-path description to the correlation method, whereas correlation method is another name for parametric variance-covariance VaR.
@@ -466,7 +466,7 @@ N093 · Basel lists four causes of exceptions: broken basic integrity of the mod
 > 1 N: "4 causes: integrity · precision · market shift · intraday" [F30]
 
 
-N094 · Globally, because VaR ignores how deep losses go beyond the cut-off, Basel's Fundamental Review of the Trading Book, FRTB, replaced ninety-nine percent VaR with Expected Shortfall at ninety-seven point five percent, which averages all losses beyond that cut-off.
+N094 · Globally, because VaR ignores how deep losses go beyond the cut-off, Basel's Fundamental Review of the Trading Book, FRTB, replaced ninety-nine percent VaR with Expected Shortfall at ninety-seven point five percent, which averages all losses beyond that cut-off. The lower percentage is no relief: on a normal curve, that average comes out about the same as the old VaR.
 > 1 N: "Global FRTB: Expected Shortfall at 97.5%" [F14]
 
 
@@ -486,7 +486,7 @@ N098 · Keep both RBI frequencies straight: the twenty twenty-five Guidance Note
 > 1 N: "RBI: quarterly (Guidance Note) · ≥ half-yearly (CA Annex IV)" [F33]
 
 
-N099 · A good stress test fits current positions, covers relevant market rates, tests regime shifts and illiquidity, sparks management debate, and links market risk with credit risk.
+N099 · A useful stress test matches today's positions, covers the relevant market rates, tests regime shifts and illiquidity, links market risk with credit risk, and actually sparks management debate.
 > 1 N: "Good test: relevant · regime shift · illiquidity · credit link" [F34]
 
 
@@ -565,11 +565,11 @@ N110 · VaR is an exceedance cut-off rather than a worst-case ceiling, built via
 > 1 M: all 4 nodes illuminate and connect to "Market Risk Measurement"
 
 
-N111 · With those four pillars steady, you can solve all four VaR calculations on a basic calculator and separate VaR, back-testing, and stress testing cleanly in any exam case.
+N111 · Hold those four ideas together and you can handle all four VaR sums on a basic calculator and keep VaR, back-testing, and stress testing cleanly apart.
 > 1 C: "You can now" card "B4.3 (measurement) & C5.3 (VaR) complete"
 
 
-N112 · One short sum to try before next class: fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. Work out both the one-day VaR and the four-day VaR.
+N112 · And one sum to do alone: fifty crore of bonds, daily volatility one percent, ninety-nine percent confidence. Work out both the one-day VaR and the four-day VaR.
 > 1 C: homework card "₹50 cr · σ = 1% · z = 2.33 → 1-day & 4-day VaR"
 
 
@@ -577,5 +577,5 @@ N113 · Next class we step over to the credit desk, where we meet the three numb
 > 1 N: preview question "Credit risk: what 3 numbers give Expected Loss?"
 
 
-N114 · VaR has one job: to put a number on an ordinary bad day. Try that short fifty-crore sum tonight; next class, we sit at the credit desk.
+N114 · VaR has one job: to put a number on an ordinary bad day. Try that short fifty-crore sum tonight, and then we sit down at the credit desk.
 > 1 S: closing card fades cleanly

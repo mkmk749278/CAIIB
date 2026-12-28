@@ -37,13 +37,13 @@ N005 · And reaching back to international banking: what drives the forward prem
 N006 · The interest-rate differential between the two currencies, not market volatility. Keep that fact handy, because we will use it in two worked arbitrage sums shortly.
 > 1 N: "Forward points = interest-rate differential ✓" [F18]
 
-N007 · Treasury products show up in nearly every exam cycle, so tonight we build one clear picture across five parts: integration, functions, profit centre, globalisation, and the forex market.
+N007 · Treasury questions come in almost every paper. Today: why the desks were merged, what treasury does, how it makes money, globalisation, and how the forex desk works.
 > 1 C: Importance Map badge "6/7 cycles · 27/100 marks in Module C"
 
 
 ## Opening
 
-N011 · If you guessed that merging three rooms was mainly to save office rent, look again. Lower running cost is a nice side benefit, but market spillover is the real driver.
+N011 · Lower running cost from combining three rooms is a nice side benefit, but market spillover is the real driver.
 > 1 C: two-choice card "A: Save rent · B: Markets spill into each other"
 
 
@@ -64,10 +64,10 @@ N012b · Inside the forex market, keep the four settlement value dates sharp: ca
 N014 · That spillover links all four markets in real time: a shift in rupee liquidity immediately moves forex swaps and bond yields.
 > 1 N: "Spillover across markets → switch surpluses & deficits" [F1, F2]
 
-N015 · Seven drivers pushed banks to integrate: cross-currency cash management, arbitrage, capital inflows, corporate hedging, risk management, technology, and reserve management.
+N015 · Seven things pushed banks to put these desks together: cross-currency cash management, arbitrage, capital inflows, corporate hedging, risk management, technology, and reserve management.
 > 1 C: "7 Drivers" card (cash across currencies · arbitrage · FDI/FPI/ECB · corporate hedging · risk · technology · reserves) [F2]
 
-N015a · Put together, those drivers give an integrated treasury its real advantages: one unified view of liquidity and Asset-Liability Management or ALM, desks that feed each other, lower running cost, and tighter risk and statutory control.
+N015a · Because of that, the bank gets four practical gains: one single view of liquidity and Asset-Liability Management or ALM, desks that pass business to each other, lower running cost, and tighter risk and statutory control.
 > 1 C: "Advantages: one liquidity / ALM view · desks feed each other · lower cost · tighter risk + statutory control"
 
 N015b · Now watch the negative-wording exam trap. Dealing in high-leverage products just to chase a higher return on capital is not an advantage of an integrated treasury; integration exists for prudent balance-sheet and client management within limits.
@@ -124,7 +124,7 @@ N024a · The third bucket is Fair Value Through Profit and Loss, or FVTPL, which
 N025 · Function five is risk management: hedging the bank's own balance-sheet interest-rate and currency risks using permitted derivatives.
 > 1 N: "5. Balance-sheet risk management (IRS, swaps, FRAs)" [F7]
 
-N025a · Keep one boundary sharp on the board. Arranging insurance for physical cash in transit is a branch administration job, not a function of an integrated treasury.
+N025a · Draw one clear line here: arranging insurance for physical cash in transit is a branch administration job, not a function of an integrated treasury.
 > 1 T: "Insurance for cash in transit = treasury function ✗ (branch admin)"
 
 N025b · Examiners rarely ask you to recite all five functions; instead, they ask which item is not a function and slip in a branch job like cash-in-transit insurance. That format showed up repeatedly in December twenty twenty-three, and treasury operations returned as a full case study in December twenty twenty-five.
@@ -139,7 +139,7 @@ N027 · The three roles are liquidity management, proprietary trading, and risk 
 N028 · And the three books: the ALM book for reserves and liquid assets, the merchant book for client deals, and the trading book for the bank's own positions, such as Government Securities or G-secs held for price gains.
 > 1 N: "Books: ALM (reserves/HQLA) · Merchant (clients) · Trading (HFT/FX)" · M: add nodes "Integration" & "Functions" [F9]
 
-N028a · So three roles: liquidity, trading, and risk. Three books: ALM for reserves, merchant for clients, and trading for the bank's own bets. Branch admin jobs like cash-in-transit insurance are not treasury work at all.
+N028a · So liquidity, trading and risk are the three roles. ALM for reserves, merchant for clients, and trading for the bank's own bets are the three books.
 > 1 N: "Say that split back quietly"
 
 N029 · Test that split right away. First, which book holds a corporate exporter's forward hedge?
@@ -154,7 +154,7 @@ N031 · Second check, watch the calendar: what is the daily minimum CRR today?
 N032 · Ninety percent of required CRR. If ninety-nine percent popped into your head, remember that higher floor ran only from mid-October to the end of November twenty twenty-six.
 > 1 N: "Q2: 90 % daily minimum ✓ (99 % only 16 Oct – 30 Nov 2026)" [F3]
 
-N033 · So integrated treasury bridges branches and markets across those three roles and three books.
+N033 · That is how treasury connects the branches to the markets.
 > 1 G: "Bridge · 3 Roles · 3 Books"
 
 
@@ -169,13 +169,13 @@ N035 · Availability and cost of foreign-currency funds. Good. Now look at how t
 N036 · Before the nineteen-nineties reforms, treasury was a cost centre focused mainly on statutory reserves and idle cash.
 > 1 S: timeline "Pre-1990s Cost Centre → Post-1990s Profit Centre" [F13]
 
-N037 · Market-determined exchange rates and interest-rate liberalisation turned treasury into a major profit engine for four clear reasons.
+N037 · Once exchange rates and interest rates were freed, treasury began to earn real money, for four reasons.
 > 1 N: "Profit Centre: 4 Drivers" [F13, F14]
 
 N038 · First, low credit risk, because counterparties are sovereigns, regulated banks, and central clearing houses.
 > 1 N: "1. Low credit risk (sovereigns / banks / CCIL)" [F14]
 
-N039 · Second, high leverage via money markets and swaps; third, low cost with few dealers and no branches; fourth, huge volume over thin margins.
+N039 · Second, high leverage via money markets and swaps. Third, low cost with few dealers and no branches. And fourth, huge volume over thin margins.
 > 1 N: "2. Leverage · 3. Low operating cost (no branches) · 4. Volume over thin margins" [F14]
 
 N039a · Hold one caution on that word leverage. Leverage explains how a lean treasury earns on thin spreads, yet chasing return through high-leverage products is never an advantage of integration.
@@ -253,7 +253,7 @@ N058b · Watch two traps here. Using a three hundred and sixty day year shifts t
 N058c · Let us work one the way the July twenty twenty-four paper framed it as a treasury case. Kaveri Commercial Bank's Mumbai treasury has ten crore rupees spare for fourteen days. It can lend rupees domestically at six point zero zero percent a year, or buy dollars spot, place them abroad for fourteen days at four point two zero percent, and sell them fourteen days forward.
 > 1 C: "Case · Kaveri Commercial Bank · ₹10 cr · 14 days · INR 6.00% · USD 4.20% · Spot 83.48/83.50 · 14d fwd 83.62/83.65"
 
-N058n · Here are the two-way interbank quotes on the screen: spot is eighty-three point four eight, eighty-three point five zero; and fourteen-day forward is eighty-three point six two, eighty-three point six five.
+N058n · Look at the two-way interbank quotes on screen, or jot them down: spot is eighty-three point four eight by eighty-three point five zero, and fourteen-day forward is eighty-three point six two by eighty-three point six five.
 > 1 N: "Here are the two-way interbank"
 
 N058d · Step one: when Kaveri Bank buys dollars spot in the interbank market, which side does it pay, which side does it receive when selling forward, and what is the forward premium in rupees?
@@ -283,7 +283,7 @@ N058k · The trading book, because it is the bank's own deal rather than a custo
 N059 · Keep the contrast clean: arbitrage locks matched legs with near-zero market risk, whereas speculation takes an unhedged open position carrying full market risk.
 > 1 S: 4-way sorting card "Arbitrage · Merchant · Trading · Speculation" · B: underline "near-zero market risk" [F19]
 
-N059a · Look back at the sums you just did. You matched the rate to the tenor first, you counted three hundred and sixty-five days on short deals, and for arbitrage you locked both legs.
+N059a · What got those sums right? You matched the rate to the tenor first, you counted three hundred and sixty-five days on short deals, and for arbitrage you locked both legs.
 > 1 N: "Tie the whole profit chapter"
 
 N060 · Merchant business earns a client spread, trading takes short-term managed positions, and RBI caps a bank's net overnight open position limit in forex at twenty-five percent of total capital.
@@ -301,7 +301,7 @@ N063 · Second, can a commercial bank short-sell a Central Government dated bond
 N064 · Only the Central Government dated security within RBI limits; short-selling listed equities is prohibited.
 > 1 N: "Q2: Central G-sec only (equities barred) ✓" [F10, F11]
 
-N065 · So treasury makes its money from volume, spreads, and matched arbitrage, not from short-selling shares or trading subsidiary stakes.
+N065 · Volume, spreads, and matched arbitrage: that is where treasury earns. Never from short-selling shares or from trading subsidiary stakes.
 > 1 G: "Volume · Spread · Arbitrage (No equity shorts)"
 
 
@@ -364,7 +364,7 @@ N080 · Now note one key global borrowing limit: a bank's overseas foreign-curre
 N080a · Older textbooks still print fifty percent of Tier one as the ceiling. Today fifty percent is not the cap; it is the line where extra conditions begin.
 > 1 C: trap card "cap = 50 % of Tier I ✗ · cap = 100 % of unimpaired Tier I or USD 10 m, whichever higher ✓ · 50 % = where extra conditions start · inside the cap: Nostro ODs not adjusted within 5 days" [F30, F31] · book check S5
 
-N081 · Above fifty percent of Tier one capital, a bank needs a Board-approved policy, a twelve percent Capital to Risk-weighted Assets Ratio or CRAR, and a minimum three-year maturity; export-credit borrowings stay outside this cap.
+N081 · Above fifty percent of Tier one capital, a bank needs a Board-approved policy, a twelve percent Capital to Risk-weighted Assets Ratio or CRAR, and a minimum three-year maturity. Export-credit borrowings stay outside this cap, and so does subordinated debt that a foreign bank's head office places with its Indian branches as Tier two capital.
 > 1 N: ">50% Tier I: Board policy + 12% CRAR + 3-yr min · Export credit excluded" · M: add node "Globalisation" [F31, F32]
 
 N081a · Careful with these in the exam: minimum intervention is not deregulation, royalties sit on the current account, overseas borrowing caps at one hundred percent of Tier one or ten million dollars, and extra rules begin past fifty percent.
@@ -382,7 +382,7 @@ N084 · Second, does overseas borrowing raised specifically for export credit co
 N085 · No. Export-credit borrowing sits outside the cap, and so does subordinated debt that a foreign bank's head office places with its Indian branches as Tier two capital.
 > 1 N: "Q2: Outside the 100% ceiling ✓" [F32]
 
-N086 · So our desk is linked to global flows under partial convertibility and active regulation, never deregulation.
+N086 · Our desk is plugged into global flows, then, but under partial convertibility and active regulation, never deregulation.
 > 1 G: "Partial Convertibility · Active Regulation · 100% Tier I Cap"
 
 
@@ -409,7 +409,7 @@ N093 · Now picture Kaveri Bank's Nostro account, which is our bank's own dollar
 N094 · Usually not. A Nostro is a current account, so it typically earns little or nothing unless treasury arranges an overnight sweep or placement.
 > 1 B: box "Nostro: usually little or no interest unless sweep / placement (practice, not an RBI rule)" [F36]
 
-N095 · Treasury may deploy foreign-currency surplus in overnight placements, or in overseas money-market instruments and sovereign debt with residual maturity, meaning remaining time to maturity, under one year rated at least double A minus or double A three.
+N095 · Treasury may deploy foreign-currency surplus in overnight placements, or in overseas money-market instruments and sovereign debt with residual maturity, meaning remaining time to maturity, under one year, rated at least double A minus by S and P or Fitch, or double A three by Moody's.
 > 1 N: "FC Surplus: Overnight · Overseas MM/Sovereign <1 yr rated ≥ AA- / Aa3" [F36]
 
 N096 · And unused Foreign Currency Non-Resident Bank, or FCNR B, deposits may be invested in overseas fixed-income instruments matching the deposit maturity.
@@ -421,7 +421,7 @@ N097 · Check that credit-rating floor: what is the minimum international rating
 N098 · At least double A minus by S and P or Fitch, or double A three by Moody's, with residual maturity under one year.
 > 1 N: "Q1: ≥ AA(-) (S&P/Fitch) or Aa3 (Moody's), <1 yr ✓" [F36]
 
-N101 · The forex desk, then: virtual, round-the-clock, and liquid. And an idle Nostro earns almost nothing until it is swept into overnight placements or sub-one-year paper rated double A minus or double A three.
+N101 · So the forex desk is virtual, runs round the clock, and stays liquid. And idle Nostro money earns almost nothing until it is swept into overnight placements or sub-one-year paper rated double A minus or double A three.
 > 1 G: "Virtual · 24-Hour · Sweep Idle Nostro"
 
 N101a · Before we wrap up, let us run a six-question past-exam round in fresh words: negative wording, statements, a mini-case, and two typed numericals.
@@ -478,7 +478,7 @@ N104 · Five parts went on the board tonight. Say each one out loud before we cl
 N105 · Integration, functions, profit centre, globalisation, and the forex market.
 > 1 M: reveal full 5-branch map · 2 C: "Scope: C1.1–C1.3, C2.1 features/surplus, C2.4 ceiling"
 
-N105a · Four short lines to carry out of the room. Three roles and three books run treasury, with branch admin like cash-in-transit insurance outside the door.
+N105a · Four things to keep. Three roles and three books run treasury, and branch jobs like cash-in-transit insurance don't belong there.
 > 1 N: "Four short lines to carry"
 
 N105b · Match the rate to the tenor, count three hundred and sixty-five days on short deals, and remember equity short sales and trading subsidiary stakes are barred.
@@ -493,7 +493,7 @@ N105d · And an idle Nostro earns almost nothing until swept into overnight plac
 N106 · Before our next session, try one short sum on paper: borrow two lakh dollars at four percent per annum for six months, spot eighty-four rupees, rupee rate seven percent per annum, six-month forward eighty-five rupees, and find the net rupee profit.
 > 1 C: Homework card "USD 200k · 6m · 4% USD / 7% INR · Spot ₹84 · Fwd ₹85 (check: ₹48,000)"
 
-N107 · We opened at nine a.m. with three desks sitting together because markets spill over. Next class, a dealer books a large trade and his own manager confirms it. What goes wrong when the same desk checks its own deal?
+N107 · This class opened with three desks sitting together because markets spill over. Next class, a dealer books a large trade and his own manager confirms it. What goes wrong when the same desk checks its own deal?
 > 1 S: preview card "Next class: Front, Mid & Back Office Segregation" · H: 3 s
 
 N108 · That's enough treasury for one evening. In the next class we ask who checks the dealers.

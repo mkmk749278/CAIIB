@@ -34,7 +34,7 @@
 
 ## Warm-up
 
-N001 · Picture two Indian banks with the exact same twelve per cent capital ratio and healthy profits, yet RBI lets only one of them pay out freely to its shareholders. By the middle of this class, you'll calculate why.
+N001 · Two Indian banks have the exact same twelve per cent capital ratio and healthy profits, yet RBI lets only one of them pay out freely to its shareholders. By the middle of this class, you'll calculate why.
 > 1 S: notebook page opens; the rule-version card · 2 S: two bank buildings side by side, each with "C-R-A-R 12 %" on the door · 3 N: "Module B · class 6"
 
 N002 · Last class ended on this: Basel One's Tier One mixed equity, preference shares and disclosed reserves. Which single piece does Basel Three value most?
@@ -51,7 +51,7 @@ N005 · Both earn good profits. Which one will RBI let pay out less, and how muc
 
 ## Chapter 1 · What counts as capital
 
-N006 · Picture regulatory capital as a three-layer stack of bricks. At the bottom sits the strongest layer: Common Equity Tier One, CET one for short.
+N006 · Think of regulatory capital as a three-layer stack of bricks. At the bottom sits the strongest layer: Common Equity Tier One, CET one for short.
 > 1 S: the first brick, wide and dark, "C-E-T 1 = Common Equity Tier 1" [F1, F3]
 
 N007 · Inside CET one go two familiar buckets: first, paid-up equity shares and share premium; second, disclosed reserves, including statutory reserves, capital reserves from selling assets, other free reserves, last year's profit and loss balance, and the AFS reserve on available-for-sale bonds, where a negative balance comes off.
@@ -66,7 +66,7 @@ N009 · The next layer up is Additional Tier One, AT one, made of perpetual inst
 N010 · Non-cumulative is the crucial word: if the bank skips a coupon or dividend, it is gone forever and does not pile up. The bank can call these instruments back only after at least five years, and only with RBI's prior approval.
 > 1 C: card "non-cumulative: a skipped payment is never owed · call after 5 years, with RBI approval" [F7] · 2 B: circle "non-cumulative"
 
-N010w · AT one bonds carry a tripwire. If common equity falls to six point one two five per cent of risk-weighted assets, these bonds are written down or turned into shares, so their holders take the loss while the bank is still open.
+N010w · AT one bonds carry a pre-specified trigger, like a tripwire. If common equity falls to six point one two five per cent of risk-weighted assets, these bonds are written down or turned into shares, so their holders take the loss while the bank is still open.
 > 1 S: a tripwire at "CET1 6.125 %"; the AT1 brick crumbles or turns into the CET1 colour [CA25: AT1 loss absorption, pre-specified trigger]
 
 N011 · CET one and AT one together form Tier One. On top sits Tier Two, with two main pieces: general provisions kept as an unallocated cushion for standard assets, capped at one point two five per cent of credit risk-weighted assets, and subordinated bonds with at least five years' original maturity.
@@ -102,7 +102,7 @@ N018a · Two smaller ones to know. If two banks buy each other's capital, no new
 N019 · Revaluation reserves on bank premises are another favourite question: upward gains on a building can count, but after a fifty-five per cent discount, so forty-five per cent counts, provided two independent valuers assess the property at least once every three years. The bank may place the qualifying portion in common equity or Tier Two.
 > 1 S: a branch building with a price tag rising · 2 C: rule card "property revaluation: 55 % discount → 45 % counts · 2 valuers, every 3 years · C-E-T 1 or Tier 2, bank's choice" [F4] · 3 B: circle "discount"
 
-N019a · One small brother of it: a bank with branches abroad keeps a Foreign Currency Translation Reserve, FCTR, for the rate differences in their accounts. It counts as common equity after a twenty-five percent discount, so seventy-five percent counts.
+N019a · One close cousin: a bank with branches abroad keeps a Foreign Currency Translation Reserve, FCTR, for exchange-rate differences in their accounts. It counts as common equity after a twenty-five per cent discount, so seventy-five per cent counts.
 > 1 C: "Revaluation reserve 55 % off · FCTR 25 % off" [CA25: CET1 elements]
 
 N020 · That fifty-five per cent discount came up in December twenty twenty-six. Watch the wording closely: a fifty-five per cent discount means forty-five per cent counts.
@@ -152,7 +152,7 @@ N032a · So when the paper shows a table of banks, test each line by itself. A b
 N033 · Basel's global minimums are one percentage point lower at every step: four point five, six, and eight, plus the same two point five buffer, giving ten point five per cent in all. India keeps its bar one full point higher.
 > 1 S: two rulers side by side "Basel: 4.5 · 6 · 8 · +2.5 = 10.5 | India: 5.5 · 7 · 9 · +2.5 = 11.5" [F40]
 
-N034 · That eight per cent figure for common equity plus buffer came up in July twenty twenty-four and again in June twenty twenty-six.
+N034 · July twenty twenty-four and June twenty twenty-six both asked for that eight per cent, common equity plus buffer.
 > 1 C: past-exam tag "Jul 2024 · Jun 2026 · C-E-T 1 + C-C-B = 8"
 
 N035 · It is called a buffer rather than a minimum because a bank is allowed to dip into it during genuine stress. What it cannot do while the buffer is thin is keep distributing profits freely.
@@ -395,7 +395,7 @@ N107 · Beside the whole stack stands the unweighted leverage ratio, Tier One ov
 
 ## Close
 
-N108 · That covers every layer of capital and its deductions, India's minimums and buffers, payout limits, D-SIB surcharges, and the leverage ratio both ways.
+N108 · So now you have every layer of capital and what comes out of it, India's minimums and buffers, the payout limits, the D-SIB surcharges, and the leverage ratio both ways.
 > 1 C: "you can now" list "layers + deductions · 5.5 / 7 / 9 / 8 / 11.5 · payout band · D-S-I-Bs · leverage both ways" (B3.13–B3.16, D2.1–D2.2)
 
 N109 · One quick calculation to carry into next class: a loan of one hundred crore requires eleven and a half per cent capital on its risk-weighted amount. Work out how much capital it needs at a one hundred per cent risk weight, and how much at a fifty per cent risk weight.

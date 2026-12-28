@@ -347,7 +347,7 @@ N068k · Over fifteen: nineteen point two per cent, six points above the hurdle.
 > 1 C: keys "2.88 ÷ 15 × 100 = 19.2" · 2 N: "19.2 % > 13.2 % → accept" [F9]
 
 
-N069 · Seven to close: sums with no options, a which-is-not, and statements to judge.
+N069 · The last seven of this module, sums and statements.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -407,7 +407,7 @@ N083 · Eight point four six per cent. Cost of equity comes to thirteen point fi
 > 1 C: keys "6.5 + 1.4 × 5 = 13.5 · 9 × 0.7 = 6.3 · 0.3 × 13.5 = 4.05 · 0.7 × 6.3 = 4.41 · 8.46" [F21, F23]
 
 
-N084 · Three tools came out of today's class. Name each one, and what it measures, before I do.
+N084 · Three tools came out of today's class. What does each one measure?
 > 1 M: branch with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 
@@ -416,5 +416,5 @@ N085 · RAROC: three steps, expected loss off the top, capital below, judged aga
 
 
 
-N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The revision class puts the whole map in one place.
+N086 · Return against risk, a fair price, and value after every cost: that completes Module D. Only the revision class is left, the whole map in one place.
 > 1 S: notebook closes

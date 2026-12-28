@@ -42,7 +42,7 @@ N006 · Tonight's unit carries heavy exam weight: Expected Loss sums, Altman's Z
 > 1 N: "Exam signal: EL, Altman Z, CreditMetrics (Jun 2023, Dec 2024, Jun 2026)"
 
 
-N007 · By the end of tonight's class you will map who governs credit risk inside a bank, calculate Expected Loss across different facilities, and score a corporate borrower.
+N007 · Tonight we see who governs credit risk inside a bank, calculate Expected Loss across different facilities, and score a corporate borrower. For the second half you will want a pen.
 > 1 N: "Goal: governance · rating · EL vs UL · models"
 
 ## Opening
@@ -89,7 +89,7 @@ N017a · In a bank's quarterly risk report, even delayed repayments or overdue i
 N017b · For instance, if three large textile borrowers delay their term-loan instalments by forty days, the branch flags rising credit risk immediately rather than waiting for non-performing asset status.
 > 1 S: "Three textile borrowers 40 days late → flag"
 
-N017c · Spotting credit risk from borrower repayment delays came up in past exams, including June twenty twenty-six.
+N017c · One recent paper, June twenty twenty-six, described repayment delays by borrowers and asked which risk that is. Credit risk.
 > 1 C: badge "Asked: Jun 2026"
 
 N017d · In a multi-risk report case, delayed borrower instalments often sit beside liquidity or market numbers; link payment delays straight to credit risk, not liquidity or operational risk.
@@ -116,7 +116,7 @@ N022 · The Board holds overall responsibility, approves the credit risk strateg
 > 1 N: "Board: strategy, appetite, policy, aggregate limits" [F7]
 
 
-N023 · Tier two is the Risk Management Committee of the Board, RMCB, which must have a majority of non-executive directors and meet at least quarterly with a quorum of three members. You met it in the market risk class; here is who sits on it.
+N023 · Tier two is the Risk Management Committee of the Board, RMCB, the same committee you met in the market risk class. The CEO and the risk heads may sit there, but the majority must be non-executive directors. It meets at least quarterly, with a quorum of three members.
 > 1 S: tier 2 lights "RMCB (Board sub-committee)" [F8]
 
 
@@ -277,7 +277,7 @@ N061 · Here is the core formula in plain words: Expected Loss equals Probabilit
 N062 · PD is the one-year likelihood that a borrower defaults. LGD is the percentage of exposure lost if default happens, which equals one minus the recovery rate.
 > 1 N: "PD = 1-yr default % · LGD = 1 − Recovery Rate" [F24, F25]
 
-N062a · Both the full forms of PD, LGD, and EAD and the Expected Loss calculation appeared in June twenty twenty-three and June twenty twenty-six.
+N062a · The full forms of PD, LGD, and EAD, and an Expected Loss sum with them, were in June twenty twenty-three and again in June twenty twenty-six.
 > 1 C: badge "Asked: Jun 2023 · Jun 2026"
 
 N062b · Watch two common slips on option-less Expected Loss sums: multiplying by the recovery rate directly instead of one minus recovery, and mixing up crore and lakh in the final answer.
@@ -425,7 +425,7 @@ N085 · Thirty percent. Now look closely at CreditMetrics, Moody's KMV structura
 N086 · First is CreditMetrics, developed by JP Morgan in nineteen ninety-seven, a mark-to-market portfolio credit-risk model.
 > 1 C: card "CreditMetrics (J.P. Morgan, 1997): mark-to-market rating migration" [F32]
 
-N086a · Identifying CreditMetrics as JP Morgan's model appeared in June twenty twenty-three and June twenty twenty-six.
+N086a · Keep JP Morgan linked to CreditMetrics, both June twenty twenty-three and June twenty twenty-six asked who developed it.
 > 1 C: badge "Asked: Jun 2026"
 
 N086b · Watch a favourite statement trap: examiners sometimes attach the equity-as-a-call-option idea to CreditMetrics, when that belongs to KMV.
@@ -595,11 +595,11 @@ N113a · In numbers, pricing and provisions cover Expected Loss while capital co
 > 1 N: "In numbers pricing and provisions"
 
 
-N114 · With those four pillars in place, you can map credit governance, separate rating from scoring, compute Expected Loss across facilities, and interpret Altman's Zed-score cleanly.
+N114 · Four pieces, one picture: who governs credit risk, rating against scoring, Expected Loss across facilities, and Altman's Zed-score.
 > 1 C: "You can now" card (B5.1 & B5.2)
 
 
-N115 · One short calculation to try before next class: find Altman's Zed-score and its zone for these five decimal ratios: X one zero point zero five, X two zero point one zero, X three zero point zero five, X four zero point five zero, and X five zero point nine zero.
+N115 · Your turn at home: find Altman's Zed-score and its zone for these five decimal ratios. X one zero point zero five, X two zero point one zero, X three zero point zero five, X four zero point five zero, and X five zero point nine zero.
 > 1 C: homework card "X1=0.05 · X2=0.10 · X3=0.05 · X4=0.50 · X5=0.90 → Z & zone?"
 
 
@@ -607,5 +607,5 @@ N116 · Next class we move from measuring credit risk to controlling it after sa
 > 1 S: preview card "Next class: Credit risk controlled, monitoring & LRM"
 
 
-N117 · You can now measure a borrower before he defaults. Leave that Zed-score sum on your desk for the morning; next class, we open the files after the loan is given.
+N117 · Now you can measure a borrower before he defaults. Leave that Zed-score sum on your desk for the morning. Next class we open the files after the loan is given.
 > 1 S: closing card; map stays visible

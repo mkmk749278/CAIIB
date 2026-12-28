@@ -43,7 +43,7 @@ N004a · It is kept in cash, gold, or Government Securities not pledged anywhere
 > 1 N: "cash · gold · unencumbered approved securities" [F21]
 
 
-N008 · By the end, no balance-sheet item will fool you: you will know its schedule and why it sits there.
+N008 · Today every balance-sheet item gets its schedule, and you will know why it sits there.
 > 1 N: goal bar "Law & Forms → Item Behaviour → Traps → P&L Drill"
 
 ## Opening Branch Moment
@@ -433,7 +433,7 @@ N088 · Corporate debentures go to Schedule eight Investments, and net debit int
 > 1 N: "Q2: Debentures → Sch 8 · Net debit IOA → Sch 11 ✓" [F29, F30]
 
 
-N089 · Bottom line on placement: always go by what the item legally is, not what we casually call it in the branch.
+N089 · Don't go by branch shorthand, always ask what the item legally is.
 > 1 C: takeaway bar "Overdue FD → Sch 3 · Refinance → Sch 4 · Debentures → Sch 8" [F26, F28, F30]
 
 ## Chapter 4 · The P&L Heads Drill (Form B)
@@ -547,7 +547,7 @@ N109c · A bank reads its borrowers' accounts too, so take three words from that
 N109d · Two times. Below one and a half, bankers start to worry. Below one, the profit does not even pay the interest.
 > 1 G: "ICR = 2 times · below 1.5 = warning (common practice)"
 
-N109e · Going concern: we write the accounts as if the company will go on working for years, and not close down. And ERP is enterprise resource planning, one software for the whole company: money, people, stock.
+N109e · Going concern: we write the accounts as if the company will go on working for years, and not close down. And one word that turns up beside company accounts: ERP, enterprise resource planning, one software for the whole company, its money, its people and its stock.
 > 1 C: "Going concern = the business will continue for the foreseeable future · ERP = Enterprise Resource Planning (one system for the core business processes)"
 
 
@@ -618,7 +618,7 @@ N111s · Eighteen hundred crore. Six hundred plus fourteen hundred, minus the tw
 > 1 N: "600 + 1,400 − 200 = 1,800 ✓" [F41]
 
 
-N112 · Three main ideas stood out in today's class. Name all three to yourself before checking mine.
+N112 · Three big things today. Can you name them before I do?
 > 1 S: blank Mind Map D (two shelves centre, 3 empty branches) · H: 5 s
 
 

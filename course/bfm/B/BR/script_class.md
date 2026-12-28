@@ -206,7 +206,7 @@ N045 · Twenty per cent for one, and twenty-five for a group. And always of Tier
 
 > 1 N: "20 % / 25 % of Tier 1 · Old: 15 % / 40 % of capital funds ✗"
 
-N046 · And what should we expect to lose on a loan like this? Say another customer owes us forty crore. Three out of a hundred such companies fail. And if one fails, we usually get sixty per cent back.
+N046 · What should we expect to lose on a loan like this? Say another customer owes us forty crore. Three out of a hundred such companies fail, and if one fails we usually get sixty per cent back. Work out the expected loss.
 
 > 1 B: "Sum 3 · EAD ₹40 crore · PD 3 % · recovery 60 % · Expected loss?" · H: 25 s
 
@@ -390,6 +390,6 @@ N088 · Did one of them come slowly? Then watch only that class again.
 
 > 1 N: "Only the branch that was slow"
 
-N089 · The Managing Director takes the empty glasses with him. Go home, he says, tomorrow is another day. Next time we visit another bank, South Bank, and stay in its dealing room for a whole module. There it is about the bank's own money. Sleep well.
+N089 · The Managing Director takes the empty glasses with him. Go home, he says, tomorrow is another day. Next time we step into South Bank's dealing room for a whole module on treasury, the bank's own money. Sleep well.
 
 > 1 S: lights go off on the risk desk · bridge card "Next: Module C · Treasury Management"

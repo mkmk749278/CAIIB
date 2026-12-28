@@ -48,7 +48,7 @@ N002 · Eleven, the cashier's cash is short by twenty thousand rupees. By lunch,
 N003 · Four events before lunch. Are these four separate risks, more than four, or all just one thing called loss? Say your number now.
 > 1 C: goal card "today: name every risk · put any investment in the right book" · 2 B: underline "every risk" · H: 4 s
 
-N004 · By chapter five you'll name every one of them, and the count is bigger than four. Today we open Module B, risk management, and risk types have come up in every exam cycle since June twenty twenty-three.
+N004 · By the end of this class you'll name every one of them, and there are more than four. Risk types have come up in every exam cycle since June twenty twenty-three.
 > 1 S: exam chips stamp in: "Risk types · every cycle, Jun 2023 – Dec 2026" [fact sheet, exam evidence]
 
 N005 · These are mostly definitions. So they feel easy while you watch. But in the exam, two of them will look the same.
@@ -66,7 +66,7 @@ N008 · Hedging. It's protecting itself from a rate change. Keep that word, prot
 N009 · And one from JAIIB. A bank issues a guarantee for a customer. Does it show as an asset on the balance sheet today?
 > 1 S: a balance sheet with two columns; a guarantee card floats beside it, not inside · H: 4 s
 
-N010 · No. It sits outside, off the balance sheet. It's only a promise, for now. Hold on to that "for now". It comes back in chapter six.
+N010 · No. It sits outside, off the balance sheet. It's only a promise, for now. Keep that "for now" in mind. We come back to it when we open the two books.
 > 1 S: the guarantee card gets a tag "off-balance sheet · for now" · 2 N: "back in chapter 6"
 
 ## Opening
@@ -245,7 +245,7 @@ N064 · Settlement risk, and capital. Good. Now market risk. Basel defines it as
 N065 · It covers positions on and off the balance sheet, across four prices: interest rates, exchange rates, equity prices and commodity prices.
 > 1 S: four price tags hang on the box: "interest · FX · equity · commodity" [F16] · 2 B: underline "on and off"
 
-N065c · Watch a common exam trap. Under Basel, interest rate and equity risk charges apply only to the trading book, securities held for short-term trading. Foreign exchange and commodity risk are charged across the whole bank, in both the banking book and the trading book. We'll unpack both books properly in Chapter 6.
+N065c · Watch a common exam trap. A bank keeps securities for quick selling in one book, the trading book, and everything it means to keep in another, the banking book. Under Basel, interest rate and equity risk charges apply only to the trading book. Foreign exchange and commodity risk are charged across the whole bank, in both books.
 > 1 C: trap card "Basel 1996: interest rate + equity → trading book · FX + commodity → whole bank" [F49]
 
 N065d · So if an exam statement claims foreign exchange and commodity risk are confined only to the trading book, mark that statement false.
@@ -349,7 +349,7 @@ N085b · Seven. Net interest position risk. Some money costs the bank nothing, l
 N085c · RBI adds that a large float is a natural hedge against changes in interest rates. Now, without looking, say all seven out loud.
 > 1 N: "large float = natural hedge (RBI)" [F25] · 2 S: the seven rungs blur · H: 8 s
 
-N085d · Gap. Basis. Embedded option. Yield curve. Price. Reinvestment. Net interest position. Write them in your notebook now.
+N085d · Gap, basis, embedded option, yield curve, price, reinvestment, and net interest position. Write the seven in your notebook now.
 > 1 S: rungs sharpen one by one as named; the margin notebook gets the seven · H: 10 s
 
 N086 · Let's see if the seven stick when they come dressed as cases. Loans and deposits of equal amounts both reprice on the first of April, but the deposit rate, on a different benchmark of the same maturity, rises more than the loan rate. Which risk?
@@ -390,7 +390,7 @@ N095 · Country risk. Now the fifth group, operational risk. Here's Basel's defi
 N096 · Four sources. Processes, people, systems, external events. Say them with me. Processes. People. Systems. External events.
 > 1 G: the four words in rhythm
 
-N097 · Then Basel adds one sentence, and the exam loves it. It includes legal risk. But it excludes strategic and reputational risk.
+N097 · Then Basel adds one line that catches people out: operational risk includes legal risk, but excludes strategic and reputational risk.
 > 1 S: on the card: "+ legal" in green; "− strategic, − reputational" in red [F27] · 2 B: circle "excludes"
 
 N097a · Legal risk here includes exposure to fines, penalties or punitive damages. Keep that word, fines. It comes back in a minute.
@@ -414,10 +414,10 @@ N101 · Some risks don't belong to one group; they touch the whole bank. First, 
 N102 · Reputational risk. Customers, investors, markets or the regulator start to see the bank badly. Then it loses business, and even its access to funding.
 > 1 S: a cloud "reputational: negative perception → business and funding" [F30] · 2 B: underline "access to funding"
 
-N102a · Reputational risk from negative publicity comes up often in the exam, it was asked in June twenty twenty-three and December twenty twenty-four.
+N102a · They've tested negative publicity as reputational risk twice recently, in June twenty twenty-three and December twenty twenty-four.
 > 1 S: exam chips "Jun 2023 · Dec 2024" [recalls]
 
-N103 · And reputation can pull in other risks. A run of withdrawals becomes liquidity risk. That's why it's watched under Pillar two, which you'll meet in the Basel classes.
+N103 · And reputation can pull in other risks. A run of withdrawals becomes liquidity risk. That's why Basel watches it under Pillar two, where the supervisor looks at the risks that the basic formula leaves out. That has its own class.
 > 1 S: arrow from the cloud to the liquidity box [F30] · 2 N: "Pillar 2: B04b"
 
 N103a · Some question papers sort all this in another way. Credit, market and operational risk hit the bank directly. They call them direct risks. Reputational and strategic risk come out of something else that went wrong first, so they call them indirect.
@@ -462,7 +462,7 @@ N107 · And climate risk, in two kinds. Physical risk, which is acute, like floo
 N108 · Transition means new climate rules, new technology and customers changing what they buy. These are from RBI's draft disclosure framework. And climate risk reaches the bank through the risks you already know. A flooded borrower is a credit loss.
 > 1 S: three tags under "transition": "rules · technology · customer choices" · 2 S: an arrow from the rain to the credit box [F34]
 
-N108a · Some books add a third kind, liability risk, when people hurt by climate change sue and a company has to pay. And if you see COP in an MCQ option, that's Conference of the Parties, the UN's annual climate meeting.
+N108a · Some books add a third kind, liability risk, where affected parties sue. Also, if COP shows up in a question, it stands for Conference of the Parties, the UN's annual climate meeting.
 > 1 N: "third kind in some lists: liability risk" · 2 N: "COP = Conference of the Parties (UN climate convention)" [pq 70, 72, 81]
 
 
@@ -510,8 +510,8 @@ N120 · Now, where do all these risks sit? In two books. Two quick checks first.
 N121 · A mismatch of amounts or dates. And legal risk: inside Basel's operational risk, or outside?
 > 1 S: the op-risk card, small · H: 4 s
 
-N122 · The bank keeps its investments in two books: the banking book, and the trading book. What decides which book an investment goes in?
-> 1 S: two books draw inside the bank box: "banking book" · "trading book" · H: 4 s
+N122 · Inside. Basel includes legal risk in operational risk. Now, the bank keeps its investments in two books: the banking book and the trading book. What decides which book an investment goes in?
+> 0 G: "legal risk: inside" · 1 S: two books draw inside the bank box: "banking book" · "trading book" · H: 4 s
 
 N123 · The bank's intention, at the start. Basel puts these on the trading book: bought to resell soon, bought to profit from short-term price moves, bought to lock in arbitrage, meaning price gaps between markets, and hedges of these.
 > 1 C: rule card "trading book = held for: short-term resale · short-term price profit · arbitrage · hedges of these" [F35] · 2 B: underline "at the start"
@@ -711,7 +711,7 @@ N163 · Intention decides the book, and today the trading book is HFT only, sinc
 
 ## Close
 
-N164 · That's the core of risk types covered: expected versus unexpected loss, every credit and market risk, the three liquidity forms, and all seven interest-rate types.
+N164 · So today you've sorted expected and unexpected loss, credit and market risks, the three liquidity forms, and all seven interest-rate risks.
 > 1 C: "you can now" list: "EL vs UL · credit family · market and liquidity · IRR types" (B1.1, B2.1, B2.5)
 
 N165 · You can give Basel's operational-risk definition and what it leaves out. And you can put any investment in the right book, and work out which loss hits profit and loss. That covers the syllabus on risk types and the two books.
@@ -723,5 +723,5 @@ N166 · If one of these felt weak, go back to that chapter alone. Tonight, write
 N167 · And next class, we ask who manages all this inside a bank: the risk department, or the people who make the loans. Think about that before we meet again.
 > 1 S: two figures "risk department?" "the branch?" · 2 S: the question written large
 
-N168 · That wraps up the first class of Module B. Rest well, and in the next class on OfficerOS we'll see who manages all these risks inside a bank.
+N168 · That's it for the first class of Module B. Rest well, and next class we'll see who actually manages all these risks inside a bank.
 > 1 N: "that's our class" · 2 S: the page closes softly; map B in the corner with its first branch lit

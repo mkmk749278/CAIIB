@@ -52,7 +52,7 @@ N006 · The security. The guarantee covers only the part the security cannot. In
 > 1 N: "Security first → then cover, on the unsecured part only (IRACP 110(2), 111(2))" [F16, F17]
 
 
-N008 · By the end, you will total a three-loan case, handle a guarantee with interest suspense, and know where a bad loan goes next.
+N008 · We work a full three-loan case today, then a guarantee with interest suspense, and then we follow a bad loan down the roads out of the bank.
 > 1 N: 5 chapter headers on the margin · 2 C: exam-signal badge ("NPA case studies: Jun 2023, Dec 2023 and most cycles")
 
 ## Chapter 1 · Read the branch case
@@ -62,7 +62,7 @@ N011a · Notice the two security numbers in Bala Logistics: book value is what t
 > 1 S: price tag "book ₹90 L" crossed, "would fetch ₹50 L" [F10]
 
 
-N014 · Before touching the calculator, read three things in every file: the age as NPA, the realisable value, and anything to deduct.
+N014 · Before you pick up the calculator, check three details in the file: how long it's been NPA, what the security would actually fetch, and any deductions.
 > 1 C: card "Scan: age · realisable value · deductions (suspense, cover)" [F10, F15]
 
 
@@ -156,12 +156,12 @@ N034 · Seventy plus twenty: Bala needs ninety lakh. That is almost double the f
 > 1 S: keys "70 + 20 = 90" · 2 B: box "B = ₹90.00 L (not ₹48 L)" [F10, F11]
 
 
-N034a · A quick second one: a D-one loan of sixty lakh with forty lakh security, what is the provision?
-> 1 C: card "D-one · ₹60 L · security ₹40 L · provision?" · 2 H: 8 s · H: 8 s
+N034a · A quick second one: a D-one loan of ninety lakh with fifty lakh security, what is the provision?
+> 1 C: card "D-one · ₹90 L · security ₹50 L · provision?" · H: 8 s
 
 
-N034b · Twenty lakh unsecured in full, plus forty times twenty-five per cent, ten. Thirty lakh, not fifteen.
-> 1 N: "60 − 40 = 20 · 40 × 25 % = 10 · 20 + 10 = 30 (60 × 25 % = 15 ✗)" [F10, F11]
+N034b · Forty lakh unsecured in full, plus fifty times twenty-five per cent, twelve point five. Fifty-two point five lakh, not twenty-two point five.
+> 1 N: "90 − 50 = 40 · 50 × 25 % = 12.5 · 40 + 12.5 = 52.5 (90 × 25 % = 22.5 ✗)" [F10, F11]
 
 N034c · This split into secured and unsecured parts is asked again and again.
 > 1 C: badge "Doubtful split asked: Dec 2023 · Dec 2026" [F10, F11]
@@ -220,7 +220,7 @@ N042 · And does RBI demand a minimum PCR of seventy per cent today?
 > 1 N: "Q2: 70 % PCR compulsory?" · 2 H: 4 s · H: 4 s
 
 
-N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten, so in the options it is a trap. Before we bring in guarantees: use realisable value, split every doubtful loan, and leave standard provisions out of PCR.
+N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten, so in the options it is a trap. Now the guarantees, and three habits go with us: realisable value, a split for every doubtful loan, and no standard provisions in PCR.
 > 1 N: "No regulatory minimum (IRACP 121) · 70 % = one-time target, Sep 2010 (D03)" [F13] · 2 N: board summary "Doubtful: split first · unsecured 100 % · secured by time in doubtful"
 
 ## Chapter 3 · Suspense, security, then cover
@@ -400,7 +400,7 @@ N075 · The watch does not stop at the upgrade. It runs on as the specified peri
 > 1 C: card "Specified period: from the plan's start until ≥ 20 % repaid (RSA 6(16))" [F25]
 
 
-N075a · A default during either watch means a fresh plan. Fifteen per cent extra provision follows when the review period ends, thirty days after the default.
+N075a · A default during either watch means a fresh plan. Fifteen per cent extra provision follows when the review period ends, thirty days after the default. This is not the twenty per cent for a late plan on very large borrowers from last class; that one is about time lost, this one about a new default.
 > 1 N: "Default in the monitoring period or after upgrade before the specified period ends → fresh plan + 15 % additional at the end of the 30-day review period (RSA 61, 62, 64)" [F25, F39]
 
 
@@ -429,7 +429,7 @@ N077a · A financial creditor, a lender like a bank, section seven; a supplier o
 > 1 N: "s. 7 financial creditor · s. 9 operational creditor · s. 10 corporate applicant · default ≥ ₹1 cr (S.O. 1205(E), 24 Mar 2020)" [F27]
 
 
-N077b · In exam words, the supplier is an operational creditor, and the company that owes is the corporate debtor.
+N077b · Under the Code, that supplier is an operational creditor, and the company that owes is the corporate debtor.
 > 1 C: names-first card "Operational creditor = supplier / service provider · Corporate debtor = the company that owes" [F27]
 
 
@@ -600,7 +600,7 @@ N093v · No. From one hundred crore, the rating must be investment grade, triple
 > 1 N: "No · ≥ ₹100 cr needs BBB− or better ✓" [F22, F24]
 
 
-N094 · Now explain today to Sahana as if she missed it: the case steps, then the three roads. Say it aloud before I recap.
+N094 · Tell Sahana what she missed today, aloud: the case steps, then the three roads.
 > 1 S: Module D mind map, asset-quality branch with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 

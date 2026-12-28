@@ -10,7 +10,7 @@ full cue sheet [S/N/G/B/H | visual | F#].
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Picture a Friday night when funding markets freeze overnight and depositors start pulling money out through UPI and mobile banking apps for thirty straight days.
+N001 · It is Friday night. Funding markets freeze overnight, and depositors start pulling money out through UPI and mobile banking apps for thirty straight days.
 > [S | Title card: "LCR: 30-Day Survival Test" + Rule Cut-off 31 Dec 2026 | —]
 
 N002 · How much unencumbered liquid buffer must a bank hold on day one to survive thirty calendar days of acute stress without collapsing?
@@ -19,9 +19,11 @@ N002 · How much unencumbered liquid buffer must a bank hold on day one to survi
 N003 · Basel Three answers with one ratio: the Liquidity Coverage Ratio, or LCR, where High-Quality Liquid Assets divided by thirty-day net cash outflows must be at least one hundred percent.
 > [S | Reveal: 5% / 10% / 15% / 20% + A1/A2/A3 Fortnightly 7d, B Monthly 15d, C Quarterly 21d | —]
 
-N004 · Before we unpack LCR, let us briefly close last class's exercise: RBI's four cumulative negative mismatch caps are five, ten, fifteen, and twenty percent, while SLS Parts A one to A three go fortnightly within seven days, Part B monthly within fifteen, and Part C quarterly within twenty-one.
-> [B | Mind-map B branch 10: "LCR & HQLA" highlighted | —]
+N004 · What do you still have from last class? Give me RBI's four caps on the cumulative negative mismatch, and how often SLS Parts A one to A three, B and C are filed.
+> 1 S: homework card "four caps ? · A1–A3 · B · C: how often ?" · H: 8 s
 
+N004a · Five, ten, fifteen, and twenty percent. Parts A one to A three go fortnightly, within seven days. Part B monthly, within fifteen. And Part C quarterly, within twenty-one.
+> 1 S: answer card "5 · 10 · 15 · 20 % · A1–A3 fortnightly, 7 days · B monthly, 15 · C quarterly, 21"
 
 ## Opening & Branch Moment (1:15 – 2:30)
 
@@ -125,7 +127,7 @@ N024a · Beside that sits sixteen percent of NDTL under FALLCR, the Facility to 
 N025 · Keep FALLCR's identity crystal clear: FALLCR is an SLR carve-out counted inside Level one HQLA, never a separate standalone borrowing window outside SLR.
 > [S | FALLCR Definition Card: SLR carve-out, NOT a separate borrowing window | F5]
 
-N025a · FALLCR's meaning, its sixteen percent NDTL ceiling, and its ninety-day tenure showed up as recently as June twenty twenty-six.
+N025a · June twenty twenty-six asked for FALLCR by its full meaning, its sixteen percent NDTL ceiling, and how long a bank may draw on it. That last one, ninety days, comes back when a bank really borrows.
 > 1 C: badge "Asked: Jun 2026 · FALLCR 16 % · 90 days"
 
 N025b · In not-true or incorrect-statement questions on FALLCR, watch for distractors calling it a separate loan window outside SLR or swapping the sixteen percent FALLCR share with the two percent MSF share.
@@ -296,7 +298,7 @@ N060 · Commercial banks, excluding Payment Banks, Regional Rural Banks, and Loc
 N060a · Beyond domestic rupees, banks must also monitor and report LCR separately for every significant foreign currency.
 > 1 N: "Separate LCR for each significant currency"
 
-N060b · A foreign currency is significant when aggregate liabilities in that currency equal five percent or more of the bank's total liabilities. For example, on one lakh crore of total liabilities, US dollar liabilities of five thousand crore trigger a separate US dollar LCR.
+N060b · A foreign currency is significant here when aggregate liabilities in that currency equal five percent or more of the bank's total liabilities. Don't mix it with the ten percent for overseas balance sheets from last class. For example, on one lakh crore of total liabilities, US dollar liabilities of five thousand crore trigger a separate US dollar LCR.
 > 1 S: "Significant = ≥ 5 % of total liabilities"
 
 N061 · Operationally, HQLA must sit under the dedicated control of the liquidity management function, free of transfer barriers, and treasury must periodically monetise a small sample via repo or outright sale to verify market access.
@@ -424,8 +426,8 @@ N069b · Spend HQLA in stress but report immediately to RBI's Department of Supe
 N070 · Next class finishes liquidity and Module B with the one-year Net Stable Funding Ratio, the five Basel monitoring tools, and the Basel Three liquidity returns.
 > [S | Next-class teaser card: NSFR (ASF/RSF), 5 Monitoring Tools & BLR-1 to BLR-7 | —]
 
-N071 · One short exercise to carry into next class: write out the April twenty twenty-six run-off table and both Level two HQLA caps from memory.
+N071 · One table to write out before we meet again: the April twenty twenty-six run-offs, and under it both Level two HQLA caps.
 > [S | Homework card | —]
 
-N072 · Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in; the next class is Module B's last page.
+N072 · Check the seventy-five percent inflow cap before you divide, every single time. Let the run-off table sink in. Only one regular class is left in this module.
 > [S | Goodbye card | —]

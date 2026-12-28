@@ -40,7 +40,7 @@ N005 · One quick reach back two classes: which overnight facility forms RBI's p
 N006 · The Standing Deposit Facility, or SDF, twenty-five basis points below repo.
 > 1 N: "SDF = corridor floor (Repo − 25 bps) ✓" [F35]
 
-N007 · Reserve assets appeared in four of seven recent exam cycles, often as linked multi-part cases.
+N007 · CRR and SLR come in most exam cycles, often as linked multi-part cases.
 > 1 C: exam-signal badge "4 of 7 cycles · linked cases" [F38]
 
 N008 · By the end you'll be able to strip NDTL down, work out CRR and SLR and what a shortfall costs, and answer the monetary policy questions.
@@ -51,7 +51,7 @@ N011 · Think of the bank's deposits as one pool. RBI takes out two parts before
 
 ## Chapter 1 · NDTL: what is in, and what is out
 
-N012 · First, measure the jar: Net Demand and Time Liabilities, or NDTL.
+N012 · First, let us get the base right: Net Demand and Time Liabilities, or NDTL.
 > 1 N: new term card "NDTL = Net Demand & Time Liabilities" · M: Reserves & payments → NDTL [F1]
 
 N013 · Under Section forty-two of the RBI Act, NDTL adds liabilities to others plus net inter-bank liabilities.
@@ -87,7 +87,7 @@ N021a · That exemption is for CRR only. For SLR, the Statutory Liquidity Ratio,
 N021b · December twenty twenty-six papers gave raw liability lists rather than a ready NDTL, so you strip every exclusion yourself before any reserve calculation.
 > 1 N: "Dec 2026 papers: raw liability lists → strip exclusions first"
 
-N022 · Back to our whiteboard: thirteen items are excluded from both CRR and SLR under paragraph nineteen.
+N022 · Back to our whiteboard: under RBI's CRR and SLR Directions, thirteen items are excluded from both.
 > 1 C: "13 Exclusions (Para 19 · out of both CRR & SLR)" [F8, F9]
 
 N023 · Group one is own funds and refinance: paid-up capital, reserves, Tier One borrowings, profit balance, and refinance from RBI and Development Finance Institutions, or DFIs, such as NABARD, SIDBI, NHB, EXIM, and NaBFID.
@@ -105,7 +105,7 @@ N024 · Group two is third-party claims and tax: net income-tax provision, pendi
 N025 · Group three is special items. From the Government and NABARD: the rural godown subsidy, and zero-percent government subsidy deposits. From bills: Bankers Acceptance Facility liabilities, short-term trade bills accepted by banks, and rediscounted bills. And two more: advance fees, and paper mark-to-market gains on trading derivatives.
 > 1 N: "OUT (3): BAF, govt/NABARD subsidy, unrealised derivs, rediscounted bills" [F9] · H: 2 s
 
-N026 · Next come exempted categories under paragraph twenty: Asian Clearing Union, ACU, regional trade dollar balances and Offshore Banking Unit, OBU, liabilities are exempt from CRR; GIFT City International Financial Services Centre, IFSC, Banking Unit, IBU, liabilities and G-sec repo are exempt from both CRR and SLR.
+N026 · Some liabilities are exempt as well. Asian Clearing Union, ACU, regional trade dollar balances and Offshore Banking Unit, OBU, liabilities are exempt from CRR. GIFT City International Financial Services Centre, IFSC, Banking Unit, IBU, liabilities and G-sec repo are exempt from both CRR and SLR.
 > 1 N: "Exempt: ACU/OBU (CRR) · IBU & G-sec repo (CRR+SLR)" [F10]
 
 N027 · Watch one sharp trap: corporate-bond repo is not exempt; only government-security repo is exempt.
@@ -143,7 +143,7 @@ N037 · So to reach NDTL: strip own funds, DFI refinance, pending claims, and th
 
 ## Chapter 2 · CRR, SLR, the new fortnight, and the 90% daily floor
 
-N038 · Now let us measure both statutory scoops. Quick check first: is corporate-bond repo exempt from CRR and SLR?
+N038 · Now let us calculate both statutory reserves. Quick check first: is corporate-bond repo exempt from CRR and SLR?
 > 1 S: recall card "Corporate-bond repo exempt?" · H: 4 s
 
 N039 · No, corporate-bond repo counts inside NDTL. Only government-security repo is exempt.
@@ -283,7 +283,7 @@ N074 · On twenty-fifth March twenty twenty-six, the Government retained that fo
 N075 · If average CPI stays above six percent or below two percent for three consecutive quarters, RBI must report the reasons and remedies to the Government.
 > 1 N: "Failure = 3 consecutive quarters outside 2%–6% → report to Govt" [F33]
 
-N076 · Under Section forty-five ZB, the six-member Monetary Policy Committee, three from RBI and three external, meets at least four times a year with a quorum of four.
+N076 · Under Section forty-five ZB, the six-member Monetary Policy Committee, three from RBI and three external, meets at least four times a year with a quorum of four. If the votes are equal, the Governor has a second, casting vote.
 > 1 N: "s.45ZB: 6-member MPC · ≥4 meetings/yr · quorum 4 · Governor casting vote" [F34]
 
 N077 · Minutes are published on the fourteenth day under Section forty-five ZL.
@@ -373,7 +373,7 @@ N096b · Step one: which ledger supplies the NDTL for that January fortnight?
 N096c · Fifteenth December twenty twenty-six, the last day of the second preceding fortnight.
 > 1 N: "15 Dec 2026" [F19]
 
-N096d · Step two: on that date, liabilities to others total sixty-three thousand crore rupees. Inside them sit three thousand five hundred crore of capital and reserves, one thousand five hundred crore of SIDBI refinance, and four thousand crore of seven-year infrastructure bonds against three thousand crore of eligible loans. Inter-bank assets exceed inter-bank liabilities by five hundred crore. Hit pause if you need a moment: what is adjusted NDTL?
+N096d · Step two: on that date, liabilities to others total sixty-three thousand crore rupees. Inside them sit three thousand five hundred crore of capital and reserves, one thousand five hundred crore of SIDBI refinance, and four thousand crore of seven-year infrastructure bonds against three thousand crore of eligible loans. Inter-bank assets exceed inter-bank liabilities by five hundred crore. Pause and write them down: what is adjusted NDTL?
 > 1 C: "₹63,000 cr · capital + reserves 3,500 · SIDBI 1,500 · infra bonds 4,000 vs loans 3,000 · inter-bank assets +500" · H: 10 s
 
 N096e · Key sixty-three thousand minus three thousand five hundred minus one thousand five hundred minus three thousand: fifty-five thousand crore rupees. Capital and refinance come out, excess inter-bank stops at zero, and only the lower three thousand crore comes off for infrastructure bonds.
@@ -459,5 +459,5 @@ N104 · One practice sum before next time: on fifty thousand crore rupees of NDT
 N105 · Carry one teaser into next class: at four fifty-five in the afternoon, your treasury pays three hundred crore rupees for a bond, and we will trace which payment pipe settles it and when.
 > 1 S: preview card "4:55 p.m. · ₹300 cr G-sec trade · Which pipe? When final?"
 
-N106 · That closes reserves and monetary policy. Take a breather, and think about that three-hundred-crore question; we answer it first thing next class.
+N106 · That wraps up CRR, SLR, and monetary policy. Keep that three-hundred-crore bond question in mind, we'll start with it next class.
 > 1 S: notebook closes gently

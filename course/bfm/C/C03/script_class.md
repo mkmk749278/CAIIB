@@ -37,12 +37,12 @@ N005 · That is a thirteen thousand six hundred ninety-nine rupee daily gap. Ton
 N006 · Treasury Bill sums came up in July twenty twenty-four and June twenty twenty-six, and Cash Management Bills appeared across four cycles through June twenty twenty-six.
 > 1 C: Evidence badge "T-Bill sums: Jul 2024, Jun 2026 · CMBs: 4 cycles (Jun 2023 → Jun 2026)"
 
-N007 · By the close, you will read any government auction board and price every short-term discount bill cleanly.
+N007 · By the close, you will read any government auction notice and price a T-Bill, a CMB, a CP or a CD on your calculator.
 > 1 S: stable picture — discount bar (Price → ₹100 Par) beside auction board
 
 ## Opening
 
-N012 · Let us place the bills on the auction table first, then settle the ninety-eight seventy-five debate with exact numbers.
+N012 · The bills first, then the ninety-eight seventy-five debate with exact numbers.
 > 1 S: zoom out to full notebook page
 
 ## Chapter 1 · Discount instruments and tenors: T-Bills and CMBs
@@ -89,7 +89,7 @@ N023 · The Government of India issues CMBs for temporary cash flow mismatches, 
 N023a · And the smallest amount? Ten thousand rupees, and then in multiples of ten thousand, the same as for a T-Bill.
 > 1 C: "CMB: minimum ₹10,000 · multiples of ₹10,000"
 
-N024 · Like T-Bills, CMBs are discounted, settle on T plus one, qualify for repo, and count as SLR, Statutory Liquidity Ratio, securities.
+N024 · Like T-Bills, CMBs are discounted, settle on T plus one, qualify for repo, and count as SLR, Statutory Liquidity Ratio, securities under Section twenty-four of the Banking Regulation Act.
 > 1 N: "CMB: discount · T+1 · repo-eligible · SLR-eligible (BR Act s. 24)" [F8, F10]
 
 N024a · Watch one trap the examiner keeps planting: CMBs count for SLR, never for CRR. Cash Reserve Ratio is held only as cash with RBI, so any option calling CMBs eligible for CRR is wrong.
@@ -139,7 +139,7 @@ N037 · What share of the notified amount is reserved for retail non-competitive
 N038 · Up to five percent within the notified amount. For dated G-secs, a single retail bid is capped at two crore rupees.
 > 1 N: "Retail NCB: up to 5% within notified · Dated G-Sec max ₹2 cr/bid" [F16]
 
-N039 · Two sharp exceptions. State Governments, eligible Provident Funds, and designated foreign central banks bid in T-Bill non-competitive bidding outside the notified amount, with no cap.
+N039 · Two exceptions. State Governments, eligible Provident Funds, and designated foreign central banks bid in T-Bill non-competitive bidding outside the notified amount, with no cap.
 > 1 N: "T-Bill institutional NCB (States/PFs): OUTSIDE notified · no cap" [F17]
 
 N039a · And when a State Government sells its own bonds, the State Development Loans? The auction is usually on a Tuesday, and the small investors get more room. Ten percent of the issue is kept for them, and one bid may take at most one percent of the issue.
@@ -276,7 +276,7 @@ N078 · Yield falls, because the discount shrinks on a larger base. Second: in a
 N079 · Three hundred sixty-five, because Actual over three hundred sixty-five fixes the year.
 > 1 N: "A1: Yield falls ✓ · A2: 365 (fixed) ✓" [F22, F23]
 
-N080 · Keep the math hook tight: price up means yield down, always divide by purchase price, and always use three hundred sixty-five days.
+N080 · For the sums, then: price up means yield down, always divide by purchase price, and always use three hundred sixty-five days.
 > 1 M: add node "Money market → T-Bill yield" [F22, F23]
 
 ## Chapter 4 · Commercial Paper and Certificate of Deposit sums and traps
@@ -406,10 +406,10 @@ N099l · Question six, typed answer to two decimals. A bank buys a fifty-six-day
 N099m · Five point nine two percent. Zero point nine zero divided by ninety-nine point one, times three hundred sixty-five over fifty-six, times one hundred gives five point nine one nine three.
 > 1 N: "0.90 ÷ 99.10 × 365 ÷ 56 × 100 = 5.92%"
 
-N100 · Back to Thursday morning's desk debate: always divide by the purchase price, ninety-eight point seven five, on a fixed three-hundred-sixty-five-day year.
+N100 · Back to our two colleagues and their T-Bill: always divide by the purchase price, ninety-eight point seven five, on a fixed three-hundred-sixty-five-day year.
 > 1 M: blank Money Market branch (2 empty slots) · H: 5 s
 
-N101 · Both halves of tonight's board are set: every Government of India auction is Multiple Price on e-Kuber with up to five percent retail at weighted average, and one rear-ended Actual over three-sixty-five formula prices T-Bills, CMBs, CP, and CD.
+N101 · To sum up both halves: every Government of India auction is Multiple Price on e-Kuber with up to five percent retail at weighted average, and one rear-ended Actual over three-sixty-five formula prices T-Bills, CMBs, CP, and CD.
 > 1 M: reveal "T-Bill auction" and "T-Bill yield" with key tags; card note "no non-competitive window for CMBs" [F11, F16, F18, F21, F22, F23]
 
 N102 · Dated bond pricing, accrued interest, and Yield to Maturity, YTM, come later in this module, where we will recall these auction rules once.

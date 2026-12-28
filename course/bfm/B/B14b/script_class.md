@@ -22,9 +22,11 @@ N003 · Yes, easily. That is why Basel Three paired the thirty-day shield with a
 > [S | Reveal: 7.5% / 12.5% IMB, 40% Non-Fin | —]
 
 
-N004 · Before we open NSFR, let us close last class's exercise cleanly: from April twenty twenty-six, digital retail run-offs are seven point five and twelve point five percent, non-financial entities take forty percent, and Level two HQLA caps at forty percent overall with Level two-B capped at fifteen percent.
-> [S | Reveal: 40% L2 cap, 15% L2B cap | —]
+N004 · Your run-off table from last class, please. Which rates changed in April twenty twenty-six, and what are the two caps on Level two HQLA?
+> 1 S: homework card "new run-offs ? · L2 cap ? · L2B cap ?" · H: 8 s
 
+N004a · Digital retail deposits, seven point five and twelve point five percent. Non-financial entities, forty. And Level two at forty percent overall, with Level two-B at fifteen.
+> 1 S: Reveal: digital retail 7.5 / 12.5 % · non-financial 40 % · L2 cap 40 %, L2B cap 15 %
 
 N005 · Tonight finishes both liquidity and Module B with three pieces: the one-year Net Stable Funding Ratio, the five Basel monitoring tools, and the seven Basel Three Liquidity Returns.
 > [B | Mind-map B branch 10: "NSFR, Monitoring Tools & BLR Returns" highlighted | —]
@@ -84,7 +86,7 @@ N018 · Fifty percent, because its residual maturity sits between six months and
 N016a · Watch one sharp RBI carve-out on institutional borrowings: for banks, financial institutions, and RBI, ASF is zero percent under six months, fifty percent from six months to under one year, and one hundred percent at one year or more. However, refinance from India's five national development banks, NABARD, SIDBI, NHB, EXIM Bank, and NaBFID, earns fifty percent ASF for any maturity under one year, even below six months.
 > 1 N: "Banks / FIs / RBI: < 6 m 0 % · 6–12 m 50 % · ≥ 1 y 100 % · NDBs (NABARD, SIDBI, NHB, EXIM, NaBFID) < 1 y: 50 %" [F5a]
 
-N016b · That fifty percent weight on an eight-month NABARD refinance showed up in the December twenty twenty-four sitting.
+N016b · December twenty twenty-four asked exactly that, an eight-month NABARD refinance at fifty percent.
 > 1 C: badge "Asked: Dec 2024"
 
 N016c · Examiners plant an eight-month inter-bank loan to test the six-month line, and a NABARD or SIDBI refinance to check whether you remember it earns fifty percent either way.
@@ -135,7 +137,7 @@ N024b · Zero percent. Unlike LCR, NSFR puts all CRR, both mandatory and excess,
 > 1 N: "Zero percent Unlike LCR NSFR"
 
 
-N025 · Level two-B assets, financial-institution loans of six months to under one year, and performing non-HQLA loans under one year get fifty percent; unencumbered loans of one year or more with risk weight up to thirty-five percent, like qualifying home loans, get sixty-five percent.
+N025 · Fifty percent covers Level two-B assets, financial-institution loans of six months to under one year, and performing non-HQLA loans under one year. Next, sixty-five percent covers unencumbered loans of one year or more with risk weight up to thirty-five percent, like qualifying home loans.
 > [S | RSF 50% & 65%: Level 2B / non-HQLA <1yr = 50%; Mortgages/Loans >=1yr RW<=35% = 65% | F7]
 
 
@@ -145,7 +147,7 @@ N026 · Performing loans of one year or more with risk weight above thirty-five 
 N026a · Put one more item in that one hundred percent RSF bucket: all loans granted to other financial institutions with residual maturity of one year or more, such as an eighteen-month inter-bank or NBFC term loan, because long-term financial-sector lending is treated as illiquid structural exposure.
 > 1 N: "Loans to FIs ≥ 1 year → 100 % RSF"
 
-N026b · Spotting which assets carry a one hundred percent RSF weight, including one-year-plus loans to financial institutions, came up in the June twenty twenty-five paper.
+N026b · June twenty twenty-five went through that one hundred percent list, one-year-plus loans to financial institutions included.
 > 1 C: badge "Asked: Jun 2025"
 
 N026c · Keep the contrast sharp: a one-year-plus loan to a financial institution takes one hundred percent RSF, whereas a one-year-plus performing loan to a non-financial corporate takes eighty-five percent.
@@ -423,9 +425,9 @@ N070 · Every single topic of Module B is now complete, from risk fundamentals a
 > [S | Revision teaser card: Module B Revision + 15 Traps | —]
 
 
-N071 · One short exercise to carry forward: write out the seven BLR returns with their cycles and deadlines on one clean index card.
+N071 · And one clean index card for your wallet: the seven BLR returns with their cycles and deadlines.
 > [S | Homework card | —]
 
 
-N072 · That was the hardest module of this paper, and you've finished it. Be genuinely proud. Take a well-earned evening off; next class, we pull the whole module together.
+N072 · That was the hardest module of this paper, and you've finished it. Be genuinely proud. Take a well-earned evening off, and then we pull the whole module together in one sitting.
 > [S | Goodbye card | —]
