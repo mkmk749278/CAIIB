@@ -31,6 +31,8 @@ Calcutta. || CALCUTTA, 1908
 You buy today. The share is yours on the next working day, and the seller has his money. This is T plus one. || SETTLEMENT: T+1, next WORKING day
 For the five hundred largest companies you can also choose the same day, T plus zero. You can use it if you want, but it is optional. || T+0: OPTIONAL, top 500 companies
 Earlier, settlement took two working days. || Old: T+2
+You buy and sell many times in a day, and so do lakhs of others. Nobody pays for each trade separately. Suppose you owe me fifty and I owe you eighty. I just give you thirty. This is called netting. || NETTING: pay only the DIFFERENCE · 80 - 50 = 30
+On the exchange it is done for all traders together, through the clearing corporation that stands in the middle. That is multilateral netting. Netting between only two, bilateral netting, is allowed only for trades between two institutions. || EXCHANGE: MULTILATERAL netting through the CLEARING CORPORATION · BILATERAL: only between two INSTITUTIONS
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. || DEMAT ACCOUNT at a DEPOSITORY
 The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
 The other is CDSL, Central Depository Services Limited, promoted by BSE. || CDSL: promoted by BSE
