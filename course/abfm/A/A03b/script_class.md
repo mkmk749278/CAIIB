@@ -22,7 +22,7 @@ N003 · Harsha takes the marker. Forty crore, three units, he says. Thirteen, th
 
 > 1 C: "₹13 cr + ₹13 cr + ₹14 cr?"
 
-N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So we do three things in this class. We decide who gets the money. We see how a unit beats its rivals, and what must fit together inside for that. And we look at how different businesses really earn.
+N004 · And you would pour a third of it into a leaking boat, says Ketan. He sets down the kettle. So who gets the money? That is our first question today. Then, how does a unit beat its rivals? And last, how do different businesses really earn?
 
 > 1 C: "1 Who gets the money · 2 How a unit beats rivals · 3 How a business earns"
 

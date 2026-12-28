@@ -62,7 +62,7 @@ N014 · The manager does contingency planning. His friend speaks for the conting
 N015 · The flood is over, and now Ranjani needs a figure for the next quarter. How many home loans will the region give in the next quarter? She cannot know. But she can guess well, or guess badly.
 > 3 S: Ranjani: "How many home loans next quarter?"
 
-N016 · How far ahead do you look? There are two rulers, and you should know both. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond.
+N016 · How far ahead do you look? This is about forecasts now, not about the levels of a plan, so the years are different. And there are two rulers. In Indian banking books, short means up to one year. Medium is one to three years. Long is more than that, three to five and beyond.
 > 3 C: "Indian marketing books: SHORT 0-1 year · MEDIUM 1-3 years · LONG over 3-5 years"
 
 N017 · The books on operations use much shorter periods. There, short is under three months, medium goes up to two years, and long is everything after it. If the question says nothing, take the Indian one. Short, up to one year.
@@ -95,7 +95,7 @@ N024 · In such a line of figures, four things are hidden. Every year it is a li
 N025 · And then there was the week when the software was down. That comes from nowhere, and it does not come back. That is randomness. The books multiply all four together, and that gives the sales of the month.
 > 4 C: "RANDOMNESS (chance) · model: T × S × C × R"
 
-N026 · If you want to see the trend, you must smooth out the jumps. The simplest way is a moving average. You take the last few months and their average. Next month you drop the oldest and take the new one.
+N026 · If you want to see the trend, you must smooth out the jumps. The simplest way is a moving average, S-M-A in short. You take the last few months and their average. Next month you drop the oldest and take the new one.
 > 4 C: "SIMPLE MOVING AVERAGE = sum of the last n values ÷ n · smooths season and chance"
 
 N027 · May one hundred and five lakh, June one hundred and twenty, July one hundred and thirty-five. What does the three-month average say for August?
@@ -104,7 +104,7 @@ N027 · May one hundred and five lakh, June one hundred and twenty, July one hun
 N028 · One hundred and twenty lakh.
 > 4 C: "(105 + 120 + 135) ÷ 3 = 360 ÷ 3 = ₹120 lakh"
 
-N029 · But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. This is the weighted moving average. May zero point two, June zero point three, July zero point five. Together they must be one.
+N029 · But loans are growing, says Harsha, and July should count more than May. Then give each month a weight. This is the weighted moving average, W-M-A. May zero point two, June zero point three, July zero point five. Together they must be one.
 > 4 C: "WEIGHTED MOVING AVERAGE: weights add up to 1 · May 0.2, June 0.3, July 0.5"
 
 N030 · One hundred and five, one hundred and twenty, one hundred and thirty-five. Take each one times its weight, and add.
@@ -209,7 +209,7 @@ N059 · Ranjani could look at vans for a whole year. There are hundreds. But her
 N060 · So what do we do? We take the first one that is good enough. Not the best in the world, just good enough. This is called satisficing. And it is not lazy. Often it is wise.
 > 7 C: "SATISFICING: choose the FIRST acceptable solution, not the best possible"
 
-N061 · Something else is not wise. Our branch in Panaji has an app which nobody uses. Fifty lakh is in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But that fifty is lost anyway. That is escalation of commitment.
+N061 · Something else is not wise. The head office in Panaji has an app which nobody uses. Fifty lakh is in it already, and it still does not work. So they put in another twenty, because otherwise the fifty would be lost. But that fifty is lost anyway. That is escalation of commitment.
 > 7 C: "ESCALATION OF COMMITMENT: more money into a failing project, to justify money already spent"
 
 N062 · Would it help to decide in a group? Often yes. Five people know more than one, and they have more ideas. And whoever was part of it also helps to carry it out.
@@ -321,7 +321,7 @@ N094 · And from the rain to the van. What were the six steps of a decision?
 > 10 C: "6 steps of a decision?" · H: 14 s
 
 N095 · Notice the problem, and collect the options. Compare them, and choose one. Do it, and look back.
-> 10 M: "Plan B: trigger, action, authority | Forecast: ask people (jury, Delphi) or old figures (SMA, WMA, smoothing) | Decide: 3 principles, 6 steps | EMV, maximin, regret | Traps: groupthink, escalation"
+> 10 M: "Plan B: trigger, action, authority, drill | Forecast: ask people (jury, Delphi) or old figures (SMA, WMA, smoothing) | Decide: 3 principles, 6 steps | EMV, maximin, regret | Traps: groupthink, escalation"
 
 N096 · Is there a second sheet in your branch for a day without network? Ask who may start it. If three people give you three names, there is no plan.
 > 10 C: "Your task: no network for a day · who starts Plan B?"

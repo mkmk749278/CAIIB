@@ -84,8 +84,8 @@ N020 · Where did the twelve per cent come from? Shailaja's money costs eleven p
 N021 · Picture a runner. If the hurdle is at twelve, the project must jump at least twelve. A calm project has a lower one, a wild one a higher one.
 > 4 S: a runner, a hurdle marked 12
 
-N022 · An investor who gives money to young firms has one as well, only much higher.
-> 4 C: "Venture capital: same idea, higher hurdle"
+N022 · It came in the exam with an investor who gives money to young firms. The lowest return that a venture capitalist demands is also called the hurdle rate. Only his hurdle is much higher.
+> 4 C: "VENTURE CAPITALIST: minimum acceptable return = HURDLE RATE, higher"
 
 N023 · Cost of capital ten per cent, risk premium four. A project brings thirteen. Does it get over?
 > 4 C: "WACC 10% + premium 4% · project returns 13% → accept?" · H: 7 s
@@ -117,7 +117,7 @@ N029 · One point three eight crore. The value is there already, though not a si
 N030 · Now a tricky case. One machine lasts three years and has a net present value of six lakh. The other lives five years and has eight. Is eight better?
 > 6 C: "A: 3 years, NPV ₹6 L · B: 5 years, NPV ₹8 L"
 
-N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity. N-P-V by annuity factor.
+N031 · Not certain. After three years, the first is free for the next round. So make both into a yearly amount, the equivalent annual annuity, E-A-A. N-P-V by annuity factor.
 > 6 C: "EQUIVALENT ANNUAL ANNUITY (EAA) = NPV ÷ ANNUITY FACTOR"
 
 N032 · Six by two point four eight seven, two point four a year. Eight by three point seven nine one, two point one. The short one wins.

@@ -126,7 +126,7 @@ N032 · N-P-V says, she puts them out again at her cost of capital. Twelve per c
 N033 · The I-R-R quietly says, at its own rate. At seventeen per cent, year after year. And where does one get that?
 > 6 C: "IRR assumes reinvestment at the IRR itself: often UNREALISTIC"
 
-N034 · So somebody repaired it. Let all the money in between grow only at the cost of capital. Then ask, what is the rate of the whole? The modified internal rate of return.
+N034 · So somebody repaired it. Let all the money in between grow only at the cost of capital. Then ask, what is the rate of the whole? The modified internal rate of return, M-I-R-R.
 > 6 C: "MODIFIED IRR (MIRR): inflows reinvested at the COST OF CAPITAL"
 
 N035 · It works in three steps. All inflows are pushed forward to the last year. All payments are brought back to today. And between these two numbers you look for the rate.

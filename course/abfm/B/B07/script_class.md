@@ -87,7 +87,7 @@ N021 · Nine crore for the machine. Then the lorry and the fitters, half a crore
 N022 · After five years somebody will pay half a crore for it. So it depreciates by nine crore over five years.
 > 4 C: "SALVAGE VALUE = what it still brings at the end: ₹0.50 crore"
 
-N023 · And if you spread it evenly, that's one crore eighty lakh a year. The straight-line method.
+N023 · And if you spread it evenly, that's one crore eighty lakh a year. The straight-line method, S-L-M.
 > 4 B: "STRAIGHT-LINE DEPRECIATION = (COST − SALVAGE) ÷ LIFE = (9.50 − 0.50) ÷ 5 = ₹1.80 crore"
 
 N024 · Two things people forget. The freight at the beginning, and the salvage value at the end.
@@ -129,7 +129,7 @@ N034 · There's a second way, and it must bring the same. The three crore forty 
 N035 · Now you. A loom brings ninety lakh more sales. Cash costs fifty, depreciation sixteen. Tax twenty-five per cent. How much cash comes in each year?
 > 5 C: "Sales ₹90 L · cash costs ₹50 L · depreciation ₹16 L · tax 25% → CFAT?" · H: 28 s
 
-N036 · Ninety, minus fifty, minus sixteen, twenty-four. After tax eighteen. Plus sixteen, thirty-four lakh.
+N036 · Ninety, minus fifty, minus sixteen, twenty-four. After tax eighteen. Now the depreciation comes back, plus sixteen. Thirty-four lakh. That is the cash flow after tax, C-F-A-T.
 > 5 B: "24 × 0.75 = 18 · 18 + 16 = ₹34 L"
 
 N037 · Some papers write O-C-F, operating cash flow. E-B-I-T after tax plus depreciation. That's the same way.

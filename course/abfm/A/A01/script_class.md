@@ -22,7 +22,7 @@ N003 · Ketan, two years from retirement and carrying two paper cups of tea, sto
 
 > 1 C: "Ketan: 2 years to retirement · 'What does a manager do all day?'" · H: 3 s
 
-N004 · Good to have you here as we open Advanced Business and Financial Management. By the end of this class, when somebody asks what a manager does all day, you will have the answer, and the exam's names for it.
+N004 · Good to have you here. This is the first class of Advanced Business and Financial Management, and Ketan has just asked the first question for us.
 
 > 1 C: "Module A · The Management Process"
 
@@ -282,7 +282,7 @@ N062 · So why does management matter? It pulls many people towards one goal. It
 
 ## When the Board sets the boss's pay: statutory caps
 
-N063 · So good managers matter, and good managers cost money. That brings us to a sharp shift into company law for the last topic of this unit, one the exam asks as a sum: how much may a company pay the people at the very top? Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
+N063 · So good managers matter, and good managers cost money. How much may a company pay the people at the very top? There is a law for that, and the exam turns it into a sum. Mandovi Bank's Board is fixing the Managing Director's pay for the year. Harsha grins. Nice work, he says, if you can write your own cheque.
 
 > 1 C: "Board reviewing MD's pay · Can a board pay whatever it wants?" · H: 3 s
 

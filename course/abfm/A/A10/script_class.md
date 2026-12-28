@@ -74,7 +74,7 @@ N018 · Reward, expert, coercive.
 
 ## The letter in the drawer
 
-N019 · Back to the five lakh. When Ranjani wrote this letter, she did three things at the same time. She gave him a task, the small loans, that is responsibility. She gave him the right for it, authority. And she made him answer for it, accountability. Without all three it is not delegation.
+N019 · Back to the five lakh. You know the three things from Shilpa's diesel money. Here they are again, in one letter. Ranjani gave Harsha a task and the duty to do it, that is responsibility. She gave him the right for it, authority. And she made him answer for it, accountability. Without all three it is not delegation.
 > 4 C: "DELEGATION, 3 elements: 1. assignment of duties · 2. granting of authority · 3. creation of accountability"
 
 N020 · The right went down to him. But the answer goes up. He answers to her for every loan, and she still answers for him to Panaji. If one of these loans goes bad, she cannot say, but he had the letter.
@@ -98,7 +98,7 @@ N025 · It asks the zonal manager. He has handed over the authority, and kept th
 
 ## Who decides in the whole house?
 
-N026 · One letter for one Harsha, that is delegation. Now think bigger. Panaji says, from the first of April, every trained branch manager in the whole bank may approve retail loans up to fifteen lakh, within the policy. What has changed?
+N026 · One letter for one Harsha, that is delegation. And when the whole bank does it, there is another word, you have heard it already. Panaji says, from the first of April, every trained branch manager in the whole bank may approve retail loans up to fifteen lakh, within the policy. What has changed?
 > 5 C: "Head Office → all trained branch managers: retail loans up to ₹15 lakh within policy"
 
 N027 · Many decisions have moved down, in the whole bank. That is decentralisation. If everything important is decided at the top, we call it centralisation. So with these fifteen lakh, the bank has become more decentralised. Panaji only keeps the policy, and an eye on it.
@@ -125,7 +125,7 @@ N033 · The choice of the software is centralised. The power to give back fifty 
 
 ## Too many people at the door
 
-N034 · If decisions move down, each manager gets more to do, and also more people. At eleven, nine of them stand at Ranjani's door, and all of them only want one minute. How many people can one manager really look after? This number is called the span of control.
+N034 · If decisions move down, each manager gets more to do, and also more people. At eleven, nine of them stand at Ranjani's door, and all of them only want one minute. You know the name for this number from Ketan and his thirty people. The span of control. Today we look at what it does to a manager's day.
 > 6 C: "SPAN OF CONTROL / SPAN OF MANAGEMENT: number of subordinates one manager can effectively supervise directly"
 
 N035 · Narrow means few people for each boss, and so you need more floors. It becomes a tall organisation. Messages lose something on every floor, and all these bosses cost salaries. Wide means many people for each boss, and a flat organisation.
@@ -134,19 +134,19 @@ N035 · Narrow means few people for each boss, and so you need more floors. It b
 N036 · In some books you read, six is the right number. Do not believe it. It depends on how different the tasks are, how much time each person needs, and how good both sides are at their work.
 > 6 C: "No fixed number: nature and variety of work · time needed per person · ability of manager and subordinates"
 
-N037 · Why does it become too much so fast? Say Ranjani has only three officers. She talks with each of them alone. These are the direct relations. The officers also talk with each other, and that is her business too, the cross relations. And she talks with them in groups. A man called Graicunas counted all of it.
+N037 · Why does it become too much so fast? You have done Graicunas's sum once already. Now look at what he counted. Say Ranjani has only three officers. She talks with each of them alone. These are the direct relations. The officers also talk with each other, and that is her business too, the cross relations. And she talks with them in groups.
 > 6 C: "GRAICUNAS: direct single = n · cross = n(n − 1) · direct group = n(2ⁿ⁻¹ − 1)"
 
 N038 · For three people it goes like this. Three direct ones, six cross ones, and nine in groups. Together eighteen.
 > 6 C: "n = 3: 3 + 6 + 9 = 18 · all in one: R = n(2ⁿ⁻¹ + n − 1)"
 
-N039 · With five people it is one hundred. Now one more comes. Here is his formula, slowly. Take one person less, and raise two to that power. Add the smaller number again. Then multiply all of it by the number of people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
+N039 · With five people it is one hundred, you worked that out yourself. Now one more comes. The formula again, slowly. Take one person less, and raise two to that power. Add the smaller number again. Then multiply all of it by the number of people. For six, two to the power of five is thirty-two. Add five, and then times six. What do you get?
 > 6 C: "n = 6: 6 × (32 + 6 − 1) = ?" · H: 16 s
 
 N040 · Two hundred and twenty-two. One person more to help you, and more than double the relations.
 > 6 C: "6 × 37 = 222 (n = 5 → 100)"
 
-N041 · A sum from the exam asks for this span too, so take your calculator. Five hundred and sixty employees and sixteen supervisors. Four supervisors have fifteen each, and three have twelve each. The others share the rest equally. How many does each of them have?
+N041 · And the sum with the supervisors, this time with a crooked answer, so take your calculator. Five hundred and sixty employees and sixteen supervisors. Four supervisors have fifteen each, and three have twelve each. The others share the rest equally. Roughly how many does each of them have?
 > 6 C: "560 employees · 16 supervisors · 4 × 15 · 3 × 12 · the others share the rest → each?" · H: 25 s
 
 N042 · Sixty and thirty-six make ninety-six. So four hundred and sixty-four are left, for nine supervisors. That is a little more than fifty-one each.

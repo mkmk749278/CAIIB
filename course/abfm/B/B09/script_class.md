@@ -138,7 +138,7 @@ N037 · At the end the machine still brings half a crore, and half a crore of wo
 N038 · The same machine, and suddenly nearly twice as good. So read in the question on which basis.
 > 5 C: "Same machine: 12.6% or 21.8% → READ the basis"
 
-N039 · Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. Both ways. What's the average return, both ways?
+N039 · Now you. Cost twenty lakh, salvage four, working capital three. Average profit three lakh. What is the accounting rate of return, A-R-R, first on the initial cost, and then on the average investment?
 > 5 C: "Cost 20 · salvage 4 · working capital 3 · PAT 3 (₹ lakh) → ARR on initial cost? on average?" · H: 24 s
 
 N040 · On initial investment, three divided by twenty is fifteen per cent. Average investment is twelve plus three, which is fifteen lakh, so three divided by fifteen gives twenty per cent.

@@ -89,7 +89,7 @@ N022 · And whoever does something risky should owe little, and have some cash i
 N023 · What's left over must be put into the sum. There are two ways, and you may take only one of them. The first changes the discount rate.
 > 4 C: "Way 1: change the RATE (below the line)"
 
-N024 · The safe rate, and something on top for the risk. The bigger the risk, the higher the rate, the smaller the value today. This is the risk-adjusted discount rate.
+N024 · The safe rate, and something on top for the risk. The bigger the risk, the higher the rate, the smaller the value today. This is the risk-adjusted discount rate, R-A-D-R. You met it already, with the factory abroad.
 > 4 C: "RISK-ADJUSTED DISCOUNT RATE (RADR) = Rf + RISK PREMIUM"
 
 N025 · Dattatreya likes to take it apart into three pieces. Six per cent for safe money. Eight more, because it's a firm like Varada. That's its usual fourteen. And two point four more, because the pumps are wilder than the tools. What is the total rate?
@@ -131,7 +131,7 @@ N035 · I take a higher rate for that one.
 N036 · The second way changes the cash flow. And here are the forty rupees again. Fifty expected, forty for sure. Forty divided by fifty?
 > 5 C: "Sure 40 ÷ expected 50 = ?" · H: 5 s
 
-N037 · Zero point eight. This is the certainty equivalent coefficient. It makes a sure rupee out of an unsure one.
+N037 · Zero point eight. This is the certainty equivalent coefficient, C-E. It makes a sure rupee out of an unsure one.
 > 5 C: "CERTAINTY EQUIVALENT COEFFICIENT, α = SURE amount ÷ EXPECTED amount · between 0 and 1"
 
 N038 · The exam asks for it again and again like this. What's this coefficient good for?

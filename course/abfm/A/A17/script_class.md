@@ -128,7 +128,7 @@ N034 · And one day he is like Desai. He can do it, and he does it gladly. Give 
 N035 · The third and the fourth get mixed up in the exam. In both he can do the work. In the third one, something is missing inside.
 > 5 C: "S3: able, but ✗ willing / confident · S4: able + willing"
 
-N036 · Prema knows loans better than anybody else. But since the bad file last year she doesn't dare to sign alone. Which of the four does she need?
+N036 · Kavita knows loans better than anybody else. But since the bad file last year she doesn't dare to sign alone. Which of the four does she need?
 > 5 C: "Knows the work · does not dare to decide → which style?" · H: 7 s
 
 N037 · Participating. She can do it. She needs you beside her, and no instructions.
@@ -140,7 +140,7 @@ N037 · Participating. She can do it. She needs you beside her, and no instructi
 N038 · Fiedler said something different, and it is a little sad. A person can't change his style. So don't try. Give him a place that suits him.
 > 6 C: "FIEDLER: style is FIXED → match the leader to the situation"
 
-N039 · How did he find out the style? With one funny question. Think of the colleague with whom you could work least of all. And now describe him.
+N039 · How did he find out the style? With one funny question. Think of the colleague with whom you could work least of all. And now describe that person. In the exam it is called L-P-C, least preferred co-worker.
 > 6 C: "LPC scale: LEAST PREFERRED COWORKER"
 
 N040 · If you still find kind words for him, then people are important to you. High score, relationship. If you tear him to pieces, the work comes first for you. Low score, task.
@@ -191,7 +191,7 @@ N053 · There are three more names. The charismatic one wins people by who he is
 N054 · The servant leader turns it round. I am here so that you can grow. Robert Greenleaf gave it this name. And it isn't weak at all.
 > 7 C: "SERVANT LEADERSHIP, Robert GREENLEAF: serves followers' growth"
 
-N055 · And the last one is a warning. Every boss has a few people whom he trusts more. They get the good work, and the others get the rest. An in-group and an out-group. Leader-member exchange.
+N055 · And the last one is a warning. Every boss has a few people whom he trusts more. They get the good work, and the others get the rest. An in-group and an out-group. Leader-member exchange, L-M-X.
 > 7 C: "LMX, LEADER-MEMBER EXCHANGE: IN-GROUP (trust, freedom) · OUT-GROUP (only the formal contract)"
 
 
@@ -236,7 +236,7 @@ N067 · Fiedler's.
 
 ## Five for the bus ride
 
-N068 · Akash has found the right bus. Five short ones for the way.
+N068 · Akash has found the right bus. It takes twenty minutes, time enough for five questions.
 > 9 S: Akash at the window of a bus
 
 N069 · One. Delegative style. The French name?
@@ -287,7 +287,7 @@ N082 · Autocratic, democratic, laissez-faire.
 N083 · Think of three colleagues tomorrow. Which of the four would each of them need from you?
 > 10 C: "Your task: 3 colleagues → S1, S2, S3 or S4?"
 
-N084 · On Friday Ranjani tries it. She draws the way for Akash on a paper. She asks Prema, shall we go through it together? And to Desai she says only, the file for Navalgund. You will do it better than I would.
+N084 · On Friday Ranjani tries it. She draws the way for Akash on a paper. She asks Kavita, shall we go through it together? And to Desai she says only, the file for Navalgund. You will do it better than I would.
 > 10 S: a paper with a road, two chairs, and a file
 
 N085 · Desai is back at half past eleven. She thanks him, and she wants to give him a voucher from the Regional Office, five hundred rupees. He looks at it. And then he gives it back.

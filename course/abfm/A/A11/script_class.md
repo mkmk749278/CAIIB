@@ -41,7 +41,7 @@ N008 · Whom do people copy? The boss. If Ranjani comes late, soon everybody com
 N009 · When do we call a culture strong? When all of them find the same things important, and find them really important. Both of it. But strong does not mean good. A strong house can be strongly wrong.
 > 2 C: "STRONG culture = high AGREEMENT + high INTENSITY about values"
 
-N010 · And some things people bring from home. Somebody who has learned as a child that you never contradict your father does not contradict his manager either. So a boss who hears no objection should not feel too safe.
+N010 · And some things people bring from home. Somebody who learned as a child never to contradict the father does not contradict the manager either. So a boss who hears no objection should not feel too safe.
 > 2 C: "Acceptance of hierarchy: learned early, in family and school"
 
 N011 · A bank writes on every wall, tell us your mistakes openly. But whoever tells one is laughed at. Which layer stands on the wall, and which layer is laughing?
@@ -209,7 +209,7 @@ N058 · Or they cut it in the middle. Compromising. Each one gets half of what h
 N059 · And now the best one. The mother asks, what do you want it for? One wants to drink the juice. And the other needs the peel for a cake. So each one gets all of it. This is collaborating.
 > 8 C: "COLLABORATING: assertive AND cooperative: both fully satisfied (win-win)"
 
-N060 · A woman, Mary Parker Follett, said it long before with three words. Dominance, one wins. Compromise, both give up something. Integration, both get what they really need.
+N060 · Mary Parker Follett said it long before. You have met her, with her three words. Dominance, one wins. Compromise, both give up something. Integration, both get what they really need.
 > 8 C: "FOLLETT: DOMINANCE · COMPROMISE · INTEGRATION (needs of both met)"
 
 N061 · The boss says, we stop talking about it now, perhaps next month. And a colleague says, do it as you like, my idea is not so important. Which two of the five?
@@ -278,7 +278,7 @@ N080 · Explain it, and let them join in. Force comes last.
 
 ## Five through the open door
 
-N081 · In Hubballi the door is open today, and nobody knows who opened it. Five short ones, before it closes again.
+N081 · In Hubballi the door is open today, and nobody knows who opened it. Five questions before it closes again.
 > 10 S: the open door
 
 N082 · One. The poster in the hall says, honesty first. Which layer of culture is it?

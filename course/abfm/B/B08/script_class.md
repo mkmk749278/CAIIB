@@ -144,7 +144,7 @@ N038 · The other way is bottom-up. It begins below. Each little job, how many h
 N039 · And how do you begin each year? Most take last year, and put five per cent on top. An incremental budget. All old nonsense stays in it.
 > 6 C: "INCREMENTAL: last year + x%"
 
-N040 · Or you begin at zero. Each department must explain each rupee as if there had never been a last year. Zero-based budgeting.
+N040 · Or you begin at zero. You know this one from Ranjani's budget, zero-based budgeting, Z-B-B. Each department must explain each rupee as if there had never been a last year.
 > 6 C: "ZERO-BASED BUDGETING (ZBB): every rupee justified from ZERO"
 
 N041 · And in the middle of the year, eleven hundred pumps are made instead of a thousand. Of course more steel is used. If you compare that with the fixed budget, it looks like waste.

@@ -159,10 +159,10 @@ N044 · Profitability.
 > 6 C: "Enhancing business PROFITABILITY"
 
 N045 · One more. A firm has two long bars. With what do you measure its total risk?
-> 6 C: "Total risk = ? · minimum return for a venture capitalist = ?" · H: 5 s
+> 6 C: "Total risk = ?" · H: 5 s
 
-N046 · The combined leverage. Before we do the case study, note one quick bonus term from the same past paper: the lowest return that a venture capitalist demands is called the hurdle rate. Like the hurdle on a running track, whoever comes below it doesn't get across.
-> 6 C: "DCL · HURDLE RATE = minimum acceptable IRR"
+N046 · The combined leverage, because it holds both, the workshop and the loan.
+> 6 C: "DEGREE OF COMBINED LEVERAGE (DCL)"
 
 
 ## Case: Amrutheshwara Textiles, Tarikere

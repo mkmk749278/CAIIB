@@ -98,7 +98,7 @@ N026 · By the standard deviation.
 
 ## Ten thousand times
 
-N027 · Now to the one with the dice. In nineteen sixty-four, David Hertz said, let's not calculate, let's try it out. On a computer, ten thousand times.
+N027 · Now to the one with the dice. Its name comes from a casino town, Monte Carlo simulation. In nineteen sixty-four, David Hertz said, let's not calculate, let's try it out. On a computer, ten thousand times.
 > 4 C: "MONTE CARLO SIMULATION · DAVID B. HERTZ, 1964"
 
 N028 · Tejas wants to see that at once. He writes prices on small papers, and the numbers of pumps, and costs. Three hats. From each hat he draws one paper.

@@ -194,7 +194,7 @@ N054 · Theory Y. She trusts them, and she lets them do it.
 
 ## Case: Araku Commercial Bank, Paderu
 
-N055 · Now a five-mark case study from the coffee hills. The Araku Commercial Bank in Paderu has raised all salaries by ten per cent. Lavanya, the manager, expected that everybody would now fly. But nothing happened.
+N055 · Up in the coffee hills there is a bank with a riddle, and it is worth five marks. The Araku Commercial Bank in Paderu has raised all salaries by ten per cent. Lavanya, the manager, expected that everybody would now fly. But nothing happened.
 > 8 C: "Case · Araku Commercial Bank, Paderu · Lavanya · salaries +10% · work: no change"
 
 N056 · Somesh, a clerk, says honestly, before, I was angry. Now I am not angry any more. That is all. And Yamini wanted to lead the new coffee loan desk. She was refused twice. Since then, she only asks about the canteen and her allowance.
@@ -233,7 +233,7 @@ N066 · More responsibility. Job enrichment.
 
 ## Five with the tea
 
-N067 · Ganapati comes with the tea and listens at the door. Five short ones.
+N067 · Ganapati comes with the tea and listens at the door. He knows more answers than you think.
 > 9 S: a tray with six glasses
 
 N068 · One. The highest step of Maslow?

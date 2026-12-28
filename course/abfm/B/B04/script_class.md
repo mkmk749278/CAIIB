@@ -66,7 +66,7 @@ N015 · It falls by thirty per cent, to five point six.
 
 ## How long is the bar?
 
-N016 · You don't need to work it all out each time. There's a short way. Contribution divided by E-B-I-T. Twenty-four by eight, three. The degree of operating leverage.
+N016 · You don't need to work it all out each time. There's a short way. Contribution divided by E-B-I-T. Twenty-four by eight, three. The degree of operating leverage, D-O-L.
 > 4 B: "DEGREE OF OPERATING LEVERAGE (DOL) = CONTRIBUTION ÷ EBIT = 24 ÷ 8 = 3"
 
 N017 · Three means, one per cent more sales brings three per cent more profit. And that's the second way to say it. The per cent change in profit, divided by the per cent change in sales.

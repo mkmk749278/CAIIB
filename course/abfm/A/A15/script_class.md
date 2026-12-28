@@ -56,7 +56,7 @@ N012 · Now the methods. There are many, and nearly every paper has one of them 
 N013 · In the first basket, the simplest thing is a queue. The best one in front, the weakest at the end. Ranking. But it does not tell you whether the first is far better than the second, or only a hair.
 > 3 C: "STRAIGHT RANKING: best to poorest · simple, old · does not show HOW BIG the gap is"
 
-N014 · With eleven people that is hard to do in your head. So take only two at a time. Shilpa or Akash? Shilpa or Prema? And in the end you count who has won most often. This is paired comparison.
+N014 · With eleven people that is hard to do in your head. So take only two at a time. Shilpa or Akash? Shilpa or Kavita? And in the end you count who has won most often. This is paired comparison.
 > 3 C: "PAIRED COMPARISON: every employee with every other"
 
 N015 · How many pairs is this? With ten people, each one has nine others. Ten times nine is ninety. But you have counted each pair twice, so half of it. Forty-five.
@@ -83,7 +83,7 @@ N021 · Or you keep a small book. On the twelfth of June, she noticed a false si
 N022 · Perhaps somebody from personnel comes to you and asks you about each of your people, and he writes it. That is the field review. It is fairer, but it takes a long time.
 > 3 C: "FIELD REVIEW: HR interviews the supervisor · less bias, time-consuming"
 
-N023 · And in many offices there was the secret report, the confidential report. The boss wrote something, and you never saw it. Ranjani's yellow sheet was one of them.
+N023 · And in many offices there was the secret report, the annual confidential report, A-C-R. The boss wrote something, and you never saw it. Ranjani's yellow sheet was one of them.
 > 3 C: "CONFIDENTIAL REPORT (ACR): traditional, written by the superior, secret"
 
 
@@ -158,7 +158,7 @@ N043 · It is very good for learning. It is dangerous for the pay. If my bonus h
 N044 · The assessment centre you know already, from selection. For two days several assessors watch people at pretend office work, like a basket full of letters. And there is the psychological appraisal, where a psychologist talks to her and gives her tests. He does not ask what she did. He asks what she could become.
 > 6 C: "ASSESSMENT CENTRE: several assessors, in-basket, role plays · PSYCHOLOGICAL APPRAISAL: by psychologists → both look at FUTURE POTENTIAL"
 
-N045 · You can even measure employees in money terms. What does she cost us, with the search and the training? And what does she bring us? This is human resource accounting.
+N045 · You can even measure employees in money terms. What does she cost us, with the search and the training? And what does she bring us? This is human resource accounting, H-R-A.
 > 6 C: "HUMAN RESOURCE ACCOUNTING: COST of an employee vs her CONTRIBUTION in money"
 
 N046 · And the balanced scorecard looks at the whole organisation. Not only the profit, but also the customers, the work inside, and whether people learn. Kaplan and Norton.
@@ -257,7 +257,7 @@ N073 · Twenty-eight.
 
 ## Five for Harsha
 
-N074 · Harsha has torn up his list and begins again. Meanwhile, five short ones for you.
+N074 · Harsha has torn up his list and begins again. While he writes, it is your turn.
 > 10 S: torn paper in the basket
 
 N075 · One. Who thought up forced choice?

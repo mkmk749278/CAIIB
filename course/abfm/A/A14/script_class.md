@@ -146,7 +146,7 @@ N040 · And ask in time. Most people ask only when somebody has already resigned
 N041 · Ranjani also keeps a succession planning list in her drawer, with two names next to each key chair: who can step in today, and who will be ready in two years.
 > 5 C: "SUCCESSION PLANNING: key roles + readiness of (mainly internal) candidates"
 
-N042 · And if you must let people go, there is something called outplacement. They help you write your C-V, and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation.
+N042 · And if you must let people go, think of outplacement, you know it from the recruitment class. They help you write your C-V, and practise the interview with you. But they do not find the job for you. And the ones who stay see that this is a decent organisation.
 > 5 C: "OUTPLACEMENT: coaching for the CV, interview, networking · NOT a recruiter · protects reputation, morale of those who stay"
 
 N043 · How do you know at all whether you lose too many? You compare. With yourself, last year or with Gadag, this is internal benchmarking. With the bank across the street, external.
@@ -203,7 +203,7 @@ N058 · How much new knowledge an organisation can absorb depends on two things.
 
 ## A bank that learns
 
-N059 · There are organisations which make the same mistake every year. And others learn from it. Peter Senge wrote a book on this in nineteen ninety, the fifth discipline. He calls it the learning organisation.
+N059 · There are organisations which make the same mistake every year. And others learn from it. You remember Peter Senge and his learning organisation. His book is from nineteen ninety, the fifth discipline. Now we take the five one by one.
 > 7 C: "LEARNING ORGANISATION: PETER SENGE, 'The Fifth Discipline' (1990)"
 
 N060 · Five disciplines. Each one wants to become better for himself. That is personal mastery. You know which fixed pictures you carry in your head, and you let others question them. Mental models.
@@ -230,7 +230,7 @@ N066 · You can also learn in two depths. The till is short, so you count more c
 N067 · And Senge has a pair as well. If you only follow a change, you learn in an adaptive way. If you create something new before it is needed, it is generative.
 > 7 C: "SENGE: ADAPTIVE: copes with change · GENERATIVE: creates, anticipates"
 
-N068 · Next to it stands total quality management. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name.
+N068 · Next to it stands total quality management, you have met it before. All people, every day, a little better, and always from the customer's side. Does this make a bank slower? No. Fewer mistakes, lower costs, a better name.
 > 7 C: "TQM: customer-focused, ALL employees, continual improvement → productivity ↑, defects ↓, cost ↓, image ↑"
 
 
@@ -305,7 +305,7 @@ N089 · A stay interview.
 
 ## Five, while Akash counts
 
-N090 · Akash counts, and we do five short ones, quietly.
+N090 · Akash counts, and we test ourselves quietly, five times.
 > 10 S: Akash counts a bundle
 
 N091 · One. Who gave us the SECI model?

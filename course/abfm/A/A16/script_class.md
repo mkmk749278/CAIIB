@@ -11,7 +11,7 @@
 
 ## Follow the form
 
-N001 · Ketan has an idea. He takes one single loan form and walks behind it, like a detective. On Monday it lies on Shilpa's table. On Tuesday with Prema. On Wednesday nobody knows. On Friday Ganapati finds it under a flower pot.
+N001 · Ketan has an idea. He takes one single loan form and walks behind it, like a detective. On Monday it lies on Shilpa's table. On Tuesday with Kavita. On Wednesday nobody knows. On Friday Ganapati finds it under a flower pot.
 > 1 C: "CAIIB Advanced Business and Financial Management · Module A · May / June 2027 · directing"
 
 N002 · The plan is good. The chart hangs on the wall. All chairs are taken, and by good people. And still, nothing moves. What is missing here?
@@ -56,7 +56,7 @@ N012 · Directing has four parts. Look at one morning of Ranjani, and you see al
 N013 · At nine she stands beside Akash and shows him how to close the cash bag. That is supervision.
 > 3 C: "1. SUPERVISION: overseeing and guiding the work in progress"
 
-N014 · At ten she tells Prema that her file saved the bank two lakh, and Prema works with new energy until the evening. Motivation.
+N014 · At ten she tells Kavita that her file saved the bank two lakh, and Kavita works with new energy until the evening. Motivation.
 > 3 C: "2. MOTIVATION: people act of their own will, because a need is satisfied"
 
 N015 · At eleven she says that we will be the first region without paper, and people want to come along. She has not ordered it. Leadership.
@@ -71,7 +71,7 @@ N017 · The paper likes to put a fifth one beside them. Which of these is not a 
 N018 · Controlling. It is a function of its own. The same holds for staffing.
 > 3 C: "✗ controlling, staffing, coordinating: separate functions"
 
-N019 · And each person needs something different. Akash needs somebody beside him. With Prema this would be an insult. So you choose the way which fits.
+N019 · And each person needs something different. Akash needs somebody beside him. With Kavita this would be an insult. So you choose the way which fits.
 > 3 C: "APPROPRIATENESS OF DIRECTION TECHNIQUE: match the style to the person and situation"
 
 
@@ -98,7 +98,7 @@ N025 · The supervisor's.
 
 ## What did she hear?
 
-N026 · Back to the form under the flower pot. Harsha had said to Prema, please look at it soon. For him soon meant today. For Prema it meant this week. Both are honest people.
+N026 · Back to the form under the flower pot. Harsha had said to Kavita, please look at it soon. For him soon meant today. For Kavita it meant this week. Both are honest people.
 > 5 S: two speech bubbles, 'soon' and 'soon'
 
 N027 · The word communication comes from a Latin word for common. It is finished only when both have the same picture in the head. Sending is not enough.
@@ -107,7 +107,7 @@ N027 · The word communication comes from a Latin word for common. It is finishe
 N028 · Let us walk with the sentence. Harsha has a thought, he is the sender. He puts it into words, that is encoding. The words are the message. It goes over the telephone, the channel.
 > 5 C: "SENDER → ENCODING (thought into symbols) → MESSAGE → CHANNEL …"
 
-N029 · Prema gets it, the receiver. She makes a thought out of the words again, that is decoding. And here soon became this week. If she had said, so by Friday, he would have noticed it. This is feedback.
+N029 · Kavita gets it, the receiver. She makes a thought out of the words again, that is decoding. And here soon became this week. If she had said, so by Friday, he would have noticed it. This is feedback.
 > 5 C: "… RECEIVER → DECODING (symbols into meaning) → FEEDBACK"
 
 N030 · And what disturbs it is called noise. It can be a drill in the street. But it can also be her worry about her child. It can come in at every point.
@@ -248,7 +248,7 @@ N070 · Directing.
 
 ## Five at the flower pot
 
-N071 · Five short ones, and then we put the flower pot somewhere else.
+N071 · Before we put the flower pot somewhere else, five questions.
 > 10 S: a flower pot on the window sill
 
 N072 · One. Which function initiates the action?

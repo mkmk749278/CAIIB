@@ -83,7 +83,7 @@ N020 · The first paper describes the chair. He visits five customers a day, he 
 N021 · The second one describes the person who can sit on it. A degree, three years of experience, speaks Kannada, does not get angry quickly. That is the job specification.
 > 4 C: "JOB SPECIFICATION: about the PERSON: qualification, experience, skills, traits"
 
-N022 · Description, the job. Specification, the person. And you should read the first paper twice. If it says that he must lift heavy boxes, or if it always says he, then you have already sent half of the good people home.
+N022 · Description, the job. Specification, the person. And you should read the first paper twice. Does it ask for heavy boxes, though nobody in this job lifts one? Does it always say he? Then you have already sent half of the good people home.
 > 4 C: "Check for BIAS: gendered or needless words shrink the number of good candidates"
 
 N023 · Must be able to drive a scooter. Collects the cheques from three shops every morning. Which paper is each of them from?
@@ -254,7 +254,7 @@ N072 · The average is two hundred and seventy-five. So a little more than seven
 
 ## Five on four chairs
 
-N073 · Ketan has put two of the empty chairs together and put his legs up. Five short ones, he says, I'm comfortable here.
+N073 · Ketan has put two of the empty chairs together and put his legs up. I'm comfortable here, he says. Ask me something.
 > 10 S: Ketan with his legs on an empty chair
 
 N074 · One. How many people do we have today, and of what kind? Workload or workforce analysis?

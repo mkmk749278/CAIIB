@@ -18,7 +18,7 @@ N001 · From Shailaja's window one sees the well where the women stand in line, 
 N002 · And where does that stand in our row, asks Tejas? Dattatreya looks for it. It stands nowhere.
 > 1 S: a village well, a line of brass pots
 
-N003 · A firm counts what comes into its own cash box. A country must count more. The method for this is called social cost benefit analysis. Three past questions, and two of them ask only for its aim. So a short class.
+N003 · A firm counts what comes into its own cash box. A country must count more. The method for this is called social cost benefit analysis, S-C-B-A. Three past questions, and two of them ask only for its aim. So a short class.
 > 1 C: "SOCIAL COST BENEFIT ANALYSIS (SCBA), also ECONOMIC cost benefit analysis"
 
 

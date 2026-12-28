@@ -96,7 +96,7 @@ N024 · The risks are spread. Exchange rate, interest and politics. And whoever 
 N025 · Tejas has a problem. Kenya gives a cheap loan, India lets us write off, there's money behind the fence. How do I press all that into one single rate?
 > 4 C: "One WACC for everything?"
 
-N026 · You don't. You take it apart, and add the financing side effects one by one. That is called adjusted present value, A-P-V.
+N026 · You don't. You remember the bricks from the last class. You take it apart, and add the financing side effects one by one. Adjusted present value, A-P-V.
 > 4 C: "ADJUSTED PRESENT VALUE (APV) = BASE-CASE NPV + PV of FINANCING SIDE EFFECTS"
 
 N027 · The first brick is the naked business. As if Shailaja had no debts at all. Here it comes out at minus twenty lakh.
@@ -159,7 +159,7 @@ N044 · Ten thousand rupees. With a million motors one buys a palace from it. An
 N045 · They say, take the price which two strangers would have agreed on. At arm's length. As if you held each other off with an outstretched arm.
 > 5 C: "ARM'S LENGTH PRICE: as between UNRELATED parties"
 
-N046 · In the new income tax Act these rules start at section one hundred sixty-one.
+N046 · In the new income tax Act, section one hundred sixty-one says that such income is counted at the arm's length price. And section one hundred sixty-five says how you find this price.
 > 5 C: "INCOME-TAX ACT, 2025: s. 161 (income at arm's length) · s. 165 (how it is found) · old Act: ss. 92 to 92F"
 
 
@@ -243,7 +243,7 @@ N069 · Question two. What arrives at Usha's?
 N070 · Three quarters of a hundred and eighty is a hundred thirty-five. Less four per cent, a hundred twenty-nine point six.
 > 8 B: "180 × 75% = 135 · 135 − 4% (5.4) = ₹129.6 lakh"
 
-N071 · Question three. For another project, her finance man Naushad has worked out four bricks. base case fifteen, tax shields nine, a cheap loan worth four, issue costs two. The A-P-V?
+N071 · Question three. For another project, her finance man Naushad has worked out four bricks. Base case fifteen, tax shields nine, a cheap loan worth four, issue costs two. The A-P-V?
 > 8 C: "3. 15 · +9 · +4 · −2 → APV?" · H: 13 s
 
 N072 · Twenty-six lakh.

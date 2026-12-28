@@ -173,7 +173,7 @@ N048 · May one put the figures into the annual accounts?
 N049 · No. It's a tool for the inside. Outside one still uses the old way.
 > 6 C: "✗ not accepted for EXTERNAL reporting · INTERNAL tool · costly to run"
 
-N050 · One small percentage before we go on, the cost efficiency. What was allowed, by what was spent. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
+N050 · Do you remember the cost efficiency? What was allowed, by what was spent. The department was given forty-eight and a half lakh. It spent fifty. How good was it?
 > 6 C: "COST EFFICIENCY = ALLOCATED ÷ ACTUAL × 100 = 48.5 ÷ 50 = ?" · H: 9 s
 
 N051 · Ninety-seven per cent. It has spent too much.
@@ -257,7 +257,7 @@ N072 · How many pillars, how many steps?
 N073 · Six and seven.
 > 9 C: "6 · 7"
 
-N074 · And the accountants have four duties of their own. Competence, be able to do it. Confidentiality, that's keeping secrets. Integrity, be honest. And credibility, be believable.
+N074 · And the accountants have four duties of their own. They come from the Institute of Management Accountants in America, I-M-A. Competence, be able to do it. Confidentiality, that's keeping secrets. Then integrity. Be honest. And credibility. People must be able to believe you.
 > 9 C: "MANAGEMENT ACCOUNTANTS (IMA): COMPETENCE · CONFIDENTIALITY · INTEGRITY · CREDIBILITY"
 
 
@@ -326,11 +326,11 @@ N093 · Four. Price five hundred, profit eighty. The target cost?
 N094 · Four hundred twenty.
 > 11 B: "₹420"
 
-N095 · Five. Given forty, spent fifty. Cost efficiency?
-> 11 C: "Q5. 40 ÷ 50 = ?" · H: 5 s
+N095 · Five. Given forty-five, spent fifty. Cost efficiency?
+> 11 C: "Q5. 45 ÷ 50 = ?" · H: 5 s
 
-N096 · Eighty per cent.
-> 11 B: "80%"
+N096 · Ninety per cent.
+> 11 B: "90%"
 
 N097 · Six. How many pillars does the Josephson model have?
 > 11 C: "Q6. Josephson: pillars?" · H: 4 s
