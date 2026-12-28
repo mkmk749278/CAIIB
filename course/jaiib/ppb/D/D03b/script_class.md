@@ -124,7 +124,7 @@ N027 · And through the third one you change places. If I were he, what would I 
 
 > 1 C: "3. CARE-BASED: put yourself in the other's place"
 
-N028 · You know that one from your grandmother. Treat others as you want to be treated yourself. The Golden Rule.
+N028 · You know that one from your grandmother. Treat others as you want to be treated yourself. The Golden Rule. In the books it is called care-based thinking.
 
 > 1 C: "GOLDEN RULE: treat others as you wish to be treated"
 
@@ -272,7 +272,7 @@ N062 · Secrecy.
 
 ## Sattur, Vaippar Commercial Bank
 
-N063 · Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
+N063 · Decide for somebody else. Muthu of Vaippar Commercial Bank is the youngest manager there, and he has three hard questions on his desk.
 
 > 1 C: "Case: Vaippar Commercial Bank, Sattur · Muthu"
 

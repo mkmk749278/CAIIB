@@ -170,7 +170,7 @@ N038 · And the late fee is charged only on the unpaid balance, not on the whole
 
 > 1 C: "Late charge only on the amount still OUTSTANDING"
 
-N039 · A card that has slept, that is, has been inactive, for more than a year makes RBI nervous. The bank writes to the owner. If he does not answer in thirty days, it closes the card.
+N039 · A card that has been inactive for more than a year makes RBI nervous. The bank must write to the owner. If he does not answer within thirty days, it closes the card.
 
 > 1 C: "Unused for more than 1 YEAR: bank writes, no reply in 30 DAYS → CLOSED"
 
@@ -178,7 +178,7 @@ N040 · And if somebody has not used it for a year, but asks for a higher limit?
 
 > 1 C: "Unused 1 year, asks for a higher limit → "used"?" · H: 5 s
 
-N041 · No. A question is not a purchase.
+N041 · No. A question is not a purchase. Asking for a higher limit does not count as using the card.
 
 > 1 C: "Still inactive"
 

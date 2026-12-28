@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The new woman under the tamarind tree is called Yellamma, and she has not touched her tea. Keep your voice low, she is counting heads.
+N001 · Under the tamarind tree sits a new woman, Yellamma. She has not touched her tea. Before she puts any money into a tin box, she wants to know the rules, and so do we.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -246,7 +246,7 @@ N056 · It is allowed.
 
 ## Pulgaon, Bor Commercial Bank
 
-N057 · Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
+N057 · Another village, another group. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk.
 
 > 1 C: "Case: Bor Commercial Bank, Pulgaon · Tanuja"
 
@@ -342,7 +342,7 @@ N079 · Because the neighbours watch each other.
 
 > 1 C: "Peer pressure"
 
-N080 · Yellamma puts fifty rupees into the box, and says what she has understood. We are ten to twenty, one from each house. We save first. After six months with a good notebook the bank gives up to four times of that. And nobody asks for a paper about my hut. They ask Kariyamma about me.
+N080 · Yellamma puts fifty rupees into the box, and says what she has understood. We are ten to twenty, one from each family. We save first. After six months with a good notebook the bank gives up to four times our savings. And nobody asks for a paper about my hut. They ask Kariyamma about me.
 
 > 1 M: centre "B26: the self help group" · "10-20 members (hills, disabled: 5) · one per family · not registered · APL 20 %, exceptional 30 %, no office" · "Five habits: meetings, savings, inter-loaning, repayment, books" · "First loan: 6 months by the books (revived 3) · NABARD grading · savings to loan 1:1 to 1:4" · "Recovery nearly 100 % · income, social, debt swapping" · "NABARD pilot 1991-92, 500 groups"
 

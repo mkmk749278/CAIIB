@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold on to the seat, the last six kilometres are not a road. The jeep of Kadamba Bank climbs over the hills, and behind the hills there is our smallest branch. One room, one officer, and a goat.
+N001 · The last six kilometres are not a road. The jeep of Kadamba Bank climbs over the hills, and behind the hills there is our smallest branch. One room, one officer, and no cable at all.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -318,7 +318,7 @@ N073 · Half-duplex.
 
 > 1 C: "Half-duplex"
 
-N074 · Hemlatha tells it to the goat, because nobody else is there. If they ever bring me a cable, I want the one with the light in it. No motor can disturb it. Until then I have my dish. It speaks to a satellite. And when it rains, we two have a holiday.
+N074 · Hemlatha sums it up for herself, because nobody else is there. If they ever bring me a cable, I want the one with the light in it, the optical fibre. No motor can disturb it. Until then I have my dish, my V-SAT. It speaks to a satellite. And when it rains hard, we two have a holiday.
 
 > 1 M: centre "C03: how data travels" · "Guided: twisted pair (UTP, STP) · coaxial · optical fibre (light, immune to EMI, highest bandwidth)" · "Unguided: radio (all directions) · microwave (line of sight, towers, satellite) · VSAT" · "Simplex one way · half-duplex in turns · full-duplex both at once" · "Multiplexer: many on one line · message switch: store and forward" · "Leased line · MPLS · WAP"
 

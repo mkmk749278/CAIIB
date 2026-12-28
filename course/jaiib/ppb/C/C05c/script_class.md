@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You have never seen our manager Gowri run. Now she runs. Vidya's card must be blocked, before the next message comes, and you hold the telephone while she types.
+N001 · Our manager Gowri never runs. Now she runs. There is a message on Vidya's phone, about a payment that Vidya did not make, and her card must be blocked before the next one comes.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -316,7 +316,7 @@ N073 · One, and five.
 
 > 1 C: "T + 1 · T + 5"
 
-N074 · Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call. If a stranger did it, call within three days, and you lose nothing. If only a machine failed, wait five days, and after that you get one hundred rupees a day. So the telephone is your best lock.
+N074 · Shekharappa writes on the blackboard of the library what everybody in town should know. If you were careless, it is your loss, until you call the bank. If a stranger did it, tell us within three working days, and you lose nothing. If only a machine failed, it must be put right in five days, and after that you get one hundred rupees a day. So the telephone is your best lock.
 
 > 1 M: centre "C05c: when money goes wrong" · "Bank's fault: zero · customer's fault: loss until reported · third party: time decides" · "3 working days zero · 4-7: basic 5,000, savings 10,000, others 25,000 · later Board policy" · "Refund in 10 working days · solved in 90 days" · "From 1 January 2027: 5 calendar days, 45 days" · "Failed: ATM, PoS, UPI to shop T + 5 · to a person, IMPS, card to card T + 1 · Rs 100 a day, by itself"
 

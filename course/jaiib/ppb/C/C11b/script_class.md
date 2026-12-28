@@ -230,7 +230,7 @@ N052 · By the fifteenth of August.
 
 ## Hailakandi, Barak Commercial Bank
 
-N053 · The drill is over, now some practice for you. In Hailakandi, between tea gardens, the lamps at Barak Commercial Bank flicker, and Meghali has the emergency book in her hand.
+N053 · The drill is over, now some practice for you. At Barak Commercial Bank the lamps flicker, and Meghali has the emergency book in her hand.
 
 > 1 C: "Case: Barak Commercial Bank, Hailakandi · Meghali"
 
@@ -326,7 +326,7 @@ N075 · Twice a year, for a full working day.
 
 > 1 C: "Half-yearly, full day"
 
-N076 · Gowri writes the time of today on the wall, twenty-one minutes. We stood still for that long, she says, and nothing was lost. If it is a thief, we shut the door first, and call RBI before the sixth hour. The law calls him C or D. And our good name is the last thing we get back.
+N076 · Gowri writes the time of today on the wall, twenty-one minutes. We stood still for that long, she says, and nothing was lost. If it is an attack, we contain it first, and we tell RBI within six hours. For the thief there is sixty-six C, if he stole an identity, and sixty-six D, if he played somebody else.
 
 > 1 M: centre "C11b: when it burns" · "RTO: how long down · RPO: how much data lost, near zero" · "DR site: other seismic zone · hot, warm, cold · drill half-yearly, full day" · "Incident: contain first · RBI and CERT-In in 6 hours · VAPT prevents, SIEM notices" · "IT Act 2000: s. 4 records, 43 damages, 66 crime, 66C identity, 66D personation, 43A company" · "Fraud: 21 days to reply, FMR in 14 days, reputation risk"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It smells of cardamom again. Rudresh, the baker, has brought a cake with one candle on it, because his loan has a birthday today. Take the big piece, you were there from the first day.
+N001 · It smells of cardamom again. Rudresh, the baker, has brought a cake with one candle on it. His loan is one year old today, and you were there from the first day.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · REVISION · May / June 2027"
 
@@ -494,7 +494,7 @@ N115 · Blow out the candle now. If any part of this loan journey felt unclear, 
 
 > 1 C: "Weak part? Go back to those classes only"
 
-N116 · First ask, then count, then agree on the price. Hold something in the hand, write it down, and watch. And if it coughs, act early.
+N116 · First ask who he is and how he will pay. Then count what he needs, and agree on the price. Take the security, write it down, and watch the account. And if it coughs, act early.
 
 > 1 C: "Ask → assess → price → secure → document → monitor → act early"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Six cards lie on Keerthana's desk like a hand of rummy, and old Shekharappa, who was a teacher, wants to know which of them is trump. Pull your chair closer, he likes an audience.
+N001 · Six cards lie on Keerthana's desk, and old Shekharappa, who was a teacher, looks from one to the other. They all look alike to him. They are not.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -340,7 +340,7 @@ N078 · At ATMs and in shops, in India.
 
 > 1 C: "Domestic ATM and PoS"
 
-N079 · Shekharappa explains it to Vidya as he once did in class. This one takes my money. This one lends me some. This one lends, but it wants everything back at once. And this one is a bottle. The gold in it thinks, the black on it only repeats. And what I do not need, I leave asleep.
+N079 · Shekharappa explains it to Vidya as he once did in class. The debit card takes my own money. The credit card lends me some, and I may pay in parts. The charge card lends too, but it wants everything back at once. The prepaid card holds only what I put in. The chip thinks, the stripe only repeats. And what I do not need, I leave switched off.
 
 > 1 M: centre "C05: cards" · "Debit own · credit borrowed, part payment · charge full payment, annual fee · prepaid loaded · cash deposit card" · "RuPay: NPCI, zero MDR on debit, NCMC" · "Chip and PIN mandatory (EMV), ISO 7816 · stripe can be copied · PCI-DSS protects card data" · "NFC tap: up to Rs 5,000 without PIN" · "New card: domestic ATM and PoS only · tokens online" · "Close in 7 working days or Rs 500 a day"
 

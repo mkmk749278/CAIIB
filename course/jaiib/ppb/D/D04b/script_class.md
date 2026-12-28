@@ -184,7 +184,7 @@ N041 · He says, but I did not touch her. That does not matter. Words are enough
 
 > 1 C: "SEXUAL HARASSMENT: also remarks, pictures, requests · POSH Act, 2013"
 
-N042 · Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women.
+N042 · There is an Act against it, of two thousand thirteen, the POSH Act. Each office with ten people or more must have an Internal Committee. A senior woman leads it, and at least half of its members are women.
 
 > 1 C: "INTERNAL COMMITTEE: from 10 employees · chaired by a senior WOMAN · at least HALF women"
 
@@ -252,7 +252,7 @@ N057 · That lying pays.
 
 ## Ambasamudram, Manimuthar Commercial Bank
 
-N058 · Leave the application on the desk, others will decide on it. Now some practice. In Ambasamudram, below the waterfalls, Thilakam of Manimuthar Commercial Bank has a hard day before her.
+N058 · Leave the application on the desk, others will decide on it. Now some practice. Thilakam of Manimuthar Commercial Bank has a hard day before her.
 
 > 1 C: "Case: Manimuthar Commercial Bank, Ambasamudram · Thilakam"
 

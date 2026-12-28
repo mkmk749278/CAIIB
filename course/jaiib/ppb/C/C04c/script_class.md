@@ -342,7 +342,7 @@ N079 · RuPay debit card, and U-P-I up to two thousand rupees.
 
 > 1 C: "RuPay debit · UPI up to Rs 2,000"
 
-N080 · Savitri explains it to her daughter behind the counter. The big machine at the bank eats two hundred notes. The clever one also gives. From us people may take two thousand, if they have a debit card. And when they pay with a card, the bank takes a little from us, but with U-P-I nothing, as long as it is not more than two thousand. So smile when they take out the phone.
+N080 · Savitri explains it to her daughter behind the counter. The big machine at the bank takes two hundred notes at a time. The recycler also gives them out again. From our shop people may take two thousand, with a debit card or U-P-I, never with a credit card. When they pay with a card, the bank takes a little from us, but with U-P-I nothing, up to two thousand. So smile when they take out the phone.
 
 > 1 M: centre "C04c: cash machines and shops" · "BNA: 200 mixed notes, counts, sorts, credits at once, deposit only, no RBI permission" · "Recycler: takes and gives, keeps bad notes · cardless Rs 20,000 a day" · "PoS: contactless Rs 5,000 · cash 2,000 / 10,000 a month, 1 %, no credit card" · "MDR paid by shop: 0.40 % (max 200) / 0.90 % (max 1,000) · RuPay debit zero, UPI zero up to 2,000, then 0.40 % (max 300)" · "Failed: T + 5, then Rs 100 a day"
 

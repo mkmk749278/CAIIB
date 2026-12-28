@@ -68,7 +68,7 @@ N014 · Only for a low-cost house up to ten lakh rupees can they be included in 
 
 > 1 C: "Exception: house costs up to Rs 10 LAKH"
 
-N015 · We use the same idea for gold and for cars too, only with other numbers.
+N015 · You know this from the gold chain: we never lend its full value. A car works the same way. Only the numbers are different.
 
 > 1 C: "LTV is used for HOUSING, GOLD and VEHICLE loans"
 
@@ -164,7 +164,7 @@ N036 · For the wedding.
 
 ## One page before the signature
 
-N037 · Before any of them signs, the bank must give each one a single page with all the costs, the Key Facts Statement. You know it from the lady with the oven.
+N037 · Before any of them signs, the bank must give each one a single page with all the costs, the Key Facts Statement. You know it from Rohini and her tables, when we talked about the price of a loan.
 
 > 1 C: "KEY FACTS STATEMENT (KFS)"
 
@@ -224,7 +224,7 @@ N050 · One hundred and twenty-five per cent.
 
 ## Five questions, the way they come in the paper
 
-N051 · Your turn. I keep it short, and so do you. One. What is the highest L-T-V for a home loan of twenty-five lakh?
+N051 · Pens down, five short questions. One. What is the highest L-T-V for a home loan of twenty-five lakh?
 
 > 1 C: "1. Home loan Rs 25 lakh: max LTV?" · H: 5 s
 

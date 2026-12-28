@@ -250,7 +250,7 @@ N057 · The first one to the Central Vigilance Commission, the second one to the
 
 ## Punalur, Kallada Commercial Bank
 
-N058 · Leave the lion on its wall. In Punalur, by the old hanging bridge, Rosily of Kallada Commercial Bank has not slept well for three nights.
+N058 · Now a harder one. Rosily of Kallada Commercial Bank has not slept well for three nights.
 
 > 1 C: "Case: Kallada Commercial Bank, Punalur · Rosily"
 

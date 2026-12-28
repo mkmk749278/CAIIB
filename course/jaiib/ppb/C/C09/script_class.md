@@ -180,7 +180,7 @@ N040 · The first one in a data mart, the second one in the data lake.
 
 ## Digging for gold
 
-N041 · Now we have the data, clean in the warehouse and raw in the lake. But a full store alone is not enough. Somebody must find something useful in it. Somebody must find something in it.
+N041 · Now we have the data, clean in the warehouse and raw in the lake. But a full store alone is not enough. Somebody must find something useful in it.
 
 > 1 C: "Data ≠ knowledge"
 
@@ -340,7 +340,7 @@ N078 · That the data is accurate, complete, and unspoiled.
 
 > 1 C: "Accurate, complete, consistent"
 
-N079 · Puttamma has listened with her mouth open. So each night a caravan takes my wheat out of the shop, she says, washes it, and puts it on a shelf. There it stays. And then somebody digs, and finds out that I am honest. They could have asked me.
+N079 · Puttamma has listened with her mouth open. So every night they take my records out of the shop, she says, clean them, and put them on a shelf in the warehouse. There they stay. And then somebody digs, and finds out that I am honest. They could have asked me.
 
 > 1 M: centre "C09: data of a bank" · "OLTP: counter, core banking · OLAP: questions, warehouse" · "Warehouse: subject-oriented, integrated, time-variant, non-volatile · Vasudevan Committee 1999" · "ETL: extract, transform, load · ELT: load first" · "Mart: one department · lake: raw, also unstructured" · "Mining: hidden patterns, credit, fraud, churn, cross-selling" · "Integrity: accurate, complete, consistent"
 

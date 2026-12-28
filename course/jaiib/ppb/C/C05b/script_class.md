@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Vidya has cake on her chin, and you get a piece too, whether you want one or not. It is her brother's birthday, and she has come to Kadamba Bank with the rest of it and with a card.
+N001 · It is the birthday of Vidya's brother. She has come to Kadamba Bank with the rest of the cake, and with a card that he got as a present.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -218,7 +218,7 @@ N049 · No. She knows both. It is only one kind, twice.
 
 ## Nathdwara, Banas Commercial Bank
 
-N050 · Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
+N050 · Now four customers for you. In Nathdwara, Gurpreet of Banas Commercial Bank gets the same kind of questions all day.
 
 > 1 C: "Case: Banas Commercial Bank, Nathdwara · Gurpreet"
 
@@ -314,7 +314,7 @@ N072 · Two, of two kinds.
 
 > 1 C: "Two factors"
 
-N073 · Vidya writes it on the back of the birthday card. This here can be filled only once. My wallet takes ten thousand a month, until I bring my papers. Grandfather looks at his pension in the browser, and may only look. And if I send something, I must prove twice that it is me.
+N073 · Vidya writes it on the back of the birthday card. This gift card can be filled only once, up to ten thousand. My small wallet takes ten thousand a month, until I do my full K-Y-C. Grandfather looks at his pension in the browser, and may only look. And if I send something, I must prove twice that it is me.
 
 > 1 M: centre "C05b: prepaid money, digital banking" · "PPI by banks and authorised non-banks" · "Gift: Rs 10,000, once, no cash" · "Small: 10,000 a month, 1.2 lakh a year, balance 10,000, full-KYC in 24 months" · "Full-KYC: 2 lakh" · "Internet = browser · mobile = app, USSD, SMS" · "View only / transactional · explicit consent · not recovery of loans" · "Two factors, one dynamic · virtual keyboard · log-out"
 

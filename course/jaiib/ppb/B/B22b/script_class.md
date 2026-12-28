@@ -44,7 +44,7 @@ N008 · And no bridge loan. That is money until he has sold his own bonds or sha
 
 > 1 C: "NOT: BRIDGE LOANS against a coming share or bond issue"
 
-N009 · We do not buy his bills either, that is, his customers' written promises to pay. There is one exception: bills from the sale of lorries, and of two- and three-wheelers.
+N009 · We do not buy his bills either, as you know from the class about bills. The one exception was the sale of lorries, and of two- and three-wheelers.
 
 > 1 C: "NOT: bills discounted by him, except sale of commercial vehicles and two / three-wheelers"
 
@@ -78,7 +78,7 @@ N016 · For a whole family of such companies, twenty-five.
 
 > 1 C: "GROUP of connected NBFCs: 25 % of Tier 1"
 
-N017 · For a company that mostly gives gold loans, the limit is much lower. Seven and a half per cent. And please notice, here we measure with all the capital of the bank. That is tier one, and also tier two, the second-best part, like long bonds.
+N017 · For a company that mostly gives gold loans, the limit is much lower. Seven and a half per cent. And please notice, here we measure with all the capital of the bank. That is tier one, and also tier two, the second-best part, like long bonds. So two things change at once, the percentage and what it is a percentage of.
 
 > 1 C: "GOLD LOAN NBFC: 7.5 % of the bank's CAPITAL FUNDS (Tier 1 + Tier 2)"
 
@@ -86,7 +86,7 @@ N018 · It can go up to twelve and a half per cent, if the additional five per c
 
 > 1 C: "up to 12.5 % if the extra 5 % is lent on to infrastructure"
 
-N019 · This has come ten times. Twenty for one, twenty-five for the group, seven and a half for gold.
+N019 · This has come ten times in past exams. Twenty for one company, twenty-five for the group, seven and a half for gold.
 
 > 1 C: "20 · 25 · 7.5"
 
@@ -112,7 +112,7 @@ N024 · Mister Joseph has another idea. I sell bonds to rich people. But my name
 
 > 1 C: "Bank helps an NBFC's BOND to a better rating"
 
-N025 · We could promise to pay a part, if he cannot. Then the rating of the bond goes up. You met that before, it is called partial credit enhancement.
+N025 · We could promise to pay a part, if he cannot. Then the rating of the bond goes up. You met that before, it is called partial credit enhancement, P-C-E.
 
 > 1 C: "PARTIAL CREDIT ENHANCEMENT (PCE): non-funded promise of the bank"
 
@@ -268,7 +268,7 @@ N061 · Of its income and of its assets.
 
 > 1 C: "Income + assets"
 
-N062 · He goes home with thirty crore, and tells his cashier what he has learned. For lorries they gave it to me, for shares they laughed. They measure me by their own capital, not by mine. If I gave only gold loans, my limit would be much smaller. And if I sell bonds, they may promise for a small part of them.
+N062 · Mister Joseph goes home with thirty crore, and tells his cashier what he has learned. For lorries they lend to me, for shares never. My limit is measured by their capital, not by mine. With only gold loans, it would be much smaller. And if I sell bonds, they may stand behind a small part of them.
 
 > 1 M: centre "B22b: bank finance to NBFCs" · "Allowed: lorries, machines, second-hand, infrastructure · not: shares, IPO, unsecured to companies, group, bridge" · "Limits: single 20 %, group 25 % of Tier 1 · gold 7.5 % of capital funds (12.5)" · "PCE: 1 %, NBFC 1,000 crore+, bonds 3 years+" · "Factor: 50 % income + assets, Act of 2011" · "Leasing: rent = expense"
 

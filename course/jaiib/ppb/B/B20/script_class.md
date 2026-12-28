@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete, like clothes on a line. Duck your head. They are the eight groups of the priority sector. Two of them, export and others, we leave alone today. Under each of the other six we put its number.
+N001 · Eight sheets of paper hang on a string across the hall of Kadamba Bank in Hosapete. They are the eight groups of the priority sector. Two of them, export and others, we leave alone today. Under each of the other six we put its number, because the exam asks for the number.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -206,7 +206,7 @@ N046 · It does not count.
 
 ## Five questions, the way they come in the paper
 
-N047 · Here is what you came for, the marks. One. Up to what amount does an education loan count?
+N047 · Cover the sheets with your hand, and give me the numbers. One. Up to what amount does an education loan count?
 
 > 1 C: "1. Education loan up to?" · H: 5 s
 
@@ -264,7 +264,7 @@ N060 · The bank's own staff.
 
 > 1 C: "Own employees"
 
-N061 · Sakamma sells one basket to the Doddamanis, and tells them what she understood. If you borrow thirty-five here, you are on the sheet with the house. For forty you must move to the city. My baskets are on the sheet of the small workshops. And the red line under my name means that they must not forget me.
+N061 · Sakamma tells the Doddamanis what she understood. A house loan of thirty-five lakh counts here. Forty does not, for that you must live in a bigger town. My baskets count, because I am a small workshop. And I count once more, among the weaker sections, so the bank must not forget me.
 
 > 1 M: centre "B20: priority sector limits" · "Housing: 50 / 45 / 35 lakh (cost 63 / 57 / 44) · repair 15 / 12 / 10 · not own staff" · "Agriculture: corporate 4 crore · infrastructure 100 crore · receipts 90 / 60 lakh" · "Education 25 lakh · MSME all, start-up 50 crore" · "Social 8 crore, health 12 · renewable 35 crore, household 10 lakh" · "Weaker: small farmers, artisans 2 lakh, SC / ST, SHG, women 2 lakh, distressed 1 lakh"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today we are not in our bank. We stand in a lane near the bus station of Hosapete, Keerthana, Thimmaiah and you, under a red sign, and we pretend that we are looking at the shoes next door.
+N001 · Today we are not in our bank. We stand in a lane near the bus station of Hosapete, Keerthana, Thimmaiah and you, in front of a red sign. It is not the sign of a bank, and yet people go in and come out with money.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -28,7 +28,7 @@ N004 · The manager, Mister Joseph, has seen us through the window and calls us 
 
 > 1 C: "1. NO DEMAND DEPOSITS (no savings or current accounts)"
 
-N005 · Can you give me a cheque book? No. He is not part of the great payment system. You cannot draw a cheque on a finance company.
+N005 · Can you give me a cheque book? No. He is not part of the payment and settlement system. You cannot draw a cheque on a finance company.
 
 > 1 C: "2. NOT part of the PAYMENT AND SETTLEMENT SYSTEM: no cheques drawn on itself"
 
@@ -92,7 +92,7 @@ N019 · In old books this limit is five hundred.
 
 > 1 C: "Old: Rs 500 crore"
 
-N020 · Some always live there, however large they are. The platforms where people lend to people. And the account aggregators, who carry your data from bank to bank.
+N020 · Some always live there, however large they are. The platforms where people lend to people, peer-to-peer or P-2-P. And the account aggregators, who carry your data from bank to bank.
 
 > 1 C: "Always in the base layer: PEER-TO-PEER platforms (P2P), ACCOUNT AGGREGATORS (AA)"
 
@@ -126,7 +126,7 @@ N027 · The first one in the middle layer, the second one in the base layer.
 
 ## A cushion of their own
 
-N028 · The floor is one thing. The other thing that RBI looks at is his capital. Mister Joseph has a file with a number on it, fifteen per cent. It is his capital adequacy, the cushion. Against all his assets, counted with their risk, he must hold at least fifteen per cent of his own capital.
+N028 · The floor is one thing. The other thing that RBI looks at is his capital. Mister Joseph has a file with a number on it, fifteen per cent. It is his capital adequacy ratio, C-R-A-R, the cushion. Against all his assets, counted with their risk, he must hold at least fifteen per cent of his own capital.
 
 > 1 C: "CAPITAL ADEQUACY (CRAR): at least 15 % (middle layer and above)"
 
@@ -142,7 +142,7 @@ N031 · If a company mostly lends on gold, it needs twelve of the best kind.
 
 > 1 C: "GOLD LOAN company (half or more of its assets): Tier 1 at least 12 %, CRAR 15 %"
 
-N032 · And the giants of the upper floor need nine per cent in the purest form, shares and reserves. That is common equity tier one.
+N032 · And the giants of the upper floor need nine per cent in the purest form, shares and reserves. That is common equity tier one, C-E-T-one.
 
 > 1 C: "UPPER LAYER: common equity (CET1) at least 9 %"
 
@@ -272,7 +272,7 @@ N062 · As much as there is in tier one.
 
 > 1 C: "100 % of Tier 1"
 
-N063 · Shankramma counts her notes under the sign, and says it to nobody in particular. He gave it to me quickly, and he takes more for it. I will never put my savings with him. For that I go to the other ones, who need four days. Each for what he is good at.
+N063 · Shankramma counts her notes under the sign. He gave it to me quickly, she says, and he takes more for it. But my savings I will never put with him. No cheque, no deposit insurance. For that I go to a bank, even if it needs four days.
 
 > 1 M: centre "B22: NBFCs" · "Not: demand deposits, payment system, deposit insurance" · "Edge: reach, local knowledge, speed" · "Layers: base under 1,000 crore, P2P, AA · middle: all deposit-taking, 1,000 crore+ · upper: 1 lakh crore+ · top: empty" · "CRAR 15 %, Tier 1 10 % (gold 12 %) · upper: CET1 9 % · Tier 2 up to Tier 1"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Twenty women sit in a circle under a neem tree, half an hour from Hosapete, and one of them has a blue book on her knees. There is room for you between two babies.
+N001 · Twenty women sit in a circle under a neem tree, half an hour from Hosapete, and one of them has a blue book on her knees. In that book stands everything that they owe, and we may read it.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -250,7 +250,7 @@ N057 · Ten per cent, fifteen days, five per cent.
 
 > 1 C: "10 % · 15 days · 5 %"
 
-N058 · Lalitamma reads aloud what she has written in the blue book for today. If we earn more than three lakh, we are too rich for this. If we owe half of what we earn, it is enough. The interest is high, but somebody looks at it. And if a bank and a company lend together, we pay one rate.
+N058 · Lalitamma reads aloud what she has written in the blue book today. A household may earn up to three lakh. All its instalments together may take half of what it earns, not more. The company sets the interest, but it must not be usury. And if a bank and a company lend together, we pay one rate.
 
 > 1 M: centre "B22c: microfinance and co-lending" · "Microfinance: no collateral · household up to Rs 3 lakh · repayments max 50 %" · "NBFC-MFI: qualifying assets 60 % · own funds 7 → 10 crore by March 2027 · no rate cap, not usurious · no deposits" · "Payments Bank: no loans" · "Co-lending since 1 Jan 2026: 10 % each · blended rate · 15 days · same NPA · 5 % guarantee"
 

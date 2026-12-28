@@ -116,11 +116,11 @@ N025 · Proprietary means, there is an owner. And the owner is not the one who t
 
 > 1 C: "Owner = the EMPLOYER"
 
-N026 · If somebody copies it from the computer without permission, he must pay under the Information Technology Act.
+N026 · If somebody copies it from the computer without permission, he must pay under the Information Technology Act, Section forty-three.
 
 > 1 C: "IT Act, s. 43: copying data without permission → compensation"
 
-N027 · And if somebody gets data under a contract, and leaks it to cause harm or make money, the jail term is up to three years.
+N027 · And if somebody gets data under a contract, and leaks it to cause harm or make money, the jail term is up to three years. That is Section seventy-two A.
 
 > 1 C: "IT Act, s. 72A: disclosure in breach of contract → up to 3 YEARS or Rs 5 LAKH"
 
@@ -222,7 +222,7 @@ N050 · No. The bank has a duty to him too.
 
 ## Kovilpatti, Gundar Commercial Bank
 
-N051 · Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
+N051 · Now her side of the counter. Valli of Gundar Commercial Bank has a cousin who loves shares.
 
 > 1 C: "Case: Gundar Commercial Bank, Kovilpatti · Valli"
 

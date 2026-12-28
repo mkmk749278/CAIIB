@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There was a bang in the street, and now you cannot see your own hands. The transformer has burnt, all of Hosapete is dark, and in Kadamba Bank one hears only the fan running down.
+N001 · There was a bang in the street. The transformer has burnt, and all of Hosapete is dark. In Kadamba Bank the fans run down, and it is suddenly very quiet.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -254,7 +254,7 @@ N058 · Sort the e-mails.
 
 ## Samudrapur, Kolar Commercial Bank
 
-N059 · In another town the power stays on, but the questions are the same. In Samudrapur, Meenal at Kolar Commercial Bank must explain her work to a school class.
+N059 · Now somebody asks you, and you must answer. In Samudrapur, Meenal of Kolar Commercial Bank explains her work to a school class.
 
 > 1 C: "Case: Kolar Commercial Bank, Samudrapur · Meenal"
 

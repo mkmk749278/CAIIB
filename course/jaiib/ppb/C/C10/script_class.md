@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Do not touch it. Puttamma's phone lies on the counter of Kadamba Bank like a dead scorpion, and there is a message on it. Dear customer, your account will be closed today. Press here.
+N001 · Do not touch it. Puttamma's phone lies on the counter of Kadamba Bank, and there is a message on it. Dear customer, your account will be closed today. Press here.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -300,7 +300,7 @@ N068 · The phone has no network any more.
 
 N069 · Venkoba makes a rule out of it, and he will put it up in the post office. If it is in a hurry, wait. If it asks for a code, say no. If it wants to help you, ask who sent it. And if you still make a mistake, call one nine three zero right away, without feeling ashamed.
 
-> 1 M: centre "C10: tricks on people" · "Social engineering: fear, hurry, authority" · "E-mail phishing · SMS smishing · voice vishing · one person spear · top people whaling · mishing, dolphing ✗" · "QR and PIN only to pay · screen sharing · SIM swap · juice jacking · money mule" · "1930, cybercrime.gov.in, BE(A)WARE" · "Bank never asks for PIN or OTP"
+> 1 M: centre "C10: tricks on people" · "Social engineering: fear, hurry, authority" · "E-mail phishing · SMS smishing · voice vishing · one person spear · top people whaling · mishing, dolphining ✗" · "QR and PIN only to pay · screen sharing · SIM swap · juice jacking · money mule" · "1930, cybercrime.gov.in, BE(A)WARE" · "Bank never asks for PIN or OTP"
 
 N070 · In the computer room the telephone rings. Something is wrong. The website of the bank is so slow that nobody can come in. And yet nobody has pressed anything.
 

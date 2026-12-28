@@ -264,7 +264,7 @@ N060 · The wall clock.
 
 ## Akhnoor, Tawi Commercial Bank
 
-N061 · Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
+N061 · Now some choices for you. Shamima of Tawi Commercial Bank plans what her bank will buy next year.
 
 > 1 C: "Case: Tawi Commercial Bank, Akhnoor · Shamima"
 
@@ -360,7 +360,7 @@ N083 · A permissioned one.
 
 > 1 C: "Permissioned"
 
-N084 · Puttamma explains it to her goat on the way home. The voice was a machine, and it has learned from people. In the bank another one compares lists, and it has no arms. The notebook that all have cannot lie. And their computers are perhaps not even theirs. But the money is, she says, I have asked.
+N084 · Puttamma explains it to her goat on the way home. The voice was a machine, a chatbot, and it has learned from people. In the bank another one compares lists all day, a robot without arms. The notebook that all have together cannot lie. They call it a blockchain. And their computers are perhaps rented, in a cloud. But the money is mine, she says, I have asked.
 
 > 1 M: centre "C08b: new machines" · "Chatbot: rule-based or AI · Siri, Alexa, Cortana" · "AI: machine learning, NLP, computer vision, voice · not remote learning, not crypto" · "FREE-AI 2025: 7 sutras, 26 recommendations · RPA: software bots" · "Blockchain: immutable, transparent, peer-to-peer · permissioned for banks · part of DLT" · "Cloud: IaaS, PaaS, SaaS · public, private, community, hybrid · data security" · "Wearables: NFC + token"
 

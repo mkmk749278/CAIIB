@@ -324,7 +324,7 @@ N074 · The owner of the machine.
 
 > 1 C: "Machine's owner"
 
-N075 · Murugesh has it straight now. Five times at home, five times at the others, but in the big city only three. Looking also counts. If it gives me nothing, it counts nothing. And if I forget my card, I take my phone. He says it aloud, like the stops of his bus.
+N075 · Murugesh has it straight now. Five times free at my own bank. At other banks five as well, but in the big city only three. Looking at the balance also counts. If the machine gives me nothing, it does not count. And if I forget my card, I take my phone and scan. He says it aloud, like the stops of his bus.
 
 > 1 M: centre "C04b: using an ATM" · "Free: own 5 · other metro 3, non-metro 5, together 5 · then up to Rs 23 + tax" · "Not counted: no cash, fault, wrong PIN" · "Other bank max Rs 10,000 at a time" · "Cash-out over 10 hours a month: Rs 10,000 per ATM" · "Services: cheque book, bills, ICD, card to card, Aadhaar · not a new loan" · "Green PIN · ICCW with UPI · interchange 19 / 7"
 

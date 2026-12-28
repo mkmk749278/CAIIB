@@ -44,7 +44,7 @@ N008 · You can spot the broken link right away, and if a new child joins, it ne
 
 > 1 C: "Easy to find the fault · easy to add a computer"
 
-N009 · But now the small girl in the middle has to go to the toilet. And all are silent.
+N009 · But now the small girl in the middle has to leave. And all are silent.
 
 > 1 C: "Central switch fails → ALL are out (single point of failure)"
 
@@ -328,7 +328,7 @@ N075 · The most cable, and the highest cost.
 
 > 1 C: "Cost"
 
-N076 · The smallest girl explains it to her mother at the gate. I was the middle, and all hung on me. On the rope one cut was enough. In the circle you need the ball. And when everybody was tied to everybody, nothing could stop us, but nobody could move.
+N076 · The smallest girl explains it to her mother at the gate. In the star I was the middle, and all hung on me. On the rope, the bus, one cut was enough. In the ring you need the ball. And in the mesh, when everybody was tied to everybody, nothing could stop us, but we used up all the string.
 
 > 1 M: centre "C02b: shapes of a network" · "Star: central switch, most used in banks, one cable = one desk" · "Bus: one backbone, cheap, least secure, all fail" · "Ring: two neighbours, token, one direction" · "Mesh: each to each, highest fault tolerance, highest cost" · "Tree: stars on a backbone" · "Physical = layout · logical = data flow" · "IP packets · TCP order · HTTP web · SMTP mail · BPP ✗"
 

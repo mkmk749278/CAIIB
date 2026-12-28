@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Six hundred guests are hungry, it is Sunday evening, and the cook has taken his spoon out of the pot. Come behind the wedding tent with us. Keerthana's cousin is getting married, and there is trouble.
+N001 · Six hundred guests are hungry, it is Sunday evening, and the cook will not serve. Keerthana's cousin is getting married, and we are behind the wedding tent, because there is trouble about money.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module C · May / June 2027"
 
@@ -316,7 +316,7 @@ N073 · Her Aadhaar number and her finger.
 
 > 1 C: "Aadhaar + fingerprint"
 
-N074 · Yallappa wipes his hands and sums it up for his boy. They paid me on a Sunday night, in one breath. Up to five lakh it goes. She needed only my number and seven digits. You can do it with the phone, at the computer, even at the cash machine. And if it gets lost, it is back tomorrow.
+N074 · Yallappa wipes his hands and sums it up for his boy. This was IMPS. They paid me on a Sunday night, in one breath. Up to five lakh it goes. She needed only my mobile number and seven digits, the M-M-I-D. You can do it with the phone, at the computer, even at the cash machine. And if it fails, the money is back tomorrow.
 
 > 1 M: centre "C07: NPCI and its children" · "NPCI: Section 8, not for profit, ten core banks, RBI regulates" · "Not NPCI: NEFT, RTGS" · "IMPS: instant, 24 × 7, Rs 5 lakh, account + IFSC or mobile + MMID (7 digits), reference 12" · "IMPS also at ATM, internet, branch" · "NFS: IDRBT 2004 → NPCI 2009" · "AePS finger · BBPS bills (NBBL) · FASTag toll · RuPay card network"
 

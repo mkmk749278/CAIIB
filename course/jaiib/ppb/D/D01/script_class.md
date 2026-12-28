@@ -258,7 +258,7 @@ N058 · The second one.
 
 ## Ranni, Pamba Commercial Bank
 
-N059 · Close the drawer, now some practice. In Ranni, where the river comes out of the forest, Annamma has just become manager at Pamba Commercial Bank, and she learns by listening.
+N059 · Now you listen, and you judge. Annamma has just become manager at Pamba Commercial Bank, and her people talk to her one after the other.
 
 > 1 C: "Case: Pamba Commercial Bank, Ranni · Annamma"
 
