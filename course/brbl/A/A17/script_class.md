@@ -56,7 +56,7 @@ N012 · Section thirty-seven. Six months.
 N013 · Mubina's bank got four months, and it wasn't enough. Then came the word that nobody likes to say. Winding up. The business is ended, everything is sold, and the debts are paid.
 > 3 C: "WINDING UP: business ended, assets sold, creditors paid"
 
-N014 · Who orders it? This is the question of this class. It has come up again and again. The High Court, under section thirty-eight of the Banking Regulation Act. Not the N-C-L-T, though it does this for other companies. Not the RBI either. The RBI can only ask for it.
+N014 · Who orders it? The High Court, under section thirty-eight of the Banking Regulation Act. Not the N-C-L-T, though it does this for other companies. Not the RBI either. The RBI can only ask for it.
 > 3 C: "s. 38, BR ACT: ordered by the HIGH COURT (✗ NCLT ✗ RBI ✗ Government)"
 
 N015 · There are two roads to it. On the first one the bank can't pay. How does one prove that? With a clock. You go to the counter and ask for your money, and you have a right to it. If you don't get it within two working days, that is the sign.
@@ -71,7 +71,7 @@ N017 · On the second road the RBI comes to the court. Sometimes it must. If the
 N018 · And sometimes it may. If the bank doesn't have the minimum capital. If it has lost its licence. If it may take no new deposits. If its own papers show that it cannot pay. Or if it harms the depositors by going on.
 > 3 C: "MAY apply: capital short (s. 11) · licence problem (s. 22) · barred from deposits · compromise not workable · returns show inability · harmful to depositors"
 
-N019 · A question had the first three of these, and below them, any of the above. You can tick that calmly.
+N019 · One of these is enough. They need not all come together.
 > 3 C: "s. 11 failure · s. 22 · deposits prohibited → 'ANY OF THE ABOVE' ✓"
 
 N020 · May the judge stay the winding up midway? Only if it is certain that every depositor will be paid in full.
@@ -143,7 +143,7 @@ N039 · And what is left then is shared among all, each in proportion to his cla
 N040 · But who can live on two hundred and fifty rupees, asks Vikrant? Nobody. And that is why this queue is hardly used today. Our deposits are insured, and for insured banks, the rule of two hundred and fifty rupees does not apply at all. The insurance pays, much more, and then it takes its own share from what is left.
 > 5 C: "Insured bank (DICGC liable): ₹250 rules do NOT apply · DICGC pays depositors, then recovers from the assets"
 
-N041 · In the exam they asked, savings depositors with up to two hundred and fifty rupees, which place do they have in the queue?
+N041 · Savings depositors with up to two hundred and fifty rupees. Which place do they have in the queue?
 > 5 C: "Savings depositors, up to ₹250 → which preference?" · H: 6 s
 
 N042 · The second. After the preferential payments under company law.

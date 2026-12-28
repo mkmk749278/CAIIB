@@ -50,7 +50,7 @@ N010 · No. The bank is out of it, but the widow keeps her right against him.
 N011 · For many years there was exactly one line, and one name. Venkatesh or Vanaja, you had to decide, and there were families that did not speak with each other any more. That was changed. Since the first of November twenty twenty-five, there is room for four.
 > 3 C: "Up to FOUR nominees · since 1 NOVEMBER 2025 · Banking Laws (Amendment) Act, 2025 (before: one)"
 
-N012 · That is asked in nearly every exam now, simply as a number. Four. And if an old answer key says only one, it comes from the time before the change.
+N012 · Four. Say the number once aloud. Before the change it was only one, and many old notes still say so.
 > 3 C: "Maximum number of nominees: 4 (old key: 1)"
 
 N013 · The other parts of the amending Act of twenty twenty-five began on another day, on the first of August. And the nomination began on the first of November. They like to mix up the two.
@@ -89,13 +89,13 @@ N022 · We had two other things in the tin box. The gold chain, which we keep fo
 N023 · How would you do that, with a saw? You can divide money. A chain or a locker you cannot divide. So here there is only the queue, one after the other. Up to four names here too.
 > 4 C: "SAFE CUSTODY and LOCKER: up to 4 nominees, ONLY SUCCESSIVE · DEPOSIT: simultaneous OR successive"
 
-N024 · This is the difference that brings the mark. Money, both ways. Things, only the queue.
+N024 · So hold these two apart. Money, both ways. Things, only the queue.
 > 4 C: "Money: both ways · things: only one after the other"
 
 N025 · They also ask for the section numbers. For deposits it is forty-five ZA. For articles in safe custody, forty-five ZC. And for the locker, forty-five ZE.
 > 4 C: "Deposits: s. 45ZA · safe custody: s. 45ZC · locker: s. 45ZE (BR Act)"
 
-N026 · One paper asked for the number of nominees under section forty-five Z. That is not quite right. Forty-five Z is about giving back paid cheques. But they want to hear four.
+N026 · Mind the letters behind the forty-five. Forty-five Z alone is about giving back paid cheques. The nominees for a deposit, up to four, stand in forty-five Z-A.
 > 4 C: "s. 45Z itself: return of paid instruments · nomination: s. 45ZA to 45ZF"
 
 N027 · One customer has three wishes. Four people for his fixed deposit, with forty, thirty, twenty and ten. Four people at the same time for his locker. And his own private company for the things in safe custody. What do you accept?

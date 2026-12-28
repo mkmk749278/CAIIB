@@ -86,7 +86,7 @@ N020 · It needs nine thousand. So six hundred crore is missing.
 N021 · Section twenty-seven is the large one. Every month, all assets and all debts of the bank in India. How does it stand on the last day? And it must be sent before the next month is over.
 > 5 C: "s. 27(1): MONTHLY return of ASSETS and LIABILITIES in India · as on the last day · before the close of the next month"
 
-N022 · A question gave four things for this section. The S-L-R, the cash, the assets and liabilities, or the profit. Take the third.
+N022 · So it is the whole picture, the assets and the liabilities. Not only the S-L-R, not only the cash, and not the profit.
 > 5 C: "s. 27 monthly return = assets and liabilities (✗ SLR ✗ cash ✗ profit)"
 
 N023 · And the RBI can ask for more at any time. Every half-year, for example, it can ask into which kinds of business the loans went. Industry, trade, farming.
@@ -113,7 +113,7 @@ N028 · And here is the list which nobody had. Section twenty-six. It comes once
 N029 · The year here is the calendar year. And after it is over, there are thirty days. So by the thirtieth of January.
 > 6 C: "Within 30 DAYS after the close of the CALENDAR YEAR → by 30 January"
 
-N030 · This was asked four times, and twice the exam put sixty or ninety days as trap options. Thirty.
+N030 · Thirty days. Not sixty, and not ninety.
 > 6 C: "✓ 30 days ✗ 60 ✗ 90"
 
 N031 · But with a fixed deposit, from when do the ten years run? Vikrant takes a yellow receipt out of the trunk. It was opened in two thousand eleven, for five years. When do we begin to count?

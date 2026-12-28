@@ -68,7 +68,7 @@ N016 · Ninety crore.
 N017 · Then together, says Narasimha. He knows each farmer in the villages, and we have cheap money. One loan, two lenders. This is a co-lending arrangement.
 > 3 C: "CO-LENDING ARRANGEMENT (CLA): one loan, two lenders, agreed in advance"
 
-N018 · There were old rules, from November twenty twenty, only for the priority sector. In these the finance company had to keep twenty per cent. Forget them, except as a trap.
+N018 · There were old rules, from November twenty twenty, only for the priority sector. In these the finance company had to keep twenty per cent. They are gone.
 > 3 C: "OLD (5 Nov 2020): only PRIORITY SECTOR · NBFC keeps 20%"
 
 N019 · New rules hold since the first of January twenty twenty-six. For all kinds of loans, with security or without.
@@ -101,7 +101,7 @@ N027 · Now you, and take your time. The bank gives seventy per cent of the loan
 N028 · Seven, plus four point eight. Eleven point eight per cent.
 > 3 B: "70% × 10 = 7.00 · 30% × 16 = 4.80 · 11.80%"
 
-N029 · Fourth, the guarantee. Narasimha says, if loans go bad, I'll pay you. How much may he promise? At most five per cent of the loans which are still to be paid back. More would mean that he carries all the risk, and we only play bank.
+N029 · Fourth, the guarantee. Narasimha says, if loans go bad, I'll pay you. The rules call it a default loss guarantee, D-L-G. How much may he promise? At most five per cent of the loans which are still to be paid back. More would mean that he carries all the risk, and we only play bank.
 > 3 C: "4. DEFAULT LOSS GUARANTEE (DLG) by the originator: max 5% of loans outstanding"
 
 N030 · And fifth, if the farmer stops paying, the loan is bad in both books. Not good here and bad there. The one who sees it first tells the other by the end of the next working day.

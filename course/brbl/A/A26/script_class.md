@@ -23,13 +23,13 @@ N003 · Of a hundred rupees that came in, we had to put away more than half. The
 N004 · Then the country nearly ran out of foreign money. And after that everything was changed. Banks, loans, the interest of the RBI, the markets, and foreign exchange. These are our five stops today.
 > 1 C: "Reforms: 1. BANKS · 2. PRUDENTIAL rules and pricing · 3. MONETARY POLICY · 4. MARKETS · 5. FOREIGN EXCHANGE"
 
-N005 · In the exam somebody asked, which fields were reformed after nineteen ninety-one? Four of these appeared as options, and the answer was all of them.
+N005 · Which fields were rebuilt after nineteen ninety-one? Banking, monetary policy, foreign exchange, the capital market. Every one of them.
 > 1 C: "Monetary policy, banking, forex, capital market → ALL reformed"
 
 
 ## Two reports, one name
 
-N006 · The first report came in nineteen ninety-one. Its chairman was M. Narasimham. Officially it had another name, and exactly that was asked. The Committee on the Financial System.
+N006 · The first report came in nineteen ninety-one. Its chairman was M. Narasimham. Officially it had another name. The Committee on the Financial System.
 > 2 C: "NARASIMHAM I, 1991 = COMMITTEE ON THE FINANCIAL SYSTEM"
 
 N007 · What did it want? Let the banks breathe. Less money locked up, less interest from above. But also, count bad loans honestly, and keep capital for them.
@@ -47,7 +47,7 @@ N010 · Seven years later the same man was asked again. The second report, ninet
 N011 · Now he thought about how many banks we need, and how large. Three floors. A few great ones for the whole world, eight or ten for the country, and small ones for the region.
 > 2 C: "II: 3 TIERS: 3-4 international banks · 8-10 national banks · local and regional banks (I had proposed 4 tiers)"
 
-N012 · And may you tie a weak bank to a strong one, so that it gets well? No, he said. Then you have two sick ones. Marry only strong with strong. The exam likes to turn this sentence round.
+N012 · And may you tie a weak bank to a strong one, so that it gets well? No, he said. Then you have two sick ones. Marry only strong with strong.
 > 2 C: "II: MERGE STRONG WITH STRONG · ✗ weak with strong"
 
 N013 · So the tribunals, first report or second? And the three floors?
@@ -74,7 +74,7 @@ N018 · Today, on top of the nine there is a cushion of two and a half. So eleve
 N019 · And what does a loan cost? Once the banks were free, each one named its best rate. But nobody could check it. So the measuring rod was changed four times. You must know the order.
 > 3 C: "Loan pricing: the benchmark changed 4 times"
 
-N020 · In two thousand three the prime lending rate. In twenty ten the base rate. In twenty sixteen the marginal cost of funds based lending rate, the M-C-L-R, by what new money costs the bank. And in twenty nineteen the outside benchmark, mostly the repo rate.
+N020 · In two thousand three the benchmark prime lending rate, B-P-L-R. In twenty ten the base rate. In twenty sixteen the marginal cost of funds based lending rate, the M-C-L-R, by what new money costs the bank. And in twenty nineteen the external benchmark, E-B-L-R, mostly the repo rate.
 > 3 C: "BPLR (2003) → BASE RATE (July 2010) → MCLR (April 2016) → EBLR, external benchmark (October 2019)"
 
 N021 · With each step the customer could see a bit more. That's the common thread.
@@ -86,7 +86,7 @@ N022 · M-C-L-R, base rate, external benchmark, prime lending rate. In which ord
 N023 · Prime lending rate, base rate, M-C-L-R, external benchmark.
 > 3 C: "BPLR → Base Rate → MCLR → EBLR"
 
-N024 · Three more names, from later. In twenty eleven a commission was to rewrite all the financial laws. Its chairman was Justice Srikrishna. That was asked.
+N024 · Three more names, from later. In twenty eleven a commission was to rewrite all the financial laws, the Financial Sector Legislative Reforms Commission, F-S-L-R-C. Its chairman was Justice Srikrishna.
 > 3 C: "FSLRC (Financial Sector Legislative Reforms Commission), 24 March 2011: JUSTICE B. N. SRIKRISHNA"
 
 N025 · In twenty fifteen there was a plan for the public sector banks, with the name of the rainbow. Indradhanush. Seven colours, seven letters from A to G.
@@ -125,7 +125,7 @@ N034 · And now the six. Three from the RBI, the Governor in the chair, a deputy
 N035 · Those from outside come for four years, and only once. They must be under seventy. And no member of Parliament and no Government servant.
 > 4 C: "External: 4 YEARS, no re-appointment · below 70 · ✗ MP, MLA, public servant, RBI staff"
 
-N036 · Who suggests them? A search committee under the Cabinet Secretary. In the options you'll see the Finance Minister. He isn't the one.
+N036 · Who suggests them? A search committee under the Cabinet Secretary. Not under the Finance Minister.
 > 4 C: "SEARCH COMMITTEE: chair CABINET SECRETARY (✗ Finance Minister)"
 
 N037 · They must meet at least four times a year. Four of the six must be there. And if the vote is tied three to three, the Governor has a second vote, the casting vote.
@@ -134,7 +134,7 @@ N037 · They must meet at least four times a year. Four of the six must be there
 N038 · What they said comes out in writing on the fourteenth day. And every six months a report on prices.
 > 4 C: "MINUTES: 14th DAY · MONETARY POLICY REPORT: every 6 MONTHS"
 
-N039 · Around the repo rate there is a corridor. A quarter per cent below, banks can leave their money with the RBI. A quarter above, they get money overnight.
+N039 · Around the repo rate there is a corridor. A quarter per cent below, banks can leave their money with the RBI, the standing deposit facility, S-D-F. A quarter above, they get money overnight, the marginal standing facility, M-S-F.
 > 4 C: "CORRIDOR: SDF = repo − 0.25% (floor) · REPO · MSF = repo + 0.25% (ceiling)"
 
 N040 · How many members, how many must be there, and how many quarters in a row are a failure?
@@ -149,7 +149,7 @@ N041 · Six, four, three.
 N042 · How did the Government get money in Seetharam's days, when it had none? It printed a slip, and the RBI gave the money. Without a limit. The slips were called ad hoc Treasury bills.
 > 5 S: a slip of paper turning into a bundle of notes
 
-N043 · In nineteen ninety-seven that was stopped. Now there is only a small advance, for a short time and with a limit. Ways and means advances.
+N043 · In nineteen ninety-seven that was stopped. Now there is only a small advance, for a short time and with a limit. Ways and means advances, W-M-A.
 > 5 C: "1997: AD HOC TREASURY BILLS ✗ → WAYS AND MEANS ADVANCES (WMA) with a limit"
 
 N044 · And since April two thousand six the RBI may no longer buy Government bonds directly when they come out. A law about the Government's deficit forbids it, the Fiscal Responsibility and Budget Management Act, in short F-R-B-M.
@@ -167,7 +167,7 @@ N047 · And how do banks lend to each other? Since August two thousand five, onl
 N048 · But today hardly anybody lends without security any more. They take bonds as a pledge, by repo. So the call market has shrunk to a few per cent.
 > 5 C: "Repo and TREPS (with collateral) grew → CALL market shrank (10% in 2019 → 2% in 2024)"
 
-N049 · And the stock exchanges? They once belonged to the brokers. Now they are companies, with better control and safer for the investor. Repo has grown past the call market. Stock exchanges are companies now. These two sentences came in one question, and both were right.
+N049 · And the stock exchanges? They once belonged to the brokers. Now they are companies, with better control and safer for the investor. So two things have turned round. Repo has grown past the call market. Stock exchanges are companies now.
 > 5 C: "Stock exchanges CORPORATISED: better governance, investor protection ✓ · repo pulled volumes from call market ✓"
 
 N050 · What came in the place of the ad hoc bills?

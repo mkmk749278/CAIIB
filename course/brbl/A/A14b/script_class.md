@@ -71,7 +71,7 @@ N017 · Yes. That's only fifty-one days.
 
 ## Three, five, ten
 
-N018 · Now the part that brings the marks. Suppose that an auditor has looked away. The bad loans were there, and she did not write it. Who can punish her, and for how many years is she out? There are three doors, and behind each one there is another number.
+N018 · Now the part where it gets serious. Suppose that an auditor has looked away. The bad loans were there, and she did not write it. Who can punish her, and for how many years is she out? There are three doors, and behind each one there is another number.
 > 4 C: "An auditor failed in her duty → WHO can debar, and for HOW LONG?"
 
 N019 · The first door is the RBI. It can keep a firm away from the banks, for three years at the most. And then for three more, if it must be.
@@ -80,7 +80,7 @@ N019 · The first door is the RBI. It can keep a firm away from the banks, for t
 N020 · For finance companies this stands in the RBI Act itself, in section forty-five M double A. The auditor does not do what the RBI told him, and then he is out for up to three years. And out everywhere, with every institution that the RBI looks after.
 > 4 C: "s. 45MAA, RBI ACT (since 2019): auditor of an NBFC → debarred up to 3 YEARS, from ALL RBI-regulated entities"
 
-N021 · Two old answer keys say that this section is for the auditors of banks. That is not exact. It is for finance companies. For banks, the RBI has its own framework, and the number is the same. Three.
+N021 · But listen for whom it is. This section is for the auditors of finance companies. For the auditors of banks, the RBI has its own framework, and the number is the same. Three.
 > 4 C: "s. 45MAA = NBFC auditors · banks: RBI's enforcement framework · both: max 3 years"
 
 N022 · The second door is the tribunal, the N-C-L-T. It is about fraud. If the auditor took part in it, or helped, the tribunal can order the company to change him. And after a final order, he may not audit any company for five years.
@@ -137,7 +137,7 @@ N036 · The bank can't say no, and neither can the auditor. And who gets the rep
 N037 · And who pays? Everybody says, whoever orders it. So the RBI. No. The bank pays for everything.
 > 6 C: "s. 30(1C): ALL EXPENSES borne by the BANK (✗ RBI, ✗ Government)"
 
-N038 · This was asked in two shifts on the same day. Who orders it, and who pays?
+N038 · A special audit is not cheap. Who orders it, and who pays?
 > 6 C: "Special audit: ordered by ? · paid by ?" · H: 5 s
 
 N039 · The RBI orders it. The bank pays.

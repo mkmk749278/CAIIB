@@ -41,7 +41,7 @@ N008 · Then come the shareholders. So that nobody can say, I didn't know, it mu
 N009 · At the meeting, again two things must be true. More than half of the people who are there must agree. And they must hold two-thirds of the value there.
 > 2 C: "Step 3: SHAREHOLDERS present or by proxy: MAJORITY IN NUMBER + 2/3 IN VALUE"
 
-N010 · In company law, you know three-quarters. For banks it is two-thirds. And if a paper says one-third, that's wrong anyway.
+N010 · In company law, you know three-quarters. For banks it is two-thirds.
 > 2 C: "Banks: 2/3 in value · ✗ 3/4 (Companies Act) ✗ 1/3"
 
 N011 · And only now the RBI. The papers go to its portal, PRAVAAH. The RBI looks at them, and it may also say no, even if all shareholders cheered.
@@ -86,13 +86,13 @@ N021 · Now to the other way, compulsory amalgamation, section forty-five. On a 
 N022 · The RBI goes to the Central Government and says, please stop everything. And the Government orders a moratorium. Moratorium means, for a time nobody may do anything against the bank.
 > 4 C: "s. 45: RBI APPLIES → CENTRAL GOVERNMENT orders a MORATORIUM: all actions and proceedings stayed"
 
-N023 · How long? They asked exactly this, with three, six, nine and twelve months. Six months at the most, with all extensions.
+N023 · How long may that last? Six months at the most, with all extensions.
 > 4 C: "Maximum 6 MONTHS in TOTAL, including extensions"
 
 N024 · And what may the bank do during this time? Nearly nothing. It may not pay its depositors, it may not give loans, it may not buy anything, unless the Government allows it. Often it allows a small sum for each customer.
 > 4 C: "During it: no payment to depositors, no loans, no investments, except as the Government directs"
 
-N025 · And behind the closed door the RBI is working. It writes a plan. Either the bank is put in order again, or it is joined to a strong one. In the exam, who prepares the scheme? The RBI. Not the Government.
+N025 · And behind the closed door the RBI is working. It writes a plan. Either the bank is put in order again, or it is joined to a strong one. The RBI prepares the scheme, and the Government approves it.
 > 4 C: "SCHEME of RECONSTRUCTION or AMALGAMATION: prepared by RBI"
 
 N026 · It sends the draft to the banks, and they may say what they think. Then the plan goes to the Government. And the Government says yes.

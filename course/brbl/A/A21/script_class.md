@@ -29,7 +29,7 @@ N004 · Go back to the night of the nineteenth of July, nineteen sixty-nine. The
 N005 · The Supreme Court stopped it at first, and then came a new law, the Act of nineteen seventy. In April nineteen eighty six more followed. There the line was two hundred crore.
 > 2 C: "Acquisition Act, 1970 · APRIL 1980: 6 more banks, deposits of ₹200 CRORE or more"
 
-N006 · The law calls such a bank by a clumsy name, a corresponding new bank. It simply means, the new bank which corresponds to the old one. If you read this in the exam, think of a nationalised bank.
+N006 · The law calls such a bank by a clumsy name, a corresponding new bank. It simply means, the new bank which corresponds to the old one. When you read it, think of a nationalised bank.
 > 2 C: "'CORRESPONDING NEW BANK' = NATIONALISED BANK"
 
 N007 · Its authorised capital may go up to three thousand crore. At the State Bank it was five thousand, and at a rural bank two thousand. And who may close it? Again only the Central Government.
@@ -53,13 +53,13 @@ N011 · First at the Board table are the people who run the bank day to day. The
 N012 · How does one become such a director? An office looks for good people and tests them, the F-S-I-B, the Financial Services Institutions Bureau. Then the RBI is asked. And the final yes comes from the Appointments Committee of the Cabinet, the A-C-C.
 > 3 C: "FSIB recommends → RBI consulted → final approval: ACC, APPOINTMENTS COMMITTEE OF THE CABINET"
 
-N013 · This was in the exam, twice, and one answer key says the RBI. That is wrong. The Government appoints. The RBI only gives its opinion.
+N013 · So the RBI only gives its opinion. The Government appoints.
 > 3 C: "Executive Director appointed by: CENTRAL GOVERNMENT, through the ACC (✗ RBI)"
 
 N014 · Then come the others. One officer of the Government. One who knows about supervision, and the RBI suggests him. One worker and one officer from the staff of the bank.
 > 3 C: "+ 1 Government official + 1 on RBI's recommendation + 1 WORKMAN + 1 NON-WORKMAN employee"
 
-N015 · And one chartered accountant. How long must he have been one? This has come up again and again. Fifteen years. Ten is always there too, and it's wrong.
+N015 · And one chartered accountant. How long must he have been one? Fifteen years. Not ten.
 > 3 C: "+ 1 CHARTERED ACCOUNTANT: at least 15 YEARS' standing (✗ 10)"
 
 N016 · The Government can add up to six more. And the outside shareholders elect one, two or three, depending on how much they hold.
@@ -122,7 +122,7 @@ N031 · No licence. But an inspection, yes.
 N032 · And now to the cousin. May the Government sell? Yes, but not everything. Of the equity shares it must keep at least fifty-one per cent.
 > 6 C: "Government must hold AT LEAST 51% of EQUITY (nationalised banks and SBI)"
 
-N033 · One printed answer says, more than fifty. This is only nearly right. Tick fifty-one, if it is there. And only the equity counts, not the preference shares.
+N033 · More than fifty would be nearly right, but the law says at least fifty-one. And only the equity counts, not the preference shares.
 > 6 C: "✗ 'above 50%' → 51% of paid-up EQUITY capital"
 
 N034 · With a rural bank the fifty-one is held by two together, the Centre and the sponsor. You know it from Thippeswamy and his green folder.

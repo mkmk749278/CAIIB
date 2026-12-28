@@ -17,7 +17,7 @@ N001 · Girija wraps her jasmine in old newspapers, and today she has kept three
 N002 · Are these real banks, she asks? Yes, all three have a licence from the RBI. But each can only do a part, or only for certain people, or only in a small place.
 > 1 S: three newspaper pages with jasmine flowers
 
-N003 · From this one class came seventy of the old questions that we have collected. Nearly all of them ask the same few numbers. So today we go slowly, and we say each number twice.
+N003 · These banks live on a few numbers, and the numbers look alike. So today we go slowly, and we say each number twice.
 > 1 C: "70 recalled questions · few numbers, asked again and again"
 
 
@@ -29,7 +29,7 @@ N004 · Our bank does everything. Deposits, loans, transfers. That is a universa
 N005 · What is good about it? They know their corner well. They can give very small loans without security, or very large ones for roads and power stations, and the RBI can regulate each kind according to its risk.
 > 2 C: "Advantages: specialisation · very small or very large loans · lower cost · supervision that fits"
 
-N006 · Now the exam asks, which one isn't an advantage? The answer is always the same. That they offer all banking services to all. This is exactly what they don't do.
+N006 · And what do they not give you? All banking services for all. This is exactly what they don't do.
 > 2 C: "✗ NOT an advantage: 'ensures UNIVERSAL banking services'"
 
 N007 · A committee under Nachiket Mor drew two pictures for it, in twenty thirteen. In the horizontal one, a Horizontally Differentiated Banking System, in short H-D-B-S, the bank still does everything, but only for one region or one trade.
@@ -53,7 +53,7 @@ N011 · Now the first page. A payments bank is for people who earn their money f
 N012 · How much money must somebody have to open one? One hundred crore. One hundred crore, for the payments bank.
 > 3 C: "Minimum paid-up capital: ₹100 CRORE"
 
-N013 · And the founder must hold at least forty per cent of it, for the first five years. After that, must he go down to twenty-six? No. That was only in the draft. Many answers still print it.
+N013 · And the founder must hold at least forty per cent of it, for the first five years. After that, must he go down to twenty-six? No. That was only in the draft.
 > 3 C: "PROMOTER: at least 40% for the first 5 YEARS · NO compulsory cut to 26% (✗ '12 years', draft only)"
 
 N014 · How much may one customer keep there, at the end of a day? Two lakh rupees. Until April twenty twenty-one, it was one lakh. Two lakh today.
@@ -68,7 +68,7 @@ N016 · It can sell insurance and mutual funds of others, and it can work as an 
 N017 · And what does it do with the deposits, if it doesn't lend them? It puts at least seventy-five per cent into Government paper, for up to one year. And at most twenty-five per cent into other banks.
 > 3 C: "DEPOSITS: at least 75% in Government securities, up to 1 YEAR · at most 25% with other commercial banks"
 
-N018 · In the exam, the bank had deposits of four hundred crore. Seventy-five per cent, so three hundred crore at least into Government paper.
+N018 · Take a payments bank with deposits of four hundred crore. Seventy-five per cent, so three hundred crore at least into Government paper.
 > 3 B: "75% × ₹400 crore = ₹300 crore"
 
 N019 · Now you. Two hundred and forty crore. How much into Government paper at least, and how much into other banks at most?
@@ -80,7 +80,7 @@ N020 · One hundred and eighty. And sixty.
 N021 · Two numbers more. Its capital against its risks must be fifteen per cent. And the leverage ratio, three per cent. That is its own capital against all that it owes others.
 > 3 C: "CAPITAL ADEQUACY: 15% · LEVERAGE RATIO: net worth ÷ outside liabilities, at least 3%"
 
-N022 · Turn the fraction round, and it may owe at most thirty-three times its own capital. One answer key had the fraction upside down. Its own money stands on top.
+N022 · Turn the fraction round, and it may owe at most thirty-three times its own capital. Its own money stands on top, the borrowed money below.
 > 3 C: "→ outside liabilities at most 33.33 × net worth · ✗ liabilities ÷ net worth"
 
 N023 · And who may promote one? A mobile phone company, a chain of supermarkets, a finance company, somebody who already runs a wallet. But he must have a clean record for five years. And residents of India must own and control the promoter.
@@ -113,7 +113,7 @@ N030 · If an urban cooperative bank turns into one, it can begin with one hundr
 N031 · In which legal form must it be set up? This too has come again and again. A public limited company, under the Companies Act of twenty thirteen. And the licence comes under section twenty-two of the Banking Regulation Act. It may not have any subsidiaries.
 > 4 C: "PUBLIC LIMITED COMPANY, COMPANIES ACT, 2013 · LICENCE: s. 22, BR ACT · ✗ no SUBSIDIARIES"
 
-N032 · Is there a minimum turnover? No. If ten crore of turnover stands in the option, somebody made it up.
+N032 · Is there a minimum turnover? No. The rules name none.
 > 4 C: "Minimum turnover: NONE"
 
 N033 · And if it grows up, can it become a bank like ours? Yes, it can apply. Then it must have been a good bank for five years, with a profit in the last two. Gross bad loans at most three per cent, and net at most one.
@@ -146,7 +146,7 @@ N040 · How large is its region? Three districts at the most, and they must touc
 N041 · And the capital? Five crore. Not twenty-five, and not ninety-five, though a printing mistake once said so. At least two crore of it from the founders.
 > 5 C: "Minimum paid-up capital: ₹5 CRORE, brought in at the START · promoters at least ₹2 crore"
 
-N042 · Can it be a partnership, three friends together? An answer key said yes. That is wrong. A public limited company, with a licence of the RBI, under the same Banking Regulation Act as ours.
+N042 · Can it be a partnership, three friends together? No. A public limited company, with a licence of the RBI, under the same Banking Regulation Act as ours.
 > 5 C: "PUBLIC LIMITED COMPANY + RBI LICENCE (BR ACT) · ✗ partnership ✗ NABARD Act ✗ RRB Act"
 
 N043 · Only for two small things does one look into the law of the rural banks, liquidity and interest rates. This doesn't make it a rural bank.
