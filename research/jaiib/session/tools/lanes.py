@@ -38,9 +38,9 @@ for g in L: L[g]=front[g]+rest[g]; print('front',g,len(front[g]))
 for i,x in enumerate(sorted((a for a in sys.argv[1:] if 'COVER' in a),reverse=True)): L['12'[i%2]].insert(0,x)
 import os
 for x in sorted(Path(f).stem for f in glob.glob('research/jaiib/tasks/github_test/FREEZE_*.md')):   # year-end sweeps come after the listens; odd = Gemini 1, even = Gemini 2, a finished lane helps the other
-    if not os.path.exists(f'.cache/freeze/{x}.md') and not (os.path.exists('.cache/freeze_drive.txt') and x[-2:] in open('.cache/freeze_drive.txt').read().split()): L['1' if int(x[-2:])%2 else '2'].append(x)
+    if not os.path.exists(f'.cache/freeze/{x}.md') and not (os.path.exists('.cache/freeze_drive.txt') and x[-2:] in open('.cache/freeze_drive.txt').read().split()): L['1' if int(x[-2:])%2 or x in ('TWIN_14','TWIN_18') else '2'].append(x)
 for x in sorted(Path(f).stem for f in glob.glob('research/jaiib/tasks/github_test/TWIN_*.md')):   # 28 Dec 2026: our courses against each other, after the sweeps
-    if not os.path.exists(f'.cache/freeze/{x}.md'): L['1' if int(x[-2:])%2 else '2'].append(x)
+    if not os.path.exists(f'.cache/freeze/{x}.md'): L['1' if int(x[-2:])%2 or x in ('TWIN_14','TWIN_18') else '2'].append(x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:
     import subprocess
