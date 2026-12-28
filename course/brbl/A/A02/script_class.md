@@ -56,11 +56,11 @@ N011 · Vikrant blinks at the figure. Only five crore rupees of capital, for the
 
 > 1 C: "What happens to RBI's surplus? Does RBI pay income tax?"
 
-N012 · Mubina turns to the back of the Act. First the RBI sets money aside, for bad debts, for depreciation, and for its staff funds. After that, whatever is left goes to the Central Government.
+N012 · Mubina turns to the back of the Act, section forty-seven. First the RBI sets money aside, for bad debts, for depreciation, and for its staff funds. After that, whatever is left goes to the Central Government.
 
 > 1 C: "s. 47: after provisions (bad debts, depreciation, staff funds), entire net surplus → Central Govt"
 
-N013 · And tax? None, says Mubina. No income tax on its income, its profits, or its gains. And no super-tax either—an old extra tax on high incomes that the nineteen thirty-four Act still mentions. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
+N013 · And tax? None, says Mubina. That is the next section, forty-eight. No income tax on its income, its profits, or its gains. And no super-tax either—an old extra tax on high incomes that the nineteen thirty-four Act still mentions. The balance goes to the Government anyway, so a tax would only move money from one pocket to the other.
 
 > 1 C: "s. 48: exempt from income-tax and super-tax"
 
@@ -247,11 +247,11 @@ N055 · Who else keeps an account with the RBI, asks Vikrant? The biggest custom
 
 > 1 C: "Banker to Governments: Central (ss. 20–21) vs. State (s. 21A)"
 
-N056 · For the Central Government, the RBI must be the banker. The law calls this both a duty and a right. It receives the Government's money, makes its payments, sends its remittances, and manages the public debt.
+N056 · For the Central Government, the RBI must be the banker, says section twenty. The law calls this both a duty and a right. It receives the Government's money, makes its payments, sends its remittances, and manages the public debt.
 
 > 1 C: "ss. 20–21: Central Government = MANDATORY by statute (cash, payments, remittance, public debt)"
 
-N057 · For a State it is by agreement only. When a State signs one, the RBI keeps its cash balance free of interest and manages its public debt. And every such agreement is laid before Parliament.
+N057 · For a State it is by agreement only, under section twenty-one A. When a State signs one, the RBI keeps its cash balance free of interest and manages its public debt. And every such agreement is laid before Parliament.
 
 > 1 C: "s. 21A: State Governments = BY AGREEMENT only (every agreement laid before Parliament)"
 
@@ -264,7 +264,7 @@ N059 · Yes, Mubina says. These are called Ways and Means Advances, WMA for shor
 
 > 1 C: "s. 17(5): Ways and Means Advances (WMA) to Central & State Govts · repayable max 3 months"
 
-N060 · So much for the Governments. Now back to the banks, for one more term from the green side: the Bank Rate. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other short written promises to pay, called commercial paper.
+N060 · So much for the Governments. Now back to the banks, for one more term from the green side: the Bank Rate, section forty-nine. The RBI must publish it. It is the standard rate at which the RBI is ready to buy or rediscount good bills of exchange and other short written promises to pay, called commercial paper.
 
 > 1 C: "s. 49: Bank Rate = standard rate to buy or rediscount eligible bills / commercial paper"
 
@@ -320,7 +320,7 @@ N074 · Not without an agreement. For the Central Government the law itself is e
 
 ## Quick exam-style check
 
-N075 · The note is ready, and Srinath makes tea. One last round, he says, five quick ones in the style of the exam. First: for which of these was the RBI not created in nineteen thirty-four? Regulating bank notes, licensing insurance companies, or running the currency and credit system?
+N075 · The note is ready, and Srinath makes tea. One last round, he says, five quick ones. First: for which of these was the RBI not created in nineteen thirty-four? Regulating bank notes, licensing insurance companies, or running the currency and credit system?
 
 > 1 C: "Q1. NOT in 1934 Preamble? Notes · Reserves · Insurance licensing · Currency & credit" · H: 6 s
 

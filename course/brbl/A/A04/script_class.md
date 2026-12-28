@@ -70,7 +70,7 @@ N014 · Before we leave the Government and the Constitution, Vikrant holds up on
 
 > 1 C: "Arrested without a warrant: how soon before the nearest magistrate?" · H: 2 s
 
-N015 · What does that have to do with banks, asks Vikrant? Very little. But it came in this very paper, so take the mark. Twenty-four hours, says the Constitution, in Article twenty-two. And the time for the journey is not counted.
+N015 · What does that have to do with banks, asks Vikrant? Very little. But it did come once in this paper, and it is one line. Twenty-four hours, says the Constitution, in Article twenty-two. And the time for the journey is not counted.
 
 > 1 C: "Art. 22(2): produce before nearest magistrate within 24 hours EXCLUDING journey time"
 
@@ -146,7 +146,7 @@ N032 · Vikrant looks out of the window. Over there is the co-operative bank, he
 
 > 1 C: "The co-operative bank across the road: two bosses?"
 
-N033 · He is not, says Mubina, only the books say it more politely. They call it dual control. And of all the letters today, this is the one that the paper opens most often.
+N033 · He is not, says Mubina, only the books say it more politely. They call it dual control. And of all the letters today, this is the one you must understand best.
 
 > 1 C: "Dual control · RBI regulates BANKING functions (BR Act s. 56)"
 
@@ -162,7 +162,7 @@ N036 · If it works in more than one State, no single State can be its parent. T
 
 > 1 C: "Multi-State co-op bank = Multi-State Co-operative Societies Act, 2002 (Central Registrar) + RBI s. 56"
 
-N037 · So look at this sentence from an old paper. The State Government has no control over co-operative banks. False. And its neighbour, the RBI alone regulates everything that a bank does. False too, and we come to that one soon.
+N037 · So try two sentences. The State Government has no control over co-operative banks. False. And its neighbour, the RBI alone regulates everything that a bank does. False too, and we come to that one soon.
 
 > 1 C: "FALSE: 'State Government has no control over co-operative banks' · FALSE: 'RBI solely regulates all business of a bank'"
 
@@ -190,7 +190,7 @@ N043 · In August twenty twenty-five something changed for the directors. A dire
 
 > 1 C: "1 Aug 2025 (Act 16 of 2025): Co-op bank director max tenure rose 8 → 10 years (excl. Chair/WTD)"
 
-N044 · And for a bank like ours, asks Anasuya? For you it stays at eight. So ten years for a co-operative bank director, and eight years for a commercial bank like ours. The option will have both.
+N044 · And for a bank like ours, asks Anasuya? For you it stays at eight. So ten years for a co-operative bank director, and eight years for a commercial bank like ours.
 
 > 1 C: "Continuous tenure (not chair, not whole-time): CO-OPERATIVE bank 10 years · COMMERCIAL bank 8 years"
 

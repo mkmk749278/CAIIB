@@ -23,7 +23,7 @@ N003 · Last time we saw who may sit at the table. Now we want to know who watch
 
 ## Ask before, not after
 
-N004 · Whoever runs a bank holds the money of thousands of people in his hands. So the RBI does not want to hear about him afterwards. When a chairman, a Managing Director, another whole-time director or a chief executive is appointed, it must say yes before. The same if he gets a second term, and also if you want to get rid of him.
+N004 · Whoever runs a bank holds the money of thousands of people in his hands. So the RBI does not want to hear about him afterwards. When a chairman, a Managing Director, another whole-time director or a chief executive is appointed, it must say yes before. The same if he gets a second term, and also if you want to get rid of him. Section thirty-five B.
 > 2 C: "s. 35B: PREVIOUS APPROVAL of RBI for appointment, re-appointment, TERMINATION of chairman, MD, whole-time director, manager, CEO"
 
 N005 · And his salary? That as well. Every change in what he gets, and in how many directors the bank may have at most. The shareholders can vote for it with a big majority. Without the RBI it does not count.
@@ -44,7 +44,7 @@ N009 · April yes, July no.
 
 ## Three steps of the RBI
 
-N010 · Now suppose that something goes wrong in a bank. The RBI does not come with a hammer at once. It has steps, from soft to hard. And the exam loves to put the wrong number on the wrong step, because all of them begin with thirty-six.
+N010 · Now suppose that something goes wrong in a bank. The RBI does not come with a hammer at once. It has steps, from soft to hard. All of them begin with thirty-six, so listen well to the letters behind the number.
 > 3 C: "From soft to hard: s. 36 → s. 36AA → s. 36ACA"
 
 N011 · The first step is only talk, but serious talk. Section thirty-six. The RBI can say, be careful with this kind of business. Or, do not do this one at all.
@@ -65,13 +65,13 @@ N015 · Of course he may first say something for himself. But what if he empties
 N016 · He can appeal, and you know to whom and until when from the last class. To the Central Government, within thirty days. They ask this one again and again, sometimes with a court or a tribunal beside it.
 > 3 C: "Appeal: CENTRAL GOVERNMENT · 30 DAYS (not a court, not SAT)"
 
-N017 · And after that he is out. How long? For up to five years, he may not take part in the management of any bank. In one key you find three years. That is wrong.
+N017 · And after that he is out. How long? For up to five years, he may not take part in the management of any bank.
 > 3 C: "Barred from the management of ANY banking company: up to 5 YEARS (key with 3 ✗)"
 
 N018 · If he comes anyway, he pays up to two hundred and fifty rupees a day. And there is no compensation for the lost job, whatever his contract says.
 > 3 C: "Contravention: fine up to ₹250 a day · no compensation · overrides contract and other laws"
 
-N019 · So where does the three in that key come from? It belongs to the other person, the one who comes in his place. The RBI can put somebody there for up to three years, and then again.
+N019 · And the person who comes in his place? The RBI can put somebody there for up to three years, and then again. So five for the one who goes, three for the one who comes.
 > 3 C: "Replacement appointed by RBI: up to 3 YEARS at a time, renewable"
 
 N020 · And do not mix it with the four years from last time. The four belong to section ten A, for the chairman who was removed under section ten B. He may not be a director in his own bank. The five belong to thirty-six double A, and there it is every bank.
@@ -89,7 +89,7 @@ N022 · The Central Government, thirty days, up to five years.
 N023 · And the third step. Not one person is the trouble, it is the whole Board. Then the RBI talks with the Central Government, and it sends all of them home. This is called supersession. Section thirty-six ACA.
 > 4 C: "s. 36ACA: SUPERSESSION of the whole Board · RBI in consultation with the Central Government"
 
-N024 · Please look at this number for a moment. Not thirty-six, that was only the talk. And above all not section thirty-six of the RBI Act. It is the Banking Regulation Act. Two printed answer keys have it wrong.
+N024 · Please look at this number for a moment. Not thirty-six, that was only the talk. And it stands in the Banking Regulation Act, not in the RBI Act.
 > 4 C: "✗ s. 36 BR Act · ✗ s. 36 RBI Act · ✓ s. 36ACA of the BANKING REGULATION ACT"
 
 N025 · For how long can a bank live without a Board? Six months, and it can be made longer. But together never more than twelve.
@@ -125,7 +125,7 @@ N033 · For this you can go to prison for up to six months, or pay up to one tho
 N034 · The RBI cannot sit in every room. So the bank must also watch itself. How a company is led and controlled, and for whom, this is called corporate governance.
 > 5 C: "CORPORATE GOVERNANCE: how a company is directed and controlled"
 
-N035 · For whom? In a tile shop, for the owner. In a bank, nearly all the money belongs to other people. So it is for the depositors too, for the staff and for the customers. If the options offer only shareholders, that is too little.
+N035 · For whom? In a tile shop, for the owner. In a bank, nearly all the money belongs to other people. So it is for the depositors too, for the staff and for the customers. Only the shareholders, that would be too little.
 > 5 C: "Interests of ALL stakeholders: shareholders, depositors, employees, customers"
 
 N036 · It stands on three legs. Fairness, you treat everybody alike. Accountability, you answer for what you do. And transparency, you let people see it.
@@ -158,7 +158,7 @@ N043 · First the chairman. He is not the boss of the daily work. He comes part-
 N044 · How old may they be? He may sit there until seventy-five, like all the directors who do not work in the bank. We call them non-executive directors. For the Managing Director, seventy is the end. He has to run, and they only have to think.
 > 6 C: "Age: NON-EXECUTIVE directors, incl. Chair: 75 · MD, CEO, WHOLE-TIME director: 70"
 
-N045 · In one paper sixty-five was an option, and another one said, there is no limit at all. Both are wrong. Seventy.
+N045 · Not sixty-five, and not without a limit. Seventy.
 > 6 C: "✗ 65 · ✗ no age limit · ✓ 70"
 
 N046 · And how long? You know that he gets five years at a time. But how often? Together, not more than fifteen years. If he is also the founder or a big shareholder, twelve.
