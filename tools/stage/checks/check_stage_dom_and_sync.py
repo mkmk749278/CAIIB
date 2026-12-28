@@ -403,6 +403,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
             seen_font_fail = set()
             seen_overlap_fail = set()
             seen_word_fail = set()
+            calc_idle, bad_font = 0, set()
             seen_end_fail = set()
             seen_opt_fail = set()
 
@@ -446,6 +447,10 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                         non_cap_words += len(re.findall(r"[A-Za-z]{2,}", tx['text']))
                     fs = tx['fontSize']
                     fam = tx['fontFamily']
+                    if room and not re.search(r'dm sans|mono|caveat', fam) and fam not in bad_font:  # a broken font-family attribute falls back to Times
+                        bad_font.add(fam)
+                        failures.append({'check': 'font_family', 'time': round(t, 2), 'ts': fmt_ts(t),
+                                         'detail': f"text {tx['text']!r} is drawn in {fam!r}, not DM Sans: look for double quotes inside font-family=\"…\""})
                     if tx['isScenery'] or (room and tx['isCalcKey'] and fs >= 21.5):
                         continue  # lettering that is part of the room; calculator keys
                     if 'caveat' in fam and fs < 53.5:
@@ -557,6 +562,10 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 if exp_c:
                     disp = exp_c['display']
                     expected_digits = ''.join(exp_c['litKeys'])
+                    calc_idle = calc_idle + 1 if exp_c.get('typed') == '' else 0
+                    if calc_idle == 12:  # samples in a row: longer than any wait for the first key
+                        failures.append({'check': 'calculator_idle', 'time': round(t, 2), 'ts': fmt_ts(t),
+                                         'detail': 'the calculator stands at 0 and no key is ever typed: RoomCalculator.svg(t, { x, y, presses }) takes one options object'})
                     if exp_c.get('typed') is not None:
                         if not calc_display_ok(disp, exp_c['typed']):
                             failures.append({
