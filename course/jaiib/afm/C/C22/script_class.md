@@ -28,7 +28,7 @@ N004 · Let us judge this machine in four ways. Two are quick and a little blind
 
 ## A decision for years
 
-N005 · Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Preparing them is called capital budgeting, or investment appraisal.
+N005 · Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Evaluating and choosing them is called capital budgeting, or investment appraisal.
 
 > 1 C: "CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE"
 
@@ -74,7 +74,7 @@ N015 · Three lakh, divided by one lakh twenty thousand. Two and a half years.
 
 > 1 C: "3,00,000 ÷ 1,20,000 = 2.5 YEARS"
 
-N016 · If the money comes in unevenly, you add it up year by year until the sum is full.
+N016 · If the cash flows come in unevenly, you add them up year by year until you recover the original cost.
 
 > 1 C: "uneven inflows → add up year by year"
 
@@ -90,7 +90,7 @@ N019 · So it says nothing about how profitable the machine is over its whole li
 
 > 1 C: "not a measure of total PROFITABILITY"
 
-N020 · And which period is good? That is different from trade to trade.
+N020 · And what counts as a good payback period? That varies from industry to industry.
 
 > 1 C: "acceptable period depends on the INDUSTRY"
 
@@ -182,7 +182,7 @@ N041 · Now for the better way. We take each amount and ask, what is it worth to
 
 > 1 C: "each amount → PRESENT VALUE"
 
-N042 · The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC.
+N042 · The rate we use is the cost of capital. For Sankari that is thirteen per cent, her weighted average cost of capital, or WACC.
 
 > 1 C: "DISCOUNT RATE = COST OF CAPITAL = 13%"
 
@@ -250,7 +250,7 @@ N058 · Calculating the IRR.
 
 > 1 C: "IRR"
 
-N059 · One more remark. The simple NPV of the textbook does not count inflation separately.
+N059 · Keep one small limitation in mind before we move on: the simple textbook NPV does not adjust for inflation separately.
 
 > 1 C: "basic NPV: INFLATION not directly included"
 
@@ -442,7 +442,7 @@ N103 · Payback period and accounting rate of return.
 
 > 1 C: "PAYBACK · ARR"
 
-N104 · Second. At the IRR, how high is the NPV?
+N104 · Second. At the IRR, what is the value of the NPV?
 
 > 1 C: "2. at the IRR: NPV = ?" · H: 6 s
 

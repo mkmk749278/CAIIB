@@ -25,7 +25,7 @@ If the company follows Ind A-S, a page on how the owners' money changed. Stateme
 At the end sit forty pages of notes, and think for a moment before I tell you: do they belong to the accounts, or are they only an explanation? || NOTES TO ACCOUNTS: part of the statements? || 7
 They belong to them. A balance sheet without its notes is not complete. || 5. EXPLANATORY NOTES: an INTEGRAL part
 Notes break down each figure, state the accounting policies, and disclose important items that do not appear in any column. || notes: break-up · POLICIES · DISCLOSURES
-Now two sheets that you will not find there. The cost sheet, which says what one bag of cement costs. And the funds flow statement. || NOT in the set: ✗ COST SHEET · ✗ FUNDS FLOW STATEMENT
+Now, there are two sheets you will not find in that set: the cost sheet, which shows what one bag of cement costs, and the funds flow statement. || NOT in the set: ✗ COST SHEET · ✗ FUNDS FLOW STATEMENT
 They are made for the managers, not for the law. || for MANAGEMENT only
 Cost sheet, cash flow, balance sheet, profit and loss. Which one is not part of the financial statements? || Cost sheet · cash flow · balance sheet · P&L: which is NOT part? || 7
 The cost sheet. || COST SHEET
@@ -56,9 +56,9 @@ Section one hundred and twenty-nine, subsection three. || 129(3)
 Now Zakira brings a second report, from a steel company in Hosur. It begins with the assets. Did they turn it round? || a report that begins with ASSETS
 No. Schedule Three of the Companies Act has three divisions. The first is for companies using the old standards, where equity and liabilities, the sources of money, come first. || DIVISION I: AS companies: EQUITY AND LIABILITIES first
 The second is for companies with Ind A-S. There the assets come first. And the third is for finance companies with Ind A-S. || DIVISION II: Ind AS companies: ASSETS first · DIVISION III: Ind AS NBFCs
-All of them vertical. A balance sheet with a left and a right side is not allowed for a company. || always VERTICAL · T-form ✗
+All three divisions use the vertical format, because a balance sheet with a left and a right side is not allowed for a company. || always VERTICAL · T-form ✗
 And all assets fall under two heads only, non-current and current. || ASSETS: NON-CURRENT + CURRENT
-At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income. || P&L + OTHER COMPREHENSIVE INCOME (OCI)
+At the bottom of the profit and loss statement, Ind A-S adds one extra section called other comprehensive income, for gains that nobody has cashed yet, such as land valued higher. || P&L + OTHER COMPREHENSIVE INCOME (OCI)
 It goes into the owners' money, but it does not count for the earnings per share. || OCI → OTHER EQUITY · not in EPS
 And do you remember aunt Valliammai's preference share? It has to be paid back one day. Under Ind A-S, that is a financial liability, a debt, not equity. || REDEEMABLE PREFERENCE SHARES in Ind AS = a LIABILITY
 So the dividend on it stands with the interest, as a finance cost. What happens to the debt to equity ratio? || their dividend = FINANCE COST · DEBT-EQUITY ratio: up or down? || 7
@@ -69,19 +69,20 @@ Assets. || ASSETS
 Before we look at the case, let us quickly revise the key Ind A-S numbers tested in this chapter, starting with Ind A-S one on presentation. || Ind AS 1: PRESENTATION OF FINANCIAL STATEMENTS
 Ind A-S one names the full set of statements, allows no extraordinary items, and gives no fixed format, that layout comes from Schedule Three. || Ind AS 1: complete set · NO extraordinary items · no rigid FORMAT
 And if a company changes an accounting policy for past years too, retrospectively, it must show a third balance sheet from the start of the previous year. || policy changed RETROSPECTIVELY → + OPENING balance sheet
-One hundred and ten is the family again, consolidation. The test is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
+Ind A-S one hundred and ten covers consolidation, the whole company family again. The test here is control, and control has three parts. || Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts
 You have power over the other firm. Your gain depends on how it does. And you can use the power to change that gain. || 1. POWER 2. VARIABLE RETURNS 3. the ability to USE the power
 The old A-S twenty-one was simpler. More than half of the votes, or control of the board. || AS 21: over 50% of VOTES, or control of the BOARD
 Ind A-S one hundred and three covers business combinations, or buying a business. Only one method is left, the acquisition method, and goodwill is not written off year by year, instead, it is checked for any drop in value, called testing for impairment. || Ind AS 103: BUSINESS COMBINATIONS: ACQUISITION method · goodwill: yearly IMPAIRMENT test
 In the old A-S fourteen there were two, pooling of interests and purchase, and goodwill was written off within five years. || AS 14: POOLING OF INTERESTS or PURCHASE · goodwill amortised ≤ 5 years
 Ind A-S sixteen is property, plant and equipment, like the new A-S ten: a plane is written off in parts, the engine separately and the seats separately. || Ind AS 16 (≈ AS 10): COMPONENT accounting · COST or REVALUATION model
 And every year the company looks again at useful life and method. || useful life, residual value, method: REVIEWED every year
-Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes. || Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes
-One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market. || Ind AS 113: FAIR VALUE = EXIT price between market participants
+Ind A-S forty covers investment property, like a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes. || Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes
+Ind A-S one hundred and thirteen defines fair value as the price you would get if you sold an asset today in the market. || Ind AS 113: FAIR VALUE = EXIT price between market participants
 The costs of selling are not taken off. And there are three levels. A price from the market, a price drawn from similar things, and, if nothing else is there, the company's own estimate. || TRANSACTION COSTS not deducted · LEVEL 1: market price · LEVEL 2: observable inputs · LEVEL 3: own estimate
 It applies to both physical assets and financial instruments alike, whenever another standard asks for fair value. || FINANCIAL and NON-FINANCIAL items
 And Ind A-S one hundred and seven covers disclosures for financial instruments like loans and shares, how important they are for the company, and the risks around them: credit risk, liquidity risk, and market risk. || Ind AS 107: FINANCIAL INSTRUMENTS: DISCLOSURES: significance + CREDIT, LIQUIDITY, MARKET RISK
 Ind A-S seven covers the cash flow statement, and Ind A-S twenty-nine deals with hyperinflation, for countries where prices run wild. || Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES
+Four more to recognise when the paper asks you to match them. Thirty-seven is provisions, thirty-eight is intangible assets, one hundred and nine is financial instruments, and one hundred and sixteen is leases. || Ind AS 37: PROVISIONS · 38: INTANGIBLE ASSETS · 109: FINANCIAL INSTRUMENTS · 116: LEASES
 One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control? || Ind AS 103 · 110 · 113: CONTROL? || 8
 One hundred and ten. || Ind AS 110
 ## Omalur, Sarabanga Bank
