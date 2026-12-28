@@ -304,7 +304,7 @@ N070 · Fifty-eight point four. Ten lakh by one lakh sixty thousand is six point
 
 ## Five questions, the way the paper asks them
 
-N071 · Let us do a quick five-question revision while that dusty jar sits on the table. First. Which ratio shows whether the stock is used well?
+N071 · Now without my help. Five questions. First. Which ratio shows whether the stock is used well?
 
 > 1 C: "1. Is the STOCK used well: which ratio?" · H: 6 s
 

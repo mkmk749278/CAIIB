@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Blow the dust off first, please, this sheet is from nineteen ninety-four. Ponnusamy has kept it in his lower drawer all these years, between two ledgers.
+N001 · This yellow sheet is from nineteen ninety-four. Ponnusamy has kept it in his lower drawer all these years, between two ledgers.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -304,7 +304,7 @@ N070 · No. Both are current.
 
 ## Five questions, the way the paper asks them
 
-N071 · Fold the yellow paper carefully. First. In this statement, funds means what?
+N071 · The paper would ask it like this. First. In this statement, funds means what?
 
 > 1 C: "1. FUNDS = ?" · H: 6 s
 

@@ -90,7 +90,7 @@ N019 · This is a logical error. The machine believes what you tell it.
 
 > 1 C: "LOGICAL ERROR: wrong code, wrong sign, wrong formula"
 
-N020 · People who work with computers say, garbage in, garbage out.
+N020 · People who work with computers say, garbage in, garbage out. G-I-G-O.
 
 > 1 C: "GIGO: GARBAGE IN, GARBAGE OUT"
 
@@ -204,7 +204,7 @@ N046 · First there was one machine at one counter, it only posted the ledger. A
 
 > 1 C: "1. ALPM: ADVANCED LEDGER POSTING MACHINE"
 
-N047 · Then the whole branch had computers, but only this branch. Total branch automation.
+N047 · Then the whole branch had computers, but only this branch. Total branch automation, T-B-A.
 
 > 1 C: "2. TOTAL BRANCH AUTOMATION (TBA)"
 

@@ -152,13 +152,13 @@ N034 · The two are not treated alike. A loss that will probably come is booked 
 
 > 1 C: "CONTINGENT LOSS, probable: BOOK it · CONTINGENT GAIN: do NOT book it"
 
-N035 · And then there are extraordinary items. They come from something outside the normal work of the firm, and nobody expects them again, like an earthquake.
-
-> 1 C: "EXTRAORDINARY ITEMS: outside ordinary activities, not expected to recur (AS 5)"
-
-N036 · Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies.
+N035 · Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies.
 
 > 1 C: "AS 5: NET PROFIT OR LOSS, PRIOR PERIOD ITEMS, CHANGES IN POLICIES"
+
+N036 · In five you also find the extraordinary items. They come from something outside the normal work of the firm, and nobody expects them again, like an earthquake.
+
+> 1 C: "EXTRAORDINARY ITEMS: outside ordinary activities, not expected to recur (AS 5)"
 
 N037 · So one to five is policy, stock, cash, events after, and mistakes.
 

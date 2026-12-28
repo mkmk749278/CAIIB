@@ -100,7 +100,7 @@ N021 · Strict supervision. It lowers it.
 
 ## Two market places
 
-N022 · Now let us see where people trade derivatives. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter.
+N022 · Now let us see where people trade derivatives. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter, O-T-C.
 
 > 1 C: "OVER THE COUNTER, OTC: between TWO"
 
@@ -372,7 +372,7 @@ N086 · Yes. Only sixteen hundred is left.
 
 ## Five questions, the way the paper asks them
 
-N087 · Haroon wipes tomato juice from the slip, and you get five questions. First. In which Act do we find the Reserve Bank's definition of a derivative?
+N087 · The paper would ask it like this. First. In which Act do we find the Reserve Bank's definition of a derivative?
 
 > 1 C: "1. DERIVATIVE defined in which ACT?" · H: 8 s
 

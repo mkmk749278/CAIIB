@@ -382,7 +382,7 @@ N088 · That a year like that would bring him a loss. She talks about it with hi
 
 ## Five questions, the way the paper asks them
 
-N089 · Sekar ties the file with his own rope, and we take five questions. First. What is the margin of safety?
+N089 · Five questions, the way the paper asks them. First. What is the margin of safety?
 
 > 1 C: "1. MARGIN OF SAFETY = ?" · H: 8 s
 

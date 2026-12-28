@@ -284,7 +284,7 @@ N066 · But jars sitting on the shelf also cost money for storage space and tied
 
 > 1 C: "CARRYING COST: small LOTS are good"
 
-N067 · In between there is a size where both together cost the least. That is the economic batch quantity.
+N067 · In between there is a size where both together cost the least. That is the economic batch quantity, E-B-Q.
 
 > 1 C: "ECONOMIC BATCH QUANTITY, EBQ"
 
@@ -364,7 +364,7 @@ N085 · Over-absorption of four thousand.
 
 ## Five questions, the way the paper asks them
 
-N086 · Thilagam puts a tick under every line, and we take five questions. First. Which costing suits custom-made orders?
+N086 · Five exam questions, one after the other. First. Which costing suits custom-made orders?
 
 > 1 C: "1. CUSTOM-MADE orders: ?" · H: 6 s
 

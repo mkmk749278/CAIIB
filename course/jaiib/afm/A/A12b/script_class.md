@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold your glasses tight, the spray comes all the way over here. Everybody stands under the water at Kuttalam, and we sit on the rock beside it.
+N001 · The whole town stands under the water at Kuttalam, and we sit on the rock beside it. Even here the spray gets on your glasses.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -18,7 +18,7 @@ N002 · Look at the pool. On one side the water comes in, on the other it goes o
 
 > 1 C: "Water comes IN · water goes OUT"
 
-N003 · The left side is called debit, the right side is called credit. Nothing more. Debit is not bad, and credit is not good. They are only left and right.
+N003 · The left side is called debit, D-R on the board. The right side is called credit, C-R. Nothing more. Debit is not bad, and credit is not good. They are only left and right.
 
 > 1 C: "DEBIT = LEFT side · CREDIT = RIGHT side"
 
@@ -276,7 +276,7 @@ N063 · Electricity is debited, cash is credited.
 
 ## Five questions, the way the paper asks them
 
-N064 · The sun is warm on the rock, and we do five quick ones. First. On which side of an account is a debit written?
+N064 · Now without my help. Five questions. First. On which side of an account is a debit written?
 
 > 1 C: "1. Debit: which side?" · H: 6 s
 
@@ -338,6 +338,6 @@ N078 · Sankari calls from her stall. She sold so much today that she does not k
 
 > 1 C: "What was CASH, what was CHEQUE?"
 
-N079 · For this there is one book that is two books at the same time. Dry your feet first, or the pages stick together.
+N079 · For this there is one book that is two books at the same time.
 
 > 1 C: "One book that is TWO books: next"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Pour one more glass, cousin Arul has come from Chennai. He keeps the books of a cement company there, and Marimuthu has just told him that he wants to have a company too, by Friday.
+N001 · Cousin Arul has come from Chennai. He keeps the books of a cement company there, and Marimuthu has just told him that he wants to have a company too, by Friday.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -204,7 +204,7 @@ N046 · The second basis is liability. By shares you know. By guarantee works in
 
 > 1 C: "2. by LIABILITY: LIMITED BY SHARES · LIMITED BY GUARANTEE (members pay a promised sum on winding up) · UNLIMITED"
 
-N047 · This suits clubs and charities. Anyone starting an ordinary business chooses a company limited by shares.
+N047 · This suits clubs and charities. The law also knows an unlimited company, where the members pay with everything they have, and it is rare. Anyone starting an ordinary business chooses a company limited by shares.
 
 > 1 C: "guarantee → clubs, non-profit · business → by SHARES"
 
@@ -334,7 +334,7 @@ N077 · Fifty.
 
 ## Five questions, the way the paper asks them
 
-N078 · Arul turns the glasses up again and pours. First. What do you call a company that is made by a special act?
+N078 · Let us see what has stayed with you. Five questions. First. What do you call a company that is made by a special act?
 
 > 1 C: "1. Made by a SPECIAL ACT: which company?" · H: 6 s
 
@@ -400,6 +400,6 @@ N093 · Three numbers, says Arul, and each has a trap in it.
 
 > 1 C: "three numbers, three traps"
 
-N094 · Take the wet glasses off my papers, please.
+N094 · He turns his sheet over and draws three columns.
 
 > 1 C: "Private company: how many, at least?"

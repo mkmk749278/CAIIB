@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Sankari has slept badly. In three months Herr Vogel pays her five thousand dollars, and she does not know what they will be worth then. She has drawn two faces on the edge of the calendar. A happy one, and a sad one.
+N001 · In three months Herr Vogel pays her five thousand dollars, and she does not know what they will be worth then. She has drawn two faces on the edge of the calendar. A happy one, and a sad one.
 
 > 1 C: "5,000 DOLLARS in 3 MONTHS = how many RUPEES?"
 
@@ -36,7 +36,7 @@ N006 · Any currency deal settled later than two working days is a forward contr
 
 > 1 C: "later than T + 2 = FORWARD"
 
-N007 · It is made only between the two of them, over the counter, not on an exchange. So the amount and the day can be tailor-made for her.
+N007 · It is made only between the two of them, over the counter, O-T-C, not on an exchange. So the amount and the day can be tailor-made for her.
 
 > 1 C: "OTC, over the counter · amount and date TAILOR-MADE"
 
@@ -366,7 +366,7 @@ N085 · Two per cent. One third of a per cent, times six.
 
 ## Five questions, the way the paper asks them
 
-N086 · Kathiravan has washed his face, and you get five questions. First. A deal that is settled after more than two working days. What is its rate called?
+N086 · Here come the exam questions, five of them. First. A deal that is settled after more than two working days. What is its rate called?
 
 > 1 C: "1. settled later than T + 2 = ?" · H: 6 s
 

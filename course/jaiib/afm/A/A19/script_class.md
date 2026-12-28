@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold the cloth in both hands and wipe the big scale, it is full of rice dust. Isakki asks a sharp question about it. The book says fifty thousand, and nobody would pay that today.
+N001 · Isakki wipes the rice dust from the big scale, and then he asks a sharp question about it. The book says fifty thousand, and nobody would pay that today.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 

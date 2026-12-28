@@ -312,7 +312,7 @@ N072 · A debit note.
 
 ## Five questions, the way the paper asks them
 
-N073 · Isakki sneezes, because of the dust, so five quick questions and then out. First. Which purchases are recorded in the purchases book?
+N073 · Five exam questions, one after the other. First. Which purchases are recorded in the purchases book?
 
 > 1 C: "1. Purchases book: which purchases?" · H: 8 s
 

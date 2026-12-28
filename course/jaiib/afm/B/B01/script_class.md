@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Lay the thick report on the window sill and leave it closed. Before we read a big balance sheet, we make a small one, and we need nothing for it but a pair of scales.
+N001 · A big balance sheet looks frightening. So before we read one, we make a small one, and we need nothing for it but a pair of scales.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -420,6 +420,6 @@ N098 · She has written down everything that was paid. She has not written the e
 
 > 1 C: "not paid yet = not written?"
 
-N099 · Mind the lime, it is under your chair.
+N099 · It has no line anywhere. And the profit does not know about it.
 
 > 1 C: "What is missing in a book of cash?"

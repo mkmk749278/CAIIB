@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Turn the bill of Mr Rajan around so that Sankari can read it. Software for the counter, twenty thousand rupees. She has looked under the machine, and there is nothing.
+N001 · Sankari reads the bill of Mr Rajan a second time. Software for the counter, twenty thousand rupees. She has looked under the machine, and there is nothing.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -306,7 +306,7 @@ N070 · No. That is a financial asset.
 
 ## Five questions, the way the paper asks them
 
-N071 · Mr Rajan is packing his bag, so five short ones. First. What is the word for spreading the cost of an intangible asset?
+N071 · Let us see what has stayed with you. Five questions. First. What is the word for spreading the cost of an intangible asset?
 
 > 1 C: "1. Spreading the cost of an INTANGIBLE asset: word?" · H: 6 s
 
@@ -380,6 +380,6 @@ N088 · The paint will last for years, she says. So is it an asset too, like the
 
 > 1 C: "Asset or expense? Marimuthu: YES · Zakira: NO"
 
-N089 · Do not lean on the wall, it is still wet.
+N089 · One of them is right.
 
 > 1 C: "On which side of the line does a bill fall?"

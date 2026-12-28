@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The kettle is on, so sit on the cloth bales, they are softer than chairs. Kabir has told us something, and he does not yet know that it is a problem.
+N001 · The kettle is on at Kabir's, and he has told us something. He does not yet know that it is a problem.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -144,7 +144,7 @@ N032 · What if you find several strangers, and each pays something else? If the
 
 > 1 C: "6 or MORE comparables: range from the 35th to the 65th PERCENTILE"
 
-N033 · If her price lies outside this range, the tax officer takes the middle one, the median.
+N033 · If his price lies outside this range, the tax officer takes the middle one, the median.
 
 > 1 C: "outside the range → MEDIAN"
 
@@ -198,7 +198,7 @@ N045 · If the accountant's report is late, there is now a fee of fifty thousand
 
 > 1 C: "Late report: FEE Rs 50,000, then Rs 1,00,000 (old: penalty Rs 1,00,000)"
 
-N046 · Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement.
+N046 · Large companies do not like to wait for a quarrel. They agree with the tax office beforehand how the price will be calculated. This is an advance pricing agreement, A-P-A.
 
 > 1 C: "ADVANCE PRICING AGREEMENT (APA): method agreed BEFORE"
 
@@ -213,10 +213,6 @@ N048 · There are three kinds. With India alone, unilateral. With one more count
 N049 · And there is one more door that the law has closed. The parent company does not send goods but a giant loan, and takes the profit out as interest. So this interest counts as a cost only up to thirty per cent of E-B-I-T-D-A, which is profit before interest, tax, depreciation and amortisation. Banks and insurers are left out of this rule.
 
 > 1 C: "INTEREST to the group: only up to 30% of EBITDA · NOT for banks and insurers"
-
-N050 · E-B-I-T-D-A is the profit before interest, tax, depreciation and amortisation.
-
-> 1 C: "EBITDA: earnings before INTEREST, TAX, DEPRECIATION, AMORTISATION"
 
 N051 · What is the maximum number of future years an advance pricing agreement can cover?
 
@@ -304,7 +300,7 @@ N070 · An advance pricing agreement.
 
 ## Five questions, the way the paper asks them
 
-N071 · The tea is strong, so everybody is awake for five questions. First. Goods move from one group company to another, and a price is recorded. What do we call this?
+N071 · Five questions. Say the answer aloud if you are alone. First. Goods move from one group company to another, and a price is recorded. What do we call this?
 
 > 1 C: "1. Price for goods between group companies: called?" · H: 7 s
 

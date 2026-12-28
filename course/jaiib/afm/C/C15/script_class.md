@@ -236,7 +236,7 @@ N054 · But the quick answer forgets something. In three years Valliammai gets a
 
 > 1 C: "forgotten: Rs 1,000 back for Rs 950 = GAIN of Rs 50"
 
-N055 · The yield to maturity counts everything. Each coupon, the gain at the end, and the time.
+N055 · The yield to maturity, Y-T-M, counts everything. Each coupon, the gain at the end, and the time.
 
 > 1 C: "YIELD TO MATURITY (YTM): coupons + gain or loss + TIME"
 
@@ -366,7 +366,7 @@ N085 · One thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N086 · Vetri rubs out his notes, and you get five questions. First. What is the yield to maturity?
+N086 · Now you alone, five questions. First. What is the yield to maturity?
 
 > 1 C: "1. YIELD TO MATURITY = ?" · H: 9 s
 

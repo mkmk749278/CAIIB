@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Move up a little on the mat, more people are coming. This is Sunday lunch at Sankari's, and half of the people here sell something to the other half.
+N001 · Sunday lunch at Sankari's, and more people are still coming. Half of them sell something to the other half.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -224,7 +224,7 @@ N051 · If one buys the other, it is the purchase method, and the assets and lia
 
 > 1 C: "PURCHASE → PURCHASE METHOD: fair values possible"
 
-N052 · If the buyer pays more than the firm's assets are worth, the extra is goodwill, and it is normally written off within five years.
+N052 · If the buyer pays more than the firm's assets are worth, the extra is goodwill. You know this one from the box on the lorry. It is normally written off within five years.
 
 > 1 C: "GOODWILL on amalgamation: written off over up to 5 YEARS"
 
@@ -334,7 +334,7 @@ N077 · A finance lease.
 
 ## Five questions, the way the paper asks them
 
-N078 · Everybody has eaten, so nobody runs away. Five questions. First. Which standard deals with leases?
+N078 · Here come the exam questions, five of them. First. Which standard deals with leases?
 
 > 1 C: "1. Leases: AS?" · H: 6 s
 

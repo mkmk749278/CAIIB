@@ -332,7 +332,7 @@ N077 · Times fifty-five thousand is about eighteen thousand nine hundred. That 
 
 ## How much for one rupee?
 
-N078 · There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend?
+N078 · There is a close cousin of NPV called the profitability index, P-I. Instead of subtracting, you divide: how much present value do I get for each rupee I spend?
 
 > 1 C: "PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY"
 
@@ -434,7 +434,7 @@ N101 · No. The IRR belongs to the machine, not to the bank. It stays.
 
 ## Five questions, the way the paper asks them
 
-N102 · Brush the crumbs off, and here are five questions. First. Which two methods ignore the time value of money?
+N102 · Now without my help. Five questions. First. Which two methods ignore the time value of money?
 
 > 1 C: "1. no TIME VALUE: which two?" · H: 9 s
 
@@ -450,9 +450,9 @@ N105 · Zero.
 
 > 1 C: "0"
 
-N106 · Third. Ten lakh is invested, and the net profit after one year is one lakh fifty thousand. What is the return on investment?
+N106 · Third. Ten lakh is invested, and the net profit is one lakh fifty thousand a year. What is the accounting rate of return on the initial investment?
 
-> 1 C: "3. INVESTED 10,00,000 · PROFIT 1,50,000: ROI?" · H: 9 s
+> 1 C: "3. INVESTED 10,00,000 · PROFIT 1,50,000 a year: ARR on INITIAL?" · H: 9 s
 
 N107 · Fifteen per cent.
 

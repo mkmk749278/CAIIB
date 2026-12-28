@@ -74,7 +74,7 @@ N015 · Management by exception.
 
 ## Where it helps, and where not
 
-N016 · 
+N016 · There are four more uses. A yardstick for the work, a clear answer to who was responsible, a value for the stock, and a price for a quotation.
 
 > 1 C: "+ YARDSTICK · RESPONSIBILITY · STOCK VALUE · QUOTES"
 
@@ -388,7 +388,7 @@ N090 · Competitive.
 
 ## Five questions, the way the paper asks them
 
-N091 · Panchavarnam feels the silk between two fingers, and we take five questions. First. When is a standard cost fixed, before or after the work?
+N091 · Time to test it, with five questions. First. When is a standard cost fixed, before or after the work?
 
 > 1 C: "1. STANDARD COST: BEFORE or AFTER?" · H: 6 s
 

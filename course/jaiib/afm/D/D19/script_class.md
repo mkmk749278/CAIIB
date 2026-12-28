@@ -362,7 +362,7 @@ N084 · That twenty thousand of it still stand in the store, and are not in his 
 
 ## Five questions, the way the paper asks them
 
-N085 · Panchavarnam lets a steel cup ring, and we take five questions. First. Which costs go into the stock in absorption costing?
+N085 · Now you alone, five questions. First. Which costs go into the stock in absorption costing?
 
 > 1 C: "1. STOCK in ABSORPTION COSTING: which COSTS?" · H: 9 s
 

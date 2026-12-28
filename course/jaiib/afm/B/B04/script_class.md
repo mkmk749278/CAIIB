@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Your calculator, please, and one deep breath. Sankari sits across from you and folds her hands. She has made pickles for twelve months and wants to know what is left.
+N001 · Sankari sits across from you and folds her hands. She has made pickles for twelve months and wants to know what is left. You have the calculator.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -312,7 +312,7 @@ N072 · No. Drawings reduce the capital, not the profit.
 
 ## Five questions, the way the paper asks them
 
-N073 · Clear your calculator. First. Opening stock fifty thousand, purchases ten thousand, closing stock five thousand. The cost of goods sold?
+N073 · Five questions. Say the answer aloud if you are alone. First. Opening stock fifty thousand, purchases ten thousand, closing stock five thousand. The cost of goods sold?
 
 > 1 C: "1. 50,000 + 10,000 − 5,000: COGS?" · H: 10 s
 

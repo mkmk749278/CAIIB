@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Stop turning the report round, Thenmozhi, you are already holding it the right way. Companies simply follow a different law from banks.
+N001 · Thenmozhi turns Arul's report round, and round again. She was already holding it the right way. Companies simply follow a different law from banks.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -128,7 +128,7 @@ N028 · Now Ponnusamy pulls out the first drawer under non-current assets: thing
 
 > 1 C: "PROPERTY, PLANT AND EQUIPMENT: land · buildings · machines · vehicles · furniture"
 
-N029 · Today this line is called property, plant and equipment; until twenty twenty-one it was called tangible assets.
+N029 · Today this line is called property, plant and equipment, P-P-E; until twenty twenty-one it was called tangible assets.
 
 > 1 C: "old name, until 2021: TANGIBLE ASSETS"
 
@@ -148,7 +148,7 @@ N033 · A new kiln stands half finished in the yard. It does not work yet. Where
 
 > 1 C: "half-finished kiln: where?" · H: 7 s
 
-N034 · With the non-current assets, as capital work in progress.
+N034 · With the non-current assets, as capital work in progress, C-W-I-P.
 
 > 1 C: "CAPITAL WORK IN PROGRESS → NON-CURRENT"
 
@@ -338,7 +338,7 @@ N078 · None. It is a contingent liability, in the notes.
 
 ## Five questions, the way the paper asks them
 
-N079 · Close the drawers and answer from your seat. First. Interest accrued and due on debentures?
+N079 · Five of the kind that brings marks. First. Interest accrued and due on debentures?
 
 > 1 C: "1. INTEREST ACCRUED AND DUE on debentures: head?" · H: 7 s
 

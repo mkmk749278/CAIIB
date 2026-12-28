@@ -310,7 +310,7 @@ N071 · No. There are only four names.
 
 ## Five questions, the way the paper asks them
 
-N072 · Meenatchi ties the bills together, and we take five questions. First. When did GST begin?
+N072 · Here come the exam questions, five of them. First. When did GST begin?
 
 > 1 C: "1. GST: START?" · H: 6 s
 

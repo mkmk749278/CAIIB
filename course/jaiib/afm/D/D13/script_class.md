@@ -364,7 +364,7 @@ N085 · Two hundred.
 
 ## Five questions, the way the paper asks them
 
-N086 · Anbu washes his hands with a sample, and we take five questions. First. Paper, retail, handmade paintings. Which one uses process costing?
+N086 · Five of the kind that brings marks. First. Paper, retail, handmade paintings. Which one uses process costing?
 
 > 1 C: "1. PAPER · RETAIL · PAINTINGS: PROCESS COSTING?" · H: 7 s
 

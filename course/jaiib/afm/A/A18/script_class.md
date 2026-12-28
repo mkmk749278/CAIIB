@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hang your wet umbrella on the door, we are not going home yet. Thenmozhi still has the eraser in her hand, and Ponnusamy will not let her use it.
+N001 · We are not going home yet. Thenmozhi still has the eraser in her hand, and Ponnusamy will not let her use it.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -488,6 +488,6 @@ N114 · Isakki has a different worry. He found a slip in a book of last year. Th
 
 > 1 C: "An error from LAST YEAR: the year is closed"
 
-N115 · Whom do you debit when the account is gone? Mind the puddle at the gate.
+N115 · Whom do you debit when the account is gone?
 
 > 1 C: "How do you mend a year that is over?"

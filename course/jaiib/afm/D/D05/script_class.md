@@ -416,7 +416,7 @@ N097 · From all of it.
 
 > 1 C: "the WHOLE INTEREST"
 
-N098 · And how do I get my twelve thousand back if I owe no tax, asks the aunt?
+N098 · And how do I get my twelve thousand five hundred back if I owe no tax, asks the aunt?
 
 > 1 C: "how does she get it BACK?"
 

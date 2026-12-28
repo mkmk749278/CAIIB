@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Leave the fan on after all, and bring your chair to Ponnusamy's table. It is past eight, and he is still looking for ninety rupees.
+N001 · It is past eight, and at one table in the branch there is still light. Ponnusamy is looking for ninety rupees.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -186,7 +186,7 @@ N042 · Only to the balance sheet.
 
 ## What it is good for
 
-N043 · 
+N043 · And why does one make such a list at all? For three things.
 
 > 1 C: "Why make it? THREE uses"
 
@@ -374,7 +374,7 @@ N087 · No. A complete omission leaves both sides equal.
 
 ## Five questions, the way the paper asks them
 
-N088 · Isakki puts the kettle on. Until it boils, five questions. First. Is a trial balance part of the double entry system?
+N088 · The paper would ask it like this. First. Is a trial balance part of the double entry system?
 
 > 1 C: "1. Part of the double entry system?" · H: 6 s
 
@@ -444,6 +444,6 @@ N104 · Ponnusamy folds the sheet. Both sides agree, and he reaches for his umbr
 
 > 1 C: "Zakira brings a bill: the new counter"
 
-N105 · He turns the pages. The counter stands under purchases, between rice and soap, as if they wanted to sell it tomorrow. The list never said a word. Drink your tea, we need another hour.
+N105 · He turns the pages. The counter stands under purchases, between rice and soap, as if they wanted to sell it tomorrow. The list never said a word.
 
 > 1 C: "The list agreed, and still a mistake: which kind?"

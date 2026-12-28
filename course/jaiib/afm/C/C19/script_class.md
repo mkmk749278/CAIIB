@@ -434,7 +434,7 @@ N100 · No. The owners would pay the difference.
 
 ## Five questions, the way the paper asks them
 
-N101 · Ilango washes his hands, and here are five questions. First. Capital structure plus current liabilities. What do you get?
+N101 · Five questions. Say the answer aloud if you are alone. First. Capital structure plus current liabilities. What do you get?
 
 > 1 C: "1. CAPITAL STRUCTURE + CURRENT LIABILITIES = ?" · H: 7 s
 

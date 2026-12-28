@@ -418,7 +418,7 @@ N096 · Down, because the debt after tax becomes cheaper.
 
 ## Five questions, the way the paper asks them
 
-N097 · The mill's whistle blows, and that is our start for five questions. First. Half debt at eight per cent, half equity at eleven. What is the WACC?
+N097 · Five exam questions, one after the other. First. Half debt at eight per cent, half equity at eleven. What is the WACC?
 
 > 1 C: "1. DEBT 50% at 8 · EQUITY 50% at 11: WACC?" · H: 11 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Lower the shutter halfway, Isakki, no more customers today. Only now, when the hall is quiet, you can hear how a bank keeps its books.
+N001 · The last customer has gone. Only now, when the hall is quiet, you can hear how a bank keeps its books.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -156,7 +156,7 @@ N035 · No. The reserve comes out of profit.
 
 > 1 C: "NO: only from NET PROFIT"
 
-N036 · Two more rules from this act, and then we go to the slips. Each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends.
+N036 · Two more rules from this act, and then we go to the slips. Under section twenty-four, each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends.
 
 > 1 C: "SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS"
 
@@ -174,7 +174,7 @@ N039 · Within twenty days.
 
 ## A slip goes for a walk
 
-N040 · Isakki, give me one of those papers. This is a pay-in slip. Muthammal has brought five thousand rupees this morning.
+N040 · You know our slips from the room with the leather books. Now we follow one of them, all the way into the balance sheet. It is a pay-in slip. Muthammal has brought five thousand rupees this morning.
 
 > 1 C: "a PAY-IN SLIP: Rs 5,000"
 
@@ -236,7 +236,7 @@ N054 · The thick one is the general ledger, which holds the control accounts fo
 
 > 1 C: "GENERAL LEDGER: control accounts: only TOTALS"
 
-N055 · It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank.
+N055 · Together with the cash book it is a principal book of the bank.
 
 > 1 C: "PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)"
 

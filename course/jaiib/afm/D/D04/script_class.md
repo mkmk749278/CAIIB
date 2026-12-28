@@ -78,7 +78,7 @@ N016 · For all of it together there is one limit, one lakh fifty thousand rupee
 
 > 1 C: "LIMIT for ALL together: Rs 1,50,000"
 
-N017 · An insurance company's pension plan, old eighty C-C-C, belongs to it as well, and the normal payment into the National Pension System, old eighty C-C-D one. All under the same roof.
+N017 · An insurance company's pension plan, old eighty C-C-C, belongs to it as well, and the normal payment into the National Pension System, N-P-S, old eighty C-C-D one. All under the same roof.
 
 > 1 C: "80C + 80CCC + 80CCD(1) = together Rs 1,50,000 (old: 80CCE)"
 
@@ -158,7 +158,7 @@ N035 · None.
 
 ## Studies, gifts, and a first house
 
-N036 · Now an education loan, old section eighty E. Here it is the interest that is taken off, and there is no highest amount.
+N036 · Now an education loan, old section eighty E, now section one hundred and twenty-nine. Here it is the interest that is taken off, and there is no highest amount.
 
 > 1 C: "EDUCATION LOAN: 80E → now SECTION 129 · only the INTEREST, NO LIMIT"
 
@@ -368,7 +368,7 @@ N085 · None.
 
 ## Five questions, the way the paper asks them
 
-N086 · Velan packs his box again, and we take five questions. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
+N086 · Now you alone, five questions. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
 
 > 1 C: "1. 80C + 80CCC + 80CCD(1): LIMIT?" · H: 7 s
 

@@ -44,7 +44,7 @@ N008 · No. A sole trader does, a sole banker does not.
 
 > 1 C: "NO: SOLE TRADER exists, SOLE BANKER does not"
 
-N009 · Next to it is the family's board. A Hindu undivided family can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it.
+N009 · Next to it is the family's board. A Hindu undivided family, an H-U-F, can run a business too. Nobody signs a contract for it, you are born into it. Hindu law governs it.
 
 > 1 C: "2. HINDU UNDIVIDED FAMILY (HUF): by HINDU LAW, not by contract"
 
@@ -140,7 +140,7 @@ N031 · What if one partner leaves and only one is left? For six months nothing 
 
 > 1 C: "only ONE partner left for more than 6 MONTHS → personally liable for debts after that"
 
-N032 · And the registration? This time it is the registrar of the central ministry, corporate affairs.
+N032 · And the registration? This time it is the registrar of the central ministry, corporate affairs, M-C-A.
 
 > 1 C: "registered with: REGISTRAR under the MINISTRY OF CORPORATE AFFAIRS"
 
@@ -318,7 +318,7 @@ N073 · No. At least ten.
 
 ## Five questions, the way the paper asks them
 
-N074 · While the paint dries, let us do five quick questions. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
+N074 · Five short ones, and then we are nearly done. First. Which one is not a form of business, a firm, an LLP, a sole banker, a private company?
 
 > 1 C: "1. Firm · LLP · SOLE BANKER · private company: which is NOT a form?" · H: 7 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Lower your head, the door behind the counter is small. In the shelf lie leather books with dust on them, and next to them hums a computer. Both are the books of our bank.
+N001 · Behind the counter there is a small door. In the shelf lie leather books with dust on them, and next to them hums a computer. Both are the books of our bank.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -354,7 +354,7 @@ N081 · Post straight from the slip. That is the slip system.
 
 ## Five questions, the way the paper asks them
 
-N082 · The light at the counter goes off, only the lamp here is still on. Five questions. First. Pay-in slip. Debit or credit voucher?
+N082 · The paper would ask it like this. First. Pay-in slip. Debit or credit voucher?
 
 > 1 C: "1. PAY-IN SLIP?" · H: 6 s
 
@@ -428,6 +428,6 @@ N099 · Money left Tenkasi seven months ago, she reads, and never arrived?
 
 > 1 C: "Where is the money?"
 
-N100 · Leave the lamp on.
+N100 · The lamp stays on.
 
 > 1 C: "One lamp, one list"

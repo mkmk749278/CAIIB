@@ -214,7 +214,7 @@ N049 · Proper accounting records that future tax today: one lakh fifty thousand
 
 > 1 C: "1,50,000 × 30% = Rs 45,000"
 
-N050 · That is the deferred tax liability. Nobody sends a bill for it. It is tax that he has only pushed into the future.
+N050 · That is the deferred tax liability, D-T-L. Nobody sends a bill for it. It is tax that he has only pushed into the future.
 
 > 1 C: "DEFERRED TAX LIABILITY, DTL = tax for LATER"
 
@@ -226,7 +226,7 @@ N052 · So he pays more tax now, and less later. What do you think, is that a de
 
 > 1 C: "more tax NOW, less LATER: LIABILITY or ASSET?" · H: 8 s
 
-N053 · An asset. The deferred tax asset. Forty thousand times thirty per cent, twelve thousand.
+N053 · An asset. The deferred tax asset, D-T-A. Forty thousand times thirty per cent, twelve thousand.
 
 > 1 C: "DEFERRED TAX ASSET, DTA: 40,000 × 30% = Rs 12,000"
 

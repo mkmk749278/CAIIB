@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Stand back a little, the ropes are off, and four men are lifting the box down from the lorry. On the side it says, this way up, in three languages.
+N001 · The ropes are off, and four men are lifting a box down from the lorry. On the side it says, this way up, in three languages.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -378,6 +378,6 @@ N088 · The machine runs. The first jar comes out, and it is even straight. Mari
 
 > 1 C: "Limes from her own brother: a fair price?"
 
-N089 · And if one day there are three firms and two hundred helpers, who gets what? Let us sweep up the wood first, there are nails in it.
+N089 · And if one day there are three firms and two hundred helpers, who gets what?
 
 > 1 C: "Relatives · groups · staff · shares: next"

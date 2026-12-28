@@ -40,7 +40,7 @@ N007 · The first step was in April twenty sixteen. All companies with a net wor
 
 > 1 C: "PHASE 1: 1 APRIL 2016 · net worth Rs 500 CRORE or more, listed OR unlisted"
 
-N008 · The second step was on the first of April, twenty seventeen: all other listed companies, however small, and unlisted ones from two hundred and fifty crore. And once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls.
+N008 · The second step was on the first of April, twenty seventeen: all other companies listed on the main exchange, however small, and unlisted ones from two hundred and fifty crore. And once a company moves to Ind A-S, it can never go back to A-S even if its net worth falls.
 
 > 1 C: "PHASE 2: 1 APRIL 2017 · ALL other listed + unlisted from Rs 250 CRORE"
 
@@ -206,7 +206,7 @@ N047 · The risks have names, credit risk, liquidity risk, and market risk.
 
 > 1 C: "CREDIT · LIQUIDITY · MARKET risk"
 
-N048 · One hundred and nine says how you value them, and how you set money aside for bad loans. This is the expected credit loss.
+N048 · One hundred and nine says how you value them, and how you set money aside for bad loans. This is the expected credit loss, E-C-L.
 
 > 1 C: "Ind AS 109: valuation + EXPECTED CREDIT LOSS (ECL)"
 
@@ -404,6 +404,6 @@ N095 · Arul is nearly asleep, but one thing still worries him. His company want
 
 > 1 C: "In America: other rules"
 
-N096 · There even LIFO is allowed. Pull your blanket up, it gets cold before Chennai.
+N096 · There even LIFO is allowed.
 
 > 1 C: "Why do two families of rules exist in the world?"

@@ -402,7 +402,7 @@ N094 · No. Only his profit does.
 
 ## Five questions, the way the paper asks them
 
-N095 · Tharangini drops the ruler into a bucket, and we take five questions. First. How are fixed costs treated in marginal costing?
+N095 · The paper would ask it like this. First. How are fixed costs treated in marginal costing?
 
 > 1 C: "1. FIXED COSTS in MARGINAL COSTING: ?" · H: 9 s
 

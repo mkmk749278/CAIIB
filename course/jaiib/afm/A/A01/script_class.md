@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Pull your chairs up to the counter, there is a smell of lime pickle in here, and it comes from a school notebook.
+N001 · There is a smell of lime pickle at our counter this morning, and it comes from a school notebook.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -248,7 +248,7 @@ N057 · Prices have doubled since she bought it. Inflation accounting corrects t
 
 > 1 C: "INFLATION ACCOUNTING: corrects for RISING PRICES"
 
-N058 · Without it, the depreciation is too small, and so the profit looks larger than it is.
+N058 · Without it, the cost of the machine's wear, the depreciation, is too small, and so the profit looks larger than it is.
 
 > 1 C: "old cost → DEPRECIATION too low → PROFIT too high"
 
@@ -328,7 +328,7 @@ N076 · Value accounting.
 
 ## Five questions, the way the paper asks them
 
-N077 · Sankari is getting nervous, so we do five questions quickly. First. In which year did Pacioli's book appear?
+N077 · Five questions, the way the paper asks them. First. In which year did Pacioli's book appear?
 
 > 1 C: "1. Pacioli's book: year?" · H: 6 s
 
@@ -390,6 +390,6 @@ N091 · Now Sankari has a good question. If I write my book in my way, and the r
 
 > 1 C: "How can the bank compare two books?"
 
-N092 · There must be rules that are the same for everybody. But who writes them, and who must obey? Take the pickle with you, Ponnusamy, before it eats through the paper.
+N092 · There must be rules that are the same for everybody. But who writes them, and who must obey?
 
 > 1 C: "Who writes the rules? Who must follow them?"

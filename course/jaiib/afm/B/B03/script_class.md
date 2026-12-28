@@ -338,7 +338,7 @@ N078 · No, it is a charge in profit and loss.
 
 ## Five questions, the way the paper asks them
 
-N079 · Only five slips are left. First. Wages of the workers who make the goods. Which account?
+N079 · Here come the exam questions, five of them. First. Wages of the workers who make the goods. Which account?
 
 > 1 C: "1. WAGES of production?" · H: 6 s
 
@@ -412,6 +412,6 @@ N096 · Give her your calculator, or better, keep it. You will do it.
 
 > 1 C: "next: with numbers"
 
-N097 · Lids on, please.
+N097 · The boxes are closed. Next time they get numbers.
 
 > 1 C: "How much did Sankari earn?"

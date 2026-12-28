@@ -228,7 +228,7 @@ N052 · And responsibility accounting asks who is answerable for which number.
 
 > 1 C: "RESPONSIBILITY ACCOUNTING: WHO answers for it"
 
-N053 · Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming.
+N053 · Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming, L-P.
 
 > 1 C: "LINEAR PROGRAMMING, LP"
 
@@ -376,7 +376,7 @@ N087 · Barkath. The cost must fall, and the quality must stay.
 
 ## Five questions, the way the paper asks them
 
-N088 · The furniture maker drinks his tea, and we take five questions. First. What is the primary aim of cost accounting?
+N088 · Let us see what has stayed with you. Five questions. First. What is the primary aim of cost accounting?
 
 > 1 C: "1. COST ACCOUNTING: primary AIM?" · H: 7 s
 

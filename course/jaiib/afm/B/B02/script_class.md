@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Turn to the last page of Sankari's book and put your finger on the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong.
+N001 · On the last page of Sankari's book stands the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -300,7 +300,7 @@ N069 · Twenty thousand.
 
 ## Five questions, the way the paper asks them
 
-N070 · The drawer is empty, only a rubber band is left in it. Five questions. First. What is the entry for accrued income?
+N070 · Five short ones, and then we are nearly done. First. What is the entry for accrued income?
 
 > 1 C: "1. ACCRUED INCOME: entry?" · H: 8 s
 

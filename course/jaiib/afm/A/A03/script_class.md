@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Careful where you put your feet, there is broken glass everywhere, and it smells of burnt oil. Nobody was hurt, and that is the main thing.
+N001 · There is broken glass everywhere, and it smells of burnt oil. Nobody was hurt, and that is the main thing.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -294,7 +294,7 @@ N068 · A note, and nothing in the books.
 
 ## Five questions, the way the paper asks them
 
-N069 · Marimuthu has made tea on what is left of the stove, so let us do five questions. First. Which standard deals with prior period items?
+N069 · Now you alone, five questions. First. Which standard deals with prior period items?
 
 > 1 C: "1. Prior period items: AS?" · H: 6 s
 
@@ -356,6 +356,6 @@ N083 · Sankari stands before the few jars that are still good. Some were filled
 
 > 1 C: "Jars from January (cheap limes) and March (costly limes)"
 
-N084 · The insurance man asks, what is this stock worth? And she says, it depends on which jar I sold first, doesn't it? She is right. Do not sit on that beam, it is still hot.
+N084 · The insurance man asks, what is this stock worth? And she says, it depends on which jar I sold first, doesn't it? She is right.
 
 > 1 C: "What is the stock worth? Which jar was sold first?"

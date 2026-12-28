@@ -168,7 +168,7 @@ N038 · Fifty thousand. Five lakh rupees leave the reserves, and the capital is 
 
 > 1 C: "50,000 → Rs 5 lakh · capital 10 → Rs 15 LAKH"
 
-N039 · Out of which reserves? Three are allowed: free reserves, securities premium, and the capital redemption reserve, the reserve set aside when shares are redeemed or bought back.
+N039 · Out of which reserves? Three are allowed: free reserves, securities premium, and the capital redemption reserve, C-R-R, the reserve set aside when shares are redeemed or bought back.
 
 > 1 C: "SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
@@ -206,7 +206,7 @@ N047 · Your company needs money and wants to sell more shares. Whom must it ask
 
 > 1 C: "RIGHTS ISSUE (section 62): existing EQUITY holders first, in proportion"
 
-N048 · If you hold four, you may buy one more, usually a little cheaper than on the market. This is a rights issue.
+N048 · If you hold four, you may buy one more, usually a little cheaper than on the market. This is a rights issue, section sixty-two.
 
 > 1 C: "e.g. 1 for 4, usually below the MARKET PRICE"
 
@@ -236,7 +236,7 @@ N054 · Rights.
 
 ## Buying itself back
 
-N055 · At last the other way round. The company has more money than ideas, and buys its own shares from its owners. Buy-back.
+N055 · At last the other way round. The company has more money than ideas, and buys its own shares from its owners. Buy-back, section sixty-eight.
 
 > 1 C: "BUY-BACK (section 68)"
 
@@ -346,7 +346,7 @@ N080 · Eighty rupees. Two hundred and forty, divided by three.
 
 ## Five questions, the way the paper asks them
 
-N081 · The box is closed again, so let us do five quick questions. First. How many uses does the law allow for the securities premium?
+N081 · Now without my help. Five questions. First. How many uses does the law allow for the securities premium?
 
 > 1 C: "1. SECURITIES PREMIUM: how many uses?" · H: 6 s
 

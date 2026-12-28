@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Your tea is hot, so hold the glass by the rim. The new counter of the staff store stands among rice and soap, and the trial balance has agreed all the same.
+N001 · The new counter of the staff store stands among rice and soap, and the trial balance has agreed all the same.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -368,7 +368,7 @@ N085 · For changed digits. Fifty-four divided by nine is six.
 
 ## Five questions, the way the paper asks them
 
-N086 · Isakki collects the glasses. Five questions for the way home. First. What is an error of principle?
+N086 · Five questions, the way the paper asks them. First. What is an error of principle?
 
 > 1 C: "1. ERROR OF PRINCIPLE = ?" · H: 10 s
 
@@ -438,6 +438,6 @@ N102 · Nine places in the ledger now carry a red mark. Thenmozhi picks up an er
 
 > 1 C: "Thenmozhi reaches for an ERASER"
 
-N103 · In twenty-six years, he says, nobody has rubbed out a figure in this book. And tonight nobody will. Take your umbrella, it has started to rain.
+N103 · In twenty-six years, he says, nobody has rubbed out a figure in this book. And tonight nobody will.
 
 > 1 C: "If you may not erase, how do you mend it?"

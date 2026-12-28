@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Aunt Valliammai wants her twelve thousand rupees back. And Mr Ganapathy says that there is only one way for it. She must file a return.
+N001 · Aunt Valliammai wants her twelve thousand five hundred rupees back. And Mr Ganapathy says that there is only one way for it. She must file a return.
 
 > 1 C: "REFUND → only with a RETURN"
 
@@ -216,7 +216,7 @@ N049 · To the Financial Intelligence Unit.
 
 ## Money that comes back
 
-N050 · Now suppose Aunt Valliammai's return is in, and she is waiting for her twelve thousand rupee refund. When is the tax office allowed to hold that refund back?
+N050 · Now suppose Aunt Valliammai's return is in, and she is waiting for her refund. When is the tax office allowed to hold that refund back?
 
 > 1 C: "REFUND: when is it HELD BACK?"
 
@@ -310,7 +310,7 @@ N071 · No. The bank deducts the tax, and that is enough.
 
 ## Five questions, the way the paper asks them
 
-N072 · The little train whistles, and we take five questions. First. Who files form two?
+N072 · Five short ones, and then we are nearly done. First. Who files form two?
 
 > 1 C: "1. ITR-2: WHO?" · H: 8 s
 

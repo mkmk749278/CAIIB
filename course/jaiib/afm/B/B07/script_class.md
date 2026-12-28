@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Bring the good chair for the aunt, the one with arms. She has two lakh in the post office, and she has thought about her conditions all night.
+N001 · The aunt gets the good chair, the one with arms. She has two lakh in the post office, and she has thought about her conditions all night.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 

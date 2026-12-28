@@ -100,7 +100,7 @@ N021 · Can she pay her bills this month? Liquidity. Current ratio and quick rat
 
 > 1 C: "1. LIQUIDITY: CURRENT RATIO, QUICK RATIO"
 
-N022 · Can she carry her debts for years? Solvency, also called leverage: debt to equity, plus two coverage ratios, interest coverage for interest, and debt service coverage for both interest and loan instalments.
+N022 · Can she carry her debts for years? Solvency, also called leverage: debt to equity, plus two coverage ratios, interest coverage for interest, and debt service coverage, D-S-C-R, for both interest and loan instalments.
 
 > 1 C: "2. SOLVENCY (LEVERAGE): DEBT-EQUITY · DEBT TO TOTAL ASSETS · INTEREST COVERAGE · DEBT SERVICE COVERAGE (DSCR)"
 
@@ -270,7 +270,7 @@ N062 · The debt service coverage ratio.
 
 > 1 C: "DEBT SERVICE COVERAGE RATIO (DSCR)"
 
-N063 · Someone who buys a share looks at the return on equity and at the price-earnings ratio.
+N063 · Someone who buys a share looks at the return on equity, R-O-E, and at the price-earnings ratio, the P-E.
 
 > 1 C: "INVESTOR → RETURN ON EQUITY, earnings per share, PRICE-EARNINGS"
 
@@ -330,7 +330,7 @@ N076 · No. Of the profit and loss account.
 
 ## Five questions, the way the paper asks them
 
-N077 · Sankari still waits outside with her folder, so let us do five quick questions. First. Which ratios show whether a firm can pay in the short term?
+N077 · Five questions. Say the answer aloud if you are alone. First. Which ratios show whether a firm can pay in the short term?
 
 > 1 C: "1. SHORT-TERM paying power: which ratios?" · H: 7 s
 

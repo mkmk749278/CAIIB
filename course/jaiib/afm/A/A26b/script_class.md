@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Pull your chair a little closer, Mr Ganapathy speaks softly. This letter gives me three years with your bank, he says, not one day more.
+N001 · This letter gives me three years with your bank, says Mr Ganapathy quietly, and not one day more.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -264,7 +264,7 @@ N060 · After the financial year ends, he hands in two reports. The short one is
 
 > 1 C: "1. the AUDIT REPORT: the opinion"
 
-N061 · Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report.
+N061 · Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report, L-F-A-R.
 
 > 1 C: "2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls"
 
@@ -340,7 +340,7 @@ N078 · By the end of July. Sixty days.
 
 ## Five questions, the way the paper asks them
 
-N079 · Mr Ganapathy closes his bag, but he waits for your answers. First, what does the word statute mean?
+N079 · Now you alone, five questions. First, what does the word statute mean?
 
 > 1 C: "1. STATUTE = ?" · H: 6 s
 
@@ -410,6 +410,6 @@ N095 · Isakki has already carried the first annual report upstairs. It is as th
 
 > 1 C: "Module B: the balance sheet"
 
-N096 · Hold the door, it is windy.
+N096 · Module A is behind you, all the writing. Now we learn to read.
 
 > 1 C: "What does a balance sheet tell you?"

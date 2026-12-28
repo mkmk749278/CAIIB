@@ -288,7 +288,7 @@ N066 · The best known is farm income. Then the share that a partner gets from t
 
 > 1 C: "AGRICULTURAL INCOME · PARTNER'S SHARE of the firm's profit"
 
-N067 · The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
+N067 · The interest on a public provident fund, P-P-F. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave.
 
 > 1 C: "PPF INTEREST · GRATUITY within limits · LIFE INSURANCE maturity, old 10(10D) · LEAVE TRAVEL CONCESSION"
 
@@ -394,7 +394,7 @@ N091 · No. It takes twenty-four.
 
 ## Five questions, the way the paper asks them
 
-N092 · The mist comes in through the door, and here are five questions. First. How many heads of income are there?
+N092 · Five questions, the way the paper asks them. First. How many heads of income are there?
 
 > 1 C: "1. HEADS OF INCOME: how many?" · H: 6 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Push the table away from the window, or the journal gets wet. It is raining on Tenkasi, no customer will come today, and that suits us.
+N001 · It is raining on Tenkasi. No customer will come today, and that suits us, for we have a whole journal to write.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -312,7 +312,7 @@ N072 · If she gives an old machine in exchange as a part of the price, that is 
 
 ## Five questions, the way the paper asks them
 
-N073 · Rest your hand, and answer five quick questions out loud. First. In a ledger, are deals recorded or posted?
+N073 · Time to test it, with five questions. First. In a ledger, are deals recorded or posted?
 
 > 1 C: "1. Ledger: recorded or posted?" · H: 6 s
 
@@ -374,6 +374,6 @@ N087 · Sankari looks at our pages and nods. Then she pulls a passbook out of th
 
 > 1 C: "Her book: Rs 50,000 · our passbook: about Rs 59,000"
 
-N088 · Who is wrong? Perhaps nobody. Hang your umbrella by the door, it is dripping on the prepaid rent.
+N088 · Who is wrong? Perhaps nobody.
 
 > 1 C: "Two books, two numbers: who is wrong?"

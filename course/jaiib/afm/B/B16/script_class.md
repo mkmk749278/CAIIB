@@ -354,7 +354,7 @@ N082 · Fifty crore.
 
 ## Five questions, the way the paper asks them
 
-N083 · Isakki counts on his salary slip, you count in your head. First. What is schedule thirteen?
+N083 · Five questions, the way the paper asks them. First. What is schedule thirteen?
 
 > 1 C: "1. SCHEDULE 13?" · H: 6 s
 
