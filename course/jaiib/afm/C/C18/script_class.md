@@ -90,7 +90,7 @@ N019 · Do we add them, or take them off? The numbers themselves tell us.
 
 > 1 C: "+ or − ?"
 
-N020 · If they climb, small first and then large, you climb too. Add them. The dollar is then more expensive later, and we say, it is at a premium.
+N020 · If the points go up, smaller number first and larger number second, you go up too and add them. The dollar is more expensive later, so we say it is at a premium.
 
 > 1 C: "20 / 25 ASCENDING → ADD → PREMIUM"
 
@@ -244,7 +244,7 @@ N056 · Eighty-two paise.
 
 ## And backwards
 
-N057 · The paper also asks it the other way round. You see the points, and look for the per cent for a year.
+N057 · The paper also asks this in reverse: you are given the forward points, and you have to find the annualised percentage for a year.
 
 > 1 C: "POINTS → PER CENT a year"
 
@@ -260,7 +260,7 @@ N060 · As a formula. Points divided by spot, times the days of the year, divide
 
 > 1 C: "PER CENT a year = POINTS ÷ SPOT × (YEAR ÷ DAYS) × 100"
 
-N061 · There was a sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a year of three hundred and sixty-five. The answer was five point three five per cent.
+N061 · There was an exam sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a three hundred and sixty-five day year. Putting those into the formula gave five point three five per cent.
 
 > 1 C: "0.0165 ÷ 1.25 × 365 ÷ 90 × 100 = 5.35%"
 
@@ -274,7 +274,7 @@ N063 · Four per cent. One by fifty is two per cent, and a year has two half-yea
 
 ## When the price does not fit
 
-N064 · What if a bank gives another price than this rule? Then people come who look for a profit without risk.
+N064 · What if a bank quotes a rate different from this fair price? Then traders step in looking for a risk-free profit.
 
 > 1 C: "forward price ≠ PARITY → ARBITRAGE"
 
@@ -382,7 +382,7 @@ N089 · It is at a premium.
 
 > 1 C: "PREMIUM"
 
-N090 · Third. What are forward points made from?
+N090 · Third. What do forward points come from?
 
 > 1 C: "3. FORWARD POINTS reflect ?" · H: 8 s
 

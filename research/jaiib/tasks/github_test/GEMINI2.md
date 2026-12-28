@@ -9,10 +9,10 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    your branch already. After every ten jobs, and after the last one, read this page on `main` again: new jobs are added all the time, the most urgent in front. Go on until every job
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
-   `AFM_C22_r4b`, `AFM_D18_r4b`
+   `AFM_C22_r4b`, `AFM_D18_r4b`, `FREEZE_02`, `FREEZE_04`, `FREEZE_06`, `FREEZE_08`, `FREEZE_10`, `FREEZE_12`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
-4. Quote the five weakest lines word for word, with an OLD / NEW edit for each, also when the scores are high.
+4. The `FREEZE_…` jobs are web searches, not listens: their file says everything. For a listening job: quote the five weakest lines word for word, with an OLD / NEW edit for each, also when the scores are high.
 5. No pull request is needed: Claude collects the answers from your branch.
 6. In the chat write at most one short line per job. If GitHub refuses something, write the exact message and go on with the next job.
