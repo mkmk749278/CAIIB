@@ -4,7 +4,7 @@ import sys, re
 from pathlib import Path
 g, jobs = sys.argv[1], sys.argv[2:]; D = Path('research/jaiib/tasks/github_test')
 for j in jobs:
-    if j.startswith(('FREEZE_','TWIN_','STUDENT_','EXAM_')): continue  # make_freeze.py writes these files itself
+    if j.startswith(('FREEZE_','TWIN_','STUDENT','EXAM_')): continue  # make_freeze.py writes these files itself
     p, r = j.split('_', 1); cov = r.startswith('COVER_')
     s = Path(f'.cache/jaiib/cover/JAIIB_{j}.md' if cov else f'.cache/jaiib/listen/JAIIB_{p}_LISTEN_{r}.md').read_text()
     if cov: s = s.replace('\n\n', f'\n\nSave `from_gemini_{j}` here.\n\n', 1)
