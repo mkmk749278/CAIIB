@@ -3,6 +3,7 @@
 import sys; from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import pool
 MIN = 60; n = 0; hold = pool.CFG['hold']; pool.CFG['hold'] = 2  # the cases below play with lists of two
+for c in pool.CFG['geminis'].values(): c.pop('skip', None)  # who gets jobs through GitHub changes; its own case is at the end
 def job(asked, home='1', slug='X', **k): return dict(dict(repo='R', folder='F', name='to_gemini.md', slug=slug, asked=asked, id='i', answered=0, answer_id='', working=0, home=home, rules='', stage=slug.startswith('STAGE_')), **k)
 def state(*on): return dict(held={}, last={}, tried={}, notify={}, geminis={g: dict(signed_in=g in on) for g in '123'})
 def ok(name, got, want):
@@ -107,4 +108,6 @@ B = [F('1', 'from_gemini_BRBL_LISTEN_D01_r3.md.docx', T + 9), F('2', 'from_gemin
 ok('an answer in its own folder is collected once, for the right class', [x[1] for x in pool.pickup(s, J, {'2': B})], ['1']); ok('not twice', pool.pickup(s, J, {'2': B}), [])
 pool.CFG['hold'] = 4; J['v'] = job(T, slug='STAGE_B02'); s['held'] = {}; pool.decide(J, s, T + 9); ok('no video for the one with its own folder', s['held']['v']['g'], '1')
 pool.pickup(s, J, {'2': None}); ok('folder not shared yet: nothing changes', s['geminis']['2']['box'], False)
+pool.CFG['geminis']['1']['skip'] = 'JAIIB_'; pool.PASSED = {}; s = state('1', '2'); J = {'x': job(T, slug='JAIIB_AFM_LISTEN_B04_r4a'), 'y': job(T + 1, slug='OTHER')}
+ok('a job that goes through GitHub is not given in Drive', sorted(gives(pool.decide(J, s, T + 3))), [('x', '2'), ('y', '1')])
 print(f'pool: {n} cases PASS')
