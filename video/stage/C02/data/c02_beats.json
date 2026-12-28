@@ -1,0 +1,1132 @@
+{
+  "lesson": "C02",
+  "beats": [
+    {
+      "t": 1.4,
+      "band": 3,
+      "line_id": "N001",
+      "word": "short",
+      "what": "Bank short ₹500 cr overnight"
+    },
+    {
+      "t": 4.8,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Across",
+      "what": "Corporate parks cash 3 months"
+    },
+    {
+      "t": 10.38,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Do",
+      "what": "Question: same rung or different?"
+    },
+    {
+      "t": 22.02,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Two",
+      "what": "Answer: two different rungs"
+    },
+    {
+      "t": 31.18,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Back",
+      "what": "Back Office confirms independently"
+    },
+    {
+      "t": 40.6,
+      "band": 3,
+      "line_id": "N004",
+      "word": "And",
+      "what": "Open position = larger side ₹69.2 cr"
+    },
+    {
+      "t": 55.94,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Now",
+      "what": "Money-market ladder up to 1 year"
+    },
+    {
+      "t": 67.0,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Call",
+      "what": "Call Money: overnight"
+    },
+    {
+      "t": 72.82,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Notice",
+      "what": "Notice 2-14d, Term 15d-1yr"
+    },
+    {
+      "t": 83.9,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Call",
+      "what": "Call/Notice: banks & standalone PDs"
+    },
+    {
+      "t": 94.34,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Term",
+      "what": "Term opened to AIFIs & NBFCs"
+    },
+    {
+      "t": 110.28,
+      "band": 3,
+      "line_id": "N013a",
+      "word": "Companies",
+      "what": "Companies lend only; PBs borrow only"
+    },
+    {
+      "t": 115.7,
+      "band": 3,
+      "line_id": "N014",
+      "word": "So",
+      "what": "Bank in Call; corporate lends in Term"
+    },
+    {
+      "t": 126.0,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Do",
+      "what": "Zero collateral = counterparty credit risk"
+    },
+    {
+      "t": 138.56,
+      "band": 3,
+      "line_id": "N017",
+      "word": "To",
+      "what": "RBI updated borrowing table 30 Nov 2026"
+    },
+    {
+      "t": 146.58,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Older",
+      "what": "Old 100%/125% trap for Comm/SFB"
+    },
+    {
+      "t": 156.26,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Commercial",
+      "what": "Board-approved limits for Comm & SFB"
+    },
+    {
+      "t": 169.16,
+      "band": 3,
+      "line_id": "N019a",
+      "word": "Call",
+      "what": "Jul 2024 recall quotes outdated rule"
+    },
+    {
+      "t": 180.48,
+      "band": 3,
+      "line_id": "N019b",
+      "word": "So",
+      "what": "Commercial bank 100% cap is outdated"
+    },
+    {
+      "t": 190.64,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Payments",
+      "what": "PB & RRB keep 100% avg / 125% peak"
+    },
+    {
+      "t": 201.04,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Co-operative",
+      "what": "Co-op banks: 2% prev FY deposits"
+    },
+    {
+      "t": 208.94,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Standalone",
+      "what": "PD Call/Notice: 225% NOF"
+    },
+    {
+      "t": 219.54,
+      "band": 3,
+      "line_id": "N023a",
+      "word": "In",
+      "what": "PD Term + ICD: 400% NOF"
+    },
+    {
+      "t": 228.38,
+      "band": 3,
+      "line_id": "N023b",
+      "word": "And",
+      "what": "Eligible NBFC Term: 200% NOF"
+    },
+    {
+      "t": 234.14,
+      "band": 3,
+      "line_id": "N024",
+      "word": "On",
+      "what": "Lending: Board limits, no fixed RBI %"
+    },
+    {
+      "t": 246.56,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Let",
+      "what": "RRB capital funds ₹800 cr"
+    },
+    {
+      "t": 265.26,
+      "band": 3,
+      "line_id": "N027",
+      "word": "One",
+      "what": "Calculator: 800 × 1.25 = ₹1,000 cr"
+    },
+    {
+      "t": 272.56,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Watch",
+      "what": "125% is single-day peak, never average"
+    },
+    {
+      "t": 280.46,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Your",
+      "what": "PD NOF ₹400 cr — Call/Notice cap?"
+    },
+    {
+      "t": 294.97,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Nine",
+      "what": "Calculator: 400 × 2.25 = ₹900 cr"
+    },
+    {
+      "t": 302.582,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Three",
+      "what": "Report OTC deals on NDS-Call in 15 min"
+    },
+    {
+      "t": 313.44,
+      "band": 3,
+      "line_id": "N031a",
+      "word": "Financial",
+      "what": "FBIL publishes O/N MIBOR"
+    },
+    {
+      "t": 327.38,
+      "band": 3,
+      "line_id": "N031a",
+      "word": "Overnight",
+      "what": "MIBOR is floating leg of OIS"
+    },
+    {
+      "t": 334.08,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Deals",
+      "what": "Early exit: Term only after 14 days"
+    },
+    {
+      "t": 342.0,
+      "band": 3,
+      "line_id": "N033",
+      "word": "And",
+      "what": "Call market: 9 AM to 7 PM"
+    },
+    {
+      "t": 346.32,
+      "band": 3,
+      "line_id": "N033a",
+      "word": "For",
+      "what": "Interest uses 365-day year"
+    },
+    {
+      "t": 359.2,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Test",
+      "what": "Check 1: 10-day unsecured loan?"
+    },
+    {
+      "t": 371.28,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Notice",
+      "what": "Answer: Notice Money"
+    },
+    {
+      "t": 377.545,
+      "band": 3,
+      "line_id": "N035a",
+      "word": "Second",
+      "what": "Check 2: who sets SFB Call cap?"
+    },
+    {
+      "t": 386.16,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Its",
+      "what": "Answer: its own Board"
+    },
+    {
+      "t": 393.385,
+      "band": 3,
+      "line_id": "N036a",
+      "word": "Third",
+      "what": "Check 3: can corporate borrow in Term?"
+    },
+    {
+      "t": 403.32,
+      "band": 3,
+      "line_id": "N037",
+      "word": "No",
+      "what": "Answer: No, lend only"
+    },
+    {
+      "t": 406.64,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Call",
+      "what": "Unsecured tenor ladder summary"
+    },
+    {
+      "t": 414.4,
+      "band": 3,
+      "line_id": "N038a",
+      "word": "Commercial",
+      "what": "Caps & corporate access summary"
+    },
+    {
+      "t": 425.48,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Now",
+      "what": "Unsecured overnight = Call Money"
+    },
+    {
+      "t": 435.7,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Call",
+      "what": "Pledge G-Secs = Market Repo"
+    },
+    {
+      "t": 447.02,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Under",
+      "what": "Sec 45U: repo = sell + repurchase"
+    },
+    {
+      "t": 450.46,
+      "band": 3,
+      "line_id": "N042",
+      "word": "The",
+      "what": "Mirror rule: reverse repo = lending"
+    },
+    {
+      "t": 459.24,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Market",
+      "what": "Nov 2025 Directions exclude LAF/MSF"
+    },
+    {
+      "t": 471.0,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Tenor",
+      "what": "1 day–1 year; T+0/T+1 DvP"
+    },
+    {
+      "t": 482.4,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Eligible",
+      "what": "G-Secs, corp bonds, CP, CD, Debt ETFs"
+    },
+    {
+      "t": 495.4,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Since",
+      "what": "Municipal bonds added 11 Nov 2025 (2% haircut)"
+    },
+    {
+      "t": 508.4,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Watch",
+      "what": "Trap: borrow against subsidiary bonds?"
+    },
+    {
+      "t": 519.88,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Never",
+      "what": "Never: own/related entity barred"
+    },
+    {
+      "t": 529.66,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Eligible",
+      "what": "Regulated, listed firms & 5 AIFIs"
+    },
+    {
+      "t": 542.5,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Individuals",
+      "what": "Individuals & HUFs excluded"
+    },
+    {
+      "t": 548.12,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Let",
+      "what": "₹200 cr Municipal bonds, 2% haircut"
+    },
+    {
+      "t": 557.18,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Two",
+      "what": "2% = ₹4 cr; first-leg cash ₹196 cr"
+    },
+    {
+      "t": 566.84,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Cross-check",
+      "what": "Calculator: 200 × 0.98 = 196; CP/CD 1.5%"
+    },
+    {
+      "t": 580.02,
+      "band": 3,
+      "line_id": "N052a",
+      "word": "Collateralised",
+      "what": "Dec 2026 multi-step repo blocks"
+    },
+    {
+      "t": 592.24,
+      "band": 3,
+      "line_id": "N052b",
+      "word": "deduct",
+      "what": "3-step repo calculation sequence"
+    },
+    {
+      "t": 606.52,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Over-the-counter",
+      "what": "15-min report; G-Sec repo CRR/SLR exempt"
+    },
+    {
+      "t": 616.26,
+      "band": 3,
+      "line_id": "N053a",
+      "word": "That",
+      "what": "Corp bond repo counts for CRR/SLR"
+    },
+    {
+      "t": 626.86,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Now",
+      "what": "G-Sec repo case: ₹10 cr, ₹99, 7.2%, 50d"
+    },
+    {
+      "t": 644.2,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Haircut",
+      "what": "2% haircut, 6% rate, 10 days"
+    },
+    {
+      "t": 648.237,
+      "band": 3,
+      "line_id": "N053c",
+      "word": "Step",
+      "what": "Step 1: dirty price (360-day G-Sec year)"
+    },
+    {
+      "t": 675.697,
+      "band": 3,
+      "line_id": "N053d",
+      "word": "Seven",
+      "what": "Calculator: 7.2 × 50 ÷ 360 = 1 -> ₹100"
+    },
+    {
+      "t": 686.577,
+      "band": 3,
+      "line_id": "N053e",
+      "word": "Step",
+      "what": "Step 2: 2% haircut -> ₹9.80 cr cash"
+    },
+    {
+      "t": 694.097,
+      "band": 3,
+      "line_id": "N053f",
+      "word": "Step",
+      "what": "Step 3: 10-day repo interest (365-day year)"
+    },
+    {
+      "t": 718.877,
+      "band": 3,
+      "line_id": "N053g",
+      "word": "Interest",
+      "what": "Interest ₹1,61,096; payback ₹9,81,61,096"
+    },
+    {
+      "t": 727.023,
+      "band": 3,
+      "line_id": "N053h",
+      "word": "Two",
+      "what": "Trap: 360 for bond vs 365 for repo"
+    },
+    {
+      "t": 736.957,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Now",
+      "what": "TREPS: Triparty Repo Dealing System"
+    },
+    {
+      "t": 745.177,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Clearcorp",
+      "what": "Clearcorp screen, CCIL CCP"
+    },
+    {
+      "t": 755.297,
+      "band": 3,
+      "line_id": "N056",
+      "word": "TREPS",
+      "what": "Replaced CBLO 5 Nov 2018; ₹5 lakh min"
+    },
+    {
+      "t": 768.017,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Check",
+      "what": "Repo check 1: subsidiary bonds?"
+    },
+    {
+      "t": 778.577,
+      "band": 3,
+      "line_id": "N058",
+      "word": "No",
+      "what": "Answer: No, barred"
+    },
+    {
+      "t": 785.457,
+      "band": 3,
+      "line_id": "N058a",
+      "word": "Second",
+      "what": "Repo check 2: first-leg settlement?"
+    },
+    {
+      "t": 793.697,
+      "band": 3,
+      "line_id": "N059",
+      "word": "T",
+      "what": "Answer: T+0 or T+1 DvP"
+    },
+    {
+      "t": 801.447,
+      "band": 3,
+      "line_id": "N059a",
+      "word": "Third",
+      "what": "Repo check 3: TREPS replaced?"
+    },
+    {
+      "t": 810.737,
+      "band": 3,
+      "line_id": "N060",
+      "word": "CBLO",
+      "what": "Answer: CBLO + secured summary"
+    },
+    {
+      "t": 827.197,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Moving",
+      "what": "Recall: Nov 2025 repo addition?"
+    },
+    {
+      "t": 843.357,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Municipal",
+      "what": "Answer: Municipal Debt Securities"
+    },
+    {
+      "t": 853.837,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Clear",
+      "what": "Trap: can A3 company issue CD?"
+    },
+    {
+      "t": 866.117,
+      "band": 3,
+      "line_id": "N064",
+      "word": "False",
+      "what": "False: companies issue CP only"
+    },
+    {
+      "t": 874.357,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Under",
+      "what": "CP: unsecured demat discount note"
+    },
+    {
+      "t": 884.057,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Tenor",
+      "what": "7d–1yr; ₹5 lakh min; T+4 settlement"
+    },
+    {
+      "t": 894.197,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Eligible",
+      "what": "Companies, NBFCs, InvITs, REITs, AIFIs"
+    },
+    {
+      "t": 904.071,
+      "band": 3,
+      "line_id": "N067a",
+      "word": "Co-operative",
+      "what": "Co-ops & LLPs need ₹100 cr net worth"
+    },
+    {
+      "t": 914.957,
+      "band": 3,
+      "line_id": "N068",
+      "word": "General",
+      "what": "No general trusts; all loans Standard"
+    },
+    {
+      "t": 925.637,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "Older",
+      "what": "Old ₹4 cr floor gone for companies"
+    },
+    {
+      "t": 944.477,
+      "band": 3,
+      "line_id": "N069",
+      "word": "The",
+      "what": "Min A3; old ₹1,000 cr dual-rating trap"
+    },
+    {
+      "t": 956.917,
+      "band": 3,
+      "line_id": "N070",
+      "word": "That",
+      "what": "Dual rating dropped in 2024"
+    },
+    {
+      "t": 966.957,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Every",
+      "what": "IPA must be a Scheduled Commercial Bank"
+    },
+    {
+      "t": 974.637,
+      "band": 3,
+      "line_id": "N072",
+      "word": "The",
+      "what": "Fund IPA by 3 PM; report on F-TRAC"
+    },
+    {
+      "t": 987.237,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Second",
+      "what": "CP buyback after 7 days, not 30"
+    },
+    {
+      "t": 996.457,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Buyback",
+      "what": "All investors, market price, via IPA"
+    },
+    {
+      "t": 1005.717,
+      "band": 3,
+      "line_id": "N075",
+      "word": "CP",
+      "what": "End-use certified by CEO/CFO in 3 months"
+    },
+    {
+      "t": 1014.597,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Call",
+      "what": "No options, underwriting, or related buyers"
+    },
+    {
+      "t": 1021.737,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "If",
+      "what": "Default bar: full repay or 6 mo, earlier"
+    },
+    {
+      "t": 1040.677,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Keep",
+      "what": "Individuals + HUFs max 25% combined"
+    },
+    {
+      "t": 1051.937,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Your",
+      "what": "₹40 cr CP: 25% cap & 5-lakh lots?"
+    },
+    {
+      "t": 1080.057,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Ten",
+      "what": "Calculator: 1,000 ÷ 5 = 200 lots"
+    },
+    {
+      "t": 1095.397,
+      "band": 3,
+      "line_id": "N080a",
+      "word": "One",
+      "what": "CP yield divides by issue price"
+    },
+    {
+      "t": 1116.277,
+      "band": 3,
+      "line_id": "N080b",
+      "word": "Try",
+      "what": "Calculator: 1.60 ÷ 98.40 × 365 ÷ 90 × 100 = 6.59%"
+    },
+    {
+      "t": 1138.537,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Now",
+      "what": "Bank CDs: SCB, RRB, SFB only"
+    },
+    {
+      "t": 1151.837,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Bank",
+      "what": "Tenors: Banks 7d–1yr; AIFIs 1–3yr"
+    },
+    {
+      "t": 1160.157,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Minimum",
+      "what": "₹5 lakh min; demat; bank CDs attract CRR/SLR"
+    },
+    {
+      "t": 1172.617,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Banks",
+      "what": "No loans against CD; no early encashment"
+    },
+    {
+      "t": 1184.697,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Watch",
+      "what": "Old myth: no CD buyback ever"
+    },
+    {
+      "t": 1192.857,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Here",
+      "what": "Banks after 7d; AIFIs strictly barred"
+    },
+    {
+      "t": 1207.137,
+      "band": 3,
+      "line_id": "N086a",
+      "word": "CP",
+      "what": "Tested Feb 2022–Jun 2026; watch 30d/₹1L traps"
+    },
+    {
+      "t": 1226.037,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Test",
+      "what": "Check 1: substandard NBFC loan?"
+    },
+    {
+      "t": 1241.917,
+      "band": 3,
+      "line_id": "N088",
+      "word": "No",
+      "what": "Answer: No, all must be Standard"
+    },
+    {
+      "t": 1252.237,
+      "band": 3,
+      "line_id": "N088a",
+      "word": "Second",
+      "what": "Check 2: CP buyback lock-in?"
+    },
+    {
+      "t": 1259.197,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Seven",
+      "what": "Answer: 7 days"
+    },
+    {
+      "t": 1263.777,
+      "band": 3,
+      "line_id": "N089a",
+      "word": "Third",
+      "what": "Check 3: SFB CD buyback after 10d?"
+    },
+    {
+      "t": 1272.757,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Yes",
+      "what": "Answer: Yes, only AIFIs barred"
+    },
+    {
+      "t": 1281.717,
+      "band": 3,
+      "line_id": "N091",
+      "word": "CP",
+      "what": "CP summary: A3, SCB IPA, 25% cap"
+    },
+    {
+      "t": 1292.177,
+      "band": 3,
+      "line_id": "N091a",
+      "word": "CD",
+      "what": "CD summary: no loans, 7d bank buyback"
+    },
+    {
+      "t": 1300.911,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Final",
+      "what": "Recall: min lot for CP & CD?"
+    },
+    {
+      "t": 1314.331,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Five",
+      "what": "Answer: ₹5 lakh"
+    },
+    {
+      "t": 1321.111,
+      "band": 3,
+      "line_id": "N094",
+      "word": "It",
+      "what": "Usance trade bills held by other banks"
+    },
+    {
+      "t": 1331.631,
+      "band": 3,
+      "line_id": "N095",
+      "word": "The",
+      "what": "NBFCs: commercial vehicles & 2/3-wheelers only"
+    },
+    {
+      "t": 1343.231,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Under",
+      "what": "Accommodation bills strictly barred"
+    },
+    {
+      "t": 1355.431,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Services-sector",
+      "what": "Services bills & bill-repo barred"
+    },
+    {
+      "t": 1364.791,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Finally",
+      "what": "OMO: buy injects, sell absorbs durable liquidity"
+    },
+    {
+      "t": 1377.251,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Check",
+      "what": "Check 1: whose bills to rediscount?"
+    },
+    {
+      "t": 1386.071,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Genuine",
+      "what": "Answer: genuine usance trade bills"
+    },
+    {
+      "t": 1392.131,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "Second",
+      "what": "Check 2: accommodation/services bills?"
+    },
+    {
+      "t": 1400.901,
+      "band": 3,
+      "line_id": "N101",
+      "word": "No",
+      "what": "Answer: No, both barred"
+    },
+    {
+      "t": 1406.631,
+      "band": 3,
+      "line_id": "N101a",
+      "word": "Third",
+      "what": "Check 3: OMO absorb = buy or sell?"
+    },
+    {
+      "t": 1417.011,
+      "band": 3,
+      "line_id": "N102",
+      "word": "It",
+      "what": "Answer: sells outright + summary"
+    },
+    {
+      "t": 1434.491,
+      "band": 3,
+      "line_id": "N102a",
+      "word": "Now",
+      "what": "Deal 1: ₹160 cr 14d CP repo"
+    },
+    {
+      "t": 1453.191,
+      "band": 3,
+      "line_id": "N102u",
+      "word": "Deal",
+      "what": "Deal 2: Call ₹180 cr; Deal 3: 60d CP"
+    },
+    {
+      "t": 1464.751,
+      "band": 3,
+      "line_id": "N102b",
+      "word": "Step",
+      "what": "Step 1: cash after 1.5% haircut?"
+    },
+    {
+      "t": 1479.831,
+      "band": 3,
+      "line_id": "N102c",
+      "word": "One",
+      "what": "Calculator: 160 × 0.985 = ₹157.6 cr"
+    },
+    {
+      "t": 1498.031,
+      "band": 3,
+      "line_id": "N102d",
+      "word": "Step",
+      "what": "Step 2: 14-day repo interest & payback?"
+    },
+    {
+      "t": 1519.671,
+      "band": 3,
+      "line_id": "N102e",
+      "word": "Key",
+      "what": "Calculator: 0.3929 cr; payback ₹157.9929 cr"
+    },
+    {
+      "t": 1547.091,
+      "band": 3,
+      "line_id": "N102f",
+      "word": "Step",
+      "what": "Step 3: 1-day Call interest & repayment?"
+    },
+    {
+      "t": 1566.731,
+      "band": 3,
+      "line_id": "N102g",
+      "word": "Key",
+      "what": "Calculator: ₹2,88,493; next working day"
+    },
+    {
+      "t": 1585.811,
+      "band": 3,
+      "line_id": "N102h",
+      "word": "Step",
+      "what": "Step 4: 60-day CP yield @ ₹98.80?"
+    },
+    {
+      "t": 1604.171,
+      "band": 3,
+      "line_id": "N102i",
+      "word": "Discount",
+      "what": "Calculator: 1.20 ÷ 98.80 × 365 ÷ 60 × 100 = 7.39%"
+    },
+    {
+      "t": 1627.431,
+      "band": 3,
+      "line_id": "N102j",
+      "word": "Let's",
+      "what": "Exam round: 5 questions"
+    },
+    {
+      "t": 1635.251,
+      "band": 3,
+      "line_id": "N102k",
+      "word": "Question",
+      "what": "Exam Q1: 3 statements on Call/MIBOR"
+    },
+    {
+      "t": 1667.311,
+      "band": 3,
+      "line_id": "N102l",
+      "word": "Option",
+      "what": "Answer: Option B (1 and 3)"
+    },
+    {
+      "t": 1682.071,
+      "band": 3,
+      "line_id": "N102m",
+      "word": "Question",
+      "what": "Exam Q2: 180d CP @ ₹96.40 yield?"
+    },
+    {
+      "t": 1710.731,
+      "band": 3,
+      "line_id": "N102n",
+      "word": "Seven",
+      "what": "Calculator: 7.57%"
+    },
+    {
+      "t": 1722.751,
+      "band": 3,
+      "line_id": "N102o",
+      "word": "Question",
+      "what": "Exam Q3: ₹3 cr company CP?"
+    },
+    {
+      "t": 1740.351,
+      "band": 3,
+      "line_id": "N102p",
+      "word": "Yes",
+      "what": "Answer: Yes, no ₹4 cr floor"
+    },
+    {
+      "t": 1749.891,
+      "band": 3,
+      "line_id": "N102q",
+      "word": "Question",
+      "what": "Exam Q4: NBFC NOF ₹650 cr Term cap?"
+    },
+    {
+      "t": 1768.685,
+      "band": 3,
+      "line_id": "N102r",
+      "word": "One",
+      "what": "Calculator: 650 × 2 = ₹1,300 cr"
+    },
+    {
+      "t": 1775.271,
+      "band": 3,
+      "line_id": "N102s",
+      "word": "Question",
+      "what": "Exam Q5: 3 statements on bills & TREPS"
+    },
+    {
+      "t": 1808.971,
+      "band": 3,
+      "line_id": "N102t",
+      "word": "Option",
+      "what": "Answer: Option C (1 and 3)"
+    },
+    {
+      "t": 1815.731,
+      "band": 3,
+      "line_id": "N107",
+      "word": "What",
+      "what": "Mind map branch 1: Unsecured"
+    },
+    {
+      "t": 1825.031,
+      "band": 3,
+      "line_id": "N108",
+      "word": "Market",
+      "what": "Mind map branch 2: Repo & TREPS"
+    },
+    {
+      "t": 1833.451,
+      "band": 3,
+      "line_id": "N108a",
+      "word": "CP",
+      "what": "Mind map branch 3: CP & CD"
+    },
+    {
+      "t": 1841.731,
+      "band": 3,
+      "line_id": "N108b",
+      "word": "And",
+      "what": "Mind map branch 4: Bills & OMO"
+    },
+    {
+      "t": 1851.071,
+      "band": 3,
+      "line_id": "N109",
+      "word": "You",
+      "what": "Next: policy corridor & T-Bills"
+    },
+    {
+      "t": 1860.191,
+      "band": 3,
+      "line_id": "N110",
+      "word": "Before",
+      "what": "Homework: UCB ₹1,500 cr cap"
+    },
+    {
+      "t": 1872.931,
+      "band": 3,
+      "line_id": "N111",
+      "word": "And",
+      "what": "Next-class question: RBI ceiling window"
+    },
+    {
+      "t": 1884.491,
+      "band": 3,
+      "line_id": "N112",
+      "word": "You",
+      "what": "OfficerOS safe end card"
+    }
+  ]
+}
