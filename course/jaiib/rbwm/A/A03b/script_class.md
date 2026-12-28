@@ -64,7 +64,7 @@ N013 · So profitability shows how well a business works, how efficient it is, a
 
 > 1 C: "Profitability measures EFFICIENCY and long-term success"
 
-N014 · In past exams, they simply swapped the two. Profit is relative, and profitability is an absolute amount, says a sentence. Is it right?
+N014 · In past exams, they simply swapped the two. The statement was, profit is relative, and profitability is an absolute amount. Is it right?
 
 > 1 C: ""Profit is relative, profitability is absolute" → right?" · H: 6 s
 
@@ -228,7 +228,7 @@ N052 · Fifty-four lakh.
 
 > 1 C: "90 − 36 = Rs 54 lakh"
 
-N053 · The second way is a small trick with units. One number comes in crore, and the other in lakh. First make them equal. One crore is a hundred lakh.
+N053 · The second way is a small trick with units. One number comes in crore, and the other in lakh. Bring both to the same unit first. One crore is a hundred lakh.
 
 > 1 C: "Way 2: mixed units · 1 crore = 100 lakh"
 
@@ -312,7 +312,7 @@ N072 · The interest on the deposit. The other two come later.
 
 ## Siddapura, Kubja Commercial Bank
 
-N073 · Now some practice. Same calculator, another town. In Siddapura, Ashwini looks at loan papers for Kubja Commercial Bank.
+N073 · Same calculator, another town. In Siddapura, Ashwini looks at loan papers for Kubja Commercial Bank.
 
 > 1 C: "Case: Kubja Commercial Bank, Siddapura · Ashwini"
 

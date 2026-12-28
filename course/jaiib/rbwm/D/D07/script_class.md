@@ -242,7 +242,7 @@ N055 · Thirty-five per cent.
 
 ## Bhainsa, Suddavagu Commercial Bank
 
-N056 · Now some practice. In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
+N056 · In Bhainsa, Nikitha of Suddavagu Commercial Bank has four tax questions waiting at her counter, all under the new regime.
 
 > 1 C: "Case: Suddavagu Commercial Bank, Bhainsa · Nikitha (new regime)"
 

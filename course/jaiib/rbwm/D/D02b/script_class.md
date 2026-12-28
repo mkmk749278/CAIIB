@@ -258,7 +258,7 @@ N058 · A regular convertible.
 
 ## Nandigam, Nagavati Commercial Bank
 
-N059 · Now some practice. In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds.
+N059 · In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds.
 
 > 1 C: "Case: Nagavati Commercial Bank, Nandigam · Hemanth"
 

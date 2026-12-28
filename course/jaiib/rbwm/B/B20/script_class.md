@@ -250,7 +250,7 @@ N056 · For the newspapers.
 
 ## Yelandur, Suvarnavathi Commercial Bank
 
-N057 · Now some practice. In Yelandur, Bhoomika of Suvarnavathi Commercial Bank has a sad case. A house loan, unpaid.
+N057 · In Yelandur, Bhoomika of Suvarnavathi Commercial Bank has a sad case. A house loan, unpaid.
 
 > 1 C: "Case: Suvarnavathi Commercial Bank, Yelandur · Bhoomika"
 

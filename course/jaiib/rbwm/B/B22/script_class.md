@@ -320,7 +320,7 @@ N073 · You too can buy such a security, if you happen to have one crore rupees,
 
 ## Hiriyur, Garani Commercial Bank
 
-N074 · Now some practice. In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
+N074 · In Hiriyur, Shruthi of Garani Commercial Bank has three heaps of farm loans on her table.
 
 > 1 C: "Case: Garani Commercial Bank, Hiriyur · Shruthi"
 

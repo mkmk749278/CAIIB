@@ -268,7 +268,7 @@ N061 · No. Both.
 
 ## Adimali, Kallar Commercial Bank
 
-N062 · Now some practice. More customers without a face, up in the hills. In Adimali, Jincy works for Kallar Commercial Bank.
+N062 · More customers without a face, up in the hills. In Adimali, Jincy works for Kallar Commercial Bank.
 
 > 1 C: "Case: Kallar Commercial Bank, Adimali · Jincy"
 
@@ -356,7 +356,7 @@ N082 · All together, and each one alone, for the whole debt. Two. When does a p
 
 > 1 C: "Memory 2: power of attorney ends when ?" · H: 7 s
 
-N083 · When the giver dies, or loses his mind, or is insolvent. One more. How many people does a public company need at the least?
+N083 · When the giver dies, or loses his mind, or is insolvent. Three. How many people does a public company need at the least?
 
 > 1 C: "Memory 3: public company: at least ?" · H: 5 s
 
@@ -368,10 +368,10 @@ N085 · In the evening a letter arrives, addressed to the dear chair. Welcome to
 
 > 1 M: centre "B05c: accounts of firms" · "Proprietor: own KYC + 2 proofs (or 1 + visit)" · "Partnership: deed, PAN; jointly and severally" · "LLP: own person, 2 partners, 2 designated, 1 resident" · "Company: board resolution, 2 / 7 persons" · "Trust: deed, no set-off with a trustee's debt" · "No: minor, insolvent, unsound mind" · "Loans < Rs 10 cr: free · ≥ 10 cr: bank with ≥ 10 % · others: collection, 2 days"
 
-N086 · And your question for the road. An old savings account has slept for eleven years. The owner lives in another country and has forgotten it. Where is the money now?
+N086 · And your question for the road. A woman who cleans houses keeps her savings in a tin behind the rice. She can never promise a minimum balance. Which account is made for her?
 
-> 1 C: "Homework: an account asleep for 11 years: where is the money?"
+> 1 C: "Homework: savings in a tin, no minimum balance: which account?"
 
 N087 · Chethan puts the letter into a file. In the file there is only one customer up to now, with four legs.
 
-> 1 C: "Next: savings accounts and sleeping accounts"
+> 1 C: "Next: savings accounts"

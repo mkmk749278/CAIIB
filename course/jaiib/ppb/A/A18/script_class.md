@@ -28,7 +28,7 @@ N004 · The first road is called NEFT, National Electronic Funds Transfer. Think
 
 > 1 C: "NEFT = National Electronic Funds Transfer · settles in BATCHES"
 
-N005 · How many buses are that in a day? Two in an hour, twenty-four hours: forty-eight.
+N005 · How many batches are that in a day? Two in an hour, twenty-four hours: forty-eight.
 
 > 1 C: "48 HALF-HOURLY batches a day · 00:30 to 00:00"
 
@@ -60,7 +60,7 @@ N012 · And how do we find the other bank? By its branch code, the I-F-S-C. Elev
 
 > 1 C: "IFSC: 11 characters = 4 bank + 0 + 6 branch"
 
-N013 · When the bus has arrived, the other bank has two hours. In that time the money is in the account, or it is on its way back.
+N013 · When the batch has been settled, the other bank has two hours. In that time the money is in the account, or it is on its way back. If the bank is late, it pays the customer for the delay, the repo rate and two per cent more, and he need not ask.
 
 > 1 C: "Credit, or return: within 2 HOURS of the batch settlement"
 
@@ -102,7 +102,7 @@ N022 · How quickly is the money in her account? Within thirty minutes after the
 
 > 1 C: "Beneficiary credited within 30 MINUTES"
 
-N023 · And if her bank sleeps? Then it pays her for the delay, without being asked, the repo rate and two per cent more.
+N023 · And if her bank is late? Then it is the same as with NEFT. It pays her for the delay, without being asked, the repo rate and two per cent more.
 
 > 1 C: "Delay: automatic compensation = REPO RATE + 2 %"
 
@@ -144,7 +144,7 @@ N032 · In NEFT, sixteen characters. In R-T-G-S, twenty-two characters. The bigg
 
 > 1 C: "UTR: NEFT 16 characters · RTGS 22 characters"
 
-N033 · Behind it the machines speak a language to each other. The one of R-T-G-S is known in the whole world, and its name is I-S-O two zero zero two two. Nine times somebody has asked for that.
+N033 · Behind it the systems of the banks write to each other in one message format. The one of R-T-G-S is known in the whole world, and its name is I-S-O two zero zero two two. Learn that number, it is asked again and again.
 
 > 1 C: "RTGS messages: ISO 20022"
 
@@ -224,7 +224,7 @@ N051 · The next day the dealer rings. The message came to his bank at eleven, a
 
 > 1 C: "Q4. Credited 4 hours after the message" · H: 7 s
 
-N052 · He has. Thirty minutes were allowed. For the rest his bank pays him the repo rate and two per cent, and he need not even ask.
+N052 · He is. Thirty minutes were allowed. For the rest his bank pays him the repo rate and two per cent, and he need not even ask.
 
 > 1 C: "Automatic: repo + 2 %"
 

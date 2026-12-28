@@ -44,7 +44,7 @@ N008 · Negotiable means, whoever gets the paper in his hand gets the right to t
 
 > 1 C: "Negotiable = passes on by delivery"
 
-N009 · Suppose an exam statement says a fixed deposit is as easy to spend as a savings account, and its receipt can be sold like a cheque. How much of it is true?
+N009 · A fixed deposit is as easy to spend as a savings account, and its receipt can be sold like a cheque. How much of it is true?
 
 > 1 C: ""As liquid as savings · receipt negotiable": how much is true?" · H: 7 s
 
@@ -260,7 +260,7 @@ N059 · Six thousand. The five hundred stay.
 
 ## Adoor, Pallikal Commercial Bank
 
-N060 · Now some practice. Other pockets, other money. In Adoor, Deepthi makes deposits for Pallikal Commercial Bank.
+N060 · Other pockets, other money. In Adoor, Deepthi makes deposits for Pallikal Commercial Bank.
 
 > 1 C: "Case: Pallikal Commercial Bank, Adoor · Deepthi"
 

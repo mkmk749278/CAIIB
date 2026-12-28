@@ -236,7 +236,7 @@ N054 · The gateway.
 
 ## Selu, Jamb Commercial Bank
 
-N055 · Now some practice. You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
+N055 · You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
 
 > 1 C: "Case: Jamb Commercial Bank, Selu · Komal"
 

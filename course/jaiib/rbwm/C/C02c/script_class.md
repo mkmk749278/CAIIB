@@ -228,7 +228,7 @@ N051 · It must check who the merchant is, by K-Y-C.
 
 ## Gonikoppal, Barapole Commercial Bank
 
-N052 · Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market.
+N052 · In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market.
 
 > 1 C: "Case: Barapole Commercial Bank, Gonikoppal · Muthamma"
 

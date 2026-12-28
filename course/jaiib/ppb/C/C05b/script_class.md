@@ -218,7 +218,7 @@ N049 · No. She knows both. It is only one kind, twice.
 
 ## Nathdwara, Banas Commercial Bank
 
-N050 · Now some practice. Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
+N050 · Finish your cake, we have to travel. In Nathdwara, where pilgrims pay with phones, Gurpreet of Banas Commercial Bank has four customers with the same kind of questions.
 
 > 1 C: "Case: Banas Commercial Bank, Nathdwara · Gurpreet"
 

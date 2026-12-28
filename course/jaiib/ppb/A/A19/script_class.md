@@ -36,7 +36,7 @@ N006 · A tenant signs a contract. So who cannot have a locker? Behind Maruthi s
 
 > 1 C: "Prajwal, 15 · old coins · own locker?"
 
-N007 · He cannot. You know why, from Meghna: a minor cannot enter into a contract. This exact point has been asked eight times in past exams.
+N007 · He cannot. You know why, from Meghna: a minor cannot enter into a contract. And renting a locker is a contract.
 
 > 1 C: "MINOR: cannot hire a locker (Contract Act s. 11)"
 
@@ -250,7 +250,7 @@ N056 · B, a minor.
 
 > 1 C: "Minor"
 
-N057 · Two. Up to what amount does a bank answer, if its own clerk steals from a locker?
+N057 · Two. Up to what amount is a bank liable, if its own employee steals from a locker?
 
 > 1 C: "2. Employee fraud: limit?" · H: 5 s
 

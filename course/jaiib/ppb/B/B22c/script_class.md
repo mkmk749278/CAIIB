@@ -154,7 +154,7 @@ N034 · Ten per cent.
 
 ## Anjangaon, Shahanur Commercial Bank
 
-N035 · Now some practice, under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
+N035 · Under another tree. In Anjangaon, where they grow betel leaves, Prachi of Shahanur Commercial Bank sits on the ground with a notebook.
 
 > 1 C: "Case: Shahanur Commercial Bank, Anjangaon · Prachi"
 

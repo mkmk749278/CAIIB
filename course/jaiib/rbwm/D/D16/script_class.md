@@ -286,7 +286,7 @@ N066 · No. They are a loan.
 
 ## Udayagiri, Boggeru Commercial Bank
 
-N067 · Now some practice. Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
+N067 · Let us step into another branch for practice: in Udayagiri, a widow of sixty-eight, who lives in her own house, sits in front of Sahithi of Boggeru Commercial Bank.
 
 > 1 C: "Case: Boggeru Commercial Bank, Udayagiri · Sahithi · widow, 68"
 

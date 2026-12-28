@@ -276,7 +276,7 @@ N063 · Fifty-four F.
 
 ## Narsapur, Pillaperu Commercial Bank
 
-N064 · Now some practice. In Narsapur, sellers come to Hrithik of Pillaperu Commercial Bank with their questions.
+N064 · In Narsapur, sellers come to Hrithik of Pillaperu Commercial Bank with their questions.
 
 > 1 C: "Case: Pillaperu Commercial Bank, Narsapur · Hrithik"
 

@@ -254,7 +254,7 @@ N058 · By about ten per cent.
 
 ## Utnoor, Peddavagu Commercial Bank
 
-N059 · Now some practice. In Utnoor, Siddharth of Peddavagu Commercial Bank goes through the portfolio of a customer with her.
+N059 · In Utnoor, Siddharth of Peddavagu Commercial Bank goes through the portfolio of a customer with her.
 
 > 1 C: "Case: Peddavagu Commercial Bank, Utnoor · Siddharth"
 

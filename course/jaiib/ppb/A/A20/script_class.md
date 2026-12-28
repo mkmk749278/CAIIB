@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today we are not in the bank. We are sitting on two rice sacks, forty kilometres outside Hosapete, in the village of Devalapura. Mind the cat.
+N001 · Today we are not in the bank. We are sitting on two rice sacks in a grocer's shop, forty kilometres outside Hosapete, in the village of Devalapura.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -146,7 +146,7 @@ N032 · The facilitator. As soon as you read no cash, you know it.
 
 ## A rule that is already on its way
 
-N033 · Now a warning, and please look at the date on your question paper. RBI has rewritten all these rules. The new words begin on the first of April twenty twenty-seven.
+N033 · Now a warning, and please look at the date in the question. RBI has rewritten all these rules. The new words begin on the first of April twenty twenty-seven, so your paper in May may already use them.
 
 > 1 C: "Amendment Directions 2026 · in force from 1 APRIL 2027"
 

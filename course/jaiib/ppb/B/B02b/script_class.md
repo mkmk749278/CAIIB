@@ -202,7 +202,7 @@ N045 · Never. Land does not pay instalments.
 
 ## Roha, Kundalika Commercial Bank
 
-N046 · Now some practice, down on the coast, in Roha. Snehal at Kundalika Commercial Bank has three proposals and one cold coffee.
+N046 · Down on the coast, in Roha. Snehal at Kundalika Commercial Bank has three proposals and one cold coffee.
 
 > 1 C: "Case: Kundalika Commercial Bank, Roha · Snehal"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Look at that telephone. It has real buttons, it is ten years old, and its owner would not give it away for a new one. Say hello to Akkamma, who has just sat down in Kadamba Bank, Hosapete.
+N001 · Say hello to Akkamma, who has just sat down in Kadamba Bank, Hosapete. Her telephone is ten years old, with real buttons, and she does not want a new one.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -64,7 +64,7 @@ N013 · Do the banks pay each other every time Bhoomika buys a tea? That would b
 
 > 1 C: "UPI: banks settle 10 times a day, net, through RTGS"
 
-N014 · And since November twenty twenty-five the quarrels are kept apart. Payments that somebody disputes are settled in two rounds of their own.
+N014 · And since November twenty twenty-five disputed payments are kept apart. They are settled in two separate rounds of their own.
 
 > 1 C: "+ 2 separate dispute cycles (DC1, DC2) since 3 Nov 2025 = 12 in all"
 
@@ -128,7 +128,7 @@ N028 · To open it, she gave only her name and phone number. Because very little
 
 > 1 C: "SMALL PPI: opened with minimum details"
 
-N029 · In one month she may put in ten thousand rupees. More than ten thousand may never lie in it. And more than ten thousand may not go out in a month.
+N029 · In one month she may load ten thousand rupees. At no time may there be more than ten thousand in it. And in one month she may not spend more than ten thousand.
 
 > 1 C: "Small PPI: load Rs 10,000 a month · balance never above Rs 10,000 · spending Rs 10,000 a month"
 
@@ -296,7 +296,7 @@ N068 · With Aadhaar.
 
 > 1 C: "Aadhaar seeding"
 
-N069 · Akkamma will tell it at the well like this. My granddaughter scans a square, and I press star ninety-nine hash, and both of us are quick. The small purse is only for shopping. And the pension comes over a bridge, and nobody stands on the bridge and holds out his hand.
+N069 · Four ways, then. Her granddaughter scans a square and pays by UPI. Akkamma presses star ninety-nine hash on her old phone. The small wallet is only for shopping. And her pension comes straight into the account that is linked with her Aadhaar, and nobody in between can take a part of it.
 
 > 1 M: centre "A18b: phone and government" · "IMPS: instant, 24 × 7, Rs 5 lakh (SMS / IVR 5,000), MMID 7 digits, RRN 12" · "UPI on IMPS: ID or QR · 10 settlements + 2 dispute a day" · "*99#: no internet · RBI (DPSS) approval for transactions · SMS charge by use · no Rs 50,000 day cap" · "Small PPI: 10,000 a month, 10,000 inside, 1,20,000 a year, shopping only · full KYC Rs 2 lakh" · "DBT: Aadhaar seeded, APB (NACH credit) · one district one bank → many banks, one leader · never inoperative" · "NPCI runs them all; NACH is not an app"
 

@@ -31,7 +31,7 @@ N005 · The grain merchant is the easy one. Chandrappa owns his shop alone. He c
 
 > 1 C: "Sole Proprietorship — Chandrappa Grain House"
 
-N006 · Is the shop a separate person from Chandrappa? No. A sole proprietorship is only a man with a signboard. If the shop owes money, he owes it, with his house and with everything else he has. And because he is one person, he can also name a nominee, as in a personal account.
+N006 · Is the shop a separate person from Chandrappa? No. For the law, a sole proprietorship and its owner are one and the same. If the shop owes money, he owes it, with his house and with everything else he has. And because he is one person, he can also name a nominee, as in a personal account.
 
 > 1 C: "Sole prop = NOT a separate legal entity · Same person in law · Nomination allowed"
 
@@ -47,7 +47,7 @@ N009 · What if Chandrappa dies one day? When the bank hears of it, nobody may o
 
 > 1 C: "Sole prop death: stop operations · Current a/c earns SB interest from death till repayment"
 
-N010 · While the three cousins look for their papers, Renuka steps up. She does not bring a business, she has come for her Self Help Group. Twelve women put a little money together every month, and they want a savings account. Must all twelve come here with their papers?
+N010 · While the three men from the dal mill look for their papers, Renuka steps up. She does not bring a business, she has come for her Self Help Group. Twelve women put a little money together every month, and they want a savings account. Must all twelve come here with their papers?
 
 > 1 C: "Renuka's 12-member SHG — do all 12 need KYC today?"
 
@@ -211,7 +211,7 @@ N048 · And it does not die with anybody. If Priya leaves, or if Nikhil dies, th
 
 > 1 C: "Perpetual succession: LLP continues despite death, insolvency, or exit of a partner"
 
-N049 · When the government registers an LLP, it gives it a number, the LLPIN. It has seven characters, first three letters and then four digits. Past exams have asked for exactly that.
+N049 · When the government registers an LLP, it gives it a number, the LLPIN. It has seven characters, first three letters and then four digits. Seven, not twenty-one and not ten.
 
 > 1 C: "LLPIN: 7-character alphanumeric code (3 letters + 4 digits)"
 
@@ -339,7 +339,7 @@ N079 · And the last file. Who signs for the family now, and is there still a fa
 
 > 1 C: "New Karta? · Does the HUF continue?" · H: 6 s
 
-N080 · Meenakshi signs, she is the eldest. And the HUF goes on. Harsha sees the last ten overs.
+N080 · Meenakshi signs, she is the eldest. And the HUF goes on.
 
 > 1 C: "Meenakshi, 30 · HUF continues"
 
@@ -361,7 +361,7 @@ N084 · Two. Which of these is an LLPIN? A: three letters and four digits. B: tw
 
 > 1 C: "2. LLPIN? A: 3 letters + 4 digits · B: 20 characters · C: 10 characters" · H: 5 s
 
-N085 · A, seven in all. Twenty characters is the Legal Entity Identifier, a worldwide number for big borrowers and big payments.
+N085 · A, seven in all. Twenty characters, that is the LEI, which you know from the steel mill.
 
 > 1 C: "A: 7 characters · (20 = LEI)"
 

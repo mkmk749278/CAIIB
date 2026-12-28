@@ -244,7 +244,7 @@ N055 · One thousand five hundred rupees.
 
 ## Ajaigarh, Ken Commercial Bank
 
-N056 · Now some practice. Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
+N056 · Take the cards with you to another desk. In Ajaigarh, below an old fort, Deepali of Ken Commercial Bank has a line of people with cards.
 
 > 1 C: "Case: Ken Commercial Bank, Ajaigarh · Deepali"
 

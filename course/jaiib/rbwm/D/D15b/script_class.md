@@ -286,7 +286,7 @@ N066 · Because that money is set aside and invested outside, in the balance she
 
 ## Narasaraopet, Ongeru Commercial Bank
 
-N067 · Now some practice. Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
+N067 · Let us step out of Bhadra Bank for a quick branch drill: in Narasaraopet, Jahnavi of Ongeru Commercial Bank looks at an oil press that costs fifteen lakh rupees.
 
 > 1 C: "Case: Ongeru Commercial Bank, Narasaraopet · Jahnavi · press Rs 15 lakh"
 

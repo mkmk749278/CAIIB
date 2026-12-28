@@ -174,7 +174,7 @@ N038 · No. He cannot make a contract.
 
 ## Warora, Erai Commercial Bank
 
-N039 · Now some practice, in Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things.
+N039 · In Warora, among coal mines and cotton. Vaibhav at Erai Commercial Bank has a wall full of lost things.
 
 > 1 C: "Case: Erai Commercial Bank, Warora · Vaibhav"
 

@@ -342,9 +342,9 @@ N079 · And the smallest value that is allowed? In India, three and a half per c
 
 > 1 C: "Minimum: 3.5 %"
 
-N080 · For the few banks that are too big to fail, the domestic systemically important banks, four per cent.
+N080 · For the few banks that are too big to fail, the domestic systemically important banks, four per cent. In India those are SBI, HDFC Bank and ICICI Bank.
 
-> 1 C: "D-SIB (domestic systemically important bank): 4 %"
+> 1 C: "D-SIB (domestic systemically important bank: SBI, HDFC Bank, ICICI Bank): 4 %"
 
 N081 · In old books you read three per cent. That is the world's figure, not ours.
 
@@ -372,7 +372,7 @@ N086 · In RBI's ratio. There, more is more own money.
 
 ## Belur, Yagachi Commercial Bank
 
-N087 · Now some practice. The numbers move to Belur, near the old temple. Rashmi writes the yearly report for Yagachi Commercial Bank.
+N087 · The numbers move to Belur, near the old temple. Rashmi writes the yearly report for Yagachi Commercial Bank.
 
 > 1 C: "Case: Yagachi Commercial Bank, Belur · Rashmi"
 
@@ -404,7 +404,7 @@ N094 · Mr Thomas, a director, wants to borrow twice as much, so that the owners
 
 > 1 C: "Q4. More leverage → in bad years?" · H: 7 s
 
-N095 · The losses of the owners grow in the same way.
+N095 · When a bank makes a loss, leverage magnifies the owners' hit just as fast.
 
 > 1 C: "Losses are magnified"
 

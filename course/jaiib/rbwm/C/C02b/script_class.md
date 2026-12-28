@@ -208,7 +208,7 @@ N046 · For the second.
 
 ## Napoklu, Kakkabbe Commercial Bank
 
-N047 · Now some practice. In Napoklu, Bopanna of Kakkabbe Commercial Bank has four notes from customers on his desk.
+N047 · In Napoklu, Bopanna of Kakkabbe Commercial Bank has four notes from customers on his desk.
 
 > 1 C: "Case: Kakkabbe Commercial Bank, Napoklu · Bopanna"
 

@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · It is ten in the morning at Kadamba Bank in Hosapete, and today our first customer is not even in the town. Good to see you again.
+N001 · Good to see you again. It is ten in the morning at Kadamba Bank in Hosapete, and our first customer today is not even in the town.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -40,7 +40,7 @@ N007 · What may we use it for? For a new customer, and that can also be the per
 
 > 1 C: "Three uses: 1. New onboarding · 2. Converting OTP e-KYC · 3. Periodic re-KYC"
 
-N008 · Now Gowri starts the call, and we go with her. Five steps, always in this order. The order itself has come up in past exams.
+N008 · Now Gowri starts the call, and we go with her. Five steps, always in this order. In the paper they are shuffled, and you put them right.
 
 > 1 C: "Five steps of V-CIP in order"
 
@@ -84,7 +84,7 @@ N018 · And third, the recording. It stays in India, on servers in India, and it
 
 > 1 C: "V-CIP recordings: stored in India · kept 5 years after relationship ends · redact Aadhaar when auth not needed"
 
-N018a · That was Aadhaar on a video call. And Aadhaar on paper? In Keerthana's tray lie photocopies that customers left at the counter. If we do not check the Aadhaar electronically, says Gowri, the number on the copy must be blacked out. Nobody needs to read it in our files.
+N018a · That was Aadhaar on a video call. Aadhaar on paper you know already: if we do not check it electronically, the first eight digits must be blacked out, and only the last four may be seen. Keerthana still finds copies in her tray where nobody did that.
 
 > 1 C: "Aadhaar not authenticated → number on the copy blacked out"
 
@@ -200,11 +200,11 @@ N044 · The tax office wants a trail as well, and not only for drafts. Rule one 
 
 > 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN) · Income-tax Rules 2026: Form 60 is now FORM 97"
 
-N045 · Last errand. Veeresh wants a recurring deposit. Keerthana takes a new KYC form from the drawer. Thimmaiah says, first look at his customer number.
+N045 · Last errand. Veeresh wants a recurring deposit. Keerthana already has a new KYC form in her hand, and then she stops herself. He is our customer, she says. First I look at his number.
 
 > 1 C: "Existing customer opening a second account: fresh KYC needed?"
 
-N046 · Every customer gets one number in the whole bank, new or old, a person or a company. That is the Unique Customer Identification Code, the UCIC. It has come up several times in past exams.
+N046 · Right, says Thimmaiah. That is the Unique Customer Identification Code, the UCIC, the same as with Padmavathi. One number for every customer in the whole bank, new or old, a person or a company.
 
 > 1 C: "UCIC = Unique Customer Identification Code · allotted to all new & existing customers"
 
@@ -222,11 +222,11 @@ N049 · You should not have to, says Gowri. The papers of all customers go to on
 
 > 1 C: "CKYCR = Central KYC Records Registry · operated by CERSAI (authorised by GoI)"
 
-N050 · CERSAI was set up as the register of loans against property, so that nobody mortgages the same house to two banks. Then it got the KYC registry too. So not RBI, but CERSAI. Past exams have asked for this name again and again.
+N050 · CERSAI was set up as the register of loans against property, so that nobody mortgages the same house to two banks. Then it got the KYC registry too. So if the question is who runs the KYC registry, do not tick RBI. Tick CERSAI.
 
 > 1 C: "Operator of CKYCR = CERSAI · Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
-N051 · So when we open an account, we send the KYC record there. We have ten days. This figure is an old friend of the examiner too. The ten days come from rule nine, one A, of the money laundering rules.
+N051 · So when we open an account, we send the KYC record there. We have ten days. The ten days come from rule nine, one A, of the money laundering rules.
 
 > 1 C: "PML Rule 9(1A): upload new KYC records to CKYCR within 10 days"
 
@@ -272,7 +272,7 @@ N061 · Gowri clicks on the next name. This company sells face cream, but its me
 
 > 1 C: "MLM (Multi-level Marketing) company accounts: close monitoring"
 
-N062 · What are the signs? Small amounts of cash from many towns across the country. Or a bundle of cheques, all for nearly the same amount. Then we do not wait. We report at once, and to two places: to RBI, and to the Financial Intelligence Unit, FIU-IND, the government office that reads such reports from all banks.
+N062 · What are the signs? Small amounts of cash from many towns across the country. Or a bundle of cheques, all for nearly the same amount. Then we do not wait. We report at once, and to two places: to RBI, and to FIU-IND.
 
 > 1 C: "MLM red flags (small nationwide cash deposits / bulk similar cheques) → report immediately to RBI AND FIU-IND"
 
@@ -402,7 +402,7 @@ N091 · CERSAI, and ten days.
 
 > 1 C: "CERSAI · 10 days"
 
-N092 · Tell it to a friend on the way home. In the middle is one customer. We checked her on a video call, and we check her again every few years. We know who sends money and who buys a draft. One number for her in our bank, one record for the whole country. And then we watch.
+N092 · So what do we do with one customer over the years? First the video call, and an auditor looks at it before the account works. Then her KYC again after two, eight or ten years, depending on the risk. We know who sends money, and who buys a draft for cash. She has one number in our bank, and one record in the registry for the whole country. And then we keep watching.
 
 > 1 M: centre "A04b: KYC in Action" · "V-CIP: par with F2F; XML <=3 working days; PAN/e-PAN (no print); Indian IP/GPS; no prompting; concurrent audit; store in India 5 yrs" · "Ongoing & PEPs: Re-KYC 2/8/10 yrs; >=3 intimations (>=1 letter); PEP = foreign official + senior mgmt approval" · "Wires & Counter: Wire >=Rs 50k walk-in (all cross-border/a/c holder); 3 workdays info; 5 yr intermediary; stale 3 mo; a/c payee Rs 50k co-op; DD >=Rs 50k no cash; Rule 114B PAN/Form 60; UCIC" · "CKYCR & Monitoring: CERSAI; 10d new / 7d update; Ind 1 Jan 2017 / LE 1 Apr 2021; last uploading RE liable; MLM → RBI+FIU-IND; Mule SOP (Jul 2027): 7d decision, 31st day lift hold, 30d grievance"
 

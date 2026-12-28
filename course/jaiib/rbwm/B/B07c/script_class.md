@@ -44,7 +44,7 @@ N008 · And this rule applies to everyone, individuals, families, firms, and com
 
 > 1 C: "For individuals, HUF, firms, companies · "only individuals" ✗"
 
-N009 · A bank deducts four thousand rupees from the interest of a shopkeeper. To whom do these four thousand belong in the end, to the bank?
+N009 · A bank deducts four thousand rupees from the interest of a shopkeeper. Who does that four thousand rupees belong to in the end, the bank?
 
 > 1 C: "TDS Rs 4,000: does it belong to the bank?" · H: 5 s
 
@@ -124,7 +124,7 @@ N027 · Eight thousand from the teacher. Twenty-four thousand from the trader.
 
 > 1 C: "10 % = 8,000 · 20 % = 24,000"
 
-N028 · Suppose an exam statement says senior citizens never have any tax deducted. True?
+N028 · Senior citizens never have any tax deducted. True?
 
 > 1 C: ""Senior citizens: never TDS" → true?" · H: 5 s
 
@@ -270,7 +270,7 @@ N061 · The fire claim.
 
 ## Neyyattinkara, Neyyar Commercial Bank
 
-N062 · Now some practice. Three more papers with a minus. In Neyyattinkara, Geetha explains statements for Neyyar Commercial Bank.
+N062 · Three more papers with a minus. In Neyyattinkara, Geetha explains statements for Neyyar Commercial Bank.
 
 > 1 C: "Case: Neyyar Commercial Bank, Neyyattinkara · Geetha"
 

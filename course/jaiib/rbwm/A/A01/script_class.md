@@ -64,7 +64,7 @@ N013 · Now go down the queue with me and look at four things that they all shar
 
 > 1 C: "1. MASS MARKET: very many customers"
 
-N014 · Two. Nobody here gets a product built only for them. The savings account of the student is the same as that of the teacher. We call these standardised products, and there are several of them.
+N014 · Two. Nobody here gets a custom-built product. The student gets the exact same savings account as the retired teacher. We call these standardised products, and there are several of them.
 
 > 1 C: "2. Several STANDARDISED products"
 
@@ -214,7 +214,7 @@ N049 · She is mass affluent. He has crossed fifty lakh, so he is super affluent
 
 > 1 C: "30: mass affluent · 90: super affluent"
 
-N050 · Now the three upper steps of the same ladder. Their names speak of high net worth. Normally net worth is what you own minus what you owe. But the textbook measures these steps, too, by the income of a year.
+N050 · Now the three upper steps of the same ladder. Their names speak of high net worth, and normally net worth is what you own minus what you owe. But the textbook measures these steps, too, by the income of a year. The figures look wild for one year, so just learn them as they are printed.
 
 > 1 C: "HIGH NET WORTH: what you own minus what you owe"
 
@@ -256,7 +256,7 @@ N059 · And the room with the sofa? Banks also sort their branches. They speak o
 
 > 1 C: "Branch types: RESOURCE · PROFIT · GENERAL · PRIORITY centres"
 
-N060 · Two of them were asked. The general centre is this hall, for everybody's daily work. The priority centre is the lounge, or a special branch, for privileged and high net worth customers.
+N060 · The names tell you a lot. A resource centre brings in deposits, and a profit centre lives from its loans. The exam has asked for the other two. The general centre is this hall, for everybody's daily work. The priority centre is the lounge, or a special branch, for privileged and high net worth customers.
 
 > 1 C: "GENERAL centre: everybody · PRIORITY centre: privileged, HNI clients"
 
@@ -326,7 +326,7 @@ N076 · The fourth. The nurse came for a car loan. She also needs car insurance,
 
 > 1 C: "4. CROSS-SELLING → fee income (non-interest income)"
 
-N077 · And the fifth. When business is bad, factories stop building, and they stop borrowing. But people still marry, study, and need a roof. So retail loans go up and down less.
+N077 · And the fifth. When business is bad, factories stop building, and they stop borrowing. But people still marry, study, and need a roof. So retail loans stay much steadier through a downturn.
 
 > 1 C: "5. LESS CYCLICAL: steadier in good and bad years"
 
@@ -394,7 +394,7 @@ N092 · All the money with one borrower. That is the factory's file, not ours.
 
 ## Kanakapura, Vrishabhavathi Commercial Bank
 
-N093 · Now some practice. Take what you know to another town. In Kanakapura, Nandini has become the head of a branch of Vrishabhavathi Commercial Bank.
+N093 · Take what you know to another town. In Kanakapura, Nandini has become the head of a branch of Vrishabhavathi Commercial Bank.
 
 > 1 C: "Case: Vrishabhavathi Commercial Bank, Kanakapura · Nandini"
 
@@ -494,7 +494,7 @@ N116 · An asset. Three. A man without an account sends money once. What kind of
 
 > 1 C: "Memory 3: no account, one transfer → ?" · H: 5 s
 
-N117 · A walk-in customer. Three. In a savings account, who is the debtor?
+N117 · A walk-in customer. Four. In a savings account, who is the debtor?
 
 > 1 C: "Memory 4: savings account: debtor?" · H: 5 s
 

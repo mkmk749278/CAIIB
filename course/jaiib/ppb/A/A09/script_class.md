@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It is market day in Hosapete, and today you sit inside the cash cabin of Kadamba Bank with Keerthana. The door locks behind you. It smells of paper and a little of onions.
+N001 · It is market day in Hosapete, and today you sit inside the cash cabin of Kadamba Bank with Keerthana. The door locks behind you.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -110,9 +110,9 @@ N024 · One payment, not one month. The exam plays with that every time.
 
 > 1 C: "Count per TRANSACTION, not per month"
 
-N025 · At Head Office there is a cell that watches all this, the Forged Notes Vigilance Cell. It reports to RBI, to the crime bureau, and to the Financial Intelligence Unit that you know. That last report must be there by the fifteenth of the next month.
+N025 · At our Head Office there is a cell that watches all this, the Forged Notes Vigilance Cell. It reports to RBI by the seventh of the next month, to the crime bureau, and to the Financial Intelligence Unit that you know. That last report must be there by the fifteenth of the next month.
 
-> 1 C: "Forged Notes Vigilance Cell (HO) → RBI · NCRB · FIU-IND (report by the 15th of next month)"
+> 1 C: "Forged Notes Vigilance Cell (HO) → RBI (by the 7th) · NCRB · FIU-IND (report by the 15th of next month)"
 
 N026 · You take over. A dairy pays in cash three times this month. Each time there were two false notes in it. A new clerk says, six false notes, I am calling the police today. Is he right?
 
@@ -214,7 +214,7 @@ N049 · In November twenty twenty-six somebody was asked for inches. Fifteen inc
 
 > 1 C: "Recalled Nov 2026: 15-inch gap near the guard · 18-inch opening (bank's internal specifications)"
 
-N050 · And how does the money travel? In a van, with armed guards, with two officers, and insured. The box is chained and locked to a ring in the floor. If somebody runs away with the van, that is bad. If he runs away with the box alone, that is stupid.
+N050 · And how does the money travel? In a van, with armed guards, with two officers, and insured. The box is chained and locked to a ring in the floor, so that nobody can grab it and run.
 
 > 1 C: "Cash in transit: box chained and locked to a fixed object · armed guard · dual custody · insurance"
 
@@ -344,7 +344,7 @@ N080 · It is chained and locked to something that does not move.
 
 > 1 C: "Chained to a fixed object"
 
-N081 · If somebody at home asks what a cashier does all day, tell him this. She changes what is dirty, she keeps what is false, and she writes down what is missing. In the evening two people lock one door. And the really big money belongs to RBI.
+N081 · So what does a cashier do all day? She changes what is dirty, she keeps what is false, and she writes down what is missing. In the evening two people lock one door. And the money in the currency chest belongs to RBI.
 
 > 1 M: centre "A09: cash, fake notes, vault" · "Notes: RBI only · max Rs 10,000 (s. 24) · 25 paise out 30 Jun 2011 · slogan kills, scribbling does not · Clean Note Policy" · "Soiled (same note in 2 pieces too): 20 notes and Rs 5,000 a day, more: receipt, 7 days · mutilated: 10 at the counter · no right, s. 28" · "Counterfeit: stamp, impound, receipt, never back · 1-4 monthly list · 5+ FIR · per transaction · FNV Cell, FIU by 15th" · "Machines: ≥ Rs 100 sorted · BNA 200 notes, instant credit, no permission, subsidy 50 / 75 % · recycler gives out again" · "Vault: one door, two keys, duplicates elsewhere, CCTV 180 days · short: suspense · excess: sundry · chest = RBI's cash · van: box chained · ATM: cassettes, USB off, whitelisting"
 

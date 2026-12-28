@@ -270,7 +270,7 @@ N061 · Because each group got a card that suits it.
 
 ## Sivakasi, Kousika Commercial Bank
 
-N062 · Now some practice. Take off the shoes that you have not paid for. In Sivakasi, Ramya sells cards for Kousika Commercial Bank.
+N062 · Take off the shoes that you have not paid for. In Sivakasi, Ramya sells cards for Kousika Commercial Bank.
 
 > 1 C: "Case: Kousika Commercial Bank, Sivakasi · Ramya"
 

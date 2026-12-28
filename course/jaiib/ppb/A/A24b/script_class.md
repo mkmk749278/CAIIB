@@ -272,7 +272,7 @@ N062 · Somebody with a B-P-L card. And everybody, if the office is late.
 
 > 1 C: "BPL · and all, when the reply is late"
 
-N063 · Mahantesh reads the envelope aloud to his father, like a poem. Ten rupees and two a page, and the first hour is free. Two days if it is about my life. Thirty days if I go straight to the officer, thirty-five through the assistant, forty if somebody else has to be asked. And if you are silent, I take it as a no.
+N063 · Mahantesh checks it once more for his father. Ten rupees for the application and two rupees a page, and the first hour of looking is free. Two days if it is about somebody's life. Thirty days if I go straight to the officer, thirty-five through the assistant, forty if somebody else has to be asked. And if they are silent, I take it as a no.
 
 > 1 M: centre "A24b: asking, paying, waiting" · "Office publishes itself: 17 items, 120 days, yearly · records indexed · reasons" · "PIO at administrative offices · APIO at sub-district level: only forwards · named in 100 days · helper = deemed PIO" · "Letter: English, Hindi, local language · oral: PIO writes · 500 words · no reason" · "Fee Rs 10, Rs 2 a page, first hour free then Rs 5 · BPL nil" · "Transfer in 5 days" · "48 hours · 30 · 35 APIO · 40 third party · 45 human rights · silence = refusal · late = free"
 
@@ -280,6 +280,6 @@ N064 · And what if the no comes, asks Ningappa? Whom do I tell? And does the of
 
 > 1 C: "Homework: refused → whom to tell, and does the officer pay from his own pocket?"
 
-N065 · He licks the stamp himself. It tastes of glue and of justice, he says, and he laughs for the first time.
+N065 · He licks the stamp himself and puts the letter into the box. Now they have thirty days.
 
 > 1 C: "Next: the appeal and the penalty"

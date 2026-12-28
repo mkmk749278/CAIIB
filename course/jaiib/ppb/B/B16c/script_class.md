@@ -178,7 +178,7 @@ N039 · One small rule of our own branch, before we leave the desk. Our blank le
 
 ## Digras, Arunavati Commercial Bank
 
-N040 · Now some practice, with another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler.
+N040 · With another envelope. In Digras, at the lake, Bhavna works for Arunavati Commercial Bank, and she reads papers with a ruler.
 
 > 1 C: "Case: Arunavati Commercial Bank, Digras · Bhavna"
 

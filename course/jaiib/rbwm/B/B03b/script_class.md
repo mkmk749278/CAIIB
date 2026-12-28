@@ -98,7 +98,7 @@ N021 · Because in these weeks everybody buys. We win customers, we lend more, a
 
 > 1 C: "WHY: attract borrowers · more loans · loyalty · access for more people"
 
-N022 · Suppose an exam statement says a festival waiver only serves to bring customers, never to bring loyalty. Is that right?
+N022 · A festival waiver only serves to bring customers, never to bring loyalty. Is that right?
 
 > 1 C: ""Waiver: only new customers, never loyalty"?" · H: 5 s
 
@@ -246,7 +246,7 @@ N056 · An education loan counts up to twenty-five lakh. In old books it is twen
 
 > 1 C: "EDUCATION loan: up to Rs 25 LAKH (old: 20)"
 
-N057 · A home loan in a really large city, with fifty lakh people or more, counts up to fifty lakh.
+N057 · A home loan in a really large city, with fifty lakh people or more, counts up to fifty lakh. In smaller places the limits are lower, and you get them in the class on home loans.
 
 > 1 C: "HOME loan in cities of 50 lakh people and more: up to Rs 50 LAKH"
 
@@ -294,7 +294,7 @@ N067 · Two thousand rupees.
 
 ## Koyilandy, Korapuzha Commercial Bank
 
-N068 · Now some practice with all of this. In Koyilandy, Remya sits at the loan desk of Korapuzha Commercial Bank, and four people wait on her bench.
+N068 · In Koyilandy, Remya sits at the loan desk of Korapuzha Commercial Bank, and four people wait on her bench.
 
 > 1 C: "Case: Korapuzha Commercial Bank, Koyilandy · Remya"
 

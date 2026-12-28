@@ -272,7 +272,7 @@ N062 · Four hundred and fifty-six rupees.
 
 ## Nuzvid, Budameru Commercial Bank
 
-N063 · Now some practice. In Nuzvid, Deepthi of Budameru Commercial Bank has four cases on her desk.
+N063 · In Nuzvid, Deepthi of Budameru Commercial Bank has four cases on her desk.
 
 > 1 C: "Case: Budameru Commercial Bank, Nuzvid · Deepthi"
 

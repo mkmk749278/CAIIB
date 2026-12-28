@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a lamp of green stone on the counter of Kadamba Bank in Hosapete, and it is lit. Iqbal has brought it for you to see what his Swedish buyer pays for.
+N001 · There is a lamp of green stone on the counter of Kadamba Bank in Hosapete. Iqbal has brought it, so that you see what his Swedish buyer pays for.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -134,7 +134,7 @@ N029 · Only the driver. His is the R-F-C. The girl has an E-E-F-C, the teacher 
 
 ## Two accounts for special trades
 
-N030 · Mr Mehta is on his way to the ruins of Hampi, and he wanted to see the lamp. He comes from Surat, and he sells diamonds. Do you have the account for us, he asks.
+N030 · Beside him waits Mr Mehta from Surat, and he sells diamonds. Is there an account for people like us, he asks.
 
 > 1 C: "Mr Mehta · Surat · diamonds"
 
@@ -170,7 +170,7 @@ N038 · No interest, no loan on it. And it lives only as long as the contract wi
 
 > 1 C: "No interest · no credit facility · only while the agreement is valid · no EEFC facility for it"
 
-N038a · The exam has asked about a clerk in such an office. May he keep a foreign currency account? Yes, on one condition: the office must work for ship owners abroad and get its dollars from them. A crew office that works only inside India has no dollars, and so no such account.
+N038a · One more office gets such an account, the crew agency, that finds sailors for ships. An old paper asked about it. The condition is this: it must work for ship owners abroad and get its dollars from them. A crew office that works only inside India has no dollars, and so no such account.
 
 > 1 C: "Employee of a ship-manning agency: yes, only if the agency works INTERNATIONALLY (money from the overseas principal)"
 
@@ -318,6 +318,6 @@ N072 · Two letters lie on Gowri's desk for next time. A rich man in Hosapete wa
 
 > 1 C: "Homework: resident buys land abroad? · school accepts a foreign donation?"
 
-N073 · Iqbal leaves the lamp here. For the customers, he says. Thimmaiah has already found the switch.
+N073 · Iqbal leaves the lamp here, for the counter. Next time somebody asks us for an island.
 
 > 1 C: "Next: land abroad and gifts from abroad"

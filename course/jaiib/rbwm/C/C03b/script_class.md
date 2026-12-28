@@ -212,7 +212,7 @@ N047 · Nothing over the internet, five thousand by phone.
 
 ## Chintalapudi, Tammileru Commercial Bank
 
-N048 · Now some practice. In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters.
+N048 · In Chintalapudi, Yamini of Tammileru Commercial Bank helps at the desk for digital matters.
 
 > 1 C: "Case: Tammileru Commercial Bank, Chintalapudi · Yamini"
 

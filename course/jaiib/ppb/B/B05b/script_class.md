@@ -218,7 +218,7 @@ N049 · And every three months they get a quarterly statement from us showing wh
 
 ## Sangamner, Pravara Commercial Bank
 
-N050 · Now some practice. In Sangamner the new college term has begun, and Omkar at Pravara Commercial Bank has not had his lunch for a week.
+N050 · In Sangamner the new college term has begun, and Omkar at Pravara Commercial Bank has not had his lunch for a week.
 
 > 1 C: "Case: Pravara Commercial Bank, Sangamner · Omkar"
 
@@ -326,6 +326,6 @@ N075 · Mr Hegde asks one more thing. You say, the house is your security. But I
 
 > 1 C: "Homework: the family lives in the house → what does the bank hold as security?"
 
-N076 · On the bus everybody claps for Chaitra. An old man in the last row does not know why, but he claps the longest.
+N076 · On the bus everybody claps for Chaitra.
 
 > 1 C: "Next: what does the bank hold?"

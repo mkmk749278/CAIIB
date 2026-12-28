@@ -220,7 +220,7 @@ N049 · And how good is India at this? RBI has compared our payment systems with
 
 > 1 C: "BENCHMARKING India's payment systems: RBI, 2019 and 2022"
 
-N050 · It compared us with twenty other countries, on forty indicators. In twenty-five of them we were a leader, or strong.
+N050 · The second time was in twenty twenty-two. It compared us with twenty other countries, on forty indicators. In twenty-five of them we were a leader, or strong.
 
 > 1 C: "2022: 21 countries, 40 indicators · LEADER or STRONG in 25"
 
@@ -232,7 +232,7 @@ N052 · In eight of them we were weak, because we still use too much cash and to
 
 > 1 C: "WEAK in 8: much CASH · many CHEQUES · few card machines per person"
 
-N053 · RBI also measures how digital payments grow in our country. That is the digital payments index.
+N053 · RBI also measures how digital payments grow in our country. That is the digital payments index, the D-P-I.
 
 > 1 C: "RBI DIGITAL PAYMENTS INDEX (RBI-DPI)"
 
@@ -254,7 +254,7 @@ N057 · Digital payments are four and a half times as much as then.
 
 ## Rayachoti, Papagni Commercial Bank
 
-N058 · Now some practice. In Rayachoti, Swarna travels to the villages for Papagni Commercial Bank, and she meets another phone with buttons.
+N058 · In Rayachoti, Swarna travels to the villages for Papagni Commercial Bank, and she meets another phone with buttons.
 
 > 1 C: "Case: Papagni Commercial Bank, Rayachoti · Swarna"
 

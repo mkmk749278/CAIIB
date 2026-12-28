@@ -230,7 +230,7 @@ N052 · The potter.
 
 ## Koratagere, Pampa Commercial Bank
 
-N053 · Now some practice. In Koratagere, Spoorthi of Pampa Commercial Bank has four names on her list this morning.
+N053 · In Koratagere, Spoorthi of Pampa Commercial Bank has four names on her list this morning.
 
 > 1 C: "Case: Pampa Commercial Bank, Koratagere · Spoorthi"
 

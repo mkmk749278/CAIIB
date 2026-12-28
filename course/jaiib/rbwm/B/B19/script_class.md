@@ -254,7 +254,7 @@ N057 · No. It can.
 
 ## Magadi, Kanva Commercial Bank
 
-N058 · Now some practice. In Magadi, Inchara of Kanva Commercial Bank is responsible for the recovery agents.
+N058 · In Magadi, Inchara of Kanva Commercial Bank is responsible for the recovery agents.
 
 > 1 C: "Case: Kanva Commercial Bank, Magadi · Inchara"
 

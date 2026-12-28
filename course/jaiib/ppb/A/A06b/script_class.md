@@ -70,7 +70,7 @@ N011 · A closed circle does not shout in the market. So a private company may n
 
 > 1 C: "Private Ltd (s. 2(68)(iii)): BARRED from public invitation · Name ends 'Private Limited'"
 
-N012 · And if I want to sell shares to all of Hosapete? Then you need a public limited company. It begins with seven members, and there is no upper limit. Its name ends with Limited alone. These numbers have come up often in past exams.
+N012 · And if I want to sell shares to all of Hosapete? Then you need a public limited company. It begins with seven members, and there is no upper limit. Its name ends with Limited alone. So private is two to two hundred, and public is seven and upwards.
 
 > 1 C: "Public Ltd (s. 3(1)): Min 7, Max unlimited · May invite public · Suffix 'Limited' (unless s. 8)"
 
@@ -118,7 +118,7 @@ N021a · Then the money. How much can the owners lose, that is liability. How bi
 
 > 1 C: "MOA Clauses 4–6: Liability · Capital · Subscription (>=1 share) · (+ Nominee for OPC)"
 
-N022 · A banker opens the objects clause first. Srinivas packs spices. Suppose he borrows from us to run a cinema, and the objects say nothing about a cinema. Then the loan is outside the company's powers. Lawyers say ultra vires. It is void, and we may never see the money again. This has come up often in past exams.
+N022 · A banker opens the objects clause first. Srinivas packs spices. Suppose he borrows from us to run a cinema, and the objects say nothing about a cinema. Then the loan is outside the company's powers. Lawyers say ultra vires. It is void, and we may never see the money again. The paper likes these two Latin words.
 
 > 1 C: "Beyond MOA = ultra vires & VOID (loan may be irrecoverable)"
 
@@ -186,7 +186,7 @@ N035 · My two colleagues travel a lot, says Meenakshi. May I sign alone? We loo
 
 > 1 C: "Operated strictly per Trust Deed (jointly if silent) · No delegation unless deed allows"
 
-N036 · The school collects fees, so she wants a current account. Keerthana stops. A schoolboy asked me for one last week, and I had to say no. That was a minor, says Gowri. He gets a savings account or a fixed deposit, and no overdraft. A trust may have a current account.
+N036 · The school collects fees, so she wants a current account. Keerthana stops. We said no current account for Meghna, she says. Meghna is a minor, says Gowri. A minor gets a savings account or a fixed deposit, and no overdraft. A trust may have a current account.
 
 > 1 C: "Trust CAN open a Current Account · Minor CANNOT (only SB/TD with zero overdraft)"
 
@@ -198,7 +198,7 @@ N038 · Now Keerthana whispers. One of these trustees has not paid his car loan 
 
 > 1 C: "NO personal use · NO set-off of trust funds for trustee's personal debt (different capacity)"
 
-N038a · You remember the word set-off. It must be the same person on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money. This has come up often in past exams.
+N038a · You remember the word set-off. It must be the same person on both sides. Here the loan is his own, and the account is the trust's. Even if he becomes insolvent, so that he cannot pay his debts at all, nobody may touch the temple's money.
 
 > 1 C: "Trustee's personal insolvency does NOT affect trust property"
 
@@ -342,7 +342,7 @@ N068 · No. Only if the deed allows it.
 
 > 1 C: "No delegation unless deed allows · Joint operation if silent"
 
-N069 · If a friend asks you tomorrow, begin with the three questions. Does it exist, what may it do, and who signs? A company answers with its certificate, its memorandum and its Board. A trust answers with its deed. A society answers with its bye-laws and its committee. And what belongs to a trust never pays the debts of a trustee.
+N069 · So, three questions for everybody who is not a person of flesh and blood. Does it exist, what may it do, and who signs? A company answers with its certificate, its memorandum and its Board. A trust answers with its deed. A society answers with its bye-laws and its committee. And what belongs to a trust never pays the debts of a trustee.
 
 > 1 M: centre "Companies, Trusts & Societies" · "Company Types: COI = proof; 3 liability types (shares/guarantee/unlimited); OPC 1+1 nominee (convert anytime); Pvt 2–200 (no public invite); Public 7–∞; Deemed public = Pvt sub of Public; Govt >=51%" · "MOA & AOA: MOA 6 clauses (Name/State/Objects/Liability/Capital/Subscription >=1 share), beyond = ultra vires void; AOA internal (subordinate, ratifiable); Form INC-20A within 180 days" · "Company Account: COI, MOA, AOA, PAN, Board Resolution, POA, signatory & BO (>10%) KYC; joint forgery = void; director death = no freeze; corporate partner if MOA allows" · "Trust & Society: Trust Deed rules (joint if silent, no delegation); BO >=10%; Trust CAN open Current A/c (minor cannot); borrow/mortgage ONLY if deed allows; no personal set-off; insolvency no effect; all die → court appoints · Society: Regn Cert, Bye-laws, MC resolution, PAN/Form 60, KYC"
 

@@ -260,7 +260,7 @@ N059 · Bias.
 
 ## Sircilla, Manair Commercial Bank
 
-N060 · Now some practice. In Sircilla, among the weavers, Sahiti of Manair Commercial Bank has to decide which tool fits each job.
+N060 · In Sircilla, among the weavers, Sahiti of Manair Commercial Bank has to decide which tool fits each job.
 
 > 1 C: "Case: Manair Commercial Bank, Sircilla · Sahiti"
 

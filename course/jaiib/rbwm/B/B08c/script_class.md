@@ -52,7 +52,7 @@ N010 · One crore more families shall get a house.
 
 > 1 C: "1 CRORE more urban families"
 
-N011 · A family in a village lives under a tin roof with walls of mud. Which of the two sisters is for them, and what does she give?
+N011 · A family in a village lives under a tin roof with walls of mud. Which of the two schemes is for them, and what does it give?
 
 > 1 C: "Mud walls, village → which scheme? for what?" · H: 9 s
 
@@ -62,19 +62,19 @@ N012 · Gramin, for building a pucca house.
 
 ## Four ways into the house
 
-N013 · In the city there are four ways. Iqbal can build on his own piece of land, with help.
+N013 · In the city there are four ways, and each has a short name. Iqbal can build on his own piece of land, with help. That is beneficiary-led construction, B-L-C.
 
 > 1 C: "1. BLC: builds on his OWN land (beneficiary-led construction)"
 
-N014 · Or he buys a cheap flat that a State or a builder has built for the scheme.
+N014 · Or he buys a cheap flat that a State or a builder has built for the scheme, affordable housing in partnership, A-H-P.
 
 > 1 C: "2. AHP: AFFORDABLE HOUSING in partnership"
 
-N015 · Or he only rents, at a small rent.
+N015 · Or he only rents, at a small rent, affordable rental housing, A-R-H.
 
 > 1 C: "3. ARH: affordable RENTAL housing"
 
-N016 · Or he takes a loan from a bank, and the government pays a part of the interest. For us, this is the most important one.
+N016 · Or he takes a loan from a bank, and the government pays a part of the interest. That is the interest subsidy scheme, I-S-S, and for us it is the most important one.
 
 > 1 C: "4. ISS: INTEREST SUBSIDY SCHEME: loan from a bank, part of the interest paid"
 
@@ -276,7 +276,7 @@ N063 · No. It only lends to banks and housing companies.
 
 ## Courtallam, Chittar Commercial Bank
 
-N064 · Now some practice. Another cap, another desk, near the waterfall of Courtallam. Selvam works for Chittar Commercial Bank.
+N064 · Another cap, another desk, near the waterfall of Courtallam. Selvam works for Chittar Commercial Bank.
 
 > 1 C: "Case: Chittar Commercial Bank, Courtallam · Selvam"
 
@@ -364,7 +364,7 @@ N084 · Husband, wife, and unmarried children. Two. How large may the flat be to
 
 > 1 C: "Memory 2: carpet area today?" · H: 5 s
 
-N085 · A hundred and twenty square metres. In how many yearly parts does the help come?
+N085 · A hundred and twenty square metres. Three. In how many yearly parts does the help come?
 
 > 1 C: "Memory 3: how many instalments?" · H: 5 s
 

@@ -296,7 +296,7 @@ N067 · The committee will bring all the bank's data into one central store call
 
 ## Chikodi, Dudhganga Commercial Bank
 
-N068 · Now some practice. In Chikodi, Pallavi of Dudhganga Commercial Bank has had a new M-I-S since Monday, and nobody likes it.
+N068 · In Chikodi, Pallavi of Dudhganga Commercial Bank has had a new M-I-S since Monday, and nobody likes it.
 
 > 1 C: "Case: Dudhganga Commercial Bank, Chikodi · Pallavi"
 

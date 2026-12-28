@@ -264,7 +264,7 @@ N060 · For large credit cards and ordinary current accounts, twenty-five thousa
 
 > 1 C: "Credit card limit above Rs 5 lakh, other current accounts: max Rs 25,000"
 
-N061 · These are the rules until the end of twenty twenty-six. A new one is already printed, and from January twenty twenty-seven it counts five calendar days. We look at it when we come to complaints.
+N061 · These are the rules until the end of twenty twenty-six, and most question banks still ask them. From January twenty twenty-seven a new rule counts five calendar days. In the class on complaints we put the two side by side. For your paper, look at the date in the question.
 
 > 1 C: "From 1 JANUARY 2027: new rules, 5 CALENDAR days (issued, coming)"
 
@@ -278,7 +278,7 @@ N063 · No. That holds only up to three working days. After that she can lose up
 
 ## Kumble, Shiriya Commercial Bank
 
-N064 · Now some practice. This time you carry the umbrella. In Kumble you test a branch of Shiriya Commercial Bank, and Vineetha serves you.
+N064 · This time you carry the umbrella. In Kumble you test a branch of Shiriya Commercial Bank, and Vineetha serves you.
 
 > 1 C: "Case: Shiriya Commercial Bank, Kumble · Vineetha"
 

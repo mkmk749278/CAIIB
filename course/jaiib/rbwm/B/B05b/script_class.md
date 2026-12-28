@@ -300,7 +300,7 @@ N069 · And when he is outside, Poornima, our manager, thinks about a suspicious
 
 > 1 C: "Consider a SUSPICIOUS TRANSACTION REPORT (STR)"
 
-N070 · Mobile wallets follow the same KYC logic: without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
+N070 · And one limit for money that is not in an account at all, the wallet on the phone. Without full KYC, at most ten thousand rupees may be in it; with full KYC, two lakh.
 
 > 1 C: "WALLET (prepaid): small, minimum details: Rs 10,000 · FULL KYC: up to Rs 2 lakh"
 
@@ -314,7 +314,7 @@ N072 · No. It has to stop the relationship in the end.
 
 ## Vaikom, Mangalam Commercial Bank
 
-N073 · Now some practice. Another desk with nine papers. In Vaikom, Rafeeq opens accounts for Mangalam Commercial Bank.
+N073 · Another desk with nine papers. In Vaikom, Rafeeq opens accounts for Mangalam Commercial Bank.
 
 > 1 C: "Case: Mangalam Commercial Bank, Vaikom · Rafeeq"
 

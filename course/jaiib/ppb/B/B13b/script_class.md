@@ -150,7 +150,7 @@ N033 · The consumer commission, with two years.
 
 ## Parseoni, Pench Commercial Bank
 
-N034 · Now some practice. We are in Parseoni, at the edge of the tiger forest. Lokesh at Pench Commercial Bank has never seen a tiger, only files.
+N034 · We are in Parseoni, at the edge of the tiger forest. Lokesh at Pench Commercial Bank has never seen a tiger, only files.
 
 > 1 C: "Case: Pench Commercial Bank, Parseoni · Lokesh"
 

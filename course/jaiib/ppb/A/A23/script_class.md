@@ -112,7 +112,7 @@ N024 · If they agree, he writes a report. And within seven days the commission 
 
 > 1 C: "Settlement report → order within 7 DAYS"
 
-N025 · Five, five and seven. Now a question that is almost too simple. After such a settlement, one of them regrets it, and he wants to appeal. Can he?
+N025 · Five, five and seven. After such a settlement, one of them regrets it, and he wants to appeal. Can he?
 
 > 1 C: "Appeal against a mediated settlement?" · H: 6 s
 
@@ -294,7 +294,7 @@ N067 · Forty-five, thirty, thirty.
 
 > 1 C: "45 · 30 · 30"
 
-N068 · Bhaskara tells the whole bus how it goes. Twenty-one days, then I am in. He has thirty days, and fifteen if he begs. Three months, or five with the laboratory. Whoever appeals puts half on the table. And if we make peace, then there is peace.
+N068 · Now the whole calendar, from Bhaskara. Twenty-one days, then my case is admitted. The seller has thirty days for his reply, and fifteen more if he asks. Three months for the decision, or five if a laboratory must test. Whoever appeals first deposits half. And after a settlement by mediation, nobody appeals.
 
 > 1 M: centre "A23: the way through the Commission" · "Written complaint → admitted in 21 days, silence = yes" · "Reply 30 + 15 · else ex parte" · "Decision 3 months, 5 with testing · unknown consumers: at least 25 %" · "Mediation: consent 5, referral 5, order 7 days · no appeal" · "Review 30 · appeals 45 / 30 / 30 · deposit 50 % · final if none" · "Not obeyed: 1 month–3 years, Rs 25,000–1 lakh"
 

@@ -276,7 +276,7 @@ N062 · Then come people, appetite and geography. And the last three are attribu
 
 ## Hunsur, Samudravalli Commercial Bank
 
-N063 · Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
+N063 · In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
 
 > 1 C: "Case: Samudravalli Commercial Bank, Hunsur · Deeksha"
 

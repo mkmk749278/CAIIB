@@ -268,7 +268,7 @@ N061 · No. The power of attorney ended with her death.
 
 ## Ichchapuram, Bahuda Commercial Bank
 
-N062 · Now some practice. In Ichchapuram, an old schoolmaster has brought all his papers to Yashaswini of Bahuda Commercial Bank.
+N062 · In Ichchapuram, an old schoolmaster has brought all his papers to Yashaswini of Bahuda Commercial Bank.
 
 > 1 C: "Case: Bahuda Commercial Bank, Ichchapuram · Yashaswini"
 

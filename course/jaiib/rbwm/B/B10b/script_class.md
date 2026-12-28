@@ -248,7 +248,7 @@ N057 · Two lakh.
 
 > 1 C: "20 % = Rs 2 lakh"
 
-N058 · Suppose an exam statement says co-lending is only for home loans. What do you think of it?
+N058 · Co-lending is only for home loans. What do you think of it?
 
 > 1 C: ""Only for housing loans" → ?" · H: 5 s
 
@@ -258,7 +258,7 @@ N059 · It is wrong. It was never only for home loans.
 
 ## Srivilliputhur, Arjuna Commercial Bank
 
-N060 · Now some practice. In Srivilliputhur, Jeeva calculates loan rates for Arjuna Commercial Bank.
+N060 · In Srivilliputhur, Jeeva calculates loan rates for Arjuna Commercial Bank.
 
 > 1 C: "Case: Arjuna Commercial Bank, Srivilliputhur · Jeeva"
 

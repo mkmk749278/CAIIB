@@ -254,7 +254,7 @@ N057 · The investment banker.
 
 ## Narasannapeta, Peddagedda Commercial Bank
 
-N058 · Now some practice. In Narasannapeta, a brick maker who wants to grow has some questions for Dilip of Peddagedda Commercial Bank.
+N058 · In Narasannapeta, a brick maker who wants to grow has some questions for Dilip of Peddagedda Commercial Bank.
 
 > 1 C: "Case: Peddagedda Commercial Bank, Narasannapeta · Dilip"
 

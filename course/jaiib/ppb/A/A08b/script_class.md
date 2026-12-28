@@ -44,7 +44,7 @@ N008 · The other two have names as well. Govindappa lost, so he must pay: he is
 
 > 1 C: "Judgment debtor = customer · judgment creditor = the one who won"
 
-N009 · And who can send us such an order? Only a civil court. Not an income tax officer, not a Debts Recovery Tribunal, and not another bank. This has come up again and again in past exams.
+N009 · And who can send us such an order? Only a civil court. Not an income tax officer, not a Debts Recovery Tribunal, and not another bank. All three will be offered to you as options.
 
 > 1 C: "Garnishee order: ONLY a civil court · not ITO, not DRT, not a bank"
 
@@ -274,7 +274,7 @@ N063 · Will they come and open my locker? If a court or an officer with that po
 
 > 1 C: "Locker / safe custody: verify the order and papers · inform the customer"
 
-N064 · She wipes her face. Nobody has shouted at me here, she says. That is also part of the rules, says Thimmaiah, even if nobody has written it down.
+N064 · Rekha takes her copy and thanks Gowri. Now I know why, she says, and that helps.
 
 > 1 C: "A frozen account still belongs to a customer"
 
@@ -380,7 +380,7 @@ N088 · Those outside India.
 
 > 1 C: "Foreign branches"
 
-N089 · Say it at home in one breath. A court order takes a photograph: only his own money, only what is there at that minute, and only after the bank has taken what it was owed before. First it is held, then it is paid into the court. A tax order leaves the camera on.
+N089 · Two papers, one picture. The order of the court takes a photograph: only his own money, only what is there at that minute, and only after the bank has taken what it was owed before. First it is held, then it is paid into the court. The tax order leaves the camera on.
 
 > 1 M: centre "A08b: orders on an account" · "Who: civil court only · CPC Order 21 Rule 46, 46A, s. 60 · judgment creditor, judgment debtor, garnishee = bank" · "Stages: Nisi = freeze, inform, reply · Absolute = pay into court · no amount = whole balance · wrong debit: put back" · "Attached: clear balance at service, OD account in credit, sole proprietorship · NOT: later deposits, uncleared cheque, unused limit, trust money, foreign branch, joint / firm account" · "Order on both holders: joint + single accounts · bank's earlier lien first (8 − 5 = 3) · first order first · after death notice: nominee" · "Tax attachment: officer's own power, existing + future credits · interest continues · FD renewed for same term · locker: verify, inform"
 
@@ -388,6 +388,6 @@ N090 · Two things to think about until we sit here again. A customer brings you
 
 > 1 C: "Homework: torn note · suspected fake note → return which, keep which?"
 
-N091 · The bailiff drinks up his water and folds his bag. In every bank they are afraid of me, he says. Here they gave me a chair.
+N091 · The bailiff folds his bag and says goodbye. Keerthana writes both orders into the register, with the time.
 
 > 1 C: "Next: cash, fake notes and the vault"

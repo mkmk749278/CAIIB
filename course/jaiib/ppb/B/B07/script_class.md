@@ -76,7 +76,7 @@ N016 · No. He must have an insurable interest, a loss of his own if that person
 
 > 1 C: "INSURABLE INTEREST is compulsory"
 
-N017 · Before we leave the life policy, one special rule for the directors of a bank. A bank may not lend to its own directors. There are three exceptions: a loan on a life policy, on a deposit with the same bank, or on government securities.
+N017 · Before we leave the life policy, one special rule. Section twenty you know: a bank may not lend to its own directors. Now the three exceptions: a loan on a life policy, on a deposit with the same bank, or on government securities.
 
 > 1 C: "Loans to the bank's own DIRECTORS: only against LIFE POLICY (surrender value) · own FD · GOVERNMENT SECURITIES"
 
@@ -106,7 +106,7 @@ N023 · Now Kashamma pulls another receipt out of her bag. It is from the bank a
 
 > 1 C: "Receipt of ANOTHER bank"
 
-N024 · Can we lend on that? You had this question with the cotton mill.
+N024 · Can we lend on the fixed deposit of another bank? Think of what could go wrong.
 
 > 1 C: "Loan against another bank's deposit?" · H: 5 s
 
@@ -306,6 +306,6 @@ N071 · The twelve shares are still on the counter. My cousin says they will be 
 
 > 1 C: "Homework: shares as security → what can go wrong within one week?"
 
-N072 · Kashamma puts her sleeves down over her bare arms. It is quite cold without them, she says to our clerk Thimmaiah, and it is thirty-six degrees outside.
+N072 · Kashamma puts her sleeves down over her bare arms. The bangles stay with us till she has paid.
 
 > 1 C: "Next: the twelve shares"

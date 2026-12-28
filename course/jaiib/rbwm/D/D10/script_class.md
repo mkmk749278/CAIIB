@@ -254,7 +254,7 @@ N058 · The medium-term and long-term gold deposits ended in March twenty twenty
 
 ## Wyra, Errupalem Commercial Bank
 
-N059 · Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day.
+N059 · In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day.
 
 > 1 C: "Case: Errupalem Commercial Bank, Wyra · Navya"
 

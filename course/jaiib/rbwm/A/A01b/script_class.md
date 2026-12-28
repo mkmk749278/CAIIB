@@ -14,7 +14,7 @@ N001 · It is lunchtime at Bhadra Bank in Davanagere, and an old man with a stee
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027"
 
-N002 · He is Somashekhar, the father of Chethan, our new sales officer. He worked in the cotton mill for thirty-five years.
+N002 · This is Somashekhar, the father of Chethan, our new sales officer. He worked in the cotton mill for thirty-five years.
 
 > 1 C: "Somashekhar, Chethan's father"
 
@@ -94,7 +94,7 @@ N020 · They have more money left after tax. That is their disposable income.
 
 > 1 C: "Rising DISPOSABLE INCOME: what is left after tax"
 
-N021 · Those are the reasons that lie in people. The others lie in machines. Core banking, the ATM, the mobile phone, and U-P-I. Without them, no bank could serve so many.
+N021 · Those are the reasons that lie in people. The others lie in technology. Core banking, the ATM, the mobile phone, and U-P-I. Without them, no bank could serve so many.
 
 > 1 C: "CBS · ATMs · mobile banking · UPI"
 
@@ -116,7 +116,7 @@ N025 · The higher rates. When a loan costs too much, people do without it.
 
 ## The first card
 
-N026 · Kavya, the nurse from the morning, is back with her salary slip. She pays for her tea with a card, and Somashekhar looks at it closely. Who had the first of these here, he asks?
+N026 · Kavya, the nurse from the morning, is back with her salary slip. She pays for her tea with a card, and Somashekhar looks at it closely. Which bank gave out the first of these here, he asks?
 
 > 1 C: "Who gave India its first credit card?"
 
@@ -324,7 +324,7 @@ N075 · And we can share one loan with a finance company. It finds the customer,
 
 > 1 C: "CO-LENDING: bank + NBFC share a loan"
 
-N076 · Kavya's other bank should send us her statement of two years. She says yes on her phone, and it comes. Who carried it?
+N076 · Kavya wants her other bank to send us her two-year statement. She taps yes on her phone, and it arrives. Who carried it?
 
 > 1 C: "Statement from another bank, with consent → through whom?" · H: 6 s
 
@@ -334,7 +334,7 @@ N077 · The account aggregator.
 
 ## Mulki, Shambhavi Commercial Bank
 
-N078 · Now some practice, this time by the sea. In Mulki, Asif has to write a report on why Shambhavi Commercial Bank is losing its young customers.
+N078 · This time by the sea. In Mulki, Asif has to write a report on why Shambhavi Commercial Bank is losing its young customers.
 
 > 1 C: "Case: Shambhavi Commercial Bank, Mulki · Asif"
 

@@ -304,7 +304,7 @@ N069 · No. Ten per cent is the maximum limit.
 
 ## Alathur, Gayathri Commercial Bank
 
-N070 · Now some practice. Another angry visitor, and you are the one who helps. In Alathur, Suhara sits at the help desk of Gayathri Commercial Bank.
+N070 · Another angry visitor, and you are the one who helps. In Alathur, Suhara sits at the help desk of Gayathri Commercial Bank.
 
 > 1 C: "Case: Gayathri Commercial Bank, Alathur · Suhara"
 
@@ -328,7 +328,7 @@ N075 · His repaid loan is still shown as open. Mr Nambiar, the manager, says, w
 
 > 1 C: "Q3. "Not our business" → ?" · H: 8 s
 
-N076 · The bank sent the data. So it must correct them at the source.
+N076 · The bank sent the data. So the bank must correct them at the source.
 
 > 1 C: "Correction at the source"
 
@@ -392,7 +392,7 @@ N090 · The ninth, the sixteenth, the twenty-third, and the last day. Two. How a
 
 > 1 C: "Memory 2: 30 days = ? + ?" · H: 8 s
 
-N091 · Twenty-one for the bank, nine for the bureau. May a refused loan be shown in the report?
+N091 · Twenty-one for the bank, nine for the bureau. Three. May a refused loan be shown in the report?
 
 > 1 C: "Memory 3: refused loan in the report?" · H: 5 s
 

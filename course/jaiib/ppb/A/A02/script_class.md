@@ -18,11 +18,11 @@ N002 · Before lunch, Raghavendra, a spice trader, visits Keerthana's window fou
 
 > 1 C: "Raghavendra (spice trader): deposit · demand draft · safe keeping · monthly premium"
 
-N003 · Keerthana grins and tells Gowri, the customer is always our boss. Gowri laughs softly. For those four errands, she says, our bank just wore four different legal hats.
+N003 · Four ordinary errands, thinks Keerthana. But Gowri says, for the law these were four different relationships. Our bank just wore four different legal hats.
 
 > 1 C: "One customer, four errands → four different legal relationships"
 
-N004 · What picks the hat? Not the size of the bank, not the customer's name, and not the rupee amount. Only the nature of the service the bank is giving at that moment.
+N004 · What picks the hat? Only the nature of the service the bank is giving at that moment. The size of the bank and the amount don't matter.
 
 > 1 C: "Decided by: NATURE OF SERVICE (not bank, customer, or amount)"
 
@@ -138,7 +138,7 @@ N030 · The bank holds the unused one lakh twenty thousand rupees as a trustee a
 
 ## Bailment and Pledge: boxes and goods
 
-N031 · Now Keerthana lifts Raghavendra's third item, the closed brass box of property papers for safe keeping. This is a physical thing, not cash, says Gowri, so the Indian Contract Act of eighteen seventy-two steps in.
+N031 · Now Raghavendra's third item, the closed brass box of property papers for safe keeping. You know safe custody from Lakshmi's deeds, says Gowri. A box is a physical thing, not cash, so the Indian Contract Act of eighteen seventy-two applies.
 
 > 1 C: "Physical goods handed over → Indian Contract Act, 1872"
 
@@ -184,7 +184,7 @@ N041 · That brings Keerthana to Raghavendra's fourth errand before lunch: payin
 
 > 1 C: "Standing instruction → bank acts ON BEHALF of customer"
 
-N042 · This section comes up again and again in past exams. Section one hundred and eighty-two of the Contract Act defines an agent as someone employed to act for or represent another. The person represented is the principal.
+N042 · Section one hundred and eighty-two of the Contract Act defines an agent as someone employed to act for or represent another. The person represented is the principal. Keep the number too, one hundred and eighty-two, the paper likes this section.
 
 > 1 C: "Contract Act s. 182: Agent acts for Principal (NOT NI Act)"
 
@@ -218,7 +218,7 @@ N049 · No. The bank has its own interest in that rent collection, so it is an a
 
 ## Safe Deposit Locker: Lessor and Lessee
 
-N050 · After lunch, Savithramma, a retired school headmistress, walks past the counter toward the strongroom to rent a steel locker. Keerthana guesses, another bailee for safe custody?
+N050 · After lunch, Savithramma, who has just retired from the post office, walks past the counter toward the strongroom to rent a steel locker. Keerthana guesses, another bailee for safe custody?
 
 > 1 C: "Savithramma rents a steel locker · is this also Bailee–Bailor?"
 
@@ -316,7 +316,7 @@ N072 · Yes, because three thousand rupees is within the five-thousand-rupee lim
 
 ## Five questions, the way they come in the paper
 
-N073 · Five short questions now on points we have not tested yet. One. A silk weaver receives a demand draft payable to him and hands it to his bank for credit. What is the bank's relationship with the payee?
+N073 · We have not tested everything yet. Five more. One. A silk weaver receives a demand draft payable to him and hands it to his bank for credit. What is the bank's relationship with the payee?
 
 > 1 C: "1. Payee presents DD for credit → bank's relationship with payee?" · H: 5 s
 
@@ -358,7 +358,7 @@ N082 · The nature of the service.
 
 ## From memory
 
-N083 · Now four things from memory. When a customer deposits cash in an account, who is the debtor?
+N083 · Close your eyes for a moment and think of the four errands. When a customer deposits cash in an account, who is the debtor?
 
 > 1 C: "1. Deposit: who is Debtor?" · H: 4 s
 
@@ -386,6 +386,6 @@ N089 · One thought before tomorrow. A stranger brings four lakh rupees in cash 
 
 > 1 C: "Homework: ₹4L + ₹4L + ₹3L cash for an unregistered trust → ordinary deposit or dirty-money law?"
 
-N090 · Back in Hosapete, Keerthana closes her register. Inside the cover she has written every hat of the bank in her own hand, ready for the stranger who will step up to her glass tomorrow morning.
+N090 · Back in Hosapete, Keerthana closes her register. That stranger with the cash comes tomorrow morning, and then we need the law against dirty money.
 
 > 1 C: "Next: Dirty money — PMLA, KYC policy, and who is responsible"

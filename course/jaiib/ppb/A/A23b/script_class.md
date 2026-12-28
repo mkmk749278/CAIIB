@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Please do not touch the parcel on the table. It is a pressure cooker, or what is left of it. Ningappa from the bus has really come to Kadamba Bank in Hosapete, and he has brought his wife.
+N001 · Please do not touch the parcel on the table, it is a burst pressure cooker. Ningappa from the bus has really come to Kadamba Bank in Hosapete, and he has brought his wife.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -134,7 +134,7 @@ N029 · And some dangers everybody knows. Nobody needs to write on a knife that 
 
 > 1 C: "Danger OBVIOUS or commonly known → no duty to warn"
 
-N030 · Three people come to the commission. Ravi dried his cat in the microwave. Sheela cut herself with a sharp new knife. And Gangavva's lid flew off in normal cooking. Who has a good case?
+N030 · Three people come to the commission. Ravi used his hair dryer under the shower. Sheela cut herself with a sharp new knife. And Gangavva's lid flew off in normal cooking. Who has a good case?
 
 > 1 C: "Ravi: cat in the microwave · Sheela: cut by a knife · Gangavva: normal cooking → who?" · H: 8 s
 

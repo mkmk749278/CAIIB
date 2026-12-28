@@ -53,7 +53,7 @@ N009a · If it is not written, your children and other legal heirs have a right 
 
 > 1 C: "No survivorship + 1 death → stop operations · settle jointly with survivor + legal heirs"
 
-N010 · So write it. There are four ways to do that: Either or Survivor, Anyone or Survivor, Former or Survivor, Latter or Survivor. They come up again and again in past exams. Do not learn them as a list. Ask only one thing: who may act while everybody is alive?
+N010 · So write it. There are four ways to do that: Either or Survivor, Anyone or Survivor, Former or Survivor, Latter or Survivor. You will meet all four in the exam. Do not learn them as a list. Ask only one thing: who may act while everybody is alive?
 
 > 1 C: "4 survivorship clauses (RBI RBC Directions, 2025, Para 4(1)): E or S · A or S · F or S · L or S"
 
@@ -129,7 +129,7 @@ N023 · The three friends have another worry. Chandra may move to Pune. Can we t
 
 > 1 C: "Adding/deleting names or splitting a joint TD — allowed?"
 
-N024 · You can, says Gowri. All of you must ask for it. And two things must stay as they are: the period, and the total amount. You may cut the cake, but it must be the same cake.
+N024 · You can, says Gowri. All of you must ask for it. And two things must stay as they are: the period, and the total amount. You may split the deposit, but you may not make it bigger, smaller, longer or shorter.
 
 > 1 C: "Add/delete names or split joint TD (Para 174–175): ALL holders request + original duration & total amount unchanged"
 
@@ -149,7 +149,7 @@ N027 · Kamala has her bag in her hand, and she comes back once more. My sister 
 
 > 1 C: "Surviving joint holder vs registered nominee"
 
-N028 · Not your sister, says Gowri. In every joint deposit, with a survivor clause or without one, the nominee waits until the last of the holders has died. This has come up again and again in past exams.
+N028 · Not your sister, says Gowri. In every joint deposit, with a survivor clause or without one, the nominee waits until the last of the holders has died.
 
 > 1 C: "Any joint deposit (Para 285): nominee's right arises ONLY after ALL depositors die"
 
@@ -285,7 +285,7 @@ N057 · Only when all the holders have died.
 
 > 1 C: "Only after the death of ALL joint depositors"
 
-N061 · How would you tell it at home? On a joint account, write down who may sign, and write the word survivor. If the box is empty, all sign. For everyday things the clause is enough. To end something, to break it or to borrow on it, all of you must come. And the nominee waits till the last one is gone.
+N061 · So, on every joint account: write down who may sign, and write the word survivor. If the box is empty, all sign. For everyday things the clause is enough. To end the deposit early, or to borrow on it, all of you must come. And the nominee waits till the last one is gone.
 
 > 1 M: centre "Joint Accounts" · "Opening: KYC all holders, relationship, purpose, explicit mode; blank = Jointly; 1 forged sig = cheque VOID" · "4 Survivorship Clauses: E/S (2), A/S (3+, survivors continue), F/S (only Former live; mandatory for NRE+resident relative), L/S (only Latter live); no survivorship + 1 death (incl. Any two jointly) = stop & pay survivor + legal heirs" · "Premature & Changes: while all live, closure / premature TD / loan against TD / add-delete-split need ALL signatures (+ duration & total unchanged); after 1 death, survivor premature TD needs prior specific joint mandate" · "Nominee: right arises ONLY after ALL depositors die; survivor beats nominee; nominee is trustee for legal heirs, NOT legal owner"
 

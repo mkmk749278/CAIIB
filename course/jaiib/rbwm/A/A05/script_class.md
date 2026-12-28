@@ -36,7 +36,7 @@ N006 · Five crore. And the borrowers pay ten per cent on forty crore. How much 
 
 > 1 C: "Loans Rs 40 crore × 10 % = ?" · H: 9 s
 
-N007 · Four crore. So four come in and five go out, minus one crore. Yusuf leans back.
+N007 · Four crore. So four crore come in and five crore go out, minus one crore. Yusuf leans back.
 
 > 1 C: "4 − 5 = minus Rs 1 crore?"
 
@@ -300,7 +300,7 @@ N069 · Straight-through processing.
 
 ## Karkala, Seetha Commercial Bank
 
-N070 · Now some practice. We leave both managers to their tea. In Karkala, Nafisa leads a branch of Seetha Commercial Bank.
+N070 · We leave both managers to their tea. In Karkala, Nafisa leads a branch of Seetha Commercial Bank.
 
 > 1 C: "Case: Seetha Commercial Bank, Karkala · Nafisa"
 

@@ -116,7 +116,7 @@ N025 · In twenty fourteen the government made a great campaign out of this acco
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA (PMJDY)"
 
-N026 · And it hung some presents on it. The first is a RuPay card, and in the card there is an insurance against accidents. Two lakh rupees.
+N026 · And it added two things to it. The first is a RuPay card, and in the card there is an insurance against accidents. Two lakh rupees.
 
 > 1 C: "RuPay card with ACCIDENT COVER: Rs 2 LAKH"
 
@@ -138,7 +138,7 @@ N030 · For him one lakh, for her two.
 
 ## She must also know how to use it
 
-N031 · Parvathi holds the card like a hot plate. And what do I do with it? You see, the account alone is not enough.
+N031 · Parvathi turns the card over. And what do I do with it? You see, the account alone is not enough.
 
 > 1 C: "Access + knowledge"
 
@@ -188,7 +188,7 @@ N042 · In a year such a school should run thirty to forty courses. And of every
 
 > 1 C: "30–40 programmes a year · at least 70 % rural BPL trainees"
 
-N043 · B-P-L means below the poverty line. The district office writes a paper for them.
+N043 · B-P-L means below the poverty line. The district administration certifies who belongs to it.
 
 > 1 C: "BPL certified by the DRDA (District Rural Development Agency)"
 
@@ -272,7 +272,7 @@ N062 · Four, about the basic account. A: only one for each person. B: deposits 
 
 > 1 C: "4. BSBD: A one per person · B deposits max Rs 1 lakh a year · C 3 withdrawals" · H: 7 s
 
-N063 · Only A. The one-lakh annual credit cap applies to a Small Account opened without full KYC documents.
+N063 · Only A. The one lakh a year, that was Mallappa's Small Account, opened without full KYC documents. Do not mix up the two.
 
 > 1 C: "A · Rs 1 lakh a year = SMALL ACCOUNT"
 
@@ -306,7 +306,7 @@ N070 · Content, capacity, community, communication and collaboration.
 
 > 1 C: "Content · Capacity · Community · Communication · Collaboration"
 
-N071 · Parvathi tells it all to her cousin, much too loud. I was outside, and now I am in. It costs me nothing, and four times a month I can fetch my money. The card pays two lakh if a lorry hits me. And on Monday I go to school, to learn sewing.
+N071 · What does Parvathi take home? An account that costs her nothing, with four free withdrawals a month. A card that pays two lakh rupees after an accident. And from Monday a free course in sewing.
 
 > 1 M: centre "A20b: letting people in" · "Inclusion = first-time customers · helps people AND banks · Nachiket Mor 2013" · "NSFI 2025–30: Panch-Jyoti, 47 action points · FI-Index 70.0 (Mar 2026), 67.0 (Mar 2025)" · "BSBD: zero balance, 4 free withdrawals, one per person" · "PMJDY: RuPay cover Rs 2 lakh (1 lakh up to 28.8.2018), overdraft Rs 10,000" · "Literacy: 5 C, FLC camps, yearly week" · "RSETI: MoRD, one per district, lead bank, Rs 1 crore, 30–40 courses, 70 % BPL"
 

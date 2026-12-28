@@ -168,7 +168,7 @@ N037 · If the cushion is missing, the bank does not close. But it may no longer
 
 ## Patan, Koyna Commercial Bank
 
-N038 · Now some practice. Over the hills we go to Patan, under the great dam. Nikita at Koyna Commercial Bank has a small bank and a big folder.
+N038 · Over the hills we go to Patan, under the great dam. Nikita at Koyna Commercial Bank has a small bank and a big folder.
 
 > 1 C: "Case: Koyna Commercial Bank, Patan · Nikita · Tier 1 Rs 2,000 crore"
 

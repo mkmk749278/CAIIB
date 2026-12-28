@@ -204,7 +204,7 @@ N046 · For a wedding there is no single shop. So it goes into his account.
 
 > 1 C: "Otherwise into the borrower's ACCOUNT"
 
-N047 · Suppose an exam statement says a personal loan is always paid into the borrower's account. What is wrong with it?
+N047 · A personal loan is always paid into the borrower's account. What is wrong with that?
 
 > 1 C: ""ALWAYS into the borrower's account" → ?" · H: 6 s
 
@@ -226,7 +226,7 @@ N051 · The one with the holiday.
 
 ## Ambasamudram, Manimuthar Commercial Bank
 
-N052 · Now some practice. Another ribbon, another roof. In Ambasamudram, Kumaran calculates car loans for Manimuthar Commercial Bank.
+N052 · Another ribbon, another roof. In Ambasamudram, Kumaran calculates car loans for Manimuthar Commercial Bank.
 
 > 1 C: "Case: Manimuthar Commercial Bank, Ambasamudram · Kumaran"
 

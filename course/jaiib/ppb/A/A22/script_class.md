@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Bang. That was the sewing machine. Bhaskara has put it on the floor of Kadamba Bank in Hosapete, right in front of your feet.
+N001 · That was a sewing machine. Bhaskara has put it down in Kadamba Bank in Hosapete, right in front of your feet, and he is not happy with it.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -110,7 +110,7 @@ N024 · All three of them. Asha paid. The others used it with her consent, and t
 
 > 1 C: "Buyer + every USER with the buyer's approval"
 
-N025 · And a guest slips on the wet floor of a restaurant. He came to eat, not to buy a floor.
+N025 · And a guest slips on the wet floor of a restaurant. He paid for a meal, and a safe floor is part of that service.
 
 > 1 C: "Diner slips on a wet floor"
 
@@ -338,6 +338,6 @@ N078 · Now a question for you. This seller has sold the same bad machine to thr
 
 > 1 C: "Homework: who acts for 300 buyers at once? · where does Bhaskara go with Rs 18,000?"
 
-N079 · He lifts the machine onto his shoulder. It is heavier than yesterday, he says, but I am lighter.
+N079 · Bhaskara lifts the machine onto his shoulder. So I am a consumer, he says. That is a beginning.
 
 > 1 C: "Next: the authority, the councils and the commissions"

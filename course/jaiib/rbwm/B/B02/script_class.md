@@ -114,7 +114,7 @@ N025 · Cash from the ATM without a card, using just your fingerprint. Paying by
 
 > 1 C: "Cardless, biometric ATM · voice payment · AI-driven banking = POTENTIAL"
 
-N026 · But one thing to remember. The boxes shift over time. Internet banking was a bonus extra twenty years ago. Today everybody expects it.
+N026 · But the boxes shift over time. Internet banking was a bonus extra twenty years ago. Today everybody expects it.
 
 > 1 C: "Yesterday's AUGMENTED = today's EXPECTED (internet banking)"
 
@@ -232,7 +232,7 @@ N053 · Expansion and evolution, though, are not stages at all. They are only th
 
 > 1 C: ""Expansion", "evolution" ✗"
 
-N054 · A sentence says, in the growth stage, the sales stand still. What do you say?
+N054 · In the growth stage, the sales stand still. True or false?
 
 > 1 C: ""Sales are stagnant in growth"?" · H: 5 s
 
@@ -296,7 +296,7 @@ N068 · Zero.
 
 ## Kasaragod, Chandragiri Commercial Bank
 
-N069 · Now some practice. Take the smell of soap with you to the coast. In Kasaragod, Althaf looks after the accounts of Chandragiri Commercial Bank.
+N069 · Take the smell of soap with you to the coast. In Kasaragod, Althaf looks after the accounts of Chandragiri Commercial Bank.
 
 > 1 C: "Case: Chandragiri Commercial Bank, Kasaragod · Althaf"
 

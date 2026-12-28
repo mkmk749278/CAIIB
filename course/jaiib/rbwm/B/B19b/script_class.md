@@ -218,7 +218,7 @@ N049 · In the tribunal.
 
 ## Hoskote, Pinakini Commercial Bank
 
-N050 · Now some practice. In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk.
+N050 · In Hoskote, Meghana of Pinakini Commercial Bank has four cases on her desk.
 
 > 1 C: "Case: Pinakini Commercial Bank, Hoskote · Meghana"
 

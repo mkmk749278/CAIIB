@@ -268,7 +268,7 @@ N061 · And something else. He has no house and no land to give as security. But
 
 > 1 C: "Reputation instead of security"
 
-N062 · For the bank it is also good. Quick, cheap, and the same for all. And it helps to set the rate, and to watch the loan later.
+N062 · For the bank it is also good. The decision is quick and cheap, and it is the same in every branch. And it helps to set the rate, and to watch the loan later.
 
 > 1 C: "For the BANK: quick · cheap · no bias · risk-based RATE and LIMIT · monitoring"
 
@@ -298,7 +298,7 @@ N068 · No. A score is one part of the decision, and not a guarantee.
 
 ## Mannarkkad, Kunthi Commercial Bank
 
-N069 · Now some practice. Three digits again, but another desk. In Mannarkkad, Biju reads credit reports for Kunthi Commercial Bank.
+N069 · Three digits again, but another desk. In Mannarkkad, Biju reads credit reports for Kunthi Commercial Bank.
 
 > 1 C: "Case: Kunthi Commercial Bank, Mannarkkad · Biju"
 

@@ -266,7 +266,7 @@ N060 · If a mutual fund brings only eight per cent, it is better for him to wai
 
 ## Kandukur, Manneru Commercial Bank
 
-N061 · Now some practice. In Kandukur, Revathi of Manneru Commercial Bank calculates with a groundnut trader.
+N061 · In Kandukur, Revathi of Manneru Commercial Bank calculates with a groundnut trader.
 
 > 1 C: "Case: Manneru Commercial Bank, Kandukur · Revathi"
 

@@ -196,7 +196,7 @@ N044 · Fifteen lakh.
 
 ## Karmala, Sina Commercial Bank
 
-N045 · Now some practice. We are in Karmala, among the pomegranates, and Madhura looks after the loans to small industries at Sina Commercial Bank.
+N045 · We are in Karmala, among the pomegranates, and Madhura looks after the loans to small industries at Sina Commercial Bank.
 
 > 1 C: "Case: Sina Commercial Bank, Karmala · Madhura"
 

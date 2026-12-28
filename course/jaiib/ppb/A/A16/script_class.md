@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Jayamma has come herself today, and she has not come alone: she has brought her anger. You had better stand on our side of the counter in Kadamba Bank, Hosapete.
+N001 · Jayamma has come herself today, and she is angry, with her husband and a little with us. Sit on our side of the counter in Kadamba Bank, Hosapete.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -148,7 +148,7 @@ N033 · In both. The first it takes over at once. For the second it pays, althou
 
 ## A bill takes longer
 
-N034 · A cheque is not the only paper that we collect. There is also the bill. Basavaraj has sold cotton to a mill. He writes to the mill, pay me this sum in so many days, and signs it. That is a bill of exchange. He gives it to us. It travels to the mill by post, the mill sees it and pays, and the money travels back.
+N034 · A cheque is not the only paper that we collect. There is also the bill. You remember Basavaraj, who sold cotton to a mill and wrote a bill of exchange on it. He gives that bill to us. It travels to the mill by post, the mill sees it and pays, and the money travels back.
 
 > 1 C: "Collection of BILLS: a seller's written claim on the buyer"
 
@@ -196,7 +196,7 @@ N044 · Wrong. The date is good, and so is the cheque.
 
 ## Mysuru, Kapila Commercial Bank
 
-N045 · On to Mysuru, near the big market. At Kapila Commercial Bank, Rafi collects cheques, and today he also collects trouble.
+N045 · In Mysuru, near the big market, Rafi collects cheques for Kapila Commercial Bank. Four of them are not as harmless as they look. Is his bank protected?
 
 > 1 C: "Case: Kapila Commercial Bank, Mysuru · Rafi"
 
@@ -312,6 +312,6 @@ N072 · Keerthana now sends off Jayamma's cheque. The writer has his account in 
 
 > 1 C: "Homework: must the paper cheque travel to the other bank?"
 
-N073 · Puttaraju stands outside and waits, with two ice creams. One of them is for the bank, says Jayamma. The other one is mine too.
+N073 · The cheque goes into Jayamma's own account. It was written on a bank in Chennai, and how it gets there we see in the next class.
 
 > 1 C: "Next: the cheque that stays at home"

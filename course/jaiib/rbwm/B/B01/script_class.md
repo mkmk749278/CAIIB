@@ -32,7 +32,7 @@ N005 · An American, Abraham Maslow, thought about this question. What do people
 
 > 1 C: "ABRAHAM MASLOW: theory of MOTIVATION"
 
-N006 · He found an order that is quite simple. A hungry man does not dream of a medal. First comes food, then safety, and much later the medal.
+N006 · He found an order that is quite simple. A hungry man thinks of dinner, not of a medal. First comes food, then safety, and much later the medal.
 
 > 1 C: "One need after the other"
 

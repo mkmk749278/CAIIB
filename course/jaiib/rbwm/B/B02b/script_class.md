@@ -286,7 +286,7 @@ N065 · The board.
 
 ## Taliparamba, Valapattanam Commercial Bank
 
-N066 · Now some practice. A new idea, a new town. In Taliparamba, Sreeja has an idea for Valapattanam Commercial Bank, a loan for solar roofs.
+N066 · A new idea, a new town. In Taliparamba, Sreeja has an idea for Valapattanam Commercial Bank, a loan for solar roofs.
 
 > 1 C: "Case: Valapattanam Commercial Bank, Taliparamba · Sreeja"
 
@@ -298,7 +298,7 @@ N068 · Concept development and testing.
 
 > 1 C: "Step 3"
 
-N069 · Mr Koshy, her chief, is thrilled. Start in all four hundred branches on Monday, he says. Which two steps does he want to jump over, after the counting?
+N069 · Mr Koshy, her chief, is thrilled. Start in all four hundred branches on Monday, he says. The counting, the business analysis, is done. Which two steps does he want to jump over?
 
 > 1 C: "Q2. All branches on Monday → which steps are skipped?" · H: 14 s
 

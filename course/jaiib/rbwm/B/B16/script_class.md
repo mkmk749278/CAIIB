@@ -256,7 +256,7 @@ N058 · One and a half crore.
 
 ## Madhira, Munneru Commercial Bank
 
-N059 · Now some practice. In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app.
+N059 · In Madhira, Sravani of Munneru Commercial Bank checks a new partner, a company with a loan app.
 
 > 1 C: "Case: Munneru Commercial Bank, Madhira · Sravani"
 

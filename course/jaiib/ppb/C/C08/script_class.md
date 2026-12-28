@@ -240,7 +240,7 @@ N054 · The systems.
 
 ## Sujanpur, Beas Commercial Bank
 
-N055 · Now some practice. Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
+N055 · Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
 
 > 1 C: "Case: Beas Commercial Bank, Sujanpur · Rajni"
 

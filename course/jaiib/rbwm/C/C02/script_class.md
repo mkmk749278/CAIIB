@@ -216,7 +216,7 @@ N048 · None.
 
 ## Kushalnagar, Harangi Commercial Bank
 
-N049 · Now some practice. In Kushalnagar, Prajwal of Harangi Commercial Bank walks round his branch with a list.
+N049 · In Kushalnagar, Prajwal of Harangi Commercial Bank walks round his branch with a list.
 
 > 1 C: "Case: Harangi Commercial Bank, Kushalnagar · Prajwal"
 

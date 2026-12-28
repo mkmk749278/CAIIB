@@ -272,7 +272,7 @@ N062 · Secrecy.
 
 ## Sattur, Vaippar Commercial Bank
 
-N063 · Now some practice. Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
+N063 · Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
 
 > 1 C: "Case: Vaippar Commercial Bank, Sattur · Muthu"
 

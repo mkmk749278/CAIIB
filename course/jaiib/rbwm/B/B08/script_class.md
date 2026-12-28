@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Basavanna has drawn his future house on the back of a wedding card, with eleven windows. He lays it on the loan desk of Bhadra Bank, and his wife Shobha puts her hand over the price. Let us be polite, and look at the windows first.
+N001 · Basavanna has drawn his future house on the back of a wedding card, with eleven windows. He lays it on the loan desk of Bhadra Bank, and his wife Shobha puts her hand over the price. Good, let us look at the windows first.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module B · May / June 2027"
 
@@ -246,7 +246,7 @@ N056 · But remember one exception. A home loan to our own staff does not count 
 
 ## Nedumangad, Karamana Commercial Bank
 
-N057 · Now some practice. Another drawing, with fewer windows. In Nedumangad, Lekha calculates for Karamana Commercial Bank.
+N057 · Another drawing, with fewer windows. In Nedumangad, Lekha calculates for Karamana Commercial Bank.
 
 > 1 C: "Case: Karamana Commercial Bank, Nedumangad · Lekha"
 

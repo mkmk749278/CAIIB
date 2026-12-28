@@ -190,7 +190,7 @@ N043 · That is for banks. A non-banking financial company, an N-B-F-C, may lend
 
 > 1 C: "NBFC for IPO: max Rs 1 CRORE per borrower"
 
-N044 · All this was about one borrower. There is also a limit for the bank as a whole. Its capital market exposure, that is loans on shares and its own shares together, may be forty per cent of its capital at the most. And the shares that it buys for itself, twenty per cent.
+N044 · All this was about one borrower. For the bank as a whole you know the limit, the capital market exposure. Loans on shares and its own shares together, forty per cent of its capital at the most. And the shares that it buys for itself, twenty per cent.
 
 > 1 C: "Whole bank: capital market exposure max 40 % · direct 20 % of eligible capital"
 
@@ -292,7 +292,7 @@ N067 · In seven working days.
 
 > 1 C: "7 working days"
 
-N068 · He sums it up himself, and he sounds much older than on Monday. On shares you get sixty, because they fall on a Friday. On bonds you get more, because they are lazy. If they fall, I have seven working days to pay the gap. And nobody gets more than one crore, not even the engineer.
+N068 · He sums it up himself, and he sounds much older than on Monday. On shares you get sixty, because their price can fall in a day. On bonds you get more, because their price hardly moves. If they fall, I have seven working days to pay the gap. And nobody gets more than one crore, not even the engineer.
 
 > 1 M: centre "B07b: shares and bonds" · "Listed shares: 60 %, watch daily, 7 working days · Rs 1 crore per person, Rs 25 lakh to buy shares" · "Pledge at the depository · never: own, partly paid, lock-in" · "s. 19(2): 30 % of company or of bank's capital + reserves, whichever less" · "Bonds: AAA 85, AA–BBB 75, convertible 60 · downgrade: 30 working days" · "IPO / ESOP: 75 %, Rs 25 lakh, own cash 25 % · NBFC IPO Rs 1 crore"
 
@@ -300,6 +300,6 @@ N069 · Now we hold many things from many people. But what makes them ours to ho
 
 > 1 C: "Homework: gold handed over without a written paper → is there a contract?"
 
-N070 · He sells one share, only one, and buys Kashamma a pair of glass bangles for the time in between.
+N070 · He signs for his loan, and he keeps the paper with the seven days in his shirt pocket.
 
 > 1 C: "Next: what makes a contract?"

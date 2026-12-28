@@ -54,7 +54,7 @@ N010 · And whom may he ask? Not everybody. You cannot ask your neighbour what h
 
 > 1 C: "PUBLIC AUTHORITY"
 
-N011 · How do you recognise one? Ask who gave birth to it. The Constitution, or a law, or an order of the government.
+N011 · How do you recognise one? Ask who created it. The Constitution, or a law, or an order of the government.
 
 > 1 C: "Set up by the CONSTITUTION, by Parliament or State LAW, or by Government NOTIFICATION"
 
@@ -74,7 +74,7 @@ N015 · Only the State Bank. The other two are private.
 
 > 1 C: "SBI: yes · private companies: no"
 
-N016 · But there is a side door. What a private bank must report to RBI, that RBI has in its cupboard. And RBI you may ask.
+N016 · But there is another way. What a private bank must report to RBI, RBI has in its own files. And RBI you may ask.
 
 > 1 C: "Information on a private body that a regulator can access under another law → ask the REGULATOR"
 
@@ -154,7 +154,7 @@ N034 · And what somebody holds in trust for another person. That is our bank, w
 
 > 1 C: "FIDUCIARY relationship: bank and customer"
 
-N035 · The last is what is private. Here the law has changed. Since November twenty twenty-five personal information is simply closed.
+N035 · The last is what is private. Here the law has changed. You remember the data protection Act from the last class. Since November twenty twenty-five, because of that Act, personal information is simply closed.
 
 > 1 C: "PERSONAL INFORMATION: exempt · s. 8(1)(j) changed by the data protection law, in force Nov 2025"
 
@@ -280,7 +280,7 @@ N064 · They must be given.
 
 > 1 C: "Severed and given"
 
-N065 · Ningappa has stood up, and he explains it to the whole hall. I am a citizen, so I may ask. I ask those whom the law has made or whom my taxes feed. I may look and copy, and carry the tar home. They do not ask me why. And what is secret or private stays closed, unless we all need to know it.
+N065 · Ningappa has stood up, and he explains it to the whole hall. I am a citizen, so I may ask, and nobody asks me why. I ask those whom the law has created or whom my taxes pay for. I may look, and copy, and take a sample of the tar. And what is secret or private stays closed, unless the public gains more from it.
 
 > 1 M: centre "A24: the right to information" · "Who: citizens only, no reason needed · whole of India" · "Whom: public authority = Constitution, law, notification, owned or financed by Govt · not Infosys, ICICI Bank" · "Competent authority: Speaker, CJI, HC CJ, President / Governor" · "What: inspect, notes, certified copies, samples, disk · not advice" · "Closed: security, privilege, Cabinet papers, trade secrets, fiduciary, personal · public interest overrides · give the rest" · "Security bodies: only corruption, human rights"
 

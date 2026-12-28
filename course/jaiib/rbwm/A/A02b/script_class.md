@@ -22,7 +22,7 @@ N003 · At the end of our last class you had one crore rupees to lend. All of it
 
 > 1 C: "Homework: one mill, or twenty weavers?"
 
-N004 · Most people say, the mill, it is less work. Some say, the weavers, it is safer. The nice thing is, both are right. And that is our class today.
+N004 · Most people say the mill, because it's less work. Some say the weavers, because it's safer. Strangely enough, both answers are right, and that's our class today.
 
 > 1 C: "Mill: less work · weavers: safer"
 
@@ -124,7 +124,7 @@ N027 · A bank has many deposits from companies and few from households. Interes
 
 > 1 C: "Rates rise a little → which deposits move first?" · H: 6 s
 
-N028 · Those of the companies. They look at every quarter per cent.
+N028 · The corporate deposits. Companies chase every quarter per cent.
 
 > 1 C: "Corporate deposits"
 
@@ -132,7 +132,7 @@ N029 · Now a question where many go wrong. If we compare three kinds of busines
 
 > 1 C: "Three kinds of banking, ranked by RISK and RETURN"
 
-N030 · Investment banking is on top. It helps companies to raise money from the market, and it stands in the middle of every storm.
+N030 · Investment banking is on top. It helps companies raise money from the market, so every market swing hits it hardest.
 
 > 1 C: "INVESTMENT banking: highest risk, highest return"
 
@@ -284,7 +284,7 @@ N065 · No. An overdraft has no S-M-A zero.
 
 ## Soraba, Dandavathi Commercial Bank
 
-N066 · Now some practice. Another branch, another pile of files. Rukmini has just come to Dandavathi Commercial Bank in Soraba.
+N066 · Another branch, another pile of files. Rukmini has just come to Dandavathi Commercial Bank in Soraba.
 
 > 1 C: "Case: Dandavathi Commercial Bank, Soraba · Rukmini"
 
@@ -380,7 +380,7 @@ N088 · Segmentation, cross-selling, and risk-based pricing. Two. On which day o
 
 > 1 C: "Memory 2: SMA-2 begins on day ?" · H: 6 s
 
-N089 · On day sixty-one. Whose deposits are sticky, the mill's or the weaver's?
+N089 · On day sixty-one. Three. Whose deposits are sticky, the mill's or the weaver's?
 
 > 1 C: "Memory 3: sticky deposits?" · H: 5 s
 

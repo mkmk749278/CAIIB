@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You may sit on the high chair today. It is the one in the cheque corner of Kadamba Bank in Hosapete, and from there you decide over other people's money, two hundred times a day.
+N001 · You may sit in Keerthana's place today, in the cheque corner of Kadamba Bank in Hosapete. From there you decide over other people's money, two hundred times a day.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · And now look closely, because here clever people work. On the third cheq
 
 > 1 C: "Payee's name changed + drawer's full signature"
 
-N011 · In your father's time it was. Today a machine reads a picture of the cheque, and it cannot ask anybody. So nothing may be changed on a cheque any more, no name, no amount. Only the date may be corrected.
+N011 · In your father's time it was. Today a machine reads a picture of the cheque, and it cannot ask anybody. So nothing may be changed on a cheque any more, no name, no amount. The only thing allowed is to give an old cheque a new date, so that it is valid again.
 
 > 1 C: "CTS: NO alterations, even if signed · only DATE validation"
 
@@ -214,7 +214,7 @@ N048 · And there it is again, the same thought as in the whole class. The law d
 
 ## Nipani, Hiranyakeshi Commercial Bank
 
-N049 · Now a chair without a cushion. In Nipani, at Hiranyakeshi Commercial Bank, Lakshman is on the cheque desk for the first day.
+N049 · In Nipani, at Hiranyakeshi Commercial Bank, Lakshman is on the cheque desk for the first day, and his manager is at a meeting. Four cheques. Help him.
 
 > 1 C: "Case: Hiranyakeshi Commercial Bank, Nipani · Lakshman"
 
@@ -326,6 +326,6 @@ N075 · One cheque is left in the tray. Everything is right with it, the date, t
 
 > 1 C: "Homework: cheque bounces for want of funds · crime? · how many days to pay after a notice?"
 
-N076 · Mr Kulkarni sends us a photograph of his plaster. All the workers of the mill have signed it. Those signatures, says Thimmaiah, I would not honour.
+N076 · Mr Kulkarni's cheque is paid. The other one is still in the tray, and with it we begin next time.
 
 > 1 C: "Next: when a cheque bounces"

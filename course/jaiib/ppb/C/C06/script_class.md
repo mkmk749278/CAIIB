@@ -254,7 +254,7 @@ N058 · And who settles, when banks buy bonds of the government from each other?
 
 ## Balotra, Luni Commercial Bank
 
-N059 · Now some practice, at another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
+N059 · At another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
 
 > 1 C: "Case: Luni Commercial Bank, Balotra · Subhadra"
 

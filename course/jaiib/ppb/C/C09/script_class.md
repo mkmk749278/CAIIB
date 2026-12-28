@@ -244,7 +244,7 @@ N055 · Integrity.
 
 ## Rangpo, Teesta Commercial Bank
 
-N056 · Now some practice, up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk.
+N056 · Up in the mountains. In Rangpo, where the lorries wait for the bridge, Pema of Teesta Commercial Bank has four questions on her desk.
 
 > 1 C: "Case: Teesta Commercial Bank, Rangpo · Pema"
 

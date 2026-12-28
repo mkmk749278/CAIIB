@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Do you know what an island costs? Then you know more than everybody at Kadamba Bank in Hosapete this morning. Welcome to the counter, and please look serious.
+N001 · Would you know what to say, if a customer asked you to pay for an island? That is what happens at Kadamba Bank in Hosapete this morning. Welcome to the counter.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -104,7 +104,7 @@ N022 · A judge. A public servant. And everybody who works for a newspaper: the 
 
 > 1 C: "Also: judges · government / public servants · editors, correspondents, columnists, cartoonists, owners, printers, publishers of registered newspapers"
 
-N023 · As if somebody had called him, Balaji comes in. He is the editor of our small daily. A foundation in Geneva wants to pay for my report about the river, he says. It is good work, and it is clean money.
+N023 · And here comes one of them. Balaji is the editor of our small daily. A foundation in Geneva wants to pay for my report about the river, he says. It is good work, and it is clean money.
 
 > 1 C: "Balaji, editor · foreign sponsorship for a report?"
 
@@ -112,9 +112,9 @@ N024 · It may be the cleanest money in the world. An editor may not take it. Th
 
 > 1 C: "Editor of a registered newspaper: NO, s. 3"
 
-N024a · And a small present? A watch from an uncle in London, for yourself, is no foreign contribution, as long as it is not worth more than the rules allow.
+N024a · And a small present? A watch from an uncle in London, for yourself, is no foreign contribution, as long as it is worth not more than one lakh rupees.
 
-> 1 C: "Personal gift (an article for your own use, up to the value in the rules): NOT foreign contribution, s. 2(1)(h)"
+> 1 C: "Personal gift (an article for your own use, worth up to ₹1 lakh, FCR Rules, rule 6A): NOT foreign contribution, s. 2(1)(h)"
 
 N024b · Money from a relative abroad is allowed too. Only above ten lakh rupees in a year you must tell the ministry.
 
@@ -200,7 +200,7 @@ N042 · Two things. Twenty lakh was the limit for the office. And nothing at all
 
 ## Sringeri, Tungashree Commercial Bank
 
-N043 · Up into the hills, to Sringeri. Nanda is new at Tungashree Commercial Bank, and today the envelopes all have foreign stamps.
+N043 · Up in the hills, in Sringeri, pilgrims write from all over the world. So Nanda, who is new at Tungashree Commercial Bank, gets four letters with foreign stamps. What does she answer?
 
 > 1 C: "Case: Tungashree Commercial Bank, Sringeri · Nanda"
 
@@ -308,6 +308,6 @@ N068 · Next time something small lies on the desk. A piece of paper, on which H
 
 > 1 C: "Homework: 'I promise to pay Prema Rs 10,000' · what is it? · her signature on the back?"
 
-N069 · Devaraj phones once more in the afternoon. He has found a boat. For boats, says Gowri, please ask somebody else.
+N069 · Devaraj keeps his money in quarries for now. And we leave the foreign money here. From the next class it is about paper that you hold in your hand: notes, bills and cheques.
 
 > 1 C: "Next: promises on paper, the negotiable instruments"

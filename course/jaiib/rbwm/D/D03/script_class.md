@@ -190,7 +190,7 @@ N042 · Yes. He has thirty days.
 
 ## Seethampeta, Sileru Commercial Bank
 
-N043 · Now some practice. In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank.
+N043 · In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank.
 
 > 1 C: "Case: Sileru Commercial Bank, Seethampeta · Pranathi"
 

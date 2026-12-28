@@ -24,7 +24,7 @@ N003 · Somebody takes your money, buys shares and bonds with it in your name, a
 
 > 1 C: "PORTFOLIO MANAGEMENT SERVICES (PMS): managing a client's shares and bonds for a fee"
 
-N004 · How does one put such a basket together? Not by one question, how much do I win? But by three. How much can I win, how much can I lose, and how fast do I get my money back?
+N004 · How does one put such a basket together? Not by one question, how much can I earn? But by three. How much can I earn, how much can I lose, and how fast do I get my money back?
 
 > 1 C: "Good portfolio: RETURN · RISK · LIQUIDITY, all three"
 
@@ -74,7 +74,7 @@ N015 · SEBI asks two things of a portfolio manager. He must be worth something 
 
 > 1 C: "Portfolio manager: net worth at least Rs 5 CRORE"
 
-N016 · And he may not take small people. Whoever comes with less than fifty lakh is sent away.
+N016 · And he may not take small customers. Whoever comes with less than fifty lakh rupees, he must refuse.
 
 > 1 C: "Client: at least Rs 50 LAKH (old: 25 lakh)"
 
@@ -86,7 +86,7 @@ N018 · Mr Ballal has sixty. So he qualifies. What does it cost? They may not ta
 
 > 1 C: "No UP-FRONT fees"
 
-N019 · If they buy a mutual fund for him, it must be the direct kind, without a hidden present for them inside.
+N019 · If they buy a mutual fund for him, it must be a direct plan, with no commission for them hidden inside.
 
 > 1 C: "Mutual funds only through DIRECT plans"
 

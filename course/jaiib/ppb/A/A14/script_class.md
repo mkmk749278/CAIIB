@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Two old friends are quarrelling at the counter of Kadamba Bank in Hosapete, and both of them want you as the judge. Good that you are here.
+N001 · Two old friends are quarrelling at the counter of Kadamba Bank in Hosapete, over one piece of paper. They want you as the judge.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -94,7 +94,7 @@ N020 · Is the mill bound now? Not yet. Anybody can write an order to me. Only w
 
 > 1 C: "Drawee signs → ACCEPTOR → liable"
 
-N021 · A trap for tired people. Which one is not named on a bill of exchange: the drawer, the drawee, the maker, or the payee?
+N021 · Now be careful. Which one is not named on a bill of exchange: the drawer, the drawee, the maker, or the payee?
 
 > 1 C: "Not a party to a bill: drawer · drawee · maker · payee?" · H: 6 s
 
@@ -240,7 +240,7 @@ N055 · A cheque with a date of next week, paid today: is that one? Never. We di
 
 ## Gokak, Ghataprabha Commercial Bank
 
-N056 · Leave the wedding silk now, and come with me to the waterfall, to Gokak. At Ghataprabha Commercial Bank, Sushma has one bill on her desk, and four people around it.
+N056 · One bill, and four people around it. It lies on Sushma's desk in Gokak, at Ghataprabha Commercial Bank, and each of the four wants something else from her.
 
 > 1 C: "Case: Ghataprabha Commercial Bank, Gokak · Sushma"
 
@@ -352,6 +352,6 @@ N082 · One question goes home with Prema. She has written her name on the back 
 
 > 1 C: "Homework: signed on the back, then lost · can the finder cash it? · how to make a cheque safe?"
 
-N083 · Husna and Prema leave arm in arm. The leaf from the calendar lies in Prema's purse, between two notes of five hundred. It has the better handwriting.
+N083 · Husna and Prema leave arm in arm, with the paper in Prema's purse.
 
 > 1 C: "Next: endorsement and crossing"

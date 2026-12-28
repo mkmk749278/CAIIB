@@ -308,7 +308,7 @@ N070 · Only the first one.
 
 ## Attingal, Vamanapuram Commercial Bank
 
-N071 · Now some practice. Another bucket, at another bank. In Attingal, Sajid looks after deposits for Vamanapuram Commercial Bank.
+N071 · Another bucket, at another bank. In Attingal, Sajid looks after deposits for Vamanapuram Commercial Bank.
 
 > 1 C: "Case: Vamanapuram Commercial Bank, Attingal · Sajid"
 
@@ -396,7 +396,7 @@ N091 · The survivor alone. Two. A recurring deposit ends on a Sunday. On what a
 
 > 1 C: "Memory 2: RD ends on a holiday → interest on?" · H: 6 s
 
-N092 · On the maturity value. What is the part called that the bank does not lend?
+N092 · On the maturity value. Three. What is the part called that the bank does not lend?
 
 > 1 C: "Memory 3: part that is not lent = ?" · H: 5 s
 

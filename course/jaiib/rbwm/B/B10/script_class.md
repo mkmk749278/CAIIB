@@ -70,7 +70,7 @@ N014 · Earlier, the file never left the branch. The manager knew the man, and d
 
 > 1 C: "STAND-ALONE model: branch level, manager's judgement, relationship"
 
-N015 · Today it travels to a central office, under the centralised model. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
+N015 · Today it travels to a central office, under the centralised model. Many banks call it the Retail Loan Processing Centre, R-L-P-C. There sits Usha, who has never seen Suresh. She judges by the same rules as with everybody.
 
 > 1 C: "CENTRALISED model: RETAIL LOAN PROCESSING CENTRE (RLPC)"
 

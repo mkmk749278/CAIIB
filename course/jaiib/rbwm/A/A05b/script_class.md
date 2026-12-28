@@ -242,7 +242,7 @@ N055 · One is the right price for the risk. A customer with a long, clean histo
 
 > 1 C: "RISK-BASED PRICING of loans"
 
-N056 · Head office then looks at the return after the risk has been counted in. It is called the risk-adjusted return on capital, R-A-R-O-C.
+N056 · Head office then looks at the return after the risk has been counted in. We take off the loss that we expect, and compare what is left with the capital that the loan ties up. It is called the risk-adjusted return on capital, R-A-R-O-C.
 
 > 1 C: "RAROC = RISK-ADJUSTED RETURN ON CAPITAL"
 
@@ -276,7 +276,7 @@ N063 · No. Technology alone is not enough.
 
 ## Byndoor, Gangolli Commercial Bank
 
-N064 · Now some practice. We turn the letter over again and go to the coast. In Byndoor, Dinesh is the manager of a branch of Gangolli Commercial Bank.
+N064 · We turn the letter over again and go to the coast. In Byndoor, Dinesh is the manager of a branch of Gangolli Commercial Bank.
 
 > 1 C: "Case: Gangolli Commercial Bank, Byndoor · Dinesh"
 
@@ -304,7 +304,7 @@ N070 · No. Fees need no capital.
 
 > 1 C: "Fee income is capital-light"
 
-N071 · Then she offers him a choice. Send away the lady at the help desk, or start calling late payers on the first day. Which one does he choose, and why?
+N071 · Then she offers him a choice. Save the salary of the lady at the help desk, or start calling late payers on the first day. Which one does he choose, and why?
 
 > 1 C: "Q4. Help desk away, or calls from day one?" · H: 9 s
 
@@ -364,7 +364,7 @@ N084 · The whole economy, the industry, and our own bank. Two. What do we call 
 
 > 1 C: "Memory 2: customers leaving = ?" · H: 5 s
 
-N085 · Churn. One more. We have deposits of fifty crore and loans of thirty-five. What is the credit deposit ratio?
+N085 · Churn. Three. We have deposits of fifty crore and loans of thirty-five. What is the credit deposit ratio?
 
 > 1 C: "Memory 3: 35 ÷ 50 % = ?" · H: 12 s
 

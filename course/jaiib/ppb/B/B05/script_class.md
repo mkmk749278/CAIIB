@@ -18,7 +18,7 @@ N002 · Last night a man rang the bell of our customer Doddappa. It was a quarte
 
 > 1 C: "Doddappa, tempo loan, two instalments late · visit at 10:45 PM"
 
-N003 · Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri, and she is not loud when she says it.
+N003 · Before this class, you were asked whether a recovery agent is allowed to do that. Never, says Gowri.
 
 > 1 C: "Homework: NEVER at midnight"
 
@@ -176,7 +176,7 @@ N039 · And who decides when a loan has gone bad? No clerk decides that by guess
 
 ## Jamner, Waghur Commercial Bank
 
-N040 · Now some practice, up north in Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank.
+N040 · Up north in Jamner, where bananas grow behind every wall. Pournima has just become the head of the branch at Waghur Commercial Bank.
 
 > 1 C: "Case: Waghur Commercial Bank, Jamner · Pournima"
 
@@ -284,6 +284,6 @@ N065 · At the door a girl with a letter almost runs into him. She has a place a
 
 > 1 C: "Homework: a student, no security, no money → can she get an education loan?"
 
-N066 · In the evening Doddappa's children have made a drawing. There is a bank on it, and in front of it a very small man with a very big umbrella.
+N066 · In the evening Doddappa locks his shop as always. Nobody has stood in front of his door today.
 
 > 1 C: "Next: a girl with a letter"

@@ -142,7 +142,7 @@ N031 · This is the departmental approach.
 
 > 1 C: "DEPARTMENTAL APPROACH"
 
-N032 · And who lives in such houses? By tradition, the public sector banks.
+N032 · And which banks worked like that? By tradition, the public sector banks.
 
 > 1 C: "Traditionally: PUBLIC SECTOR BANKS"
 
@@ -208,7 +208,7 @@ N047 · For many old private banks it is unified, one plan for all. And for the 
 
 > 1 C: "UNIFIED: old private banks · HYBRID: new private banks (groups + risk + value)"
 
-N048 · A retired banker says, an integrated bank is small, so it is a worse bank. Is that the point of the model?
+N048 · Many think an integrated bank is weaker, only because it is small. Is that the point of the model?
 
 > 1 C: ""Integrated = worse"?" · H: 5 s
 
@@ -250,7 +250,7 @@ N057 · One store goes from the bottom right up through all products, so we call
 
 > 1 C: "VERTICALLY ORGANISED: integrated from end to end, all products"
 
-N058 · They call it a three hundred and sixty degree view, once around the whole customer.
+N058 · They call it a three hundred and sixty degree view. One screen, and on it everything that the customer has with us.
 
 > 1 C: "360-DEGREE VIEW of the customer"
 
@@ -272,7 +272,7 @@ N062 · Most banks stand somewhere in the middle.
 
 > 1 C: "Two mixed models"
 
-N063 · If the systems are mostly separate, but some products share some customer data, about thirty per cent, it is called predominantly horizontal, that is, mostly horizontal.
+N063 · If the systems are mostly separate, but some products share some customer data, it is called predominantly horizontal, that is, mostly horizontal. The textbook puts it at about thirty per cent.
 
 > 1 C: "PREDOMINANTLY HORIZONTAL: about 30 % shared"
 
@@ -302,7 +302,7 @@ N069 · Predominantly vertical. Most is shared, but not all.
 
 ## The same two words, a second time
 
-N070 · Before you answer such a question in the exam, look twice. The same two words, horizontal and vertical, are also used for people.
+N070 · Before you answer such a question in the exam, read it twice. The same two words, horizontal and vertical, are also used for people.
 
 > 1 C: "Horizontal and vertical, now for PEOPLE"
 
@@ -350,7 +350,7 @@ N080 · The data. All teams need one common store.
 
 ## Krishnarajpet, Hemagiri Commercial Bank
 
-N081 · Now some practice. Fold up the sheet, and come to another town. Sudheer works for Hemagiri Commercial Bank in Krishnarajpet. It is an old private bank.
+N081 · Fold up the sheet, and come to another town. Sudheer works for Hemagiri Commercial Bank in Krishnarajpet. It is an old private bank.
 
 > 1 C: "Case: Hemagiri Commercial Bank, Krishnarajpet · Sudheer"
 
@@ -438,7 +438,7 @@ N101 · The public sector banks.
 
 ## From memory
 
-N102 · The table is clear again. Three last things from you. One. How large should an S-B-U be? Small enough for what, and large enough for what?
+N102 · The table is clear again. Three things I still want to hear from you. One. How large should an S-B-U be? Small enough for what, and large enough for what?
 
 > 1 C: "Memory 1: small enough to be ... , large enough to ... ?" · H: 9 s
 
@@ -454,7 +454,7 @@ N105 · Through a chain of command.
 
 > 1 C: "Chain of command"
 
-N106 · Mr Patil gets one visit, from two people in one car. On the way, they are still arguing who may drive.
+N106 · Mr Patil gets one visit, from two people in one car. On the way, they are still arguing over who gets to drive.
 
 > 1 M: centre "A02: how a bank organises retail" · "Decided by: objectives, projections, business mix (not the address)" · "SBU: own profit, MBO, foreign + new private banks" · "Departmental: functions, chain of command, public sector banks" · "Integrated: one roof, scale, small + old private banks" · "Two SBUs, one customer → corporate headquarters" · "Horizontal 0 % → 30 % → 70 % → vertical 100 % shared data" · "PSBs: horizontal" · "Structure: horizontal = equal, vertical = top-down"
 

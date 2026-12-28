@@ -234,7 +234,7 @@ N053 · Yes. The limit was twelve years.
 
 ## Sabbavaram, Megadrigedda Commercial Bank
 
-N054 · Now some practice. In Sabbavaram, four people bring title deeds to Poojitha of Megadrigedda Commercial Bank.
+N054 · In Sabbavaram, four people bring title deeds to Poojitha of Megadrigedda Commercial Bank.
 
 > 1 C: "Case: Megadrigedda Commercial Bank, Sabbavaram · Poojitha"
 

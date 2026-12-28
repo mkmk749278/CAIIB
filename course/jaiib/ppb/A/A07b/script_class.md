@@ -22,7 +22,7 @@ N003 · Ask yourself whose fault it was. He was ready, and our door was shut. So
 
 > 1 C: "Non-business day maturity: contracted FD rate on the original principal, till the next working day"
 
-N004 · Suppose it was eight per cent. Then it is eight per cent for the Sunday also, not the small savings rate. This has come up again and again in past exams.
+N004 · Suppose it was eight per cent. Then it is eight per cent for the Sunday also, not the small savings rate. The savings rate will stand among the options, so be careful.
 
 > 1 C: "8 % FD maturing on a holiday → 8 % for the holiday too"
 
@@ -106,7 +106,7 @@ N023 · Fathima has saved something, and she wants to put it away. For how short
 
 > 1 C: "Term deposit: minimum 7 days"
 
-N024 · And how long? Banks usually stop at ten years, that is one hundred and twenty months. Both ends have come up many times in past exams.
+N024 · And how long? Banks usually stop at ten years, that is one hundred and twenty months. So seven days at one end, ten years at the other.
 
 > 1 C: "Maximum generally 10 years = 120 months"
 
@@ -212,7 +212,7 @@ N048 · There is one lakh rupees in his current account. So I get one lakh, she 
 
 > 1 C: "Rs 1 lakh in a deceased proprietor's current account"
 
-N049 · Here is the exception from this morning. From the day of his death nobody can use the money, and yet it lies with us. So for a single person, or a man with his own shop, the bank pays the savings rate, from the day of the death till the day she gets the money. This question comes with exactly one lakh in it.
+N049 · Do you remember Chandrappa's shop? It was one person, and here is the same rule. From the day of his death nobody can use the money, and yet it lies with us. So for a single person, or a man with his own shop, the bank pays the savings rate on the current account, from the day of the death till the day she gets the money. This question comes with exactly one lakh in it.
 
 > 1 C: "Deceased individual / sole proprietor: savings rate from death till payment · answer: Rs 1 lakh PLUS interest"
 
@@ -354,7 +354,7 @@ N082 · Not. The family has no age.
 
 > 1 C: "No senior rate for an HUF"
 
-N083 · You can tell it as one day. In the morning the money earns: every evening in the savings account, and at the full rate even on a Sunday. At noon it goes out early, with a penalty, and the tax man takes his part above fifty thousand. And in the evening somebody else comes for it, and we do not let her wait longer than fifteen days.
+N083 · Think of it as one day. In the morning the money earns: every evening's balance in the savings account, and the full deposit rate even for a Sunday. At noon it goes out early, with a penalty, and tax is cut above fifty thousand. And in the evening the family comes for it, and we do not let them wait longer than fifteen days.
 
 > 1 M: centre "A07b: interest, and when the money goes back" · "Savings: daily product, quarterly · uniform to Rs 1 lakh · ÷ 36,500 · current account 0 %, except deceased individual / proprietor" · "Term deposit: 7 days to 10 years · break ≤ Rs 1 crore always · non-callable above · holiday maturity = contracted rate · overdue = lower of SB / FD" · "Extra: staff ≤ 1 % (retired, probation, deputation, contract; first holder) · senior resident person, not HUF · both possible" · "TDS s.194A: Rs 50,000 · senior Rs 1,00,000 (old 40,000 / 50,000)" · "Unauthorised debit: 3 working days zero loss, 10 working days shadow credit → 5 calendar days from 1 Jan 2027 · charges 30 days' notice" · "Claims: 15 calendar days · no nominee ≤ Rs 15 lakh · missing < Rs 1 lakh FIR + non-traceable"
 

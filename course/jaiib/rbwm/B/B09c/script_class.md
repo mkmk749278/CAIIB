@@ -234,7 +234,7 @@ N053 · The gold loan. It is cheaper.
 
 ## Sathankulam, Karumeni Commercial Bank
 
-N054 · Now some practice. Another scale, another valuer. In Sathankulam, Peter works at the gold counter of Karumeni Commercial Bank.
+N054 · Another scale, another valuer. In Sathankulam, Peter works at the gold counter of Karumeni Commercial Bank.
 
 > 1 C: "Case: Karumeni Commercial Bank, Sathankulam · Peter"
 
@@ -322,7 +322,7 @@ N074 · Eighty-five, eighty, seventy-five. Two. And the highest part for listed 
 
 > 1 C: "Memory 2: listed shares?" · H: 5 s
 
-N075 · Sixty per cent. One more. Which two accounts are exceptions, where a loan account may have a debit card?
+N075 · Sixty per cent. Three. Which two accounts are exceptions, where a loan account may have a debit card?
 
 > 1 C: "Memory 3: debit card on a loan account: two exceptions?" · H: 8 s
 

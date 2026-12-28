@@ -60,7 +60,7 @@ N012 · Vithal thinks for a moment. I have heard of the Right to Information. I 
 
 > 1 C: "RTI request for another person's account?"
 
-N013 · No, says our manager Gowri. That law opens the papers of the government, not the pockets of its people. We hold his brother's account in trust. We refuse.
+N013 · No, says our manager Gowri. That law opens the papers of the government, not the accounts of its people. We hold his brother's account in trust. We refuse.
 
 > 1 C: "RTI: DECLINE · held in confidence (fiduciary), exempt under s. 8"
 
@@ -200,7 +200,7 @@ N045 · And customers can also speak about their complaints together, in a meeti
 
 ## A judge inside the house
 
-N046 · Suppose now that all of them say no to Parvathi. Before this no leaves the bank, one more person must see it. An old hand, who never worked here.
+N046 · Suppose now that all of them say no to Parvathi. Before this no leaves the bank, one more person must see it. A senior person from outside, who never worked in this bank.
 
 > 1 C: "Before a rejection goes out: one more look"
 
@@ -242,7 +242,7 @@ N055 · By the twenty-fifth of April, and by the fifth of May.
 
 ## Ankola, Gangavali Commercial Bank
 
-N056 · Now some practice, down by the sea, in Ankola. At Gangavali Commercial Bank it is Roopa's first week alone at the desk.
+N056 · Down by the sea, in Ankola. At Gangavali Commercial Bank it is Roopa's first week alone at the desk.
 
 > 1 C: "Case: Gangavali Commercial Bank, Ankola · Roopa"
 
@@ -342,7 +342,7 @@ N079 · The customer before, the bank after.
 
 > 1 C: "Customer before · bank after"
 
-N080 · Parvathi has kept a list on the back of her form, and she reads it to her friend Mallige on the stairs. They tell nobody what I have, except when one of the four doors is open. They must be careful with my money. I have five rights, one for each finger. And if something is wrong, I go to the branch, then one floor higher, and a stranger with grey hair looks at it.
+N080 · Parvathi has kept a list on the back of her form. They tell nobody what I have, except in the four cases. They must be careful with my money. I have five rights. And if something is wrong, I go to the branch, then one level higher. And before the bank says a final no, its Internal Ombudsman must look at it.
 
 > 1 M: centre "A21: silence, care, and complaints" · "Secrecy: contract + statute · 4 exceptions: law, public, bank's interest, consent · RTI: decline" · "Care: signature, mandate · collecting in good faith, no negligence · wrongful dishonour: compensate" · "Customer: no hazardous goods in locker, SMS alerts, shared OTP = own loss until report" · "5 rights: fair, transparent, suitable, private, redress · BCSBI dissolved" · "Path: branch → next higher level → GRO / Nodal Officer → Principal Nodal Officer (GM)" · "Internal Ombudsman: 10+ outlets, GM rank from outside, 3–5 years, rejected / partial within 20 days, reply in 30"
 

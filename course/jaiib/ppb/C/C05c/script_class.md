@@ -220,7 +220,7 @@ N050 · The one to the brother in one day, the one to the chemist in five.
 
 ## Nagda, Chambal Commercial Bank
 
-N051 · Now some practice. The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
+N051 · The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
 
 > 1 C: "Case: Chambal Commercial Bank, Nagda · Mohit"
 

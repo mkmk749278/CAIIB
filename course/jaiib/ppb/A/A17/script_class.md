@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A boy with very new shoes stands in Kadamba Bank in Hosapete, and he holds a letter from Delhi as if it were made of glass. Make a little room for him, he has never been to a bank alone.
+N001 · Sahil has never been to a bank alone. He stands in Kadamba Bank in Hosapete with a letter from a university in Delhi. Make a little room for him.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -104,7 +104,7 @@ N022 · With a cheque, the customer gives the order, so he can also stop it. But
 
 > 1 C: "Purchaser cannot ordinarily STOP PAYMENT of a DD: the bank is bound to the payee"
 
-N023 · Only if the draft was lost, or if there is a fraud, we put a warning on it. That brings us to the question that has come up nineteen times.
+N023 · Only if the draft was lost, or if there is a fraud, we put a warning on it. And now the question that comes more often than all others about drafts.
 
 > 1 C: "Exception: loss, fraud"
 
@@ -174,7 +174,7 @@ N039 · No. It was only between branches of one bank, inside the country.
 
 > 1 C: "Domestic only · abroad: SWIFT / TT"
 
-N040 · Now back to our counter of today. What if somebody wants to send only a small sum? Any customer may ask for a draft or a remittance up to ten thousand rupees, and the bank may not force him to buy an insurance policy first.
+N040 · Sahil's fee is eight thousand rupees, a small sum, and for small sums RBI protects him. Any customer may ask for a draft or a remittance up to ten thousand rupees, and the bank may not say, first you buy an insurance policy from us.
 
 > 1 C: "Basic remittance for individuals: up to Rs 10,000 per instance · not bundled · reasonable charge"
 
@@ -300,6 +300,6 @@ N069 · Now a different sort of customer. A biscuit factory sells in two hundred
 
 > 1 C: "Homework: 200 towns, 200 payments a day · how does the company see its money every morning?"
 
-N070 · Sahil puts the draft into his left shoe, for safety. Thimmaiah gives him an envelope, and he looks at the shoes for a long time.
+N070 · Sahil puts the draft into the envelope that Thimmaiah gives him. All the best in Delhi, says Thimmaiah.
 
 > 1 C: "Next: cash management for companies"

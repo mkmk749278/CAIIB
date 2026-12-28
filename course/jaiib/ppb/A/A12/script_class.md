@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Look into the small screen on Keerthana's desk, and wave. In a cold kitchen in Germany somebody waves back. This is Arvind, and behind us, at Kadamba Bank in Hosapete, stands his mother.
+N001 · Look into the small screen on Keerthana's desk, and wave. This is Arvind, calling from Germany, and here with us at Kadamba Bank in Hosapete stands his mother.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -98,7 +98,7 @@ N021 · Then how do I pay the bill? He gives you a power of attorney, says Thimm
 
 > 1 C: "Resident POA holder: local payments only · not remit abroad freely · not open or close accounts"
 
-N022 · He needs a loan one day, says his mother, always thinking. Can he borrow on his N-R-E fixed deposit? He can. Now comes a line that has come up nine times in past exams.
+N022 · What if he needs a loan one day, asks his mother. Can he borrow on his N-R-E fixed deposit? He can. Now listen well, because no other line about these accounts is asked so often.
 
 > 1 C: "Rupee loan against an NRE FD: credited WHERE?"
 
@@ -230,7 +230,7 @@ N052 · Two neighbours need prior permission from RBI: any person or firm from P
 
 ## A firm from far away
 
-N053 · And then there is Lars. He is two metres tall, and his Danish company builds windmills on the hills behind Hosapete, for four years. It needs an account in rupees, to pay drivers and cement.
+N053 · And then there is Lars. His Danish company builds windmills on the hills behind Hosapete, for four years. It needs an account in rupees, to pay drivers and cement.
 
 > 1 C: "Lars · Danish company · 4-year project in India"
 
@@ -372,6 +372,6 @@ N086 · Arvind has one more plan, and he says it so that his mother cannot hear 
 
 > 1 C: "Homework: may an NRI buy a flat in India? · may the sale money go abroad?"
 
-N087 · Philomina has heard every word. She says nothing, and she looks for her handkerchief.
+N087 · Philomina has heard every word. A flat in Hosapete, she says. That would be nice.
 
 > 1 C: "Next: what an NRI may buy, send and invest"

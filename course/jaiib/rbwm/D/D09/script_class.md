@@ -240,7 +240,7 @@ N054 · By the sixteenth.
 
 ## Bhimadole, Upputeru Commercial Bank
 
-N055 · Now some practice. In Bhimadole, Lokeshwari of Upputeru Commercial Bank sells the products of three insurers and two mutual funds.
+N055 · In Bhimadole, Lokeshwari of Upputeru Commercial Bank sells the products of three insurers and two mutual funds.
 
 > 1 C: "Case: Upputeru Commercial Bank, Bhimadole · Lokeshwari"
 

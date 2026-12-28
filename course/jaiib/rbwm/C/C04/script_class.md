@@ -240,7 +240,7 @@ N054 · No. It appraises each student separately.
 
 ## Tiruvuru, Yerrakalva Commercial Bank
 
-N055 · Now some practice. In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what.
+N055 · In Tiruvuru, Lasya of Yerrakalva Commercial Bank has to decide who should sell what.
 
 > 1 C: "Case: Yerrakalva Commercial Bank, Tiruvuru · Lasya"
 

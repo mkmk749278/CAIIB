@@ -268,7 +268,7 @@ N061 · No. It is a trick, and it is called a dark pattern.
 
 ## Kangeyam, Amaravathi Commercial Bank
 
-N062 · Now some practice. Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank.
+N062 · Lock the screen before you go. In Kangeyam, Ponni has just joined the I-T department of Amaravathi Commercial Bank.
 
 > 1 C: "Case: Amaravathi Commercial Bank, Kangeyam · Ponni"
 

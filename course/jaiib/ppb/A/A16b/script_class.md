@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a new toy at Kadamba Bank in Hosapete, and today you may press the button. It is a small grey machine with a slit, and it hums.
+N001 · There is a new machine at Kadamba Bank in Hosapete, small and grey, with a slit in the front, and today you may press the button.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -32,7 +32,7 @@ N005 · Then somebody had a simple idea. The bank in Chennai does not need the p
 
 > 1 C: "TRUNCATION = stopping the physical movement of the cheque"
 
-N006 · The whole thing is the Cheque Truncation System, C-T-S. It has come up more than thirty times in past exams, so today we go slowly.
+N006 · The whole thing is the Cheque Truncation System, C-T-S. Few topics of this module are asked so often, so today we go slowly.
 
 > 1 C: "Cheque Truncation System (CTS)"
 
@@ -200,7 +200,7 @@ N045 · The collecting bank. It alone had the paper in its hand.
 
 ## Vijayapura, Akkamahadevi Commercial Bank
 
-N046 · Up to Vijayapura, under the great dome. At Akkamahadevi Commercial Bank, Mehboob feeds the machine, and Sangeeta counts.
+N046 · Vijayapura, a Monday, and a pile of cheques from the weekend. At Akkamahadevi Commercial Bank, Mehboob feeds the machine and Sangeeta checks the pictures. Four times she says, stop.
 
 > 1 C: "Case: Akkamahadevi Commercial Bank, Vijayapura · Mehboob, Sangeeta"
 
@@ -308,6 +308,6 @@ N071 · Tomorrow a student wants something that is no cheque. Eight thousand rup
 
 > 1 C: "Homework: payee does not trust a stranger's cheque · which instrument from the bank?"
 
-N072 · At half past four Jayamma's phone makes a sound. She looks at it, and then she looks at the grey machine. That was quick, she says, and she pats it like a cow.
+N072 · At half past four Jayamma's phone makes a sound. The money is there. That was quick, she says.
 
 > 1 C: "Next: drafts and other ways of sending money"
