@@ -296,7 +296,7 @@ N068 · And it promised reforms in four things that all begin with the letter L.
 
 > 1 C: "4 REFORM AREAS, the four Ls: LAND · LABOUR · LIQUIDITY · LAWS"
 
-N069 · For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
+N069 · For small firms there was also something new, the Self Reliant India Fund, the S-R-I Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back.
 
 > 1 C: "SELF-RELIANT INDIA (SRI) FUND: EQUITY for MSMEs, not a loan"
 
@@ -314,7 +314,7 @@ N072 · Liquidity. That is one of the four Ls.
 
 ## Ahmednagar, Pravara Bank
 
-N073 · Now let's test the new chart with four customers. Take it with you to Ahmednagar, in Maharashtra, where at Pravara Bank Nilofer has sorted four files and Digambar asks you to check them.
+N073 · Now let's test the new chart with four customers. At Pravara Bank, Nilofer has sorted their files, and Digambar asks you to check them.
 
 > 1 C: "Pravara Bank, Ahmednagar: four customers"
 

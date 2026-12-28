@@ -132,7 +132,7 @@ N029 · So RBI says, take the bank's net loans on the thirty-first of March of t
 
 > 1 C: "ANBC = ADJUSTED NET BANK CREDIT"
 
-N030 · Some banks lend little, but they sign many guarantees. For them there is a second figure. It turns all these promises into an amount of loans, and its long name is the credit equivalent of off-balance sheet exposures.
+N030 · Some banks lend little, but they sign many guarantees. For them there is a second figure. It turns all these promises into an amount of loans, and its long name is the credit equivalent of off-balance sheet exposures, C-E-O-B-S-E.
 
 > 1 C: "CEOBSE = CREDIT EQUIVALENT OF OFF-BALANCE SHEET EXPOSURE"
 
@@ -276,7 +276,7 @@ N063 · And the Reserve Bank does not wait until March to look. It checks the nu
 
 ## Jaisalmer, Maharani Gramin Bank
 
-N064 · Out of the green, into the sand. In Jaisalmer stands Maharani Gramin Bank, a regional rural bank. Kamla checks a yearly report there, and Altaf has written it.
+N064 · Out of the green, into the sand. Altaf has written the yearly report of Maharani Gramin Bank in Jaisalmer, a regional rural bank, an R-R-B. Read it with Kamla.
 
 > 1 C: "Maharani Gramin Bank, Jaisalmer: a REGIONAL RURAL BANK"
 

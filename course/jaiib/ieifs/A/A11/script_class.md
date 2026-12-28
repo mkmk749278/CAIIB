@@ -186,7 +186,7 @@ N042 · Between the newest and the oldest there is Mehrunnisa, with her plastic 
 
 > 1 C: "An old machine that wastes every tenth box"
 
-N043 · For a small firm that buys better technology, there was a subsidy on the loan, the Credit Linked Capital Subsidy. It was fifteen per cent, on a loan of up to one crore.
+N043 · For a small firm that buys better technology, there was a subsidy on the loan, the Credit Linked Capital Subsidy Scheme, C-L-C-S-S. It was fifteen per cent, on a loan of up to one crore.
 
 > 1 C: "CLCSS = CREDIT LINKED CAPITAL SUBSIDY SCHEME: 15% on loans up to Rs 1 crore"
 
@@ -316,7 +316,7 @@ N073 · New consumer. In its place should be new infrastructure.
 
 ## Coimbatore, Kovai National Bank
 
-N074 · Far in the south, in Coimbatore, looms and pumps can be heard on every street. At Kovai National Bank Imtiaz has written answers for four customers. Valli wants you to look at them.
+N074 · Now four letters. At Kovai National Bank in Coimbatore, Imtiaz has written the answers, and Valli wants you to look at them before they go out.
 
 > 1 C: "Kovai National Bank, Coimbatore"
 

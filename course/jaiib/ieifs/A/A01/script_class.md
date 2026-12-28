@@ -332,7 +332,7 @@ N077 · In the bank you will meet the same four letters once more, for something
 
 ## Umaria, Johila Bank
 
-N078 · Now let us try everything that you have learned today, in another town. In Umaria, at Johila Bank, two trainees are preparing a wall poster for the school next door. Ilma writes, and Tarun checks.
+N078 · Now you check somebody else's work. In Umaria, at Johila Bank, two trainees are preparing a wall poster for the school next door. Ilma writes, and Tarun checks.
 
 > 1 C: "Johila Bank, Umaria: a poster for the school"
 

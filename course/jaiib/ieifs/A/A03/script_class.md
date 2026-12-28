@@ -116,7 +116,7 @@ N025 · It is called the index of industrial production, the IIP. It tells us if
 
 > 1 C: "IIP = INDEX OF INDUSTRIAL PRODUCTION, monthly"
 
-N026 · Who works it out? Not RBI, though many people tick that. The National Statistical Office does it, under the ministry of statistics. The same office works out the GDP.
+N026 · Who works it out? Not RBI, though many people tick that. The National Statistical Office, the N-S-O, does it, under the ministry of statistics. The same office works out the GDP.
 
 > 1 C: "Compiled by the NATIONAL STATISTICAL OFFICE (NSO), under MoSPI"
 
@@ -302,7 +302,7 @@ N069 · Inside. She has no work yet, but she is looking for it. Someone who does
 
 ## Vidisha, Betwa Bank
 
-N070 · We leave the milk and travel to Vidisha, two hours north. At Betwa Bank, Sadhana has to sort new customers into sectors, and a trainee, Mohsin, has already done it with a pencil.
+N070 · We leave the milk. At Betwa Bank in Vidisha, a trainee, Mohsin, has sorted the new customers into sectors, with a pencil. Sadhana lets you have the rubber.
 
 > 1 C: "Betwa Bank, Vidisha: Mohsin's pencil"
 

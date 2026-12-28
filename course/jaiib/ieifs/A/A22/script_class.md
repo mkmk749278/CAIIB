@@ -214,7 +214,7 @@ N049 · Which part of the economy must change most for net zero? Energy, because
 
 > 1 C: "net zero: first the ENERGY sector"
 
-N050 · And in Glasgow, India and Britain also started the solar grid that you know from the bridge. It is called One Sun, One World, One Grid, or OSOWOG for short.
+N050 · And do you remember One Sun, One World, One Grid, from the bridge? India proposed it in twenty eighteen. In Glasgow, India and Britain started it together. For short it is called OSOWOG.
 
 > 1 C: "OSOWOG = ONE SUN ONE WORLD ONE GRID · with the UK at COP26 · solar power across borders"
 

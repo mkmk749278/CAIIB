@@ -112,7 +112,7 @@ N024 · And finally, the State and a private company build together. That is a p
 
 > 1 C: "PPP = PUBLIC PRIVATE PARTNERSHIP"
 
-N025 · The simplest kind says everything in three words. Build, operate, transfer. A company builds the road, takes the toll for twenty years, and then gives the road back.
+N025 · The simplest kind says everything in three words. Build, operate, transfer, B-O-T. A company builds the road, takes the toll for twenty years, and then gives the road back.
 
 > 1 C: "BOT = BUILD OPERATE TRANSFER"
 
@@ -120,7 +120,7 @@ N026 · If the company also owns the road during that time, there is one more wo
 
 > 1 C: "BOOT: + OWN · DBFOT: + DESIGN, FINANCE"
 
-N027 · But if few cars will come, no company wants to live from the toll. Then the government pays a part while it is being built, and the rest in fixed instalments over the years. An annuity is a fixed payment each year. So this is the hybrid annuity model.
+N027 · But if few cars will come, no company wants to live from the toll. Then the government pays a part while it is being built, and the rest in fixed instalments over the years. An annuity is a fixed payment each year. So this is the hybrid annuity model, H-A-M.
 
 > 1 C: "HAM = HYBRID ANNUITY MODEL: part paid during building, the rest in fixed payments"
 
@@ -150,11 +150,11 @@ N033 · The road is not sold. It still belongs to the State, and with the money 
 
 > 1 C: "MONETISATION: money from existing assets, without selling them"
 
-N034 · So there are two lists in Delhi. In one stands what is to be built, more than a hundred lakh crore rupees. That is the pipeline for infrastructure.
+N034 · So there are two lists in Delhi. In one stands what is to be built, more than a hundred lakh crore rupees. That is the National Infrastructure Pipeline, the N-I-P.
 
 > 1 C: "NATIONAL INFRASTRUCTURE PIPELINE (NIP): to be BUILT · over Rs 108 lakh crore"
 
-N035 · In the other stands what is already there and can bring in money. That is the pipeline for monetisation.
+N035 · In the other stands what is already there and can bring in money. That is the National Monetisation Pipeline, the N-M-P.
 
 > 1 C: "NATIONAL MONETISATION PIPELINE (NMP 2.0, February 2026): to earn from what EXISTS · Rs 16.72 lakh crore"
 
@@ -304,7 +304,7 @@ N069 · Both are wrong. In wind India is fourth, and electricity is secondary en
 
 ## Jabalpur, Narmada Valley Bank
 
-N070 · Along the river to Jabalpur. At Narmada Valley Bank three files are waiting for Usha, and Salim has sorted them. You have been on the bridge, so you may judge.
+N070 · You have been on the bridge, so you may judge. At Narmada Valley Bank in Jabalpur, Salim has sorted some infrastructure files, and Usha does not trust all of them.
 
 > 1 C: "Narmada Valley Bank, Jabalpur"
 

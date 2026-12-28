@@ -172,7 +172,7 @@ N039 · And the chairman and the chief executive should be two different people.
 
 > 1 C: "CHAIRMAN and CHIEF EXECUTIVE: two people"
 
-N040 · Before we move to digital banking, let us quickly note one non-banking name that still pops up in this module's past papers: economist Raj Krishna, famous for calling India's slow three-and-a-half per cent growth the Hindu rate of growth.
+N040 · Now a name that has nothing to do with banks. Past papers put it among these committees, so I put it here too, and we do it quickly. Raj Krishna, an economist. For many years India grew by only three and a half per cent a year, and he called that the Hindu rate of growth.
 
 > 1 C: "RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%"
 

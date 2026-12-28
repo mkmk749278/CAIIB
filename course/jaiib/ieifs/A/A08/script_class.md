@@ -270,7 +270,7 @@ N061 · RBI also remembers it. If such a bank wants an approval from RBI later, 
 
 ## Nashik, Godavari Commercial Bank
 
-N062 · In the city of Nashik, with about twenty lakh people, the same row of files lies on a proper desk. You have the ruler this time, and Abhay holds the files for you, at Godavari Commercial Bank.
+N062 · Now you have the ruler. In Nashik, a city with about twenty lakh people, the same row of files lies on a desk at Godavari Commercial Bank, and Abhay holds them up for you.
 
 > 1 C: "Godavari Commercial Bank, Nashik: about 20 lakh people"
 
