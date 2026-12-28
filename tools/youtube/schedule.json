@@ -250,7 +250,11 @@
    "publishAt": "2026-12-27T07:30:00Z",
    "uploadedAt": "2026-12-27T09:30:36.197417+05:30",
    "pinned": "Which stop on the clock was the slowest for you, from twelve o'clock to eleven? Write the hour below, and I will tell you which class to open again.",
-   "comment": "UgzrD6-0D9T5Ng_Bknt4AaABAg"
+   "comment": "UgzrD6-0D9T5Ng_Bknt4AaABAg",
+   "correction": {
+    "text": "Correction at 9:29 (SNRR account): I say it is for a non-resident \"with business in India\". That was the old rule. Since 22 June 2026, any person resident outside India can open an SNRR account, even without business in India. It still pays no interest.\n\nFor the exam: \"business interest in India is a must for SNRR\" is now the old answer.",
+    "comment": "Ugys7u5gfj-5IdtRKlF4AaABAg"
+   }
   },
   "B01": {
    "videoId": "Hx70MAFYxr8",
