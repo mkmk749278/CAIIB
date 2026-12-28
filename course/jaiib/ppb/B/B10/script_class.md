@@ -30,7 +30,7 @@ N005 · And the long name? Non-Performing Asset. A loan is an asset of the bank,
 
 > 1 C: "NON-PERFORMING ASSET: an asset that has CEASED TO GENERATE INCOME"
 
-N006 · Who gave us this rule? Until about nineteen ninety-two, every bank judged in its own way. Then a committee under Mister Narasimham said, count the days.
+N006 · Who gave us this rule? Until about nineteen ninety-two, every bank judged in its own way. Then came the report of the Narasimham Committee of nineteen ninety-one, and it said, count the days.
 
 > 1 C: "Rule from the NARASIMHAM Committee (Committee on the Financial System, 1991)"
 
@@ -274,7 +274,7 @@ N062 · All four.
 
 > 1 C: "All: borrower-wise"
 
-N063 · Channappa tells his wife the truth on the telephone. If I am late with the loan, they count ninety days. With the diesel account they check whether enough comes in. Kotreshi has his seasons. And if one of my loans falls ill, all of them go to bed.
+N063 · Channappa tells his wife the truth on the telephone. If I am late with the loan, they count ninety days. With the diesel account they check whether enough comes in. Kotreshi has his seasons. And if one of my loans turns bad, all of them turn bad with it.
 
 > 1 M: centre "B10: when is a loan an NPA?" · "NPA: no more income · Narasimham 1991 · overdue period" · "Term loan, bills: more than 90 days · due 31 Mar → 29 Jun" · "OD / CC: out of order 90 days: over limit / no credits / credits < interest · not renewed 180 days" · "Crops: short 2 seasons, long 1" · "Borrower-wise" · "Central guarantee: only when repudiated · State: normal rule"
 

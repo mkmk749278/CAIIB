@@ -85,7 +85,7 @@ N017 · Sixty, forty-five, thirty. It goes down like a staircase.
 
 ## Where the Act does not reach
 
-N018 · Thimmaiah wipes the glue from his fingers. This glue does not stick everywhere, he says, and neither does the Act.
+N018 · Thimmaiah wipes the glue from his fingers. This notice cannot go on every door, he says. There are places where the Act does not apply.
 
 > 1 C: "SARFAESI does NOT apply to (s. 31):"
 
@@ -283,7 +283,7 @@ N064 · The Recovery Officer.
 
 > 1 C: "Recovery Officer"
 
-N065 · Keerthana says it in step with her feet. No judge for the shop, but sixty days on the door. If he does not like it, forty-five. If he still does not like it, thirty. For the rest of the money there is the tribunal, from twenty lakh on. And no glue on a farmer's field.
+N065 · On the way back Keerthana goes through it once more. No judge for the shop, but sixty days on the door. If he does not like it, forty-five. If he still does not like it, thirty. For the rest of the money there is the tribunal, from twenty lakh on. And no notice on a farmer's field.
 
 > 1 M: centre "B12c: SARFAESI and DRT" · "SARFAESI 2002: no court · NPA · notice s. 13(2) 60 days · s. 13(4) possession, sale, management" · "Borrower: DRT 45 days, DRAT 30 days" · "Not: farm land, pledge, lien, up to Rs 1 lakh, under 20 % left" · "DRT: Act of 1993, Rs 20 lakh+, 180 days, certificate → Recovery Officer: attach, receiver, arrest · appeal deposit 50 → 25 %" · "Presiding Officer: 5 years or 70 (Act of 2026)"
 

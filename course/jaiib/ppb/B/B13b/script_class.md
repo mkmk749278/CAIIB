@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It is Sunday, and still we are at work. In the yard of the court in Hosapete there are plastic chairs, a banner and a big pot of tea. Take two chairs, one for you and one for our clerk Thimmaiah's knee.
+N001 · It is Sunday, and still we are at work. In the yard of the court in Hosapete there are plastic chairs, a banner and a big pot of tea. Take a chair beside our manager Gowri.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

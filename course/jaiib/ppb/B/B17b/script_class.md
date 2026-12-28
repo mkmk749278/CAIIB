@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · It is Saturday, half past eleven, and nine men stand outside Kadamba Bank in Hosapete. They work for Jayaraj, and they want their wages. Let him through first, please.
+N001 · It is Saturday, half past eleven, and nine men stand outside Kadamba Bank in Hosapete. They work for Jayaraj, and he can pay them only when we have paid him. Let him through first, please.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -278,7 +278,7 @@ N063 · When the documents go against acceptance.
 
 > 1 C: "D/A"
 
-N064 · Jayaraj tells his men how it works, and they listen, because it is their wages. The factory pays later. The bank pays now, and it keeps a little for the waiting. A bill at sight it simply buys. If nothing was sold, it throws you out. Look at my cousin. And if the factory does not pay, the bank comes to me.
+N064 · Jayaraj tells his men how it works, and they listen, because it is their wages. The factory pays later. The bank pays now, and it keeps a little for the waiting. That is discounting. A bill at sight it simply buys. If no goods were ever sold, the bank will not touch the bill. Look at my cousin. And if the factory does not pay, the bank comes to me.
 
 > 1 M: centre "B17b: bill finance" · "Usance → discount, upfront · sight → purchase · under LC → negotiation · again → rediscounting (usance, banks' bills)" · "Discount = amount × rate × days ÷ 365" · "Accommodation bills: prohibited · services: unsecured, no rediscount · no repo" · "Bank = holder in due course · recourse to the drawer" · "D/A: credit risk · co-acceptance: non-fund"
 

@@ -24,7 +24,7 @@ N003 · You were asked what a bank can do for him. It can buy his bill. But befo
 
 ## The paper itself
 
-N004 · You met the bill with Basavaraj and his cotton. One man writes to another: pay so much, on that day. It is an unconditional order, in writing and signed, without any if.
+N004 · You know the bill of exchange. One man writes to another: pay so much, on that day. It is an unconditional order, in writing and signed, without any if. That is Section five of the Negotiable Instruments Act.
 
 > 1 C: "BILL OF EXCHANGE, Negotiable Instruments Act s. 5: written, UNCONDITIONAL ORDER to pay a certain sum"
 
@@ -92,7 +92,7 @@ N019 · When the factory signs across the bill, it has accepted it. Then it must
 
 > 1 C: "ACCEPTANCE BILL: drawee has signed → he is bound to pay"
 
-N020 · May the factory think about it first? Yes, for forty-eight hours, and holidays do not count.
+N020 · May the factory think about it first? Yes, for forty-eight hours, and holidays do not count. Section sixty-three.
 
 > 1 C: "Time to consider: 48 HOURS, without public holidays (s. 63)"
 
@@ -140,7 +140,7 @@ N030 · With acceptance. There the bank has given the papers away for a signatur
 
 ## From here, or from abroad
 
-N031 · The last pair you know from Gokak. A bill must be made in India. And it must also be payable in India, or be drawn on somebody who lives in India. Then it is an inland bill.
+N031 · The last pair is inland and foreign, Sections eleven and twelve. For an inland bill you need two things. It must be made in India. And it must also be payable in India, or be drawn on somebody who lives in India.
 
 > 1 C: "INLAND BILL, s. 11: made in India + payable in India OR drawn on a person resident in India"
 
@@ -152,11 +152,11 @@ N033 · And one difference matters. If nobody pays, a notary, an officer who cer
 
 > 1 C: "Dishonour: NOTING by a NOTARY PUBLIC (s. 99), with noting charges"
 
-N034 · And he can make a full certificate of it, a protest. For an inland bill it is optional. For a foreign bill it is a must, if the law of its country says so.
+N034 · And he can make a full certificate of it, a protest. For an inland bill it is optional. For a foreign bill it is a must, if the law of its country says so. That one is Section one hundred and four.
 
 > 1 C: "PROTEST: inland bill optional · FOREIGN bill MUST be protested if the law of the place where it was drawn requires it (s. 104)"
 
-N035 · And while the bill stays unpaid, how much interest runs on it? If no rate is written on it, the law fixes eighteen per cent a year.
+N035 · And while the bill stays unpaid, how much interest runs on it? If no rate is written on it, the law fixes eighteen per cent a year, in Section eighty.
 
 > 1 C: "No rate written: 18 % a year from the due date (s. 80)"
 

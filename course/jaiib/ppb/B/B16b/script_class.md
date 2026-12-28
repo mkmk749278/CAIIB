@@ -66,7 +66,7 @@ N013 · With another kind the papers are right too, but the money comes only aft
 
 > 1 C: "USANCE LC: payment after an agreed time, e.g. 30, 60, 90 days"
 
-N014 · With a sight letter Siraj gets the papers against his money. With a usance letter he gets them against his signature on a bill, that is, against acceptance.
+N014 · With a sight letter Siraj gets the papers against his money, documents against payment, D-P. With a usance letter he gets them against his signature on a bill, documents against acceptance, D-A.
 
 > 1 C: "Sight: documents against PAYMENT (D/P) · usance: documents against ACCEPTANCE (D/A)"
 
@@ -84,7 +84,7 @@ N017 · If it is a bill inside India, you add the three days of grace, that you 
 
 ## Can one take it back?
 
-N018 · The second pair. Could we write to Hassan tomorrow, sorry, the letter is not good any more? With an old revocable letter one could.
+N018 · The second pair. Could we write to Hassan tomorrow, sorry, the letter is not good any more? With an old revocable letter that was possible.
 
 > 1 C: "REVOCABLE: could be cancelled at any time (old)"
 
@@ -104,7 +104,7 @@ N022 · And the fourth. Some letters name one bank where Hassan must take his pa
 
 > 1 C: "RESTRICTED: only the named bank may negotiate"
 
-N023 · If no bank is named, it is an unrestricted letter, and he may go to any bank that is willing.
+N023 · If no bank is named, it is an unrestricted, or open, letter, and he may go to any bank that is willing.
 
 > 1 C: "UNRESTRICTED / open: ANY bank willing to negotiate"
 
@@ -182,7 +182,7 @@ N040 · Revolving. Standby. Transferable.
 
 ## Babhulgaon, Bembla Commercial Bank
 
-N041 · Now other people with other letters. We are in Babhulgaon, on the river Bembla, and Chetan at Bembla Commercial Bank has tidied his folder by colour.
+N041 · In Babhulgaon, on the river Bembla, Chetan has the desk for letters of credit at Bembla Commercial Bank. Four files are open before him. What does he tell each customer?
 
 > 1 C: "Case: Bembla Commercial Bank, Babhulgaon · Chetan"
 
@@ -220,7 +220,7 @@ N049 · The pair of sight and usance, and it is a usance letter.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five times the examiner knocks. One. Which letter pays for storage at the port too?
+N050 · Five from the exam now. One. Which letter pays for storage at the port too?
 
 > 1 C: "1. Advance + warehousing?" · H: 5 s
 

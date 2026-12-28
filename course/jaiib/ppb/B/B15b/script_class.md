@@ -96,7 +96,7 @@ N020 · Only one paper in the world can stop her. An order from a court.
 
 > 1 C: "Exception: only a COURT ORDER"
 
-N021 · And courts give it rarely. If there is a clear, heavy fraud, or if somebody would suffer a harm that can never be repaired.
+N021 · And courts give it rarely. Only if there is a clear, heavy fraud, or if somebody would suffer a harm that can never be repaired.
 
 > 1 C: "Injunction only for ESTABLISHED FRAUD or IRRETRIEVABLE INJUSTICE"
 
@@ -286,7 +286,7 @@ N065 · Financial.
 
 > 1 C: "Financial"
 
-N066 · Four. For what does one use a deferred payment guarantee?
+N066 · Four. Where do we use a deferred payment guarantee?
 
 > 1 C: "4. DPG is for?" · H: 6 s
 

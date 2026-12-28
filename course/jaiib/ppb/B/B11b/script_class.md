@@ -252,7 +252,7 @@ N057 · The borrower, and his guarantor.
 
 > 1 C: "Borrower + guarantor"
 
-N058 · Maruti rolls up his papers and counts aloud. First what you hold. Then what others pay. What is left, you put into the tin, all of it. If I am on a bad list twice, the tin gets hungrier. And if you take me out of the book, I still meet you every month.
+N058 · Maruti rolls up his papers and counts aloud. First what you hold. Then what others pay. What is left, you put into the tin, all of it. If my name is on the wilful defaulter list twice, you must keep more. And if you take me out of the book, I still owe you every rupee.
 
 > 1 M: centre "B11b: provisions, special cases" · "Steps: − security, − cover, then 25 / 40 / 100 % + 100 % of the net rest" · "ECGC: only when doubtful · CGTMSE part: none" · "Director twice on the list: standard 5 % · substandard 6–12 months: 25 / 40 %" · "Calamity +5 % · country A1, A2 0.25 %" · "PCR = provisions ÷ gross NPA, no minimum" · "Technical write-off: out of the balance sheet, debt stays"
 

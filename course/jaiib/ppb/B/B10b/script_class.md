@@ -110,7 +110,7 @@ N023 · Now your second question. We charge interest every month. May the bank c
 
 > 1 C: "Homework: income on a bad loan?"
 
-N024 · With a good loan, yes. There we count interest when it is earned, even if he pays next week. That is called the accrual basis.
+N024 · With a good loan, yes. You know that already: we count interest when it is earned, even if he pays next week. The accrual basis.
 
 > 1 C: "STANDARD loan: income on ACCRUAL basis (when earned)"
 
@@ -290,6 +290,6 @@ N066 · We kept saying that the bank puts money aside. But how much? For Channap
 
 > 1 C: "Homework: how much must a bank put aside for a substandard loan? for a loss?"
 
-N067 · Mister Inamdar takes his umbrella and leaves the boxes here. You will need them, he says. Nobody finds it funny.
+N067 · Mister Inamdar takes his umbrella and leaves the boxes here. You will need them, he says.
 
 > 1 C: "Next: provisions"

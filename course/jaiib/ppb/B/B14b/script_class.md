@@ -268,6 +268,6 @@ N061 · So he pays the six lakh, slowly, over two years. And in our safe there i
 
 > 1 C: "Homework: the surety has paid everything → who gets the borrower's security?"
 
-N062 · Keerthana offers him tea. He looks at the cup for a long time. Is that the consideration, he asks.
+N062 · Keerthana offers him tea, and he takes it.
 
 > 1 C: "Next: the rights of a surety"

@@ -112,7 +112,7 @@ N024 · But only for the future. For all that he owes today, you stay liable.
 
 > 1 C: "Existing balance: she stays liable"
 
-N025 · What must Keerthana do right away? She stops the account immediately, so no more transactions go through it. You remember why, from the dal mill.
+N025 · What must Keerthana do right away? She stops the account immediately, so no more transactions go through it. She draws a line under it, and this has a reason.
 
 > 1 C: "Bank must RULE OFF / stop the account at once (Clayton's rule)"
 
@@ -288,6 +288,6 @@ N066 · All these sureties were people. But can the bank itself be one? A contra
 
 > 1 C: "Homework: the bank as surety → what must a bank guarantee contain?"
 
-N067 · Gurunath does not sell the chain. He hangs it in his paint shop, next to the price list. For the next friend who asks, he says.
+N067 · Gurunath does not sell the chain. And the next friend who asks him to sign, he says, will have to wait till I have read it.
 
 > 1 C: "Next: the bank guarantee"
