@@ -222,7 +222,7 @@ N050 · The message switch.
 
 ## Sengaon, Kayadhu Commercial Bank
 
-N051 · Now some practice. On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
+N051 · On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
 
 > 1 C: "Case: Kayadhu Commercial Bank, Sengaon · Bhimrao"
 

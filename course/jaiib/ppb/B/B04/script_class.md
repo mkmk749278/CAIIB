@@ -202,7 +202,7 @@ N045 · None.
 
 ## Rahuri, Mula Commercial Bank
 
-N046 · Now some practice. We visit Rahuri, a sugar town, where it smells sweet from November on. Revati at Mula Commercial Bank has a poster of the repo rate over her desk.
+N046 · We visit Rahuri, a sugar town, where it smells sweet from November on. Revati at Mula Commercial Bank has a poster of the repo rate over her desk.
 
 > 1 C: "Case: Mula Commercial Bank, Rahuri · Revati"
 

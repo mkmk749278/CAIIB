@@ -24,7 +24,7 @@ N003 · How is that possible? Because it is not our own business. It is the gove
 
 ## Two lakh for twenty rupees
 
-N004 · It began in twenty fifteen with two insurances for people who had never had one. Their long names sound like brothers. So we ask of each only one thing: what must happen, before it pays?
+N004 · It began in twenty fifteen with two insurances for people who had never had one. Their long names are easy to mix up. So we ask of each only one thing: what must happen, before it pays?
 
 > 1 C: "Two schemes, 2015: PMSBY · PMJJBY"
 
@@ -134,7 +134,7 @@ N029 · Keerthana has filled in eleven forms this morning, and not one of them w
 
 > 1 C: "Agency business"
 
-N030 · Look at it from above. RBI is the banker of the government, of the Centre and of the States. That is in its Act.
+N030 · Who stands behind all these payments? RBI is the banker of the government, of the Centre and of the States. That is in the RBI Act. And Section forty-five of the same Act lets it appoint other banks as its agents.
 
 > 1 C: "RBI = banker to Central and State Governments (RBI Act ss. 20, 21, 21A)"
 
@@ -154,7 +154,7 @@ N034 · For one pensioner not more than fourteen times a year. Twelve months, an
 
 > 1 C: "Max 14 pension payments a year per pensioner"
 
-N035 · The bank must ask for its wage in time, within sixty days after the quarter. And if it asks for too much, it pays a penalty, the Bank Rate and two per cent.
+N035 · The bank must claim this commission in time, within sixty days after the quarter. And if it claims too much, it pays a penalty, the Bank Rate and two per cent.
 
 > 1 C: "Claim within 60 DAYS of quarter end · wrong claim: Bank Rate + 2 %"
 
@@ -204,7 +204,7 @@ N046 · No. For soldiers it begins at fifty.
 
 > 1 C: "Defence: from 50"
 
-N047 · A pensioner has had fifteen payments this year. For how many can Ganesh's bank ask its wage?
+N047 · A pensioner has had fifteen payments this year. For how many of them can Ganesh's bank claim commission?
 
 > 1 C: "Q4. 15 pension payments → commission for?" · H: 5 s
 

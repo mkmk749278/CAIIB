@@ -240,7 +240,7 @@ N054 · Embedded finance.
 
 ## Devarakonda, Dindi Commercial Bank
 
-N055 · Now some practice. In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
+N055 · In Devarakonda, Akhila of Dindi Commercial Bank is putting up a small exhibition, seventy years of the bank.
 
 > 1 C: "Case: Dindi Commercial Bank, Devarakonda · Akhila"
 

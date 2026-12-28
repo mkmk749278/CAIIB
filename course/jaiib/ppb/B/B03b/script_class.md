@@ -184,7 +184,7 @@ N041 · The fans. The other two bring a cash budget.
 
 ## Deglur, Manar Commercial Bank
 
-N042 · Now some practice. Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan.
+N042 · Our road goes east, to Deglur. Prajakta from Manar Commercial Bank has a very small office and a very large fan.
 
 > 1 C: "Case: Manar Commercial Bank, Deglur · Prajakta"
 

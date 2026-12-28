@@ -230,7 +230,7 @@ N052 · The second one.
 
 ## Kurupam, Janjhavathi Commercial Bank
 
-N053 · Now some practice. In Kurupam, Sirisha of Janjhavathi Commercial Bank has visitors with unusual questions.
+N053 · In Kurupam, Sirisha of Janjhavathi Commercial Bank has visitors with unusual questions.
 
 > 1 C: "Case: Janjhavathi Commercial Bank, Kurupam · Sirisha"
 

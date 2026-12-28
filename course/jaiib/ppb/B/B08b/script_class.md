@@ -286,6 +286,6 @@ N065 · The bricks lie outside in the sun. Somappa wants to sell them and make n
 
 > 1 C: "Homework: goods stay with the borrower → charge? · his cheque in our hands → may we keep it?"
 
-N066 · He gives the pen back, and Thimmaiah smells at his collar, only to be sure.
+N066 · He gives the pen back. Eleven signatures, and today he could read every one of the papers.
 
 > 1 C: "Next: pledge, hypothecation, lien"

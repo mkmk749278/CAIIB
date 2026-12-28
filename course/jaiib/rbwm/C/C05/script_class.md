@@ -240,7 +240,7 @@ N054 · Before we practise, remember one more exam difference: satisfaction can 
 
 ## Tuni, Tandava Commercial Bank
 
-N055 · Now some practice. In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds.
+N055 · In Tuni, Keerthana of Tandava Commercial Bank looks after customers of all kinds.
 
 > 1 C: "Case: Tandava Commercial Bank, Tuni · Keerthana"
 

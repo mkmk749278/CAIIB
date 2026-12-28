@@ -250,7 +250,7 @@ N056 · Two lakh.
 
 ## Chodavaram, Sarada Commercial Bank
 
-N057 · Now some practice. In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank.
+N057 · In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank.
 
 > 1 C: "Case: Sarada Commercial Bank, Chodavaram · Manaswini"
 

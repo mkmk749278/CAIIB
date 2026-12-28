@@ -262,7 +262,7 @@ N059 · In England and Wales.
 
 ## Rapur, Kandaleru Commercial Bank
 
-N060 · Now some practice. In Rapur, Aparna of Kandaleru Commercial Bank checks the reports of valuers.
+N060 · In Rapur, Aparna of Kandaleru Commercial Bank checks the reports of valuers.
 
 > 1 C: "Case: Kandaleru Commercial Bank, Rapur · Aparna"
 

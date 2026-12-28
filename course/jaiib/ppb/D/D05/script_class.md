@@ -256,7 +256,7 @@ N058 · The second one.
 
 ## Tenkasi, Tamirabarani Commercial Bank
 
-N059 · Now some practice. Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
+N059 · Put the tiger back into the bag. In Tenkasi, below the cloudy hills, Rathna of Tamirabarani Commercial Bank must decide about people today.
 
 > 1 C: "Case: Tamirabarani Commercial Bank, Tenkasi · Rathna"
 

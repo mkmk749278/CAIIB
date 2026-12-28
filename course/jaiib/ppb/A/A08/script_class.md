@@ -98,7 +98,7 @@ N021 · After ten years it is called an unclaimed deposit, and it leaves the ban
 
 > 1 C: "Unclaimed deposit: 10 years or more → RBI's DEA Fund (DEAF)"
 
-N022 · The bank has three months for it, after the ten years are over. This is in Section twenty-six A of the Banking Regulation Act, and past exams ask for the ten years again and again.
+N022 · The bank has three months for it, after the ten years are over. This is in Section twenty-six A of the Banking Regulation Act. Ten years, then three months.
 
 > 1 C: "BR Act s. 26A(2): transfer within 3 months of completing 10 years"
 
@@ -252,7 +252,7 @@ N058 · A tailor comes in with a letter from a lawyer, and his hands are shaking
 
 > 1 C: "Yusuf, tailor · lawyer demands the bank's books in court"
 
-N059 · Keerthana looks at the shelves and at the computer. Shall we carry all this on a scooter? If banks had to do that for every quarrel, says Gowri, no counter would be open on any day.
+N059 · Keerthana looks at the shelves and at the computer. Must we carry all this to the court? If banks had to do that for every quarrel, says Gowri, no counter would be open on any day.
 
 > 1 C: "Must the bank carry its books to court?"
 
@@ -386,7 +386,7 @@ N090 · A, C and E.
 
 > 1 C: "45ZA · 45ZC · 45ZE"
 
-N091 · How would you tell it to your parents this evening? Do something in every account once in two years. If you forget it, it costs nothing to wake it up. After ten years look for it at your bank all the same. And write down your nominees, four if you like, but tell them that they only carry the money home.
+N091 · What would you tell your own parents this evening? Do something in every account once in two years. If you forget it, it costs nothing to wake it up. After ten years the money goes to RBI's fund, but you still ask for it at your bank. And write down your nominees, up to four, but tell them that they only receive the money for the heirs.
 
 > 1 M: centre "A08: sleeping accounts and nominees" · "Inoperative: > 2 years without customer transaction · interest / charges don't count, standing instruction does · FD, scholarship, DBT never · wake: KYC, 3 working days, Rs 0, watch 6 months" · "Unclaimed: 10 years → DEA Fund, s. 26A, within 3 months · claim any time at the bank, 3 % simple · return in 30 days · foreign currency → rupees after 3 years" · "Nominees (1 Nov 2025): up to 4 · deposits: simultaneous (100 %) or successive · locker, custody: successive only · 45ZA / ZC / ZE / ZG · one form per FD · individuals only" · "Nominee = trustee for heirs · joint: after all die · 3 working days · refusal recorded, account opened · APY: spouse" · "Bankers' Books Evidence Act 1891: certified copy = original · no witness unless special cause"
 

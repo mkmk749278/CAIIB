@@ -18,9 +18,9 @@ N002 · It belongs to Yellamma. She cleans houses in Davanagere, eleven of them,
 
 > 1 C: "Yellamma: six years of savings in a tin"
 
-N003 · You still have the other question in your bag, about the account that sleeps for eleven years. Keep it a little longer. First somebody must open one.
+N003 · Your question from the last class was about her. She can never promise us a minimum balance. So which account?
 
-> 1 C: "Homework waits: first we open an account"
+> 1 C: "Homework: no minimum balance → which account?"
 
 ## Why not the tin?
 
@@ -36,7 +36,7 @@ N006 · You can have it whenever you want.
 
 > 1 C: "2. LIQUID: withdraw on demand"
 
-N007 · And it grows a little. In the tin, only the smell has grown.
+N007 · And it grows a little. In the tin, it does not grow by a single rupee.
 
 > 1 C: "3. INTEREST"
 
@@ -62,7 +62,7 @@ N012 · Thirty-five per cent. The higher it is, the cheaper is our money.
 
 ## Who may have one?
 
-N013 · Who may open a savings account? Any person who can make a contract. Eighteen years old, and of sound mind.
+N013 · Let us take the normal savings account first. Who may open one? Any person who can make a contract. Eighteen years old, and of sound mind.
 
 > 1 C: "Any individual who can make a CONTRACT: 18+, sound mind"
 

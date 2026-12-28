@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The first lorry of the morning stands before Kadamba Bank in Hosapete, and its engine is still running. Come in quickly, because the man who drives it has no time.
+N001 · Come in quickly, because the first man at the counter of Kadamba Bank in Hosapete has left his lorry running outside.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -60,7 +60,7 @@ N012 · How does it end? Somashekar can take it back on any day, with one line t
 
 > 1 C: "Ends: customer revokes · holder gives it up"
 
-N013 · And it ends by itself, if one of the two dies. Or if he loses his mind, or becomes insolvent. A dead man cannot lend his hand, and nobody can sign for a dead man.
+N013 · And it ends by itself, if one of the two dies. Or if he loses his mind, or becomes insolvent. After that nobody can sign for him.
 
 > 1 C: "Ends: death · unsound mind · insolvency of either"
 
@@ -140,7 +140,7 @@ N031 · The first one. The second son has his own money in the matter.
 
 ## A company has no hand
 
-N032 · Kavitha's mill is a company. You learned it with the spice packer: a company has no hand, so the Board says who may sign. Is the power of attorney enough for her accountant?
+N032 · Kavitha's mill is a company. You learned it with the spice packer: the company cannot sign by itself, so the Board says who may sign. Is the power of attorney enough for her accountant?
 
 > 1 C: "Company account: who may sign?"
 
@@ -282,6 +282,6 @@ N065 · A new question lies on the desk already. Somashekar owes us one lakh rup
 
 > 1 C: "Homework: overdue loan Rs 1 lakh · savings Rs 1,20,000 · gold in safe custody → which may the bank touch?"
 
-N066 · Kavitha asks if she may use our pen for the stamped paper. Of course, says Thimmaiah. The pen is only a mandate. We want it back.
+N066 · Kavitha takes back her original, and Thimmaiah keeps a copy with the date on it.
 
 > 1 C: "Next: the banker's own rights"

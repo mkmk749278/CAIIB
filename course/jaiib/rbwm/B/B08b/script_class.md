@@ -202,9 +202,9 @@ N045 · One day it is paid, all of it. Then he wants his papers back. The sale d
 
 > 1 C: "Loan closed → documents"
 
-N046 · Within thirty days. And the mortgage charge at the registrar's office must be removed as well.
+N046 · Within thirty days. And the mortgage charge at the registrar's office must be removed as well. If the bank is late, it pays him five thousand rupees for every day.
 
-> 1 C: "Return ALL original documents and remove the charge within 30 DAYS"
+> 1 C: "Return ALL original documents and remove the charge within 30 DAYS · late: ₹5,000 a DAY"
 
 N047 · The last instalment was paid on the second of May. On the tenth of June the sale deed is still with the bank. Is that allowed?
 
@@ -258,7 +258,7 @@ N058 · The sofa.
 
 ## Kattakada, Killi Commercial Bank
 
-N059 · Now some practice. Another field, this time without a goat. In Kattakada, Arun looks after building loans for Killi Commercial Bank.
+N059 · Another field, this time without a goat. In Kattakada, Arun looks after building loans for Killi Commercial Bank.
 
 > 1 C: "Case: Killi Commercial Bank, Kattakada · Arun"
 

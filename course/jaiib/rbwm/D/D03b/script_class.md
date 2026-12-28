@@ -276,7 +276,7 @@ N062 · SEBI.
 
 ## Mandasa, Mahendratanaya Commercial Bank
 
-N063 · Now some practice. In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
+N063 · In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
 
 > 1 C: "Case: Mahendratanaya Commercial Bank, Mandasa · Tarun"
 

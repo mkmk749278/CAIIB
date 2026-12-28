@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he can hardly stand. He is drunk, at eleven in the morning. It is Somappa, who owns a brick kiln. He would like to sign a loan. He would like to sign anything.
+N001 · Somebody is singing at the counter of Kadamba Bank in Hosapete, and he can hardly stand. It is Somappa, who owns a brick kiln. He is drunk, at eleven in the morning, and he wants to sign his loan papers right now.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -152,7 +152,7 @@ N034 · If he pledges this paper, it is as if the onions lay in our safe. Thank 
 
 > 1 C: "Pledge of the receipt = CONSTRUCTIVE possession"
 
-N035 · Banks must lend a part of their money to farmers and other groups, which is called priority sector lending. A loan against such a receipt counts for that too. If the receipt is negotiable, so that it can be passed on to a buyer, it counts up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh.
+N035 · The priority sector counts such a loan too, you remember the limits from Sharanappa's maize. If the receipt is negotiable, so that it can be passed on to a buyer, up to ninety lakh rupees. If it is an ordinary receipt, up to sixty lakh.
 
 > 1 C: "Priority sector: up to Rs 90 lakh against NWR / e-NWR · Rs 60 lakh against others · max 12 months"
 
@@ -270,6 +270,6 @@ N062 · Tomorrow Somappa will come back, sober, and he wants eight lakh. Our man
 
 > 1 C: "Homework: loan paper → stamp before signing, or later?"
 
-N063 · Thimmaiah puts a glass of buttermilk next to the sleeping man. And he puts the pen back into his own pocket.
+N063 · Somappa is asleep on the bench now. Thimmaiah puts the pen back into his own pocket. Tomorrow, he says.
 
 > 1 C: "Next: the loan papers"

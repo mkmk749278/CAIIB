@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Sharanappa has folded the paper eight times and carried it in his turban. Now it lies flat on the counter of Kadamba Bank in Hosapete, and our clerk Thimmaiah irons it with his elbow. You may read it with him.
+N001 · Sharanappa has carried a paper in his turban, folded eight times. Now it lies open on the counter of Kadamba Bank in Hosapete, and our clerk Thimmaiah makes it flat. You may read it with him.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -202,7 +202,7 @@ N045 · Three lakh seventy-five thousand.
 
 ## Vita, Yerla Commercial Bank
 
-N046 · Now some practice. On to Vita, where the looms never stop. Rutuja has the desk for traders at Yerla Commercial Bank.
+N046 · On to Vita, where the looms never stop. Rutuja has the desk for traders at Yerla Commercial Bank.
 
 > 1 C: "Case: Yerla Commercial Bank, Vita · Rutuja"
 
@@ -290,7 +290,7 @@ N066 · The old ones, the disputed ones, and those of the family's firms.
 
 > 1 C: "Over 90 days · disputed · associates"
 
-N067 · Sharanappa tells the bus driver about it. My maize sleeps in Gadag, and my paper sleeps in the bank. Whoever has the paper has the bags. When the price is good, they lend me the paper back, but the money from the sale goes to them first. And the lady with the benches has no bags at all, only a letter to the government.
+N067 · Sharanappa tells the bus driver about it. My maize lies in Gadag, and my paper lies in the bank. Whoever has the paper has the bags. When the price is good, they lend me the paper back, but the money from the sale goes to them first. And the lady with the benches has no bags at all, only a letter to the government.
 
 > 1 M: centre "B06b: papers that stand for goods" · "Document of title: right, transferable, delivery · bill of lading, railway receipt, warehouse receipt · NOT post parcel, airway bill" · "Paper pledged = constructive possession · bank = pledgee (without loan: agent)" · "Warehouse receipt: negotiable, WDRA, own name, Grade I, inspect · to shelf life · Rs 90 / 60 lakh" · "Trust receipt: goods back, money held for the bank" · "Book debts: assignment in writing or hypothecation, CERSAI, not over 90 days" · "Supply bill: actionable claim · inspection note, power of attorney, margin 20–30 %"
 

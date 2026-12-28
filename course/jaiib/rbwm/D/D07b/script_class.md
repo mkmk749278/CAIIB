@@ -236,7 +236,7 @@ N053 · The sale in October.
 
 ## Mulugu, Akeru Commercial Bank
 
-N054 · Now some practice. In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime.
+N054 · In Mulugu, Srinidhi of Akeru Commercial Bank goes through a customer's receipts. The customer is in the old regime.
 
 > 1 C: "Case: Akeru Commercial Bank, Mulugu · Srinidhi (old regime)"
 

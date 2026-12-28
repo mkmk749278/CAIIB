@@ -246,7 +246,7 @@ N056 · It is allowed.
 
 ## Pulgaon, Bor Commercial Bank
 
-N057 · Now some practice. Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
+N057 · Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
 
 > 1 C: "Case: Bor Commercial Bank, Pulgaon · Tanuja"
 

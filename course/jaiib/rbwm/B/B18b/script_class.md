@@ -220,7 +220,7 @@ N049 · No. They still owe it.
 
 ## Molakalmuru, Jinigi Commercial Bank
 
-N050 · Now some practice. In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms.
+N050 · In Molakalmuru, Kavana of Jinigi Commercial Bank is sorting her files into rooms.
 
 > 1 C: "Case: Jinigi Commercial Bank, Molakalmuru · Kavana"
 

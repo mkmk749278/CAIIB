@@ -210,7 +210,7 @@ N047 · Mumtaz has a brother in Singapore. Can I pay there with my wallet, she a
 
 > 1 C: "Abroad with a wallet?"
 
-N048 · In general no. But with one kind, yes. It must have full K-Y-C, and it must come from a bank that is allowed to deal in foreign exchange.
+N048 · In general no. But with one kind, yes. It must have full K-Y-C, and it must come from a bank that is allowed to deal in foreign exchange, an Authorised Dealer Category One bank.
 
 > 1 C: "Only FULL-KYC PPI from a bank with an AD CATEGORY-I licence"
 
@@ -274,7 +274,7 @@ N062 · Open.
 
 ## Vedasandur, Kudavanar Commercial Bank
 
-N063 · Now some practice. Next stop, please get off. In Vedasandur, Dhanush looks after wallets for Kudavanar Commercial Bank.
+N063 · Next stop, please get off. In Vedasandur, Dhanush looks after wallets for Kudavanar Commercial Bank.
 
 > 1 C: "Case: Kudavanar Commercial Bank, Vedasandur · Dhanush"
 

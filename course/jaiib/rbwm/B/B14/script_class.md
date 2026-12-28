@@ -154,7 +154,7 @@ N034 · Eight per cent.
 
 > 1 C: "6 + 2 = 8 %"
 
-N035 · That penalty has a clear limit, the bank does not have unlimited liability. In an exam question, an option claiming unlimited liability was the false one.
+N035 · That penalty has a clear limit, the repo rate plus two per cent, and nothing more. In an exam question, an option claiming unlimited liability was the false one.
 
 > 1 C: ""Unlimited liability" ✗"
 
@@ -300,7 +300,7 @@ N068 · IMPS.
 
 ## Markapur, Gundlakamma Commercial Bank
 
-N069 · Now some practice. Another counter, another man out of breath. In Markapur, Bhavya sends money for Gundlakamma Commercial Bank.
+N069 · Another counter, another man out of breath. In Markapur, Bhavya sends money for Gundlakamma Commercial Bank.
 
 > 1 C: "Case: Gundlakamma Commercial Bank, Markapur · Bhavya"
 

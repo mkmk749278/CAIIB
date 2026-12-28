@@ -10,11 +10,11 @@
 
 ## Opening
 
-N001 · Nine o'clock, and the shutter goes up with its usual scream. Today you do not sit next to Keerthana. Today she sits next to you, and you answer.
+N001 · Nine o'clock, the branch opens. Today you do not sit next to Keerthana. Today she sits next to you, and you answer.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · REVISION · May / June 2027"
 
-N002 · One whole day at the counter of Kadamba Bank. Everybody whom you have met in this module comes in once more, and each one asks something. I pause for a few seconds, you answer aloud, and then I confirm it.
+N002 · One whole day at the counter of Kadamba Bank. Many of the people whom you have met in this module come in once more, and each one asks something. I pause for a few seconds, you answer aloud, and then I confirm it.
 
 > 1 C: "Module A in one day · answer ALOUD in the pause"
 
@@ -106,7 +106,7 @@ N023 · Ten days.
 
 > 1 C: "10 days"
 
-N024 · Now dirty money. It has three steps, in which order?
+N024 · Now dirty money. It has three stages, in which order?
 
 > 1 C: "Money laundering: three stages?" · H: 7 s
 
@@ -198,7 +198,7 @@ N045 · Seven. A private one, two.
 
 ## Twelve o'clock: money that sleeps
 
-N046 · Twelve o'clock. An old passbook, nobody has touched the account for more than two years. What do we call it?
+N046 · Twelve o'clock. An old passbook, and for more than two years the customer has done nothing in the account. What do we call such an account?
 
 > 1 C: "No customer transaction for over 2 years → ?" · H: 5 s
 
@@ -462,7 +462,7 @@ N109 · Mallige pays twenty rupees a year for one insurance, and four hundred an
 
 > 1 C: "Rs 20 · Rs 436 → only accident?" · H: 5 s
 
-N110 · The one for twenty.
+N110 · The one for twenty, the Suraksha Bima.
 
 > 1 C: "PMSBY Rs 20 accident · PMJJBY Rs 436 any death"
 
@@ -530,11 +530,11 @@ N125 · One, notes and lien. Two, cheques. Three, those from abroad. Four, sendi
 
 > 1 C: "1 cash, lien · 2 cheques · 3 NRI, FEMA · 4 payments, locker · 5 Ombudsman, consumer, RTI"
 
-N126 · Keerthana gives you the key of the drawer. You have earned it, she says. All day long you have taken in, and guarded, and given back.
+N126 · Keerthana locks the drawer. And you? Was there an hour today where you were slow? Then hear that one class again tonight, and leave the others.
 
 > 1 M: centre "AR: one day at the counter" · "9 Relations: debtor / creditor, bailee, lessor, agent, trustee" · "10 KYC: OVD without PAN, small account, CTR 10 lakh, STR promptly" · "11 Accounts: minor 10 / 18, partners 50, HUF by birth, MOA / AOA" · "12 Sleep: 2 years, 10 years DEA, 4 nominees, nisi / absolute" · "1 Notes 5 = FIR, lien s. 171" · "2 Cheques: s. 31, 85, 131, 138" · "3 NRE, NRO, FCNR, LRS 2.5 lakh" · "4 RTGS 2 lakh, NEFT 48, locker 100 ×" · "5 Ombudsman 30 lakh, consumer 2 years, RTI 30 days"
 
-N127 · But a man is still standing outside, although the shutter is almost down. He smells of cardamom. He does not want to bring anything. He wants something from us. What would you ask him first?
+N127 · One man is still standing outside, although the shutter is almost down. He does not want to bring anything. He wants something from us. What would you ask him first?
 
 > 1 C: "Homework: somebody wants a loan → what do you ask first?"
 

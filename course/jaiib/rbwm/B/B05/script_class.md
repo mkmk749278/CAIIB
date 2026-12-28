@@ -28,7 +28,7 @@ N004 · Ask him yourself, and he says, because nobody here counts how often I co
 
 ## Money that you may take back at any minute
 
-N005 · We begin with the family to which his account belongs. The demand deposits.
+N005 · Remember the shelf with the demand deposits? His account stands there, beside the savings account.
 
 > 1 C: "DEMAND DEPOSITS"
 
@@ -120,7 +120,7 @@ N026 · Then there are services for busy businesses. We collect his cheques in o
 
 > 1 C: "CASH MANAGEMENT services · bulk payments · cheques from many cities"
 
-N027 · Suppose an exam statement says a current account brings interest, limits withdrawals, and teaches people to save. How much of it is true?
+N027 · A current account brings interest, limits withdrawals, and teaches people to save. How much of it is true?
 
 > 1 C: ""Interest · limited withdrawals · teaches saving": how much is true?" · H: 7 s
 
@@ -218,7 +218,7 @@ N049 · Five lakh. Both are added up, and five is the limit.
 
 ## Thodupuzha, Cheruthoni Commercial Bank
 
-N050 · Now some practice. Other vegetables, another counter. In Thodupuzha, Anila opens accounts for Cheruthoni Commercial Bank.
+N050 · Other vegetables, another counter. In Thodupuzha, Anila opens accounts for Cheruthoni Commercial Bank.
 
 > 1 C: "Case: Cheruthoni Commercial Bank, Thodupuzha · Anila"
 

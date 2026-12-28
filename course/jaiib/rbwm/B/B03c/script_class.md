@@ -158,7 +158,7 @@ N035 · And we work for the government. We collect taxes, and we run its savings
 
 > 1 C: "GOVERNMENT business: taxes · PPF · SUKANYA SAMRIDDHI · gold bonds"
 
-N036 · Another everyday fee-based service is cash withdrawal at a shop's card machine, you can even get cash from the grocer. He puts your debit card into his machine and gives you the notes.
+N036 · Another everyday fee-based service is called Cash at P-O-S. You can get cash from the grocer. He puts your debit card into his machine and gives you the notes.
 
 > 1 C: "CASH at a shop's card machine (POS)"
 
@@ -180,7 +180,7 @@ N040 · The overdraft. The other two bring a fee.
 
 ## Things that others have made
 
-N041 · A fee also comes from products that are not ours at all, insurance and mutual funds. Another company makes them, and we only sell them. Chethan likes these best, because there is a prize for selling.
+N041 · A fee also comes from products that are not ours at all, insurance and mutual funds. We call them third-party products. Another company makes them, and we only sell them. Chethan likes these best, because there is a prize for selling.
 
 > 1 C: "THIRD-PARTY products"
 
@@ -260,7 +260,7 @@ N059 · He was not asked. Buying insurance must be voluntary.
 
 ## Manjeri, Kadalundi Commercial Bank
 
-N060 · Now some practice. The next strong room is in Manjeri. There Shihab carries the bank's key, at Kadalundi Commercial Bank.
+N060 · The next strong room is in Manjeri. There Shihab carries the bank's key, at Kadalundi Commercial Bank.
 
 > 1 C: "Case: Kadalundi Commercial Bank, Manjeri · Shihab"
 

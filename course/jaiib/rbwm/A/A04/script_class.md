@@ -40,7 +40,7 @@ N007 · Now comes the running of the shop. The rent and the salaries, eight lakh
 
 > 1 C: "OPERATING EXPENSES = rent, salaries, light, office = SG&A"
 
-N008 · And there is one more, which nobody sees. Her big freezer cost ten lakh and will live for five years. So each year, two lakh of it are used up. That is depreciation, and it goes in here too.
+N008 · And there is one more, which nobody sees. Her big freezer cost ten lakh and will last five years. So each year, two lakh of its value gets used up. That is depreciation, and it goes in here too.
 
 > 1 C: "DEPRECIATION: the freezer loses Rs 2 lakh a year → also an operating expense"
 
@@ -262,7 +262,7 @@ N060 · Ten per cent. The tax came last, on what was left after the provisions.
 
 ## Spread and burden
 
-N061 · Head office has its own short way to say all this. Only two words. The first is the spread. Here it means an amount in rupees, the interest earned minus the interest paid.
+N061 · Head office has its own short way to say all this. Only two words. The first is the spread. Until now the spread was a gap between two rates, in per cent. Here it means an amount in rupees, the interest earned minus the interest paid. So it is nothing else than our N-I-I.
 
 > 1 C: "SPREAD = interest income − interest expense (= NII)"
 
@@ -282,7 +282,7 @@ N065 · Twenty-three. And spread minus burden, forty-five minus twenty-three, is
 
 > 1 C: "OPERATING PROFIT = SPREAD − BURDEN = 45 − 23 = 22"
 
-N066 · So a manager can do two things about the load. Spend less, or earn more fees.
+N066 · So a manager can do two things about the burden. Spend less, or earn more fees.
 
 > 1 C: "Lower burden: cut costs or raise fee income"
 
@@ -308,7 +308,7 @@ N071 · The fee for keeping somebody's shares safely, the custodial fee. Yes.
 
 > 1 C: "Custodial fees: YES"
 
-N072 · And underwriting commission. A company sells new shares, and we promise, what nobody buys, we will take. For that promise we are paid. Also yes.
+N072 · And underwriting commission. A company issues new shares, and we promise to buy whatever the public doesn't pick up. For that promise we are paid. Also yes.
 
 > 1 C: "UNDERWRITING commission: YES"
 
@@ -334,7 +334,7 @@ N077 · Twelve crore. Eight and four.
 
 ## Sirsi, Shalmala Commercial Bank
 
-N078 · Now some practice. Same staircase, but in the hills. In Sirsi, Farida checks the papers of an areca nut trader for Shalmala Commercial Bank.
+N078 · Same staircase, but in the hills. In Sirsi, Farida checks the papers of an areca nut trader for Shalmala Commercial Bank.
 
 > 1 C: "Case: Shalmala Commercial Bank, Sirsi · Farida"
 

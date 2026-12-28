@@ -44,7 +44,7 @@ N008 · And the customer must get his money back when he asks for it, or on the 
 
 > 1 C: "Repayable on demand or otherwise"
 
-N009 · He can take it out by cheque, by draft, by a written order, or in another way.
+N009 · He can withdraw it by cheque, draft, order, or otherwise.
 
 > 1 C: "Withdrawable by cheque, draft, order or otherwise"
 
@@ -110,7 +110,7 @@ N024 · But two things are not counted here. A bad plan of the board, that is st
 
 > 1 C: "Excludes STRATEGIC and REPUTATIONAL risk"
 
-N025 · The fourth one is the quietest. All our loans are good, but today everybody wants his money, and we have not enough cash in the house. This is liquidity risk.
+N025 · The fourth one is the quietest. All our loans are good, but today everyone wants their money back, and we don't have enough cash on hand. This is liquidity risk.
 
 > 1 C: "LIQUIDITY RISK: cannot pay when it is due"
 
@@ -122,7 +122,7 @@ N027 · Market risk. Credit risk. Operational risk.
 
 > 1 C: "Market · credit · operational"
 
-N028 · In exam options you may also find volume risk. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
+N028 · In exam options you may also find volume risk, the fear that we simply sell too little. It is not one of the main risks. And business risk only means that we earn less than we hoped, because a rival is better or the times are bad.
 
 > 1 C: ""Volume risk" ✗ · BUSINESS (strategic) risk: lower income than expected"
 
@@ -182,7 +182,7 @@ N041 · At three in the afternoon, Savitramma comes in. She is eighty-four, and 
 
 > 1 C: "Savitramma's tin box"
 
-N042 · What a present. The whole history of our banks lies on Poornima's table.
+N042 · What a treasure. The whole history of our banks lies on Poornima's table.
 
 > 1 C: "Indian banking, passbook by passbook"
 
@@ -230,7 +230,7 @@ N053 · Why? The banks gave their loans to big industry. The villages and the fa
 
 > 1 C: "AIM: credit for villages, farmers, PRIORITY sectors"
 
-N054 · It was not done under the Banking Regulation Act. There was a law made only for this, the Banking Companies Acquisition and Transfer of Undertakings Act of nineteen seventy.
+N054 · It was not done under the Banking Regulation Act. In nineteen sixty-nine it had to go fast, so it began with an ordinance. Then came a law made only for this, the Banking Companies Acquisition and Transfer of Undertakings Act of nineteen seventy.
 
 > 1 C: "Law: BANKING COMPANIES (ACQUISITION AND TRANSFER OF UNDERTAKINGS) ACT, 1970"
 
@@ -294,7 +294,7 @@ N068 · Into the second.
 
 ## Bajpe, Gurupura Commercial Bank
 
-N069 · Now some practice. We leave Savitramma to her tea, and go to a branch near an airport. Lavina works in Bajpe, at Gurupura Commercial Bank.
+N069 · We leave Savitramma to her tea, and go to a branch near an airport. Lavina works in Bajpe, at Gurupura Commercial Bank.
 
 > 1 C: "Case: Gurupura Commercial Bank, Bajpe · Lavina"
 
@@ -314,7 +314,7 @@ N073 · Operational risk. A process failed, no borrower did.
 
 > 1 C: "Operational risk"
 
-N074 · On Wednesday the interest rates rise, and the bonds of the bank lose value. Which risk is that?
+N074 · On Wednesday interest rates rise, and the bank's bonds lose value. Which risk is that?
 
 > 1 C: "Q3. Rates up, bond prices down → which risk?" · H: 6 s
 

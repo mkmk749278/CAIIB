@@ -232,7 +232,7 @@ N052 · No. The audit trail is compulsory.
 
 ## Kodumur, Hundri Commercial Bank
 
-N053 · Now some practice. In Kodumur, Niharika works for Hundri Commercial Bank. Today, four situations come to her desk before lunch.
+N053 · In Kodumur, Niharika works for Hundri Commercial Bank. Today, four situations come to her desk before lunch.
 
 > 1 C: "Case: Hundri Commercial Bank, Kodumur · Niharika"
 

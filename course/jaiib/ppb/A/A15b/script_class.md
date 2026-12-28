@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A small piece of paper lies on the counter of Kadamba Bank in Hosapete, and a big man stands behind it and breathes loudly. Pull up a chair, but not too near.
+N001 · Puttaraju is angry today, and he has a right to be. Pull up a chair at the counter of Kadamba Bank in Hosapete.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -164,7 +164,7 @@ N036 · From the pensioner. Not from the grocer.
 
 ## Chikkaballapura, Chitravathi Commercial Bank
 
-N037 · To the hills with the vineyards. In Chikkaballapura, at Chitravathi Commercial Bank, Roshni has two bounced cheques before her, and two people who do not speak to each other.
+N037 · In Chikkaballapura, at Chitravathi Commercial Bank, Roshni has two bounced cheques before her, and two people who do not speak to each other. Count the days with her.
 
 > 1 C: "Case: Chitravathi Commercial Bank, Chikkaballapura · Roshni"
 
@@ -280,6 +280,6 @@ N064 · Something for the way home. Puttaraju gives us another cheque to collect
 
 > 1 C: "Homework: A/c payee cheque for the wife → husband's account · risk for the collecting bank?"
 
-N065 · In the evening Ravindra comes, quite small, with an envelope. One lakh fifty thousand, in five hundred rupee notes. He also asks if the tiles are really so slippery.
+N065 · In the evening Ravindra comes, quite small. The cheque is good now, he says, please put it in again. One lakh fifty thousand rupees, and no court needed.
 
 > 1 C: "Next: the collecting banker"

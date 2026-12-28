@@ -22,7 +22,7 @@ N003 · Keerthana looks up at Gowri. Which of these must leave the branch as a r
 
 > 1 C: "Two questions: What goes out and when? · Does reporting break secrecy?"
 
-N004 · Gowri pulls four folders onto her desk. We will walk through all four: global checks on foreign wires, the five reports to India's Financial Intelligence Unit or FIU-IND, the penalties when a bank slips, and the four lawful doors out of secrecy.
+N004 · Gowri pulls four folders onto her desk. One, the sanctions lists and money from abroad. Two, the five reports to India's Financial Intelligence Unit, FIU-IND. Three, the penalties when a bank slips. And four, when the law lets us speak about a customer.
 
 > 1 C: "4 folders: Sanctions & global · 5 FIU-IND reports · Penalties · Secrecy"
 
@@ -42,7 +42,7 @@ N007 · Suppose a name matches a live UN Sanctions entry. Why can the branch not
 
 > 1 C: "UAPA Order (2 Feb 2021) · UNSC Match -> Freeze WITHOUT DELAY & WITHOUT PRIOR NOTICE · Inform MHA & FIU-IND"
 
-N008 · The same freeze applies to money for weapons of mass destruction. For that law, the Director of FIU-IND is the Central Nodal Officer, the one contact in the government. If somebody asks to unfreeze the assets, the bank must send that application to the Central Nodal Officer within two working days.
+N008 · The same freeze applies to money for weapons of mass destruction, under Section twelve A of the WMD Act. For that law, the Director of FIU-IND is the Central Nodal Officer, the one contact in the government. If somebody asks to unfreeze the assets, the bank must send that application to the Central Nodal Officer within two working days.
 
 > 1 C: "WMD Act 2005 s. 12A (Order 1 Sep 2023) · CNO = Director, FIU-India · Unfreeze request -> CNO in 2 working days"
 
@@ -138,9 +138,9 @@ N031 · Now look at the single fake five-hundred-rupee note in Keerthana's tray.
 
 > 1 C: "CCR: ANY counterfeit note (no amount or count limit) -> 15th of next month"
 
-N032 · Keep two fake-note dates apart. FIU-IND's monthly CCR is due by the fifteenth of next month, while RBI's Forged Note Vigilance Cell takes its separate monthly report by the seventh.
+N032 · Keep two fake-note dates apart. FIU-IND gets the monthly CCR by the fifteenth of the next month. RBI gets its own monthly report by the seventh, from the Forged Notes Vigilance Cell at our Head Office.
 
-> 1 C: "FIU-IND CCR: 15th of next month · RBI FNV Cell: 7th of next month"
+> 1 C: "FIU-IND CCR: 15th of next month · to RBI, by the FNV Cell at our Head Office: 7th of next month"
 
 N033 · A trader wires four lakh rupees abroad, and the same day a teller spots one fake hundred-rupee note. Which monthly FIU-IND report is triggered?
 
@@ -226,7 +226,7 @@ N051 · Not less than ten thousand rupees and up to one lakh rupees for each fai
 
 ## Banker's Duty of Secrecy and Its Four Exceptions
 
-N052 · Now Gowri answers Keerthana's second question from the start of class. When we send Nagaraj's CTR or Nandini's CBWTR to FIU-IND, are we breaking our promise of customer secrecy?
+N052 · Now Keerthana's second worry. When we send Nagaraj's CTR or Nandini's CBWTR to FIU-IND, are we breaking our promise of customer secrecy?
 
 > 1 C: "Does PMLA reporting break banker's secrecy?"
 
@@ -306,7 +306,7 @@ N069 · Yes. Section fourteen of PMLA protects reporting entities, their directo
 
 ## Five Quick Exam Questions
 
-N070 · Five short questions on points not tested yet. One. Under Section four of PMLA, what is the prison term for money laundering, what is the higher term for narcotics offences, and is there a five-lakh-rupee cap on the fine?
+N070 · What could they still ask from all this? Five things. One. Under Section four of PMLA, what is the prison term for money laundering, what is the higher term for narcotics offences, and is there a five-lakh-rupee cap on the fine?
 
 > 1 C: "1. PMLA s. 4 term, NDPS term, and ₹5L fine cap?" · H: 10 s
 
@@ -350,7 +350,7 @@ N079 · Compulsion of law, duty to the public, interest of the bank, and express
 
 ## From memory
 
-N080 · Now four things from memory. How often must a bank check its customers against the UN sanctions lists?
+N080 · One line of question, one line of answer. How often must a bank check its customers against the UN sanctions lists?
 
 > 1 C: "1. UN sanctions lists: checked how often?" · H: 4 s
 
@@ -370,7 +370,7 @@ N084 · From any amount. There is no limit at all.
 
 > 1 C: "STR: no minimum amount"
 
-N085 · That completes the dirty-money shield. Daily sanctions checks and no shell banks. Five FIU-IND reports with exact limits and clocks. Clear penalties with good-faith protection. And four lawful doors out of banker's secrecy.
+N085 · So that was the reporting side. We check the sanctions lists every day, and we never work with a shell bank. Five reports go to FIU-IND, each with its own limit and its own date. If the bank reports in good faith, the law protects it. And there are four cases in which a banker may speak about a customer.
 
 > 1 M: centre "FIU Reports, Sanctions & Secrecy" · "Sanctions & Global: UAPA/UNSC/DPRK daily; freeze no delay/notice; WMD s.12A CNO = Dir FIU-IND (2 working days); FATF 1989 EDD (not trade ban); no shell banks; senior mgmt + Board correspondent approval; FATCA/CRS Form 61B + FEDAI rates" · "5 FIU-IND Reports (FINnet): CTR >₹10L cash; NTR >₹10L NPO; CBWTR >₹5L wire; CCR any fake note (all monthly by 15th); STR no limit, PROMPTLY on satisfaction; no tipping off; no auto-freeze" · "Penalties & Safe Harbour: PMLA s.4 3–7 yrs RI (10 yrs NDPS) + mandatory fine (no ₹5L cap); s.13 ₹10k–₹1L/failure + warnings/directions; unpaid >6m tax arrears; s.14 good-faith protection" · "Secrecy: Contractual duty (no cross-sell); 4 Tournier exceptions (law, public duty, bank interest, consent); PMLA s.12(2) confidentiality"
 

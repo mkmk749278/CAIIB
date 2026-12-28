@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The rain has washed the street, and somewhere in bus number eleven lies a paper that is worth ten thousand rupees. Come in and dry your umbrella at Kadamba Bank, Hosapete.
+N001 · Remember Prema's paper from last time? Somewhere in bus number eleven it lies now, worth ten thousand rupees. Come in, this is Kadamba Bank, Hosapete, and her weaver is quite pale.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -184,7 +184,7 @@ N041 · Only when those words were not there. Then he can be a holder in due cou
 
 ## Belagavi, Markandeya Commercial Bank
 
-N042 · Up to Belagavi, where it rains even more. At Markandeya Commercial Bank, Tanvir sits at the counter for cheques.
+N042 · In Belagavi, at Markandeya Commercial Bank, Tanvir sits at the counter for cheques. Four are lying before him, and with each one something is written on the back or across the front.
 
 > 1 C: "Case: Markandeya Commercial Bank, Belagavi · Tanvir"
 
@@ -288,7 +288,7 @@ N066 · The collecting one.
 
 > 1 C: "Collecting banker"
 
-N067 · How do you explain it to Prema, before she gets on a bus again? On the back, write to whom it goes, not only your name. On the front, two lines, and the words account payee. Then a thief can use your cheque for one thing only, to wrap his peanuts.
+N067 · What would you tell Prema, before she gets on a bus again? On the back, write to whom it goes, not only your name. On the front, two lines, and the words account payee. Then a thief can do nothing with your cheque.
 
 > 1 M: centre "A14b: endorsement and crossing" · "Endorsement s. 15: back, face, allonge + delivery" · "Blank: signature, bearer · full: 'Pay X' · restrictive s. 50: 'Pay X only' · sans recours s. 52: not liable · facultative: waives notice · conditional" · "General s. 123: two lines, only through a bank · special s. 124: bank's name, lines not needed, only that bank · s. 126, s. 129 true owner" · "Not negotiable s. 130: transferable, no better title · account payee: not in the Act, collecting banker, payee's account only"
 
@@ -296,6 +296,6 @@ N068 · Keerthana looks at a cheque that came in a minute ago. The balance is th
 
 > 1 C: "Homework: funds are there, signature doubtful · pay or refuse? · wrong refusal: consequence?"
 
-N069 · At five the driver of bus number eleven walks in. He has found something under a seat, and he thinks it is a bill for silk. Rudresh kisses it, and Thimmaiah hands him a pen.
+N069 · At five the driver of bus number eleven walks in. He has found the paper under a seat. Rudresh thanks him, and Thimmaiah hands him a pen, so that he writes the name this time.
 
 > 1 C: "Next: the paying banker"

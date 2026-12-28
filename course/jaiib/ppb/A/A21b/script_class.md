@@ -28,7 +28,7 @@ N004 · He looks at the ceiling. RBI, he says, for a tailor? Yes. For exactly su
 
 ## Who is this Ombudsman?
 
-N005 · Not a judge with a hammer. He is an officer, and RBI appoints him. Not the government in Delhi, and not the banks.
+N005 · He is not a judge in a court. He is an officer, and RBI appoints him. Not the government in Delhi, and not the banks.
 
 > 1 C: "RBI OMBUDSMAN: an officer appointed by the RESERVE BANK"
 
@@ -106,7 +106,7 @@ N023 · If he does not know how, he can call. One, four, four, four, eight. They
 
 > 1 C: "Helpline 14448: guidance and status only · no filing by phone"
 
-N024 · And what does it cost me, asks Bhaskara? Nothing. No fee and no stamp. And no man at the bus stand who wants five hundred for it.
+N024 · And what does it cost me, asks Bhaskara? Nothing. No fee and no stamp. And you need no agent for it.
 
 > 1 C: "Fee: ZERO"
 
@@ -312,7 +312,7 @@ N072 · What lies in court, what is a business decision, and quarrels about the 
 
 > 1 C: "Court · commercial decision · management / staff"
 
-N073 · On his tape Bhaskara marks the way with a pin. Here my bank, thirty centimetres to wait. Then ninety centimetres, in which I must write. No rupee for it. Thirty for the loss, three for the nights. And if somebody is not content, thirty centimetres more.
+N073 · On his tape Bhaskara marks the way with pins. First my bank, and there I wait thirty days. Then ninety days, in which I must write to the Ombudsman, and it costs nothing. He can give me up to thirty lakh for the loss and three lakh for the trouble. And if somebody is not content, he has thirty days to appeal.
 
 > 1 M: centre "A21b: the RBI Ombudsman" · "Appointed by RBI · free · deficiency in service · RB-IOS 2026 from 1 July 2026 (2021 joined 3 schemes)" · "Covered: banks, RRBs, co-ops, bigger NBFCs, wallets, credit bureaus" · "Path: bank first → 30 days → within 90 days (old 1 year) · CMS or CRPC Chandigarh · 14448 guides" · "Not: court matter, commercial decision, management, staff, vendor, abusive, advocate" · "Settlement → Award: no limit on dispute · Rs 30 lakh consequential (20) · Rs 3 lakh anguish (1)" · "Appeal: 30 + 30 days · customer from the Award · bank from the acceptance letter"
 

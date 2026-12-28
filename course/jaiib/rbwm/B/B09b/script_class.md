@@ -142,7 +142,7 @@ N031 · And above seven and a half lakh? Then the bank wants tangible collateral
 
 > 1 C: "Above Rs 7.5 LAKH: TANGIBLE COLLATERAL + parents"
 
-N032 · And one thing more, which I find moving: the student assigns a part of her future income to the bank.
+N032 · And one thing more: the student assigns a part of her future income to the bank.
 
 > 1 C: "+ ASSIGNMENT of the student's FUTURE INCOME"
 
@@ -296,7 +296,7 @@ N067 · Extend the time.
 
 ## Alangulam, Gadananathi Commercial Bank
 
-N068 · Now some practice. Another letter, another father. In Alangulam, Stella looks after education loans for Gadananathi Commercial Bank.
+N068 · Another letter, another father. In Alangulam, Stella looks after education loans for Gadananathi Commercial Bank.
 
 > 1 C: "Case: Gadananathi Commercial Bank, Alangulam · Stella"
 

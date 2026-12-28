@@ -112,7 +112,7 @@ N024 · No. Interest does not count.
 
 ## I want to go
 
-N025 · Now, what if a customer wants to close his card? If he has no pending dues, the bank must close it within seven working days, and this rule has been asked eight times in the exam.
+N025 · Now, what if a customer wants to close his card? You know the seven working days from the class on loans, if he has no pending dues. The rule has been asked eight times, so here is the rest of it.
 
 > 1 C: "CLOSURE: within 7 WORKING DAYS, if nothing is due (asked 8 times)"
 
@@ -232,7 +232,7 @@ N052 · Thirty-two thousand rupees.
 
 ## Nilakottai, Marudhanadhi Commercial Bank
 
-N053 · Now some practice. Another letter, more glue. In Nilakottai, Kannagi reads complaints about cards for Marudhanadhi Commercial Bank.
+N053 · Another letter, more glue. In Nilakottai, Kannagi reads complaints about cards for Marudhanadhi Commercial Bank.
 
 > 1 C: "Case: Marudhanadhi Commercial Bank, Nilakottai · Kannagi"
 
@@ -320,7 +320,7 @@ N073 · Twice the bill. Two. Which fee can a bank waive, the yearly fee or the t
 
 > 1 C: "Memory 2: can be waived?" · H: 5 s
 
-N074 · The yearly fee. In how many working days must a refund go from the card to the account?
+N074 · The yearly fee. Three. In how many working days must a refund go from the card to the account?
 
 > 1 C: "Memory 3: credit balance to the account within?" · H: 6 s
 

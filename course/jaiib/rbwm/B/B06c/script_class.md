@@ -268,7 +268,7 @@ N061 · Only the first one.
 
 ## Kottarakkara, Ithikkara Commercial Bank
 
-N062 · Now some practice. In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it.
+N062 · In Kottarakkara, Noufal opens the post for Ithikkara Commercial Bank, and today there are four cases in it.
 
 > 1 C: "Case: Ithikkara Commercial Bank, Kottarakkara · Noufal"
 

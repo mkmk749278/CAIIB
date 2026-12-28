@@ -220,7 +220,7 @@ N049 · In schedule five.
 
 ## Madhugiri, Jayamangali Commercial Bank
 
-N050 · Now some practice. In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes.
+N050 · In Madhugiri, Namratha of Jayamangali Commercial Bank is doing the last pages before the year closes.
 
 > 1 C: "Case: Jayamangali Commercial Bank, Madhugiri · Namratha"
 

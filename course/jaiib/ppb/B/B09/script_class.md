@@ -90,7 +90,7 @@ N019 · No. He gave it to us for another purpose. It never was security.
 
 ## Out of our hands for a day
 
-N020 · Sometimes the borrower needs the goods back for a short time. The cotton must be pressed, or a buyer wants to see it. If we hand it over, is our pledge gone?
+N020 · Sometimes the borrower needs the goods back for a short time, as with Sharanappa's maize. The cotton must be pressed, or a buyer wants to see it. If we hand it over, is our pledge gone?
 
 > 1 C: "Pledged goods needed for processing or sale"
 
@@ -150,7 +150,7 @@ N033 · Then we can ask for the whole loan at once. We take what is left. And we
 
 ## Jalgaon, Girna Commercial Bank
 
-N034 · Now some practice. Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full.
+N034 · Jalgaon has bananas, gold and a very old cotton market. Tabassum at Girna Commercial Bank has four files on her chair, because the desk is full.
 
 > 1 C: "Case: Girna Commercial Bank, Jalgaon · Tabassum"
 
@@ -254,6 +254,6 @@ N058 · One thing is still open from last time. He owes us money, and we happen 
 
 > 1 C: "Homework: his cheque is in our hands, and he owes us → may we keep it?"
 
-N059 · Somappa gives each of you a brick to take home. It is hot, and it is hypothecated, so please bring it back.
+N059 · Somappa drives back to his kiln. The bricks are with him, and the charge on them is with us.
 
 > 1 C: "Next: lien and set-off"

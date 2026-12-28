@@ -26,7 +26,7 @@ N004 · Thimmaiah leans over from the next seat and taps the glass. Eleven lakh 
 
 > 1 C: "Splitting large cash into smaller deposits = smurfing (structuring)"
 
-N005 · Across the glass, Gowri watches Nagaraj walk out. Before that money leaves Hosapete, she tells Keerthana, you need to see how dirty money moves, which law stops it, and who inside our bank answers for it.
+N005 · Across the glass, Gowri watches Nagaraj walk out. Before we touch these slips, she tells Keerthana, you need to know three things. How does dirty money move? Which law stops it? And who inside our bank answers for it?
 
 > 1 C: "Dirty money · the law · KYC policy · who is responsible" · H: 3 s
 
@@ -44,7 +44,7 @@ N008 · If anyone hides that money, holds it, acquires it, uses it, or passes it
 
 > 1 C: "PMLA s. 3: concealing, possessing, acquiring, using, or projecting proceeds of crime as untainted"
 
-N009 · So if Nagaraj's cash came from crime, asks Keerthana, how does he spend it without getting caught? In three stages, says Gowri, always in one fixed order. That order has come up again and again in past exams.
+N009 · So if Nagaraj's cash came from crime, asks Keerthana, how does he spend it without getting caught? In three stages, says Gowri, always in one fixed order. Learn the order together with the names, because the paper mixes it up.
 
 > 1 C: "Three stages of money laundering · strict chronological order"
 
@@ -80,7 +80,7 @@ N017 · Thimmaiah shakes his head. Dirty cash is only half our headache, he says
 
 > 1 C: "What if clean, tax-paid money funds violence?"
 
-N018 · Gowri's voice drops. That is terrorist financing. Money laundering cares about illegal origin, whereas terrorist financing can use clean money or dirty money; what matters is the end use, funding terror.
+N018 · That is something else, says Gowri. That is terrorist financing. Money laundering cares about illegal origin. Terrorist financing can use clean money or dirty money. What matters is the end use, funding terror.
 
 > 1 C: "Money laundering = illegal origin · Terrorist financing = clean OR dirty funds, focus on end use"
 
@@ -156,7 +156,7 @@ N035 · FIU-IND receives and analyses the report. The Enforcement Directorate in
 
 ## Board KYC policy, who is a customer, and who owns the duty
 
-N036 · Gowri walks back from the window. Those agencies sit outside the bank, she says. Inside Kadamba Bank, who writes our rules, whom do we check, and who signs off on compliance?
+N036 · Those agencies sit outside the bank. Now come inside, says Gowri. Who writes our KYC policy, who counts as a customer, and who is responsible for compliance?
 
 > 1 C: "Inside the bank: KYC policy · who is a customer · who is responsible"
 
@@ -172,11 +172,11 @@ N039 · Three, how do we verify who the person really is? Customer Identificatio
 
 > 1 C: "3. Customer Identification Procedures (CIP) · 4. Monitoring of Transactions"
 
-N040 · Just then Padmavathi, a retired schoolteacher who uses a wheelchair, rolls up the ramp. She already has a KYC-compliant savings account here and wants to open a fixed deposit. Behind her stands a walk-in visitor asking only for a demand draft.
+N040 · Just then Padmavathi, who uses a wheelchair, rolls up the ramp. She used to work for the railways. She already has a KYC-compliant savings account here and wants to open a fixed deposit. Behind her stands a walk-in visitor asking only for a demand draft.
 
 > 1 C: "Padmavathi (existing savings customer, wheelchair user) · walk-in visitor for a draft"
 
-N041 · Keerthana whispers to Gowri. That man wants one demand draft and holds no account with us. Does he even count as a customer? Yes, says Gowri. Under RBI rules, even a one-off walk-in transaction user counts as a customer, not only regular account holders.
+N041 · Keerthana nods at him. I remember that from Raghavendra's day, she says. One demand draft, no account with us, and still a customer. Yes, says Gowri. Under RBI's KYC rules, even a one-off walk-in counts as a customer.
 
 > 1 C: "Customer: includes account holders AND one-off walk-in transaction users"
 
@@ -208,7 +208,7 @@ N048 · On the operations side sits the Principal Officer, a management-level of
 
 > 1 C: "Principal Officer: management-level officer · monitors transactions & reports to FIU-IND"
 
-N049 · Why keep them apart? So the officer filing daily reports does not grade their own homework. RBI strictly forbids nominating the Principal Officer as the Designated Director.
+N049 · Why keep them apart? So that nobody checks his own work. The Principal Officer sends the reports, and the Designated Director answers for the whole at the level of the Board. RBI strictly forbids nominating the Principal Officer as the Designated Director.
 
 > 1 C: "Rule: Principal Officer CANNOT be nominated as Designated Director"
 
@@ -326,7 +326,7 @@ N076 · No. A customer's risk category and its reasons are strictly confidential
 
 ## Six questions, the way they come in the paper
 
-N077 · Six short questions now, the way they come in the paper. One. Put the three stages of money laundering in order, and pick the odd one out among Placement, Structuring, Layering, and Integration.
+N077 · Let me play the examiner, six times. One. Put the three stages of money laundering in order, and pick the odd one out among Placement, Structuring, Layering, and Integration.
 
 > 1 C: "1. Order of 3 stages + odd one out: Placement · Structuring · Layering · Integration" · H: 8 s
 
@@ -376,7 +376,7 @@ N088 · Raising. Terrorist financing runs through Raising, Storing, Moving, and 
 
 ## From memory
 
-N089 · Now four quick things from memory. First, which matters in terrorist financing: where the money came from, or where it goes?
+N089 · Try to be faster than me. First, which matters in terrorist financing: where the money came from, or where it goes?
 
 > 1 C: "1. Terrorist financing: the source or the end use?" · H: 5 s
 
@@ -392,15 +392,15 @@ N092 · Five years from the date of the transaction. And the last: the Principal
 
 > 1 C: "5 years from the transaction · 4. Principal Officer = Designated Director?" · H: 5 s
 
-N093 · No. Two roles, two people.
+N093 · No, they must be two different people.
 
 > 1 C: "Never the same person"
 
-N094 · So if a friend asks what today's class covered, you can say it plainly. Dirty money moves through Placement, Layering, and Integration, while terrorist financing is judged by end use. FIU-IND reads reports and the Enforcement Directorate prosecutes. The Designated Director and Principal Officer stay separate, records follow five-year clocks, and account risk is reviewed every six months.
+N094 · Let us put today together. Dirty money moves through Placement, Layering, and Integration, while terrorist financing is judged by end use. FIU-IND reads the reports, and the Enforcement Directorate investigates and prosecutes. The Designated Director and the Principal Officer are two people. Records follow the five-year clocks, and we review the risk of an account every six months.
 
 > 1 M: centre "Dirty Money & KYC Governance (A03)" · "Stages & TF: Placement (smurfing/easiest to spot) → Layering → Integration; TF = clean/dirty, end use (Raise/Store/Move/Use); attempted/non-cash STR" · "Law & Agencies: PMLA 2002 (eff. 1 Jul 2005) + PML Rules 2005; RBI KYC Directions 2025 (repealed 2016); Reporting entities; Authorised person = FEMA s.2(c); FIU-IND analyses ↔ ED investigates/prosecutes (s.48)" · "Policy & Roles: 4 pillars (CAP, Risk Mgmt, CIP, Monitoring); Customer incl. walk-in; UCIC level; no anonymous/benami; no denial to PwD; DD (MD/WTD) ≠ PO (FIU filer); quarterly audit to Audit Committee; no outsourcing decisions" · "Records & Risk: s.12 reconstruct; 5 yrs from txn (old 10); 5 yrs post-closure ID/BO/files; NPO on DARPAN (5 yrs); Low/Med/High confidential; 6-mo account review; annual ML/TF assessment"
 
-N095 · One small task before our next class. Look back at Nagaraj's eleven lakh rupees in cash for a newly formed trust. Find out in your own branch which reports go to FIU-IND when cash crosses ten lakh rupees, by which date they are due, and how many working days a bank gets once it confirms suspicion.
+N095 · One small task before our next class. Look back at Nagaraj's eleven lakh rupees in cash for a newly formed trust. Find out in your own branch which reports go to FIU-IND when cash crosses ten lakh rupees, by which date they are due, and how fast a bank must report once it is sure of its suspicion.
 
 > 1 C: "Homework: ₹11L trust cash · Which FIU-IND reports, due date, and STR working days?"
 

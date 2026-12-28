@@ -262,7 +262,7 @@ N059 · The managers do not use the information. Computers alone are not a syste
 
 ## Salur, Vegavathi Commercial Bank
 
-N060 · Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk to classify and one comment from his manager to examine.
+N060 · In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk to classify and one comment from his manager to examine.
 
 > 1 C: "Case: Vegavathi Commercial Bank, Salur · Rohith"
 

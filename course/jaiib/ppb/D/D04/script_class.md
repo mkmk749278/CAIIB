@@ -222,7 +222,7 @@ N050 · No. The bank has a duty to him too.
 
 ## Kovilpatti, Gundar Commercial Bank
 
-N051 · Now some practice. Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
+N051 · Give the flowers to Halamma. In Kovilpatti, where they make sweets from groundnuts, Valli of Gundar Commercial Bank has a cousin who loves shares.
 
 > 1 C: "Case: Gundar Commercial Bank, Kovilpatti · Valli"
 

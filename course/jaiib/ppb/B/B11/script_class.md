@@ -168,7 +168,7 @@ N037 · It is called expected credit loss, and it has three stages instead of ou
 
 ## Sillod, Khelna Commercial Bank
 
-N038 · Now some practice. Come to Sillod, where the chillies dry on the roofs when it does not rain. Anuradha at Khelna Commercial Bank has sharpened two pencils.
+N038 · Come to Sillod, where the chillies dry on the roofs when it does not rain. Anuradha at Khelna Commercial Bank has sharpened two pencils.
 
 > 1 C: "Case: Khelna Commercial Bank, Sillod · Anuradha"
 

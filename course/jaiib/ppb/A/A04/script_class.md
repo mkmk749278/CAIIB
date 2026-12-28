@@ -32,11 +32,11 @@ N005 · Right behind Mallappa stands Revathi, who runs a spice-packing firm in t
 
 > 1 C: "Revathi slides a PAN card and a library card across the counter"
 
-N006 · Thimmaiah laughs softly and slides both back. Great for taxes and borrowing novels, he says, not for opening an account. RBI counts only six papers as Officially Valid Documents, or OVDs.
+N006 · Thimmaiah gives both back. PAN is for tax, he says, and the library card is for books. RBI counts only six papers as Officially Valid Documents, or OVDs.
 
 > 1 C: "RBI Commercial Banks KYC Directions, 2025: exactly 6 OVDs"
 
-N007 · Picture those six OVDs in two neat sets of three, so you can check a counter folder in seconds.
+N007 · Learn the six in two halves, three and three. Then you can check a folder in seconds.
 
 > 1 C: "Six Officially Valid Documents (OVDs)"
 
@@ -180,7 +180,7 @@ N039 · All three partners are BOs because each holds more than ten per cent; th
 
 ## Small Accounts and OTP Aadhaar e-KYC side by side
 
-N040 · Gowri now turns back to Mallappa, still holding his folded photograph. If the front door demands an OVD, how do people without papers, or people opening accounts on a phone, still get banked safely?
+N040 · Gowri turns back to Mallappa, who is still holding his photograph. What if a customer has none of these papers? Or opens the account on a phone, without coming to us?
 
 > 1 C: "Step 3: Full KYC vs Limited-KYC entry doors"
 
@@ -292,7 +292,7 @@ N065 · A single unconnected domestic walk-in below fifty thousand needs no full
 
 ## Five questions, the way they come in the paper
 
-N066 · Now five short questions, the way they come in the paper, on points we have not yet tested. One. Is biometric authentication always compulsory for Aadhaar KYC, and what must a bank do with a physical Aadhaar copy when authentication is not needed?
+N066 · Here the paper likes to catch people, so let us try five of them. One. Is biometric authentication always compulsory for Aadhaar KYC, and what must a bank do with a physical Aadhaar copy when authentication is not needed?
 
 > 1 C: "1. Aadhaar biometric always compulsory? · Physical Aadhaar copy without auth?" · H: 8 s
 
@@ -334,7 +334,7 @@ N075 · A BSBDA needs full KYC with zero minimum balance and no balance or credi
 
 ## From memory
 
-N076 · Now four quick things from memory. First: is a PAN card one of the six Officially Valid Documents?
+N076 · Cover your notes for these. First: is a PAN card one of the six Officially Valid Documents?
 
 > 1 C: "1. Is PAN card an OVD?" · H: 4 s
 
@@ -354,7 +354,7 @@ N080 · Only a term loan, up to sixty thousand rupees.
 
 > 1 C: "Term loans only · up to ₹60,000 a year"
 
-N081 · Today at Kadamba Bank you separated the six real OVDs from tax papers, checked every holder and beneficial owner behind Revathi's accounts, and opened Mallappa's Small Account without mixing it up with OTP Aadhaar e-KYC.
+N081 · So today has three lists. The six OVDs, and what is not one. Whom we check: every joint holder, and the real owner behind a company, a firm or a trust. And the two small doors, Mallappa's Small Account and the OTP Aadhaar e-KYC account, each with limits of its own.
 
 > 1 M: centre "A04: KYC Papers & Who Is Checked" · "6 OVDs & Rules: Passport, DL, Aadhaar, Voter ID, NREGA, NPR (NO PAN); Deemed OVD 3 mo; Aadhaar voluntary + redact first 8 digits; NO introductions" · "CDD & BO: Walk-in >=Rs 50k (incl. split) & ANY intl; ALL joint holders; NRI/PIO/FPI certified passport; BO: Co >10%, Firm >10%, Trust >=10%, BOI >15% (listed exempt)" · "Small Account (no OVD): Rs 1L/yr credits, Rs 10k/mo debits, Rs 50k bal (excl. Govt grants), NO foreign remittances, 12+12 mo" · "OTP Aadhaar e-KYC: Rs 1L bal, Rs 2L/yr credits, term loans <=Rs 60k/yr only, 1 yr max (else close)"
 

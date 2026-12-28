@@ -22,7 +22,7 @@ N003 · Beside her is Thimmaiah, who has worked this counter for thirty years. A
 
 > 1 C: "Thimmaiah (30 years at counter) · Gowri (Branch Manager)"
 
-N004 · At ten o'clock, Basavaraj, a local cotton merchant, walks in with two questions. First, his traders' thrift society wants to paint the word bank on its signboard. Second, he wants Kadamba Bank to buy forty bales of his cotton today and sell them next month at a profit.
+N004 · At ten o'clock, Basavaraj, a cotton merchant from the market, walks in with two questions. Can his traders' thrift society write the word bank on its signboard? And can Kadamba Bank buy forty bales of his cotton today and sell them next month at a profit?
 
 > 1 C: "Basavaraj (cotton merchant): 1. 'Bank' on society signboard? · 2. Bank buys cotton bales?"
 
@@ -110,7 +110,7 @@ N024 · So which part of our definition is missing? The public. You and I cannot
 
 > 1 C: "Bank = public deposits · Nidhi = members only → Nidhi is NOT a bank"
 
-N025 · Now his second wish, the forty bales of cotton. Thimmaiah laughs. Shall we also hang a weighing scale at the counter?
+N025 · Now his second wish, the forty bales of cotton. Thimmaiah shakes his head. We are a bank, he says, not a cotton market.
 
 > 1 C: "Can Kadamba Bank buy and sell cotton bales?"
 
@@ -144,7 +144,7 @@ N032 · Discount bills, what is that? Basavaraj sells cotton to a mill, and the 
 
 > 1 C: "Bill: written order to pay later · discounting: the bank pays today, less a charge"
 
-N035 · But even these permitted things have limits, says Gowri. Three more sections stand around the bank like a fence. One is about its own shares, one about other companies' shares, and one about RBI.
+N035 · But even these permitted things have limits, says Gowri. Three more sections put a limit on the bank. One is about its own shares, one about other companies' shares, and one about RBI.
 
 > 1 C: "Three fences: own shares (s. 13) · other companies' shares (s. 19) · RBI's directions (s. 35A)"
 
@@ -184,7 +184,7 @@ N042 · Third, RBI. A new danger appears, say, a fraud that no Act has thought o
 
 > 1 C: "Section 35A(1): RBI power to issue binding directions in public interest / banking policy"
 
-N043 · Two other sections often get mixed up with this one, so keep them apart. Twenty-one is about advances, that means loans. Thirty-five is about the inspectors RBI sends. Thirty-five A is about directions. One small letter changes the answer.
+N043 · Two other sections often get mixed up with this one, so keep them apart. Twenty-one is about advances, that means loans. Thirty-five is about the inspectors RBI sends. Thirty-five A is about directions. Watch that small A in the options.
 
 > 1 C: "s. 21 = control advances · s. 35 = inspection · s. 35A = general binding directions"
 
@@ -210,7 +210,7 @@ N048 · And the money must be safe, so the rules are tight. A Payments Bank take
 
 > 1 C: "Demand deposits ONLY (savings & current) · NO fixed or recurring deposits"
 
-N049 · There is a ceiling too. At the end of the day, one customer may have at most two lakh rupees there. This figure has come up again and again in past exams.
+N049 · There is a ceiling too. At the end of the day, one customer may have at most two lakh rupees there. Write that one down, because the paper asks for this figure.
 
 > 1 C: "Max end-of-day balance: Rs 2 lakh per customer"
 
@@ -286,7 +286,7 @@ N067 · It is. The balance would be two lakh forty thousand at the end of the da
 
 ## Five questions, the way they come in the paper
 
-N068 · Five short questions now, the way they come in the paper. One. Which Act defines banking: the RBI Act, the Banking Regulation Act, the Companies Act, or the Negotiable Instruments Act?
+N068 · Now without the story, only the facts. Five of them. One. Which Act defines banking: the RBI Act, the Banking Regulation Act, the Companies Act, or the Negotiable Instruments Act?
 
 > 1 C: "1. RBI Act · BR Act · Companies Act · NI Act: which one defines banking?" · H: 5 s
 
@@ -328,7 +328,7 @@ N077 · Buying sugar to sell it later. That is trading in goods, and Section eig
 
 ## From memory
 
-N078 · Now four things from memory. Which section says what banking is?
+N078 · What stayed with you? Which section says what banking is?
 
 > 1 C: "1. Section that defines banking?" · H: 4 s
 
@@ -348,7 +348,7 @@ N079c · Two lakh rupees.
 
 > 1 C: "₹2 lakh"
 
-N080 · So now you know what banking is, who may use the name, and why a bank never trades. You know what it may do inside its three fences. And you know why Rafiq's small bank takes his deposit but cannot lend him money for the boiler.
+N080 · So today you got four things. What banking is, in Section five. Who may use the word bank, in Section seven. Why a bank may not trade, in Section eight. And why Rafiq's small bank can take his deposit, but cannot lend him money for the boiler.
 
 > 1 M: centre "What Makes a Bank" · "Definition: s.5(b) money, public, lending/investment; s.5(c) company" · "Guardrails: s.22 RBI licence; s.7 name rule; s.8 no trading; Nidhi ≠ bank" · "Permitted & Limits: s.6(1) bills/lending; universal banking; s.13 2.5% issue price; s.19(2) 30%; s.35A directions" · "Payments Banks: Rs 2L EOD; demand only; no loans/credit cards; 25% rural"
 
@@ -356,6 +356,6 @@ N081 · One small thing before the next class. Two people stand at your counter.
 
 > 1 C: "Homework: two customers, two deposits · which account earns no interest?"
 
-N082 · Back in Hosapete, Basavaraj leaves his cotton bales outside and walks up to Keerthana's desk holding a small stack of deposit slips. Next time, we sort every deposit and service Kadamba Bank can legally offer him.
+N082 · Back in Hosapete, the morning crowd is gone and Keerthana finally drinks her tea. Next time we look at everything Kadamba Bank can offer across this counter, the deposits first.
 
 > 1 C: "Next: What a bank offers (deposits, CDs & services)"

@@ -272,7 +272,7 @@ N062 · And if the machine can still be sold at the very end? That amount is cal
 
 ## Kondapi, Paluru Commercial Bank
 
-N063 · Now some practice. In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
+N063 · In Kondapi, three savers and the manager have questions for Nithya of Paluru Commercial Bank.
 
 > 1 C: "Case: Paluru Commercial Bank, Kondapi · Nithya"
 

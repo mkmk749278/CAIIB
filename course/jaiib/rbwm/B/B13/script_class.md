@@ -36,7 +36,7 @@ N006 · RBI may give orders to all who drive on these roads.
 
 > 1 C: "RBI may issue DIRECTIONS (section 18)"
 
-N007 · And one point in it surprises people. If you have agreed that an instalment is taken from your account, and there is no money, it is a crime, like a bounced cheque.
+N007 · And one point in it surprises people. If you have agreed that an instalment is taken from your account, and there is no money, it is a crime, like a bounced cheque. That is Section twenty-five of this Act.
 
 > 1 C: "SECTION 25: electronic debit fails for LACK OF FUNDS → punishable, like a bounced cheque"
 
@@ -146,7 +146,7 @@ N032 · People who send money by phone use a shorter code, of seven digits. It i
 
 > 1 C: "MOBILE MONEY IDENTIFIER (MMID): 7 DIGITS, with the mobile number, for IMPS"
 
-N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number. If something goes wrong, that is the number we need to trace it.
+N033 · Each payment by U-P-I or IMPS also gets a twelve-digit reference number, the R-R-N. If something goes wrong, that is the number we need to trace it.
 
 > 1 C: "Each UPI / IMPS payment: 12-digit REFERENCE NUMBER (RRN)"
 
@@ -290,7 +290,7 @@ N066 · Five thousand. The three thousand after his call are borne by the bank.
 
 ## Vempalli, Upparu Commercial Bank
 
-N067 · Now some practice. Fold up the map, we are in another town. In Vempalli, Hasini sits at the help desk of Upparu Commercial Bank.
+N067 · Fold up the map, we are in another town. In Vempalli, Hasini sits at the help desk of Upparu Commercial Bank.
 
 > 1 C: "Case: Upparu Commercial Bank, Vempalli · Hasini"
 

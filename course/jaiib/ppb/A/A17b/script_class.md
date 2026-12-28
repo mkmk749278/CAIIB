@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You can smell it before you see it. There are biscuits on every desk of Kadamba Bank in Hosapete, and one of them is yours.
+N001 · There are biscuits on every desk of Kadamba Bank in Hosapete today, and one packet is for you.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -296,6 +296,6 @@ N068 · For next time a small riddle for your thumb. You send five hundred rupee
 
 > 1 C: "Homework: Rs 500 on Sunday night · Rs 2.5 lakh · Rs 3 crore → which system for each?"
 
-N069 · The plate is empty, and nobody knows how that happened. The float of biscuits, says Thimmaiah, is very short in this branch.
+N069 · One figure every morning for two hundred towns, says Mrs Devanand. That is what I wanted.
 
 > 1 C: "Next: NEFT, RTGS and the phone"

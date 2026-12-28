@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · You came at the right moment. At Kadamba Bank in Hosapete two men are holding the same cheque, one at each end. Neither of them pulls, because it could tear.
+N001 · You came at the right moment. At Kadamba Bank in Hosapete two men are holding the same cheque, one at each end, and each of them says that it is his.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
@@ -166,7 +166,7 @@ N036 · We are. The pledge was registered at the post office. He gets what is le
 
 ## Amalner, Bori Commercial Bank
 
-N037 · Now some practice. We go to Amalner, an old mill town on the river Bori. Gulab works at Bori Commercial Bank, and he likes clear cases.
+N037 · We go to Amalner, an old mill town on the river Bori. Gulab works at Bori Commercial Bank, and he likes clear cases.
 
 > 1 C: "Case: Bori Commercial Bank, Amalner · Gulab"
 
@@ -270,6 +270,6 @@ N061 · Of the four charges only one is left, and it is the heaviest. Our manage
 
 > 1 C: "Homework: can we have a charge on a house only by keeping its papers?"
 
-N062 · Irfan drives off. On his van it says, tyres for every road. Thimmaiah notes the number, because the van is hypothecated too.
+N062 · Irfan drives off, with a receipt for his cheque in his pocket.
 
 > 1 C: "Next: the mortgage"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The screen on Keerthana's desk is already on, and Arvind has put on a tie, because today he is buying a house. Sit down beside his mother in Kadamba Bank, Hosapete. She has brought a clean handkerchief.
+N001 · Arvind is on the screen again, and today he wants to buy a house. Sit down beside his mother in Kadamba Bank, Hosapete.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -48,7 +48,7 @@ N009 · She can, together with him, and for one property. But the marriage must 
 
 > 1 C: "Foreign spouse: ONE property, jointly with the NRI / OCI spouse · marriage registered and 2 years old"
 
-N010 · Why two years? So that nobody marries on Monday to buy a villa on Tuesday. Ingrid laughs so loudly that the picture shakes.
+N010 · Why two years? So that nobody marries only to buy property here.
 
 > 1 C: "Why: no marriages for property"
 
@@ -150,9 +150,9 @@ N033 · And if he wants to be able to take it out again? Then he is a foreign in
 
 > 1 C: "REPATRIATION basis in listed companies: ceilings"
 
-N034 · One person must stay below ten per cent of a company. And all such persons together may have twenty-four per cent, not more. In old books you find five, and ten.
+N034 · One person must stay below ten per cent of a company. And all such persons together may have twenty-four per cent, not more. That is new since June twenty twenty-six. Before that it was five and ten, and old books still print it.
 
-> 1 C: "Each individual: LESS THAN 10 % · all individuals together: max 24 % · old: 5 % and 10 %"
+> 1 C: "Each individual: LESS THAN 10 % · all individuals together: max 24 % · before 12 June 2026: 5 % and 10 %"
 
 N035 · And some doors are closed to everybody from abroad, whatever he wants to do with the money. A lottery, a casino, a chit fund.
 
@@ -218,7 +218,7 @@ N049 · A. It is issued by the depository bank abroad.
 
 ## Moodbidri, Phalguni Commercial Bank
 
-N050 · We go to Moodbidri, where every second house was built with money from the Gulf. At Phalguni Commercial Bank, Nagesh has four files.
+N050 · In Moodbidri many a house was built with money from the Gulf. At Phalguni Commercial Bank there, Nagesh has four files from such families. You decide with him.
 
 > 1 C: "Case: Phalguni Commercial Bank, Moodbidri · Nagesh"
 

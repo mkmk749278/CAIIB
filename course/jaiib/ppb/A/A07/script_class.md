@@ -126,11 +126,11 @@ N028 · So we put a pipe between the two accounts. What lies above your limit fl
 
 > 1 C: "Flexi deposit = savings / current account + fixed deposit · sweep in, sweep out"
 
-N029 · Past exams have asked which two accounts it joins. The savings or current account, for the freedom. And the fixed deposit, for the interest.
+N029 · Which two accounts does it join? The savings or current account, for the freedom. And the fixed deposit, for the interest.
 
 > 1 C: "Flexi: liquidity of a savings / current account + interest of a term deposit"
 
-N030 · Her husband wants the opposite. I do not want to see this money, he says, till our son marries. Give me everything on one day. That is a bullet deposit. The interest is not paid out. It is put back into the deposit and earns again, and on the last day all comes together.
+N030 · Her husband wants the opposite. I do not want to see this money, he says, till our son marries. Give me everything on one day. That is a bullet deposit. You met it with Suresh under its other name, the reinvestment deposit. The interest is not paid out. It is put back into the deposit and earns again, and on the last day all comes together.
 
 > 1 C: "Bullet / reinvestment deposit: interest reinvested · principal + interest together at maturity"
 
@@ -146,7 +146,7 @@ N033 · The flexi deposit for the shop, and the bullet deposit for the big sum.
 
 > 1 C: "Flexi · Bullet (reinvestment)"
 
-N034 · Shailaja has one more paper with her. It is not about a deposit, but it is on every counter, and the exam has asked for it. She wants a loan for a machine, and she brings the name of a man who will value it. Thimmaiah looks into his computer first. The Indian Banks' Association, I-B-A, keeps a list of people who have cheated banks.
+N034 · Before Keshav, one check that belongs to every counter, and it is about a loan. Shailaja wants money for a machine, and she brings the name of a man who will value it. Thimmaiah looks into his computer first. The Indian Banks' Association, I-B-A, keeps a list of people who have cheated banks.
 
 > 1 C: "IBA Caution List"
 
@@ -196,11 +196,11 @@ N045 · And if I bring three crore, asks Keshav, will you whisper a better rate 
 
 > 1 C: "From 1 Oct 2026: bulk rates on the website at 10:00 AM, latest 10:10 AM, every business day"
 
-N046 · Then Keshav asks for the paper that one can sell. You remember the Certificate of Deposit, the C-D. It lives only in the computer, in demat form. It is sold below its face value, and at the end the holder gets the full value. And there is no loan on it.
+N046 · Then Keshav asks for the paper that one can sell. You know it from Suresh, the Certificate of Deposit, the C-D. Only in demat form, sold below its face value, and no loan on it.
 
 > 1 C: "CD: demat only · issued at a discount · no loan against it"
 
-N047 · How big and how long? At least five lakh rupees, and then in steps of five lakh. A bank issues it for seven days up to one year.
+N047 · And do you still have the size and the time? At least five lakh rupees, and then in steps of five lakh. A bank issues it for seven days up to one year.
 
 > 1 C: "CD: min Rs 5 lakh, multiples of Rs 5 lakh · banks: 7 days to 1 year"
 
@@ -344,7 +344,7 @@ N080 · It is put back into the deposit, at the same rate, and paid on the last 
 
 > 1 C: "Reinvested, paid at maturity"
 
-N081 · If you explain it at home, begin with the people. Pushpa has no money, and she gets the account that may stand at zero. Shailaja has money for four days, and she gets the flexi deposit. Keshav has a large sum of money, and there you first ask which bank it is.
+N081 · So who took what today? Pushpa has no money, and she gets the account that may stand at zero. Shailaja has money for four days, and she gets the flexi deposit. Keshav has a large sum of money, and there you first ask which bank it is, because the line for a bulk deposit is not the same everywhere.
 
 > 1 M: centre "A07: the shelf of deposits" · "Savings account: people, HUF Karta, SHG, societies, Section 8, DWCRA, bank-financed PACS · NOT Govt depts, municipal bodies, parties, traders" · "BSBD: zero balance · 4 free withdrawals (digital not counted) · 25 cheque leaves · one across all banks · convert in 7 days · ≠ Small Account Rs 10,000" · "Deposits: flexi = SB/CA + FD · bullet = interest reinvested · notice 1 banking day · FDR not negotiable · duplicate: bond by all" · "Bulk: SCB, SFB Rs 3 cr (old 2) · RRB, LAB Rs 1 cr · Tier 3-4 Scheduled UCB Rs 1 cr · other co-op Rs 15 lakh · rates 10:00 AM" · "CD: demat, Rs 5 lakh, 7 days-1 year; AIFI 1-3 years; no LAB; no loan" · "No lottery · gift ≤ Rs 250 · simple rate shown · no loan on other bank's FD · DICGC · takeover: terms stay"
 

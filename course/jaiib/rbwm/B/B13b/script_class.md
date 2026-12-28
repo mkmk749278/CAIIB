@@ -300,7 +300,7 @@ N068 · Four hundred rupees. The fourth was still in time.
 
 ## Nandalur, Cheyyeru Commercial Bank
 
-N069 · Now some practice. Another cart, this time with guavas. In Nandalur, Charan explains payments by phone, for Cheyyeru Commercial Bank.
+N069 · Another cart, this time with guavas. In Nandalur, Charan explains payments by phone, for Cheyyeru Commercial Bank.
 
 > 1 C: "Case: Cheyyeru Commercial Bank, Nandalur · Charan"
 
@@ -388,7 +388,7 @@ N089 · The two apps, and the two banks. Two. Do you type the secret number when
 
 > 1 C: "Memory 2: PIN to receive?" · H: 5 s
 
-N090 · Never. How fast must a failed IMPS payment come back?
+N090 · Never. Three. How fast must a failed IMPS payment come back?
 
 > 1 C: "Memory 3: failed IMPS: back within?" · H: 5 s
 

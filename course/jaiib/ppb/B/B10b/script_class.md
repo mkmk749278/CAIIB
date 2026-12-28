@@ -186,7 +186,7 @@ N041 · Never. That belongs to the good loans.
 
 ## Jalna, Dudhna Commercial Bank
 
-N042 · Now some practice. We end in Jalna, among steel mills and seed companies. At Dudhna Commercial Bank, Pratik has bought three boxes with his own money.
+N042 · We end in Jalna, among steel mills and seed companies. At Dudhna Commercial Bank, Pratik has bought three boxes with his own money.
 
 > 1 C: "Case: Dudhna Commercial Bank, Jalna · Pratik"
 

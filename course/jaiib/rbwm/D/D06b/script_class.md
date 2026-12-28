@@ -214,7 +214,7 @@ N048 · Yes, because it was earned in India.
 
 ## Cherla, Taliperu Commercial Bank
 
-N049 · Now some practice. In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him.
+N049 · In Cherla, Anvesh of Taliperu Commercial Bank has three passports in front of him.
 
 > 1 C: "Case: Taliperu Commercial Bank, Cherla · Anvesh"
 

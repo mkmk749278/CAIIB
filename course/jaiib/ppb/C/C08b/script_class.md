@@ -264,7 +264,7 @@ N060 · The wall clock.
 
 ## Akhnoor, Tawi Commercial Bank
 
-N061 · Now some practice. Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
+N061 · Put the phone down, Kaveri will wait. In Akhnoor, near the old fort, Shamima of Tawi Commercial Bank has to choose machines for the coming year.
 
 > 1 C: "Case: Tawi Commercial Bank, Akhnoor · Shamima"
 

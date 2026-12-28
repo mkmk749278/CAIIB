@@ -34,7 +34,7 @@ N006 · Then she stops for a moment. Sorry is a beginning, she says to Keerthana
 
 > 1 C: "After an apology: what next?"
 
-N007 · You say what went wrong. You say, it was our fault. You explain why. You put it right. And you see that it does not happen again. Five things after one small word, and the exam has asked for them.
+N007 · You say what went wrong. You say, it was our fault. You explain why. You put it right. And you see that it does not happen again. Five steps in one apology, and yes, the exam has asked for them.
 
 > 1 C: "After 'sorry': acknowledge · accept responsibility · explain · make amends · prevent it next time"
 
@@ -134,7 +134,7 @@ N030 · And if it was the bank's own fault? Then he loses nothing, even if he co
 
 > 1 C: "Bank at fault: zero liability, whenever reported"
 
-N031 · The bank puts the money back in ten working days, and it must finish the whole matter in ninety days. You know that from first January twenty twenty-seven these periods get shorter.
+N031 · The bank puts the money back in ten working days, and it must finish the whole matter in ninety days. From the first of January twenty twenty-seven RBI makes these periods shorter, so look at the date in the question.
 
 > 1 C: "Shadow reversal 10 working days · complaint closed in 90 days (rules change from 1 Jan 2027)"
 
@@ -168,7 +168,7 @@ N038 · A customer's cheque to her comes back unpaid. When must we give it to he
 
 > 1 C: "Dishonoured cheque: return within 24 hours · same-bank transfer cheque: immediately"
 
-N039 · Now she asks for a loan, for a bigger oven. And here Gowri takes a page that did not exist when Subbarao worked here. It is called the Key Facts Statement. One page, and it tells her what the loan really costs.
+N039 · Now she asks for a loan, for a bigger oven. Gowri takes one more page, and this one is newer than all the others: the Key Facts Statement. One page, and it tells her what the loan really costs.
 
 > 1 C: "Key Facts Statement (KFS): real cost of the loan on one page"
 
@@ -286,7 +286,7 @@ N066 · Three lakh fifty thousand. The gold is worth more, but the rent decides.
 
 ## Ramanagara, Arkavathi Commercial Bank
 
-N067 · Now a town with rocks and silk. In Ramanagara, at Arkavathi Commercial Bank, Prashanth is alone at the service desk.
+N067 · Another desk, another day. In Ramanagara, at Arkavathi Commercial Bank, Prashanth sits alone at the service desk, and four people are waiting.
 
 > 1 C: "Case: Arkavathi Commercial Bank, Ramanagara · Prashanth"
 
@@ -394,6 +394,6 @@ N092 · One more thing before you go. Somashekar runs two lorries, and he goes t
 
 > 1 C: "Homework: plain letter, 'my brother may sign my cheques' · enough? · after his death?"
 
-N093 · Vasudha is the last to leave. The tea was good, she says, but please, next month a little less sugar and a little more ramp.
+N093 · Vasudha is the last to leave. Next month, she says, I want to see the ramp.
 
 > 1 C: "Next: when somebody else signs"

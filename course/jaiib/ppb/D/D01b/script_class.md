@@ -206,7 +206,7 @@ N046 · False.
 
 ## Nilambur, Chaliyar Commercial Bank
 
-N047 · Now some practice. Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
+N047 · Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
 
 > 1 C: "Case: Chaliyar Commercial Bank, Nilambur · Beena"
 

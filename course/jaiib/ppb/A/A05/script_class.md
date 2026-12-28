@@ -39,7 +39,7 @@ N007 · Sound mind does not mean clever. Section twelve says it simply. At the t
 
 > 1 C: "Contract Act s.12: Sound mind = understand contract + form rational judgment"
 
-N008 · And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That rule was removed in nineteen ninety-nine. The name of this Act is a favourite in past exams.
+N008 · And when is one an adult? For that we need another Act, the Indian Majority Act of eighteen seventy-five. Eighteen years completed, for everybody. An old book gives twenty-one if a court has appointed a guardian. That rule was removed in nineteen ninety-nine. So the age is in the Majority Act, not in the Contract Act.
 
 > 1 C: "Indian Majority Act, 1875 s.3(1): Uniformly 18 years (even with court guardian)"
 
@@ -101,7 +101,7 @@ N021c · And if the uncle had left no will? Then nobody was chosen, so the court
 
 > 1 C: "Executor = Will (Probate) · Administrator = court-appointed when intestate (Letters of Administration)"
 
-N022 · And an ordinary grown-up, who comes for himself? From him we take what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. Must an old customer introduce him, as in our grandfather's time? No. RBI does not allow a bank to ask for that.
+N022 · And an ordinary grown-up, who comes for himself? From him we take what you know from our KYC classes: one officially valid document, a photograph, and PAN or Form sixty. An old customer who introduces him? We do not ask for that any more.
 
 > 1 C: "Personal KYC: 1 of 6 OVDs + photo + PAN/Form 60 · No introduction required"
 
@@ -227,7 +227,7 @@ N047 · One thing is still missing in Sandeep's file. A person has a face, but w
 
 > 1 C: "Legal Entity Identifier (LEI)"
 
-N048 · It has twenty characters, letters and figures mixed. Anybody in the world can look it up in one open database. Twenty: this number has come up very often in past exams.
+N048 · It has twenty characters, letters and figures mixed. Anybody in the world can look it up in one open database. Keep the twenty.
 
 > 1 C: "LEI = 20-character alphanumeric global unique identifier"
 
@@ -377,7 +377,7 @@ N083 · Twenty characters, and five crore rupees.
 
 > 1 C: "20 characters · ₹5 crore"
 
-N085 · That was the whole day, and it had two questions. May this person make a contract? We asked it for Meghna, for Girish, for Bharati and for Daniel. And who has lent the money already? We asked that for the steel mill.
+N085 · Today was about two questions. First, may this person make a contract with us? We asked it for the child Meghna, for the executor, for the customer who cannot see or sign, and for the student from abroad. And second, who has already lent this business money? That decides who may give it a current account.
 
 > 1 M: centre "A05: who may open which account" · "Contract: Contract Act s.11, 12, 68 · Majority Act 1875: 18 years · NI Act s.26: bearer cheque to a minor · executor (will, Probate) / administrator (Letters of Administration)" · "Minors: any age with guardian or mother · alone from 10 · never overdrawn · two minors: no joint account · at 18 everything fresh" · "Special customers: blind: all facilities · mark + 2 witnesses · insolvent may be refused · Local Level Committee guardian: no nominee · foreign student NRO USD 1,000 / ₹50,000" · "Current account (1 Apr 2026): < ₹10 crore any bank · ≥ ₹10 crore 10 % share or top two · collection account 2 working days · half-yearly, 1 month, 3 months" · "LEI: 20 characters · LEIL, GLEIF · borrowers ≥ ₹5 crore · RTGS / NEFT ≥ ₹50 crore · departments exempt, PSUs not"
 
@@ -387,6 +387,6 @@ N086 · The hall is empty at last. Then an old couple comes in with a fixed depo
 
 > 1 C: "Former or Survivor FD: may the wife break it alone?"
 
-N087 · And Meghna? She stands outside at the bus stop, and shows her passbook to everybody who wants to see it. And also to those who do not.
+N087 · Keep the receipt safe, says Gowri to the two of them. We talk about it in the next class.
 
 > 1 C: "Next: joint accounts, survivorship, nomination"

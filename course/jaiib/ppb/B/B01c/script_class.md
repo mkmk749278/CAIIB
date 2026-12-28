@@ -204,7 +204,7 @@ N045 · He is lucky. The lender must give him at least one day to change his min
 
 ## Kolhapur, Panchaganga Commercial Bank
 
-N046 · Now some practice. In Kolhapur, where it smells of leather and chilli, four customers of Panchaganga Commercial Bank need money, and Ketaki must find the right way for each.
+N046 · In Kolhapur, where it smells of leather and chilli, four customers of Panchaganga Commercial Bank need money, and Ketaki must find the right way for each.
 
 > 1 C: "Case: Panchaganga Commercial Bank, Kolhapur · Ketaki"
 

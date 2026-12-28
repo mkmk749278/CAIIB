@@ -182,7 +182,7 @@ N040 · Whatever comes out, it is only the ceiling. The stock statement still de
 
 ## Chiplun, Vashishti Commercial Bank
 
-N041 · Now some practice. We cross the hills to Chiplun, where it rains sideways. Aditi has a towel on her desk at Vashishti Commercial Bank.
+N041 · We cross the hills to Chiplun, where it rains sideways. Aditi has a towel on her desk at Vashishti Commercial Bank.
 
 > 1 C: "Case: Vashishti Commercial Bank, Chiplun · Aditi"
 

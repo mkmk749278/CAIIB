@@ -246,7 +246,7 @@ N055 · The state commission.
 
 ## Araku, Gosthani Commercial Bank
 
-N056 · Now some practice. In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it.
+N056 · In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it.
 
 > 1 C: "Case: Gosthani Commercial Bank, Araku · Likhitha"
 

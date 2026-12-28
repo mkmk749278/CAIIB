@@ -234,7 +234,7 @@ N053 · Along with returning the deeds, the bank must also remove its entry from
 
 ## Anandapuram, Rajulagedda Commercial Bank
 
-N054 · Now some practice. In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter.
+N054 · In Anandapuram, Vaishnavi of Rajulagedda Commercial Bank gets four questions at her counter.
 
 > 1 C: "Case: Rajulagedda Commercial Bank, Anandapuram · Vaishnavi"
 

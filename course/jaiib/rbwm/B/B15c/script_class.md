@@ -274,7 +274,7 @@ N062 · So far the technology worked for the bank. The last page of the catalogu
 
 ## Koilkuntla, Kundu Commercial Bank
 
-N063 · Now some practice. In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program.
+N063 · In Koilkuntla, Vamsi of Kundu Commercial Bank has got the task of finding a new loan program.
 
 > 1 C: "Case: Kundu Commercial Bank, Koilkuntla · Vamsi"
 

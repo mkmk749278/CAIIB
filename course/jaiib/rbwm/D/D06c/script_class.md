@@ -250,7 +250,7 @@ N056 · Two lakh rupees.
 
 ## Khanapur, Kadam Commercial Bank
 
-N057 · Now some practice. In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank.
+N057 · In Khanapur, a customer empties an envelope full of slips in front of Varshini of Kadam Commercial Bank.
 
 > 1 C: "Case: Kadam Commercial Bank, Khanapur · Varshini"
 

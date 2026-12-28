@@ -238,7 +238,7 @@ N054 · Thirty thousand.
 
 ## Asifabad, Vattivagu Commercial Bank
 
-N055 · Now some practice. In Asifabad, Srija of Vattivagu Commercial Bank helps customers at a table with a sign, tax questions.
+N055 · In Asifabad, Srija of Vattivagu Commercial Bank helps customers at a table with a sign, tax questions.
 
 > 1 C: "Case: Vattivagu Commercial Bank, Asifabad · Srija"
 

@@ -286,7 +286,7 @@ N065 · The contactless one.
 
 ## Oddanchatram, Nanganji Commercial Bank
 
-N066 · Now some practice. The next beep comes from a vegetable market. In Oddanchatram, Thenmozhi helps card customers of Nanganji Commercial Bank.
+N066 · The next beep comes from a vegetable market. In Oddanchatram, Thenmozhi helps card customers of Nanganji Commercial Bank.
 
 > 1 C: "Case: Nanganji Commercial Bank, Oddanchatram · Thenmozhi"
 

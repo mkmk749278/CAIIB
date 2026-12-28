@@ -168,15 +168,15 @@ N037 · You can borrow it in three ways. Think of a kitchen.
 
 > 1 C: "Three service models"
 
-N038 · You rent only the empty kitchen, with stove and water. Infrastructure as a service.
+N038 · You rent only the empty kitchen, with stove and water. Infrastructure as a service, IaaS.
 
 > 1 C: "INFRASTRUCTURE as a Service (IaaS): bare machines, storage"
 
-N039 · Or a kitchen with pots and spices, and you only cook. Platform as a service.
+N039 · Or a kitchen with pots and spices, and you only cook. Platform as a service, PaaS.
 
 > 1 C: "PLATFORM as a Service (PaaS): tools ready, you build"
 
-N040 · Or you order the meal, ready on the plate. Software as a service.
+N040 · Or you order the meal, ready on the plate. Software as a service, SaaS.
 
 > 1 C: "SOFTWARE as a Service (SaaS): ready programme"
 
@@ -184,7 +184,7 @@ N041 · Now ask a different question: whose kitchen is it? That is the deploymen
 
 > 1 C: "Four forms: PUBLIC · PRIVATE · COMMUNITY · HYBRID"
 
-N042 · In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud.
+N042 · In twenty thirteen the workshop made one for a group, for the banks of India. The Indian banking community cloud, I-B-C-C.
 
 > 1 C: "INDIAN BANKING COMMUNITY CLOUD (IBCC): August 2013"
 

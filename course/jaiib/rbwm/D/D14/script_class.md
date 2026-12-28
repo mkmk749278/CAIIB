@@ -268,7 +268,7 @@ N061 · No. He has not paid back any principal.
 
 ## Karempudi, Naguleru Commercial Bank
 
-N062 · Now some practice. In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
+N062 · In Karempudi, Sushma of Naguleru Commercial Bank has a loan for a shoemaker. It is one lakh rupees, at ten per cent, for one year.
 
 > 1 C: "Case: Naguleru Commercial Bank, Karempudi · Sushma · loan Rs 1 lakh, 10 %, 12 months"
 

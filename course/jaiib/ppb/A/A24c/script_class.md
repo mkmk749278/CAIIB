@@ -138,7 +138,7 @@ N030 · Not the High Court, and that is so even for a Commissioner of a State.
 
 ## His own pocket
 
-N031 · Now let us look at the officer who neglected the request. When does he pay a penalty? If he refused to accept the application, or delayed it without a valid reason.
+N031 · Now the officer who neglected the request. When does he pay a penalty? If he refused to accept the application, or delayed it without a valid reason.
 
 > 1 C: "PENALTY on the PIO (s. 20): refused to receive · late without reasonable cause"
 
@@ -298,6 +298,6 @@ N068 · We have walked a long way together since Keerthana's first Monday. In th
 
 > 1 C: "Homework: What is banking? One sentence, from memory"
 
-N069 · In the evening the phone rings. It is Ningappa. There is a yellow machine in our field, he shouts, and it is making a road.
+N069 · In the evening Ningappa calls. There is a yellow machine in our field, he says, and it is making a road.
 
 > 1 C: "Next: the whole of Module A in one walk"

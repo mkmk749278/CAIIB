@@ -246,7 +246,7 @@ N056 · The risk.
 
 ## Ponnampet, Lakshmantirtha Commercial Bank
 
-N057 · Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
+N057 · In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
 
 > 1 C: "Case: Lakshmantirtha Commercial Bank, Ponnampet · Harshitha"
 

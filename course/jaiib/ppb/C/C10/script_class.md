@@ -202,7 +202,7 @@ N045 · He calls the bank and one nine three zero, at once.
 
 ## Namchi, Rangit Commercial Bank
 
-N046 · Now some practice. Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
+N046 · Up in the mountains the same hooks hang in the water. In Namchi, Dawa of Rangit Commercial Bank keeps a board with the best lies of the week.
 
 > 1 C: "Case: Rangit Commercial Bank, Namchi · Dawa"
 

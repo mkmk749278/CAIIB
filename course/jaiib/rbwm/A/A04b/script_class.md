@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · There is a stranger at Bhadra Bank in Davanagere today, with a grey folder and very sharp pencils. He is Mr Joshi from head office, and he measures branches. Sit near us, it is more pleasant in company.
+N001 · There is a stranger at Bhadra Bank in Davanagere today, with a grey folder and very sharp pencils. He is Mr Joshi from head office, and he measures branches. Sit near us, these numbers are easier together.
 
 > 1 C: "JAIIB Retail Banking & Wealth Management · Module A · May / June 2027"
 
@@ -44,7 +44,7 @@ N008 · Too much cash, and we earn little. Too much risk, and we lose our capita
 
 > 1 C: "Too much liquidity → low yield · too much risk → capital lost"
 
-N009 · And RBI does not leave this to us alone. Out of every hundred rupees that people have placed with us, three must lie with RBI. That is the cash reserve ratio, C-R-R.
+N009 · And RBI does not leave this to us alone. Out of every hundred rupees that people have placed with us, three must lie with RBI. That is the cash reserve ratio, C-R-R. RBI can change the figure, so look at the date. What it pays on it does not change.
 
 > 1 C: "CRR: cash with RBI, 3 % of deposits and similar liabilities (NDTL), 31 Dec 2026"
 
@@ -214,7 +214,7 @@ N048 · The loans. Accumulated losses are left out.
 
 ## Money that comes every month
 
-N049 · Chethan has an idea for more fees. Could we not charge a small fee every month, like movie streaming apps on the phone?
+N049 · One more thing from the same unit of the syllabus, and it is not only for banks. Chethan has an idea for more fees. Could we not charge a small fee every month, like movie streaming apps on the phone?
 
 > 1 C: "A monthly fee?"
 
@@ -282,7 +282,7 @@ N064 · A hundred and fifteen. So all together, prices rose by fifteen per cent.
 
 ## Yellapur, Bedthi Commercial Bank
 
-N065 · Now some practice. Mr Joshi drives on, and we go ahead of him to Yellapur. There Manohar is alone at the desk of Bedthi Commercial Bank.
+N065 · Mr Joshi drives on, and we go ahead of him to Yellapur. There Manohar is alone at the desk of Bedthi Commercial Bank.
 
 > 1 C: "Case: Bedthi Commercial Bank, Yellapur · Manohar"
 
@@ -370,7 +370,7 @@ N085 · Profitability, liquidity, safety. Two. How do we find the yield on advan
 
 > 1 C: "Memory 2: yield on advances = ?" · H: 9 s
 
-N086 · Interest on loans, divided by the average loans. What are working funds, in simple words?
+N086 · Interest on loans, divided by the average loans. Three. What are working funds, in simple words?
 
 > 1 C: "Memory 3: working funds = ?" · H: 8 s
 

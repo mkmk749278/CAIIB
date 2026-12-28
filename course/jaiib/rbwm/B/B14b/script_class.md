@@ -100,7 +100,7 @@ N021 · The mandate takes a short route: the collecting company's bank, called t
 
 > 1 C: "1. SPONSOR bank (of the company) sends it"
 
-N022 · N-P-C-I gives it a number, the unique mandate reference number.
+N022 · N-P-C-I gives it a number, the unique mandate reference number, U-M-R-N.
 
 > 1 C: "2. NPCI: UNIQUE MANDATE REFERENCE NUMBER (UMRN)"
 
@@ -130,7 +130,7 @@ N028 · NACH also helps with government transfers: take Honnamma in the village,
 
 > 1 C: "Government knows only the AADHAAR number"
 
-N029 · The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge.
+N029 · The money still arrives. NACH has a bridge for it, the Aadhaar payment bridge, A-P-B-S for short.
 
 > 1 C: "AADHAAR PAYMENT BRIDGE SYSTEM (APBS), a part of NACH"
 
@@ -198,7 +198,7 @@ N044 · Back in town, Gurumurthy sits down in the evening and pays the bills of 
 
 > 1 C: "Four queues"
 
-N045 · Today there is one place for all. The Bharat bill payment system.
+N045 · Today there is one place for all. The Bharat bill payment system, B-B-P-S.
 
 > 1 C: "BHARAT BILL PAYMENT SYSTEM (BBPS)"
 
@@ -206,7 +206,7 @@ N046 · In an app, on the web, or at an agent, with cash if he likes. And he get
 
 > 1 C: "App · web · agent · one receipt"
 
-N047 · Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, for bills alone.
+N047 · Above it stands a subsidiary of N-P-C-I, called N-P-C-I Bharat Bill Pay, N-B-B-L, for bills alone.
 
 > 1 C: "Run by NPCI BHARAT BILLPAY LTD (NBBL), subsidiary of NPCI"
 

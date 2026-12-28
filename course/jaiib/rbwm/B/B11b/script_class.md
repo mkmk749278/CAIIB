@@ -304,7 +304,7 @@ N070 · Take a late fee, and report it to the bureau.
 
 ## Natham, Sirumalai Commercial Bank
 
-N071 · Now some practice. Two more bills, one open, one closed. In Natham, Prabha explains card bills for Sirumalai Commercial Bank.
+N071 · Two more bills, one open, one closed. In Natham, Prabha explains card bills for Sirumalai Commercial Bank.
 
 > 1 C: "Case: Sirumalai Commercial Bank, Natham · Prabha"
 

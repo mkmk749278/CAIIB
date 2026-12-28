@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Somashekar is back from Chennai, and he looks at his passbook as if it could bite him. Come and sit on our side of the glass at Kadamba Bank in Hosapete. Today we are the ones who want something.
+N001 · Somashekar is back from Chennai, and this time he owes us money. Come and sit on our side of the glass at Kadamba Bank in Hosapete. Today we are the ones who want something.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -52,7 +52,7 @@ N010 · You know a pledge from the gold loan. The borrower hands over a thing as
 
 > 1 C: "Pledge = goods given as security, right to sell"
 
-N011 · But the things must have come to us in our normal business as a banker. And here is the reason why the gold in the safe stays free. It is with us only to be kept. We are like a cloakroom.
+N011 · But the things must have come to us in our normal business as a banker. And here is the reason why the gold in the safe stays free. It is with us only to be kept, in safe custody. It was never given as security for anything.
 
 > 1 C: "Lien only on goods received as a BANKER, in the ordinary course"
 
@@ -68,7 +68,7 @@ N014 · And we cannot hold anything that was never genuinely handed to us, such 
 
 > 1 C: "NO lien: stolen goods · things left behind by mistake"
 
-N015 · There is one deposit that RBI itself protects, the N-R-E, the Non-Resident External account, of somebody who lives abroad. No bank may mark any lien on it, not even in a roundabout way.
+N015 · There is one account that RBI itself protects, the N-R-E savings account, for somebody who lives abroad. We open one in a few classes. For today, only this: no bank may mark any lien on the balance in it, not even in a roundabout way.
 
 > 1 C: "NRE savings deposit: no lien, direct or indirect"
 
@@ -206,7 +206,7 @@ N047 · If two of them have the same age, each gets its share.
 
 > 1 C: "Equal age: proportionately"
 
-N048 · Fifty-nine for the borrower, sixty for the bank, sixty-one for the calendar. It is the order in which they may speak.
+N048 · So fifty-nine is the choice of the borrower, sixty is the choice of the bank, and sixty-one is the calendar, the oldest debt first. That is also the order in which they get their turn.
 
 > 1 C: "59 debtor → 60 creditor → 61 time"
 
@@ -264,7 +264,7 @@ N061 · Forty thousand. The forty that came in paid the old debt. The forty that
 
 > 1 C: "80,000 − 40,000 = 40,000"
 
-N062 · And one small right at the end, so small that nobody thanks us for it. A banker may take reasonable interest on what he lends, and a fair charge for his work, as it was agreed.
+N062 · And one last right. A banker may take reasonable interest on what he lends, and a fair charge for his work, as it was agreed.
 
 > 1 C: "Implied right: reasonable interest and service charges, per agreement and notice"
 

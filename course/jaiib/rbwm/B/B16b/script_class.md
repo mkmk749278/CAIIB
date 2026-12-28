@@ -234,7 +234,7 @@ N053 · No. He sold the bill without recourse.
 
 ## Kusumanchi, Paleru Commercial Bank
 
-N054 · Now some practice. In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list.
+N054 · In Kusumanchi, Harika of Paleru Commercial Bank has four customers on her list.
 
 > 1 C: "Case: Paleru Commercial Bank, Kusumanchi · Harika"
 

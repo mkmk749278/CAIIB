@@ -280,7 +280,7 @@ N064 · One more special case. If fire or a flood destroys a house, the money fr
 
 ## Sangareddy, Haldi Commercial Bank
 
-N065 · Now some practice. In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
+N065 · In Sangareddy, a customer of Haldi Commercial Bank has sold many things this year. Tejasvi helps him with the tax.
 
 > 1 C: "Case: Haldi Commercial Bank, Sangareddy · Tejasvi"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Three women with three dead sewing machines are waiting outside Kadamba Bank in Hosapete, and Bhaskara stands between them like a general. Can you get past them? Good.
+N001 · Bhaskara is back at Kadamba Bank in Hosapete, and three women are with him. Each of them has a dead sewing machine from the same shop.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -58,7 +58,7 @@ N011 · If the business has a regulator of its own, it can hand the matter over.
 
 ## The film star and the sugar pills
 
-N012 · Vasudha, our old headmistress, has cut something out of the newspaper. A famous cricketer eats a sugar pill, and after it he has no diabetes any more.
+N012 · Vasudha, our old headmistress, has cut an advertisement out of the newspaper. A famous cricketer takes a pill, and after it he has no diabetes any more.
 
 > 1 C: "Misleading advertisement"
 
@@ -172,7 +172,7 @@ N038 · He can also file it online, from his shop.
 
 > 1 C: "E-filing"
 
-N039 · But he must not wait until his beard is grey. He has two years, from the day when it happened.
+N039 · But he must not wait too long. He has two years, from the day when it happened.
 
 > 1 C: "LIMITATION: 2 YEARS from the cause of action"
 

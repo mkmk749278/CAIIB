@@ -148,7 +148,7 @@ N032 · One hundred and twenty for the lunch box. Fourteen for the answer. One h
 
 ## Hinganghat, Vena Commercial Bank
 
-N033 · Now some practice. We take the road to Hinganghat, with cotton on both sides. At Vena Commercial Bank Shalini has two letters and no lunch.
+N033 · We take the road to Hinganghat, with cotton on both sides. At Vena Commercial Bank Shalini has two letters and no lunch.
 
 > 1 C: "Case: Vena Commercial Bank, Hinganghat · Shalini"
 

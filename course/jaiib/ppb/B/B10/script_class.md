@@ -178,7 +178,7 @@ N039 · The one with the State.
 
 ## Kannad, Shivna Commercial Bank
 
-N040 · Now some practice. We drive to Kannad, below the hills of the old caves. At Shivna Commercial Bank, Sameera has a calendar too, and hers has more circles.
+N040 · We drive to Kannad, below the hills of the old caves. At Shivna Commercial Bank, Sameera has a calendar too, and hers has more circles.
 
 > 1 C: "Case: Shivna Commercial Bank, Kannad · Sameera"
 

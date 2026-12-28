@@ -226,7 +226,7 @@ N051 · The shop. Commercial property gets none of it.
 
 ## Sankhavaram, Talperu Commercial Bank
 
-N052 · Now some practice. In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime.
+N052 · In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime.
 
 > 1 C: "Case: Talperu Commercial Bank, Sankhavaram · Bhargavi"
 

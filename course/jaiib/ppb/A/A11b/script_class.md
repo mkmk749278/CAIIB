@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · A postcard from Germany is pinned to the wall of Kadamba Bank in Hosapete. Snow, and a very small Arvind. You came just in time, his mother is reading it aloud.
+N001 · There is a postcard from Germany on the wall of Kadamba Bank in Hosapete. Arvind has written, and you came just in time, his mother is reading it aloud.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -136,7 +136,7 @@ N030 · And one surprise. For a journey to Nepal or Bhutan you get no dollars at
 
 > 1 C: "Schedule I: no forex for travel to Nepal / Bhutan"
 
-N031 · Then Jnanesh jumps through the door, with bells at his feet. He has a dance troupe, twelve people, and they are invited to Chicago.
+N031 · Next comes Jnanesh. He has a dance troupe, twelve people, and they are invited to Chicago.
 
 > 1 C: "Jnanesh · dance troupe · Chicago"
 
@@ -144,7 +144,7 @@ N032 · That is not forbidden. But for a cultural tour one must first ask in Del
 
 > 1 C: "SCHEDULE II = prior CENTRAL GOVERNMENT approval · cultural tours: Ministry of Education (old: HRD), Dept of Education and Culture"
 
-N033 · He groans. Is there no way around it? One. If he pays from foreign money that he earned earlier and kept in his own foreign currency account, he need not ask.
+N033 · He groans. Is there no way around it? One. If he pays from foreign money that he earned earlier and kept in his own foreign currency account, he need not ask. Those accounts come in a few classes, with Iqbal.
 
 > 1 C: "Exception: payment out of own RFC / EEFC balance"
 
@@ -196,7 +196,7 @@ N044 · The owner is. For the waiter, sixty thousand is above the single-transfe
 
 ## Kundapura, Varahi Commercial Bank
 
-N045 · Down at the sea, in Kundapura, half of every family works in the Gulf. At Varahi Commercial Bank, Shanthala has her hands full.
+N045 · Down at the sea, in Kundapura, almost every family has somebody in the Gulf. So Shanthala at Varahi Commercial Bank sees money from abroad every day. Four people are with her now.
 
 > 1 C: "Case: Varahi Commercial Bank, Kundapura · Shanthala"
 
@@ -304,6 +304,6 @@ N070 · Arvind has written one more line under the snow. My old savings account 
 
 > 1 C: "Homework: NRI's old savings account? · which account for money that must go out again?"
 
-N071 · Philomina pins the card back on the wall. In April, she says, he will want mangoes. For mangoes there is no schedule.
+N071 · Philomina pins the card back on the wall. Tomorrow, she says, he calls us himself, on the screen.
 
 > 1 C: "Next: accounts of people who live abroad"

@@ -14,7 +14,7 @@ N001 · Two people are waiting at our manager Gowri's door in Kadamba Bank, Hosa
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · At the end of our last class you were asked whether our work ends with the signature. It does not. A loan is like a child. The birth is one day, and then come the years.
+N002 · At the end of our last class you were asked whether our work ends with the signature. It does not. The signature is one day. Then come the years, till the last rupee is back.
 
 > 1 C: "Homework: after the signature the work BEGINS"
 
@@ -82,7 +82,7 @@ N017 · The machine loan is paid out once. But every day Rohini also needs money
 
 > 1 C: "CASH CREDIT: a running loan for daily business · limit Rs 65 lakh"
 
-N018 · But she cannot always draw all of it. Each month we calculate her drawing power. That is the value of her paid stock and of the bills that shops owe her, after we keep back a margin for safety.
+N018 · But she cannot always draw all of it. You remember the drawing power. Each month we take the value of her paid stock and of the bills that shops owe her, and we keep back a margin for safety.
 
 > 1 C: "DRAWING POWER: separate margins for stock and debtors"
 
@@ -188,13 +188,13 @@ N042 · Only if he still owes us money on another loan can we hold on to those p
 
 > 1 C: "Exception: a legitimate lien, with written notice"
 
-N043 · Gowri takes them out of the old safe, the one with the dent in its door. Veeranna reads his father's name on the first page, and says nothing for a while.
+N043 · Gowri takes them out of the old safe. Veeranna reads his father's name on the first page, and says nothing for a while.
 
 > 1 C: "Papers in the owner's hand"
 
 ## Sakri, Panzara Commercial Bank
 
-N044 · Now some practice. In Sakri, Mayuri has just taken over the loans at Panzara Commercial Bank, and on her first day four files need an answer.
+N044 · In Sakri, Mayuri has just taken over the loans at Panzara Commercial Bank, and on her first day four files need an answer.
 
 > 1 C: "Case: Panzara Commercial Bank, Sakri · Mayuri"
 

@@ -276,7 +276,7 @@ N062 · The state police.
 
 ## Paloncha, Kinnerasani Commercial Bank
 
-N063 · Now some practice. In Paloncha, Snigdha of Kinnerasani Commercial Bank has four sheets before her.
+N063 · In Paloncha, Snigdha of Kinnerasani Commercial Bank has four sheets before her.
 
 > 1 C: "Case: Kinnerasani Commercial Bank, Paloncha · Snigdha"
 

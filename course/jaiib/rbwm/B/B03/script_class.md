@@ -274,7 +274,7 @@ N062 · The fixed deposit.
 
 ## Payyanur, Kuppam Commercial Bank
 
-N063 · Now some practice. Draw your own shelves in Payyanur, where Haneef works for Kuppam Commercial Bank.
+N063 · Draw your own shelves in Payyanur, where Haneef works for Kuppam Commercial Bank.
 
 > 1 C: "Case: Kuppam Commercial Bank, Payyanur · Haneef"
 
@@ -362,7 +362,7 @@ N083 · Width, length, depth, consistency. Two. A deposit into which you pay a l
 
 > 1 C: "Memory 2: a little each month → ?" · H: 5 s
 
-N084 · Recurring deposit. How much extra may the staff of a bank get?
+N084 · Recurring deposit. Three. How much extra may the staff of a bank get?
 
 > 1 C: "Memory 3: extra for staff?" · H: 5 s
 

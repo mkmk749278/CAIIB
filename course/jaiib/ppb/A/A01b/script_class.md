@@ -26,7 +26,7 @@ N004 · Behind him is Lakshmi, a seventy-four-year-old retired school headmistre
 
 > 1 C: "Lakshmi (retired headmistress, age 74): deeds, shares, insurance, home service"
 
-N005 · Thimmaiah grins at Keerthana. Before closing time these two will walk you through three things: deposits, certificates of deposit, and everyday services. Let us start with Suresh.
+N005 · Three things are waiting today: deposits, certificates of deposit, and the everyday services. Suresh is first.
 
 > 1 C: "Three parts today: Deposits · Certificates of Deposit · Bank Services"
 
@@ -120,7 +120,7 @@ N026 · Can I keep it in my savings account, asks Suresh. No, says Gowri. Clean 
 
 > 1 C: "Green Deposit: fixed-period only · NEVER a demand deposit"
 
-N027 · And how do I know the bank truly funded green work, asks Suresh. RBI does not take a bank's word for it, says Gowri. Every green deposit requires mandatory independent third-party verification and assurance, plus an impact assessment. This has come up again and again in past exams.
+N027 · And how do I know the bank truly funded green work, asks Suresh. RBI does not take a bank's word for it, says Gowri. Every green deposit requires mandatory independent third-party verification and assurance, plus an impact assessment. If the paper asks who checks a green deposit, that is your answer: an outsider, not the bank.
 
 > 1 C: "Green Deposit oversight: mandatory independent third-party verification & assurance + impact assessment"
 
@@ -324,7 +324,7 @@ N075 · Her shares are safe, because the depository holds them, NSDL or CDSL. Th
 
 ## Five questions, the way they come in the paper
 
-N076 · Five short questions now, the way they come in the paper. One. Which deposit gives savings-account access while sweeping extra balance into fixed deposits, and pulling it back when needed?
+N076 · Imagine the first screen of your exam. One. Which deposit gives savings-account access while sweeping extra balance into fixed deposits, and pulling it back when needed?
 
 > 1 C: "1. Savings access + auto-sweep to FD + reverse-sweep = ?" · H: 5 s
 
@@ -366,7 +366,7 @@ N085 · Lending money is not a custodial service. In safe custody, the bank is t
 
 ## From memory
 
-N086 · Four quick things from memory. In which term deposit does the interest stay with the bank, and come with the principal at the end?
+N086 · Say these aloud, even on the bus. In which term deposit does the interest stay with the bank, and come with the principal at the end?
 
 > 1 C: "1. Interest paid only at maturity: which deposit?" · H: 5 s
 
@@ -386,11 +386,11 @@ N086d · No. Only for a fixed period.
 
 > 1 C: "Fixed period only"
 
-N087 · So now you know why Suresh's daily cash earns nothing, why his green deposit needs outside verification, and why his electronic Certificate of Deposit moves by sale instead of a loan. You also know why Lakshmi gets doorstep care over seventy, pays by cheque with PAN at fifty thousand, and leaves her deeds free of general lien.
+N087 · So Suresh's daily cash earns nothing, his green deposit needs a check from outside, and his Certificate of Deposit can be sold but not borrowed against. And Lakshmi? The bank comes to her door because she is over seventy. From fifty thousand she pays by cheque and gives her PAN. And her deeds in safe custody stay free of our general lien.
 
 > 1 M: centre "What a Bank Offers" · "Deposits: CASA (Current 0% unlimited, Savings interest/limits); Flexi auto-sweep; Term (RD/Cumulative/Annuity/Reinvestment/Cash Cert); Notice (>=1 banking day); Bulk (>=₹3 Cr); Green (fixed-period + 3rd-party verification)" · "CDs: min ₹5L & multiples; 7d–1yr (AIFIs 1–3yr); Demat only (SEBI depository); Discount to face value; SCBs/RRBs/SFBs/AIFIs (no LABs); Transferable; No loans; Buyback >=7d" · "Services: LCs/forex/bullion/securities; Doorstep >70 yrs + differently abled; 3rd-party >=₹50k cheque/debit + PAN (no cash); Custodial (articles/securities/docs/corporate actions; NOT lending; Bailee-Bailor, ordinary prudence, no general lien); Demat = SEBI-registered DP"
 
-N088 · One small question before we meet again. When Suresh deposits fifty thousand rupees at the counter, who owes money to whom, and how does that flip when he takes a loan or rents a locker? Notice it in your own branch before the next class.
+N088 · One small question before we meet again. When a customer deposits fifty thousand rupees at the counter, who owes money to whom? And how does that turn around when the same customer takes a loan, or rents a locker? Notice it in your own branch.
 
 > 1 C: "Homework: Deposit vs loan vs locker — who owes whom?"
 

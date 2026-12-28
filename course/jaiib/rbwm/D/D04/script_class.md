@@ -250,7 +250,7 @@ N057 · She is a conservative investor.
 
 ## Tekkali, Gomukhi Commercial Bank
 
-N058 · Now some practice. In Tekkali, a salt merchant has four questions for Sampath of Gomukhi Commercial Bank.
+N058 · In Tekkali, a salt merchant has four questions for Sampath of Gomukhi Commercial Bank.
 
 > 1 C: "Case: Gomukhi Commercial Bank, Tekkali · Sampath"
 

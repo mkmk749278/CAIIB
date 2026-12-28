@@ -104,11 +104,11 @@ N022 · No. From now on he does it himself.
 
 ## Venkatesh does not need a witness
 
-N023 · At eleven the music teacher comes in, Venkatesh. He is blind. He would like a cheque book and the app.
+N023 · At eleven the music teacher comes in, Venkatesh. He is blind, and you met him on the day of the red umbrella. The cheque book he has. Now he would like the app.
 
 > 1 C: "Venkatesh, visually impaired"
 
-N024 · Chethan has the form ready, and he has already called for a witness. Why a witness, asks Venkatesh?
+N024 · Chethan was not there that day. He has the form ready, and he has already called for a witness. Why a witness, asks Venkatesh?
 
 > 1 C: ""Why a witness?""
 
@@ -236,7 +236,7 @@ N053 · No. It must be there.
 
 ## Konni, Achankovil Commercial Bank
 
-N054 · Now some practice. Another high chair, in the forest town of Konni. There Bindu works for Achankovil Commercial Bank.
+N054 · Another high chair, in the forest town of Konni. There Bindu works for Achankovil Commercial Bank.
 
 > 1 C: "Case: Achankovil Commercial Bank, Konni · Bindu"
 
@@ -336,7 +336,7 @@ N077 · Roopa has got her passbook. She has drawn a small elephant on the cover.
 
 > 1 M: centre "B06b: special customers" · "Minor: any age with guardian or mother · from 10 alone · never an overdraft · at 18 new signature, photo" · "Blind ≠ illiterate: all services, no outside witness; cash before a second employee" · "Illiterate: thumb + photo · loan: outside witness" · "No hands: toe or any mark, 2 witnesses, one bank official" · "Third gender in all forms"
 
-N078 · Now the older question is due, the account that has been sleeping for eleven years. Where is that money? Next time we wake it up.
+N078 · A question for the way home. The owner of an old savings account lives in another country, and has forgotten it. It has been sleeping for eleven years. Where is that money? Next time we wake it up.
 
 > 1 C: "Homework: asleep for 11 years: where is the money?"
 

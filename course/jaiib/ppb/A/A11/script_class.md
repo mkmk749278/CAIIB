@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Today it smells of airport in Kadamba Bank in Hosapete. There is a big suitcase in front of Keerthana's desk, and you may put your bag beside it.
+N001 · There is a big suitcase in front of Keerthana's desk today, straight from the airport. Put your own bag beside it and sit down, this is Kadamba Bank in Hosapete.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module A · May / June 2027"
 
@@ -56,7 +56,7 @@ N011 · Who looks after FEMA? The Act belongs to the Ministry of Finance. RBI ma
 
 > 1 C: "Ministry of Finance (Dept of Economic Affairs) administers · RBI regulates · Enforcement Directorate investigates"
 
-N012 · How far does it reach? All of India, and also GIFT City in Gujarat, although some rules are lighter there. And it follows us abroad. If an Indian firm has an office in Dubai, FEMA sits in that office too.
+N012 · How far does it reach? All of India. Also GIFT City in Gujarat, the special zone for international finance, although some rules are lighter there. And it follows us abroad. If an Indian firm has an office in Dubai, FEMA applies to that office too.
 
 > 1 C: "Whole of India (incl. GIFT City) + branches, offices, agencies abroad owned or controlled by residents"
 
@@ -200,7 +200,7 @@ N045 · There are two lines, and crossing one of them is enough. The first is fo
 
 > 1 C: "Line 1: total (notes + travellers' cheques) above USD 10,000 → declare"
 
-N046 · The second is for notes alone: five thousand. Why lower? A note has no name on it. Nobody can say where it slept last night.
+N046 · The second is for notes alone: five thousand. Why lower? A note has no name on it. A travellers' cheque has.
 
 > 1 C: "Line 2: notes alone above USD 5,000 → declare"
 
@@ -302,7 +302,7 @@ N069 · B, Finance.
 
 > 1 C: "Ministry of Finance"
 
-N070 · Two. Which of these is an indirect quote? A: one dollar is thirty-nine rupees fifty-six. B: one hundred rupees are two dollars sixty.
+N070 · Two, with the exchange rate of an old paper. Which of these is an indirect quote? A: one dollar is thirty-nine rupees fifty-six. B: one hundred rupees are two dollars sixty.
 
 > 1 C: "2. Indirect quote?" · H: 7 s
 

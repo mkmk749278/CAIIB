@@ -246,7 +246,7 @@ N055 · No. It did not send its papers in time.
 
 ## Peddapuram, Pampanadi Commercial Bank
 
-N056 · Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder.
+N056 · In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder.
 
 > 1 C: "Case: Pampanadi Commercial Bank, Peddapuram · Sahasra"
 
