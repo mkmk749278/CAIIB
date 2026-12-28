@@ -1,6 +1,6 @@
 # D07 · "Eighteen per cent on a mixer" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 28 of 28 past questions · last two fresh listeners 7 / 8 / 9 / 8.5 and 9 / 9 / 9 / 9 and 9 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D2.1 D2.2 (direct and indirect taxes; how GST began; its parts, rates, the Council; what is outside).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Constitution of India, Article 279A; CGST Act, 2017, section 9; IGST Act, 2017; rates of the 56th GST Council from 22 September 2025; Wealth-tax Act, 1957 (abolished).
 - Story: Tenkasi and Kuttalam: aunt Valliammai, Thenmozhi, Ponnusamy, Sankari, Isakki. Case: Kundadam (Peranai Bank): Meenatchi, Edison.
@@ -132,7 +132,7 @@ N029 · And the most important sentence. GST is a destination-based tax. The mon
 
 > 1 C: "DESTINATION-BASED: goes to the CONSUMING STATE"
 
-N030 · The old tax between States did the opposite, and stayed with the State that produced.
+N030 · The old tax between States did the opposite, it was origin-based, and stayed with the State that produced the goods.
 
 > 1 C: "old CST: ORIGIN-BASED"
 
@@ -208,7 +208,7 @@ N047 · Tobacco and pan masala did not change on that day. They were left for a 
 
 > 1 C: "not on that day: PAN MASALA, TOBACCO goods"
 
-N048 · Cigarettes and bidis belong to them.
+N048 · Cigarettes and bidis fall in that group.
 
 > 1 C: "GUTKHA, CIGARETTES, BIDIS too"
 
@@ -272,7 +272,7 @@ N062 · The packaged food.
 
 ## Kundadam, Peranai Bank
 
-N063 · Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats. Edison has a pile of bills, and Meenatchi holds them up one by one.
+N063 · Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where Edison has a pile of bills, and Meenatchi holds them up one by one.
 
 > 1 C: "Peranai Bank, Kundadam"
 
@@ -300,7 +300,7 @@ N069 · No. The consumer bears it, so it is indirect.
 
 > 1 C: "NO: INDIRECT"
 
-N070 · And what if an exam option mentions V-T GST, does any such tax exist?
+N070 · And what if an exam option mentions V-T GST, with the letter V, does any such tax exist?
 
 > 1 C: "VTGST?" · H: 6 s
 
@@ -326,7 +326,7 @@ N075 · From Canada.
 
 > 1 C: "CANADA"
 
-N076 · Third. Which article is behind the GST Council?
+N076 · Third. Which article of the Constitution sets up the GST Council?
 
 > 1 C: "3. GST COUNCIL: ARTICLE?" · H: 6 s
 

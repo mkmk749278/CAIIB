@@ -23,7 +23,7 @@ The straight line method. || STRAIGHT LINE
 ## The taxman
 Nirmala opens the tax file. For your own books, she says, you may choose. For the income tax, an ordinary business may not. || Own books: choose · INCOME TAX: no free choice
 Income tax law works with written down value. It puts similar assets together into one block, with one rate for the whole block. || INCOME TAX → WDV on a BLOCK OF ASSETS
-So for a general business, the straight line method is not accepted there. This stands against it in every list of its disadvantages. || STRAIGHT LINE: not accepted for general businesses under INCOME TAX
+So for a general business, income tax law does not accept the straight line method, which is always listed as one of its main disadvantages. || STRAIGHT LINE: not accepted for general businesses under INCOME TAX
 What does a company do, then? It may use straight line in its own accounts, and calculate again for the tax. || Company: own accounts ≠ tax calculation
 Which method does income tax law recognise for general business assets? || INCOME TAX, general business: which method? || 7
 Written down value. || WDV
@@ -32,7 +32,7 @@ Let us be fair to both. What are the advantages of the straight line method? A c
 What goes against straight line? The total yearly cost keeps rising, and income tax law does not accept it for ordinary businesses. || STRAIGHT LINE − : burden rises with repairs · not for tax
 And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
 Against it, a small book value always remains on the books. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do. || WDV − : never zero · finding the RATE needs a root formula
-Both methods share one weakness. The money in the machine could have earned interest, and neither of them counts that. || BOTH: ignore the INTEREST on the money invested
+Both methods share one weakness: the money locked up in buying the machine could have earned interest elsewhere, and neither method counts that lost interest. || BOTH: ignore the INTEREST on the money invested
 A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
 ## Which thing, which method
@@ -47,13 +47,13 @@ Straight line. || STRAIGHT LINE
 ## The whole family
 Are these two the only methods? No. The accounting standard for fixed assets, AS Ten, does not force one on you. || AS 10: a VARIETY of methods is allowed
 It only asks that the method match how the asset is used up, and it names three: straight line, diminishing balance, which is just another name for written down value, and units of production, where you count what the machine makes. || AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION
-Textbooks add a few more names you should recognise: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for loose tools, where you simply value them again each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
+Textbooks also mention a few more names you should just recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for small items like loose tools, where you simply check their value again each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
 Three of these get a class of their own next, so do not learn them now. || (three of them: next class)
 But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine. || NOT allowed by AS 10: depreciation based on REVENUE
 Straight line, units of production, revenue-based. Which one is not a proper method for a machine? || Straight line · units of production · REVENUE-based: not allowed for a machine? || 8
 The revenue-based one. || REVENUE-based
 One quick trap from past papers: you may see FIFO, First In First Out, in the options. Is FIFO a method of depreciation? || FIFO: a method of depreciation? || 6
-No, that is for the value of stock. || NO: for STOCK
+No, that is for valuing inventory, the stock of goods. || NO: for STOCK
 ## The fastest of all
 One relative of written down value is in a great hurry. It is called double declining balance. || DOUBLE DECLINING BALANCE
 You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent. || Life 5 years: 1 ÷ 5 = 20% → DOUBLE = 40%
@@ -68,7 +68,7 @@ Of all the methods, this one takes the most in the first two years. || HIGHEST i
 Straight line, ordinary written down value, sum of the digits, double declining. Which takes the most in the first year? || Straight line · WDV · sum of the digits · double declining: MOST in year 1? || 8
 Double declining balance. || DOUBLE DECLINING BALANCE
 ## Part of a year
-Before our last rule, one quick timing check: Marimuthu's car came on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year does it carry in the accounts? || Car, 1 OCTOBER, books close 31 MARCH
+Now that we have covered the methods, let us look at a quick timing rule: suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts? || Car, 1 OCTOBER, books close 31 MARCH
 In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? || 10,00,000 · 10% straight line · from 1 October: year 1? || 11
 Fifty thousand. || 1,00,000 × 6 ÷ 12 = Rs 50,000
@@ -91,7 +91,7 @@ Straight line. || STRAIGHT LINE
 A drier with a life of eight years is put on double declining balance. What is the rate? || Life 8 years, DOUBLE DECLINING: rate? || 11
 Twenty-five per cent. One eighth is twelve and a half, doubled. || 100 ÷ 8 × 2 = 25%
 ## Five questions, the way the paper asks them
-Nirmala closes her tax file, and you open your ears. First. Which method never brings the book value to zero? || 1. NEVER reaches zero: which method? || 6
+Nirmala closes her tax file, and now it is time for five quick questions. First. Which method never brings the book value to zero? || 1. NEVER reaches zero: which method? || 6
 Written down value. || WDV
 Second. Which method suits an asset with heavy repairs in its later years? || 2. Heavy repairs LATER: which method? || 7
 Written down value again. || WDV
@@ -102,7 +102,7 @@ Half. || HALF (6 of 12 months)
 Fifth. Which one of the two is simpler, and spreads the cost evenly? || 5. Simple, cost spread EVENLY: which? || 6
 The straight line method. || STRAIGHT LINE
 ## From memory
-Fold your hands behind your head. Which method do you give to a building, and which to a lorry? || M: STRAIGHT LINE: simple, reaches zero, burden rises, not for tax → building, furniture, lease → WDV: even burden, for tax, never zero, root for the rate → machines, vehicles, computers → DOUBLE DECLINING = 2 ÷ life, highest early → AS 10: variety, NOT revenue-based → change = future only → part year = months || 10
+Let us do three final recap questions without looking at any notes. Which method do you give to a building, and which to a lorry? || M: STRAIGHT LINE: simple, reaches zero, burden rises, not for tax → building, furniture, lease → WDV: even burden, for tax, never zero, root for the rate → machines, vehicles, computers → DOUBLE DECLINING = 2 ÷ life, highest early → AS 10: variety, NOT revenue-based → change = future only → part year = months || 10
 Straight line for the building, written down value for the lorry. || BUILDING: straight line · LORRY: WDV
 Why is the burden more even with written down value? || Why is the burden even with WDV? || 10
 High depreciation meets low repairs, and later the other way round. || high + low, low + high

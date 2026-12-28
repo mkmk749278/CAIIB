@@ -9,7 +9,7 @@
 ## Opening
 Lower the shutter halfway, Isakki, no more customers today. Only now, when the hall is quiet, you can hear how a bank keeps its books. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 Which law do our accounts follow? The Banking Regulation Act of nineteen forty-nine. It says what a bank is, what its accounts look like, and who gets them by when. || BANKING REGULATION ACT, 1949
-First the law, with its numbers, for the examiner loves section numbers here. Then we follow one single slip of paper through this hall until it lands in the balance sheet. || 1 the LAW and its sections · 2 the way of a SLIP · 3 the BOOKS
+First the law and its section numbers, because the examiner loves testing them here. Then we follow one single slip of paper through this hall until it lands in the balance sheet. || 1 the LAW and its sections · 2 the way of a SLIP · 3 the BOOKS
 ## What is banking?
 Isakki, are you a bank, if your neighbours leave their savings with you? He laughs. I only keep them in a tin. || taking money from neighbours: BANKING?
 Then he is not. Banking means accepting deposits from the public for the purpose of lending or investment. || BANKING (section 5): accepting DEPOSITS from the PUBLIC for LENDING or INVESTMENT
@@ -46,7 +46,7 @@ Twenty crore. || 25% × 80 = Rs 20 CRORE
 Now a new bank says, our headquarters has become more valuable, we write that up and call it statutory reserve. Can it? || REVALUATION of the building as statutory reserve? || 7
 No. The reserve comes out of profit. || NO: only from NET PROFIT
 Two more rules from this act, and then we go to the slips. Each month a bank submits a return of its liquid assets and deposits to the Reserve Bank within twenty days after the month ends. || SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS
-And if two banks want a voluntary merger, that falls under section forty-four A. More than half of each bank's shareholders by headcount, holding at least two-thirds of the share value, must approve it, and then the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
+And if two banks want a voluntary merger under section forty-four A, both banks need two approvals from shareholders: more than half of the shareholders by headcount, who together hold at least two-thirds of the share value, and after that, the Reserve Bank gives its sanction. || SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION
 The return of liquid assets, by when? || LIQUID ASSETS return: how many days after the month? || 6
 Within twenty days. || 20 DAYS
 ## A slip goes for a walk
@@ -68,7 +68,7 @@ The thin ones are the subsidiary ledgers. One for savings, one for current accou
 The thick one is the general ledger, which holds the control accounts for all the subsidiary ledgers. It does not know Muthammal; it only tracks the combined total of all savings accounts. || GENERAL LEDGER: control accounts: only TOTALS
 It holds the control accounts for all the subsidiary ledgers, and together with the cash book it is a principal book of the bank. || PRINCIPAL BOOKS: GENERAL LEDGER · CASH BOOK (cash scroll)
 And between them there is a messenger, the day book. It adds up all slips of the day, for each head, and carries only the totals over. || DAY BOOK: the day's TOTALS per head
-So the route of an entry is: the slip, then the customer's ledger and daily cash register, then the day book, and finally the general ledger. || VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER
+So after the slip, an entry passes through three stations: first the customer's subsidiary ledger alongside the daily cash register, then the day book, and finally the general ledger. || VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER
 Savings ledger, bills ledger, general ledger, loan ledger. Which one is not a subsidiary book? || Savings · bills · GENERAL · loans: which is NOT subsidiary? || 7
 The general ledger. || GENERAL LEDGER
 At the end of the day we do something that a shop does once a year. A trial balance. All debits, all credits. || DAILY TRIAL BALANCE = GENERAL LEDGER BALANCE
@@ -76,7 +76,7 @@ And the thin books must add up to the thick one. If the savings pages come to on
 Today we are three hundred rupees apart, says Ponnusamy. Isakki sits down again. || a difference of Rs 300
 What can it be? A posting mistake, or something worse. With other branches it is the same. What we wrote for them, they must have written for us, and old open entries are a red light. || INTER-BRANCH reconciliation: old OPEN entries = a warning of error or fraud
 Then the totals of the general ledger go into form A and form B. That is where the slip of Muthammal ends. || GENERAL LEDGER → FORM A · FORM B
-Before our case study, one quick term linked to keeping the bank's books clean: a bank also has staff who check that all rules are followed, such as know your customer and anti-money-laundering rules, and this work is called compliance. || COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms
+Keeping the books clean is one side of discipline; banks also have staff who verify that every rule, such as know your customer and anti-money-laundering rules, is followed, and that work is called compliance. || COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms
 ## Attur, Swetanadhi Bank
 Now let us test you in a town of tapioca mills. At Swetanadhi Bank in Attur it is also evening, Parvathi closes, and Jaffer learns. || Swetanadhi Bank, Attur
 The accounts of the year are audited. It is the twentieth of June. How many days are left for the Reserve Bank? || year end 31 March · today 20 June: days left for the 3 copies? || 9
@@ -89,7 +89,7 @@ No. It realises its security. || ALLOWED
 Jaffer looks for the balance of one customer in the general ledger. Will he find it? || one customer's balance in the GENERAL LEDGER? || 6
 No. In the subsidiary ledger. || in the SUBSIDIARY LEDGER
 ## Five questions, the way the paper asks them
-Ponnusamy has found the three hundred, a seven that looked like a four. So, first. How many copies go to the Reserve Bank? || 1. ACCOUNTS to the RBI: how many copies? || 6
+Ponnusamy has found the three hundred, a seven that looked like a four. Now let us do five quick revision questions. First. How many copies go to the Reserve Bank? || 1. ACCOUNTS to the RBI: how many copies? || 6
 Three. || 3
 Second. Under which section does a bank prepare its accounts? || 2. ACCOUNTS prepared under which section? || 6
 Section twenty-nine. || SECTION 29

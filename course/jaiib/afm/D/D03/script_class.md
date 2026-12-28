@@ -148,7 +148,7 @@ N033 · But under section two hundred, called one hundred and fifteen B-A-A in o
 
 > 1 C: "OPTION: 22%, section 200 (old: 115BAA)"
 
-N034 · In return it is exempt from Minimum Alternate Tax, or MAT, that other companies must pay. And once it has chosen, it cannot go back.
+N034 · In return it is exempt from Minimum Alternate Tax, or MAT, the minimum tax floor that other companies must pay. And once it has chosen, it cannot go back.
 
 > 1 C: "no MINIMUM ALTERNATE TAX · choice cannot be REVERSED"
 
@@ -268,7 +268,7 @@ N062 · The larger companies use Ind A-S twelve. It uses the balance sheet appro
 
 > 1 C: "Ind AS 12: BALANCE SHEET approach, TEMPORARY differences"
 
-N063 · With our machine, nine lakh in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand.
+N063 · With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand.
 
 > 1 C: "9,00,000 − 7,50,000 = 1,50,000: same result"
 
@@ -306,7 +306,7 @@ N071 · Ind A-S twelve.
 
 ## Palladam, Nallar Bank
 
-N072 · Now let us test you in Palladam, where the power looms rattle until late at night. At Nallar Bank, Shameem shouts four questions over the noise, and Gnanam holds a hand to his ear.
+N072 · Now let us test these tax rules on four branch cases. At Nallar Bank in Palladam, Shameem asks Gnanam four quick questions.
 
 > 1 C: "Nallar Bank, Palladam"
 

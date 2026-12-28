@@ -1,6 +1,6 @@
 # C23 · "Money for a machine, and for a bridge" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 7 / 8 / 9 / 8 and 8 / 8 / 9 / 9 and 8 / 8 / 9 / 9 and 7 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C7.2 to C7.5 (term loans, deferred payment guarantee, letters of credit, project finance, appraisal).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". RBI Project Finance Directions 2025 (in force 1 October 2025); RBI Non-Fund Based Credit Facilities Directions 2025 (in force 1 April 2026); RBI income recognition norms for the DSCR; Harmonised Master List of Infrastructure Sub-sectors.
 - Story: Tenkasi: Zakira, Sankari, Ponnusamy, Thenmozhi, Isakki. Case: Markandeya Bank, Hosur: Sivagami, Basheer.
@@ -174,7 +174,7 @@ N039 · The Reserve Bank has written new rules for this, in force since the firs
 
 > 1 C: "RBI rules from 1 APRIL 2026: only for customers with a FUNDED facility at the bank, with exceptions"
 
-N040 · There are exceptions, for example if the customer puts down full security in cash.
+N040 · There are exceptions, for example, if the customer provides one hundred per cent cash margin as full security.
 
 > 1 C: "EXCEPTION: fully covered by financial collateral"
 
@@ -230,7 +230,7 @@ N052 · On the papers.
 
 ## As large as a bridge
 
-N053 · Now let us go from Sankari's yard to the highway. A bridge costs eight hundred crore, and it has no owner with a full pocket. A new company is founded only for the bridge.
+N053 · Now let us go from Sankari's yard to the highway. A bridge costs eight hundred crore, and it has no single owner with deep pockets, so a new company, called a special purpose vehicle, or SPV, is formed solely for the bridge.
 
 > 1 C: "BRIDGE: Rs 800 crore · a new company, only for the project"
 
@@ -246,7 +246,7 @@ N056 · One bank alone does not want to carry this. So several join together und
 
 > 1 C: "SYNDICATED LOAN = SEVERAL lenders, one agreement, LEAD ARRANGER"
 
-N057 · Careful with the wording in the paper. Not one or more banks. Two or more.
+N057 · Be careful with the exam wording for a syndicated loan: it is not one or more banks, it must be two or more banks.
 
 > 1 C: "always MULTIPLE lenders"
 
@@ -300,7 +300,7 @@ N069 · Everybody knows that building takes longer than planned. So the bank may
 
 > 1 C: "DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD"
 
-N070 · And if the project becomes more expensive, the bank may lend up to ten per cent over the original cost.
+N070 · And if there is a cost overrun and the project becomes more expensive, the bank may lend up to ten per cent over the original project cost.
 
 > 1 C: "COST OVERRUN: up to 10% of the original cost"
 

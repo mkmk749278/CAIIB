@@ -39,7 +39,7 @@ Only Jammu and Kashmir came a week later, on the eighth of July. || JAMMU AND KA
 Not on the seventh. That is the day on which the bill was passed there. || 7 July = BILL passed, not the start
 The idea that the Centre and the States tax the same thing side by side is called dual GST. We took it from Canada. || DUAL GST: model from CANADA
 And the most important sentence. GST is a destination-based tax. The money goes to the State where the thing is used, not to the State where it is made. || DESTINATION-BASED: goes to the CONSUMING STATE
-The old tax between States did the opposite, and stayed with the State that produced. || old CST: ORIGIN-BASED
+The old tax between States did the opposite, it was origin-based, and stayed with the State that produced the goods. || old CST: ORIGIN-BASED
 Sankari's pickle is made in Tamil Nadu and eaten in Kerala. Which State gets the State's part? || made in TAMIL NADU, eaten in KERALA: whose TAX? || 8
 Kerala. || KERALA: destination
 Which of these is no longer charged today, central GST, integrated GST, or service tax? || CGST · IGST · SERVICE TAX: which is gone? || 7
@@ -59,7 +59,7 @@ How high is the tax? Until September twenty twenty-five there were four rates, f
 Since the twenty-second of September twenty twenty-five it has been simpler. The merit rate of five per cent for things that everybody needs. And the standard rate of eighteen per cent for nearly everything else. || since 22 SEPTEMBER 2025: MERIT 5% · STANDARD 18%
 And a special rate of forty per cent, for luxury and for things that harm people. || SPECIAL: 40% luxury, harmful goods
 Tobacco and pan masala did not change on that day. They were left for a later date. || not on that day: PAN MASALA, TOBACCO goods
-Cigarettes and bidis belong to them. || GUTKHA, CIGARETTES, BIDIS too
+Cigarettes and bidis fall in that group. || GUTKHA, CIGARETTES, BIDIS too
 Bank charges, for a transfer or for a loan file, attract that standard eighteen per cent rate. || BANK CHARGES: 18%
 Which two rates have disappeared? || GONE: ? || 8
 Twelve and twenty-eight. || 12% · 28%
@@ -76,21 +76,21 @@ No. They have two thirds, and three quarters are needed. || NO: 2/3 < 3/4
 Petrol, packaged food, alcohol. Which one is under GST? || PETROL · PACKAGED FOOD · ALCOHOL: which has GST? || 7
 The packaged food. || PACKAGED FOOD
 ## Kundadam, Peranai Bank
-Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where wind turbines stand between the goats. Edison has a pile of bills, and Meenatchi holds them up one by one. || Peranai Bank, Kundadam
+Now let us step out of the shop for a quick bill-checking drill at Peranai Bank in Kundadam, where Edison has a pile of bills, and Meenatchi holds them up one by one. || Peranai Bank, Kundadam
 A pump for ten thousand rupees, sold within Tamil Nadu, at eighteen per cent. Which lines are on the bill? || PUMP Rs 10,000, same STATE, 18%: ? || 11
 CGST nine hundred and SGST nine hundred. || CGST 900 + SGST 900
 A machine that came from Germany by ship. Which GST? || IMPORT: which GST? || 7
 IGST. || IGST
 A clerk says that GST is a direct tax, because the shop pays it itself. Is that right? || the SHOP pays, so DIRECT? || 8
 No. The consumer bears it, so it is indirect. || NO: INDIRECT
-And what if an exam option mentions V-T GST, does any such tax exist? || VTGST? || 6
+And what if an exam option mentions V-T GST, with the letter V, does any such tax exist? || VTGST? || 6
 No. There are only four names. || NO: CGST, SGST, UTGST, IGST
 ## Five questions, the way the paper asks them
 Meenatchi ties the bills together, and we take five questions, the way the paper asks them. First. When did GST begin? || 1. GST: START? || 6
 On the first of July twenty seventeen. || 1 JULY 2017
 Second. From which country is the dual model? || 2. DUAL GST from ? || 6
 From Canada. || CANADA
-Third. Which article is behind the GST Council? || 3. GST COUNCIL: ARTICLE? || 6
+Third. Which article of the Constitution sets up the GST Council? || 3. GST COUNCIL: ARTICLE? || 6
 Article two hundred and seventy-nine A. || ARTICLE 279A
 Fourth. Origin or destination, what is GST based on? || 4. ORIGIN or DESTINATION? || 6
 Destination. || DESTINATION

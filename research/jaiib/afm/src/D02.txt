@@ -41,7 +41,7 @@ It is the whole tax, but at most sixty thousand rupees. Look, that is exactly th
 Check it. Four lakh at five per cent is twenty thousand. Four lakh at ten per cent is forty thousand. Together sixty thousand. || 20,000 + 40,000 = 60,000
 So her twelve thousand five hundred disappears. || 12,500 − 12,500 = 0
 And with a salary? Add the seventy-five thousand. Up to twelve lakh seventy-five thousand a year, an employee pays nothing. || SALARY up to Rs 12.75 LAKH → NO TAX
-The rebate is only for people who are resident here. And it is not for a gain on shares, which has its own rate. || only a RESIDENT INDIVIDUAL · not on income with SPECIAL RATES
+The rebate is only for people who are resident here. And it is not for capital gains on shares, which have their own rate. || only a RESIDENT INDIVIDUAL · not on income with SPECIAL RATES
 In the old regime the rebate is smaller. Up to five lakh of income, at most twelve thousand five hundred. || OLD REGIME: income up to Rs 5 LAKH → up to Rs 12,500
 A salary of eleven lakh, in the new regime. How much tax? || SALARY Rs 11 LAKH, NEW regime: TAX? || 10
 Nothing. After the standard deduction it is below twelve lakh. || 10,25,000 < 12,00,000 → 0
@@ -80,15 +80,15 @@ Four lakh, as for everybody. || Rs 4 LAKH
 One old-regime item is still missing, which matters if someone like Thenmozhi pays rent and picks the old regime. Her salary contains a house rent allowance, and a part of it can be free, but only in the old regime. || HOUSE RENT ALLOWANCE, HRA: exempt only in the OLD regime
 There are three numbers, and the smallest of them is free. || EXEMPT = the LEAST of THREE
 The allowance that she really gets. The rent that she pays, less ten per cent of her salary. And forty per cent of the salary, in the largest cities fifty. || 1. HRA received · 2. RENT − 10% of SALARY · 3. 40% of SALARY (METROS 50%)
-Suppose her salary for this purpose is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent. || SALARY 4,80,000 · HRA 1,80,000 · RENT 1,44,000
+Suppose her basic salary for this HRA calculation is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent. || SALARY 4,80,000 · HRA 1,80,000 · RENT 1,44,000
 The second number first. Rent less ten per cent of the salary. How much? || 1,44,000 − 48,000 = ? || 11
 Ninety-six thousand. || Rs 96,000
 Forty per cent of the salary is one lakh ninety-two thousand. So which of the three is free? || 1,80,000 · 96,000 · 1,92,000: which? || 8
 Ninety-six thousand, the smallest. || EXEMPT Rs 96,000
-Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime. || no HRA: deduction for RENT (old: 80GG), OLD regime
+Anyone who pays rent without receiving HRA can still claim a separate rent deduction, but again only in the old regime. || no HRA: deduction for RENT (old: 80GG), OLD regime
 In the old regime there is also professional tax, which can be deducted from the salary. || PROFESSIONAL TAX paid: deduction, OLD regime
 ## Vilathikulam, Vaippar Bank
-Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips. || Vaippar Bank, Vilathikulam
+Now let us practise on three pay slips at another branch. At Vaippar Bank in Vilathikulam, Poongodi hands Devaraj three pay slips to calculate. || Vaippar Bank, Vilathikulam
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? || DOCTOR: SALARY Rs 7 LAKH, NEW regime: TAX? || 11
 None. Six lakh twenty-five thousand is taxable, and the rebate wipes out the tax. || 6,25,000 → 11,250 − REBATE = 0
 A teacher has a taxable income of five lakh, in the old regime. Rebate? || TAXABLE Rs 5 LAKH, OLD regime: REBATE? || 9

@@ -1,6 +1,6 @@
 # A17 · "Four ways to go wrong" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 26 of 26 past questions · last two fresh listeners 8 / 7.5 / 9 / 8.5 and 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A5.5 and A5.6 (kinds of errors, how to locate them).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". General accounting practice. Calculator: basic, 12 digits.
 - Story: Porunai Bank at night, Tenkasi: Ponnusamy, Thenmozhi, Zakira, Isakki; the staff store. Case: Nandalar Bank, Theni: Yamuna, Rafiq.
@@ -22,7 +22,7 @@ N003 · Ponnusamy takes a red pencil. If one mistake was sleeping here, he says,
 
 > 1 C: "How many more?"
 
-N004 · You will meet four kinds of errors, and you will learn to name each one from a single sentence, because that is how the paper asks. Then you get his five steps for finding them.
+N004 · You will meet four kinds of errors, and you will learn to name each one from a single sentence, because that is how the paper asks. Then you will see how an error changes profit, and finally Ponnusamy's five steps for finding them.
 
 > 1 C: "FOUR kinds of errors → name them → FIVE steps to find them"
 
@@ -250,7 +250,7 @@ N057 · And drawings are five hundred too high. Drawings are taken away from the
 
 > 1 C: "Drawings +500 → reduce CAPITAL by 500"
 
-N058 · Because that higher profit gets added back to capital, total capital ends up unchanged, yet both profit and drawings are wrong, and the bank looks closely at the profit figure.
+N058 · In the end, that extra five hundred of profit cancels out the extra five hundred of drawings, so total capital stays the same, yet both profit and drawings are wrong, and the bank looks closely at the profit figure.
 
 > 1 C: "End capital: +500 − 500 = same, but BOTH lines wrong"
 
@@ -258,7 +258,7 @@ N059 · Now one with returns, and you calculate. Sales returns of fifty thousand
 
 > 1 C: "Sales returns 50,000 posted as 48,200: short by?" · H: 9 s
 
-N060 · One thousand eight hundred. Returns make the sales smaller, so with too little of them the profit is too high.
+N060 · One thousand eight hundred. Sales returns are goods customers sent back, which make sales smaller, so with too little of them the profit is too high.
 
 > 1 C: "−1,800 → PROFIT +1,800"
 
@@ -300,7 +300,7 @@ N069 · Step three. Halve the difference. Look for that amount on the wrong side
 
 > 1 C: "3. ÷ 2: an amount on the WRONG SIDE"
 
-N070 · Step four. Divide it by nine. If it goes evenly, look for changed digits or a lost zero.
+N070 · Step four. Divide it by nine. If it divides evenly by nine, look for swapped digits, like ninety-five written as fifty-nine, or a lost zero.
 
 > 1 C: "4. ÷ 9: TRANSPOSITION or SLIDE"
 
@@ -330,7 +330,7 @@ N076 · The rent has been posted on the wrong side.
 
 ## Theni, Nandalar Bank
 
-N077 · Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna and Rafiq go through the books of a cardamom dealer.
+N077 · Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna goes through the books of a cardamom dealer.
 
 > 1 C: "Nandalar Bank, Theni"
 

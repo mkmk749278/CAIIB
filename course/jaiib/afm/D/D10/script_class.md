@@ -1,6 +1,6 @@
 # D10 · "What you see in the jar" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 7 / 8 / 9 / 8 and 8 / 9 / 9 / 9 and 8.5 / 8.5 / 9.5 / 9 and 7 / 7 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D3.4 to D3.8 (kinds of cost, elements, behaviour, cost centre and cost unit, methods and techniques, activity-based costing, Cost Accounting Standards).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost Accounting Standards of ICMAI, CAS-1 to CAS-25 (CAS-1 Classification of Cost, CAS-2 Revised 2024, CAS-4 Revised 2018, CAS-24).
 - Story: Kuttalam and Tenkasi: Sankari, Esakkiammal, Marimuthu, Thenmozhi, Arul. Case: Lalgudi (Korayar Bank): Karpagam, Kaleel.
@@ -78,7 +78,7 @@ N016 · The overheads have three pots, and it depends on what the money was for.
 
 > 1 C: "OVERHEADS by FUNCTION"
 
-N017 · For making, that is the factory pot. For leading and writing, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads.
+N017 · For making, that is the factory pot. For office management and paperwork, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads.
 
 > 1 C: "FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION"
 
@@ -378,7 +378,7 @@ N088 · A technique.
 
 ## The standards of the cost accountants
 
-N089 · Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S.
+N089 · Like the other accountants, the cost accountants too have standards. They come from the Institute of Cost Accountants of India, ICMAI, and are called C-A-S.
 
 > 1 C: "COST ACCOUNTING STANDARDS, CAS: issued by ICMAI"
 
@@ -408,7 +408,7 @@ N095 · Number one.
 
 ## Lalgudi, Korayar Bank
 
-N096 · Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, among the banana fields, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster.
+N096 · Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster.
 
 > 1 C: "Korayar Bank, Lalgudi"
 

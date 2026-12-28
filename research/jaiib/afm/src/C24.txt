@@ -39,7 +39,7 @@ So accounting looks at the economic substance, not just the legal title document
 In a finance lease the lessor gets his full price back from this one customer. It is a full payout lease. || FINANCE LEASE = FULL PAYOUT, normally NOT cancellable, also called CAPITAL LEASE
 In an operating lease he does not. He needs several customers, one after the other. || OPERATING LEASE = NON-PAYOUT, often CANCELLABLE, several lessees
 How do you recognise a finance lease? The lease covers most of the life of the machine. Or the rents together are worth about its full price today. || signs: most of the ECONOMIC LIFE · PRESENT VALUE of rents ≈ FAIR VALUE
-Or it becomes yours at the end, or you may buy it for a song. Or it was built only for you. || or: OWNERSHIP passes · bargain purchase OPTION · specialised asset
+Or ownership passes to you at the end, or you may buy it at a very low price. Or the machine was specially built only for you. || or: OWNERSHIP passes · bargain purchase OPTION · specialised asset
 A laptop is rented for six months, and can be returned at any time. Finance or operating? || LAPTOP, 6 months, returnable: = ? || 8
 Operating. || OPERATING LEASE
 Who carries the risk that the machine becomes outdated, in a finance lease? || FINANCE LEASE: OBSOLESCENCE risk with ? || 7
@@ -47,14 +47,14 @@ The lessee. || LESSEE
 And in one sentence, by what do we tell a finance lease from an operating lease? || FINANCE or OPERATING: what decides? || 9
 By who carries the risks and rewards of ownership. || RISKS and REWARDS of ownership
 ## Wet, dry, and with three people
-Now let us look at the other kinds. The nicest pair comes from aeroplanes. Dry and wet. || AVIATION, SHIPPING: DRY and WET
+Besides finance and operating, let us look at the other kinds of leases you should know for the exam, starting with a pair from aeroplanes: dry lease and wet lease. || AVIATION, SHIPPING: DRY and WET
 Dry means, you get only the aircraft. The crew, the repairs and the insurance are your business. || DRY LEASE: only the bare asset
 Wet means, the crew sits in it already. The owner also repairs it and insures it. So it costs more. || WET LEASE: + CREW, MAINTENANCE, INSURANCE by the LESSOR → costs more
 An aircraft costs so much that even the owner cannot pay it alone. He puts in twenty to forty per cent, and a lender gives the rest. || LEVERAGED LEASE: LESSOR 20 to 40% · LENDER 60 to 80%
 Then there are three people in the contract. The lessor, the lessee, and the lender. This is a leveraged lease. || THREE parties: LESSOR, LESSEE, LENDER
 The lender has the aircraft and the rents as security. If they are not enough, he cannot ask the lessor for more. || non-recourse, secured by ASSET and RENTALS
 And what if a company already owns a building, and needs cash? It sells the building, and rents it back on the same day. Sale and leaseback. || SALE AND LEASEBACK: sell your own asset, then rent it
-If both live in India, it is a domestic lease. If one sits abroad, a cross-border lease. || DOMESTIC · CROSS-BORDER
+If both the lessor and the lessee are based in India, it is a domestic lease. If one of them is based abroad, it is a cross-border lease. || DOMESTIC · CROSS-BORDER
 Who bears the repairs in a wet lease? || WET LEASE: MAINTENANCE by ? || 6
 The lessor. || LESSOR
 How many parties are there in a leveraged lease? || LEVERAGED LEASE: how many PARTIES? || 6
@@ -104,7 +104,7 @@ So we compare what each way costs him, after tax, in today's money. || compare P
 Which rate do we use? A lease is as firm as a debt. So we take what debt costs after tax. || RATE = COST OF DEBT AFTER TAX, not WACC
 A loan costs ten per cent, and the tax is thirty per cent. So seven per cent. || 10 × 0.70 = 7%
 First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand. || LEASE: 60,000 × 0.70 = Rs 42,000 a year
-At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
+To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six. || 0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936
 Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year. || BUY: 1,00,000 · DEPRECIATION 50,000 × 30% = 15,000 saved a year
 Multiply fifteen thousand by the same one point eight zero eight factor, and you save twenty-seven thousand one hundred and twenty in today's money. So buying costs seventy-two thousand eight hundred and eighty. || 15,000 × 1.808 = 27,120 → 1,00,000 − 27,120 = Rs 72,880
 Seventy-five thousand nine hundred and thirty-six for the lease, seventy-two thousand eight hundred and eighty for buying. What do you advise? || LEASE 75,936 · BUY 72,880: which? || 8

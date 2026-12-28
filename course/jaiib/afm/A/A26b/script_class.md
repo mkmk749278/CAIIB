@@ -18,13 +18,13 @@ N002 · An auditor who stays too long becomes a friend. And a friend does not as
 
 > 1 C: "too long → a friend → no hard questions"
 
-N003 · Who appoints him, how many of them a bank needs, when he has to leave, and what he hands in at the end. Before that, a word on his colleague who sits here every day.
+N003 · We will see who appoints the statutory auditor, how many audit firms a bank needs, when they have to leave, and what reports they hand in at the end. Before that, a word on his colleague who sits here every day.
 
 > 1 C: "1 CONCURRENT auditor · 2 STATUTORY auditor · 3 the long report"
 
 ## The one who is always here
 
-N004 · The concurrent auditor checks a loan on Tuesday that was given on Monday. The time between the act and the check should be as short as possible.
+N004 · The concurrent auditor checks a loan on Tuesday that was given on Monday. The gap between the transaction and its check should be as short as possible.
 
 > 1 C: "CONCURRENT AUDIT: shortens the time between a TRANSACTION and its CHECK"
 
@@ -116,7 +116,7 @@ N025 · His opinion is whether they give a true and fair view, and whether laws 
 
 > 1 C: "TRUE AND FAIR VIEW · laws, standards · controls"
 
-N026 · In a bank he looks closely at the loans and advances, along with priority sector lending, C-R-R, S-L-R, capital adequacy, and whether Reserve Bank guidelines were followed.
+N026 · In a bank he looks closely at the loans and advances, along with key regulatory checks like priority sector lending, C-R-R, S-L-R, and capital adequacy, to see whether Reserve Bank guidelines were followed.
 
 > 1 C: "LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules"
 
@@ -254,7 +254,7 @@ N058 · Four.
 
 > 1 C: "4"
 
-N059 · They cannot visit every branch. So they take the twenty branches with the biggest loans. Together these must hold at least fifteen per cent of all loans.
+N059 · Now, the statutory auditors cannot visit every single branch. So they cover the twenty branches with the biggest loans, which together must hold at least fifteen per cent of all loans.
 
 > 1 C: "TOP 20 BRANCHES by advances, covering at least 15% of all advances"
 
@@ -292,7 +292,7 @@ N067 · Sometimes the Reserve Bank is not satisfied with the audit, so it can or
 
 > 1 C: "SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period"
 
-N068 · Under which section does the Reserve Bank order a special audit?
+N068 · We already saw section thirty covers statutory audit. Can you guess the exact section under which the Reserve Bank orders a special audit?
 
 > 1 C: "SPECIAL AUDIT: which section?" · H: 8 s
 
@@ -382,7 +382,7 @@ N088 · In the long form audit report.
 
 ## From memory
 
-N089 · Carry his bag to the door. What are the numbers for the statutory auditor, in and out?
+N089 · Carry his bag to the door. What are the tenure numbers for a statutory auditor, how many years in, and how many years out?
 
 > 1 M: CONCURRENT: soon after the act, 3 years a branch, 5 a bank, age 70 → STATUTORY = law, s. 30, CA, opinion true and fair → private: SHAREHOLDERS, public: BOARD, always RBI first → 3 IN, 6 OUT → 15,000 crore = joint, 2 firms; max 4 · 6 · 8 · 12 → top 20 branches, 15% → LFAR 60 days, accounts 3 months, special audit 30(1B) · H: 13 s
 

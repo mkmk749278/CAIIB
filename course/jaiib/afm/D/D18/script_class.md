@@ -22,7 +22,7 @@ N003 · At which stroke does Sankari begin to earn something for herself?
 
 > 1 C: "at which STROKE does PROFIT begin?"
 
-N004 · More than twenty past questions want just this point, and most of them are small sums. So we learn two formulas, practise them until they sit, and then we see what moves the point.
+N004 · More than twenty past questions ask for just this point, and most of them are small sums. So we will learn two formulas, practise them until they stick, and then see what moves the point.
 
 > 1 C: "BREAK-EVEN: 2 FORMULAS → PRACTICE → what MOVES it"
 
@@ -94,7 +94,7 @@ N020 · Now the second formula, for break-even sales in rupees: fixed cost divid
 
 > 1 C: "BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO"
 
-N021 · Her ratio was forty per cent. Six thousand, divided by point four. How much?
+N021 · Her P/V ratio, twenty rupees of contribution out of fifty rupees, is forty per cent. Six thousand, divided by point four. How much?
 
 > 1 C: "6,000 ÷ 0.4 = ?" · H: 10 s
 
@@ -106,7 +106,7 @@ N023 · On your small calculator you can divide by forty, and then multiply by o
 
 > 1 C: "KEYS: 6000 ÷ 40 × 100 = 15000"
 
-N024 · Then first look at what is asked. Units, or rupees. In the paper both numbers often stand among the answers.
+N024 · So first check what the question asks for: units, or rupees. In the exam, both numbers often appear among the options.
 
 > 1 C: "UNITS or RUPEES? both stand in the OPTIONS"
 
@@ -182,7 +182,7 @@ N041 · Thirteen thousand three hundred and thirty-three, and a little more. To 
 
 ## Backwards
 
-N042 · The paper also turns the sum round. You know the break-even sales and the ratio, and you look for the fixed cost.
+N042 · Sometimes the exam flips the sum around: you are given the break-even sales and the ratio, and you have to find the fixed cost.
 
 > 1 C: "backwards: FIXED COST?"
 
@@ -316,7 +316,7 @@ N073 · That the price and the cost per piece do not change. That the product mi
 
 > 1 C: "PRICE, UNIT COST constant · SAME MIX · MADE = SOLD"
 
-N074 · Still, it helps very much, for setting prices, planning the year's budget, and deciding staff bonuses.
+N074 · Still, it is very useful for setting prices, planning the year's budget, and deciding staff bonuses.
 
 > 1 C: "USES: PRICING · PROFIT PLANNING · INCENTIVES"
 
@@ -324,7 +324,7 @@ N075 · And for us in the bank. If a customer reaches the point only when he sel
 
 > 1 C: "CREDIT APPRAISAL: can he reach it and still PAY?"
 
-N076 · To which branch of accounting does all this belong?
+N076 · Before our bank case, think for a second: financial accounting or cost and management accounting, which branch does all this belong to?
 
 > 1 C: "BREAK-EVEN: which ACCOUNTING?" · H: 6 s
 

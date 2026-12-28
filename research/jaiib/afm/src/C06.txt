@@ -14,7 +14,7 @@ Today we measure speed. How quickly does stock become a sale, a sale become cash
 We want to know how many times in a year the whole stock in the shed is sold and replaced. Take what the sold goods have cost. Nine lakh. || COST OF GOODS SOLD: 9,00,000
 And how much stock is there usually? In April it was one lakh twenty thousand, and now one lakh eighty thousand. What is the average? || opening 1,20,000 · closing 1,80,000: AVERAGE? || 9
 One lakh fifty thousand. || (1,20,000 + 1,80,000) ÷ 2 = 1,50,000
-Now divide the nine lakh by it. || 9,00,000 ÷ 1,50,000
+Now divide the cost of nine lakh by that average stock of one lakh fifty thousand. || 9,00,000 ÷ 1,50,000
 How many times? || STOCK TURNOVER = ? || 8
 Six times. || 6 times
 This is the inventory turnover, or stock turnover ratio. It tells whether the stock is used well. || INVENTORY (STOCK) TURNOVER = COST OF GOODS SOLD ÷ AVERAGE INVENTORY
@@ -51,12 +51,12 @@ Three lakh. || Rs 3,00,000
 So five times a year. Taking a year of three hundred and sixty days, how many days is that? || 360 ÷ 5 = ? || 8
 Seventy-two. || 72 days
 And if the question says three hundred and sixty-five, then seventy-three. Always look which year they want. || 365 days → 73
-Credit sales one lakh twenty thousand, debtors twenty thousand, bills receivable ten thousand. The debtors turnover? || CREDIT SALES 1,20,000 · DEBTORS 20,000 · BILLS 10,000: TURNOVER? || 11
-Four times. The bills belong to it. || 1,20,000 ÷ 30,000 = 4 times
-Four times a year, how many months do they need? || 12 ÷ 4 = ? || 6
+Try one more. Credit sales are one lakh twenty thousand, debtors are twenty thousand, and bills receivable are ten thousand. What is the debtors turnover? || CREDIT SALES 1,20,000 · DEBTORS 20,000 · BILLS 10,000: TURNOVER? || 11
+Four times, because bills receivable are added to debtors. || 1,20,000 ÷ 30,000 = 4 times
+If debtors turn over four times a year, how many months do they take to pay? || 12 ÷ 4 = ? || 6
 Three months. || 3 months
 ## The garlic dealer
-Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and we owe him one lakh twenty thousand on average. || CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000
+Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and average creditors, what we owe him on average, are one lakh twenty thousand. || CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000
 How many times? || CREDITORS TURNOVER = ? || 9
 Six times, sixty days. || 6 times · AVERAGE PAYMENT PERIOD = 60 days
 And now put the three speeds in one line. A jar stands sixty days, the hotel pays after sixty more. That is one hundred and twenty days. But the dealer waits only sixty. || STOCK 60 + DEBTORS 60 = 120 days · CREDITORS 60 days

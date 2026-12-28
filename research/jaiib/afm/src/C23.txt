@@ -50,7 +50,7 @@ But the risk is the same as with a loan. If Sankari fails, the bank must pay wit
 And if she quarrels with the seller, because the machine squeaks? That does not matter to the guarantee. If it is called, the bank pays, unless a court stops it. || INVOKED → the bank must PAY, unless a COURT order
 Once the bank has paid, the promise has become a loan, and it is treated as one. || paid → becomes FUND BASED
 The Reserve Bank has written new rules for this, in force since the first of April, twenty twenty-six. A bank gives such a promise as a rule only to a customer who already has a loan with it. || RBI rules from 1 APRIL 2026: only for customers with a FUNDED facility at the bank, with exceptions
-There are exceptions, for example if the customer puts down full security in cash. || EXCEPTION: fully covered by financial collateral
+There are exceptions, for example, if the customer provides one hundred per cent cash margin as full security. || EXCEPTION: fully covered by financial collateral
 Term loan, overdraft, bill discounting, bank guarantee. Which one is non-fund based? || NON-FUND BASED: TERM LOAN, OVERDRAFT, BILL DISCOUNTING, BANK GUARANTEE? || 9
 The bank guarantee. || BANK GUARANTEE
 A bank assures the seller of a machine that all instalments will come. What is this guarantee called? || guarantee for INSTALMENTS of a machine = ? || 8
@@ -65,11 +65,11 @@ And two have colours. With a red clause, the seller gets money before he ships. 
 On what does a bank pay under a letter of credit, on the goods or on the papers? || LC: GOODS or DOCUMENTS? || 6
 On the papers. || DOCUMENTS
 ## As large as a bridge
-Now let us go from Sankari's yard to the highway. A bridge costs eight hundred crore, and it has no owner with a full pocket. A new company is founded only for the bridge. || BRIDGE: Rs 800 crore · a new company, only for the project
+Now let us go from Sankari's yard to the highway. A bridge costs eight hundred crore, and it has no single owner with deep pockets, so a new company, called a special purpose vehicle, or SPV, is formed solely for the bridge. || BRIDGE: Rs 800 crore · a new company, only for the project
 Who pays the loan back? The bridge itself, with its toll. This is project finance. || PROJECT FINANCE: repaid from the CASH of the project
 The Reserve Bank gives a number for it. At least fifty-one per cent of the repayment must come from the cash of the project. The rules are in force since the first of October, twenty twenty-five. || RBI PROJECT FINANCE DIRECTIONS 2025, from 1 OCTOBER 2025: at least 51% from PROJECT CASH FLOWS
 One bank alone does not want to carry this. So several join together under one contract. A syndicated loan. One bank leads. || SYNDICATED LOAN = SEVERAL lenders, one agreement, LEAD ARRANGER
-Careful with the wording in the paper. Not one or more banks. Two or more. || always MULTIPLE lenders
+Be careful with the exam wording for a syndicated loan: it is not one or more banks, it must be two or more banks. || always MULTIPLE lenders
 And each must hold a real share. At least ten per cent, if the loans together are up to fifteen hundred crore. || up to Rs 1,500 crore: each lender at least 10%
 Above that, five per cent, or a hundred and fifty crore, whichever is higher. || above: 5% or Rs 150 crore, whichever is HIGHER
 Infrastructure takes a long time to build and a long time to start earning, and it relies heavily on debt. So is the risk for the lender lower? || INFRASTRUCTURE: long building, high DEBT … risk for lender LOWER? || 8
@@ -83,7 +83,7 @@ Then the land. Before the first rupee goes out, at least half of it must be ther
 PPP means public private partnership. || PPP = PUBLIC PRIVATE PARTNERSHIP
 Now it is built. The day on which it starts to work has a long name, the date of commencement of commercial operations. Short, DCCO. || DCCO = DATE OF COMMENCEMENT OF COMMERCIAL OPERATIONS
 Everybody knows that building takes longer than planned. So the bank may move this day, and the loan is still standard. Up to three years for infrastructure, up to two for the others. || DCCO may move: INFRASTRUCTURE up to 3 YEARS · others up to 2 YEARS → still STANDARD
-And if the project becomes more expensive, the bank may lend up to ten per cent over the original cost. || COST OVERRUN: up to 10% of the original cost
+And if there is a cost overrun and the project becomes more expensive, the bank may lend up to ten per cent over the original project cost. || COST OVERRUN: up to 10% of the original cost
 During the building the bank puts aside one per cent of the loan as a provision. For commercial real estate, one and a quarter. || PROVISION in construction: 1% · commercial real estate 1.25%
 As soon as it runs, it drops to zero point four per cent, or forty paise per hundred rupees, as with normal loans. || operational: 0.40% · commercial real estate 1%
 And how long may such a loan run? With the pause at the start, at most eighty-five per cent of the life of the project. || TENOR incl. MORATORIUM: at most 85% of the ECONOMIC LIFE

@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D03_r3a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D03_r3a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -102,7 +102,7 @@ An Indian company normally pays thirty per cent. If its turnover was not above f
 
 But under section two hundred, called one hundred and fifteen B-A-A in older papers, it can choose a lower rate of twenty-two per cent, giving up most of its special benefits.
 
-In return it is exempt from Minimum Alternate Tax, or MAT, that other companies must pay. And once it has chosen, it cannot go back.
+In return it is exempt from Minimum Alternate Tax, or MAT, the minimum tax floor that other companies must pay. And once it has chosen, it cannot go back.
 
 A new manufacturing company pays fifteen per cent, if it began within the time that the law allowed.
 
@@ -160,7 +160,7 @@ This rule is given in accounting standard twenty-two. It looks at the profit and
 
 The larger companies use Ind A-S twelve. It uses the balance sheet approach, comparing the book value with the tax value, and calls them temporary differences.
 
-With our machine, nine lakh in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand.
+With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand.
 
 And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year.
 
@@ -178,7 +178,7 @@ Which standard uses the balance sheet approach? (pause 7 seconds)
 
 Ind A-S twelve.
 
-Now let us test you in Palladam, where the power looms rattle until late at night. At Nallar Bank, Shameem shouts four questions over the noise, and Gnanam holds a hand to his ear.
+Now let us test these tax rules on four branch cases. At Nallar Bank in Palladam, Shameem asks Gnanam four quick questions.
 
 A weaver expects eight thousand rupees of tax for the year. Must he pay in advance? (pause 7 seconds)
 

@@ -122,7 +122,7 @@ N027 · One point seven.
 
 > 1 C: "1,70,000 ÷ 1,00,000 = 1.7 : 1"
 
-N028 · And if the question names advance tax as well, take that out too. One lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand. Liabilities ninety thousand. What is the quick ratio?
+N028 · And if the question names advance tax as well, take that out too. Suppose current assets are one lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand, because you cannot get advance tax back by Monday either. Liabilities ninety thousand. What is the quick ratio?
 
 > 1 C: "1,20,000 − 20,000 − 5,000 − 5,000 · liabilities 90,000: QUICK?" · H: 13 s
 
@@ -174,7 +174,7 @@ N039 · Now let us learn a trick that solves half of all the sums. Both ratios d
 
 > 1 C: "CURRENT − QUICK = ?" · H: 7 s
 
-N040 · Only the stock, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock.
+N040 · Only the stock divided by current liabilities, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock, and stock divided by the gap gives you the liabilities.
 
 > 1 C: "(CURRENT − QUICK) × CURRENT LIABILITIES = STOCK"
 
@@ -264,7 +264,7 @@ N061 · Five thousand. The assets are twenty thousand.
 
 > 1 C: "20,000 − 15,000 = Rs 5,000"
 
-N062 · If you type one point three three, you get four thousand nine hundred and fifty. Pick the option closest to it.
+N062 · If you use one point three three on your calculator instead of four thirds, the extra zero point three three times fifteen thousand gives four thousand nine hundred and fifty. Pick the option closest to it.
 
 > 1 C: "with 1.33: 4,950 → choose the nearest option"
 
@@ -324,7 +324,7 @@ N075 · It goes down.
 
 ## Kulasekharam, Kothaiyar Bank
 
-N076 · Now let us test you among the rubber trees. At Kothaiyar Bank in Kulasekharam, Jessy has the calculator, and Anas has the balance sheet of a rubber dealer.
+N076 · Now let us practise these same ratios on another loan file. At Kothaiyar Bank in Kulasekharam, Jessy has the calculator, and Anas has the balance sheet of a rubber dealer.
 
 > 1 C: "Kothaiyar Bank, Kulasekharam"
 
@@ -432,7 +432,7 @@ N101 · And how do you find the liabilities from the working capital?
 
 > 1 C: "LIABILITIES from WORKING CAPITAL and ratio?" · H: 11 s
 
-N102 · Working capital, divided by the ratio minus one.
+N102 · Working capital, divided by the extra parts above one, that is, the ratio minus one.
 
 > 1 C: "WORKING CAPITAL ÷ (RATIO − 1)"
 

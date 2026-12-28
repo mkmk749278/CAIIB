@@ -1,6 +1,6 @@
 # A25 · "The books of the bank itself" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8.5 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A9.1 to A9.3 (slip system, vouchers, contra entries, books of a bank, core banking, branch entries).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, section 29. Calculator: basic, 12 digits.
 - Story: Porunai Bank, Tenkasi, before opening time: Ponnusamy, Thenmozhi, Zakira. Case: Idamalai Bank, Vattavada: Annamma, Rafiq.
@@ -82,7 +82,7 @@ N017 · A credit voucher is for money coming into the bank or into a customer's 
 
 > 1 C: "CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT"
 
-N018 · A challan, that is such a payment form for taxes or fees.
+N018 · A challan is simply a payment form used to deposit taxes or fees.
 
 > 1 C: "CHALLAN = form for paying taxes or fees"
 
@@ -120,7 +120,7 @@ N026 · We must not forget it. So we write it on both sides at the same time, wi
 
 > 1 C: "the customer's liability to us = our liability to the other"
 
-N027 · Such an entry is called a contra entry. Contra means, one against the other. They stand below the balance sheet, not in it, and they do not change its total.
+N027 · Such an entry is called a contra entry. Contra means, one against the other. They are off-balance-sheet items, they stand below the balance sheet, not in it, and they do not change its total.
 
 > 1 C: "CONTRA ENTRY: equal Dr and Cr · BELOW the balance sheet, totals unchanged"
 
@@ -154,7 +154,7 @@ N034 · No. It stands below, as a contra item.
 
 ## From leather to the computer
 
-N035 · Blow the dust off this one. In it Ponnusamy wrote every customer by hand. That was the first stage.
+N035 · Now let us see how bank books evolved. Blow the dust off this old leather register, in it Ponnusamy wrote every customer by hand. That was the first stage.
 
 > 1 C: "STAGE 1: MANUAL ledgers, bound books"
 
@@ -280,7 +280,7 @@ N064 · One lakh two hundred.
 
 > 1 C: "1,00,200"
 
-N065 · So how much must be in the box now?
+N065 · Starting from two lakh fifty thousand, how much must be in the box now?
 
 > 1 C: "Closing cash?" · H: 11 s
 
@@ -316,7 +316,7 @@ N072 · Form A.
 
 ## Vattavada, Idamalai Bank
 
-N073 · Now let us step away from our own counter for a quick branch drill at Idamalai Bank in the garlic-growing hills of Vattavada, where Annamma sits at the cash and Rafiq checks her.
+N073 · Now let us step away from our own counter for a quick branch drill at Idamalai Bank in Vattavada, where Annamma sits at the cash and Rafiq checks her.
 
 > 1 C: "Idamalai Bank, Vattavada"
 

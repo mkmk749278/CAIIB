@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D02_r3a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_D02_r3a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -96,7 +96,7 @@ So her twelve thousand five hundred disappears.
 
 And with a salary? Add the seventy-five thousand. Up to twelve lakh seventy-five thousand a year, an employee pays nothing.
 
-The rebate is only for people who are resident here. And it is not for a gain on shares, which has its own rate.
+The rebate is only for people who are resident here. And it is not for capital gains on shares, which have their own rate.
 
 In the old regime the rebate is smaller. Up to five lakh of income, at most twelve thousand five hundred.
 
@@ -168,7 +168,7 @@ There are three numbers, and the smallest of them is free.
 
 The allowance that she really gets. The rent that she pays, less ten per cent of her salary. And forty per cent of the salary, in the largest cities fifty.
 
-Suppose her salary for this purpose is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent.
+Suppose her basic salary for this HRA calculation is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent.
 
 The second number first. Rent less ten per cent of the salary. How much? (pause 11 seconds)
 
@@ -178,11 +178,11 @@ Forty per cent of the salary is one lakh ninety-two thousand. So which of the th
 
 Ninety-six thousand, the smallest.
 
-Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime.
+Anyone who pays rent without receiving HRA can still claim a separate rent deduction, but again only in the old regime.
 
 In the old regime there is also professional tax, which can be deducted from the salary.
 
-Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips.
+Now let us practise on three pay slips at another branch. At Vaippar Bank in Vilathikulam, Poongodi hands Devaraj three pay slips to calculate.
 
 A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? (pause 11 seconds)
 

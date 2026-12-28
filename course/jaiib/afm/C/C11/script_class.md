@@ -36,7 +36,7 @@ N006 · The water on which the boat floats is called the benchmark. For most sma
 
 > 1 C: "BENCHMARK · EXTERNAL benchmark"
 
-N007 · For example the repo rate of the Reserve Bank, or the yield of treasury bills for three or six months.
+N007 · For example, the repo rate at which the Reserve Bank lends to banks, or the yield of short-term government treasury bills for three or six months.
 
 > 1 C: "REPO RATE · 3-MONTH, 6-MONTH TREASURY BILL yield · other benchmarks of FBIL"
 
@@ -120,7 +120,7 @@ N026 · The boat can also rise. If the rate goes up, Sankari has to pay more. Ei
 
 > 1 C: "rate UP → bigger INSTALMENT or more MONTHS"
 
-N027 · But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
+N027 · But there is a limit. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
 
 > 1 C: "INSTALMENT must cover the month's INTEREST"
 
@@ -224,7 +224,7 @@ N051 · Isakki's own account in April. For ten days there are twenty thousand ru
 
 > 1 C: "APRIL: 20,000 × 10 · 35,000 × 10 · 25,000 × 10"
 
-N052 · Two lakh, and three lakh fifty thousand, and two lakh fifty thousand. Together eight lakh.
+N052 · Multiply each balance by ten days: two lakh, three lakh fifty thousand, and two lakh fifty thousand. Together, eight lakh.
 
 > 1 C: "2,00,000 + 3,50,000 + 2,50,000 = 8,00,000"
 
@@ -266,7 +266,7 @@ N061 · Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine
 
 ## Tirukoilur, Thenpennai Bank
 
-N062 · Now let us test it on the other side of the hills, in Tirukoilur. At Thenpennai Bank, Poongodi puts four papers on the counter, and Ignatius has to answer without a book.
+N062 · Now let us test these rules with four quick branch cases. At Thenpennai Bank in Tirukoilur, Poongodi puts four papers on the counter, and Ignatius has to answer without a book.
 
 > 1 C: "Thenpennai Bank, Tirukoilur"
 
@@ -328,7 +328,7 @@ N076 · Wrong. Most loans have back-end interest.
 
 > 1 C: "WRONG"
 
-N077 · Fourth. Four per cent, the sum of the products is eight lakh. What do you divide by at the end?
+N077 · Fourth. You take four per cent of the eight lakh sum of products. What do you divide by at the end?
 
 > 1 C: "4. PRODUCTS 8,00,000 × 4% ÷ ?" · H: 7 s
 

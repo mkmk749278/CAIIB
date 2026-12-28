@@ -94,7 +94,7 @@ In an operating lease he does not. He needs several customers, one after the oth
 
 How do you recognise a finance lease? The lease covers most of the life of the machine. Or the rents together are worth about its full price today.
 
-Or it becomes yours at the end, or you may buy it for a song. Or it was built only for you.
+Or ownership passes to you at the end, or you may buy it at a very low price. Or the machine was specially built only for you.
 
 A laptop is rented for six months, and can be returned at any time. Finance or operating? (pause 8 seconds)
 
@@ -108,7 +108,7 @@ And in one sentence, by what do we tell a finance lease from an operating lease?
 
 By who carries the risks and rewards of ownership.
 
-Now let us look at the other kinds. The nicest pair comes from aeroplanes. Dry and wet.
+Besides finance and operating, let us look at the other kinds of leases you should know for the exam, starting with a pair from aeroplanes: dry lease and wet lease.
 
 Dry means, you get only the aircraft. The crew, the repairs and the insurance are your business.
 
@@ -122,7 +122,7 @@ The lender has the aircraft and the rents as security. If they are not enough, h
 
 And what if a company already owns a building, and needs cash? It sells the building, and rents it back on the same day. Sale and leaseback.
 
-If both live in India, it is a domestic lease. If one sits abroad, a cross-border lease.
+If both the lessor and the lessee are based in India, it is a domestic lease. If one of them is based abroad, it is a cross-border lease.
 
 Who bears the repairs in a wet lease? (pause 6 seconds)
 
@@ -214,7 +214,7 @@ A loan costs ten per cent, and the tax is thirty per cent. So seven per cent.
 
 First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand.
 
-At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six.
+To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six.
 
 Second way, buy. One lakh goes out today. Over two years, depreciation is fifty thousand a year, which at thirty per cent tax saves fifteen thousand every year.
 

@@ -1,6 +1,6 @@
 # B09 · "The other hundred and ninety" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 32 of 32 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B3.4 (premium, discount, bonus, rights, sweat equity, ESOP, buy-back, dividend).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, sections 52 to 54, 62, 63, 68, 123.
 - Story: Sankari's yard and the bank, Tenkasi: Arul, Thenmozhi, Zakira, Marimuthu, Sankari. Case: Vashishta Bank, Virudhachalam: Leela, Anwar.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · No dinner, says Arul. That money lies in a box with five keys, and none of them opens the dining room.
+N001 · No dividend from that money, says Arul. It lies in a box with five keys, and none of them opens the dividend drawer.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -48,7 +48,7 @@ N009 · And now the keys. Think of a company's life. At birth it has the costs o
 
 > 1 C: "1. write off PRELIMINARY EXPENSES"
 
-N010 · Then it sells shares or debentures, and that costs commission. The second.
+N010 · Then it sells shares or debentures, and that brings issue expenses like commission. The second key.
 
 > 1 C: "2. write off ISSUE EXPENSES, commission, discount on shares / debentures"
 
@@ -56,7 +56,7 @@ N011 · It can give its shareholders new shares, free of charge and fully paid. 
 
 > 1 C: "3. FULLY PAID BONUS SHARES"
 
-N012 · One day it pays back preference shares or debentures, and promised a little more. The fourth.
+N012 · One day it redeems preference shares or debentures and pays a little extra, called premium on redemption. The fourth key.
 
 > 1 C: "4. PREMIUM ON REDEMPTION of preference shares / debentures"
 
@@ -172,7 +172,7 @@ N039 · Out of which reserves? Three are allowed: free reserves, securities prem
 
 > 1 C: "SECTION 63: FREE RESERVES · SECURITIES PREMIUM · CAPITAL REDEMPTION RESERVE"
 
-N040 · And one is strictly forbidden. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out shares from that?
+N040 · Now consider another reserve. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out bonus shares from that?
 
 > 1 C: "land valued higher → REVALUATION RESERVE: bonus shares?" · H: 7 s
 
@@ -188,7 +188,7 @@ N043 · And a company that has no money for a dividend cannot say, take bonus sh
 
 > 1 C: "✗ in place of DIVIDEND"
 
-N044 · The section is sixty-three. A false option says sixty-one or sixty-four.
+N044 · Bonus shares sit under section sixty-three, watch out for exam traps that put sixty-one or sixty-four.
 
 > 1 C: "SECTION 63 (not 61, not 64)"
 
@@ -244,7 +244,7 @@ N056 · If it could do that without a limit, nothing would be left for a bank li
 
 > 1 C: "limits protect the LENDERS"
 
-N057 · At most twenty-five per cent of the paid-up capital and the free reserves, and securities premium counts as well.
+N057 · At most twenty-five per cent of paid-up capital, free reserves, and securities premium taken together.
 
 > 1 C: "maximum 25% of PAID-UP CAPITAL + FREE RESERVES (with securities premium)"
 
@@ -256,7 +256,7 @@ N059 · And afterwards the debts may not be more than twice the owners' money.
 
 > 1 C: "after it: DEBT : EQUITY not above 2 : 1"
 
-N060 · Now a sum. Capital forty lakh, free reserves twenty, premium ten. What is the most it may spend on a buy-back?
+N060 · Let us try a quick sum. Paid-up capital is forty lakh, free reserves twenty lakh, and securities premium ten lakh. What is the most the company may spend on a buy-back?
 
 > 1 C: "capital 40 + free reserves 20 + premium 10 lakh × 25% = ?" · H: 13 s
 

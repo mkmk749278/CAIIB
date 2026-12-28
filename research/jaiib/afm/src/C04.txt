@@ -36,7 +36,7 @@ Which two things do you take out? || current assets minus WHAT? || 7
 Stock and prepaid expenses. || STOCK · PREPAID EXPENSES
 Try this one. Current assets two lakh fifty thousand, stock seventy thousand, prepaid ten thousand, liabilities one lakh. What is the quick ratio? || 2,50,000 − 70,000 − 10,000 · liabilities 1,00,000: QUICK? || 12
 One point seven. || 1,70,000 ÷ 1,00,000 = 1.7 : 1
-And if the question names advance tax as well, take that out too. One lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand. Liabilities ninety thousand. What is the quick ratio? || 1,20,000 − 20,000 − 5,000 − 5,000 · liabilities 90,000: QUICK? || 13
+And if the question names advance tax as well, take that out too. Suppose current assets are one lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand, because you cannot get advance tax back by Monday either. Liabilities ninety thousand. What is the quick ratio? || 1,20,000 − 20,000 − 5,000 − 5,000 · liabilities 90,000: QUICK? || 13
 One to one. || 90,000 ÷ 90,000 = 1 : 1
 With no stock at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio? || assets 2,00,000 · liabilities 80,000 · NO stock: QUICK? || 9
 Two point five, the same as the current ratio. || 2.5 : 1
@@ -50,7 +50,7 @@ Which of the two is the stricter test? || which is STRICTER? || 6
 The quick ratio. || QUICK
 ## The gap is the stock
 Now let us learn a trick that solves half of all the sums. Both ratios divide by current liabilities, so if you take the current ratio and subtract the quick ratio, what lies between them? || CURRENT − QUICK = ? || 7
-Only the stock, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock. || (CURRENT − QUICK) × CURRENT LIABILITIES = STOCK
+Only the stock divided by current liabilities, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock, and stock divided by the gap gives you the liabilities. || (CURRENT − QUICK) × CURRENT LIABILITIES = STOCK
 Try it. Current three point five, quick two, stock twenty-four thousand. The gap is one point five. || CURRENT 3.5 · QUICK 2 · STOCK 24,000 → gap 1.5
 Then the liabilities are twenty-four thousand divided by one point five. How much? || LIABILITIES = 24,000 ÷ 1.5 = ? || 10
 Sixteen thousand. || Rs 16,000
@@ -73,7 +73,7 @@ And the assets? || CURRENT ASSETS = 2.5 × 40,000 = ? || 8
 One lakh. || Rs 1,00,000
 And the last form. Ratio one point three three, liabilities fifteen thousand. One point three three is four thirds. What is the working capital? || CURRENT RATIO 1.33 (= 4/3) · LIABILITIES 15,000: WORKING CAPITAL? || 13
 Five thousand. The assets are twenty thousand. || 20,000 − 15,000 = Rs 5,000
-If you type one point three three, you get four thousand nine hundred and fifty. Pick the option closest to it. || with 1.33: 4,950 → choose the nearest option
+If you use one point three three on your calculator instead of four thirds, the extra zero point three three times fifteen thousand gives four thousand nine hundred and fifty. Pick the option closest to it. || with 1.33: 4,950 → choose the nearest option
 ## How can she make it better?
 Now Sankari looks at her figures and asks, how can I improve my current ratio? The exam asks this exact question very often. || how to IMPROVE the current ratio?
 First, bring long-term money into the business, such as issuing new shares or taking a loan for seven years. Cash rises, while the short-term debts stay the same. || + LONG-TERM funds: equity, long-term loan
@@ -89,7 +89,7 @@ No, worse. Forty against sixty thousand, that is zero point six seven. || 40,000
 And if she buys more garlic on credit, both sides rise by the same amount. With two to one, what happens to the ratio? || buys STOCK on CREDIT, ratio 2 : 1: up or down? || 8
 It goes down. || ↓ : both sides + the same amount
 ## Kulasekharam, Kothaiyar Bank
-Now let us test you among the rubber trees. At Kothaiyar Bank in Kulasekharam, Jessy has the calculator, and Anas has the balance sheet of a rubber dealer. || Kothaiyar Bank, Kulasekharam
+Now let us practise these same ratios on another loan file. At Kothaiyar Bank in Kulasekharam, Jessy has the calculator, and Anas has the balance sheet of a rubber dealer. || Kothaiyar Bank, Kulasekharam
 Current assets eighty thousand, stock twenty thousand, prepaid five thousand, liabilities forty thousand. || assets 80,000 · stock 20,000 · prepaid 5,000 · liabilities 40,000
 The quick ratio? || QUICK? || 12
 One point three seven five. || 55,000 ÷ 40,000 = 1.375 : 1
@@ -117,6 +117,6 @@ Now pause without looking at any figures, and recall the two main shortcuts. || 
 How do you find the stock from the two ratios? || STOCK = ? || 10
 The current ratio minus the quick ratio, times the current liabilities. || (CURRENT − QUICK) × LIABILITIES
 And how do you find the liabilities from the working capital? || LIABILITIES from WORKING CAPITAL and ratio? || 11
-Working capital, divided by the ratio minus one. || WORKING CAPITAL ÷ (RATIO − 1)
+Working capital, divided by the extra parts above one, that is, the ratio minus one. || WORKING CAPITAL ÷ (RATIO − 1)
 So, can Sankari pay on Monday? Yes, says Zakira, and she makes a small tick on the form. || MONDAY: ✓
 Then she turns the page. But the machine takes seven years. Can you pay on the Monday in seven years too? || next: SOLVENCY: DEBT-EQUITY, COVERAGE, DSCR

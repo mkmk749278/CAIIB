@@ -43,7 +43,7 @@ Thirty per cent, flat. || 30%
 The tax on the profit of companies has a name of its own, corporate tax. || CORPORATE TAX = CORPORATION TAX
 An Indian company normally pays thirty per cent. If its turnover was not above four hundred crore in the base year, twenty-five. || DOMESTIC COMPANY: 30% · turnover up to Rs 400 CRORE: 25%
 But under section two hundred, called one hundred and fifteen B-A-A in older papers, it can choose a lower rate of twenty-two per cent, giving up most of its special benefits. || OPTION: 22%, section 200 (old: 115BAA)
-In return it is exempt from Minimum Alternate Tax, or MAT, that other companies must pay. And once it has chosen, it cannot go back. || no MINIMUM ALTERNATE TAX · choice cannot be REVERSED
+In return it is exempt from Minimum Alternate Tax, or MAT, the minimum tax floor that other companies must pay. And once it has chosen, it cannot go back. || no MINIMUM ALTERNATE TAX · choice cannot be REVERSED
 A new manufacturing company pays fifteen per cent, if it began within the time that the law allowed. || NEW MANUFACTURING company: 15%, section 201 (old: 115BAB)
 And a foreign company pays thirty-five. It was forty in the old books. || FOREIGN COMPANY: 35% (old: 40%)
 With twenty-two per cent there is a number that is asked again and again. Add ten per cent surcharge on the tax, and four per cent cess on both. || 22% × 1.10 × 1.04
@@ -74,7 +74,7 @@ That is a permanent difference. For it there is no deferred tax at all. || PERMA
 The same applies to agricultural, or farm, income. It sits in the book profit, and it is never taxed. || AGRICULTURAL INCOME: permanent too
 This rule is given in accounting standard twenty-two. It looks at the profit and loss account and calls them timing differences. || AS 22: PROFIT AND LOSS approach, TIMING differences
 The larger companies use Ind A-S twelve. It uses the balance sheet approach, comparing the book value with the tax value, and calls them temporary differences. || Ind AS 12: BALANCE SHEET approach, TEMPORARY differences
-With our machine, nine lakh in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
+With our ten-lakh machine after one year of depreciation, nine lakh stands in the books, and seven lakh fifty thousand for the tax. The difference is again one lakh fifty thousand. || 9,00,000 − 7,50,000 = 1,50,000: same result
 And in the balance sheet, deferred tax is always shown as non-current, even if it reverses within a year. || Ind AS 1: always NON-CURRENT
 A last trap. What does a deferred tax asset do to the profit of the year? || DTA recognised: PROFIT up or down? || 8
 It raises it, because the tax cost becomes smaller. A deferred tax liability lowers it. || DTA → PROFIT ↑ · DTL → PROFIT ↓
@@ -84,7 +84,7 @@ None. It is a permanent difference. || 0
 Which standard uses the balance sheet approach? || BALANCE SHEET approach: AS 22 or Ind AS 12? || 7
 Ind A-S twelve. || Ind AS 12
 ## Palladam, Nallar Bank
-Now let us test you in Palladam, where the power looms rattle until late at night. At Nallar Bank, Shameem shouts four questions over the noise, and Gnanam holds a hand to his ear. || Nallar Bank, Palladam
+Now let us test these tax rules on four branch cases. At Nallar Bank in Palladam, Shameem asks Gnanam four quick questions. || Nallar Bank, Palladam
 A weaver expects eight thousand rupees of tax for the year. Must he pay in advance? || TAX Rs 8,000: ADVANCE TAX? || 7
 No. It begins with ten thousand. || NO: from Rs 10,000
 A yarn trader expects one lakh of tax. How much must he have paid by the fifteenth of September? || TAX Rs 1,00,000: by 15 SEPTEMBER in all? || 8

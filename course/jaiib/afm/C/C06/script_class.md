@@ -1,6 +1,6 @@
 # C06 · "How long does a jar stand there?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 28 of 28 past questions · last two fresh listeners 8 / 8 / 8 / 8 and 8 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5 (turnover of stock, debtors, creditors, fixed assets, total assets, working capital).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator; year of 360 days unless the question says 365.
 - Story: Kuttalam and Tenkasi: Sankari, Esakkiammal, Thenmozhi, Zakira. Case: Malattar Bank, Kadaladi: Regina, Faizal.
@@ -36,7 +36,7 @@ N006 · One lakh fifty thousand.
 
 > 1 C: "(1,20,000 + 1,80,000) ÷ 2 = 1,50,000"
 
-N007 · Now divide the nine lakh by it.
+N007 · Now divide the cost of nine lakh by that average stock of one lakh fifty thousand.
 
 > 1 C: "9,00,000 ÷ 1,50,000"
 
@@ -180,15 +180,15 @@ N041 · And if the question says three hundred and sixty-five, then seventy-thre
 
 > 1 C: "365 days → 73"
 
-N042 · Credit sales one lakh twenty thousand, debtors twenty thousand, bills receivable ten thousand. The debtors turnover?
+N042 · Try one more. Credit sales are one lakh twenty thousand, debtors are twenty thousand, and bills receivable are ten thousand. What is the debtors turnover?
 
 > 1 C: "CREDIT SALES 1,20,000 · DEBTORS 20,000 · BILLS 10,000: TURNOVER?" · H: 11 s
 
-N043 · Four times. The bills belong to it.
+N043 · Four times, because bills receivable are added to debtors.
 
 > 1 C: "1,20,000 ÷ 30,000 = 4 times"
 
-N044 · Four times a year, how many months do they need?
+N044 · If debtors turn over four times a year, how many months do they take to pay?
 
 > 1 C: "12 ÷ 4 = ?" · H: 6 s
 
@@ -198,7 +198,7 @@ N045 · Three months.
 
 ## The garlic dealer
 
-N046 · Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and we owe him one lakh twenty thousand on average.
+N046 · Now from the other side, the creditors turnover ratio: how long do we make the dealer wait? Credit purchases are seven lakh twenty thousand, and average creditors, what we owe him on average, are one lakh twenty thousand.
 
 > 1 C: "CREDIT PURCHASES 7,20,000 · AVERAGE CREDITORS 1,20,000"
 

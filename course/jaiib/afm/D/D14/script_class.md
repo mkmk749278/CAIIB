@@ -1,6 +1,6 @@
 # D14 · "One cow, three things to sell" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 11 of 11 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 7 / 8 / 9 / 8.5 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.21 to D4.26 (joint products, by-products, service costing, unit and multiple costing, choosing method and cost unit).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting terminology of ICMAI; CAS standards on joint costs and overheads.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Muthammal, Isakki, Thenmozhi. Case: Usilampatti (Sweta Bank): Jothi, Susila.
@@ -82,7 +82,7 @@ N017 · So only one thing is compared. What comes in additionally, and what goes
 
 > 1 C: "only EXTRA INCOME ↔ EXTRA COST"
 
-N018 · If the butter brought only four hundred and sixty, with the same work of ninety. What then?
+N018 · What if the butter brought only four hundred and sixty rupees, with the same ninety rupees of extra work? What should she do then?
 
 > 1 C: "BUTTER 460, WORK 90: ?" · H: 10 s
 
@@ -154,7 +154,7 @@ N034 · Transport, hospitals, hotels, power stations, canteens. And banks.
 
 > 1 C: "TRANSPORT · HOSPITAL · HOTEL · POWER · CANTEEN · BANK"
 
-N035 · A bank too wants to know what a single withdrawal at the machine costs, or one account.
+N035 · A bank too wants to know what a single ATM withdrawal costs, or what it costs to run one account.
 
 > 1 C: "BANK: cost per ATM TRANSACTION, per ACCOUNT, per LOAN"
 
@@ -166,15 +166,15 @@ N037 · Those that come when it runs, above all diesel. These are the running ch
 
 > 1 C: "2. RUNNING: DIESEL · OIL"
 
-N038 · And repairs and tyres sit in between as semi-variable repair costs.
+N038 · And repairs and tyres sit in between as semi-variable maintenance charges.
 
 > 1 C: "3. MAINTENANCE: REPAIRS · TYRES"
 
-N039 · Now, per what? Per kilometre is not enough, because a full bus gives more service than an empty one. So you multiply. Passengers times kilometres.
+N039 · Now, what cost unit do we use? Cost per kilometre alone is not enough, because a full bus gives more service than an empty one. So you multiply passengers by kilometres.
 
 > 1 C: "PASSENGER-KILOMETRE = PASSENGERS × KILOMETRES"
 
-N040 · Isakki's bus runs one hundred and fifty kilometres a day, on twenty days. It has fifty seats, and on average it is eighty per cent full. How many kilometres are that in a month?
+N040 · Isakki's bus runs one hundred and fifty kilometres a day, for twenty days a month. It has fifty seats, and on average it is eighty per cent full. How many kilometres is that in a month?
 
 > 1 C: "150 KM × 20 DAYS = ?" · H: 9 s
 

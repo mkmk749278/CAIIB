@@ -82,7 +82,7 @@ N017 · Padmanabhan's.
 
 ## One spoon after the other
 
-N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with rules for honest books, what counts as income, what is a bad loan, setting aside money for losses called provisioning, and capital, together called prudential norms.
+N018 · Now let us trace the reforms in order from nineteen ninety-two. They began with prudential norms, which are four rules for honest bank books: what counts as income, when a loan is called bad, setting aside money for losses called provisioning, and keeping enough capital.
 
 > 1 C: "FROM 1992: PRUDENTIAL NORMS = income recognition · asset classification · provisions · capital"
 
@@ -102,7 +102,7 @@ N022 · In two thousand two came the SARFAESI Act, which lets a bank take the se
 
 > 1 C: "2002: SARFAESI ACT, security WITHOUT a court"
 
-N023 · The legal groundwork, on seizing collateral and on bundling loans into tradable securities, called securitisation, was prepared by the T R Andhyarujina Committee, after the second Narasimham Committee asked for such a law.
+N023 · After the second Narasimham Committee asked for such a law, the T R Andhyarujina Committee prepared the legal groundwork, both for seizing collateral and for securitisation, which means bundling loans into tradable securities that investors can buy.
 
 > 1 C: "ANDHYARUJINA COMMITTEE: legal side of it"
 
@@ -114,7 +114,7 @@ N025 · Then technology arrives: one central computer system linking all branche
 
 > 1 C: "CORE BANKING · RTGS 2004 · NEFT 2005"
 
-N026 · Remember one exam trap across all these reforms: none of them wanted less competition, so an option that says fewer market forces is always false.
+N026 · Remember one exam trap across all these reforms: every reform wanted more competition, so any option saying less competition or fewer market forces is always false.
 
 > 1 C: "TRAP: "reduce market forces" is WRONG"
 
@@ -172,7 +172,7 @@ N039 · And the chairman and the chief executive should be two different people.
 
 > 1 C: "CHAIRMAN and CHIEF EXECUTIVE: two people"
 
-N040 · Before we move to digital banking, here is one extra name that often pops up in this module's past papers, economist Raj Krishna, not a banker, but famous for naming India's slow three-and-a-half per cent growth the Hindu rate of growth.
+N040 · Before we move to digital banking, let us quickly note one non-banking name that still pops up in this module's past papers: economist Raj Krishna, famous for calling India's slow three-and-a-half per cent growth the Hindu rate of growth.
 
 > 1 C: "RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%"
 
@@ -180,7 +180,7 @@ N041 · And he measured unemployment by four things. By time, by income, by will
 
 > 1 C: "UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY"
 
-N042 · By time means whoever works less than twenty-eight hours a week is severely short of work, while someone working twenty-eight to forty-eight hours is mildly underemployed.
+N042 · Of those four, remember the time rule especially: whoever works less than twenty-eight hours a week is severely short of work, while someone working twenty-eight to forty-eight hours is mildly underemployed.
 
 > 1 C: "under 28 HOURS a week: intensely unemployed · 28 to 48: less so"
 
@@ -252,7 +252,7 @@ N058 · A neo bank.
 
 ## Jamshedpur, Subarnarekha Commercial Bank
 
-N059 · Now let us step out of Golu's classroom for a quick inspection drill at Subarnarekha Commercial Bank in Jamshedpur, where Joba prepares for the inspector and Tapan has the list.
+N059 · Now let us step out of Golu's classroom for a quick inspection drill at Subarnarekha Commercial Bank in Jamshedpur, where we check a bank's real numbers like an inspector.
 
 > 1 C: "Subarnarekha Commercial Bank, Jamshedpur"
 
