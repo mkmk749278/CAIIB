@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The box with five keys + Below the printed price + Free shares + First ask the family + Buying itself back + And the dividend? + Virudhachalam, Vashishta Bank + Five questions, the way the paper asks them + From memory (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "No dividend from that money, says Arul. It lies in a box with five keys, and none of them opens the dividend drawer. Ten rupees is printed on the share, and two hundred is paid. What is above the face value is called the premium. We open the box first. Then come five kinds of shares that are given out in a special way. Bonus, rights, sweat, options, and at last the other way round, when a company buys its own shares. Among past exam questions, this is one of the most heavily tested topics. So please note down the numbers. The box has a name, securities premium account. The whole premium goes in, and that is also true if the shares were paid with a machine and not with cash. In the entry, ten rupees go to share capital and the rest to securities premium. Who decides that there is a premium, the government or the board? The board of directors. And now the keys. Think of a company's life. At birth it has the costs of being founded, the preliminary expenses. The first key. Then it sells shares or debentures, and that brings issue expenses like commission. The second key. It can give its shareholders new shares, free of charge and fully paid. The third. One day it redeems preference shares or debentures and pays a little extra, called premium on redemption. The fourth key. And it can buy its own shares back. The fifth. Now, what is the one thing that everybody would like, and that is not there? Dividend. No rupee of it may be paid out as a dividend. And one word is dangerous. Bonus shares, yes, but only fully paid ones. Partly paid, no. A list says buy-back, preliminary expenses, dividend, bonus shares fully paid. Which one is wrong? Dividend. Could you also sell a new share of ten rupees for eight? To help the company in bad times? No. An issue at a discount is void. So what is the largest discount allowed on new shares? Zero. There is one famous exception. Imagine an engineer who gives the company her invention, and gets shares for it, cheaply or for no money. Sweat equity. Not her real sweat, but her knowledge. For directors and employees only. Because existing shareholders are giving up a part of their ownership here, more than half of the votes is not enough. It takes a special resolution, three quarters. And she cannot sell these shares for three years. Its little sister is the employee stock option, or ESOP. The company tells its people, in three years you may buy a share for one hundred, whatever it costs then. You may. You do not have to. If the price is eighty, what do you do? Nothing. It is a right, not an obligation. For the company it is a kind of salary. So its value goes into the books as an employee cost, spread over the years of waiting. Shares for an invention, given today. Is that an option or sweat equity? Sweat equity. Now the word that the exam loves, bonus shares. You hold two, you get one free of charge. Is anybody richer? No. A chapati cut into three pieces is not more than one cut into two. In the books, reserves become capital. One goes down, the other goes up, and together they stay the same. The entry goes in two steps. Reserves, debit, bonus to shareholders, credit. Then bonus to shareholders, debit, share capital, credit. On Sankari's slate. One lakh shares of ten rupees, one new for every two old. How many new ones? Fifty thousand. Five lakh rupees leave the reserves, and the capital is fifteen lakh now. Out of which reserves? Three are allowed: free reserves, securities premium, and the capital redemption reserve, the reserve set aside when shares are redeemed or bought back. Now consider another reserve. Suppose the company's land has become more valuable, and it writes this paper gain into a revaluation reserve. Can it give out bonus shares from that? No. It is only a value on paper. There are more conditions. The articles must allow it. The company must have paid its fixed deposits, its debentures and its workers on time. And a company that has no money for a dividend cannot say, take bonus shares for it. Bonus shares sit under section sixty-three, watch out for exam traps that put sixty-one or sixty-four. Which reserve can never become bonus shares? The revaluation reserve. Your company needs money and wants to sell more shares. Whom must it ask first? Those who are already in it. If you hold four, you may buy one more, usually a little cheaper than on the market. This is a rights issue. You may take it, let it pass, or give the right to someone else. That last one is called renunciation. After that, what is a share worth? Take four at one hundred and twenty, and one at eighty. Four times one hundred and twenty is four hundred and eighty. Plus eighty is five hundred and sixty. By how many do you divide? By five, because now you have five. One hundred and twelve rupees. Shares are offered to existing holders, for money, in proportion. Bonus or rights? Rights. At last the other way round. The company has more money than ideas, and buys its own shares from its owners. Buy-back. If it could do that without a limit, nothing would be left for a bank like ours. So there are limits. At most twenty-five per cent of paid-up capital, free reserves, and securities premium taken together. Up to ten per cent the board alone may decide. Above that, up to twenty-five, it needs a special resolution. And afterwards the debts may not be more than twice the owners' money. Let us try a quick sum. Paid-up capital is forty lakh, free reserves twenty lakh, and securities premium ten lakh. What is the most the company may spend on a buy-back? Seventy lakh, a quarter of it. Seventeen lakh fifty thousand. And who must agree to a buy-back of eighteen per cent? The shareholders, by special resolution. Now, coming back to dividend: if the securities premium cannot pay a dividend, what can? Profits, this year's or older ones, after deducting depreciation and old losses first. Older profits often lie in the general reserve. That is a free reserve. It can also be used for a buy-back or for bonus shares. Only one thing it cannot do: bring fresh cash into the company when used for bonus shares. And one more thing. A dividend that is only proposed after the year has ended is not yet a liability. It is disclosed in the notes to accounts. Capital reserve, securities premium, revaluation reserve, general reserve. From which one can a dividend come? The general reserve. One last check on the securities premium box, linking back to forfeiture: a share of ten is sold at twelve, and the holder paid eight, two of them premium, before forfeiting. How much goes to forfeited shares? Six. The premium that came in stays in its box. Now let us test these share rules at a branch with a pottery company that has grown. At Vashishta Bank in Virudhachalam, Leela asks for its last three years, and Anwar explains them. Its kiln master got shares for a secret glaze. No money was paid. What are they? Sweat equity. It gave three bonus shares for every five. Before, the capital was twenty lakh. What is it now? Thirty-two lakh. Twelve lakh was added. Anwar wants to pay a dividend out of the securities premium. What does Leela say? Not allowed. Two shares at ninety, one new one at sixty. The price after the rights issue? Eighty rupees. Two hundred and forty, divided by three. The box is closed again, so let us do five quick questions. First. How many uses does the law allow for the securities premium? Five. Second. What does section sixty-three deal with? Bonus shares. Third. Which shares may be issued at a discount? Sweat equity shares. Fourth. An employee stock option. Is it a right or an obligation? A right. Fifth. Do bonus shares change the net worth of a company? No. Hold up one hand, five keys. What are the five uses of the premium? Preliminary expenses, issue expenses, fully paid bonus shares, premium on redemption, and buy-back. And the three reserves for bonus shares? Free reserves, securities premium, capital redemption reserve. Arul lays the printed report of his company on Zakira's desk. Thenmozhi opens it, and she looks for the cash where she always finds it. At the top. It is not there. Factories stand at the top. Everything seems to hang upside down."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

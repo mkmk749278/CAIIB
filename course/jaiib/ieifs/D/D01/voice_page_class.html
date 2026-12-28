@@ -1,0 +1,150 @@
+<title>D01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What a financial market is + Before and after ninety-one + Short and long + New and used, hall and handshake + What it is all good for + How a price is born + Kota, Alniya Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N107)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N107", "text": "Watch your feet, there is soya everywhere. At six in the morning the grain market is loudest, so come under this roof, where I can hear myself. At the mill I asked where banks meet at night, when one has too much money till tomorrow and the other too little. They meet in a market too. Only it has no roof, no lamp and no soya. It is a line between two screens, and it is called the money market. Here you see people calling out prices, so today we use the grain market to understand all financial markets: what a financial market is, what kinds exist, what it is good for, and how prices are discovered. Badri has two hundred sacks and needs money. The oil mill has money and needs sacks. The market brings them together. Now put paper in place of the sacks. Somebody has saved money, and somebody needs it for a factory. What goes from hand to hand is a share, a bond, a deposit, or dollars. Every place or network where such things are made and traded is a financial market. You need a buyer, a seller, a thing and a price. You do not need a building. The thing can be money, a share, a bond, or even a contract on wheat or gold. Who comes there? Those who want money, companies, banks, and also the government, which is the largest borrower of all. Those who give money, families, funds, insurers, and investors from abroad. Between them sit the brokers, and above them sit the regulators, like the Reserve Bank and SEBI, that we met in earlier classes. Buyer, seller, price, building. What can be missing? The building. Before nineteen ninety-one it was hardly a market. The government said what a loan costs. The banks had to buy its bonds. Even the price of a new share was fixed by an office, the Controller of Capital Issues. Then this office was closed. SEBI got its law in January ninety-two. After that came the screens, the shares in electronic form, the clearing house, and a trade that is settled on the next day. The shouting on the floor became a screen. The paper share became an entry in an account. The government also stopped borrowing without limit through ad hoc treasury bills, which meant printing money. Since April nineteen ninety-seven, it only gets temporary short-term advances, called ways and means advances. Another step came in twenty eighteen. For short loans against bonds there was a system called CBLO. In its place came TREPS, and the clearing corporation CCIL runs it. How it works, you hear in the next class. What came in place of the ad hoc treasury bills? Ways and means advances. Which office fixed the price of new shares before SEBI? The Controller of Capital Issues. Here vegetables are on the left and grain on the right. What spoils soon, and what keeps for long. Money is sorted in the same way, by time. Up to one year it is the money market. The Reserve Bank regulates it. Over one year it is the capital market, shares and long bonds. There it is mainly SEBI. On the left, the short-term side, lie these papers. Treasury bills, by which the government borrows for ninety-one, a hundred and eighty-two, or three hundred and sixty-four days. Commercial paper is the short promise of a strong company, without security. And the certificate of deposit is the short paper of a bank. Both run from seven days to one year, and begin at five lakh rupees. Then there is call money, from one bank to the other for a single night, without security. From two to fourteen days it is called notice money, and above that, up to a year, term money. The treasury bill pays no interest. You buy it for less than its face value. If the government needs money for less than ninety-one days, it uses the cash management bill. And the loan against bonds for a few days, the repo. On the right side lie shares, long company bonds, and the long papers of the States, which are called State development loans. What lies on the left can be sold quickly and is rather safe. It is not for building a factory. Your own fixed deposit is not there at all. You cannot sell it to anybody. Commercial paper, treasury bill, State development loan. Which one does not belong to the money market? The State development loan. Up to how long does money run in the money market? Up to one year. Quick to sell, long-term, very risky. Which word fits the money market? Quick to sell, liquid. There is a second way to sort. Does the paper come fresh from the company, or from another investor? If it is new, the company gets the money. That is the primary market, for example an IPO. If it is used, one investor sells to another. The company gets nothing. That is the secondary market, the stock exchange. Without the second nobody would like the first. You buy more gladly when you know that you can sell again. And a third way to sort them: on an exchange everything is standardised, same lot size, same settlement day, and a clearing house in the middle guarantees the trade. Over the counter, or OTC, two sides agree directly with each other, and the deal is custom-made for them. Many think that this is without rules. No. In India such trades must be reported on platforms of their own. Three names are enough. NDS-CALL, CROMS, and F-TRAC. We use them in the next class. Beside these there are markets for foreign currency, for derivatives, for insurance and for pensions. Insurance is regulated by IRDAI, and pensions by PFRDA. In derivatives you meet forwards, futures, options and swaps. And for small savers there are mutual funds, and the two trusts for buildings and roads, REITs and InvITs. Rukhmini buys shares on the exchange from somebody in Pune. Does the company get her money? No. It was the secondary market. Ask Badri why he comes here, and not to the mill directly. He gives you four reasons in a minute. Here is always somebody who buys. He can sell whenever he wants. That is liquidity. He need not run from mill to mill. It saves time and money. He learns what soya is worth today. And his sacks go where they are needed. With money it is the same, savings go into factories. A financial market can do two things more: it can pass on risk to somebody willing to carry it. And when the Reserve Bank changes its policy rate, the market passes that change along into every loan rate. Good firms get money easily, weak firms must pay more. So the money goes to the better ones. What does it not give? A guarantee. No market promises you a fixed gain. And who is always there to buy and to sell, even on a quiet day? The market maker. He names two prices all the time, one at which he buys, one at which he sells. Liquidity, fixed return, price discovery. Which one can a market not promise? A fixed return. What do we call a dealer who always names a buying and a selling price? A market maker. Listen now, they are selling Badri's sacks. Four thousand five hundred. Four thousand six hundred. Fifty. Nobody goes higher, and it is done. Nobody has ordered this price. Many people have looked at the beans, at the sky and at yesterday's price, and out of this it came. That is price discovery. On what does it depend? On supply and demand, on the news, on how much risk people like, and on how wildly prices jump. It works well only when many participants are present, everyone can see the prices, and trading costs are low. With just three buyers it does not work. For money there is such an auction every Wednesday. The Reserve Bank sells the treasury bills of the government. Their rate is almost without risk. So all the other short papers look at it, and add a little for their own risk. On which day are treasury bills sold? On Wednesday. The government fixes a price by order. Is this price discovery? No. Now a money case, from Kota. The owner of a coaching school has twenty-five lakh left over for six months. At Alniya Commercial Bank Aarti advises him, and Rajendra tests her. Which of the two markets fits his six months? The money market. He has heard of a five-year bond. Is that a paper of this market as well? No, of the capital market. A new company offers its first shares, and he buys ten. Which market is it, primary or secondary? Primary. The money goes to the company. And he asks, is a trade over the counter without any rules? What does Aarti say? No, it must be reported and it is regulated. Buy yourself some guavas, and answer with your mouth full. First. By what time do we divide money market and capital market? By one year. Second. Which system replaced CBLO? TREPS, the tri-party repo. Third. An old investor sells to a new one. Which market is this? The secondary market. Fourth. Who mainly regulates the money market? The Reserve Bank. Fifth. Call money, commercial paper, a company's share. What is not money market? The share. Shut your eyes and listen to the market. Which four things did Badri get from it? A buyer at any time, less running, a price, and his goods where they are needed. And which papers belong to the short side? Treasury bills, commercial paper, certificates of deposit, call money and repo. My phone rings, it is our head office. Tonight we are fifty crore short, only until tomorrow. A bank in Bhopal has it, but it asks two things. For how many nights, and do you give me something in the hand for it? What would you answer? Take a guava with you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

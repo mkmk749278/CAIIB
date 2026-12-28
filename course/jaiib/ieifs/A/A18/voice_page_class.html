@@ -1,0 +1,150 @@
+<title>A18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + To stay, or to look in + Hot money + Three ways to come in + Two doors + Closed for everybody + The limits + Not a share, but a loan + Mangaluru, Netravati Bank (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Mr Lim from Singapore has sneezed eleven times. Nobody had told him about the turmeric. He is standing in Zubeda's mill in Itarsi, and between two sneezes he says that he wants to buy a third of it. Is he allowed to? And what do we call his money? These were my two questions. Mythili from Tawa Bank has come along, because Zubeda wants somebody at her side who reads slowly. Today is worth more marks than most classes in this module. Past papers have asked about this one topic more than two hundred times. We go like this. Two kinds of foreign money. Three ways to come in. Two doors, one open and one with a guard. And then the limits that you must know by heart, but there are only a few. Anusuya compares it with guests. One guest rents a room, brings his furniture, and wants to have a say in what is cooked. Another one drinks a tea, and leaves when it starts to rain. The first is foreign direct investment, FDI. He brings money for a long time, he brings knowledge, and he wants to help to decide. The second is foreign portfolio investment, FPI. He buys shares on the stock exchange because he hopes that they will rise. Tomorrow he may sell them. But where is the line? For a company that is listed on the exchange it is ten per cent. Ten or more is direct. Less than ten is portfolio. And if the company is not on the exchange at all, like Zubeda's little company? Then every share is direct investment, even one per cent. For you cannot leave there quickly. So Mr Lim's third is direct investment. That answers one of the two questions. A fund in London buys eight per cent of a listed cement company. A firm in Seoul buys four per cent of an unlisted toy maker. Which one is FDI? The four per cent. The toy maker is not listed, so any share counts. The eight per cent is portfolio. Do you know why the second guest worries RBI? Imagine that America raises its interest rates tonight. Tomorrow morning thousands of funds sell their Indian shares, and take the dollars home. Share prices fall, and the rupee falls as well. This money burns your fingers, it is so quick. So it is called hot money. Mr Lim cannot do that. He cannot pack a third of a spice mill into his suitcase. So when a country is in trouble with its dollars, which foreign money is the safest one? Direct investment. You will also read FII in the paper, foreign institutional investors. Those are the big funds, pension funds and hedge funds. SEBI has put them together with others under one name, and that is FPI. Remember what is true about FIIs: they buy on the stock market, they move quickly, and they bring large sums. What they do not do is build factories or run the company, watch out for that false option. And where does this money stand in the country's big account book? You remember the test: does something remain afterwards? For both of them, yes. So both go into the capital account, and neither stands in the current account. A statement says, foreign institutional investors bring long money and want to run the company. What do you say? Wrong. This describes direct investment. Now Mr Lim. How can a foreigner come into a business here? He could buy land outside the town and build his own spice mill. New walls, new machines, new people. You know the word for a new thing in an empty field, greenfield. When Hyundai built its car factory near Chennai, there were fields before. Or he buys a mill that is there already. That is brownfield. A Japanese firm once bought Ranbaxy, an Indian maker of medicines that everybody knew. What is the advantage of the second way? He saves years. The customers are there, the licence is there, the staff knows its work. It is the same with banks. If a foreign bank buys shares of an Indian one, it gets the branches along with it. And the third way is a marriage. One side brings the technology, the other knows the country. They share costs, and they share the profit. This is a joint venture. Many of you grew up with one. Hero Honda. Hero knew the Indian roads, and Honda knew the engine. So we have built, bought and married. What is Mr Lim's plan with Zubeda's mill? He buys into a mill that exists. Brownfield. And if he and Zubeda founded a new company for sauces, with his machines and her spices, and shared the profit? A joint venture. We still have to ask if he may. India has two doors for foreign money. In front of one there is nobody. You go in, and report it afterwards. This is the automatic route. In front of the other one stands a guard, and you must ask first. This is the government route. Most goods, spices as well, go through the first door, up to a hundred per cent. So Mr Lim may come in, sneezing. But he must keep to the limit of the field, and the company must report it. When Zubeda's company has given him the shares, it has thirty days for the form. This form has a name that you may see among the options, FC-GPR. Thirty days. Sixty and ninety also stand in the paper, but only as traps. There are investors who must always ask the government, in whatever sector. Someone from Pakistan, for example. And for him defence, space and atomic energy stay closed. A company received money through the automatic route, and issued the shares on the first of June. Until when must it report, and did it have to ask before? Within thirty days, so by the first of July. And it did not have to ask. Some doors have no handle at all. Nobody from abroad may go in, not even with permission. Think of games of luck first. Lotteries, betting, casinos. Then of small savings clubs, where neighbours put their money together. Chit funds and Nidhi companies. And of land. Nobody shall come from outside, buy fields and flats, and wait until they are dearer. Trading in building rights is closed too. Luck, neighbours, land. That is enough for the exam. Telecom, chit fund, medical devices. Into which one can no foreigner put money? The chit fund. Now the figures. Do not learn a table. Ask how sensitive a field is. A telephone company? Not very much any more. So everything is free, a hundred per cent, first door. Insurance was a long fight. It was twenty-six, then forty-nine, then seventy-four. Since a law of December twenty twenty-five it is a hundred. Many books still print seventy-four. Now the one that is asked most, your own trade. A private bank may belong to foreigners up to seventy-four per cent. And here there are both doors in one. Up to forty-nine nobody asks. From there to seventy-four the guard does. A public sector bank, which belongs to the State, is much more careful. There it is only twenty per cent. Small finance banks and payments banks are private banks, so for them it is seventy-four too. Defence also has seventy-four, but in another way. Up to seventy-four you go through the first door, and after that the guard asks, even up to a hundred. The same number, and two meanings. For a private bank seventy-four per cent is the end. For defence, the asking begins above seventy-four. With medicines it depends on whether it is new. A new factory, a hundred per cent, first door. An existing medicine company, first door only up to seventy-four per cent, and then the guard. Medical devices, a hundred, first door. And FM radio, forty-nine, because the voice in the radio is a sensitive matter. Someone writes, a hundred per cent in defence is allowed on the automatic route. What is wrong? Only seventy-four per cent are automatic. For more, the government must agree. A foreign bank owns forty-five per cent of an Indian private bank, and wants to go up to sixty. Is that allowed, and through which door? It is allowed, because sixty is less than seventy-four. But it is more than forty-nine, so the government must agree. Zubeda has listened to all this, and shakes her head. I do not want anybody who has a say in my mill, she says. Can he not simply lend me something? She is right, that is possible for a company. It is called external commercial borrowing. She stays the owner, but she has to pay it back, with interest. There was a fixed limit for it, seven hundred and fifty million dollars a year. Since February twenty twenty-six there is a new rule: a billion dollars, or three times the company's net worth, that is, the owners' own money in the business, whichever is more. And the loan has to run for three years on average, at least. For quick money this door is not made. What is the difference between a loan from abroad and direct investment, for Zubeda? The loan must be paid back, but she alone decides. A share is not paid back, but she has a partner. By the sea, in Mangaluru, Netravati Bank has four foreign visitors in one week. Shobha looks after them, and Wilson, who is new, has given each a label. Peel off the wrong ones. A fund from Norway buys six per cent of a listed cashew company. On the label stands FDI. Is it? No, it is less than ten per cent. Portfolio. A firm from Vietnam builds a new fish factory on empty land. On the label stands brownfield. What must be on it? Greenfield. A man wants to put money into a casino on a ship, and Wilson wrote, ask the government. Will that help? No. Gambling is closed, whomever you ask. And an insurer from France wants to own its Indian company alone. On the label stands, not possible, only seventy-four. Is this still so? No. Since the new law it is a hundred per cent."}]}, {"file": "part_2.mp3", "section": "Five questions, the way the paper asks them + From memory (N081–N098)", "turns": [{"speaker": "Teacher", "first": "N081", "last": "N098", "text": "Five more, and Mr Lim will answer the first one himself, if he can stop sneezing. First. What is the highest foreign share in a private bank? Seventy-four per cent. Second. A foreign parent sets up a new subsidiary from scratch. Which kind is it? Greenfield. Third. FII money has another name. What is it? Hot money. Fourth. What is the foreign limit in telecom, and through which route? A hundred per cent, automatic. Fifth. An advantage of buying an existing bank, compared with founding a new one? What would you say? You are in the market at once, with branches and customers. Mr Lim is outside now, and breathes. Go through it once more with him. Where is the line between the guest who stays and the one who looks in? At ten per cent for a listed company. In an unlisted one, any share is direct. What does seventy-four mean for a private bank, and what does it mean for defence? For the bank it is the most that is allowed. For defence, it is where the government must be asked. And three things that are closed for all? Lottery and gambling, chit funds and Nidhis, and real estate business. Mr Lim has made a sum on a slip of paper. With his machines the mill will make ten per cent more next year, and all Itarsi will be richer. Zubeda looks out at the street, where a girl of nine is carrying bricks. Will she be better off too? Is a town that earns more always a town that lives better? Zubeda has not signed yet. She has given him a bag of turmeric to take home, tied up twice."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

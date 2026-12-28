@@ -1,0 +1,150 @@
+<title>C20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The laws and their teeth + Who stands in between + Who insures the insurer? + Where it never rains + Navsari, Ambika Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Quick, shut the window, the rain is coming in on Rafiq's policies. He has spread all seven on the counter, to dry them. And while they dry he asks about the agent at the gate. Half of the commission back in cash. Kind, or not allowed? Not allowed. It is called a rebate, and it can cost the agent up to ten lakh rupees. Why so hard? Because then people buy the policy with the largest present, and not the right one. Today we meet everyone who stands between you and the insurer. Then we ask who insures the insurer. And at the end we find a place for these seven papers where it never rains. Three laws govern the entire insurance sector: the Insurance Act of nineteen thirty-eight, the LIC Act of nineteen fifty-six, and the IRDA Act of nineteen ninety-nine. The new law that raised the foreign direct investment limit to one hundred per cent amended all three acts at once, in December twenty twenty-five. It also gave IRDAI much stronger penalty powers. Earlier, an insurer that broke the rules could be fined at most one crore rupees; now it is ten crore. And there is a new fund to teach and protect those who hold policies. One old rule remains unchanged: policyholders' money cannot be invested outside India. And every insurer must do a fixed share of its business in the rural and social sectors, in villages and among weaker sections. What is the maximum penalty for an insurer now? Ten crore. May an insurer put Rafiq's money into shares in New York? No. Between Rafiq and the insurer there is nearly always somebody. All of them must be licensed by IRDAI, and must keep a code of conduct. Take the agent first. An agent sells for one life insurer and represents the company. A broker is the other way round. A broker works for the customer, looks at many insurers, and brings the best offer. And who pays the broker? The insurer does, by commission. The customer pays no fee. A wrong sentence comes back every year. A broker may represent only one company. No, that is the agent. Another wrong statement claims that brokers do not need a licence at all. They have rules of their own, and these are not the rules for corporate agents. A corporate agent is a firm that sells insurance beside its real work. Our bank is one. Then there are the ones who come after the damage. The surveyor looks at the burnt shop and says how large the loss is. And the TPA, the third party administrator, settles the bill between the hospital and the insurer. All these are intermediaries by law, and since February twenty twenty-six there are two more. The managing general agent, who handles core insurance work on behalf of an insurer, and the insurance repository, which we need for our wet papers. Until now insurance intermediaries had to renew their licence every three years; now they register once. If a broker and an insurer quarrel, they go to IRDAI. And you remember, foreigners may own all of a broker's firm. Who may bring offers from five insurers, the agent or the broker? The broker. A broker gives a discount from his own commission. Is this allowed? No, a rebate is prohibited. Broker, surveyor, third party administrator, policyholder. Who is not an intermediary? The policyholder. Think of the flood in the south. One night, and forty thousand houses under water. Can one insurer pay for all of them? It would collapse. So it passes on a part of the risk beforehand to another insurer. This is reinsurance, insurance for insurers. The first insurer keeps a part, and passes on the rest with a part of the premium. It is called the ceding insurer. What are the benefits? The insurer can take larger risks, its losses are more even, and a disaster is spread over many shoulders. What does it not bring? The risk does not disappear. Exam options often claim that reinsurance removes all risk, and that is false. There are two ways to do it. By a treaty for a whole class of policies, or one by one for a single large risk. That second way is called facultative. Do not mix it with co-insurance. There, several insurers share one policy, side by side, and the customer sees them all. India has one national reinsurer, GIC, now called GIC Re. Every general insurer must pass a part to it. But it is not alone. Foreign reinsurers have branches here. To open one, they needed a net owned fund of five thousand crore. Now a thousand is enough. An Indian firm that wants to do only this needs two hundred crore, that you know from the last class. Which is the national reinsurer of India? GIC Re, the General Insurance Corporation. Two insurers share one policy for a ship. Is this reinsurance or co-insurance? Co-insurance. How much must a foreign reinsurer have today, to open a branch? A thousand crore. Now the seven papers. One has a hole already where the name was. You know that shares are held in a demat account and not in a drawer. The same system exists for policies, and the institution that stores them is called an insurance repository. IRDAI started it on the sixteenth of September, twenty thirteen. In it every person has one account, the e-insurance account. One account for each person, and all policies lie in it together, from life to the motorbike. It has its own number, a login and a password, and it costs nothing. You can open it even if you have no policy yet. And old papers can be changed into electronic ones. You may name an authorised representative who can access the account after your death. But this person does not receive the claim money, the money goes to the nominee. And the repository only stores policies. It does not sell policies, and it does not issue them. Five of them got permission at the start. The two share depositories, NSDL and CDSL, back the first two insurance repositories, followed by Stock Holding, Karvy, and CAMS. If you buy a policy on an insurer's website, this account must be made for you within fifteen days. How many e-insurance accounts may Rafiq have? One. Can he open it before he has bought a single policy? Yes. Can he buy a new policy from the repository? No, it only keeps them. A cloth trader in Navsari wants to insure a store worth forty crore. At Ambika Commercial Bank Farida leads the insurance desk, and Komal is in her first week. A man shows offers from five insurers, and says he works for the customer. What is he, an agent or a broker? A broker. Then he whispers, I give you fifteen thousand of my commission. What should Farida tell him, and what can it cost him? It is prohibited, and it can cost up to ten lakh. Komal asks, how can one insurer carry forty crore? What will it do? Pass on a part, by reinsurance. The trader buys on the insurer's website. In how many days must he have his e-insurance account? Within fifteen days. The rain has stopped, but the papers are still wet, so we have time. First. Who licenses the brokers? IRDAI. Second. Insurance for insurers. What is it called? Reinsurance. Third. The customer pays the broker a fee. True or false? False. Fourth. What was the maximum penalty before the new law, and what is it now? One crore before, ten crore now. Fifth. In which year did IRDAI launch the insurance repositories? In twenty thirteen. Turn the papers over with me, and tell me while you do it. What is the difference between an agent and a broker? The agent sells for one insurer. The broker works for the customer, with many insurers. And who gets the money when the holder of the account dies, the nominee or the authorised representative? The nominee. From this window you see four boards in one street. Our bank, a share broker, the insurance office, and a small desk for pensions. Each one has another watchman. But if one evening the storm hits all four together, who calls the four watchmen to one table? Take your umbrella."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

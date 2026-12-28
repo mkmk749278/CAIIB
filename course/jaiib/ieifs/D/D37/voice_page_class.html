@@ -1,0 +1,150 @@
+<title>D37 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D37 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D37/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two bags + How much money? + On which conditions? + What must be shown? + Junagadh, Bhavnath Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N081)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N081", "text": "Torch to the ground, Deshraj, not into my face. We have a long road and one short question. Savitri Bai asked, you sell pensions, insurance and funds, when do you do banking? Taking deposits and giving loans, that is the core. What a bank does beside it is called para-banking. Para means beside. And I asked, what may it do itself, and what only through another company? We sort it into two bags. Then we look at the limits, and at what must be shown in the accounts. First the core. Deposits and loans must stay in the bank itself. It may never give them to another company. Section five b of the Banking Regulation Act describes the core. And section six is the list of what a bank may do besides. Now the first bag. This the bank may do under its own roof. Leasing, hire purchase, factoring. It may also sell government securities to small customers. It may be a primary dealer. It may underwrite an issue. And it may sell what others make, funds and policies, for a fee. The second bag can only be opened through a group company, because that is where customers' money is exposed to market risk. Its own mutual fund. Its own insurance company. Managing a pension fund. Portfolio management, which means managing the shares of wealthy customers, giving investment advice, and buying shares for customers as a broker. Do you hear the difference? Selling another company's fund, yes, at our counter. Making our own fund, only outside. And in old question papers these rules have another name, the Master Direction on financial services of twenty sixteen. Today they are the Directions of twenty twenty-five. One quick boundary: a depository like NSDL is not a para-banking service of a bank; it is an independent institution. Deposits and loans. May a bank give them to a subsidiary? No. May a bank do leasing itself? Yes. Broking for customers. In the bank or through a group company? Through a group company. Now let us look at the investment limits. A bank may not put too much money into one company. Into any one company it may put at most ten per cent of its capital and reserves. Into all of them together at most twenty per cent. Take a bank with eight thousand crore. One company, eight hundred. All together, one thousand six hundred. Now look from the other side. How much of the company may the bank own? Below twenty per cent it need not ask. At twenty per cent or more, it must take the Reserve Bank's permission first. So there are two twenties. One is of the bank's own capital. The other is of the other company's shares. And if a bank owns a company completely, all hundred per cent, that is a wholly owned subsidiary. If it owns it with a partner, it is a joint venture. The bank brings customers and trust, the partner brings technology. That goes well only if both know exactly who does what. How much of its capital may a bank put into one company? Ten per cent. Into all together? Twenty per cent. A bank has five thousand crore of capital and reserves. How much may go into one company? Five hundred crore. Next, let us look at the rules for the group and who is eligible. One business, one place. Two companies in the same group should not do the same thing. And something that is not in the rules at all needs the approval of the Reserve Bank first. For the bigger steps the bank must be healthy. Profit in the last three years, and net non-performing assets, that is, net bad loans, of not more than three per cent. And it needs financial strength. For an insurance company that carries risk, the bank needs one thousand crore of net worth. For selling insurance through a subsidiary without risk, five hundred crore of net worth. For managing pension funds, the bank also needs five hundred crore of net worth. For trading in currency futures on an exchange, five hundred as well. Whoever sells for others, sells only for a fee. No promise and no risk. And there is one service I must explain, because it is asked. Two strangers do business. The buyer is afraid to pay, and the seller is afraid to deliver. So the buyer pays into a special account at the bank. The bank gives the money out only when the goods are there. That is an escrow account. What net worth must a bank have to start an insurance company with risk? One thousand crore. In which account does the bank hold money until a condition is met? In an escrow account. The bank earns well from selling these products. To make sure it is honest business and not pressure, those earnings must be clearly disclosed. So the fees from insurance are written down in the notes to accounts. And in the profit and loss account they are part of other income, schedule fourteen. And bank staff must not accept anything from an insurer, neither cash nor gifts. Where are the fees from selling insurance disclosed? In the notes to accounts. And in which schedule of the profit and loss account are they? Fourteen, other income. Now let us test the two bags with a board paper. In Junagadh, the board of Bhavnath Commercial Bank has four ideas, and Hetal and Salim must answer. They want to do portfolio management for wealthy customers inside a department of the bank. Allowed? No, only through a group company. They want to put seven hundred crore into one finance company. The bank has six thousand crore of capital and reserves. Allowed? No, at most six hundred. They want to buy twenty-five per cent of a payment company. What do they need? The approval of the Reserve Bank, before they buy. They want to sell the policies of an insurer at all branches for a fee. Allowed in the bank itself? Yes. I can see our lights already, so five quick questions before we reach the gate. First. Which services are called para-banking, those in the core or those beside it? Those beside it. Second. Which section of the Banking Regulation Act lists what a bank may do besides? Section six. Third. Factoring, lending, pension fund management. Which one needs a group company? Pension fund management. Fourth. What do we call a subsidiary that belongs completely to the bank? A wholly owned subsidiary. Fifth. How much net non-performing assets may a bank have for the bigger steps? Three per cent. Switch off the torch, we are there. Which three things may the bank do under its own roof, and which three not? Itself, leasing, hire purchase and factoring. Through a company, mutual funds, insurance and pension funds. And what are the two limits on the bank's own capital? Ten per cent into one, twenty into all. Look up there, at the top of the hill. That glass office belongs to four thousand people, and one of them is a peon of our bank. He put in three hundred and eighty rupees. How can a man own a piece of an office tower? Good night, and wipe your shoes at the door."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Counting it + From a walk to a gallop + Who cries, who smiles + Pulled or pushed? + What can you do against it? + Shajapur, Kshipra Gramin Bank + Five questions, the way the paper asks them + From memory (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "Guddi has written a new number on her slate. Yesterday it said sixty, and today it says seventy. The mangoes are the same, and she looks a little guilty. I asked you what happens at her cart when everybody has more notes in the hand, and the fruit is the same. This is what happens. She has twenty kilos, and forty people want them. So she takes more. But if only mangoes get costlier, that is not inflation yet. Next month it may be over. We call it inflation when nearly everything becomes costlier, and keeps going up. Today we count it, then we give names to its kinds, and we ask who suffers and who is secretly glad. And then the causes, because the paper loves them. Take one bag, always with the same things in it. Rice, oil, soap, the bus ticket. Last year it cost a hundred and fifty rupees, and this year a hundred and sixty-two. The difference is twelve. Compare it with the old price, not with the new one. Twelve by a hundred and fifty, times a hundred, is eight per cent. Now the bag costs ten rupees more from a price of a hundred and twenty-five. How much per cent is that? Ten divided by one hundred and twenty-five is zero point zero eight. Eight per cent as well. And there is a second sum. Kashibai needs twenty thousand rupees a month today. How much will she need in two years, if prices go up by five per cent each year? Go one year at a time. Twenty thousand times one point zero five is twenty-one thousand. And again times one point zero five is twenty-two thousand and fifty. So for each year you multiply once more. Now you. Somebody spends ten thousand a month, and prices go up by ten per cent a year. What does the same life cost after two years? Eleven thousand after one year, and twelve thousand one hundred after two. Inflation has names, like the speeds of a horse. Under three per cent a year, it creeps. You hardly notice it. From three to ten per cent it walks, or trots. From ten to twenty it runs. And above that, it gallops. And then the horse goes wild. Prices rise by half in one single month. A loaf of bread costs more in the evening than in the morning. This is hyperinflation. Eight per cent a year. What is the horse doing? It is walking. Then there are four words that sound alike. Deflation is the opposite, prices really go down. Disinflation is something else. Prices still rise, but more slowly than before. From six per cent to three, for example. Reflation is a push on purpose. The government wants prices up again, after they have fallen. And stagflation is the ugliest. Nothing grows, many have no work, and still prices rise. Two bad things at once. Last year prices rose by seven per cent, this year by four. Is it deflation or disinflation? Disinflation. Prices are still going up. One more pair. If you count everything, that is headline inflation. But tomatoes and petrol jump up and down with the rain and with the wars. Leave out food and fuel, and you see what is going on underneath. This is core inflation. In a month tomatoes doubled, and everything else stayed calm. Which of the two jumps, headline or core? Headline. The core has no food in it. Kashibai lives on a pension that does not change. For her inflation is a thief. He does not come at night, he comes with the milk bill. And with essential things it is worst. If rice and medicine become dearer, she cannot simply buy less. So her money buys fewer of the other things. And who smiles? Vikas took a loan of five lakh eight years ago. His income has risen since then with the prices, but the loan is still the same five lakh. It feels lighter each year. A little inflation even does some good. Traders see their profits rise, and dare to invest. People do not let their cash lie about, they spend it or invest it. And so there is more work. That is true only for a little. When it gallops, nobody saves any more, and nobody can plan. Who loses in inflation, the one who has lent money at a fixed rate, or the one who has borrowed it? The lender. The money that he gets back buys less. Now to the causes. Prices are either pulled up from above, or pushed up from below. Go back to Guddi. Her first reason was too many buyers with too much money chasing too little fruit. The buyers pull the price up, and this is called demand-pull inflation. Where does the money come from? The government spends more than it takes in. Banks lend quickly and cheaply. Taxes are cut. Or the world abroad suddenly wants our goods. The next week she has another reason. The lorry from Ratnagiri now costs more, because of the diesel. She has to pass it on. This is cost-push inflation. It comes from the side of those who make things. Wages, crude oil, raw materials, taxes on goods. Why does Guddi not take something cheaper than the lorry? Because there is nothing. Cost-push works only if there is no other way. For the country the two are not alike. If demand pulls, more is produced, as far as the factories can. If costs push, less is produced, and it is dearer too. So which of the two can lead into stagflation? Cost-push. Less output and higher prices, at the same time. And there is a third cause that has grown into the country itself. Too few cold stores, so half of the onions rot. Bad roads. This is called structural. Related to this is what happens when people start expecting inflation. The worker expects costlier bread, and asks for higher wages. The baker pays higher wages, and makes the bread costlier. They go round and round. Now sort. The government builds roads for a lakh crore, and cuts the income tax. What will that be? Demand-pull. More money is in the hands of the people. The monsoon fails, and the harvest is small. Did people suddenly get more money? No. There is less supply, so it comes from the cost side. Now, how do we cure inflation? If too much money is chasing goods, you make money scarcer: the Reserve Bank raises its interest rate, loans get costlier, and people buy less. Its target is four per cent, with two up and two down. If it misses that for three quarters in a row, it has to explain itself to the government in writing. The government can help by spending less, or by taking more tax. But against costly diesel, a higher interest rate is poor medicine. It does not produce a single extra litre. There it helps to cut fuel taxes, import more, or release buffer stocks, the government's stored reserves of food and essentials. And against the rotting onions there are only cold stores and good roads. The Reserve Bank raises its rate. Which kind of inflation is it fighting, the pulled or the pushed one? The pulled one. Now let us test these ideas with a quick practice round. In Shajapur, Aparna has to speak to the farmers' club on Saturday about why everything is so costly, and Yusuf asks her the questions the farmers will raise. Their basket cost two hundred last year, and now it costs two hundred and twenty-four. How much per cent is that? Twenty-four by two hundred is twelve per cent. Without food and fuel it was only four. What do you call this second number? Core inflation. The potash for the fields has become dearer all over the world. Which cause is that? Cost-push. And a farmer says, my loan has a fixed instalment, so inflation helps me. Is he right? With this loan, yes, if his own prices rise as well. Back at Guddi's cart, she is packing up with five mangoes left, so let us do five quick revision questions. First. Too much money chasing too few goods. Which inflation is it? Demand-pull. Second. Wages and raw materials become dearer. Which one? Cost-push. Third. High inflation, no growth and many without work. What is it called? Stagflation. Fourth. Someone says, cost-push happens when good alternatives are available. True or false? False. It happens when there are none. Fifth. Name one good side of a little inflation. The debt gets lighter. Or, traders invest more. Look at the slate once more, sixty crossed out, seventy below it. Which two reasons can Guddi have? Too many buyers with money, or higher costs. Pull or push. What is the difference between deflation and disinflation? In deflation prices fall. In disinflation they only rise more slowly. And what does core inflation leave out? Food and fuel. All the time I have spoken of a bag that is always the same. But whose bag? Kashibai buys rice and medicine, and Vikas buys petrol and shoes. The trader in the grain market buys by the wagon. Who in India decides what goes into the bag? Guddi says that she will wipe the slate tomorrow, if the rain is good. Let us hope with her."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

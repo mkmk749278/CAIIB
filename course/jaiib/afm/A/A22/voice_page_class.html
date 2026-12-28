@@ -1,0 +1,150 @@
+<title>A22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The two sides + Two things that do not decide + Everything until it is ready + Before and after + The hard pairs + A third group that has almost gone + Why the line matters + Money that comes in + How much was added? + Manjoor, Mukurthi Bank + Five questions, the way the paper asks them + From memory (N001–N118)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N118", "text": "Stand in the middle of the room, away from the walls, they are still wet. Marimuthu says the paint is an asset. Zakira says it is an expense. Both are quite sure. Thenmozhi draws a line on the floor with a piece of chalk. To the left, what goes into the balance sheet. To the right, what goes into the profit and loss account. Every bill of this business has to fall on one side. Today you learn to throw it on the right side in five seconds, because the exam gives you a bill and nothing more. And at the end we do the same with money that comes in. On the left stands the new filling machine. It was bought once, it works for five years, and Sankari can fill more jars than before. This is capital expenditure. It buys something lasting, or it makes a lasting thing better. It goes into the balance sheet as an asset. On the right stand the wages, the rent, the electricity. They come again every month, and after the month their use is over. This is revenue expenditure. It keeps the business running, and it goes into the trading or the profit and loss account. Such costs come again and again, and mostly they are small. So ask three questions. Does it bring something for more than one year? Does it increase our capacity, letting us produce more than before? Is it a thing that does not come back every month? Yes means left. No means right. Regular costs that come again and again. Are they a feature of capital expenditure? No, of revenue expenditure. And for how long does the benefit of revenue expenditure last? Not beyond the current year. Now the wall. It cost eight thousand. Marimuthu says, that is a lot of money, so it must be an asset. The amount does not decide. A hotel pays fifty lakh for electricity, and it is still an expense. And a chair for eight hundred can be an asset. And how you pay does not decide either. Cash, cheque, or on credit, it is all the same. So what does paint do? It keeps the wall as it was. Sankari does not fill one jar more because of it. Even if it lasts three years? A factory paints and repairs its hall every three years for five lakh, and wants to show it as an asset. Is that correct? No. It only keeps the hall as it is. Revenue expenditure. Zakira wins. The eight thousand rupees goes to the right of the line. Now throw the bills of the filling machine. The price, ninety thousand. Left, of course. The lorry that brought it from Coimbatore. The men who fitted it. The oil for the first test. Marimuthu wants to throw them to the right, transport, wages, oil. But without them the machine would not run. Everything that brings an asset to its place and makes it ready for use belongs to the asset. A trade discount comes off the price, and so does GST that you get back. And if the machine is bought on credit, it goes into the journal, not into the purchases book. You know this from the class on depreciation. So the freight on a new machine is capital expenditure. Wages are paid for installing a machine. Which account do you debit? The machinery account. If you wrote it to wages, it would be an error of principle. Now a sum. A machine costs forty thousand, testing one thousand, preparing the site five thousand. Moving the whole factory costs twenty thousand, and the opening of a new branch ten thousand. What is the capital expenditure? Forty-six thousand. Moving and opening do not belong to the machine. Here is one that surprises people. A family inherits land, and somebody lives in the old hut on it. They pay that person to move out, and then they pull the hut down. Both make the land ready for use. So both are added to the cost of the land. The same work can stand on two different sides. It depends on when you do it. Marimuthu buys an old lorry, second-hand, and it does not even start. He pays thirty thousand to put it in order. This happens before it can be used. So it is part of the price of a working lorry. Capital. One year later he changes the brakes for four thousand. The lorry only stays what it was. Which side? Revenue. A company buys a building for ten lakh and renovates it for fifty thousand, before it moves in. Capital or revenue? Capital. The building now stands at ten lakh fifty thousand. A small part of a machine that cost twenty lakh is worn out, and a new one costs five thousand. Which side? Revenue. The machine works as before, no more. But if you throw out the old machine and buy one that makes twice as many jars at half the cost, that is a new asset. Capital. Three pairs come again and again, so we lay them side by side. Lawyers. You buy land, and the lawyer writes the deed. That belongs to the land. But if a neighbour later claims your land, and the lawyer defends it, you only keep what you have. Buildings. A second floor gives more room. Whitewash gives none. The law forces a cinema to build one more exit. It is new and it stays. Third pair, research and development. You met it last time. Research is always an expense. Development becomes an asset when all six conditions are met. You remember them. It can be made, they want to finish it, and they can use it or sell it. It will bring money, they have the means, and the cost can be measured. And what was once an expense can never be turned into an asset later. A lawyer defends the title to a house that you have owned for years. Capital or revenue? Revenue. And designing software for five lakh, which a company will use for years? Capital, as an intangible asset. Older books have a third heap, between left and right. A huge advertising campaign, for example. The money is gone, but people will remember it for three years. They called it deferred revenue expenditure and put a part of it into each of the three years. The standard for intangible assets has closed this door. Advertising, training, starting a company, moving a business. All of that is an expense, at once. So a big advertising campaign for a new pickle. Which side? Revenue. Is this only a quarrel between clerks? Zakira wipes the chalk from her hands. For a bank it is one of the most important things in a balance sheet, she says. Suppose the owner puts repairs of two lakh on the left. Then the expense is missing on the right. What happens to the profit? It is too high, by two lakh. And the assets are too high as well. He looks richer than he is, to get a loan. In the exam, this is called window dressing. And the other way round. He throws a machine to the right, as an expense. Then profit and assets are too low. A part of his wealth is hidden. A computer is written off as office expense. Is the profit of the year too high or too low? Too low. We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income? Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability. This is a capital receipt. It creates a debt or capital, or it makes a fixed asset disappear. Loans, shares, debentures, and the money for an old machine. And a government grant for buying a machine counts here too. A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that gets recovered later. It creates no debt, and it takes away no asset. Why is money from debentures a capital receipt? Because the company must pay it back. It creates a liability. Sale of pickles, issue of shares, a term loan. Which one is not a capital receipt? The sale of goods. One thing needs care. An old machine stands in the book at thirty thousand, and it is sold for thirty-six thousand. The full thirty-six thousand is the capital receipt, and only the gain goes into the profit and loss account. How much is it? Six thousand. And watch the name: interest on capital that an owner receives is not a capital receipt, it comes every year, so it is revenue income for the owner. Before we test you, here is one small past-paper sum to find the year's capital expenditure: fixed assets start at one lakh and end at one lakh twenty thousand, and depreciation for the year was fifteen thousand. Without buying anything, only eighty-five thousand would be left at the end. But there are one lakh twenty thousand. So how much was bought? Thirty-five thousand. The rule is, closing minus opening, plus depreciation. Now let us test you, chalk in hand. At Mukurthi Bank in Manjoor, Leela and Anwar sort the bills of a vegetable cold store. A new cold room was added, so that twice as much fits in. Left or right? Left, capital. The monthly service of the cooling motor. Left or right? Right, revenue. The owner sold an old weighing bridge and entered the full price as income. What does Anwar say? Wrong. The price is a capital receipt. Only the gain or loss goes to profit and loss. He also shows road repairs of three lakh as an asset. What does Leela do with his profit? She takes three lakh off. The paint is almost dry. Five questions, five throws. First. Freight on a new machine. Capital or revenue? Capital. Second. Wages for routine repairs? Revenue. Third. Legal fees for buying land? Capital. Fourth. Which of these does not decide, the length of the benefit, or the way of payment? The way of payment. Fifth. A bad debt is recovered. Which kind of receipt is it? A revenue receipt. Rub out the chalk line with your foot. Which three questions did you ask each bill? Use for more than a year, more capacity or life, and does it come back every month? Money comes in and must be paid back. Which receipt? A capital receipt. There is a knock on the open door. It is Mr Selvaraj, who has three hotels at the waterfalls. He wants pickles for sixty thousand, today. But he can pay only after the season, in three months. Sankari looks at Zakira. She needs the money now, for limes. Zakira takes a sheet of paper out of her bag. There is an old trick, she says. Bring him a chair."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

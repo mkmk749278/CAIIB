@@ -1,0 +1,150 @@
+<title>C02b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C02b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two people, two wishes + What it costs to be careful + How to pull them to one side + Not only the owners + Two per cent for society + Two keys in the finance department + The neighbours of finance + The manager of today + Cumbum, Mullaiyar Bank + Five questions, the way the paper asks them + From memory (N001–N112)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N112", "text": "A swimming pool on the roof of the head office. The cement will not become better from it. But the director will have a nice morning. Arul owns a small part of this company, like forty thousand others. Nobody has asked him. In Sankari's workshop this cannot happen, because she is owner and manager in one person. In a large company they are two. Today we look at what goes wrong between these two, and how you hold it together. Then at what a company owes to others. And at the end, who does what in the finance department. The shareholders own the company. They are the principals. The managers work for them. They are the agents. The principal wants his share to be worth more. The agent perhaps wants a large office, a car, and a bonus this year. When these wishes pull in different directions, the books call it the agency problem, or agency conflict. It is not always about luxury. Some managers buy one company after the other, only to rule over something bigger. There is a second pair with the same trouble. The shareholders and those who have lent the money. After the loan has been paid out, the company starts something very risky. If it goes well, the owners win. If it goes badly, the bank pays. A sentence from a past paper. Managers always act in the best interest of the shareholders. Correct or not? Not correct. Who is the principal here, the manager or the shareholder? The shareholder. You cannot trust blindly, and control is not free either. So there are agency costs, of three kinds. The owners watch. They pay an auditor and a board. These are the monitoring costs. The managers bind themselves. They give guarantees and sign promises. These are the bonding costs. And still something goes wrong here and there. This is the residual loss. No contract in the world can bring these costs down to zero. An audit is paid for by the owners. Which kind of agency cost is that? Monitoring cost. Now what would you do about the pool? There are several ways. Give managers a stake in long-term performance, for example employee stock options that vest after some years, so they begin to think like owners. Put independent people on the board, and do not give one man all the power. Show everything openly, and let an outsider check it. The bank writes strict conditions, called loan covenants, into the loan agreement. And a badly run company faces the threat of a hostile takeover by another firm, which keeps managers alert. But be careful with the bonus. If it depends only on this year's profit, somebody will stop the research, and the profit is nice for one year. Openness, less unchecked power, pay by the share price. Which of these helps against the agency problem? All of them. Around the cement works people live in dust. There are workers, dealers, the bank, and the town. All of them have something at stake. They are the stakeholders. The stakeholder theory says, a company has duties towards all of them, and not only towards its owners. So keep the two theories apart. The agency theory looks at owner and manager. The stakeholder theory looks at everybody around. Both have to do with conflicts of interest. That has been asked as well. Now something finer. A thing can be allowed and still be wrong. The company may cancel all contracts with small dealers in the week before Diwali. It is legal. Is it decent? This is where business ethics begins. Honesty, openness, fair dealing. It asks for more than the law. And it forbids practices like window dressing, which means making accounts look better than they really are, or insider trading using unpublished company information. Many firms write such rules down for their people. That is a code of conduct. Which theory stresses the duties towards customers, workers and the community? The stakeholder theory. Is ethics the same as obeying the law? No, it is more. A part of this duty is even written in the law. It is called corporate social responsibility, CSR. Protecting nature, helping people, honest business, and giving. All four belong to it. A company that gives a part of its profit to a children's home in its town. That is an example. For large companies section one hundred and thirty-five of the Companies Act makes it a duty. One of three tests is enough. A net worth of five hundred crore or more, turnover of one thousand crore or more, or a net profit of five crore or more, in the immediately preceding financial year. And how much? At least two per cent of the average net profit of the last three years. Ten times this has been asked. Not five per cent, not one year, and not the profit that is distributed. Arul's company made ninety crore, one hundred crore, and one hundred and ten crore. How much must it spend? Two crore rupees. The board forms a committee for it, of three or more directors, and at least one is independent. If the amount is fifty lakh or less, this committee is not needed, and the board does the work itself. The names of the committee members must be disclosed in the board's report. If the money was not spent, the reason must be stated there too. Now three statements. CSR is purely voluntary for a company of this size. It has nothing to do with its reputation. It helps the trust of the people. Which one is right? Only the third. What percentage of profit, and averaged over how many years? Two per cent, three years. Net worth one hundred crore, sales three hundred crore, and a profit of seven crore. Does section one hundred and thirty-five apply? Yes, because of the profit. One test is enough. Someone inside the company has to manage all this money cleanly, so now we go up to the seventh floor to the chief financial officer. Directly under the CFO sit two key roles. Behind the first sits the treasurer, who handles everything to do with money and banks, raising funds, keeping cash safe, paying it out, and protecting against currency or rate risks. Behind the second sits the controller. Everything that has to do with numbers. The accounts, the budget, the costs, the tax. Why two people? Because whoever pays out the money should not write it into the book himself. In a small firm one person does both, and there the owner must look more closely. Who negotiates a loan with the bank, the treasurer or the controller? The treasurer. And who prepares the budget? The controller. Finance lives next door to two others. One is economics. From macroeconomics, the large view, it reads the economic climate: interest rates, rising prices, growth, and taxes. From microeconomics, the smaller firm-level view, finance borrows marginal analysis: check whether one extra unit brings in more benefit than it costs. The other neighbour is accounting. They are not the same, although many believe it. Accounting looks back and records transactions on the accrual basis, meaning when income is earned or an expense is incurred, even before cash moves. Finance looks forward, and asks when the money really comes, and what we should do with it. So a firm can have a profit in its books, and still be unable to pay its loan. On which basis does accounting record, on cash or on accrual? On accrual. And what does finance look at above all? At cash flows. Thirty years ago such a manager in India kept the books and brought the loans. Then the capital markets grew. Then came the goods and services tax, the new accounting standards, payments by phone, and rates that move every day. So today he sits at the table where the plans are made. He looks after risk, after good governance, after the digital systems, and after what the company does to nature. That last part even affects borrowing costs. A clean firm can raise funding more cheaply. The passive record-keeper of the past, or the active creator of value. Which one describes the finance manager of today? The creator of value. Now let us test you in Cumbum, where the grapes grow. At Mullaiyar Bank, Sekar has a grape juice company before him that wants a large loan, and Nadhiya asks the questions. The managing director owns no share himself. In this year of losses he has bought himself a second car. Which problem do you see? The agency problem. Sekar writes into the loan, no new loans and no dividend without our consent. Which kind of cure is that? A loan covenant. The company had profits of four crore, six crore, and eight crore. How much must it spend on CSR? Twelve lakh rupees. And one clerk both pays the bills and writes the cash book. What do you recommend? To divide the two tasks. Nadhiya puts a grape in her mouth, and we take five questions, the way the paper asks them. First. What is agency conflict? A conflict of interest between shareholders and managers. Second. What are the three tests for CSR? Net worth five hundred crore, turnover one thousand crore, net profit five crore. Third. Is the corporate social responsibility part of the board's report? Yes. Fourth. Who arranges the hedge against the dollar, the treasurer or the controller? The treasurer. Fifth. A firm shows a profit and cannot pay its loan. How is that possible? Because profit is counted on accrual, and loans are paid with cash. Stand on the roof beside the pool, and look down. Name the three agency costs. Which are they? Monitoring, bonding, and residual loss. Treasurer and controller. Who has the money, and who has the numbers? The treasurer the money, the controller the numbers. At the next meeting Arul asked about the pool, and two hundred others with him. The roof has become a roof garden for the workers. And Sankari still has her letter in her hand. She wants the loan. Then I must first read your papers, says Zakira. But I do not read them like a book. I divide."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

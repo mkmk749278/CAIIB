@@ -1,0 +1,150 @@
+<title>D05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Whose job it is + Salary + Interest at our counter + Other payments + The seller who collects + Four times a year + Sulur, Kowsika Bank + Five questions, the way the paper asks them + From memory (N001–N099)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N099", "text": "The aunt stands at the counter with her deposit slip and wants an answer. Ten per cent of the interest is missing. Who took it, and where is it now? We took it, Zakira says honestly. And today it lies with the government, under your name, aunt. Today you learn this work, which many of you will do yourselves at the counter. First, Tax Deducted at Source, or TDS. That is the tax that the payer keeps back. And then its brother, Tax Collected at Source, or TCS. That is the tax that a seller collects. The idea is simple. Tax is easiest to get where the money flows. So whoever pays out keeps a part of it back and sends it to the government. Who does the work, the one who pays or the one who receives? Always the payer. He calculates, he deducts, and he deposits. And the one who receives loses nothing. In the tax return, that amount is credited to him, and if too much was deducted, he gets a refund. For this work the payer needs a number of his own, the TAN. It has ten characters, like the PAN. The PAN identifies the taxpayer. The TAN identifies who deducts or collects tax for the government. If a school pays its teachers, who needs the TAN for it? The school. Who gets the credit for the tax that was deducted? The one who received the money. Let us begin with Zakira's own salary. It comes under section three hundred and ninety-two. In old papers, one hundred and ninety-two. There is no fixed rate here. The bank estimates her tax for the whole year and spreads it over the months. The law calls it the average rate. And when? In the month in which the salary is paid. Nearly all other TDS payments are grouped today under a single section, three hundred and ninety-three, whereas the old law had dozens of sections. What does an employer use for the salary, a flat ten per cent or the average rate? The average rate. Now the aunt. On a fixed deposit the bank deducts ten per cent, but only once the interest for the year crosses the threshold limit. Older papers know this rule as section one hundred and ninety-four A, for interest that does not come from securities. For most people the line is fifty thousand rupees a year. For people of sixty and above it is one lakh. Old papers have forty and fifty thousand. That changed in April twenty twenty-five. Now watch out for a trap that catches many students. Once the interest crosses the limit, tax is deducted on the whole interest, not just the part above. A clerk of thirty gets fifty-five thousand of interest on his deposit. How much does the bank keep? Five thousand five hundred. Ten per cent of all fifty-five thousand. And our aunt this year, with one lakh twenty-five thousand? Twelve thousand five hundred. And whoever gives no PAN? Then it becomes twenty per cent. And what about the savings account? There the bank never deducts anything, however large the interest is. But careful, it is not tax-free. The customer must still write it in the return. If a company or a private person pays the interest, and not a bank, the line is lower. Ten thousand rupees. And if somebody's total income is so small that no tax is due? Then a form is enough, and the bank deducts nothing. In the old law there were two of them, fifteen G, and fifteen H for the elderly. Today it is one form for all, number one hundred and twenty-one. Interest of ninety thousand for a man of sixty-five. TDS? None. His line is one lakh. Somebody has thirty thousand rupees of savings interest. TDS? None. But it is taxable. There are five more payments that the paper likes. For each of them you need the line and the rate. Rent. Up to fifty thousand rupees a month, no TDS is deducted. Above that it is ten per cent for a building if a firm pays, and two per cent if an ordinary person pays. For rented machines it is two per cent. Contractors, for example the man who paints your bank. One per cent if he works alone, two per cent if it is a company. But only if a bill is above thirty thousand, or all the bills of the year are above one lakh. Land and houses. If the price is fifty lakh or more, the buyer keeps back one per cent. If the stamp value is higher than the price, you take that one. And this buyer needs no TAN. He does it perhaps once in his life, so his PAN is enough. Old papers call it section one hundred and ninety-four IA. Cash at the counter. If somebody withdraws more than one crore in cash in a year, the bank deducts two per cent, and unlike FD interest, only on the part above one crore. For a co-operative society the limit is three crore. And dividends, which are taxed under income from other sources. Above ten thousand rupees the company deducts ten per cent. It used to be five thousand. Sankari buys a plot. The price is sixty lakh, and the stamp value sixty-two lakh. How much does she keep back? Sixty-two thousand rupees. One per cent of the higher number. An individual painter working on his own sends one bill for forty thousand. How much do we keep? Four hundred rupees. Which payer needs no TAN, the employer or the buyer of a house? The buyer of a house. Now for its brother, Tax Collected at Source, or TCS. Here the payer does not keep anything back; the seller collects a little extra on top of the price and sends it to the government. Why only with some goods? These are trades in which a lot was sold without a trace. Scrap, alcohol, timber, tendu leaves, coal, and iron ore. All of these TCS rules come under section three hundred and ninety-four, whereas in the old law they were under section two hundred and six C. And since April twenty twenty-six the rate is easy. For all these goods it is two per cent. Scrap used to have one, and tendu leaves five. A car above ten lakh rupees has one per cent, and that on the whole price. A tour package to a foreign country, two per cent. And for money sent abroad under the Liberalised Remittance Scheme above ten lakh in a year, TCS is two per cent for studies and medical treatment, and twenty per cent for everything else. Some buyers are free from it. The Central government and the States, government companies, and embassies. Also a factory that needs the goods for its own production and signs a declaration for it. Earlier, there was also a tax on large sales of goods above fifty lakh rupees. That was removed in April twenty twenty-five. And any seller who fails to collect TCS has to pay one per cent interest per month for the delay. A car dealer sells a car for twelve lakh. How much does he collect? Twelve thousand rupees. An embassy buys scrap wood. TCS? None. Who sends the money to the government in TCS, the buyer or the seller? The seller. Now for reporting. Whoever deducts TDS must also file a return every three months. For April to June, the last date is the thirty-first of July. The form for salaries has a new number too, one hundred and forty. Older papers write twenty-four Q for salaries, and twenty-six Q for the rest. By what date must the return for April to June be sent? By the thirty-first of July. Now let us test you in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line. A shopkeeper of forty-five has sixty thousand of deposit interest, and his PAN is with the bank. TDS? Six thousand. The same shopkeeper, but without a PAN? Twelve thousand. The bank pays thirty-five thousand rupees of rent a month. TDS? None. The line is fifty thousand. A trader withdraws one crore ten lakh in cash in a year. How much TDS does the bank deduct? Twenty thousand. Two per cent of the ten lakh above the line. Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen? Above one lakh rupees. Second. Who is responsible for deducting the tax? The payer. Third. Which goods have TCS, wheat or scrap? Scrap. Fourth. The rate of TDS without a PAN? Twenty per cent. Fifth. Under which head is a dividend taxed? Income from other sources. The deposit slip is back on the counter, and the aunt nods with relief. What is the difference between TDS and TCS? In TDS the payer keeps a part back. In TCS the seller collects it on top. How much must the bank take from an interest above the line, from all of it or from the excess? From all of it. And how do I get my twelve thousand back if I owe no tax, asks the aunt? You must tell the government, aunt. On a form that it reads."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

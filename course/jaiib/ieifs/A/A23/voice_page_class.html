@@ -1,0 +1,150 @@
+<title>A23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Five promises + Who counts? + Green money + Must Mr Bakshi give? + The sum + What counts, and what does not + Guntur, Krishna Valley Bank + Five questions, the way the paper asks them (N001–N085)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N085", "text": "A hundred and twelve plates, and each gets one spoon of dal. Usha Devi cooks for the school in Itarsi, and today you are standing beside her with the bucket of rice. On the new kitchen wall there is a small sign. This kitchen was paid for by Bakshi Tiles. Mythili from Tawa Bank reads it, and wonders. Is Mr Bakshi so kind, or does he have to do it? I asked you two things last time. Who counts in India how far we have come with the seventeen goals? And must a company give away a part of its profit? So today has two halves. First India, its promises and its green money. Then the companies, with a sum that is asked again and again. And with that the first module is finished. At the meeting in Glasgow the Prime Minister of India made five promises. He called them Panchamrit, the five nectars, like the mixture that you get in the temple. The first four are for the year twenty thirty. Five hundred gigawatt from clean sources. Half of the energy from the sun, the wind and the like. A billion tonnes less carbon than was expected. And forty-five per cent less carbon for each rupee that we earn. The fifth takes longer. Net zero in twenty seventy. What does it mean, less for each rupee? If Bhuri Bai makes twice as many bricks, but burns only a little more coal, then each brick has less smoke. So India may grow, but every rupee must become cleaner. In older books you may still see thirty-three to thirty-five per cent for cutting carbon per rupee, and forty per cent for clean power. Those were our older targets from twenty fifteen. In Glasgow, India also gave the world a word. LiFE, lifestyle for environment. Switch off the light, carry a bag of cloth. Small things, but for a billion people. And in the same Glasgow it spoke of one solar grid for the whole earth. One Sun, One World, One Grid. Most of the smoke comes from making power, so that is where the change has to begin. And on the road, FAME helps those who buy an electric vehicle. Five hundred gigawatt, forty-five per cent, twenty seventy. What belongs to each of the three? Gigawatt of clean power. Less carbon for each rupee. And the year for net zero. Now the first question from last time. NITI Aayog counts. It gives each State marks for the goals, from zero to a hundred. In twenty eighteen India had fifty-seven. The last time, it was seventy-one. In between it was sixty, and in twenty twenty to twenty-one it reached sixty-six. That year Kerala stood on top, and behind it Himachal Pradesh and Tamil Nadu. Two offices with long names also come up in the paper. One is in the finance ministry, and it thinks about money for the climate, the Climate Change Finance Unit, or CCFU. The other is at RBI. It asks what a flood does to a bank, if all its borrowers live by the river. The Sustainable Finance Group. And remember, our own branch work connects to these goals too. Every morning when we help a woman open a savings account, we support goal one, reducing poverty. Who publishes the index for the goals? RBI, the statistics ministry, or NITI Aayog? NITI Aayog. Usha Devi puts a hundred rupees into a fixed deposit each month. Now Anusuya has a new one for her. It is a green deposit. She gets her interest as always. But the bank may use the money only for clean things. For solar plants, clean buses, for forests. Not for a coal power plant. And a hospital? That is a fine thing, but it is not green. Can the bank first lend for a solar plant, and collect the green deposits for it afterwards? No. First the green money, then the green loan. If a large company or the government needs money for this, it issues a green bond. The word means a promise in writing, and green says what the money is for. In India they began in twenty fifteen. The government itself came later. It made its rules for them in twenty twenty-two. And since twenty twenty-three there is a carbon market. A factory that releases less carbon than allowed for each tonne of steel gets a certificate, and can sell it to a factory that releases too much. A bank financed a wind park in March. In June it wants to collect green deposits for this same wind park. Is that allowed? No. The deposits must come first. Now to the sign on the wall. Under section one hundred and thirty-five of the Companies Act of twenty thirteen, a large company must do something for society. India was one of the first countries to put that into a law. Who is large? There are three tests, and one is enough. If the company itself is worth five hundred crore. Or if it sells for a thousand crore in a year. Or if it has a profit of five crore. This last one catches most of them. Five hundred, a thousand, five. Worth, sales, profit. Then it needs a committee for it, with three directors at least, and one of them must be independent, so not one of the family. And how much must it give? Two rupees out of every hundred of profit. Not of one year, but of the average of the last three. Bakshi Tiles sells for two hundred crore, is worth eighty crore, and made a profit of six crore last year. Must it give? Yes. The profit is more than five crore, and one test is enough. Now we count. In the last three years Mr Bakshi made four crore, five crore, and six crore. Together that is fifteen crore. Divided by three, that gives five crore. And two per cent of five crore is ten lakh rupees. So the kitchen has cost him ten lakh. And you see the order. Add, divide by three, times two per cent. There are two traps in it. If the paper gives you five years, take only the last three. And if there was a loss in one year, it counts with a minus. Now you try one. Suppose from oldest year to latest, the profits are six, eight, nine, eleven, and ten lakh rupees. How much must be given? Nine and eleven and ten are thirty. By three, ten lakh. Two per cent of it is twenty thousand rupees. And one with a loss. A hundred lakh profit, then a hundred lakh loss, then three hundred lakh profit. What do you get? A hundred minus the loss of a hundred is zero, leaving three hundred lakh. Divided by three gives an average of a hundred lakh, and two per cent of that is two lakh rupees. If the average is zero or less, nothing has to be given. May Mr Bakshi use the ten lakh for whatever he likes? No. There is a list at the end of the law, schedule seven. Hunger, health, school, women, water, nature. You see at once that these are the goals from last time. And he shall begin near his own factory. That is why the kitchen stands here in Itarsi, and not in Delhi. What does not count? Everything that helps the company itself. A new guest house. A training for his own managers. And no money for a political party. If he gives too much in one year, it is not lost. He can count the rest in the next three years. But he cannot deduct it from his income as a business cost. It is not a trick to save tax. And if he does not give? The rest must go into a fund, for example the relief fund of the Prime Minister. If it does not go there either, there is a penalty. For the company, twice the missing amount, but one crore at most. For the officer who is to blame, one tenth of it, but two lakh at most. Nobody goes to prison for that today. It is a civil offence, and no crime. And how is this different from ESG? CSR is a duty by law, with a fixed sum. ESG is a pair of glasses for the investor. He looks through them at the whole company. For that, the thousand largest companies on the stock exchange must write a report each year. A company builds a guest house for its directors, trains its own managers, and digs a well for the next village. Which of these counts as CSR? Only the well. In Guntur they are checking three loans for large customers this week, and the CSR papers belong to that. Stephen of Krishna Valley Bank has done the sums, and Lavanya hands them to you before she signs. A cotton mill is worth six hundred crore, but made hardly any profit. Stephen writes, no CSR committee needed. Is that right? No. It is worth more than five hundred, and one test is enough. A chilli exporter made two, four and six crore. He writes, two per cent of six crore, so twelve lakh. What is the right figure? Twelve by three is four crore. Two per cent of it, eight lakh. He took only the last year. And a third company has not given thirty lakh that it owed, and has not paid it into a fund either. What is the penalty for the company? Twice the amount is sixty lakh. That is less than one crore, so sixty lakh. And for the officer? One tenth is three lakh, but two lakh is the most. So two lakh. The plates are empty now, and before you wash them, five questions. First. Which section of the Companies Act is about CSR? Section one hundred and thirty-five. Second. How many directors must be in the committee, and how many of them independent? Three at least, and one of them independent. Third. Green bonds came to India in twenty seventeen. Is that right? No, in twenty fifteen. Fourth. By how much must the carbon for each rupee come down by twenty thirty? By forty-five per cent. Fifth. A coal power plant, a solar park, a clean bus. For which of them may no green deposit be used? For the coal power plant."}]}, {"file": "part_2.mp3", "section": "From memory (N086–N094)", "turns": [{"speaker": "Teacher", "first": "N086", "last": "N094", "text": "Dry your hands, and look at the sign once more. Bakshi Tiles. How does he count what he must give, in three steps? Add up the last three years, divide by three, and take two per cent of it. Which profit do you add up? The net profit as section one hundred and ninety-eight of the Companies Act counts it. Which companies must do it, and what are the three figures? Worth five hundred crore, or sales of a thousand, or a profit of five. And which body counts the goals in India? NITI Aayog. With this the first module is over. We have followed a sack to Dubai, stood on a bridge, and opened a register of nineteen ninety-one. Now look into the pot. One plate of rice is left, and five children are still hungry. Who shall get it, and who decides that? Think about it, because with this one question a whole science begins. Usha Devi looks at you, because you are the one with the spoon."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

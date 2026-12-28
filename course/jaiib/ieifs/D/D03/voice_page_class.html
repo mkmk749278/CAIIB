@@ -1,0 +1,150 @@
+<title>D03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The government's paper + What does it really bring? + The bank's paper + The factory's paper + Only a bill + Rajahmundry, Gautami Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N105)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N105", "text": "Who has moved my four papers? They were in a row, and now the tyre factory lies on top of the government. I asked which of them you would buy for three months with your own money. Mythili wrote, the one from the government. And the first question she would ask is, who pays me back? That is the right question. The government can hardly fail. A bank can, a tyre factory can more easily. So the government pays the least, and the factory the most. We take them one by one, from the safest to the fourth, which is only a bill. The treasury bill, T-bill for short, is a short loan to the Government of India. Only to it. A State cannot issue one. There are three lengths, ninety-one, a hundred and eighty-two, and three hundred and sixty-four days. In the options you find two hundred and seventy, or two hundred and seventy-three. It sounds right, because it is nine months. It does not exist. It pays no interest on the way. You buy it for less than a hundred and get a hundred at the end. So we say it has a zero coupon. You can start with ten thousand rupees. In old books it is twenty-five thousand. And more only in steps of ten thousand. The Reserve Bank sells them on Wednesdays by auction. Five per cent is kept aside for small people who do not want to bid a price. If you buy one later from somebody else, you get it on the next working day. That is written T plus one. Buy on a Friday, and it comes on Monday. And if the government needs money for only a few weeks? Then there is the cash management bill, for less than ninety-one days. Which State issues treasury bills? None. Only the Government of India does. Ninety-one days, two hundred and seventy-three, three hundred and sixty-four. Which one does not exist? Two hundred and seventy-three. With how much money can you start? With ten thousand rupees. Now a small sum, slowly. You buy a bill of ninety-one days for ninety-eight rupees and twenty-five paise. At the end you get a hundred. What have you earned? One rupee seventy-five. But on what money? Not on a hundred. On what you paid, ninety-eight twenty-five. And this was only for ninety-one days. You want to know it for a whole year. So multiply by three hundred and sixty-five and divide by ninety-one. On your calculator, type one point seven five, divide by ninety-eight point two five, multiply by three hundred and sixty-five, divide by ninety-one, and multiply by a hundred. It shows seven point one four. So the yield is seven point one four per cent a year. You can also go the other way, from the yield to the price. Seven per cent a year, for a hundred and eighty-two days, is three point four nine per cent. So divide a hundred by one point zero three four nine. The price is ninety-six rupees and sixty-three paise. Two slips are common. Some divide by a hundred, and some take three hundred and sixty days. Now you. A bill of a hundred and eighty-two days costs ninety-six rupees and fifty paise. What is the gain, and by what do you divide it? The gain is three rupees fifty, and you divide by ninety-six fifty. And now with your calculator. What is the yield for a whole year? Seven point two seven per cent. The second paper is from a bank. The certificate of deposit, CD. It is like a fixed deposit that you can sell to somebody else. It is a promise to pay on a fixed day, and it exists only in electronic, or demat, form. Who may issue it? Commercial banks, regional rural banks and small finance banks. Co-operative banks may not. The smallest piece is five lakh rupees, and then it goes on in steps of five lakh. Before twenty twenty-one it was one lakh. It runs from seven days to one year. This too is sold for less, and paid back in full. Now a surprise. On a fixed deposit you get a loan any day. On this paper the bank may give you none. It may buy its own paper back, but only after seven days. And on the last day it must pay. There are no days of grace. And if two people trade it, they must report it within fifteen minutes. Rural bank, small finance bank, co-operative bank. Who may not issue it? The co-operative bank. What is the smallest amount? Five lakh rupees. Mr Khandelwal has such a paper of ten lakh and wants a loan against it from his bank. Is this possible? No. The third is from the tyre factory. Commercial paper, CP. A company says, lend me money for sixty days, here is my promise. Nothing else. Not only a factory may do it. Finance companies and housing finance companies too, the trusts for roads and buildings, called InvITs and REITs, and the all-India institutions. It is quick, and often cheaper than a loan from us. The size and the time are the same as with the bank's paper, five lakh, and seven days to one year. That is easy to remember. But because it has no security, somebody must check the company first. A rating agency gives it marks, and it needs at least A three. Old notes speak of two agencies for those who borrow over a thousand crore. This rule is gone since April twenty twenty-four. Its loans with the banks must be in order, that is, standard. For a regular company there is no minimum net worth rule now, though other bodies like an LLP still need a net worth of one hundred crore. And there must be a bank in between, the issuing and paying agent. On the last day the money must be there by three in the afternoon. There are no days of grace. And no bank may promise to pay in its place. The paper has no option to end it early. But the company may buy it back after seven days. How much may individual investors buy, all of them together? A quarter of the issue, twenty-five per cent. Any company that defaults cannot issue fresh commercial paper until it clears the dues, or for six months, whichever comes first. Which rating does a commercial paper need at least? A three. The factory issues forty crore. How much of it may private people buy together? Ten crore. Treasury bill, certificate of deposit, commercial paper. Which one comes from a bank? The certificate of deposit. The fourth paper has the coffee ring. Halke sold sacks to a mill, and the mill will pay in ninety days. Halke did not want to wait, so our bank paid him earlier and kept the bill. That is discounting. Now our bank needs money too. It goes to another bank with this bill, and gets money for it. The bill is discounted a second time. It does not send all the little bills one by one. Instead, it writes one combined paper called a derivative usance promissory note, meaning a future-dated promise backed by those bills. This goes for at least fifteen days, and up to ninety. Which bills may be used? Genuine trade bills payable at a future date. A bill that is due at sight cannot be used. Nor bills for services, such as an I-T firm writes. And if a finance company has discounted the bill before? Only if it was for a small truck, or a vehicle with two or three wheels. Mutual funds may take part too, but only on the side that gives the money. For how many days at least does this run? Fifteen. In which of the four papers is something discounted twice? In bills rediscounting. Now a case from a paper mill on the Godavari. Nagesh is its finance man, and he sits with Sravani at Gautami Commercial Bank. The mill wants to issue commercial paper for sixty days, eight crore, and its rating is A two. Is the rating good enough? Yes, A two is better than A three. Nagesh asks, will your bank promise to pay if we cannot? What does Sravani say? No, this is not allowed. How much may private people buy of the eight crore? Two crore. And his cousin has a bill for software work and wants the bank to rediscount it with another bank. Is that possible? No, services are out. Put the four papers back into their row, and answer. First. A security without interest, bought for less and paid back in full. What is it called? Zero coupon. Second. Which is the shortest treasury bill? Ninety-one days. Third. How much was the smallest certificate of deposit before twenty twenty-one, and how much is it now? One lakh then, five lakh now. Fourth. What is the shortest time for a commercial paper? Seven days. Fifth. Does a commercial paper have a longer maximum tenure than a certificate of deposit? No. Both end after one year at most. Turn all four face down. Who signs each of them? The government, a bank, a company, and the last one is a trade bill that a bank passes on. And how do you find the yield of a treasury bill? The gain divided by the price, times three hundred and sixty-five, divided by the days. Tarini opens a drawer and takes out a fifth one. It says seven point two five per cent, GS, twenty thirty-three. Three signs, and each one tells you something. Can you read it, before we meet? And please, no coffee near this drawer."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

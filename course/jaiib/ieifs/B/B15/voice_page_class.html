@@ -1,0 +1,150 @@
+<title>B15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The government's purse + What the Constitution says + Three gaps + The law about the gap + Nadiad, Wagh River Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Deshraj has brought his household book, and it is not for laughing. In November he earned fifty and spent fifty-eight, because his Gauri is getting married. The government of India writes such a book too. This year it wants to spend fifty-three and a half lakh crore, and it earns thirty-six and a half. The gap is called the fiscal deficit. That was my first question. And yes, there is a law that sets a limit. That was the second. We look at what the government can do with its purse, which articles of the Constitution stand guard, how the gap is measured, and what the law says. What the Reserve Bank does with rates, the government does with taxes and spending. This is fiscal policy. It wants growth, work for all, calm prices, and a fair share for the poor. Watching the stock market is not among them. That is the job of SEBI. The man behind this idea is Keynes. An option says Pigou. That is false. Suppose business is weak, and shops are empty. The government builds a road, or takes less tax. So people have money and buy. This is an expansionary policy, and on the investment-saving graph, the I-S curve shifts to the right. Output goes up, and with it the interest rate, because the government borrows too. If everything is too hot and prices run, it does the opposite. It spends less or takes more tax. This is contractionary, and the line moves to the left. Then output and the interest rate both go down. Some things work without any new law. If you earn more, you pay a higher rate of tax. In a bad year you pay less. These are automatic stabilisers. They soften the ups and downs. There are two kinds of tax. Income tax is direct. You pay it yourself, and you cannot pass it on. GST is indirect. The shopkeeper pays it in, but it is in your price. Note one recent update: from April twenty twenty-six, the new Income Tax Act of twenty twenty-five has come into force. Is regulating the stock market a goal of fiscal policy? No. In a slowdown, should the government raise taxes or cut them? Cut them. Which way does the I-S line move if the government spends more? To the right. Which economist founded this idea, Keynes or Pigou? Keynes. The government may not simply take or spend. The Constitution has a door for every step, with a number on it. No tax without a law. This is article two sixty-five. The budget is laid before Parliament every year. The Constitution calls it the annual financial statement, article one twelve. A money bill is defined in article one ten. It begins only in the Lok Sabha, and the Rajya Sabha can keep it for fourteen days at most. All income goes into one large pot, the Consolidated Fund of India. Nothing leaves it without Parliament. Article two sixty-six. For a flood or an earthquake there is a small second pot, the Contingency Fund. Article two sixty-seven. A share of central taxes also goes to the States, and the Finance Commission recommends that share every five years under article two eighty. The sixteenth was led by Arvind Panagariya. The States get forty-one per cent, the same as before. Which article speaks of the budget? Article one twelve. Who proposes how the taxes are shared with the States? The Finance Commission. How much of the shared taxes do the States get? Forty-one per cent. Now Deshraj's book again. There is more than one way to measure a gap, and the exam wants three. The first looks only at daily life. Salaries, interest, subsidies on one side. Taxes and fees on the other. If daily life costs more than daily income, this is the revenue deficit. It is the worst kind, for nothing remains from it. As if you borrowed for vegetables. The second takes everything: total spending minus all non-borrowing receipts, such as taxes, fees, or selling a government asset. This is the fiscal deficit. So it shows how much the government must borrow in this year. And the third asks, how much of this gap comes from old debts? Take the interest away, and you have the primary deficit. This year the fiscal deficit is planned at four point three per cent of the GDP. Which deficit shows how much must be borrowed in the year? The fiscal deficit. And what do you take away to get the primary deficit? The interest payments. Does a loan count as a receipt when we work out the fiscal deficit? No. Every government likes to spend. So in two thousand three Parliament tied its own hands. The Fiscal Responsibility and Budget Management Act, FRBM. It has been asked more than thirty times. What does it want? That today's people do not leave their debts to their children. That the economy is stable for long. And that the Reserve Bank is not disturbed in its work. In numbers, the fiscal deficit should come down to three per cent of the GDP. And the government must be open. With the budget it lays three papers on the table. They are three statements: the medium term fiscal policy statement for the coming years, the fiscal policy strategy statement for the plan, and the macro-economic framework statement for the whole economy. Later N K Singh led a committee that looked at the law again. It said three things. First, look not only at one year, but at the whole mountain of debt. Forty per cent of the GDP for the centre, sixty together with the States. Second, in a war or a disaster the government may go off the path, but only by half a per cent. This is the escape clause. And third, independent experts should watch it, a fiscal council. This one has not been set up until today. In twenty eighteen the debt goal and the escape clause came into the law. The law itself is from August two thousand three, and it works since July two thousand four. And where are we today? The centre's debt is planned at fifty-five point six per cent of the GDP this year, so the goal of forty per cent is still far away. Which fiscal deficit does the law want? Three per cent of the GDP. Which committee proposed a goal for the debt and an escape clause? The N K Singh Committee. How many statements come with the budget under this law? Three. Now let us test it with a small invented country. In Nadiad, Heena and Mukesh at Wagh River Commercial Bank have written its budget on a blackboard, and you calculate with them. The country spends a thousand crore. Taxes and fees bring seven hundred. It sells an old factory for fifty. What is the fiscal deficit? Two hundred and fifty crore. A hundred and fifty of the spending is interest. What is the primary deficit? A hundred crore. Eight hundred of the thousand are daily costs. What is the revenue deficit? A hundred crore. Its GDP is five thousand crore. What per cent is the fiscal deficit, and is that within three per cent? Five per cent. That is too much. Deshraj has closed his book, and he looks relieved. First. In which year was the FRBM Act passed? Two thousand three. Second. Which tax can the shopkeeper pass on, income tax or GST? GST. Third. Openness of the budget is a weakness of the law. Is that true? No, it is one of its goals. Fourth. How far may the government leave the path in an emergency? Half a per cent of the GDP. Fifth. Who carries out fiscal policy, the Reserve Bank or the government? The government. The book goes back into the drawer, and the pencil too. What are the three deficits? Revenue, for daily life. Fiscal, for everything. And primary, without the interest. And what does the law say about the deficit? Three per cent of the GDP. All day long we said, per cent of the GDP. But what is counted in the GDP? The truck that brings flour, yes. The baker, yes. And the roti that Deshraj's wife makes at home every morning? Is it in the GDP? Ask her tomorrow, Deshraj, and please ask politely."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

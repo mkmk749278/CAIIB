@@ -1,0 +1,150 @@
+<title>A14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two mirrors + First reason: the cheque is on its way + Second reason: the bank knew it first + Third reason: somebody made a mistake + The statement, and why we need it + Kovilpatti, Suruliyar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N082)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N082", "text": "Bring a chair for Sankari, please, and a glass of water. She has walked here in the sun, and she is angry. On the counter lie two books. In her cash book the bank column says fifty thousand. In our passbook it says fifty-nine. Last time I asked, who is wrong? Nobody. The two books do not know the same things at the same time, and that is all. Finding out what one book knows and the other does not is called bank reconciliation. More than a hundred past questions come from it, and it is easy if you understand it once. Today we do it with our heads, without big sums. The sums come in the next class. First let us put the books side by side. In Sankari's book, money that goes into the bank is written on the left. It is debit. In our bank's books, she is the giver of that money and we owe it back to her, so the same deposit goes on the credit side. You see your left hand in the mirror, and it looks like a right hand. The passbook is the mirror of the cash book. So if she has money with us, her book shows a debit balance, and ours a credit balance. Both say the same thing, money is there. And if she has used more than she had, it is an overdraft. Then her book shows a credit balance, and ours a debit balance. The passbook shows a credit balance. Does the customer have money, or an overdraft? Money. The cash book shows a credit balance in the bank column. Money or overdraft? Overdraft. Now why do they differ? There are three kinds of reasons. The first is time. On Monday Sankari gave a cheque for twelve thousand to a jar maker in Madurai. She wrote it in her book on Monday. The jar maker is slow, and the cheque is still in his pocket. We know nothing about it. So our book is still higher. Now the other direction. On Friday she gave us a cheque from a hotel, eight thousand. She wrote it at once. We must first get the money from the hotel's bank, and until then we write nothing. So her book is higher. A cheque given away makes the passbook higher. A cheque brought in makes the cash book higher. Nobody has to correct anything here. In a few days it goes away by itself. A cheque was issued and has not been presented. Which book is higher? The passbook. A cheque was deposited and not yet collected. Which book is higher? The cash book. The second kind of reason is that we did something, and Sankari does not know it yet. We took charges of two hundred. We paid her electricity bill of one thousand, because she once told us to do it every month. That is a standing instruction. And if a cheque we had already credited comes back unpaid, we take the money back out of her account. For us, that is a debit. But there are pleasant things too. Interest from us. A dividend that we collected. And a tourist from Pune sent money straight to her account. She has not recorded any of these yet, because she sees them only when she checks her passbook. Here it is not enough to wait. She must write them into her own book. The bank paid the electricity bill by standing instruction. Which book is higher now? The cash book. A customer has transferred money directly to the account. Which book is higher? The passbook. And the third kind is what everybody thinks of first. Somebody made a mistake. She added up the left side, which is the receipts side, and wrote one thousand too much. This is called overcasting, and it makes her book too high. Or she forgot to write a cheque, or wrote four hundred and fifty instead of five hundred and forty. And we can make mistakes too. We put another Sankari's money into this account. She should not change that in her own book. She tells us, and we correct it. So three kinds. Time, things that the bank knew first, and mistakes. The receipts side of the cash book is overcast. Which book is too high? The cash book. The cash book says fifty-five thousand and the passbook sixty-seven. Can a cheque that was issued and not presented be the reason? Yes, a cheque of twelve thousand. Sankari has drunk her water, and she smiles again. Now we list all of these on one sheet, with each reason and its amount side by side. This is the bank reconciliation statement. Who makes it? Not the bank. The one who has the account. It is not an account, not part of the double-entry books, and no debit or credit entry is passed in it. It is simply a statement prepared as on a particular date. When you solve sums, there is just one question you ask at each line: what did the other book do? If the other book is higher than the one you started from, add; if it is lower, subtract. Is it required by law? No, but skipping it puts your money and controls at real risk. It shows the true money in the bank. It shows a cheque that has been stuck for weeks, and a cheque in India is good for only three months. It catches mistakes on both sides early, so you can ask the bank to refund any wrong charges. And it keeps people honest. A cashier who puts a deposit into his own pocket is found out at the next statement. Who prepares the bank reconciliation statement? The account holder. Is it a part of the double entry books? No. Now let us practice with another business. A peanut-sweets maker in Kovilpatti has brought his books to Suruliyar Commercial Bank. Antony will read each item, and you and Malar say which book is higher. His son's fees of four thousand were paid by the bank on a standing instruction. Which book is higher? The cash book. The bank collected a dividend of two thousand for him. Which one is higher? The passbook. A cheque from a shop bounced. Does the bank debit or credit his account? It debits it. And the passbook shows a debit balance of nine thousand. What does that mean? An overdraft. Sankari wants to join in too, so here are five quick questions for all of us. First. What do we call the passbook, compared with the cash book? Its mirror image. Second. It finds differences, it helps prevent fraud, and it is required by law for every firm. Which one is wrong about reconciliation? Required by law. Third. Prepared for a certain date, prepared by the bank, explains the difference. Which one is not true? Prepared by the bank. Fourth. Which kind of difference goes away by itself after some days? Timing differences, such as cheques in transit. Fifth. Which book does a bank charge make lower first? The passbook. Close both books and put your hands on them. Which three kinds of reasons are there? Time, things that the bank knew first, and mistakes. And which question do you ask at each line? What did the other book do? So nobody was wrong. But Sankari taps on the page. Show me with numbers how fifty becomes fifty-nine, she says, to the last rupee. We will, tonight after closing time, with a calculator. Leave the chair here, we need it again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

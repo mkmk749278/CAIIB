@@ -1,0 +1,150 @@
+<title>C14 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C14 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C14/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Lender, not owner + Rules that protect her + Reading the paper + Clean and dirty + The big family + Who may end it early? + Dharapuram, Nallathangal Bank + Five questions, the way the paper asks them + From memory (N001–N110)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N110", "text": "Two hundred crore rupees, cut into papers of a thousand each. Cousin Arul has brought one of them from Chennai, and it goes from hand to hand in Kuttalam. Aunt Valliammai sniffs it. Is it like my shares, she asks? No, Aunty. With this paper you do not own the company. You lend it money. Today we read this paper together, line by line. Then I show you its brothers and sisters, because the exam has more than a dozen names for them. And at the end we look at who may end it early. Whoever holds a share owns a part of the company. Whoever holds this paper is a creditor. The company owes him money. So he gets interest, in good years and in bad ones, and his money back on a fixed day. And if the company closes, he is paid before the shareholders. For the company it has a nice side, too. Interest lowers the profit on which it pays tax. A dividend does not. What is the paper called? The exam uses two words, bond and debenture. In the Companies Act a debenture is any paper by which a company shows a debt. Bonds are part of it. It may be secured by a charge on the company's assets, or unsecured. Both are debentures. Short papers from the money market, like commercial paper, do not count as debentures. May the holder vote in the meeting of the company? No. Debentures with voting rights are forbidden. Aunt Valliammai holds a debenture of Arul's company. Is she an owner or a creditor? A creditor. Can a company issue debentures that carry a vote? No, never. Because many small investors lend money through debentures, the law protects them with three rules from section seventy-one of the Companies Act. If the company offers debentures to the public, or to more than five hundred members, it must first appoint a debenture trustee. That is somebody who watches for all of them. It must put a part of its profits aside for the day of repayment. The debenture redemption reserve, DRR. It cannot be used for anything else. And if the debentures can later be turned into shares, the general meeting has to agree by a special resolution. That needs three quarters of the votes. What if the company does not pay on the day? Then the holders can go to the National Company Law Tribunal, and it can order payment at once. Whoever does not obey this order can go to prison for up to three years, or pay a fine of two to five lakh rupees. Debentures are offered to four hundred members, not to the public. Must there be a trustee? No. Only above five hundred. Which resolution is needed for convertible debentures, ordinary or special? Special. Now read the paper from the top. A thousand rupees. This is the face value, also called par value. It is the amount that comes back at the end. Eight per cent. This is the coupon rate. The interest that you receive again and again is called the coupon. It is counted on the face value, so eighty rupees a year. Always, no matter what the paper costs in the market. Why coupon? In old times small tickets hung on the paper. You cut one off with scissors, and got your interest for it. Then a date in twenty thirty. This is the maturity, the last day, when the loan ends. What is paid on this day is the redemption value. Mostly it is the face value. Sometimes the company promises a little more, a hundred and five for a hundred. Now to three words that students mix up. Coupon rate, current yield, yield to maturity. The coupon rate looks at the face value. The current yield looks at the price that you pay today. The yield to maturity looks at everything together, until the last day. We will calculate all of them next time. What do we call the interest that a bond pays every half-year? Coupon. The market price falls from one thousand to nine hundred. What happens to the coupon? Nothing. It stays at eighty rupees. You buy such a paper between two interest days. The seller has held it for two months, and he wants his part of the interest. That is fair. So you pay the price, and in addition the interest that has grown since the last coupon. It is called accrued interest. The price without it is the clean price. The price with it is the dirty price. In the market you see the clean price quoted, but the dirty price is what goes out of your account. A clean price of one thousand and twenty rupees, and fifteen rupees of accrued interest. What do you pay? One thousand and thirty-five. Now to the brothers and sisters. The simplest is the plain vanilla bond. A fixed coupon, a fixed end, and nothing else. Like plain vanilla ice cream, no nuts, no sauce. If the interest moves with a benchmark, it is a floating rate bond. If there is no interest at all, it is a zero coupon bond. You buy it cheap, for example for six hundred, and later get a thousand. The gain is hidden in the price. If the discount is very large, it is also called a deep discount bond. One that grows with prices is an inflation-indexed bond. And one that never ends is a perpetual bond. Banks issue such papers for their capital. Next, who stands behind it? If it is the government, you have the safest paper there is, the government bond, also called treasury bond or sovereign bond. The Reserve Bank has also issued bonds whose value goes with the price of gold, for the government. They are the sovereign gold bonds. On the other side stands the high yield bond, also called junk bond. Its rating is below investment grade, so it must pay more. And a subordinated bond stands further back in the queue, if the company closes. Then, what secures it? A mortgage bond has land or buildings behind it. A covered bond is issued by a bank, with a pool of good loans behind it. The loans stay in the bank's own books. So the holder can go to the bank, and to the pool. That makes it different from asset-backed securities, which are bonds backed by loans that leave the bank's books. And with a sinking fund bond, the company must set aside money regularly over the years for repayment. Last, whose name is printed on it? Nobody's, on a bearer bond. Whoever physically holds the bond gets the money, so if it is stolen, the original owner loses out. On a registered bond, the owner's name is recorded in a register. Which bond pays no interest, and is sold below its face value? The zero coupon bond. Which one carries the lowest risk? The government bond. A bond has a rating below investment grade. What is it called? High yield bond, or junk bond. Which bond has a pool of loans behind it, still in the books of the bank? Covered bond. Arul turns the paper over. On the back there is a small sentence. The company may repay after three years, if it likes. This is a call option, and the paper is a callable bond. The right belongs to the company, the issuer. When will it use it? When interest rates have fallen. Then it pays back the expensive eight per cent, and borrows new money at six. And Aunt Valliammai sits there with her thousand rupees, and gets only six per cent for them now. That is called reinvestment risk. So she wants something for this danger. A callable bond is cheaper, and it pays a higher yield. There is also the other way round. If the holder may give the paper back early, it is a puttable bond. She will do it when rates rise, because then she gets more somewhere else. She has the advantage, so she pays for it. The price is higher, the yield lower. Put it as a formula: the value of a callable bond is an ordinary straight bond minus the call option, while a puttable bond is a straight bond plus the put option. And the third right is to change the paper into shares, the convertible bond. It is a hybrid, half debt and half share. Mostly into equity shares. If the terms say so, also into preference shares. How many shares does she get? Face value divided by the conversion price. A thousand by fifty is twenty shares. Because she has this chance, the company can pay less interest on it. Who has the right in a callable bond, the company or the investor? The company, the issuer. And in a puttable bond? The investor. Rates are falling. Which of the two will be used now, the call or the put? The call. Now let us test what you have learned with four examples. In Dharapuram, at Nallathangal Bank, Thilaga pulls four bond papers out of an old tin trunk, and Nazir names them. On the first there is no name, only small tickets at the edge. What is it? A bearer bond. The second is worth ten thousand in ten years, and pays nothing until then. What is it? A zero coupon bond. The third can be changed into forty shares. Its face value is two thousand. What is the conversion price? Fifty rupees. And on the fourth paper, it says the investor may return the bond after two years. What is the word? Puttable. Nazir closes the trunk, and you get five questions, the way the paper asks them. First. A standard bond with a fixed coupon and no options. Its name? Plain vanilla bond. Second. The stated amount printed on the bond, usually repaid at maturity, what is it called? Face value, or par value. Third. Which rights does a callable bond give the issuer? To repay it before maturity. Fourth. What do we call bonds that first pay interest, and can later become shares? Convertible bonds. Fifth. Backed by a building or by land. Mortgage bond, or registered bond? Mortgage bond. Hold the paper in your mind once more, front and back. Above how many members must a company appoint a debenture trustee? More than five hundred. Who gains from a call, and who from a put? The call is good for the company, the put for the investor. Aunt Valliammai wants to buy the paper. Then she hears that in the market it costs only nine hundred and fifty rupees today. Is it broken, she asks? No, Aunty, it is not broken. It is only because new bonds in the market pay ten per cent now, while this one pays just eight. How the price comes out of that, we will see next time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

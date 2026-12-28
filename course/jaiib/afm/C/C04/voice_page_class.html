@@ -1,0 +1,150 @@
+<title>C04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two rupees for one + The acid test + What the two tell each other + The gap is the stock + When they give you the working capital + How can she make it better? + Kulasekharam, Kothaiyar Bank + Five questions, the way the paper asks them + From memory (N001–N104)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N104", "text": "Can you pay on Monday? Sankari counts on her fingers. Cash, a little. The hotels owe me something. And the whole shed is full of jars. Can you pay the garlic dealer with jars? No, she says, he has enough pickles. There lies the whole class of today. Two ratios, almost the same. One counts the jars, the other does not. And from these two the paper makes more sums than from anything else in ratios. What will turn into money within a year? Cash, the bank account, the debtors, and the stock. Together these are current assets, and in her case they total six lakh. And what must be paid within a year? The dealer, the overdraft, and the bills, together these are current liabilities, and they total three lakh. Now divide the first by the second. What do you get? Two. We say, two to one. For each rupee that she must pay, she has two. This is the figure that people traditionally like to see. And the difference, three lakh, is her net working capital. Keep these two apart. The ratio divides, the working capital subtracts. Current assets are fifty thousand and current liabilities are twenty thousand. What is the current ratio? Two point five. Another question gives you the stock figure as well. Current assets one lakh fifty thousand, current liabilities seventy-five thousand, inventory thirty-five thousand. The current ratio? Two. The stock is already inside, so you do not touch it. Now Zakira, the bank officer, takes the jars out. Stock is one lakh eighty thousand. She also removes prepaid expenses, like the insurance of twenty thousand that Sankari has paid ahead, because you cannot get that back by Monday either. What is left are the quick assets. Six lakh, minus one lakh eighty thousand, minus twenty thousand. That is four lakh. Divide four lakh by three lakh. What do you get? One point three three. This is the quick ratio. It has two more names, liquid ratio and acid test ratio. Goldsmiths drop acid on a ring to see if it is real. This is the drop of acid on a balance sheet. And here one to one is enough. For each rupee of debt one rupee that comes quickly. What is another name for the acid test ratio? Quick ratio. Which two things do you take out? Stock and prepaid expenses. Try this one. Current assets two lakh fifty thousand, stock seventy thousand, prepaid ten thousand, liabilities one lakh. What is the quick ratio? One point seven. And if the question names advance tax as well, take that out too. Suppose current assets are one lakh twenty thousand, minus stock twenty thousand, minus advance tax five thousand, minus prepaid five thousand, because you cannot get advance tax back by Monday either. Liabilities ninety thousand. What is the quick ratio? One to one. With no stock or prepaid expenses at all, current assets are two lakh, and current liabilities are eighty thousand. What is the quick ratio? Two point five, the same as the current ratio. Put the two side by side, and a story comes out. Current two point five, quick only zero point six. What is wrong in this shop? Too much stock. The shed is full, and the drawer is empty. A question from the paper. Last year the current ratio was three and the quick ratio was two; this year they are three and one. The current assets have not changed. What has grown? The stock. So a high current ratio is not always good news. It can be old jars that nobody wants. Which of the two is the stricter test? The quick ratio. Now let us learn a trick that solves half of all the sums. Both ratios divide by current liabilities, so if you take the current ratio and subtract the quick ratio, what lies between them? Only the stock divided by current liabilities, when there are no prepaid expenses. So the gap, times the current liabilities, gives you the stock, and stock divided by the gap gives you the liabilities. Try it. Current three point five, quick two, stock twenty-four thousand. The gap is one point five. Then the liabilities are twenty-four thousand divided by one point five. How much? Sixteen thousand. The assets are three point five times that. How much is it? Fifty-six thousand. Check it the other way. Fifty-six thousand minus twenty-four thousand is thirty-two thousand, divided by sixteen thousand is two. It fits. Current two point five, quick one point five, liabilities fifty thousand. How much is the stock? Fifty thousand. The gap is one. And backwards. Quick one point five, stock fifty thousand, liabilities one lakh. What is the current ratio? Two. Fifty thousand divided by one lakh is a half, plus one point five. Another family of sums gives you the working capital, the difference, instead of the stock. Say the ratio is two to one and working capital is sixty thousand. Think in parts. The assets are two parts, the liabilities one part. So the difference is one part. What are the current assets? One lakh twenty thousand. Now two point five to one, and again sixty thousand. The difference is one and a half parts. So how much is one part? Forty thousand. These are the liabilities. And the assets? One lakh. And here is the last type: current ratio is one point three three, which is four thirds, and liabilities are fifteen thousand. What is the working capital? Five thousand. The assets are twenty thousand. If you use one point three three on your calculator instead of four thirds, the extra zero point three three times fifteen thousand gives four thousand nine hundred and fifty. Pick the option closest to it. Now Sankari looks at her figures and asks, how can I improve my current ratio? The exam asks this exact question very often. First, bring long-term money into the business, such as issuing new shares or taking a loan for seven years. Cash rises, while the short-term debts stay the same. You can also sell a machine that you do not need for cash, or leave the profit in the business instead of taking it out. And there is another way that surprises people. Pay a short-term debt. Say she has two lakh of assets and one lakh of debts, two to one. She pays fifty thousand to the dealer. Now one lakh fifty thousand stands against fifty thousand. What is the ratio? Three. It went up. And what about the working capital? It was one lakh before, and it is still one lakh afterwards, unchanged. But this works only if the ratio was above one. If it was below, paying makes it worse. Assets eighty thousand, debts one lakh. She pays forty thousand. Is the ratio better now? No, worse. Forty against sixty thousand, that is zero point six seven. And if she buys more garlic on credit, both sides rise by the same amount. With two to one, what happens to the ratio? It goes down. Now let us practise these same ratios on another loan file. At Kothaiyar Bank in Kulasekharam, Jessy has the calculator, and Anas has the balance sheet of a rubber dealer. Current assets eighty thousand, stock twenty thousand, prepaid five thousand, liabilities forty thousand. The quick ratio? One point three seven five. Take another dealer with a current ratio of two and liabilities of eighty thousand. What are his current assets? One lakh sixty thousand. His quick ratio is one point five. How much are the quick assets? One lakh twenty thousand. And the stock is the rest. How much? Forty thousand. Anas says, his ratio is four to one, so he is excellent. What does Jessy ask first? How old is the stock? Clear the calculator, press C, and go. First, what is the formula for the current ratio? Current assets divided by current liabilities. Second. What does a current ratio of two to one mean? The current assets are double the current liabilities. Third. Current assets one lakh fifty thousand, stock forty thousand, liabilities sixty thousand. The quick ratio? One point eight three. Fourth. Quick two, liabilities one lakh, stock forty thousand. The current ratio? Two point four. Fifth. The ratio is two to one, and the firm pays a creditor in cash. Up or down? Up. Now pause without looking at any figures, and recall the two main shortcuts. How do you find the stock from the two ratios? The current ratio minus the quick ratio, times the current liabilities. And how do you find the liabilities from the working capital? Working capital, divided by the extra parts above one, that is, the ratio minus one. So, can Sankari pay on Monday? Yes, says Zakira, and she makes a small tick on the form. Then she turns the page. But the machine takes seven years. Can you pay on the Monday in seven years too?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

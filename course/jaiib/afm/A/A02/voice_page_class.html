@@ -1,0 +1,150 @@
+<title>A02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + From a draft to a law + Who must follow, and which set? + Steps one to ten + Steps eleven to twenty + Steps twenty-one to twenty-nine + Alangulam, Hanumanadhi Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N117)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N117", "text": "Shoes off, please, and count with me as we climb. This stairway to the hill temple is perfect for us, because we need twenty-nine steps. Yesterday Sankari asked, who writes the rules so that the bank can compare two books? The rules are called accounting standards, and the Institute of Chartered Accountants of India writes them. We call it ICAI. They are numbered from one to twenty-nine. This list is the most asked point of the whole module, about fifty past questions. Most of them say, match the number with the name. So first we see who makes a standard into law, and who must follow it. Then we climb the twenty-nine steps, in small groups, with a little story for each. Our auditor, Mr Ganapathy, is climbing with us. He explains it like this. A standard is a rule for writing one kind of thing, for example stock, or a building. So all firms do it in the same way, and nobody can choose what looks nice. Three bodies are at work. The first is the Accounting Standards Board inside the institute. It writes the draft. It was founded in nineteen seventy-seven. The second reviews the draft and monitors whether companies follow it. That is the National Financial Reporting Authority, NFRA. The third makes it law. That is the central government, under section one hundred and thirty-three of the Companies Act. So write, check, notify. The institute alone cannot bind a company. Who writes the draft of an accounting standard? The Accounting Standards Board of the institute. And who makes it binding for companies? The central government. Now that we know who makes them, who must obey? Every company. But only for things that are material, that means big enough to matter. A box of pins is not material. Then there is a second set, for large companies. It is called Indian Accounting Standards, and the short name is Ind A-S. It is close to the rules of the world. We have a class of our own for it. Today only three points. Once a company has changed to Ind A-S, it can never go back, even if it becomes small. Four numbers of this second set come up in matching questions. One is the presentation of the statements, and seven is cash flows. Sixteen is property, plant and equipment. And eighteen was revenue, until one hundred and fifteen took its place in twenty eighteen. A company on the small exchange, the SME exchange, need not change. And banks and insurers have their own timetable, from the Reserve Bank and from the insurance regulator. Banks also have a form of their own for the balance sheet, from the Banking Regulation Act, and not the general form for companies. A company has changed to Ind A-S, and now its net worth has fallen. May it go back to the old set? No. Who tells the banks when to use Ind A-S? The Reserve Bank. Now we climb. I say the number and the name, and you imagine Sankari's shop, as if it had become a company. One. She first says how she keeps her books. Accounting policies. Two. She counts the jars on the shelf. Inventories, that is stock. Three. She looks into the cash box. Cash flow statements. Four. The year is over, and next week the store burns. Events after the balance sheet date. That is between the last day of the year and the day when the board signs. The same standard speaks of a gain or a loss that hangs on something uncertain. The two are not treated alike. A loss that will probably come is booked today. A gain that may come is not booked before it is certain. And then there are extraordinary items. They come from something outside the normal work of the firm, and nobody expects them again, like an earthquake. Five. She finds a mistake from last year. Net profit, prior period items, and changes in policies. So one to five is policy, stock, cash, events after, and mistakes. Six is empty. It was depreciation, and it has moved into ten. Seven. A builder builds her a shed. Construction contracts. Eight is empty as well. It was research, and it has moved into twenty-six. Nine. She sells. Revenue recognition. Ten. She buys a machine. Property, plant and equipment, with depreciation inside. Preparing the ground for it belongs to its cost. If she pays later and pays more for that, the extra is interest. And when she sells the machine or throws it away, it leaves the books. The gain or the loss goes to the profit and loss account. And an old machine that only waits to be sold stands at its book value or at what it will bring, whichever is lower. Two steps are missing, six and eight. So how many standards are in force? Twenty-nine minus two, that is twenty-seven. Which number is for the valuation of inventories? Two. Which number is for cash flow statements? Three. A-S nine. What is it about? Revenue recognition. Which two numbers are withdrawn? Six and eight. Catch your breath, there is a bench here. Then the next ten. Now the shop deals with the outside world. Eleven. She sells to Singapore and gets dollars. Foreign exchange rates. Twelve. The government gives her a subsidy. Government grants. Thirteen. She puts spare money into bonds. Investments. Fourteen. She joins with another firm. Amalgamations. Fifteen. She pays gratuity to her helper. Employee benefits. Sixteen. She pays interest to us. Borrowing costs. Seventeen. Pickles here, papad there, she reports each line separately. Segment reporting. Eighteen. She buys the limes from her own brother. Related party disclosures. Nineteen. She rents a van for five years. Leases. Twenty. How much profit is earned on each share? Earnings per share. The trap here is twelve and eighteen. Twelve is the government, eighteen is the relatives. Which number is for leases? Nineteen. A-S sixteen. What is it about? Borrowing costs. Somebody writes, A-S eighteen is government grants. Right or wrong? Wrong. That is twelve. Which number is for employee benefits? Fifteen. The bell is already near. The last nine are for a large group of companies. Twenty-one. A parent company and its subsidiaries in one statement. Consolidated financial statements. Twenty-two. She calculates her income tax for the year. Taxes on income. Twenty-three. A firm in which she has a large say, but no control. Associates. Twenty-four. She closes the papad business. Discontinuing operations. Twenty-five. A report in the middle of the year. Interim financial reporting. Twenty-six. Things that you cannot touch, a patent or software. Intangible assets. Twenty-seven. A business together with a partner. Joint ventures. Twenty-eight. The machine is worth much less than the books say. Impairment of assets. Twenty-nine. A customer goes to court against her, and perhaps she must pay. Provisions and contingent liabilities. Watch one common exam trap: is there a standard for the debt-equity ratio? No, financial ratios have no standard of their own. Which number is for intangible assets? Twenty-six. A-S twenty-nine. What is it about? Provisions and contingent liabilities. Which number is for consolidated statements? Twenty-one. Now let us test the numbers with real sentences. In Alangulam, Nazeer reads from the report of a textile company at Hanumanadhi Commercial Bank, and Rajeswari says the number. We bought yarn from a firm of the managing director's wife. Which standard? Eighteen, related parties. The yarn in the store has been counted and valued. Which standard? Two, inventories. We received a subsidy for new looms. Which standard? Twelve, government grants. Our export bills are in dollars. Which standard? Eleven, foreign exchange rates. We are at the top, and the wind is cool. Five questions with the bell in our ears. First. How many accounting standards are in force today? Twenty-seven. Second. A-S one, A-S three, A-S ten, A-S nineteen. What are they? Policies, cash flow, property plant and equipment, leases. Third. A-S seven, twelve, twenty-six. What are they? Construction contracts, government grants, intangible assets. Fourth. Where has the old standard for depreciation gone? Into A-S ten. Fifth. A firm must follow the notified rules even if the manager prefers another way. What do we call these rules? Accounting standards. Now we walk down, and you say the names while I say the numbers. One, two, three, four, five? Policies, stock, cash flow, events after the date, and last year's mistakes. Eleven, twelve, sixteen, eighteen, nineteen? Foreign exchange, grants, borrowing costs, related parties, leases. Tonight, write the numbers on a paper and hang it near your mirror. It takes one week, and then these marks belong to you for ever. Mr Ganapathy stops at step number four. He says, this one costs companies more sleep than all the others. The year is closed, and then something happens. Must she write it into the old year or into the new one? Look at your feet, please, the steps are smooth."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

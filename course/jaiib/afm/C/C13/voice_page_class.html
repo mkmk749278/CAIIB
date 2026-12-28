@@ -1,0 +1,150 @@
+<title>C13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + How the instalment is counted + The bigger sums + What is inside + Longer, larger, costlier + The flat rate + Bullet and balloon + Kuzhithurai, Paralayar Bank + Five questions, the way the paper asks them + From memory (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "Sankari has laid the sheet on the lid of a pickle jar. Sixty lines, one for each month, and in each line stands the same amount. Eight thousand four hundred and ninety-nine rupees. Four lakh by sixty would be only six thousand six hundred and sixty-seven. So she asks, where do the other rupees go? Today we work out such an instalment ourselves. Then we open it, like a jar, and look at what is inside each month. And at the end you meet other ways to pay back a loan. One of them has a name like a bullet, another one like a balloon. EMI means equated monthly instalment. Equated only means, made equal. You know such a row of equal payments. It is an annuity, and because she pays at the end of each month, it is an ordinary one. So the loan today is the present value of all her instalments. We turn that round, and get the instalment. Before you begin, make two things monthly. The rate by twelve, and the years times twelve. We take a loan with easy numbers first. One lakh rupees, at twelve per cent, for twelve months. That is one per cent a month. Step one. One point zero one, twelve times by itself. That is one point one two six eight. Step two. The loan, times the monthly rate, times this number. One lakh times one per cent is a thousand, so one thousand one hundred and twenty-six point eight. Step three. Take one away from the number, zero point one two six eight, and divide by it. You get eight thousand eight hundred and eighty-five rupees a month. In one sentence. Loan, times rate, times one plus r to the power of n, divided by the same power minus one. The paper has asked for this formula nine times. And the small r is always the rate of one month. The most common mistake is to put the yearly rate there. If the paper gives you the annuity factor, it is even shorter. The loan, divided by the factor. One lakh by eleven point two five five one. Now you, only the preparation. A loan for three years at nine and a half per cent. How many instalments, and what do you do with the rate? Thirty-six instalments, and the rate is divided by twelve. Take your calculator. Fifty thousand rupees for a bike, for one year at six per cent, which is half a per cent a month. The power is one point zero six one seven. What is the instalment? Four thousand three hundred and three rupees. Fifty thousand times zero point zero zero five times one point zero six one seven, divided by zero point zero six one seven. The same steps, with other numbers. They have all come up. A bike for fifty thousand at ten per cent, in one year, four thousand three hundred and ninety-six rupees. One lakh at eight per cent for three years, three thousand one hundred and thirty-four. Five lakh at nine and a half per cent for three years, about sixteen thousand and sixteen. And ten lakh at eleven point four nine per cent for five years, about twenty-one thousand nine hundred and eighty-eight. Do not learn these. But there is a quick test for the four options. The instalment must be more than the loan divided by the months, and more than the interest of the first month. One lakh, thirty-six months, eight per cent. An option says two thousand seven hundred. Can it be right? No. Even without any interest it would be two thousand seven hundred and seventy-eight. Now we open the jar. Our loan was one lakh at one per cent a month, and the instalment eight thousand eight hundred and eighty-five. In the first month she owes one lakh. One per cent of it is a thousand rupees. That is the interest. The rest of the instalment, seven thousand eight hundred and eighty-five rupees, pays back the principal. So she now owes ninety-two thousand one hundred and fifteen. In the second month, interest is calculated on this smaller balance, nine hundred and twenty-one rupees, so seven thousand nine hundred and sixty-four rupees pay back the principal. Do you see it? The instalment stays the same, but inside it something moves. The interest gets smaller each month, and the part for the loan gets larger. In the last month there are only eighty-eight rupees of interest in it. Why? Because interest is taken only on what is still owed. This is called the reducing balance. In a house loan for twenty years, which part of the instalment grows month by month? The part that pays back the principal. And why does the interest part fall? Because the balance on which it is counted gets smaller. What moves the instalment itself? Three things. The amount, the rate, and the time. A larger loan, a higher instalment. A higher rate, a higher instalment as well. But more months, a lower instalment. The loan is cut into more slices. People like that, and forget the price. Because they owe the money longer, they pay more interest in total. Sankari pays eight thousand four hundred and ninety-nine, sixty times. That is about five lakh ten thousand for a loan of four lakh. An instalment falls, if one of these goes up. The interest rate, the loan amount, or the term of the loan? The term of the loan. Marimuthu has seen an advertisement for a scooter. Only seven per cent, flat. That is cheaper than the bank, he says, and is already taking out his pen. Stop. Flat means that the interest is counted on the first amount, the whole time, even when half of it is already paid back. Some papers call it the straight line method. One lakh for two years at seven per cent flat. Seven thousand a year, fourteen thousand in all. But on average he owes only about half of the lakh in these two years. So the true rate is almost double, around thirteen per cent. That is why you never compare a flat rate with a rate on the reducing balance. Eight per cent flat, or ten per cent on the reducing balance, for three years. Which one costs less? Ten per cent on the reducing balance. Not every loan is paid back in equal steps. Some borrowers pay the whole principal in one shot, on the last day. That is a bullet repayment. The interest may be paid on the way, or it is also paid at the end. Most bonds are like that. For years only interest, and then on one day the whole amount. The balloon is something between the two. Small instalments the whole time, and then one very large payment at the end. Think of the shape. A bullet is one single shot. A balloon hangs on a thin string, and at the end of the string it is big. Ten lakh rupees, only interest every year, and the ten lakh on the last day. What is it called? Bullet repayment. Small instalments for five years, and then eight lakh in one payment? Balloon payment. And whoever faces such a big payment one day can build a sinking fund for it, for example, to collect five lakh in four years at ten per cent takes one lakh seven thousand seven hundred and thirty-five rupees a year. In total only four lakh thirty-one thousand go in. The other sixty-nine thousand are interest. Now let us test it in Kuzhithurai, at Paralayar Bank. Chellammal has a repayment table in front of her, and somebody has spilled tea on it. Daniel has to fill in what is gone. A loan of two lakh rupees at twelve per cent, and the instalment is nine thousand four hundred and fifteen. How much interest is in the first one? Two thousand rupees. One per cent of two lakh. How much of it goes into the loan, and what is still owed? Seven thousand four hundred and fifteen. So one lakh ninety-two thousand five hundred and eighty-five are left. Will the interest in the second month be more or less than two thousand? Less. The balance is smaller. The customer asks for thirty-six months instead of twenty-four. What happens to the instalment, and to the total interest? The instalment goes down, and the total interest goes up. Daniel wipes the table dry, and you get five questions, the way the paper asks them. First. In the formula for the EMI, which rate is the small r? The rate for one month, the yearly rate by twelve. Second. The whole principal in one payment at the end, and nothing before. What is this called? Bullet repayment. Third. One lakh, one per cent a month, and the annuity factor is eleven point two five five. What do you do? Divide. One lakh by eleven point two five five is about eight thousand eight hundred and eighty-five. Fourth. As the months pass, what happens to the interest inside the instalment? It falls. Fifth. Interest is counted on the first amount for the whole time. Flat rate or reducing balance? Flat rate. Turn the sheet over. Can you say it without looking? What is the smallest amount that an instalment can never go below? The loan divided by the number of months. And which loan is cheaper, at the same number on the paper, flat or reducing? Reducing. Sankari pins the sheet to the wall, next to her pickle labels. Then her cousin Arul calls from Chennai. His cement company also needs money, two hundred crore. From a bank? No, he says, we cut it into small papers of a thousand rupees each, and you can buy one too. She holds the phone away from her ear. What kind of paper?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

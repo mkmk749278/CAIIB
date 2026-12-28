@@ -1,0 +1,150 @@
+<title>B15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One to five, what we owe + Six to eleven, what we have + Four things that change the door + Door twelve + Behind the twelve + Papanasam, Kudamurutti Bank + Five questions, the way the paper asks them + From memory (N001–N103)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N103", "text": "Take the keys, Isakki, all of them. Today we do not sit. We walk through our own branch, and at every door you get a number. A bank's balance sheet is one short page. Behind it stand schedules, twelve of them for the balance sheet, and each one has a fixed number. The paper asks these numbers nearly every time. One to five, that is what we owe. Six to eleven, that is what we have. And twelve is a door with a question mark. We begin in front of the photograph of the founders. Who gave the first money? The owners. Number one, capital. Beside it hangs what the bank has saved over the years, reserves and surplus. Two. The statutory reserve, you know it from last night, has a line of its own there. Now the counter, with the long queue. Everything that these people have brought us. Three, deposits. There are three boxes in it. Demand deposits, savings deposits, term deposits. And below them it is written once more, how much was collected in India, and how much in our branches abroad. If a customer has put more into his overdraft account than he owes, that is a deposit too, a demand deposit. Here is a trap. Muthammal's fixed deposit ended last week, and she has not come. Is it still a term deposit? No. She can take it any time now, so it is a demand deposit. If we need money ourselves, from the Reserve Bank or from another bank, that is four. Borrowings. And five is the drawer for the rest, other liabilities and provisions. Drafts that we have issued and nobody has cashed, interest that we owe. Say them while you walk. Capital, reserves, deposits, borrowings, other. Which schedule number is for deposits? Three. And borrowings? Four. Current deposits are thirteen point six five lakh, savings are seventeen point two lakh, and fixed deposits are eight point seven five lakh. What is the total in schedule three? Thirty-nine lakh sixty thousand. Now turn to the back. The order is simple. What is cash comes first, what is hard to sell comes last. The order of liquidity. The form for it stands in the Banking Regulation Act, section twenty-nine, third schedule. Form A is the balance sheet, and Form B is the profit and loss account. Strongroom. The notes here, foreign ones too, and our money at the Reserve Bank. Six. In the schedule they stand on two lines, the cash, and the money at the Reserve Bank, in the current account and in others. Money that lies with other banks is not in there. It has its own number, seven. Call and short notice, that is money lent to other banks for up to fourteen days. Eight, investments. Government securities, shares, bonds, our subsidiaries. Nine is the largest door in the house, advances. What we have lent. Ten, the house itself, the land, the chairs, the van. Fixed assets. For each there are four figures. What it cost, what came new, what went, and the depreciation up to today. And eleven, other assets. Stamps, tax paid in advance, interest that is on its way to us. Cash, banks, investments, advances, fixed, other. Six to eleven. Which schedule is money at call and short notice? Seven. And fixed assets? Ten. Now to your gold, Isakki. A bank holds gold as an investment. So where does it go? Into eight, investments, under others. And the silver lamp? Silver does not count as an investment. Eleven, other assets. Gold eight, silver eleven. Everybody writes them into one drawer, and that is why the paper asks it so often. Second, the staff. Ponnusamy has a house loan from the bank, with interest. Every loan with interest is an advance. Nine. Thenmozhi got a festival advance, without interest. Is this nine as well? No. Eleven, other assets. Third, a rice mill that we took over from a borrower who did not pay. It is a building. But do we work in it? No. So it does not belong to ten, but to eleven. And the law gives us seven years at most to sell it. The Reserve Bank can add up to five years. Fourth is inter-office adjustments, the open account between our branches. It can lean to either side: if we owe in the end, it is a liability; if we are to receive, it is an asset. If the net balance is a credit, meaning we owe, it goes to schedule five. If it is a net debit, meaning we have to receive, it goes to schedule eleven. Never both. Inter-office adjustments, net debit. Which schedule? Eleven. And silver? Eleven too. At the end of the corridor there is a door that is painted on the wall. Behind it there is nothing, yet. We gave a guarantee for a contractor. If he does his work, we never pay a rupee. If not, we pay it all. This is schedule twelve, contingent liabilities. It is written under the balance sheet, and it is not added to the total. What goes in there? Guarantees, claims that we do not accept, and forward contracts in foreign exchange. And acceptances and endorsements, for example under a letter of credit. And shares that we hold and have not fully paid. Below the schedule stands one more line by itself, bills for collection. Now think carefully. We have discounted a bill for a trader. Is it a contingent liability? No. It is a loan, schedule nine. But if we sell this bill on to another bank, and the trader does not pay, that bank comes to us. So a rediscounted bill is contingent. Which schedule has acceptances and endorsements? Twelve. Four more numbers, schedules thirteen to sixteen, belong to the profit and loss account. They come next time. Interest earned, other income, interest paid, and operating expenses. And two are only text. Seventeen explains which accounting rules we followed: the significant accounting policies. Eighteen, notes to accounts. This is where a careful reader begins. How strong is the capital? How are the investments divided? How many loans are bad, and how did they grow or shrink? Did the Reserve Bank find more bad loans than the bank had told? If the difference is large, it must be written here. Divergence. How many customers complained? Did we write letters of comfort for somebody? And penalties from the Reserve Bank also come up here. Tell me, is a penalty of ten thousand rupees too small to be told? No. Each one has to be disclosed. Where do you read about the bad loans of a bank? In schedule eighteen. Now let us step out of our branch for a quick drill between the rice fields at Kudamurutti Bank in Papanasam, where Vasantha calls out an item and Iqbal runs to the right door. Demand drafts issued, not yet paid. Which schedule? Five, bills payable. A vehicle loan with interest to a clerk. Which one? Nine. Iqbal adds the guarantees to the total of the liabilities. Right? Wrong. They stay below, in schedule twelve. Gold twelve lakh, silver three lakh. He writes fifteen lakh into investments. How much is right? Twelve lakh. The silver goes to eleven. Give me back the keys, Isakki, and stand at the door. First. Schedule six is? Cash and balances with the Reserve Bank. Second. In which order are the assets of a bank shown? In the order of liquidity. Third. Reserves and surplus, which schedule? Two. Fourth. A term deposit has matured, and nobody has taken it. What is it now? A demand deposit. Fifth. Which schedule has the notes to accounts? Eighteen. Walk back alone, without keys, from the founders to the painted door. What are one to five? Capital, reserves, deposits, borrowings, other liabilities. And six to eleven? Cash, balances with banks, investments, advances, fixed assets, other assets. Isakki hangs up the keys. And where is my salary, he asks. I did not see it at any door. It is not at a door, says Zakira. It has already gone. Tomorrow we look at what goes through the house."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

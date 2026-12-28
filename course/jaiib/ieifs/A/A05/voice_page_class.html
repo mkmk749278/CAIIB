@@ -1,0 +1,150 @@
+<title>A05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why not simply wait? + What does a country want? + Order, or offer? + Long, short, and rolling + Who pays? + How the money reached the states + Seventy-five years (N001–N065)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N065", "text": "Congratulations are in order, because Deshraj's daughter Gauri is getting married in February. At Tawa Bank in Itarsi nobody has done any real work for an hour. On his table lies a long sheet of paper. On the left is what the family wants, and on the right is what the family has. The left side is much longer. Mythili looks at the sheet, and then she laughs. This is the answer, she says. Why did free India decide to plan? Because in nineteen forty-seven the left side was very long, and the right side was very short. So let us use this wedding to look at how a country plans. What a plan is, what it wants, what kinds of plan there are. And the question that every father knows, who pays. Suppose nobody had planned. Businessmen would have built cinemas and soap factories, because there you earn money after one year. But a dam earns nothing for ten years. A steel plant costs more than any Indian family owned at that time. And a village school never earns anything. So the government said, we will look at what we have, we will decide what comes first, and we will put the money there. That is economic planning. Deshraj's sheet has all the parts. Somebody who is in charge. That is his wife. A clear goal. A date. A count of the money and the helpers. And somebody who checks each evening if it is getting done. Take one part away and it is only a wish. Which part is missing here? A state wants a hundred new hospitals. It has the money, and a minister in charge. It has not said by when. The time. A plan without a date is only a wish. On the left of the sheet, Deshraj has written four things in bold letters. India did that too. Four goals, and the first is easy, more. More goods and more income for each person. The second is better. New machines, new methods, and also new thinking, for example that girls go to school. It is called modernisation. The third is, with our own hands. A country that has to ask others for wheat and for machines is not quite free. Self-reliance. And the fourth, for all. It is of little use that the pot is full, if half the family does not get to the table. That is equity, or social justice. More, better, with our own hands, and for all. Everything else comes from these four. Jobs, for example, and steady prices. And also that not only Mumbai grows, but Bihar and Odisha too. That is called balanced regional development. The fourth goal took its time. In the beginning people believed that growth would reach the poor by itself, like water that runs down a hill. It did not. So from the fourth and fifth plans on, removing poverty was written in large letters. Now the exam form of this. Four goals are offered. Steady prices. Economic growth. The highest possible profit for private companies. Less inequality. Which one was never a goal of planning? The profit of private companies. A company may earn, nobody has forbidden that. But no country makes a plan for it. At this wedding there are two ways to get the cousins to work. The aunt from Bhopal gives orders. You, the flowers. You, the chairs. And at five o'clock everything is ready. The Soviet Union planned like that. The State told every factory how many shoes to make, and it was the law. This is imperative planning, and some books say directive. Gauri's mother does it differently. She says, whoever brings flowers may sit in the front row. Nobody has to. But strangely, there are flowers. A country does that with taxes and cheap credit. It shows where it wants to go, and makes it attractive for private companies to join in. This is indicative planning. India was never as strict as the Soviet Union, but in the beginning the government kept many sectors under its own control. After the reforms of nineteen ninety-one, it shifted clearly to indicative planning, starting with the eighth plan in nineteen ninety-two. A government lowers the tax for every company that builds a factory in the hills. No company is forced. What kind of planning is this? Indicative. It makes an offer, and gives no order. Plans also have different lengths. Deshraj began to save for this day when Gauri was three years old. Twenty years ahead, that is a perspective plan. It says only the direction. It is cut into pieces of five years. And each of those into pieces of one year, because the money is given out year by year. Then there is a kind that never stands still. When one year is over, you look at it again, change the figures, and add one new year at the end. The plan rolls, like a chapati under the pin. India tried it only for a short time, from nineteen seventy-eight to eighty. The idea came from a Swedish economist, Gunnar Myrdal. And what if the money runs short midway? Then you keep only the most important things. The priest and the food stay, the elephant goes. That is a core plan. Who writes the plan? If it is only Delhi, it is centralised. If the states, the districts and the village councils write their part too, it is decentralised. In an office somebody says, we have a plan for twenty twenty-seven to twenty thirty-two. Each December we look at it again, and add a year. What is that called? A rolling plan. Now to the right side of the sheet. Deshraj has written, own savings. And under it, provident fund, brother-in-law, and a question mark. A country also looks into its own pockets first. Taxes. The profit of its own companies. The small savings that people keep in the post office. And money that it borrows from its own people, against bonds. Together that is called domestic budgetary resources. Through all the plans, this was the largest part by far. Remember that, because films always show the foreign helper with the suitcase. The foreign helper exists, but he brings the smaller part. Loans and gifts from other countries, and from the World Bank. And when both are not enough, there is a third way, and it is the dangerous one. The government turns to RBI. RBI gives it money that nobody has earned or saved. Or the government uses up the cash that it still had at RBI. What happens then? There is more money in the market, but not a single extra shirt to buy. So the shirt becomes costlier, which means inflation. That is why this route must stay small. This third way is called deficit financing. In planning it means RBI, a loan from it or the cash that the government keeps there. Borrowing directly from private companies is not part of it. Deshraj points at Mythili's newspaper. India has hundreds of billions of dollars at RBI, he says. The foreign exchange reserves. Can we not pay for a plan with those? What do you think? No. They are like the grandmother's gold. It is kept for the day when the country cannot pay for its imports, and nobody buys chairs with it. So three sources in all, and in this order. Our own money, foreign help, and the RBI. And if a book has five sources, it has only cut our own money into smaller pieces, like taxes and small savings. One thing is still missing. A plan is made in Delhi, but the school stands in a village in Assam. How did the money get there? In two ways. One is written in the Constitution. The Finance Commission says how much of the taxes each state must get. No state has to beg for that. The other way went through the Planning Commission. It gave the states extra money for the plan, and there you had to be on good terms. This commission was not mentioned in the Constitution at all. The second way does not exist any more. The five-year plans ended in twenty seventeen, with the twelfth. How that happened is our next story. Before that, NITI Aayog had already taken the place of the Planning Commission, on the first of January twenty fifteen. Since then the budget no longer asks if a rupee belongs to the plan or not. It asks something more sensible, is it revenue or capital? Will this rupee be used up this year, like a salary? Or will it still be there in twenty years, like a bridge? A state gets its share of the income tax from the Centre. Who has said how much that is? The Finance Commission. A family plans towards a big day. In twenty eighteen India did the same. The country was going to be seventy-five years old. The body that thinks for the government today is called NITI Aayog. It wrote a paper with a long name. Strategy for New India at seventy-five. What was it for? To say clearly where the country wanted to be by twenty twenty-two to twenty-three, and to show the way there. It is not one more five-year plan, and it gives no money. It has four parts, and you can see them as a bus. The engine is called drivers. That is what makes the country go, farming, industry, new ideas, and private companies that find it easy to do business. The road is infrastructure. Railways, power, and the internet. That nobody is left standing at the bus stop, is inclusion. Schools, health, women, the poor. And the man at the wheel, who keeps to the rules, is governance. An engine, a road, room for everybody, and a good driver. Four parts, forty-one chapters. Where do banks come in? The paper wants less cash and more digital payment. So we show people how UPI works, we help the shopkeeper with his code, and we open the first account. And when a village gets a good road and good internet, what changes for the bank? It can work there at a lower cost. So more people get an account and a loan. A paper says, this strategy leaves out private companies and thinks only of the State. Would you accept that? Wrong. It wants to make it easier to do business, and to make Indian factories stronger. The plan has four parts, by the way. What drives growth, infrastructure, including everybody, and governance. And it picks out twelve services, champions, in which India can win."}]}, {"file": "part_2.mp3", "section": "Vellore, Palar Bank + Five questions, the way the paper asks them + From memory (N066–N092)", "turns": [{"speaker": "Teacher", "first": "N066", "last": "N092", "text": "Let us leave Deshraj's family to their wedding plans now, and take the train south to Vellore to spot a few mistakes. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall, with a red pencil in hand. The speech says, our plans were paid for mainly by foreign friends. What does Selvi write above it? Mainly by ourselves. Domestic budgetary resources were the largest source. Then, every weaver in our district must make forty saris a month, and that is the law. Which kind of planning would that be? Imperative planning. India guides, it does not order. Then, our district wants to look twenty years ahead. The word for such a plan? A perspective plan. And at the end, NITI Aayog will give our district forty crore rupees for a canal. Yusuf puts a thick line through that. Why? Because NITI Aayog has no money to give. It advises. Money for the states comes through the Finance Commission and the budget. Now five questions, the way the exam asks them. First. Raising growth, reducing poverty, creating jobs. Which of the three are goals of Indian planning? All three. Second. Which source paid the largest part of the five-year plans? Deficit financing, foreign aid, or domestic budgetary resources? Domestic budgetary resources. Third. Which one is not a way of deficit financing? Borrowing from RBI. Using cash kept with RBI. Borrowing directly from private companies. Borrowing directly from private companies. Fourth. Into how many sections is the Strategy for New India at seventy-five divided? Four. If you were tempted by forty-one, those are the chapters. Fifth. With which five-year plan did India change to indicative planning? With the eighth, in nineteen ninety-two. Fold up the sheet, and tell your neighbour on the bus about it. What are the four great goals, in your own words? More, better, with our own hands, and for all. Growth, modernisation, self-reliance and equity. What do you do in a core plan? You keep only the most important projects, because the money is short. And what danger comes with deficit financing? Rising prices. Now the question for the next days. There were twelve plans in sixty-six years. Which one brought wheat, which one steel, and who switched the light off at the end? Deshraj has crossed out the elephant. He says he will come himself, on the scooter, with flowers on it. We are all invited."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

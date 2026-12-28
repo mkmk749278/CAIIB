@@ -1,0 +1,150 @@
+<title>B07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two kinds + What the aunt should ask + When does it end? + The staircase + Two names turned round + Votes that are not equal + Edappal, Tirur Bank + Five questions, the way the paper asks them + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "Bring the good chair for the aunt, the one with arms. She has two lakh in the post office, and she has thought about her conditions all night. My six per cent first, before you two get anything. My money back first, if it goes wrong. And leave me alone with your meetings. Two conditions, one thing she gives up, and a whole section of the Companies Act is explained. After that we climb down a staircase of numbers, from the capital that a company may have to the capital that it really has. What the aunt wants is a preference share. Preference means, she is served first. Two times. Each year she gets her fixed dividend first. And when the company is closed, her capital is paid back first. Sankari and Marimuthu take what is left. Perhaps nothing, perhaps a lot. These are the equity shares, the real owners. The profits that the company has kept belong to them too. Share capital and these retained earnings together are the shareholders' equity. The law says it in one short sentence. Share capital that is not preference is equity. Section forty-three. What does section forty-three deal with? The kinds of share capital. Keep those two clear, because sometimes the paper mixes a third thing in: debentures. A debenture is not a share at all, it is a loan, so the holder is a creditor and gets interest. Not so fast with the pen, aunt. There are kinds of preference shares, and one word can cost you a year's income. Suppose the monsoon destroys the limes, and there is no profit. Do you get your six per cent for that year later? If the word cumulative stands there, yes. It is carried forward, and all of it is paid before the owners see a rupee. If non-cumulative stands there, that year is gone. And if nothing stands there, the law thinks it is cumulative. In a very good year, do you get more than your six per cent? Usually not. Only if your share is a participating one. And if nothing is said, it is not. A statement says, all preference shares also share in the remaining profit, like equity. Right or wrong? Wrong. Only participating ones. No dividend for two years on a cumulative share of one thousand at six per cent. In the third year there is profit again. How much does the aunt get before the owners? One hundred and eighty rupees. Three years of sixty. Equity stays for ever. A preference share has to be paid back one day. This is called redemption. A preference share without an end is not allowed in India. How long can it run at most? Twenty years. There is one exception. If somebody builds roads, ports or power plants, it can run up to thirty. But from the twenty-first year on, at least ten per cent has to be paid back every year. And her vote? She does not want one. But the law gives her one, if something concerns her own rights. Or if she has waited two years for her dividend. Then she can vote on everything. A road company and a pickle company issue preference shares. For how many years at most, each? Thirty and twenty. Now to the staircase in front of the house. It has five steps, and each lower one can never be higher than the one above. The top step. When the company is born, one number is written into its birth paper, the memorandum of association. This is the most that it may ever issue in shares. Authorised capital. Say they write ten lakh. Does the company have ten lakh now? No. It has a permission, not a rupee. So never add it into the balance sheet. The second step. They offer shares for six lakh. The issued capital. The third. People want only five lakh of them. The subscribed capital. The fourth. A share costs ten rupees, but the company asks for only seven at first. So on five lakh it has called three lakh fifty thousand. This is the called-up capital. And the fifth step is what is actually paid. If the aunt's neighbour has not yet paid ten thousand that was called up, that unpaid amount is called calls in arrears. So how much is really paid? Three lakh forty thousand. This last step is the paid-up capital, and only this stands as share capital in the balance sheet. What people have not paid is taken off. It is not shown as an asset. An exam list has authorised, issued, subscribed and scheduled capital. Which one does not exist? Scheduled capital. The issued capital can never be higher than which one? The authorised capital. Sit down on the last step, for here comes the pair that everybody mixes up. Reserve capital and capital reserve. Three rupees of each share are still not called. The company can decide, by a special resolution, a three-fourths vote of shareholders, that it will ask for them only on the day when it is closed. That is reserve capital. It is no money yet, so you do not see it in the balance sheet. Capital reserve is real. It is a profit that did not come from pickles, for example from selling land. It stands under reserves. Listen to the last word of each. Reserve capital is capital, not paid yet. Capital reserve is a reserve, already there. Which of the two can be used only when the company is closed? Reserve capital. Marimuthu has thought of something. Could we also sell normal shares, but with fewer votes, so that we keep the say? Yes. The law calls them equity shares with differential rights. Often you read DVR, differential voting rights. In the exam also non-voting shares. But not without limits. All these shares together may have at most seventy-four per cent of all votes. Until twenty nineteen the limit was twenty-six per cent of the capital, and older question banks still print that old number or twenty-five, do not pick them. The rules of the company must allow it, and the shareholders must agree. Is it a special resolution? No, an ordinary one is enough. More than half of the votes. And whoever holds such shares also gets bonus shares and rights shares, like everybody. And shares that exist already cannot be changed into such shares. On the stock exchange there is the opposite too. Founders of technology companies can keep shares with more votes. From two to ten for each normal one. Together with their other shares, they too can hold at most seventy-four per cent of all votes. What is the highest share of votes that shares with differential rights may have? Seventy-four per cent. Now let us test you at a coconut market. At Tirur Bank in Edappal, Fathima reads the papers of an oil company, and Shaji answers. Authorised twenty lakh, issued fifteen, subscribed twelve, all of it called. Forty thousand not paid. The paid-up capital? Eleven lakh sixty thousand. Shaji adds the twenty lakh into the liabilities. Is this right? No. A preference shareholder has got no dividend for three years. May he vote at the meeting? Yes, on everything. The company wants to issue preference shares that never end. What does Fathima say? Not allowed. Twenty years at most. The aunt closes her eyes, but she listens while we do five quick questions. First. Which two kinds of share capital are there? Equity and preference. Second. Where do you find the authorised capital written down? In the memorandum of association. Third. Called-up capital minus calls in arrears is what? Paid-up capital. Fourth, a quick throwback to our earlier lessons: personal, real or nominal, which kind of account is share capital? Personal. It stands for the shareholders. Fifth. Which resolution do shares with differential voting rights need? An ordinary one. Go down the staircase once more, with your eyes closed. What are the five steps? Authorised, issued, subscribed, called-up, paid-up. Which two things does a preference shareholder get first? The dividend, and the capital when the company is closed. The aunt opens her eyes. Six per cent, she says, cumulative. And I pay when I see a paper. Arul has a story about a paper from his own company. Forty thousand people wanted shares, and there were not enough for all. What did you do with their money, asks Sankari. That, he says, is the longest entry that I ever wrote."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

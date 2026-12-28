@@ -1,0 +1,150 @@
+<title>C07 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C07 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C07/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + How it was born + The two laws + Its own money + The board + How the board works + Who may give it an order? + Sambalpur, Mahanadi Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Look at this ten rupee note. It has been in so many hands that it is soft like cloth. But one thing you can still read on it, Reserve Bank of India, and below it a signature. All the banks we have met stand under this one bank. It gives them their licence, and it looks into their books. So I asked you, who looks after the Reserve Bank? Who owns it, and may anyone give it an order? The government owns it, and a board runs it. And yes, the government can give it an order, but it must first consult someone. We go to its birth first, then to its money, then to the table where the board sits. A hundred years ago India had no central bank. The government looked after the notes, and the Imperial Bank looked after some of the rest. In nineteen twenty-six a commission from London looked at the Indian rupee, and said, you need a bank of your own for this. It had a long name, but everybody calls it after its chairman. The Hilton Young Commission. Eight years later there was a law. The Reserve Bank of India Act was passed on the sixth of March, nineteen thirty-four. But the doors opened only a year later, on the first of April, nineteen thirty-five. In the exam these two dates stand side by side, so do not mix them. At first it belonged to private shareholders. After independence, the government took it over, nationalised it, on the first of January, nineteen forty-nine. So put them in a row. A commission in twenty-six, a law in thirty-four, an open door in thirty-five, and a new owner in forty-nine. Which commission wanted the Reserve Bank? The Hilton Young Commission. And when did it start its work? On the first of April, nineteen thirty-five. The law of nineteen thirty-four is about the Reserve Bank itself. In its original version it had five chapters, and more chapters were added in between later. At the end there are two lists, called schedules. The first schedule divides India into four areas. The second names the scheduled banks. Section three is its birth certificate. There shall be a bank, it says, and it shall be called the Reserve Bank of India. And what about the other banks? Until then they were covered under the companies law, just like a cloth mill. The Indian Companies Act of nineteen thirteen had a small part for them. That was not enough. When a cloth mill fails, its owners lose. When a bank fails, a whole town loses. So in March nineteen forty-nine they got their own law. At first it was called the Banking Companies Act, and since nineteen sixty-six it has been the Banking Regulation Act. In twenty twenty-five, Parliament updated both of these laws, along with public sector bank laws like the State Bank of India Act, through the Banking Laws Amendment Act. Which law governed the banks before nineteen forty-nine? The Indian Companies Act of nineteen thirteen. Which section sets up the Reserve Bank? Section three. Now guess. The bank of all banks, with all the gold and all the dollars. How large is its capital? Five crore rupees. That is less than some houses in Mumbai cost. It was a huge sum in nineteen thirty-five, and nobody has changed it since. Close to thirty past questions ask for it, so remember this number. It also has reserves, of course, and they are very large. But the capital is five crore. And does it pay income tax? Section forty-eight says no. No income tax and no super tax, which was an old extra tax on high incomes. Somebody may ask about GST, but Section forty-eight does not say a word about it because GST came much later. How much is the capital of the Reserve Bank? Five crore rupees. Which section frees it from income tax? Section forty-eight. Now into the room. It is called the Central Board, and at most twenty-one people sit there. Do not learn twenty-one. Build it. At the head, the governor. Beside him the deputy governors, and there may be no more than four of them. These five are there the whole day. It is their work, so they are called whole-time officials. Now India is large. It has four areas, west, east, north and south, and each has a small board of its own. One person comes from each of them. Then the government names ten others, from industry, from farming, from universities. And two of its own officers. In old books there is only one, but today it is two. All this stands in section eight. The two officers may speak, but they may not vote, and they stay as long as the government wishes. Five, four, ten and two. That makes twenty-one. How long can they stay? The governor and his deputies can hold office for not more than five years at a time, and they can be appointed again. The ten others stay for four years, and may come back once. So eight years at most. And the four directors from the local boards stay on the Central Board only for as long as they remain members of their local board. There is one title that sounds as if it belonged here, executive director. He is an officer of the Reserve Bank, but he has no chair on this board. The head of the bankers' association has none either. How many deputy governors may there be? Four. And how many people come from the local boards? Four, one from each. A governor, a deputy governor, an executive director. Which of them has no seat on the board? The executive governor. The board must meet at least six times a year. And there must be at least one meeting in each quarter, so that nobody puts all six into winter. Do you remember the other table with six chairs? That was the Monetary Policy Committee, or MPC, which meets four times a year. So the board meets six times, and the MPC meets four. The governor takes the chair. If the votes are equal, he votes a second time. You know that already from the other table. On the Monetary Policy Committee too, one deputy governor sits beside the governor, but the governor always holds the chair. How often must the Central Board meet in a year? At least six times. Now the last question. Suppose the government wants something, and the Reserve Bank does not. Section seven answers it. The Central Government may give directions to the Reserve Bank, if it is needed in the public interest. But first it must talk to the governor. It must listen to him. It need not agree with him. Once the order is given in writing, the Reserve Bank has to follow it. The governor can resign, but he cannot refuse. It is a door that nobody likes to open. But it is there, and it is asked. With whom must the government talk before it gives an order? With the governor. And under which section? Section seven. Now let us test these rules with a quick mistake-spotting drill. In Sambalpur, Sujata has painted a chart on the Reserve Bank for the training room, and Bikram has the habit of reading everything twice. She has written, capital five crore, and it pays income tax like any company. What must go? The tax. The Reserve Bank pays no income tax. Then, governor, four deputies, four from the local boards, ten directors, one government officer. Bikram counts twenty. Where is the mistake? There are two government officers, so twenty-one. Then, she has written that the governor is appointed for ten years. What is the correct limit? Not more than five. And at the bottom, the Central Government can never give directions to the Reserve Bank. Is it so? No. It can, after it has talked to the governor. Now let us do five quick revision questions before we hand this ten-rupee note back for tea. First. The act was passed in thirty-four. When did the Reserve Bank start its work? In April nineteen thirty-five. Second. When was it nationalised? On the first of January, nineteen forty-nine. Third. How many local boards are there? Four. Fourth. For how long do the ten directors sit there? For four years. Fifth. Who votes a second time in a tie? The governor. Before we wrap up, tell me from memory. How do you build the twenty-one? Governor and four deputies, four from the local boards, ten directors, two officers. What is its capital? Five crore rupees. And which section lets the government give directions? Section seven. Tomorrow Ratan comes with his tin box. There are three thousand rupees in it, all in ten rupee coins, and a five hundred rupee note that his goat has half eaten. The new boy at the counter wants to send him away. Is he allowed to? And who has printed all this? I keep the note until then. Deshraj must pay for his tea himself."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

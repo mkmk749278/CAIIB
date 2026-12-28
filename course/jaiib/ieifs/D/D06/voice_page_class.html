@@ -1,0 +1,150 @@
+<title>D06 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D06 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D06/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The firms that have promised + The club of the traders + Mr Wadhwa's account + Bonds from companies + From one company to another + Silchar, Barak Valley Bank + Five questions, the way the paper asks them + From memory (N001–N105)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N105", "text": "Slowly, he types with one finger. Mr Wadhwa has taken my chair, my glasses and my tea, and he is opening an account at the Reserve Bank of India. Yes, at the Reserve Bank itself. An old man can buy there without a broker, and it costs him nothing. That answers how an ordinary person buys government bonds directly. The other big question is, who buys in a week when nobody else wants the bonds? Certain firms have promised to, they are the primary dealers. We begin with primary dealers and their market association FIMMDA, then Mr Wadhwa shows us his account, and after that come corporate bonds, green bonds, and loans from one company to another. Think of a village doctor. He has to come whenever he is called, even at night. For this he has some rights that others do not have. The primary dealer is such a doctor for government bonds. The Reserve Bank brought this system in nineteen ninety-five. Its first duty is underwriting: at each auction the dealer promises to take a part, even if nobody else bids. Its second duty is market making: after the auction it always names two prices, one for buying and one for selling, so everybody can come and go. Who regulates them? The Reserve Bank, not SEBI. There are two kinds. Some are companies of their own, the standalone primary dealers. By law they are non-banking finance companies, and under RBI's size-and-risk grouping called the layer rules, they always sit in the middle layer. The second kind operates as a dedicated department inside a bank. A standalone primary dealer needs a net owned fund, that is its own capital and reserves, of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore. Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. And at least half of all that it invests must be in government bonds, on every single day. A bank wanting to run a primary dealer department needs stricter numbers: a thousand crore in net owned fund and at least a nine per cent capital ratio, plus net bad loans under three per cent and three years of profit. The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. But a bank first asks the department of regulation, whether it may do this business at all. What may such a dealer not do? Take deposits from the public. And one number to keep handy: a primary dealer may borrow in the call money market, which is overnight borrowing, up to two hundred and twenty-five per cent of its net owned fund. Since which year do we have primary dealers? Since nineteen ninety-five. How much net owned fund does a standalone dealer need, if it does only the core business? A hundred and fifty crore. Who regulates them, the Reserve Bank or SEBI? The Reserve Bank. Now, when two bond traders in Mumbai say, we do it as always, somebody must have written down what that means. For bonds, for the money market and for derivatives it is FIMMDA, the Fixed Income Money Market and Derivatives Association of India. It is a club of banks, dealers, insurers and public institutions. It started on the third of June, nineteen ninety-eight. It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. Two exam comparisons on dates: FIMMDA is older than FEMA, the foreign exchange act, by one year. And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA. Earlier FIMMDA also published daily market rates; today the main benchmark rates come from FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra interest margin, called the credit spread, on company bonds. Is FIMMDA a regulator by law, like SEBI? No, it is an association. Which one is older, FIMMDA or FEMA? FIMMDA. Meanwhile, Mr Wadhwa has finished opening his account: RBI Retail Direct, which started in twenty twenty-one. What he has now is a Retail Direct Gilt account. Gilt is an old word for government bonds. What did he need? A savings account in India, his PAN, a proof of who he is, a mobile number and an email. What did he not need? No broker, and no demat account. It costs nothing to open it, and nothing to keep it. He can hold it alone or jointly with his wife, and he can name two nominees who get it after him. Who may open one? Only individual persons, including an Indian living abroad. A company may not. And there are four things on the shelf. Treasury bills, bonds of the centre, bonds of the States, and sovereign gold bonds. Not the bonds of a company, even if it is the best one in the country. Fresh bonds he orders at the auction without quoting a price, accepting whatever price the auction sets. Existing bonds he buys on RBI's online trading screen, NDS-OM. What does the Reserve Bank take each year for the account? Nothing. Mr Bakshi wants to open one for his tile company. Can he? No, only for himself. Treasury bill, gold bond, company bond. Which one can Mr Wadhwa not buy there? The company bond. A company can borrow from a bank. But it can also write a bond, and an insurer or a pension fund buys it. That is a corporate bond, or a debenture. It must pay more than the government, because it can fail. This extra is the credit spread. So both move together. If the government's interest rate, or yield, goes up, the company's yield goes up too. To keep the market transparent, whenever two traders strike a corporate bond deal directly with each other, they must report the trade to the stock exchange within fifteen minutes. May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating. And out of its non-government bond holdings, at most ten per cent may be in unlisted bonds, meaning bonds not traded on a stock exchange. Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to keep their money invested for three years, and in return, some regular foreign-investment limits were relaxed for them. In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. If your paper asks about it, look at the options. The aim was long and steady money, not quick money. Before we leave bonds, one special kind has a colour: a green bond raises money only for clean projects like solar, wind, clean trains, and water. The Government of India issues them too, called sovereign green bonds. The rules for them were approved on the ninth of November, twenty twenty-two. The money must be kept in a separate account, and the issuer must be able to show what was built with it. What makes a bond green, its low rate, or what is done with the money? What is done with the money. Is a primary dealer allowed to buy a company bond without a rating? No. The government's yield goes up. What does the yield of company bonds do, up or down? Up as well. The last topic is the inter-corporate deposit, and it is quite simple: one company has spare money for a few months, and another company borrows it. It lends without a bank and without security. It is quick, but you must trust each other. A primary dealer may take such money, for at least seven days. How much? Up to a hundred and fifty per cent of its net owned fund as on last March. But it may never give such a loan itself. It may take, and not give. And what about deposits from you and me? Only certain companies under the Companies Act, and finance companies with special permission, may take them, never a primary dealer. A dealer has a net owned fund of eight hundred crore. How much may it borrow from companies? A hundred and fifty per cent, one thousand two hundred crore. May it lend to another company in this way? No. Now let us leave Mr Wadhwa at his account for a minute and test these rules at Barak Valley Bank in Silchar, with a retired doctor's questions and a primary dealer's balance sheet. The doctor asks, can I buy the bond of a tea company in my new account at the Reserve Bank? No. Only government papers and gold bonds. And how many people can he name to get it after him? Two. Now look at the primary dealer's balance sheet: it has a net owned fund of three hundred crore. How much may it borrow from companies? Four hundred and fifty crore. It has a hundred crore in bonds that are not from the government. How much of this may be unlisted? Ten crore. While Mr Wadhwa looks for his password, five more. First. What are the two duties of a primary dealer? To underwrite the auctions, and to name two prices all the time. Second. How much net owned fund does a bank need to become one? A thousand crore. Third. In which year was FIMMDA founded? In nineteen ninety-eight. Fourth. For how many days at least may a dealer borrow from a company? For seven days. Fifth. Which layer of finance companies does a standalone dealer belong to? To the middle layer. Give me my tea back, and tell me about Mr Wadhwa's account. Who may open it, what does it cost, what is on the shelf? Any person. Nothing. Treasury bills, bonds of the centre and of the States, and gold bonds. And how much can a dealer borrow from companies? A hundred and fifty per cent of its net owned fund. All these papers have one thing in common, somebody must pay back. Nisar listens at the door with oil on his hands. His workshop is going to become a factory. And he asks, is there also money that I never have to pay back? There is. But what does he give away for it? Ask Nisar that, and wipe the chair before you go."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

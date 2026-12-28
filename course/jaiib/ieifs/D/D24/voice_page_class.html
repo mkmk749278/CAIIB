@@ -1,0 +1,150 @@
+<title>D24 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D24 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D24/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The rules for the fund + With which paper? + Good and bad for the founders + The way out + Three categories + May a bank join? + Surat, Mindhola Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N100)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N100", "text": "No, Mr Siddiqui, please take the good chair, you came with a cheque book, and we have to disappoint you. Farhan's uncle wants to put twenty-five lakh into the fund from Pune. I asked whether that is enough. It is not. He needs one crore. Why so much? Because in such a fund you can lose everything, and the law wants only people in it who can bear that. Today we see the rules for the fund, what instruments it invests through, what is good and bad about it for Meghna and Farhan, and how it exits. SEBI regulates it. The rules are the Alternative Investment Funds Regulations of twenty twelve. A venture capital fund must have at least twenty crore in each scheme. This sum is called the corpus. A fund that wants to do social good needs only five crore. Each investor brings at least one crore. Only the people who work for the fund may come in with twenty-five lakh. And the fund must put at least seventy-five per cent of its money into young companies that are not listed on the big exchange. Before it was two thirds. Now a warning, because old questions still print old numbers. The rules of nineteen ninety-six said five crore for the fund and five lakh for the investor. The rules of ninety-six are gone. Today it is twenty crore, and one crore. And the old rules had a list of what was forbidden. Real estate, finance companies, and lending against gold. For angel funds there is a special rule. Only accredited investors may join, that is people whose wealth has been checked and certified. What is the minimum corpus for a scheme? Twenty crore. And how much must a normal investor bring? One crore. How much of its money must a venture fund put into unlisted young companies? Seventy-five per cent. The fund does not simply give a bag of money. What does it get for it? Often ordinary equity shares. Most often it takes preference shares that must become equity later. So it is paid first if the company fails, and it is an owner if it succeeds. There are also debentures, that is loan papers of the company, that must be converted into shares. Then an unusual instrument, a conditional loan. It has no fixed interest; instead, the company pays a royalty on its sales as soon as it starts selling. And an income note is a mixture. A small interest, and a small part of the sales. The first three count as equity, also for the Reserve Bank. A debenture that is never converted does not. In a conditional loan, what does the company pay instead of interest? A royalty on its sales. Which paper has a low interest and a royalty as well? The income note. Meghna has made two columns on the back of an envelope. Let me read. Good. No instalment in the hard years. Somebody experienced sits beside us. And other investors trust us more. Bad. We own less of our company. The fund can say no to big decisions. And it wants us to hurry, because it wants to leave. And if the dryer becomes famous, it will be the most expensive money of our lives. For they give away a part of everything. For the country it is good. New ideas, new jobs, new exports. Which one is a disadvantage for founders, advice or loss of control? Loss of control. A venture capitalist is a guest. He comes, he helps, and he goes. The going is called exit, and it is asked again and again. The most beautiful way is the public issue. The company is listed, and the fund sells its shares on the exchange. The second is that a large company buys the whole firm. The third exit is a secondary sale, where another fund buys the investor's stake. In the fourth way, the founders buy back the fund's shares themselves. And the fifth is the sad way, liquidation, where the company is closed and the investor writes the money off. If an exam question lists public issue, merger and buyback as exit routes, all of them are right. Two exit rights belong here. Suppose the fund has a buyer for the whole firm, but a small shareholder refuses; the fund uses its drag-along right to bring him along. And the other way round is the tag-along right. If the founders sell, the fund can say, take me along at the same price. Another fund takes over the shares. What is this exit called? Secondary sale. Which right forces a small owner to sell with the others? Drag-along. Is the liquidation of the company an exit too? Yes, a sad one. Venture capital is only one room in a larger house. The house is called alternative investment funds. Private money is collected and invested by a plan. Category one has funds that are useful for the country. Venture capital, small firms, infrastructure, social funds, and angels. Category two covers funds that do not fall into category one or three, such as private equity funds and debt funds. Category three may borrow to take larger positions, and may trade in derivatives. Hedge funds belong here. Categories one and two may not borrow, except for a short time to meet temporary funding gaps. A scheme may have a thousand investors at most. And whoever manages the fund must put in his own money too. Two and a half per cent of the corpus or five crore, whichever is lower. In category three it is more. Five per cent or ten crore, again the lower one. To which category does a venture capital fund belong? Category one. And a hedge fund? Category three. A category one fund has a corpus of a hundred crore. How much must the manager put in? Two and a half per cent is two and a half crore. That is lower than five, so two and a half crore. Deshraj asks, could Tawa Bank put money into this fund too? Yes, but the Reserve Bank has drawn lines, since January twenty twenty-six. One bank may take at most ten per cent of a scheme. And all banks and finance companies together at most twenty per cent. Why? A bank could give money to a fund, and the fund lends it to a customer who can no longer pay the bank. So a bad loan looks healthy. So if a bank has more than five per cent, and the fund lends to one of the bank's own borrowers, the bank must set aside the full amount of its share in that loan. How much of a scheme may one bank hold? Ten per cent. And all of them together? Twenty per cent. Now let us test these lines in a real treasury. In Surat, Jignesh of Mindhola Commercial Bank has a fund with a corpus of three hundred crore before him, and Neha asks. The bank wants to put in thirty-five crore. Is that allowed? No. Ten per cent is thirty crore. The fund says it will put seventy per cent into unlisted young companies. Is this enough for a venture fund? No, it needs seventy-five. A doctor wants to join with fifty lakh. May he? No, one crore is the minimum. After six years the founders buy the shares back from the fund. What is this way out called? Promoter buyback. Mr Siddiqui has put his cheque book away, so let us use the time. First. Who regulates venture capital funds? SEBI. Second. Which old minimum per investor do you still find in books? Five lakh. Third. Which exit usually brings the best price? The public issue. Fourth. Which category may borrow in order to invest more? Category three. Fifth. How large must a social impact fund be? Five crore. Turn your envelope over, there is nothing on the other side. How does an investor get out? Public issue, sale or merger, sale to another fund, buyback, or liquidation. And the two minimum numbers, for the fund corpus and for each investor? Twenty crore and one crore. Meghna and Farhan have their two crore. And now Dr Shabnam calls. She wants a new scanner for her clinic, for five years, but she does not want to buy it. Is that possible? Who is the owner then, and who writes it off in the tax papers? Mr Siddiqui, shall Deshraj call you a rickshaw?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

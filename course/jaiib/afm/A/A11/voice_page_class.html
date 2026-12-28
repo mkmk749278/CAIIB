@@ -1,0 +1,150 @@
+<title>A11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Both pans + One side only + When may I write a gain? + When does the sale count? + Cash or promise? + Ambasamudram, Karumeniyar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Watch your toes, somebody is pushing a cart of drumsticks through. We are in the vegetable market at six in the morning, and I want to show you a scale. It is Muthammal's old scale, with two pans. When she puts something on one side, the other side must answer, or it hangs crooked. At Sankari's wall we said, every deal has two sides, and one equation holds the house up. This scale is the equation. We put a few deals on it now. After that come three ideas about the right moment. When may I write a gain? When does a sale count? And is it the cash that counts, or the promise? In the left pan lie the things that the business has. Jars, a machine, cash. These are the assets. In the right pan lies the question, who gave the money for them? Others, that is liabilities. And the owner, that is capital. Assets are liabilities plus capital. It is always so, after every single deal. Let us try. Sankari puts in fifty thousand of her own. Cash fifty on the left, capital fifty on the right. She borrows twenty thousand from us. Cash becomes seventy on the left. On the right come twenty of debt. She buys a grinder for ten thousand in cash. Now only the left pan moves. Ten out of the cash, ten into the grinder. Three deals, and the scale never hung crooked. This idea is called dual aspect, and the way of writing it is double entry. A company must write like this, by law. A firm has assets of eight lakh, and it owes others three lakh. How much is the capital? Five lakh. She buys limes for two thousand on credit. What happens to assets, and what to liabilities? Both rise by two thousand. Muthammal laughs. I write only my cash and who owes me money, she says. That is called single entry. It is cheap and quick. But her costs, her scale and her cart stand nowhere. So she cannot make a trial balance, and she cannot check whether her sums are right. For her small stall it may do. For a company it is forbidden. How does she find her profit then? She compares her capital at the end with her capital at the beginning, in a statement of affairs. Does double entry have any limitations? Yes, two. It needs trained people and more books. And it does not find every mistake. If the same wrong amount stands on both sides, or if a machine is written as repairs, both sides are equal all the same. If a deal is forgotten completely, both pans are empty, and the scale hangs straight. Which accounts does single entry leave out, the personal ones, or those for things and costs? Those for things and costs. Can you make a trial balance from it? No. Now the ideas about the right moment. Muthammal bought tomatoes at twenty rupees a kilo. She hears that tomorrow they will cost forty. May she write the gain today? No, only when she has sold them. But if she hears that they will rot, she writes the loss at once. That is prudence, also called conservatism. The exam gives you cases of this again and again. Stock at the lower of cost and market. Money set aside for customers who may not pay. A reserve for bad days. And if partners hold a joint life insurance policy, it is shown at its lower surrender value, what they would get today, rather than the full insured sum. A loss is likely, but we do not know the exact amount. Do we wait? No, we take the best reasonable estimate. But careful does not mean secret. She may not hide profits on purpose. Stock at the lower value, money for doubtful customers, writing a gain that is not yet there. Which one breaks the rule of prudence? Writing a gain that is not yet there. A hotel owner is taking brinjal on trial. If my cook does not like them, he says, I will bring them back within two days. Is it a sale now? Not yet. It is a sale when he says yes, or when the two days are over. The idea is called realisation. The work must be done, or nearly done, before the income counts. And if a customer pays in advance, the money is a liability, until she has delivered. From this come a few cases. Sankari puts ten jars into a friend's shop, and he sells them for her. This is consignment. It counts only when he has sold them. Goods sold on cash on delivery count as revenue only when the cash is collected. A software firm gets the money for five years in advance. It writes one fifth each year, as it does the work. And if a customer goes bankrupt after the sale? Then you do not take the sale back. You make a provision for the loss. Goods for five lakh go out, with thirty days to return them. When is it revenue? When the thirty days are over, or when he accepts them earlier. Ten jars lie in a friend's shop on consignment. He has sold four. How many count? Four. The last question of the morning. In December Ponnusamy's nephew repaired a computer. He was paid in January. In which month did he earn the money? In December. He had the right to the money then. This is accrual. On the cash basis it would be January, when the money came. On the cash basis there is nothing prepaid and nothing outstanding. With accrual there is. Salary that is due and not yet paid, debit salary, credit outstanding salary. Income that is earned and not yet received, debit accrued income, credit income. An entry with more than two accounts is a compound entry. And each entry goes the same way, first the journal, then the ledger, then the trial balance, then the final accounts. A trade discount is taken off before the entry, and is never booked. A cash discount for paying early is booked, as a loss for the one who gives it. One more old rule goes with this. A thing stands in the books at what it cost, not at what it would bring today. That is the cost concept. So the cost of a year meets the income of the same year. That is the matching concept. Some doctors mix both. Income when the cash comes, costs when they are owed. This is hybrid, and a company may not do it. Now something for us bankers. On a good loan we count the interest day by day. On a bad loan, an NPA, we count it only when the money is really there. And what we had counted already, but never received, we take back. And one statement never follows accrual, because it is about cash itself. You know its name, it is the cash flow statement. Work done in March, money comes in May. In which month does accrual write the income? In March. How does a bank count the interest on a bad loan? Only when it is received. Now let us test all this at the river. In Ambasamudram, Yacob at Karumeniyar Commercial Bank reads the books of a furniture maker, and Hema asks. He bought wood for thirty thousand on credit. Which two things rose? The assets and the liabilities. He writes a gain, because his teak costs more now. Right? No, he has not sold it. A school has paid sixty thousand for a repair service of three years. How much is income in the first year? Twenty thousand. He owns goods and tools worth nine lakh, and his own capital is four lakh. How much does he owe others? Five lakh. Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept? Dual aspect. Second. Which statement is not made on the accrual basis? Balance sheet, profit and loss account, or cash flow statement? The cash flow statement. Third. Which concept asks whether the money is really earned, so whether the work is done? Realisation. Fourth. We make a provision for doubtful debts. Which convention requires this? Conservatism, or prudence. Fifth. Which idea separates the cash that has come from the right to get it? Accrual. Picture the two pans of the scale once more. What goes on the left side, and what goes on the right side? Left the assets. Right the liabilities and the capital. A gain and a loss are both only possible. Which one do you write today? The loss. On the way back Thenmozhi carries the brinjal. Now I know that there are two sides, she says. But on which one do I write the brinjal? For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

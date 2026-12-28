@@ -1,0 +1,150 @@
+<title>D20 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D20 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D20/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Wishing is not guessing + Who makes it? + A plan that is not fair + Now flex one yourself + What it gives, and what it costs + Before you begin + Nanguneri, Alagar Bank + Five questions, the way the paper asks them + From memory (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "Twelve columns on a large sheet, from April to March. Sankari writes, in June six hundred jars. Marimuthu asks, how do you know? I do not know it, she says. I want it. And with this answer she has already explained the difference between a forecast and a budget. Today you learn what a budget is, who makes it, and why one that never changes can be unfair. The weather man says, it will probably rain. He does not have to do anything about it. That is a forecast. A budget says, this is where we want to go. It is a plan in numbers, made and approved before the time begins. And afterwards somebody is asked whether it was reached. Nobody asks the weather man that. A forecast is changed whenever the news changes. A budget usually stays for its period. Is a budget written only in rupees? No. Also in jars, hours and kilos. In money and in quantities. Making it is called budgeting. But the sheet alone on the wall is of no use. You have to compare every month what was planned and what came. And then do something. This is budgetary control. What does a budget do for a firm? Four things. It makes you think ahead. It brings the departments together. It tells everyone what is wanted. And it measures. What will probably happen. Is that a budget or a forecast? A forecast. And comparing the real figures with the plan, again and again? Budgetary control. With Sankari one sheet is enough. In Arul's works two hundred people take part, and there it needs order. First every department, shop or branch gets a budget of its own, and one person who answers for it. That is a budget centre. Do not mix a budget centre up with a cost centre. A cost centre only collects costs, whereas in a budget centre somebody is held to a target. The heads of the departments write their own budgets, because they know their work best. A committee brings them together, and a budget officer keeps the dates. And how it all goes is written down in a book. Who does what, by which day, on which form. This is the budget manual. In it lies also the organisation chart. It shows which person is responsible for which task. Now a pair that sounds alike. The manual holds the rules. The master budget holds the numbers. You will meet the master budget in the next class. Which document shows the persons who are responsible for the tasks in a budget? The organisation chart. And the book with forms and dates? The budget manual. Sankari had planned six hundred jars for June, and eighteen thousand rupees for mangoes and work. She made four hundred, and spent thirteen thousand. Marimuthu is happy. We have saved five thousand rupees, he says. Have they? How much should four hundred jars have cost, at thirty rupees each? Twelve thousand. So they did not save anything. They spent one thousand too much. The mistake lies in the plan. It was made for one single number of jars, and it does not move. That is a fixed budget, also called a static one. A flexible budget moves with the number that was really made. In some books it is called a variable, or a floating budget. And also a budget according to the capacity. To make one you must know how each cost behaves. The fixed ones stay. The variable ones grow with the number. And the mixed ones are split into their fixed part and their variable part. When is a fixed budget good enough? If the work is always the same, for example in an office. Which budget changes when the output changes? The flexible budget. And for how many levels of work is a fixed budget made? For one. A workshop runs at eighty per cent, with eight thousand pieces. The material costs eighty thousand. The electricity costs twenty-six thousand, and ten thousand of that is fixed. The rent is forty thousand. Next month it will run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now? One lakh. Ten rupees for each piece. Now the electricity, remember ten thousand was fixed, and sixteen thousand was variable, which is two rupees a piece. How much is the full bill at ten thousand pieces now? Thirty thousand. And the rent? It stays at forty thousand. Together that is one lakh seventy thousand. At eighty per cent, those three costs added up to one lakh forty-six thousand. Whoever simply multiplies that old total by one hundred over eighty gets one lakh eighty-two thousand five hundred, and that is the trap, because fixed costs like rent and fixed electricity wrongly grow with it. But sales do grow in proportion. At sixty per cent of capacity a firm sells for forty-five thousand rupees. How much at seventy per cent? Fifty-two thousand five hundred. Divide by sixty, then times seventy. Rent of twenty thousand at half capacity. How much is it at full capacity? Twenty thousand. Zakira has seen both, firms with a budget and firms without. What does she like about it? They think before they spend. Sales and production talk to each other. Everybody knows for what he answers. And they see early in which month the money will run short. When actuals come in, large differences catch the eye so managers focus on them and leave the small ones alone, this is called management by exception. And if the people from the shop floor help to write it, they stand behind it. That is participative budgeting, from below upwards. Only take care that nobody builds himself a cushion. Whoever says he can sell four hundred, and knows that it will be six hundred. That is budgetary slack. Now an exam trap. Four advantages are named, and one of them is no advantage. That all power comes together at the top. A good budget does the opposite. It gives the responsibility downwards. And the weak side? It stands on estimates, and prices can run away. It costs time and money. Departments quarrel. And every March, departments rush to spend whatever money is left in their budget, just so next year's amount is not cut. Better planning, clear responsibility, centralisation of authority. Which one is no advantage of a budget? Centralisation of authority. Now suppose one of our bank's business customers wants to set up a budgeting system from scratch, what must be in place first? The chief must want it himself. Otherwise the sheets end in a drawer. Then the chart with the responsibilities, the committee and the officer, a clean set of accounts, and the manual. And one must know what holds the whole firm back. With most it is the sales, with some a machine or a material. The paper calls this the principal budget factor, or key factor. Finally the period. Mostly a year, cut into months or quarters. Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead. A budget which always has the next twelve months before it. What is it called? A rolling budget. Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. Which kind of budget did you use for that? A flexible one. His rent is thirty thousand. How much of it do you write into the plan for seventy doors? The whole thirty thousand. And who is responsible for the wood? He says, all of us. What is missing? A budget centre with one responsible person. Ezhumalai knocks on the wood of the desk for luck, and we take five questions, the way the paper asks them. First. How is a budget usually expressed? In money and in physical units. Second. What is a budget centre? A section with its own budget and a responsible person. Third. Which budget is prepared according to the capacity of a unit? A flexible budget. Fourth. The comparison of actual and budgeted performance. What is that called? Budgetary control. Fifth. Sales are sixty thousand at fifty per cent of capacity. How much at eighty per cent? Ninety-six thousand rupees. The large sheet hangs before you. In what does a budget differ from a forecast? A budget is a target that somebody answers for. A forecast is only what will probably happen. How do you make a flexible budget from three kinds of costs? Fixed stays, variable grows with the number, mixed is cut in two. On Sankari's sheet everything looks good, for the whole year a fine profit. Then Marimuthu puts his finger on July. In July we have to buy mangoes for the whole year, and the hotel pays in September. With what do we pay?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

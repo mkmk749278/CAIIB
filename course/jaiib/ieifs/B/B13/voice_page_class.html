@@ -1,0 +1,150 @@
+<title>B13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A per cent of what? + The three rupees + The eighteen rupees + Side by side + Akola, Purna Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Turn round, all of you, while Deshraj opens the strong room. Vikas is allowed to look, because he asked the right question. A bank gets a hundred rupees from him. How many may it lend? Seventy-nine. Three must be in cash with the Reserve Bank, and eighteen in safe things that can be sold quickly. The three are the cash reserve ratio, CRR. The eighteen are the statutory liquidity ratio, SLR. Statutory means, the law wants it. They look like twins, and the exam loves to test the differences between them. So first each one alone, and then both side by side. Before we count, one question. Three per cent of what? Not of the bank's profit, and not of its capital. It is counted on what the bank owes to the public. Savings and current accounts can be taken out at any time. That is demand. Fixed deposits come back on a fixed day. That is time. What a bank owes to other banks is netted off in part. That is why the word net stands in front. Together we call it the net demand and time liabilities. In the bank everybody says NDTL. Is the cash reserve ratio counted on the capital, or on the deposits and other debts of the bank? On the deposits and other debts, the net demand and time liabilities. First, let us take the cash reserve ratio, CRR. This money is not kept here in the strong room; it sits in our account with the Reserve Bank, in cash, and only in cash. And what does the Reserve Bank pay for it? Nothing. Not one paisa. Then why do banks keep it? Because the law says so, section forty-two of the Reserve Bank of India Act. A few small banks are not on the list of scheduled banks. For them it is section eighteen of the Banking Regulation Act. And what is the use of it? If the Reserve Bank asks for more, banks can lend less. So there is less money in the market. It is also a cushion that protects the depositors. In June twenty twenty-five the ratio was four per cent. Then it was cut in four steps of a quarter per cent each, so since the end of November twenty twenty-five it stands at three per cent. And in October twenty twenty-four it was still four and a half. Older papers use that. How low or how high may it go? There is no limit in the law, neither below nor above. Until two thousand six there were limits, three and fifteen per cent. Old books still print them. And must the money be there every day? On average over the fortnight, one hundred per cent. On a single day at least ninety per cent of it. A fortnight today runs from the first to the fifteenth, and from the sixteenth to the end of the month. How much interest does the Reserve Bank pay on this money? None. Which section is it for scheduled banks? Section forty-two of the Reserve Bank of India Act. What is the highest cash reserve ratio that the law allows? There is no limit. Now let us move to the second twin, the statutory liquidity ratio, SLR. Look inside, a few packets of gold can count, though most of it is kept in something else. Three things count. Cash, gold, and government bonds that are not pledged to anybody. Money that a bank parks with the Reserve Bank overnight in the standing deposit facility, SDF, counts as well. But only here, never for the cash reserve. And they look at the deposits of an earlier day, the last Friday of the fortnight before the last one. In law, a bond that is not pledged anywhere is called unencumbered. If it is already pledged as security, it cannot help us in an emergency. The bank keeps this itself. And it earns something, because bonds pay interest. Why the law wants it is easy to see. If many people come for their money, bonds are sold the same day. And the government always has a buyer for its bonds. The section is twenty-four, in the Banking Regulation Act. Here there is an upper limit, forty per cent. And no lower one. Until two thousand seven the law had a lowest line as well, twenty-five per cent. It was struck out. So if an option says, eighteen is the highest that the law allows, it is false. Eighteen is only today's rate. In which three things can the statutory liquidity ratio be kept? Cash, gold, and unpledged government securities. What is the highest ratio that the law allows here? Forty per cent. And the section? Twenty-four, Banking Regulation Act. Two shelves, one beside the other. Left CRR, right SLR. Let me go down once. Where is it? Left with the Reserve Bank, right with the bank itself. In what form? Left only cash. Right cash, gold or bonds. Does it earn interest? On the left, CRR earns nothing; on the right, SLR does earn interest. Which act? For CRR, the Reserve Bank of India Act for scheduled banks; for SLR, the Banking Regulation Act. Statutory limits? For CRR, none; for SLR, an upper limit of forty per cent and no lower limit. And who fixes both of them? The Reserve Bank, not the government. If both go up, banks can lend less, and prices calm down. If they go down, more money comes to the people. And if the Reserve Bank lowers the cash ratio and the repo rate at the same time? Then loans become cheaper, and there is more money to lend. Put today's rates beside them, you know them from the last class. Repo six per cent. The floor, SDF, five point seven five. The marginal standing facility and the Bank Rate, six point two five. And the old fixed reverse repo rate, three point three five. Two of them touch today's ratio. In the marginal standing facility a scheduled commercial bank borrows overnight, and for that it may dip into its liquid bonds, up to two per cent of its deposits. And in the standing deposit facility, which came in April twenty twenty-two, the bank gets no bonds as security. In a reverse repo it does. SLR must be kept only in cash. Is that true? No, gold and government securities count too. Banks earn interest on their CRR money. Is that true? No. Who fixes the ratios, the government or the Reserve Bank? The Reserve Bank. The Reserve Bank raises the CRR. Does lending go up or down? Down. Now let us test this with real sums. In Akola, Vaishali and Harun at Purna Commercial Bank have net demand and time liabilities of five thousand crore. Take your calculator. How much must they keep as cash reserve? A hundred and fifty crore. And on one single day at least? Ninety per cent of a hundred and fifty crore, which is a hundred and thirty-five crore. How much do they need for the statutory liquidity ratio? Nine hundred crore. They have gold for twenty crore, cash for eighty, and free government bonds for seven hundred and fifty. Is that enough? No. That adds up to eight hundred and fifty crore, so fifty crore is missing. Deshraj closes the door again, so listen without looking. First. What does CRR stand for? Cash reserve ratio. Second. What is the statutory liquidity ratio today? Eighteen per cent. Third. Which old limits for the cash reserve ratio do books still print? Three and fifteen per cent. Fourth. How much of the required cash must be there on each single day? Ninety per cent. Fifth. Which section holds for a bank that is not scheduled? Section eighteen of the Banking Regulation Act. The key has turned twice. Now without the shelves. How do the two ratios differ? One is cash with the Reserve Bank and earns nothing. The other is kept by the bank, in cash, gold or bonds, and earns. And their rates today? Three and eighteen per cent. Vikas is happy, and still he is not. The rate went up on the fourth of December, he says, so when does my instalment go up? His brother has an old loan and hears nothing at all. Why is one of them hit in weeks, and the other in a year? Mind the step, and pull the gate."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

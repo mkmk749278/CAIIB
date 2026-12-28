@@ -1,0 +1,150 @@
+<title>D10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Larger than all others + How India came into it + Four dates and two prices + Who sits in this market? + The club of the dealers + Ujjain, Kalisindh Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N108)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N108", "text": "It is ten to six in the morning, and Tarini has already had two coffees. Sydney is awake, she says, so I am awake. Halke sold soya cake to Spain, for forty thousand dollars. He asked who changes them, and who fixes the price. The answer to the first is, a bank that has a licence for it. And to the second, nobody. Buyers and sellers do, day and night, all over the world. We sit beside her for an hour, and look at this market. How large it is, how India came into it, how you read a price, who is in it, and who writes its customs. The foreign exchange market is the largest market in the world. In one day nine point six trillion dollars change hands. Just three years earlier, that daily figure was seven and a half trillion. It has no hall. It is a network of banks and screens trading over the counter. Some of it also runs on exchanges, for example currency futures. Three words describe it. Liquid, because there is always a buyer. Prompt, because it goes by screen. And available day and night, from Monday to Friday. And it is open for twenty-four hours, five days a week. When Sydney gets tired, Tokyo works, then Singapore, London and New York. You cannot buy one currency alone. You always give another one for it. So they come in pairs. In nearly nine of ten deals the dollar is on one side. And the thing that is traded most is not a plain purchase, but a forex swap, exchanging two currencies now and reversing the deal later, worth four trillion dollars a day. Most of it happens in four places. London first, then America, Singapore and Hong Kong. And nobody writes a bill for this service. The bank earns from the small gap between its buying price and its selling price. Which is the largest financial market of all, shares or foreign exchange? Foreign exchange. What is traded most in it, spot or swaps? Swaps. In which city is most of it traded, London or New York? London. For many years the government simply said what a dollar costs. First tied to the pound and gold, later to a basket of currencies. Then came the crisis of nineteen ninety-one. And in March nineteen ninety-two, India tried a dual exchange rate system with two prices. An exporter had to give forty per cent of his dollars at the low official rate. For the other sixty he got the market price. In March ninety-three the two rates became one. And in August ninety-four the rupee was free for trade and travel, as Article eight of the Monetary Fund asks. This was LERMS, the Liberalised Exchange Rate Management System. It lived for only one year. Since March ninety-three there is one price, and the market makes it. But the Reserve Bank does look on. When the rupee jumps too wildly, it buys or sells dollars. It does not hold a fixed price. That is a managed float. If it buys dollars, it pays with rupees, and suddenly there is too much money. So it sells bonds and takes the rupees back. This is sterilisation. In August ninety-four every rupee for trade and travel could be changed freely. That is current account convertibility. For investments it is still limited. Twice a committee made a plan for that, both times led by Tarapore. And the law changed too. FERA from seventy-three treated you like a thief. FEMA, since June two thousand, wants to make trade easy, and asks for a fine and not for prison. Halke sells ten thousand dollars under LERMS. How many of them must go at the official price? Four thousand. In which month and year did the one market rate come? In March nineteen ninety-three. What do we call it when the Reserve Bank takes the extra rupees away again? Sterilisation. When you agree on a price, the money does not move at once. The normal way is two working days later. This is spot. If it moves today, it is called cash, or ready. If it moves tomorrow, it is called tom. And everything after the spot day is a forward. Do not mix it with shares. A share needs one day, a dollar two. Now look at Tarini's screen: eighty-four rupees ten paise, and next to it eighty-four rupees twelve paise. Two prices, always from the view of the bank. The first is the bid, there the bank buys dollars. The second is the offer, there it sells. So Halke, who brings dollars, gets the first one. The lower one. Forty thousand dollars at eighty-four ten. That is thirty-three lakh sixty-four thousand rupees. How is this price written? One dollar is so many rupees. The foreign money is fixed, and our money moves. This is a direct quote, and India uses it. And the other way round? One rupee is so many dollars. This is the indirect quote. You get it if you divide one by the price. One divided by eighty. A rupee is one and a quarter American cents. Two more small sums. The dollar is at eighty-four today, and for three months sixty paise are added. So the forward rate is eighty-four sixty. And if one euro is one dollar ten, then a euro costs eighty-four times one point one, ninety-two rupees forty. That is a cross rate. A spot deal is made on a Monday. When does the money move? On Wednesday. And one that is made on a Thursday? On Monday. Saturday and Sunday do not count. An importer needs dollars. The screen says eighty-five twenty and eighty-five twenty-three. Which price does she pay? Eighty-five twenty-three. The bank sells. One dollar is seventy-five rupees. How much is one rupee in dollars? One divided by seventy-five, zero point zero one three three. Now, who are the players in this market? On top sits the Reserve Bank, which keeps our reserves. Next come the licensed banks, called authorised dealers of the first category. These reserves have four parts. Foreign currency, gold, the special drawing rights, and our position in the Monetary Fund. Brokers, companies, and the funds of foreign states take part as well. And currency contracts on the exchanges are regulated by SEBI together with the Reserve Bank. Category two covers smaller dealers, such as some co-operative banks and money changers. Category three is a limited licence held by primary dealers. And for currency futures, the exchanges and their clearing houses are allowed too. Brokers bring two banks together. They do not trade for themselves. And then the customers. Halke, who sells soya cake. Dr Bhavna, whose son studies in Leeds. Funds from abroad. A large firm is allowed to use more forex contracts than a small one, and it counts as non-retail if its net worth is five hundred crore, or its turnover a thousand crore. The word is or. One of the two is enough. A firm has a net worth of four hundred crore and a turnover of one thousand two hundred crore. Is it non-retail? Yes, the turnover is enough. Does a broker keep dollars of his own to sell? No, he only brings the two sides together. You remember FIMMDA, the club for bonds. For foreign exchange there is an older one, FEDAI, the Foreign Exchange Dealers' Association of India. It was founded in nineteen fifty-eight. In law it is a company without profit, under section twenty-five of the old Companies Act. Its rulebook is now in the tenth edition. The banks made it themselves, it is not a government body. It writes the rules by which banks deal with each other and with customers. It also trains bank staff, and helps settle disputes between two members. Members are the banks that have a licence, public, private and foreign ones, and co-operative banks too. Brokers are not members. FEDAI only gives them a certificate, it accredits them. It does not make the price of the dollar. And the daily rate that FEDAI used to publish earlier now comes from FBIL since April twenty twenty-six. Now keep the order in which they were founded straight: the Indian Banks' Association in forty-six, then FEDAI, then FIMMDA in ninety-eight, and FBIL the youngest. Public bank, foreign bank, broker. Who cannot be a member of FEDAI? The broker. Which one is the oldest, FEDAI, FIMMDA or the Indian Banks' Association? The Indian Banks' Association. Now let us test this at a branch. A cloth mill in Ujjain exports for the first time, and at Kalisindh Mercantile Bank, Tarun has their order while Lakshmi listens in. The mill brings twenty thousand dollars. The screen says eighty-four thirty and eighty-four thirty-three. Which price does it get? Eighty-four thirty. The bank buys. The deal is made on a Friday, for spot. When does the money come? On Tuesday, two working days later. The mill has a net worth of four hundred and twenty crore, and a turnover of nine hundred. Is it non-retail? No, neither of the two is reached. And who wrote the rules that Tarun follows here? FEDAI. London opens in ten minutes, so be quick. First. How many hours a day is this market open? Twenty-four. Second. In which year did LERMS begin? In nineteen ninety-two. Third. A deal is made today, and the money moves tomorrow. What is it called? Tom. Fourth. Which quote does India use, direct or indirect? Direct. Fifth. In which year was FEDAI founded? In nineteen fifty-eight. Before the phones start, look away from the screens. How did India go from the fixed price to the market? From a fixed price, over two prices in ninety-two, to one market price in ninety-three. And when does spot settle? Two working days later. There, London calls. A bank wants to lend dollars for three months, and Tarini writes SOFR plus a little. Ten years ago she would have written LIBOR. It is gone. Why does a number die that the whole world used? Bring your own cup next time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why the banks could not do it + What such a house does + The first one + The one from Washington + The big brother + Why did they become banks? + Who is left? + Ichalkaranji, Warna Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N099)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N099", "text": "Mr Bakshi has brought us a mango plant in a pot. It is as long as my arm, and he says, you will eat from it in eight years. Then he sat down and asked for twenty years. He wants a new kiln, and pays it back over twenty years. Most of our deposits go home after one year. Can we give it to him? A part, perhaps. But if a bank gives all its money for twenty years, and the people come after one, it breaks. This has a name, maturity mismatch. In nineteen forty-seven the whole country stood where Mr Bakshi stands now. So today we see how India built special institutions for long-term money, why they came, and why most of them later became banks. Imagine the first years after independence. The country needs steel, cement and power. Such a factory costs a huge amount of money, and for years it earns nothing. The banks gave money for coal and cotton, for a few months, and wanted goods as security. For machines they had no money. Could the factory sell shares? The share market was small, and people did not trust it. And the farmer, the small workshop and the man who wanted a house got nearly nothing. So a new kind of house was needed, which gives money for ten or twenty years. It is called a development financial institution, a DFI. Why could the banks not pay for the steel plant? Because their deposits were short, and the plant needed money for many years. First of all, it lends for a long time. But it does more. It helps a young man to plan his first factory, it gives advice, and it buys the shares that nobody else wants. It also goes where others do not like to go. A poor district, a small firm, a new kind of work. Then it helps the other lenders. A bank gives a farmer a loan, and the DFI gives the bank the money for it. This is refinance. And here is something you will need in the branch. If a bank does not lend enough to farmers and small firms, it must put the shortfall into a fund with one of these institutions. For farmers, that is the Rural Infrastructure Development Fund, RIDF, with NABARD. Where does a DFI itself get its money? From the government, from the market by selling bonds, and from the World Bank and others like it. All three. Not from your savings account. A DFI does not take such deposits. And it does not run after a quick profit. Long loans, help for poor districts, quick profit, advice for new firms. What is not the work of a DFI? Quick profit. A DFI gives money to a bank, and the bank gives it to the farmer. What is it called? Refinance. Now the three old ones, in the order of their birth. The first came only a year after independence, in nineteen forty-eight. It was for industry. IFCI, the Industrial Finance Corporation of India. The first one, in forty-eight. Close to thirty past questions want just this. It was made by the government, by an act of its own, and not by the Reserve Bank. It also helped set up the Management Development Institute near Delhi, the rating agency ICRA, the Tourism Finance Corporation of India, and the North Eastern Development Finance Corporation. A fourth one belongs to this list, Rashtriya Gramin Vikas Nidhi, for poor villages. And if somebody builds a new plant, for example a solar park, what does it offer him? Long loans for equipment. In the paper, equipment finance. In nineteen ninety-three it was turned into an ordinary company, so that it could collect money in the market by itself. Later it was in trouble, and the government bought more than half of it. So since twenty fifteen it is a government company. Which was the first DFI in India, and in which year? IFCI, nineteen forty-eight. The second one had a godmother. In nineteen fifty-five the World Bank said, India also needs a house for private industry. Together with the government and Indian firms, ICICI, the Industrial Credit and Investment Corporation of India, was born. Its work was to finance private factories. In nineteen ninety-nine it did something that no Indian house of this kind had done. It was listed on the New York Stock Exchange. No other finance house in Asia had done so before, outside Japan. And in two thousand two it did something that sounds unusual: the parent company merged into its own subsidiary: ICICI became part of ICICI Bank. Usually the large one swallows the small one. When the parent goes into the child, it is a reverse merger. Who stood behind the birth of ICICI, the Reserve Bank, the World Bank or the IMF? The World Bank. The third came in nineteen sixty-four. IDBI, the Industrial Development Bank of India. At first it belonged to the Reserve Bank. It was meant to lead all the others. It brought them to one table, it refinanced them and the banks, and it gave technical advice. In nineteen seventy-six it went over to the government. In the same year it began the soft loan scheme for five old industries, so that they could buy new machines. Cement, cotton, jute, sugar and engineering. Then it became a bank as well. The old act ended in October two thousand four. And today? LIC bought fifty-one per cent of it. So since January twenty nineteen the Reserve Bank counts it as a private sector bank. Many officers still say, IDBI is a government bank. In the exam that costs you the mark. Put them in order. IDBI, IFCI, ICICI. Who was first, second and third? IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four. And after them the others. EXIM Bank and NABARD in eighty-two, and SIDBI in nineteen ninety. Coffee, cotton, jute, sugar. Which one was not in the soft loan scheme? Coffee. For forty years this worked well. Then in the nineties the ground shifted. Until then the government had given them cheap money. Now it stopped. Many of their loans went bad. And the banks began to give long loans too, with cheap deposits behind them. A house without cheap money cannot lend cheaply. So the question came up, why two kinds of houses? In nineteen ninety-eight a working group under Mr Khan answered. Bring them together, step by step, into one house that does everything. That is a universal bank. Its long name speaks of harmonising the role of these institutions and the banks. And whoever changes over must then also keep the cash and liquidity ratios, step by step. ICICI was the first that did it, and IDBI came after. Whoever wants to open a new universal bank today needs one thousand crore of capital. Watch out for one trap here: Raghuram Rajan also led a committee ten years later, in two thousand eight, on broader financial sector reforms, not on turning DFIs into universal banks. Which group brought the idea of universal banks? The Khan working group. And which DFI became a universal bank first? ICICI. So were they all gone? No. The big factories have found their banks. But farms, small firms, houses, exports and roads still need long money. Today five of them stand under the Reserve Bank. They are called all India financial institutions. Listen carefully to all five names: NABARD for villages, SIDBI for small firms, NHB for housing, EXIM Bank for foreign trade, and the youngest, set up in twenty twenty-one, NaBFID for roads and power. Three of them, NABARD, SIDBI, and NHB, mostly give refinance, while EXIM Bank and NaBFID mostly lend directly. In their time IDBI and ICICI gave refinance for industry too, before they became banks. And in the States there are smaller houses, the State financial corporations and the State industrial development corporations. IFCI, ICICI, and IDBI are no longer among those five, and watch out for UTI too, it is a mutual fund that exams often drop in as a trap. At the state level, State Financial Corporations have been funding smaller state industries since nineteen fifty-one. State Bank, SEBI, SIDBI, a regional rural bank. Which one is a DFI? SIDBI. How many all India financial institutions are there today? Five. Now let us test what we learned with four branch questions: in Ichalkaranji, where they weave cotton, Warna Commercial Bank serves the looms, and Sameena brings four papers to Rohan right after his tea. A mill needs forty crore for new looms, over fifteen years, and at first it will earn little. What is better about a DFI than about us? It gives long money, and it can wait. The old owner says, in seventy-six we got a cheap loan for cotton mills. From which institution was that? From IDBI, by the soft loan scheme. Our own bank has lent too little to farmers this year. Where must the missing part go? Into the rural infrastructure fund, RIDF, with NABARD. Suppose an exam question lists IFCI, IDBI, UTI and SIDBI. Which one of them is still one of the five? Only SIDBI. Put the mango plant by the window, it needs light. And here are five quick questions. First. Which DFI was not founded by the Reserve Bank, IDBI or IFCI? IFCI. Second. A parent company merges into its own subsidiary. What is this called? A reverse merger. Third. Which Indian DFI was the first on the stock exchange of New York? ICICI. Fourth. What kind of bank is IDBI Bank today, public or private? Private. Fifth. World Bank, bonds, savings accounts. Where does a DFI not get its money? From savings accounts. On the pot you can write the years with chalk. Which three old houses belong to which years? IFCI in forty-eight, ICICI in fifty-five, IDBI in sixty-four. And the five of today? NABARD, SIDBI, NHB, EXIM Bank and NaBFID. Four crates stand on platform two. A welding machine for a workshop, soya oil for Dubai, seed for a village, and doors for a new house. Behind each crate stands one of these houses. Which one is it, and who owns them? Go now, and water the plant when you come in. I always forget it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

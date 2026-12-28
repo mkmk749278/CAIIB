@@ -1,0 +1,150 @@
+<title>A08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two files from the field + The student + The family with the plans + The doctor + The sun on the roof + Buying what you do not have + And if it is still not enough? + Nashik, Godavari Commercial Bank (N001–N070)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N070", "text": "Six files lie in a row on the floor of Tawa Bank in Itarsi, because the desk is too small for them. Step over them carefully, and stand next to Mythili. All six want the green slip. All six are standing in front of the right door, two from farming, a student, a family, a doctor, and a retired man with solar panels. But Anusuya has a ruler in her hand today. Because each door also has a height. If the loan is too tall, it does not go through, however good the purpose is. The bank may still give such a loan. It only does not count as priority. So today you learn the limit for each kind of loan, and what a bank does when at the end of the year too few loans have gone through. The first two files answer the question that I left you with. Ratan wants to build a shed for his harvest. And Nisar, his neighbour, buys three tractors and rents them out to others. Is that still agriculture? Yes, both. Agriculture has three rooms behind its door. The first is farm credit. Seed, a pump, a tractor, everything the farmer needs to grow something. The second is agriculture infrastructure. What stands around the farm and helps it, a store, a cold room, better soil. Ratan's shed goes in there. And the third is ancillary services. Somebody helps the farmers without farming himself. Nisar with his tractors. A young woman with a college degree opens a small office where farmers get advice on sick plants. Which of the three rooms? Ancillary services. She does not grow anything, but she helps those who do. The third file belongs to a student who wants to become an engineer, for twenty-four lakh rupees. Is that small enough? Yes. An education loan counts up to twenty-five lakh. It was twenty lakh in the older rules, so in an old book this file would have stayed outside. And it does not have to be a college. A course to become a welder or a nurse is just as good. Now it gets interesting. The next one is Mr Ekka, who works for the railway. He wants thirty-four lakh for a house in Itarsi. A house in Mumbai costs more than one in Itarsi. So one height for all of India would not be fair. RBI looks at the size of the town. The largest cities, with fifty lakh people or more. Fifty lakh rupees. That one is easy, fifty and fifty. In middle-sized towns, from ten to fifty lakh people, the limit is forty-five lakh. And everywhere else, thirty-five lakh. Mr Ekka wants thirty-four, and Itarsi is small. So he is through? Mythili already has the green slip in her hand. Anusuya holds her wrist. There is a second height, and that is where most people hit their head. The house itself must not be too expensive. In a small town, no more than forty-four lakh. Why that? Otherwise a rich man could build a palace for two crore, borrow only thirty-five lakh for it, and take the green slip away from somebody who needs it. For the middle towns the house may cost fifty-seven lakh, and for the largest cities sixty-three. Mr Ekka's house costs forty-two lakh. So both tests are fine, and now he gets his slip. You do the next one. A town with twenty lakh people. The loan is forty lakh, and the flat costs seventy lakh. Priority, or not? Not. The loan is small enough, because forty-five is allowed. But the flat costs more than fifty-seven. Older books have thirty-five lakh for the large cities and twenty-five for the others. If you see only these two among the options, the question is old. The fifth file is thick. Doctor Bhavna has a small clinic near the bus stand, and wants to turn it into a hospital with thirty beds. Eleven crore rupees. Schools, drinking water, toilets and hospitals are social infrastructure. For schools and water the height is eight crore for one borrower. A hospital needs expensive machines, so there it is more, twelve crore. In the old rules it was five and ten. But one thing decides it all, the place. Delhi and Mumbai have enough hospitals. It counts only in the smaller towns, from the second tier down to the sixth. The tier is the class of a town by its size, and the sixth is the village. Itarsi is one of these, and eleven is less than twelve. The doctor gets her green slip. The next morning a man wants ten crore rupees for a school in the same town. Does he also get one? No. Twelve is only for health. For a school the limit is eight. And the last file is Pannalal, retired from the railway. He wants to put solar panels on his roof, for six lakh. For renewable energy there are two heights, and they are as far apart as an elephant and a cat. For one household, ten lakh. For a company that makes power from sun or wind, thirty-five crore. It was fifteen once, and then thirty, and both are still in old question papers. Lakh for the family, crore for the company. Listen for these two words, and you cannot lose. And you do not need a farm for it. Some options say that it is only for farmers. That is an invention. A temple trust, a hotel or a town council wants street lamps that run on sunlight. The loan is twenty crore rupees for one borrower. Is it within the height? Yes, up to thirty-five crore, also for public purposes such as street lighting. Let us put all the limits together once, and you can pause here to note them: twenty-five lakh for education, fifty, forty-five and thirty-five lakh for houses, eight and twelve crore for schools and hospitals, and ten lakh or thirty-five crore for clean power. It is March. Anusuya adds up all green slips, and the bank is short. It is still a few crore short of its forty per cent target, and only nine days are left. Somewhere in Tamil Nadu a small bank has the opposite problem. It has lent far more to farmers than it had to. Is there a way that the one can help the other? Yes. The bank in Tamil Nadu sells us its extra achievement, on paper. Only that. The farmers stay its customers, and the loans stay in its books. This paper is a priority sector lending certificate, a PSLC. It is as if your brother has run ten rounds of the field, and you have run six. He sells you two of his rounds for the school report. He still has the sore legs. And if a farmer in Tamil Nadu does not pay back? Then the bank there has the loss, and not we. The risk does not travel with the paper. There are four kinds. One for agriculture, one for small and marginal farmers, one for micro enterprises, and a general one. They are bought and sold on RBI's own computer platform, e-Kuber, in pieces of twenty-five lakh rupees. And they are like milk. They all go bad on the same day, the thirty-first of March, whether you bought them in May or this morning. A paper says, a bank buys these certificates to reach its capital adequacy, or to reach its priority target. Which one? For the priority sector target. With capital it has nothing to do. And from whom can we buy? From banks that have lent more than their own target. Nobody can sell rounds that he has not run. Suppose nobody sells. Then comes the part that no bank likes. The missing money itself has to go away, into a fund at NABARD that builds roads and bridges in villages. Its name is Rural Infrastructure Development Fund, RIDF. RBI can also name other funds, with the National Housing Bank or with SIDBI. The bank gets interest on it, but very little. RBI has an official rate, the bank rate, and a cut is taken off it. The bigger the shortfall, the bigger the cut. If the bank is short by less than five percentage points, two are taken off the Bank Rate. From five to under ten, three. Ten or more, four. Do it once with me. The bank rate is six and a quarter per cent, and a bank is short by seven points. How much interest does it get on that money? Three and a quarter per cent. Seven lies between five and ten, so three points are taken off. At three and a quarter you lose money each day, because our depositors get more from us than that. So every manager would rather look for one more farmer. And if the total is reached, but only one smaller target is missed, for example the weaker sections, it is always two points. RBI also remembers it. If such a bank wants an approval from RBI later, the missed target is held against it. In the city of Nashik, with about twenty lakh people, the same row of files lies on a proper desk. You have the ruler this time, and Abhay holds the files for you, at Godavari Commercial Bank. A young man, a course in repairing aircraft, twenty-three lakh rupees. Priority, or not? Priority. It is under twenty-five lakh, and such courses are included. A family wants a loan of forty-four lakh for a flat that costs fifty-six lakh. And here? Priority. Nashik is in the middle group. Forty-five is allowed for the loan, and fifty-seven for the flat. A company with a solar park, forty crore. What do you say? Not priority. For one borrower the height is thirty-five crore. The bank may still give the loan. At the end the bank is short by one crore rupees, and wants to buy certificates. How many pieces does it need? Four pieces of twenty-five lakh."}]}, {"file": "part_2.mp3", "section": "Five questions, the way the paper asks them + From memory (N071–N088)", "turns": [{"speaker": "Teacher", "first": "N071", "last": "N088", "text": "Five short ones from the paper. First. The highest education loan that still counts as priority? Twenty-five lakh rupees. Twenty was yesterday. Second. A hospital in a small town, under the rules for social infrastructure. The highest loan for one borrower? Twelve crore rupees. Third. A family wants solar panels at home. The highest amount? Ten lakh rupees. Fourth. Which statement about the certificates is wrong? They are traded on e-Kuber. There are four kinds. The buyer takes over the risk of the loans. The last one is wrong. The risk stays with the seller. Fifth. A small finance bank misses its target. What does RBI do? The bank must put the missing amount into the rural fund or another one that RBI names, at an interest below the bank rate. The files go back on the shelf. Say the three heights for a house once more, from the largest city down to the small town, only the loans. What are they? Fifty, forty-five and thirty-five lakh. A bank buys a certificate in November. How long is it good for? Until the thirty-first of March. And a bank misses its target by twelve points. How much is taken off the bank rate? Four points. One file has fallen behind the cupboard. It is from Phool Singh with the dal mill. He has machines for three crore, and sells for fifteen crore a year. Is he micro, small or medium? Anusuya hangs the ruler back on its nail. A child has scratched a height on the wood there, long ago, and the word Deshraj."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + For the waiting + What was wrong with it + For giving up the cash + The seesaw + How the rate is found + What moves it + Asansol, Damodar Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "A friend is at the door, he is a little embarrassed. He needs ten thousand rupees for a year. You will help him, of course. But you would like eleven thousand back. He looks at you and asks, what is the extra thousand for? That was my question to you, too. You could say, for a year I cannot buy the scooter that I wanted. I am waiting. Or you could say, for a year I have no cash in the house, and that makes me nervous. These two answers are the two great theories of interest. The first is the classical one, and the second is from Keynes. We take one after the other, and then we see how the rate moves. In front of Mythili sits Mr Bakshi, who wants a new machine. Behind him sits Kashibai, who has put something aside. The old economists say, everything about interest is in these two chairs. She saves, and he invests. Kashibai saves more if the rate is higher, because then the waiting pays. So the line of saving goes up. Mr Bakshi borrows less if the rate is higher, because then fewer machines are worth it. So the line of investment goes down. Where the two lines cross, there is the rate of interest. It is like the tomato market, only that savings are sold here. So interest is the reward for waiting. For giving up something today. And how much Mr Bakshi can pay depends on what one more machine brings him. The books call it the marginal productivity of capital. In this picture there is no money at all, only saving and machines. So they say that interest is something real. It has many names, and the paper asks for them. Real theory, capital theory, savings and investment theory, or demand and supply theory. Three economists are known for this theory: Marshall, whom you know from the table with the four, then Pigou, and Irving Fisher. The rate goes up from seven to nine per cent. What does the classical theory say, does Mr Bakshi invest more or less? Less. In the classical theory, what is interest a reward for? For waiting. The old theory leans on one thing, that everybody who wants work has work. Full employment. If something goes wrong, wages and prices move a little, and all is in order again. They had a sentence for it. Whatever is produced, finds its buyer, because those who made it earn money with it. Then came the nineteen thirties. In America every fourth worker was without work, for years. The factories were there, and the workers too, and nothing went by itself. John Maynard Keynes looked at it, and wrote his General Theory. His first point was exactly this. Full employment is not the normal case. The full title is The General Theory of Employment, Interest and Money, and the year is nineteen thirty-six. His second point is cleverer. How much Kashibai saves does not depend on the rate alone. It depends mostly on her income. And that changes when Mr Bakshi builds or does not build. So you cannot say where the line of saving lies until you know the income. The theory gives no clear answer. It is indeterminate, he said. And third, it forgets that people like to have cash. Which assumption of the classical theory was attacked the most? Full employment. Now Keynes makes his own. Kashibai has four thousand rupees in a rice tin. She could put them in the bank and get interest for it. Why does she not do it? Because she wants to hold it in her hand. This wish to have money ready is called liquidity preference. And interest is what you must pay people so that they give up this comfort. Not a reward for waiting, but a reward for parting with cash. For him interest is about money, and only about money. Now open the tin. There are three small bundles in it. The first is for the milk, the bus and the electricity. This is the transactions motive. The second is in case somebody falls ill. The precautionary motive. These two grow with income. Anyone who earns more spends more, and puts more aside for a bad day. The third bundle is for a chance. She waits for a better moment to buy something that brings interest. This is the speculative motive. And this one hangs on the rate. If the rate is high, she says, now is the moment, and puts the money into bonds. If it is low, she keeps it in the tin and waits. Transaction, precaution, speculation, preference. Which one is not a motive of Keynes? Preference. Mr Bakshi keeps cash because he thinks that interest rates will soon go up. Which motive is it? The speculative one. Why is a low rate a reason to wait? For that you need a seesaw, and it comes in every banking exam. You buy a bond for a thousand rupees that pays eighty a year. That is eight per cent. Next month new bonds pay a hundred. Who will now give you a thousand for your old one? Nobody. You must sell it for less. So if rates go up, the price of old bonds goes down. And the other way round. If the rate is very low already, it can only go up. Then bonds would lose, so everybody waits with cash. And now a strange thing can happen. The central bank gives out more and more money, and all of it goes into the tins. The rate does not move any more. This is the liquidity trap. In the trap the central bank is helpless. The government must spend by itself. On paper the line of the demand for money becomes flat there, horizontal. And what the government does, taxes and spending, is fiscal policy. Interest rates fall. What happens to the price of your old bond? It rises. Put it together. All the wish for cash is one line. It goes down, because at a high rate cash is expensive to hold. You lose the interest. And the money itself? The central bank decides how much there is. So this line stands straight up like a post. Where the line meets the post, there is the rate. Let us say it is ten per cent there, but the market is at twelve. At twelve people want little cash, so too much of it is lying about. What do they do? They buy bonds. Bond prices rise, and with the seesaw the rate falls back down to ten. At eight it is the reverse. Everybody wants cash, sells bonds, and the rate climbs. The rate lies below the equilibrium. Do people buy bonds, or sell them? They sell them, to get cash. If the central bank puts more money into the market, the post moves to the right. The rate falls. Then Mr Bakshi thinks, now the machine pays. He invests, people get work, and more is made in the country. And if the wish for cash grows? When incomes or prices rise, people need more in the tin. The line moves to the right, and the rate goes up. In a panic too. Everybody wants cash today. And one thing moves it to the left. Since everybody pays by phone, the tin can be smaller. But careful, the rate itself does not move this line. You only walk along it. The supply of money stays as it is, and incomes in the country rise. What happens to the rate of interest? It rises, because more cash is wanted. Now let us try four quick questions from Asansol, where Shreya has to explain interest to school children tomorrow, and Tarun plays the cheeky boy in the last row. He asks, my uncle keeps five thousand at home for the hospital, in case. Which motive is that? The precautionary one. Who said that interest is a matter of money only? Keynes. The central bank puts more money into the market. What will happen to the price of my grandfather's bonds? They rise, because the rate falls. And if the rate is almost zero, and nothing helps any more, what do you call it? A liquidity trap. Your friend is still at the door. He will not go before he knows it all. First. What two things meet at the classical rate of interest? Saving and investment. Second. Which three names stand behind the classical theory? Marshall, Pigou and Fisher. Third. According to Keynes, what is interest a reward for? For parting with liquidity. Fourth. Higher interest rates. Does speculative cash grow or shrink? It shrinks. Fifth. In the liquidity trap, which policy still works, that of the central bank or that of the government? That of the government. Look at the two chairs and the rice tin. What does each of them say about interest? The chairs say, it is for waiting. The tin says, it is for giving up the cash. Which three bundles are in the tin? For daily payments, for a bad day, and for a chance. And how does the seesaw go? If the rate goes up, the bond goes down. The friend is thinking. He says, both have forgotten something. The saving depends on the income, and the cash in the tin also depends on the income. So you must know the income first, and nobody tells me that. Is he right? And could you find both at once, the rate and the income? Give him the ten thousand. He has earned them with this question."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The third pillar + Four times a year + Why we still count the old way + What must be hidden + The digital doors + Mannargudi, Vennar Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Close the window, the monsoon is blowing the pages about. Thenmozhi has the thick chapter open, and on its first page stands the name of a town in Switzerland. In Basel sits a committee of bank supervisors from many countries. What it wants from us can be said in one sentence. Do not only be strong, show it. Today is about showing and hiding: what a bank must show to the market, and what it must hide from thieves. Think of three pillars that carry a roof. The first is capital, enough money of its own. The second is the supervisor, who looks at each bank. And the third is the market itself. If a bank has to publish its risks, the depositors and investors can judge it. Market discipline. So the thick chapter is pillar three. It has fixed tables, and each has a number. DF, disclosure form. DF one says who belongs to the group. DF two shows whether the capital is enough. DF three tells about credit risk. And DF eleven to fifteen speak of the capital in detail, and of what the top managers earn. Which pillar is this whole chapter? The third. Where is this rule written today? For years it was a circular from twenty thirteen. Since November twenty twenty-five it is part of the directions on capital adequacy. And one small fact is worth a mark, take a guess, must an outside auditor check these tables? No, unless somebody asks for it. Porunai Bank has shares on the stock exchange. So there is a second regulator watching, SEBI. After each of the first three quarters, the results have to be there within forty-five days. After the last one the whole year is due, and that takes longer. Sixty days. For a quarter an auditor does not check everything. He only looks through it and asks questions. This is a limited review. And the bank shows its business by segments, treasury, corporate, and retail customers, under Accounting Standard seventeen. The quarter ends on the thirtieth of September. What is the last day? The fourteenth of November. And for the year that ends in March? The thirtieth of May. Next is accounting standards. Arul's company uses Ind A-S, the newer Indian accounting rules, so Thenmozhi asks, why not our bank? It was planned, but the Reserve Bank has put it off until further notice. But we have to write each year how far we have prepared ourselves. Is Ind A-S in force for a commercial bank today? No. One key idea from Ind A-S is coming soon, all the same. Today we put money aside when a loan has already gone bad. Incurred loss. The house has burnt, and then we buy a bucket. The new way asks on the first day, how much could we lose here? Expected credit loss. There are three stages. In stage one, a healthy loan, we count what may be lost in the next twelve months. In stage two, if the risk has clearly grown, or in stage three, if it has gone bad, we count what may be lost until its end. The Reserve Bank issued these rules in April twenty twenty-six, and they apply from the first of April, twenty twenty-seven. Until then, banks still calculate provisions on bad loans with the old fifteen, twenty-five, and forty per cent slabs. A loan is still paid on time, but the borrower's biggest customer is bankrupt, and his risk has clearly grown. Which stage would it be? Stage two. That finishes what a bank must show to the market. Now we shift to the second half of the chapter, protecting bank systems and customer data. A strange young man came yesterday and asked Isakki for the wifi password, and Isakki gave him tea and nothing else. Good. Three words describe what he has protected. Confidentiality, nobody sees what he should not see. Integrity, nobody changes a figure in secret. And availability, the system is there when you need it. Their first letters are C, I, A, and the three together are called the CIA triad. Somebody has changed a balance in the system, but copied nothing. Which of the three is hurt? Integrity. Now, how do we protect these systems? One password is not enough, so we add a second proof to log in, and we lock data while it travels, which is called encryption. A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, which only barks and warns you, and an intrusion prevention system, which bites and blocks the attack. And the cheapest protection of all? You leave your desk for two minutes. What do you do with the screen? Lock it. A screen saver with a password. The Reserve Bank has written down how a bank must govern its technology. Issued in November twenty twenty-three, in force since the first of April, twenty twenty-four. A committee of the board meets at least every quarter, the I-T strategy committee. Every six months the bank lets good hackers look for holes, called vulnerability assessment. And once a year they must really try to break in, called penetration testing. And every bank has an incident response plan for a bad day: detect the breach, contain it, respond, and recover. Penetration testing, how often at least? Once in twelve months. Now that we have seen how the bank guards its systems, let us look at how the customer reaches them. There are five doors: branch, cash machine, computer, telephone and app. If each door works separately and knows nothing of the others, that is multi-channel. Muthammal starts a loan form on her nephew's phone, and finishes it here at the counter, and we see everything. That is omni-channel. It works because all these channels read from the same central computer. And what do we call a bank with no branch door at all, only an app? Take a guess. A neo bank. In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence. What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once. Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. RTGS settles payments at once, one by one, for large sums from two lakh upwards, and it has run day and night since December twenty twenty. IMPS also settles payments at once, for amounts up to five lakh. A customer wants to send twelve lakh, and it must be there in a minute. Which one? RTGS. With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing. And remember the little lock on a web page, HTTPS: it proves the line is encrypted, but does it prove the page is honest? No. A thief can buy a lock too. Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers. The bank is listed. The June quarter has ended. Kalpana wants to send the results on the twentieth of August. In time? No. Forty-five days end on the fourteenth of August. Yasin runs a vulnerability assessment to look for holes in the mobile app once a year. Enough? No. Every six months. A man telephones, he is from the head office, and wants the code from the customer's phone. What is this called? Vishing. Kalpana writes, we need not say anything about Ind A-S, for it is put off. Right or wrong? Wrong. The bank must still disclose its strategy and progress. The wind has died down, so let us do five quick questions. First. What is pillar three about? Disclosure. Second. Within how many days are quarterly results due? Forty-five. Third. What does the I in CIA stand for? Integrity. Fourth. Which kind of banking joins all channels into one? Omni-channel. Fifth. How many batches does NEFT settle in a day? Forty-eight. Shut the thick chapter, and look out at the rain. What are the two result deadlines for a listed bank? Forty-five days for a quarter, sixty for the year. And the three words of protection? Confidentiality, integrity, availability. Suddenly it is dark. The rain has taken the electricity. All screens are black. Only Ponnusamy smiles, takes a pencil, and opens his old ledger. That works too, he says. And then somebody asks, where is Muthammal's balance now, if the screen is dark?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

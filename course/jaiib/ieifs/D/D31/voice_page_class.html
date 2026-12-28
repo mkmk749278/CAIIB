@@ -1,0 +1,150 @@
+<title>D31 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D31 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D31/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + When in, when out? + The first tray, shares + The second tray, bonds + The other three trays + The new fund + Mandya, Shimsha Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Do not lean on the glass, Gopal has just polished it. Behind it are forty kinds of sweet, and yet there are only five trays. With open-ended mutual funds it is the same: SEBI sorts hundreds of schemes into just five trays, and Asif only has to know those trays. And the new fund for ten rupees a unit? It is not cheap. A small sweet for ten rupees or a large one for a hundred, what counts is how it grows. First we ask when you can get in and out. Then we go along the five trays. And at the end we look at the new fund. This is the first way to sort them, by their structure. In an open-ended fund, Asif can buy units or sell them back on any working day; it has no fixed maturity date. A close-ended fund has a fixed last day. He can get in only at the beginning. And if he needs money before? Then he sells his units on the stock exchange. That is why it must be listed there. The third opens its door only at certain times. An interval scheme. What is a fund with a fixed maturity date called? A close-ended fund. Which kind must be listed on the exchange? The close-ended one. Now let us go along the five trays. Tray one is equity funds. Think of all companies on the stock exchange lined up in one long row, largest by market value first. Numbers one to a hundred are large cap. A hundred and one to two hundred and fifty are mid cap. All after that are small cap. A large cap fund must put at least eighty per cent into the first hundred. Now two that look alike. A multi cap fund needs at least a quarter in each, large, mid and small. So it has at least seventy-five per cent in shares. A flexi cap fund mixes as it likes. It only needs sixty-five per cent in shares. In an old question the multi cap still has sixty-five. That was so until twenty twenty. And one share fund saves tax under the old tax system. The equity linked savings scheme, ELSS. The money is locked for three years. At least eighty per cent of it is in shares. As a rule, a fund counts as a share fund if it has at least sixty-five per cent in shares. Company number one hundred and twenty. Large, mid or small? Mid cap. How much must a large cap fund put into large companies? Eighty per cent. A quarter each in large, mid and small. Which fund is this? Multi cap. For how many years is the money locked in the ELSS? Three. Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them. A liquid fund buys only short-term debt papers that mature within ninety-one days, ideal for money you need next month. A gilt fund buys government bonds, at least eighty per cent. No borrower can fail there, but the price may move. A floater fund has at least sixty-five per cent in bonds whose interest rate moves with the market. And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector. How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule of twenty per cent tax with inflation indexation is gone for units bought from April twenty twenty-three onwards. Which fund buys mainly government bonds? A gilt fund. A liquid fund. Papers of up to how many days? Ninety-one. What is special about the bonds in a floater fund? Their interest rate moves with the market. How much of a debt fund may go into one sector? Twenty per cent. The third tray is mixed, like a plate with sweet and salty. Shares and bonds together, a hybrid fund. The fourth tray is solution-oriented funds, built for one goal like retirement or children's education. And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. Nobody has to choose there, so it is cheap. A fund of funds does not buy shares. It buys units of another fund, at least ninety-five per cent. And if it invests in gold, silver, or commodity contracts, it is a commodity fund. Which fund copies an index? An index fund. How much of its money must a fund of funds have in other funds? Ninety-five per cent. A fund with shares and bonds. What is it called? A hybrid fund. Now to the ten rupees. When a fund is born, it sells its first units at ten rupees. This is the new fund offer, NFO. It may be open for fifteen days at most, and for at least three working days. There is a minimum subscription amount it must collect; if too little comes in, everybody gets their money back. And who may put money in? People, companies, trusts, but not a partnership firm that is not registered. After that an open-ended fund opens for daily business, within five working days. Two key documents come with every new fund offer: the detailed scheme information document, and a shorter summary called the key information memorandum. They are filed with SEBI. But SEBI does not say that the fund is good. And why is it not cheap? Asif puts ten thousand into a new fund at ten rupees, and Nisar ten thousand into an old one at a hundred. Both funds grow by twelve per cent. Then both brothers have eleven thousand two hundred. So look at the growth and not at the price of a unit. For how many days can a new fund offer be open at most? Fifteen. Has SEBI checked that the new fund is good? No. Is a unit of ten rupees cheaper than one of a hundred, if both grow by the same per cent? No. Now let us test the trays with four customers. In Mandya, Nagaveni at Shimsha Commercial Bank reads out each customer's need, and Irshad picks the right fund. A trader has money for six weeks. Which fund? A liquid fund. A teacher wants the whole Nifty, and low costs. Which fund? An index fund. A fund has thirty per cent in large, twenty in mid, and thirty in small companies. May it be called multi cap? No, mid needs at least twenty-five. In a new fund at ten rupees a farmer puts in twenty-five thousand. How many units? Two thousand five hundred. Gopal weighs our box, so five more. First. By what do we divide funds into open-ended and close-ended? By their structure, that is by their maturity. Second. Into how many groups does SEBI sort open-ended funds? Five. Third. Which share fund mixes large, mid and small as it likes, with sixty-five per cent in shares? Flexi cap. Fourth. In which group is a large cap fund? Equity. Fifth. What does a commodity fund buy? Gold, silver or commodity contracts. The box is tied. Before you open it, which five trays did we see? Shares, bonds, mixed, for one goal, and the others. And what is the difference between multi cap and flexi cap? Multi cap needs a quarter in each size. Flexi cap is free. Asif has decided. Five hundred rupees every month into one fund. But every morning the app shows another number, and beside it a clock with a needle on red. How is this number made? And what does the needle want to tell him? Eat the pedas outside, please, Gopal's mother is watching."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

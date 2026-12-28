@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the voice-pages + progress artifact into .cache/voice_artifact/.
 
-Usage: build.py <state.json> [abm|abfm|brbl|ppb|rbwm [<folder that holds course/<paper>>]]
+Usage: build.py <state.json> [abm|abfm|brbl|ppb|rbwm|ieifs|afm [<folder that holds course/<paper>>]]
   a paper name builds that paper's private page (slugs in PLAYBOOK §9) into .cache/voice_artifact_<paper>/.
   state.json = the live tick state. ALWAYS take it from the live artifact first
   (read index.html of slug 8890be13-c503-4cdf-899c-2307549f769c and copy the JSON
@@ -18,14 +18,17 @@ MODS = {'abm': ('Statistics', 'Human Resource Management', 'Credit Management', 
         'abfm': ('The Management Process', 'Advanced Financial Management', 'Valuation, Mergers and Acquisitions', 'Emerging Business Solutions'),
         'ppb': ('General Banking Operations', 'Functions of Banks', 'Banking Technology', 'Ethics in Banks'),  # JAIIB Paper 2: course/jaiib/ppb
         'rbwm': ('Retail Banking', 'Retail Products and Recovery', 'Support Services: Marketing', 'Wealth Management'),  # JAIIB Paper 4
+        'ieifs': ('Indian Economic Architecture', 'Economic Concepts Related to Banking', 'Indian Financial Architecture', 'Financial Products and Services'),  # JAIIB Paper 1
+        'afm': ('Accounting Principles and Processes', 'Financial Statements and Core Banking Systems', 'Financial Management', 'Taxation and Fundamentals of Costing'),  # JAIIB Paper 3
         'brbl': ('Regulations and Compliance', 'Banking Laws, Part A', 'Banking Laws, Part B', 'Commercial and Other Laws')}
+JAIIB = ('ieifs', 'ppb', 'afm', 'rbwm')
 PAPER = (sys.argv[2:3] or [''])[0]
 if PAPER and PAPER not in MODS:
     sys.exit(f'unknown paper {PAPER}: use ' + ', '.join(MODS))
 COURSE = R + '/course/bfm'
 TITLE = 'BFM voice pages: Modules A, B, C and D'
 if PAPER:
-    OUT += '_' + PAPER; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/' + ('jaiib/' if PAPER in ('ppb', 'rbwm') else '') + PAPER; TITLE = ('JAIIB ' if PAPER in ('ppb', 'rbwm') else '') + PAPER.upper() + ' voice pages'
+    OUT += '_' + PAPER; COURSE = (sys.argv[3] if len(sys.argv) > 3 else R) + '/course/' + ('jaiib/' if PAPER in JAIIB else '') + PAPER; TITLE = ('JAIIB ' if PAPER in JAIIB else '') + {'ieifs': 'IE & IFS'}.get(PAPER, PAPER.upper()) + ' voice pages'
 WAIT = os.environ.get('WAIT', '').split()  # classes the owner should not record yet
 NAMES = {('abm', 'C01'): 'Credit: Importance, History, Principles'}
 SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
@@ -87,7 +90,7 @@ def main():
             app = app.replace('· ' + a, '· ' + b)
     js = json.dumps(state).replace('<', '\\u003c')
     html = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
-            'content="width=device-width,initial-scale=1">\n<title>' + TITLE + '</title>\n'
+            'content="width=device-width,initial-scale=1">\n<title>' + TITLE.replace('&', '&amp;') + '</title>\n'
             f'<style id="css">{open(H + "/style.css").read()}</style></head>\n<body><div id="root"></div>\n'
             f'<script id="state" type="application/json">{js}</script>\n<script id="app">{app}</script>\n</body></html>\n')
     open(OUT + '/index.html', 'w').write(html)

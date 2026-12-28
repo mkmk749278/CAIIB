@@ -1,0 +1,150 @@
+<title>B01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Never enough + Four people explain it + The ant and the aeroplane + Who decides? + How many sellers? + Nanded, Penganga Bank + Five questions, the way the paper asks them + From memory (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "You did well with the spoon. Five small portions, and nobody got a full plate. Usha Devi nods, and scrapes out the pot. The question was, who shall get the last plate, and who decides that? You divided it. Somebody else would have given it to the smallest child, or to the one who can pay. There is too little for everybody, so you have to choose. This is the whole beginning of economics. Mythili studied plants and has never opened a book on economics, so this class expects no prior background in the subject at all. We go from the plate to the definitions, then to the small and the large view, and at the end to the kinds of economy. Halke, our wheat farmer, has five acres. He can grow wheat on them, or he can grow sugar cane. Not both on the same piece. And his wishes? A tractor, a wedding for his son, a second cow, a new roof. The list never ends. Many wishes, few means. This is scarcity. It is not the same as poverty, because even a very rich person has only twenty-four hours in a day. And one thing more. The field can be used for this or for that. If it could grow only wheat, Halke would not have to choose. So the means have alternative uses. From this come three questions, and every country in the world must answer them. What do we produce? Wheat or cane, buses or tanks. How do we produce it? With many hands, or with one machine. And for whom? Who gets it in the end? You have just answered this one with a spoon. You can draw it, too. Suppose that a town uses everything it has. It can make a hundred bicycles and no bread, or a thousand loaves and no bicycle, or something in between. The line through all these points is its limit, the production possibility frontier. On the line, everything is in use. Inside it, somebody is without work, or a machine stands still. And outside? This cannot be reached today. A town has two hundred people without work and a closed factory. Is it on the line, or inside it? Inside. It could make more than it does. People have tried to say in one sentence what economics is. Four such sentences are in every book, and past papers asked for them more than fifty times. Imagine the four at one table. At the head sits the oldest, Adam Smith, a Scot. He looks at a purse. How does a nation become rich? His book has the answer already in its title, The Wealth of Nations. Next to him sits Alfred Marshall, more than a hundred years younger. He shakes his head. It is not about money, it is about people's welfare, and how they live well in their ordinary days. His book came out in eighteen ninety, the Principles of Economics. The Wealth of Nations was from seventeen seventy-six. Then Lionel Robbins, and he looks at the plate. It is about choosing, he says. Endless wishes, which he calls ends, and few means, each of which can be used in different ways. That was in nineteen thirty-two. And the last is Paul Samuelson from America. He says, yes, but tomorrow counts too. We choose today so that there is more for all later. So one has the purse, one the people, one the plate, and one tomorrow. Smith, Marshall, Robbins, Samuelson. If the paper says ends and means, whom do you choose? Robbins. And if it says welfare? Marshall. Now you can look at a town in two ways. As an ant, or from an aeroplane. The ant sees one shop. What does the wheat cost here? How many people does this mill employ? This is microeconomics. From the aeroplane you see no shop any more. You see the whole. How much does India produce? What is the unemployment? Do prices rise everywhere? This is macroeconomics. Adam Smith is called the father of the small view. For the large one it is John Maynard Keynes, a man from England. Keynes wrote his great book in nineteen thirty-six, when half the world had no work. The General Theory of Employment, Interest and Money. The two words themselves come from somebody else, Ragnar Frisch from Norway. He used them for the first time in nineteen thirty-three. What can the ant not see? If one family saves, it gets richer. If all families save at the same time, nobody buys anything, the shops close, and all become poorer. So what is right for one need not be right for all. That is the limit of the small view. If you still believe it, the mistake has a name, the fallacy of composition. An example is saving. One family that saves gets richer. If all save at once, the shops stay empty, and everybody gets poorer. That is the paradox of thrift. The books also say, micro cuts the economy into slices, macro puts it into one lump. The slicing method, and the lumping method. And because micro asks how a price is made, it is also called price theory. And the plane does not see that one village has no water, though the average is fine. We need both. The rent of one shop, the price level of the whole country, the wage in one mill. Which of them is macro? The price level of the whole country. And here is a small thing that belongs to the ant. Who gets paid for what? The owner of the land gets rent, the worker wages. The person who puts in the capital gets interest, and the person who takes the business risk gets the profit. That also answers the third question, for whom to produce. For those who have earned one of these four incomes. Rent, wages, capital, profit. Which one is not an income? Capital. It is what you put in, and interest is what you get for it. Back to the spoon. Who decides in a whole country what is made, how, and for whom? There are three answers. The first answer is nobody in particular: people own their property and make whatever brings them a profit, so market price decides. This is a market economy, or a capitalist economy. There the buyer is king, because only what he buys is made. The books call it consumer sovereignty. Adam Smith called it an invisible hand. The French have a phrase for a State that keeps out of everything. Laissez-faire, let them do it. It is quick and full of ideas. But anyone who has no money gets no plate. The second is a command, or socialist, economy. Here the State decides. It owns the factories and the fields, and an office makes a plan. Everybody gets something. But the office does not know that in Itarsi nobody wants grey shoes. And the third is a mixture. Private shops, and beside them a government railway, ration cards, and rules for all. Which country do you think of? India. Tawa Bank is private, the State Bank belongs to the government, and both stand in the same street. Beside these three types, you may also see the phrase fair economy in the exam paper, which simply means wealth is shared out justly. In a country the government owns all factories and plans every pair of shoes. What kind of economy is this? A command economy, or socialist. And one last thing. Go through the market of Itarsi, and count the sellers. In the wheat market there are a hundred farmers, and the wheat is the same everywhere. If one farmer asks for a rupee more, nobody buys from him, so he must accept the market price as it is. This is perfect competition. For the railway to Bhopal there is one seller only. That is a monopoly. For mobile phones there are three or four. When one lowers his price, the others look up at once. This is an oligopoly. And what about barbers? There are many in town, yet each cuts hair a little differently so I always go back to mine. This is monopolistic competition. Four companies sell all the cement in a region. When one raises the price, the others follow. Which form is it? An oligopoly. Now let us test these words on a branch case from Nanded. A new officer, Osman, has to write about a customer, and Vaishali asks him to use the right terms. He is not sure about four of them, but by now you are. The customer has five acres, and can plant turmeric or maize. Whose definition does this remind you of? Robbins. Scarce land, with different uses. He is thinking whether to hire ten women for the harvest, or to rent a machine. Which of the three central questions is it? How to produce. His turmeric is the same as that of two hundred others, and he sells at the market price. Which market form? Perfect competition. And at the end Osman writes, inflation in India was high this year. Does this sentence belong to micro or macro? Macro. Usha Devi has a sieve in her hand now, and sorts out stones from the rice. For each stone, one question. First. Which book did Adam Smith write? The Wealth of Nations. Second. Who is the father of macroeconomics? Keynes. Third. What does laissez-faire mean? The government does not interfere. Fourth. Land can be used for paddy or for cane. Which idea does this show? Scarce means with alternative uses. Fifth. Private and public firms side by side. Which economy? A mixed one. Close your eyes, and look at the table with the four people. Purse, people, plate, tomorrow. Who sits where? Smith, Marshall, Robbins, Samuelson. Which three questions must each country answer? What, how, and for whom. And what does the plane see, that the ant does not? The whole. Output, prices and work of the whole country. On your way home you pass the fruit seller. Guddi asks sixty rupees for the first kilo of mangoes. You take it. For a second kilo you would pay forty at the most, and a third one you would not even want as a gift. It is the same fruit from the same basket. Why? And do not forget to wash the spoon."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

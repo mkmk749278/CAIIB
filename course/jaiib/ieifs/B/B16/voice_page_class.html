@@ -1,0 +1,150 @@
+<title>B16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The big number + With taxes, or without? + Wear and tear + The country, or its people? + National income + Down to your own purse + Kottayam, Sabari Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "Smell that? Deshraj's wife has sent rotis for all of us, twelve of them, still hot. Take one before you open your notebook, because we begin with it. You know that a deficit is measured against the GDP. So I asked you, is this roti in the GDP or not? She made it herself, with work and with skill. No. Nobody has paid for it. If you buy the same roti across the road for ten rupees, it is counted. That is unfair, but it is the rule. Today is a class with sums, and people are afraid of it because of all the letters. But there are only three small questions behind them. We ask them one after the other. GDP, gross domestic product. It is the value of all final goods and services that are made inside the country in one year. Final is an important word. The baker's bread counts, but the flour in it does not count once more. Look at it from the maker's side. Mr Bakshi sells tiles for eight hundred and seventy-five crore. For clay, coal and power he has paid four hundred and sixty. What has he himself added? Four hundred and fifteen. This is his gross value added, the GVA. Add up the value that all have added, the farmer, the miller, the factory, the barber. Then you have the whole country, with nothing counted twice. A mill buys wheat for two hundred, and sells the flour for five hundred. How much is its value added? Three hundred. Now for our first question: with taxes or without? Take one tile. In the shop it costs a hundred and twelve rupees, but Mr Bakshi gets only a hundred, because twelve go to the State as tax. So there are two prices for the same tile. What the buyer pays is the market price, and what the makers actually receive is the factor cost. And sometimes the State does not take, it gives. Fertiliser costs the farmer less than it costs the maker, because of the subsidy. So to go down from the market price to the factor cost, you take the tax away, and add the subsidy again. Many turn this round. Think of the tile. The maker does not get the tax, so it goes out. GDP at market price twelve hundred crore. Indirect taxes one hundred and fifty, subsidies fifty. How much is it at factor cost? Twelve hundred less one hundred and fifty, plus fifty, is eleven hundred crore. There is one thing in the middle, and the paper likes it. It is called basic prices. The taxes on making are in it, for example the tax on the factory land. The taxes on the product, like GST, are not. So it is a staircase with three steps. Below is the factor cost. With the taxes on production you come to basic prices. With the taxes on the product you come to the market price. And just as before, subsidies move the opposite way to taxes: going up from factor cost to basic prices you subtract production subsidies, and going up to market price you subtract product subsidies. India shows its sectors at basic prices, and the big headline number at market prices. GVA at basic prices is one thousand, taxes on products one hundred and fifty, and subsidies on products thirty. How large is the GDP? Eleven hundred and twenty. Second question. Mr Bakshi's kiln is ten years old. Each year a little of it breaks away. If he does not put money aside for it, one day he stands without a kiln. This loss is called depreciation, or the consumption of fixed capital. With the wear, a number is gross. Without the wear, it is net. That is the only difference, for every one of these letters. So from the gross domestic product you come to the net domestic product, NDP. GDP eleven hundred and twenty, depreciation one hundred. That makes one thousand and twenty. What do you take away, to get from gross to net? The depreciation. And if the machines wear out faster, does the net product rise or fall? It falls. Third question. Reva's nephew is an engineer in Dubai, and sends money home. He is one of ours, but he works outside. And in Pune there is a German who earns here, and sends his money to Germany. Domestic means, inside the fence, whoever it is. National means, our people, wherever they are. To go from one to the other, you add what our people earn abroad, and take away what others earn here. This is the net factor income from abroad. So the gross national product is the GDP plus this number. In India it is mostly below zero. More goes out than comes in, as profit and interest. So our GNP is a little smaller than the GDP. GDP two thousand crore. From abroad come a hundred and fifty, and a hundred go out. What is the GNP? Fifty more come in than go out. So two thousand and fifty. Now do all three at once. Take the GDP, bring it to our people, take away the wear, and take away the taxes. What is left is the real income of the nation. It has a long name, net national product at factor cost, and a short one, national income. If you do not take the taxes away, it is the net national product at market price. When the exam just says NNP with no label after it, it simply means GNP minus depreciation. Go slowly with me. GDP at market price two thousand crore. From abroad plus a hundred. Two thousand one hundred. Depreciation two hundred. Nineteen hundred. Indirect taxes one hundred and fifty, out. Seventeen hundred and fifty. Subsidies fifty, in. Eighteen hundred crore is the national income. Now it is your turn, on paper if you have it, or step by step in your head. GDP at market price fifteen thousand crore. Depreciation twelve hundred crore. Five hundred comes in from abroad, and eight hundred goes out. Indirect taxes are eighteen hundred, and subsidies are six hundred. How large is the national income? Three hundred more goes out than comes in, so fifteen thousand minus three hundred gives fourteen thousand seven hundred. Subtract twelve hundred for depreciation, and you get thirteen thousand five hundred. Less eighteen hundred, plus six hundred. Twelve thousand three hundred crore. If the exam question also gives you exports and imports, simply ignore them, because they are already counted in the GDP. Now let us take one last step from the nation down to your own pocket, because national income is not yet in your purse. A company keeps a part of its profit, and it pays its own tax. That never reaches you. And some money reaches you that you did not earn by work, Kashibai's pension for example. That is added. What the households then really get is the personal income. And after the income tax, you have what you may spend or save. The disposable income. National income eight hundred and eighty. Companies keep sixty, their tax is forty, and fifty come as pensions. What is the personal income? Eight hundred and thirty. And after eighty of income tax? Seven hundred and fifty. That is the disposable income. Now let us test all of this with a quick practice round. In Kottayam, every second family has somebody in the Gulf, so they know this subject well; Annamma asks the questions, and Vishnu holds the chalk. A nurse from Kottayam works in Kuwait. Is her salary in India's GDP, or in India's GNP? In the GNP. She is one of ours, but she earns outside. GDP is one thousand billion, indirect taxes are five billion, subsidies are three billion, and depreciation is only zero point zero five billion. What is the net domestic product at factor cost? One thousand minus zero point zero five, minus five, plus three. Nine hundred and ninety-seven point nine five. Vishnu writes, basic prices are the factor cost plus the taxes on products. What is wrong? It must be the taxes on production. And which number is called the national income? The net national product at factor cost. Five rotis are left, and nobody dares to take the last ones. So we play for them. First. NNP is GNP minus what? Depreciation. Second. GNP is GDP plus what? Net factor income from abroad. Third. From market price to factor cost. What do you do with the subsidies? You add them. Fourth. GDP twenty-two, net income from abroad plus three, depreciation two point four, all in trillions. How much is the NNP? Twenty-two point six. Fifth. Personal income minus personal taxes. What is it called? Disposable income. Wipe your fingers, and think back over what we built. Which three questions stand behind all these letters? With taxes or without. With wear or without. Inside the country, or our people. How do you get to basic prices from the factor cost? Add the taxes on production, less the subsidies on production. And what do you get, if you take the depreciation from the GDP? The NDP. One thing we have not done. A farmer sells wheat for three hundred, the mill sells flour for seven hundred and fifty, and the baker sells bread for thirteen hundred. Is that two thousand three hundred and fifty of GDP? And how could you check your answer in a second way? Take the last roti. It is not in the GDP, but it is the best thing on this table."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

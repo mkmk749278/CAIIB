@@ -1,0 +1,150 @@
+<title>B13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is a fund? + Where from, and where to? + First sum, the working capital + Second sum, funds from operations + Yellow or white? + Thuraiyur, Pachaimalai Bank + Five questions, the way the paper asks them + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Blow the dust off first, please, this sheet is from nineteen ninety-four. Ponnusamy has kept it in his lower drawer all these years, between two ledgers. A farmer had taken a crop loan from us, for one season, and in the balance sheet everything looked fine. Only this sheet showed the cinema. It is called funds flow statement. You will learn what fund means here, how to see money moving with two balance sheets only, and how it differs from the cash flow of last time. Funds are not cash here. They are what is left in the shop to work with, if you take away what must be paid soon. Current assets minus current liabilities. This difference is the working capital. Stock one lakh, customers fifty thousand, suppliers sixty thousand. How large is it? Ninety thousand. When does it change? Think of a river with two banks. On this side everything that is current, on the other side everything that lasts. Only what crosses the river changes the fund. A customer pays. Money comes, his debt goes. Both stand on this side. Has anything crossed? No. A machine is paid with new shares. Both stand on the other side. No again. And a machine paid from the bank account? Yes. The money was here, the machine stands there. Goods are bought on credit from a supplier. Does the fund change? No. Both are current. Take two balance sheets, last year and this year, and put them side by side. Every difference is an answer. If a debt has grown, money came from there. If a long asset has become smaller, it was sold, and money came from there too. Sources. If an asset has grown, money went into it. If a debt has become smaller, it was paid. Uses, or applications. New shares, long loans, the sale of land, and the profit from the business. All of these are sources. Machines, repaid loans, dividend, tax. Uses. Buying a machine, paying a dividend, more current liabilities. Which one gives the firm money? More current liabilities. And here the cinema appears. Short-term money belongs in short-term needs, limes, seed, stock. Long-term money belongs in long-term assets. On the farmer's sheet stood a source, crop loan, for eight months. And a use, building and projector. Long. Short money in a long thing. This is diversion of funds. After eight months he had to pay, and a cinema cannot be harvested. A shop buys a delivery van out of its cash credit limit. What do you call that? Diversion of funds. The sheet has two parts. The first is the schedule of changes in working capital. Line by line you ask, better or worse? A current asset up, working capital up. A current liability up, working capital down. Take last year. Stock sixty thousand, customers ninety, cash thirty. That is one lakh eighty. Suppliers fifty and bills payable twenty. Seventy. How much working capital? One lakh ten thousand. This year stock eighty-five, customers seventy-five, cash forty-five. Two lakh five. Suppliers forty and bills thirty-five. Seventy-five. And now? One lakh thirty thousand. Twenty thousand more. Where does this twenty thousand go on the sheet, to the sources or to the uses? To the uses. The money is tied up in the shop. The second part asks how much the business itself brought in, this is called funds from operations. We start with net profit and adjust it. Profit one lakh forty thousand. In it, four non-cash items were deducted where no actual money left the business. Depreciation thirty-five thousand. Goodwill written off, twelve. Loss on a machine, eight. And twenty that were only put into the reserve. All four come back. And two things came in that have nothing to do with the business. A gain on an investment, fifteen, and a dividend, ten. They go out. How much did the business bring? One lakh ninety thousand. This is called funds from operations. In this repair, what about stock and customers? Do we touch them here, as in the cash flow? No. They are already in the working capital. Now everything together. A trader buys a machine for two lakh and sells the old one for fifty thousand. He brings in one lakh of new capital, and he pays back sixty thousand of a term loan. Sources one lakh fifty. Uses two lakh sixty. How much did he take out of the working capital? One lakh ten thousand. It went down, and this decrease stands with the sources. Now lay the two sheets side by side, Ponnusamy's yellow funds flow statement and the white cash flow statement. The yellow one looks at the working capital, the white one at cash. The yellow one thinks in years, will the money be long enough? The white one thinks in weeks, can they pay? The yellow one needs the schedule of working capital. The white one does not. And the law asks only for one. Which one? The white one, cash flow. Funds flow is a tool for managers and for bankers. Can one go up while the other goes down? Watch. A trader has fifty thousand in cash, customers owe him forty, he owes thirty. He sells on credit for one lakh. The goods cost him seventy thousand, paid in cash. And his old customers bring the forty. Cash now, fifty plus forty minus seventy? Twenty thousand. It fell by thirty. But customers now owe him one lakh. So the working capital is twenty thousand plus one lakh minus thirty thousand, which is ninety thousand. It grew by thirty thousand. So a firm can look healthy on yellow paper and still miss its instalment. Profit rises by ten per cent every year, and cash flow is negative every year. Is that a good sign for a lender? No. It is a warning. The profit sits in customers and stock. Now let us test you in an onion market. At Pachaimalai Bank in Thuraiyur, Glory compares two balance sheets, and Hameed draws the arrows. Long-term loans rose by five lakh. Source or use? Source. Land was bought for seven lakh. Of that, two lakh came out of the short-term limit. What does Glory write into her report? Diversion of two lakh. Working capital was four lakh, now it is three. Where does the one lakh stand? With the sources. The onion trader paid his supplier from the current account. Flow of funds? No. Both are current. Fold the yellow paper carefully. First. In this statement, funds means what? Net working capital. Second. A current asset rises. Does the working capital rise or fall? It rises. Third. What do you learn from a funds flow statement? Where funds came from and where they went, between two balance sheet dates. Fourth. Increase in working capital, source or application? Application. Fifth. Which of the two statements is compulsory for a company? Cash flow. Think of the river, and put things on both sides. When is there a flow of funds? When one account is current and the other one is not. And which two sources can you name? New shares, a long loan, the sale of a fixed asset, funds from operations. Zakira has listened from the door. Now you can read everybody's accounts, she says to Thenmozhi. The pickles, the cement, the cinema. Only one house is missing. Ours. A bank does not follow schedule three. It has a law of its own, and it is older than Ponnusamy."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

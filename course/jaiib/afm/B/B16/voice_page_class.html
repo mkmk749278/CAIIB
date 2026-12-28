@@ -1,0 +1,150 @@
+<title>B16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Thirteen to sixteen + Top to bottom + A bill that sleeps over the year end + When is a loan bad? + How much do we put aside? + The investments + Pattukkottai, Agniyar Bank + Five questions, the way the paper asks them + From memory (N001–N099)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N099", "text": "Here is your salary slip, Isakki. In a bank's accounts, every item goes into a numbered box called a schedule, and your salary sits in schedule sixteen. Four numbers carry the whole profit of a bank, thirteen to sixteen. Two for what comes in, two for what goes out. And then comes one line without a schedule number, called provisions and contingencies, and there most of the marks are hidden: the money we put aside for bad loans and taxes. What does a bank earn most from? Interest. Thirteen, interest earned. On loans, on bills, on bonds, on money at other banks. But a bank also earns when it does something for you. It sends money, gives a guarantee, sells dollars. Fourteen, other income. If it sells a bond, a building or gold with a gain, that is here too. And always the net figure, gain minus loss. Now what goes out. Fifteen, interest expended. To Muthammal for her deposit, to the Reserve Bank for a loan. Thirteen minus fifteen has its own name, net interest income. It is the heart of the bank. And sixteen, operating expenses. The largest line in it is you, Isakki, and all of us. Other running costs sit here too: rent, electricity, advertisements, the auditor's fee, insurance, and depreciation, which is the yearly fall in the value of the bank's buildings and equipment. Commission on a draft. Which schedule? Fourteen. Interest paid on savings accounts? Fifteen. A profit on the sale of an old jeep? Fourteen. A bank's profit and loss account is called Form B, and it has four parts: income, expenditure, profit, and finally appropriations, which means how that profit is shared or kept aside. Let us go down once, in lakh. Interest earned twelve hundred, other income two hundred. That is fourteen hundred. Against fourteen hundred lakh of income, interest paid is seven hundred, expenses three hundred, and provisions one hundred and twenty, eleven hundred and twenty in all. What is the net profit? Two hundred and eighty lakh. From last year, another fifty lakh has carried over. How much is available in total? Three hundred and thirty. By law, a quarter of profit must be locked away in a safety fund called the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty? Of two hundred and eighty. Only this year's profit counts. A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet. The Banking Regulation Act itself asks only for twenty per cent, in section seventeen. The Reserve Bank has raised it to twenty-five. A bank wants to take something out of its reserves later. May the board decide this alone? No. It needs the permission of the Reserve Bank. And there is a strict rule about the profit line: all costs and all provisions must stand above it, before the net profit is shown. You cannot hide a bad loan by paying for it out of the reserve. Now look at a special year-end adjustment in a bank's income. Suppose a trader brings us a payment bill due in ninety days; we pay him early in March and take our ninety-day discount fee up front, but thirty of those days fall in April. Has the bank already earned the part for April? No. It is income received too early. So we take it out of this year's income. Rebate on bills discounted, or unexpired discount. Because it is income received in advance, we show it as a liability under schedule five, other liabilities and provisions, and deduct it from interest earned. Then on the first of April, that entry is reversed so the amount counts as income in the new financial year. Now let us work out a quick sum on this: suppose the bill amount is three lakh sixty-five thousand rupees, the annual discount rate is twelve per cent, and thirty days fall in the next year. One year is forty-three thousand eight hundred. Divide by three hundred and sixty-five, times thirty. How much is it? Three thousand six hundred rupees. And now you can solve what the paper likes to ask. Interest one lakh, discount twenty thousand, dividend on investments ten thousand, commission five thousand. Unexpired discount two thousand. What is the total income? One lakh thirty-three thousand. The two thousand does not belong to this year. Now let us come back to provisions and contingencies, that line without a schedule number. Suppose a customer like a paper mill missed its loan instalment two weeks ago. When does the loan become bad, a non-performing asset? If interest or principal is overdue for more than ninety days. Until then we write its interest as income, even if it has not been paid. That is accrual. From then on only what really comes in counts, cash. And any interest we already booked, but never received, we reverse. Even if the government has guaranteed the loan. There is one mild exception. A loan against the customer's own fixed deposit, savings certificates or life policy. As long as they cover it, the interest may still be booked. All this stands in the Reserve Bank's prudential norms on income recognition, asset classification and provisioning. The paper calls them IRACP norms. The bad loan now goes down a staircase. For the first twelve months it is substandard. After that it is doubtful. And if somebody finds that nothing will come any more, it is a loss asset. Interest on a bad loan. Accrual or cash? Cash. Even for good loans we put a little aside. Farm loans, small firms and home loans, a quarter per cent. For medium firms and all other regular, good loans, called standard loans, the provision is zero point four per cent. For commercial real estate builders it is higher: one per cent, or zero point seven five per cent if the project is residential housing. For a substandard asset, the provision is fifteen per cent of the whole loan. And if there was no security from the beginning, it is twenty-five per cent. We have a mortgage, says Thenmozhi. Can I deduct it, before I take the fifteen per cent? No. Fifteen per cent of everything that is owed. But when it is doubtful, we cut the loan in two pieces. What the security covers, and what is bare. For the unsecured part, the bare portion with no security, the provision is one hundred per cent at once. And on the secured part, the provision rises with how long it stays doubtful: twenty-five per cent in the first year as doubtful, forty per cent from one to three years, and one hundred per cent after three years. And for a loss asset, the provision is one hundred per cent. Eighty lakh, doubtful for two years. The security is worth fifty lakh. How much on the secured part? Twenty lakh. And on the rest? Thirty lakh. Together fifty. One quick extra rule on provisions: if the bad loan was actually a fraud, the bank does not have to take the whole hit at once; it may spread the provision over four quarters, as long as it reported the fraud in time. What about a bank staff home loan, where by rule interest is collected only after the principal is repaid? Is that interest overdue from the first quarter? No. Only when an instalment is missed on its day. That finishes bad loans and provisions. Now let us shift from loans to one last special item, the bank's investments, which sit in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups. First is held to maturity: the bank plans to keep it until it ends, so today's market price does not matter, and it stays at amortised cost, its purchase cost adjusted steadily over time. The second group is available for sale, for investments the bank may sell before maturity, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books. Two old RBI limits have been removed under the new rules: the old twenty-five per cent cap on held to maturity investments, and the ninety-day holding limit for held for trading. SLR stands for Statutory Liquidity Ratio, the approved liquid securities like government bonds that a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments? No, non-SLR. Now let us put all of this to a quick test with a branch case. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates. A secured loan of fifty lakh has been bad for eight months. The provision? Seven lakh fifty thousand. Another one, ten lakh, has been doubtful for two years, security six lakh. How much in all? Six lakh forty thousand. Two lakh forty on the secured part and four lakh on the rest. Rahim writes the provision for bad loans into schedule sixteen. Right? Wrong. It stands under provisions and contingencies. Net profit two hundred crore, forty crore from last year. How much into the statutory reserve? Fifty crore. Isakki counts on his salary slip, you count in your head. First. What is schedule thirteen? Interest earned. Second. Which part of form B has no schedule number? Provisions and contingencies. Third. On a doubtful loan, how much on the unsecured part? One hundred per cent. Fourth. Rebate on bills discounted, is it income, an expense or a liability? A liability. Fifth. On which loans is the provision a quarter per cent? Agriculture, small firms, and individual housing. Put the slip away, and let us do two quick revision questions before we close. What are thirteen, fourteen, fifteen and sixteen? Interest earned, other income, interest expended, operating expenses. And the three steps of a doubtful loan with security? Twenty-five, forty, one hundred per cent. Thenmozhi closes the annual report, but it does not close well. Something thick is stuck in the middle, a chapter with a foreign name. Basel is a town in Switzerland, says Ponnusamy. What does it want from us in Tenkasi?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

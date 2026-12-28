@@ -1,0 +1,150 @@
+<title>B02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Less and less joy + Guddi's list + Two reasons why we buy less + Three who break the law + To walk on the line, or to move it + How strongly do they react? + Rourkela, Brahmani Bank + Five questions, the way the paper asks them + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "You have mango on your chin. Never mind, Guddi has seen worse. Her cart is standing under the bridge at Itarsi, and it is the first week in which the mangoes are really sweet. The first kilo you took for sixty rupees. For the second you would pay forty. And the third you would not want at all. It was the same fruit, and I asked you why. Because you are full. The first mango is a feast, the second is nice, the third is only a mango. This small feeling in your stomach carries the whole class. From it we get the law of demand, its three famous exceptions, and the sums. Mythili from Tawa Bank writes down what Guddi sells. The joy that one more piece gives you is called marginal utility. Marginal means, one more. And that it becomes smaller each time is a law, the law of diminishing marginal utility. Be careful here. Your total satisfaction still keeps growing, just more slowly, after two mangoes you are happier than after one, and total utility stops growing only when the extra satisfaction hits zero. After the third mango the extra joy is zero. After the fourth you feel ill. What has happened to the total joy with the fourth one? It goes down. Now look at Mythili's list. At eighty rupees a kilo Guddi sells ten kilos a day. At sixty she sells twenty, and at forty she sells thirty-five. Such a table is called a demand schedule. It says how much people want to buy, and can pay for, at each price. If you add up what all families in Itarsi want at each price, it is the demand of the whole market. And if you draw the table, you get a line. The price goes up the side, the quantity goes along the bottom. The line runs down, from the top left to the bottom right. High price, little is sold. Low price, a lot is sold. That is the law of demand. If the price goes up, people buy less, as long as everything else stays as it is. These last words matter. If Guddi raises her price on the day when a train with six hundred pilgrims stops, she sells more all the same. The law is not broken. Something else has changed. A student writes that a normal demand curve slopes upwards. Is that right or wrong? Wrong, it goes down. Why do people buy less, when the price goes up? There are two reasons, and the paper wants both names. Mangoes get dearer, so you look at the bananas beside them. You take something else. This is the substitution effect. And the second is quieter. Your salary is the same, but it is worth less now, because you get fewer things for it. As if you had become a little poorer. This is the income effect. Petrol goes up. Ravi takes the bus to work instead of his scooter. Which effect is it? The substitution effect. Now the exceptions, and nearly fifty past questions are about them. In three cases people buy more when the price goes up. The first is sad. A poor family lives on coarse rice, and now and then there are vegetables. The rice gets dearer. After buying it there is no money left for vegetables. So what do they eat? Even more rice. This is a Giffen good. It is a cheap staple food for the very poor, and there is nothing cheaper to replace it. Shirts, a meal in a restaurant, these are never Giffen goods. The second is vain. A handbag for three lakh rupees. If it cost three hundred, the lady would not want it. She buys the price, and not the bag. An economist called Thorstein Veblen described this. He called it conspicuous consumption, that means, buying so that others see it. And the third is expectation of future prices. Gold goes up today, and everybody fears it will rise even more tomorrow, so they rush to buy more now. One related term to keep separate is the snob effect. Here the lady sees that her neighbour has the same bag and stops wanting it, the more people own it, the less she wants it. So Giffen is for the poor, and Veblen is for the rich. Both break the same law. Which law is that? The law of demand. A watch for nine lakh rupees sells better after its price was raised. Giffen or Veblen? Veblen. People buy it to show it. Now comes the point where most people lose marks. Guddi lowers her price from sixty to forty, and sells more. She walks down on her own line. Only one thing makes her walk on the line, the price of the mango itself. If the price falls and more is sold, this is called extension of demand. If the price rises and less is sold, it is called contraction. But then a doctor says on television that mangoes are good for the heart. The price is the same, and still she sells twice as much. The whole line has moved to the right. What can move the line? Income first. If people earn more, they buy more fruit. Is it so with everything? No. The coarse rice of the poor family. If they earn more, they buy less of it, and take a better one. Such a thing is called inferior. So every Giffen good is inferior. But not every inferior good is a Giffen good. Second, the price of other things. If bananas get dearer, people come to Guddi. Bananas and mangoes replace each other, they are substitutes. And if petrol gets costlier, fewer cars are sold, because they are used together. Those are complements. Next come changes in taste, like after the doctor's advice on television, the number of buyers, and what people expect prices to be tomorrow. Three things happen. Guddi lowers her price. A college opens beside her with two thousand students. And apples become dearer. Which of these does not move the line? Her own price. With this she only walks along the line. A clerk is promoted and gets a higher salary. What happens to his demand for inferior rice? It falls. The line moves to the left. Guddi asks a very sensible question. If I raise my price, how many customers will I lose? The answer is a number, the elasticity. You ask, by how many per cent did the quantity change, and by how many per cent the price? And divide the first by the second. Yesterday the price went up by ten per cent, from a hundred to a hundred and ten, and the quantity fell by twenty per cent, from fifty kilos to forty. For price elasticity we ignore the minus sign, so twenty divided by ten is two. Two is more than one. The customers react strongly, the demand is elastic, like a rubber band. And salt? If salt doubles in price, you still put it into the dal. The quantity hardly moves. This is less than one, inelastic. What does that mean for the cash in Guddi's box? When demand is elastic, cutting the price sells so much more that total revenue rises; when demand is inelastic like salt, cutting the price only reduces total revenue. Now you. The price of umbrellas falls by ten per cent, and four per cent more are sold. How large is the elasticity, and what kind is it? Four divided by ten is zero point four. Less than one, so it is inelastic. Price elasticity has two close cousins. First, income elasticity, where you use income instead of price: above zero means a normal good, and below zero means an inferior good. Or you take the price of another good, which is called cross elasticity. Tea gets costlier, and more coffee is sold. Plus, so they are substitutes. Petrol gets costlier, and fewer cars are sold. Minus, so they are complements. Petrol goes up by ten per cent, and car sales fall by five per cent. What is the cross elasticity, and how are these two goods related? Minus zero point five. They are complements. Now let us step away from Guddi's cart for a quick practice case in Rourkela, where Brahmani Bank is reviewing a shopkeeper's business before raising his limit, Joseph has watched the shop for a week, and Swati wants to know what it means. When the shop next door raised the price of coffee, our customer sold more tea. How are tea and coffee related? Substitutes. Since the steel plant pays more, he sells less of the cheapest millet. What kind of good is it? An inferior one. He lowered the price of umbrellas, and sold a few more. Did the line move, or did he walk along it? He walked along it. And he wants to sell salt more cheaply, to earn more. What does Swati advise? Not to do it. Salt is inelastic. He would sell hardly any more, and earn less. Guddi weighs out five kilos, and with each comes one question. First. What goes on the Y axis of a demand curve, price or quantity? The price. Second. What does a demand schedule show? How much is wanted at each price. Third. Who spoke of conspicuous consumption? Veblen. Fourth. A person buys fewer things at a higher price for two reasons. What are the two effects called? Substitution effect and income effect. Fifth. Income goes up, taste changes, the price of the good itself falls. Which of these is only a movement along the curve? The good's own price. The basket is almost empty. Say it with the mango. Why is the second one worth less, and what does the line look like that comes from it? Each further one gives less joy. So people buy more only at a lower price, and the line goes down. Who is Giffen, and who is Veblen? Giffen is the cheap staple of the poor. Veblen is the luxury that is bought for show. And how do you calculate the price elasticity? Per cent of the quantity, divided by per cent of the price. So far we have looked only at the buyers. But when mangoes cost more, somebody else gets busy at four in the morning. What do the farmers do when the price goes up? And at which price do the two sides meet in the end? Guddi gives you the last mango for free. You know what it is worth to you now."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

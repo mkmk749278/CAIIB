@@ -1,0 +1,150 @@
+<title>A24b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A24b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A24b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A favour between friends + What the law says + Sharing the money + Why Zakira says no + Two books for bills + The last day of the year + Pandalur, Pandiyar Bank + Five questions, the way the paper asks them + From memory (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "The seat next to Kabir is free. He has already drawn the bill on a paper napkin, ninety thousand rupees, on Marimuthu, for three months. But he has sewn nothing for him, and Marimuthu has bought nothing. The bill looks real, and there is no trade behind it. Such bills exist, and the exam has asked about them for years. You learn what the law says, how two friends share the money, and why Zakira does not like it. After that Ponnusamy shows you the two books for bills, and one entry that every bank makes on the last day of the year. Kabir needs money for cloth before the festival. Marimuthu wants to help, but he has none either. So he gives him something else, his name. He accepts the bill. Kabir takes the bill to a bank, which discounts it, and he has the money. Three months later he gives it to Marimuthu, and Marimuthu pays the bank. To accommodate someone means to do him a favour. This is an accommodation bill. It is drawn and accepted without consideration, meaning nothing was sold or given for it, purely to raise money for a short time. It has two nicknames that the paper uses. Kite bill, because it flies on nothing but air. And wind bill. What is missing behind an accommodation bill that every trade bill has? A real sale of goods. Some people call a bill between two friends a mutual bill, is that the right name in the exam paper? No. Accommodation bill. Now suppose the two friends fall out. Can Kabir go to court and say, Marimuthu, you accepted, so pay me ninety thousand? No. He gave him nothing for it. Between the two friends, the bill creates no duty to pay. But the bank gave real money for this bill. Does Marimuthu's favour help him against the bank? Not at all. The bank can take the full amount from him. Marimuthu had to pay the bank out of his own pocket. Can he get it back from Kabir? Yes. Kabir had the money. And if Kabir himself pays the bill, can he ask Marimuthu for a share? No. The one who got the favour cannot ask the one who gave it. Marimuthu tells the bank, I never bought anything, so I do not pay. Is he right? No. The bank gave value for the bill. Often both friends need money. Then they share what the bank pays, and here comes a sum that you must be able to do. Ninety thousand, three months, twelve per cent. How much is the discount? Two thousand seven hundred. So eighty-seven thousand three hundred comes in. From the eighty-seven thousand three hundred that came in, Kabir takes two thirds and Marimuthu takes one third. How much does Marimuthu get? Twenty-nine thousand one hundred. Kabir keeps fifty-eight thousand two hundred. And the cost, the two thousand seven hundred, who carries it? Both, in the same proportion. So how much of the discount is Marimuthu's? Nine hundred. And Kabir's is one thousand eight hundred. Three months go by. Marimuthu has to pay the whole ninety thousand to the bank, for he is the acceptor. So Kabir must bring him his part before that day. How much? Sixty thousand. Two thirds of ninety thousand, not of what the bank paid. Check it. Kabir had fifty-eight thousand two hundred and gives sixty thousand. The difference is one thousand eight hundred, his part of the cost. It fits. And what about the accounting entries? They are exactly the same as for a trade bill, using bills receivable, bills payable, and discount accounts. The entries for accommodation bills are different from those for trade bills. True or false? False. So why does Zakira shake her head? Think what the bank sees. A bill with two good names. It believes that real cloth or other goods were sold and will bring in money. But nothing was sold. So no money will come by itself. Then the friends draw a new bill to pay the old one, and another to pay that. Each one is a little bigger, because of the discount. One day a bank says no, and the whole kite falls down. That is why a banker asks for the invoice and the transport paper. Marimuthu pushes the napkin back. Kabir will ask for a small loan in the normal way. Which papers show a banker that a bill has a real sale behind it? The invoice and the transport document. That covers accommodation bills. Next, imagine a trader who holds forty real or favour bills before a festival, each with a different due day, and needs a neat way to track them. So he keeps a book for the bills that he received. The bills receivable book. And another for the bills that he accepted. The bills payable book. You remember day books, like the sales book. These two work the same way. They are books of first entry, not ledger accounts. In the bills receivable book, each customer's account is credited individually right away because his dues are now covered by a bill, and at the month end the total goes in one line to the debit of the bills receivable account. In the bills payable book, each supplier is debited at once. Where does the total go? To the credit of bills payable. What goes into the columns? The date, the names, the term, the due date with days of grace, the amount, and a final remarks column showing what happened to it. The due day is the most important one. Whoever forgets it does not present the bill in time. A buyer accepted your bill. In which of your two books do you write it? In the bills receivable book. The total of the bills receivable book. Is it posted to the debit or to the credit of the bills receivable account? To the debit. One last rule belongs only to banks at year end: suppose on the first of March, our bank discounted Sankari's three-month bill and booked one thousand eight hundred as income right away. But our year ends on the thirty-first of March. Of these three months, how many belong to this year? Only one. So two thirds of the discount are not earned yet. How much is that? One thousand two hundred. We reduce this year's income by debiting interest and discount, and we credit an account with a confusing name called rebate on bills discounted. Do not mix it up with the rebate for a customer who pays early. This one is discount that we have already taken, but not yet earned. You know such a case. Income received in advance. So where does it stand in the balance sheet, with the assets or with the liabilities? With the liabilities. And on the first of April, the entry is reversed, and that one thousand two hundred becomes income for the new year. A bank discounted a bill on the first of February for four months, and took two thousand. How much is unearned on the thirty-first of March? One thousand. Two of the four months are still to come. Now let us test you far up in the hills. At Pandiyar Bank in Pandalur, Rosamma studies a bill, and Ilyas has a doubt. A timber dealer drew a bill on his brother-in-law, and there is no invoice. What does Rosamma suspect? An accommodation bill. The two of them shared the proceeds equally. The bill was for forty thousand, and the discount one thousand. How much did each one get? Nineteen thousand five hundred. How much must the dealer bring to his brother-in-law, who has accepted, before the due day? Twenty thousand. Half of the full bill. The brother-in-law refuses to pay the bank. It was only a favour, he says. Does this help him? No. Kabir folds his napkin into a boat. Five questions. First. Two other names for an accommodation bill? Kite bill and wind bill. Second. In which proportion do the friends share the discount? In the same proportion as the money. Third. Are bill books ledger accounts, or books of original entry? Books of original entry. Fourth. What is rebate on bills discounted? Discount that was received, but not yet earned at the year end. Fifth. The total of the bills payable book goes to which side of the bills payable account? To the credit side. Let the paper boat swim in your glass. What makes a bill an accommodation bill? There is no sale behind it, only the wish for money. Who can always recover from the acceptor? A holder who gave value, such as the bank. And on the thirty-first of March, how do we treat discount that belongs to April and May? We take it out of the income and show it as a liability. Thenmozhi has watched all this from behind the counter. Every shop has its books, she says. But I have never seen ours. Where are they? Ponnusamy gets up and opens a small door behind the counter that you never noticed. After you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

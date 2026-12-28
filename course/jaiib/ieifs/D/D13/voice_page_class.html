@@ -1,0 +1,150 @@
+<title>D13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What does linked mean? + What brought them together? + What is good about it? + And what is dangerous? + Still not the same + How far does it go? + Nashik, Sahyadri Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "Leave the shutter half down, please. We have twenty minutes before the first customer, and I want the whole branch to hear this. First Halke. His dollars come in three months, and he wants to fix the price today. Yes, he can. It is called a forward, and the bank tells him today how many rupees he will get. The bank is not guessing this price. It simply reflects the difference between interest rates in India and interest rates in America. So his dollar price depends on interest rates. And this is our whole class. No market is alone. On the fourth of December the Reserve Bank raised one rate, and before lunch four prices had moved in this branch. Let us see how the markets are linked, what linked them, what is good about it, what is dangerous, and why they are still not all the same. Which four prices moved? Banks borrowed from each other at a higher rate. Bonds fell. Nisar's loan became costlier. And Rukhmini's share went down a little. This is what interconnectedness means. The markets for money, bonds, loans, shares and foreign exchange are linked, so what happens in one is soon felt in the others. Four things link them: the same banks and funds work in all of them, they use the same benchmark rates, money moves to wherever it earns more, which is called arbitrage, and they share the same payment systems. Where does it begin? In the overnight money market, where the Reserve Bank sets its rate. From there it moves outwards. One of these links is asked again and again, bonds and shares. When bond yields rise, share prices usually fall. Why? A safe bond now pays more, so people want fewer shares. And the future profits of a company are worth less today when the interest rate is higher. The repo rate goes up. Which market feels it first, shares or overnight money? Overnight money. Bond yields rise sharply. What do share prices usually do? They fall. Is interconnectedness only about links between countries? No, also between the markets inside one country. Forty years ago in India these markets were like separate rooms with closed doors. Three things opened the doors. First, the rules were loosened. Before the reforms the authorities fixed most interest rates. Since then the market finds most of them. In nineteen ninety-seven the government stopped covering its needs automatically with special treasury bills from the Reserve Bank. Since then it gets only short advances, Ways and Means Advances. In two thousand came the Liquidity Adjustment Facility. That is the Reserve Bank's tool for repo and reverse repo. Second, technology. The clearing house CCIL came in two thousand one, and the bond screen NDS-OM in two thousand five. Money and papers move in minutes. Third, large investors. A fund from Singapore buys shares in the morning, bonds at noon, and dollars in the evening. One pair of hands, three markets. And one change you see at our own counter. Nisar's loan follows the repo rate directly. This is the external benchmark lending rate, or EBLR. Older loans follow the bank's own cost of money, MCLR. They move too, but more slowly. Which one follows a rate change faster, EBLR or MCLR? The external benchmark rate. What replaced the automatic treasury bills in nineteen ninety-seven? Ways and Means Advances. Now, what are the benefits of linked markets? First, the Reserve Bank turns one tap, and water comes out in every room. Its rate reaches loans and bonds quickly. This is called transmission. Second, savings find the best use. A teacher in Kochi can pay for a factory in Gujarat. That makes loans cheaper. Third, prices are fairer, called better price discovery, because many people look at them and every piece of news enters quickly. And fourth, you can spread your risk over many places. But careful. Spread does not mean gone. Linked markets do not remove risk, they pass it on. Do linked markets help the Reserve Bank, or do they weaken its policy? They help. Its rate gets through faster. More trade between countries. Is that a benefit or a cost of linked markets? A benefit. If the rooms have open doors, smoke moves too. A crisis in one country reaches the others quickly. This is contagion. Prices jump more, higher volatility, because money comes in fast and goes out fast, and the rupee feels this first. And a central bank loses a little of its freedom. This idea is called the impossible trinity. Think of three wishes: a fixed exchange rate, free movement of capital, and an independent monetary policy, an interest rate we choose ourselves. A country can have only two of them. Take an example. The rate is fixed, and money may move freely. If we make interest lower than America, everybody takes the money out, and the fixed rate breaks. Then there is a bank so linked with others that its fall would pull them down. We say, too interconnected to fail. To look at one bank is microprudential. To look at the whole system is macroprudential, and against these dangers you need the second. Extra capital for the very large banks, and a buffer that is filled in good years. Such rules protect the system. How many of the three wishes can a country have at the same time? Two. Extra capital for very large banks. Is this microprudential or macroprudential? Macroprudential. A crisis in one country spreads to its neighbours. What do we call this? Contagion. If everything is linked, why is a loan in Tokyo so much cheaper than one in Itarsi? Because markets are still different. The exam calls this heterogeneity. Countries have different laws, taxes and accounting rules. And people do not like risk equally. Moving money costs something, not everybody has the same information, and some countries limit how much may leave. In India you see it too: government bonds are traded all day, so they are more liquid, while company bonds are often not traded for weeks. And a village moneylender lives in a different world. Which market in India is more liquid, government bonds or company bonds? Government bonds. Name one reason why prices in two countries do not become equal. Taxes, laws, costs, or limits on capital. Even with these differences, markets still tie together at three levels. The first is one market linked across many places, for instance, call money costing the same in Mumbai and Kolkata, which is horizontal integration. The second is between different markets in one country, for example call money and bonds. This is vertical. The third is between countries. First a region, like the euro countries, and then the whole world. How do you measure integration between countries? With an old rule: if money can move freely, you should earn the same return everywhere after converting the currency. If you fix the exchange rate with a forward, it is covered interest parity. This is what sits inside Halke's price. If you do not fix the rate and simply rely on your forecast, that is called uncovered interest parity. And if equal returns across countries hold even after inflation is taken out, that is real interest parity. Yet real-world data shows integration has limits: two economists, Feldstein and Horioka, found that countries which save a lot also invest a lot at home, so money does not travel across borders as freely as we think. Call money in Mumbai and Kolkata has the same price. Horizontal or vertical? Horizontal. Which parity uses a forward contract? Covered interest parity. Now let us test this on a bad morning in Nashik. At Sahyadri Mercantile Bank, Raghav looks at the news, and Meenakshi has three grape farmers in front of her. American yields went up overnight, and foreign funds are selling Indian shares and taking dollars home. Does the rupee become stronger or weaker? Weaker. They all need dollars. Is this good or bad for the farmers, who export grapes and are paid in dollars? Good for them. Each dollar gives them more rupees. Meenakshi's borrower has a loan linked to the repo rate. The Reserve Bank has changed nothing today. Does his rate move? No, only when the repo rate moves. And which word does Raghav use for trouble that came from America in one night? Contagion. I can hear people outside. So quickly, five. First. When bond yields rise, share prices usually fall. Is this relation direct or inverse? Inverse. Second. Which of these is a cost, better price discovery or higher volatility? Higher volatility. Third. Fixed rate, free capital, and what is the last part of the impossible trinity? An independent monetary policy. Fourth. Different laws and taxes keep markets different. What is the exam's word for it? Heterogeneity. Fifth. Which rule looks at the whole system, microprudential or macroprudential? Macroprudential. One minute more, with eyes closed. What links the markets, and what comes with it? The same participants, the same benchmarks, money chasing higher returns, and shared payment systems. It brings faster transmission, and it also brings contagion. And what can a country never have all at once? A fixed exchange rate, free capital, and its own interest rate. Badri has a new buyer for his wheat, a mill in Dhaka. The bill is in dollars. Must every such bill between neighbours really go through New York? Or is there a shorter road? Now pull the shutter up, they are knocking."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

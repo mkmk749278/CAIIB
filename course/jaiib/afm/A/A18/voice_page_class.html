@@ -1,0 +1,150 @@
+<title>A18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three lines + The wrong person + Too much, too little + Calls in arrears + Only one side is wrong + Suspense, four quick ones + How much was in suspense + Where it stands (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Hang your wet umbrella on the door, we are not going home yet. Thenmozhi still has the eraser in her hand, and Ponnusamy will not let her use it. How do you mend a book in which you may not rub out anything? You write one more entry. It repairs the old one, and everybody can see both. This is called a rectifying entry. To rectify means to put right. First you learn to write it in three lines. Then we ask what to do when only one side is wrong. And at the end you meet a strange account that exists only as long as nobody knows the answer. The counter is our first case. Three thousand rupees, debited to purchases in place of furniture. Ponnusamy draws three lines on a sheet. On the first line, the entry that should have been. Debit furniture, credit cash. On the second line, the entry that was made. Debit purchases, credit cash. Now compare the two. Is cash wrong? No, it was credited both times. So leave cash alone. Furniture is missing on the debit side, so debit it. Purchases have a debit too much, so credit them. That is the whole art. What should be, what is, and then the difference between them. Try it with a bigger one. Five thousand was paid for setting up a machine, and it was debited to wages. What is the rectifying entry? Debit machinery, credit wages, five thousand. And why not credit cash? Cash went out once, and it was credited once. If ten thousand for a machine stands in repairs, the entry is debit machinery, credit repairs. And does the total of the trial balance move? It stays as it was. Next case. Rice for seven thousand five hundred was sold to Sohan, and somebody debited Mohan. Sales are right. Sohan should have the debit, so debit him. Mohan has a debit that is not his, so credit him. Now you alone. Credit sales of seven thousand to Mohan were posted to the page of Karan. What is the rectifying entry? Debit Mohan, credit Karan. Another one, the store itself pays a salary to Neha, and somebody debits Neha's own page, as if she owed us the money. Which account should have the debit? The salary account. So debit salary, credit Neha. And rent of three hundred and fifty that was debited to printing and stationery? Debit rent, credit printing and stationery. Sometimes the accounts are right, and only the amount is wrong. A credit sale of four thousand five hundred was entered as five thousand four hundred, on both sides. Nine hundred too much on each side. How do you take something out of an account? You post it on the opposite side. Sales are a credit account, so debit sales with nine hundred. The customer has a debit, so credit the customer with nine hundred. From this comes a rule that you can use every time. Too little, add on the account's own side. Too much, put the extra on the other side. So revenue that is ten thousand too high? Debit revenue ten thousand, and credit cash if it was a cash sale, or the customer if it was on credit. A purchase of five hundred was entered as seven hundred and fifty, in purchases and on the supplier's page. How do you mend it? Debit the supplier two hundred and fifty, credit purchases two hundred and fifty. Now two that went into the wrong book altogether. A member brought back goods for four thousand. The clerk credited the member correctly, but he debited purchases. The debit belongs to sales returns. What is the entry? Debit sales returns, credit purchases. The second one is harder, and past papers had it. Goods for seven hundred and fifty were bought from Arjun Traders, and somebody wrote them into the sales book. What was made? Debit Arjun, credit sales. What should be? Debit purchases, credit Arjun. So debit purchases seven hundred and fifty, because the debit is missing. Debit sales seven hundred and fifty, to take the false sale out. Now look at Arjun's account. He already has a wrong debit of seven hundred and fifty, and the right credit of seven hundred and fifty is missing. How much do you credit to him? One thousand five hundred. Once to cancel, and once to put it right. The same doubling comes back whenever an amount is on the wrong side. A balance was carried to the debit side in place of the credit side. You credit twice the amount. Now one quick example from companies, not from a store. When a company sells shares, it may ask for the money in parts, and each part is called a call. Some shareholder does not pay in time. This unpaid money is called calls in arrears. It has a debit balance, and it is deducted from the share capital in the balance sheet. Later he pays. The clerk credits share capital, but he should have credited calls in arrears. So what is the rectifying entry? Debit share capital, credit calls in arrears. And if the money was written to the shareholder's own account instead, you debit that account, and again credit calls in arrears. Are calls in arrears added to the capital, or deducted? Deducted. So far, two accounts were wrong each time, and so you had a debit and a credit. But what if only one account is wrong? Eight hundred and twenty was sold to a member. The sales book is right. On her page, somebody posted two hundred and eighty. Five hundred and forty is missing on her debit side. But what would you credit? Nothing else is wrong. If you find it before the trial balance is made, it is easy. You write the missing amount on her page, with a short note why. No journal entry. But suppose the trial balance is already made, it does not agree, and the auditor comes tomorrow morning. You cannot wait until the mistake is found. Then you open a guest room for the difference. The suspense account. On which side does it go? On the side that is short. The debit side is short by five hundred and forty, so the suspense account comes on the debit side, and the list agrees. The credit side is bigger by two thousand. On which side do you put the suspense account? On the debit side. Now the mistake is found, and you have a partner for the entry. Debit the member five hundred and forty, credit suspense five hundred and forty. Look at the suspense account. Debit five hundred and forty, credit five hundred and forty. It is empty. When all one-sided errors are found, it closes by itself. A sale of ten thousand to Ashok and Sons was posted on their page as one thousand. What do you debit, what do you credit, and how much? Debit Ashok and Sons nine thousand, credit suspense nine thousand. Let us do the ones that come again and again. The sales book was overcast by two thousand. Sales have too much credit, so debit sales and credit suspense for two thousand. And undercast by two thousand? Then it turns around. Debit suspense, credit sales. Purchases of two thousand five hundred were posted as five thousand two hundred, in the purchases account only. What is the entry? Debit suspense, credit purchases, two thousand seven hundred. In the list of debtors, a balance of six thousand was forgotten. A debit is missing. So debit sundry debtors, which is all the small debtors added together, and credit suspense. Before the trial balance, does a one-sided error need the suspense account? No. A note on the page is enough. And does the new counter wrongly put in purchases ever need the suspense account? Never. Two accounts were wrong, and the list agreed. The paper also turns the question around. Four totals were wrong, how big was the suspense account? Take the small sheet and draw two columns. Sales undercast by three hundred. Purchases returns undercast by one hundred. Both are credits, so the credit side is short by four hundred. Purchases undercast by four hundred. Sales returns undercast by two hundred. Both are debits. How much is the debit side short? By six hundred. So on which side was the suspense account, and how big? Debit, two hundred. Six hundred minus four hundred. One more, and it is full of traps. The suspense account shows a debit of nine thousand six hundred. Three errors are found. Furniture for twelve thousand was debited to purchases. A sales return of four thousand eight hundred was never entered. And a discount of two thousand four hundred that we allowed to a customer is on his page, but not in the discount account. Which of the three touches the suspense account? Only the discount. The other two left the list in agreement. So debit discount allowed, credit suspense, two thousand four hundred. From the nine thousand six hundred debit balance, how much is still in suspense? Seven thousand two hundred, debit. More mistakes are still waiting. If the year ends and the suspense account is still open, it must be shown in the balance sheet. A debit balance goes to the assets, a credit balance to the liabilities. In a bank's balance sheet, each heading has a fixed schedule number. A suspense account with a debit balance goes under other assets, Schedule eleven. With a credit balance, it is under other liabilities and provisions, Schedule five. Under which heading does a bank show a suspense account with a debit balance? Other assets."}]}, {"file": "part_2.mp3", "section": "Dindigul, Kodaganar Bank + Five questions, the way the paper asks them + From memory (N090–N115)", "turns": [{"speaker": "Teacher", "first": "N090", "last": "N115", "text": "Now let us test you at another counter. At Kodaganar Bank in Dindigul, Selvi mends the books of a lock maker, and Irfan writes the entries. Twelve hundred of locks were sold to Rajesh, and Rakesh got the debit. Does Irfan need the suspense account? No. Two accounts are wrong. Debit Rajesh, credit Rakesh. The trial balance is already made. Then he sees that the purchases book was undercast by eight hundred. What is the entry? Debit purchases, credit suspense. The wages for a new drilling machine, nine hundred, are in the wages account. What is the rectifying entry? Debit machinery, credit wages. Selvi's suspense account is now at zero. Does this prove that no error is left? No. Errors that never disturbed the list can still be there. The rain has become softer. Five questions before the bus comes. First. When is a suspense account opened? When the trial balance does not agree, and the final accounts cannot wait. Second. The excess is on the credit side. On which side is the suspense account? Debit. Third. Is the suspense account permanent or temporary? Temporary. Fourth. Purchases have an excess debit, on one side only. How is it mended with suspense? Debit suspense, credit purchases. Fifth. A sale to Sita was debited to Gita. What do you credit when you mend it? Gita. Close the notebook. What are the three lines that Ponnusamy drew? What should be, what is, and the difference between them. Which errors go through the suspense account? Only one-sided errors, found after the trial balance. Eleven new entries stand in the ledger, and no figure was rubbed out. Thenmozhi puts the eraser into Ponnusamy's drawer, and he locks it. Isakki has a different worry. He found a slip in a book of last year. That year is closed, the profit is shared out, and wages of that year do not exist any more. Whom do you debit when the account is gone? Mind the puddle at the gate."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

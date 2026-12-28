@@ -1,0 +1,150 @@
+<title>D19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The rent goes into the jar + Two sums from the paper + A rate that is fixed before + Side by side + Where the thousand rupees went + Up, down, or the same + Tiruttani, Kolli Bank + Five questions, the way the paper asks them + From memory (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "Six hundred jars made, five hundred sold, one hundred on the shelf. Sankari says, I earned four thousand rupees. Mr Ganapathy says, five thousand. Nobody has made a mistake. And nobody has stolen a thousand rupees. They are standing on the shelf. Today you learn to see them there. First the auditor's way of counting, then both ways side by side, and then a formula that turns one profit into the other in ten seconds. Sankari counted like this. A jar costs thirty rupees, mangoes and work. And the rent of six thousand is written off in full this month. Mr Ganapathy counts differently. Without the workshop there would be no jar. So a share of the rent belongs in every one of them. Six thousand rupees, six hundred jars. How much rent is in each? Ten rupees. So for him a jar costs forty. The jar has absorbed its share of the fixed cost, as bread absorbs milk. That is absorption costing, also called full costing. All costs of making go into the product, the variable and the fixed ones. The accounting standards want it like this for the value of the stock, A-S two and Ind A-S two. Only the costs of making go into the jar, not the salesman and not the office. Those belong to the month in absorption costing too. Which costing puts the variable and the fixed production costs into the product? Absorption costing. Does the salesman's commission go into the value of the stock? No. A factory makes twenty thousand lamps a year. Material and direct labour cost forty-five rupees a lamp. The variable overheads are seventy-five thousand in all, and the fixed ones two lakh twenty thousand. The trap is that the first number is per lamp, while the two overhead figures are for the whole year. So divide both overheads by twenty thousand first. How much is fixed overhead per lamp, and how much is variable overhead per lamp? Eleven rupees, and three rupees seventy-five. And the whole lamp? Fifty-nine rupees seventy-five. Now let us try a tougher exam question that has been asked nine times, combining absorption costing with break-even. The variable cost is two hundred rupees, the total cost is two hundred and eighty, the fixed cost is forty lakh, and the margin of safety is twenty per cent. You need to find the number of units and the selling price in three small steps. First, how much fixed cost is in one piece, and how many pieces were made? Eighty rupees. So fifty thousand pieces. Second. With twenty per cent safety, where is the break-even point? At forty thousand pieces. And there the contribution must pay the whole forty lakh. How much is that for each piece? One hundred rupees of contribution per piece. Add the two hundred rupees of variable cost, and the selling price is three hundred. Do not try to add a profit onto two hundred and eighty; always find the selling price through the break-even point. Sometimes only a profit on the cost is given. Full cost one hundred and fifty, and a profit of twenty per cent on it. The price? One hundred and eighty. And if the paper says twenty per cent profit on the selling price, then cost is eighty per cent of that price, so you divide the cost by point eight. Mr Ganapathy does not wait until the end of the month. He fixes the ten rupees in advance, from the budget and the normal number of jars. So if she makes only five hundred and fifty jars, how much rent have they absorbed? Five thousand five hundred. But six thousand were paid. Five hundred rupees have found no jar. That is under-absorption. If she makes more than six hundred, it is over-absorption. In both cases the difference is put right in the profit and loss account. With Sankari's method, which is called marginal costing, there is no such thing, because the rent is never put into the jars. Ten thousand rupees were absorbed, and nine thousand spent. Under or over? Over-absorption. Now put the two methods side by side. What does the exam mostly ask here? Five clear differences. First, the fixed cost of production. In marginal costing it belongs to the month, in absorption costing to the product. Second, stock valuation: without the fixed production cost, closing stock is valued lower; with it included, closing stock is valued higher. Third, the middle line of the profit statement: marginal costing shows contribution, while absorption costing shows gross profit. Fourth, the purpose: marginal costing is for internal management decisions and break-even analysis, while absorption costing is required by accounting standards for published accounts. And the last one, under- and over-absorption, exists only in absorption costing. But one thing is common to both: the fixed cost is paid in both methods, and the question is only when it is charged against profit. Now two statements. First, absorption costing puts the fixed production cost into the product. Second, that is why you need it for the break-even point. Are they right? The first is right, the second is wrong. For the break-even point you need marginal costing. Which of the two do the accounting standards demand for the stock? Absorption costing. In which of the two is the stock valued lower? In marginal costing. And which one is used for cost-volume-profit, or break-even, analysis? Marginal costing. Now both methods in full. Five hundred jars at fifty rupees give twenty-five thousand of sales, for both. Sankari takes off fifteen thousand for the five hundred jars sold at thirty rupees each, and the whole rent of six thousand, leaving four thousand. Mr Ganapathy subtracts the full cost of the five hundred jars sold, at forty rupees each, from twenty-five thousand. How much profit is left for him? Five thousand. Because one hundred jars are still on the shelf, each with ten rupees of rent inside. This part of the rent waits there for the next month. Do you see the formula? How much the stock has grown, times the fixed cost in one piece. So one more. Ten thousand pieces made, eight thousand sold, and fixed production costs of ten lakh. By how much is the profit higher with absorption costing? Two lakh rupees. And the stock in the books? It is higher by the same two lakh. Now with something on the shelf from the beginning. Opening stock five hundred, closing stock eight hundred, fixed cost ten rupees a piece. The difference? Three thousand rupees. Only the three hundred additional ones count. So the rule is simple. If you make more than you sell, the stock grows, and absorption costing shows the higher profit. Next month Sankari makes five hundred and sells six hundred. The shelf becomes empty. Which way shows the higher profit now? Marginal costing. Now the old rent comes off the shelf and burdens the auditor's profit. And if she makes just as many as she sells? Then both are equal. Over the whole life of the workshop both are equal too. At some time every jar is sold. A bank officer should remember this when he reads a factory's accounts. A nice profit and a warehouse that grows and grows. Perhaps nobody wants the goods, and only the rent is hidden in them. Closing stock is the same as opening stock. Which profit is higher? Neither. They are equal. Now let us test you in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk. He has made five thousand cups. The variable cost of one is sixty rupees, and his fixed production costs are one lakh. The full cost of a cup? Eighty rupees. He has sold four thousand, and began with an empty store. What is the closing stock worth in the balance sheet? Eighty thousand rupees. With marginal costing his profit would be fifty thousand. How much does he show with absorption costing? Seventy thousand rupees. He wants to spend all of it. What does Anbu tell him? That twenty thousand of it still stand in the store, and are not in his pocket. Panchavarnam lets a steel cup ring, and we take five questions, the way the paper asks them. First. Which costs go into the stock in absorption costing? All production costs, variable and fixed. Second. When is the profit higher in absorption costing? When production exceeds sales. Third. Which costing shows a contribution? Marginal costing. Fourth. Ten thousand radios, eighty rupees of direct cost each, eighty thousand variable and two lakh fixed overheads. The cost of one? One hundred and eight rupees. Fifth. Absorption costing is used for the break-even point. Right or wrong? Wrong. The hundred jars on the shelf, that is the whole picture. How do you turn one profit into the other? Change of stock times fixed cost of one piece. Which one is higher when the shelf becomes fuller, and which one when it becomes empty? Fuller, absorption. Emptier, marginal. Sankari has taken the thousand rupees off the shelf by selling the jars. But she does not want to be surprised in this way again. She takes a large sheet, writes twelve months across the top, and asks, what will come in, and when?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

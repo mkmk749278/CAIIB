@@ -1,0 +1,150 @@
+<title>D25 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D25 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D25/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is a lease? + Two kinds of lease + Three special kinds + Good and bad + Tax and accounts + Law and banks + Ponda, Mandovi Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "Please leave your keys and coins in the bowl, for we are going in to a scanner. Dr Shabnam has hired it for a week, to try it. She wants one for five years without buying it. I asked, who is the owner, and who writes it off in the tax papers? Both times the answer is the leasing company, and not she. Why should anyone do that, pay for five years and own nothing? This is what we want to understand today. First what a lease is. Then the two kinds that the exam asks again and again. Then tax and accounts, and at last the law, and what a bank may do. Two people are in it. The lessor owns the machine. The lessee uses it. Keep the endings apart. The lessor is the owner. With double e at the end, it is the one who receives the machine. For the use, the lessee pays a rent, every month or every quarter. It is called the lease rental. And at the end the machine goes back. It never becomes hers by itself. If the rent for a month is paid at the beginning of that month, we say it is payable in advance. If it is paid at the end, it is in arrears. India learned this late. The First Leasing Company of India opened in Chennai in seventy-three. Banks came in through subsidiary companies in eighty-four, and with their own departments ten years later. Dr Shabnam gets the scanner from a leasing company. Who is the lessor? The leasing company. What is the rent in a lease called? The lease rental. Who owns the machine at the end of a lease? The lessor. Now the most important part, more than thirty past questions come from here. Think of a taxi, and of a house that you rent for your whole life. An operating lease is the taxi. You take the machine for a short time, and you can give it back with notice. The owner repairs it. And if a better model comes out, the old one is his problem. This is called the risk of obsolescence. After you, he gives it to the next one, and the next. So his money comes back from several users. Computers, cars, aircraft, windmills. That is typical. A finance lease is the other one. It lasts for almost the whole life of the machine, and you cannot cancel it. You repair it, you insure it, and if it becomes old-fashioned, that is your problem. So all risks and rewards are yours, as if you had bought it. Only the name on the paper is still the lessor's. The exam gives you a case, and you ask one question. How long is the lease, compared with the life of the machine? An aircraft lives twenty years, and a company takes it for five. Which lease is it? Five of twenty years is only a quarter. An operating lease. Who carries the risk that the machine becomes old-fashioned, in an operating lease? The lessor. A lease cannot be cancelled, and the user repairs everything. Which kind is it? A finance lease. An Indian firm leases servers to a firm in Singapore for eight months, and repairs them itself. Which kind? An operating lease. Now let us look at three special kinds of leases. First is sale and leaseback: a factory owns a good machine, needs cash, sells it to a leasing company, and leases it back on the same day. The machine never moves. But now there is money in the account. The second special type is a leveraged lease, used for very expensive assets like an aircraft or a ship. The lessor himself does not have enough money, so he borrows most of it. He puts in about twenty per cent, and a lender gives eighty. So there are three parties, lessor, lender and lessee. If the user stops paying, the lender can take only the machine and the rent, not the rest of the owner's property. That is called non-recourse. And the depreciation on the whole machine belongs to the owner. And if the lessor and the lessee live in different countries, it is a cross-border lease. Our airlines use many aircraft like this, both by operating and by finance lease. The lessor borrows a part of the price from a bank. What kind of lease is this? A leveraged lease. How many parties does it have? Three. You sell your own machine and rent it from the buyer. What is it called? Sale and leaseback. Now, what are the advantages and disadvantages of leasing? Dr Shabnam counts on her fingers: she needs no large sum on the first day, so her cash stays free for medicines and wages. And in an operating lease she always gets a modern machine. But at the end she owns nothing. Over the years she pays more than with a bank loan. And she may not change the machine, or give it to somebody else. Which one is a disadvantage of leasing, a large first payment, or no ownership at the end? No ownership at the end. Next, let us see how tax works in a lease. A machine loses value every year, and the tax law lets the owner count this loss as a cost, that is depreciation. In a lease the lessor claims depreciation, because he owns the machine. Dr Shabnam does not. She counts the whole rent as her cost. Now the accounts, and here an old answer and a new one live side by side. Listen closely, for it is asked often. Two firms need the same machine. Firm A borrows and buys it, while Firm B rents it by an operating lease. Firm A now has a debt in its books. In the old way, firm B has nothing in its books, only the rent. So its debt to equity ratio, that is debt divided by the owners' money, looks better. This is the answer in the past questions. The new accounting standard for companies, Ind A-S one sixteen, says a lease is a debt too. So the right to use the machine goes into the books as an asset, and the future rents as a liability. Then the ratio goes up. Only short leases, up to twelve months, and low-value items stay outside. So read the question. If it says, the lease is capitalised, or brought into the books, the ratio rises. If it stays outside, the firm with the lease looks better. Who claims depreciation in a lease? The lessor. A lease is brought into the books as a liability. Does the debt to equity ratio go up or down? Up. One firm borrows and one has a lease outside its books. Which one shows the lower ratio? The one with the lease. Now for the law behind a lease. There is no special leasing act in India. A leased machine is treated as bailment under the Indian Contract Act, something you are trusted with and must return. For land and houses it is another law, the Transfer of Property Act. A bank may lease machines too. The Reserve Bank treats this like a loan, with the same rules for bad debts. And a bank may lend money to a leasing company, but it may not lease a machine to a leasing company. Which law governs the lease of a machine? The Indian Contract Act. May a bank lease equipment to a leasing company? No. Now let us test this in a harbour town. In Ponda, a boat company sits before Agnes at Mandovi Commercial Bank, and Suhas reads from its file. It takes a boat engine for two years. The engine lasts for sixteen, and the owner repairs it. Which lease? An operating lease. It sells its own crane to a leasing company and keeps using it. What is this? Sale and leaseback. The boatman wants to count depreciation on the leased engine. May he? No, the lessor does. The engine costs one crore. The lessor pays twenty lakh himself and borrows the rest. How much does he borrow, and what is this lease called? Eighty lakh, and it is a leveraged lease. The scanner is humming, and we have a moment. First. Who is the legal owner in a lease? The lessor. Second. Which lease can be cancelled? The operating lease. Third. Which lease passes the risks and rewards to the user? The finance lease. Fourth. How large is the lender's part in a leveraged lease, roughly? Eighty per cent. Fifth. Where did leasing begin in India, and in which year? In Chennai, in seventy-three. Take your coins back, and tell me something while you count them. How do you know an operating lease? It is short, you can cancel it, and the owner repairs the machine and carries the risk. And a finance lease? Almost the whole life, no way out, and the risk is yours. At the gate Halke is waiting. He needs a tractor. But he does not want to give it back after five years. It should be his. When does it become his, on the first day or with the last rupee? And who counts the depreciation there? The nurse wants to close, so out with us."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

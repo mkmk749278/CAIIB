@@ -1,0 +1,150 @@
+<title>D02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two ways of paying + Before the tax begins + The staircase + The rebate + One step above + The old way + The rent + Vilathikulam, Vaippar Bank + Five questions, the way the paper asks them + From memory (N001–N099)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N099", "text": "Seven lakh twenty-five thousand a year. That is on Thenmozhi's pay slip, and she asked how much income tax the government takes from it. What do you guess? Nothing at all. And today you will see why, step by step, with the calculator. We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes. There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it. Under the new tax law, it is in section two hundred and two, while older papers still write section one hundred and fifteen BAC. It has lower rates, but you can claim very few deductions. Anyone who wants can choose the old regime. The rates are higher, but there you can claim deductions for your savings, your insurance and your rent. Thenmozhi says nothing to her bank about it. In which regime is she? In the new one. First something is taken off from every salary, without any bills or proof. The standard deduction. In the new regime seventy-five thousand rupees. In the old one fifty thousand. This has been asked again and again, so say both once aloud. If the salary is less than this, only the salary is taken off. It never goes below zero. Seven lakh twenty-five thousand, less seventy-five thousand. What is left is her taxable income. How much? Six lakh fifty thousand. How much is the standard deduction in the old regime? Fifty thousand. Now the rates. They are like a staircase, and each step is four lakh wide. Up to four lakh you pay nothing. For everybody, young or old. From four to eight lakh, five per cent. From eight to twelve, ten. From twelve to sixteen, fifteen. Sixteen to twenty lakh, twenty per cent. Twenty to twenty-four, twenty-five. And above twenty-four lakh, thirty per cent. Many are afraid of the next step. If I get more pay, they say, then I pay ten per cent on everything. No. The ten per cent is only for the money that lies on that step. Now Thenmozhi. Six lakh fifty thousand. Four lakh is free. Two lakh fifty thousand is left, at five per cent. How much is that? Twelve thousand five hundred. A taxable income of ten lakh. What is the tax under these slabs? Forty thousand rupees. Twenty thousand for the step up to eight lakh, and twenty thousand for the two lakh above it. But I said she pays nothing. The reason is the rebate: if your taxable income is not more than twelve lakh, the government wipes out the tax. It is the whole tax, but at most sixty thousand rupees. Look, that is exactly the tax on twelve lakh. Check it. Four lakh at five per cent is twenty thousand. Four lakh at ten per cent is forty thousand. Together sixty thousand. So her twelve thousand five hundred disappears. And with a salary? Add the seventy-five thousand. Up to twelve lakh seventy-five thousand a year, an employee pays nothing. The rebate is only for people who are resident here. And it is not for capital gains on shares, which have their own rate. In the old regime the rebate is smaller. Up to five lakh of income, at most twelve thousand five hundred. A salary of eleven lakh, in the new regime. How much tax? Nothing. After the standard deduction it is below twelve lakh. In the old papers you may find a rebate of twenty-five thousand up to seven lakh. Is it right today? No. Sixty thousand, up to twelve lakh. Zakira, the manager, earns more. After all deductions she has fourteen lakh. Now comes the sum that the paper likes best. Does she get a rebate? No. She is above twelve lakh. So the full staircase counts, from the bottom. Four lakh free. Then twenty thousand. Then forty thousand. And two lakh at fifteen per cent, thirty thousand. Together ninety thousand. And now the last piece, which many forget. The health and education cess, four per cent of the tax. Not of the income. Four per cent of ninety thousand is three thousand six hundred. So she pays ninety-three thousand six hundred. On the calculator, ninety thousand times one point zero four. And for the very rich there is an extra tax on the tax, the surcharge. In the new regime it is at most twenty-five per cent. In the old one it could go up to thirty-seven. Now you try one. A taxable income of thirteen lakh, in the new regime. What is the total tax to be paid, including the cess? Seventy-eight thousand. Twenty, forty and fifteen thousand make seventy-five thousand. And four per cent of it is three thousand. What is the cess calculated on? On the tax. Ponnusamy has stayed in the old regime. He has insurance, a provident fund and a home loan. Let us see how it looks there. Up to two lakh fifty thousand free. From sixty years of age three lakh, and from eighty years five lakh. Then five per cent up to five lakh, twenty up to ten lakh, and thirty above it. These age limits are only in the old regime. A favourite trap, because in the new one four lakh is free for a girl of twenty and for a man of ninety. Now a sum that has been asked in the exam. A salary of nine lakh after the standard deduction, rental income of three lakh, and savings interest of fifty thousand. What do they make together? Twelve lakh fifty thousand. This is the gross total income. Then he takes off his savings, one lakh fifty thousand, and his health insurance, twenty-five thousand. And of the savings interest, ten thousand is free. What remains as total income? Ten lakh sixty-five thousand rupees. Some exam answer keys forget the ten thousand, and get ten lakh seventy-five thousand. If the paper offers only that, take it. How much is free for a person of sixty-five, in the old regime? Three lakh. And in the new regime? Four lakh, as for everybody. One old-regime item is still missing, which matters if someone like Thenmozhi pays rent and picks the old regime. Her salary contains a house rent allowance, and a part of it can be free, but only in the old regime. There are three numbers, and the smallest of them is free. The allowance that she really gets. The rent that she pays, less ten per cent of her salary. And forty per cent of the salary, in the largest cities fifty. Suppose her basic salary for this HRA calculation is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent. The second number first. Rent less ten per cent of the salary. How much? Ninety-six thousand. Forty per cent of the salary is one lakh ninety-two thousand. So which of the three is free? Ninety-six thousand, the smallest. Anyone who pays rent without receiving HRA can still claim a separate rent deduction, but again only in the old regime. In the old regime there is also professional tax, which can be deducted from the salary. Now let us practise on three pay slips at another branch. At Vaippar Bank in Vilathikulam, Poongodi hands Devaraj three pay slips to calculate. A doctor gets a salary of seven lakh from the hospital, and nothing else. New regime. How much tax? None. Six lakh twenty-five thousand is taxable, and the rebate wipes out the tax. A teacher has a taxable income of five lakh, in the old regime. Rebate? Yes, twelve thousand five hundred. So she pays nothing. An engineer has a taxable income of sixteen lakh, new regime. What is the tax without the cess? One lakh twenty thousand. And with the cess? One lakh twenty-four thousand eight hundred. With those three pay slips done, let us do five quick questions, just the way the paper asks them. First one: how much is the standard deduction for an employee in the new regime? Seventy-five thousand. Second. Up to which taxable income is there a rebate in the new regime? Twelve lakh. Third. Which regime is the default? The new one. Fourth. Can you use the house rent allowance in the new regime? No. Fifth. A gross total income of eight lakh, and deductions of one lakh. What is the total income? Seven lakh. Walk up the staircase once more, four lakh by four lakh. In which order do you work out the tax on a salary? Standard deduction, then the slabs, then the rebate, and at the end the cess. And which rates come after nil in the new regime? Five, ten, fifteen, twenty, twenty-five, thirty. Thenmozhi buys tea for everybody. But Zakira counts on her fingers. Must I pay the ninety-three thousand all at once in March? No, says Mr Ganapathy. The State does not like to wait so long."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>B02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + From the trial balance + Why every adjustment lands twice + Four small words + The limes in the store + Customers who will not pay + Koothattukulam, Muvattupuzha Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "Turn to the last page of Sankari's book and put your finger on the thirty-first of March. Everything above is right. And still, the profit that you read from it would be wrong. The electricity of March is missing. The insurance is there, but half of it is for next year. And the limes still left in the store have not been counted in the books yet. Before we prepare the final accounts, we correct these items. They are called adjustments. In the exam you get a list of them below the trial balance, and each one goes to two places. The starting point is the trial balance. You know it, a list of all balances, debits in one column, credits in the other. On the debit side stand assets, expenses, losses, purchases, what customers returned, called return inward, and drawings. On the credit side, liabilities, capital, income, sales, and what we sent back to suppliers. And provisions. A small test. Return inward. Which side? The debit side. Goods come back from the customer, so it is the reverse of a sale. Do both columns agree? Then the sums are right. But it does not prove that nothing is missing. If a bill was forgotten completely, both sides miss it. And if they do not agree on the last day, the difference is parked in a suspense account, until the mistake is found. When do we make the final accounts? At any time? At the end of the accounting period. For our banks and companies, on the thirty-first of March. Think of the electricity. Sankari used it in March. So it belongs to this year, no matter when she pays. You know this idea. Income and expense in the year to which they belong. So we make an entry, although no money moves. And an entry has two sides. That is why each adjustment lands in two places. Only one kind lands in one place. If the item already stands inside the trial balance, the first half is done, and you use it once. Four words come again and again. We go through them with four papers from her drawer. First paper. Electricity for March, three thousand, not paid. An outstanding expense. The expense goes up by three thousand. And she owes it. The entry is, debit electricity, credit outstanding electricity. The same with a salary or a rent that is not paid yet. Second paper. Insurance for the car, twelve thousand for a year, paid on the first of January. How many months of it belong to the next year? Nine. January, February and March belong to this year. So only three thousand is this year's expense. Nine thousand is prepaid. Deduct it from the expense, and show it as an asset. Debit prepaid insurance, credit insurance. So in the insurance account, the prepaid part stands on the credit side. Traditional accounting rules classify prepaid expenses as a representative personal account, because it stands for a person who owes us a service. Third paper. A cousin rents a corner of her yard. The rent for March, one thousand, has not come yet. She has earned it all the same. Debit accrued rent, credit rent. Fourth paper. A hotel has already paid two thousand for April. She has the money, but has not earned it yet, this is income received in advance. We deduct it from this year's income. And on which side of the balance sheet does it stand? With the liabilities. She still owes pickles for it. A simple test for all four. Do I still have to get something? Asset. Do I still have to give something? Liability. Accrued interest on a deposit. Asset or liability for the person who saves? Asset. What is the entry for salaries that are not paid at the year end? Debit salaries, credit outstanding salaries. Now to the store. On the last evening Thenmozhi counts limes, oil and full jars. What is left over is the closing stock. Its cost has already gone into the purchases. But it was not used up. So it comes back out. Credit the trading account, and show it as an asset. At which value? You remember, the lower one of cost and net realisable value, that is, what it still brings when sold. But she bought limes in October at forty rupees a kilo, and in March at fifty. Which of them are still there? The usual thought is, the old ones went first. First in, first out, or FIFO. So the new, costlier ones are left. Or you mix them. All costs together, divided by all kilos. The weighted average. A third way says, the last ones went first. Last in, first out. This is not allowed in India. Now think. Prices rise all year. Which way gives the higher closing stock, first in first out, or last in first out? First in, first out. The costlier ones are left in stock. May a company use last in, first out? No. And why does the counting matter so much? If she forgets limes for eight thousand seven hundred, her costs look higher than they were. What happens to the profit? It is too low, by eight thousand seven hundred. Now for the last adjustment: bad debts. Her debtors owe her two lakh five thousand, and one hotel that owes five thousand has closed for good. This money is gone. This is a further bad debt. Add it to the bad debts in the profit and loss account, and take it off the debtors. The entry is, debit bad debts, credit the debtor. Two lakh is left. From experience, five per cent of this amount will not be recovered. She sets that aside. Five per cent of which amount, of two lakh five thousand or of two lakh? Of two lakh. Take away the lost ones first. So the provision is ten thousand. And how much stands in the balance sheet for debtors? One lakh ninety thousand. Now the profit and loss account. In the trial balance there were already four thousand of bad debts, and an old provision of six thousand from last year. Add the old bad debts of four thousand, the further bad debts of five thousand, and the new provision of ten thousand. Then subtract last year's old provision of six thousand, because it already reduces the burden. How much is the charge? Thirteen thousand. And if the closed hotel pays after all, two years later? Then it is income. Debit cash, credit bad debts recovered, not the hotel, because its account is already closed. Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator. Debtors fifty thousand, five thousand of them lost, and on the rest a provision of eight per cent. What does the balance sheet show? Forty-one thousand four hundred. Bad debts stand inside his trial balance. Does Nizar take them off the debtors again? No. Because it is already inside the trial balance, it was already deducted from debtors earlier. A tenant paid the rent for April and May already in March. Where does it go? Out of the income, and to the liabilities. Before our quick revision, here is one more exam-favourite adjustment: manager's commission after charging commission. Suppose the dealer pays his manager ten per cent of the profit left after that commission, and profit before commission is two lakh twenty thousand. So the profit after it is one hundred parts, the commission ten, together one hundred and ten. How much is the commission? Twenty thousand. The drawer is empty, only a rubber band is left in it. Five questions. First. What is the entry for accrued income? Debit accrued income, credit income. Second. Prepaid expenses. Asset or liability? Asset. Third. What does FIFO stand for? First in, first out. Fourth. Outstanding wages outside the trial balance. Which two places? Added to wages, and shown as a liability. Fifth. A bad debt from last year is recovered. Which account do you credit? Bad debts recovered. Put the rubber band around the four papers. What were they called? Outstanding, prepaid, accrued, and received in advance. Which ones are liabilities? Outstanding expenses, and income in advance. What do you take off first, the lost debts or the provision? The lost debts. Now the list is complete, thirty lines long. Sankari sighs. And how does this become a profit? Ponnusamy puts three empty boxes on the table. Every line goes into exactly one, he says. Take the first line, carriage inward."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

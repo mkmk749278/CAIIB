@@ -1,0 +1,131 @@
+# Voice parts from `course/jaiib/afm/A/A22/script_class.md`
+
+One teacher voice. Paste each part into ElevenLabs text to speech and generate it in one go;
+same voice and settings for every part.
+
+## part_1.mp3 · Opening + The two sides + Two things that do not decide + Everything until it is ready + Before and after + The hard pairs + A third group that has almost gone + Why the line matters + Money that comes in + How much was added? + Manjoor, Mukurthi Bank + Five questions, the way the paper asks them + From memory (N001–N118) (1 turns, 9861 chars)
+
+**1. Teacher** (N001–N118)
+```
+Stand in the middle of the room, away from the walls, they are still wet. Marimuthu says the paint is an asset. Zakira says it is an expense. Both are quite sure. Thenmozhi draws a line on the floor with a piece of chalk. To the left, what goes into the balance sheet. To the right, what goes into the profit and loss account. Every bill of this business has to fall on one side. Today you learn to throw it on the right side in five seconds, because the exam gives you a bill and nothing more. And at the end we do the same with money that comes in. On the left stands the new filling machine. It was bought once, it works for five years, and Sankari can fill more jars than before. This is capital expenditure. It buys something lasting, or it makes a lasting thing better. It goes into the balance sheet as an asset. On the right stand the wages, the rent, the electricity. They come again every month, and after the month their use is over. This is revenue expenditure. It keeps the business running, and it goes into the trading or the profit and loss account. Such costs come again and again, and mostly they are small. So ask three questions. Does it bring something for more than one year? Does it increase our capacity, letting us produce more than before? Is it a thing that does not come back every month? Yes means left. No means right. Regular costs that come again and again. Are they a feature of capital expenditure? No, of revenue expenditure. And for how long does the benefit of revenue expenditure last? Not beyond the current year. Now the wall. It cost eight thousand. Marimuthu says, that is a lot of money, so it must be an asset. The amount does not decide. A hotel pays fifty lakh for electricity, and it is still an expense. And a chair for eight hundred can be an asset. And how you pay does not decide either. Cash, cheque, or on credit, it is all the same. So what does paint do? It keeps the wall as it was. Sankari does not fill one jar more because of it. Even if it lasts three years? A factory paints and repairs its hall every three years for five lakh, and wants to show it as an asset. Is that correct? No. It only keeps the hall as it is. Revenue expenditure. Zakira wins. The eight thousand rupees goes to the right of the line. Now throw the bills of the filling machine. The price, ninety thousand. Left, of course. The lorry that brought it from Coimbatore. The men who fitted it. The oil for the first test. Marimuthu wants to throw them to the right, transport, wages, oil. But without them the machine would not run. Everything that brings an asset to its place and makes it ready for use belongs to the asset. A trade discount comes off the price, and so does GST that you get back. And if the machine is bought on credit, it goes into the journal, not into the purchases book. You know this from the class on depreciation. So the freight on a new machine is capital expenditure. Wages are paid for installing a machine. Which account do you debit? The machinery account. If you wrote it to wages, it would be an error of principle. Now a sum. A machine costs forty thousand, testing one thousand, preparing the site five thousand. Moving the whole factory costs twenty thousand, and the opening of a new branch ten thousand. What is the capital expenditure? Forty-six thousand. Moving and opening do not belong to the machine. Here is one that surprises people. A family inherits land, and somebody lives in the old hut on it. They pay that person to move out, and then they pull the hut down. Both make the land ready for use. So both are added to the cost of the land. The same work can stand on two different sides. It depends on when you do it. Marimuthu buys an old lorry, second-hand, and it does not even start. He pays thirty thousand to put it in order. This happens before it can be used. So it is part of the price of a working lorry. Capital. One year later he changes the brakes for four thousand. The lorry only stays what it was. Which side? Revenue. A company buys a building for ten lakh and renovates it for fifty thousand, before it moves in. Capital or revenue? Capital. The building now stands at ten lakh fifty thousand. A small part of a machine that cost twenty lakh is worn out, and a new one costs five thousand. Which side? Revenue. The machine works as before, no more. But if you throw out the old machine and buy one that makes twice as many jars at half the cost, that is a new asset. Capital. Three pairs come again and again, so we lay them side by side. Lawyers. You buy land, and the lawyer writes the deed. That belongs to the land. But if a neighbour later claims your land, and the lawyer defends it, you only keep what you have. Buildings. A second floor gives more room. Whitewash gives none. The law forces a cinema to build one more exit. It is new and it stays. Third pair, research and development. You met it last time. Research is always an expense. Development becomes an asset when all six conditions are met. You remember them. It can be made, they want to finish it, and they can use it or sell it. It will bring money, they have the means, and the cost can be measured. And what was once an expense can never be turned into an asset later. A lawyer defends the title to a house that you have owned for years. Capital or revenue? Revenue. And designing software for five lakh, which a company will use for years? Capital, as an intangible asset. Older books have a third heap, between left and right. A huge advertising campaign, for example. The money is gone, but people will remember it for three years. They called it deferred revenue expenditure and put a part of it into each of the three years. The standard for intangible assets has closed this door. Advertising, training, starting a company, moving a business. All of that is an expense, at once. So a big advertising campaign for a new pickle. Which side? Revenue. Is this only a quarrel between clerks? Zakira wipes the chalk from her hands. For a bank it is one of the most important things in a balance sheet, she says. Suppose the owner puts repairs of two lakh on the left. Then the expense is missing on the right. What happens to the profit? It is too high, by two lakh. And the assets are too high as well. He looks richer than he is, to get a loan. In the exam, this is called window dressing. And the other way round. He throws a machine to the right, as an expense. Then profit and assets are too low. A part of his wealth is hidden. A computer is written off as office expense. Is the profit of the year too high or too low? Too low. We have sorted money going out; now draw the same line for money coming in. Sankari got a bank loan of two lakh, is that income? Of course not. She has to give it back. So it goes to the left, into the balance sheet, as a liability. This is a capital receipt. It creates a debt or capital, or it makes a fixed asset disappear. Loans, shares, debentures, and the money for an old machine. And a government grant for buying a machine counts here too. A revenue receipt comes from the daily business, again and again. Sales, rent, interest, commission. And a bad debt that gets recovered later. It creates no debt, and it takes away no asset. Why is money from debentures a capital receipt? Because the company must pay it back. It creates a liability. Sale of pickles, issue of shares, a term loan. Which one is not a capital receipt? The sale of goods. One thing needs care. An old machine stands in the book at thirty thousand, and it is sold for thirty-six thousand. The full thirty-six thousand is the capital receipt, and only the gain goes into the profit and loss account. How much is it? Six thousand. And watch the name: interest on capital that an owner receives is not a capital receipt, it comes every year, so it is revenue income for the owner. Before we test you, here is one small past-paper sum to find the year's capital expenditure: fixed assets start at one lakh and end at one lakh twenty thousand, and depreciation for the year was fifteen thousand. Without buying anything, only eighty-five thousand would be left at the end. But there are one lakh twenty thousand. So how much was bought? Thirty-five thousand. The rule is, closing minus opening, plus depreciation. Now let us test you, chalk in hand. At Mukurthi Bank in Manjoor, Leela and Anwar sort the bills of a vegetable cold store. A new cold room was added, so that twice as much fits in. Left or right? Left, capital. The monthly service of the cooling motor. Left or right? Right, revenue. The owner sold an old weighing bridge and entered the full price as income. What does Anwar say? Wrong. The price is a capital receipt. Only the gain or loss goes to profit and loss. He also shows road repairs of three lakh as an asset. What does Leela do with his profit? She takes three lakh off. The paint is almost dry. Five questions, five throws. First. Freight on a new machine. Capital or revenue? Capital. Second. Wages for routine repairs? Revenue. Third. Legal fees for buying land? Capital. Fourth. Which of these does not decide, the length of the benefit, or the way of payment? The way of payment. Fifth. A bad debt is recovered. Which kind of receipt is it? A revenue receipt. Rub out the chalk line with your foot. Which three questions did you ask each bill? Use for more than a year, more capacity or life, and does it come back every month? Money comes in and must be paid back. Which receipt? A capital receipt. There is a knock on the open door. It is Mr Selvaraj, who has three hotels at the waterfalls. He wants pickles for sixty thousand, today. But he can pay only after the season, in three months. Sankari looks at Zakira. She needs the money now, for limes. Zakira takes a sheet of paper out of her bag. There is an old trick, she says. Bring him a chair.
+```
+
+## Line order (for the edit)
+- N001: Stand in the middle of the room, away from the walls, they are still w
+- N002: Thenmozhi draws a line on the floor with a piece of chalk. To the left
+- N003: Every bill of this business has to fall on one side. Today you learn t
+- N004: And at the end we do the same with money that comes in.
+- N005: On the left stands the new filling machine. It was bought once, it wor
+- N006: This is capital expenditure. It buys something lasting, or it makes a 
+- N007: On the right stand the wages, the rent, the electricity. They come aga
+- N008: This is revenue expenditure. It keeps the business running, and it goe
+- N009: Such costs come again and again, and mostly they are small.
+- N010: So ask three questions. Does it bring something for more than one year
+- N011: Yes means left. No means right.
+- N012: Regular costs that come again and again. Are they a feature of capital
+- N013: No, of revenue expenditure.
+- N014: And for how long does the benefit of revenue expenditure last?
+- N015: Not beyond the current year.
+- N016: Now the wall. It cost eight thousand. Marimuthu says, that is a lot of
+- N017: The amount does not decide. A hotel pays fifty lakh for electricity, a
+- N018: And how you pay does not decide either. Cash, cheque, or on credit, it
+- N019: So what does paint do? It keeps the wall as it was. Sankari does not f
+- N020: Even if it lasts three years? A factory paints and repairs its hall ev
+- N021: Is that correct?
+- N022: No. It only keeps the hall as it is. Revenue expenditure.
+- N023: Zakira wins. The eight thousand rupees goes to the right of the line.
+- N024: Now throw the bills of the filling machine. The price, ninety thousand
+- N025: The lorry that brought it from Coimbatore. The men who fitted it. The 
+- N026: But without them the machine would not run. Everything that brings an 
+- N027: A trade discount comes off the price, and so does GST that you get bac
+- N028: You know this from the class on depreciation. So the freight on a new 
+- N029: Wages are paid for installing a machine. Which account do you debit?
+- N030: The machinery account.
+- N031: If you wrote it to wages, it would be an error of principle.
+- N032: Now a sum. A machine costs forty thousand, testing one thousand, prepa
+- N033: What is the capital expenditure?
+- N034: Forty-six thousand. Moving and opening do not belong to the machine.
+- N035: Here is one that surprises people. A family inherits land, and somebod
+- N036: Both make the land ready for use. So both are added to the cost of the
+- N037: The same work can stand on two different sides. It depends on when you
+- N038: Marimuthu buys an old lorry, second-hand, and it does not even start. 
+- N039: So it is part of the price of a working lorry. Capital.
+- N040: One year later he changes the brakes for four thousand. The lorry only
+- N041: Which side?
+- N042: Revenue.
+- N043: A company buys a building for ten lakh and renovates it for fifty thou
+- N044: Capital or revenue?
+- N045: Capital. The building now stands at ten lakh fifty thousand.
+- N046: A small part of a machine that cost twenty lakh is worn out, and a new
+- N047: Which side?
+- N048: Revenue. The machine works as before, no more.
+- N049: But if you throw out the old machine and buy one that makes twice as m
+- N050: Three pairs come again and again, so we lay them side by side.
+- N051: Lawyers. You buy land, and the lawyer writes the deed. That belongs to
+- N052: Buildings. A second floor gives more room. Whitewash gives none. The l
+- N053: Third pair, research and development. You met it last time. Research i
+- N054: You remember them. It can be made, they want to finish it, and they ca
+- N055: And what was once an expense can never be turned into an asset later.
+- N056: A lawyer defends the title to a house that you have owned for years. C
+- N057: Revenue.
+- N058: And designing software for five lakh, which a company will use for yea
+- N059: Capital, as an intangible asset.
+- N060: Older books have a third heap, between left and right. A huge advertis
+- N061: They called it deferred revenue expenditure and put a part of it into 
+- N062: The standard for intangible assets has closed this door. Advertising, 
+- N063: So a big advertising campaign for a new pickle. Which side?
+- N064: Revenue.
+- N065: Is this only a quarrel between clerks? Zakira wipes the chalk from her
+- N066: Suppose the owner puts repairs of two lakh on the left. Then the expen
+- N067: It is too high, by two lakh. And the assets are too high as well.
+- N068: He looks richer than he is, to get a loan. In the exam, this is called
+- N069: And the other way round. He throws a machine to the right, as an expen
+- N070: A computer is written off as office expense. Is the profit of the year
+- N071: Too low.
+- N072: We have sorted money going out; now draw the same line for money comin
+- N073: Of course not. She has to give it back. So it goes to the left, into t
+- N074: This is a capital receipt. It creates a debt or capital, or it makes a
+- N075: And a government grant for buying a machine counts here too.
+- N076: A revenue receipt comes from the daily business, again and again. Sale
+- N077: It creates no debt, and it takes away no asset.
+- N078: Why is money from debentures a capital receipt?
+- N079: Because the company must pay it back. It creates a liability.
+- N080: Sale of pickles, issue of shares, a term loan. Which one is not a capi
+- N081: The sale of goods.
+- N082: One thing needs care. An old machine stands in the book at thirty thou
+- N083: The full thirty-six thousand is the capital receipt, and only the gain
+- N084: Six thousand.
+- N085: And watch the name: interest on capital that an owner receives is not 
+- N086: Before we test you, here is one small past-paper sum to find the year'
+- N087: Without buying anything, only eighty-five thousand would be left at th
+- N088: So how much was bought?
+- N089: Thirty-five thousand.
+- N090: The rule is, closing minus opening, plus depreciation.
+- N091: Now let us test you, chalk in hand. At Mukurthi Bank in Manjoor, Leela
+- N092: A new cold room was added, so that twice as much fits in.
+- N093: Left or right?
+- N094: Left, capital.
+- N095: The monthly service of the cooling motor.
+- N096: Left or right?
+- N097: Right, revenue.
+- N098: The owner sold an old weighing bridge and entered the full price as in
+- N099: Wrong. The price is a capital receipt. Only the gain or loss goes to p
+- N100: He also shows road repairs of three lakh as an asset. What does Leela 
+- N101: She takes three lakh off.
+- N102: The paint is almost dry. Five questions, five throws. First. Freight o
+- N103: Capital.
+- N104: Second. Wages for routine repairs?
+- N105: Revenue.
+- N106: Third. Legal fees for buying land?
+- N107: Capital.
+- N108: Fourth. Which of these does not decide, the length of the benefit, or 
+- N109: The way of payment.
+- N110: Fifth. A bad debt is recovered. Which kind of receipt is it?
+- N111: A revenue receipt.
+- N112: Rub out the chalk line with your foot. Which three questions did you a
+- N113: Use for more than a year, more capacity or life, and does it come back
+- N114: Money comes in and must be paid back. Which receipt?
+- N115: A capital receipt.
+- N116: There is a knock on the open door. It is Mr Selvaraj, who has three ho
+- N117: But he can pay only after the season, in three months. Sankari looks a
+- N118: Zakira takes a sheet of paper out of her bag. There is an old trick, s

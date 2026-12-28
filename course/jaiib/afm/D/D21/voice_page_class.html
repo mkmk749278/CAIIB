@@ -1,0 +1,150 @@
+<title>D21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Where do you begin? + How much to make + The box in July + Four ways to sort them + From zero + What did we get for it? + Radhapuram, Melagiri Bank + Five questions, the way the paper asks them + From memory (N001–N110)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N110", "text": "The year ends with a fine profit, and in July there is no money in the box. Can both be true? Yes, and it breaks more firms than bad goods do. Profit is counted when you sell. Money is there only when somebody pays. So Sankari needs more than one sheet. We build them one after the other. How much to sell, how much to make, how much money to have. And then we meet three other ways of thinking about a budget, and one of them has been asked more than thirty times. You begin with what holds you back. With Sankari these are the customers. She could make a thousand jars, but nobody would buy them. So the sales budget comes first. With most firms it is so. Only where a machine or a material is scarce, you begin there. From the sales budget comes the production plan, then the material and labour hours needed, and finally the costs and the cash. Each of these sheets belongs to one function of the firm. So they are called functional budgets. A budget for a new machine or a building is one of them too, the capital expenditure budget. And at the end all of them are put together in one. A planned profit and loss account and a planned balance sheet. This is the master budget. Which budget brings all the others together? The master budget. To which kind does the capital budget belong? To the functional budgets. In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June, one hundred should remain on the shelf for July. How many must she make? Six hundred and twenty. So the rule. Sales, plus the stock you want at the end, minus the stock you already have. It is counted in pieces, not in rupees. What it costs stands in the production cost budget. The production budget also notes the quality expected, and later you check against it whether the output target was reached. With the material it goes in the same way. What you need, plus the wanted closing stock, minus the opening stock. Sales five thousand, opening stock four hundred, closing stock six hundred. How many pieces must be produced? Five thousand two hundred. In what is the production budget mainly expressed, in units or in rupees? In units. Now the sheet for the money, the cash budget. What is in the box, what comes in, what goes out, what remains. Only what really passes over the counter counts. A sale on credit does not come in this month, but the payment for an old one does. And depreciation? Does anybody hand over money for it? No. So it stays outside. Also provisions, and goodwill that is written off. Now April. In the box are twenty thousand rupees. Cash sales bring fifty thousand, and customers from March pay forty thousand. How much is there in all? One lakh ten thousand. Cash going out is thirty-five thousand for purchases, twenty-five thousand for wages, and twenty thousand for overheads, except five thousand of those overheads are depreciation. How much is really paid? Seventy-five thousand. So what remains at the end of April? Thirty-five thousand rupees. For May this is the opening balance, and so it goes from month to month until July. And now Sankari sees it four months before. In July thirty thousand rupees will be missing. She goes to Zakira in good time, and not on the last day. This is what the sheet is for. And if too much lies in the box, she puts it away for a while. A town prepares a cash budget for its waste lorries. Lorry purchase, wages, diesel, depreciation. What does not belong in it? The depreciation. Why do you make a cash budget? To see in advance when money is short and when there is too much. We have now met several kinds of budgets, and the paper likes to ask on what basis they are divided. There are four. By scope, functional or master. By capacity, fixed or flexible. By time, short or long. And by conditions, basic or current. Only the last pair is new. A basic budget stays unchanged for a long time. A current budget is made for a short time, for the conditions of today. Which of the two is better for control? The current one. And the four steps of the work. You prepare it, you have it approved, you carry it out, and you compare. What comes directly before the execution? The approval. Now the favourite of the examiners. In many offices next year's budget is easy to make, you just take last year's figures and add five per cent, which is called incremental budgeting. Ponnusamy knows an office that has paid for ink ribbons for years, and the typewriters went long ago. Nobody ever asked. And this is where zero-based budgeting begins. Every expense must be justified again, as if there had been no last year. Some papers call it the premium budget. It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in America. Does zero mean that everybody gets nothing? No. You only start your reasons at zero. It has four steps. First, you divide the work into small parts about which management can decide, called decision units. For each one you write a decision package. What it costs, what it gives, and what would happen with less or more. Then you rank these packages, and from the top down you allocate money to them until it is used up. It suits best where nobody sees the use directly. Training, advertising, research, public offices. For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year. There is also the priority-based budget. There scarce money goes first to what matters most. A public company has raised its budgets by five per cent each year. Now all heads must justify everything anew, without looking at the past. Which method is that? Zero-based budgeting. What are the four steps, in the right order? Units, packages, ranking, allocation. A town has spent two crore rupees on water. Is that good? You cannot say. You only know what went out. Performance budgeting asks for more. What did we get for it? How many homes with clean water, and what did one cost? So it is built on the aim of the spending, not only on the list of expenses. It does not forget the money, it ties it to the result. And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from. You read in it what is being carried out, what it costs, and what is expected from it. What it does not show is unfinished or pending work that is left undone, and that exact point has been asked five times. Both are at home in government, in public companies, and in charities, where profit is not the measure. The head of a town wants better water for the people. Which method do you recommend? Performance budgeting. And if expenses are sorted by large programmes, not by departments? Programme budgeting. Now let us step out of Sankari's workshop for one final drill at Melagiri Bank in Radhapuram, near the southern sea, where Sulaiman dries fish, wants a loan for the rainy months, and Jothi checks his budget sheets. He wants to sell two thousand packets, has three hundred, and wants to keep two hundred. How many must he produce? One thousand nine hundred. He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month? Seven thousand rupees short. Inside his eighty-two thousand, four thousand is included for the wear of his boat. What do you do with it? Take them out, that is depreciation. So only three thousand are missing. He asks for fifty thousand. What does Jothi say to him? That his own sheet shows a need of three thousand for this month, and she looks at the next months with him first. It smells of salt and sun in the branch, and we take five questions, the way the paper asks them. First. Which budget looks like a balance sheet and a profit and loss account? The master budget. Second. Who developed zero-based budgeting? Peter Pyhrr. Third. The capital expenditure budget is a kind of which budget? A functional budget. Fourth. What is not in a cash budget? Depreciation and other items without cash. Fifth. On what is performance budgeting based? On the objective of the expenditure and its measurable result. All the sheets lie side by side on Sankari's floor. How do you find the number of pieces to produce? Sales plus closing stock minus opening stock. And how do zero-based and incremental budgeting differ? Incremental takes last year and adds something. Zero-based justifies everything anew. Here our last sheet ends. When we began, Thenmozhi could not tell a debit from a credit, and Sankari kept her money in a biscuit tin. Now Thenmozhi reads a balance sheet, and Sankari knows what a jar costs, where her profit begins, and when the box will be empty. And you can do it too. Take past questions now, a calculator and a quiet hour, and when a sum does not work, come back to the class that belongs to it. Ponnusamy, who never praises anybody, has written something under her last page. It balances."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

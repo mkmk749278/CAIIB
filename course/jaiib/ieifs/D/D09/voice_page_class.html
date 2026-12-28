@@ -1,0 +1,150 @@
+<title>D09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The old houses + The clock and the account + The switch + In the shop window + Words that the exam loves + Sagar, Bewas Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N102)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N102", "text": "Wait, do not switch off the television, Rukhmini's company is on it. That small green number at the bottom is her company's share price. She bought ten more on Friday, and asked whether they were hers on the same evening. No. They came on Monday, the next working day. And her second question was, what stops the market when everybody runs to the door? There is a switch for it. You will see it today. First, the stock exchanges where trading happens, then settlement timing, the circuit breaker switch, the instruments you can buy, and some market words that the exam loves. A hundred and fifty years ago some brokers met under a banyan tree in Bombay. From this came the oldest stock exchange in Asia, BSE, in eighteen seventy-five. Then Calcutta, in nineteen hundred and eight. In nineteen ninety came an exchange for small and medium companies that the big exchanges did not want. It was the Over the Counter Exchange of India. Two years later, in nineteen ninety-two, came the National Stock Exchange, or NSE. And in Gujarat's GIFT City, India's international financial hub, there are two more exchanges; the first one there was India INX, and it belongs to BSE. More than twenty past questions want them in the right order. BSE, Calcutta, the one over the counter, NSE, and GIFT City at the end. All of them are regulated by SEBI. Three separate laws govern this market: one for securities contracts, one for SEBI, and one for depositories. A bill proposes to merge them into a single code, though it is not yet a law. An exchange is called an auction market. Everybody calls a price, and the best ones find each other. Which one is the oldest in Asia? BSE. For whom was the Over the Counter Exchange made? For small and medium companies. Which came first, NSE or the Calcutta exchange? Calcutta. You buy today. The share is yours on the next working day, and the seller has his money. This is T plus one. For the five hundred largest companies you can also choose the same day, T plus zero. You can use it if you want, but it is optional. Earlier, settlement took two working days. And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE. The other is CDSL, Central Depository Services Limited, promoted by BSE. How do you see which one yours is? Look at the number. With CDSL it has sixteen digits, only digits. With NSDL it begins with two letters, I and N. Rukhmini buys on a Thursday, and Friday is a holiday. When does she get her shares? On Monday. How many digits does a CDSL account number have? Sixteen. Which exchange promoted NSDL, NSE or BSE? NSE, together with IDBI and UTI. Now for that panic switch. One morning there is bad news, and everybody rushes to sell. Falling prices trigger even more selling. People need a break, to drink water and think. So the whole market is stopped. This is the market-wide circuit breaker. It works at three steps. When the index has moved by ten, by fifteen, or by twenty per cent. The index means Sensex or Nifty, whichever gets there first. At ten and fifteen per cent, trading pauses briefly; at twenty per cent, it is over for the day and everybody goes home. And here is the trap. It does not work only when prices fall. It works also when they rise. Fifteen, twenty, twenty-five. Is this the right list of steps? No. Ten, fifteen, twenty. At eleven in the morning Nifty has risen by twenty per cent. When does trading start again? Not before the next trading day. Which papers can you buy on the exchange? First the equity share. You are an owner, you vote, and you get a dividend if there is one. If the company is closed, you are the last one to get something. Then the preference share. It has a fixed dividend, and it is paid before the equity shares. But normally it has no vote. There is one exception, and it is asked. If no dividend is paid for two years, the preference shareholder may vote on everything. In some preference shares, unpaid dividends add up, so what was not paid this year must be paid later; these are cumulative. A debenture, as you know, makes you a lender to the company, not an owner, so you get interest and no voting right. And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines. You can also buy bonus shares, given free to owners, and rights shares, offered first to existing owners, once they are listed, but not a treasury bill, because that belongs to the money market. Now let us try a quick share-profit calculation like the exam asks. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges. That is twelve thousand and sixty in all. She sells them for three hundred each and gets fifteen thousand. So she has gained two thousand nine hundred and forty. Do not forget the charges. Who gets paid first when a company is closed, the preference share or the equity share? The preference share. A preference dividend has not been paid for two and a half years. May the holder vote? Yes, on everything. A hundred shares are bought at a hundred and eighty, with charges of two hundred. They are sold at two hundred. What is the gain? The cost is eighteen thousand two hundred, the sale twenty thousand. A gain of one thousand eight hundred. Now let us run through a few market terms the exam loves. First, a quick reminder of the green shoe option from the last class: up to fifteen per cent extra shares can be issued to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company. When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. Another basic term is the spot price, which is simply the current price for immediate delivery today, rather than on a future date. A share costs a hundred in Mumbai and a hundred and two elsewhere at the same second. Somebody buys here and sells there. This is arbitrage, a gain without risk, and it brings the prices together. A speculator is different. He takes a risk and hopes. Another term you will hear often is large-cap, which means the hundred largest listed companies; their prices usually move more calmly than small ones. And how do you say how fast a share has grown over some years? With the compound annual growth rate, CAGR. From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Because it is two years, press the square root key to get one point two, subtract one to get point two, and that is twenty per cent a year. Not twenty-two. Half of forty-four forgets that the gain itself has grown. When does an anchor investor buy, before the issue opens or after it closes? One working day before it opens. Is the securities transaction tax a direct or an indirect tax? Direct. A share grew from four hundred to four hundred and eighty-four in two years. What is its compound annual growth rate, or CAGR? One point two one, and the root of it is one point one. Ten per cent. Now let us test these rules with a quick branch case. At Bewas Commercial Bank in Sagar, Shruti has brought her whole folder to check a few rules. She bought shares on Tuesday. When are they hers? On Wednesday. Her account number has sixteen digits and no letters. Which depository is it? CDSL. She sells some on the exchange. Which tax does she pay? The securities transaction tax. And she holds a debenture, and wants to vote at the meeting. Can she? No, she is a creditor. The advertisement is on, so we have two minutes. First. Which was the first exchange in GIFT City? India INX. Second. By how much must the index move, so that the market closes for the day? By twenty per cent. Third. Which exchange promoted CDSL? BSE. Fourth. How many extra shares can be given out by a green shoe? Fifteen per cent of the issue. Fifth. What do we call a gain without risk from two prices at the same time? Arbitrage. Now mute the television, and let us see what you remember. In which order did the exchanges come? BSE, Calcutta, the Over the Counter Exchange, NSE, GIFT City. And the three steps of the circuit breaker? Ten, fifteen and twenty per cent. But there is a market that never closes. When Mumbai sleeps, it works in London, and then in New York. Every day it moves more money than all the share markets together. Halke's soya cake goes to Spain now, and the buyer pays in dollars. Where are they changed, and who fixes the price? Rukhmini, now you may turn the sound on again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

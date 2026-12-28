@@ -1,0 +1,150 @@
+<title>A20b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A20b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A20b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The repair man + The taxman + Good and bad sides + Which thing, which method + The whole family + The fastest of all + Part of a year + Changing your mind + Gudalur, Pykara Bank + Five questions, the way the paper asks them + From memory (N001–N093)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N093", "text": "Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them. Eighteen thousand a year in equal parts, or twenty thousand in the first year and less after that, which depreciation method should Sankari choose? The answer comes from two people: the repair man and the taxman. After this class you can say for any asset which method suits it, and why. A new machine hardly needs a mechanic. In the fifth year he comes every month. So the repairs go up from year to year. Now think of the whole burden of a year, depreciation and repairs together. With the straight line method, depreciation is always the same, and the repairs climb on top of it. So the last years carry the most, just when the machine gives the least. With written down value, depreciation is high when the repairs are low, and low when the repairs are high. Together, the burden is nearly even. This is the greatest advantage of the written down value method, and the paper asks for it often. Which method makes the yearly total of depreciation and repairs nearly equal? The written down value method. And in which method does this total grow every year? The straight line method. Nirmala opens the tax file. For your own books, she says, you may choose. For the income tax, an ordinary business may not. Income tax law works with written down value. It groups similar assets, such as all computers or all vehicles, into one block with a single rate for the whole block. So for a general business, income tax law does not accept the straight line method, which is always listed as one of its main disadvantages. What does a company do, then? It may use straight line in its own accounts, and calculate again for the tax. Which method does income tax law recognise for general business assets? Written down value. Let us be fair to both. What are the advantages of the straight line method? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value. What goes against straight line? The total yearly cost keeps rising, and income tax law does not accept it for ordinary businesses. And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left. Against it, a small book value always remains on the books. And to find the exact rate from cost, life, and scrap value, you need a complicated root formula that a basic calculator cannot easily handle. Both methods share one weakness: the money locked up in buying the machine could have earned interest elsewhere, and neither method counts that lost interest. Needing a complicated formula to find the rate, is that a weakness of straight line or of written down value? Of written down value. Now let us pick the right method for everyday assets. Take a lease of ten years: it gives the same use every year and ends on a fixed day, so use straight line, in equal parts. Now take a building, a cupboard, or a patent, a legal right with a fixed life. All three need little repair and give steady use, so use straight line again. Now take a machine, a lorry, or a computer. They need heavier repairs later, or become outdated after three years, so use written down value. You choose now. A delivery van that will need the garage more every year. Which method? Written down value. And a shop taken on lease for twelve years? Straight line. Are these two the only methods? No. The accounting standard for fixed assets, A-S Ten, does not force one on you. It only asks that the method match how the asset is used up, and it names three: straight line, diminishing balance, which is just another name for written down value, and units of production, where you count what the machine makes. Textbooks also list five more names you only need to recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation, which is used for small items like loose tools by checking their value each year. Three of these get a class of their own next, so do not learn them now. But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine. Straight line, units of production, revenue-based. Which one is not a proper method for a machine? The revenue-based one. One quick trap from past papers, take a guess: you may see FIFO, First In First Out, in the options; is FIFO a method of depreciation? No, that is for valuing inventory, the stock of goods. One relative of written down value is in a great hurry. It is called double declining balance. You take the straight line rate and double it, simply two divided by the useful life. With a life of five years, one fifth is twenty per cent a year, so double is forty per cent. Then you use it like written down value, on what is left. Sankari's computer cost sixty thousand rupees. It lasts three years, and nothing is left at the end. One third, doubled, is two thirds. In the first year two thirds of sixty thousand, forty thousand. How much is left in the book? Twenty thousand. And the depreciation of the second year is two thirds of twenty thousand. How much is it? Thirteen thousand three hundred and thirty-three. Because the rate is doubled, this method writes off a much heavier chunk at the start. Straight line, ordinary written down value, sum of the digits, double declining. Which takes the most in the first year? Double declining balance. Now that we have covered the methods, what if a business buys an asset in the middle of the year? Suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts? In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation. The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? Fifty thousand. An asset is bought on the first of January. How many months count up to March? Three. One last rule before we practise: after three years, Sankari wants to change from one method to the other. Is she allowed to do that? Yes, if the new method fits the use of the machine better. And what about the three years behind her? They stay as they are. A-S Ten treats this switch as a change in an accounting estimate, which simply means you continue from today's book value and change only the coming years. The old rule wanted every past year calculated again from the start, but that rule is gone. Is a change of method corrected in the past years, or only for the future? Only for the future. Now let us test you in the tea hills. At Pykara Bank in Gudalur, Ambika looks at a tea factory's plan, and Jamal at its tax papers. The factory uses straight line for its rolling machines, and the owner complains that the later years are too heavy. Why? The depreciation stays the same, and the repairs rise. Jamal asks: which method would even this out? Written down value. The factory also holds a fifteen-year lease on a godown. Which method there? Straight line. A drier with a life of eight years is put on double declining balance. What is the rate? Twenty-five per cent. One eighth is twelve and a half, doubled. Nirmala closes her tax file, and now it is time for five quick questions. First. Which method never brings the book value to zero? Written down value. Second. Which method suits an asset with heavy repairs in its later years? Written down value again. Third. Does A-S Ten allow only one method? No, it allows a variety of methods. Fourth. A car is bought on the first of October. What part of the yearly depreciation goes into the accounts of the first year? Half. Fifth. Which one of the two is simpler, and spreads the cost evenly? The straight line method. Let us do three final recap questions without looking at any notes. Which method do you give to a building, and which to a lorry? Straight line for the building, written down value for the lorry. Why is the burden more even with written down value? High depreciation meets low repairs, and later the other way round. How do you find the double declining rate? Two divided by the life. Sankari takes written down value for the filling machine, and straight line for the shed. Nirmala nods and packs up. At the door stands a man with a counter in his hand. He sells a labelling machine, and he says, dear lady, forget the years. My machine does not count years. It counts bottles. Let him in, but keep your chair."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
