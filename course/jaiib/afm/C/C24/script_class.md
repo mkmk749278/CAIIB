@@ -1,6 +1,6 @@
 # C24 · "Use it without owning it" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 25 of 25 past questions · last two fresh listeners 8 / 8.5 / 9 / 8.5 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: C8.1 to C8.10 (leasing: types, agreement, law, finance and operating lease, accounting, lease or buy).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". Transfer of Property Act 1882, section 105; Indian Contract Act 1872, sections 148 to 171; CGST Act 2017, Schedule II; AS 19; Ind AS 116.
 - Story: Kuttalam and Tenkasi: Sankari, Stella, Kabir, Zakira, Ponnusamy, Thenmozhi, aunt Valliammai. Case: Nanganjiyar Bank, Vedasandur: Farook, Yamini.
@@ -66,7 +66,7 @@ N013 · The lessor.
 
 ## Why not simply buy?
 
-N014 · Stella has a small till. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, that is hundred per cent financing.
+N014 · Stella has limited cash in hand. If she buys, she must bring a margin from her own pocket. In a lease she brings nothing at the start, which is hundred per cent financing.
 
 > 1 C: "100% FINANCING, no margin money"
 
@@ -378,7 +378,7 @@ N088 · A loan costs ten per cent, and the tax is thirty per cent. So seven per 
 
 > 1 C: "10 × 0.70 = 7%"
 
-N089 · First way, lease. Sixty thousand of rent, at the end of each of two years. After tax that is forty-two thousand.
+N089 · First option, leasing. The rent is sixty thousand at the end of each year for two years. After saving thirty per cent in tax, that comes to forty-two thousand a year.
 
 > 1 C: "LEASE: 60,000 × 0.70 = Rs 42,000 a year"
 
@@ -402,7 +402,7 @@ N094 · Buy. It is about three thousand cheaper.
 
 > 1 C: "BUY: 3,056 less"
 
-N095 · If the thing is still worth something at the end, that speaks for buying as well. The lessee gives it back, and gets nothing.
+N095 · If the asset still has resale value at the end, that also favours buying. In a lease, the lessee gives it back and gets nothing.
 
 > 1 C: "SALVAGE VALUE → a plus for BUYING"
 
@@ -508,7 +508,7 @@ N119 · Leveraged lease, wet lease, sale and leaseback.
 
 > 1 C: "LEVERAGED · WET · SALE AND LEASEBACK"
 
-N120 · And for whom did Ind AS one hundred and sixteen abolish the two kinds?
+N120 · And for whom did Ind AS one hundred and sixteen remove the split between finance and operating leases?
 
 > 1 C: "IND AS 116: one model for ?" · H: 7 s
 
