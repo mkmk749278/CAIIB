@@ -12,7 +12,7 @@ Four years, that is four lakh eighty thousand. So it sounds like you make a clea
 But you know something that he does not say. A rupee in four years is not a rupee today. || a rupee LATER is worth LESS
 Let us judge this machine in four ways. Two are quick and a little blind. Two are better, and in the paper they bring the most marks. || 1. PAYBACK · 2. ARR · 3. NPV · 4. IRR + PROFITABILITY INDEX
 ## A decision for years
-Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Preparing them is called capital budgeting, or investment appraisal. || CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE
+Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Evaluating and choosing them is called capital budgeting, or investment appraisal. || CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE
 You cannot easily reverse it. If you try to sell the machine after a month, you get only half the price. || hard to REVERSE, only with a heavy loss
 How many limes to keep in store is not such a decision. That belongs to the working capital. || INVENTORY level = WORKING CAPITAL, not capital budgeting
 And we count cash, not book profit. What comes in because of the machine, after tax, and what goes out because of it. || use INCREMENTAL CASH FLOWS after tax, not accounting profit
@@ -24,11 +24,11 @@ False. || FALSE
 ## When do I have my money back?
 The first method is the simplest one business owners use: how many years will it take to recover my original investment? This is the payback period. || PAYBACK PERIOD = time until the investment is RECOVERED
 Three lakh, divided by one lakh twenty thousand. Two and a half years. || 3,00,000 ÷ 1,20,000 = 2.5 YEARS
-If the money comes in unevenly, you add it up year by year until the sum is full. || uneven inflows → add up year by year
+If the cash flows come in unevenly, you add them up year by year until you recover the original cost. || uneven inflows → add up year by year
 It is quick, and it tells you how long you must worry. But payback has two major blind spots. || quick, shows LIQUIDITY · but …
 It does not see that a later rupee is worth less. And it does not see what comes after the payback, even if the machine runs for ten years more. || ignores TIME VALUE of money · ignores cash AFTER the payback
 So it says nothing about how profitable the machine is over its whole life. || not a measure of total PROFITABILITY
-And which period is good? That is different from trade to trade. || acceptable period depends on the INDUSTRY
+And what counts as a good payback period? That varies from industry to industry. || acceptable period depends on the INDUSTRY
 If you first bring each amount down to today's value and only then count, you have the discounted payback period. || DISCOUNTED PAYBACK = with present values
 A lorry costs ten lakh and brings two lakh fifty thousand a year. How long is the payback period? || LORRY 10,00,000 · 2,50,000 a year: PAYBACK? || 10
 Four years. || 10 ÷ 2.5 = 4 YEARS
@@ -52,7 +52,7 @@ No. Payback and ARR, both do not. || NO: PAYBACK and ARR are not discounted
 They are the traditional methods. NPV, IRR, and the profitability index do count time, and together they are called discounted cash flow methods. || TRADITIONAL: PAYBACK, ARR ↔ DISCOUNTED CASH FLOW (DCF): NPV, IRR, PI
 ## Brought down to today
 Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest. || each amount → PRESENT VALUE
-The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC. || DISCOUNT RATE = COST OF CAPITAL = 13%
+The rate we use is the cost of capital. For Sankari that is thirteen per cent, her weighted average cost of capital, or WACC. || DISCOUNT RATE = COST OF CAPITAL = 13%
 On the calculator you type one, divided by one point one three. And press equals again and again. Each press is one year. || keys: 1 ÷ 1.13 = = = = → 0.8850 · 0.7831 · 0.6931 · 0.6133
 Add up these four numbers. Two point nine seven four five. Times one lakh twenty thousand, that is three lakh fifty-six thousand nine hundred and forty. || SUM 2.9745 × 1,20,000 = Rs 3,56,940
 That is what all four years are worth today. Now subtract what the machine costs. Fifty-six thousand nine hundred and forty is left. || − 3,00,000 = + Rs 56,940
@@ -69,7 +69,7 @@ Now try one yourself. A machine costs fifty thousand and brings sixty thousand f
 Zero. Sixty thousand five hundred by one point one, and once more by one point one, is fifty thousand. || 60,500 ÷ 1.1 ÷ 1.1 = 50,000 → NPV 0
 And which step does not belong to the NPV? Estimate the cash, discount it, take off the cost, or calculate the IRR? || NOT an NPV step: ESTIMATE, DISCOUNT, SUBTRACT, calculate IRR? || 9
 Calculating the IRR. || IRR
-One more remark. The simple NPV of the textbook does not count inflation separately. || basic NPV: INFLATION not directly included
+Keep one small limitation in mind before we move on: the simple textbook NPV does not adjust for inflation separately. || basic NPV: INFLATION not directly included
 ## The rate of the machine itself
 Now let us turn the question round. At which rate would the gain be exactly zero? That is the rate that the machine itself earns. || at which RATE is NPV = 0?
 We call it the internal rate of return, IRR. || IRR = INTERNAL RATE OF RETURN = the rate at which NPV = 0
@@ -120,7 +120,7 @@ No. The IRR belongs to the machine, not to the bank. It stays. || NO: IRR does n
 ## Five questions, the way the paper asks them
 Brush the crumbs off, and here are five questions, the way the paper asks them. First. Which two methods ignore the time value of money? || 1. no TIME VALUE: which two? || 9
 Payback period and accounting rate of return. || PAYBACK · ARR
-Second. At the IRR, how high is the NPV? || 2. at the IRR: NPV = ? || 6
+Second. At the IRR, what is the value of the NPV? || 2. at the IRR: NPV = ? || 6
 Zero. || 0
 Third. Ten lakh is invested, and the net profit after one year is one lakh fifty thousand. What is the return on investment? || 3. INVESTED 10,00,000 · PROFIT 1,50,000: ROI? || 9
 Fifteen per cent. || 15%

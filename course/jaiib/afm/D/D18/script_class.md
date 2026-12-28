@@ -14,7 +14,7 @@ N001 · On the first of the month Sankari has not sold a single jar, and she alr
 
 > 1 C: "1st of the MONTH: 0 JARS, − Rs 6,000"
 
-N002 · With each jar twenty rupees come in to pay it. Esakkiammal makes a stroke on the wall for every jar.
+N002 · Each jar brings in twenty rupees towards that rent. Esakkiammal makes a stroke on the wall for every jar.
 
 > 1 C: "each JAR: + Rs 20"
 
@@ -52,7 +52,7 @@ N010 · So the first formula for break-even in units is what we have just done: 
 
 > 1 C: "BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT"
 
-N011 · Not divided by the selling price. Suppose each jar sells for fifty rupees, all fifty do not go towards rent, because thirty rupees go for mangoes and work, leaving twenty.
+N011 · Not divided by the selling price. Suppose each jar sells for fifty rupees. All fifty do not go towards rent, because thirty rupees go towards mangoes and labour, leaving twenty.
 
 > 1 C: "not ÷ PRICE ✗"
 
@@ -140,7 +140,7 @@ N031 · Two thousand.
 
 > 1 C: "1,60,000 ÷ 80 = 2,000"
 
-N032 · Now with the ratio. Price one hundred, ratio eighty per cent, fixed cost two lakh. How many pieces?
+N032 · Now let us try one with the P/V ratio. Selling price one hundred, P/V ratio eighty per cent, fixed cost two lakh. How many units?
 
 > 1 C: "PRICE 100 · P/V 80% · FIXED 2,00,000: UNITS?" · H: 14 s
 
@@ -160,7 +160,7 @@ N036 · Find the units first here. The P/V ratio would be thirty-three point thr
 
 > 1 C: "crooked RATIO: go via the UNITS"
 
-N037 · Now one with four costs. Factory overheads ten thousand and selling overheads fifteen thousand, both fixed. For each piece fifteen rupees for making and five for selling. The price is twenty-five.
+N037 · Now one with four costs. Factory overheads, meaning general factory running costs, are ten thousand, and selling overheads are fifteen thousand, both fixed. For each piece, variable cost is fifteen rupees for making and five for selling, and the selling price is twenty-five.
 
 > 1 C: "FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25"
 
@@ -194,11 +194,11 @@ N044 · One lakh rupees.
 
 > 1 C: "Rs 1,00,000"
 
-N045 · And if the firm already earns something? Sales four lakh, ratio forty per cent, profit sixty thousand.
+N045 · And what if the firm already earns a profit? Suppose sales are four lakh, the P/V ratio is forty per cent, and profit is sixty thousand.
 
 > 1 C: "SALES 4,00,000 · P/V 40% · PROFIT 60,000"
 
-N046 · The contribution is one lakh sixty thousand. So how much of it is fixed cost?
+N046 · Forty per cent of four lakh gives a contribution of one lakh sixty thousand, and contribution covers fixed cost plus profit. So how much of it is fixed cost?
 
 > 1 C: "1,60,000 − 60,000 = ?" · H: 9 s
 
@@ -262,7 +262,7 @@ N060 · The break-even point, no profit and no loss.
 
 ## What moves the point
 
-N061 · Now the landlord wants more. What happens to the three hundred?
+N061 · Now suppose Sankari's landlord raises the rent. What happens to her break-even point of three hundred jars?
 
 > 1 C: "RENT ↑: BREAK-EVEN?" · H: 6 s
 
@@ -286,7 +286,7 @@ N066 · Then it goes down. That is good.
 
 > 1 C: "PRICE ↑ → BREAK-EVEN ↓"
 
-N067 · And what does not move it at all? The number of jars that she really sells. And the price of the company's share on the stock exchange.
+N067 · And what does not move it at all? The number of jars she actually sells, and for a listed company, the price of its share on the stock exchange.
 
 > 1 C: "NO effect: ACTUAL SALES · SHARE PRICE"
 
@@ -320,7 +320,7 @@ N074 · Still, it is very useful for setting prices, planning the year's budget,
 
 > 1 C: "USES: PRICING · PROFIT PLANNING · INCENTIVES"
 
-N075 · And for us in the bank. If a customer reaches the point only when he sells nine tenths of all he can make, a small bad month is enough, and he cannot pay the instalment.
+N075 · And for us in the bank, if a customer reaches break-even only when he sells nine tenths of all he can make, even one bad month is enough to stop him from paying the instalment.
 
 > 1 C: "CREDIT APPRAISAL: can he reach it and still PAY?"
 
@@ -334,7 +334,7 @@ N077 · To cost and management accounting.
 
 ## Aravakurichi, Sankaraparani Bank
 
-N078 · Now let us test you in Aravakurichi, among the drumstick trees. At Sankaraparani Bank, Sulaiman wants a loan for a small mill for leaf powder, and Chithra opens her pad.
+N078 · Now let us test this on a bank loan case in Aravakurichi. At Sankaraparani Bank, Sulaiman wants a loan for a small drumstick leaf powder mill, and Chithra opens her pad.
 
 > 1 C: "Sankaraparani Bank, Aravakurichi"
 
@@ -404,7 +404,7 @@ N094 · It falls.
 
 > 1 C: "BREAK-EVEN ↓"
 
-N095 · Fifth. Ratio thirty per cent, price fifty, fixed cost sixty thousand. How many units?
+N095 · Fifth. The P/V ratio is thirty per cent, selling price is fifty, and fixed cost is sixty thousand. How many units to break even?
 
 > 1 C: "5. P/V 30% · PRICE 50 · FIXED 60,000: ?" · H: 14 s
 

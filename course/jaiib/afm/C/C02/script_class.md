@@ -1,6 +1,6 @@
 # C02 · "Four decisions and one fear" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 12 of 12 past questions · last two fresh listeners 8 / 7.5 / 9 / 8.5 and 8 / 8 / 9 / 8 and 9 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C1.2 to C1.6 (what financial management decides; its aims; time value; the theories; risk and return).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General finance knowledge; no rule is quoted.
 - Story: Porunai Bank, Tenkasi and Kuttalam: Sankari, Zakira, Thenmozhi, cousin Arul, Marimuthu. Case: Valliyar Bank, Colachel: Mercy, Ansar.
@@ -132,7 +132,7 @@ N029 · To reach that goal of wealth maximisation, a finance manager handles fou
 
 > 1 C: "FINANCE MANAGER: use of funds · sound investment · capital structure · regulatory returns on time"
 
-N030 · Is it also his work that everybody comes to the factory each morning?
+N030 · Is it also his job to make sure everybody comes to the factory each morning?
 
 > 1 C: "high ATTENDANCE of workers: a function of finance?" · H: 6 s
 
@@ -146,7 +146,7 @@ N032 · Before Sankari calculates whether the machine is worth it, she needs thr
 
 > 1 C: "rule 1: TIME VALUE OF MONEY"
 
-N033 · For today's rupee can work for a year. If you want to compare money from different years, you must first bring it to the same day.
+N033 · Because today's rupee can be invested and earn interest for a year. If you want to compare money from different years, you must first bring it to the same day.
 
 > 1 C: "today → future: COMPOUNDING · future → today: DISCOUNTING"
 
@@ -200,7 +200,7 @@ N045 · So what she demands has two parts. What she gets without any risk, and s
 
 > 1 C: "REQUIRED RETURN = RISK-FREE RATE + RISK PREMIUM"
 
-N046 · Those fears cover the business itself, taking on too many loans, having to sell in a hurry, and dealing with people who do not pay.
+N046 · Those risks come from the business itself, taking on too many loans, having to sell assets in a hurry, and dealing with people who do not pay.
 
 > 1 C: "premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk"
 
@@ -250,7 +250,7 @@ N057 · Four famous finance theories are tested in this chapter, and the paper a
 
 > 1 C: "MARKOWITZ: MODERN PORTFOLIO THEORY: mix assets with LOW CORRELATION"
 
-N058 · Then came a formula based on beta: if the overall market moves by one per cent, how much does my share move?
+N058 · The second theory uses a number called beta, which shows how much a share moves when the overall market moves by one per cent.
 
 > 1 C: "BETA: how strongly a share moves with the market (systematic risk)"
 
@@ -274,11 +274,11 @@ N063 · The third theory is the efficient market hypothesis: share prices alread
 
 > 1 C: "EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE"
 
-N064 · On the mix of debt and equity, two economists called Modigliani and Miller said a cake does not grow if you cut it differently: in a perfect world without tax, it does not matter for the value of a firm how much of it is borrowed.
+N064 · The fourth theory is about the mix of debt and equity: two economists called Modigliani and Miller said a cake does not grow if you cut it differently, so in a perfect world without tax, it does not matter for a firm's value how much of it is borrowed.
 
 > 1 C: "MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY"
 
-N065 · Which form of the market knows all public news, but no secrets?
+N065 · In the efficient market hypothesis, which form reflects all public news, but not inside secrets?
 
 > 1 C: "prices know all PUBLIC news: which form?" · H: 6 s
 

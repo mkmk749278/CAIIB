@@ -1,6 +1,6 @@
 # C18 · "A price for a day in March" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 28 of 28 past questions · last two fresh listeners 7 / 8 / 9 / 8 and 8 / 8 / 9 / 8 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C5.5 (forward rate, forward points, premium and discount, interest rate parity, covered interest arbitrage).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator. Exchange rates are our own examples.
 - Story: Tenkasi: Sankari, Ponnusamy, Zakira, Thenmozhi, Marimuthu, Isakki. Case: Arjunanadhi Bank, Virudhunagar: Kanagavalli, Kathiravan.
@@ -56,7 +56,7 @@ N011 · It works in both directions. If the market pays only seventy-eight, the 
 
 > 1 C: "market Rs 78 → the bank still pays Rs 83"
 
-N012 · If she really has to get out before the day, she can cancel. Then the bank cancels it by booking an opposite deal at that day's rate, and the side that loses pays the difference.
+N012 · If she genuinely has to exit before the due date, she can cancel the contract. Then the bank cancels it by booking an opposite deal at that day's rate, and the side that loses pays the difference.
 
 > 1 C: "CANCELLED early: reversed at the MARKET rate, difference settled"
 
@@ -98,7 +98,7 @@ N021 · If the points go down, larger number first and smaller number second, yo
 
 > 1 C: "25 / 20 DESCENDING → SUBTRACT → DISCOUNT"
 
-N022 · So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy, which is the bank's buying rate.
+N022 · Here the points are twenty and twenty-five, so they go up and we add them. Eighty-two fifty plus twenty paise gives eighty-two seventy, which is the bank's buying rate.
 
 > 1 C: "BUYING: 82.50 + 0.20 = Rs 82.70"
 
@@ -168,7 +168,7 @@ N038 · This rule is called interest rate parity. The currency with the lower in
 
 > 1 C: "INTEREST RATE PARITY: LOWER interest → PREMIUM · HIGHER interest → DISCOUNT"
 
-N039 · In a formula. The spot rate, times one plus the interest at home, divided by one plus the interest abroad.
+N039 · As a formula, the forward rate is the spot rate, multiplied by one plus the home interest rate, divided by one plus the foreign interest rate.
 
 > 1 C: "FORWARD (1 year) = SPOT × (1 + home rate) ÷ (1 + foreign rate)"
 
@@ -226,7 +226,7 @@ N052 · On your calculator, multiply all three numbers together first, and at th
 
 > 1 C: "keys: 1.5 × 3 × 90 ÷ 36000"
 
-N053 · Now you try. Spot eighty, a difference of four per cent, one hundred and eighty days. What are the forward points?
+N053 · Now you try one. The spot rate is eighty, the interest rate difference is four per cent, and the period is one hundred and eighty days. What are the forward points?
 
 > 1 C: "SPOT 80 · 4% · 180 days: POINTS?" · H: 20 s
 
@@ -234,7 +234,7 @@ N054 · One rupee sixty.
 
 > 1 C: "57,600 ÷ 36,000 = Rs 1.60"
 
-N055 · And another one. Spot eighty-two, four per cent, ninety days?
+N055 · Let us do one more. Spot rate eighty-two, interest difference four per cent, for ninety days: what are the forward points?
 
 > 1 C: "SPOT 82 · 4% · 90 days: POINTS?" · H: 18 s
 
@@ -278,7 +278,7 @@ N064 · What if a bank quotes a rate different from this fair price? Then trader
 
 > 1 C: "forward price ≠ PARITY → ARBITRAGE"
 
-N065 · Rupee interest nine per cent, dollar five, spot eighty-two. The fair price in one year is eighty-five twelve. But a bank pays eighty-six.
+N065 · Suppose rupee interest is nine per cent, dollar interest is five per cent, and spot is eighty-two. The fair one-year forward rate is eighty-five twelve, but a bank offers eighty-six.
 
 > 1 C: "fair: 82 × 1.09 ÷ 1.05 = Rs 85.12 · offered Rs 86"
 

@@ -44,7 +44,7 @@ But you know something that he does not say. A rupee in four years is not a rupe
 
 Let us judge this machine in four ways. Two are quick and a little blind. Two are better, and in the paper they bring the most marks.
 
-Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Preparing them is called capital budgeting, or investment appraisal.
+Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Evaluating and choosing them is called capital budgeting, or investment appraisal.
 
 You cannot easily reverse it. If you try to sell the machine after a month, you get only half the price.
 
@@ -66,7 +66,7 @@ The first method is the simplest one business owners use: how many years will it
 
 Three lakh, divided by one lakh twenty thousand. Two and a half years.
 
-If the money comes in unevenly, you add it up year by year until the sum is full.
+If the cash flows come in unevenly, you add them up year by year until you recover the original cost.
 
 It is quick, and it tells you how long you must worry. But payback has two major blind spots.
 
@@ -74,7 +74,7 @@ It does not see that a later rupee is worth less. And it does not see what comes
 
 So it says nothing about how profitable the machine is over its whole life.
 
-And which period is good? That is different from trade to trade.
+And what counts as a good payback period? That varies from industry to industry.
 
 If you first bring each amount down to today's value and only then count, you have the discounted payback period.
 
@@ -118,7 +118,7 @@ They are the traditional methods. NPV, IRR, and the profitability index do count
 
 Now for the better way. We take each amount and ask, what is it worth today? You did this in the chapter on interest.
 
-The rate for it is the cost of the money. For Sankari that is thirteen per cent, her WACC.
+The rate we use is the cost of capital. For Sankari that is thirteen per cent, her weighted average cost of capital, or WACC.
 
 On the calculator you type one, divided by one point one three. And press equals again and again. Each press is one year.
 
@@ -152,7 +152,7 @@ And which step does not belong to the NPV? Estimate the cash, discount it, take 
 
 Calculating the IRR.
 
-One more remark. The simple NPV of the textbook does not count inflation separately.
+Keep one small limitation in mind before we move on: the simple textbook NPV does not adjust for inflation separately.
 
 Now let us turn the question round. At which rate would the gain be exactly zero? That is the rate that the machine itself earns.
 
@@ -242,7 +242,7 @@ Brush the crumbs off, and here are five questions, the way the paper asks them. 
 
 Payback period and accounting rate of return.
 
-Second. At the IRR, how high is the NPV? (pause 6 seconds)
+Second. At the IRR, what is the value of the NPV? (pause 6 seconds)
 
 Zero.
 

@@ -1,6 +1,6 @@
 # B11 · "Three signatures" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 29 of 29 past questions · last two fresh listeners 7 / 7 / 8 / 8 and 8 / 8 / 9 / 8 and 8.5 / 8.5 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: B4.1 and B4.2 (company financial statements: who, when, units, deviations, consolidation; Ind AS presentation).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Companies Act, 2013, sections 2(40), 96, 129, 134; Schedule III, Divisions I to III; Ind AS.
 - Story: Porunai Bank, Tenkasi: Thenmozhi, Zakira, Ponnusamy, cousin Arul on the telephone. Case: Sarabanga Bank, Omalur: Devika, Salim.
@@ -78,7 +78,7 @@ N016 · Notes break down each figure, state the accounting policies, and disclos
 
 > 1 C: "notes: break-up · POLICIES · DISCLOSURES"
 
-N017 · Now two sheets that you will not find there. The cost sheet, which says what one bag of cement costs. And the funds flow statement.
+N017 · Now, there are two sheets you will not find in that set: the cost sheet, which shows what one bag of cement costs, and the funds flow statement.
 
 > 1 C: "NOT in the set: ✗ COST SHEET · ✗ FUNDS FLOW STATEMENT"
 
@@ -194,7 +194,7 @@ N043 · The second is for companies with Ind A-S. There the assets come first. A
 
 > 1 C: "DIVISION II: Ind AS companies: ASSETS first · DIVISION III: Ind AS NBFCs"
 
-N044 · All of them vertical. A balance sheet with a left and a right side is not allowed for a company.
+N044 · All three divisions use the vertical format, because a balance sheet with a left and a right side is not allowed for a company.
 
 > 1 C: "always VERTICAL · T-form ✗"
 
@@ -202,7 +202,7 @@ N045 · And all assets fall under two heads only, non-current and current.
 
 > 1 C: "ASSETS: NON-CURRENT + CURRENT"
 
-N046 · At the bottom of the profit and loss there is one part more in Ind A-S. Gains that nobody has cashed yet, for example land that was valued higher. Other comprehensive income.
+N046 · At the bottom of the profit and loss statement, Ind A-S adds one extra section called other comprehensive income, for gains that nobody has cashed yet, such as land valued higher.
 
 > 1 C: "P&L + OTHER COMPREHENSIVE INCOME (OCI)"
 
@@ -244,7 +244,7 @@ N055 · And if a company changes an accounting policy for past years too, retros
 
 > 1 C: "policy changed RETROSPECTIVELY → + OPENING balance sheet"
 
-N056 · One hundred and ten is the family again, consolidation. The test is control, and control has three parts.
+N056 · Ind A-S one hundred and ten covers consolidation, the whole company family again. The test here is control, and control has three parts.
 
 > 1 C: "Ind AS 110: CONSOLIDATED STATEMENTS: CONTROL = 3 parts"
 
@@ -272,11 +272,11 @@ N062 · And every year the company looks again at useful life and method.
 
 > 1 C: "useful life, residual value, method: REVIEWED every year"
 
-N063 · Forty is investment property, a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
+N063 · Ind A-S forty covers investment property, like a house held for rent. In India it is kept only at cost, and the fair value is disclosed in the notes.
 
 > 1 C: "Ind AS 40: INVESTMENT PROPERTY: COST model only, fair value in notes"
 
-N064 · One hundred and thirteen says what fair value is. The price that you would get if you sold it, today, in the market.
+N064 · Ind A-S one hundred and thirteen defines fair value as the price you would get if you sold an asset today in the market.
 
 > 1 C: "Ind AS 113: FAIR VALUE = EXIT price between market participants"
 
@@ -296,120 +296,124 @@ N068 · Ind A-S seven covers the cash flow statement, and Ind A-S twenty-nine de
 
 > 1 C: "Ind AS 7: CASH FLOWS · Ind AS 29: HYPERINFLATIONARY ECONOMIES"
 
-N069 · One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control?
+N069 · Four more to recognise when the paper asks you to match them. Thirty-seven is provisions, thirty-eight is intangible assets, one hundred and nine is financial instruments, and one hundred and sixteen is leases.
+
+> 1 C: "Ind AS 37: PROVISIONS · 38: INTANGIBLE ASSETS · 109: FINANCIAL INSTRUMENTS · 116: LEASES"
+
+N070 · One hundred and three, one hundred and ten, one hundred and thirteen. Which one is about control?
 
 > 1 C: "Ind AS 103 · 110 · 113: CONTROL?" · H: 8 s
 
-N070 · One hundred and ten.
+N071 · One hundred and ten.
 
 > 1 C: "Ind AS 110"
 
 ## Omalur, Sarabanga Bank
 
-N071 · Now let us put Arul on hold for a minute and test these rules on a carpet-weaving company at Sarabanga Bank in Omalur, where Devika holds its report and Salim asks the questions.
+N072 · Now let us put Arul on hold for a minute and test these rules on a carpet-weaving company at Sarabanga Bank in Omalur, where Devika holds its report and Salim asks the questions.
 
 > 1 C: "Sarabanga Bank, Omalur"
 
-N072 · Its year ended on the thirty-first of March. Today is the tenth of October, and there was no annual general meeting yet. Is that in order?
+N073 · Its year ended on the thirty-first of March. Today is the tenth of October, and there was no annual general meeting yet. Is that in order?
 
 > 1 C: "year end 31 March · 10 October, no AGM: in order?" · H: 8 s
 
-N073 · No. It had to be held by the end of September.
+N074 · No. It had to be held by the end of September.
 
 > 1 C: "NO: by 30 SEPTEMBER"
 
-N074 · It holds seventy per cent of a dye factory, but the report shows only one set of accounts. What is missing?
+N075 · It holds seventy per cent of a dye factory, but the report shows only one set of accounts. What is missing?
 
 > 1 C: "holds 70% of another company, ONE set of accounts: missing?" · H: 8 s
 
-N075 · The consolidated financial statements.
+N076 · The consolidated financial statements.
 
 > 1 C: "CONSOLIDATED STATEMENTS"
 
-N076 · Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing?
+N077 · Its stock was not valued by the accounting standard. In the notes you read, we deviated, because the software was new. Which sentence is still missing?
 
 > 1 C: "note: deviation + reason: what is missing?" · H: 8 s
 
-N077 · The financial effect.
+N078 · The financial effect.
 
 > 1 C: "FINANCIAL EFFECT"
 
-N078 · Its income is thirty crore, and it writes its figures in lakhs. Is that allowed?
+N079 · Its income is thirty crore, and it writes its figures in lakhs. Is that allowed?
 
 > 1 C: "income 30 crore, figures in LAKHS: allowed?" · H: 6 s
 
-N079 · Yes.
+N080 · Yes.
 
 > 1 C: "YES"
 
 ## Five questions, the way the paper asks them
 
-N080 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
+N081 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
 
 > 1 C: "1. FORM of a company balance sheet?" · H: 6 s
 
-N081 · In vertical form.
+N082 · In vertical form.
 
 > 1 C: "VERTICAL"
 
-N082 · Second. Which sheet is for the managers only, cash flow or funds flow?
+N083 · Second. Which sheet is for the managers only, cash flow or funds flow?
 
 > 1 C: "2. NOT in the financial statements: cash flow or funds flow?" · H: 6 s
 
-N083 · Funds flow.
+N084 · Funds flow.
 
 > 1 C: "FUNDS FLOW"
 
-N084 · Third. Below one hundred crore, a company may round off to which units?
+N085 · Third. Below one hundred crore, a company may round off to which units?
 
 > 1 C: "3. Total income below 100 crore: ROUND OFF to?" · H: 8 s
 
-N085 · Hundreds, thousands, lakhs or millions.
+N086 · Hundreds, thousands, lakhs or millions.
 
 > 1 C: "HUNDREDS · THOUSANDS · LAKHS · MILLIONS"
 
-N086 · Fourth. Which division of the schedule is for Ind A-S companies that are not finance companies?
+N087 · Fourth. Which division of the schedule is for Ind A-S companies that are not finance companies?
 
 > 1 C: "4. Ind AS company, not an NBFC: which DIVISION?" · H: 6 s
 
-N087 · Division two.
+N088 · Division two.
 
 > 1 C: "DIVISION II"
 
-N088 · Fifth. Under Ind A-S, a redeemable preference share is what?
+N089 · Fifth. Under Ind A-S, a redeemable preference share is what?
 
 > 1 C: "5. REDEEMABLE PREFERENCE SHARE under Ind AS?" · H: 7 s
 
-N089 · A financial liability.
+N090 · A financial liability.
 
 > 1 C: "FINANCIAL LIABILITY"
 
 ## From memory
 
-N090 · Close the report, and go through its pages in your head.
+N091 · Close the report, and go through its pages in your head.
 
 > 1 M: BOARD prepares, AGM in 6 months, signatures, auditor → SET: balance sheet, P&L, cash flow, changes in equity, notes; not cost sheet, not funds flow → UNITS: 100 crore total income → 129(5): deviation, reasons, effect → 129(3): consolidated → DIVISION I / II / III → Ind AS 1, 16, 40, 103, 110, 113
 
-N091 · Which five parts does the set have?
+N092 · Which five parts does the set have?
 
 > 1 C: "The five parts of the SET?" · H: 12 s
 
-N092 · Balance sheet, profit and loss, cash flow, changes in equity, and the notes.
+N093 · Balance sheet, profit and loss, cash flow, changes in equity, and the notes.
 
 > 1 C: "BALANCE SHEET · P&L · CASH FLOW · CHANGES IN EQUITY · NOTES"
 
-N093 · And the three sentences after a broken rule?
+N094 · And the three sentences after a broken rule?
 
 > 1 C: "Three disclosures?" · H: 8 s
 
-N094 · Deviation, reasons, financial effect.
+N095 · Deviation, reasons, financial effect.
 
 > 1 C: "DEVIATION · REASONS · FINANCIAL EFFECT"
 
-N095 · Hello, says Arul, are you still there? Look at page ninety. The ready-mix company made a profit of four crore, and still it had to borrow for the wages.
+N096 · Hello, says Arul, are you still there? Look at page ninety. The ready-mix company made a profit of four crore, and still it had to borrow for the wages.
 
 > 1 C: "profit 4 crore, and no money for WAGES"
 
-N096 · Thenmozhi thinks of Sankari in the spring. She had the same thing, on one page of a school notebook. Where did the money go?
+N097 · Thenmozhi thinks of Sankari in the spring. She had the same thing, on one page of a school notebook. Where did the money go?
 
 > 1 C: "profit, but no CASH: where did it go?"
