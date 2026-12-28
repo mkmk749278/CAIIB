@@ -1,0 +1,23 @@
+{
+ "title": "CAIIB BFM Module C, Class 4: LAF Corridor, SDF, MSF, VRR Auctions, SOFR and MIBOR with Sums",
+ "intro": "It is 6:45 in the evening and the call rate is climbing. Which RBI window stops it, and at what rate?\n\nInside this class:\n• The corridor at the December 2026 rates: SDF 5.75%, repo 6.00%, MSF 6.25%\n• Who may use each window, and the 2% SLR dip worked out twice\n• VRR and VRRR auctions: who wins first, and what each winner pays\n• A Friday-evening desk case with three linked sums\n• FPI routes into Indian bonds after 4 December 2026\n• Why an ADR holder can lose dollars while the share rises\n• LIBOR's replacements, Modified MIFOR, MIBOR and the new SORR\n• An exam-style round at the end",
+ "chapters": [
+  ["Warm-up", "The call rate at 6:45"],
+  ["Chapter 1", "The corridor: SDF, repo, MSF"],
+  ["Chapter 2", "VRR and VRRR auctions"],
+  ["Chapter 3", "Domestic and global links"],
+  ["Chapter 4", "Benchmarks after LIBOR"]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. Raghav, his bank and the auction bidders are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or FBIL.\n\nCRR and SLR get their own class later in Module C.\n\n#CAIIB #BFM #Treasury",
+ "tags": ["CAIIB", "CAIIB BFM", "Bank Financial Management", "CAIIB Module C", "treasury management", "LAF corridor", "SDF and MSF", "variable rate repo auction", "SOFR", "MIBOR", "SORR FBIL", "FPI debt routes", "CAIIB 2027", "CAIIB in English"],
+ "playlist": "C",
+ "pinned": "Repo is 6%. In a ₹50,000 crore VRR auction, one bank bids 6.08% and another bids exactly 6%. What happens to each bid? Tell me the reason too.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "Call rate climbing.\nWhat stops it?",
+  "hand": "floor, middle, ceiling",
+  "art": "6.25%",
+  "artsub": "the MSF ceiling",
+  "pills": ["FREE COURSE", "CLASS 4"]
+ }
+}
