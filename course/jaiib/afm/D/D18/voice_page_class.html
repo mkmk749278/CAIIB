@@ -1,0 +1,150 @@
+<title>D18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The point in the middle + The same point in rupees + Practice until it sits + Backwards + Two lines that cross + What moves the point + What we have silently assumed + Aravakurichi, Sankaraparani Bank + Five questions, the way the paper asks them + From memory (N001–N103)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N103", "text": "On the first of the month Sankari has not sold a single jar, and she already owes six thousand rupees for the rent. Each jar brings in twenty rupees towards that rent. Esakkiammal makes a stroke on the wall for every jar. At which stroke does Sankari begin to earn something for herself? More than twenty past questions ask for just this point, and most of them are small sums. So we will learn two formulas, practise them until they stick, and then see what moves the point. Six thousand rupees of rent, twenty rupees from each jar. How many jars? Three hundred. At the three hundredth jar the rent is paid. She has gained nothing, and she has lost nothing. This is the break-even point. At that point, total sales equal all costs put together, both fixed costs like rent that stay the same, and variable costs like mangoes that rise with every jar. In other words, that twenty rupees left from each jar, which we call contribution, equals the fixed cost. So the first formula for break-even in units is what we have just done: fixed cost divided by contribution per unit. Not divided by the selling price. Suppose each jar sells for fifty rupees. All fifty do not go towards rent, because thirty rupees go towards mangoes and labour, leaving twenty. And every jar after that is worth twenty rupees of profit to her. If she sells three hundred and one, how much has she earned? Twenty rupees. At break-even, how large is the profit? Zero. And the contribution there is equal to what? To the fixed cost. The bank does not want to hear about jars. It wants rupees. Three hundred jars at fifty rupees, how much is that? Fifteen thousand rupees. Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, which is simply contribution divided by selling price, so you do not need the jars at all. Her P/V ratio, twenty rupees of contribution out of fifty rupees, is forty per cent. Six thousand, divided by point four. How much? Fifteen thousand. The same. On your small calculator, you can divide the fixed cost by forty, and then multiply by one hundred. So first check what the question asks for: units, or rupees. In the exam, both numbers often appear among the options. Fixed cost eighty thousand, P/V ratio forty per cent. The break-even sales? Two lakh rupees. Now six sums, one after the other, as they have come in past papers. Take the calculator. A pen sells at twenty rupees and has a variable cost of ten. The fixed cost is one lakh. How many pens? Ten thousand. Price two hundred, variable cost one hundred and twenty, fixed cost one lakh sixty thousand. How many? Two thousand. Now let us try one with the P/V ratio. Selling price one hundred, P/V ratio eighty per cent, fixed cost two lakh. How many units? Two thousand five hundred. Eighty per cent of one hundred is eighty, and that is the contribution. Price sixty, variable cost forty, fixed cost two lakh. This time, how much are the sales in rupees? Six lakh rupees. Ten thousand pieces, times sixty. It is cleaner to find the units first here, because the P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal. Now one with four costs. Factory overheads, meaning general factory running costs, are ten thousand, and selling overheads are fifteen thousand, both fixed. For each piece, variable cost is fifteen rupees for making and five for selling, and the selling price is twenty-five. First add the fixed costs together and the variable costs together. How many pieces is that? Five thousand. Fixed cost is ten thousand plus fifteen thousand, which is twenty-five thousand; variable cost is fifteen plus five, which is twenty; so contribution is twenty-five minus twenty, or five rupees, and twenty-five thousand divided by five is five thousand. And the sixth. An app costs forty thousand to build. Each download brings five rupees and costs two. How many downloads? Thirteen thousand three hundred and thirty-three, and a little more. To cover everything you need one more, thirteen thousand three hundred and thirty-four. Sometimes the exam flips the sum around: you are given the break-even sales and the P/V ratio, and you simply multiply them together to find the fixed cost. Break-even sales of two lakh fifty thousand, ratio forty per cent. The fixed cost? One lakh rupees. And what if the firm already earns a profit? Suppose sales are four lakh, the P/V ratio is forty per cent, and profit is sixty thousand. Forty per cent of four lakh gives a contribution of one lakh sixty thousand, and contribution covers fixed cost plus profit. So how much of it is fixed cost? One lakh rupees. And if you want a certain profit, you treat it like one more rent: fixed cost plus target profit, divided by contribution per unit for units, or by the P/V ratio for rupees. Sankari wants two thousand rupees a month for herself. Six and two are eight thousand. How many jars? Four hundred. Now let us see this same break-even point as a chart. Thenmozhi draws it on a page: along the bottom, the number of jars, and up the left side, the rupees. One line starts at zero and climbs steeply. These are the sales. The other starts at six thousand, because the rent is there from the beginning, and climbs more gently. That is the total cost. At three hundred jars they cross. On the left of it is loss, on the right profit. Notice the V-shaped opening formed where the sales line rises above the total cost line after they cross. That opening is called the angle of incidence. The wider that opening is, the faster the profit grows after the crossing. A large or a small angle of incidence, which one is better? A large one. What does the chart show at the point where the lines cross? The break-even point, no profit and no loss. Now suppose Sankari's landlord raises the rent. What happens to her break-even point of three hundred jars? It goes up. She needs more jars. The mangoes become more expensive? It goes up too, because each jar now leaves less. And if she can raise the price? Then it goes down. That is good. And what does not move it at all? The number of jars she actually sells, and for a listed company, the price of its share on the stock exchange. That second one has been asked four times: if a maker of school bags sees no change in his break-even point even though something moved, the answer is the market price of his share. Here are three statements. A higher cost raises the point. It does not depend on how much you sell. A higher profit brings it down. Which one is wrong? The third. The profit at that point is always zero, and it moves nothing. Now let us pause and ask what assumptions we made here. Ponnusamy has been listening and shakes his head: in real life, it is not so smooth. He is right. We have assumed that every cost is either fixed or variable. We also assume three more things: that selling price and variable cost per piece stay constant, that the product mix, meaning the share of different items sold, stays the same, and that everything made is also sold. Still, it is very useful for setting prices, planning the year's budget, and deciding staff bonuses. And for us in the bank, if a customer reaches break-even only when he sells nine tenths of all he can make, even one bad month is enough to stop him from paying the instalment. One quick theory question before our bank case: does break-even belong to financial accounting, or to cost and management accounting? To cost and management accounting. Now let us test this on a bank loan case in Aravakurichi. At Sankaraparani Bank, Sulaiman wants a loan for a small drumstick leaf powder mill, and Chithra opens her pad. The fixed costs are ninety thousand rupees a year. A packet sells for eighty, and its variable cost is fifty. How many packets must he sell? Three thousand. And in rupees? Two lakh forty thousand. He wants to live on it too, and needs a profit of sixty thousand. How many packets then? Five thousand. The mill can grind four thousand packets a year. What do you say to him? He covers his costs, but he does not reach the profit he needs. The plan must be changed first. With Sulaiman's loan plan settled, let us wrap up with five quick exam-style questions. First, what is the break-even point? Where total revenue equals total cost. Second. Price fifty, variable cost thirty, fixed cost six lakh. How many units? Thirty thousand. Third. What is the formula for the break-even sales in rupees? Fixed cost over P/V ratio. Fourth. The selling price rises. What happens to the break-even point? It falls. Fifth. The P/V ratio is thirty per cent, selling price is fifty, and fixed cost is sixty thousand. How many units to break even? Four thousand. The wall with the strokes is full. Before we close, recall both main formulas, break-even in units, and break-even in rupees. What are they? Fixed cost by contribution per unit. And fixed cost by P/V ratio. Which three things move the point? Fixed cost, variable cost per piece, and price. This month there were five hundred strokes on the wall. Marimuthu wants to celebrate. But Sankari asks something else. How many of these jars could I lose before it hurts?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

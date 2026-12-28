@@ -30,3 +30,19 @@ Quotes on the official pages: 10: 3 of 4; 11: 12 of 12; 12: all but one (AIFI ro
 | **Suspicious transaction report: "promptly", no seven working days since 17 Oct 2023** (PML Rules, rule 8(2), text on fiuindia.gov.in/files/AML_Legislation/notification.html) | **PPB A03b, PPB AR and AFM D06 were wrong: corrected 28 Dec.** BRBL B02b, B03 and ABM D07 were right. FIU's FAQ page still prints the old seven days |
 
 New voice files made for the corrected classes; the PPB and AFM voice pages follow when all twelve sweeps are in.
+
+## 28 Dec 2026, 11:10 AM IST: sweeps 02 (capital), 05 (payments), 07 (securities)
+Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05.9, 07.9 and 07.10 are broken CSV rows, not used).
+
+| Rule | Scripts |
+|---|---|
+| ECL, new standardised approaches, CVA, leverage ratio: all from 1 Apr 2027 | taught as coming, today's rule first (BFM B06 to B07b, D02, D03; ABM C25; PPB B11; RBWM B18c) |
+| Dividend Directions 2026 (adjusted PAT, CET1 bands, 75 % cap) | BFM B05, B08, BRBL A13 right; the old 9 % / 40 % rule is named as old |
+| QCCP exposure 2 % | BFM B06 right |
+| ATM free turns, ₹23, contactless ₹5,000, white label ₹100 crore, NEFT walk-in ₹50,000 | PPB A09b, C04, C04b, C05, CR, BFM C04b right |
+| Domestic Money Transfer Directions, 11 Nov 2026 (pay-out ₹10,000 a time, ₹25,000 a month) | in no class; candidate for one line |
+| Closing auction session, SEBI settlement regulations 2026 | in no class; candidates only if a past question asks |
+| Repo of G-Secs until 4 PM | no class names an hour |
+
+**Open point, two official texts:** forex hours. RBI press releases 2022-2023/1682 and 2025-2026/586 give OTC FCY/INR trades 9:00 AM to 3:30 PM (AFM C17); FEDAI Rule 1.1 (10th edition, 20 Aug 2026) gives
+9 AM to 5 PM for the onshore market (BFM A00, public, and C01). Each class cites its own source. Read both again at the freeze and let BFM C01 name both.

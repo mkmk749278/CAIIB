@@ -74,7 +74,7 @@ N015 · With the Reserve Bank. With the clearing house. With the cash machines a
 
 > 1 C: "RBI account · CLEARING HOUSE · ATM, UPI"
 
-N016 · And inside the house, with accounts that hold an amount only for a while, until somebody knows where it belongs. Suspense, sundry deposits, and accounts for parking an amount.
+N016 · And inside the bank, with suspense and sundry deposits, where money waits only until somebody knows where it belongs.
 
 > 1 C: "inside: SUSPENSE · SUNDRY DEPOSITS · PARKING accounts"
 
@@ -178,7 +178,7 @@ N040 · Twenty-three lakh.
 
 > 1 C: "15 + 8 = Rs 23 lakh"
 
-N041 · You may read of twenty-five per cent after three months. Such a step does not exist in this rule.
+N041 · In a wrong option you may read of twenty-five per cent after three months. Such a step does not exist in this rule.
 
 > 1 C: ""25% after 3 months" ✗: no such rule"
 
@@ -212,7 +212,7 @@ N048 · And the bank must maintain CRR and SLR on it, the mandatory reserves hel
 
 > 1 C: "counts for CRR and SLR"
 
-N049 · If somebody asks for his money later, it takes two officials to open it. And above one lakh, one of them must come from the head office or the controlling office.
+N049 · If somebody claims that money later, two officials must sign before it is paid out. And above one lakh, one of them must come from the head office or the controlling office.
 
 > 1 C: "to take out: 2 OFFICIALS · above Rs 1 LAKH: one from CONTROLLING or HEAD OFFICE"
 
@@ -226,7 +226,7 @@ N051 · In the blocked account.
 
 ## The account abroad
 
-N052 · Our bank also has an account in New York, with another bank, in dollars. For us it is a Nostro account. Nostro means ours.
+N052 · That was all inside our own bank. But we also keep an account in New York, with another bank, in dollars. For us it is a Nostro account. Nostro means ours.
 
 > 1 C: "NOSTRO: OUR account with a bank ABROAD, in foreign currency"
 
@@ -242,7 +242,7 @@ N055 · A credit that is open for more than three years goes to the blocked acco
 
 > 1 C: "NOSTRO CREDIT > 3 YEARS → BLOCKED ACCOUNT, counts for CRR and SLR"
 
-N056 · Now lay both accounts side by side. At home, six months and five years. Abroad, two years and three years.
+N056 · Now lay both side by side. Between our branches, six months for a debit and five years for a credit. In the Nostro account, two years for a debit and three years for a credit.
 
 > 1 C: "BRANCHES: debit 6 months · credit 5 years | NOSTRO: debit 2 years · credit 3 years"
 

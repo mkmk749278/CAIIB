@@ -1,6 +1,6 @@
 # D18 · "The three hundredth jar" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D6.4 (break-even point: units, rupees, chart, assumptions, uses, what moves it).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". Cost accounting practice, marginal costing.
 - Story: Kuttalam: Sankari, Marimuthu, Esakkiammal, Thenmozhi, Ponnusamy. Case: Aravakurichi (Sankaraparani Bank): Chithra, Sulaiman.
@@ -90,7 +90,7 @@ N019 · Fifteen thousand rupees.
 
 > 1 C: "Rs 15,000"
 
-N020 · Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, so you do not need the jars at all.
+N020 · Now the second formula, for break-even sales in rupees: fixed cost divided by the P/V ratio, that is, the Profit-Volume ratio, which is simply contribution divided by selling price, so you do not need the jars at all.
 
 > 1 C: "BREAK-EVEN in RUPEES = FIXED COST ÷ P/V RATIO"
 
@@ -102,7 +102,7 @@ N022 · Fifteen thousand. The same.
 
 > 1 C: "Rs 15,000 ✓"
 
-N023 · On your small calculator you can divide by forty, and then multiply by one hundred.
+N023 · On your small calculator, you can divide the fixed cost by forty, and then multiply by one hundred.
 
 > 1 C: "KEYS: 6000 ÷ 40 × 100 = 15000"
 
@@ -124,7 +124,7 @@ N027 · Now six sums, one after the other, as they have come in past papers. Tak
 
 > 1 C: "6 SUMS from the paper"
 
-N028 · A pen sells at twenty rupees and costs ten. The fixed cost is one lakh. How many pens?
+N028 · A pen sells at twenty rupees and has a variable cost of ten. The fixed cost is one lakh. How many pens?
 
 > 1 C: "PRICE 20 · VARIABLE 10 · FIXED 1,00,000: UNITS?" · H: 11 s
 
@@ -156,7 +156,7 @@ N035 · Six lakh rupees. Ten thousand pieces, times sixty.
 
 > 1 C: "2,00,000 ÷ 20 = 10,000 × 60 = Rs 6,00,000"
 
-N036 · Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal.
+N036 · It is cleaner to find the units first here, because the P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal.
 
 > 1 C: "crooked RATIO: go via the UNITS"
 
@@ -290,7 +290,7 @@ N067 · And what does not move it at all? The number of jars she actually sells,
 
 > 1 C: "NO effect: ACTUAL SALES · SHARE PRICE"
 
-N068 · That second one has been asked four times. A maker of school bags sees no change in his break-even point. What has changed? The market price of the share.
+N068 · That second one has been asked four times: if a maker of school bags sees no change in his break-even point even though something moved, the answer is the market price of his share.
 
 > 1 C: "SCHOOL BAGS, no change: MARKET PRICE of the SHARE"
 
@@ -312,7 +312,7 @@ N072 · He is right. We have assumed that every cost is either fixed or variable
 
 > 1 C: "costs: FIXED or VARIABLE"
 
-N073 · We also assume that the selling price and variable cost per piece do not change, that the product mix, the share of different items sold, stays the same, and that everything made is also sold.
+N073 · We also assume three more things: that selling price and variable cost per piece stay constant, that the product mix, meaning the share of different items sold, stays the same, and that everything made is also sold.
 
 > 1 C: "PRICE, UNIT COST constant · SAME MIX · MADE = SOLD"
 
