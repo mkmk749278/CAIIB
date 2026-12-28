@@ -21,7 +21,7 @@ N002 · Does it start from the beginning? For this one question, it's worth know
 
 ## How one leaves
 
-N003 · If a Presiding Officer wants to go, he writes to the Central Government. Can he then take his umbrella and go home?
+N003 · If a Presiding Officer wants to go, he writes to the Central Government. Can he then leave the same afternoon?
 > 2 C: "RESIGNS by written notice → may leave at once?" · H: 5 s
 
 N004 · Not at once. He goes on working, for up to three months. But it can be over earlier too. If his successor comes, or if his own term ends. Whatever comes first.
@@ -45,7 +45,7 @@ N009 · Now to the old man in the white shirt. The new one sits down in the chai
 N010 · It goes on where it stopped. This came as a case in the exam. Imran breathes out so loudly that two lawyers turn round.
 > 3 C: "CONTINUES from the stage already reached"
 
-N011 · And until the new one's there, can somebody else sit in two chairs? Yes. The Government can ask the Presiding Officer of another tribunal to do it as well. Or a judicial member from there, but not one who only comes from the administration. Upstairs, it's the Chairperson of another appellate tribunal. Suhasini was a tax commissioner, and is now an administrative member in Bengaluru. Can she fill the empty chair?
+N011 · And until the new one's there, can somebody else do both jobs? Yes. The Government can ask the Presiding Officer of another tribunal to do it as well. Other kinds of tribunals, for tax or for service matters, have several members. A judicial member from one of those can do it too, but not an administrative member. Upstairs, it's the Chairperson of another appellate tribunal. Suhasini was a tax commissioner, and is now an administrative member of another tribunal in Bengaluru. Can she fill the empty chair?
 > 3 C: "ADDITIONAL CHARGE: another tribunal's PRESIDING OFFICER or its JUDICIAL MEMBER · administrative member → ?" · H: 7 s
 
 N012 · No.
@@ -96,7 +96,7 @@ N025 · Public servants. So whoever offers one of them an envelope, bribes the S
 
 ## Nobody saws at the chair
 
-N026 · In the corridor, a lawyer's trying something. The new one's been appointed wrongly, he says, so everything he decides is worth nothing. Does he get anywhere with this?
+N026 · In the corridor, a lawyer's trying something. The new one's been appointed wrongly, he says, so none of his orders count. Does he get anywhere with this?
 > 6 C: "Defect in the APPOINTMENT or CONSTITUTION → proceedings invalid?" · H: 6 s
 
 N027 · No. The appointment can't be questioned there, and a mistake in setting up the tribunal doesn't make its work worthless.
@@ -105,7 +105,7 @@ N027 · No. The appointment can't be questioned there, and a mistake in setting 
 N028 · A small stumbling block for sharp eyes. That rule, that orders are final, stands in section sixteen. But in the syllabus, section nine is printed beside it. In the Act itself, section nine says who sits in the appellate tribunal. So, final orders, nine or sixteen?
 > 6 C: "s. 9 = who sits in the DRAT · finality of orders = s. 9 / s. 16?" · H: 5 s
 
-N029 · Sixteen.
+N029 · Sixteen. If sixteen is among the options, tick sixteen.
 > 6 C: "s. 16"
 
 
@@ -147,7 +147,7 @@ N040 · No. Only the Central Government can, after an inquiry.
 
 ## Six slips on the door
 
-N041 · Six more slips, as if they were hanging on the door.
+N041 · Six quick ones about the empty chair.
 > 8 S: six paper slips on a door
 
 N042 · One. After a notice, he works on for at most?
@@ -195,7 +195,7 @@ N054 · Tell the old man in the white shirt how it is. How does a judge leave, h
 N055 · Whoever leaves stays for up to three months, or until the successor comes or the term ends, whichever's first. He's only removed after an inquiry, for misbehaviour or incapacity. And the case goes on from where it was.
 > 9 M: "RESIGN: notice to Central Government · 3 months, successor or end of term, EARLIEST | VACANCY: filled by Central Government · case CONTINUES · additional charge: other Presiding Officer, judicial member | REMOVE: Central Government · proved misbehaviour, incapacity · hearing · old: High Court Judge ( DRT ), Supreme Court Judge ( DRAT ) · now National Tribunals Commission · suspension possible | STAFF: Recovery Officers at DRT only, under the Presiding Officer · all public servants | FINAL s. 16: no attack on appointment or constitution"
 
-N056 · If you hand over your desk one day, leave a page behind. Where does it stand, and what comes next? Then it goes on from where it was.
+N056 · The chair changes, the case goes on. That one sentence answers half the questions of today.
 > 9 C: "Your task: one handover page"
 
 N057 · On the twenty-fifth of March the slip's gone. The new one's a woman with short grey hair, and she's got three pencils in front of her. She looks at Savitri. You want four crore and forty lakh, she says. Where's your application?

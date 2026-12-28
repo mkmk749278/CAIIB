@@ -8,7 +8,7 @@
     "title": "Premises Revaluation Reserve",
     "question": "Revaluation reserve = \u20b9600 Cr. How much counts?",
     "given": [
-      "Apply 55% discount (45% counts)"
+      "The bank valued its own building higher"
     ],
     "lid": "N094",
     "ch": 6,
@@ -207,7 +207,7 @@
     "title": "Q5: \u20b91,80,000 Cr \u00b7 Q6: CCyB Indicator",
     "question": "Primary indicator RBI uses for CCyB?",
     "given": [
-      "Read alongside gross NPA growth"
+      "The one RBI looks at first"
     ],
     "lid": "N099",
     "ch": 6,
@@ -239,7 +239,7 @@
     "title": "Q6: Credit-to-GDP \u00b7 Q7: Tier 2 Bond",
     "question": "\u20b9200 Cr Tier 2 bond \u00b7 1.5 years left. How much counts?",
     "given": [
-      "1\u20132 year band knocks off 80%"
+      "First find its band"
     ],
     "long_pause": true,
     "lid": "N100",
@@ -354,7 +354,7 @@
     "question": "Tier 1 = \u20b92,800 Cr (8%). Find RWA & max AT1",
     "given": [
       "RWA = Tier 1 \u00f7 8%",
-      "Max AT1 = 1.5% of RWA"
+      "Then the AT1 limit"
     ],
     "long_pause": true,
     "lid": "N102a",

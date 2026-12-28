@@ -9,13 +9,13 @@
     "left": {
       "kicker": "BANK ONE",
       "big": "12% CRAR",
-      "sub": "Free payouts",
+      "sub": "Healthy profit",
       "tone": "gold"
     },
     "right": {
       "kicker": "BANK TWO",
       "big": "12% CRAR",
-      "sub": "RBI restricts payouts",
+      "sub": "Healthy profit",
       "tone": "coral"
     },
     "lid": "N001",

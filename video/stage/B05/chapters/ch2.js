@@ -259,7 +259,7 @@
     },
     "right": {
       "kicker": "NEVER",
-      "big": "T2 \u219b CET1",
+      "big": "T2 \u2717 CET1",
       "sub": "Lower never fills CET1",
       "tone": "coral"
     },

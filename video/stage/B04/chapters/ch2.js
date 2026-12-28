@@ -44,7 +44,7 @@
       out += card({
         x: 100, y: 195, w: 460, h: 245,
         head: 'Old: Fixed Rules',
-        body: t >= t20d ? 'Blinds to risk' : (t >= t20b ? 'Fixed ratios & rates' : 'Controlled'),
+        body: t >= t20d ? 'Blind to risk' : (t >= t20b ? 'Fixed ratios & rates' : 'Controlled'),
         tone: t >= t21 ? 'coral' : 'dark',
         p: step(t, t20),
         dim: t >= t21,
@@ -77,8 +77,8 @@
       if (t >= t22a2) {
         out += card({
           x: 240, y: 425, w: 800, h: 175,
-          head: t >= t23b ? 'Link Name to Swiss Town' : 'India Member',
-          big: t >= t22a3 ? 'RBI' : 'India',
+          head: t >= t23b ? 'Rules named after this town' : 'India Member',
+          big: t >= t23b ? 'Basel' : (t >= t22a3 ? 'RBI' : 'India'),
           tone: 'gold', p: step(t, t22a2),
         });
       }

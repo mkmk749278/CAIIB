@@ -12,10 +12,10 @@
 
 ## Two acres
 
-N001 · It's behind the mill. Two acres, a well, and at the moment there's sorghum on it, as high as Imran's shoulder. My father's, says Shivappa. I mortgaged that to you too, back then. Nobody's ever asked about it. Imran's got the glue in his bag. He takes one step forward.
+N001 · It's behind the mill. Two acres, a well, and at the moment there's sorghum on it, as high as Imran's shoulder. My father's, says Shivappa. I mortgaged that to you too, back then. Nobody's ever asked about it. Imran's got a ready notice in his bag. He takes one step forward.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Stop, says Fathima on the phone. Not on this land. The Act that lets us go to the mill's gate ends at this field. In the paper this list was asked twenty-four times, no other one so often. So today, what the Act doesn't touch. And who can stop it.
+N002 · Stop, says Fathima on the phone. Not on this land. The Act that lets us go to the mill's gate ends at this field. No other list from this Act comes in the exam so often. So today, what the Act doesn't touch. And who can stop it.
 > 1 C: "WHERE THE ACT ENDS: section 31 · courts · time · other laws"
 
 
@@ -39,10 +39,10 @@ N007 · Now two numbers, and they always come as a pair. The first one is about 
 N009 · Out. It has to be above one lakh.
 > 3 C: "exactly 1 lakh: OUT"
 
-N010 · The second one is for somebody who's already paid back most of it. If less than twenty per cent is still open, the bank has to leave him alone. Twenty per cent of what? Of the loan and the interest together, not of the loan alone. That's where the trap lies.
+N010 · The second one is for somebody who's already paid back most of it. If less than twenty per cent is still due, the bank can't use this Act against him. Twenty per cent of what? Of the loan and the interest together, not of the loan alone. That's where the trap lies.
 > 3 C: "Still due < 20% of PRINCIPAL + INTEREST → Act does not apply"
 
-N012 · Try it. Eight lakh loan, two lakh interest. Of that, one lakh ninety thousand is still open. How many per cent?
+N012 · Try it. Eight lakh loan, two lakh interest. Of that, one lakh ninety thousand is still due. How many per cent?
 > 3 C: "1.90 ÷ ( 8 + 2 ) = ? % · allowed?" · H: 12 s
 
 N013 · Nineteen. So the bank can't use the Act.
@@ -51,7 +51,7 @@ N013 · Nineteen. So the bank can't use the Act.
 N014 · If somebody divides only by the eight lakh, he gets almost twenty-four, and it'd look allowed. That's the wrong answer in the options.
 > 3 B: "✗ 1.9 ÷ 8 = 23.75%"
 
-N015 · Now another one. Four lakh loan, one lakh interest, and exactly one lakh is still open. May the bank?
+N015 · Now another one. Four lakh loan, one lakh interest, and exactly one lakh is still due. Can the bank use the Act?
 > 3 C: "1 ÷ ( 4 + 1 ) = ? % · and ₹1 lakh = ? · allowed?" · H: 14 s
 
 N016 · Twenty per cent. This one would be enough, because less than twenty is out, and exactly twenty isn't less. But one lakh isn't above one lakh. So the bank passes one test and fails the other, and it can't use the Act.
@@ -63,10 +63,10 @@ N016 · Twenty per cent. This one would be enough, because less than twenty is o
 N017 · Then there are things that already have an owner of their own in law. A gold chain in the bank's locker, given as a pledge. Do you need the Act for it?
 > 4 C: "PLEDGE of movables → SARFAESI?" · H: 5 s
 
-N018 · No. The pledge has its own way, in the Contract Act. The same with a lien, that's when a repairman holds on to your scooter because his bill is still open.
+N018 · No. The pledge has its own way, in the Contract Act. The same with a lien, that's when a repairman holds on to your scooter because you haven't paid his bill.
 > 4 C: "✗ PLEDGE · ✗ LIEN"
 
-N019 · Then two things that move far. One flies through the air, one sails on the sea. Which ones?
+N019 · Then two big things that move, and have their own laws. You won't find either of them in a branch in Raichur. Which two?
 > 4 C: "✗ ? · ✗ ?" · H: 5 s
 
 N020 · Aircraft and ships. They've got their own laws. And you know Rukmini, who delivered her bags and got no money. She's an unpaid seller. Her right isn't touched by this Act either.
@@ -114,7 +114,7 @@ N032 · Him personally, no. But only if it was in good faith. The way to the tri
 
 ## Too late
 
-N033 · Can a bank come after thirty years as well? No. If the debt is time-barred, the glue doesn't help either. For a mortgage on land and buildings, the bank has twelve years. For most other debts, three. The mill has a mortgage, and stopped paying in twenty twenty-five. Is the glue too late in twenty thirty?
+N033 · Can a bank come after thirty years as well? No. If the debt is time-barred, this Act doesn't help either. For a mortgage on land and buildings, the bank has twelve years. For most other debts, three. The mill has a mortgage, and stopped paying in twenty twenty-five. Is it too late in twenty thirty?
 > 7 C: "s. 36: only within LIMITATION · mortgage of immovable property: 12 YEARS · others mostly 3 · default 2025, action 2030 → ?" · H: 7 s
 
 N034 · No. The mortgage has time until twenty thirty-seven. We'll have a class on these clocks.
@@ -126,7 +126,7 @@ N035 · And if another law says something different? Then this Act wins, if the 
 N036 · But one law's stronger. If a company goes into insolvency, everything has to wait. Which one is it?
 > 7 C: "Company in insolvency → which law wins?" · H: 5 s
 
-N037 · The insolvency code. It's younger, and it has the same strong sentence. While its moratorium — its legal stop — is on, no bank may enforce.
+N037 · The insolvency code. It's the newer law, and it also says it stands above the others. While its moratorium — its legal stop — is on, no bank can enforce.
 > 7 C: "INSOLVENCY AND BANKRUPTCY CODE, 2016 · MORATORIUM stops SARFAESI"
 
 
@@ -141,7 +141,7 @@ N039 · Question one. May a Regional Rural Bank use this Act at all?
 N040 · Yes.
 > 8 C: "✓ notified as a bank"
 
-N041 · Question two. Loan one. How many per cent are open, and is it enough?
+N041 · Question two. Loan one. How many per cent are still due, and is it enough?
 > 8 C: "2. 5 ÷ ( 20 + 5 ) = ? %" · H: 10 s
 
 N042 · Exactly twenty. It's enough.
@@ -168,10 +168,10 @@ N048 · No. She has to wait.
 
 ## In or out?
 
-N049 · Six quick ones. Say in, or out.
+N049 · Six quick ones. Is it in this Act, or out?
 > 9 C: "IN or OUT?"
 
-N050 · One. A flat, seven lakh open out of twenty. In, or out?
+N050 · One. A flat, seven lakh due out of twenty. In, or out?
 > 9 C: "Q1. Flat · due 7 of 20 lakh" · H: 5 s
 
 N051 · In.
@@ -195,13 +195,13 @@ N056 · Four. A loan of exactly one lakh. In, or out?
 N057 · Out.
 > 9 C: "OUT"
 
-N058 · Five. A machine in a factory, half of the loan open, eleven lakh. In, or out?
+N058 · Five. A machine in a factory, half of the loan still due, eleven lakh. In, or out?
 > 9 C: "Q5. Machine · due 11 lakh, 50%" · H: 4 s
 
 N059 · In.
 > 9 C: "IN"
 
-N060 · Six. A shop, with only fifteen per cent still open. In, or out?
+N060 · Six. A shop, with only fifteen per cent still due. In, or out?
 > 9 C: "Q6. Due 15%" · H: 4 s
 
 N061 · Out.
@@ -216,10 +216,10 @@ N062 · Draw a fence round the Act in your head. What stands outside, and who wa
 N063 · Outside are the field, pledge and lien, ships and aircraft, and the unpaid seller. Then loans up to one lakh, and whoever has less than a fifth open. No civil court can stop it. The tribunal can, the High Court, and an insolvency.
 > 10 M: "s. 31 OUT: agricultural land · pledge, lien · vessels, aircraft · unpaid seller · not attachable · ≤ ₹1 LAKH · due < 20% of principal + interest | s. 31A: Central Government exempts, Parliament 30 days | s. 34: no civil court, no injunction · DRT s. 17 · High Court Art. 226 | s. 32: good faith | s. 36: limitation, mortgage 12 years | s. 35 overrides · s. 37 in addition · insolvency code wins | s. 38: rules by Central Government"
 
-N064 · Ask at home what your family once gave as security, and whether it's come back. You'll be surprised what lies in other people's drawers.
+N064 · The field, one lakh, twenty per cent. When a small loan goes bad in your branch, check these three first.
 > 10 C: "Your task: which family papers lie with a bank?"
 
-N065 · Imran puts the glue back into his bag. Shivappa breaks off a head of sorghum and gives it to him. So for the field you'd need somebody else, he says. Yes, says Savitri. A judge. And since I'd have to go there anyway for the field, I could take the mill along too.
+N065 · Imran puts the notice back into his bag. Shivappa breaks off a head of sorghum and gives it to him. So for the field you'd need somebody else, he says. Yes, says Savitri. A judge. And since I'd have to go there anyway for the field, I could take the mill along too.
 > 10 S: a head of sorghum in an open hand
 
 N066 · How long does it take there, asks Shivappa.
