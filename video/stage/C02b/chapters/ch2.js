@@ -219,7 +219,6 @@ window.C02B_CHAPTERS[2] = [
     ],
     "calc": {
       "t": 288.38,
-      "maxDecimals": 2,
       "presses": [
         {
           "t": 288.92,
@@ -300,7 +299,6 @@ window.C02B_CHAPTERS[2] = [
     ],
     "calc": {
       "t": 305.06,
-      "maxDecimals": 2,
       "presses": [
         {
           "t": 305.54,
@@ -400,7 +398,6 @@ window.C02B_CHAPTERS[2] = [
     ],
     "calc": {
       "t": 334.62,
-      "maxDecimals": 2,
       "presses": [
         {
           "t": 335.1,

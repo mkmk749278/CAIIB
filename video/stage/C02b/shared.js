@@ -424,7 +424,7 @@
         x: 820,
         y: 132,
         scale: 0.92,
-        maxDecimals: sc.calc.maxDecimals != null ? sc.calc.maxDecimals : 2,
+        maxDecimals: sc.calc.maxDecimals != null ? sc.calc.maxDecimals : 4,
       });
       svg += `</g>`;
     }
