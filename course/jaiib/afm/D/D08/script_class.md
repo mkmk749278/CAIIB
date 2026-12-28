@@ -258,9 +258,9 @@ N059 · For the whole year, there is G-S-T-R nine, due by the thirty-first of De
 
 > 1 C: "GSTR-9: ANNUAL RETURN, 31 DECEMBER"
 
-N060 · And our composition dealer? He pays on a form C-M-P eight, by the eighteenth after the quarter. His yearly return is G-S-T-R four, by the thirtieth of April.
+N060 · And our composition dealer? He pays on a form C-M-P eight, by the eighteenth after the quarter. His yearly return is G-S-T-R four, by the thirtieth of June. Older books still say April.
 
-> 1 C: "COMPOSITION: CMP-08, 18th after the QUARTER · GSTR-4, 30 APRIL"
+> 1 C: "COMPOSITION: CMP-08, 18th after the QUARTER · GSTR-4, 30 JUNE (from 2024-25; old: 30 April)"
 
 N061 · And if you pay late? Then it costs interest, eighteen per cent a year. Seventeen past questions wanted this one number.
 

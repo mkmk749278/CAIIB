@@ -62,8 +62,8 @@ N014 · Earlier a C-D began at one lakh. And if an option says that commercial p
 N015 · So who may issue a C-D? The normal banks, the regional rural banks and the small finance banks. And one exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
 > 3 C: "CD of all-India financial institutions: 1 to 3 YEARS · banks (commercial, RRB, small finance): 7 days to 1 year"
 
-N016 · Now the extra rules, only for commercial paper. It needs a net worth of one hundred crore. And a rating, at least A three. Not triple A. A three is enough.
-> 3 C: "CP: net worth ≥ ₹100 CRORE · minimum rating A3"
+N016 · Now the extra rules, only for commercial paper. A company, or a finance company, no longer needs a certain net worth to issue it; the old four crore is gone. A cooperative society, or a limited liability partnership, still needs one hundred crore. And everybody needs a rating, at least A three. Not triple A. A three is enough.
+> 3 C: "CP: companies, NBFCs: NO net worth rule ( old: ₹4 crore ) · co-operative society, LLP, other body corporate: net worth ≥ ₹100 CRORE · minimum rating A3"
 
 N017 · It is issued through an agent, always a bank, the issuing and paying agent. The buyer has to pay within four working days of the deal. And individuals together may not buy more than a quarter of it.
 > 3 C: "Through an ISSUING AND PAYING AGENT (IPA) · settlement within T+4 · individuals and HUFs together ≤ 25%"
@@ -86,8 +86,8 @@ N022 · There is a third instrument, the short-term debenture of a company. Norm
 N023 · So what is a money market instrument? Everything from call money to commercial paper, if it began with a life of not more than one year. How long it still has to run does not matter.
 > 3 C: "MONEY MARKET INSTRUMENTS: call, notice, term, repo, reverse repo, CD, CP, usance bill … ORIGINAL maturity up to 1 YEAR"
 
-N024 · Four sentences about commercial paper. One, in pieces of five lakh. Two, it runs up to three years. Three, the company needs a net worth of one hundred crore. And four, only finance companies may issue it. Which are right?
-> 3 C: "1. ₹5 lakh multiples · 2. up to 3 years · 3. net worth ₹100 crore · 4. only NBFCs → correct?" · H: 13 s
+N024 · Four sentences about commercial paper. One, in pieces of five lakh. Two, it runs up to three years. Three, a cooperative society needs a net worth of one hundred crore to issue it. And four, only finance companies may issue it. Which are right?
+> 3 C: "1. ₹5 lakh multiples · 2. up to 3 years · 3. co-operative society: net worth ₹100 crore · 4. only NBFCs → correct?" · H: 13 s
 
 N025 · The first and the third.
 > 3 C: "1 and 3"
