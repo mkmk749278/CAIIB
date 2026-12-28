@@ -12,7 +12,7 @@
 
 ## Three nails
 
-N001 · Savitri takes a hammer. She never explains anything with a hammer otherwise. She hits three nails into the office wall, one low, one in the middle, one very high. Under the first one she writes three. Under the second one, twelve. And the high one, that's thirty.
+N001 · Savitri takes a hammer. Imran holds the ladder. She hits three nails into the office wall, one low, one in the middle, one very high. Under the first one she writes three. Under the second one, twelve. And the high one, that's thirty.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Everything that's asked in the exam hangs on one of these three nails. There were twenty-four questions about one single mortgage, and in one of the answer keys there was even the wrong nail. And besides that, for each one you need to know, from which day does it start?
@@ -120,13 +120,13 @@ N031 · Beside the nails hang a few small slips with days on them. An appeal aga
 N032 · Thirty.
 > 5 C: "30 DAYS"
 
-N033 · You weren't there, and the court decided without you. To have that set aside, also thirty. And to have the sale of a house by the court set aside, sixty.
+N033 · You weren't there, and the court decided without you. That's an ex parte decree. To have it set aside, also thirty. And to have the sale of a house by the court set aside, sixty.
 > 5 C: "EX PARTE decree set aside: 30 DAYS · COURT SALE set aside: 60 DAYS"
 
-N034 · And one that's very short. In a summary suit, that's the quick procedure for cheques and notes, you first have to ask if you may defend yourself. For this you have only ten days. Ninety, sixty, thirty, ten. Which one's for the sale of the house?
+N034 · And one that's very short. In a summary suit, that's the quick procedure for cheques and notes, you first have to ask the court if you can defend yourself. Leave to defend, it's called. For this you have only ten days. Ninety, sixty, thirty, ten. Which one's for the sale of the house?
 > 5 C: "SUMMARY SUIT, leave to defend: 10 DAYS · 90 · 60 · 30 · 10 → COURT SALE = ?" · H: 6 s
 
-N035 · Sixty. And the ten is the shortest slip on the wall.
+N035 · Sixty. And ten days, that's the shortest of them all.
 > 5 C: "60 DAYS"
 
 
@@ -216,7 +216,7 @@ N060 · Shut your eyes. Three nails. What hangs on each of them? And from when d
 N061 · Three is for the ordinary loan, and for everything without a name. Twelve is for selling mortgaged land, and for carrying out a judgment. Thirty is for foreclosure and redemption, and for the Government. The loan from the loan, the deposit from the demand.
 > 8 M: "3 YEARS: loan ( from the loan ), deposit ( from the demand ), DP note ( from its date ), bill ( due date ), guarantor ( from payment ), residuary | 12 YEARS: SALE of mortgaged land · DECREE · POSSESSION | 30 YEARS: FORECLOSURE · REDEMPTION · GOVERNMENT | DAYS: High Court 90 · other court 30 · ex parte 30 · court sale 60 · leave to defend 10"
 
-N062 · Point at three different heights on a wall at your home. Low, middle, high. In the morning, say what hangs there.
+N062 · Tomorrow, on the way to work, say the three nails once. Three, twelve, thirty, and what hangs there.
 > 8 C: "Your task: LOW 3 · MIDDLE 12 · HIGH 30"
 
 N063 · Savitri puts the hammer away. On the high nail she hangs her calendar, because it looks nice there. In the post there's a brown envelope, not for the bank, but for Rukmini, care of the bank. From the income tax office, says Imran.

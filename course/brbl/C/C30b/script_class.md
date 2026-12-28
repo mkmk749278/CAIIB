@@ -12,10 +12,10 @@
 
 ## Six thousand two hundred
 
-N001 · Rukmini has written it on the back of a bill. Interest on her deposit, sixty-two thousand rupees. What arrived in her account, fifty-five thousand eight hundred. So six thousand two hundred are missing. Who has them?
+N001 · Rukmini has written it on the back of a bill. Interest on her deposit, sixty-two thousand rupees. What arrived in her account, fifty-five thousand eight hundred. So six thousand two hundred is missing. Who has it?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · The Government has them, says Savitri. We only took them off and passed them on, in your name. You haven't lost them. It is tax already paid on your behalf.
+N002 · The Government has it, says Savitri. We only deducted it and paid it in, in your name. You haven't lost it. It is tax already paid on your behalf.
 > 1 C: "₹62,000 interest − ₹6,200 = TAX already paid for her"
 
 N003 · Today we'll see why the bank does this, when it mustn't, and what we do when the tax office itself writes to us. There's an envelope on the desk already, and this time it's for the mill.
@@ -24,7 +24,7 @@ N003 · Today we'll see why the bank does this, when it mustn't, and what we do 
 
 ## Taken at the source
 
-N004 · The State doesn't like to wait until March, until everybody remembers his income. So whoever pays you takes a part off at once, and sends it to the State. That's T-D-S. What do the three letters stand for?
+N004 · The Government doesn't like to wait until March for its tax. So whoever pays you takes a part off at once, and sends it to the Government. That's T-D-S. What do the three letters stand for?
 > 2 C: "TDS = TAX ? AT ?" · H: 5 s
 
 N005 · Tax deducted at source. It's taken when the money's paid, or when it's written into your account, whichever comes first. We credited Rukmini's interest on the thirty-first of March, and she drew it out in June. When did we have to deduct?
@@ -42,7 +42,7 @@ N008 · Rukmini is forty-four, with sixty-two thousand. Govindappa is sixty-thre
 N009 · Only from Rukmini. And how much? Ten per cent of the entire interest, not just the part above the limit.
 > 2 C: "RUKMINI · 10% · ₹6,200"
 
-N010 · If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. That was the letter in Rukmini's envelope. What would it have been then on her sixty-two thousand?
+N010 · If somebody doesn't give us a tax number, the PAN, it's double, twenty per cent. That's why we sent Rukmini the brown envelope, and she brought us her PAN in time. Without it, what would we have taken from her sixty-two thousand?
 > 2 C: "no PAN → 20% × 62,000 = ?" · H: 7 s
 
 N011 · Twelve thousand four hundred.
@@ -57,7 +57,7 @@ N013 · No. It's counted for the whole bank, one lakh twenty thousand.
 
 ## Please don't deduct
 
-N014 · But my whole income is so small that I pay no tax at all, says a woman at the next counter. Then she may tell us that in writing, at the start of the year. Once there were two papers for that. Fifteen G for younger depositors, and fifteen H for those aged sixty and above.
+N014 · But my whole income is so small that I pay no tax at all, says a woman at the next counter. Then she can tell us that in writing, at the start of the year. Earlier there were two forms for that. Form fifteen G for younger depositors, and fifteen H for those aged sixty and above.
 > 3 C: "'No tax on my income' = DECLARATION · old: FORM 15G ( below 60 ), 15H ( 60+ )"
 
 N015 · Since April twenty twenty-six there's only one, form one hundred twenty-one. She hands it in on the twenty-eighth of May. For which year does it count, the one that's running, or the one that ended in March?
@@ -87,7 +87,7 @@ N021 · One hundred thirty-five.
 
 ## Cash costs something too
 
-N022 · Something else is taken off at our counter, and there it's not about interest. If somebody takes out more than one crore in cash in a year, we keep two per cent of what's above. A co-operative society may take three crore.
+N022 · Something else is taken off at our counter, and there it's not about interest. If somebody takes out more than one crore in cash in a year, we keep two per cent of what's above. A co-operative society can take three crore.
 > 5 C: "CASH WITHDRAWAL: 2% above ₹1 CRORE a year · CO-OPERATIVE SOCIETY: above ₹3 CRORE"
 
 N023 · A rice trader takes out one crore thirty lakh. How much do we deduct?
@@ -117,7 +117,7 @@ N029 · Forty-five lakh. And by the fifteenth of December, everything together?
 N030 · Two crore twenty-five lakh. Not on top of the forty-five, but with them.
 > 6 B: "₹2.25 crore in all"
 
-N031 · In the end, the firm earns more than it thought, and the tax is three crore sixty lakh. Three crore are paid in advance. The rest it pays itself, before it files the return. Self-assessment tax. How much?
+N031 · In the end, the firm earns more than it thought, and the tax is three crore sixty lakh. Three crore is already paid in advance. The rest it pays itself, before it files the return. Self-assessment tax. How much?
 > 6 C: "SELF-ASSESSMENT TAX, s. 266: 3.60 − 3.00 = ?" · H: 6 s
 
 N032 · Sixty lakh. And for this, nobody waits for a letter from the tax office.
@@ -126,7 +126,7 @@ N032 · Sixty lakh. And for this, nobody waits for a letter from the tax office.
 
 ## What the bank itself may do
 
-N033 · Now the bank itself, for it's a taxpayer too. At two points it's treated differently. First, it may take something off its profit for loans that will probably go bad. Eight and a half per cent of its income, and ten per cent of what its rural branches have lent. For a foreign bank or a finance company, only five per cent of the income.
+N033 · Now the bank itself, it pays tax too. And it gets two rules of its own. First, it can take something off its profit for loans that will probably go bad. Eight and a half per cent of its income, and ten per cent of what its rural branches have lent. For a foreign bank or a finance company, only five per cent of the income.
 > 7 C: "PROVISION for bad debts, s. 31: Indian bank 8.5% of income + 10% of RURAL advances · foreign bank, NBFC: 5%"
 
 N034 · Second, the interest on a bad loan. Krishna Rice Mills owes us interest that we'll perhaps never see. Do we pay tax on it already?
@@ -135,7 +135,7 @@ N034 · Second, the interest on a bad loan. Krishna Rice Mills owes us interest 
 N035 · No. Only when it really comes in, or when we've written it into our profit. Whichever is first.
 > 7 C: "✗ s. 56: when RECEIVED or CREDITED to profit and loss, the earlier"
 
-N036 · Now, two income tax rules that affect our customers. A shop with a turnover of over one crore needs a tax audit, where an accountant checks the books. If almost all transactions are non-cash, a tax audit is needed only above ten crore. For a doctor or a lawyer, a tax audit applies from fifty lakh.
+N036 · Now, two income tax rules that affect our customers. A shop with a turnover of over one crore needs a tax audit, where an accountant checks the books. If at most five per cent of its receipts and payments are in cash, a tax audit is needed only above ten crore. For a doctor or a lawyer, a tax audit applies from fifty lakh.
 > 7 C: "TAX AUDIT, s. 63: turnover > ₹1 CRORE · > ₹10 crore if cash ≤ 5% · PROFESSION > ₹50 LAKH"
 
 N037 · And now cash. Shivappa's uncle lent him sixty thousand, in notes. Was that allowed?
@@ -168,7 +168,7 @@ N044 · As much as it should have handed over. The law treats the bank as if it 
 
 ## If you don't agree
 
-N045 · Shivappa says, the nine lakh are wrong. He can go up a staircase. The first step is the Commissioner of Appeals. The second is a tribunal of its own, the Income Tax Appellate Tribunal.
+N045 · Shivappa says, the nine lakh is wrong. So he goes up, one step after another. The first step is the Commissioner of Appeals. The second is a tribunal of its own, the Income Tax Appellate Tribunal.
 > 9 C: "1 COMMISSIONER ( APPEALS ) · 2 INCOME TAX APPELLATE TRIBUNAL, ITAT"
 
 N046 · The third step is the High Court. But only if it's about a big question of law. So who's the last one to decide what really happened, the facts?
@@ -216,7 +216,7 @@ N058 · To the Income Tax Appellate Tribunal.
 
 ## On the back of the bill
 
-N059 · Six for the back of the bill.
+N059 · Six quick ones on tax.
 > 11 S: a pencil and the back of a bill
 
 N060 · One. The T in TAN and the T in TDS, the same word?
@@ -264,7 +264,7 @@ N072 · Rukmini would like to explain all this to the nine women in her group. W
 N073 · Above fifty thousand of interest, or above one lakh for people of sixty and more. Ten per cent, twenty without a PAN. Form one hundred twenty-one stops it, if you pay no tax at all. And what's still missing in the end, you pay yourself as self-assessment tax.
 > 12 M: "TDS: interest > 50,000 / 60+ > 1,00,000 · 10%, no PAN 20% · cash > 1 crore 2%, co-op 3 crore · FORM 121 · TAN: form 134 / 135 | ADVANCE TAX ≥ 10,000: 15 · 45 · 75 · 100% · SELF-ASSESSMENT = rest | BANK: provision 8.5% + 10% rural · N-P-A interest when received or credited · audit 1 / 10 crore, 50 lakh · cash loan < 20,000 | NOTICE: present and future money, joint = equal, ignored → in default | APPEAL: Commissioner → ITAT ( facts ) → High Court ( law ) → Supreme Court"
 
-N074 · Look at your last deposit statement. Is there a small line with T-D-S on it? Now you know where it went.
+N074 · Look at your last deposit statement. If there's a small line with T-D-S on it, you can now check it yourself.
 > 12 C: "Your task: find the TDS line on a statement"
 
 N075 · Rukmini folds the bill. So it's still mine, she says. Then she takes out another one, from the bank this time. Processing fee, two thousand. And under it, three hundred sixty. What is that extra amount for?

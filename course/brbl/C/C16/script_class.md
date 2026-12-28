@@ -15,13 +15,13 @@
 N001 · The lift's at the end of the corridor. Beside it hangs a board. Appellate tribunal, second floor. Shivappa stands in front of it, with his thumb already on the button. How much does it cost, he asks. Savitri has her calculator in her hand, but she doesn't switch it on yet.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Whoever's not happy with an order can go one floor up. By when, with how much money, and what comes above that? The paper has asked about this forty-seven times. It's mostly only two numbers. So today we go slowly, until they stay with you.
+N002 · Whoever's not happy with an order can go one floor up. By when, with how much money, and what comes above that? The paper has asked about this forty-seven times. It's mostly only two numbers. So today we go slowly, until you know them in your sleep.
 > 1 C: "APPEAL to the DRAT: by when · with how much money · what comes after"
 
 
 ## Thirty
 
-N003 · Who may go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? Older printed copies of the Act still say forty-five days, but it was changed in twenty sixteen. To how many days?
+N003 · Who can go up? The borrower, the guarantor, the bank, or anybody else whom the order hurts. And by when? Older printed copies of the Act still say forty-five days, but it was changed in twenty sixteen. To how many days?
 > 2 C: "APPEAL to the DRAT within ? days ( old 45 )" · H: 6 s
 
 N004 · Thirty days. And from which day do you count, from the day on the order, or from the day you get the copy?
@@ -36,7 +36,7 @@ N006 · The ninth of February. Twenty-one days in January, and nine more.
 N007 · And if he comes three weeks too late, because he was in hospital? Can they still take him?
 > 2 C: "Late, with SUFFICIENT CAUSE → ?" · H: 5 s
 
-N008 · Yes, if the reason's good. And there's no upper limit written down for it here. If somebody says fifteen days more at most, then that's from another law, from the insolvency code.
+N008 · Yes, if the reason's good. And there's no upper limit written down for it here. If somebody says fifteen days more at most, that's from another law, the insolvency code, and we'll come to that one soon.
 > 2 C: "may be allowed, no fixed cap · ✗ 15 days = insolvency code"
 
 N009 · Is there a minimum amount for the upper floor, like the twenty lakh below?
@@ -48,7 +48,7 @@ N010 · No, none.
 N011 · And now suppose bank and borrower had agreed. They both signed, and the tribunal wrote it down. Can one of them appeal afterwards?
 > 2 C: "CONSENT ORDER → appeal?" · H: 5 s
 
-N012 · No. Whoever's said yes can't go up the stairs and say no.
+N012 · No. You've agreed to it, so there's nothing left to appeal against.
 > 2 C: "✗ no appeal"
 
 
@@ -87,7 +87,7 @@ N022 · No. Only the one who owes the money.
 N023 · One more thing the exam likes. Is this money a fee, that's gone?
 > 3 C: "PRE-DEPOSIT = a fee?" · H: 5 s
 
-N024 · No. It's a deposit. It isn't the price of the lift.
+N024 · No. It's a deposit. It stays in the case, and it isn't a fee.
 > 3 C: "✗ a DEPOSIT, not a fee"
 
 
@@ -174,7 +174,7 @@ N048 · Nothing.
 
 ## Six buttons in the lift
 
-N049 · In the lift there are six buttons. Press them one after another.
+N049 · Six quick ones, before we go down again.
 > 7 S: a lift panel with six buttons
 
 N050 · One. How many days for an appeal?
@@ -222,7 +222,7 @@ N062 · One floor up, and what's above. How many days, how many per cent, and wh
 N063 · Thirty days from getting it. Half as a deposit, a quarter at the least, only from whoever owes. The bank puts down nothing. Nobody can appeal against what they've agreed to. And above it there's only the way through the Constitution.
 > 8 M: "TIME s. 20: 30 DAYS from receipt ( old 45 ) · late with sufficient cause · no minimum amount · no appeal from a CONSENT ORDER | DEPOSIT s. 21: 50%, not below 25% with reasons · only the debtor · old 75% | DRAT: confirm, modify, set aside · 6 months | AFTER: no statutory appeal · High Court 226 / 227 · Supreme Court 136 · ANAMIKA | PROCEDURE s. 22: natural justice, powers of a civil court, review · PRESENTING OFFICER | LIMITATION: 3 years, mortgage 12"
 
-N064 · Before you argue with somebody one floor up, do the sum first. What does the lift cost, and what's it about?
+N064 · Next time a customer says, I'll appeal, you can tell him two things. By which day, and with how much money.
 > 8 C: "Your task: first the sum, then the argument"
 
 N065 · Two crore sixteen, says Shivappa. If I had that, I wouldn't be here. He turns round and goes down the stairs, on foot. On the ground floor there's one door left, with a very ordinary bell.

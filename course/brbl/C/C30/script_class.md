@@ -90,7 +90,7 @@ N023 · A pensioner of sixty-three, old road. What's free for him, the first ste
 N024 · Three lakh fifty thousand. This came twice, exactly like that.
 > 3 B: "₹3,50,000"
 
-N025 · And at the end two small things. If a resident has a taxable income of up to twelve lakh on the new road, the Government lets him off the whole tax. That's the rebate. On the old road it does this only up to five lakh.
+N025 · And at the end two small things. If a resident has a taxable income of up to twelve lakh on the new road, the Government lets him off the whole tax. A person, mind you, not a company. That's the rebate. On the old road it does this only up to five lakh.
 > 3 C: "REBATE, s. 156: NEW: taxable ≤ ₹12 LAKH → tax nil · OLD: ≤ ₹5 LAKH · residents only"
 
 N026 · And whatever tax is left, four per cent of it comes on top, the cess for health and education. If nothing's left, how much is the cess?
@@ -132,7 +132,7 @@ N035 · Forty-five thousand. Now all three together, ten thousand, one lakh and 
 N036 · One lakh fifty-five thousand. And four per cent on that. Take the calculator, times one point zero four. What comes out?
 > 5 C: "1,55,000 × 1.04 = ?" · H: 10 s
 
-N037 · One lakh sixty-one thousand two hundred. So your man at the tax shop can calculate. He only forgot to ask you which road you'd like.
+N037 · One lakh sixty-one thousand two hundred. So your man at the tax shop can do sums. He only forgot to ask you which road you'd like.
 > 5 B: "₹1,61,200"
 
 N038 · And now watch for one word. In the best-known version of this question, Mister Harish Kumar is sixty-three as well, and he has a taxable income of twelve lakh. Taxable means that the fifty thousand has already been taken off. So above ten lakh lie two lakh. What's his whole tax, with the cess?
@@ -150,7 +150,7 @@ N040 · So before you calculate, two questions. Which road? And is it the pensio
 N041 · The woman from the post office has twelve lakh ninety thousand. New road. What's taxable?
 > 6 C: "NEW: 12,90,000 − 75,000 = ?" · H: 7 s
 
-N042 · Twelve lakh fifteen thousand. Fifteen thousand too much for the rebate. By the steps she'd now pay over sixty-two thousand. For fifteen thousand more pension. That'd be mad, so there's marginal relief. Nobody should pay more tax than the piece above twelve lakh. How much is that piece?
+N042 · Twelve lakh fifteen thousand. Fifteen thousand too much for the rebate. By the steps she'd now pay twenty thousand, and forty thousand, and fifteen per cent of the last fifteen thousand. Over sixty-two thousand. For fifteen thousand more pension. That'd be mad, so there's marginal relief. Nobody should pay more tax than the piece above twelve lakh. How much is that piece?
 > 6 C: "Taxable 12,15,000 · slab tax 62,250 · MARGINAL RELIEF: tax ≤ income above 12 lakh = ?" · H: 6 s
 
 N043 · Fifteen thousand. And with four per cent?
@@ -177,7 +177,7 @@ N048 · So must he file one, even with zero tax?
 N049 · Yes.
 > 7 C: "✓ must file"
 
-N050 · And how does he tell them which road he wants? A pensioner simply picks their regime in the return, fresh every year. Only somebody with a business needs a form for it, ten I-E-A, before the last day. Rukmini wants the old road. What does she need?
+N050 · And how does he tell them which road he wants? A pensioner simply picks their regime in the return, fresh every year. Only somebody with a business needs a form for it, ten I-E-A, before the last day for the return. Rukmini wants the old road. What does she need?
 > 7 C: "Choose OLD: salary, pension: in the RETURN each year · BUSINESS: FORM 10-IEA before the due date · Rukmini → ?" · H: 5 s
 
 N051 · The form. She has a business.
@@ -288,5 +288,5 @@ N081 · Which road, and is it the pension or already the taxable income. Then se
 N082 · Ask somebody in your family who gets a pension, how old are you, and which road are you on? Then do the sum with them.
 > 11 C: "Your task: one real pension, both regimes"
 
-N083 · Govindappa goes out and sits down beside his friend. He explains it to him with his finger in the air. Rukmini is still standing at the desk. You still haven't told me something, she says. Why did your bank keep a part of my interest?
+N083 · Govindappa goes out to tell his friend. Rukmini is still standing at the desk. You still haven't told me something, she says. Why did your bank keep a part of my interest?
 > 11 C: "Next time: TDS, a notice from the tax office, and appeals"

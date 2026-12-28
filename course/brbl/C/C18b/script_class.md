@@ -42,7 +42,7 @@ N009 · To the same one, the tall one. The two belong together.
 N010 · Can a civil court step in and say, stop, wait a moment?
 > 2 C: "CIVIL COURT → suit or injunction?" · H: 5 s
 
-N011 · No. Not in either of the two houses. And not against the Board either, that's the authority that watches over all of this.
+N011 · No. Not in either of the two houses. And not against the Insolvency and Bankruptcy Board of India either, the one that watches over all of this.
 > 2 C: "✗ ss. 63, 180, 231 · also not against the INSOLVENCY BOARD ( IBBI )"
 
 
@@ -81,7 +81,7 @@ N021 · A potter earns fifty-four thousand a year. She owns assets worth eightee
 N022 · No. The first two fit. With the debts, she's seven thousand over.
 > 4 B: "42,000 − 35,000 = 7,000 too much ✗"
 
-N023 · If a person hands in the application, then everybody first has to leave them alone. From the day of filing. It's called the interim moratorium. When it's admitted, the real one comes, for a hundred eighty days at most. Admitted on the first of July. May the bank knock again in February?
+N023 · If a person hands in the application, then everybody first has to leave them alone. From the day of filing. It's called the interim moratorium. When it's admitted, the real one comes, for a hundred eighty days at most. Admitted on the first of July. Can the bank knock again in February?
 > 4 C: "Filing → INTERIM MORATORIUM · admission → MORATORIUM ≤ 180 DAYS · admitted 1 July, February → ?" · H: 7 s
 
 N024 · Yes. The hundred eighty days are over by the end of December.
@@ -105,7 +105,7 @@ N028 · Thirty. And here the upper tribunal can really give fifteen extra days, 
 N029 · And from both, there's one more step here. To where?
 > 5 C: "NCLAT · DRAT → next: ?" · H: 5 s
 
-N030 · To the Supreme Court. That's different from the bank's case under the SARFAESI Act. But you may go there only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
+N030 · To the Supreme Court. That's different from the bank's own case, where the recovery Act stopped at the appellate tribunal. But you may go there only about a question of law. And here it's forty-five days, not thirty, and again fifteen more at most. An old answer key had forty-five as the most that's possible. That's wrong. How many is it with the extra days?
 > 5 C: "SUPREME COURT, question of LAW only · 45 + 15 = ? days at most" · H: 6 s
 
 N032 · Sixty. If the judgment comes on the first of March, what's the last normal day, and what's the very last one?
@@ -120,7 +120,7 @@ N033 · The fifteenth of April. And the very last one, the thirtieth of April.
 N034 · Now, what if someone commits an offence like hiding assets or lying during insolvency—who tries him? Not the company law tribunal itself. It's a court under the Companies Act, a Special Court. And can any creditor complain there?
 > 6 C: "OFFENCES under the IBC → SPECIAL COURT · complaint by any creditor?" · H: 5 s
 
-N036 · No. Only the Board, the Central Government, or somebody whom it has authorised.
+N036 · No. Only the Insolvency and Bankruptcy Board, the Central Government, or a person whom the Government has authorised.
 > 6 C: "✗ only the BOARD ( IBBI ), CENTRAL GOVERNMENT or its authorised person"
 
 N037 · And whoever works under the Code in good faith is protected from being sued. And if the firm has a warehouse in Dubai? Then the tribunal can write to a court there. This is called a letter of request. Can the tribunal simply send its own people to Dubai instead?
@@ -222,11 +222,11 @@ N065 · Now draw the two houses in the air. Who goes in where, who may not step 
 N066 · On the left the company law tribunal for companies, L-L-Ps and their guarantors. On the right the Debts Recovery Tribunal for people and firms. No civil court gets in between. And the stairs lead to the appellate tribunal, thirty days, and to the Supreme Court, forty-five.
 > 9 M: "NCLT: companies, LLPs, their personal guarantors · at the REGISTERED OFFICE → NCLAT | DRT: individuals, partnership firms → DRAT 30 + 15 | SUPREME COURT: question of law, 45 + 15 | NO CIVIL COURT | s. 238: Code overrides · LIMITATION applies · 1909, 1920 Acts repealed | INDIVIDUALS: default ₹1,000 ( up to 1 lakh ) · FRESH START 60 / 20 / 35 thousand · interim moratorium from filing, not for company guarantors since 26 May 2026 · moratorium 180 days | OFFENCES: SPECIAL COURT, complaint by Board or Government | portal, cross-border: not yet in force"
 
-N067 · Ask somebody at the bank today, where does the insolvency of a partnership firm go? Most will send it to the wrong house.
+N067 · Ask a colleague where the insolvency of a partnership firm goes. I'm sure the first answer will be the wrong house.
 > 9 C: "Your task: ask one colleague"
 
 N068 · Shivappa folds the sheet with the two houses and puts it into his shirt pocket. So the tall one, he says. And who'll be in there? Only the judge?
 > 9 S: a folded sheet in a shirt pocket
 
-N069 · Oh no, says Fathima. Four pillars, as thick as trees. Without them, the whole house would fall down.
+N069 · No, says Fathima. There are four who carry the whole house. We'll meet them next.
 > 9 C: "Next time: the four pillars"

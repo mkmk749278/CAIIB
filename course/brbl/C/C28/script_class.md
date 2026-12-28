@@ -15,7 +15,7 @@
 N001 · The slip's been folded so often that it's nearly in four pieces. I've received sixty thousand rupees from my nephew Shivappa, the fifth of July, twenty twenty-two. Signed by the uncle, with a coffee stain on top. Now it's October twenty twenty-six. He'll pay me next year, says Shivappa. He's been saying that every year.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Debts don't die, but they go to sleep. And if you haven't gone to a court by then, nobody can wake them there any more. When does that happen, for whom does the clock wait, and for whom doesn't it?
+N002 · A debt doesn't die, it goes to sleep. After that a court won't wake it up for you. When does that happen, for whom does the clock wait, and for whom doesn't it?
 > 1 C: "LIMITATION ACT, 1963 · when is a claim too late? · for whom does the clock wait?"
 
 N003 · Two classes for the rules, and then one for the numbers.
@@ -78,7 +78,7 @@ N019 · On which day does a suit begin? On the day when the paper's handed in to
 N020 · To the official liquidator.
 > 3 C: "OFFICIAL LIQUIDATOR"
 
-N021 · Now two that you remember from the tribunal in Bengaluru. Somebody sues you, and you say, but you owe me something as well. If it's a set-off, it counts as if you'd filed it on the day of his suit. And a counter-claim? From which day does that count?
+N021 · Now two from the tribunal in Bengaluru, set-off and counter-claim. Somebody sues you, and you say, but you owe me something as well. If it's a set-off, it counts as if you'd filed it on the day of his suit. And a counter-claim? From which day does that count?
 > 3 C: "SET-OFF: from the day of the SUIT · COUNTER-CLAIM: from ?" · H: 6 s
 
 N022 · From the day on which you really made it.
@@ -126,7 +126,7 @@ N033 · Now a sum. A claim runs for twelve years. She's eight when it begins. At
 N034 · At twenty. But she can also take three years from her eighteenth birthday. Until what age is that?
 > 5 C: "18 + 3 = ?" · H: 6 s
 
-N035 · Twenty-one. That's later, so that's what counts. But she doesn't get twelve new years at eighteen. That was the wrong answer.
+N035 · Twenty-one. That's later, so that's what counts. But she doesn't get twelve new years at eighteen. In the exam that was one of the options, and it's wrong.
 > 5 B: "21 > 20 → until 21 · ✗ 18 + 12"
 
 N036 · And now the other way round. An adult has lent some money. The clock's been running for one year. Then he becomes mentally ill. Does the clock stop now?
@@ -243,7 +243,7 @@ N069 · Look at the uncle's slip once more. What can the judge do with it, what 
 N070 · A suit that comes too late must be thrown out. He may forgive only with appeals and applications. And the clock waits for a child or somebody ill, if it was so from the beginning, three years at most.
 > 8 M: "LIMITATION ACT, 1963 = the remedy sleeps, the debt lives | WORDS: suit ≠ appeal, application · good faith = due care | s. 3 must dismiss · s. 4 court closed → reopening · s. 5 sufficient cause: appeals, applications, never suits, never execution | s. 6 to 8 minor, insane: + 3 years at most · s. 9 once it runs, it runs | s. 10 trustee: never | set-off: day of suit · counter-claim: day made"
 
-N071 · Is there a slip like that at your home? Look for the date on it. Only for the date.
+N071 · If there's a slip like that at your home, look at its date tonight.
 > 8 C: "Your task: find one old slip or loan paper, and read its date"
 
 N072 · Shivappa folds the slip up again, very carefully. So it's no use any more. At this moment his wife calls. She's been tidying up, she says, and there was a postcard in the tin with the buttons. From your uncle, she says. From twenty twenty-four.

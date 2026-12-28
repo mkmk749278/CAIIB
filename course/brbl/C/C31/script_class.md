@@ -18,7 +18,7 @@ N001 · Processing fee, two thousand rupees. Below it, three hundred sixty. Rukm
 N002 · That's G-S-T, says Imran. Goods and Services Tax. Eighteen per cent. Then she lays a second sheet beside it. Interest on my loan, four thousand one hundred. And there's nothing below it. Did you forget it there?
 > 1 C: "FEE ₹2,000 + GST ₹360 · INTEREST ₹4,100 + GST ?"
 
-N003 · He didn't. And that one difference is worth more in a bank than all the paragraphs. Today, what a bank has to charge this tax on, what it gets back, and what happens when it goes wrong. It's the last class of this module, and hardly anything of it has been asked so far. So we take the points that a new question would take.
+N003 · He didn't. And that one difference is what you need at the counter every day. Today, what a bank has to charge this tax on, what it gets back, and what happens when it goes wrong. It's the last class of this module, and hardly anything of it has been asked so far. So we take the points that a new question would take.
 > 1 C: "GST for the banker: 1 WHAT is taxed · 2 WHO registers · 3 WHAT comes back · 4 DISPUTES"
 
 
@@ -60,7 +60,7 @@ N013 · In the second, somebody has only put them into one box. A Diwali box wit
 N014 · Composite. Breakfast belongs to a room.
 > 3 C: "COMPOSITE"
 
-N015 · And one word about the size of the tax. The Centre may take at most twenty per cent by this Act, and the State the same. On alcohol for drinking there's no G-S-T at all, and petrol, diesel and natural gas stay outside until the G-S-T Council brings them in.
+N015 · And one word about the size of the tax. The Centre can take at most twenty per cent by this Act, and the State the same. On alcohol for drinking there's no G-S-T at all, and petrol, diesel and natural gas stay outside until the G-S-T Council brings them in.
 > 3 C: "CGST ≤ 20% · ✗ ALCOHOL for drinking · petrol, diesel, crude, gas, jet fuel: not yet"
 
 
@@ -93,10 +93,10 @@ N023 · By the fifteenth.
 
 ## What comes back
 
-N024 · Now the clever part of this tax. Kumaradhara Bank pays G-S-T too, on its computers and its rent. What it paid there, it may take off from what it has to hand over. That's called input tax credit. So the tax is only paid once in the end, on what you've added.
+N024 · Now the clever part of this tax. Kumaradhara Bank pays G-S-T too, on its computers and its rent. What it paid there, it can take off from what it has to hand over. That's called input tax credit. So the tax is only paid once in the end, on what you've added.
 > 5 C: "INPUT TAX CREDIT, ITC: tax paid on purchases − from tax on sales"
 
-N025 · For this you need four things. The invoice. The goods must really have come. The supplier must have paid the tax. And you've filed your return. Imran has an invoice for ten computers. They're still standing in Bengaluru. May he take the credit already?
+N025 · For this you need four things. The invoice. The goods must really have come. The supplier must have paid the tax. And you've filed your return. Imran has an invoice for ten computers. They're still in a godown in Bengaluru. Can he take the credit today?
 > 5 C: "ITC needs: 1 TAX INVOICE · 2 goods RECEIVED · 3 tax PAID by the supplier, shown in GSTR-2B · 4 RETURN filed · computers not yet here → ?" · H: 6 s
 
 N026 · No. They have to be here first.
@@ -144,7 +144,7 @@ N038 · If you've paid too much, you can ask for it back, for two years. And if 
 N039 · And if you don't agree? The first appeal goes to the Appellate Authority, within three months. The second to the G-S-T Appellate Tribunal, also within three months. It only opened in September twenty twenty-five. An order came on the tenth of March. Until when is the first appeal possible?
 > 6 C: "1 APPELLATE AUTHORITY: 3 MONTHS ( + 1 ) · 2 GST APPELLATE TRIBUNAL: 3 MONTHS ( + 3 ) · order 10 March → ?" · H: 6 s
 
-N040 · Until the tenth of June. With a good reason, a month more.
+N040 · Until the tenth of June. With a good reason, a month more. At the tribunal it can be three months more.
 > 6 C: "10 JUNE · + 1 MONTH"
 
 
@@ -192,7 +192,7 @@ N052 · Question two. How much credit does the bank get in May?
 N053 · Three and one. Four lakh.
 > 8 B: "₹4 lakh"
 
-N054 · Question three. May it leave in September?
+N054 · Question three. Can the bank change its mind in September?
 > 8 C: "3. leave in SEPTEMBER?" · H: 5 s
 
 N055 · No, only with the new financial year.
@@ -213,7 +213,7 @@ N059 · Five thousand four hundred.
 
 ## Six lines on a bill
 
-N060 · Six lines on a bill. With tax, or without?
+N060 · Six to finish, first three with tax or without.
 > 9 S: a long paper bill on a counter
 
 N061 · One. Interest on a home loan?
@@ -267,5 +267,5 @@ N075 · Take any bill from your own bank, and look for the line with G-S-T. Then
 N076 · Rukmini pays the three hundred sixty. At the door she turns round once more. She lays something on Savitri's table, a small bag of jute, with a red thread round it. For the papers, she says. And Savitri puts the very first file into it.
 > 10 S: a jute bag with a red thread, a file inside
 
-N077 · Three hundred kilometres further south, in Tumakuru, somebody is pressing oil behind her house. And she's just promised something to somebody.
+N077 · And three hundred kilometres south of here, in Tumakuru, a woman who presses oil behind her house has just given somebody a promise. Is it a contract already? That's where we go on.
 > 10 C: "Next: Module D. Who promised what to whom?"

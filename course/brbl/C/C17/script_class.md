@@ -12,10 +12,10 @@
 
 ## Come in, it's open
 
-N001 · Come in, calls a voice, it's open. He's a small man with sleeve protectors, and he's eating a guava. There's a scale with weights on his cupboard, that somebody once couldn't pay for. He wipes his hand, takes the certificate, and reads the amount aloud. Four crore thirty-two lakh. Then he looks at the three of them. Who's the one who owes it?
+N001 · Come in, calls a voice, it's open. He's a small man, and he's eating a guava. On his cupboard stands a big scale with weights, attached from some shop years ago. He wipes his hand, takes the certificate, and reads the amount aloud. Four crore thirty-two lakh. Then he looks at the three of them. Who's the one who owes it?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · I am, says Shivappa. The man offers him the second half of the guava. This is the Recovery Officer. With him, an order turns into money. What may he do for that, what may he never do, and what way out is there for Shivappa?
+N002 · I am, says Shivappa. The man offers him the second half of the guava. This is the Recovery Officer. With him, an order turns into money. What can he do for that, what can he never do, and what way out is there for Shivappa?
 > 1 C: "THE RECOVERY OFFICER: what he may do · what he may not · the way out"
 
 
@@ -30,7 +30,7 @@ N004 · Attachment and sale. Second, he takes possession of the property. Third,
 N005 · A receiver. And the fourth one, he doesn't like. He can have somebody arrested, and put in prison.
 > 2 C: "3 RECEIVER · 4 ARREST and DETENTION"
 
-N006 · Shivappa stops chewing. So if I can't pay, I go to prison? For this there's an old judgment, and it was asked three times. A certain Jolly George Varghese owed something to the Bank of Cochin. When may one put somebody in prison because of money? If he can't, or if he won't?
+N006 · Shivappa stops chewing. So if I can't pay, I go to prison? For this there's an old judgment, and it was asked three times. A certain Jolly George Varghese owed something to the Bank of Cochin. When can a man be sent to prison over money? If he can't, or if he won't?
 > 2 C: "JOLLY GEORGE VARGHESE v. BANK OF COCHIN, 1980: prison if he CANNOT / WILL NOT pay?" · H: 7 s
 
 N007 · Only if he won't. He has the money, and he refuses on purpose. Whoever's really poor doesn't go to prison for it.
@@ -72,7 +72,7 @@ N017 · No. He took time, so he can't fight on.
 N018 · And if he then doesn't keep to it? Do they have to start again from the beginning?
 > 4 C: "Breaks his promise → ?" · H: 5 s
 
-N019 · No. The time that he was given ends by itself, and the man with the guava goes on.
+N019 · No. The time that he was given ends by itself, and the Recovery Officer goes on.
 > 4 C: "stay ends automatically · recovery goes on"
 
 N020 · Watch out for the twenty-five. There are two of them now. The twenty-five per cent deposit upstairs lets you keep fighting your case. The quarter down here buys time. And it ends the fight.
@@ -87,10 +87,10 @@ N021 · And if somebody doesn't come and doesn't pay? Then the man writes letter
 N022 · No. What a civil court may not take from a salary, he may not take either.
 > 5 C: "✗ part protected by the CIVIL PROCEDURE CODE, s. 60"
 
-N023 · Or he writes to somebody who owes money to the borrower. To a bank, where he has an account. You know such a letter from the RBI already. It has a name that sounds like jewellery. What's it called?
+N023 · Or he writes to somebody who owes money to the borrower. To a bank, where he has an account. You know such a letter from the banking module, it came from a court there. What's it called?
 > 5 C: "Notice to a third person who holds or owes the debtor's money = ? NOTICE" · H: 5 s
 
-N024 · A garnishee notice. If our bank gets one, may we say, first bring us the passbook?
+N024 · A garnishee notice. If our bank gets one, can we say, first bring us the passbook?
 > 5 C: "GARNISHEE NOTICE · passbook or F-D receipt needed?" · H: 5 s
 
 N025 · No. We pay without it. And if it's a joint account, with his wife? The two of them have six lakh in it. How much can he take?
@@ -198,7 +198,7 @@ N055 · Clear his table once in your head. What may he do, what may he not, and 
 N056 · He may attach and sell, take possession, put in a receiver, and have somebody arrested who won't pay. He writes to employers and banks. He may not touch the number. And whoever pays a quarter and gives up his appeal, gets time.
 > 8 M: "s. 25: attachment + sale · possession · receiver · arrest, only wilful refusal ( JOLLY GEORGE VARGHESE ) | CERTIFICATE s. 26: only the PRESIDING OFFICER corrects or withdraws · amount not disputed before him | TIME s. 27: 25% down + undertaking · no appeal · broken: ends by itself | OTHER WAYS s. 28: salary ( part protected ), GARNISHEE NOTICE, no passbook needed, joint account equal shares, oath, silent = in default · assets on affidavit · INCOME-TAX rules"
 
-N057 · If somebody owes you money, ask yourself once. Can they not, or will they not? You'd speak differently to each.
+N057 · Can't pay and won't pay. If you keep these two apart in the exam, the prison question is done.
 > 8 C: "Your task: cannot, or will not?"
 
 N058 · Shivappa signs. One crore eight lakh, he says, my brother's giving me that, and my wife's bangles. And for the rest, there's somebody who owes me a lot more. The man's already got a sheet in the typewriter. Golden Grain Exports, says Shivappa. In Bengaluru. For eleven months.

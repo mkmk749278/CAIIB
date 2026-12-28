@@ -33,7 +33,7 @@ N005 · No. Not in writing, not signed. But if all three fit, section eighteen o
 N006 · Until the twentieth of March twenty twenty-seven. Five months more.
 > 2 B: "20 MARCH 2027"
 
-N007 · But on the card it says, not now. That isn't a promise, that's nearly a no. Does it count all the same?
+N007 · But on the card it says, not now. That isn't a promise, that's nearly a no. Does it still count?
 > 2 C: "'I owe it, but not now' → acknowledgment?" · H: 5 s
 
 N008 · Yes. He only has to admit that he owes it. And if he'd written it to his sister, and not to Shivappa?
@@ -132,7 +132,7 @@ N036 · No. Too late for that. But there's another way, and it's in another Act.
 N037 · The Contract Act. So before, it's enough to admit it. Afterwards, he has to promise it.
 > 4 C: "BEFORE: admit ( s. 18 ) · AFTER: promise ( CONTRACT ACT, s. 25(3) )"
 
-N038 · And if he only gives a cheque for a debt like this? There the High Courts don't agree with each other. Some say, that's a promise. Others say no. Just remember that they're divided.
+N038 · And if he only gives a cheque for a debt like this? Here the High Courts have gone two ways. Some take the cheque as the written promise, others don't. So if an option says the courts are divided, that's your answer.
 > 4 C: "Cheque for a time-barred debt: HIGH COURTS DIFFER"
 
 N039 · And a bank that still has money or papers of the customer in its hands? It can't sue any more. Can it still hold on to them, or set them off?
@@ -240,10 +240,10 @@ N069 · Two boxes. In the first is what helps before the time's over, in the sec
 N070 · Before it, a signed admission, or a part paid in writing. Each time the clock begins again. After it, a signed promise under the Contract Act. And the bank's right of lien or set-off on what it already holds.
 > 7 M: "A NEW CLOCK: acknowledgment ( written, signed, in time ), part payment ( in writing ) · one joint borrower binds only himself, karta binds the family | LEFT OUT: first day · copy · wrong court · stay · abroad · notice | FRAUD: from discovery | TOO LATE: promise, Contract Act s. 25(3) · lien, set-off · LAND: right itself gone · easement 20 / 30 years"
 
-N071 · Next time somebody says, I know I still owe you something, ask nicely if he'd write it down.
+N071 · So if somebody tells you, I know I still owe you something, get it in writing. Now you know why.
 > 7 C: "Your task: 'Would you write that down for me?'"
 
-N072 · Shivappa goes to see his uncle. Not to the court. He takes the postcard along, and a bag of rice. In the evening he's got sixty thousand rupees and a stomach ache from all the sweets.
+N072 · Shivappa goes to see his uncle, not to the court. He takes the postcard along, and a bag of rice. In the evening he comes back with sixty thousand rupees, and a box of sweets for the whole office.
 > 7 S: a postcard, a bag of rice, a plate of sweets
 
 N073 · Imran's still thinking about it. Three years, twelve years, thirty years, he says. How are we to remember all that?
