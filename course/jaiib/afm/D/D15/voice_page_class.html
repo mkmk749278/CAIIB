@@ -1,0 +1,150 @@
+<title>D15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A cost that is fixed before + Where it helps, and where not + How strict may it be? + The card for one jar + Seven steps + Looking over the fence + Who must hear it? + Paramakudi, Thamirai Bank + Five questions, the way the paper asks them + From memory (N001–N107)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N107", "text": "Forty rupees and thirty paise for a jar. Is that good or bad? Marimuthu says, last year it was forty-one, so it is good. Sankari shakes her head. Last year we spilled a whole can of oil. If I measure myself by that, I am only better than my own carelessness. So she needs another measure. Not what a jar did cost, but what it should cost. Today we set this measure up, and in the next class we measure with it. We ask first what a standard cost is, then how strict it may be, then how you fix it for material, work and overheads. And at the end, whom you tell when something goes wrong. A standard cost is worked out before the work begins. With care, piece by piece, for a workshop that runs well. Then you work, and write down what it really cost. And then you compare. This whole way is called standard costing. The difference between the two is the variance. It is not the same as an estimate. An estimate says what a jar will probably cost, with all our mistakes. A standard says what it should cost. Do you still need the real numbers then? Of course. Without them there is nothing to compare. And from this comes a rule for busy people: if everything goes as planned, nobody has to look, you look only where it went far off. In textbooks, this is called management by exception. A budget is a relative of it, but larger. A budget is for a whole department or a year, a standard for one single jar. Is standard costing a report about the past? No. Standard costs are fixed before the work begins. You only look at what went far off. What is this principle called? Management by exception. It works best where the same thing is done again and again. A biscuit factory, a cement works, or the back office of a bank. Where every order is different, it helps little. And it costs something. Setting good standards takes time. If prices jump, they are soon out of date. And if they are too strict, people lose heart. Where does it fit better, a biscuit factory or a studio for portraits? A biscuit factory. Now the part with the most past questions. Sankari could say, no drop of oil is ever spilled, and nobody ever takes a break. That is the ideal standard. It is perfect, and nobody ever reaches it. So it discourages. She could also say, we work well, but a little is lost, and people need a rest. That is hard, but it can be done. This is the attainable standard. In books also the practical or expected one. And it is the one that is recommended. And then there is one that is set once and stays for many years, so that you can see the long road. That is the basic standard. These three are the ones the paper wants. Basic, ideal, and currently attainable. In large books you find three more. The current one for this year's conditions. The normal one, an average over good and bad years. And the historical one, simply the average of the past. The last one is the weakest, because the old waste is hidden in it. Now an exam trick. The question asks, which one is not a kind of standard? Look first for a name that does not exist at all, such as advanced standard, or fixed standard. If all four names exist, keep the three main ones, and take the fourth. Historical, or normal. Basic, ideal, currently attainable, advanced. Which one is not a standard? Advanced. Which one is the best for daily work? The attainable one. And which one stays unchanged for many years? The basic one. Now Sankari sits down with paper and pencil. She writes a card for one jar. The standard cost card. First the material. How much, and at what price. The two are multiplied. How much mango belongs in a jar? She weighs it, and adds what is always lost with the peel. The normal loss belongs in, or the measure is unfair. Four hundred grams. And the price? She looks at last year's bills, at the market today, at what may come, and at the freight. Fifty rupees a kilo. So how much mango money is in one jar? Twenty rupees. Then the work. How long, and at what wage. For the time she watches Esakkiammal with a clock, and does not forget the breaks. In a large firm this is called a time and motion study. Twelve minutes a jar, that is a fifth of an hour. And the wage is fifty rupees an hour. How much is that? Ten rupees. And the overheads? She takes the rent of the month and divides it by the number of jars that she normally makes. Six thousand rupees, and six hundred jars. So ten rupees a jar. Twenty, ten and ten. A jar should cost forty rupees, and last month it was thirty paise more. We divide by normal output, not maximum capacity, if she divided by the highest number the workshop could ever make, the rate would be too small. Fixed and variable overheads are kept apart, you will see why in the next class. Should the normal loss be in the standard quantity? Yes. A worker needs half an hour, at eighty rupees an hour. The standard labour cost? Forty rupees. And how does standard costing run through the year? The paper often gives you the seven steps jumbled up, so let us walk through them in order. You set the standard. You use it for the price and the budget. You write down the real cost. You find the difference. You ask why. You do something about it. And in the end, if necessary, you change the standard. Remember it as a sentence. Set, use, write, compare, ask, act, adjust. What comes first, finding the variance or asking for the cause? Finding the variance. And what is the last step? Adjusting the standard, where it is needed. How does Sankari know that twelve minutes are good? Perhaps others need only eight. So she looks at others. That is benchmarking. There are three kinds of it. A bank compares its branches with each other, that is internal. It compares itself with its rival, that is competitive. Or it asks who is best at one single thing, no matter in what trade. How does a pizza service deliver in thirty minutes? That is functional. But do not copy blindly. A machine that is worth it for ten thousand jars is not worth it for five hundred. A hospital learns from an airline how to check in guests. Which kind is that? Functional benchmarking. Now, when a variance shows up, who should receive the report? Always the person who can act on it. The supervisor needs it every day, in kilos and hours. The manager needs it every month, in rupees. And only what is large enough. Nobody searches two hours for five rupees. Uncontrollable costs that nobody inside the firm can change, such as the world price of oil, are shown separately. And look a second time before you praise somebody. The buyer has found cheap mangoes, and saved much. But they were half rotten, and the women peeled twice as long. So the good news in one line caused the bad news in the next. Who can control the purchase price, the buyer or the production department? The buyer. And about the quantity that is used? The production department. Now let us test you in Paramakudi, where silk saris are woven. At Thamirai Bank, Ezhumalai is studying the figures of a weaving mill, and Panchavarnam puts questions to him over the loom noise. The mill takes the average of the last five years as its standard. Which kind is that, and what is wrong with it? A historical one. The old waste is inside. A sari needs eight hundred grams of silk, with the normal loss, at five thousand rupees a kilo. The standard material cost? Four thousand rupees. The owner demands that no thread may ever break. Which standard, and how will the weavers feel? An ideal one, and they will lose heart. And he compares his mill with the mill of his brother-in-law across the street. Which benchmarking? Competitive. Panchavarnam feels the silk between two fingers, and we take five questions, the way the paper asks them. First. When is a standard cost fixed, before or after the work? Before. Second. What helps you to fix a standard price, the past purchase cost or the colour of the packet? The past purchase cost. Third. Which standard allows for normal losses and can be reached? The attainable one. Fourth. Basic, ideal, currently attainable, fixed. Which one is not a type of standard? Fixed. Fifth. How do you find the standard labour cost? Standard hours times standard rate. Put Sankari's card before your eyes. What are the three main standards, and which one do you recommend? Basic, ideal, currently attainable. The last one. How do the seven steps go? Set, use, write, compare, ask, act, adjust. The card hangs on the wall. A week later Sankari has made one hundred jars, and the mango bill is sixty-four rupees higher than on the card. Was it the buyer or the table? She can find out with two small sums."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

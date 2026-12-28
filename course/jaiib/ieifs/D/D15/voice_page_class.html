@@ -1,0 +1,150 @@
+<title>D15 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D15 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D15/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What does a merchant banker do? + Where they came from + How it began in India + Two kinds of bank + The new licence + Trichy, Kollidam Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N107)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N107", "text": "Mind the wet paint. Nisar has painted his name on the wall himself, and he is so proud that he leans on it. He wants a hundred and twenty crore from the public. I asked you whether Tawa Bank may simply write his prospectus and sell his shares. It may not. For that you need a merchant banker, and a merchant banker needs a registration from SEBI. Who are these people? They have no cash counter and no passbook, but more than a hundred past questions. Let us get to know them. Deshraj asks, is he a merchant or a banker? Today he is really neither. A merchant banker manages issues. He helps a company to bring shares or bonds to the public, from the first paper to the listing. He checks the company, writes the offer document, helps to fix the price, and sees that every rule is followed. He also promises to buy what the public does not buy. This is underwriting. And he advises when companies buy each other, merge, or take their own shares back. What does he earn? Not interest. He earns fees. In America he is called an investment bank. In London the old names were accepting house and issuing house. One thing a merchant banker never promises is that the share price will go up after listing. Which institution helps a company to sell shares to the public, for a fee? A merchant bank. Does it earn mainly from interest or from fees? From fees. What is an investment bank called in India? A merchant bank. Hundreds of years ago in Italy and France rich merchants had more money than goods. They began to finance the trade of others. In London in the eighteenth and nineteenth centuries this became a real profession. They put their good name on other people's bills. When they accepted a bill, everybody trusted it. So they were accepting houses. They also sold bonds for kings and railways, and were called issuing houses. Then came the great crash in America in nineteen twenty-nine. People had lost their savings, because banks had speculated with them. So a law built a wall between commercial banks that take deposits and investment banks that deal in shares: it was the Glass-Steagall Act of nineteen thirty-three. The wall stood for sixty-six years. In nineteen ninety-nine another law pulled it down, the Gramm-Leach-Bliley Act. Which law separated the two kinds of banks, Glass-Steagall or Gramm-Leach-Bliley? Glass-Steagall, in nineteen thirty-three. What did an accepting house accept, deposits or bills? Bills of exchange, from trade. In India a foreign bank began. It was the National and Grindlays Bank, in nineteen sixty-seven. Three years later Citibank followed. And the first Indian bank was the State Bank of India, in seventy-two. Here the options like to play. The first in India was Grindlays. The first Indian bank was the State Bank. The State Bank later put this work into a company of its own, SBI Capital Markets, in eighty-six. A commission in seventy-two had said that other Indian banks should do it too. ICICI followed in seventy-three. At that time a government office decided on the price of every new share. It was the Controller of Capital Issues. In nineteen ninety-two SEBI took over, and wrote the first rules for merchant bankers. Since then the company sets its price, and must tell everything about itself. In which year did Grindlays begin with merchant banking in India? In nineteen sixty-seven. Which was the first Indian bank to do it? The State Bank of India. Who controlled the price of new shares before SEBI? The Controller of Capital Issues. Now put our own bank beside it. Exam papers love this comparison. They give you five sentences, and you must say which bank each one is about. We take deposits from everybody, and we give loans. A merchant bank takes no deposits from the public. We are regulated by the Reserve Bank. They are regulated by SEBI. We earn interest. They earn fees. The books say fund-based and fee-based. We deal mainly in debt. They help companies raise mostly shares, that is equity, and sometimes bonds too. Our customers are Jamna Bai and Nisar. Theirs are companies, funds and governments. We must keep a part of our deposits with the Reserve Bank and in bonds. They have no deposits, so no CRR and no SLR. And our main risk is that a loan is not repaid. Their main risk is a false statement in a prospectus. In short, exam books say we are asset-oriented, focused on loans, while they are management-oriented, focused on managing issues and advice. Now you. Somebody gives a personal loan for a wedding. Which kind of bank? A commercial bank. Which kind of bank arranges a merger of two cement companies? A merchant bank. And which kind must keep a cash reserve ratio? A commercial bank. Who is the regulator of merchant banks, the Reserve Bank or SEBI? SEBI. Now, how does a firm get a merchant banker licence? For many years the licence was cheap. Then SEBI revised the framework, and since the third of January twenty twenty-six there are new rules. Now there are two categories. Category one may do everything. Category two may do everything except one thing. It may not manage a share issue on the main board, that is the large market for the big companies. It may still manage a small company's issue on the SME platform, or a bond issue. How much capital do they need? Category one, a net worth of fifty crore. Category two, ten crore. If they promise to buy unsold shares, they may promise at most twenty times their liquid net worth. A part of it must be readily available as liquid net worth, and it is a quarter in each category: twelve and a half crore, and two and a half crore. The old figure was five crore. Many books still print it. Firms that already held a licence are given phased time to build up their capital, with the first milestone at the end of March twenty twenty-seven. They also need people. At least two with a professional degree, in finance, law, accounts or management. They keep their records for eight years, and answer a complaint within twenty-one days. And if they hold ten per cent of the votes in a company, it counts as related to them. And the registration does not expire. It stays valid until SEBI suspends or cancels it. Some old questions speak of four categories. So here they are, once. Category one did everything, issue management too. Two could advise, underwrite and co-manage. Three could underwrite and advise. And four could only give advice, and needed no capital. Two, three and four were abolished in nineteen ninety-seven, leaving only category one, until SEBI brought in the new two-category system in January twenty twenty-six. So if a question asks about today, the answer is two categories. How much net worth does category one need today? Fifty crore. A firm has category two. May it manage a large share issue on the main board? No, only category one may. In the old system, which category was only allowed to give advice? Category four. After how many years does the registration end? It does not. It is permanent. Now let us test this on another company that wants the public's money. In Trichy, Nandini looks after the accounts of a textile machine maker. She comes to Senthil at Kollidam Commercial Bank with a letter. Her company wants to list on the main board. A firm called Delta offers to manage it, and it has category two. Is that enough? No. For the main board it must be category one. Delta wants to move up to category one, and has a net worth of eighteen crore. How much is missing? Thirty-two crore. Of the eighteen crore, four crore is liquid. Is this enough for category two, where it is now? Yes, there two and a half are enough. And whom does Nandini ask whether Delta is really registered? SEBI. The paint is dry now, so sit down. First. What is fee-based, a commercial bank or a merchant bank? A merchant bank. Second. Which foreign bank started merchant banking in India? Grindlays. Third. Which category manages a share issue on the main board? Category one. Fourth. How much liquid net worth does category one need? Twelve and a half crore. Fifth. Savings banker, category one, category two. Which one is not a kind of merchant banker? Savings banker. Look at the wall, not at your notes. How do commercial banks and merchant banks differ? We take deposits, earn interest, and are under the Reserve Bank. They earn fees and are under SEBI. And the two new numbers for net worth? Fifty crore and ten crore. Nisar has found one, category one, with twelve and a half crore of liquid net worth. How much may this firm promise to buy, if the public does not come? And may it manage the shares of its own sister company? Nisar, your sleeve is still green."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

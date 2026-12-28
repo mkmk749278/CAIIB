@@ -1,0 +1,150 @@
+<title>B04 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B04 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B04/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What money does + Who makes the note, who makes the coin? + Counting it, from the inside out + A sum with false friends + Where does it come from? + Tezpur, Brahmaputra Mercantile Bank (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "Hold it against the light. Do you see the thread? Good, then it is real. We begin today with a five hundred rupee note, and I want you to read what is printed on it. I promise to pay the bearer the sum of five hundred rupees. Ratan wondered at this in the vegetable market. He has the money in his hand already, so what does he still get for it? Nothing else. If you take this note to the Reserve Bank, you get other notes or coins for it, but no gold and no silver. So why does everybody take a piece of paper? And how much of it is there in the country? First we talk about the paper, then we count it. Imagine Itarsi without money. A barber wants rice. He must find a farmer who has rice, and who needs a haircut on the same day. With money he cuts anybody's hair, and buys his rice from somebody else. So money is a means to exchange things. That is its first work. Second, it measures. A goat, a shirt, a bus ticket, we can compare them all because each has a price. Third, it stores value. You earn today, and you buy in March. A tomato does not last so long. Fourth, you can use it to promise to pay later, just like in every loan. And what does it not do? It does not produce anything by itself. Money lying in a cupboard bakes no bread. Long ago money was worth something by itself, a silver coin for example. That is commodity money. Our note is paper that cost a few rupees to print. It is money because the law says so. This is called fiat money. And then there is something that is almost money. You cannot pay the barber with a short-term government bond like a Treasury bill, but you can turn it into cash very fast. Near money. A credit card is none of these. With it you do not pay with your money, you borrow somebody else's. Measuring value, storing value, or directly raising the output of a factory. Which of these three is not a function of money? The output of the factory. Mythili has a one rupee note in the drawer, an old one. She turns it round. The governor's signature is missing. Somebody else has signed. The Finance Secretary, for the government. The one rupee note and all coins come from the government of India. From two rupees upwards the notes come from the Reserve Bank. It also carries the government's coins to the people. This legal right given to the Reserve Bank to issue currency notes is sometimes called the chartering of currency. And a note must be easy to recognise as real, by the thread and the watermark. Identifiability is the word for it. What is the highest note that the law allows? You will say five hundred, because it is the highest in your purse. But the law goes up to ten thousand. Now Pannalal comes in, with a bag. The temple box was opened, and he wants to pay with coins. Must everybody take them? The law draws a line on coins as legal tender. Coins of one rupee and more must be accepted up to a thousand rupees in one payment. And the small fifty paise coin only up to ten rupees. That is twenty coins. Beyond that a shopkeeper may say no. And can a note die? Yes. We had that with the big notes in twenty sixteen. The Reserve Bank's board recommends it, but the central government decides and publishes the order in the official Gazette. That stands in section twenty-six of the Reserve Bank of India Act. Somebody wants to pay a tailor fifteen hundred rupees, all in five rupee coins. Must the tailor take them? Not all. Up to a thousand he must, in one payment. And who can take away the legal force of a note series, the Reserve Bank alone, or the central government? The central government. How much money is there? For that you must say what you count. We go in circles, from small to large. In the middle is the money that the Reserve Bank itself has made: all notes and coins, wherever they are, in your purse or in our vault, which we call currency in circulation. And the money that the banks keep in their accounts at the Reserve Bank. And a few small other deposits there. This is M zero, reserve money. It is called base money too, or high-powered money. How does it come into the world? The Reserve Bank lends to the government and to the banks, and it buys foreign currency. Now the next circle. It asks, what can people spend at once? The notes in your purse, yes. And the money in your savings or current account that you can take out any day. Those are demand deposits. So M one is the currency with the public, plus demand deposits, plus the other deposits with the Reserve Bank. It is called narrow money, because it counts only what is quickly at hand. Look closely, one word has changed. In M zero we used currency in circulation. In M one we use currency with the public, so the notes sitting inside our bank vault are left out. And there is a good reason for that. If you bring me five hundred rupees, your account goes up by five hundred. If we counted the note in my vault as well, we would count it twice. Next, the fixed deposits, also called time deposits. They are money too, only slower. Add them, and you have M three. That is broad money, and when the newspaper says that the money supply has grown, this is the number they mean. And two and four? They belong to the post office. If you add the post office savings accounts to M one, you have M two. And if you add all post office deposits to M three, you have M four. But without the National Savings Certificates. So remember it like this: the odd numbers, M one and M three, are only banks, while the even numbers, M two and M four, add the post office on top. One more thing is left out everywhere. If our bank keeps a deposit with another bank, this is not counted. Money between banks belongs to no customer. Ten lakh rupees are lying in the vault of Tawa Bank. Do they count in M zero, or in M one? In M zero. For M one, only the currency with the public counts. What must you add to narrow money to get broad money? The time deposits with banks. And which M is called base money? M zero. In the exam they give you six figures, and you need only three. Listen closely to the six figures, and we will pick the three together. Currency with the public, ten thousand crore. Currency in circulation, twelve thousand. All deposits with banks, eighteen thousand. Of these, demand deposits, ten thousand. Other deposits with the Reserve Bank, five thousand. Post office savings, eight thousand. We want broad money, M three. First the currency with the public, ten thousand. We leave currency in circulation out, because that belongs to M zero. Then all bank deposits, eighteen thousand. The demand deposits are already in there, so do not add them again. And the other deposits with the Reserve Bank, five thousand. The post office stays outside. Ten and eighteen and five is thirty-three. Thirty-three thousand crore. Now you try narrow money, M one, using the same list: ten thousand crore with the public, ten thousand demand deposits, eighteen thousand all bank deposits, and five thousand other deposits with the Reserve Bank. How large is M one? Ten thousand with the public, ten thousand demand deposits, and five thousand other deposits. Twenty-five thousand crore. You can look at the same money from the other side, too. So far we asked who holds it. Now we ask how it came into the world. First, money enters when banks give credit to the government; second, when they give credit to shops and factories. Third, money enters as foreign assets when dollars are bought and paid for in rupees. And the government's coins are money too. And one thing is subtracted: non-monetary liabilities, which is the part of what banks owe that is not money, like their capital and reserves. Four with a plus, one with a minus. In the exam, trick options often flip that last minus into a plus. For M zero it is the same, only that the Reserve Bank stands there instead of all banks. And how often do we get these numbers? M zero every week, and M three every second week. There are also three circles named with an L, for liquidity. L one matches M four by covering the post office, while L two and L three reach out to financial institutions and finance companies. L two adds the longer-term funds of big financial institutions, and L three adds the public deposits of finance companies. L one and L two are published every month, L three only every quarter. Credit to the government, credit to business, foreign assets, non-monetary liabilities. Which of them do you subtract? The non-monetary liabilities. Now let us step into another branch, in Tezpur, where there is trouble at the counter at nine in the morning. Hafiz calls Nirmali, and she comes with her tea. A man wants to buy a form for twenty-five rupees, and puts fifty coins of fifty paise on the counter. Must it be accepted as legal tender? Only up to ten rupees. Hafiz fills in the return for the Reserve Bank. A deposit that another bank keeps with them, does it go into M three? No. Money between banks is left out. A customer moves two lakh rupees from the savings account to a fixed deposit. What happens to M one, and what to M three? M one falls by two lakh. M three stays the same, because both kinds are in it. And the customer asks what is the highest denomination note allowed by law, even though it is not printed today. What does Nirmali say? Ten thousand rupees."}]}, {"file": "part_2.mp3", "section": "Five questions, the way the paper asks them + From memory (N087–N103)", "turns": [{"speaker": "Teacher", "first": "N087", "last": "N103", "text": "Pannalal's coins are counted. On each heap Deshraj puts a slip with a question. First. What is M three also called? Broad money. Second. M one plus post office savings. What is this? M two. Third. Who issues the one rupee note? The government of India. Fourth. Fifty thousand crore with the public, four lakh crore demand deposits, ten thousand crore other deposits. How much is M one? Four lakh sixty thousand crore. Fifth. Up to what amount must a fifty paise coin be accepted? Ten rupees. Put the note back in your purse, and picture the circles, from M zero out to M four. What is in each of them? What belongs to M zero? All currency in circulation, the banks' deposits with the Reserve Bank, and other deposits there. What belongs to M one? Currency with the public, demand deposits, other deposits. Now something strange. The Reserve Bank has made about forty-five lakh crore of base money, let us say. And the people have broad money of more than two hundred lakh crore. Nobody else may print. So where does the rest come from? And keep the one rupee note. It is worth more than a rupee, if somebody asks you who signed it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

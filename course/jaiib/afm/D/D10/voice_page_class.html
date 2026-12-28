@@ -1,0 +1,150 @@
+<title>D10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Direct and indirect + Three pots of overheads + Fixed and variable + Costs for a decision + Where, and per what + Which method for which trade + Techniques are something else + The standards of the cost accountants (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "Hold the jar against the light. You see mango, oil, glass. You know who filled it. But the light bulb over the table you do not see, and yet it was burning. With this difference we begin. Then we ask which costs grow when more jars are made and which ones matter for decisions, then where a cost arises, and finally which costing methods, techniques, and standards suit each trade. Everything that you can trace to one jar, clearly and without guessing, is a direct cost. There are three sorts of it. Material, labour, and other expenses. Material, that is the mangoes, the oil and the glass. Labour, that is Esakkiammal, who fills the jars. A direct expense would be a stamp that is made only for one order. Add up these three, and you have the prime cost. Remember this word, it comes up again and again. Everything that cannot be traced to one jar is indirect. The light, the rent, the wages of the man who sweeps. Together they are called overheads. And there is the trap. Many write, prime cost is material, labour and overheads. No. The overheads are never in it. In one week Sankari needs six thousand rupees of material, two thousand four hundred of wages for filling, six hundred for the stamp of an order, and one thousand eight hundred for rent and light. What is the prime cost? Nine thousand rupees. Rent and light stay outside. And if you leave out the direct material, and add the direct labour, direct expenses, and workshop overheads together, you get another number, what you pay to turn mangoes into pickle. This is called conversion cost. Using the same numbers, two thousand four hundred for wages, six hundred for the stamp, and one thousand eight hundred for rent and light, how much is it? Four thousand eight hundred. The wages of the watchman at the gate, direct or indirect? Indirect. The overheads have three pots, and it depends on what the money was for. For making, that is the factory pot. For office management and paperwork, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads. Where does the rent of a warehouse for finished jars belong? The jars are made already. They only wait for the customer. With distribution. And the commission of the salesman, and the advertisement? With selling. Only when this is added do you have the cost of sales. Now another question to the same costs. What happens if Sankari makes twice as many jars? The mangoes double. The rent stays. Costs that grow with the number are variable, and those that stay are fixed. So far it is easy. But now look at one single jar, and everything turns round. The mango in one jar costs always the same, whether she makes a hundred or a thousand. So the variable cost per piece is constant. But the rent is shared by more and more jars. So the fixed cost per piece falls. Rent of six thousand a month. With three hundred jars, how much rent is in one jar? And with six hundred? Twenty rupees, and then only ten. And some costs are both. A part stays, and a part grows with the work. The telephone, or the electricity with its basic charge. A factory pays a fixed electricity charge of two lakh rupees, plus fifty rupees for every piece made. What is the total cost for ten thousand pieces? Seven lakh rupees. And the kind of cost is semi-variable. One more word. The cost of one additional piece is the marginal cost. And as a rule it is simply the variable cost. And a standard cost is different: it is a pre-determined cost fixed in advance as a benchmark to compare actual costs against. Output rises. What happens to the fixed cost per piece? It falls. And the variable cost per piece? It stays the same. Now Marimuthu comes with a proposal. Two years ago they bought a slicing machine for forty thousand rupees, and it is no good. He wants to go on using it, because it was so expensive. What would you say to him? The forty thousand are gone, whatever he does now. Such a cost is called sunk, and it must not count in a decision. Another word. The back room stands empty. Sankari could let it for two thousand rupees, or store her jars there. If she stores jars, she gives up the two thousand. That is the opportunity cost. What the next best choice would have brought. And it does count. A few more, quickly. If a cost actually involves a cash payment, it is called an out-of-pocket cost. If you only imagine it, for example a rent for your own house, it is imputed. The difference in cost between two choices is the differential cost. And if the workshop is closed for a month, the watchman still wants his pay. That is a shut-down cost. Last, can a certain manager change the cost? Then it is controllable for him. The oil that is spilled, yes. The rent of the head office, no. Money that was spent long ago and never comes back. Which cost is that? A sunk cost. You study for this exam in the evening instead of giving lessons for five hundred rupees. What are the five hundred? The opportunity cost. To keep costs in hand you must know where they arise. For that you divide the firm into places. Each of them is a cost centre. It can be a room, a person, or a machine. The filling table, the delivery van, the canteen. Some of them make the product, and some only help. The canteen feeds the people, and its costs are shared out over the others. Do not confuse it with a profit centre. A cost centre is responsible only for costs. A profit centre also for income. And a budget centre is a part of the firm for which somebody makes a budget of its own. And per what do we count? Per jar, per tonne, per kilometre. This is the cost unit. Sometimes one measure is not enough. A bus company counts passengers and kilometres together. A hospital counts one bed for one day. In a hospital, the X-ray department and one bed for one day. Which is the cost centre, and which is the cost unit? The X-ray department is the cost centre. The bed-day is the cost unit. Nineteen past questions are about the next list, so take your time with it. The method depends on how the work comes in. Does every customer want something else? A printer, or a car workshop? Then you count each order by itself. Job costing. Are many equal pieces made together, like tablets, biscuits or shirts? Batch costing. Is it one huge order on a site, for months or years? A bridge, or a ship? Contract costing. Is it only one product, always the same, like bricks or coal? Unit costing. Does the material flow from one stage to the next, as in sugar, cement or oil? Process costing. Is nothing made, but a service given? Bus, hospital, hotel. Service costing, also called operating costing. And when a product is assembled from many different parts, like a bicycle, you combine several methods at once. That is multiple costing. A shirt factory. Which method? Batch costing. A shipyard? Contract costing. A cement works? Process costing. Batch, contract, manufacturing, unit. Which of these four is not a method at all? Manufacturing costing. That does not exist. A method says how you find the cost. A technique says how you look at it. You can put marginal costing, standard costing, absorption costing or budgets on top of any method. They come one by one in the next classes. And if many firms of one trade all calculate in the same way, so that they can compare, that is uniform costing. One of them has been asked thirteen times, so here it is. Activity-based costing, ABC. The costs of each kind of work are first collected in one pot, the activity cost pool. Sankari makes mango pickle in one large lot, and lemon pickle in ten small ones. For each lot the machine must be cleaned. Who causes the cleaning cost? The lemon pickle, ten times out of eleven. But if you share the cost by the number of jars, the mango pays most of it. That is unfair, and it leads to wrong prices. So this technique first asks what was done, cleaning, ordering, checking. And then it charges each product by how often it needed that. What sets the cost in motion, here the number of cleanings, is called the cost driver. On what basis does activity-based costing share out the overheads? By the activities that each product really uses. Is it a method or a technique? A technique. Like the other accountants, the cost accountants too have standards. They come from the Institute of Cost Accountants of India, ICMAI, and are called CAS. Today there are twenty-five. Older papers say twenty-four. CAS one is about classification of costs, CAS two is about capacity, and CAS three is about production overheads. For the exam, remember three more key numbers: CAS four is cost of production, six is material cost, and seven is employee cost. At the end of the list, number twenty-four is about revenue in the cost statements, and the newest one, number twenty-five, is about the value of stock. Which standard is about the classification of costs? Number one."}]}, {"file": "part_2.mp3", "section": "Lalgudi, Korayar Bank + Five questions, the way the paper asks them + From memory (N096–N121)", "turns": [{"speaker": "Teacher", "first": "N096", "last": "N121", "text": "Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster. A maker of banana chips has bananas for eighty thousand, wages for frying of thirty thousand, and rent of ten thousand. The prime cost? One lakh ten thousand. A press prints wedding cards, each time different. Which method? Job costing. His rent is twelve thousand a month. In May he printed four thousand cards, in June six thousand. The rent per card? Three rupees in May, two rupees in June. And a bus owner wants to know his cost. Per what? Per passenger-kilometre. Karpagam lets him breathe, and we take five questions, the way the paper asks them. First. What makes up the prime cost? Direct material, direct labour and direct expenses. Second. A place, person or machine for which costs are collected. What is it? A cost centre. Third. Which method suits an oil refinery? Process costing. Fourth. The benefit that you give up. Which cost? Opportunity cost. Fifth. Who issues the cost accounting standards? ICMAI. The jar stands before you again. Name the method for a printer, for tablets, for a bridge, and for sugar. What are they? Job, batch, contract, process. What happens to fixed and to variable cost per piece when more is made? The fixed one falls, and the variable one stays. A letter lies on Sankari's table. A hotel wants five hundred small jars with its own label, for a wedding. What should she ask for one? Now she can count it."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

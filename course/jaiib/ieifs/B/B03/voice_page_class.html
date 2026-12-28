@@ -1,0 +1,150 @@
+<title>B03 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B03 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B03/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Ratan's side + What moves the farmer's line + The man on the box + The sum + When a line moves + A price by order + Amravati, Wardha Bank + Five questions, the way the paper asks them + From memory (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "Quiet now, the auction is beginning. We are in the vegetable market of Itarsi, it is ten past four in the morning, and a man on a wooden box is calling out numbers for tomatoes. Yesterday we stood with the buyers. Today we stand behind the carts, with the farmers. What do they do when the price goes up? And where do the two sides meet? Mythili from Tawa Bank has a customer here, Ratan. He has forty crates of tomatoes on his cart, and he is listening very closely. First his side, the supply. Then the meeting point, with a sum. And then we see what happens when a government sets the price, or puts a tax on it. The man calls eight rupees a kilo. Ratan does not lift his hand. At this price he does not even get back his diesel. At fifteen he sells ten crates, and at twenty-five he sells all of them. You see, it is the exact opposite of buyers. The higher the price, the more is offered. This is the law of supply. A table of this is a supply schedule. And the line that you draw from it goes up, from the bottom left to the top right. Why up? One kilo more costs him more. He has to hire people, and he must take the far field too. Only a better price makes that worth it. And do not mix up two things. He has forty crates on the cart. That is his stock. At fifteen rupees he offers ten of them, and that is his supply. A trader has a hundred sacks in the store, and at today's price he offers twenty. How large is his supply? Twenty. A hundred is his stock. With the price alone he walks along his line, just as the buyer did. But what moves the whole line? Last year Ratan got pipes that water the plants drop by drop. Now he harvests more with the same work. At every price he can offer more. His line moves to the right. Diesel gets costlier, or wages go up. Now each crate costs him more, and he offers less at every price. To the left. A tax works like a cost, so it moves the line to the left. A subsidy from the State lowers his cost, so it moves the line to the right. And if ten new farmers begin with tomatoes, there are simply more on the market. Right again. And the wishes of the buyers? They do not belong here. If people suddenly love tomatoes, that moves the other line, the demand. The paper puts this trap into almost every list. New machines, higher wages, the taste of the customers, a new tax. Which of these has nothing to do with supply? The taste of the customers. How strongly does he react? Calculate it as before: percentage change in quantity divided by percentage change in price. The price goes up by twenty per cent, and he offers thirty per cent more. How much is that, and is it elastic? Thirty by twenty is one and a half. More than one, so elastic. Tomorrow morning he can hardly react, because the plants need three months. In a year he can plant a second field. So supply becomes more elastic with time. Now both sides are here. The man on the box calls thirty rupees. All the farmers raise their hands, but hardly a buyer. The crates remain standing. Too much is offered. This is a surplus, and the price must go down. He calls ten. Now all the buyers shout, and the farmers look at the sky. Too little is offered. A shortage, and the price goes up. At eighteen it becomes quiet. Just as many crates are offered as are wanted. He knocks on the wood, sold. This is the equilibrium price. There is nothing left over, and nothing is missing. So it is also called the market clearing price. On paper it is the point where the two lines cross. A statement says that above the equilibrium price there is a shortage. Is that right? No. Above it there is a surplus. The price is high, so many want to sell and few want to buy. And how much shortage is there exactly at the equilibrium? None. And no surplus either. The exam gives you the two lines as two small sentences. The buyers want a hundred, less four times the price. The farmers offer twenty-eight, plus two times the price. At the meeting point both are the same. So put one equal to the other. Now bring all prices to one side, and all plain numbers to the other. A hundred less twenty-eight is seventy-two. Two times the price and four times the price are six times the price. Seventy-two by six is twelve. The price is twelve rupees. But watch out, what does the paper want? The quantity. So put twelve into one of the two sentences. Four times twelve is forty-eight, and a hundred less forty-eight is fifty-two. And test it with the other one. Twenty-eight plus twenty-four is fifty-two as well. Good. Twelve will also be in the options, waiting as a trap for those who stop too early. Now you, and take paper. The buyers want eighty, less two times the price. The farmers offer twenty, plus the price. What are the price and the quantity? Eighty less twenty is sixty. Three times the price is sixty, so the price is twenty. The quantity is twenty plus twenty, forty. Last July hail fell on the tomato fields. The next morning only half of the carts came. The farmers' line had moved to the left, and the buyers were the same as always. What happened? The price went up, and less was sold. In a good year it is the reverse. Tomatoes everywhere, the price falls, and more are sold. And if the buyers' line moves? In the wedding months everybody wants tomatoes. The price goes up, and still more is sold. So you can work like a detective. You only see the price and the quantity. If both go in the same direction, it was the buyers. If they go in opposite directions, it was the farmers. And if both lines move at the same time, you can say only one of the two for sure. More buyers and more farmers, then more is sold in any case. But the price may go up or down. Onions cost more than last month, and fewer are sold. Who moved, the buyers or the farmers? The farmers. The price up and the quantity down, those are opposite ways, so the supply has shrunk. Sometimes a government does not like the price that comes out. Bread is too expensive, so it orders that nobody may charge more than ten rupees. This is a price ceiling. If the market price was fifteen, many want to buy at ten, but few want to bake. There is a shortage, with long queues. And if the ceiling is at twenty, but the market price is fifteen? Then nothing happens. It is as if I forbade you to jump higher than the house. The other way is a floor. The State wants to protect the farmer, and says, nobody may pay less than this for wheat. If it is above the market price, much is offered and little is bought. The sacks pile up, and the State has to buy them. Sometimes you read in the newspaper that rice is costlier because the government has limited its export. Is that true? If less goes abroad, more stays at home, so the price at home actually falls. Abroad it rises. And a tax? One rupee on each kilo. Who really bears it, the buyer or the farmer? The one who cannot get out of the way. Everybody needs salt, and so the buyer pays the tax on salt, although the shop sends it to the State. A city orders that a room may cost at most five thousand a month, though the market price is eight thousand. What will come of it? A shortage of rooms. Now let us apply these rules to a real bank file in Amravati. At Wardha Bank, there is a loan file for a dal mill with four market remarks that Irfan has collected, and Sulabha wants to know what each one does to the price. Diesel has become dearer. Which line moves, and in which direction? The supply, to the left. Three new mills are opening in the region. What will that do to the price of dal, if everything else stays the same? It goes down, because more is offered. Last month dal became dearer, and still more was sold. Who moved, the buyers or the mills? The buyers. Both went the same way. And a tax on packed dal is planned. The buyers need their dal every day. Who will bear most of it? The buyers. The sun is up, and the man climbs down from his box. Five questions before the tea. First. What relation is there between price and supply, direct or inverse? Direct. Both go up together. Second. What do we call the price at which the two curves cross? The equilibrium price, or market clearing price. Third. Supply moves to the left, and demand stays. What happens to the price? It rises. Fourth. The price is above the equilibrium. Is there too much or too little on the market? Too much, a surplus. Fifth. Is supply more elastic in the short run or in the long run? In the long run. Ratan has sold all his crates, at eighteen. Tell him what he has done this morning. What does his line look like, what does the buyers' line look like, and where do they meet? His line goes up, the buyers' line goes down, and they cross at the equilibrium. What does a price ceiling lead to, if it is below the market price? To a shortage. And the detective's rule, when price and quantity go the same way? Then demand has moved. Ratan counts his notes. On each of them there is a promise, with a signature. I promise to pay the bearer. Pay him what? He has the money in his hand already. What is this paper really, and how much of it is there in the whole country? There is one tomato left in the crate, a crooked one. You can have it for your breakfast."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

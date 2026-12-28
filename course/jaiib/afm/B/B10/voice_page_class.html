@@ -1,0 +1,150 @@
+<title>B10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/B/B10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two halves, one under the other + What is current? + The assets, drawer by drawer + The debts, drawer by drawer + In no drawer at all + Profit and loss + Kurinjipadi, Paravanar Bank + Five questions, the way the paper asks them + From memory (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "Stop turning the report round, Thenmozhi, you are already holding it the right way. Companies simply follow a different law from banks. The law is schedule three of the Companies Act. It tells every company where each item has its place. Banks, insurers and electricity companies have their own forms. Today Ponnusamy plays a game with you. He names a thing, and you must put it in the right drawer. The paper plays exactly this game. First the big drawers, then the word current, then the difficult pieces. A company does not write left and right. It writes one block under the other. This is the vertical form. Above, where the money came from. Below, what it became. In the upper block there are four heads. First the owners, shareholders' funds. The second head is share application money pending allotment, which is money from people who have applied but have no shares yet. Then come the long debts, called non-current liabilities, and at last the short ones, called current liabilities. In the lower block there are only two. Non-current assets, and current assets. Do you see the order? What stays longest comes first. That is the order of permanence. We bankers reverse this order and put cash first, by liquidity. So which assets stand first in the balance sheet of a company? The non-current assets. Under shareholders' funds you find the share capital, and then reserves and surplus. Where does the securities premium belong? In reserves and surplus. Profits that were kept, the retained earnings, lie in the same drawer. There is a third, small one. Somebody has paid for a paper that lets him buy shares later, a share warrant. So share warrants also go under shareholders' funds. Now the most important word on the page. Current. What does it mean? It turns into cash soon, or it must be paid soon. And how soon is soon? Twelve months from the day of the balance sheet. But then think of a shipyard. It needs three years to build and sell one ship. For it, steel is still current after two years. From buying the material until the money comes in, that is the operating cycle. If the cycle is longer than twelve months, the cycle counts. And what if a company cannot say how long its cycle is? Then the law takes twelve months. An option with eighteen is wrong. What is held only for trading is current as well, and so is cash that you can use freely. For debts it is the same, with one addition. If you have no right to pay later than in twelve months, the debt is current. Patents, goods for sale, a government bond that runs ten years, a machine. Which one is current? The goods for sale. Now Ponnusamy pulls out the first drawer under non-current assets: things that you can touch and that stay, like land, buildings, machines, vehicles, and furniture. Today this line is called property, plant and equipment; until twenty twenty-one it was called tangible assets. Next are intangible assets, things you cannot touch, but that are worth money. Goodwill, patents, trademarks, software. Cash, a machine, furniture, goodwill. Which one can you not touch? Goodwill. A new kiln stands half finished in the yard. It does not work yet. Where do you put it? With the non-current assets, as capital work in progress. Then come long investments. A house that the company owns only for the rent also belongs here, investment property. Next is the second head of the lower block, current assets. It holds unsold goods, called inventories, and money due from customers who have not paid yet, called trade receivables. It also holds short-term investments, short-term loans that we gave, and cash and cash equivalents. The cashier has a cheque in her hand, not paid in yet. Which drawer? Cash and cash equivalents. Bills receivable, investment property, stock, cash. Which one is not current? Investment property. Remember how the two sides match: long-term assets need long-term money, called fixed capital, while short-term assets need working capital. Under the current liabilities there are four small drawers. First what the bank must get back soon, short-term borrowings. Second, the suppliers, trade payables. The next one is for what we expect to pay, but do not know exactly, for example the tax for this year. Short-term provisions. And the last is the drawer for everything else, other current liabilities. Exam questions often come out of this one. Interest on debentures that is due. Interest that has grown, but is not due yet. Dividend that nobody has collected. And application money that has to go back. Because it goes back, it is no longer waiting for shares. The provision for income tax and the unclaimed dividend. Are they in the same drawer? No. The tax is a short-term provision, while the unclaimed dividend goes under other current liabilities. Debentures that run seven years more? Non-current liabilities. And in the notes, debentures are listed in descending order of maturity, so the one that ends last is named first. Some things stay outside. A customer sues the company for ten lakh, and the company says it owes nothing. It is not added to the balance sheet total. It is shown in the notes as a contingent liability. One tricky exam favourite belongs here. Suppose the company holds shares of another company and has paid seven rupees out of ten. The seven rupees is an investment. And what about the other three rupees? A contingent liability. They have to be paid only if there is a call. The second page is the statement of profit and loss. It begins with what the company lives from, revenue from operations. Products, services, and other operating income. Below it stands other income. The cement company gets interest on a deposit. Does it live from that? No. So that is other income. A dividend that it receives is other income too. But a finance company lives from interest. For it, interest is revenue from operations. Then come the expenses. Wages, provident fund, staff stock options, and canteen costs all sit under one line called employee benefit expenses. Revenue, material used, interest paid, retained earnings. Which one is not in the profit and loss, but in the balance sheet? Retained earnings. Now let us test you with a cashew company. At Paravanar Bank in Kurinjipadi, Sudha calls out the items, and Imran runs to the drawers. Trademark of the nuts. Which drawer? Intangible assets, non-current. A loan from us that has to be paid back in eight months. Which one? Short-term borrowings, a current liability. Nuts ripen in a store for fourteen months, and the operating cycle is sixteen. Imran says, longer than a year, so not current. Is he right? No. It is inside the operating cycle, so it is current. A guarantee that the company gave for a friend. Which drawer? None. It is a contingent liability, in the notes. Close the drawers and answer from your seat. First. Interest accrued and due on debentures? Other current liabilities. Second. Capital work in progress? Non-current assets. Third. Which statement shows the assets and liabilities on one given day? The balance sheet. Fourth. How many kinds of current liabilities does the schedule name? Four. Fifth. Interest is revenue from operations. For which kind of company? For a finance company. Picture the two blocks stacked one above the other in your mind. Name the four heads of the upper block. Shareholders' funds, application money, non-current liabilities, current liabilities. When is an asset current? Within twelve months, or within the operating cycle, whichever is longer. Thenmozhi now finds the cash, at the bottom. But she also notices a small word after the name. Limited, it says, with three signatures under it. Who has to sign such a thing, she asks. And who checks it, before forty thousand people believe it?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

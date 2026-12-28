@@ -1,0 +1,150 @@
+<title>C12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What an annuity is + What it grows to + Backwards: the sinking fund + What it is worth today + One step earlier + Vilathikulam, Vembar Bank + Five questions, the way the paper asks them + From memory (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Five thousand rupees every year, for the next machine. Sankari has already painted the word machine on a tin. Thenmozhi takes the tin out of her hand and says, give it to the bank, not to the ants. How much will it be after four years, at eight per cent? You could count each payment by itself. But there is a shorter way for amounts that are always the same. Such a row of equal payments is an annuity. You will learn what it grows to, and what it is worth today. And you will see why it matters whether you pay on the first day or on the last. An annuity is a series of equal payments, made at equal intervals, for a fixed time. Five thousand, every year, four times. If the amounts differ, it is not an annuity, and you have to calculate each payment separately. The interest rate has to stay the same, too. If each year has a different rate, you again have to calculate year by year. Keep one small term in mind for later classes: when interest rates differ across future periods, the future rate implied by today's rates is called a forward rate. Now the one question that decides everything. When do you pay, at the end of the year or at the beginning? If the payment comes at the end of each period, it is an ordinary annuity. The instalment of a loan is like that. You get the loan today, and pay for the first time after a month. If it comes at the beginning, it is an annuity due. House rent is like that, or an insurance premium. First you pay, and then you stay there. And there is a third one, which never ends. This is a perpetuity. What is it worth today? Simply the payment, divided by the rate. Suppose a temple is to receive eight thousand rupees every year forever, at eight per cent. Then you need one lakh rupees today. Shop rent, paid on the first day of each month. Ordinary annuity, or annuity due? Annuity due. Interest on a bond, paid at the end of each half-year? Ordinary annuity. A payment of three thousand rupees every year, for ever, at six per cent. What is it worth today? Fifty thousand rupees. Back to the tin that is now a bank account. Sankari pays at the end of each year, so it is an ordinary annuity. First the long way, so that you believe the short one. The first payment lies there for three years, the second for two, the third for one. And the last one? It comes on the last day, and earns nothing. The first grows to six thousand two hundred and ninety-nine, the second to five thousand eight hundred and thirty-two, the third to five thousand four hundred, and the fourth stays five thousand. Together, about twenty-two thousand five hundred and thirty-one rupees. Now the short way, in three steps. One point zero eight raised to the power of four is one point three six zero five. Take away one, zero point three six zero five. Divide by the rate, zero point zero eight. That gives four point five zero six. And times five thousand, you are at the same amount. So remember the order: compound one plus the rate, minus one, divided by the rate, times the payment. That middle number, four point five zero six, is the future value factor of an annuity. It is always larger than the number of years. Many papers give you exactly this sum with two lakh rupees at the end of every year, for ten years, at nine per cent. One point zero nine, multiplied by itself ten times, is two point three six seven four. Subtract one and divide by zero point zero nine, which gives fifteen point one nine three. Multiply by two lakh, and you get about thirty lakh thirty-nine thousand rupees. The same deposits at ten per cent would grow to about thirty-one lakh eighty-seven thousand. Now you try a short one. Twenty thousand rupees at the end of each year, for three years, at ten per cent. What is the final amount? Sixty-six thousand two hundred rupees. One point three three one, minus one, by zero point one, is three point three one. How much interest does the last payment earn in an ordinary annuity? None. It comes on the last day. Sankari thinks it over again and flips the question around. The new machine costs five lakh rupees in four years. How much must she put aside each year? Money that you put aside in equal parts for a certain day is called a sinking fund. Companies do it, to pay back their debentures or to buy a new machine, without a shock at the end. At ten per cent, the factor for four years is four point six four one. And because you go backwards, you divide. Five lakh by four point six four one, one lakh seven thousand seven hundred and thirty-five rupees a year. Whether you are saving for a car, a wedding, or a machine, the calculation is always the same. What is the main purpose of a sinking fund? To collect a certain sum by a certain day, with equal deposits. Now to the other direction, present value. Aunt Valliammai may choose. A tenant will give her ten thousand rupees at the end of each year, for three years. Or he gives her one amount today. What should she ask for, if the bank pays ten per cent? Not thirty thousand, because she would have the money earlier. Three steps again. For three years at ten per cent, one point one cubed is one point three three one, and one divided by it is zero point seven five one three. One minus this number, zero point two four eight seven. Divided by zero point one, two point four eight seven. Times ten thousand, twenty-four thousand eight hundred and sixty-nine rupees. That is a fair amount for today. This factor, two point four eight seven, is the present value factor of an annuity. It is always smaller than the number of years. For a single sum arriving in a specific year, you use just that single year's discounting factor. For a series of equal payments, you use this annuity factor, which adds all those individual factors up. And if the interest rate goes up, the present value factor gets smaller, because money that comes later is worth less today. Often the paper gives you the factor. Then it is only one multiplication. Eight thousand rupees every year for five years, at eight per cent, and the factor is three point nine nine two seven. What is it worth today? Thirty-one thousand nine hundred and forty-two rupees. And fifty thousand a year, with the factor three point seven nine one? One lakh eighty-nine thousand five hundred and fifty. And if Sankari pays on the first day of the year, and not on the last? Then each payment lies there one year longer. So you do not learn a new formula. You take the ordinary annuity, and multiply once more by one plus the rate. Twenty-two thousand five hundred and thirty-one, times one point zero eight, is twenty-four thousand three hundred and thirty-three. It is the same for the present value. Aunt Valliammai's twenty-four thousand eight hundred and sixty-nine, times one point one, would be about twenty-seven thousand three hundred and fifty-five. You can check it. The first ten thousand comes today, whole. The other two payments, coming after one and two years, are together worth seventeen thousand three hundred and fifty-five. So the annuity due is always worth more, in the future and also today. Same instalment, same rate, same time. Which one gives the higher future value, ordinary annuity or annuity due? The annuity due. Twenty thousand rupees at the beginning of each year, for five years, at eight per cent. The ordinary value would be one lakh seventeen thousand three hundred and thirty-two. What is it now? One lakh twenty-six thousand seven hundred and nineteen rupees. Now let us test it at Vembar Bank in Vilathikulam. Jesintha has four customers in the morning, and Nazar must first say which kind it is, and then the number. A weaver will put ten thousand rupees away at the end of each year, for three years, at ten per cent. What does he get? Thirty-three thousand one hundred rupees. His wife does the same, but always on the first day of the year. How much does she get? Thirty-six thousand four hundred and ten. Ten per cent more. A school wants a prize of six thousand rupees every year, for ever. The bank gives six per cent. How much must be paid in today? One lakh rupees. And a shop needs sixty-six thousand two hundred rupees in three years, at ten per cent, using the same factor of three point three one. How much at the end of each year? Twenty thousand rupees. That is sixty-six thousand two hundred divided by three point three one. Nazar gets a cup of tea, and you get five questions, the way the paper asks them. First. A fixed sum, paid regularly over a certain time. What is this called? An annuity. Second. In an ordinary annuity, when are the payments made? At the end of each period. Third. How do you get from an ordinary annuity to an annuity due? Multiply by one plus the rate. Fourth. Four items: sinking fund, loan instalment, present value of rent, and accounting rate of return. Which one has nothing to do with annuities? The accounting rate of return. It works with profits from the books, and does not care when the money comes. Fifth. The present value factor for five years is given as five point six. Can that be right? No. It must be smaller than five. Let us fill the tin once more, from memory. Rent and insurance premium, which kind? Annuity due. The future value factor for ten years, is it more or less than ten? More. The present value factor is less. Sankari has hung the tin on a nail. Then Zakira gives her a sheet with sixty lines on it, one for every month, and every line shows the same amount. It is an annuity, says Sankari. I give it, and the bank gets it. She has understood it. So next time we work out her EMI."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

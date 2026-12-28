@@ -1,0 +1,150 @@
+<title>D21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is it? + The way of the paper + What does it cost? + Why does she do it? + Beside factoring + Vijayawada, Munneru Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Red, yellow, green. Ms Shrivas switches the lamp through all three, and Deshraj claps like a child. Asif brought us here. She builds railway signals, and he makes parts for them. Together they can win the order from Kenya, fifteen crore. But Kenya will pay over four years. I asked what pays them the whole sum at once, and never comes back to them. It is called forfaiting. The word is French, and it means to give up a right. We see what it is, walk the way of the paper, count what it costs, and then put it beside factoring. More than forty past exam questions come from this difference. Ms Shrivas sells her claim against Kenya to a bank or a finance house, the forfaiter. She gets the money at once, minus a discount. And who gives up a right here? The forfaiter. He gives up the right to come back to her. So it is always without recourse. If the buyer in Kenya does not pay, and his bank does not pay either, the forfaiter has the loss. Not she. It is only for exports. You do not use it for domestic trade inside the country. And it is for large equipment that buyers take years to pay for, machines, turbines, or a whole factory. The books call these capital goods. How long? From half a year up to five or seven years. Medium and long term. And how much? Up to the full amount, a hundred per cent, minus the discount. In India the Export-Import Bank began with it. Today the banks that are authorised dealers of the first category may arrange it too. Is forfaiting with or without recourse? Without recourse, always. Is it for short terms or for longer ones? Medium to long term. Can a shop in Itarsi use it for a customer in Pune? No, it is only for exports. Now we follow one paper, from this workshop to Nairobi and back. First the two agree. The buyer will pay in eight parts, one every six months. For each part there is a paper, a bill of exchange or a promissory note. Now comes the important step. The buyer's own bank signs on this paper that it will pay, whatever happens. This signature is called an aval. Without it no forfaiter would buy. He does not know the railway in Kenya. He knows the bank. Then the signals are sent. Ms Shrivas signs the papers over to the forfaiter, writes without recourse, and gets her money. And for the next four years the forfaiter takes one paper after the other to the bank in Kenya and is paid. Or he does not wait; he can sell the papers to somebody else in the secondary market. So who is part of it? The exporter and her bank that handles the export papers, the buyer and his bank, and the forfaiter, five in all. What is the guarantee of the buyer's bank on the bill called? Aval. Who gives the aval, the exporter's bank or the importer's bank? The importer's bank. The forfaiter needs money after one year. What can he do with the papers? Sell them in the secondary market. Ms Shrivas takes out her calculator. There are three things to pay. The first is the discount, the interest for all the years. It is fixed. Fixed is good for her. She knows the cost today, and can put it into her price for Kenya. The second is the commitment fee. The forfaiter says, I will buy, and then he waits until the signals are ready. For this waiting he is paid. And the third is a small fee for the paperwork. When the forfaiter is abroad, she may send these charges in advance, in one sum or every month, with her bank's approval. Let us calculate roughly for one paper. One crore, due in two years, at eight per cent. Eight per cent for two years is sixteen per cent. So sixteen lakh is deducted, and she gets eighty-four lakh now. Which fee is paid for the time between the promise and the purchase? The commitment fee. Is the discount rate fixed or floating? Fixed. One paper of fifty lakh, one year, ten per cent. How much does the exporter get? Forty-five lakh. Now, why does an exporter like forfaiting? First, a sale on credit becomes a sale for cash. Second, she no longer carries the risk of a bad customer, a war, or a falling currency. All three risks move off her shoulders. Third, the claim is no longer on her balance sheet, so her own bank can lend her more. And fourth, she can offer four years of credit to Kenya. A competitor who wants cash loses the order. Who carries the danger of a war in the buyer's country after forfaiting, she or the forfaiter? The forfaiter. Does the claim stay in her balance sheet? No. Now Asif holds up his brake shoe, and Ms Shrivas her lamp. He used factoring, she uses forfaiting. His customers pay after one to six months. Hers take years. He sells here and abroad. She only abroad. He gets about eighty per cent. She gets up to a hundred. In his case it may be with or without recourse. In hers it is always without recourse. His factor looks after the sales ledger and collects from many customers. Her forfaiter does not. Her papers have a bank behind them, and can be sold on. His invoices usually cannot. A sentence from an old paper. Factoring is medium to long term, and forfaiting is short term. Is it right? No, it is the other way round. Which of the two is always without recourse? Forfaiting. Which one also looks after the sales ledger? Factoring. A biscuit maker sells to a hundred shops with sixty days of credit. Which one fits? Factoring. Now let us test this on another large order. In Vijayawada, Lalitha of Munneru Commercial Bank has a turbine maker on the phone, and Suresh listens on the second line. He sells turbines to Vietnam for two million dollars, and will be paid over three years. Factoring or forfaiting? Forfaiting. What must the bank in Vietnam put on the notes? Its aval. After two years the buyer and this bank both fail. Can the forfaiter ask the turbine maker for the money? No, never. And he asks, is my discount rate safe if interest rises next year? Yes, it is safe. The discount is fixed. Green is on, so we may go. First. Which papers does a forfaiter buy, bills of exchange or shares? Bills of exchange, or promissory notes. Second. For which goods is it used, capital goods or vegetables? Capital goods. Third. How much of the value can the exporter get? Up to a hundred per cent, minus the discount. Fourth. Which Indian institution began with forfaiting? The EXIM Bank. Fifth. What is forfaiting, a share, a loan, or the sale of an export claim? The sale of an export claim. Switch off the lamp, please. Answer in the dark. First, how does a bill travel in forfaiting, and second, name two ways forfaiting differs from factoring? Contract, bills, aval, cash, and then the bank in Kenya pays. Forfaiting is long and never with recourse. Factoring is short and can be both. And how many parties are there in forfaiting? Five. But most small firms do not export to Kenya. They deliver to a large government factory, and wait. And they have no strength to argue. Is there a place where many banks bid for one such bill, on a screen? And why may only small firms sell there? Ms Shrivas, may Deshraj press the button once more?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

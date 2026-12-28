@@ -1,0 +1,150 @@
+<title>D17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is it? + A short history + What can it live from? + Where is it traded? + Who uses it, and why? + Four kinds + Kakinada, Goutami River Bank + Five questions, the way the paper asks them + From memory (N001–N104)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N104", "text": "Deshraj, please give everybody one grain of rice from your tiffin. Only one, and do not eat it. Three hundred years ago in Osaka, people in Japan sold rice that nobody had harvested yet. They agreed on the price today, and the rice came months later. Such a contract has no value of its own. It gets its value from the price of the rice. That was my question last time, a paper whose value comes from another price. Its name comes from derive. Today you will hear what it is, what it can be based on, where it is traded, who uses it, and which four kinds there are. A derivative is a contract. It is settled on a later day, and its value depends on something else, the underlying. For banks it is defined in the Reserve Bank of India Act, section forty-five U. The next useful section is forty-five W. It gives the Reserve Bank the power to make rules for derivatives on interest, currency and credit. For derivatives on shares there is another law, the Securities Contracts Act, and there SEBI makes the rules. Three signs tell you that something is a derivative. Its value moves with something else. You pay little or nothing at the start. And it is settled later. The second sign is the favourite exam trap. If an exam choice says a derivative needs a large investment at the start, it is wrong. And then the last part of my question. Why does one win what the other loses? Badri agrees today to sell his wheat later at two thousand five hundred a quintal. Then the market price rises by a hundred. Badri loses a hundred, and the buyer gains exactly this hundred. Together it is zero. So we call it a zero-sum game. Which section of the Reserve Bank Act defines a derivative? Section forty-five U. Do you need much money at the start for a derivative? No, little or none. A contract brings one side five lakh. What happens to the other side? It loses five lakh. The first real market of this kind was the rice exchange in Osaka. So if they ask for the country, the answer is Japan. Chicago followed in eighteen forty-eight with grain. Until about nineteen seventy it was mostly about harvests. Then exchange rates began to move freely, and derivatives on money appeared. India began in June two thousand, with futures on a share index. The L. C. Gupta Committee had prepared it. A year later came index options and stock options. And in November two thousand one came futures on single shares. And for dollars against rupees? Currency futures came in August two thousand and eight. How large is all this in the world? The contracts outside the exchanges add up to eight hundred and forty-six trillion dollars. But this is only the base amount on which payouts are calculated, called the notional amount. What the contracts are really worth in actual market value is about twenty-two trillion. Most of it, nearly four fifths, is about interest rates. In which month and year did derivatives trading begin in India? In June, two thousand. Which came first in India, index futures or currency futures? Index futures. Which committee prepared derivatives on shares? The L. C. Gupta Committee. Now, what can be the underlying of a derivative? Nearly everything that has a clear price. We put them into two baskets. In the first basket are financial things. Shares, a share index, bonds, interest rates, currencies. Also the danger that somebody does not pay. That is called credit risk. In the second basket are goods. Wheat, cotton, gold, silver, oil. A factory hall or a machine is not suitable. It has no price that everybody can see every day. In India you can trade seven pairs of currencies on an exchange. The rupee against dollar, euro, pound and yen. And three pairs without the rupee. Euro and dollar, pound and dollar, dollar and yen. Can gold be the underlying of a derivative? Yes. Currency futures, gold futures. Which one is a financial derivative? Currency futures. Where are derivatives traded? In two places: on an exchange, or directly between two parties, over the counter. Think of clothes. On the exchange you buy a standardised shirt in a fixed size. Over the counter a tailor makes one for you. On the exchange the clearing corporation stands between the two. If one cannot pay, it pays. Over the counter you carry this risk yourself. On the exchange you give a security deposit first, the margin. And every evening gains and losses are settled. Currency contracts on the exchange run for twelve months at most, and are settled in rupees, even euro against dollar. Watch one exam trap: even if banks use an electronic trading platform on a screen, it is not an exchange, so deals there still count as over the counter. Which one is standardised, exchange-traded or over the counter? Exchange-traded. Where do you have the risk that your partner does not pay? Over the counter. Who uses derivatives? Three kinds of people meet here. Halke exports soya cake and fears a falling dollar. He wants to sleep well, so he is a hedger. A man in Indore has no export at all. He only thinks that the dollar will rise, and bets on it. He is a speculator. Do not look down on him. He takes the risk that Halke wants to give away. And the third sees two different prices for the same thing, and buys and sells in the same second. The arbitrageur. So what are derivatives good for? They move risk from one who fears it to one who wants it. They show today what people expect for tomorrow. That is price discovery. And they cost little, because you only need the margin. But this is also the danger. With little money you can bet on a large sum, and lose a large sum. And one thing derivatives never do. They do not make the risk disappear, they only give it to somebody else. Somebody has no exposure, but hopes that the euro will rise. What is he? A speculator. Which is a disadvantage of these markets, price discovery or too much speculation? Too much speculation. Now let us meet the four kinds of derivatives. First, a forward is customised between two parties, and both must fulfil it. A future is the same thing in a standard size, on an exchange. If an exam option says a future can be customised to your needs, it is wrong. That is a forward. A swap is an exchange of payments at regular intervals, for example a fixed interest rate against a changing, floating rate. And an option is different. The buyer has a right, but no duty. Only the seller has a duty. In the first three, gain and loss move equally on both sides like a straight line, so books call them linear. An option is not linear, because the buyer's loss is capped at the price paid for it. Does an option put a duty on both sides? No, only on the seller. Forward, future, option. Which one is not linear? The option. Which one is made to measure, a forward or a future? A forward. Now let us test this on three people in one waiting room. At Goutami River Bank in Kakinada, Hema asks each one what he wants, and Srinivas tells her who he is. The first exports prawns, and wants to fix the dollar price for four months. Which of the three kinds is he? A hedger. The second buys gold in Mumbai, and sells gold futures at a higher price in the same minute. What is he? An arbitrageur. The third buys euro-dollar futures on the exchange. In which currency will his gain be paid? In rupees. The prawn exporter makes a forward with the bank. Is this exchange-traded or over the counter? Over the counter. Do you still have your grain? Good. First. Which country had the first derivatives market? Japan. Second. Is a derivative settled today or on a future date? On a future date. Third. An option, a future, a forward. Where does the buyer have a right, but no duty? In an option. Fourth. What do we call the asset from which a derivative takes its value? The underlying. Fifth. Somebody wants to reduce a risk that he really has. What is he? A hedger. Close your hand around the grain. What are the four kinds, and who uses them? Forward, future, swap and option. And hedgers, speculators and arbitrageurs use them. And do derivatives destroy risk? No, they move it to somebody else. Mr Bakshi was here this morning. In three months he will need a loan, for six months, and he is afraid that interest will rise. There is a small contract for exactly this, with two numbers in its name. Which two numbers would you write, three and six, or three and nine? Deshraj, collect the rice, please."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

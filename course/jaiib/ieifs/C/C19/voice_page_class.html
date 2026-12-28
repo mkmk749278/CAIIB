@@ -1,0 +1,150 @@
+<title>C19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Open, closed, open + Who may own an insurer + How large is it? + Two numbers that sound alike + Sitapur, Gomti Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Smell this. That is how a paper smells after sitting in a steel cupboard since nineteen eighty-eight. It is Rafiq's life policy, and Mythili's father has the same one in Salem. Both are from LIC, because nobody else was allowed to sell one. I asked you to find out at home since when we can choose our insurer. The door opened in the year two thousand. Before that the government had closed it, and even earlier it had been wide open. So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers used to measure how well a country is insured. Insurance came by ship. In eighteen eighteen, the British in Calcutta set up the Oriental Life Insurance Company, the first life insurer in India. In eighteen fifty came the first one for ships, fire and goods. Triton, also in Calcutta. Everything that is not life is called general insurance. In nineteen twelve there was a law only for life insurance. In nineteen thirty-eight came the main law for both, the Insurance Act, and it still holds. After independence there were more than two hundred small insurers, and many cheated. So the government took them all. On the first of September, nineteen fifty-six, the Life Insurance Corporation was born, LIC. The government gave five crore rupees. Sixteen years later came general insurance. In nineteen seventy-two all general insurers were brought under one parent holding company, the General Insurance Corporation, or GIC, with four subsidiaries under it. For a long time these two were alone. In ninety-three the government asked R. N. Malhotra, is this still good? He said, let private firms in, with at least a hundred crore of capital. The government should keep only half of LIC and GIC. The post office may sell life insurance in the villages. And when GIC invests in company shares, it should not hold more than five per cent of any one company. In the exam, these numbers are often twisted, fifty per cent becomes eighty, a hundred crore becomes two hundred, and five per cent becomes ten. And he recommended setting up an independent regulator. It was created by law in nineteen ninety-nine, and began work in April two thousand. Today we call it IRDAI, the Insurance Regulatory and Development Authority of India. From that day LIC and GIC were not alone any more. New firms came, and the customer could choose. Even with private competition, LIC stayed huge. In two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady. Which company began general insurance in India? Triton, in eighteen fifty. How much capital did the government give to LIC? Five crore. To how much should the government's share fall, according to Malhotra? To fifty per cent. Now to the most asked number of this class, twenty-seven past questions. How much of an Indian insurance company may belong to foreigners? It went up like a staircase. Twenty-six per cent, then forty-nine, then seventy-four. And in December twenty twenty-five a new law made it one hundred. The law is called Sabka Bima Sabki Raksha. Insurance for all, protection for all. Older question papers have seventy-four as the answer. If a hundred is there, take a hundred. Middlemen like insurance brokers, surveyors and corporate agents got this earlier: for these insurance intermediaries, one hundred per cent foreign ownership has been allowed since twenty nineteen under the automatic route, without prior government approval. Another ownership rule is about share transfers: when a large part of an insurer's shares changes hands, IRDAI must agree, and the new law raised that line from one per cent to five. And how much capital must an insurer have? A hundred crore, for life, for general and for health. Two hundred crore, if it insures only other insurers. That is a reinsurer. How much of an Indian insurance company may foreigners own today? One hundred per cent. And how much capital does a reinsurer need? Two hundred crore. Somebody buys three per cent of an insurer. Must IRDAI agree first? No. Only from five per cent. Now let us look at how big India's insurance market is today. Of all the money that insurers manage in India, ninety-one per cent belongs to life insurance. Rafiq says, but everybody insures the motorbike. True, and for a long time motor insurance was the largest among the non-life segments. Now health is larger, at about forty-one per cent of that non-life share. In the world we are number ten, with not even two per cent of all premiums. As of April twenty twenty-six, seventy-four insurers operate in India, and about eighty-three lakh people sell for them. Alongside the reinsurers, those that sell directly to the public include twenty-six life insurers, twenty-six general insurers, and seven standalone health insurers. Two have a special task, ECGC for exporters and AIC for crops. And where is it headed? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence. For this, life policies and personal health policies are free of GST since September twenty twenty-five. The plan has three initiatives with Bima in their names: Bima Sugam is an online marketplace, Bima Vistaar is a simple policy for rural areas, and Bima Vahak is the woman agent who brings it to the village. By which year should every Indian be insured? By twenty forty-seven. Which one is larger today, motor or health insurance? Health. How well is a country insured? You can ask it in two ways, and the exam mixes them. The first way asks, of a hundred rupees that the country earns, how many go to insurance? That is penetration. The second way asks, how much does one person pay in a year? That is density. Remember it with a train. Density is how full the coach is, so it has to do with people. In India, penetration was three point seven per cent in twenty twenty-four to twenty-five. Of this, life was two point seven, and the others one. And density, which is usually quoted in U-S dollars, was ninety-seven dollars. Now we calculate. What the country earns in a year is its GDP; suppose all premiums together are ten lakh crore, and the GDP is two hundred and fifty lakh crore. Ten divided by two hundred and fifty, times a hundred, is four per cent. And now density. The premiums are two lakh crore, and the country has ten crore people. How do we do it without so many zeros? Crore cancels crore, so two lakh divided by ten gives twenty thousand rupees per person. In the question there will also be the GDP, only to confuse you. For density you do not need it. Which of the two needs the number of people? Density. Premium six lakh crore, GDP two hundred lakh crore. What is the penetration? Six divided by two hundred, times a hundred. Three per cent. Premium sixty billion dollars, one point two billion people. What is the density? Sixty divided by one point two is fifty dollars. Now let us test these ideas with four quick branch questions. At Gomti Mercantile Bank in Sitapur, a retired teacher and a visitor from abroad sit side by side while Shalini explains and Raghuvir takes notes for a talk. The visitor's firm wants to own a whole Indian life insurer. Is this possible now? Yes, one hundred per cent, since December twenty twenty-five. For his talk, Raghuvir has the figures for a State: total premiums are twenty-four thousand crore, and its State GDP is eight lakh crore, or eight hundred thousand crore. What is the penetration? Twenty-four thousand divided by eight lakh, times a hundred. Three per cent. The State has six crore people, and the same twenty-four thousand crore in premiums. What is the density? Twenty-four thousand crore divided by six crore. Four thousand rupees. The teacher asks, must I pay GST on my new health policy? No, not since September twenty twenty-five. Rafiq has fallen asleep on the chair, so I ask softly. First. On which day was LIC born? On the first of September, nineteen fifty-six. Second. In which year was general insurance taken over by the government? In nineteen seventy-two. Third. How much may foreigners own in an insurance broker's firm? One hundred per cent. Fourth. The Malhotra committee recommended that GIC hold at most what share of any one company? Five per cent. Fifth. Premium divided by GDP. What is this called? Penetration. Put the policy paper back into its cover carefully so it does not tear at the fold. In which years was the insurance sector closed to private firms, and when did it open again? Closed in fifty-six for life and seventy-two for the others. Open again in two thousand. And how do you calculate the two numbers? Penetration is premium divided by GDP, density is premium divided by people. On his way out an agent caught Rafiq at the gate. Buy a new policy today, he whispered, and I give you half of my commission back in cash. Rafiq thought it was kind. Is it? Sleep over it, and hide your own policies from the damp until then."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

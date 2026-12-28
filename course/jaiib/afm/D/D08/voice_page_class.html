@@ -1,0 +1,150 @@
+<title>D08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who must register + The simple way + When does it fall due? + The part that comes back + Two things in one box + The returns + Meykarungulam, Kovilur Bank + Five questions, the way the paper asks them + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "Every month Sankari pays GST to the government. Yet she pays only a small part of what is printed on her sales bills. Is that allowed? It is, and this is the clever thing about this tax. Today she shows you her own month, from the jars she buys to the pickle she sells. First, who must register for GST. Then when the tax falls due, and how you get your tax credit back. And at the end, the returns and their due dates. Small sellers are left in peace. Whoever sells only goods, and only inside the State, must register above forty lakh of turnover a year. Anyone who supplies services, or goods and services together, must register once turnover crosses twenty lakh. In some special category States, mostly in the hills, both limits are lower: twenty lakh for goods, and ten lakh for services. Fourteen past questions asked for these four numbers. What counts as turnover? Everything you sell in the whole of India under one PAN. Also things free of tax, and exports. But the GST itself is not counted. And neither is what you buy with reverse charge, a word for the next class. And selling into another State? For goods, registration is then normally needed from the first rupee. For services the twenty lakh stay. A consultant in Delhi advises firms in three States and earns eighteen lakh. Must he register? No. He is below twenty lakh. Kabir sells only cloth, here in the State, for thirty-five lakh. Must he? No. A maker of toys in Himachal, a hill State, sells for five lakh. Must he? No. That is below every line. For smaller businesses there is a simpler option, the composition scheme: a small fixed tax rate on turnover, and much less paperwork. It is open up to a turnover of one crore fifty lakh for goods. In some of the special States up to seventy-five lakh. They pay once in a quarter, and send one return a year. But there is a catch: they may not charge GST on the bill, and they cannot claim any credit for the GST they paid on their own purchases. That is why their bill is called a bill of supply, and not a tax invoice. Who may pay GST every quarter, the composition dealer or a large factory? The composition dealer. May he write eighteen per cent on his bill? No. Now, when does the tax fall due, the time of supply? For goods, it is the date of the invoice. If the invoice is late, it is the date on which the goods were dispatched. The payment does not matter for goods. Not even an advance. From the paper. The goods are delivered on the sixteenth of July. The invoice is written on the eighteenth, and the money comes on the twenty-eighth. Which day counts? The sixteenth. The invoice should have been there by then. For services it is a little different. There the money counts as well. Invoice or payment, whichever comes first. And if the invoice for a service is issued late, the date on which the service was completed counts. Does an advance bring forward the tax for goods, or for services? For services. Now Sankari's month. For jars, labels and transport she has paid ten thousand rupees of GST. On her sales she has collected eighteen thousand. How much does she send to the State? Eight thousand. Eighteen minus ten. The ten thousand that she may subtract is called input tax credit. ITC. So nobody pays a tax on a tax any more. Everybody pays only for what they have added. And the whole tax stays with the last buyer, the aunt. But for this credit she needs four things. A proper invoice. The goods must have arrived. The supplier must really have paid his tax. And she herself must have sent in her return. And a fifth rule comes later. She must pay the supplier within one hundred and eighty days. If not, the credit is taken back, with interest. There is a set-off order as well: the credit from IGST must be used up first, and only then CGST and SGST. And what if she sends her pickle to Dubai? Exports are zero-rated. She takes no tax from the buyer, and still gets back what she paid herself. That is more than exempt. If something is exempt, there is no tax either, but the credit is lost. A shop has collected fifty thousand of GST and paid thirty-five thousand on its purchases. What remains to be paid? Fifteen thousand. Within how many days must the supplier be paid? One hundred and eighty. Zero-rated or exempt, in which case does the seller keep the credit? Zero-rated. Now, what if a seller bundles different items together? At Deepavali, Sankari sells a gift box with pickle, a steel spoon and a candle for one price. Which rate applies? If the things naturally belong together, it is a composite supply. For example a machine together with its transport and its insurance. Then the rate of the main thing counts. But pickle, spoon and candle do not belong together. This is a mixed supply, and the highest of the rates counts for the whole box. A cupboard is sold with delivery to the house. Composite or mixed? Composite. Every month two returns go to the government. The first is called GSTR one. It lists every sale, invoice by invoice, along with any later corrections. It is due on the eleventh of the next month. The second is GSTR three B. It is the summary, and with it the money is paid. That is due on the twentieth. Whoever has a turnover up to five crore may choose to file both returns quarterly, with GSTR one due on the thirteenth. In older papers that limit stood at one and a half crore. And between these two are two read-only statements. GSTR two A changes every day as suppliers file their bills. GSTR two B is a fixed monthly snapshot, and from it you take your credit. For the whole year, there is GSTR nine, due by the thirty-first of December. And our composition dealer? He pays on a form CMP eight, by the eighteenth after the quarter. His yearly return is GSTR four, by the thirtieth of April. And if you pay late? Then it costs interest, eighteen per cent a year. Seventeen past questions wanted this one number. Careful, a year, and not a month. And whoever only sends the return late pays a late fee for every day. That is something else. Now a quick question on due dates. An invoice for goods is dated the sixteenth of June. The goods arrive only in July. By which day must the GST be paid? By the twentieth of July. The invoice is from June, so it belongs to June. In which return do you report your sales? In GSTR one. With which one do you pay? With GSTR three B. Now let us test you in Meykarungulam, a small place between palm trees. At Kovilur Bank, Pandiyan is looking at three loan files, and Kathija wants to know whether their GST papers can be right. A beauty parlour earns twenty-four lakh a year, and is not registered. Is that right? No. For services the line is twenty lakh. A grocer sells for one crore twenty lakh. May he use the composition scheme? Yes. It is open up to one crore fifty lakh. A trader paid his tax of one lakh a full year too late. How much interest? Eighteen thousand rupees. Goods left on the tenth of August, the invoice is from the twelfth, and the agreement from the fifth. Which day counts? The tenth. Pandiyan stamps the files, and we take five questions, the way the paper asks them. First. The registration limit for services? Twenty lakh. Second. The interest for a late payment of GST? Eighteen per cent a year. Third. Which statement is only for reading, and stays fixed for the month? GSTR two B. Fourth. When is the annual return due? On the thirty-first of December. Fifth. Two or more things that belong together by nature. What is this supply called? A composite supply. Walk through Sankari's month once more. What does she need for the credit? The invoice, the goods, the tax paid by the supplier, and her own return. What are the two monthly returns called, and on which days are they due? GSTR one on the eleventh. GSTR three B on the twentieth. Thenmozhi has listened to all this in surprise. We are a business too, she says. So why is there no GST on loan interest? And who pays when the seller has never heard of GST?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

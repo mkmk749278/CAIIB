@@ -1,0 +1,150 @@
+<title>D36 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D36 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D36/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Savitri Bai's pension + Three tricky cases + The doctor's pension + At sixty + Kanakapura, Arkavathi Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N090)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N090", "text": "Five teas, please, and one without sugar. We are just in time, Savitri Bai was already folding the cloth. Savitri Bai, you are thirty-eight, and that is lucky. For the pension that the government guarantees, a person can join only up to age forty. It is called Atal Pension Yojana. And beside us sits Dr Shabnam, who earns well and pays income tax. She may not join it. For her there is the National Pension System. Both are under one regulator, PFRDA, the Pension Fund Regulatory and Development Authority. So we take first Savitri Bai, and then the doctor. From sixty on she gets a fixed sum every month as long as she lives. She chooses it herself. One, two, three, four or five thousand rupees. Not five hundred and not ten thousand. These two stand in wrong options. The government guarantees it. The scheme is built for the unorganised sector, people without a formal employer, like tea sellers, drivers, and domestic helpers. Who may join? A citizen from eighteen to forty with a savings account. But not if he pays income tax. That holds since October twenty twenty-two. You pay until sixty. So everybody pays for at least twenty years. Someone who starts at eighteen pays forty-two rupees a month for the smallest pension, and two hundred and ten for the largest. Someone who starts at forty pays much more, two hundred and ninety-one up to one thousand four hundred and fifty-four rupees. You see why one should not wait. The bank auto-debits the money from the account, every month, every three months, or every six months. A savings account in the post office will do as well. And if there is nothing in the account? Then she pays later, with one rupee a month for every hundred. Even this goes into her own pot. When she dies, her husband gets the same pension. And after both, the saved money goes to the nominee. Up to which age can one join the Atal Pension Yojana? Forty. What is the smallest pension, and what is the largest? One thousand, and five thousand rupees a month. Can an income-tax payer join today? No. Now, three common exam traps on Atal Pension Yojana. The first is asked again and again: an Indian of forty-five lives in London, can he join? No, and not because of London. An Indian abroad may join, if he is not above forty and has an account here. If he gives up his citizenship, the account is closed. Second. A husband and a wife. May they have one account together? No. Each has his own, and each has only one. Third. She is thirty-five when she begins. For how many years does she pay? Sixty minus thirty-five, that is twenty-five. And Aadhaar is needed for it. An Indian in Dubai is thirty. He has an account at our bank, and he pays no income tax here. May he join? Yes. May a couple open one joint account? No. She starts at twenty-eight. For how many years does she pay? Thirty-two. Now let us move to the National Pension System, NPS. Dr Shabnam, you get more choice here, though nobody guarantees the pension, it depends on the market. You may join from eighteen to seventy. The old books say sixty-five. Indians abroad may join too, and overseas citizens. But no Hindu undivided family. You get a twelve-digit number for life, the permanent retirement account number, PRAN, just like the twelve-digit UAN in provident fund. It goes with you when you change the job or the city. So remember, PRAN belongs to the pension system, and UAN to the provident fund. Who keeps the records? The central recordkeeping agencies. There are three, Protean, KFin and CAMS. And then there are two drawers. Tier one is the real pension account. It is a must, and it stays shut till sixty. Only for special needs, such as an illness or a child's studies, she may take a quarter of what she herself paid in. Tier two is voluntary. She can take money out any day. But she needs tier one first, and there is no tax benefit. And an Indian abroad gets only tier one. Which tier is voluntary? Tier two. In which tier is the money shut in until sixty? Tier one. How many digits does a PRAN have? Twelve. Which scheme does it belong to? The National Pension System. What does the doctor get at sixty? Here the rules changed in December twenty twenty-five, and old books are wrong. She is not a government officer. So she may take up to eighty per cent at once. At least twenty per cent must buy an annuity, a monthly pension. For government staff the old split holds, sixty and forty. In older questions you will still see sixty and forty for everybody. And on tax, out of the lump sum you withdraw, up to sixty per cent of the total corpus, meaning your pension pot, is tax-free. If the pot is small, up to eight lakh, she may take everything. Earlier that limit was five lakh. And children? For them there is NPS Vatsalya. The parents pay at least two hundred and fifty rupees a year. A teacher at a private school retires. At least what share of his pot must go into an annuity? Twenty per cent. And a government officer? Forty per cent. Which pension scheme is there for a child of seven? NPS Vatsalya. Now let us test both pensions with new faces. In Kanakapura, Naveed fills in the forms at Arkavathi Commercial Bank, and Roopa checks them. A driver of forty-one wants the guaranteed pension. What does Roopa say? Too late. But the National Pension System is open to him. A girl of eighteen wants five thousand rupees a month later. How much does she pay now? Two hundred and ten rupees a month. An engineer from a private company has fifty lakh at sixty. At most, how much can he take in cash? Forty lakh. A tea picker missed payments of one hundred rupees by five months. How much extra does she pay? Five rupees. The stove is out, but the glasses are still warm. First. Who regulates both schemes? PFRDA. Second. What does PRAN stand for? Permanent retirement account number. Third. The guaranteed pension starts at five hundred rupees. True? False, at one thousand. Fourth. For whom was the Atal Pension Yojana made, for the organised or the unorganised sector? The unorganised sector. Fifth. Can an Indian abroad open a National Pension System account? Yes, tier one. Hand back the glasses, one each. How old may you be for the one, and how old for the other? Up to forty for the Atal Pension Yojana, up to seventy for the National Pension System. And how do the two tiers differ? Tier one is a must and shut till sixty. Tier two is voluntary and open. Now Savitri Bai says, you are a strange bank. You sell me a pension, Nagma an insurance, and Asif a fund. When do you do banking? What may a bank do itself, and what only through another company? Walk in front, Deshraj, you have the torch."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

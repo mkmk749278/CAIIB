@@ -1,0 +1,150 @@
+<title>D08b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D08b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D08b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What is free, and what is not + Where was the service given? + The buyer pays the tax + Half of the credit + A lease + Two old friends + Mistakes and crimes + Annur, Walajah Bank + Five questions, the way the paper asks them + From memory (N001–N092)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N092", "text": "A borrower stands at the counter with his loan statement. On the interest there is no GST. On the file charge there is eighteen per cent. Did the computer make a mistake? No, the computer is right. And today you learn to explain it to him. We will cover four main parts today: what is exempt and what is taxed in a bank, when the buyer pays the tax instead of the seller, how a bank claims half its credit, plus quick rules on leasing and TDS, and what happens when someone pays too little or cheats. The rule is short. What the bank earns as interest is free. On loans, on deposits, and on discounted bills. What the bank earns as a fee is taxed at eighteen per cent, for the loan file, the locker, a demand draft, or a transfer. And now the exception that everybody forgets. The interest on a credit card is taxed too, like a fee. Two more things are free of GST: the services of a pension fund, and the sale of a claim to money, like a debt, what the book calls an actionable claim. A loan of one lakh. The interest is nine thousand, and the file charge one thousand. How much GST? One hundred and eighty rupees. Only on the file charge. Interest on a fixed deposit, interest on a credit card. Which one is taxed? The one on the credit card. Now, once a bank fee is taxed, which GST applies? Say a bank branch in Tenkasi charges a fee to a customer in Kerala, is that within the State, or across a State border? What counts is the address of the customer in the books of the bank. Not the place of the branch. So here the place of supply is Kerala, and IGST goes on the bill. Only if the bank has no address on record for him, the place of the branch counts. The customer's address in the books is in Chennai, and the branch is in Madurai. Both are in Tamil Nadu. Which tax? CGST and SGST. Now let us flip the rule around. Normally the seller collects the tax and sends it. This is the forward charge. But a cotton farmer knows nothing of invoices and returns. So for some goods and services, the law says the buyer must pay the tax, this is called reverse charge. Raw cotton from a farmer is such a case. Silk yarn, and lottery tickets from a State are others. It is the same with a service that you buy from a foreign firm that is not registered here. The Indian firm pays the tax. And here is the point that the paper likes. This tax must be paid in cash; you may not set your input tax credit against it. Not in banknotes, of course. It means paying from your online cash balance on the GST portal, called the electronic cash ledger. An Indian mill buys advice from a firm in London. Who pays the GST? The Indian mill. May it use its credit for that? No, only cash. Our bank also buys things, computers, paper, and security services. And everywhere it pays GST. How much of it does it get back? Most of what a bank earns is interest, and that is free. And for free things there is no credit, you remember. To calculate that exactly every month would be terrible. So the law lets the bank choose a simple rule. It takes half of the credit, and the other half is lost. But not for bills between two branches of the same bank in different States. There it gets all of it. Because each State has its own registration. And if the Tenkasi branch works for the one in Kerala, that counts as a supply. Now look at one month for our bank. It earns file charges of two lakh within the State, and a fee of one lakh from a customer in Gujarat. How much total GST has it collected? Fifty-four thousand rupees. On its purchases it paid twenty-four thousand outside, and six thousand to its own branch in another State. How much credit may it take? Eighteen thousand. Half of twenty-four, and all of the six. And what does it pay in the end? Thirty-six thousand. Which part of the credit is lost with this option? Half. Before we leave bank transactions, look at one more case: leasing versus hire purchase. A machine that is only rented out is a service, and GST applies on each rental payment. The same applies to a shop or an office that is rented out. But a flat that a person rents to live in is free. On the other hand, if a leased machine will belong to the user after the last payment, as in hire purchase, it is a sale of goods. Renting out an office. Goods or services? Services. Next, TDS and TCS, you already know both of them from income tax: tax deducted by the payer, and tax collected by the seller. In GST there are both once more, just with different numbers. The TDS is deducted by government offices, when they pay for a contract above two lakh fifty thousand rupees. Two per cent in all. One for the Centre, and one for the State. And TCS is collected by large online marketplaces, called e-commerce operators. They keep it back from the sellers on their platform. Today that is half a per cent. Until July twenty twenty-four it was one. Its form is GSTR eight, by the tenth of the next month. Sankari sells pickle for eighty thousand rupees on such a platform in one month. How much does it keep back? Four hundred rupees. Who deducts TDS in GST, a government office or an online market place? The government office. And now the unpleasant part. Somebody has paid too little. Was it a mistake, or did he do it on purpose? For a mistake the penalty is ten per cent of the tax, but at least ten thousand rupees. And whoever only pays late pays the interest that you know from the last class, eighteen per cent a year, on the part that he owes in cash. For fraud, the penalty is a hundred per cent of the tax. And when the tax evaded is very large, there is prison. Above one crore, up to one year. Above two crore, up to three. Above five crore, up to five years. And for a breach that no other rule names, up to twenty-five thousand rupees. An honest shop has paid sixty thousand too little. How much penalty? Ten thousand rupees. Ten per cent would only be six thousand. And the same sixty thousand with false bills? Sixty thousand. Now let us take a quick break from our counter and test all of this at Walajah Bank in Annur, north of Coimbatore, where the auditor is visiting the branch and Udayar and Rosalind answer in turns. The bank has taken a locker rent of three thousand rupees. How much GST? Five hundred and forty rupees. A spinning mill buys cotton from a farmer. Who sends the GST? The mill. The bank has bought computers with forty thousand rupees of GST. How much credit can it claim under the simple rule? Twenty thousand. Somebody has cheated the State of six crore. How long may he go to prison? Up to five years. The auditor closes his bag, and we take five questions, the way the paper asks them. First, what is the GST rate on a loan processing fee? Eighteen per cent. Second. Who pays under reverse charge? The one who receives the goods or the service. Third. Who collects TCS under GST? E-commerce operators. Fourth. How is the place of supply of a banking service decided? By the customer's address in the records of the bank. Fifth. The penalty for fraud? One hundred per cent of the tax. Now step back and put the whole lesson together, from the loan statement to the penalty list. Why does a bank get only half of its credit? Because most of its income is interest, and interest is free of GST. What does reverse charge mean, and how must it be paid? The buyer pays the tax instead of the seller, and in cash. Sankari has her taxes in order now. She counts her jars, one hundred and twenty a week. And then Thenmozhi asks a harmless question. What does one jar really cost you? Sankari opens her mouth, and shuts it again."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

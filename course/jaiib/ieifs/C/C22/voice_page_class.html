@@ -1,0 +1,150 @@
+<title>C22 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C22 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C22/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Nine chairs: SEBI + What SEBI can do to you + Ten chairs: IRDAI + Seven chairs: PFRDA + Nellore, Pennar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Mythili has carried chairs into the hall since eight. Nine on the left, ten in the middle, seven by the window. She says it helps her to remember. And she is right. SEBI has nine people on its board, IRDAI has ten, and PFRDA seven. In the exam the three are mixed up again and again. You also had a question about two pensions. Her father was in a factory, so he has the provident fund, and that belongs to the Ministry of Labour. Hers is the National Pension System, and PFRDA regulates it. So we sit down on these chairs now, one group after the other. SEBI is the Securities and Exchange Board of India. The government set it up in April nineteen eighty-eight, but then it had no law behind it. It got its power through the SEBI Act on the thirtieth of January, nineteen ninety-two, and its headquarters is in Mumbai. Its work has three parts. To protect the investors, to help the market to grow, and to regulate it. Protecting the investors comes first. Now the chairs. One for the Chairman. Two for officers of the central government. One for the Reserve Bank. And five others, of whom at least three work there full time. That makes nine. Whom does it regulate? The stock exchanges, BSE and NSE. The depositories, where shares lie, NSDL and CDSL. And brokers and mutual funds. Out of those five other members, at least how many must be full-time? Three. Who regulates NSDL, where investors' shares are held? SEBI. Since when does SEBI have its own law? Since the thirtieth of January, nineteen ninety-two. Now, how does SEBI stop cheating? Imagine an officer of a company who knows today that a large order is coming tomorrow, and buys shares tonight. This is insider trading. He uses what the others cannot know. The penalty goes up to twenty-five crore, or three times the profit, whichever is higher. It is the same for fraud in the market. Say he has gained six crore. Three times six is eighteen. Twenty-five is higher, so twenty-five crore is the limit. And with a gain of twelve crore? Three times twelve is thirty-six, and that is higher. So thirty-six crore. Must SEBI wait until the damage is done? No. After an inquiry it can say, stop this now, and do not do it again. That is a cease and desist order, section eleven D. It may give this order to anybody, not only to a registered broker. It also applies when someone is only about to break the rule. It is an urgent stop order, not a fine, so SEBI does not have to finish a long penalty case before passing it. Anyone who does not agree can go to a special court, the Securities Appellate Tribunal, SAT, within forty-five days. And from there to the Supreme Court, within sixty days. Remember it simply: the higher the court, the longer the appeal window, forty-five days first, then sixty. Someone has gained ten crore rupees through insider trading. What is the maximum penalty SEBI can impose? Three times ten is thirty, and this is more than twenty-five. Thirty crore. How many days are there for an appeal to SAT? Forty-five. A man without any licence gives false tips. Can SEBI order him to stop? Yes. The order can go to any person. Now we move to the middle chairs. IRDAI, the Insurance Regulatory and Development Authority of India, which you already met in our insurance class. It was the Malhotra committee that wanted it, in ninety-three. The act is from ninety-nine, and it started in April two thousand. The government chooses all ten. One chairperson, up to five full-time members, and up to four part-time members who come only for meetings. One, five, four. More than twenty past questions ask only for these three numbers. What is their tenure? Five years, or until they turn sixty-five, whichever is earlier. Before February twenty twenty-six it was different. The full-time members had to go at sixty-two. Now the age of sixty-five is the same for both the chairperson and all full-time members. There is also a council that gives advice, the Insurance Advisory Committee, with twenty-five members at most. As we speak of committees, let us put the three names side by side. Malhotra is insurance. Narasimham is banks, twice, in ninety-one and in ninety-eight. And A. C. Shah is finance companies. How many part-time members can IRDAI have? Four. Until which age may a full-time member stay today? Until sixty-five. Which committee asked for IRDAI? The Malhotra committee. And now to the window. PFRDA is the Pension Fund Regulatory and Development Authority. One chairperson, three full time, three part time. Seven. It began in two thousand three as an interim body without its own law. Its act was passed in September twenty thirteen, and came into force on the first of February, twenty fourteen. In the government, it comes under the Department of Financial Services in the Ministry of Finance. It regulates the National Pension System, NPS, and the Atal Pension Yojana for people with small incomes. PFRDA also regulates NPS Vatsalya, a pension account for children, and the Unified Pension Scheme for government staff, since twenty twenty-five. More than two crore people are in the NPS. Since October twenty twenty-five, there is also a scheme for gig and delivery workers, like those who bring your dinner on a scooter, called NPS e-Shramik. Follow Mythili's money now. She pays it in at a bank or an office. That is the point of presence. Somebody must write down that it is hers. That is the central recordkeeping agency. Then the pension fund invests the money, while a trustee bank moves the cash safely between all these bodies. The custodian keeps the shares and bonds safe. And the NPS Trust holds all these assets in trust for the members, not for itself. Which one invests the money, the recordkeeping agency or the pension fund? The pension fund. Provident fund, NPS, Atal Pension Yojana. Which one does PFRDA not regulate? The provident fund. Under which ministry does PFRDA work? The Ministry of Finance. Lavanya is at the counter of Pennar Commercial Bank in Nellore, with Srinivas listening from the back, when a young engineer comes in with a list. The engineer writes: a man in a chat group gained eleven crore through share-market fraud. What is the maximum penalty? Three times eleven, thirty-three crore. SAT has decided against that man. Within how many days can he go to the Supreme Court? Within sixty. My cousin brings parcels by scooter. Can she get an NPS account? Yes, by NPS e-Shramik. And my form for NPS, where do I give it, to the custodian or to the point of presence? To the point of presence, and that is this counter. Stay on your chairs, five more. First. What is the first duty of SEBI? To protect the investors. Second. How many people are on the board of IRDAI in all? Ten. Third. Which one is higher, twenty-five crore, or three times a profit of seven crore? Twenty-five. Three times seven is only twenty-one. Fourth. How many people on the board of SEBI come from the Reserve Bank, one or two? One. The two come from the government. Fifth. In which year did the PFRDA Act come into force? In twenty fourteen. It was passed the year before. Now carry the chairs back with us. Nine, ten and seven. How are they made up? One, two, one and five for SEBI. One, five and four for IRDAI. One, three and three for PFRDA. And the days for the two appeals? Forty-five and sixty. On the way home we pass the steel mill with the chain on its gate. It owes six hundred crore to five banks, and for four years nothing has moved. Each bank waits for the others. What would you do with such a loan, if you were all five of them? Think about it at the gate. I will wait."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>D11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One product: the cost sheet + One order: the job card + How the rent gets into the order + Many equal pieces: the batch + How large should the lot be? + Musiri, Kallanai Bank + Five questions, the way the paper asks them + From memory (N001–N102)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N102", "text": "Five hundred small jars, with the names of a bride and a groom on the label. In three weeks they must be there. What does Sankari ask for one jar? If she guesses too low, she pays for the wedding of strangers. If she guesses too high, the hotel goes to somebody else. So today we count. First the easy case, a man who makes only one thing. Then one order by itself. Then the hard part, how the rent gets into an order. And at the end many equal pieces at once. Madhav's cousin burns bricks. Every brick is like the other. There it is simple, all costs divided by all bricks. This is called unit costing, or output costing, you see it in bricks, coal, cement, or a flour mill. But you do not want to see only the sum at the end. You want to see how it grows, step by step. For this there is a list, the cost sheet. Let us fill one for a month. Clay and coal eighty thousand. Wages sixty thousand. Hire of a mould ten thousand. Which cost is this together, and how much? The prime cost, one lakh fifty thousand. Now factory overheads of thirty thousand are added on top, bringing the works cost to one lakh eighty thousand. Then office and administration overheads, twenty thousand, bringing the cost of production to two lakh. And then selling and delivery, ten thousand, bringing the total cost of sales to two lakh ten thousand. He burned and sold forty thousand bricks. What does one brick cost? Five rupees and twenty-five paise. And what if some stock is left over? Half-made bricks, called work-in-progress, are adjusted at works cost, while finished bricks are adjusted after cost of production. You add what was there at the beginning, and take away what is left at the end. The result after the finished stock is the cost of goods sold. He sold the bricks for two lakh fifty-two thousand. How much profit is that? Forty-two thousand. And in per cent? Here the paper lays a trap. On the cost it is twenty per cent. On the sales it is only sixteen and two thirds. In which costing do you use a cost sheet, unit costing or contract costing? Unit costing. What comes after the prime cost, if you add the factory overheads? The works cost. In a press or a car workshop no order is like the other. There you cannot divide by the number of pieces. Each order gets a number and a sheet of its own. This sheet is called the job cost card. It stays open until the order is finished, even if a month ends in between. What is written on it? First, the material, taken from the store against a requisition slip. If unused material goes back to the store, a material return note is written, and that amount is deducted from the job cost card. If it goes to another order, a transfer note. Then the work. Everybody writes down how many hours went into which order. That is the time card. And bills that belong only to this order, for example a special tool. At the end you see whether the order brought a profit. And next time you know better what to ask. What must happen on the card if two litres of oil go back to the store? The amount must be taken off. A press prints a different wedding card for every couple. Which costing? Job costing. Material and wages you can write down. But how much of the rent belongs to one order? For this there are three steps, and their names sound alike. First, a cost that clearly belongs to one department goes there whole. That is allocation. Second, a cost that several departments share is divided fairly. That is apportionment. What is a fair basis? Rent is shared by floor area, canteen expenses by the number of employees, and power by the horsepower of the machines. And third, from the department into the single piece. That is absorption. Usually that is done by the hour. Where machines do the work, by the machine hour. Where hands do it, by the labour hour. A department has sixty thousand rupees of overheads and three thousand machine hours. How much is one hour? Twenty rupees. So how much overhead is charged to an order that takes four machine hours? Eighty rupees. These rates are fixed at the beginning of the year, so they are an estimate. If more is charged to the orders than was really spent, it is over-absorption. If less, under-absorption. The orders were charged fifty-five thousand, and sixty thousand were spent. Which one is it? Under-absorption, by five thousand. Sharing the rent among three departments. Allocation, apportionment or absorption? Apportionment. And now back to the hotel. It is one order, but five hundred equal jars. So Sankari counts the whole lot like one order, and then divides. This is batch costing. You find it with medicines, clothes, toys and biscuits. For the wedding jars, material twelve thousand, wages five thousand, printing of the labels one thousand, and overheads two thousand. What does one jar cost? Forty rupees. She wants a profit of twenty per cent on her cost. What does she ask? Forty-eight rupees. But if the profit is to be twenty per cent of the selling price, it is not the same. Then the cost is only eighty per cent of the price. So divide by zero point eight. What do you get? Fifty rupees. Here is a sum from the paper. Fifty tyres. Material seventy-five thousand, wages forty thousand, factory overheads fifteen thousand. And fixed overheads, fifteen per cent of the material. What does one tyre cost? Fifteen per cent of seventy-five thousand is eleven thousand two hundred and fifty. Together one lakh forty-one thousand two hundred and fifty. Divided by fifty, two thousand eight hundred and twenty-five rupees. Biscuits, always in lots of ten thousand. Which costing? Batch costing. One question is left. The hotel is happy and wants small jars every month. Should Sankari make many at once, or a few again and again? Each new lot costs her two hours of cleaning and setting up. So large lots would be good. But jars sitting on the shelf also cost money for storage space and tied-up capital, which is called holding or carrying cost, so smaller lots help reduce it. In between there is a size where both together cost the least. That is the economic batch quantity. The formula is the square root of two times annual demand, times the set-up cost per batch, divided by the annual carrying cost per unit. She needs three thousand six hundred jars a year. Setting up costs fifty rupees, and keeping one jar for a year costs one rupee. What is under the root? Three lakh sixty thousand. Now press the root key. What do you see? Six hundred. Let us check it. That is six lots a year, six times fifty, three hundred rupees. And on average three hundred jars stand on the shelf, three hundred rupees as well. When both are equal, you have found the right size. Which two costs does the economic batch quantity balance? The set-up cost and the carrying cost. Now let us test you in Musiri, on the bank of the Kaveri. At Kallanai Bank, Gunasekar has a customer who makes tyres for carts, and Thilagam wants to see every step of the sum. He makes one thousand tyres in one lot. Rubber two hundred and forty rupees a tyre, packing one hundred, wages two hundred and fifty. And overheads of twenty per cent on rubber and wages together. How much are the overheads for one tyre? Ninety-eight rupees. And the whole cost of one tyre? Six hundred and eighty-eight rupees. He wants a profit of twenty per cent on the selling price. At what price must he sell? Eight hundred and sixty rupees. And he charged fifty thousand rupees of overheads to the orders, but only forty-six thousand were actually spent. What is that? Over-absorption of four thousand. Thilagam puts a tick under every line, and we take five questions, the way the paper asks them. First. Which costing suits custom-made orders? Job costing. Second. And similar pieces that are made in groups? Batch costing. Third. The works cost plus administration. What is it called? The cost of production. Fourth. On which paper is every order followed? On the job cost card. Fifth. Charging a whole cost to the one department that it belongs to? Allocation. Let the five hundred jars pass before you once more. Build the cost sheet from the top to the bottom. What are the four steps? Prime cost, works cost, cost of production, cost of sales. What is the difference between allocating and apportioning? A whole cost to one place, or a shared cost to several. Sankari writes forty-eight rupees into the offer, and the hotel says yes the same day. And across the road, Arockiam the mason has also got an order. A whole school, for fifty lakh rupees. Two years of building. When may he say that he has earned something?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

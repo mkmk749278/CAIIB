@@ -1,4 +1,5 @@
 # IE & IFS Module A plans: accepted (27 Dec 2026)
+- **28 Dec 2026: every class of this module is LOCKED** (two different Geminis at 8 or more on every score, every past question read against the final words).
 
 Plans: `PLAN_A01_A06.md` to `PLAN_A18_A23.md`. **This file wins over the plans.** Machine check (`make_plan.py IEIFS --check`): all 777 facts and past questions of Module A stand in one class. No class is split now; if yours has more than about eight big new ideas, say so in part 2 and write the first half properly.
 

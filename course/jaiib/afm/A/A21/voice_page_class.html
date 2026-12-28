@@ -1,0 +1,150 @@
+<title>A21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + By the bottle + Five plus four plus three + The trap in the third year + Where will the next machine come from? + Not only for machines + Kotagiri, Moyar Bank + Five questions, the way the paper asks them + From memory (N001–N106)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N106", "text": "Stay seated, because a visitor with a bottle counter in his hand is already inside. His name is Mr Rajan, and he sells labelling machines that count every bottle. How do you depreciate a machine by the things it makes, and not by the years? Today you get that answer, and two more methods with it. The first two are sums that come in almost every exam. The third is more of an idea, and it answers a question that Sankari has had for a long time. Where will the money for the next machine come from? Mr Rajan's machine costs one lakh. At the end it brings ten thousand as scrap. And in its whole life it can label fifty thousand bottles. As always, take the scrap away first. Ninety thousand must be spread. But this time not over years. Over bottles. Ninety thousand divided by fifty thousand. One rupee and eighty paise for each bottle. In the first year Sankari labels six thousand five hundred bottles. So what is the depreciation of the first year? Eleven thousand seven hundred. This is the units of production method. You find the part for one unit, and you multiply it by the units of the year. And if the machine stands still a whole year and makes nothing? Then there is no depreciation in this method. You remember that an idle machine normally goes on losing value. This method is the exception. In place of bottles you may also count the hours that the machine runs. The rest is the same. Where does this fit? Where use wears a thing out, and not time. Factory machines, the engine of an aircraft, a mine. Does it fit an office building? No. A building gets old with time. Now you try a bigger one. A machine costs twelve lakh, its residual or scrap value is two lakh, and its total capacity is one lakh units. In the fourth year it makes eighteen thousand units. What is the depreciation of the fourth year? One lakh eighty thousand. Ten rupees a unit, and the years before do not matter. A bolt machine costs one lakh, scrap ten thousand, capacity ten lakh bolts. In the first year it makes four lakh bolts. How much is the depreciation? Watch the zeros. Thirty-six thousand. Nine paise a bolt. The paper may give you the useful life too, say ten years. Do you use it here? No. Only the units count. The second method sounds strange, until you have seen it once. Marimuthu holds five lemons in his hand for a machine that will live five years. How many years are still ahead at the beginning of the first year? Five. In the second year, four. Then three, two, one. Add these numbers. Five plus four plus three plus two plus one is fifteen. So the cost is cut into fifteen slices. The first year takes five slices, the second four, the third three, and the last year only one. That is the whole method, and its name now makes sense. Sum of the years' digits. Take a machine that costs one lakh sixty thousand, with a residual value of ten thousand and a five-year life. That leaves one lakh fifty thousand to be spread. One slice is one lakh fifty thousand divided by fifteen, which is ten thousand. So the first year's depreciation is fifty thousand. And the second year? Forty thousand. Notice how a larger share comes in the early years and less in the later years. In this it is like written down value. The books call it an accelerated method. But there is a difference. After fifteen slices nothing is left over. The book value lands exactly at the residual value, just like in the straight-line method. A quick way to find the sum. The life, times the life plus one, divided by two. For five, five times six is thirty, and half of it is fifteen. What is the sum for a life of ten years? Fifty-five. Now watch where most marks are lost. Take a vehicle costing five lakh, with no residual value and an eight-year life. The question asks for the third year. The sum is eight times nine, divided by two. Thirty-six. And now many write three divided by thirty-six. Wrong. You need the years that are still ahead, not the number of the year. At the beginning of the third year, two years are over. So how many are ahead? Six. Six divided by thirty-six, times five lakh. That is a sixth. Eighty-three thousand three hundred and thirty-three. A machine for three lakh, no scrap, five years. What is the depreciation of the third year? Sixty thousand. Three years are ahead, three out of fifteen. Now try a laptop costing one lakh twenty thousand, with a salvage or scrap value of twelve thousand and a five-year life. What is the second year's depreciation? Twenty-eight thousand eight hundred. And one that looks frightening. A building for ten lakh, residual value one lakh, twenty years. The fifth year. The sum is twenty times twenty-one, divided by two, two hundred and ten. How many years are ahead at the beginning of the fifth? Sixteen. Four are over. So nine lakh times sixteen, divided by two hundred and ten. Sixty-eight thousand five hundred and seventy-one. Sometimes the exam asks for the total depreciation after three years. Then you simply add those slices: for a ten-year life, ten plus nine plus eight gives twenty-seven out of fifty-five. If one lakh ten thousand is to be spread, how much is gone after three years? Fifty-four thousand. One slice is two thousand. Now to Sankari's own question. I write depreciation every year, she says. So after five years there is one lakh in a box somewhere, and I buy the new machine? No. Depreciation keeps the reported profit down, so less cash is taken out by the owner, but the money is not sitting in a box. It has long become lemons, jars and salt. If you want it ready on the day, you must put it aside. That is the sinking fund method, also called the depreciation fund method. Each year you charge the same amount to the profit. And the same amount in real money you invest outside the business, in safe securities that earn interest. The interest is not spent. It goes back into the fund and is invested again. So the money grows by itself. Sankari wants one lakh in three years, and the securities bring ten per cent. A table tells her how much to put in each year. Thirty thousand two hundred and eleven rupees and fifty paise. Three times that is only about ninety thousand six hundred. Who pays the rest? The interest. Let us see how it grows. After the first year, thirty thousand two hundred and eleven. In the second year it earns about three thousand and twenty-one in interest, and once she adds the same yearly amount again, the total grows to sixty-three thousand four hundred and forty-four. In the third year it earns six thousand three hundred and forty-four, and when she adds the last yearly instalment, the total reaches one lakh. And now a trap. Does she buy new securities at the end of the last year? No. She sells all of them on that day and buys the machine. So in the last year nothing is invested. The interest of a sinking fund goes to the profit and loss account. True or false? False. It goes to the fund. Investments that are tied to one purpose like this have a name in the paper. Earmarked investments. A sinking fund is not only for replacing machines; it also helps repay debts. Suppose a company has borrowed through debentures, long-term company bonds, and must pay back everything on one day. A loan that is paid back in one single sum at the end is called a bullet repayment, the whole amount hits in one shot. And if you pay small instalments along the way and then one big lump sum at the end, that is a balloon repayment. For both, a sinking fund makes the last day easy. If the paper asks for the final fund value formula, let C be each year's payment, r the interest rate, and n the number of years. Take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C. In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B. Unexpected expenses, a bonus for the staff, or repayment of a debt: which of these do you build a sinking fund for? The repayment of a debt, or a new asset. Now let us test you in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine. It costs five lakh, residual value fifty thousand, and it can wash one lakh sacks. This year it washed ten thousand. What is the depreciation by units? Forty-five thousand. Next, Suresh tries the sum of the digits on another machine costing ten thousand, with a salvage value of one thousand and a four-year life. What is the second year's depreciation? Two thousand seven hundred. Three out of ten. The farmer has a two-year sinking fund, and this is the final year. Should he buy more securities? No. He sells them. Which method lets him charge zero depreciation in a year when the machine never ran? Units of production. Mr Rajan has sold his machine and is writing the bill. Five questions until he is ready. First. How do you find the depreciation per unit? Cost minus residual value, divided by the total units. Second. The life is four years. What is the sum of the digits? Ten. Third. In which year is the depreciation highest under the sum of the digits? In the first. Fourth. How is a sinking fund built up? By equal yearly amounts that are invested and earn compound interest. Fifth. A machine costs three thousand, lasts three years with no scrap, using sum of the digits. What is the first year's depreciation? One thousand five hundred. Three slices out of six. Now pause and test yourself. In the units method, what do you divide by? By the total units, not by years. In the sum of the digits, which number stands on top for the third year of eight? Six, the years still ahead. Where does the interest of a sinking fund go? Back into the fund. Mr Rajan hands over the bill. Machine, one lakh. And below it, software for the counter, twenty thousand. Sankari turns the paper round. Where is this software, she asks? I see no second box. How can I write down something that I cannot even dust? Give her a lemon, and we will tell her."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

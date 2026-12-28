@@ -1,0 +1,150 @@
+<title>C23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two houses with long names + How the bad bank pays + A school for public sector banks + Eight classes in this school + Ludhiana, Beas Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N091)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N091", "text": "Careful, the gate is rusty. Laxman has guarded this mill for four years, and he says you are the first class that ever came to see it. Six hundred crore, five banks, and a chain. I asked what you would do, if you were all five banks. One of you wrote: let them sell the loan to a specialist company that does only this. That is the answer. One institution buys the bad loans from all the banks, so one hand decides instead of five. People call such a house a bad bank. It is not bad, it takes the bad loans. Today we see how India built it, and after that how the public sector banks were taught to work better. Begin with the older idea. In ninety-eight the second Narasimham committee said, let there be companies that buy bad loans. They are called asset reconstruction companies, and since the SARFAESI Act of two thousand two they exist. The first committee of the same man, in ninety-one, brought the special courts for loans. Do not swap them. But these companies were too small for the giants. So the banks and the government built a very large one, N-A-R-C-L. The National Asset Reconstruction Company Limited. It collects the large bad loans, those of five hundred crore and more. Why? Because then the books of the banks are clean, and they have time and money for new loans. But to own a steel mill is one thing, and to bring it back to life is another. For this there is a second house. It is the India Debt Resolution Company Limited, IDRCL. It manages what N-A-R-C-L has bought, and looks for a buyer. So the letter N owns, and the letter I works. And who owns these two? In N-A-R-C-L the public sector banks have the larger part, at least fifty-one per cent. In IDRCL it is the other way. Public sector banks and public institutions may have at most forty-nine. The rest is private. Which of the two buys the loans from the banks? N-A-R-C-L. How much of IDRCL may the public sector have at most? Forty-nine per cent. A loan of three hundred crore has gone bad. Is it large enough for N-A-R-C-L? No. It starts at five hundred. Now the money. Say N-A-R-C-L and the five banks agree that this mill is worth two hundred crore, not six hundred. Does it pay two hundred in cash? No, it does not have that much cash. It pays fifteen per cent in cash, which is thirty crore. For the other eighty-five per cent the banks get papers, security receipts. They say, when the mill is sold, you get your part. That is a hundred and seventy crore. And if the mill brings less than that? Then the government steps in, with a guarantee. It pays the gap. For all such papers together the guarantee is thirty thousand six hundred crore, and it holds for five years. It is a promise, not money that is lying there already. Once more in one line. The banks hand over the loan, get fifteen in cash and eighty-five in paper, and IDRCL sells the mill. What share is paid in cash, fifteen or eighty-five per cent? Fifteen. The agreed price is four hundred crore. How much do the banks get in cash, and how much in receipts? Sixty crore in cash, and three hundred and forty in receipts. How large is the government's guarantee, and for how long? Thirty thousand six hundred crore, for five years. But a clean book gets dirty again, if the bank goes on as before. So in November twenty seventeen the heads of the public sector banks sat together with the government. This meeting is called PSB Manthan. Out of it came a programme with a friendly name, EASE. Enhanced Access and Service Excellence. It began in January twenty eighteen, and it is only for public sector banks. Two words say what it wants. Clean banking and smart banking. Clean means careful lending and strong controls. Smart means digital systems handle the routine work so the customer does not have to wait. It also wanted more people to have accounts, and more loans for small firms. And every bank gets marks, like in school. More than a hundred and twenty things are measured. There were wrong sentences in the paper. That it is for private banks. That it measures twenty things. That it wants to close village branches. All wrong. Who makes the list for each year? A committee of these banks, under the Indian Banks' Association, IBA. And here an old friend comes back, Udyami Mitra, the portal of SIDBI. Public sector banks should be such friends to small firms, and help them with their papers. What does the letter A in EASE stand for? Access. Enhanced Access and Service Excellence. For which banks is it made? For public sector banks. Clean and which other word? Smart. Every year has its number, like classes in a school. You need not know everything, only the word that belongs to each. Number three spoke of smart lending for a young India, of better computers, of easy banking and of good staff. Working together was not in it. That came only in number four. Number four came in August twenty twenty-one, after the pandemic. Simple, by machine, and together with others, for example with finance companies. Number five came in June twenty twenty-two and was called EASENext. It had two parts, a common list for all, and a plan over three years for each bank. Number seven looked at a developed India by twenty forty-seven. Growth, happy customers, and strong banks. And number eight belongs to the year twenty twenty-five to twenty-six. It is called EASERise, and the word rise gives you its four themes. R for risk and resilience, I for innovation, S for social and economic impact, and E for excellence. Has it helped? In December twenty twenty-five the bad loans of the public sector banks were at two point one per cent, lower than ever before. The year before they had earned one lakh seventy-eight thousand crore together. And not one of them is under the special watch of the Reserve Bank that is called prompt corrective action. Which number brought banking together with others, collaborative banking? Number four. What does the letter I in Rise stand for? Innovation. How many public sector banks are under prompt corrective action? None. In Ludhiana a bicycle maker has closed, and Beas Mercantile Bank with three others has seven hundred and fifty crore in the firm. Meenakshi has the file, and Harpreet the calculator. Is this loan large enough for N-A-R-C-L? Yes, it is over five hundred. They agree on a price of three hundred crore. How much comes in cash? Fifteen per cent, forty-five crore. After two years the receipts bring forty crore less than they promised. Who pays this gap? The government, by its guarantee. And who looks for a buyer for the machines, N-A-R-C-L or IDRCL? IDRCL. Laxman has brought water for all of us. First. Which committee recommended the asset reconstruction companies? The second Narasimham committee, of ninety-eight. Second. How much of N-A-R-C-L belongs to the public sector banks at least? Fifty-one per cent. Third. In which month and year did EASE begin? In January twenty eighteen. Fourth. At which meeting was it born? At PSB Manthan, in twenty seventeen. Fifth. What are the four themes of EASERise? Risk and resilience, innovation, social and economic impact, excellence. Put your hand on the chain. What happens with this loan, step by step, if the bad bank takes it? N-A-R-C-L buys it, with fifteen per cent in cash and eighty-five in receipts. IDRCL manages and sells. The government guarantees the receipts. And the two words of EASE? Clean and smart. With this we have closed the third part of the paper. You know the houses now, every one that has a board in our street. But what do they trade with each other at night, when the shutters are down? One bank has too much money till tomorrow, the other too little. Where do they meet? We begin there. And Laxman, leave the lamp on."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

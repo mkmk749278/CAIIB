@@ -1,0 +1,150 @@
+<title>D09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why the first one was not enough + Cost, costing, cost accounting + Must anybody do it? + The third kind + Its toolbox + Keeping the three apart + The neighbour + Sangagiri, Walayar Bank + Five questions, the way the paper asks them + From memory (N001–N104)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N104", "text": "Sankari has books that are in perfect order. Mr Ganapathy signs them every year. The profit is there, down to the last rupee. And yet she cannot say what one jar costs her. How can that be? The books answer another question. They look back at the whole year, and not at the single jar. From today we look into the workshop. First, why somebody invented a second kind of accounting, and then a third. Then what each of them is for, and how you keep them apart. And at the end, we meet the finance manager working next door, who focuses on raising and investing money. The first kind you have learned for weeks. Financial accounting. It records what has happened, in money, and makes the profit and loss account and the balance sheet from it. For whom? For people outside the firm. Owners, banks, the tax office, the authorities. And a company must have it. The Companies Act orders it, the standards give the form, and an auditor checks it. But look at what it cannot do. It does not tell you which product earns and which one loses. It tells you too late. And it does not tell you what the thing should have cost. As long as people made things by hand at home, nobody missed that. Then came the factories of the Industrial Revolution, and suddenly it mattered. Which kind of accounting is a company obliged to have? Financial accounting. Is it made for people inside the firm, or outside? Outside. Now the second one. And here four words sound nearly the same. The paper lives on that. Cost is simply the money that something takes. Costing is the work of finding it out. The technique and the process. Cost accounting is the whole system of books for it. You record, you sort, you share out, and you add up. And cost accountancy is the roof over all of it. Here also belong controlling the costs, budgets and the cost audit. So its three jobs are to find the cost, present it, and keep it under control. What for? To know the cost of one piece. To set a price. To see what each product earns. To value the stock. And to decide, for example, whether you make a thing yourself or buy it. The first aim of all, and the paper asks for exactly this one, is finding out the cost. And what is not its aim? To satisfy the law and the accounting standards. That is the work of the first kind. A small difference that is often asked. Cost control keeps the cost inside a limit that was set before. Cost reduction pushes it down for good, without making the product worse. Marimuthu finds a glass maker who sells the same jar for two rupees less permanently. Control or reduction? Reduction. What do you call the technique of finding out the cost? Costing. Which of the four words is the widest? Cost accountancy. For most firms this is voluntary. Sankari may do it, and nobody forces her. But for certain industries the government can order that a company keeps cost records, and even that a cost auditor checks them. It is in section one hundred and forty-eight of the Companies Act. The profession has had its own law since nineteen fifty-nine, and an institute of its own, ICMAI, the Institute of Cost Accountants of India. Cost accounting grew in four stages: first recording past spending, then setting standard targets beforehand, then checking the extra marginal cost of one more piece, and finally planning the cost before the product even existed. Which section can force a company to a cost audit? Section one hundred and forty-eight. Now Sankari knows what a jar costs. And then? Should she buy a second machine, take the order from Dubai, or give up the lemon pickle? For that somebody must take all the numbers, from both kinds of books, and make something of them on which a manager can decide. This is management accounting. It looks forward, and not back. It takes one product or one branch, whatever is asked. And it comes when it is needed, today if necessary. It is not bound to any standard, no law asks for it, and no auditor checks it. There is only one test. Does it help? And it does not count only rupees. How many customers came back, how many jars broke? That belongs to it as well. What is it there for? To help the managers plan, to control, to bring the departments together, and to judge how well somebody has worked. But it does not decide itself. It puts the choices on the table, and a human being decides. It is the youngest of the three. The name became known in nineteen fifty. Which kind uses financial planning and forecasts as its daily tool? Management accounting. Reporting to the shareholders as the law wants it, planning, control. Which one is not its aim? The reporting to the shareholders. You know many of its tools already, and the others come in the next classes. Four you must be able to match. Ratios, cash flow and fund flow, and the choice of investments belong to it too. Budgetary control compares the plan with what really happened. Standard costing compares the cost that a thing should have with the cost that it had. Marginal costing asks how cost, volume and profit hang together. And responsibility accounting asks who is answerable for which number. Then there is one tool from mathematics, and the paper asks for it again and again. Linear programming. Sankari has only forty hours of the machine, and only eighty kilos of oil. Mango pickle needs much oil, lemon pickle needs much time. How many of each should she make? For that you use linear programming. It shares out things that are scarce, so that the profit is highest or the cost is lowest. It is a mathematical tool, and with two products you can draw it on a graph, alongside other statistical tools like correlation and regression that management accounting uses. It has four parts. What you decide, what you want to be as large or small as possible, the limits, and the rule that nothing can be less than zero. If only one thing is scarce, you do not need it. Then you take the product that earns most per kilo or per hour. Linear programming, a tool of what kind? A mathematical one. Comparing the budget with the real numbers, what is it called? Budgetary control. Now the comparison, and with it nine past questions. Cost accounting against financial accounting. For whom? Cost accounting is for managers inside, financial accounting for people outside. How often? Cost accounting runs all the time, financial accounting every quarter and every year. What does each cover? Cost accounting looks at the single product, while financial accounting looks at the whole firm. And is it compulsory by law? Cost accounting mostly is not, while financial accounting always is. So the two may even show different profits, for example because interest received is pure financial income and is not in the cost books at all. Then somebody must explain the difference, in a reconciliation. If the firm keeps only one set of books for both, there is nothing to explain. This is an integrated system. Now how does management accounting relate to cost accounting? Cost accounting delivers the numbers, and management accounting uses them across the whole business. Which one is wider, cost accounting or management accounting? Management accounting. And in Arul's company there is one more office on the same floor. There sits the finance manager. He asks, where do we get the money, where do we put it, and how much do we give to the shareholders? You know his goal from an earlier module, to make the owners richer over the long run. Not merely the profit of one year. He thinks in cash flows and in the cost of capital. The management accountant next door thinks in costs, budgets and performance. But every morning they need each other. No plan for the money without a cash budget. Whether to take a loan or to sell new shares. Whose question is that? The finance manager's. Now let us test you in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers. He shows the audited balance sheet. From which accounting does it come? From financial accounting. Then a page with the cost of one chair, wood, wages, varnish. And this? Cost accounting. And a plan for next year, with three possible prices and what each would bring. Which accounting is that? Management accounting. His rivals are cheaper. Vadivu wants him to use thinner wood. Barkath wants him to waste less and to talk to his supplier. Who advises better? Barkath. The cost must fall, and the quality must stay. The furniture maker drinks his tea, and we take five questions, the way the paper asks them. First. What is the primary aim of cost accounting? Finding out the cost. Second. Which accounting is not bound by law or by standards? Management accounting. Third. Which institute belongs to the cost accountants? ICMAI. Fourth. What does linear programming share out? Scarce resources. Fifth. Which accounting uses correlation, regression and graphs? Management accounting. Three books lie on Sankari's table. Say each of the three in one short sentence. What does it do, and for whom? Financial looks back, for outsiders. Cost finds the cost of one unit, for the firm. Management helps to decide. What is the difference between cost and costing? Cost is the money spent. Costing is the work of finding it out. Now Sankari takes a jar, turns it round, and begins to count. The mangoes, the oil, the glass. And Esakkiammal's wages. But the lamp over the table? And the rent? Some of it you can see in the jar, and some of it you cannot."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

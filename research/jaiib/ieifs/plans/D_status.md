@@ -1,4 +1,5 @@
 # IE & IFS module D: status (this file wins over the plans)
+- **28 Dec 2026: every class of this module is LOCKED** (two different Geminis at 8 or more on every score, every past question read against the final words).
 - 27 Dec 2026: plans D01 to D26 accepted; D27 to D39 still with a Gemini.
 - Scripts are written by Claude from facts, questions and plan (`research/jaiib/ieifs/src/D..txt`), then two different Geminis listen.
 - The case of each class uses a new bank and town, not the plan's names. The story stays at Tawa Bank, Itarsi.

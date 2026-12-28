@@ -1,0 +1,150 @@
+<title>C05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Whose money is in it? + Its two neighbours + Is the aunt a debt? + Long things, long money + Can she carry it? + Uthukottai, Kortalaiyar Bank + Five questions, the way the paper asks them + From memory (N001–N098)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N098", "text": "Seven years is a long time for a loan. In seven years the machine is old, the children are grown, and we at the bank want our last instalment. So today we do not ask whether Sankari can pay on Monday. We ask two other things. Has she loaded too much debt on herself? And does she earn enough each year to carry it? Every one of these ratios is asked, and debt-equity more than any other ratio in the whole paper. Let us write down where the money in her business comes from, after our loan. Her own, five lakh. Long-term loan, four lakh. Short debts, three lakh. Together twelve. Debt-equity ratio. Long-term debt, divided by what the owners have put in. Four divided by five. How much? Zero point eight. So for each rupee of her own she has eighty paise from us. The lower the number, the safer we sleep. If the question says total debt, then you take the short debts too. Read it twice. What stands on the top of this fraction? Long-term debt. And what does a high ratio tell you? Heavy borrowing, and higher risk. The paper often hides the long-term debt. Total assets ten lakh, current liabilities five lakh, equity two lakh. What is left is the long-term debt. What is the debt-equity ratio? One point five. Three lakh divided by two lakh. The debt ratio uses a different denominator: total debt divided by total assets. Since total assets equal total funding, for Sankari that is seven lakh out of twelve lakh, which is fifty-eight per cent. Debts five lakh, assets ten lakh. What is the debt ratio? Zero point five, or fifty per cent. And see what happens here. Half is borrowed, half is her own. So debt to equity is one to one, but the debt ratio is one half. The same house, two numbers. Banks also watch a third ratio with a heavy name: TOL by TNW, which stands for Total Outside Liabilities divided by Tangible Net Worth, meaning everything the business owes outsiders compared to its real net worth. Net worth you know, the share capital plus the reserves, minus the old losses. Tangible means, what you can touch. So goodwill and patents go out too. Capital five hundred, reserves two hundred and fifty, old losses fifty. The net worth? Seven hundred. All outside debts seven lakh, tangible net worth three lakh fifty thousand. The ratio? Two. Aunt Valliammai has shares in cousin Arul's company, preference shares. She gets six per cent, and one day she wants her money back. Is she an owner, or a lender? The bank asks when she gets it back. Within twelve years, then she counts as debt. Later, or never, she counts as equity. Preference shares, redeemable in ten years. Debt or equity? Debt. How can Sankari make her debt-equity ratio better, that means lower? Bring in more of her own money. Leave the profit inside. Pay back a loan. Or turn the loan into shares, if the lender agrees. Now test this on the debt ratio: if Sankari borrows two lakh more and buys a van, what happens to the debt ratio? Up. And if she puts in two lakh of her own? Down. One more ratio from the same balance sheet: the fixed assets to long-term funds ratio. Sankari's shed and machine are six lakh, and her long-term funds are five plus four, nine lakh. Fixed assets divided by long-term funds. Six divided by nine? Zero point six seven. That is just what the book calls satisfactory. The long money pays for the machine, and a third of it is left for the daily business. But what if somebody's fixed assets are one hundred and twenty per cent of his long-term funds? That means he has used short-term money, which must be repaid in ninety days, to pay for long-term buildings and machines. What is his net working capital then, positive or negative? Negative. Now for the second question. We know how much debt she has, but how heavy is the yearly repayment? First only the interest. Sankari earns two lakh forty thousand before interest and tax. The interest is sixty thousand. How many times can she pay it? Four times. Interest coverage. Take the profit before interest and tax, never the one after tax. For interest is paid before the tax comes. But we also want the loan principal itself back, seventy thousand a year. For this there is the ratio that a term lender loves best. Debt service coverage, DSCR. On top, all the cash that is there for us. What is left after tax, one lakh fifty thousand. Plus the depreciation, fifty thousand, for that never left the house. Plus the interest, sixty thousand, for that is just what we are asking about. Below, what she has to pay. Interest and principal. Sixty and seventy thousand. Now divide. How much? Two. She has two rupees for each one that is due. Below one, the cash is not enough. Just over one is thin. Banks usually like to see one and a quarter to one and a half, or more. What do you add to the profit after tax on the top? Depreciation and interest. And what must never be missing below? The instalment of the principal. A road company. Profit after tax four point five crore, depreciation one point five, interest one point two, principal one point eight. The debt service coverage? Two point four. Seven point two divided by three. Sometimes they give you the profit before interest and tax. Since interest is already inside it, just take the tax off and add the depreciation. For example, take profit before interest and tax of twelve lakh, subtract three lakh tax, and add two lakh depreciation. If the total debt service for the year is seven lakh, divide the two. The ratio? One point five seven. And if the question simply gives cash available of five lakh and total debt service of four lakh, then divide just those. One point two five. Now let us test you near the border of Andhra, where the mango trucks change their drivers. At Kortalaiyar Bank in Uthukottai, Glory decides, and Imran prepares the figures. A juice factory. Profit after tax eight lakh, depreciation four, interest three, principal seven. The debt service coverage? One point five. Fifteen divided by ten. Imran calculates eleven divided by ten. What did he forget? The depreciation. The factory has fixed assets of forty lakh and long-term funds of sixty lakh. Is that healthy? Yes. Zero point six seven. It has a loan of thirty lakh and equity of thirty lakh. It also has preference shares of ten lakh, due in eight years. What is the debt? Forty lakh. Sankari has bitten her thumbnail off, so let us hurry. First. The formula of debt-equity? Long-term debt divided by equity. Second. What does debt-equity measure, short-term or long-term solvency? Long-term. Third. Fixed assets four lakh, long-term funds six lakh. The ratio? Zero point six seven. Fourth. Profit before interest and tax nine lakh, interest three lakh. The interest coverage? Three times. Fifth. Which ratio does a bank look at first for a machine loan of seven years? Debt service coverage. Close the folder, only the formulas now. Build the debt service coverage ratio from memory. What is on top, and what is below? Profit after tax, depreciation and interest, divided by interest and principal. And two ways to lower debt-equity? More own money, and paying back loans. Two rupees for one, says Zakira, that is good. But Sankari, these sixty days that Chennai lets you wait, they worry me. And how long does a jar stand in your shed, before anybody buys it? Sankari looks up. Some of them know my mother."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

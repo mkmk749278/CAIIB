@@ -1,0 +1,150 @@
+<title>C23 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C23 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C23/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The term loan + How it is paid back + Can the machine carry the loan? + A promise instead of money + The letter of credit + As large as a bridge + Numbers for the big project + What the bank looks at (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "Sankari has two kinds of wishes in her bag. Limes for the next two months. And a filling machine for the next four years. Both cost money. But if she buys the machine with the money for the limes, there will be no limes in March. So today we look at long-term finance. First, a loan for a machine. Then a promise from the bank that costs it no money upfront. And finally, projects as large as a bridge, with brand-new rules. A term loan is given for a fixed asset, and it is paid back in instalments, over three to ten years. For a road or a power plant it can be longer. Land, a building, a machine, the furniture of an office. For such things a bank gives a term loan. For limes and for customers who pay later, it does not. There the cash credit is the right thing. Once a term loan is repaid, it is closed. You cannot withdraw money from it again, unlike a cash credit limit. Often there is a pause at the start, because the machine must first be set up. This is the moratorium. Long money may also carry a part of the daily business. Some stock is always there, summer and winter. That permanent part belongs on long money too. And if somebody buys a building with short money? Then the bill comes long before the building has earned it. Term loan, commercial paper, factoring, forfaiting. Which of these is long-term money? The term loan. And what does a bank normally not finance with a term loan? Machinery, office equipment, or current assets? Current assets. The usual way is the instalment, a bit of interest and a bit of the loan each month, until nothing is left. But there are two others, and their names are easy to mix up. A bullet, and a balloon. A bullet hits once. During the loan period you pay only interest, and at the end you repay the full principal in one shot. A balloon is something that swells. You pay small instalments, with a part of the loan in them. And what is left at the end is large. A company pays only interest for five years, and then the full ten crore. Which one is it? A bullet. Now the bank asks, does the business earn enough for interest and instalments? For this there is one ratio, the debt service coverage ratio, DSCR. In the numerator goes the cash the business makes: profit after tax, plus depreciation, plus interest, and lease rent if there is any. Why do we add depreciation? Because it reduced profit, not cash. It is still in the till. Below stands what must be paid. The interest, and the instalment of the loan. Let us do one. Profit after tax eighteen lakh, depreciation twelve, interest ten. That is forty lakh. What must be paid is ten lakh of interest and fifteen lakh of principal. Twenty-five lakh. Forty by twenty-five is one point six. So for each rupee that is due, one rupee sixty has come in. Take care that the interest stands in both places, on top and below. Many forget it once. Now you. Profit after tax ten lakh, depreciation six, interest four, principal due six. What is the DSCR? Two. Twenty by ten. And if it is below one? Then the cash does not cover what is due. Now let us look at help that needs no money from the bank today. Suppose the seller of the machine says, pay me in four yearly instalments. But who guarantees me that you will pay? The bank does. It writes, if she does not pay an instalment, we pay. This is a deferred payment guarantee, DPG. It is a non-fund based facility. No money leaves the bank, only its word. Term loan, overdraft and bill discounting are fund based. There the money goes out at once. But the risk is the same as with a loan. If Sankari fails, the bank must pay with real money. So we check her as if for a term loan. And if she quarrels with the seller, because the machine squeaks? That does not matter to the guarantee. If it is called, the bank pays, unless a court stops it. Once the bank has paid, the promise has become a loan, and it is treated as one. The Reserve Bank has written new rules for this, in force since the first of April, twenty twenty-six. A bank gives such a promise as a rule only to a customer who already has a loan with it. There are exceptions, for example, if the customer provides one hundred per cent cash margin as full security. Term loan, overdraft, bill discounting, bank guarantee. Which one is non-fund based? The bank guarantee. A bank assures the seller of a machine that all instalments will come. What is this guarantee called? Deferred payment guarantee. The second promise you know from trade. In a letter of credit, the bank promises to pay the seller if his papers are in order. The bank looks only at papers, never at the goods. Whether there are limes or stones in the sack, it cannot know. The buyer asks for it, he is the applicant. His bank issues it. A bank near the seller advises it. And the seller is the beneficiary. At sight means, paid at once when the papers come. Usance means, paid after a time. If it is irrevocable, nobody can change it alone. And two have colours. With a red clause, the seller gets money before he ships. With a green clause, he also gets money for storing the goods. On what does a bank pay under a letter of credit, on the goods or on the papers? On the papers. Now let us go from Sankari's yard to the highway. A bridge costs eight hundred crore, and it has no single owner with deep pockets, so a new company, called a special purpose vehicle, or SPV, is formed solely for the bridge. Who pays the loan back? The bridge itself, with its toll. This is project finance. The Reserve Bank gives a number for it. At least fifty-one per cent of the repayment must come from the cash of the project. The rules are in force since the first of October, twenty twenty-five. One bank alone does not want to carry this. So several join together under one contract. A syndicated loan. One bank leads. Be careful with the exam wording for a syndicated loan: it is not one or more banks, it must be two or more banks. And each must hold a real share. At least ten per cent, if the loans together are up to fifteen hundred crore. Above that, five per cent, or a hundred and fifty crore, whichever is higher. Infrastructure takes a long time to build and a long time to start earning, and it relies heavily on debt. So is the risk for the lender lower? No, it is higher. Energy, transport, water, communication, and retail trade. Which one is not infrastructure? Retail trade. Let us walk with the project from the beginning to the end, and pick up the numbers on the way. It has three phases. It is designed, it is built, and it runs. Before construction starts, the money must be tied up. When firm promises cover ninety per cent of the cost, we speak of financial closure. Then the land. Before the first rupee goes out, at least half of it must be there, if it is infrastructure built together with the government, a PPP. For all other projects, three quarters. PPP means public private partnership. Now it is built. The day on which it starts to work has a long name, the date of commencement of commercial operations. Short, DCCO. Everybody knows that building takes longer than planned. So the bank may move this day, and the loan is still standard. Up to three years for infrastructure, up to two for the others. And if there is a cost overrun and the project becomes more expensive, the bank may lend up to ten per cent over the original project cost. During the building the bank puts aside one per cent of the loan as a provision. For commercial real estate, one and a quarter. As soon as it runs, it drops to zero point four per cent, or forty paise per hundred rupees, as with normal loans. And how long may such a loan run? With the pause at the start, at most eighty-five per cent of the life of the project. A bridge will live for forty years. How long may the loan run at most? Thirty-four years. How much of the cost must be promised for financial closure? Ninety per cent. And how much of the repayment must come from the project itself? Fifty-one per cent. When an old firm takes a loan, the bank looks back. At its balance sheets, its profits, and its security. A new project has no past. So the bank must look forward. And if the project fails, the bank can usually claim only the project assets, not the other assets of the promoters. This is called limited recourse. So the bank does five appraisals, technical, commercial, financial, economic, and managerial. Does it work technically? Will somebody buy it? Does the money add up? Is it good for the country? And are the people running it capable? A fine internal rate of return, or I-R-R, is of no use if the river shifts its course. All five must be right. Is there somebody who has built such a thing before? To which kind of appraisal does this question belong? To the managerial one."}]}, {"file": "part_2.mp3", "section": "Hosur, Markandeya Bank + Five questions, the way the paper asks them + From memory (N087–N112)", "turns": [{"speaker": "Teacher", "first": "N087", "last": "N112", "text": "Now let us test you in Hosur, where roses grow and bearings are turned. At Markandeya Bank, Sivagami has two files, and Basheer has pricked his finger on a bouquet. The first file is a lathe workshop. Profit after tax eight lakh, depreciation four, interest three, principal due seven. What is the DSCR? One point five. Fifteen by ten. The workshop also wants money for steel bars for two months. Should Basheer add it to the term loan? No. That is working capital. The second file is a power plant, not with the government. How much of the land must be there before the first payment? Seventy-five per cent. The building is delayed by two and a half years. It is infrastructure. May the loan stay standard? Yes. Up to three years is allowed. Basheer has a plaster on his finger, and you have five questions, the way the paper asks them. First. Interest during the term, and all of the principal at the end? Bullet repayment. Second. In the DSCR, where does the interest stand? On top and below. Third. A loan from several banks under one contract? A syndicated loan. Fourth. A deferred payment guarantee. Fund based or non-fund based? Non-fund based. Fifth. By how many years at most may the start of an infrastructure project be moved, with the loan still standard? By three years. Put the bridge and the machine next to each other in your mind. Now four key numbers for project finance. What are the minimum repayment from project cash, the financial closure, the land for non-government projects, and the longest loan as a share of the project life? Fifty-one, ninety, seventy-five, and eighty-five. And what stands on top in the DSCR? Profit after tax, depreciation, and interest. Sankari signs for her machine. On the bus home, her neighbour asks her, why did you buy it at all? My sister's sewing machines are not hers. She pays for each month, and gives them back. Sankari looks out of the window. You can do that?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What an exchange rate is + Today, tomorrow, the day after + Whose account is it? + The law behind the counter + Buy low, sell high + The margin on top + Turned round + From euro to rupee + Money without risk? (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Two thousand jars for Germany. Sankari has already counted the lids. Herr Vogel will pay five thousand dollars, and now she stands at our counter and wants to know one thing. How many rupees is that? Ponnusamy looks at the screen, and there are two prices for the same dollar. Eighty-four, and eighty-four twenty. Which one is hers? That is the most important question of this lesson. Before it we look at the calendar and the law, and after it we go from dollars to euros. An exchange rate is a price, like the price of a coconut. Only here you buy the money of another country. And who makes this price in India? Many students write, the Reserve Bank. That is wrong. Buyers and sellers make it, in the market. The Reserve Bank only steps in when the price jumps too wildly. We call it a managed float. It was not always so. In March nineteen ninety-two, India had two rates side by side. Forty per cent of the dollars went at the official rate, and sixty per cent at the market rate. This system has a long name, LERMS. The Liberalised Exchange Rate Management System. One year later, in March nineteen ninety-three, there was only one rate, that of the market. A question says, exchange rates in India are fixed by the Reserve Bank. True or false? False. The market fixes them. You buy a dollar today. But when do you hold it in your hand? There are four words for this, and they have come up again and again. The day of the deal we call T. If both sides pay on the same day, it is cash, also called ready. If they pay on the next working day, it is TOM. That is only the first part of the word tomorrow. And two working days later is spot. This is the normal case, and the price on Ponnusamy's screen is the spot rate. Everything after that is a forward. Three months, six months, it does not matter. The day on which both currencies are really paid has its own name, the value date. If it is a holiday in one of the two countries, you take the next working day of both. A deal on Monday, and both sides pay on Wednesday. Which rate is this? Spot. And if they already pay on Tuesday? TOM. A deal that is settled after one month? A forward. Our bank does not send a suitcase of dollars. It has an account in New York, with a bank there. Its dollars lie in it. Now think as Porunai Bank and say, our account with you. That is the Nostro account. Nostro is Latin and means, ours. And if the bank from New York keeps an account in rupees with us? Then we say, your account with us. The Vostro account. There is a third word. If we speak about the account of another bank, it is the Loro account. Theirs. An Indian bank keeps an account in pounds with a bank in London. What does the Indian bank call it? Nostro. Whoever deals with foreign money in India meets one law. The Foreign Exchange Management Act of nineteen ninety-nine, FEMA. Foreign exchange there means more than notes. A deposit in dollars, a draft, a traveller's cheque, a letter of credit in foreign money, all of this belongs to it. You may only deal with an authorised person. That is somebody to whom the Reserve Bank has given permission in writing. A bank, for example, or a money changer. For everyday current account payments, like a bill for goods, you may as a rule buy dollars. Any limits come from the central government, in consultation with the Reserve Bank. For capital account transactions, like loans and bonds across the border, the Reserve Bank lays down what is allowed, in consultation with the central government. And whoever breaks the law pays up to three times the amount. If nobody can say how much it was, up to two lakh rupees. If the violation continues, the penalty can be five thousand rupees more for each day. The banks that deal in foreign exchange have also had their own association since nineteen fifty-eight, FEDAI, the Foreign Exchange Dealers' Association of India, which makes the common rules for the market. It is not a regulator like the Reserve Bank. Two clock times complete this. Banks trade the dollar against the rupee from nine in the morning until half past three. And at about one o'clock, FBIL, Financial Benchmarks India Limited, publishes the reference rate of the day. Somebody buys ten lakh rupees' worth of dollars in violation of FEMA. How high can the penalty be? Thirty lakh, three times the amount. Now to the two prices. Eighty-four, and eighty-four twenty. The first one is the bid. For this price the bank buys the dollar. The second one is the ask, or offer. For this price the bank sells it. Think of a man who trades in old bicycles. He buys low, and sells high. A bank does the same with dollars. The trick is, always look at it with the eyes of the bank. Sankari comes with dollars. So the bank is buying. She gets the lower price, eighty-four. Five thousand times eighty-four. Four lakh twenty thousand rupees. And if Marimuthu needs dollars, for a machine from America? Then the bank is selling, and he pays the higher price. Whichever way you come to the counter, you get the worse price for you. It is easy to remember. Now you. The rate is ninety-two point zero four, to ninety-two point one four. A customer needs a thousand dollars. How many rupees does he pay? Ninety-two thousand one hundred and forty rupees. The bank sells, so it takes the higher price. And an exporter brings a thousand dollars at the same rate. What does he get? Ninety-two thousand and forty. These two prices are for deals between banks. The branch has work too, so it takes a little for itself, the exchange margin. When the bank buys, it takes the margin off. When it sells, it puts the margin on. Take a margin of zero point one per cent. For buying, eighty-four rupees minus eight point four paise gives eighty-three point nine one six rupees. For selling, let us say the margin is zero point one five per cent. Eighty-four rupees twenty paise plus twelve point six paise gives eighty-four point three two six rupees. The price when the money has already arrived by wire is called the TT rate. TT stands for telegraphic transfer. If the bank must first wait until a bill is paid abroad, it gives a little less. That is the bill buying rate. An exporter sells dollars to the bank. Is the margin added or taken off? Taken off. So far we asked, how many rupees for one dollar? That is a direct quote. Home money for one piece of foreign money. You can turn it round, and ask how many dollars you get for a hundred rupees. That is an indirect quote. India used the indirect one until nineteen ninety-three. Since the second of August of that year we use the direct one. One is the reciprocal of the other. One divided by eighty-four is zero point zero one one nine dollars for a rupee. So if you turn rupees into dollars, you divide, and you use the rate at which the bank sells. With two prices you must also swap their places, because dividing by the larger number gives the smaller rate, the new bid comes from the old ask. And the rule turns round as well. With an indirect quote the bank buys high, and sells low. One rupee is zero point zero one two dollars. Direct or indirect, for us in India? Indirect. And whoever says, one dollar is eighty-two rupees forty, gives which quote? A direct one. Now Herr Vogel writes again. Can he also pay in euros? On our screen there is no price for the euro today. But there are two others. One euro is one point one seven one five dollars. And one dollar is ninety-four rupees ninety-two, in this example. So go over the dollar, like over a bridge. Multiply. One point one seven one five, times ninety-four point nine two. A hundred and eleven rupees twenty. This is a cross rate. A price that nobody quotes, and that you work out through a third currency. The method is called the chain rule. With two prices each, you multiply bid with bid, and ask with ask. Never crosswise. The euro at one point zero eight, to one point zero eight five dollars. The dollar at eighty-four, to eighty-four twenty. So the euro costs ninety rupees seventy-two, to ninety-one rupees thirty-six. Your turn. One dollar is eighty-two rupees, and one euro is one point two dollars. How many rupees is one euro? Ninety-eight rupees forty. An exporter has a bill for a lakh of euros. The euro is at zero point nine nine two seven dollars, and Mumbai gives two prices for the dollar. Do you take the lower or the higher one? The lower one, the bid, because the bank buys. In that past exam question, multiplying zero point nine nine two seven by the lower rate of seventy-eight point eight four five gave about seventy-eight lakh twenty-seven thousand rupees. There are people who look at such prices all day and search for a mistake. If the euro is cheaper by the direct way than over the dollar, they buy here and sell there, in the same second. This is arbitrage. A profit without risk, from a difference in prices. With three currencies it is called triangular arbitrage. Because so many people do it, the difference disappears within seconds. Somebody borrows at five per cent in one country, and invests at nine in another. How large is the gain, before the exchange rate moves? Four per cent."}]}, {"file": "part_2.mp3", "section": "Rameswaram, Pamban Bank + Five questions, the way the paper asks them + From memory (N085–N110)", "turns": [{"speaker": "Teacher", "first": "N085", "last": "N110", "text": "Now let us test it by the sea. At Pamban Bank in Rameswaram, Sundari sits at the counter for foreign money, and Sebastian calls out the rate. Ninety, to ninety point five zero. A fish exporter brings two thousand dollars. How many rupees does he get? One lakh eighty thousand. A father needs two thousand dollars for his daughter's college. What does he pay? One lakh eighty-one thousand. The deal is on Thursday. Friday is a working day, and Saturday and Sunday are bank holidays. On which day is spot? On Monday. Friday is the first working day, and Monday the second. A pilgrim from Singapore asks for a rate, and Sundari has only the one for the dollar. What must she work out? A cross rate. A wave has splashed over the wall, and Sebastian dries the slips. Meanwhile, five questions, the way the paper asks them. First. TOM. After how many working days is it settled? After one. Second. What does LERMS stand for? Liberalised Exchange Rate Management System. Third. The price of one unit of foreign money in home money. What is this quote called? A direct quote. Fourth. Buy low, sell high. For which kind of quote does it hold? For the direct quote. Fifth. Our account in dollars with a bank in New York? Nostro. Look at the counter once more, and at the two prices. Sankari brings dollars. Which price does she get, the lower or the higher? The lower one, because the bank buys. And what does the bank do with its margin when it sells? It adds it. Sankari smiles. Four lakh twenty thousand rupees. Then Ponnusamy reads the letter to the end, and takes off his glasses. Herr Vogel will pay, but only in three months. And what will a dollar cost in three months, she asks? Nobody knows. But the bank can promise you a price today."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

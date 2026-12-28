@@ -1,0 +1,150 @@
+<title>C27 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C27 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C27/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Derived from something + What is it good for? + Two market places + Three people at the tea stall + The future + Future or forward? + What must a future cost? + Palacode, Nagavathi Bank + Five questions, the way the paper asks them + From memory (N001–N103)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N103", "text": "Isakki and the tea seller have made a bet. If a kilo of mangoes costs more than eighty rupees in May, Isakki gets a free tea every day. If it costs less, he must sweep the stall. Look closely. Nobody buys a mango here. And yet Isakki now runs to the market every morning and looks at the price. The value of his paper hangs on another price. That is what a derivative is, and it is the whole secret. We will look at why derivatives are used, three kinds of people who trade in them, and then futures contracts, including an example settled every evening. The word derivative comes from derive. Its value is derived from something else, the underlying. That can be a share, a currency, an interest rate, gold or wheat. The Reserve Bank of India Act gives its own definition in section forty-five U: it is an instrument settled on a future date whose value comes from changes in interest rates, exchange rates, credit ratings, or prices of securities. You put in little or no money at the start. So a small movement can bring a large gain, or a large loss. We call this high leverage. There are four big families. Forwards, futures, options and swaps. What decides the value of a derivative? The price of its underlying. Now, why do people use derivatives? First, they move risk from someone who wants to avoid it to someone willing to carry it. This is hedging. Careful, the risk does not disappear from the world. It only moves to another house. Second, everybody can see what the market expects for next March. We call it price discovery. Third, more people trade, so buying and selling the thing itself becomes easier too. But derivatives are not simple, pricing and contracts here are much more complex than in the regular market. Why do banks use forwards and other derivatives in the first place? For hedging. High leverage, price discovery, simple pricing, regulated by the Reserve Bank. Which one does not fit derivatives? Simple pricing. One more question about risk in banking. Jumping interest rates, exchange rates that swing, and strict supervision. Which of these does not raise the risk? Strict supervision. It lowers it. Now let us see where people trade derivatives. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter. Both parties can choose the amount and the date as they like, but if the other side defaults, you bear the loss alone. Or you go to an exchange. There all contracts are the same, like bricks. Between the buyer and the seller stands a clearing house, which becomes the buyer to the seller and the seller to the buyer, so neither side has to know the other. Forwards and swaps are over the counter. Futures are on an exchange. Options exist in both places. Swaps, futures, forwards. Which two are traded over the counter? Swaps and forwards. A statement says, forwards are standardised and traded on an exchange. Right or wrong? Wrong. That is the future. And take a guess on this exam statement: in India, every derivative must end with a real delivery. Right or wrong? Wrong. Many are settled only in cash. Now let us look at three people. The first one is Arul's company. It must pay for coal in dollars in March, and it is afraid that the dollar becomes expensive. So it fixes the price today. That is a hedger. An exporter does the same the other way round. He sells his dollars forward. The second one has no coal and no dollars. He believes that the dollar will rise, and bets on it. He is a speculator. Many scold him. But without him the hedger would find nobody who takes the risk off his hands. The third one makes no guess about the future. He sees the same thing priced higher in one place than in another, so he buys in the cheaper market and sells in the costlier one at the same moment. He is an arbitrageur. A farmer sells his wheat in January for a price in April, because he fears a fall. Which of the three is he? A hedger. Somebody buys gold in Mumbai and sells it at once at a higher price in Chennai. Which of the three is he? An arbitrageur. And who takes an open risk on purpose? The speculator. Now let us look closely at the futures contract itself. It is a contract on an exchange to buy or sell a fixed amount of something, on a fixed day, at a price that is agreed today. It binds both, like the forward. But the exchange wants to be sure that everybody can pay. So at the start each one puts down a deposit, the initial margin. And every evening there is a settlement. Whoever lost today pays today, and whoever won gets it today. This is called mark to market. If the deposit falls below a certain line, the maintenance margin, he must fill it up again. Let us follow a trade for two days: you buy a futures contract on one thousand dollars at eighty-five rupees per dollar. On the first evening it stands at eighty-five forty. Forty paise times a thousand, four hundred rupees comes to you. On the second evening it is eighty-five ten. What happens, and how much is it? You pay three hundred rupees. We count from yesterday's price, not from the first one. Both days together, plus a hundred. And that is exactly the ten paise by which the price is above eighty-five. Must you take a thousand dollars home in the end? Hardly anybody does. Before the last day you sell what you bought, and you are out. You have sold a future. How do you get out of it before the last day? You buy the same one. The comparison between a forward and a future has come up nine times in the exam, so let us put both side by side. The forward is tailor-made between two parties. The future is traded on an exchange, in a standard size. The forward is settled once, at the end. The future every evening. With a forward, the other party can default. With a future, the clearing house stands in between. A forward needs no margin. A future needs one from the first day. Which one of them would Sankari choose, for five thousand dollars on the fourteenth of March exactly? The forward. The exchange has only fixed sizes and fixed days. If a contract has daily settlement, a clearing house, and a standard size, which of the two is it? The future. An exporter has sold ten thousand dollars forward at eighty-three. On the day the market stands at eighty-seven. How many rupees does he get? Eight lakh thirty thousand. He is bound. Now let us see how a future is priced. How much should a future on gold cost? Think as a trader: you could also buy the gold today and hold it until March. Then you pay today's price, plus the interest on your money, plus the storage cost. And if the thing brings you something in the meantime, like the dividend of a share, you take that off. This is the cost of carry. The future costs the spot price, plus what it costs to carry it, minus what it brings. Suppose the spot price is a hundred rupees, interest for that period is two rupees, storage costs one rupee, and there is no income. That gives a hundred and three rupees. The fees of the broker and the taxes on the trade do not belong to this theoretical price. Suppose the spot price is four hundred rupees, interest is twelve rupees, and the dividend is five rupees. What should the futures contract cost? Four hundred and seven. Spot price, interest, brokerage, income. Which of these is not part of the price of a future? The brokerage. Now let us test you with tomatoes in Palacode. At Nagavathi Bank, Haroon has a crate under his desk, and Kavinila asks him one thing after the other. A ketchup factory needs tomatoes in June, and it is afraid of a high price. It fixes the price today. Hedger or speculator? A hedger. It makes a contract for exactly forty tonnes, with one trader, without an exchange. What kind of contract is it? A forward. Haroon has bought a future on a hundred shares at two hundred. In the evening it stands at one hundred and ninety-six. What does he pay or get? He pays four hundred rupees. His initial margin was two thousand, and the maintenance margin is eighteen hundred. Must he top it up? Yes. Only sixteen hundred is left. Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which Act do we find the Reserve Bank's definition of a derivative? In the Reserve Bank of India Act, section forty-five U. Second. How often is a future settled? Every day. Third. Do derivatives remove the risk from the world? No. They transfer it. Fourth. Who earns without risk from two different prices? The arbitrageur. Fifth. In a forward, who can walk away, the buyer, the seller, or nobody? Nobody. Think of the tea stall in May. Forward versus future. Can you recall the four main differences? Where it trades and its size, how often it is settled, the risk that the other side fails, and whether margin is needed. And how do you work out the price of a future? Spot, plus carrying cost, minus income. In the evening Isakki sits at the stall and is not happy. If mangoes become cheap, I must sweep, he says. I want only the good half of the bet. Arul smiles. That exists. But it costs something, right at the start."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

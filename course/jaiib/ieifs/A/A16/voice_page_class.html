@@ -1,0 +1,150 @@
+<title>A16 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A16 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A16/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + How India was ill + Two weeks of dollars + First aid, and treatment + The weaver gets his loom + The register itself + Someone must watch (N001–N064)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N064", "text": "Do not breathe in, the dust is older than you are. Deshraj has opened the record room of Tawa Bank, and on the lowest shelf there is a register with the year nineteen ninety-one on its back. You know the three letters L, P, G by now. But what really happened in those weeks of July, and what did it change for a bank like ours? The register knows, and so does the man who wrote it. Mr Wadhwa was the manager here then. He is eighty-one, he has come with a walking stick, and he has put on a tie for us. He will tell it in this order. How India was ill. What the first medicine was, and what the long treatment. What it did for the factories, and what for the banks. In nineteen eighty-nine a weaver came to me, says Mr Wadhwa. He wanted a loan for one more loom. I had the money. But he was not allowed to have the loom. He needed a permit for that from Delhi, and it took him two years. People called this the Licence Raj, the rule of the permits. An economist, Jagdish Bhagwati, has described this illness, and the exam asks for him again and again. He found three faults. In nineteen ninety-three he wrote a report on India's reforms, together with T N Srinivasan. Later he argued in public with Amartya Sen. Bhagwati said, growth comes first. Sen said, health and schools come first. The first is the problem the weaver faced. Too much control. An office decides who may make what, and how much. The second is the closed door. India kept foreign goods out, and foreign money too, and wanted to make everything itself. And the third fault was the huge number of government-owned companies spread across every sector, most of which barely made a profit. If you want to remember them, think of the weaver. His permit, the closed door, and the State's own weaving mill next door that makes a loss each year. He did not write in his list that India had too few people or too little rain. If such a thing stands among the options, leave it out. A paper gives you four. Strict controls, closed trade, weak public firms, and a small population. Which one did Bhagwati not name? The small population. A man can live with an illness for a long time. Then he catches a fever as well. The fever came in nineteen ninety. There was war in the Gulf, and oil became expensive. The government had spent more than it had for years, and had borrowed the difference, also abroad. Prices rose. By the summer there were dollars left for about two weeks of imports. Two weeks, for a country of eight hundred million people. Then India sent gold abroad, in aeroplanes, as a pledge. Mr Wadhwa looks at his stick. My wife cried when she read it, he says. For us, you know, gold goes out of the house only at the very end. So the reason for the reform was not that industry did so well. That is one of the wrong statements that they like to put in. There are five reasons that you may name. The balance of payments, the deficit, inflation, foreign debt and the gold. Which of them was the immediate one, the one that made it urgent? The balance of payments crisis. The dollars were running out. What does a doctor do with such a patient? First he brings the fever down. That must work in days. In economics this is called stabilisation. Prices must stop rising so fast, and the hole in the account with the world must become smaller. In July the rupee was also made cheaper, so that others would buy more from us. But when the fever is gone, the man is still ill. So the treatment begins, and it takes years. This is structural reform. It changes how the whole body works. And the treatment has the three names that you know. Liberalisation, fewer rules. Privatisation, more private firms. Globalisation, an open door. Look how well it fits with Bhagwati. Too much control, so liberalisation. Weak State firms, so privatisation. The closed door, so globalisation. Three faults, three answers. What did they want to reach? Faster growth, and a smaller gap in the account with the world. Did they want higher inflation? Of course not. But this stands among the options. The price rise is brought down within months. The permits for looms are taken away for ever. Which one is stabilisation, and which one is structural reform? Calming the prices is stabilisation. Taking away the permits is structural reform. And then, on a day in July, the newspaper said that for most industries no licence was needed any more. I sent a boy to the weaver, says Mr Wadhwa, to fetch him. For most, not for all. Who wants to make explosives or cigarettes still has to ask, even today. There had also been a law that kept a close watch on large firms, the MRTP Act. If they wanted to grow, they had to ask. This part was cut away as well. For imports, permits and quotas went away. Customs duties took their place, and then these were lowered as well. And many fields that had belonged only to the State were opened, steel for example, telephones, air travel. And the State's own firms? Here you need two words. If the government sells a small part of its shares, and still decides, that is disinvestment. If it sells so much that somebody else decides afterwards, that is privatisation. Like a family that takes in a lodger, or sells the house. Today there is a rule for that, since twenty twenty-one. In four important fields the State keeps only a few firms, a bare minimum. Atomic energy, space and defence are one of them, and banks and insurance another. In all other fields the State wants to get out. The firms are sold, or closed. And which part of the economy grew most from all this? Many had hoped, the factories. It was the services, software and telephones and banks. The government owns a firm that makes shoes, and that is not a strategic sector. What happens to it under the new policy? It is sold, and if nobody wants it, it is closed. Now Mr Wadhwa opens the register, and shows us a page. Of every hundred rupees that people brought me, he says, more than half did not belong to me. Some of it had to lie at RBI. That is CRR. And a very large part had to go into government paper. That is SLR. From the rest I made my loans, and the interest for them was written in a letter from RBI. A committee was asked to change this. It was led by Narasimham, a former governor of RBI. There were two committees with his name, and you must keep them apart. The first one, in nineteen ninety-one, took off the chains. Less CRR, less SLR. Banks may set their interest rates themselves. New private banks may open. But it also held up a mirror to the banks. Until then a bank could show interest as income although nobody had paid it. That ended. A bad loan must be called bad. You know the call centre where Vikas works. It was built with a loan from one of the new private banks, and those exist because of this report. The second one came seven years later. The chains were off, and now the banks had to become strong. Three things from it are asked. First, banks must hold capital not only for loans, but also against the risk that market prices fall, setting a small risk weight of two and a half per cent even on government bonds. Second, it stopped banks from hiding bad loans by giving a struggling borrower a new loan just to pay the old interest. The books look green like a painted lawn. This is called evergreening, and it was forbidden. And third, bad loans must become fewer. After provisions, below five per cent by the year two thousand, and three per cent by two thousand and two. It also said that a loan with a guarantee from a government is to be judged like every other loan. Someone in the paper says, the second Narasimham committee came in nineteen ninety-one and lowered SLR. What is wrong with it? That was the first one. The second came in nineteen ninety-eight, and made the banks strong. When you take the chains off, somebody must watch. So in nineteen ninety-four the Board for Financial Supervision was set up inside RBI, only to watch over banks. And how does it judge a bank? With marks, like in school. Is there enough capital? How good are the assets, and how good is the management? Then its earnings, its liquidity, and its systems. The first letters give a word that nobody forgets, CAMELS. These are steps of supervision. A Lok Adalat, where a bank and a borrower settle a small case, is not one. That is a way to get money back, not a way to watch banks. The money that came from abroad needed new rules too. The price of the rupee had been fixed by RBI. From March nineteen ninety-two there were two prices for a year, an official one and one from the market. A year later there was only one, made by the market. And from nineteen ninety-four rupees could be changed freely for all current payments. Alongside banking supervision, the stock market got its own statutory watchdog too, when SEBI was given its own law in nineteen ninety-two. In nineteen ninety-seven one more bad habit ended. Whenever the government had no money, RBI had simply printed a note for it, an ad-hoc treasury bill. Since then there is only a short advance with a limit, called ways and means advances. CAMELS, the board for supervision, Lok Adalat. Which of them is not a step of supervision? Lok Adalat."}]}, {"file": "part_2.mp3", "section": "The second round + Dewas, Malwa National Bank + Five questions, the way the paper asks them + From memory (N065–N096)", "turns": [{"speaker": "Teacher", "first": "N065", "last": "N096", "text": "Mr Wadhwa retired in two thousand and five. He says, we took down walls. But you, Mythili, had to build something in their place. She does not understand at once. Anusuya helps. When the walls are gone, you need good rules for all. This is the second generation of reforms. The FRBM Act, which keeps the State from spending too much. GST, one tax for the whole country. The Insolvency and Bankruptcy Code, for firms that cannot pay any more. And UPI, on which all of India pays by phone. Try to sort. No more licence for a loom. One tax for all states. Which belongs to the first generation, and which to the second? The licence was the first, and GST the second. Let us take the old register to Dewas, to Malwa National Bank. Harpreet is checking large loans there, and Ilyas from the loan department wants to defend one. You listen, and stop him where he is wrong. A road company has not paid for a hundred and ten days. Ilyas says, the state government has given a guarantee, so the loan is still good. Is he right? No. A guarantee from a state does not help here. After ninety days it is a bad loan like any other. He has an idea. We give them a small new loan, and with that they pay the interest. What is this called? Evergreening. It is forbidden. He says, in government bonds, at least, we need no capital, for they are safe. Which committee saw that differently? The second Narasimham committee. The price of a bond can fall, even if the State pays. And which body inside RBI will check all of this during the next bank inspection? The board for financial supervision, with its marks. Mr Wadhwa taps on the floor with his stick, once for each question. First. Faster growth, higher inflation, a smaller current account deficit. Which one was not a goal in nineteen ninety-one? Higher inflation. Second. What are the three weaknesses that Bhagwati found? Too much control, a closed door for trade and investment, and weak public firms. Third. After nineteen ninety-one, supervision was strengthened, banking was reformed, and the whole financial sector was reformed. Which of these did not happen? None of them. All three happened. Fourth. What does the State keep in strategic sectors under the policy of twenty twenty-one? Only a bare minimum of its firms. Fifth. Which part of the economy led the growth after the reforms? Services. Close the register, slowly, or we will all cough. Tell Mr Wadhwa his own story. The illness had three signs, and each got its answer. Which signs, and which answers? Too much control, liberalisation. Weak State firms, privatisation. The closed door, globalisation. In which year was each Narasimham committee? Nineteen ninety-one and nineteen ninety-eight. And what is the difference between disinvestment and privatisation? With disinvestment the State sells shares and may still decide. With privatisation somebody else decides. There is a question for you to take along. If the door is open now, somebody has to go through it. Who helps an Indian firm to sell abroad? There were once rewards for exporters, with names like MEIS. What became of them? Mr Wadhwa asks if he may keep the register. Deshraj says that this is against the rules. Then he turns around, and looks out of the window for quite a long time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

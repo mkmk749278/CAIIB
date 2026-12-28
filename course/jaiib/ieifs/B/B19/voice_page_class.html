@@ -1,0 +1,150 @@
+<title>B19 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B19 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B19/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Does the daily life pay for itself? + How much must be borrowed? + Without the old burden + Where does the money come from? + Until the tax comes in + Is it so bad? + Dindigul, Vaigai Bank + Five questions, the way the paper asks them + From memory (N001–N094)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N094", "text": "Who has a red pen? Mine is empty, and today I need it. I want to strike out one single line on the first page of the budget. In and out were the same, fifty-three point four seven lakh crore. And I asked you if there is no deficit. Of course there is. Among the money that comes in, there are nearly seventeen lakh crore of loans. If I borrow from you until the first, my purse is also full. But I am not rich. Today we learn four deficits. They look alike, and they are easy to mix up. But each of them answers its own question. This is where the marks lie, more than a hundred past questions come from this one topic. Start at home. Kashibai has her pension, and she buys rice and medicine. If the pension is not enough for the rice, she borrows for rice. That is the worst kind of loan, because on the next day nothing is left of it. With the government it is the same. Take the running costs, and take off the income from tax and other revenue. If something is missing, it is the revenue deficit. Running costs forty-one point two five lakh crore, revenue thirty-five point three three. Nearly six lakh crore are missing. That is one and a half per cent of the GDP. Revenue expenditure nine thousand two hundred crore, revenue receipts eight thousand. What is the revenue deficit? Twelve hundred crore. But wait, some grants given to States go toward building real things like a road. Even though a road came out of it, that grant is counted under running costs, which is not fair to the government. So you take these grants off again. What is left is the effective revenue deficit. It is in our budget since twenty eleven to twelve. Our revenue deficit is five point nine two lakh crore, and grants for building assets are four point nine three lakh crore. Subtract them, and only about one lakh crore is really borrowed for rice, zero point three per cent of the GDP. Revenue deficit eight hundred, grants for bridges three hundred. How much is the effective revenue deficit? Five hundred. Second question, the most famous one. How much is missing altogether, if nobody lends us anything? This is the fiscal deficit. Take all that is spent, running costs and bridges. Then take off all that comes in without a debt. What comes in without a debt? The revenue, the old loans that come back, and the shares that were sold. The borrowing stays out. Now with the real numbers. Fifty-three point four seven go out. Thirty-five point three three come as revenue, and one point one eight as loans recovered and shares sold. So sixteen point nine six lakh crore is the gap. And look, that is the line I have struck out. The fiscal deficit is exactly what must be borrowed. Nobody says it in crores. It is said as a part of the GDP. Four point three per cent. Now you. Total expenditure nine hundred, revenue receipts six hundred, loans recovered fifty. How large is the fiscal deficit? Two hundred and fifty. Total expenditure one hundred, revenue fifty, nothing else. How much must be borrowed? Fifty. One old question gave these two numbers, and then a fiscal deficit of seventy beside them. That does not fit together. But remember the rule. What must be borrowed is the fiscal deficit, never something else. Can the revenue deficit be larger than the fiscal deficit? Many papers write, it is always larger. This is wrong. In most years it is smaller, because it is only the rice, and in the fiscal deficit are the rice and the bridges. There is one related figure too. The government does not only borrow; it also lends money, to the States for example. If you take off what it has lent on, you get the net fiscal deficit. From the gross to the net fiscal deficit. What do you take off? The net lending. Third question. A family has an old housing loan, taken by the grandfather. How do they live today, if you leave out the interest on the old loan? Take the fiscal deficit, and take off the interest. This is the primary deficit. No other question in this paper has come so often, close to fifty times. Sixteen point nine six, minus fourteen point zero four. Two point nine two lakh crore is left, which is zero point seven per cent of the GDP. Do you see what that means? Of nearly seventeen lakh crore that we borrow, fourteen go only to pay interest on old loans. Never add the interest. You take it off. Fiscal deficit twelve point five trillion, interest one point eight. The primary deficit? Ten point seven trillion. Now the harder kind. The primary deficit is below zero. What does that tell you about the interest? The interest is larger than the whole fiscal deficit. Without the old loans there would even be something left over, which shows the borrower is carrying a heavy interest burden. And one more. The fiscal deficit goes from one hundred down to ninety. The primary deficit goes from forty up to fifty. What happened to the interest? At first it was one hundred less forty, that is sixty. Then ninety less fifty, that is forty. The interest has fallen. An old key says that it has risen. You have worked it out yourself, so trust your sum. One quick exam twist: a past paper even used this primary deficit idea for a bank. There, setting aside more money for bad loans counts as a cost other than interest, so it can push the bank into a primary deficit. Something is missing, so it must come from somewhere. This is called deficit financing. Mostly the government borrows in the market. It sells government securities, and treasury bills for the short time. It takes the small savings of the people, from the post office. And a little it borrows abroad. It can use up its cash that lies with the Reserve Bank. And the Reserve Bank itself can lend. If the Reserve Bank lends, new money comes into the country. This part has its own name, monetised deficit. What the government does not do is walk up to a private company and ask for a loan. On an exam MCQ, that is usually the wrong option. Market loans, cash with the Reserve Bank, a loan directly from a private company, foreign loans. Which is not a method? Directly from a private company. Taxes come in four times a year, in heaps. But salaries are due every month. So in some weeks the box is empty, though the year is good. For these weeks the Reserve Bank gives an advance. It is called ways and means advances. It is a bridge, not a way to pay for the deficit. If the government needs still more than the limit, it is an overdraft. This may not last longer than ten working days in a row. Before nineteen ninety-seven it was simpler, and more dangerous. The government wrote a paper, the ad hoc treasury bill, and the Reserve Bank had to give the money. Since April nineteen ninety-seven this has stopped. With it went an old number, the budgetary deficit. It was the gap that was left even after the borrowing. So in old books you find this line. Fiscal deficit is the budget deficit plus the borrowings. How long may an overdraft last? Ten working days in a row. A loan for a railway line can earn its own interest. But if the State borrows too much, three things happen, and one brings the next. When the government borrows heavily from the same banks as a private businessman like Mr Bakshi, loans become costlier, so he drops his plan to build a second brick kiln. This is called crowding out. And if the money comes from the Reserve Bank, prices rise. And next year there is more interest to pay, so the deficit grows again. Because yearly borrowing piles up, policymakers also track the Centre's total debt, now fifty-five point six per cent of GDP, and aim to bring it down. The law for this is the Fiscal Responsibility and Budget Management Act, FRBM. It sets targets for the deficit and the debt. The government borrows much, and firms get no cheap loans any more. What is this called? Crowding out. Now let us test all of this with a quick timed drill. In Dindigul, Kavya is quizzing a class of trainees, and Prakash is keeping the time strictly. A State spends one thousand two hundred crore. Its revenue is nine hundred, and it has sold shares for forty. What is the fiscal deficit? Two hundred and sixty crore. It pays one hundred and ninety in interest. And the primary deficit? Seventy. Next year, the fiscal deficit is two hundred and fifty and the primary deficit is ninety. How much interest is that, and has it risen from one hundred and ninety? One hundred and sixty. It has fallen. In June the salaries are due, and the tax comes only in July. What does the State use, a new bond or the advance of the Reserve Bank? The ways and means advance. Give me back the red pen, now you are the ones who strike out. First. Revenue deficit less grants for assets. What is it called? Effective revenue deficit. Second. Which deficit shows the whole borrowing? The fiscal deficit. Third. How do you get from there to the primary deficit? Less the interest payments. Fourth. True or false: in a growing country, the fiscal deficit must always be zero by law? No. Fifth. In which year was the concept of budgetary deficit discontinued? Nineteen ninety-seven. Write four lines on your page, one below the other, and beside each its question. Which are they? For daily life, the revenue deficit. Without the road grants, the effective one. For all borrowing, the fiscal deficit. And without old interest, the primary deficit. From where does the money come? Which three can you name? The market, small savings, and loans from abroad, for example. With this the second module is done. You know now how the country earns, spends and borrows. And one thing you will have asked yourself. Out of its total borrowing, the government raises eleven lakh crore in one year just by selling bonds in the market. Who buys them? Where is this market, and who watches over it? That is the next module, the financial system, and we ourselves are in it. Now go and sleep, the red pen stays with me."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

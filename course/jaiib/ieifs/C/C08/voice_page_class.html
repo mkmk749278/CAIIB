@@ -1,0 +1,150 @@
+<title>C08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Coins at the counter + Who makes the money? + How large may a note be? + What stands behind it? + The half-eaten note + Who takes it away again? + A table at the fair + How much may a bank lend? + Morena, Chambal Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "Hear that rattle? That is Ratan's tin box, three hundred coins of ten rupees. And he holds the five hundred rupee note in two fingers, because it is still a little wet. His goat has chewed it. The boy at the counter said coins are taken only up to a thousand rupees, because that is the law. And I asked you if he may send Ratan away. No, he may not. The boy has half of a rule in his head. There is a limit of a thousand rupees, but it is for the shop, not for the bank. Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we check the same for our own bank, where it may open a counter, and how much it may lend. If you buy a cow and pay with coins, the farmer must take them up to one thousand rupees. Above that he may say no. And if you have old fifty paise coins, he must take them only up to ten rupees. This is in the Coinage Act. But if somebody brings coins to his own account, the Reserve Bank has set no limit at all. So we count Ratan's three hundred coins. It takes a while, and Deshraj does it with his eyes closed. A customer wants to put five thousand rupees in coins into his account. Up to how much must we take? All of it. Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, so it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times. But there is one small note that is not from it. The one rupee note. It is made by the government, and so are all the coins. They only go through the Reserve Bank's hands on their way to you. Look closely at a one rupee note. It carries the signature of the finance secretary, and not the governor. And nobody else in India may issue a paper that promises cash to whoever brings it. That would be a private banknote. Who issues the one rupee note? The Government of India. And which section gives the Reserve Bank its right to the others? Section twenty-two. The largest one in your purse today is five hundred. But how large could it be? Section twenty-four allows up to ten thousand rupees. It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them. You already know section twenty-two is for notes and section twenty-four is for note sizes. Just before them are sections twenty and twenty-one, for the Central Government's account: by section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement. What is the largest note that the law allows? Ten thousand rupees. Now let us look at that five hundred rupee note. It is only a piece of paper, so what makes it worth five hundred? In the Reserve Bank there are two departments, like two rooms. The Issue Department has only one job, to issue the notes. Everything else is done by the Banking Department. For each note that goes out, the Issue Department must hold something of value. Gold coins and gold bars, foreign securities, rupee coins, and securities of our government. What does not lie in the Issue Department? Silver bars. And loans that the Reserve Bank has given to banks or governments. Those belong to the Banking Department. And how much of it must be in gold and foreign securities? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold. That is very little for all the notes of India. But it is the law, and in truth they hold far more. You find this minimum reserve rule in section thirty-three of the same Act. It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country. Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department? Silver. Out of that minimum two hundred crore, how much must be in gold? One hundred and fifteen crore. Ratan asks, do I have a right to a new one? The answer is a little hard. By section twenty-eight nobody has a right to the value of a note that is lost, stolen or torn. But the Reserve Bank gives it back as a matter of grace, by its own rules. It depends on how much of the note is still there. The goat has left more than two thirds. So we lay it flat, we measure it, and Ratan gets his money. Does a customer have a legal right to a new note for a burnt one? No. It is only a matter of grace. You remember the evening in November twenty sixteen. From midnight on, the old five hundred and thousand rupee notes were no longer money. Who can do that? Not the Reserve Bank alone. Its board recommends it, and the Central Government declares it in the Gazette. And then in May twenty twenty-three they said goodbye to the two thousand rupee note. Many call this demonetisation too, but it was not. It was only taken out of circulation. It was still good money, you could deposit or exchange it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act. From the twenty-third of May people could change them, up to twenty thousand rupees at a time. That is ten notes. Who can declare that a note is no longer money? The Central Government, when the board of the Reserve Bank recommends it. Ratan's box is empty, and Deshraj asks him, where do so many coins come from? From the fair, he says. Next month there is another one, and he wishes our bank had a table there. So take a guess: if we want to stand at that fair with a table for ten days, must we ask the Reserve Bank first? No. For a temporary counter in the same town, a bank needs no permission, if it stays for not more than one month. But a counter that stays, for example in a college, is something else. That is an extension counter, and it counts as a full banking outlet. And whom does a branch serve? First its own streets, and the villages just around it. That is its primary territory. What lies beyond is its secondary territory. Do the banks really reach everybody in this way? The Reserve Bank measures it once a year, in July. The number is called the Financial Inclusion Index, and it goes from zero to a hundred. Suppose a bank runs a counter in a college all year round, is that temporary, or a full banking outlet? An outlet. Who publishes the Financial Inclusion Index? The Reserve Bank. Behind the notes of the Reserve Bank there is gold. And what stands behind the loans of our own bank? Its own money, the money of its owners. This is called capital. If a loan goes bad, the loss is taken from this money first, and not from the deposit of Munni Bai. So the rule says how much of it a bank must have. For every hundred rupees of risky loans, the world rule asks for eight rupees of capital. India asks for nine. Then comes a cushion for bad years, two and a half. So eleven and a half in all. Of the nine, at least seven must be the strongest kind of capital, which absorbs a loss first. It is called Tier one. And most of it, five and a half, must be ordinary shares and retained profits. Without the cushion, how much capital does India ask for on a hundred rupees of risky loans? Nine rupees. Now a second rule, and it uses the same Tier one. Never put all eggs in one basket. One borrower may get at most one fifth of it, twenty per cent. And a family of companies that belong together may get at most one quarter, twenty-five per cent. Our Tier one capital is a thousand crore. How much may one borrower get? One fifth, two hundred crore. Now let us test these rules at another branch in Morena, where Manoj handles four customers during a busy week. A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them? Yes, all of them. A woman has burnt a note in the oven, and says, the law gives me a new one. Is that right? No. She may get a new note, but only as a matter of grace. Head office wants a counter at the Gwalior fair for twenty days, and the bank already has a branch there. Must it ask the Reserve Bank first? No, because the temporary counter is in the same town for less than one month. And a steel firm wants five hundred crore. The bank's Tier one capital is two thousand. Is that allowed? No. A fifth is four hundred. Ratan waits for his receipt, so we have five minutes. First. Which section allows notes up to ten thousand rupees? Twenty-four. Second, in twenty twenty-three, was the two thousand rupee note demonetised, or withdrawn? Withdrawn. Third. Up to how much must a shopkeeper take ten rupee coins? Up to one thousand rupees. Fourth. Our Reserve Bank, is it a bank that wants as much profit as possible? No. It is the central bank. It works for the country. Fifth. Gold, foreign securities, loans to banks. Which one is not in the Issue Department? The loans. The tin box is empty, and Ratan leaves it to us as a present. Who makes what, the notes, the one rupee note, and the coins? Notes by the Reserve Bank. The one rupee note and the coins by the government. What is the minimum reserve that must stand behind the notes? Two hundred crore, with one hundred and fifteen in gold. One picture before you go. Next to the station there is a small finance company. It has framed a paper from the Reserve Bank, and hung it in the window. What gives the Reserve Bank power over a company that is not even a bank? And could the Reserve Bank buy this company, if it wanted to? Now go, and wash your hands, please. You have been holding the note that the goat chewed."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

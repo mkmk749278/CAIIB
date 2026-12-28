@@ -1,0 +1,150 @@
+<title>D12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + From FERA to FEMA + Two kinds of payment + How much each person may send + When somebody breaks the law + The screen with the real price + Rewa, Tons Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N100)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N100", "text": "Dr Bhavna has left her clinic full of patients to be here, so we will start with her letter right away. The university in Leeds wants forty thousand dollars for her son's fees. I asked you whether she may send it, whom she must ask, and where she gets a good price. She may. She does not have to ask the Reserve Bank, only her own bank. And for the price there is now a screen that shows her what the market pays. Today we cover the law behind it, the yearly limit for each person, what happens when somebody breaks the law, and that screen. When India became independent, dollars were so scarce that every single one was counted. In nineteen forty-seven came a law to guard them, the Foreign Exchange Regulation Act, or FERA. In seventy-three it became even stricter. Anyone who broke it was treated as a criminal. Then the country opened up. The new law is the Foreign Exchange Management Act of nineteen ninety-nine, FEMA. It has been in force since the first of June, two thousand. One word changed in the name, regulation became management. And the aim changed too. It wants to make trade easy. The Reserve Bank looks after it. It also decides who may deal in foreign money. Such a bank or firm is called an authorised person. Bank guarantees that go with foreign direct investment are its business too. Which law came first, FERA or FEMA? FERA. Who gives a bank the licence to deal in dollars, SEBI or the Reserve Bank? The Reserve Bank. Since when has FEMA been in force? Since the first of June, two thousand. FEMA divides all payments into two kinds. The question is, does something remain afterwards? Dr Bhavna pays the fees. The money is spent, and she owns nothing abroad afterwards. This is a current account transaction. But if she buys a flat in Leeds, she owns something there. If a company borrows in dollars, it owes something there. These are capital account transactions. The law says it like this. A capital account transaction changes what you own or what you owe across the border. And everything else is current. Now the rule that is asked. Current account payments are free, unless something is forbidden. Capital account payments are the other way round. They are restricted, unless they are allowed. Mr Bakshi imports a kiln from Italy and pays through his bank, for example using a bank payment promise called a letter of credit; because it is trade in goods rather than an asset held abroad, that is a current account payment. A tourist pays for a hotel in Rome. Current or capital? Current. A man in Itarsi buys shares of an American company. Current or capital? Capital. He owns something abroad. Payments on the capital account are free unless forbidden. Is that right? No, that is the rule for the current account. For ordinary people there is one simple limit for both kinds together. It is the Liberalised Remittance Scheme, LRS. Two and a half lakh dollars for each person in each financial year. It covers studies, travel, gifts and hospital bills, and also foreign shares and a flat. A child has this limit too. The parent signs for it. But a company, a partnership firm, a trust and a Hindu undivided family cannot use it. It is only for individuals. What does Dr Bhavna have to bring? Her PAN, and the form for sending money abroad, Form A two. One document that exam options often try to trick you with is the foreign inward remittance certificate, which is only for money coming in from abroad. She is sending money out, so she does not need it. How much may Dr Bhavna send in one financial year? Two lakh fifty thousand dollars. She sends forty thousand for the fees. How much could she still send this year? Two lakh ten thousand dollars. Nisar's partnership firm wants to use this scheme. Can it? No, only individuals. What if somebody does not follow FEMA? He pays money, a penalty. It is a civil law, not a criminal one. If the amount is known, the penalty is up to three times that amount. If the amount cannot be counted, it is up to two lakh rupees. And if he goes on breaking it, up to five thousand rupees more for every day. Who investigates such a case? The Directorate of Enforcement, the E-D. The case is then heard and decided by an officer called the adjudicating authority. If you do not agree, you can appeal. If a junior officer decides the case, your appeal goes to the Special Director for appeals. Above that is the Appellate Tribunal. It hears appeals against the Special Director, and also directly against orders of senior officers. So the ladder has three steps. The officer, the Special Director, the tribunal. Somebody sent ten lakh rupees abroad against the rules. What is the maximum penalty? Three times ten, thirty lakh. Who investigates cases under FEMA? The Directorate of Enforcement. Where do you go if you do not agree with the Special Director? To the Appellate Tribunal. Now for Dr Bhavna's last question: how does she get a fair price? In the past, a small customer never knew the real market price of a dollar. The bank named one, and he paid it. Since August twenty nineteen there is a platform for them, FX-Retail. The Clearing Corporation of India, CCIL, runs it. More than fifty past questions are about this platform. The customer sees the market price of the dollar in rupees and can place an order himself. He needs no licence, but his bank must approve him first. For the bank it is good as well. It does not have to hold the dollars itself and bear the risk of the price. He can choose the settlement day: cash for today, tom for tomorrow, spot for two working days later, and also a forward for up to thirteen months. What he cannot get there is a currency future, standardised contracts like futures are traded only on a stock exchange. One single deal may be up to five million dollars. But there is no limit on how many deals he makes in a day, even though exam options often invent one to trick you. And the charge? Nothing up to fifty thousand dollars a day. Above that, it is a tiny fee of zero point zero zero zero four per cent, that is three zeros and a four after the decimal. Since October twenty twenty-five it is also connected with the Bharat Connect payment network, so people can reach it from a payment app. Dr Bhavna buys forty thousand dollars there today. What does the platform charge her? Nothing. Who runs FX-Retail? CCIL. Halke wants a forward for fifteen months there. Is that possible? No, at most thirteen months. Now let us try all of this at another counter. In Rewa, Padma has come to Tons Mercantile Bank with a list, and Deepak answers. She wants to send one lakh eighty thousand dollars this year, for American shares and for her daughter's fees. Is that allowed? Yes, it is under two lakh fifty thousand. Which part of it is a capital account transaction? The shares. She also wants to buy dollar futures on FX-Retail. What does Deepak tell her? They are not available there. And her brother's company would like to send money under the same scheme. Can it? No. The scheme is only for individuals. Dr Bhavna has ten minutes left, and so do we. First. What does the letter M in FEMA mean? Management. Second. What is the largest single deal on FX-Retail? Five million dollars. Third. Under FEMA, what is the penalty if the amount is not known? Up to two lakh rupees. Fourth. Spot, forward, futures. Which one is not on FX-Retail? Futures. Fifth. A resident buys a house in London. Is it a current or a capital account transaction? A capital account transaction. Now fold the letter and put it away. What is free under FEMA, and what is restricted? Current account payments are free unless they are restricted. Capital account payments are restricted unless they are permitted. And on FX-Retail, what are the single-deal limit, the daily free limit, and the longest forward period? Five million dollars for one deal, free up to fifty thousand a day, and thirteen months. Doctor, your patients are waiting, and so is Halke. He gets his dollars from Spain only in three months, and he is worried. If the dollar falls until then, he gets fewer rupees. Can he fix the price today? And what does it cost him? Hold the door for the doctor."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

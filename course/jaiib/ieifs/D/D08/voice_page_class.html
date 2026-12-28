@@ -1,0 +1,150 @@
+<title>D08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Three, fifteen, one + Who gets how much? + The people around the table + Rukhmini's blocked money + Only for the large ones + Vidisha, Bina Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N101)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N101", "text": "Rukhmini, you are blocking the door with that umbrella. Come in, you are the right person today, you have just ordered your first share. She looks at her phone and says, the bank has not taken my money. But I cannot use it either. Exactly so. It is blocked. It leaves the account only when she really gets the shares. That was half of my question. The other half was Nisar. He earned four crore last year, may he go to the public? No, not on the normal road. We begin with him. SEBI does not want a tailor with a good story to collect money from ten thousand teachers. So it asks for three numbers. The first. Net tangible assets, meaning things you can touch like land, machines, and stock, worth at least three crore, in each of the last three years. The second. An operating profit, that is profit from the real business, of fifteen crore on average over three years. The third. A net worth, that is, assets minus all debts, of one crore in each of the three years. Three, fifteen, one. That is assets, profit, net worth. There is a small rule in the first one. Not more than half of these assets may be cash and the like. Nisar with his four crore fails at the second number. Is it over? No. There is another road. On this road he must give at least seventy-five per cent of the shares to large institutions. They can judge him, and if they do not want him, there is no issue. And the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months. If most of the issue money goes into buildings and machines, that promoter lock-in period is three years. What must the average operating profit be on the normal road? Fifteen crore. And the net worth? One crore. Normally, for how long is the promoter's twenty per cent locked? Eighteen months. Now the shares are shared out. There are three groups. Small people up to two lakh, the retail investors. Rich people and firms over that. And the large institutions. On the normal road the small ones are protected. At least thirty-five per cent for them. At least fifteen for the rich ones, and at most fifty for the institutions. On the second road, those shares are reversed. At least seventy-five for the institutions, at most fifteen for the rich, and at most ten for the small. Listen to the words at least and at most. Half of the wrong options only change these. And there must be at least a thousand people who get shares. If the price jumps wildly in the first weeks, there is a brake: the company may give out up to fifteen per cent more shares than planned to add supply and calm the price, called the green shoe option. It is named after a shoe factory that did it first. An issue on the normal road is worth two hundred crore. How much must go to retail investors at least? Thirty-five per cent, seventy crore. On the second road, what do the institutions get, at least or at most seventy-five per cent? At least. What is the green shoe good for? To keep the price steady after listing. Nisar cannot do this alone. First he needs a merchant banker, who leads everything. The merchant banker must be registered with SEBI. Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories. Syndicate members, such as registered brokers, collect the share applications from investors. And an underwriter promises, if nobody buys, I buy. If this promise is given early, before the issue opens, it is hard underwriting. Soft underwriting comes later, when the price is known, and it is a smaller risk. And after the issue closes, who checks whether Nisar really builds a hall instead of buying a car? If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI. Earlier it was a bank. Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count. And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank. An issue has ninety crore of new shares, and thirty crore of old shares that owners sell. Is a monitoring agency needed? No. Only the ninety count. Who leads the whole issue? The merchant banker. A depository participant, is it an agent or an owner? An agent. Now let us return to Rukhmini's blocked money: earlier, people sent a cheque and their money was gone for weeks. If they got nothing, they waited for it to come back. Now it is ASBA, Application Supported by Blocked Amount. Her bank blocks the money, but it stays in her account and even earns interest. A bank that may do this is a self-certified syndicate bank. If she gets half of the shares, half is taken, and the rest is free again. ASBA is now mandatory for every public issue. All applications go through ASBA, with no cheque and no draft. And up to five lakh rupees a person must use UPI for it. Before twenty twenty-two UPI stopped at two lakh. Do not mix this with the investor category. She is a retail investor only up to two lakh, though by UPI she may apply up to five lakh. And if they free the money too late? Then they must pay her fifteen per cent interest a year. Where is Rukhmini's money until she gets the shares? In her own account, blocked. She orders for three lakh. Must she use UPI? Yes, it is under five lakh. And is she then a retail investor? No. Retail ends at two lakh. A listed company needs money fast. A public offer takes months. Before two thousand six many went abroad for it. So SEBI made a quick door at home, the qualified institutions placement, QIP. Only listed companies may use it, and only qualified institutional buyers may buy. That means funds, insurers, banks. Besides shares, companies can also raise long-term money through debentures, which are loans from investors, as you know. Some can be changed into shares later, they are convertible. The others are not. Anyone who holds a non-convertible one is a creditor and has no vote. If a company sells convertible debentures to the public, it needs three things: a credit rating, a debenture trustee who protects the holders, and a repayment reserve wherever the law requires one. Before we leave the market, one exchange term that helps settle trades, and shows up often in exams, is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting. On the stock exchange it is done with all at once, through the clearing house. That is multilateral. Can Rukhmini buy in a QIP? No, only the large institutions. Who protects the holders of debentures? The debenture trustee. Now let us test these rules with a quick branch case. At Bina Commercial Bank in Vidisha, Kavita puts two files on the table, and Pranav must find the mistakes. A company has net tangible assets of two crore. Can it go the normal road? No, it needs three. Its price band goes from two hundred to two hundred and fifty rupees. Is this allowed? No. A hundred and twenty per cent of two hundred is two hundred and forty. It wants a hundred and fifteen crore of new money. Who must watch how it is used? A rating agency. And an old man wants to pay for his shares by cheque. What does Pranav tell him? Not possible, only by ASBA. Rukhmini gets nothing until Friday, so she stays for five questions. First. What does the first A in ASBA stand for? Application. Application Supported by Blocked Amount. Second. How much do retail investors get at least on the normal road? Thirty-five per cent. Third. How many extra shares may a green shoe bring at most? Fifteen per cent of the issue. Fourth. From which amount of new money is a monitoring agency needed? Over a hundred crore. Fifth. Who may buy in a qualified institutions placement? Only qualified institutional buyers. Rukhmini, now you ask them. Which three numbers does SEBI want on the normal road? Assets of three crore, a profit of fifteen crore, a net worth of one crore. And what happens with the money in ASBA? It is blocked in the account until the shares are given. On Friday her shares will come, and on Monday they will be listed on the exchange. She will see a number that moves every second. Will she really have the shares on the same day when she buys more? And what stops the market, when everybody runs to the door at once? Shake the umbrella outside, please."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

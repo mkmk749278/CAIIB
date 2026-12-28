@@ -1,0 +1,150 @@
+<title>D17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The cost of one more + The word contribution + Costs that are half and half + What you can decide with it + Where it misleads you + Twenty out of fifty + Uthangarai, Noyil Bank + Five questions, the way the paper asks them + From memory (N001–N111)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N111", "text": "The hotel wants one hundred more jars, and it pays only thirty-five rupees for each. The jar costs forty. Marimuthu already has the phone in his hand to say no. Wait, says Sankari. If I make these hundred jars, does the landlord want more rent from me? No. The rent is paid, with or without the hotel. So what do these jars really cost me more? This one question is the whole class. We first divide the cost, then we meet the word contribution, and then a percentage that the paper asks for again and again. On Sankari's cost card, each jar takes twenty rupees of mango, ten of work, and ten of rent. If she makes one more jar, she needs more mangoes and more work, while the rent stays the same. So one more jar costs thirty rupees. That is the marginal cost. The cost of one additional piece. We take the selling price of a piece as fixed as well. Direct material, direct labour, direct expenses, and the variable overheads. All that grows with the number. Now the hotel. Thirty-five come in, and thirty go out. What remains from each jar? Five rupees. With one hundred jars, five hundred. So she takes the order. Marimuthu puts the phone down slowly. Counting in this way is called marginal costing. In the books also variable costing, direct costing, and out-of-pocket costing. Out of pocket, because you count only what really leaves your pocket for this piece. And what happens to the rent? It is not lost. It is written off in one sum, in the month to which it belongs. That is called a period cost. So two boxes. In the cost of the product go only the variable costs. The fixed costs belong to the time. The British institute CIMA says it like this. You find the marginal cost, and you see how the profit changes with the volume, by keeping fixed and variable costs apart. Fixed cost, variable cost, factory rent. Which one goes into the cost of the product here? Only the variable cost. Which costing is also called out-of-pocket costing? Marginal costing. Normally a jar sells for fifty rupees. Thirty are variable. So twenty rupees remain. But these twenty are not yet profit. They first help to pay the rent. They contribute to it. So they are called the contribution. And when the rent is paid, everything that still comes in is profit. So you can write the same word from the other side. Contribution is fixed cost plus profit. And if there is a loss, fixed cost minus loss. Put both together, and you have the main equation. Sales minus variable cost is the same as fixed cost plus profit. A shop sells one thousand pieces at five hundred rupees. The variable cost is three hundred. What is the total contribution? Two lakh rupees. And the fixed cost is fifty thousand. How much is the profit? One lakh fifty thousand. The trap is to take off the fixed cost already in the contribution. Do it only afterwards. With two products you add the contributions. The first gives fifty rupees on two thousand pieces, the second thirty rupees on three thousand. Together? One lakh ninety thousand. Profit plus fixed cost. What is that called? Contribution. An electricity bill has a fixed charge, and then a charge for each unit. It is neither fixed nor variable; it is a semi-variable cost. Before you can count in this way, you must cut such a cost in two. The simplest way takes the best month and the weakest month. In the printing shop next door, the best had one thousand posters and a bill of eight thousand. The weakest had six hundred posters and six thousand. Four hundred posters more cost two thousand rupees more. So how much is it per poster? Five rupees. The rest, three thousand, is fixed. This is the high-low method. You could also plot a scatter graph, or use the least squares method. And a sentence that is often wrong in the paper. In the short run, fixed costs vary with the output. True or false? False. The total stays the same. And the variable cost? Per jar it stays the same, but in total it grows. The hotel was the first case. A special order at a low price, when there is still time and room in the workshop. The second case. Make it or buy it? A lid costs her two rupees in material and work, and the dealer wants three. Then she makes it herself. The rent does not count here, unless something can be saved by buying. The third case comes often in the paper. Something is scarce, for example Esakkiammal's hours. Which product do you make first? Mango pickle gives twenty rupees a jar and takes twelve minutes. Lemon gives twenty-four rupees and takes twenty minutes. Which one first? The mango. In one hour it brings one hundred rupees, and the lemon only seventy-two. So it is not the contribution per jar that counts, but the contribution per scarce hour. And in a bad year it also helps to decide whether to close for some months. As long as something is left over the variable cost, going on is often better. Dealer's price against variable cost. Which decision is that? Make or buy. Now Marimuthu is so glad that he wants to sell everything for thirty-five. No. Then nobody pays the rent. In the long run every cost must come back, the fixed ones too. The price near the marginal cost is for the exception. A single order, an empty workshop, a hard season. And the auditor does not accept it for the balance sheet. There the stock must also carry its share of the factory rent. A-S Two and Ind A-S Two demand it. That other way is called absorption costing. Every jar absorbs a share of the fixed factory cost. And here is a fine difference. With absorption costing, whoever makes many jars and sells none shows a higher profit, because a part of the rent lies on the shelf. With marginal costing that is not possible. The profit grows only if you sell. Can the stock in the balance sheet be valued at marginal cost? No. And remember from last class, setting a standard and comparing actuals is standard costing, and marginal costing can be used together with it. Of the fifty rupees for a jar, twenty are contribution. Which percentage is that? Forty per cent. This is the profit-volume ratio, in short P/V ratio. It says how much of each rupee of sales is left for the rent and the profit. In some books it is called the contribution margin ratio. Fixed cost twelve thousand, price twelve rupees, variable cost nine. The P/V ratio? Twenty-five per cent. And the twelve thousand was only there to confuse you. Sales fifty lakh, variable cost thirty lakh. The ratio? Forty per cent. And now with two years. You are not told the variable cost, only the sales and the profit. In the first year, sales of forty-two lakh and a profit of three. In the next, seventy-seven lakh and a profit of ten. The fixed cost stays the same. So what the profit has gained comes only from the additional sales. Seven lakh more profit on thirty-five lakh more sales. The ratio? Twenty per cent. You can also work backwards. A new product needs a P/V ratio of twenty-five per cent, and its variable cost is three hundred rupees. What is the lowest price? Four hundred rupees. The three hundred are seventy-five per cent of the price. The trap is to add twenty-five per cent to three hundred. That gives three hundred and seventy-five, and it is wrong. And if the contribution is three hundred, with the same ratio, what are the sales? One thousand two hundred. How do you make the ratio better? A higher price, a lower variable cost, or more of the product with the better ratio. And a lower rent? That gives more profit, but the ratio does not move. What does the ratio tell a manager above all? How profitable a product is for each rupee of sales. Now let us test you in Uthangarai, on the road to the hills. At Noyil Bank, Nadhiya has a maker of plastic buckets at her desk, and Tharangini turns the pages of his file. A bucket sells for one hundred and sixty rupees, and the variable cost is one hundred and twenty. What is the P/V ratio? Twenty-five per cent. He sold for four lakh rupees, and his fixed costs are seventy thousand. The profit? Thirty thousand rupees. A school asks for two hundred buckets at one hundred and thirty rupees. His full cost is one hundred and forty-five, and half his machine stands idle. Should he accept? Yes. Each bucket still brings ten rupees more than it costs. Next month he moves to a cheaper hall. Does his ratio rise? No. Only his profit does. Tharangini drops the ruler into a bucket, and we take five questions, the way the paper asks them. First. How are fixed costs treated in marginal costing? As period costs, written off in full. Second. The price is five hundred, the variable cost three hundred and fifty. The contribution of one piece? One hundred and fifty rupees. Third. The contribution is one hundred, and the price two hundred and fifty. The P/V ratio? Forty per cent. Fourth. Somebody says, variable costs are not part of the product cost. Right or wrong? Wrong. They are the product cost. Fifth. Machine hours are scarce. By what do you rank the products? By the contribution per hour. A jar for fifty rupees stands before you. What is the main equation of marginal costing? Sales minus variable cost is fixed cost plus profit. What are the three ways to the P/V ratio? Contribution over sales. Price minus variable cost, over price. And change in profit over change in sales. Sankari now knows that each jar brings twenty rupees towards the rent. And the rent is six thousand. So how many jars must leave the workshop before the first rupee belongs to her?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

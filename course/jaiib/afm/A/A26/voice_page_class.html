@@ -1,0 +1,150 @@
+<title>A26 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A26 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A26/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Around the table + The one nobody wants to see + Two more for the list + What can go wrong for an auditor + Which branch first? + Free from everybody + The Reserve Bank at the door + Bonacaud, Agasthiya Bank + Five questions, the way the paper asks them + From memory (N001–N097)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N097", "text": "Straighten the chairs, they are here. Four people with four bags, and Isakki brings five teas, because he counts himself. Thenmozhi asked who comes and what each one looks for. That is the question of the exam as well. It describes a check in one sentence, and you have to say its name. We go around the table, from one to the next. Then you learn how the bank decides which branch is checked first, and what the Reserve Bank itself may do. An audit is a check by somebody who did not do the work himself. That is the whole idea. The first at the table is Mr Ganapathy. He comes from outside, a chartered accountant, once a year. A law demands it, and a law is also called a statute, so this is the statutory audit. He says whether the yearly accounts show a true and fair view. Next time we stay with him for a whole class. The second one is from our own head office. Her department checks how well the bank controls itself. Internal audit. The third one is hardly a guest any more. He sits with us every day and checks transactions right after we have made them. Concurrent audit. Concurrent means, at the same time. And the fourth one has only a calculator with her. Did we charge the right interest? The locker rent, the commission, the fees? She looks for income that has leaked away, that is the revenue audit. Which audit finds that locker rent was not collected for two years? The revenue audit. A fifth one is not here today, and Zakira is glad. The forensic auditor comes when there is a suspicion. He does not ask whether the accounts are fair. He asks who took the money, how, and where it went. And he collects it so carefully that a court can use it as evidence. This is the point that the paper always asks. One past question had four statements on him. He gathers evidence for a court. He only checks whether the sums are right. He finds out where accounts have been falsified. He avoids naming the person who did it. Which two are right? The first and the third. Is finding fraud also the main purpose of the statutory audit, that yearly check of the accounts? No. Its purpose is an opinion on the accounts. And what about internal audit? Its purpose is to help improve the bank's controls, risk handling, and daily operations. Computers need a check too: who is allowed to enter the system, is the data accurate, and does the bank keep running when the power fails? That is the information systems audit, or I-S audit. It is planned by risk as well, like the internal audit that we come to in a moment. For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting. And if a loan is big, somebody has to re-verify the property ownership papers, called title deeds, behind it. That is the legal audit. From what loan amount onwards does that apply, do you think? Five crore and above, and the title deeds are checked periodically until the loan is paid back. A loan of seven crore on a hotel. Is one look at the title deeds enough? No. They are checked again from time to time until it is repaid. Mr Ganapathy stirs his tea. Even a careful auditor can say, everything is fine, and be wrong. This danger has a name and a formula. First, some banking activities are risky by nature, such as foreign exchange dealings, big loans, and heavy cash handling. That is inherent risk. Second, the bank's own controls may not catch a mistake. Control risk. Third, the auditor may not find it either. Detection risk. Multiply the three, and you have the audit risk. Only one of the three is in the auditor's own hands. Which one? Detection risk. If he looks at more, he misses less. Now to the lady from head office. She has nine hundred branches and forty people. Earlier, her team went to every branch and checked every voucher. But where should you look first: at a quiet rural branch, or at a busy branch handling foreign exchange where three officers have just resigned? This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it. She asks two questions about each branch. How risky is the business? And how weak are the controls? Each answer is low, medium or high. Three ratings for business risk on one side, and three ratings for control risk on the other. How many boxes does that make on her sheet? Nine. The risk matrix with nine cells. In the worst corner both are high. That is extremely high risk, and there she does not take samples. She checks every single transaction. How often must the bank make this assessment? At least once a year. The Board of the bank decides on the policy. It may leave the yearly plan to its Audit Committee. What are the two sides of the nine boxes? The risk in the business, and the risk in the controls. The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would have a bias toward our loans. Her department does no daily work that it later has to check. It even checks the risk management department. First, the branch itself runs daily operations and does the first check. Second is the risk management department, and third is internal audit. Together they are called the three lines of defence. May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people. A retired officer of the bank can also be engaged to help with internal audit, for three years at most. At the top stands the head of internal audit, a senior executive. He or she stays for at least three years, if possible. And for the internal audit staff, the Board sets a minimum posting period as well. Now here is a point that they often twist in the exam. Even if the head of internal audit reports to the managing director, the Audit Committee must still meet the head of internal audit alone, without the managing director. How often? At least once in every quarter. An exam statement says, twice a year. Is it right? Wrong. Four times. Isakki whispers, and what if the Reserve Bank comes? That is not an audit. That is an inspection. An audit asks, are the accounts true and fair, do the controls work? An inspection asks, do you keep to the rules, are your loans healthy? The right to do it stands in the Banking Regulation Act, section thirty-five. The Reserve Bank may inspect any bank at any time. And if the Central Government asks for it, it must. The bank gets a copy of the report. And if the inspection shows that a bank is harming its depositors, the Central Government has two strong powers. It can forbid the bank to take new deposits. And it can tell the Reserve Bank to go to court and have the bank closed, that is, wound up. What is section thirty-five about? Inspection of banks. Over all this supervision in the Reserve Bank sits a board of its own. The Board for Financial Supervision. The Governor chairs it, and it normally meets every month. It was set up in November nineteen ninety-four, by regulations under section fifty-eight of the Reserve Bank of India Act. A statement says, by regulations of nineteen forty-nine. Is that right? Wrong. Nineteen ninety-four. Now let us test you between tea bushes and mist. At Agasthiya Bank in Bonacaud, Lissy opens the door for the guests, and Naushad guesses who they are. The first says, I am here because sixteen gold loans have false names on them, and the police want papers. Who is it? The forensic auditor. The second says, last year your control was good and your business simple, so I come only for two days. Which audit is it? Risk based internal audit. The third says, thirty accounts were charged nine per cent instead of ten. Which audit is he from? Revenue audit. Is bank audit done only to see whether rules are kept? Naushad says yes. Is he right? No. It also looks at the truth of the accounts, at controls, and at operational lapses. The teas are finished and the bags are open, let us test you with five exam questions. First: what is the formula for audit risk? Inherent times control times detection risk. Second. What is the primary purpose of a forensic audit? To investigate fraud and gather evidence for a court. Third. Whose duty is it to check whether the bank's rules and accounting policies are followed, the staff who write the books or the auditor? The auditor's. Fourth. May a bank outsource its internal audit? No. Fifth. Who is the chairperson of the Board for Financial Supervision? The Governor of the Reserve Bank. Help Isakki collect the five cups, one main type of bank audit for each cup. Which five do you remember? Statutory, internal, concurrent, revenue, forensic. And for computers and title deeds, two more. When does internal audit test every transaction? When both risks are high. Three of them have gone to the vault. Only Mr Ganapathy is still sitting there, and he has taken a paper out of his bag. It is a letter, and the Reserve Bank had to agree before he was allowed to come at all. How does somebody become the auditor of a bank, asks Thenmozhi, and for how long? Pull up a chair, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C21 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C21 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C21/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The sum + Three kinds, and the tax + Up to a point + Which weights? + What moves it from inside and outside + The next rupee + How much should a firm invest? + One bar for everybody? + What the issue costs + Three beliefs that are wrong (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Sankari has six lakh of her own, at fifteen per cent, and four lakh from the bank, at ten. She says, the middle of ten and fifteen is twelve and a half. Isakki makes tea and knows better. If I pour in six cups of milk and four cups of water, it tastes more of milk. So the average must lie nearer to fifteen. Today we find it, and it is one of the surest marks in this paper. The weighted average cost of capital. In the paper it is written as WACC. After that we see which weights you may use, what the next rupee costs, and three beliefs that are wrong. Six lakh out of ten lakh is her own, so its weight is sixty per cent. The bank's share is forty per cent. Now each weight times its cost. Sixty per cent of fifteen is nine. Forty per cent of ten is four. Together thirteen per cent. So thirteen, and not twelve and a half. Isakki was right with his milk. You can check it with rupees. She must earn ninety thousand for herself, and forty thousand for the bank. A lakh and thirty thousand on ten lakh is thirteen per cent. A firm has two crore. One crore twenty lakh is equity, and eighty lakh is debt. What are the weights? Sixty per cent equity, and forty per cent debt. Debt is thirty per cent, and costs twelve. Equity is seventy per cent, and costs twenty. What is the WACC? Seventeen point six per cent. Most companies have a third kind of money, preference shares. Nothing changes. Three weights, three costs, and add. Before you begin, look at the debt. Is its cost given before tax or after tax? If before, take the tax off first. Here is one from the paper. Equity forty per cent, at fifteen. Preference shares twenty per cent, at ten. Debt forty per cent, at eight before tax. The tax rate is thirty per cent. First the debt. With thirty per cent tax, you keep seventy per cent of the cost, so eight times zero point seven is five point six. Now multiply each weight by its cost and add: forty per cent of five point six gives two point two four for the debt, two for the preference shares, and six for the equity. Ten point two four per cent. The tax touches only the debt. Not the preference shares, and not the equity. Now you, with paper. Equity fifty per cent, at sixteen. Preference ten per cent, at twelve. Debt forty per cent, at nine before tax, and the tax is twenty-five per cent. What is the WACC? Eleven point nine per cent. The debt costs six point seven five after tax. If no tax rate is given, take the cost of debt as it stands. Half equity at fifteen, half debt at nine. What is the WACC? Twelve per cent. And if the firm changes to thirty per cent equity and seventy per cent debt? Ten point eight per cent. It falls, because there is more of the cheap money. So does more debt always make the average fall? No, the average follows a U shape. The ratio of debt to equity goes from one to one, to two to one. At first the average falls, because debt after tax is cheaper than equity. But if the debt becomes too much, the bank asks for more, and so do the shareholders. Then the average climbs again. What is this number good for? It is the bar that a new project has to jump over. If it brings less than the WACC, the firm becomes poorer. But only for a project with the same risk as the firm has already. A project brings eleven per cent, and the WACC is twelve. Do you accept it? No. Where do we take the weights from? The easy way is the balance sheet. These are book value weights. They are simple, they do not jump about, and a firm without a listed share has them too. But they are old. A share was once sold for ten rupees, and today it stands at sixty. The balance sheet still says ten. So in theory market value weights are better. They show what the money is worth today. And there is a third way, target weights. Those are the mix that the firm wants to reach. Let us see how much it matters. After tax, debt costs eight per cent, preference shares ten, equity fifteen. In the books there are forty lakh of debt, ten lakh of preference shares and fifty lakh of equity. That gives eleven point seven per cent. In the market the equity is worth a crore and fifty lakh. Now the total is two crore, and equity has a weight of seventy-five per cent. The average climbs to thirteen point three five. Because the expensive part has grown. Mind the reserves here, the past profits kept in the business. In book value you add them to share capital, but in the market price they are already built in, so never count them twice. Which weights are preferred in theory, book value or market value? Market value. Some things push the WACC up and down, and the firm cannot control them: market interest rates, the tax rate, inflation, and the extra return the market demands for risk. And three things it has in its own hands. Its capital structure, its dividends, and the projects that it chooses. If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because interest saves you tax, and that tax shield grows. Dividend policy, capital structure, investment policy, market interest rates. Which one is not internal? The market interest rates. Now let us look not at the money you have, but at the money you still need. The next rupee often costs more than the last one. Think of mangoes from your own tree. They cost you little. When the tree is empty, you must go to the market. A firm's own tree is its kept profit. When it is used up, new shares must be sold, with all the issue costs. What the next rupee costs is the marginal cost of capital. And for a new project this counts, not the old average. At which amount does the tree run empty? This is the breaking point. A firm has thirty lakh of retained earnings, its kept profit, and wants sixty per cent equity in its mix. Thirty divided by zero point six is fifty lakh. Why fifty, and not thirty? Because to each thirty lakh of its own, twenty lakh of debt is added. Up to fifty lakh, the money costs eleven point six per cent. For each rupee above it, twelve point two. A firm has twenty lakh of kept profit, and equity is to be fifty per cent. What is the breaking point? Forty lakh. Now picture two lines on one sheet. The first plots the return of each project, highest on the left, so the line slopes down. The second line shows the cost of each new rupee of capital, and it climbs. Where they cross, you stop. Up to there each project brings more than it costs. This is the optimal capital budget. One project brings fourteen per cent, the next thirteen, and the last twelve. Money costs eleven point six per cent for the first two, and twelve point two per cent for the last one. Does the last one get through? No. Twelve is less than twelve point two. Sometimes a firm stops earlier, because it cannot or will not raise more. That is called capital rationing. Suppose a big firm has a quiet water works, and a wild film studio. It uses one WACC for both. Then the studio gets too much money, because the bar is too low for it. And the water works gets too little, because the bar is too high. So each division needs its own bar, by its own risk. To find the risk, you look for a listed firm that does only this one business. This is the pure play method. A safe division brings nine per cent, and its own money costs seven. The WACC of the whole firm is twelve. Is it a good division? Yes. It brings more than its own cost. Selling new shares or bonds costs money, for the agents, the lawyers and the printing. We call these flotation costs, or issue costs. So less money comes in, and each rupee that does come in costs more. Cost of equity is next year's dividend divided by the share price, plus growth. Suppose the dividend is ten rupees on a hundred-rupee share: ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent. But five per cent goes to the agents, so only ninety-five rupees comes in. Ten divided by ninety-five is ten point five three per cent, and adding five per cent growth gives fifteen point five three per cent. In the formula, you multiply the price by one minus the flotation cost. Kept profit has no issue costs. Only new money from outside has them. There is also a short exam sum for flotation cost on WACC. If WACC is fifteen per cent and flotation cost is five per cent, fifteen divided by zero point nine five gives fifteen point seven nine per cent. Now you. The WACC is eighteen per cent, and the flotation cost ten. What is it after the adjustment? Twenty per cent. In practice there is a second way. You leave the rate alone, and deduct the issue costs as an upfront cash expense on the first day of the project. Here are three sentences that sound right. Listen, and shake your head. One. Retained earnings and depreciation are free money. Wrong. The owners could have invested that money elsewhere. Two. We have an old loan at six per cent, so we count six for the new project. Wrong. What counts is what the money costs today. Three. We pay for this machine with a loan, so it only has to bring what the loan costs. Wrong too. Because borrowing today uses up your borrowing capacity for tomorrow. The whole mix carries each project. Marimuthu wants a new boiler, paid with a loan at ten per cent. It brings eleven. Sankari's WACC is thirteen. Good or not? Not good. It has to bring thirteen."}]}, {"file": "part_2.mp3", "section": "Tirukoilur, Pennai Bank + Five questions, the way the paper asks them + From memory (N088–N113)", "turns": [{"speaker": "Teacher", "first": "N088", "last": "N113", "text": "Now let us test you with a rice mill in Tirukoilur. At Pennai Bank, Kalaiselvi has the calculator, and her colleague Jerina reads out the file. The mill has thirty lakh of equity and twenty lakh of debt. What is the weight of the debt? Forty per cent. The debt costs ten per cent before tax, and the tax is thirty per cent. Equity costs sixteen. What is the WACC? Twelve point four per cent. A new dryer brings twelve per cent. Should the mill buy it? No, it misses the bar by a little. Now the tax rate rises. Does the WACC go up or down, if nothing else changes? Down, because the debt after tax becomes cheaper. The mill's whistle blows, and that is our start for five questions, the way the paper asks them. First. Half debt at eight per cent, half equity at eleven. What is the WACC? Nine and a half per cent. Second. Flotation cost. Does it make new equity cheaper or more expensive? More expensive. Third. What do we call the cost of one additional rupee of capital? The marginal cost of capital. Fourth. On which part of the WACC do you apply the tax? Only on the debt. Fifth. A project is much more risky than the firm. May you use the WACC of the firm for it? No. It needs a higher rate. Pour yourself a tea, more milk than water. Can you say the breaking point in one short sentence? Retained earnings, divided by the weight of equity. And why is the market value better than the book value? Because it shows what the money is worth today. So Sankari has a bar now. Thirteen per cent. And at once somebody comes and wants to jump over it. A salesman from Coimbatore stands in the yard with a picture of a filling machine. Three lakh, he says, and it pays for itself in no time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

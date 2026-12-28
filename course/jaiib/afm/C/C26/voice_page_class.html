@@ -1,0 +1,150 @@
+<title>C26 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C26 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C26/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Deposits from the public + From company to company + Two more sources + The paper of the strong + Who may write one? + What does it cost? + Money for unpaid bills + The same, for exports + A market for bills + Perambalur, Marudaiyar Bank + Five questions, the way the paper asks them + From memory (N001–N104)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N104", "text": "Arul puts a photo of a paper on the table. It says only that his cement company will pay five crore in ninety days. No house as security, no machine, only a promise. And for this paper somebody gave the company four crore and ninety lakh. Sankari's aunt shakes her head. For a mere paper? For a mere paper, but not for everybody. Today we see six ways to get short money without a cash credit. The paper asks mostly about this one, and about factoring. Aunt Valliammai once put twenty thousand into a company, not into a bank. It paid one per cent more. This is a public deposit. For the company it is simple. It pledges nothing, and nobody gets a vote. For the aunt it is a risk. If the company fails, no deposit insurance pays. That covers only banks. So there are rules, in the Companies Act of twenty thirteen, sections seventy-three to seventy-six. Such a deposit runs from six months to thirty-six months. A small part may be shorter, from three months. What is the longest time for a public deposit with a company? Thirty-six months. Sometimes a company has too much cash, and another one too little. So the first one lends to the second, directly, without a bank. This is an inter-corporate deposit, ICD. It is quick, with little paperwork. The interest rate is negotiated directly, and there is no regulated market for it. But it is unsecured. So it costs more than a commercial paper. There are three kinds. Call deposits, which can be called back with one day's notice. Three months, the most common. And six months. How much may a company lend like this? There is a ceiling in section one hundred and eighty-six. Above it, the shareholders must agree by a special resolution. The ceiling is sixty per cent of paid-up capital, free reserves and securities premium together. Or all of the free reserves and securities premium. Whichever is higher. Simple to get, flexible rate, unstructured market, secured. Which of these is wrong for an inter-corporate deposit? Secured. It is unsecured. Now let us look at the special institutions of the country, such as SIDBI for the small firms and EXIM Bank for exports. They do not only give long loans. They also bridge six or twelve months. But they have no account with a cheque book, as a bank has. It is a loan with a fixed time. And a company can ask its own shareholders. It offers them debentures first, in proportion to their shares. These are rights debentures. That is long money for the permanent part of the working capital. The current ratio gets better, and the votes stay as they are. And the interest lowers the tax, unlike a dividend. To whom are rights debentures offered first? To the existing shareholders. Back to Arul's photo. A commercial paper, CP, is a promise to pay, a promissory note. It is unsecured, and it runs for a short time. When a company borrows only on its name without security, its creditworthiness must be proven, so it needs a rating of at least A three. The minimum amount is five lakh, and then in multiples of five lakh. So no small pickle maker buys it casually. It runs from seven days up to one year. There is no real paper any more. It lives only in electronic form, in a demat account. It is sold at a discount below its face value and paid back in full on maturity, and that difference is the interest. May the company buy it back earlier? Yes, but not before seven days have passed. The old rule said thirty, and some old questions still have it. And when the day has come, the money must be there. No days of grace. What is not allowed? No underwriting to guarantee the sale, no bank guarantee behind it, and no call or put option to end it early. What is the shortest time for a commercial paper? Seven days. And its smallest amount? Five lakh rupees. Is it secured or unsecured? Unsecured. Now, who may issue commercial paper? Companies, finance companies, and the big financial institutions of the country. A cooperative society or a partnership with limited liability may too. But only with a net worth of at least a hundred crore. And their loans must be in order, standard, not bad. A cooperative society has a net worth of twenty-five crore. May it issue a commercial paper? No. It needs a hundred. Private persons may buy some of it, together at most a quarter of an issue. Let us take the smallest size. The face value is five lakh, the price four lakh ninety thousand, for ninety days. The buyer earns ten thousand. But on what? On the money that he gave, four lakh ninety thousand. Not on five lakh. And that in ninety days. So times three hundred and sixty-five by ninety. Eight point two eight per cent a year. On the calculator, one after the other. Ten thousand by four lakh ninety thousand, times three hundred and sixty-five, by ninety, times a hundred. A paper of five lakh is sold at four lakh eighty thousand, for one year. What is the yield? Four point one seven per cent. Now let us look at Sankari again. She has no rating, but she has a drawer full of bills that shops have not paid yet. Somebody buys these bills from her. He is a factor. This business is called factoring. He pays about eighty per cent at once, and the rest when the shop has paid. He also keeps the book of debtors, sends the reminders, and collects the money. It is much more than a loan. There are three parties in factoring: Sankari, who sells the bill, is the assignor; the finance firm buying it is the factor; and the shop that must pay is the debtor. And if the shop never pays? That depends on the contract. With recourse, the factor comes back to Sankari. Without recourse, he bears it himself. This is the difference from bill discounting. There the bank normally comes back to the seller, and it keeps no sales ledger for him. With what does a factor deal? With trade receivables, that is, unpaid bills. In factoring without recourse, who bears the loss if the debtor does not pay? The factor. If an overseas export buyer, like Herr Vogel in Germany, wanted two years to pay for an order, something else would be needed. A bank buys his promise with all its risk, and Sankari gets her money today. That is forfaiting. It is only for exports, it is always without recourse, and it runs from about half a year to five years or more. The bill is paid in full, less the discount, not only eighty per cent. A bill of exchange or a promissory note is needed, and mostly the bank of the buyer stands behind it. So compare. Factoring is short, and forfaiting is long. Similar to factoring, but only for exports, with bills of exchange or promissory notes. What is it? Forfaiting. Small firms often wait very long for their money, above all from large companies. For them there is an online platform called TReDS, the Trade Receivables Discounting System. On TReDS each accepted bill becomes one factoring unit. And if the big buyer starts the process and not the seller, it is called reverse factoring. The small firm puts its bill there. The large buyer confirms it. And then several banks bid for it, and the cheapest one wins. The Reserve Bank gives the licence for it, under the Payment and Settlement Systems Act of two thousand and seven. Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them. On TReDS, who can be the seller of a bill? Only a micro, small or medium enterprise. Now let us test you with four branch cases at Marudaiyar Bank in Perambalur, where George sorts requests, and Selvanayaki asks him, which way fits? A listed company with a very good rating needs twenty crore for sixty days, without security. What fits? A commercial paper. A maize mill has bills on forty shops. It wants money now, and nobody has time to run after the shops. What fits here? Factoring. A small bolt maker has a bill on a government company, and several banks are to bid for it. Where does the bill go? TReDS. A machine goes to Kenya, and the buyer pays over four years with promissory notes. What is this called? Forfaiting. George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest? After seven days. Second. What is the lowest rating for it? A three. Third. An inter-corporate deposit. Is it secured? No. Fourth. In factoring, what do we call the one who sells the bill? The assignor. Fifth. A limited liability partnership has a net worth of fifty crore. Can it issue a commercial paper? No. A hundred crore is needed. Now let us quickly recap the key points from these six funding routes. What are the four facts about the commercial paper, amount, time, rating and security? Five lakh rupees, seven days to one year, A three rating, and unsecured. And factoring or forfaiting, which one is always without recourse? Forfaiting. The aunt gives Arul his photo back. And you sit there all day and buy paper, she asks? Not only paper, says Arul. Also the price of the dollar for next March, because we buy our coal abroad. You cannot buy a price, says the aunt. But you can."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

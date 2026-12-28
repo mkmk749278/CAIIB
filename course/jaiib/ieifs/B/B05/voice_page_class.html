@@ -1,0 +1,150 @@
+<title>B05 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B05 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B05/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One deposit goes for a walk + The multiplier + When the ratio is cut + How fast does it run? + Rajkot, Bhadar Bank + Five questions, the way the paper asks them + From memory (N001–N080)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N080", "text": "Somebody has made money here, and it was not the printing press. I will show you who did it, and you will be surprised, because it was a woman with a ledger, in Itarsi, before lunch. You remember the riddle. Forty-five lakh crore of base money, and more than two hundred lakh crore of broad money. Only the Reserve Bank may print, so who made the rest? The banks did. Not with paper, but with loans. Today we watch one deposit on its way through Itarsi. From this we get the money multiplier. Then we ask how fast money runs, and that is the velocity. Salma, who owns the lorries, brings a thousand rupees in cash, and puts it into her account. Mythili writes it down. A bank does not leave this money lying there. It must keep a part, let us say ten per cent. That is a hundred. The remaining nine hundred may be lent. Mr Bakshi needs nine hundred for clay, because he makes tiles. He borrows the money, and pays the clay dealer. And what does the dealer do? He brings the nine hundred to his bank. Now stop and count. Salma still has a thousand in her account. The dealer has nine hundred in his. That is nineteen hundred, and there was only one thousand in cash. Nobody has printed anything. The loan has made the nine hundred. This is called credit creation. And it goes on. The dealer's bank keeps ninety, and lends eight hundred and ten. That money lands in a third account. Each step is smaller than the one before, and in the end it is almost nothing. How much will it be, all together? You need not add it up. Divide one by the part that is kept back. Ten per cent is zero point one, and one divided by zero point one is ten. So a thousand can become ten thousand in deposits. Which part of a deposit makes no new loan, the part that is kept, or the part that is lent? The part that is kept. So the more a bank must keep, the less new money comes. This number, ten in our story, is the simple deposit multiplier. One, divided by the reserve ratio. In real life it is always smaller. Some people keep their notes at home in a tin, and that part does not go for a walk. And some banks keep more than they must. So for a whole country we do it differently. We look at what came out in the end: we take broad money and divide it by base money, also called reserve money. Base money is forty lakh crore, broad money two hundred and twenty. Two hundred and twenty by forty is five and a half. In words, each rupee of the Reserve Bank has become five and a half rupees. Which two measures do you need? The smallest base, M zero, and the broadest measure, M three, not M one. Two people worked this out, Milton Friedman and Anna Schwartz, both from America. Not Keynes, and not Robbins. What changes the number? The reserve ratio that the Reserve Bank orders. What the banks keep on top of it. And how much cash the people like to hold. Each of these three works in the same way. If it rises, the multiplier falls. Banks must also put a part of their money into government bonds. It is called SLR, and it has its own class later. It is not in this formula. Base money is a thousand crore, broad money five thousand crore. How large is the multiplier? Five. In a year of fear, people take their money out of the bank and keep it at home. What happens to the multiplier? It falls. Money in a tin cannot be lent. Now the question that has come twice. The reserve ratio is lowered from fifteen per cent to ten. What happens to the money? Banks keep less, so they can lend more. The money supply grows. And in figures. One by nought point one five is six point six seven. One by nought point one is ten. So with a hundred crore of reserves, the most that the banks could create earlier was about six hundred and sixty-seven crore. Now it is a thousand crore. Now you. The ratio goes from twelve per cent to eight. How large was the multiplier before, and how large is it now? One divided by zero point one two is eight point three three. One divided by zero point zero eight is twelve and a half. On your exam calculator you type one, divide, point one two, equals. And if the ratio is four per cent, and nobody keeps cash at home? Twenty-five. Now let us move to our second idea, how fast money moves. Deshraj takes a hundred-rupee note, makes a small cross on it with a pencil, and buys tea leaves with it. The tea seller pays the milkman with it. The milkman buys rope. By evening the note has bought things for three hundred rupees, and it is still only one note. How often a rupee changes hands in a year, that is the velocity of money. For the whole country you cannot make crosses. So you calculate. You take the value of all that the country has made and sold in the year, and divide it by the money. GDP three hundred lakh crore, money two hundred lakh crore. Three hundred by two hundred is one and a half. Each rupee was used one and a half times. A man called Fisher wrote it as an equation. Money times its speed is the same as prices times goods. On the left is what was paid. On the right is what was bought. Those must be the same, because each purchase has two sides. Think of the year when everything was closed. The money was there, but nobody spent it. The velocity fell, and so did the business of the country. Which number goes on top, the money or the GDP? The GDP. And do not mix up the two. The multiplier asks how much money grew out of one rupee. The velocity asks how often it ran. The multiplier has M three on top, and here it is at the bottom. Broad money divided by reserve money. Is this the multiplier or the velocity? The multiplier. Now let us put both formulas together with four quick sums. In Rajkot, Falguni is preparing a talk for new officers using a small invented country, and Jignesh plays the student with his calculator ready. Reserve money thirty lakh crore, broad money one hundred and sixty-five lakh crore. What is the multiplier? One hundred and sixty-five by thirty is five and a half. With the same broad money of one hundred and sixty-five lakh crore, GDP is two hundred and ninety-seven lakh crore. How large is the velocity? Two hundred and ninety-seven by one hundred and sixty-five is one point eight. The reserve ratio is cut from ten per cent to five. What does the simple multiplier become? It goes from ten to twenty. And the velocity falls to one and a half, while the money stays at one hundred and sixty-five. How large is the GDP now? One hundred and sixty-five times one and a half is two hundred and forty-seven point five lakh crore. The marked note has come back to Deshraj with a tea stain, and here are five quick questions to wrap up. First: how is the money multiplier defined? Broad money divided by reserve money. Second. Who developed it? Friedman and Schwartz. Third. The reserve ratio goes up. What happens to the money supply? It falls. Fourth. What do we call the number of times that a rupee is used in a year? The velocity of money. Fifth. Cash kept by the people, extra reserves, SLR bonds. Which one does not touch the multiplier? The SLR bonds. Follow the thousand rupees once more, from Salma to the clay dealer. Why does the money become more? Because each loan lands in another account, and is a new deposit there. Which two country-level formulas did we learn, one for the money multiplier and one for velocity? Broad money by reserve money, and GDP by broad money. And when the reserve ratio is lowered, what then? The multiplier rises, and there is more money. More money, and it runs faster. That sounds wonderful. But the trains bring no more wheat than before, and the cows give no more milk. What happens at Guddi's cart, when everybody has more notes in the hand, and the fruit is the same? If a note with a small cross ever comes into your hands, greet Deshraj."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

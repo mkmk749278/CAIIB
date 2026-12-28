@@ -1,0 +1,150 @@
+<title>C10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Four small steps + The effective rate + Deposits, step by step + When does it double? + The difference between the two + Two hard ones from the paper + Aranthangi, Pambar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "Sankari still holds the pen over the paper. Ten per cent, compounded every quarter. Ponnusamy has told her that it is more than ten, and now she wants to see it. So he takes a hundred rupees, and she takes the calculator. In two minutes both of them will have the answer. Then we look at deposits that are counted twice or four times a year. We find a trick that tells you when money doubles. And at the end we compare simple and compound interest, because the paper likes the difference between them. Compound interest you know. The interest is added, and from then on it earns interest too. The only new thing is, how often in a year is it added? Every quarter means four times a year. So the bank does not take ten per cent at a time, but a quarter of it, two and a half per cent. And it does that four times. That is one point zero two five raised to the power of four. Ponnusamy types it in, and gets one point one zero three eight. So a hundred rupees becomes one hundred and ten rupees and thirty-eight paise. Sankari really pays ten point three eight per cent. The rule is short. Divide the rate, and multiply the years. Every half-year, the rate by two and the periods times two. Every quarter, by four and times four. Every month, by twelve and times twelve. A deposit is compounded quarterly for one year. How many periods do you count, and what do you do with the rate? Four periods, and the rate is divided by four. As a formula for one year of quarterly compounding, the amount is P times one plus r by four, to the power of four. The paper has asked for this exact formula. The ten per cent on the paper is the nominal rate. The ten point three eight is the effective annual rate. It tells you what you really pay or earn in a year. You find it like this. One plus the rate of one period, multiplied by itself for each period in the year. Then take away one. Take eight per cent, every quarter. Two per cent four times. One point zero two, four times, is one point zero eight two four. So eight point two four per cent. If interest is added only once a year, is there any difference between the two rates? No. Then nominal and effective are the same. And the more often it is added, the higher the effective rate. Every month twelve per cent becomes twelve point six eight. That is why you should compare two loans only by the effective rate. Two deposits, both at eight per cent. One adds the interest every half-year, the other every month. Which one gives more? The one that adds it every month. And when is the effective rate the same as the nominal rate? When interest is added only once a year. Now some real deposits. Ten thousand rupees for one year, at twelve per cent, every quarter. Three per cent, four times. One point zero three, four times, is one point one two five five. So eleven thousand two hundred and fifty-five rupees. This one looks hard and is only long. Five thousand rupees for seven years, at nine per cent, every half-year. Half of nine is four and a half per cent. Two times seven is fourteen periods. Multiply one point zero four five by itself fourteen times? You can be clever. Do it seven times, and you have one point three six zero nine. Multiply this by itself, and all fourteen are done. One point eight five one nine times five thousand is nine thousand two hundred and sixty rupees, almost. On many calculators you need not even type the number again. You press times once, and then the equals key again and again. Try it with yours before the exam. And a real term deposit. Ten thousand rupees at eight and a half per cent, every quarter, for four years. How many periods, and at what rate? Sixteen periods, at two point one two five per cent. Now the amount comes easily. Square one point zero two one two five four times in a row, that takes the power from two, to four, to eight, and finally to sixteen. It gives one point four. Ten thousand rupees becomes fourteen thousand, almost to the rupee. You try a small one. Ten thousand rupees for one year at ten per cent, every half-year. What is the amount? Eleven thousand and twenty-five rupees. Five per cent, two times. Isakki has listened the whole time, and he has one wish. He does not want formulas. He wants to know when his money becomes double. For him there is the rule of seventy-two. Divide seventy-two by the rate, and you have the years. At nine per cent, seventy-two by nine, eight years. And if you check it with one point zero nine, eight times, you get one point nine nine. Almost two. It also works backwards. You want to double your money in six years. Seventy-two by six, so you need twelve per cent. It is only an estimate, and it is made for compound interest. With simple interest, interest never earns interest, so nothing speeds up. At ten per cent simple, you need ten full years to double. A customer gets eight per cent, compounded. After how many years has the money doubled, roughly? After nine years. Does the rule of seventy-two work for simple interest? No, only for compound interest. Now the difference between compound and simple interest. Ten thousand rupees at ten per cent for two years. Simple gives two thousand, compound two thousand one hundred. A hundred more. Where does the hundred come from? The first year brought one thousand interest, and on this one thousand you got ten per cent once more. So for two years there is a short way. Principal, times the rate, times the rate again. Ten thousand times zero point one times zero point one, a hundred. For three years it is principal times r squared, multiplied by three plus r in brackets. With our ten thousand, that is a hundred times three point one, three hundred and ten. You saw this three hundred and ten in the last class. And in general, take one plus r raised to the power of n, then minus one, then subtract rate times years, and finally multiply by the principal. Five thousand rupees at eight per cent for two years. How large is the difference between the two? Thirty-two rupees. Two sums have come up that make people nervous. The first one hides both the principal and the rate. You know only this. Simple interest for four years is one thousand six hundred. So for one year it is four hundred. And the compound interest for two years is eight hundred and thirty-two. Simple would be eight hundred. So thirty-two is the interest on the first four hundred. Thirty-two out of four hundred is eight per cent, that is the rate. And four hundred is eight per cent of five thousand, that is the principal. In the paper there are four options. Then it is even easier. Take each option and ask, does it give four hundred a year? The second one. Somebody puts two lakh at six per cent simple interest for three years. How much must another person put at six per cent compound interest, to end with the same amount? First the simple side. Thirty-six thousand interest, so two lakh thirty-six thousand at the end. Then go back in time with compound interest, so divide. One point zero six, three times, is one point one nine one. Two lakh thirty-six thousand divided by that is one lakh ninety-eight thousand one hundred and fifty rupees. Why is it less than two lakh? Because compound interest works harder, so you need less money at the start. One more tricky exam sum brings back our town from the last class: it has twenty-four lakh people, and grows by seven per cent. What is the difference between the number in six years and the number four years ago? Six years later means you multiply twenty-four lakh by one point zero seven, six times. That gives thirty-six lakh one thousand seven hundred and fifty-three. Four years ago means you divide twenty-four lakh by one point zero seven, four times. That gives eighteen lakh thirty thousand nine hundred and forty-nine. One minus the other is about seventeen lakh seventy-one thousand. If the paper asks only for the growth between the fifth and the sixth year, take the fifth year's population and simply calculate the given percentage rate on it. Now let us test it in Aranthangi. At Pambar Commercial Bank, Leelavathi asks the questions today, and Aslam is only allowed to use his calculator. A deposit at six per cent, compounded every half-year. What is the effective rate? Six point zero nine per cent. Three per cent, two times. Fifty thousand rupees goes into this deposit for one year. How much comes back? Fifty-three thousand and forty-five rupees. At six per cent, how many years until the money has doubled? About twelve years. And one lakh rupees at six per cent for two years. How much more does compound interest give than simple interest? Three hundred and sixty rupees. Aslam may put the calculator down. Five questions, the way the paper asks them. First. What is the effective annual rate, in one sentence? The true rate for a year, after you have counted how often interest is added. Second. Interest is added every half-year for seven years. How many periods? Fourteen. Third. You want your money to double in six years. Which rate do you need, by the rule of seventy-two? Twelve per cent. Fourth. The difference between compound and simple interest for two years. What is the short formula? Principal times r squared. Fifth. Quarterly instead of yearly, at the same nominal rate. Does the effective rate go up or down? Up. Sankari turns the paper over and writes it down for herself. Do it with her. What do you divide, and what do you multiply, when interest is added every month? The rate by twelve, and the years times twelve. Ten per cent every quarter, what was the effective rate? Ten point three eight per cent. She signs. And under her name she finds one more line that she has not seen before. Floating rate, it says, reset every three months. Floating? Like a boat on the river? Not a bad picture, Sankari. We will get into this boat next time."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

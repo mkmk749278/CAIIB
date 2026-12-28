@@ -1,0 +1,150 @@
+<title>C28 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C28 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C28/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One interest rate, fixed today + Changing interest for years + Two currencies, and a debt that fails + The right to say no + Who takes which one? + In the money + Options on interest + Mecheri, Thoppaiyar Bank (N001–N100)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N100", "text": "Isakki wants only the good half of a bet. If the mangoes become expensive, he wants to win. If they become cheap, he wants to go home. Arul says, that is possible. You pay the tea seller ten rupees today. For that you may buy mangoes in May at eighty. You may, but you need not. That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two other derivative families, FRAs and swaps, that banks use every day. Arul's company needs one crore in three months, for three months. It is afraid that the interest will rise by then. So it agrees on the rate today. Eight per cent. This contract is a forward rate agreement, FRA. It is written like this. Three by six. It begins after three months, and ends after six. Many read a six-month loan into it. Wrong. Six minus three is three. And now something strange. Nobody lends the crore. It is only there to calculate with. We call it the notional principal. Only the difference in interest is paid: if the market stands at nine on that day, the seller pays the company one per cent, and if the market falls below eight, the company pays the seller. So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. But this is paid at the start of the three months, not at the end. So bring it down to that day. To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Add one to that rate to get one point zero two two five, divide twenty-five thousand by it, and you get about twenty-four thousand four hundred and fifty rupees. If a contract is a two by five FRA, how many months does it cover? Three. The agreed rate is seven, and the market stands at six. Who pays whom? The buyer pays the seller. An FRA is for one time. But a loan runs for years. For that there is the swap. Take two firms. The first one has a loan with a floating rate, and sleeps badly. The second one has a fixed rate, and believes that rates will fall. They exchange their interest payments. The first now pays fixed, and the second pays floating. The loans themselves stay where they are. Again there is only a notional principal. It is never exchanged. Both are in the same currency, and only the difference is paid. Fixed against floating is the simplest form. It is called plain vanilla, like the simplest ice cream. The floating rate needs a base that nobody can bend, for example MIBOR, the rate between banks in Mumbai. Let us calculate one half-year on ten crore, with fixed at eight per cent and floating at nine. The firm paying fixed owes eight and receives nine, so it gets the one per cent difference for half a year. That is five lakh. Swaps are customised contracts traded over the counter, meaning directly between two parties; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount. Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore. What do the two parties exchange in an interest rate swap? Interest payments. And is the principal exchanged? It is not exchanged. A currency swap is different. There, one side owes dollars and the other side rupees. Here the principal really moves. They exchange it at the start, and give it back at the end. In between they pay each other's interest. So this is the point that the paper wants. Same currency, no principal. Two currencies, with principal. And one contract has the name swap, but it is more like an insurance. The credit default swap, CDS. A bank holds the bond of a company and is afraid that it will fail. It pays a premium each quarter to somebody else. If the company fails, the other party pays for the loss. If not, they keep the premiums. The bank keeps its bond. Only the danger has moved. In which swap is the principal exchanged? In the currency swap. A contract that pays when a borrower defaults. What is it called? Credit default swap. Are swaps traded on an exchange, or over the counter? Over the counter. Now back to Isakki. His ten rupees have bought a right, with no obligation. That is the difference between an option and everything we have seen so far. What he pays for it is the premium. The price at which he may buy, eighty, is the strike price, or exercise price. There are two kinds. The right to buy is a call. The right to sell is a put. How do you remember it? You call a thing to you. And you put it away. In May mangoes cost a hundred. Isakki buys at eighty, gains twenty rupees on the mangoes, minus his ten-rupee premium, ten rupees net gain. Or they cost sixty. Then he says, no, thank you. He has lost his ten rupees, and not one more. So the buyer can lose at most the premium. But with a call, his gain has no upper limit. And the tea seller? He has taken ten rupees, and now he must do what Isakki wants. He has no choice. He can win only ten, but he can lose a lot. A call has a strike of two hundred, and the premium was eight. The price is two hundred and thirty. What is the gain? Twenty-two. And at a price of one hundred and ninety? A loss of eight. The premium is gone. Sankari gets dollars in three months. She fears that the dollar falls. Which right does she need, to buy or to sell? The right to sell. A put. And Arul's company needs dollars for coal. It fears a rise. So it buys a call. Then there are four positions, and the paper loves their names. Long means bought, and short means sold. Long call, the right to buy. Long put, the right to sell. And now carefully, a short put. You sold somebody the right to sell to you. So you must buy, if he wants. And a short call? You sold someone the right to buy, so you must sell and deliver if they ask. What does a short put mean? You received a premium, and you must buy if the option buyer wants to sell. An option can be worth something today, or nothing. For this there are three expressions, and they are not hard. If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money. So a call is in the money when the market price is above the strike, and a put is in the money when the market price is below the strike. What you would gain now is the intrinsic value. It can be zero, but never below. The premium is mostly higher than that, because there is still time in which something can happen. This is the time value. A call with a strike of eighty, and a price of ninety-two. The premium is fifteen. Intrinsic value twelve, time value three. A put has a strike of fifty, and the price is forty-four. Is it in or out of the money? In the money. You could sell at fifty what costs only forty-four. A call has a strike of a hundred, and the price is ninety. What is its intrinsic value? Zero. Never minus ten. And when may you use an option? A European one only on the last day. An American one on any business day until then. It has nothing to do with the place. Which option may be used only on the last day? The European one. Now let us bring both parts of the class together. There are options on interest rates too. A borrower with a floating rate buys a cap. That is a ceiling. If the rate climbs above it, the seller pays the difference. A lender buys a floor. If the rate falls below it, he gets the difference. And if a borrower buys a cap and sells a floor at the same time, he moves between two walls. This is a collar. They stay off the balance sheet and are not shown as a loan, and the buyer again risks only his premium. The rate climbs from seven to eleven per cent, and the cap is at nine. How much does the seller pay? Two per cent. Whoever fears falling rates, does he buy a cap or a floor? A floor. Just as a collar combines two options, traders also combine regular options into set patterns; one famous exam term is the butterfly strategy, which uses four options across three strike prices. You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, a bet that the price will stay steady, so you earn the highest profit if it finishes right in the middle. Gain and loss are both limited. Now let us test you in Mecheri, where the sheep market is. At Thoppaiyar Bank, Stephen has written four customers on the board, and Tamilselvi hides the answers with her hand. A leather exporter gets dollars in June. He wants to be safe if the dollar falls, but win if it rises. Forward or put? A put. With a forward he would be bound. A mill has a floating loan and wants a fixed rate for five years. What does it need? An interest rate swap. A trader has sold a call with a strike of seventy, for a premium of four. The price stands at eighty-five. How much does he lose? Eleven. A bank holds a bond, and wants to pass on the danger of a default, but keep the bond. What does it need? A credit default swap."}]}, {"file": "part_2.mp3", "section": "Five questions, the way the paper asks them + From memory (N101–N117)", "turns": [{"speaker": "Teacher", "first": "N101", "last": "N117", "text": "A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, with no obligation? An option. Second. In a three by six FRA, is the principal paid? No, only the difference. Third. What can the buyer of an option lose at most? The premium. Fourth. Fixed against floating, in the same currency. What is this swap called? A plain vanilla interest rate swap. Fifth, for a call option when the price is above the strike, is it in the money or out of the money? In the money. Think of two hands. One calls a thing, and the other puts it away. Forward, future, option. Which one lets you say no? Only the option, and only to its buyer. And of what two parts is a premium made? Intrinsic value, and time value. Isakki pays his ten rupees, and sleeps well until May. With this, the part on money and markets is complete. On Monday there is a letter in Sankari's box, with a lion emblem and a long number on it. Income-tax department. Aunt Valliammai reads one word of it, and asks, what is a tax year?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

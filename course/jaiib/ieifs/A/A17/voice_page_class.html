@@ -1,0 +1,150 @@
+<title>A17 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A17 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A17/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Who is in charge? + How it was before + The old leaflet + Why the reward had to go + The policy of today + Someone who holds her hand + Sangli, Panchavati Bank + Five questions, the way the paper asks them + From memory (N001–N086)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N086", "text": "Everything here is yellow. The table, the scale, Zubeda's sleeves, and now your fingers too. In a small mill in Itarsi turmeric is being ground, and Tawa Bank has come to have a look. Zubeda has an order from Hamburg, four hundred kilos. It is her first one from abroad. She has an old leaflet from a fair in her hand, and in bold letters it says, MEIS, reward for exporters. So here is our question from the record room. Who helps an Indian firm to sell abroad, and what became of MEIS? Zubeda also wants to know whom she must ask for permission. She thinks, RBI. She is not the only one who thinks that. We begin with this, and then go through the old policy and the new one. RBI looks after the money when it comes in from Hamburg. But what may be sold abroad and what may not, and who gets help, is decided somewhere else. Trade belongs to the Ministry of Commerce and Industry. And in this ministry there is one office for foreign trade, with a long name, the Directorate General of Foreign Trade. DGFT. This office gives Zubeda her importer-exporter code, the IEC, and it also writes the rule book, the Foreign Trade Policy. It also runs the help for new exporters, which we meet at the end. So remember the turmeric goes through DGFT, and the euro goes through the bank under RBI's rules. Who runs the Foreign Trade Policy, the finance ministry, RBI, or the commerce ministry through DGFT? The Ministry of Commerce, through DGFT. Deshraj sits on a sack, and thinks of his father's radio. A foreign one would have cost three times as much, because of the duty. So they bought the Indian one, and it hissed. That was the plan. What we buy from abroad, we should make ourselves. This is import substitution. The duties were very high, and for many things there was a quota as well, or no permission at all. As early as nineteen eighty-four a committee said it would be better to earn through exports. Its head was Abid Hussain. But it took seven more years, and a crisis. After nineteen ninety-one the wind turned. The quotas went. What remained was a duty, and that became lower and lower. Foreign money became welcome too. Ten per cent or more of a listed company is a direct investment, and less is a portfolio investment. But it is not allowed everywhere. Lottery, gambling and chit funds stay closed. And the new plan was, sell to others, and with that money buy what we need. This is export promotion. The money had to move more easily, too. You know the three steps from Mr Wadhwa's story. First two exchange rates side by side, then one from the market, then free changing for current payments. A country puts a high duty on foreign bicycles, so that its people build their own. Is that import substitution or export promotion? Import substitution. Now to Zubeda's leaflet. It comes from the policy for the years twenty fifteen to twenty twenty. Before that there were many small rewards for exporters, and nobody understood them any more. They were put together into two. One for goods, and one for services. MEIS is for goods, because M stands for merchandise. And SEIS, with an S, is for services. How did it work? If Zubeda had sold turmeric for one lakh rupees at that time, she would have got a paper worth perhaps three thousand. No cash. A paper called a duty credit scrip, with which you can pay customs duty. As a rule it was two to five per cent of the value of the goods, and only for money that had really come in. But Zubeda does not import anything, so what does she do with it? She sells it to someone who does. That was allowed. For services the reward was counted on what is left in foreign money. A hotel earns dollars from its guests, but it also spends dollars for wine from France. Only the difference counts, net, not gross. To cut down paperwork during those same years, the rules reduced the required documents to just three for an exporter and three for an importer. A guide in Agra earned ten lakh rupees from foreign guests, and spent two lakh of it abroad. On how much was his SEIS reward counted? On eight lakh rupees, the net amount. MEIS was very popular. But other countries complained. They said, India pays its exporters a present for each sack that they send. That is unfair. The World Trade Organisation has a rule about this. A present for exports is not allowed. But you may give back what you have taken. Think of Zubeda. In her turmeric there is tax hidden in many places. On the diesel for the lorry, on the power for the mill. Nobody gives it back to her. The buyer in Hamburg would have to pay Indian taxes. So the new scheme counts these hidden taxes and returns them. It is called RoDTEP. The long name says it all, remission of duties and taxes on exported products. A remission is a giving back. So MEIS was a reward, and RoDTEP is a refund. In this one word lies the whole difference. Zubeda folds the leaflet, and makes a small funnel from it for the turmeric. That is what it is good for now. Suppose an exam option says that MEIS refunded the hidden taxes inside exported goods. Would you mark it right? No, that is RoDTEP. MEIS was a reward on the value of the goods. The policy that is valid now came on the last day of March in twenty twenty-three. And there is one thing that no earlier one had. It has no end. The old ones ran for five years. This one stays, and is changed when the world changes. So if an option says, from twenty twenty-three to twenty twenty-eight, it is wrong. And it has a goal. By the year twenty thirty, India wants to reach two trillion dollars in exports. It stands on four pillars. The first you have just understood by yourself. From reward to refund. In the book it is, from incentive to remission. The second is collaboration, because nobody exports alone. The Centre works with the States, with districts, and with our embassies. The third is ease of doing business, less paper and less waiting. You apply at home on the computer. And the fourth pillar covers emerging areas, like selling online through e-commerce, and developing each district as an export hub for its local speciality. And for sensitive items, remember one special list called SCOMET, goods that can also be used for weapons and therefore need special permission before export. In the exam they usually give you these four, and ask which of them are pillars. All of them. Do not look for a wrong one. Put them into Zubeda's day. She gets back her hidden taxes. The district office helps her. She applied from her phone at night. And Itarsi may one day be known for its turmeric. Which four pillars were these? Remission. Collaboration. Ease of doing business. Emerging areas. Zubeda says, that is all very well. But I do not even know what a bill of lading is. Who tells me such things? For this there is Niryat Bandhu. Niryat is export, and bandhu is a brother, a friend. It is for people who send something abroad for the first time. The office for foreign trade, DGFT, runs it. And it fits the pillar of collaboration, with the districts as export hubs. They explain the papers to her, they train her, they answer her questions, and show her how to sell on the internet. What it does not do is asked most of all. It gives no money. Not for the ship, not for the lorry, not for anything. Mythili writes on a yellow bag, a friend gives advice, not money. She is a little proud of that. Beyond mentoring, the government also approved a new Export Promotion Mission in November twenty twenty-five, with twenty-five thousand crore rupees spread over six years. A man wants Niryat Bandhu to pay half of his sea freight. What do you tell him? That it gives training and advice, but no money for transport. In Sangli grapes are dried into raisins, and a young man wants to sell them to Dubai. At Panchavati Bank, Irene has taken down what he says. Swapnil checks it with you. He says, I will ask RBI for the trade policy. Where should she send him? To DGFT, in the Ministry of Commerce. He says, I will hurry, because the policy ends in twenty twenty-eight. What does Swapnil answer? That it has no end date. He says, for my goods I will get MEIS, three per cent. What is the right name today, and what does he get? RoDTEP. He gets back the taxes that are hidden in his raisins. And he says, by twenty thirty India wants to export for one trillion dollars. How much is it? Two trillion. Rub your hands, the yellow stays anyway. Five questions. First. Before nineteen ninety-one India had high duties, and afterwards they were lowered. Are both statements right? Both are right. Second. What does Niryat Bandhu offer to a new exporter? Mentoring, training and help with the papers. No money. Third. A paper from MEIS, a duty credit scrip. Could you sell it to somebody else? Yes. Fourth. Who led the committee on trade policy in nineteen eighty-four? Abid Hussain. Fifth. Which pillar do districts as export hubs belong to? To the fourth, emerging areas. Zubeda sews up the first sack. Until she is ready, you may tell her the way from the closed door to today. What was before nineteen ninety-one, what came with the policy of twenty fifteen, and what is valid now? Before, high duties and import substitution. Then MEIS and SEIS as rewards. Now a policy without an end, with refunds instead of rewards. What is the difference between MEIS and RoDTEP, in one word each? Reward, and refund. And the four pillars once more? Remission, collaboration, ease, and emerging areas. While we were grinding, a man called. He is from Singapore, and he wants to buy a part of Zubeda's mill, a third of it. She has a customer abroad for one hour, and already a partner. Is he allowed to do that? What do we call his money? Wash your hands when you get home. It will not help."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

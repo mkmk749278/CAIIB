@@ -1,0 +1,150 @@
+<title>D11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/D/D11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why LIBOR ended + Five names, five places + And in India? + How strong is the dollar? + An Indian share in New York + Satna, Tamsa Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Good, you brought your own cups. Mythili, pour the tea, and I will read you something from an old file. Loan in dollars, twenty eighteen. Interest, LIBOR plus one and a half per cent. Tarini has crossed out the first word with a red pen. I asked you why the whole world gave up a number that it had used for so long. The short answer is this. LIBOR was mostly what a few banks said they would pay, and not what anybody really paid. Today we meet its five successors, then the Indian ones. After that we see how the strength of the dollar is measured, and how an Indian company can be listed in New York. LIBOR means London Interbank Offered Rate. Every morning some large banks in London said at what rate they could borrow from each other. Loans, bonds, and interest-rate exchange deals called swaps all over the world were tied to it. But over the years banks hardly borrowed from each other like this any more. So the number was based on opinions, and no longer showed the real market. The regulators call this unrepresentative. The last dollar rates were published on the thirtieth of June, twenty twenty-three. After that it was over. The new numbers come from real deals, made overnight. They are called alternative reference rates, ARR. Why was LIBOR given up? Was it too high, or did it no longer show the real market? It no longer showed the real market. After which date were there no more dollar rates? After the thirtieth of June, twenty twenty-three. Now the five new names. More than eighty past questions are about them, and most only ask, which country? America has SOFR, the Secured Overnight Financing Rate. Secured means that the lender gets security, and here it is the bonds of the American government. It was recommended by the Alternative Reference Rates Committee. Britain has SONIA, the Sterling Overnight Index Average. The letter S is for sterling, the British pound. The euro countries have the euro short-term rate, called ESTR, and the European Central Bank publishes it. Switzerland has SARON, the Swiss Average Rate Overnight. And Japan has TONAR, the Tokyo Overnight Average Rate, T for Tokyo. Two of the five are secured, the American and the Swiss one. In the other three nobody gives security. And between these two secured rates there is one difference: while the American rate covers broader market deals, the Swiss rate comes only from deals among banks. Now a trap that made me laugh. The exam options once included SOFIA. That is a city, not an interest rate. To which country does SONIA belong? To the United Kingdom. And SARON? Switzerland. SOFR, TONAR, SOFIA. Which one is not a reference rate? SOFIA. What is the security behind SOFR? Bonds of the American government. India had a rate that contained LIBOR, called MIFOR. It was used for swaps between dollars and rupees. When LIBOR stopped, MIFOR had to stop on the same day. Its successor is Modified MIFOR, with SOFR inside. MIFOR stands for Mumbai Interbank Forward Outright Rate. And who publishes these numbers? Financial Benchmarks India, FBIL. You met it when we spoke of the clubs of the traders. It also publishes MIBOR, the Mumbai Interbank Outright Rate for our overnight money market, along with the yields of government bonds and treasury bills. MIBOR never contained LIBOR, so it is still alive. What replaced MIFOR? Modified MIFOR. Who publishes the reference rates in India? FBIL. That covers interest rates. Now, on the news they often say the dollar index rose today, what is that? It compares the dollar with six other currencies at the same time. It began in nineteen seventy-three, at a hundred. If it is at a hundred and four, the dollar is four per cent stronger than at the start. The six are not equal. More than half of the weight is the euro, fifty-seven point six per cent. Then the Japanese yen, about fourteen, and the British pound, about twelve. The Canadian dollar has nine. The Swedish krona and the Swiss franc have about four each. Remember the order from biggest to smallest: Europe, Japan, Britain, Canada, Sweden, Switzerland. Who is missing? The Chinese yuan, the Indian rupee, and the Australian dollar. The basket changed only once, in nineteen ninety-nine, when the euro replaced the old European currencies. People also trade forward-looking futures contracts on this index, and when those contracts end, the six currencies are actually delivered rather than simply paying the cash difference. Which currency has the largest weight in the dollar index? The euro. Yen, yuan, pound. Which one is not in the basket? The yuan. How many currencies are there in the basket? Six. Now for our last topic, how Indian companies raise money from foreign share investors. Imagine a software company from Bengaluru that wants money from American investors. But Americans do not want to open an account in Mumbai and pay in rupees. So a bank in America takes the Indian shares into safe keeping, and issues certificates for them, in dollars. This is an American depository receipt, ADR. It can be bought and sold in New York like any American share. There are three levels. Level one trades privately between dealers, not on an exchange, with no new money. Level two is listed on an exchange, still with no new money. Level three is listed on an exchange and raises new money for the company. If the same is done for the rest of the world, it is a global depository receipt, GDR. Usually it is listed in London or Luxembourg. Now flip it the other way round: when a foreign company wants money from Indian investors, it issues an Indian depository receipt, IDR. In India the rules for receipts abroad are in the Depository Receipts Scheme of twenty fourteen. An Indian company wants to raise new money in New York and be listed there. Which level of ADR does it need? Level three. A company from London raises money in Mumbai. What does it issue? An Indian depository receipt. In which currency is an ADR? In dollars. Now let us test this on a real desk. In Satna, Sunita of Tamsa Commercial Bank has found two old contracts, and Arvind has to bring them up to date. The first is a dollar loan, linked to LIBOR. Which rate should he use instead? SOFR. The second is a swap, linked to MIFOR. What comes in its place? Modified MIFOR. A customer borrows in British pounds. Which rate is it for him? SONIA. And Sunita asks, the yuan fell today, does this change the dollar index? No, the yuan is not in the basket. Drink up, the tea is getting cold. First. What does the letter S in SOFR mean, sterling or secured? Secured. Secured Overnight Financing Rate. Second. Which country uses TONAR? Japan. Third. Which rate is secured, and only between banks? SARON. Fourth. Which currency comes second in the dollar index? The Japanese yen. Fifth. Where are GDRs usually listed? In London or Luxembourg. Put your cup down and close the file. Which five rates replaced LIBOR, and where? SOFR in America, SONIA in Britain, the euro short-term rate in Europe, SARON in Switzerland, TONAR in Japan. And the largest weight in the dollar index? The euro. Tomorrow we are back in Itarsi. Dr Bhavna has a letter from a university in Leeds, and she needs to send forty thousand dollars for her son. May she simply do that? Does she have to ask anybody? And where does she get the best price for her dollars? Wash your cups, please, the sink is on the left."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

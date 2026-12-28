@@ -1,0 +1,150 @@
+<title>A09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/A/A09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Two questions for every business + When one answer is too big + The old chart + The man who only buys and sells + Why everybody wants them + What makes their life hard + The spring of twenty twenty (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Phool Singh from the dal mill does not like to be called small. He is standing at the counter of Tawa Bank in Itarsi with his balance sheet, and he wants to know what the bank calls him. He has machines worth three crore rupees, and he sells dal for fifteen crore a year. Micro, small or medium, I asked you last time. On the wall behind Deshraj hangs a chart that answers this question. The trouble is, the chart is from twenty twenty, and the answer changed in twenty twenty-five. So first we make a new chart. After that we look at why the whole country cares about people like Phool Singh, and what was done for them in the year of the lockdown. There is a law about small business, from two thousand and six. It is called the MSMED Act, and it defines three sizes: micro, small and medium. To find the size, you ask the owner two questions. What did your plant and machinery cost? I will simply say machines. And how much do you sell in a year? Investment and turnover. Turnover is simply all sales of the year added together. It does not matter if he makes something or offers a service. A dal mill, a laundry and a software firm all get the same two questions. Now the limits. Micro is the smallest. Machines up to two and a half crore, and sales up to ten crore. Small goes up to twenty-five crore for the machines, and a hundred crore of sales. So you just take the micro figures and put a zero behind them. Medium is five times small. A hundred and twenty-five crore, and five hundred crore. Times ten, and then times five. If you know the first pair, you can build the whole chart. Look at one pair at a time, and you see something else. Sales are always four times the machines. These limits have been in effect since the first of April, twenty twenty-five. Can you still build it? For a medium enterprise, how much may the machines cost at the most, and how high may the sales be? A hundred and twenty-five crore, and five hundred crore. Back to Phool Singh. Sales of fifteen crore, that is more than ten. So he is not micro. Machines of three crore, also more than two and a half. He is small. That was easy, because both answers pointed the same way. But his cousin has cheap old machines for only two crore, and also sells for fifteen crore. What is he? Here is the rule. If you cross even one of the two limits, you move up to the next size. It is like a bus with a height bar and a weight limit. It must pass both. So the cousin is small as well. His machines would fit into micro, but his sales do not. And to come down again, the business must be below both limits. Going up is quick, and coming down is slow. One help the law gives. Whatever a firm sells abroad is not counted in its turnover. The country does not want to punish anyone for exporting. A paper once gave this one. Machines for three crore forty lakh, and sales of forty crore. Which size is it? Small. Both are above micro, and both are far below the limits of small. And now a harder one. A workshop with machines for one crore only. It sells for a hundred and thirty crore a year, all of it in India. Which size is this workshop? Medium. The machines look like micro, but the sales are above a hundred crore, and the larger answer decides. Why did the limits change at all? Prices went up. A machine that cost one crore a few years ago costs more now. Firms became medium without having grown. Deshraj does not want to throw his chart away, and he is right, because the old figures are still among the answers in many papers. For machines the old limits were one, ten and fifty crore. For sales they were five, fifty and two hundred and fifty. So the limit for sales was doubled, and the limit for machines became two and a half times as large. If a question says as per the norms of twenty twenty, answer from the old chart. If it says nothing, answer from the new one. Now a question that asks for no amount at all. The highest turnover of micro, compared with the highest turnover of small. What is the ratio? One to ten. Ten crore and a hundred crore. And the neat part is, on the old chart it was also one to ten. And small to medium, again the turnover? One to five, on both charts. Mr Khandelwal has been listening. He buys grain by the lorry and sells it by the sack. He has no machine, only a weighing scale. Am I also an MSME, he asks. For a long time the answer was no, and later it changed. Since July twenty twenty-one, shops and wholesalers count as MSMEs. But only for one purpose. Only for priority sector lending. His loan can get the green slip. The other help for MSMEs, such as subsidies, is not meant for him. A cloth shop has a priority loan from us. Now it also wants a government subsidy for small businesses. Does it get one? No. A trader is an MSME for the priority sector only. Phool Singh has calmed down. Small is not an insult, says Anusuya. Think of who gives work in this town. Not one large factory, but two hundred small ones. That is true for all of India. After farming, nobody gives work to more people than the MSMEs. And they do it with little money. For one job in a refinery you need crores. For one job at Sarla's pickle kitchen you need a pan and a stool. They are also spread out. A large factory stands near a large city. Sarla can stay in her village, and so can the women who work for her. And many of them work for the large factories. A car has thousands of parts, and most of them come from small workshops. Such a supplier is called an ancillary unit. They also earn dollars for the country. Almost half of what India exports comes from them, carpets, leather, medicines, parts. Some of them make things that we would otherwise buy from abroad. That is called import substitution. And because so many of them compete, they keep prices low, at home and in the world market. And many owners are the first in their family to have a business at all, women, or people from families that never had land. All these points come up in past exams, usually with one that has been turned around. For example, small firms concentrate economic power in a few hands. What do you say to that? The opposite is true. Many small owners mean that power and money are spread among many people. And do they need much capital? No. Do they give few jobs? No. Just look at Sarla's kitchen again. How large is all this together? Almost a third of the country's GDP, and a little more than a third of everything that factories make. Then why does Phool Singh look so tired? Ask him, and he tells you about money that comes too late. A large buyer takes his dal in March and pays in September. And until then he needs a loan. But the bank wants papers and security, and a small owner often has neither. So he borrows from a moneylender, at three per cent a month. His machines are old, so his dal costs more than that of the large mill. And he is too small to buy cheaply in bulk. And many are not registered anywhere. For the government and for the bank they do not exist. On one of these problems a bank can help right away. For a micro or small business, a bank cannot ask for collateral security if the loan is twenty lakh rupees or less. It was ten lakh before. The other ways to help, guarantees, a register, a place to sell unpaid bills, come in our next class. Sarla wants eighteen lakh rupees for a larger kitchen. A young officer asks her for the papers of her house as security. May he? No. Up to twenty lakh, the bank may not take security from a small business. A small business has no savings for a bad month. And then came a bad year. In March twenty twenty all of them had to close within one night. Phool Singh still paid his four workers, from his own pocket, until the pocket was empty. In May the government answered with a large programme. Atmanirbhar Bharat. It means a self-reliant India. Twenty lakh crore rupees, almost a tenth of the whole GDP. But this was not all money from the budget. A large part of it was money that RBI made available for lending. The Prime Minister said that it stands on five pillars. The first three are a strong economy, good infrastructure, and a system that works with modern technology. The other two are about people. Our young population, called vibrant demography. And demand, because these people also buy things. And it promised reforms in four things that all begin with the letter L. Land, labour, liquidity and laws. Liquidity simply means ready money. For small firms there was also something new, the Self Reliant India Fund. It does not lend. It buys a share in the business. If the business does well, the fund earns with it, and if not, nobody has to pay back. Fifty thousand crore rupees in all. The government gave ten thousand, and private funds bring the rest. A paper mixes the two lists. Economy, liquidity, demand, system. Which of the four is not one of the five pillars? Liquidity. That is one of the four Ls."}]}, {"file": "part_2.mp3", "section": "Ahmednagar, Pravara Bank + Five questions, the way the paper asks them + From memory (N073–N099)", "turns": [{"speaker": "Teacher", "first": "N073", "last": "N099", "text": "Now let's test the new chart with four customers. Take it with you to Ahmednagar, in Maharashtra, where at Pravara Bank Nilofer has sorted four files and Digambar asks you to check them. A maker of plastic chairs. Machines for two crore, sales of nine crore. She writes, small. What is right? Micro. Under the old chart it would have been small. A company that repairs lifts. Machines for thirty crore, sales of eighty crore. Which size is it? Medium. The sales would fit into small, but the machines are above twenty-five crore. A weaver with machines for one crore. He sells cloth for twelve crore, and four crore of this goes to Dubai. Which size is he? Micro. Without the exports he has eight crore, and that is below ten. And the last one is a medicine shop. Nilofer writes, no MSME, because he only sells. For the priority sector, is that right? No. For priority lending, traders do count. And here is how the paper itself asks it. First. A micro enterprise. How high may the turnover be? Ten crore rupees. If you had five in your mind, that was the old chart. Second. Which law defines micro, small and medium enterprises? The MSMED Act of two thousand and six. Third. In which year did the present limits begin, and how many times larger are the limits for machines than before? Twenty twenty-five, and by two and a half. Fourth. Export earnings, few jobs, little capital, import substitution. Which of these does not describe the MSMEs? Few jobs. They give more work than anyone except farming. Fifth. What are the four Ls of Atmanirbhar Bharat from twenty twenty? Land, labour, liquidity and laws. Now hang up the new chart without looking. Micro, small, medium. Say the limit for the machines each time. Two and a half, twenty-five, and a hundred and twenty-five crore. What do we call a small firm that makes parts for a large factory? An ancillary unit. And the fund of twenty twenty for small firms, does it lend, or does it buy a share? It buys a share. Something for the way home. Phool Singh sold dal to a large hotel in March, and it is still not paid. Which ways are there to get his money, without waiting and without a quarrel? He takes a photograph of the new chart, and puts his finger on the word medium. Next year, he says."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

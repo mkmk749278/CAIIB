@@ -1,0 +1,150 @@
+<title>B18 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B18 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B18/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A word that is not there + Three boxes + Money that comes in: revenue + Money that comes in: capital + Money that goes out + How it becomes law + What is gone + Vidisha, Narmada Union Bank + Five questions, the way the paper asks them + From memory (N001–N096)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N096", "text": "Hold the door, please, I have both arms full. This is the budget of the Union, and it is a pile of papers. Do not be afraid, we need only the first page. My question was this. The deficit stays the same in rupees, and the GDP grows. Then as a per cent of the GDP it gets smaller. The cake has grown, and the piece has not. Now to the purse itself. For every line on this page there are only two questions. If money comes in, must it be given back one day? And if money goes out, does something stay behind? If you can ask these two, you can sort the whole budget. Look for the word budget in the Constitution. You will not find it. It says, annual financial statement. That is Article one hundred and twelve. The government must show Parliament each year what it expects to get, and what it wants to spend. It is presented on the first of February. This date alone has come up in past papers more than twenty times. Before twenty seventeen it was the last working day of February. Then the financial year began in April, and nothing was passed yet. Now there are two months for it, and the work can start on the first of April. In which article do you find the annual financial statement? One hundred and twelve. And on which date is it presented? On the first of February. Where does the money lie? There are three boxes. Into the first goes nearly everything, taxes and loans. It is the Consolidated Fund of India. Nobody may take a rupee from it unless Parliament has allowed it by a law. The second box holds money that does not belong to the government, it only keeps it in trust, like the provident fund of its staff. This is the Public Account. The third is small, and for the day when the house is on fire. A cyclone does not wait for Parliament. It is the Contingency Fund, and it is in the hands of the President. Money for a sudden flood, before Parliament can meet. From which box? From the Contingency Fund. Now the first question. Must it be given back? If I pay income tax, the government never gives it back to me, and it has sold nothing for it. This is a revenue receipt. The larger part is tax. Some taxes you pay on what you earn, income tax, and a company pays corporation tax. These are direct. Others are hidden in the price. GST, customs at the port, excise on petrol. These are indirect. In this budget, individuals actually pay more than companies: income tax is fourteen point seven lakh crore, and corporation tax is twelve point three lakh crore. The Centre cannot keep all the tax it collects. Forty-one per cent of the shared tax pool goes to the States, as recommended by the Sixteenth Finance Commission. The rest of the revenue is not tax. Interest that the States pay on their loans, and the profit of the Reserve Bank and of the government's companies. And grants from abroad, and fees. Among these the profits are the largest. The exam likes to put a stranger among them. Interest, dividends, customs, grants from abroad. Which one of these is actually a tax, not non-tax revenue? Customs. It is a tax. Now try it the other way round: corporation tax, GST cess, excise, and receipts of the Union Territories from fees and charges. Which one is not a tax? The receipts of the Union Territories. One quick exam point before we close taxes: GST compensation is paid to cover GST revenue loss. Is that counted as income for the Centre, or for the States? For the States, not for the Centre. One constitutional rule closes our tax section: under Article two hundred and sixty-five, the government cannot collect any tax without the authority of a law. And if it must be given back, or if something was sold for it? Then it is a capital receipt. The largest is borrowing. The government gets it today, and must pay it back tomorrow. Two others are capital, and still no debt. A State pays back an old loan. And the government sells its shares in a company, which is called disinvestment. Loans recovered five hundred crore, shares sold three hundred crore, borrowed at home two thousand crore, borrowed abroad seven hundred crore. How large are the capital receipts? All four together, three thousand five hundred crore. And how much of it is not debt? Eight hundred. To keep the two biggest receipt lines clear, borrowing is the largest single receipt overall at nearly seventeen lakh crore, while among taxes, income tax is the largest. A State pays interest on its loan. Revenue or capital? Revenue. But if it pays back the loan itself, it is capital. Second question. Does something stay behind? If the government pays a salary, the month is over and the money is gone. That is revenue expenditure. Salaries, pensions, subsidies, and above all interest. Interest alone is fourteen lakh crore, the largest item of all. If it builds a bridge, the bridge stays. That is capital expenditure. Paying back an old loan is also capital expenditure, because the debt gets smaller. Giving a loan to a State is capital too, because the State now owes us that money. Put them together. Forty-one lakh crore is revenue, and twelve lakh crore is capital. In all fifty-three lakh crore, about thirteen and a half per cent of the GDP. Now look at one subtle case. The Centre gives a State a grant to build a road. For the Centre the money is gone, so it counts as revenue expenditure, yet the road stands there. So they add these grants to the capital expenditure, and call it effective capital expenditure. With rounded figures of twelve point two lakh crore in capital spending and four point nine lakh crore in grants, how much is that together, roughly? Roughly seventeen point one lakh crore, or seventeen point one five lakh crore if you use the exact figures. Paying interest, and paying back the loan. Which one is revenue? The interest. Now that you know how spending is classified, how does Parliament approve it? First, the ministries ask for their money through Demands for Grants, and the Lok Sabha votes on them. Some expenses can be discussed in Parliament, but not voted on. They are charged on the Consolidated Fund, meaning they are paid automatically, like the pay of the President. Then comes the Appropriation Bill. Only with it does the box open, and the money may go out. And the Finance Bill is the other side. It says what taxes will be paid. If the year begins and nothing is passed yet, Parliament allows a small part, so that salaries can be paid. This is the vote on account. The box opens with which bill, the Finance Bill or the Appropriation Bill? The Appropriation Bill. Before we practise, two old budget practices are now gone. Nathu's father sold tea at the station for forty years, and he still asks when the railway budget comes, because it does not come separately any more. From nineteen twenty-four, the railways had their own budget. It was only a custom, not required by law, and since twenty seventeen it has been merged into the main Union Budget. Before the merger, the railways sent Parliament sixteen separate Demands for Grants; now they send just one. And a second thing is gone. Expenditure used to be split into Plan and Non-Plan. Plan was for schemes, and Non-Plan was for what runs anyway, salaries and pensions. That sounds clean, but look at a school. The building was Plan, and that was good. The teacher was Non-Plan, and so he was called a waste. A committee under Dr Rangarajan advised stopping this split, and it was ended from the twenty seventeen to eighteen budget. What took the place of Plan and Non-Plan? Revenue and capital. Now let us try a quick practice budget in Vidisha, where Raghav has the numbers and Sunita sorts them. Six hundred crore for a highway. One hundred and eighty as a grant to a State, for its roads. How large is the effective capital expenditure? Seven hundred and eighty. Loans that came back, ninety. Shares sold, one hundred and ten. How much is non-debt capital receipt? Two hundred crore. Two hundred and fifty crore of interest. On which pile does Sunita put it? On revenue expenditure. Can Raghav now spend the six hundred crore for the highway? What must Parliament pass before that? The Appropriation Bill. Put the pile on the floor, we need the table. First. Which part of the tax pool do the States get? Forty-one per cent. Second. No tax without a law. Which article? Two hundred and sixty-five. Third. When was the railway budget merged? From the twenty seventeen to eighteen budget. Fourth. Salaries, pensions, a new airport, normal running of an office. Which one is not revenue expenditure? The new airport. Fifth. Which two capital receipts are non-debt? Loans that come back, and disinvestment. Take a clean page, and draw a purse with one opening for money coming in and one for money going out. Which two heads do you write at each opening? Coming in, revenue and capital. Going out, revenue and capital. Which receipts are revenue, but not tax? Interest, dividends and profits, fees and grants. And where does provident fund money lie? In the Public Account. Look once more at the first page. Fifty-three point four seven lakh crore come in, and fifty-three point four seven go out. It balances to the last rupee. So is there no deficit at all? Think about it on the way home. And if you want to carry the budget down the stairs, I will not stop you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

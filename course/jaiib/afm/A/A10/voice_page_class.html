@@ -1,0 +1,150 @@
+<title>A10 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A10 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A10/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + When you write: four concepts + When you report: time and matching + When you report: the good habits + The two big ones once more + Theni, Kallar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N088)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N088", "text": "Walk on the planks only, please, because the cement is wet. Sankari is building a real workshop now, and Arockiam the mason has just finished the floor. Nobody will see this floor later. But if it is crooked, every wall is crooked. In accounting there is such a floor too. People call accounting the language of business, and this floor is its grammar. Thenmozhi asked in the evening, why do we write a building at its old price? The answer lies in this floor. It is made of a few simple ideas, and they are called accounting concepts and conventions. More than a hundred past questions stand on this floor. Most of them tell a little story and ask, which concept is it? So we will do the same. We take them in two groups, those that help when you write, and those that help when you report. And at the end two of them once more, slowly. We begin with the ideas for the notebook. Yesterday Sankari took five hundred rupees from the box and bought a saree. Is this a cost of the pickle business? No. Sankari is one person, and her business is another one, at least in the books. This is the business entity concept. So the saree is not a cost. It is a drawing. Second is the money measurement concept. Her new workshop stands beside the temple and everybody admires the place, yet we write only what the land cost. Honour and beauty cannot be written in rupees. For the same reason her clever helper is not in the balance sheet. And the rupee itself is treated as if it never changes. Rising prices are simply ignored. Third, the cost concept. She bought the land for three lakh, and even if the neighbour says it is worth five, we still write three. A gain that is only in the air does not count. And we write only what has already happened, with a bill as proof. Fourth. Every deal has two sides. The land comes, the money goes. This is the dual aspect, and we will give it a class of its own. And if she buys on credit? Then her stock goes up, and what she owes goes up as well. These four belong to the recording stage. Entity, money, cost, two sides. A company buys land for its head office and writes the price, but not the fame of the street. Which concept? Money measurement. A car was bought for ten lakh, and the market price is now higher. At what value is it recorded, and by which concept? Ten lakh, the cost concept. The owner pays his daughter's school fees from the shop. What is it called in the books? Drawings. The year is over, and now we want to know what came out. For this we need other ideas. A business does not stop by itself, so under the accounting period concept we cut its life into equal pieces, usually twelve months. Now Arockiam's question. Sankari paid an insurance of nine thousand rupees for three years. How much of it belongs to this year? Three thousand. The cost must stand in the same year as the income that it helped to earn. This is the matching concept. That is why we have prepaid expenses, outstanding expenses and depreciation. When does a sale count? You know that from the jars. When ownership of the goods passes to the buyer, not when the order comes in. This is realisation. And accrual says, write it when it is earned or owed, even if no cash has moved. A firm adjusts for its prepaid and outstanding expenses at the end of the year. Which concept? Matching. A machine lasts ten years, and its cost is spread over ten years. First we cut the life of the firm into years, and this makes it possible. Which concept is that? Accounting period. Four more habits help the reader. We call them conventions. The first is consistency, the same method every year. Otherwise nobody can compare. If you change the method for a good reason, you must disclose the change and show its effect on the accounts. The second is prudence, also called conservatism. Losses early, gains late. The third is full disclosure. The bank must hear everything important, even if it stands only in a footnote. For example, what the investments would bring in the market today. The fourth is materiality. A wall clock for four hundred rupees will hang here for ten years. Do we spread that over ten years? No. It is too small, and we write it off at once. There is no fixed amount for it. Four hundred is nothing for a mill, but much for a tea stall. The test is whether it could change the decision of the person who reads the accounts. Alongside those four, there is one more useful idea called substance over form. Look at what really happens, not only at the paper. In a finance lease the paper says rent, but in truth it is a purchase. So now two groups of three that the exam likes to mix. The three fundamental assumptions are going concern, which we will look at next, consistency, and accrual. They stand in Accounting Standard one, on the disclosure of accounting policies. And when you choose a policy you think of prudence, substance over form, and materiality. A stapler that lasts many years is written off at once. Which concept? Materiality. The market value of investments stands in a footnote. Which convention? Full disclosure. Is prudence one of the three fundamental assumptions? No. Now the two that come most often. First the business entity again, because something strange follows from it. Sankari puts one lakh into her business. For the business this is money from somebody else, so it owes it to her. Her capital is a liability. The profit belongs to her too, so it is also added on the liability side. And drawings make it smaller. What belongs to her in the end is called the net worth. All assets minus all debts to others. And now the going concern. We assume that this workshop will go on, and nobody plans to close it. That is why we may write the floor at its cost, a little less each year. If she had to close next month, this floor would be worth nothing. Nobody can carry it away. Then other values count. Does it mean the business must make a profit? No. A firm can lose money for three years and still be a going concern if the lenders stay. And because it is a default assumption, a company has to disclose it only when it is no longer a going concern. Under which concept is the owner a creditor of the business? Business entity. A firm has made losses for three years, but it goes on, and its machines stand at cost minus depreciation. Which concept? Going concern. When must a company say something about the going concern? Only when it is no longer one. Now let us test the floor with stories, as the paper does. In Theni, Rafiq sits at Kallar Commercial Bank over the books of a cardamom trader, and Vasuki says which concept it is. The trader has a bank account for the shop and another one for the house. Which concept does he follow? Business entity. He expects that cardamom will rise, and wants to write the gain now. Which convention says no? Prudence. Every year he shows the figures of two years side by side, always by the same method. Which one is it? Consistency. He has assets of forty lakh and owes others twenty-five. What is his net worth? Fifteen lakh. Arockiam is mixing the last bucket, and until then we do five questions. First. Entity, money measurement, cost, going concern. Which one does not belong to the recording stage? Going concern. Second. Why are human beings not in the balance sheet? Which concept? Money measurement. Third. Revenue counts only when cash comes. True or false? False. It counts when it is earned. Fourth. Net worth is the total of all buildings and machines. True or false? False. It is assets minus debts. Fifth. A firm uses the same depreciation method every year, and when it changes, it shows the effect clearly. Which convention applies here? Consistency. Step back from the wet cement and close your eyes. Which four concepts do you need at the recording stage? Entity, money, cost, two sides. Which are the three assumptions? Going concern, consistency, accrual. Before we go, Sankari puts her hand on the wall. This wall has two sides, she says, one for me and one for the sun. That is a good beginning for the next time. Every deal has two sides, and one little equation holds the whole house up. Shoes off at the door, please, you have cement on them."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

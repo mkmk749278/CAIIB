@@ -1,0 +1,150 @@
+<title>B11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + What are they there for? + The six chairs + How they vote + What they decided + From the table to the market + Sasaram, Kaimur Bank + Five questions, the way the paper asks them + From memory (N001–N089)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N089", "text": "Shh, they are just saying it. The little television at the tea stall is loud today, and all the drivers are standing in front of it. The repo rate goes up by half a per cent, to six per cent. That was on the fourth of December, twenty twenty-six. And everybody says, the Reserve Bank did it. I asked you, who is that really? How many are they, and may one of them say no? Six people at one table. Each has one vote, and each may say no. Today we sit down at this table. First, what they are there for. Then who they are, and by which rules they vote. And then how their word reaches the money market. Monetary policy sounds like a big term, but it really means only two things: how much money is in the economy, and how much it costs to borrow. The law says what it is for. To keep prices stable, and at the same time not to forget growth. The order matters. Prices first. A doctor also brings down the fever first, and then he thinks of the holidays. Taxes do not belong to it. How much income tax you pay is decided by the government, and that is fiscal policy. And what counts as stable prices? The target is four per cent CPI inflation, with two per cent above and two per cent below. This way of working is called flexible inflation targeting. Flexible, because growth is not forgotten. Who set it? Not the Reserve Bank. It would be strange if a student wrote his own exam. The central government sets it every five years, after talking to the Reserve Bank. The government gives the target, and the Reserve Bank must reach it. If it misses the band for three quarters in a row, it must write a formal report to the government explaining why. Who decides the inflation target, the government or the Reserve Bank? The government, after talking to the Reserve Bank. Keeping prices stable, keeping growth in mind, and lowering income tax, which one is not an aim of monetary policy? The lower income tax. Until twenty sixteen the governor could decide alone. That was a heavy load for one pair of shoulders. Then the law was changed, and there came a committee. It stands in section forty-five Z B of the Reserve Bank of India Act. It is called the Monetary Policy Committee, the MPC. The government set it up by a notice in the Gazette, on the twenty-ninth of September, twenty sixteen. Three of the six come from the Reserve Bank. The governor chairs the committee automatically by virtue of his office, ex-officio chairperson. Beside him sits the deputy governor who looks after monetary policy. And one more officer, whom the board of the Reserve Bank names. The other three come from outside. They are people who know the economy, and the government picks them. These three external members serve a single term of four years and cannot be reappointed. And the finance minister? He does not sit there. Nor does his secretary. How many sit at the table, if you leave out the chairperson? Five. The governor, the finance secretary, a deputy governor. Which of them has no seat here? The finance secretary. At least four times a year they must meet. In fact they do it six times, every second month. This is a fine little trap. If the paper says, they are required to meet at least six times, it is wrong. Four of them must be there, or the meeting does not count. And one of the four must be the governor, or the deputy governor if he cannot come. Now they vote. Three say, raise it. Three say, leave it. And then? Then the governor votes a second time. It is called the casting vote. And what the majority decides, the Reserve Bank must do. Even if the governor himself was against it. There is one more rule, and I like it. Seven days before they decide, and seven days after, they observe a silent period. No interview, not a word at a wedding. Because one word from them could move crores in the market. Two weeks after the meeting, the Reserve Bank publishes the minutes, so everybody can read who voted for what. At a meeting there are five members, and neither the governor nor the deputy governor has come. May they decide? No. One of the two must be there. How often must they meet by law? Four times a year. Now to the television again. The repo rate is what a bank pays when it borrows from the Reserve Bank for a short time. It is now six per cent. Before that it was five and a half. So they raised it by fifty basis points. A basis point is a hundredth of a per cent. Why did they raise it? They expect that prices will rise by more than five per cent this year. That is in the band, but it is near the edge. Such a policy, with higher rates and less money, is called contractionary, or hawkish. Interest goes up, firms invest less, and incomes grow more slowly. And if growth is weak for two quarters and people lose their jobs? Then they do the opposite, and lower the rate. That is expansionary, or dovish. So you see the first rule again: because growth is holding up well, they could focus on keeping prices in check. Old notes will show you different rates. For your May exam, whatever rate was valid on the last day of the previous December is what counts. From five and a half to six per cent. How many basis points is that? Fifty. But a vote is only a word. How does it reach a bank in Itarsi? For this there is a number that the Reserve Bank watches every single day. In the evening one bank has too much money, and another one has too little. So they lend it to each other, for one night. That is the call market. The average price for that is the weighted average call rate. The Reserve Bank wants it to stay close to the repo rate. So keep three things apart. The aim is stable prices. The target is four per cent. And the operating target they steer every day is the call rate. How do they hold the call rate there? They have put a floor under it and a ceiling over it. At the floor the Reserve Bank absorbs extra money from banks, and at the ceiling it lends money to them. The floor is the standing deposit facility, SDF. The ceiling is the marginal standing facility, MSF. Between them lies the corridor. Besides the rates there are other tools. The cash reserve ratio, the liquidity ratio, and buying or selling government securities. Selling takes money out, and buying puts money in. All these work on the whole amount of money. Others steer only certain loans, for example a higher margin for loans against shares. This is the next class. Today it is enough that you know the call rate is between them, like a ball in a room. What is the operating target of monetary policy, the CPI or the call rate? The weighted average call rate. Now let us check four quick facts on a banking-hall poster in Sasaram, where Alok has written how the rate is set and Farida stands in front of it with a pen. He has written, the committee has seven members. Does she strike it out? Yes. There are six. Then, the members from outside can be appointed again. Right or wrong? Wrong. They get one term of four years, and cannot be reappointed. Then, the first committee was set up in twenty eighteen. Is this one right? No, in twenty sixteen. And at the bottom, if the votes are equal, the finance minister decides. What should it be? The governor, with his casting vote. Back at our tea stall, the drivers have gone back to their lorries, so let us do five quick revision questions on the bench. First. How many come from the Reserve Bank, and how many from outside? Three and three. Second. Who is the chairperson? The governor. Third. What is the first aim of monetary policy? Stable prices, with growth in mind. Fourth. How long is the silent period? Seven days before, and seven days after. Fifth. Who has the power to change the four per cent inflation target and set a new one? The central government, with the Reserve Bank. Picture that table with six chairs again. Who sits in those six seats? The governor, a deputy governor, one officer, and three from outside. How many must be present? Four, and one of them the governor or the deputy governor. And what do they steer day by day? The call rate. Six per cent, said the television. But when I look at the Reserve Bank's page, I find four numbers beside each other. Five point seven five, six, and six point two five twice. Which of them did our bank pay last night when it needed money, and what would it have earned if it had extra cash? Finish your tea. Vikas has already asked me twice what this means for his loan."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

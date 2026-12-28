@@ -1,0 +1,150 @@
+<title>B09 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>B09 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/B/B09/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The paper on the railing + The first line, for goods + The second line, for money + The junction + Who pushes which line? + Thanjavur, Cauvery National Bank + Five questions, the way the paper asks them + From memory (N001–N084)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N084", "text": "Mind the step, and come up with me on the footbridge. From here you see the best picture for today, and it is not in any book. Under us lies the junction of Itarsi. One line comes from Delhi and goes down to Chennai. The other one comes from Mumbai, and goes on to Kolkata. There is one single place where both of them meet. Remember the puzzle from our last class? Both saving and the cash people hold depend on income, so one curve alone cannot tell you the interest rate. You need two curves, and they must cross. That is the whole of I-S and LM. It looks difficult, and it has only four sentences. We lay the first line, then the second, and then we push them about. Mythili spreads a sheet on the railing. Before we draw, let us label the two axes: up the vertical side is the rate of interest, and along the bottom is the income of the country. So every point on this paper says two things at once. How high is the rate, and how much does the country make? Begin with the factories. Mr Bakshi builds when the rate is low. That we know. If he builds, the masons earn. They buy bicycles, and the bicycle maker earns. So the income of the whole town grows. Say it in one breath. A low rate goes with a high income. And a high rate goes with a low income. So this line goes down, from the top left to the bottom right. It is called I-S. I stands for investment, and S for saving. On each point of this line, both are the same, and the market for goods is at rest. You remember who spoke of saving and investment. The classical ones, with the two chairs. This line comes from them. How steep is it? This depends on two things. How strongly does Mr Bakshi react to the rate? And how far does his money travel in the town, from the mason to the bicycle? Which market is in balance along the I-S line, the market for goods or the market for money? The market for goods. Someone says that investment rises when the rate of interest rises. Is that true? No, it falls. This is why the line goes down. Now the tin with the cash. If the town earns more, everybody needs more in the tin. But the central bank has not added any new money. More people want cash while the supply stays fixed, so the price of money, the interest rate, goes up. So here a high income goes with a high rate. This line goes up. It is called LM. L stands for liquidity preference, the wish for cash. And M for the money supply. On each point of this line they are the same, and the market for money is at rest. And from whom does it come? From Keynes, of course. From which theory does the LM line come? From the liquidity preference theory of Keynes. And in which direction does it slope? Up. Lay both over each other on Mythili's sheet. One goes down, one goes up. They cross in one place. At this place the goods are at rest, and the money too. You read off to the left how high the rate is, and at the bottom how high the income is. Both at once. That was what the friend wanted. Two men laid these tracks. John Hicks from England in nineteen thirty-seven, and then Alvin Hansen from America. They took the classical ones and Keynes, who had quarrelled for years, and put them on one sheet. So it is called the Hicks and Hansen synthesis. The paper likes to ask for the order of the steps. First you draw the I-S line, from saving and investment. Then the LM line, from the demand for money and the supply. Then you find the crossing. And only at the end you ask what happens when somebody moves a line. Who joined the classical theory and that of Keynes? Hicks and Hansen. Now there are two players who can push these lines. One is the government, and the other is the Reserve Bank. And each of them can push only one line. The government builds a new bridge here at Itarsi, or it takes less tax. More is bought in the country, at every rate of interest. So the goods line moves to the right. Look where the new crossing lies. Farther to the right, and higher up. The income has grown, and so has the rate. And there is a catch here. Because the interest rate is higher now, Mr Bakshi postpones buying his machine. The government has pushed private investment out a little, and this is called crowding out. How far does the line move? By the amount that was spent, times the multiplier. Suppose the bridge costs a hundred crore, and the multiplier is three. How far does it move? Three hundred crore. Now look at the Reserve Bank. When it puts more money into the market, that shifts the LM money line to the right. The new crossing lies farther right again, but this time lower down. The income has grown, and the rate has fallen. So both help the country to make more. You see the difference only at the rate. If the government pushes, it goes up. If the Reserve Bank pushes, it goes down. And when prices rise too fast, the Reserve Bank pulls the other way. It sells government bonds, and with them it takes money out of the market. This is an open market operation, OMO. Or it requires the banks to keep more in cash. That is the CRR, and it comes in a class of its own. Then there is less money, and the money line goes to the left. The rate rises, and the country buys less. A statement says, less money supply moves the LM line to the right. True or false? False. It goes to the left. Another one. Government spending moves only the LM line. True or false? False. It moves the I-S line. The government raises the taxes. Which line, and which way? The I-S line, to the left. Now let us test these shifts on a blackboard in Thanjavur, where Stephen reads out the news and Kaveri draws the curves. He reads, the government will build roads for two lakh crore. Which line does she move? I-S, to the right. What happens to the rate of interest? It goes up. He reads on. The Reserve Bank is selling bonds in the market. Which line now, and which way? LM, to the left. A small factory owner in the back asks, both raise the rate, so what does it mean for me? What does Kaveri answer? Loans get costlier, so fewer businesses will invest. A goods train goes through, with fifty-eight wagons. We need only five. First. What is on the vertical axis of the graph? The rate of interest. Second. Along which line is saving equal to investment? I-S. Third. Which way does the I-S line slope? Down. Fourth. The Reserve Bank gives more money. Income and rate, what does each of them do? Income goes up, the rate goes down. Fifth. Which comes first in the synthesis, the crossing or the two lines? The two lines. Without them there is nothing that could cross. Look down from the bridge once more. Which line goes down, which one goes up, and what is at rest on each? I-S goes down, and there the goods are at rest. LM goes up, and there it is the money. Who moves which one? The government moves I-S, and the Reserve Bank moves LM. In the words of the exam, fiscal policy moves I-S, and monetary policy moves LM. And what is crowding out? The government spends, the interest rate goes up, and private businesses invest less. On paper the two lines cross so nicely, and all is at rest. But look over there at Mr Bakshi's yard. Two years ago his lamps were burning day and night. Now the tiles are piled up to the roof, and the watchman is asleep. Why does a country not simply stay at the junction? Come down carefully, the third step is loose. It has been loose since Deshraj was young."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

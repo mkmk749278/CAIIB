@@ -1,0 +1,150 @@
+<title>D12 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D12 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D12/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + A job that is too large + Money on the way + If cement becomes more expensive + The account of the school + Has he earned something? + Kulithalai, Ponnani Bank + Five questions, the way the paper asks them + From memory (N001–N095)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N095", "text": "Arockiam has laid bricks for others all his life. Now he is to build a school himself, for fifty lakh rupees, and it will take two years. After one year he sits before Mr Ganapathy. The walls are standing. Have I earned something, he asks, or not yet? To answer him, we look first at what is different here from a wedding card. Then at the money that comes in on the way. Then at his account. And at the end at the question of the profit. A school is an order for one customer, like a wedding card. So it is related to job costing. But three things are different. It is large and expensive. It is made at the customer's place, and not in the workshop. And it takes long, often more than one year. Typical examples are bridges, dams, roads, buildings, and ships. If an order for a machine takes less than a year, job costing is usual. If it takes more, contract costing. Each contract gets an account of its own, and it is one cost unit. Now think of the costs. The cement, the masons, the watchman of the site. Can you trace them to the school? Yes, all of them, because everything happens at this one place. So in a contract nearly all costs are direct, even those that would be indirect in a factory. The paper likes to turn that round and say that most costs of a contract are indirect. That is wrong. A bridge that takes three years. Job costing or contract costing? Contract costing. Are most costs of a contract direct or indirect? Direct. Arockiam cannot buy cement for two years out of his own pocket. So the customer pays on the way, in stages, through what are called progress payments. But only for what is really standing. An architect comes, measures, and signs. That is the work certified. And what about the work done since the last certificate that the architect has not measured yet? That is work uncertified, and it is valued only at cost. Does the customer now pay all that was certified? No, he holds back a part of it, usually ten to twenty per cent, as security. This is the retention money. It is a security for him. If a wall cracks, or the builder runs away, he has something in his hand. That retention money is not lost: once the building is finished and the defect-liability period for repairs is over, Arockiam gets it back. The architect certifies thirty lakh, and the customer keeps ten per cent back. How much cash comes in? Twenty-seven lakh. Work that was done but not yet certified. At cost or at contract price? At cost. The price is fixed, fifty lakh. But what if cement goes up by a third next year? For that, there is a clause in the contract called the escalation clause. Ten past exam questions ask what it protects the builder from. From rising prices of material and rising wages. Not from his own waste. And a contract with such a clause is still a fixed-price contract. The opposite kind is cost plus. There the customer pays what it cost, and an agreed profit on top. Sometimes there is also a sentence for the customer. If the prices fall, the contract price falls as well. That is the de-escalation clause. Now a sum. In the contract the cement stands at four hundred rupees a bag, for one thousand bags. The price rises to four hundred and fifty. But Arockiam has used eleven hundred bags. How much more may he ask for? Fifty thousand rupees. Fifty rupees for each of the planned thousand. The extra hundred bags are his own waste, so he has to bear that cost himself. Which clause protects a builder against rising wages? The escalation clause. Which costing method uses both progress payments and an escalation clause? Contract costing. Now we open the contract account. On the left, the debit side, goes everything that the school has cost. On the right, the credit side, goes what still has a value. Material that lies unused at the site, or went back to the store. The machines at their value today. And the work itself, certified and uncertified. And what about the cash the customer has paid? Nearly everyone gets this wrong: because the contract account tracks only costs and work value, cash received never goes into it; it goes to the customer's, or contractee's, account. If thieves take cement, that is not a cost of the school. It leaves this account and goes to the profit and loss account. And if he sells spare material at a small gain, that gain also goes to the profit and loss account, not as profit on the school. For the machines there are two ways. If a mixer stays long, you put its full value on the left, and at the end of the year the lower value on the right. The difference is the depreciation. If it is there only for some weeks, you put only the depreciation for these weeks on the left. A mixer worth two lakh comes to the site. At the end of the year it is worth one lakh sixty thousand. How much did the school use up? Forty thousand rupees. Where is the cash from the customer written, in the contract account or in the customer's account? In the customer's account. If the right side is larger than the left, there is a profit on paper. It is called the notional profit. With Arockiam it is six lakh. May he spend it? Half the school is not built yet, and much can go wrong. So he takes only a part of it now, and the rest stays in reserve. How large the part is depends on how far the work is. You compare the work certified with the contract price. Below a quarter, nothing at all. From a quarter to below a half, one third of the notional profit. From a half to below ninety per cent, two thirds. And in both cases you multiply once more, by the cash received over the work certified. Because the builder has not actually received the money the customer is still holding back. Now try Arockiam's school: thirty lakh of work is certified out of a fifty lakh contract. Which fraction of the notional profit may he take? Two thirds. Two thirds of six lakh, that is four lakh. And now times twenty-seven over thirty. What comes out? Three lakh sixty thousand. And how much stays in reserve? Two lakh forty thousand. If the school is nearly finished, above ninety per cent, he may estimate the whole profit and take the share that is done. And if there is a loss? Then nothing is divided. The whole loss is written down at once. Accounting Standard seven deals with construction contracts, and it works on the percentage of completion method. In the balance sheet, the unfinished school is shown as work in progress: work certified plus work uncertified, minus the profit reserve, and minus the cash received. Twenty per cent of the work is certified. How much of the profit may be taken? Nothing. And what if there is a loss when forty per cent of the work is certified? How much of that loss must be written off? All of it. Now let us test you in Kulithalai, where a new bus stand is being built. At Ponnani Bank, Rajamani has the contractor's papers, and Pushpam has already drawn a line under the last figure. The contract is for one crore. Forty lakh are certified. How far is the work, and which part of the profit counts? Forty per cent. One third. The notional profit is three lakh, and of the forty lakh the customer has paid thirty-two. How much profit may he show? Eighty thousand rupees. The clerk has written the thirty-two lakh into the contract account. Is that right? No. It belongs to the customer's account. What percentage of the certified work has the customer held back? Twenty per cent. Pushpam rolls up the plan of the bus stand, and we take five questions, the way the paper asks them. First. For which work is contract costing used? For large works at the customer's place that take long. Second. What does an escalation clause protect against? Against rising prices and wages. Third. Money that the customer keeps back as security? Retention money. Fourth. Which accounting standard is for construction contracts? Number seven. Fifth. The profit on paper before it is divided? The notional profit. Stand before the half-built school once more. Say the steps for the profit. What do you do below a quarter, below a half, and below ninety per cent? Nothing, one third, two thirds. And the last two times cash over work certified. Where do you write uncertified work, and at what value? On the credit side, at cost. So Arockiam has earned three lakh sixty thousand this year, and he buys his wife a sewing machine. And Arul in Chennai has quite another problem. In his cement works, one hundred tonnes go into the mill, and only ninety-five come out. Where are the other five, and who pays for them?"}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>A13 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A13 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A13/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + One book that is two books + How much must be in the tin? + One deal on both sides + A small tin for small money + Tiruchendur, Pachaiyar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N076)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N076", "text": "Sit down between the baskets, and mind the tin, please, everything is in it. Notes, coins, two cheques, and a bus ticket. It is nine in the evening. Sankari sold a lot, and she does not know any more what was cash and what was cheque. Her helper Esakkiammal has tried to sort it, and now nobody knows. We give her one book tonight, the cash book. It works as two books at the same time, and you will see why. Then we see one deal that stands on both sides of it. And at the end we put the small money into a tin of its own. In the cash book you write every rupee on the day when it moves. So it is a journal, a book of original entry. But it also has a left side for what comes in, and a right side for what goes out, and a balance at the end. So it is a ledger as well. That is why you need no other page for cash in the ledger. There are three sizes. With one column, it has only cash. A double-column cash book has two columns: usually cash and bank, or cash and discount. With three, cash, bank and discount. There is never a column for purchases in a cash book. The discount here is the one for quick payment. A customer owes five hundred, he pays today, and Sankari lets him off ten rupees. This is a cash discount. The cash book is a journal, a ledger, or both? Both. Which three columns does the largest cash book have? Cash, bank, discount. What do we call the reward for quick payment? Cash discount. Now let us count. In the morning there were five thousand rupees. During the day twenty-five thousand came in. She paid eighteen thousand for goods and wages, and four thousand for a new stove. That is thirty thousand in, minus twenty-two thousand out, so eight thousand must be in the tin. Esakkiammal counts, and it is right. The stove is an asset, not an expense, but cash still went out. Can the tin ever have less than nothing? No, you cannot pay out what you do not have. So cash has a debit balance or none at all. With the bank it is different. The bank may let you go below zero, and that is an overdraft. Then the bank column has a credit balance. Karan starts with sixty thousand in cash, and receives eight thousand more. He pays twelve for a machine, ten for goods, ten to Amit, and five for salaries and rent. How much is left, in thousands? Sixty and eight are sixty-eight. Out go thirty-seven. Thirty-one thousand is left. Which column can never have a credit balance? Cash. The two cheques have crossed lines on them. Such a cheque can only go through a bank. So where do we write it? Into the bank column. Tomorrow morning Sankari takes six thousand from the tin and brings it to us. Now look what happens in her book. Cash goes out of the tin, and the bank balance goes up. Both are in the same book, one on the left and one on the right. This is called a contra entry, and there is a small C beside it. You do not post it anywhere else, because both sides are already recorded here. It is the same if she takes money out of the bank for the shop. But if she takes it out for a saree? Then the money never reaches the tin. That is drawings, and it is not contra. What is an entry called when money moves between cash and bank in the same book? A contra entry. Cash paid into the bank, cash taken out for the office, cash taken out for the family. Which one is not contra? The one for the family. A crossed cheque comes in. Cash column or bank column? Bank. And now the bus ticket. Tea, stamps, bus, string. If we write all this into the big book, nobody finds the important things. So Esakkiammal gets a small tin and a small book, the petty cash book. She is the petty cashier. Sankari gives her one thousand rupees for the week. On Saturday she shows her slips, together six hundred and forty. How much does Sankari give her now? Not one thousand again. Only six hundred and forty, and then the tin is full again. This is the imprest system. A fixed sum, and you fill it up by what was spent. If you just give some money whenever she asks, that is the ordinary system. The book can be simple, with one column for everything. Or it has a column for each kind, one for tea, one for bus. That is the columnar one, and it is also called analytical. When Sankari fills the tin, petty cash is debited, and cash is credited. What is left in it is a current asset, with a debit balance. And at the end of the week the small bills are booked. Each expense is debited, tea, stamps, bus, and cash is credited with the same sum. Two thousand is the fixed sum. Seventeen hundred and fifty were spent. How much is given at the end of the week? Seventeen hundred and fifty. Money is paid to the petty cashier. Which account is debited? Petty cash. Now let us test this at a busier place. In Tiruchendur by the sea, a shell shop shows its cash book to Fernandez at Pachaiyar Commercial Bank, and Nirosha has the calculator. It started with fifty thousand, received two lakh fifty thousand, and paid one lakh eighty thousand for costs and forty thousand for a machine. How much cash is left? Eighty thousand. Goods sold on credit for twenty thousand. Do they go into the cash book? No, no cash has moved. The owner paid his son's college fees by a cheque from the shop. Contra? No, drawings. And just to revise last class, shells that were broken go back to the seller. Which book do they go into? In the purchases return book. Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account? Debit. Second. Cash, bank, discount, purchases. Which one is not a column of a cash book? Purchases. Third. In the imprest system the same sum is paid every week, whatever was spent. True or false? False. Only what was spent is given back. Fourth. Under which heading is the money left in the petty cash tin shown? As a current asset. Fifth. Which two kinds of petty cash book are there? Simple and columnar. Close the big tin and hold the small one. Why is the cash book two books at the same time? You write in it day by day, and it has the balance as well. And what makes an entry a contra entry? When money moves between the cash box and the bank account in the same transaction. Sankari wants to learn more. Tomorrow it will rain, and nobody will come to buy, she says. Bring your journal, and I will tell you every deal of this month. Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

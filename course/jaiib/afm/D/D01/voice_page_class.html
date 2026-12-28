@@ -1,0 +1,150 @@
+<title>D01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The new law + One year instead of two + Seven kinds of person + Where do you live? + Five boxes + When you have held it for long + What nobody taxes + The number with ten characters + Coonoor, Kundah Bank + Five questions, the way the paper asks them + From memory (N001–N108)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N108", "text": "Aunt Valliammai holds the letter against the light. Two questions are in it. Who are you, and what did you earn in the tax year? Mr Ganapathy, the auditor, wipes his glasses and says, that is not a threat. It is the whole income tax in two questions. There is a new law, and many old question papers still use the old section numbers. We will learn today's law and note the key old numbers along the way. First the law and its year. Then who counts as a person, and who is a resident. Then the five boxes into which each rupee goes, and at the end the incomes that nobody taxes. Who may take a tax on income in India at all? The Constitution says it, in entry eighty-two of the Union List. Parliament may, but not on farm income. A tax on farm income would be a matter for the States. It is in their list, entry forty-six. For more than sixty years we had the law of nineteen sixty-one. On the first of April twenty twenty-six a new one took its place, the Income-tax Act, twenty twenty-five. It is shorter. Five hundred and thirty-six sections, and sixteen schedules. The law says how to tax. But the rates are fixed fresh each year in the Finance Act, together with the budget. Income-tax Act, income-tax rules, Finance Act, Reserve Bank of India Act. Which one has nothing to do with income tax? The Reserve Bank of India Act. Since when does the new act apply? Since the first of April, twenty twenty-six. In the old law everybody stumbled over two years. The previous year, in which you earned, and the assessment year, in which you were taxed for it. That is gone. Now there is one, the tax year. Twelve months, from the first of April to the thirty-first of March. So what Sankari earns from April twenty twenty-six on belongs to the tax year twenty twenty-six to twenty-seven. And whoever has to pay under this act, or is being checked under it, is called an assessee. Somebody who answers for another is one too, the deemed assessee. And somebody who failed in a duty, for example did not pass on the tax that he had held back, is an assessee in default. A person has no tax to pay, but the office has started a proceeding about him. Is he an assessee? Yes. What has replaced the previous year and the assessment year? The tax year. In this law a person is not only a human being. There are seven kinds. An individual, like Sankari. Even a child counts. The Hindu undivided family. Its members who have a right in the family property by birth are the coparceners, and the one who manages it is the Karta. A company, and a firm. A limited liability partnership counts as a firm here. Then people who join in order to earn something together. If only human beings are in it, it is a body of individuals. If a company may be in it too, it is an association of persons. A local authority, such as the municipality. And an artificial juridical person, meaning everything else that the law treats like a person, for example a temple with its own property. But Sankari's workshop itself is not one of the seven. She alone owns it. So the tax looks straight at her. Two brothers and a company build a road together. Association or body? Association of persons. What are the members of a Hindu undivided family called, who have a right by birth? Coparceners. Yusuf works in Dubai, and he is sitting on the wall just now. He was in India for a hundred and eighty-five days this year. Must he pay tax here for his savings over there? The tax does not ask for the passport. It counts days. Whoever is here for one hundred and eighty-two days or more in the tax year is a resident. There is a second way. Sixty days this year, and three hundred and sixty-five days in the four years before. A resident pays on all that he earns in the whole world. Somebody who is not a resident pays only for what he earns or gets in India. Between them there is a middle kind. He is a resident, but he was away for most of the last years. In the paper, resident but not ordinarily resident. He pays here for a foreign income only if it comes from a business that is run from India. Interest in Dubai does not count. So with Yusuf. A hundred and eighty-five days make him a resident. If he is an ordinary one, his interest in Dubai is taxed. If he is the middle kind, it is not. Somebody was in India for a hundred and eighty days this year, and never before. Resident or not? No. The line is one hundred and eighty-two. Now to the second question of the letter, the income. Mr Ganapathy puts five empty jars on the table. Every rupee goes into one of them. The first is salaries. The pay of Thenmozhi, and later her pension too. The second is house property. That is the rent. And if somebody lives in his own house with a loan on it, the interest is taken off here. Today that is section twenty-two, and in old papers twenty-four b. For your own house, up to two lakh rupees a year, if it is finished within five years and the lender certifies it, that is under the old tax regime, which many still choose. The third is business or profession. The jars of Sankari, and the fees of a doctor or of a freelancer. The fourth is capital gains. You sell shares, a fund or a plot for more than you paid. And the fifth is income from other sources, for everything that fits nowhere else. Interest on a savings account or a fixed deposit, for example. A doctor gets a salary from a hospital, and has a clinic of her own in the evening. In which boxes does her money go? This has been asked twelve times. Into two. The salary into salaries, and the clinic into business or profession. Where does the pension go? Into salaries. And interest from the savings account? Other sources. We stay one minute longer with the fourth jar, because it has its own rates. The question is, how long did you hold it? Listed shares and share funds become long-term after twelve months. Land, houses and unlisted shares after twenty-four. The rate on a long-term gain is twelve and a half per cent. Without indexation, which means the old price is not adjusted for inflation. With listed shares, the first one lakh twenty-five thousand rupees of gain in a year is tax-free. Old papers say ten per cent above one lakh, and twenty per cent with indexation. That is over. Arul has gained two lakh twenty-five thousand on listed shares, after three years. How much of it is taxed, and at what rate? One lakh, at twelve and a half per cent. That is twelve thousand five hundred. Some money does not go into any jar. It is called exempt income. In the old law it all stood in section ten, and this section has been asked again and again. The best known is farm income. Then the share that a partner gets from the profit of his firm, because the firm has paid already. The interest on a public provident fund. Gratuity up to its limits. The maturity amount from a life insurance policy, subject to conditions. And the travel allowance for a journey home on leave. Careful, there is a difference between exempt and deduction. Exempt is never counted. A deduction is counted first, and then taken off. The premium for a life insurance policy is a deduction, while the maturity money that comes out of it can be exempt. Interest on the savings account is not exempt. It is counted, and in the old way of paying tax up to ten thousand rupees is taken off again. For people over sixty, up to fifty thousand, with fixed deposits as well. And the temple trust up the hill? A charitable trust is exempt from tax if it is registered and uses its money for its purpose. In old papers it is section eleven. Whoever gives money to such a charity gets a deduction himself, section one hundred and thirty-three. In the old law it was the famous eighty G. Farm income, gratuity, interest on savings. Which one is not exempt? The interest on savings. Which old section was for exempt income? Section ten. Last, the long number in the letter. That is the PAN, the permanent account number. Ten characters, letters and digits. It stays with you all your life, even if you move. And it must be linked with your Aadhaar. Whoever must have one and does not, can be fined ten thousand rupees. Does one need a new PAN after moving to another town? No. Now let us test you in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars. Slip one. An estate owner lets out a house, and gets rent. Which head? House property. Slip two. He grows vegetables on his own field and sells them. Is that income taxed? No. It is farm income. Slip three. His daughter works in London, and was here for ninety days. In the four years before, for a hundred days in all. Is she a resident? No. Ninety is less than one hundred and eighty-two. And for the second way, the three hundred and sixty-five days are missing. Slip four. He sold unlisted shares after eighteen months. Is that a long-term gain? No. It takes twenty-four. The mist comes in through the door, and here are five questions, the way the paper asks them. First. How many heads of income are there? Five. Second. Who has the right to a tax on income other than farm income, and by which entry? The Union, by entry eighty-two. Third. Is a sole proprietorship a person of its own for the tax? No. The owner is taxed. Fourth. Which year does the tax law use today? The tax year. Fifth. How many days in one year make you a resident? One hundred and eighty-two. Think of the five jars on the table. What are the five heads? Salaries, house property, business or profession, capital gains, other sources. What is the difference between exempt income and a deduction? Exempt income is never counted. A deduction is counted first, and then taken off. Thenmozhi has been listening with her pay slip in her hand. Seven lakh twenty-five thousand a year, she says. How much of that do I have to pay? Mr Ganapathy smiles. You will like the answer. Bring your calculator tomorrow."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

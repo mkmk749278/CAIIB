@@ -1,0 +1,150 @@
+<title>A08 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>A08 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/A/A08/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Kabir's book: US GAAP + Stella's sheet: IFRS + The five differences + Fair value + Tiruppur, Panimuthar Commercial Bank + Five questions, the way the paper asks them + From memory (N001–N072)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N072", "text": "Mind the needles on that bench, and look at these two shops. In both of them Thenmozhi can get a coat for the training, but the two tailors work in quite different ways. Kabir on the left has a thick book. For every size there is a table, for every button a page. He does exactly what the book says. Stella on the right has one sheet of paper. It must fit, and one must be able to move in it. The rest she decides with her eyes. America's accounting is like Kabir. The accounting of most other countries is like Stella. That is already half of today's class. On the bus Arul asked, why are there two families? We see now who writes each one, and then the five differences that the exam asks. First Kabir's side. The American rules are called U-S gap, written GAAP. It means generally accepted accounting principles. The rules are written by a board, the Financial Accounting Standards Board, FASB. Listed companies must follow them, and enforcement is handled by America's market regulator, the Securities and Exchange Commission. Since two thousand and nine, all these rules have been compiled in one place, called the Accounting Standards Codification. So the board writes, the commission enforces. They are not written by the American legislature, Congress. Which body writes the American rules? The Financial Accounting Standards Board. And who sees to it that listed companies follow them? The Securities and Exchange Commission. Now we cross the street to Stella. The rules of the world are called International Financial Reporting Standards, IFRS. They come from London, from the International Accounting Standards Board, IASB. Before two thousand and one there was a committee, and its rules were called IAS. Many of them are still in force. India went to Stella, but our coat has a few changes. That is Ind A-S, as we heard on the bus. Convergence, not a copy. India has also issued Ind A-S one hundred and seventeen for insurance companies, which will replace Ind A-S one hundred and four once the insurance regulator notifies it. Which rules are used in many countries of the world, the American ones or IFRS? IFRS. Where does the board that writes them sit? In London. Did India copy IFRS word for word? No, it converged. Now we lay the two coats side by side. Kabir on the left hand, Stella on the right. First, the style. Kabir has rules for everything. Stella has principles, and she must use her judgement. Second, the stock. Kabir allows LIFO, last in, first out. Stella forbids it. FIFO and the weighted average are allowed by both. Third, land and buildings. Sankari's plot cost two lakh, and today it is worth ten. Kabir says, leave it at two. Stella says, you may raise it to ten, if you wish. Fourth, a loss in value. A machine was written down, and two years later it is worth more again. Stella lets you bring the value back. Kabir does not. What is down stays down. But a write-down of goodwill is never reversed, in either shop. Fifth, research and development. Research is a cost for both. But development is treated as an expense for Kabir as well, while for Stella it can be recorded as an asset once the technical and commercial conditions are met. Do you see the line in it? Kabir is strict and never raises anything. Stella lets the true value in, but you must explain it. Which family is based on principles? IFRS. In which family may a company raise the value of its land? Under IFRS. A write-down of a machine is reversed. Where is this forbidden? In America. May the write-down of goodwill be reversed under IFRS? No. Stella uses one word all the time, fair value. So let us look at it alone for a minute. It is not what you paid. It is what you would get today, if you sold the thing in the normal way to somebody who knows the market. Ponnusamy's bicycle cost two thousand rupees. Today a dealer pays eight hundred. The old cost is two thousand, the fair value is eight hundred. A forced sale in the night because somebody needs money is not a fair value. A share was bought at ninety and trades in the market at one hundred and forty today. What is its fair value? One hundred and forty. Now let us test the two coats on a real one. In Tiruppur, a T-shirt exporter has a subsidiary in America, and at Panimuthar Commercial Bank Imran and Kavitha read both reports. In the American report the stock is valued by LIFO. Is this wrong there? No, there it is allowed. The Indian report under Ind A-S shows the land at a new, higher value. Allowed? Yes. The American firm spent a crore on developing a new cloth. Cost or asset there? Cost. And Imran asks, which report needs longer notes and more explanation? The one with principles, so Ind A-S. Thenmozhi is standing still with pins in her sleeve, a good moment for five questions. First. What does GAAP stand for? Generally accepted accounting principles. Second. FIFO, LIFO, weighted average, replacement cost. Which one is not allowed in America? Replacement cost. The other three are. Third. Fair value means the price at which the thing was once bought. True or false? False. It is the price in the market today. Fourth. Who issues IFRS? The International Accounting Standards Board. Fifth. American accounting is based on principles. True or false? False. It is based on rules. Hold out both hands, the left one is Kabir, the right one is Stella. What are the five differences? Rules and principles. LIFO yes and no. Cost only, or a new value. No way back, or a way back. Development as a cost, or as an asset. And which of the two families is ours closer to? To IFRS. The coat is ready. While Thenmozhi pays, Kabir tells her that he sends half of his coats to his own brother's shop in Dubai. At a very low price, he says, because there the tax is nothing. Ponnusamy raises an eyebrow. We have to talk about this price. And please leave the pins here."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C11 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C11 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/C/C11/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + The stone and the boat + Older benchmarks + When the water rises + First or last + Day by day + Tirukoilur, Thenpennai Bank + Five questions, the way the paper asks them + From memory (N001–N087)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N087", "text": "Floating rate, reset every three months. Sankari read this line under her own name on her loan paper, and she thought of a boat on the river. That is a good picture, so let us keep it. A boat goes up and down with the water. A stone on the bank does not. That is the whole difference between a floating and a fixed rate. Today we get into this boat. Then we look at a trick with interest that is taken away at the beginning. And at last we count interest day by day, as the bank does it on a savings account. A fixed rate stays the same for the whole time of the loan. If interest rates in the country rise, Sankari is safe. If they fall, she gets nothing from it. A floating rate moves with something outside. Another name for it is variable rate, and the paper has asked for that name. The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark. For example, the repo rate at which the Reserve Bank lends to banks, or the yield of short-term government treasury bills for three or six months. Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them. And how often must the bank check the benchmark and reset the rate? At least once in three months. On top of the benchmark the bank puts its own part, the spread. It is also called the margin. The repo rate is six per cent now. If the spread for Sankari is four per cent, she pays ten. In an older question, you may see the words base rate margin. It means the same thing: the extra rate the bank adds to its base rate to arrive at the rate for the customer. The margin includes the customer's credit risk and the length of the loan. The repo rate falls by a quarter per cent. What happens to Sankari's rate at the next reset? It falls by a quarter per cent as well, to nine point seven five. What is another name for a floating rate? Variable rate. Before the external benchmark, banks used benchmarks that they counted themselves. Four names come up, and the order is easy. First came BPLR, the Benchmark Prime Lending Rate, in two thousand and three. Then the base rate in twenty ten, and then MCLR in twenty sixteen. Since twenty nineteen these floating loans to families and small firms go with the external benchmark. MCLR stands for marginal cost of funds based lending rate. It is an internal benchmark, made inside the bank. Four things go into it. What new money costs the bank. What it loses because its cash reserve ratio at the Reserve Bank earns nothing. Its operating costs. And a tenor premium for a longer loan. Is MCLR an internal or an external benchmark? Internal. How often must a rate with an external benchmark be reset at least? Once in three months. The boat can also rise. If the rate goes up, Sankari has to pay more. Either her instalment gets bigger, or she pays for more months. But there is a limit. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month. Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen. May she change from the boat to the stone, from floating to fixed? A bank may offer this choice at a reset, if its board has a policy for it. A twenty twenty-three book may say the bank must offer this option, but that rule has changed, today the word is may. A loan has an interest of nine thousand rupees this month, and the instalment is only eight thousand. What do we call that? Negative amortisation. The loan grows by a thousand rupees. Now that you know how loan rates move, let us look at a trick with how interest is collected. Isakki knows a moneylender near the bus stand. You ask for ten thousand rupees, and he gives you nine thousand. The thousand, he says, is my interest, and I take it now. After a year you give back ten thousand. Ten per cent, says the man. Is it ten per cent? Count again. You had only nine thousand in your hand, and you paid one thousand for it. One thousand by nine thousand is eleven point one per cent. Interest that is taken off at the beginning is called front-end interest, or discount. Interest that you pay at the end of each period, on money that you really received, is back-end interest. For the same stated interest rate, front-end interest always costs the borrower more than back-end interest. There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine gives zero point one one one, which is again eleven point one per cent. Do banks do that too? Yes, when they discount a bill. A trader brings a bill for one lakh that will be paid in three months. The bank takes its interest off, and pays out the rest. Treasury bills, commercial paper and certificates of deposit work in the same way. You buy them for less, and get the full amount in the end. But most loans are not like that. A home loan, a crop loan, Sankari's loan, there the interest comes at the end of the period, on what is still owed. So if a paper says, banks normally take front-end interest on all loans, you know that this is the wrong statement. A bank discounts a bill and takes the interest off at once. Front-end or back-end? Front-end. Twenty per cent, front-end, for one year. What does it really cost? Twenty-five per cent. Twenty by eighty. Now let us move to our third topic, savings account interest. Because your balance goes up and down through the whole month, on which balance should the bank calculate interest? On each daily balance, for as many days as it stood there. You multiply the balance by its days, and this is called a product. Then you add all the products, multiply by the rate, and divide by a hundred and by three hundred and sixty-five. Isakki's own account in April. For ten days there are twenty thousand rupees in it, then for ten days thirty-five thousand, and for the last ten days twenty-five thousand. Multiply each balance by ten days: two lakh, three lakh fifty thousand, and two lakh fifty thousand. Together, eight lakh. Four per cent of it is thirty-two thousand. Divide that by three hundred and sixty-five, and you get eighty-seven rupees and sixty-seven paise. In the old days the bank took the lowest balance between the tenth and the last day of the month. Isakki would have got interest for twenty thousand only. This rule ended in twenty ten. Today it is always the daily product. Up to one lakh rupees a bank must pay the same rate to everybody. Above that it may pay different rates. And the bank must credit this interest every quarter, or more often, even if the account is frozen. Cash credit and overdraft interest is calculated the same way, except that here the customer pays. Now you try one. An overdraft stands at fifty thousand rupees for twelve days, and at thirty thousand rupees for eighteen days. What is the sum of the products? Eleven lakh forty thousand. Six lakh and five lakh forty thousand. Now use your calculator: what is the interest at nine per cent? Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five. Now let us test these rules with four quick branch cases. At Thenpennai Bank in Tirukoilur, Poongodi puts four papers on the counter, and Ignatius has to answer without a book. A small rice mill has a floating loan. The repo rate is six per cent, the spread three and a half. What does the mill pay? Nine and a half per cent. The mill asks after five months why its rate has not been reset since the beginning. Is the mill right? Yes. It has to be reset at least once in three months. A trader discounts a bill for fifty thousand rupees, and the bank takes one thousand off. How much does he get, and what kind of interest is it? Forty-nine thousand, and it is front-end interest. A savings account has ten thousand for twenty days, and sixty thousand for ten days. What is the sum of the products? Eight lakh. Ignatius wipes his glasses, and now it is your turn alone. Five questions, the way the paper asks them. First. What is the base rate margin? What the bank adds to its base rate, to get the rate for the customer. Second. In which business is interest taken off at the beginning? In a home loan, in a crop loan, or in bill discounting? In bill discounting. Third. Somebody says, banks take front-end interest on all loans. Right or wrong? Wrong. Most loans have back-end interest. Fourth. You take four per cent of the eight lakh sum of products. What do you divide by at the end? By three hundred and sixty-five. Fifth. Which benchmark is made inside the bank, the repo rate or the MCLR? The MCLR. Look at the river once more, and say it with me. What does ten per cent front-end cost in reality? Eleven point one per cent. And what is a product, when we speak of a savings account? Balance times days. Sankari has signed, and she walks home along the river. On the way she makes a plan. Five thousand rupees every year into a tin, for the next machine. How much will be in the tin after four years, if the tin is a bank? For that we need a new word, annuity. It comes next."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

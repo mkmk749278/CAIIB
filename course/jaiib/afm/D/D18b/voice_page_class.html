@@ -1,0 +1,150 @@
+<title>D18b Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>D18b voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/afm/D/D18b/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Cost, volume, profit + Profit from every side + With the tax man at the table + How many for a wish? + Two products in one kitchen + The margin of safety + The short road through the profit + How she sleeps better + Kolathur, Kundaru Bank + Five questions, the way the paper asks them + From memory (N001–N106)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N106", "text": "Five hundred jars sold this month, two hundred more than she needs for the rent. The monsoon is coming, and in the rain fewer guests come to Kuttalam. How much can sales drop this month, asks Sankari, before I have to pay from my savings? Two hundred jars. This distance has a name, and every banker likes it, because it tells how safe a customer sleeps. First we look at the profit from all sides. Then at what happens with two products. And then at this safety. You have already used it for two classes without its name. How do cost, volume, and profit affect each other? This is cost-volume-profit analysis, or CVP. You change one variable, the selling price, sales volume, variable cost per jar, fixed rent, or product mix, and see what happens to profit. Break-even analysis is a part of it. So is the P/V ratio, and also the margin of safety of today. It rests on the same assumptions: costs split cleanly into fixed and variable, selling price and unit cost stay constant, and everything made is sold. And the mixture of products does not change either. Demand, price, cost of the goods, satisfied staff. Which of these does not act directly on the profit? Satisfied staff. They act only indirectly. Which analysis is a part of CVP, break-even analysis or trend analysis? Break-even analysis. The basic sum first. Sales, minus variable cost, minus fixed cost. Five hundred jars bring twenty-five thousand. Fifteen thousand go for mangoes and work, and six thousand for the rent. What is left? Four thousand rupees. In the exam book this result has a longer name. It is the profit before interest and tax, in short EBIT, or the operating profit. Now one from the paper. Fixed cost one lakh, variable cost one hundred and twenty, price one hundred and sixty, and three thousand five hundred pieces sold. Profit or loss? A profit of forty thousand. The trap is to forget the fixed cost and to answer one lakh forty thousand. And with the P/V ratio it is even shorter. Sales five lakh, P/V ratio thirty per cent, fixed cost ninety thousand. What is the profit? Sixty thousand rupees. Sometimes the question ends with a tax rate. Then you go one step more. Sales five lakh, variable cost three lakh, fixed cost one lakh, and tax of thirty per cent. First, how much is the profit before tax? One lakh rupees. And after tax? Seventy thousand. Now the hard direction: to go from after-tax profit to before-tax profit, you divide by one minus the tax rate. Somebody wants thirty-five thousand after tax, and the tax is thirty per cent. How much must he earn before tax? Fifty thousand. You divide by seventy per cent. And then this fifty thousand of before-tax target profit is added to fixed cost in the target-sales formula, as you already know. To find the units needed for a target profit, you divide fixed cost plus target profit by the contribution per unit. Price twenty-five, twelve rupees for making and three for selling. The fixed cost is eight lakh, the wanted profit eighty thousand. How many pieces? Eighty-eight thousand. And now read carefully. The total variable cost is eighty thousand, the fixed cost forty thousand, the wanted profit twenty thousand, and the price one hundred. How many pieces? One thousand four hundred. Here the variable cost is given as a total. So you simply add all three, and divide by the price. So look first. Is the variable cost per piece, or in total? Now what happens when a business has two products? Sankari also makes lemon pickle with a P/V ratio of thirty per cent, while mango pickle has a P/V ratio of forty per cent. With one product a formula is enough. With two you need the average of both ratios, weighted by the sales. Twenty thousand rupees of mango and ten thousand of lemon. What is the contribution of both together? Eleven thousand rupees, eight thousand from mango and three thousand from lemon. On sales of thirty thousand that is nearly thirty-seven per cent. If the guests buy more mango and less lemon, what happens to this average? It rises. And so the break-even point falls, although she does not sell one rupee more. More sales of the product with the higher ratio. Does the break-even point rise or fall? It falls. Now to the two hundred jars. What you sell, minus the break-even point. That is the margin of safety. In jars two hundred, and in rupees ten thousand. And as a percentage. Two hundred out of five hundred? Forty per cent. So her sales may fall by forty per cent before she makes a loss. You always divide by the sales, not by the break-even point. That is the trap in nearly every one of these questions. Sales seven hundred and fifty, break-even point five hundred. The margin of safety, and in per cent? Two hundred and fifty. One third, so thirty-three point three three per cent. Sales are two hundred and ten lakh, and break-even sales are ninety lakh. What is the margin of safety percentage? Fifty-seven point one four. And with sales of one hundred and ten lakh and break-even sales of seventy lakh, what is the margin of safety percentage? Thirty-six point three six. Now a cunning one. Three numbers. Estimated sales fifty lakh, actual sales thirty, break-even sales twenty-five. Which sales do you take? The actual ones, if they are given. So five out of thirty, sixteen point six seven per cent. What does the margin of safety compare? Actual sales with break-even sales. There is a second route. Every rupee of sales beyond the break-even point turns its whole contribution into profit. So margin of safety times ratio gives the profit. Ten thousand, times forty per cent? Four thousand. Just what we had at the beginning. And working backwards, profit divided by the P/V ratio gives the margin of safety in rupees. In pieces, you divide by the contribution of one piece. A profit of sixty thousand, and a ratio of forty per cent. The margin of safety? One lakh fifty thousand. If this is thirty-seven and a half per cent of all sales, how much are the sales? Four lakh rupees. And break-even plus safety is always the whole. If the margin of safety is thirty per cent, how many per cent is the break-even point? Seventy per cent. How can Sankari make her margin larger? Everything that lifts the profit helps. She can sell more units, raise the selling price, cut variable cost per jar, reduce fixed rent, or shift sales toward the higher-margin product. Remember the P/V ratio from earlier? Lowering fixed rent did not change the P/V ratio, but it does improve the margin of safety because it lowers the break-even point. For Zakira this is the first number she looks at with a loan. A small margin means that the next bad season reaches the bank. Does a lower rent improve the margin of safety? Yes. Now let us test you in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers. Sales ten lakh, variable cost six lakh, fixed cost two lakh eighty thousand. The profit? One lakh twenty thousand rupees. And his P/V ratio? Forty per cent. So where is his break-even point, in rupees? At seven lakh. And how much may his sales fall, in per cent? By thirty per cent. Last year, in the long rain, they fell by thirty-five. What does that tell you? That a year like that would bring him a loss. She talks about it with him first. Sekar ties the file with his own rope, and we take five questions, the way the paper asks them. First. What is the margin of safety? Actual sales minus break-even sales. Second. Sales ten lakh, break-even seven lakh. How many per cent? Thirty per cent. Third. Sales minus variable cost minus fixed cost. What is that? The profit before interest and tax. Fourth. How do you get the margin of safety from the profit? Profit divided by the P/V ratio. Fifth. The sales are seven hundred and ninety, the break-even sales five hundred. How many per cent? Thirty-six point seven one. Rain drums on the roof of the workshop, and you go through it once more. Two ways to the margin of safety. What are they? Sales minus break-even sales. And profit divided by ratio. And by what do you divide for the percentage? By the actual sales. The rain does come, and it was four hundred jars in the end. She has slept well. Then Mr Ganapathy, the auditor, looks at the month with the five hundred jars. She had made six hundred, and one hundred still stand on the shelf. You earned five thousand, he says. She says, four thousand. Both have calculated correctly."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

@@ -1,0 +1,150 @@
+<title>C02 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>C02 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/jaiib/ieifs/C/C02/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "Opening + Why was a doctor needed? + The first visit, ninety-one + The second visit, ninety-eight + The mix-ups + Who else examined the banks? + And how is the patient today? + Jalpaiguri, Teesta Mercantile Bank + Five questions, the way the paper asks them + From memory (N001–N092)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N092", "text": "No, it is only a cough, Mythili's, and the doctor is late. So we hold our class in his waiting room, and it even fits. Who wrote the reform plan for Indian banks not once, but twice? M Narasimham, a former governor of the Reserve Bank. In ninety-one he examined the banks like a doctor. And in ninety-eight he came for the second visit. The first time he wanted to set the banks free and make them healthy. The second time he wanted to make them strong. More than sixty past questions come from here, so today we take only this. The first visit, the second visit, what became of it, and the most common mix-ups. In nineteen ninety-one Indian banks were ill. Out of every hundred rupees in deposits, more than half was locked away by the government and the Reserve Bank. Whom they lent to, and at what rate, others decided. And nobody wrote in the books how many loans were already dead. His committee was called the Committee on the Financial System. Now, his prescriptions. First, give the banks their money back. The statutory liquidity ratio, SLR, should fall to twenty-five per cent. And the cash reserve ratio, CRR, to between three and five per cent. Second, let the banks fix their own interest rates. Third, less lending by order. The share for the priority sectors should fall to ten per cent. This one the government did not accept. Fourth, honest books. Say which loans are bad, and keep money aside for them. Fifth, a capital cushion: banks must hold capital equal to eight per cent of their risky loans. Sixth, for bad loans, an asset reconstruction fund to take them over, and faster special courts called debt recovery tribunals. Seventh, let new private banks and foreign banks in. And a bank should open a branch without asking for a licence each time. Eighth, one master is enough. Until then the finance ministry and the Reserve Bank both gave orders. And last, a four-tier structure of banks: on top, three or four international banks; then eight to ten national banks; below them local banks; and at the bottom, rural banks. How much capital did he want at the first visit? Eight per cent. To what level should the statutory liquidity ratio fall? Twenty-five per cent. Which of his prescriptions was not accepted? Ten per cent for the priority sectors. How many tiers of banks did he want? Four. Seven years later the patient walks again. But next door, in East Asia, whole banking systems have collapsed. So he comes back. Now the committee has another name, the Committee on Banking Sector Reforms. Eight per cent is not enough any more. Nine by two thousand, and ten by two thousand two. Bad loans should go to companies that do only this. Out of that came the asset reconstruction companies, and the SARFAESI Act of two thousand two, which helps banks recover security from bad loans faster. No tricks with old loans. Some banks gave a sick borrower a new loan, only so that he could pay the old one. That is evergreening. It must stop. Strong banks should merge with strong banks. Not a strong one with a weak one. And government bonds are not without risk either, because their market prices can fall when interest rates change. So a bank should keep two and a half per cent of capital against their price risk as well. And the weak ones? They should lend little, and put new money only into safe things like government bonds. This is narrow banking, and it is asked. And the government should own less. Only thirty-three per cent of its banks. This too was not done. The law wants at least fifty-one per cent even today. And in that same reform wave, to help RBI manage daily cash in the banking system, the Liquidity Adjustment Facility, using repo and reverse repo, started in June two thousand. How much capital did he want at the second visit, at the end? Ten per cent. What does narrow banking mean? Weak banks put their new money only into safe assets. To which share should the government go down? Thirty-three per cent. Here is where marks are lost. The two visits are mixed in the options. So let us put them side by side. Eight per cent belongs to the first. Nine and ten belong to the second. A fund for bad loans, first. Companies for bad loans, second. Debt recovery tribunals come from the first visit, not the second. Four tiers and private banks, first. Merging the strong, narrow banking and thirty-three per cent, second. And neither of them wanted more orders from above. If an option says more directed lending or more government control, it is false. Thirty-three per cent for the government. First or second visit? The second. Phased cuts of CRR and SLR. First or second? The first. Debt recovery tribunals. First or second? The first. In match-the-following exam questions, Narasimham often appears alongside five other committee names, and each has one clear subject. Chakravarty in eighty-five looked at the money system, that is at monetary policy. Padmanabhan in ninety-five looked at how banks are inspected. We meet him next time. The Khan committee in ninety-eight looked at how regular banks and development banks could merge into all-in-one universal banks. And two more names to remember: the Malhotra committee looked at insurance, and the Bhatt committee looked at venture capital. Which committee looked at the monetary system? Chakravarty. And which at bank inspection? Padmanabhan. Now coming back to Narasimham's prescriptions, did the doctor help? Following his merger vision, out of twenty-seven government banks there are twelve left today. And three banks are named domestic systemically important banks, so large the country cannot let them fall: State Bank, HDFC Bank, and ICICI Bank. So they must keep some more capital than the others. State Bank zero point eight per cent more. HDFC Bank zero point four, and ICICI Bank zero point two. Which three banks are too important to fall? State Bank, HDFC Bank and ICICI Bank. Now let us step out of the waiting room for a quick drill with some old newspaper cuttings at Teesta Mercantile Bank in Jalpaiguri, where Pritha reads them out and Dorji calls the year. You are Dorji. Banks shall hold eight per cent capital. Which report? Ninety-one. Weak banks shall buy only safe bonds. Which report? Ninety-eight. Banks may open branches without a licence for each. Which report? Ninety-one. Give the sick mill a new loan, so that it can pay the old one. What is this called, and who wanted to stop it? Evergreening, and it is the report of ninety-eight. The doctor's scooter is at the gate, so quickly. First. Who was the chairman of the Committee on the Financial System? M Narasimham. Second. What was the committee of ninety-eight called? Committee on Banking Sector Reforms. Third. Which law came from the idea of reconstruction companies? The SARFAESI Act. Fourth. Ten per cent capital was a recommendation of ninety-one. Is that true? No, it was eight. Fifth. Who recommended new private banks? The first Narasimham Committee. Put the magazine down. What did he want in ninety-one, and what in ninety-eight? First freedom and honest books, with eight per cent. Then strength, with ten per cent, and a way out for bad loans. And which two wishes were not fulfilled? Ten per cent for the priority sectors, and thirty-three per cent for the government. A prescription is only paper. What did the banks really swallow between ninety-two and two thousand eight? And there are six letters by which an inspector marks a bank even today. Which six? Go in, Mythili, he is calling you."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>
