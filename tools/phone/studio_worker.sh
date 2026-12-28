@@ -215,6 +215,8 @@ run_action() {  # the job itself; sets STATUS: done, failed, or again (goes back
     gemini_alert)  # the pool: a Gemini is silent, often because its screen waits for the owner's "Allow". Only numbers and a known project from the job.
       local g mins; g=$(field '.gemini // ""'); mins=$(field '.minutes // 0')
       [[ "$g" =~ ^[1-9]$ && "$mins" =~ ^[0-9]{1,4}$ ]] || { reject "gemini alert"; return; }
+      # the phone's own page shows only who still owes an answer (28 Dec 2026: "Gemini 2 is waiting" stood there although it had just answered)
+      if [ "$mins" = 0 ]; then rm -f "$WORK/gem_$g"; else echo $(( $(date +%s) - mins * 60 )) > "$WORK/gem_$g"; fi
       if [ "$mins" = 0 ]; then timeout 5 termux-notification-remove "gemini-$g" >/dev/null 2>&1; echo "Gemini $g answered." | tee -a "$LOG_FILE"
       else echo "Gemini $g silent for $mins minutes." | tee -a "$LOG_FILE"
         timeout 5 termux-notification --id "gemini-$g" --title "Gemini $g is waiting" --content "$REPO: no answer for $mins minutes. Open Gemini $g and check if it asks for Allow." \
@@ -467,11 +469,12 @@ nice() {  # a job's file name in plain words
 }
 caps_line() {  # how far the caption list is: total and left are kept in caps.txt (they outlive a slice), this slice's own count comes from its log
   local total left when got=0
-  [ -s "$WORK/caps.txt" ] && read -r total left when < "$WORK/caps.txt" || return 0
+  [ -s "$WORK/caps.txt" ] && read -r total left when < "$WORK/caps.txt"
   if [ "$(cat "$WORK/busy_heavy" 2>/dev/null)" = fetch_captions ] && alive heavy; then
     local l; l=$(grep -h '^List: [1-9]' "$(cat "$WORK/busy_log")" 2>/dev/null | tail -1)
     if [ -n "$l" ]; then total=$(cut -d' ' -f2 <<<"$l"); left=$(cut -d' ' -f4 <<<"$l"); got=$(grep -c '^== [0-9]' "$(cat "$WORK/busy_log")"); [ "$got" -gt 0 ] && got=$((got - 1)); fi
   fi
+  [ -n "${total:-}" ] || return 0
   left=$((left - got)); [ "$left" -ge 0 ] || left=0
   echo "$((total - left)) of $total videos done, $left to go"
 }
@@ -498,8 +501,11 @@ report() {
   done <<<"$wait"
   [ $n -gt 8 ] && echo "  and $((n - 8)) more"
   [ $n -gt 0 ] || { [ $drive = 1 ] && echo "  Not known, no answer from Drive" || echo "  Nothing"; }
+  n=0; for l in "$WORK"/gem_[1-9]; do
+    [ -f "$l" ] && j=$(( ($(date +%s) - $(cat "$l")) / 60 )) && [ $j -lt 240 ] || continue
+    [ $n = 1 ] || { echo; echo "GEMINI TO LOOK AT"; n=1; }; echo "  Gemini ${l##*_}: no answer for $j minutes. Does it ask for Allow?"; done
   echo; echo "LAST FINISHED"
-  tail -n 400 "$DAEMON_LOG" 2>/dev/null | sed -nE 's/^\[([0-9-]+ [0-9:]+)\] \[[a-z]+\] Finished ([^ ]+) -> (done|failed)$/\1|\2|\3/p' | tail -n 5 | while IFS='|' read -r l j n; do
+  tail -n 400 "$DAEMON_LOG" 2>/dev/null | grep -v _gemini_alert | sed -nE 's/^\[([0-9-]+ [0-9:]+)\] \[[a-z]+\] Finished ([^ ]+) -> (done|failed)$/\1|\2|\3/p' | tail -n 5 | while IFS='|' read -r l j n; do
     echo "  $(date -d "$l" '+%I:%M %p' 2>/dev/null)  $(nice "$j")$([ "$n" = failed ] && echo '  FAILED')"; done
   if [ -s "$WORK/failures.txt" ]; then
     j=$(grep "^$(ist '+%d %b')" "$WORK/failures.txt" | tail -n 3); [ -z "$j" ] || { echo; echo "FAILED TODAY (Claude can see these)"; sed -E 's/^[0-9]+ [A-Za-z]+ ([0-9:]+ [AP]M) IST  ([^ ]+\.json): .*/\1 \2/' <<<"$j" | while read -r l n j; do echo "  $l $n  $(nice "$j")"; done; }
