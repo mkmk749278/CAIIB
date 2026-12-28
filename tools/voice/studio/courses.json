@@ -1,4 +1,5 @@
-{"courses": [
+{"people": [{"id": "kishore", "name": "Kishore"}, {"id": "priyanka", "name": "Priyanka"}],
+ "courses": [
  {"id": "caiib", "name": "CAIIB", "subjects": [
   {"id": "bfm", "short": "BFM", "name": "Bank Financial Management", "path": "course/bfm", "drive": "BFM", "modules": {"0": "Start here", "A": "International Banking", "B": "Risk Management", "C": "Treasury Management", "D": "Balance Sheet Management"}},
   {"id": "abm", "short": "ABM", "name": "Advanced Bank Management", "path": "course/abm", "drive": "ABM", "modules": {"A": "Statistics", "B": "Human Resource Management", "C": "Credit Management", "D": "Compliance and Governance"}},
