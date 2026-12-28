@@ -314,7 +314,7 @@ N072 · No. The Centre pays it alone.
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. What does a family of the low income group earn a year?
+N073 · Let us earn some marks. One. What does a family of the low income group earn a year?
 
 > 1 C: "1. LIG: income?" · H: 6 s
 
@@ -356,7 +356,7 @@ N082 · In September twenty twenty-four.
 
 ## From memory
 
-N083 · The cap is back on his head, so let us check three things from memory. One. Who belongs to the family in this scheme?
+N083 · The cap is back on his head. Now it is only you and your memory. One. Who belongs to the family in this scheme?
 
 > 1 C: "Memory 1: family = ?" · H: 8 s
 
@@ -364,7 +364,7 @@ N084 · Husband, wife, and unmarried children. Two. How large may the flat be to
 
 > 1 C: "Memory 2: carpet area today?" · H: 5 s
 
-N085 · A hundred and twenty square metres. And the last one. In how many yearly parts does the help come?
+N085 · A hundred and twenty square metres. In how many yearly parts does the help come?
 
 > 1 C: "Memory 3: how many instalments?" · H: 5 s
 

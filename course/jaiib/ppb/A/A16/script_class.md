@@ -242,7 +242,7 @@ N055 · No. The first post is missing.
 
 ## Five questions, the way they come in the paper
 
-N056 · Five short ones, as the paper asks them. One. Which Section protects the collecting banker?
+N056 · Imagine the first screen of your exam. One. Which Section protects the collecting banker?
 
 > 1 C: "1. Collecting banker: section?" · H: 5 s
 

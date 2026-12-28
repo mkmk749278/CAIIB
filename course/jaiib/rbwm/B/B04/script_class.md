@@ -336,7 +336,7 @@ N077 · The mixture. All of it is unsecured.
 
 ## Five questions, the way they come in the paper
 
-N078 · Five from the paper. One. What is the range of a credit score in India?
+N078 · Imagine the first screen of your exam. One. What is the range of a credit score in India?
 
 > 1 C: "1. Range?" · H: 5 s
 
@@ -378,7 +378,7 @@ N087 · No.
 
 ## From memory
 
-N088 · The paper is in the folder, so let us check three things from memory. One. Name three of the five Cs.
+N088 · The paper is in the folder. Now the other way round, you explain and I listen. One. Name three of the five Cs.
 
 > 1 C: "Memory 1: three of the five Cs?" · H: 10 s
 
@@ -386,7 +386,7 @@ N089 · Character, capacity, capital, collateral, conditions. Any three. Two. Wh
 
 > 1 C: "Memory 2: −1 = ?" · H: 5 s
 
-N090 · No credit history. And the last one. Which word in a report is better, settled or closed?
+N090 · No credit history. And three. Which word in a report is better, settled or closed?
 
 > 1 C: "Memory 3: settled or closed?" · H: 5 s
 

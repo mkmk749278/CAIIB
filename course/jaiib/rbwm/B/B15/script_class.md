@@ -270,7 +270,7 @@ N061 · No. For that she must be in India.
 
 ## Five questions, the way they come in the paper
 
-N062 · Now five quick questions, the way the exam asks them. One. What links all branches to one database?
+N062 · Quick answers now, one breath each. One. What links all branches to one database?
 
 > 1 C: "1. All branches, one database?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · Yes.
 
 ## From memory
 
-N072 · The smoke has gone. Before we finish, let us check three things from memory. One. A customer starts in the app and goes on in the branch, without starting again. What is this called?
+N072 · The smoke has gone. Now you tell me. One. A customer starts in the app and goes on in the branch, without starting again. What is this called?
 
 > 1 C: "Memory 1: goes on where he stopped?" · H: 6 s
 
@@ -320,7 +320,7 @@ N073 · Omni-channel banking. Two. Before a bank puts an old process on a screen
 
 > 1 C: "Memory 2: before automating?" · H: 6 s
 
-N074 · Whether all the steps are needed. And the last one. Where was Shivappa's money recorded?
+N074 · Whether all the steps are needed. And number three. Where was Shivappa's money recorded?
 
 > 1 C: "Memory 3: where were the accounts?" · H: 5 s
 

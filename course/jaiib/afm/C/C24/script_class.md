@@ -416,7 +416,7 @@ N097 · Twenty-two thousand five hundred.
 
 ## Vedasandur, Nanganjiyar Bank
 
-N098 · Now let us test you in Vedasandur, among the spinning mills. At Nanganjiyar Bank, Yamini reads out leases, and Farook says what they are.
+N098 · Your turn, in Vedasandur, among the spinning mills. At Nanganjiyar Bank, Yamini reads out leases, and Farook says what they are.
 
 > 1 C: "Nanganjiyar Bank, Vedasandur"
 
@@ -454,7 +454,7 @@ N106 · A wet lease.
 
 ## Five questions, the way the paper asks them
 
-N107 · Farook brushes cotton off his shirt, and here are five questions, the way the paper asks them. First. Who receives the lease rent?
+N107 · Farook brushes cotton off his shirt, and here are five questions. First. Who receives the lease rent?
 
 > 1 C: "1. who RECEIVES the rent?" · H: 6 s
 

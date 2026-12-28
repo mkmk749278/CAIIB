@@ -280,7 +280,7 @@ N064 · No. They must be stamped before he signs, or at the same time.
 
 ## Five questions, the way they come in the paper
 
-N065 · Now five quick questions, the way the exam asks them. One. FOIR compares two things. What are they?
+N065 · Five little ones, straight to the point. One. FOIR compares two things. What are they?
 
 > 1 C: "1. FOIR = ?" · H: 7 s
 
@@ -322,7 +322,7 @@ N074 · No.
 
 ## From memory
 
-N075 · He has loosened his tie. Before we finish, let us check three things from memory. One. What are the three loan to value ratios?
+N075 · He has loosened his tie. Three questions, no notes. One. What are the three loan to value ratios?
 
 > 1 C: "Memory 1: LTV: three steps?" · H: 8 s
 
@@ -330,7 +330,7 @@ N076 · Ninety, eighty, seventy-five per cent. Two. Which costs are not part of 
 
 > 1 C: "Memory 2: not part of the price?" · H: 6 s
 
-N077 · Stamp duty and registration charges. And the last one. For how many days is the key fact statement valid, at least?
+N077 · Stamp duty and registration charges. Three. For how many days is the key fact statement valid, at least?
 
 > 1 C: "Memory 3: KFS valid for?" · H: 5 s
 

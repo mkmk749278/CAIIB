@@ -310,7 +310,7 @@ N071 · The one with the newspaper.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. Two right things against each other. What is that?
+N072 · If you can do these five, this part is safe. One. Two right things against each other. What is that?
 
 > 1 C: "1. Right against right → ?" · H: 4 s
 

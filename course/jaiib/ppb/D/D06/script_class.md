@@ -306,7 +306,7 @@ N070 · To train all employees, and regularly.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. For how many years is a patent protected?
+N071 · Now forget the branch for a minute. You are in the exam hall. One. For how many years is a patent protected?
 
 > 1 C: "1. Patent: years?" · H: 4 s
 

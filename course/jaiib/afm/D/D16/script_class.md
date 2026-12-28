@@ -384,7 +384,7 @@ N089 · Five hundred, adverse.
 
 ## Five questions, the way the paper asks them
 
-N090 · Gunaseeli blows the granite dust from the file, and we take five questions, the way the paper asks them. First. With which quantity do you multiply the price difference?
+N090 · Gunaseeli blows the granite dust from the file, and we take five questions. First. With which quantity do you multiply the price difference?
 
 > 1 C: "1. PRICE difference × ? QUANTITY" · H: 7 s
 

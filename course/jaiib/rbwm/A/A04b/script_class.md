@@ -320,7 +320,7 @@ N073 · It will shrink.
 
 ## Five questions, the way they come in the paper
 
-N074 · Five from the paper. One. What is below the line in the net interest margin?
+N074 · Quick answers now, one breath each. One. What is below the line in the net interest margin?
 
 > 1 C: "1. NIM: denominator?" · H: 6 s
 
@@ -362,7 +362,7 @@ N083 · None.
 
 ## From memory
 
-N084 · The grey folder is closed, so let us check three things from memory. One. What are the three ends of the rope?
+N084 · The grey folder is closed. And what is in your head now? One. What are the three ends of the rope?
 
 > 1 C: "Memory 1: three ends of the rope?" · H: 10 s
 
@@ -370,7 +370,7 @@ N085 · Profitability, liquidity, safety. Two. How do we find the yield on advan
 
 > 1 C: "Memory 2: yield on advances = ?" · H: 9 s
 
-N086 · Interest on loans, divided by the average loans. And the last one. What are working funds, in simple words?
+N086 · Interest on loans, divided by the average loans. What are working funds, in simple words?
 
 > 1 C: "Memory 3: working funds = ?" · H: 8 s
 

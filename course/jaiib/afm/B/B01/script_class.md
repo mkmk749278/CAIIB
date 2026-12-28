@@ -316,7 +316,7 @@ N073 · Closing capital, minus opening capital, plus drawings, minus new capital
 
 ## Ramanattukara, Kallayi Bank
 
-N074 · Now let us test you at a furniture town. At Kallayi Bank in Ramanattukara, Subaida puts the weights on the scales, and Jacob asks.
+N074 · Now you work it out, at a furniture town. At Kallayi Bank in Ramanattukara, Subaida puts the weights on the scales, and Jacob asks.
 
 > 1 C: "Kallayi Bank, Ramanattukara"
 

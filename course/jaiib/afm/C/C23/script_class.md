@@ -410,7 +410,7 @@ N095 · Yes. Up to three years is allowed.
 
 ## Five questions, the way the paper asks them
 
-N096 · Basheer has a plaster on his finger, and you have five questions, the way the paper asks them. First. Interest during the term, and all of the principal at the end?
+N096 · Basheer has a plaster on his finger, and you have five questions. First. Interest during the term, and all of the principal at the end?
 
 > 1 C: "1. INTEREST only, all PRINCIPAL at the end = ?" · H: 7 s
 

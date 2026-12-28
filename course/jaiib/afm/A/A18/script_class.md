@@ -384,7 +384,7 @@ N089 · Other assets.
 
 ## Dindigul, Kodaganar Bank
 
-N090 · Now let us test you at another counter. At Kodaganar Bank in Dindigul, Selvi mends the books of a lock maker, and Irfan writes the entries.
+N090 · Now try yourself at another counter. At Kodaganar Bank in Dindigul, Selvi mends the books of a lock maker, and Irfan writes the entries.
 
 > 1 C: "Kodaganar Bank, Dindigul"
 

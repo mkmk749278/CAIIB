@@ -188,7 +188,7 @@ N042 · No. For the shop the bank has twelve years.
 
 ## Five questions, the way they come in the paper
 
-N043 · Five from the paper. One. What is the highest bank claim that a Lok Adalat may settle?
+N043 · Let us earn some marks. One. What is the highest bank claim that a Lok Adalat may settle?
 
 > 1 C: "1. Lok Adalat: limit for bank loans?" · H: 5 s
 

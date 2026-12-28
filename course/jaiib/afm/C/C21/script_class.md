@@ -380,7 +380,7 @@ N087 · Not good. It has to bring thirteen.
 
 ## Tirukoilur, Pennai Bank
 
-N088 · Now let us test you with a rice mill in Tirukoilur. At Pennai Bank, Kalaiselvi has the calculator, and her colleague Jerina reads out the file.
+N088 · Now try yourself with a rice mill in Tirukoilur. At Pennai Bank, Kalaiselvi has the calculator, and her colleague Jerina reads out the file.
 
 > 1 C: "Pennai Bank, Tirukoilur · rice mill"
 
@@ -418,7 +418,7 @@ N096 · Down, because the debt after tax becomes cheaper.
 
 ## Five questions, the way the paper asks them
 
-N097 · The mill's whistle blows, and that is our start for five questions, the way the paper asks them. First. Half debt at eight per cent, half equity at eleven. What is the WACC?
+N097 · The mill's whistle blows, and that is our start for five questions. First. Half debt at eight per cent, half equity at eleven. What is the WACC?
 
 > 1 C: "1. DEBT 50% at 8 · EQUITY 50% at 11: WACC?" · H: 11 s
 

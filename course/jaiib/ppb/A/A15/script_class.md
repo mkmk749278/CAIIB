@@ -256,7 +256,7 @@ N058 · No. The change could be seen.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five short ones, as the paper asks them. One. Whom does Section eighty-five protect? A: the endorser. B: the drawer. C: the drawee.
+N059 · Take these five as a warm-up for the real day. One. Whom does Section eighty-five protect? A: the endorser. B: the drawer. C: the drawee.
 
 > 1 C: "1. s. 85 safeguards?" · H: 5 s
 

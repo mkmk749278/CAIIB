@@ -280,7 +280,7 @@ N064 · No. The new regime is the same for all ages.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five questions from past papers now. One. In the new regime, how large is the first slab, on which you pay nothing?
+N065 · If you can do these five, this part is safe. One. In the new regime, how large is the first slab, on which you pay nothing?
 
 > 1 C: "1. New regime: first step free up to?" · H: 5 s
 
@@ -322,7 +322,7 @@ N074 · Corporate tax.
 
 ## From memory
 
-N075 · Ganesh has come down again. Before we finish, let us check three things from memory. One. What are the seven rates of the new regime?
+N075 · Ganesh has come down again. Say it as you would say it to a colleague. One. What are the seven rates of the new regime?
 
 > 1 C: "Memory 1: new regime: rates?" · H: 10 s
 
@@ -330,7 +330,7 @@ N076 · Zero, five, ten, fifteen, twenty, twenty-five, thirty. Two. How much is 
 
 > 1 C: "Memory 2: standard deduction: new · old?" · H: 6 s
 
-N077 · Seventy-five thousand in the new, fifty thousand in the old. And the last one. How much is the health and education cess?
+N077 · Seventy-five thousand in the new, fifty thousand in the old. And three. How much is the health and education cess?
 
 > 1 C: "Memory 3: cess?" · H: 5 s
 

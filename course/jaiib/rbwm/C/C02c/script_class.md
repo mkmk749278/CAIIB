@@ -266,7 +266,7 @@ N060 · Brown label A-T-Ms.
 
 ## Five questions, the way they come in the paper
 
-N061 · Now let's try five exam-style questions. One. Who owns a white label A-T-M?
+N061 · Let me play the examiner. One. Who owns a white label A-T-M?
 
 > 1 C: "1. White label ATM: owner?" · H: 5 s
 
@@ -308,7 +308,7 @@ N070 · K-Y-C, the customer check.
 
 ## From memory
 
-N071 · The goat has got up. Before we finish, let us check three things from memory. One. Who brings the cash for a brown label A-T-M?
+N071 · The goat has got up. This much you should know in your sleep. One. Who brings the cash for a brown label A-T-M?
 
 > 1 C: "Memory 1: brown label: cash from?" · H: 6 s
 
@@ -316,7 +316,7 @@ N072 · The sponsor bank. Two. How much net worth must a white label company hav
 
 > 1 C: "Memory 2: WLA company: net worth?" · H: 5 s
 
-N073 · A hundred crore. And the last one. How much may the shop charge for giving cash?
+N073 · A hundred crore. How much may the shop charge for giving cash?
 
 > 1 C: "Memory 3: cash at POS: charge?" · H: 5 s
 

@@ -286,7 +286,7 @@ N065 · Through the National Financial Switch.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. Who owns and runs a White Label machine?
+N066 · Let me play the examiner. One. Who owns and runs a White Label machine?
 
 > 1 C: "1. WLA owned and run by?" · H: 5 s
 

@@ -292,7 +292,7 @@ N067 · It gives steady power when the electricity fails, so that no payment is 
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. When was the first Rangarajan Committee formed?
+N068 · In the exam you get less than a minute for one. Let us try. One. When was the first Rangarajan Committee formed?
 
 > 1 C: "1. First Rangarajan Committee?" · H: 4 s
 

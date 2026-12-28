@@ -332,7 +332,7 @@ N076 · No. It is a guarantee, non-fund-based.
 
 ## Five questions, the way they come in the paper
 
-N077 · And now five short ones, as they come in the exam. One. Which one usually runs longer, a home loan or a personal loan?
+N077 · Take these five as a warm-up for the real day. One. Which one usually runs longer, a home loan or a personal loan?
 
 > 1 C: "1. Longest time?" · H: 4 s
 
@@ -374,7 +374,7 @@ N086 · Negative amortisation.
 
 ## From memory
 
-N087 · The bench is empty, so let us check three things from memory. One. Above seventy-five lakh, how many per cent may the bank lend on a house?
+N087 · The bench is empty. What do you still know? One. Above seventy-five lakh, how many per cent may the bank lend on a house?
 
 > 1 C: "Memory 1: loan above Rs 75 lakh → LTV?" · H: 5 s
 
@@ -382,7 +382,7 @@ N088 · Seventy-five. Two. In how many working days must a credit card be closed
 
 > 1 C: "Memory 2: card closure?" · H: 5 s
 
-N089 · In seven. And the last one. Which two loans are unsecured?
+N089 · In seven. The last one. Which two loans are unsecured?
 
 > 1 C: "Memory 3: two unsecured loans?" · H: 7 s
 

@@ -270,7 +270,7 @@ N061 · Charge cards.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five questions from past papers now. One. Within how many working days must a card be closed?
+N062 · One line of question, one line of answer. One. Within how many working days must a card be closed?
 
 > 1 C: "1. Card closure?" · H: 5 s
 
@@ -312,7 +312,7 @@ N071 · Secured.
 
 ## From memory
 
-N072 · The letter goes back today. Before we finish, let us check three things from memory. One. What is the penalty for a card that nobody ordered?
+N072 · The letter goes back today. Look away from the screen for this. One. What is the penalty for a card that nobody ordered?
 
 > 1 C: "Memory 1: unsolicited card: penalty?" · H: 6 s
 
@@ -320,7 +320,7 @@ N073 · Twice the bill. Two. Which fee can a bank waive, the yearly fee or the t
 
 > 1 C: "Memory 2: can be waived?" · H: 5 s
 
-N074 · The yearly fee. And the last one. In how many working days must a refund go from the card to the account?
+N074 · The yearly fee. In how many working days must a refund go from the card to the account?
 
 > 1 C: "Memory 3: credit balance to the account within?" · H: 6 s
 

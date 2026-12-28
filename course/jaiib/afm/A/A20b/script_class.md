@@ -288,7 +288,7 @@ N065 · Only for the future.
 
 ## Gudalur, Pykara Bank
 
-N066 · Now let us test you in the tea hills. At Pykara Bank in Gudalur, Ambika looks at a tea factory's plan, and Jamal at its tax papers.
+N066 · Now you do the work, in the tea hills. At Pykara Bank in Gudalur, Ambika looks at a tea factory's plan, and Jamal at its tax papers.
 
 > 1 C: "Pykara Bank, Gudalur"
 

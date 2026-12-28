@@ -266,7 +266,7 @@ N061 · No. It is a warning. The profit sits in customers and stock.
 
 ## Thuraiyur, Pachaimalai Bank
 
-N062 · Now let us test you in an onion market. At Pachaimalai Bank in Thuraiyur, Glory compares two balance sheets, and Hameed draws the arrows.
+N062 · Same rules, new faces, in an onion market. At Pachaimalai Bank in Thuraiyur, Glory compares two balance sheets, and Hameed draws the arrows.
 
 > 1 C: "Pachaimalai Bank, Thuraiyur"
 

@@ -374,7 +374,7 @@ N087 · Ten thousand rupees. Twelve thousand one hundred divided by one point tw
 
 ## Five questions, the way the paper asks them
 
-N088 · Put the calculator away for the first two, please. Here are five questions, the way the paper asks them. First. On which amount is simple interest calculated?
+N088 · Put the calculator away for the first two, please. Here are five questions. First. On which amount is simple interest calculated?
 
 > 1 C: "1. SIMPLE INTEREST: on which amount?" · H: 7 s
 

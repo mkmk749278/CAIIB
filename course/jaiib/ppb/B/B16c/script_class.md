@@ -216,7 +216,7 @@ N048 · Yes.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. Which of these is a document of title: the bill of lading, the air waybill, or the invoice?
+N049 · Ready for the short questions? One. Which of these is a document of title: the bill of lading, the air waybill, or the invoice?
 
 > 1 C: "1. Document of title: B/L · air waybill · invoice?" · H: 5 s
 

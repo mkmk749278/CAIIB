@@ -324,7 +324,7 @@ N075 · No. The payments stop, but she can stay in her house.
 
 ## Five questions, the way they come in the paper
 
-N076 · And now five short ones, as they come in the exam. One. For whom is the reverse mortgage meant?
+N076 · Now a few that cost no time, if you know them. One. For whom is the reverse mortgage meant?
 
 > 1 C: "1. Meant for?" · H: 5 s
 
@@ -366,7 +366,7 @@ N085 · When the last borrower dies, sells the house, or moves out for good.
 
 ## From memory
 
-N086 · Savitramma is holding the pen. Before we finish, let us check three things from memory. One. How many years of life must the building still have?
+N086 · Savitramma is holding the pen. Three last things from you. One. How many years of life must the building still have?
 
 > 1 C: "Memory 1: house: life left?" · H: 5 s
 
@@ -374,7 +374,7 @@ N087 · At least twenty years. Two. Which formula do we use for the yearly payme
 
 > 1 C: "Memory 2: same formula as?" · H: 6 s
 
-N088 · The one for the sinking fund. And the last one. When the loan is due, whom does the bank ask first?
+N088 · The one for the sinking fund. One more. When the loan is due, whom does the bank ask first?
 
 > 1 C: "Memory 3: due: who is asked first?" · H: 5 s
 

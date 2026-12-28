@@ -294,7 +294,7 @@ N067 · Concentration risk.
 
 ## Five questions, the way they come in the paper
 
-N068 · Now for five questions like the ones in the paper. One. Short-term moves to carry out the strategy. What is this kind of management called?
+N068 · Five times the examiner knocks. One. Short-term moves to carry out the strategy. What is this kind of management called?
 
 > 1 C: "1. Ways and tools to execute the strategy → ?" · H: 7 s
 
@@ -336,7 +336,7 @@ N077 · The planned asset allocation.
 
 ## From memory
 
-N078 · There are two biscuits left. Before we finish, let us check three things from memory. One. What are the four business models of wealth management?
+N078 · There are two biscuits left. Take a breath and think back. One. What are the four business models of wealth management?
 
 > 1 C: "Memory 1: four models?" · H: 15 s
 
@@ -344,7 +344,7 @@ N079 · Private banking, the independent adviser, the broker platform, and the f
 
 > 1 C: "Memory 2: alpha?" · H: 6 s
 
-N080 · The extra return over the benchmark. And the last one. Which plan is made for many years, the strategic or the tactical one?
+N080 · The extra return over the benchmark. Three. Which plan is made for many years, the strategic or the tactical one?
 
 > 1 C: "Memory 3: for many years: which?" · H: 5 s
 

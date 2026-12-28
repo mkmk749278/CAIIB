@@ -310,7 +310,7 @@ N071 · No. Income tax payers cannot join.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five questions from past papers now. One. What is the yearly premium of Jeevan Jyoti?
+N072 · Cover your notes for these. One. What is the yearly premium of Jeevan Jyoti?
 
 > 1 C: "1. PMJJBY premium?" · H: 5 s
 
@@ -352,7 +352,7 @@ N081 · P-F-R-D-A, the pension authority.
 
 ## From memory
 
-N082 · The note is still on the counter. Before we finish, let us check three things from memory. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered?
+N082 · The note is still on the counter. Try it with your eyes shut. One. After joining Jeevan Jyoti, for how many days is a death by illness not covered?
 
 > 1 C: "Memory 1: no natural-death claim for?" · H: 5 s
 
@@ -360,7 +360,7 @@ N083 · For thirty days. Two. On which date does the insurance year begin?
 
 > 1 C: "Memory 2: year begins?" · H: 5 s
 
-N084 · On the first of June. And the last one. How much does Suraksha Bima pay for the loss of one eye?
+N084 · On the first of June. And number three. How much does Suraksha Bima pay for the loss of one eye?
 
 > 1 C: "Memory 3: one eye lost?" · H: 5 s
 

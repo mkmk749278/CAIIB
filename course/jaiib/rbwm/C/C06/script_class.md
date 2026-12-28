@@ -284,7 +284,7 @@ N064 · Thirty lakh.
 
 ## Five questions, the way they come in the paper
 
-N065 · Now five quick questions, the way the exam asks them. One. How many days must a customer wait after complaining to the bank?
+N065 · Now the questions that others got in the exam. One. How many days must a customer wait after complaining to the bank?
 
 > 1 C: "1. Wait after complaining to the bank?" · H: 5 s
 
@@ -326,7 +326,7 @@ N074 · In Chandigarh.
 
 ## From memory
 
-N075 · Poornima is already on the phone tracing Eknath's payment. Before we finish, let us check three things from memory. One. What are the two limits, for the loss and for the mental anguish?
+N075 · Poornima is already on the phone tracing Eknath's payment. Now you tell me. One. What are the two limits, for the loss and for the mental anguish?
 
 > 1 C: "Memory 1: caps: loss · trouble?" · H: 7 s
 
@@ -334,7 +334,7 @@ N076 · Thirty lakh and three lakh. Two. Within how many days must a rejected co
 
 > 1 C: "Memory 2: to the internal ombudsman within?" · H: 5 s
 
-N077 · Twenty. And the last one. Which complaint does the ombudsman refuse? Can you name one kind?
+N077 · Twenty. Three. Which complaint does the ombudsman refuse? Can you name one kind?
 
 > 1 C: "Memory 3: not accepted: one example?" · H: 7 s
 

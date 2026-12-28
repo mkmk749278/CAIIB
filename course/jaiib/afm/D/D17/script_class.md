@@ -364,7 +364,7 @@ N085 · How profitable a product is for each rupee of sales.
 
 ## Uthangarai, Noyil Bank
 
-N086 · Now let us test you in Uthangarai, on the road to the hills. At Noyil Bank, Nadhiya has a maker of plastic buckets at her desk, and Tharangini turns the pages of his file.
+N086 · Your turn, in Uthangarai, on the road to the hills. At Noyil Bank, Nadhiya has a maker of plastic buckets at her desk, and Tharangini turns the pages of his file.
 
 > 1 C: "Noyil Bank, Uthangarai"
 
@@ -402,7 +402,7 @@ N094 · No. Only his profit does.
 
 ## Five questions, the way the paper asks them
 
-N095 · Tharangini drops the ruler into a bucket, and we take five questions, the way the paper asks them. First. How are fixed costs treated in marginal costing?
+N095 · Tharangini drops the ruler into a bucket, and we take five questions. First. How are fixed costs treated in marginal costing?
 
 > 1 C: "1. FIXED COSTS in MARGINAL COSTING: ?" · H: 9 s
 

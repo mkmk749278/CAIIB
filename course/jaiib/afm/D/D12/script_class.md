@@ -298,7 +298,7 @@ N069 · All of it.
 
 ## Kulithalai, Ponnani Bank
 
-N070 · Now let us test you in Kulithalai, where a new bus stand is being built. At Ponnani Bank, Rajamani has the contractor's papers, and Pushpam has already drawn a line under the last figure.
+N070 · This time you decide, in Kulithalai, where a new bus stand is being built. At Ponnani Bank, Rajamani has the contractor's papers, and Pushpam has already drawn a line under the last figure.
 
 > 1 C: "Ponnani Bank, Kulithalai"
 
@@ -336,7 +336,7 @@ N078 · Twenty per cent.
 
 ## Five questions, the way the paper asks them
 
-N079 · Pushpam rolls up the plan of the bus stand, and we take five questions, the way the paper asks them. First. For which work is contract costing used?
+N079 · Pushpam rolls up the plan of the bus stand, and we take five questions. First. For which work is contract costing used?
 
 > 1 C: "1. CONTRACT COSTING for ?" · H: 8 s
 

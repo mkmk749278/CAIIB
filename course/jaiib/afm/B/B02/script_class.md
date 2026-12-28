@@ -258,7 +258,7 @@ N059 · And if the closed hotel pays after all, two years later? Then it is inco
 
 ## Koothattukulam, Muvattupuzha Commercial Bank
 
-N060 · Now let us test you with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator.
+N060 · Same rules, new faces, with a rubber dealer. At Muvattupuzha Commercial Bank in Koothattukulam, Aleyamma reads his list, and Nizar has the calculator.
 
 > 1 C: "Muvattupuzha Commercial Bank, Koothattukulam"
 

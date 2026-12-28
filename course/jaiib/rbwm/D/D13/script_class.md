@@ -304,7 +304,7 @@ N069 · No. Compound interest gives more.
 
 ## Five questions, the way they come in the paper
 
-N070 · And now five short ones, as they come in the exam. One. We go back from a future value to today's value. What is this called?
+N070 · In the exam you get less than a minute for one. Let us try. One. We go back from a future value to today's value. What is this called?
 
 > 1 C: "1. Future → today: called?" · H: 5 s
 
@@ -346,7 +346,7 @@ N079 · Seven point two per cent.
 
 ## From memory
 
-N080 · The chocolate is gone. Before we finish, let us check three things from memory. One. Why is a rupee today worth more than a rupee tomorrow? Can you give two reasons?
+N080 · The chocolate is gone. You go home with three answers. One. Why is a rupee today worth more than a rupee tomorrow? Can you give two reasons?
 
 > 1 C: "Memory 1: two reasons?" · H: 8 s
 
@@ -354,7 +354,7 @@ N081 · Prices rise, and money can earn in the meantime. Two. To find the future
 
 > 1 C: "Memory 2: backwards?" · H: 5 s
 
-N082 · We divide. And the last one. If money has become eight times as much, how many times has it doubled?
+N082 · We divide. Three. If money has become eight times as much, how many times has it doubled?
 
 > 1 C: "Memory 3: 8 times = how many doublings?" · H: 6 s
 

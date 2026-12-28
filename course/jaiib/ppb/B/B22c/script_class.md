@@ -192,7 +192,7 @@ N043 · Ten per cent.
 
 ## Five questions, the way they come in the paper
 
-N044 · Five from the paper. One. Up to what yearly income can a household get a microfinance loan?
+N044 · How would this look in the exam hall? One. Up to what yearly income can a household get a microfinance loan?
 
 > 1 C: "1. Household income up to?" · H: 5 s
 

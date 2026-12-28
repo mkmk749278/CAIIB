@@ -312,7 +312,7 @@ N071 · No.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. What does P-P-I mean?
+N072 · Now the exam side of all this. One. What does P-P-I mean?
 
 > 1 C: "1. PPI = ?" · H: 5 s
 
@@ -354,7 +354,7 @@ N081 · Ten thousand.
 
 ## From memory
 
-N082 · The bus has reached the last stop, so let us check three things from memory. One. Who are the four parties?
+N082 · The bus has reached the last stop. Before you go, tell me this much. One. Who are the four parties?
 
 > 1 C: "Memory 1: four parties?" · H: 10 s
 
@@ -362,7 +362,7 @@ N083 · Issuer, holder, merchant, network. Two. For how long is an instrument va
 
 > 1 C: "Memory 2: validity?" · H: 5 s
 
-N084 · One year. And the last one. Which instrument is not regulated by RBI?
+N084 · One year. The last one. Which instrument is not regulated by RBI?
 
 > 1 C: "Memory 3: not regulated by RBI?" · H: 5 s
 

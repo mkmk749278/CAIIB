@@ -396,7 +396,7 @@ N091 · Corporate headquarters sets clear borders for both.
 
 ## Five questions, the way they come in the paper
 
-N092 · And now five short ones, as they come in the exam. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
+N092 · Your turn. I keep it short, and so do you. One. Business mix, business projections, address of the registered office. Which of them does not decide the business model?
 
 > 1 C: "1. Which does NOT decide the model?" · H: 6 s
 
@@ -438,7 +438,7 @@ N101 · The public sector banks.
 
 ## From memory
 
-N102 · The table is clear again. Before we finish, let us check three things from memory. One. How large should an S-B-U be? Small enough for what, and large enough for what?
+N102 · The table is clear again. Three last things from you. One. How large should an S-B-U be? Small enough for what, and large enough for what?
 
 > 1 C: "Memory 1: small enough to be ... , large enough to ... ?" · H: 9 s
 
@@ -446,7 +446,7 @@ N103 · Flexible, and to exercise control. Two. How much customer data is shared
 
 > 1 C: "Memory 2: predominantly horizontal: how much shared?" · H: 6 s
 
-N104 · About thirty per cent. And the last one. Under one roof, or through a chain of command: which of them is the departmental approach?
+N104 · About thirty per cent. Three. Under one roof, or through a chain of command: which of them is the departmental approach?
 
 > 1 C: "Memory 3: departmental = ?" · H: 6 s
 

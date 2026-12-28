@@ -284,7 +284,7 @@ N065 · Retained earnings.
 
 ## Kurinjipadi, Paravanar Bank
 
-N066 · Now let us test you with a cashew company. At Paravanar Bank in Kurinjipadi, Sudha calls out the items, and Imran runs to the drawers.
+N066 · Your turn, with a cashew company. At Paravanar Bank in Kurinjipadi, Sudha calls out the items, and Imran runs to the drawers.
 
 > 1 C: "Paravanar Bank, Kurinjipadi"
 

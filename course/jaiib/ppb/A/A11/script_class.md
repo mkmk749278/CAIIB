@@ -294,7 +294,7 @@ N067 · No. The wife may have the four thousand. For Libya it is five thousand.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five short ones, as the paper asks them. One. Which ministry looks after FEMA? A: Home. B: Finance. C: Commerce.
+N068 · These are real favourites of the examiners. One. Which ministry looks after FEMA? A: Home. B: Finance. C: Commerce.
 
 > 1 C: "1. FEMA: which ministry?" · H: 5 s
 

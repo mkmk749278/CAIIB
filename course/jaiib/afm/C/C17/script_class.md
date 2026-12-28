@@ -404,7 +404,7 @@ N093 · A cross rate.
 
 ## Five questions, the way the paper asks them
 
-N094 · A wave has splashed over the wall, and Sebastian dries the slips. Meanwhile, five questions, the way the paper asks them. First. TOM. After how many working days is it settled?
+N094 · A wave has splashed over the wall, and Sebastian dries the slips. Meanwhile, five questions. First. TOM. After how many working days is it settled?
 
 > 1 C: "1. TOM: settled after ?" · H: 6 s
 

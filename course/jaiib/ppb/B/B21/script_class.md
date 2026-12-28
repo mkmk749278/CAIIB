@@ -216,7 +216,7 @@ N048 · No. A term loan.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. For how long may a crop loan run at the most?
+N049 · Quick answers now, one breath each. One. For how long may a crop loan run at the most?
 
 > 1 C: "1. Crop loan: maximum period?" · H: 5 s
 

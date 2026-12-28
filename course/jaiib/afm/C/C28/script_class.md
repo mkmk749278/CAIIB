@@ -390,7 +390,7 @@ N091 · Gain and loss are both limited.
 
 ## Mecheri, Thoppaiyar Bank
 
-N092 · Now let us test you in Mecheri, where the sheep market is. At Thoppaiyar Bank, Stephen has written four customers on the board, and Tamilselvi hides the answers with her hand.
+N092 · Now you alone, in Mecheri, where the sheep market is. At Thoppaiyar Bank, Stephen has written four customers on the board, and Tamilselvi hides the answers with her hand.
 
 > 1 C: "Thoppaiyar Bank, Mecheri"
 
@@ -428,7 +428,7 @@ N100 · A credit default swap.
 
 ## Five questions, the way the paper asks them
 
-N101 · A sheep looks in through the door, and we have five questions, the way the paper asks them. First. Which contract gives the buyer a right, with no obligation?
+N101 · A sheep looks in through the door, and we have five questions. First. Which contract gives the buyer a right, with no obligation?
 
 > 1 C: "1. RIGHT, no OBLIGATION: = ?" · H: 6 s
 

@@ -308,7 +308,7 @@ N070 · They are unsecured, with a risk weight of a hundred and fifty per cent.
 
 ## Five questions, the way they come in the paper
 
-N071 · And now five short ones, as they come in the exam. One. Which was the first bank with a credit card in India?
+N071 · Five times the examiner knocks. One. Which was the first bank with a credit card in India?
 
 > 1 C: "1. First in India?" · H: 5 s
 
@@ -350,7 +350,7 @@ N080 · A hundred crore.
 
 ## From memory
 
-N081 · The right shoe fits too, so let us check three things from memory. One. Whose bank is the issuing bank?
+N081 · The right shoe fits too. Close your notes for this. One. Whose bank is the issuing bank?
 
 > 1 C: "Memory 1: issuing bank = whose?" · H: 6 s
 
@@ -358,7 +358,7 @@ N082 · The card holder's. Two. What is the last of the sixteen digits used for?
 
 > 1 C: "Memory 2: last digit?" · H: 5 s
 
-N083 · It is a check digit. And the last one. Do reward points come into the account by themselves?
+N083 · It is a check digit. Three. Do reward points come into the account by themselves?
 
 > 1 C: "Memory 3: points come automatically?" · H: 5 s
 

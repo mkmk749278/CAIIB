@@ -254,7 +254,7 @@ N057 · Through the branches.
 
 ## Five questions, the way they come in the paper
 
-N058 · Now five quick questions, the way the exam asks them. One. How big is the notice board, at least?
+N058 · A small round of old questions. One. How big is the notice board, at least?
 
 > 1 C: "1. Notice board, at least?" · H: 5 s
 
@@ -296,7 +296,7 @@ N067 · No.
 
 ## From memory
 
-N068 · The first plank is already sawn. Before we finish, let us check three things from memory. One. For how many hours at least is a branch open on a weekday?
+N068 · The first plank is already sawn. Look away from the screen for this. One. For how many hours at least is a branch open on a weekday?
 
 > 1 C: "Memory 1: public hours, weekday?" · H: 5 s
 
@@ -304,7 +304,7 @@ N069 · Four. Two. From what age can a senior citizen get doorstep banking?
 
 > 1 C: "Memory 2: doorstep banking: age?" · H: 5 s
 
-N070 · Above seventy. And the last one. What is the main reason why banks build new channels?
+N070 · Above seventy. Three. What is the main reason why banks build new channels?
 
 > 1 C: "Memory 3: main driver for new channels?" · H: 6 s
 

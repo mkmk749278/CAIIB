@@ -268,7 +268,7 @@ N061 · No. He could pay. A new plan is for those in real trouble.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. What are the four risks of a bank?
+N062 · Now forget the branch for a minute. You are in the exam hall. One. What are the four risks of a bank?
 
 > 1 C: "1. Four risks?" · H: 9 s
 
@@ -310,7 +310,7 @@ N071 · Interest.
 
 ## From memory
 
-N072 · The cauliflower is still on the desk, so let us check three things from memory. One. The bank gives a troubled loan a new plan. What can it change?
+N072 · The cauliflower is still on the desk. Three last things from you. One. The bank gives a troubled loan a new plan. What can it change?
 
 > 1 C: "Memory 1: rescheduling changes?" · H: 7 s
 
@@ -318,7 +318,7 @@ N073 · The repayment period, or it gives a payment break. Two. Which kind of lo
 
 > 1 C: "Memory 2: no SMA-0 for?" · H: 6 s
 
-N074 · Overdraft and cash credit. And the last one. Which loans do not count by days at all?
+N074 · Overdraft and cash credit. And three. Which loans do not count by days at all?
 
 > 1 C: "Memory 3: not by days, but by?" · H: 6 s
 

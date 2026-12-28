@@ -274,7 +274,7 @@ N063 · No. A thief can buy a lock too.
 
 ## Mannargudi, Vennar Bank
 
-N064 · Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers.
+N064 · Now show what you can do where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers.
 
 > 1 C: "Vennar Bank, Mannargudi"
 

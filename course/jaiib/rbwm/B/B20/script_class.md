@@ -288,7 +288,7 @@ N065 · No. It goes to the one who has a right to it.
 
 ## Five questions, the way they come in the paper
 
-N066 · Let us take five questions of the kind that comes in the paper. One. Under which section is the demand notice sent?
+N066 · Say each answer aloud, even on the bus. One. Under which section is the demand notice sent?
 
 > 1 C: "1. Demand notice: section?" · H: 5 s
 
@@ -330,7 +330,7 @@ N075 · Security is enforced without a court.
 
 ## From memory
 
-N076 · The rickshaw is on its way back. Before we finish, let us check three things from memory. One. In how many newspapers, and in what language must one be?
+N076 · The rickshaw is on its way back. And what is in your head now? One. In how many newspapers, and in what language must one be?
 
 > 1 C: "Memory 1: newspapers? language?" · H: 7 s
 
@@ -338,7 +338,7 @@ N077 · In two newspapers, and one of them in the local language. Two. What may 
 
 > 1 C: "Memory 2: after the notice, not allowed?" · H: 7 s
 
-N078 · Sell or let the security without the bank's consent. And the last one. Who gets what is left over?
+N078 · Sell or let the security without the bank's consent. And number three. Who gets what is left over?
 
 > 1 C: "Memory 3: surplus goes to?" · H: 5 s
 

@@ -240,7 +240,7 @@ N054 · The bank clause.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. Which charge is there in a home loan?
+N055 · Let us see what stayed with you. One. Which charge is there in a home loan?
 
 > 1 C: "1. Home loan: charge?" · H: 4 s
 

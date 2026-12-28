@@ -232,7 +232,7 @@ N052 · The power of attorney, registered with the department.
 
 ## Five questions, the way they come in the paper
 
-N053 · Five from the paper. One. In which Act do you find the meaning of a document of title to goods?
+N053 · Now forget the branch for a minute. You are in the exam hall. One. In which Act do you find the meaning of a document of title to goods?
 
 > 1 C: "1. Document of title: which Act?" · H: 5 s
 

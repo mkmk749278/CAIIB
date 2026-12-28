@@ -240,7 +240,7 @@ N054 · Never. A bank does not ask for a PIN. Anyone who does is a thief.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. A false S-M-S wants your password. What is that called?
+N055 · Five marks are waiting here. One. A false S-M-S wants your password. What is that called?
 
 > 1 C: "1. False SMS wants the password → ?" · H: 4 s
 

@@ -312,7 +312,7 @@ N072 · Twenty thousand rupees. That is sixty-six thousand two hundred divided b
 
 ## Five questions, the way the paper asks them
 
-N073 · Nazar gets a cup of tea, and you get five questions, the way the paper asks them. First. A fixed sum, paid regularly over a certain time. What is this called?
+N073 · Nazar gets a cup of tea, and you get five questions. First. A fixed sum, paid regularly over a certain time. What is this called?
 
 > 1 C: "1. FIXED sum, REGULAR, for a time = ?" · H: 6 s
 

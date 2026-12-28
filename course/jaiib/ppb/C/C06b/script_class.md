@@ -254,7 +254,7 @@ N058 · By NACH debit.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. Which organisation launched e-RUPI?
+N059 · Let us make sure these marks are yours. One. Which organisation launched e-RUPI?
 
 > 1 C: "1. e-RUPI launched by?" · H: 4 s
 

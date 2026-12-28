@@ -440,7 +440,7 @@ N103 · No. In a panic they run too.
 
 ## Five questions, the way they come in the paper
 
-N104 · Five from the paper. One. A bank takes money from those who have too much and lends it to those who need it. What is this role called?
+N104 · Now the exam side of all this. One. A bank takes money from those who have too much and lends it to those who need it. What is this role called?
 
 > 1 C: "1. From savers to borrowers: which role?" · H: 6 s
 
@@ -494,7 +494,7 @@ N116 · An asset. Three. A man without an account sends money once. What kind of
 
 > 1 C: "Memory 3: no account, one transfer → ?" · H: 5 s
 
-N117 · A walk-in customer. And the last one. In a savings account, who is the debtor?
+N117 · A walk-in customer. Three. In a savings account, who is the debtor?
 
 > 1 C: "Memory 4: savings account: debtor?" · H: 5 s
 

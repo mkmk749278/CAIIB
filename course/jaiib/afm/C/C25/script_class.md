@@ -448,7 +448,7 @@ N104 · The Tandon Committee.
 
 ## Harur, Varattar Bank
 
-N105 · Now let us test you in Harur, among tamarind trees. At Varattar Bank, Yasin has a trader's sheet, and Thamarai peels tamarind at her desk.
+N105 · Now you do the work, in Harur, among tamarind trees. At Varattar Bank, Yasin has a trader's sheet, and Thamarai peels tamarind at her desk.
 
 > 1 C: "Varattar Bank, Harur · tamarind trader"
 
@@ -486,7 +486,7 @@ N113 · Twelve lakh.
 
 ## Five questions, the way the paper asks them
 
-N114 · Thamarai offers you a piece, very sour. And with it come five questions, the way the paper asks them. First. Current assets a hundred lakh, current liabilities twenty-five. What is the net working capital?
+N114 · Thamarai offers you a piece, very sour. And with it come five questions. First. Current assets a hundred lakh, current liabilities twenty-five. What is the net working capital?
 
 > 1 C: "1. ASSETS 100 · LIABILITIES 25 lakh: NET?" · H: 8 s
 

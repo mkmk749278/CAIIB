@@ -300,7 +300,7 @@ N068 · Everybody has that one. He must use the private key.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five from the paper. One. Does an information systems audit design new systems?
+N069 · Past papers liked these points. One. Does an information systems audit design new systems?
 
 > 1 C: "1. IS audit designs systems?" · H: 4 s
 

@@ -240,7 +240,7 @@ N054 · False.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. How many credit information companies work in India?
+N055 · Past papers liked these points. One. How many credit information companies work in India?
 
 > 1 C: "1. CICs in India: how many?" · H: 4 s
 

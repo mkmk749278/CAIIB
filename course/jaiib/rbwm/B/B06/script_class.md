@@ -306,7 +306,7 @@ N070 · The bank itself, by the policy of its board.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. What is the maximum balance allowed in a small account?
+N071 · Let me ask you like an examiner. One. What is the maximum balance allowed in a small account?
 
 > 1 C: "1. Small account: maximum balance?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · Ten thousand rupees.
 
 ## From memory
 
-N081 · The tin is empty, so let us check three things from memory. One. How many free withdrawals a month does a basic account give at least?
+N081 · The tin is empty. You go home with three answers. One. How many free withdrawals a month does a basic account give at least?
 
 > 1 C: "Memory 1: BSBDA free withdrawals?" · H: 5 s
 
@@ -356,7 +356,7 @@ N082 · Four. Two. A small account is opened, and no proof of any application co
 
 > 1 C: "Memory 2: small account without proof ends after?" · H: 6 s
 
-N083 · Twelve. And the last one. Name two bodies that may not have a savings account.
+N083 · Twelve. And number three. Name two bodies that may not have a savings account.
 
 > 1 C: "Memory 3: two that may NOT have one?" · H: 8 s
 

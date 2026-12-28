@@ -298,7 +298,7 @@ N068 · A deepfake.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five questions from past papers now. One. Who coined the term artificial intelligence, and when?
+N069 · Let us see what stayed with you. One. Who coined the term artificial intelligence, and when?
 
 > 1 C: "1. Who coined AI, when?" · H: 6 s
 
@@ -340,7 +340,7 @@ N078 · Automation follows fixed rules, A-I learns from data.
 
 ## From memory
 
-N079 · The balloon man is packing up. Before we finish, let us check three things from memory. One. What was the motto of NITI Aayog's plan?
+N079 · The balloon man is packing up. Tell me from your head. One. What was the motto of NITI Aayog's plan?
 
 > 1 C: "Memory 1: NITI Aayog's motto?" · H: 6 s
 
@@ -348,7 +348,7 @@ N080 · A-I for all. Two. How many Sutras has the committee of RBI?
 
 > 1 C: "Memory 2: FREE-AI: Sutras?" · H: 5 s
 
-N081 · Seven. And the last one. What do we call a decision that nobody can explain?
+N081 · Seven. Three. What do we call a decision that nobody can explain?
 
 > 1 C: "Memory 3: cannot be explained?" · H: 5 s
 

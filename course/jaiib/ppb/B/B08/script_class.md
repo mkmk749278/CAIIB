@@ -204,7 +204,7 @@ N046 · No. No sensible person keeps his own box there.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. What do we call an agreement that the law enforces?
+N047 · Five little ones, straight to the point. One. What do we call an agreement that the law enforces?
 
 > 1 C: "1. An agreement enforceable by law = ?" · H: 4 s
 

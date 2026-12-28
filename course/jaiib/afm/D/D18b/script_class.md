@@ -336,7 +336,7 @@ N077 · Yes.
 
 ## Kolathur, Kundaru Bank
 
-N078 · Now let us test you in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
+N078 · Now you work it out, in Kolathur, where the ropes are twisted. At Kundaru Bank, Sekar wants to enlarge his rope works, and Susila asks for only four numbers.
 
 > 1 C: "Kundaru Bank, Kolathur"
 
@@ -382,7 +382,7 @@ N088 · That a year like that would bring him a loss. She talks about it with hi
 
 ## Five questions, the way the paper asks them
 
-N089 · Sekar ties the file with his own rope, and we take five questions, the way the paper asks them. First. What is the margin of safety?
+N089 · Sekar ties the file with his own rope, and we take five questions. First. What is the margin of safety?
 
 > 1 C: "1. MARGIN OF SAFETY = ?" · H: 8 s
 

@@ -230,7 +230,7 @@ N052 · No. That is his core work, and he must do it himself.
 
 ## Five questions, the way they come in the paper
 
-N053 · Five short ones, as the paper asks them. One. Who helps companies to raise money through public issues? A: credit bureaus. B: merchant bankers.
+N053 · A small round of old questions. One. Who helps companies to raise money through public issues? A: credit bureaus. B: merchant bankers.
 
 > 1 C: "1. IPOs are managed by?" · H: 5 s
 

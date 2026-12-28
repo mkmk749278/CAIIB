@@ -346,7 +346,7 @@ N079 · No. After a death there is no penalty.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five questions from past papers now. One. What does a deposit earn after its date, if nobody claims it?
+N080 · Let me play the examiner. One. What does a deposit earn after its date, if nobody claims it?
 
 > 1 C: "1. Overdue, unclaimed: which rate?" · H: 7 s
 
@@ -388,7 +388,7 @@ N089 · Up to one crore.
 
 ## From memory
 
-N090 · The bucket is still here, so let us check three things from memory. One. A husband has died, and before that both had signed a joint mandate. Who may break the deposit?
+N090 · The bucket is still here. Tell me from your head. One. A husband has died, and before that both had signed a joint mandate. Who may break the deposit?
 
 > 1 C: "Memory 1: joint mandate, one died → who?" · H: 6 s
 
@@ -396,7 +396,7 @@ N091 · The survivor alone. Two. A recurring deposit ends on a Sunday. On what a
 
 > 1 C: "Memory 2: RD ends on a holiday → interest on?" · H: 6 s
 
-N092 · On the maturity value. And the last one. What is the part called that the bank does not lend?
+N092 · On the maturity value. What is the part called that the bank does not lend?
 
 > 1 C: "Memory 3: part that is not lent = ?" · H: 5 s
 

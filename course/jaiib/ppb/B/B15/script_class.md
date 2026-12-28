@@ -222,7 +222,7 @@ N050 · Yes.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. The surety pays all and gets the rights of the bank. What is that called?
+N051 · Let us make sure these marks are yours. One. The surety pays all and gets the rights of the bank. What is that called?
 
 > 1 C: "1. Surety steps into the creditor's rights = ?" · H: 6 s
 

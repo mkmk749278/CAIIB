@@ -312,7 +312,7 @@ N071 · How many customers stay with us, for example, or the net promoter score.
 
 ## Five questions, the way they come in the paper
 
-N072 · Let us take five questions of the kind that comes in the paper. One. What are the four stages, in the right order?
+N072 · What could they ask from all this? Five things. One. What are the four stages, in the right order?
 
 > 1 C: "1. Four stages, in order?" · H: 9 s
 
@@ -354,7 +354,7 @@ N081 · It sets the aims.
 
 ## From memory
 
-N082 · One of the two Rahmath records has now been deleted. Before we finish, let us check three things from memory. One. What does the data warehouse do, and what does data mining do?
+N082 · One of the two Rahmath records has now been deleted. One more look inside your own head. One. What does the data warehouse do, and what does data mining do?
 
 > 1 C: "Memory 1: warehouse · mining?" · H: 7 s
 
@@ -362,7 +362,7 @@ N083 · The warehouse keeps the data, and mining finds the patterns. Two. What i
 
 > 1 C: "Memory 2: main reason for failure?" · H: 6 s
 
-N084 · No support from the top. And the last one. Which stage comes just before interact?
+N084 · No support from the top. Three. Which stage comes just before interact?
 
 > 1 C: "Memory 3: before "interact"?" · H: 5 s
 

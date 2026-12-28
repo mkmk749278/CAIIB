@@ -236,7 +236,7 @@ N053 · Nothing.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five from the paper. One. What premium does a farmer pay for a rabi food crop?
+N054 · You have the picture. Here is what they make of it in the paper. One. What premium does a farmer pay for a rabi food crop?
 
 > 1 C: "1. Rabi food crop: premium?" · H: 5 s
 

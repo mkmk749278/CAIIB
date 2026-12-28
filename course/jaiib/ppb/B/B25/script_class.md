@@ -314,7 +314,7 @@ N072 · No. Up to two thousand there are none.
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. Which older scheme was replaced by the National Rural Livelihoods Mission?
+N073 · Five little ones, straight to the point. One. Which older scheme was replaced by the National Rural Livelihoods Mission?
 
 > 1 C: "1. NRLM replaced?" · H: 6 s
 

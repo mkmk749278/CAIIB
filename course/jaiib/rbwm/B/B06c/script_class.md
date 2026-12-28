@@ -306,7 +306,7 @@ N070 · RBI, in its fund. But he can still claim it here.
 
 ## Five questions, the way they come in the paper
 
-N071 · And now five short ones, as they come in the exam. One. After which time without a transaction is an account inoperative?
+N071 · A small round of old questions. One. After which time without a transaction is an account inoperative?
 
 > 1 C: "1. Inoperative after?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · For three months.
 
 ## From memory
 
-N081 · The letter lies open. Before we finish, let us check three things from memory. One. Which kind of nomination works with shares in per cent?
+N081 · The letter lies open. Take a breath and think back. One. Which kind of nomination works with shares in per cent?
 
 > 1 C: "Memory 1: with shares in per cent = ?" · H: 6 s
 
@@ -356,7 +356,7 @@ N082 · The simultaneous one. Two. After how many years is a deposit treated as 
 
 > 1 C: "Memory 2: unclaimed after?" · H: 5 s
 
-N083 · Ten. And the last one. What does waking up a sleeping account cost?
+N083 · Ten. Three. What does waking up a sleeping account cost?
 
 > 1 C: "Memory 3: activation costs?" · H: 5 s
 

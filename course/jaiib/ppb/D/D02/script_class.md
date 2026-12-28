@@ -288,7 +288,7 @@ N066 · Of the crisis of two thousand eight.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. Which American law came after Enron?
+N067 · These are real favourites of the examiners. One. Which American law came after Enron?
 
 > 1 C: "1. Law after Enron?" · H: 5 s
 

@@ -340,7 +340,7 @@ N079 · Nineteen sixty-nine. Thirteen others and his own make fourteen.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. In which year were six banks nationalised?
+N080 · Here the paper likes to catch people. One. In which year were six banks nationalised?
 
 > 1 C: "1. Six banks → year?" · H: 5 s
 
@@ -382,7 +382,7 @@ N089 · The Bank of Hindustan.
 
 ## From memory
 
-N090 · The tin is closed, so let us check three things from memory. One. In which year did RBI begin, and in which year was it nationalised?
+N090 · The tin is closed. Do you have it without the board? One. In which year did RBI begin, and in which year was it nationalised?
 
 > 1 C: "Memory 1: RBI began · nationalised?" · H: 9 s
 
@@ -390,7 +390,7 @@ N091 · It began in nineteen thirty-five, and was nationalised in nineteen forty
 
 > 1 C: "Memory 2: deposits for what?" · H: 8 s
 
-N092 · For lending or for investment. And the last one. Who issues the one rupee note?
+N092 · For lending or for investment. The last one. Who issues the one rupee note?
 
 > 1 C: "Memory 3: Re 1 note?" · H: 5 s
 

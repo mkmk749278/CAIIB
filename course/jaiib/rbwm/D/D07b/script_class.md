@@ -274,7 +274,7 @@ N062 · No. Only in the old regime.
 
 ## Five questions, the way they come in the paper
 
-N063 · Now let us try five exam-style questions. One. What is the limit of section eighty C?
+N063 · I give you the question, you give me the word. One. What is the limit of section eighty C?
 
 > 1 C: "1. 80C limit?" · H: 5 s
 
@@ -316,7 +316,7 @@ N072 · Fifteen years.
 
 ## From memory
 
-N073 · All the clips are back in place. Before we finish, let us check three things from memory. One. What are the new section numbers for eighty C, and for eighty D?
+N073 · All the clips are back in place. Look away from the screen for this. One. What are the new section numbers for eighty C, and for eighty D?
 
 > 1 C: "Memory 1: new sections: 80C · 80D?" · H: 10 s
 
@@ -324,7 +324,7 @@ N074 · One hundred and twenty-three, and one hundred and twenty-six. Two. Which
 
 > 1 C: "Memory 2: home loan in 80C: which part?" · H: 6 s
 
-N075 · The principal. And the last one. Before what age must a Sukanya Samriddhi account be opened?
+N075 · The principal. Before what age must a Sukanya Samriddhi account be opened?
 
 > 1 C: "Memory 3: Sukanya: girl below?" · H: 5 s
 

@@ -324,7 +324,7 @@ N074 · Usually not.
 
 ## Five questions, the way they come in the paper
 
-N075 · Let us take five questions of the kind that comes in the paper. One. Which step comes right after idea generation?
+N075 · Now forget the branch for a minute. You are in the exam hall. One. Which step comes right after idea generation?
 
 > 1 C: "1. After idea generation → ?" · H: 5 s
 
@@ -366,7 +366,7 @@ N084 · Asset liability management.
 
 ## From memory
 
-N085 · The screen is dark again, so let us check three things from memory. One. Tell me the seven steps with the short sentence. Find, and then?
+N085 · The screen is dark again. Before you go, tell me this much. One. Tell me the seven steps with the short sentence. Find, and then?
 
 > 1 C: "Memory 1: find · ? · ? · ? · ? · ? · ?" · H: 15 s
 
@@ -374,7 +374,7 @@ N086 · Find, sieve, describe, count, build, try, sell. Two. In which of these s
 
 > 1 C: "Memory 2: few branches only → ?" · H: 6 s
 
-N087 · In test marketing. And the last one. What do we call taking old variants off the shelf?
+N087 · In test marketing. Three. What do we call taking old variants off the shelf?
 
 > 1 C: "Memory 3: old variants off the shelf = ?" · H: 5 s
 

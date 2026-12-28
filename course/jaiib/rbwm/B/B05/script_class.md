@@ -256,7 +256,7 @@ N058 · No. The insurance pays five lakh at the most.
 
 ## Five questions, the way they come in the paper
 
-N059 · Let us take five questions of the kind that comes in the paper. One. Savings bank deposit. Who is the debtor?
+N059 · Try to be faster than me. One. Savings bank deposit. Who is the debtor?
 
 > 1 C: "1. Deposit: who is the debtor?" · H: 5 s
 
@@ -298,7 +298,7 @@ N068 · Five lakh.
 
 ## From memory
 
-N069 · The sack is empty, so let us check three things from memory. One. What does on demand mean?
+N069 · The sack is empty. One more look inside your own head. One. What does on demand mean?
 
 > 1 C: "Memory 1: on demand = ?" · H: 6 s
 
@@ -306,7 +306,7 @@ N070 · At any time, without notice. Two. Within how many days must the insuranc
 
 > 1 C: "Memory 2: insurance pays within ?" · H: 5 s
 
-N071 · Ninety. And the last one. Which two things does a current account offer, but a savings account usually does not have?
+N071 · Ninety. Now the third. Which two things does a current account offer, but a savings account usually does not have?
 
 > 1 C: "Memory 3: only the current account has ?" · H: 8 s
 

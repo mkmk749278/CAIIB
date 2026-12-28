@@ -274,7 +274,7 @@ N063 · It is cut off from the network.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. On which layer does a router work?
+N064 · Let me ask you like an examiner. One. On which layer does a router work?
 
 > 1 C: "1. Router: OSI layer?" · H: 5 s
 

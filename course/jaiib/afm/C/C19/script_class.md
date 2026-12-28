@@ -396,7 +396,7 @@ N091 · One crore ten lakh.
 
 ## Peravurani, Ambuliyar Bank
 
-N092 · Now let us test you with the coconut oil mill of Peravurani. At Ambuliyar Bank, Muthuselvi has its papers, and her colleague Ilango has oil on his cuffs.
+N092 · This time you decide, with the coconut oil mill of Peravurani. At Ambuliyar Bank, Muthuselvi has its papers, and her colleague Ilango has oil on his cuffs.
 
 > 1 C: "Ambuliyar Bank, Peravurani · coconut oil mill"
 
@@ -434,7 +434,7 @@ N100 · No. The owners would pay the difference.
 
 ## Five questions, the way the paper asks them
 
-N101 · Ilango washes his hands, and here are five questions, the way the paper asks them. First. Capital structure plus current liabilities. What do you get?
+N101 · Ilango washes his hands, and here are five questions. First. Capital structure plus current liabilities. What do you get?
 
 > 1 C: "1. CAPITAL STRUCTURE + CURRENT LIABILITIES = ?" · H: 7 s
 

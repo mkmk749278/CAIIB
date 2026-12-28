@@ -288,7 +288,7 @@ N065 · No. They are income from profession.
 
 ## Five questions, the way they come in the paper
 
-N066 · Now five quick questions, the way the exam asks them. One. How many heads of income are there?
+N066 · You have the picture. Here is what they make of it in the paper. One. How many heads of income are there?
 
 > 1 C: "1. Heads of income?" · H: 5 s
 
@@ -330,7 +330,7 @@ N075 · Section fifty-six.
 
 ## From memory
 
-N076 · The crates are full. Before we finish, let us check three things from memory. One. What are the five heads of income?
+N076 · The crates are full. Close your notes for this. One. What are the five heads of income?
 
 > 1 C: "Memory 1: five heads?" · H: 11 s
 
@@ -338,7 +338,7 @@ N077 · Salaries, house property, business or profession, capital gains, other s
 
 > 1 C: "Memory 2: business loss: years?" · H: 5 s
 
-N078 · For eight years. And the last one. What is the highest rent allowed under the rent law called?
+N078 · For eight years. Three. What is the highest rent allowed under the rent law called?
 
 > 1 C: "Memory 3: lid on the rent?" · H: 6 s
 

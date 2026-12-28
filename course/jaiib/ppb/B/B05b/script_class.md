@@ -256,7 +256,7 @@ N058 · It is not.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. Up to which amount does an education loan need no security?
+N059 · How would this look in the exam hall? One. Up to which amount does an education loan need no security?
 
 > 1 C: "1. Education loan: no collateral up to?" · H: 5 s
 

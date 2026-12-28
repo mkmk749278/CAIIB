@@ -226,7 +226,7 @@ N051 · No. The aim is that as little as possible lies idle.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five short ones, as the paper asks them. One. What is the main gain of C-M-S for a company? A: tax is lower. B: working capital is used better, and less must be borrowed.
+N052 · In the exam you get less than a minute for one. Let us try. One. What is the main gain of C-M-S for a company? A: tax is lower. B: working capital is used better, and less must be borrowed.
 
 > 1 C: "1. Main benefit of CMS?" · H: 6 s
 

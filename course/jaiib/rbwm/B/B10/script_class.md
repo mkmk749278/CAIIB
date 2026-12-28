@@ -324,7 +324,7 @@ N074 · It is one. Everything goes into the debt, and nothing is left. That is t
 
 ## Five questions, the way they come in the paper
 
-N075 · Five from the paper. One. What does FOIR stand for?
+N075 · Now I ask, and you answer before I do. One. What does FOIR stand for?
 
 > 1 C: "1. FOIR = ?" · H: 6 s
 
@@ -366,7 +366,7 @@ N084 · Three.
 
 ## From memory
 
-N085 · The yellow file is back, so let us check three things from memory. One. Ask, test, and then? How do the six stops go on?
+N085 · The yellow file is back. Now you are the teacher. One. Ask, test, and then? How do the six stops go on?
 
 > 1 C: "Memory 1: ask · test · ? · ? · ? · ?" · H: 13 s
 
@@ -374,7 +374,7 @@ N086 · Decide, sign, pay, watch. Two. What is a good number for the debt servic
 
 > 1 C: "Memory 2: ideal DSCR?" · H: 5 s
 
-N087 · One and a half to two. And the last one. Which work does the central loan office not do?
+N087 · One and a half to two. And number three. Which work does the central loan office not do?
 
 > 1 C: "Memory 3: RLPC does NOT do?" · H: 5 s
 

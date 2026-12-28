@@ -284,7 +284,7 @@ N065 · Three hundred and sixty-five.
 
 ## Udumalaipettai, Nirar Bank
 
-N066 · Now let us test you with a pile of real bills. At Nirar Bank in Udumalaipettai, Tamilselvi reads, and Haneef has the calendar.
+N066 · This time you decide, with a pile of real bills. At Nirar Bank in Udumalaipettai, Tamilselvi reads, and Haneef has the calendar.
 
 > 1 C: "Nirar Bank, Udumalaipettai"
 

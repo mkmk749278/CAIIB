@@ -272,7 +272,7 @@ N061 · Nine crore is left. So he is micro.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. In which year was the M-S-M-E-D Act passed?
+N062 · Let us see what stayed with you. One. In which year was the M-S-M-E-D Act passed?
 
 > 1 C: "1. MSMED Act: year?" · H: 4 s
 

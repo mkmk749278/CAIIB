@@ -236,7 +236,7 @@ N053 · She strikes it out.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five from the paper. One. What is the size of one priority sector lending certificate?
+N054 · Pick up your pen. Five answers, one line each. One. What is the size of one priority sector lending certificate?
 
 > 1 C: "1. PSLC lot size?" · H: 5 s
 

@@ -310,7 +310,7 @@ N071 · No. If you pay at the beginning, you get more.
 
 ## Five questions, the way they come in the paper
 
-N072 · Now five quick questions, the way the exam asks them. One. Equal payments at equal intervals. What are they called?
+N072 · Don't write, just answer. One. Equal payments at equal intervals. What are they called?
 
 > 1 C: "1. Equal payments at equal intervals?" · H: 5 s
 
@@ -352,7 +352,7 @@ N081 · When it is above zero.
 
 ## From memory
 
-N082 · Shalini puts both receipts away. Before we finish, let us check three things from memory. One. With quarterly compounding, what do you do with the yearly rate, and with the number of years?
+N082 · Shalini puts both receipts away. Can you still say it? One. With quarterly compounding, what do you do with the yearly rate, and with the number of years?
 
 > 1 C: "Memory 1: quarterly: rate? · years?" · H: 7 s
 
@@ -360,7 +360,7 @@ N083 · Divide the rate by four, and multiply the years by four. Two. How do you
 
 > 1 C: "Memory 2: ordinary → due: × ?" · H: 6 s
 
-N084 · Multiply by one plus the rate. And the last one. The rent is paid at the beginning of the month. Which annuity is that?
+N084 · Multiply by one plus the rate. And three. The rent is paid at the beginning of the month. Which annuity is that?
 
 > 1 C: "Memory 3: rent?" · H: 5 s
 

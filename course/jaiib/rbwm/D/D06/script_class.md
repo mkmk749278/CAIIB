@@ -276,7 +276,7 @@ N063 · No. There are seven kinds, and a company is one of them.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five questions from past papers now. One. Is income tax a direct tax, or an indirect tax?
+N064 · Quick answers now, one breath each. One. Is income tax a direct tax, or an indirect tax?
 
 > 1 C: "1. Income tax: direct or indirect?" · H: 5 s
 
@@ -318,7 +318,7 @@ N073 · From ten thousand rupees.
 
 ## From memory
 
-N074 · The spoon is washed. Before we finish, let us check three things from memory. One. What are the four dates for advance tax?
+N074 · The spoon is washed. Now you are the teacher. One. What are the four dates for advance tax?
 
 > 1 C: "Memory 1: four dates?" · H: 9 s
 
@@ -326,7 +326,7 @@ N075 · The fifteenth of June, September, December and March. Two. Who needs a T
 
 > 1 C: "Memory 2: TAN: who?" · H: 6 s
 
-N076 · Everybody who deducts tax from others. And the last one. Which was the last assessment year?
+N076 · Everybody who deducts tax from others. Which was the last assessment year?
 
 > 1 C: "Memory 3: last assessment year?" · H: 6 s
 

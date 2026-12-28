@@ -212,7 +212,7 @@ N048 · No. This one lives on.
 
 ## Five questions, the way they come in the paper
 
-N049 · Here are five as the paper asks them. One. A mandate creates which relationship? A: debtor and creditor. B: principal and agent. C: trustee and beneficiary.
+N049 · Pick up your pen. Five answers, one line each. One. A mandate creates which relationship? A: debtor and creditor. B: principal and agent. C: trustee and beneficiary.
 
 > 1 C: "1. Mandate: which relationship?" · H: 6 s
 

@@ -338,7 +338,7 @@ N078 · The finance manager's.
 
 ## Sangagiri, Walayar Bank
 
-N079 · Now let us test you in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers.
+N079 · Same rules, new faces, in Sangagiri, below the old fort, where the lorries are repaired. At Walayar Bank, a maker of wooden furniture asks for a loan, and Vadivu and Barkath look at his papers.
 
 > 1 C: "Walayar Bank, Sangagiri"
 
@@ -376,7 +376,7 @@ N087 · Barkath. The cost must fall, and the quality must stay.
 
 ## Five questions, the way the paper asks them
 
-N088 · The furniture maker drinks his tea, and we take five questions, the way the paper asks them. First. What is the primary aim of cost accounting?
+N088 · The furniture maker drinks his tea, and we take five questions. First. What is the primary aim of cost accounting?
 
 > 1 C: "1. COST ACCOUNTING: primary AIM?" · H: 7 s
 

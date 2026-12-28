@@ -254,7 +254,7 @@ N058 · Spreading the risk.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. Which principle means that the loan comes back?
+N059 · One line of question, one line of answer. One. Which principle means that the loan comes back?
 
 > 1 C: "1. Which principle: funds will be repaid?" · H: 5 s
 

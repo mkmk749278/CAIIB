@@ -222,7 +222,7 @@ N050 · The approval of RBI.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. What net worth must a bank have to issue credit cards?
+N051 · Five marks are waiting here. One. What net worth must a bank have to issue credit cards?
 
 > 1 C: "1. Net worth of the bank?" · H: 5 s
 

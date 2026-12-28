@@ -246,7 +246,7 @@ N055 · No. It comes by itself.
 
 ## Five questions, the way they come in the paper
 
-N056 · Five from the paper. One. Which bank set up the first cash machine in India, and where?
+N056 · Now a few that cost no time, if you know them. One. Which bank set up the first cash machine in India, and where?
 
 > 1 C: "1. First ATM in India?" · H: 6 s
 
@@ -288,7 +288,7 @@ N065 · Ten thousand rupees.
 
 ## From memory
 
-N066 · It has stopped counting, so let us check three things from memory. One. How often is it free at other banks, in a big city, and elsewhere?
+N066 · It has stopped counting. Before you go, tell me this much. One. How often is it free at other banks, in a big city, and elsewhere?
 
 > 1 C: "Memory 1: other banks: metro · elsewhere?" · H: 7 s
 
@@ -296,7 +296,7 @@ N067 · Three and five, but no more than five in all. Two. After how many wrong 
 
 > 1 C: "Memory 2: wrong PINs?" · H: 5 s
 
-N068 · Three. And the last one. Who pays the hundred rupees a day?
+N068 · Three. And three. Who pays the hundred rupees a day?
 
 > 1 C: "Memory 3: Rs 100 a day, paid by?" · H: 6 s
 

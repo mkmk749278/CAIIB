@@ -330,7 +330,7 @@ N076 · No. It gives a promise and takes a fee.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five from the paper. One. What is the main difference to start with when you compare retail and corporate banking?
+N077 · Past papers liked these points. One. What is the main difference to start with when you compare retail and corporate banking?
 
 > 1 C: "1. Main difference: retail and corporate?" · H: 6 s
 
@@ -372,7 +372,7 @@ N086 · In the retail assets centralised processing centre.
 
 ## From memory
 
-N087 · The files are on the table, so let us check three things from memory. One. What are the three reasons behind every retail plan?
+N087 · The files are on the table. Tell me, as if I had missed this class. One. What are the three reasons behind every retail plan?
 
 > 1 C: "Memory 1: three reasons?" · H: 12 s
 
@@ -380,7 +380,7 @@ N088 · Segmentation, cross-selling, and risk-based pricing. Two. On which day o
 
 > 1 C: "Memory 2: SMA-2 begins on day ?" · H: 6 s
 
-N089 · On day sixty-one. And the last one. Whose deposits are sticky, the mill's or the weaver's?
+N089 · On day sixty-one. Whose deposits are sticky, the mill's or the weaver's?
 
 > 1 C: "Memory 3: sticky deposits?" · H: 5 s
 

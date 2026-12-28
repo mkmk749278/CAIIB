@@ -328,7 +328,7 @@ N075 · RBI.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five questions from past papers now. One. How many characters does an I-F-S-C have?
+N076 · Your turn. I keep it short, and so do you. One. How many characters does an I-F-S-C have?
 
 > 1 C: "1. IFSC: characters?" · H: 5 s
 
@@ -370,7 +370,7 @@ N085 · In two thousand eight.
 
 ## From memory
 
-N086 · Before we finish, let us check three things from memory. One. Which law is about payment systems?
+N086 · What do you still know? One. Which law is about payment systems?
 
 > 1 C: "Memory 1: law on payment systems?" · H: 6 s
 
@@ -378,7 +378,7 @@ N087 · The Payment and Settlement Systems Act. Two. What are the three parts of
 
 > 1 C: "Memory 2: MICR: three parts?" · H: 8 s
 
-N088 · City, bank, branch. And the last one. Which two systems does RBI run itself?
+N088 · City, bank, branch. And three. Which two systems does RBI run itself?
 
 > 1 C: "Memory 3: run by RBI itself?" · H: 6 s
 

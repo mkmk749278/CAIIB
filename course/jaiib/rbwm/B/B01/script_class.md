@@ -302,7 +302,7 @@ N069 · Self-actualisation.
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. Which need is at the base of the pyramid?
+N070 · I give you the question, you give me the word. One. Which need is at the base of the pyramid?
 
 > 1 C: "1. Base of the pyramid?" · H: 5 s
 
@@ -344,7 +344,7 @@ N079 · Self-actualisation.
 
 ## From memory
 
-N080 · The string is tied, so let us check three things from memory. One. Which three words describe esteem?
+N080 · The string is tied. Close your notes for this. One. Which three words describe esteem?
 
 > 1 C: "Memory 1: esteem = ?" · H: 9 s
 
@@ -352,7 +352,7 @@ N081 · Prestige, status, recognition. Two. The policy that pays money back at t
 
 > 1 C: "Memory 2: policy with money back → name? level?" · H: 9 s
 
-N082 · Endowment, and it is safety. And the last one. Which level comes directly after safety?
+N082 · Endowment, and it is safety. And number three. Which level comes directly after safety?
 
 > 1 C: "Memory 3: after safety → ?" · H: 5 s
 

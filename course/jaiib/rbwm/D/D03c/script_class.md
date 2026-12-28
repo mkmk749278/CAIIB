@@ -306,7 +306,7 @@ N070 · No. He only holds it for the legal heirs.
 
 ## Five questions, the way they come in the paper
 
-N071 · And now five short ones, as they come in the exam. One. Which number do you divide by the rate to find when money doubles?
+N071 · Your turn. I keep it short, and so do you. One. Which number do you divide by the rate to find when money doubles?
 
 > 1 C: "1. Rule for doubling?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · Dying intestate.
 
 ## From memory
 
-N081 · The letter is back in its envelope. Before we finish, let us check three things from memory. One. Which numbers do you use for two times, three times and four times your money?
+N081 · The letter is back in its envelope. Do you have it without the board? One. Which numbers do you use for two times, three times and four times your money?
 
 > 1 C: "Memory 1: 2, 3, 4 times?" · H: 8 s
 
@@ -356,7 +356,7 @@ N082 · Seventy-two, a hundred and fifteen, a hundred and forty-four. Two. When 
 
 > 1 C: "Memory 2: power of attorney ends?" · H: 6 s
 
-N083 · With the death of the person who gave it. And the last one. Up to what age can you join the Atal Pension Yojana?
+N083 · With the death of the person who gave it. One more. Up to what age can you join the Atal Pension Yojana?
 
 > 1 C: "Memory 3: Atal pension: join up to?" · H: 5 s
 

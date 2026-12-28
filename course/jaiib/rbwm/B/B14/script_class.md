@@ -338,7 +338,7 @@ N077 · No. Twelve in a year.
 
 ## Five questions, the way they come in the paper
 
-N078 · Five questions from past papers now. One. How many batches of NEFT are there in a day?
+N078 · Here is what you came for, the marks. One. How many batches of NEFT are there in a day?
 
 > 1 C: "1. NEFT: batches a day?" · H: 5 s
 
@@ -380,7 +380,7 @@ N087 · Repo rate plus two per cent.
 
 ## From memory
 
-N088 · It is quiet at the counter. Before we finish, let us check three things from memory. One. What does gross mean in real time gross settlement?
+N088 · It is quiet at the counter. Three questions, no notes. One. What does gross mean in real time gross settlement?
 
 > 1 C: "Memory 1: gross = ?" · H: 7 s
 
@@ -388,7 +388,7 @@ N089 · Each payment for itself, without netting. Two. How much cash may a perso
 
 > 1 C: "Memory 2: walk-in, cash, NEFT?" · H: 5 s
 
-N090 · Fifty thousand. And the last one. Which system carries the money to Nepal?
+N090 · Fifty thousand. Three. Which system carries the money to Nepal?
 
 > 1 C: "Memory 3: Indo-Nepal facility runs on?" · H: 5 s
 

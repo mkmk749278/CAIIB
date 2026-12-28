@@ -240,7 +240,7 @@ N054 · No. It stays alone.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. How many components does the M-C-L-R have?
+N055 · These are real favourites of the examiners. One. How many components does the M-C-L-R have?
 
 > 1 C: "1. MCLR: components?" · H: 4 s
 

@@ -324,7 +324,7 @@ N075 · Neither. They are equal.
 
 ## Tiruttani, Kolli Bank
 
-N076 · Now let us test you in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
+N076 · Same rules, new faces, in Tiruttani, below the hill temple. At Kolli Bank, Anbu reads the accounts of a maker of steel cups, and Panchavarnam asks from the other side of the desk.
 
 > 1 C: "Kolli Bank, Tiruttani"
 
@@ -362,7 +362,7 @@ N084 · That twenty thousand of it still stand in the store, and are not in his 
 
 ## Five questions, the way the paper asks them
 
-N085 · Panchavarnam lets a steel cup ring, and we take five questions, the way the paper asks them. First. Which costs go into the stock in absorption costing?
+N085 · Panchavarnam lets a steel cup ring, and we take five questions. First. Which costs go into the stock in absorption costing?
 
 > 1 C: "1. STOCK in ABSORPTION COSTING: which COSTS?" · H: 9 s
 

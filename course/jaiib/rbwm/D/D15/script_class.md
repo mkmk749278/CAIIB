@@ -300,7 +300,7 @@ N068 · No. Only a building loses value with age.
 
 ## Five questions, the way they come in the paper
 
-N069 · Now let us take five questions, the way the paper asks them. One. What are the three methods of valuing a property?
+N069 · This is how it comes on the screen. One. What are the three methods of valuing a property?
 
 > 1 C: "1. Three methods?" · H: 9 s
 
@@ -342,7 +342,7 @@ N078 · At the current market price.
 
 ## From memory
 
-N079 · The marble has reached the kitchen. Before we finish, let us check three things from memory. One. In the belting method, how much do the second and the third belt count?
+N079 · The marble has reached the kitchen. Without looking back. One. In the belting method, how much do the second and the third belt count?
 
 > 1 C: "Memory 1: 2nd · 3rd belt?" · H: 6 s
 
@@ -350,7 +350,7 @@ N080 · Two thirds, and one half. Two. From what property value does the bank ne
 
 > 1 C: "Memory 2: two valuers from?" · H: 5 s
 
-N081 · From fifty crore rupees. And the last one. Net rent, divided by the rate. Which method is this?
+N081 · From fifty crore rupees. Now the third. Net rent, divided by the rate. Which method is this?
 
 > 1 C: "Memory 3: rent ÷ rate?" · H: 5 s
 

@@ -302,7 +302,7 @@ N070 · And if the question simply gives cash available of five lakh and total d
 
 ## Uthukottai, Kortalaiyar Bank
 
-N071 · Now let us test you near the border of Andhra, where the mango trucks change their drivers. At Kortalaiyar Bank in Uthukottai, Glory decides, and Imran prepares the figures.
+N071 · Same rules, new faces, near the border of Andhra, where the mango trucks change their drivers. At Kortalaiyar Bank in Uthukottai, Glory decides, and Imran prepares the figures.
 
 > 1 C: "Kortalaiyar Bank, Uthukottai"
 

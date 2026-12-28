@@ -294,7 +294,7 @@ N067 · No. It must not ask for the contact list at all.
 
 ## Five questions, the way they come in the paper
 
-N068 · Now five quick questions, the way the exam asks them. One. Who is responsible when a service provider breaks the rules?
+N068 · If you can do these five, this part is safe. One. Who is responsible when a service provider breaks the rules?
 
 > 1 C: "1. LSP breaks the rules: responsible?" · H: 5 s
 
@@ -336,7 +336,7 @@ N077 · One day.
 
 ## From memory
 
-N078 · The queue has grown shorter. Before we finish, let us check three things from memory. One. Through whose account does the loan pass on its way to Girija?
+N078 · The queue has grown shorter. Can you still say it? One. Through whose account does the loan pass on its way to Girija?
 
 > 1 C: "Memory 1: money passes through whose account?" · H: 6 s
 
@@ -344,7 +344,7 @@ N079 · Nobody's. It comes directly from the lender. Two. Which three things may
 
 > 1 C: "Memory 2: allowed once, with consent?" · H: 8 s
 
-N080 · Camera, microphone and location. And the last one. In what three forms may the guarantee be given?
+N080 · Camera, microphone and location. Three. In what three forms may the guarantee be given?
 
 > 1 C: "Memory 3: three forms of DLG?" · H: 8 s
 

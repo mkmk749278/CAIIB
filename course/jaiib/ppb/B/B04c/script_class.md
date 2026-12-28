@@ -232,7 +232,7 @@ N052 · On Friday.
 
 ## Five questions, the way they come in the paper
 
-N053 · Five from the paper. One. From what amount must a borrower be reported to RBI's large-credit register?
+N053 · If you can do these five, this part is safe. One. From what amount must a borrower be reported to RBI's large-credit register?
 
 > 1 C: "1. CRILC from?" · H: 5 s
 

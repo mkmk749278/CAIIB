@@ -188,7 +188,7 @@ N042 · That the borrower stays the owner. The bank only has the goods.
 
 ## Five questions, the way they come in the paper
 
-N043 · Five from the paper. One. In which Act is hypothecation defined? A: the Contract Act. B: the SARFAESI Act. C: the Transfer of Property Act.
+N043 · Say each answer aloud, even on the bus. One. In which Act is hypothecation defined? A: the Contract Act. B: the SARFAESI Act. C: the Transfer of Property Act.
 
 > 1 C: "1. Hypothecation defined in: A Contract Act · B SARFAESI Act · C Transfer of Property Act" · H: 6 s
 

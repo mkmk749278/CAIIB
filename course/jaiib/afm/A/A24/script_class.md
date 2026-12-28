@@ -310,7 +310,7 @@ N071 · The drawee, who paid early.
 
 ## Anaimalai, Parambikulam Commercial Bank
 
-N072 · Now let us test you with a cattle feed dealer. At Parambikulam Commercial Bank in Anaimalai, Geetha has the bills, and Salim writes the bank's side.
+N072 · Now show what you can do with a cattle feed dealer. At Parambikulam Commercial Bank in Anaimalai, Geetha has the bills, and Salim writes the bank's side.
 
 > 1 C: "Parambikulam Commercial Bank, Anaimalai"
 

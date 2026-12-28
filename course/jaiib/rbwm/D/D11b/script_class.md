@@ -264,7 +264,7 @@ N060 · No. It was in section eighty double E.
 
 ## Five questions, the way they come in the paper
 
-N061 · And now five short ones, as they come in the exam. One. For the house in which you live, how much interest can you deduct in a year at most?
+N061 · Imagine the first screen of your exam. One. For the house in which you live, how much interest can you deduct in a year at most?
 
 > 1 C: "1. Own house: interest up to?" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · An owner of the house.
 
 ## From memory
 
-N071 · In Canada it is midnight now. Before we finish, let us check three things from memory. One. If a house is not complete within five years, what does the limit of two lakh become?
+N071 · In Canada it is midnight now. One more look inside your own head. One. If a house is not complete within five years, what does the limit of two lakh become?
 
 > 1 C: "Memory 1: not ready in 5 years → limit?" · H: 6 s
 
@@ -314,7 +314,7 @@ N072 · Thirty thousand. Two. When a house is rented out, what percentage can be
 
 > 1 C: "Memory 2: let-out: standard deduction?" · H: 5 s
 
-N073 · Thirty per cent. And the last one. For section eighty double E, what was the highest loan, and the highest price of the house?
+N073 · Thirty per cent. Three. For section eighty double E, what was the highest loan, and the highest price of the house?
 
 > 1 C: "Memory 3: 80EE: loan · house?" · H: 8 s
 

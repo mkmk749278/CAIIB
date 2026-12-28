@@ -342,7 +342,7 @@ N078 · Five hundred rupees, for five days.
 
 ## Five questions, the way they come in the paper
 
-N079 · Five from the paper. One. How many credit information companies are there in India?
+N079 · Say each answer aloud, even on the bus. One. How many credit information companies are there in India?
 
 > 1 C: "1. How many CICs?" · H: 4 s
 
@@ -384,7 +384,7 @@ N088 · The control number.
 
 ## From memory
 
-N089 · The scissors are back in the bag, so let us check three things from memory. One. On which four days of the month do banks collect the data?
+N089 · The scissors are back in the bag. Three questions, no notes. One. On which four days of the month do banks collect the data?
 
 > 1 C: "Memory 1: four reporting days?" · H: 11 s
 
@@ -392,7 +392,7 @@ N090 · The ninth, the sixteenth, the twenty-third, and the last day. Two. How a
 
 > 1 C: "Memory 2: 30 days = ? + ?" · H: 8 s
 
-N091 · Twenty-one for the bank, nine for the bureau. And the last one. May a refused loan be shown in the report?
+N091 · Twenty-one for the bank, nine for the bureau. May a refused loan be shown in the report?
 
 > 1 C: "Memory 3: refused loan in the report?" · H: 5 s
 

@@ -278,7 +278,7 @@ N063 · No. The name, the number of his phone, or the square is enough.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. What does V-P-A stand for?
+N064 · Now without the story, only the facts. One. What does V-P-A stand for?
 
 > 1 C: "1. VPA = ?" · H: 5 s
 

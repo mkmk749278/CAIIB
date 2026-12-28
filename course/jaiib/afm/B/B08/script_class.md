@@ -288,7 +288,7 @@ N066 · Since we just mentioned capital reserve, note one quick exam distinction
 
 ## Panruti, Gadilam Bank
 
-N067 · Now let us test you with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries.
+N067 · And now you, with a company that packs jackfruit chips. At Gadilam Bank in Panruti, Hema reads the numbers, and Rafi writes the entries.
 
 > 1 C: "Gadilam Bank, Panruti"
 

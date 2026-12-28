@@ -270,7 +270,7 @@ N061 · A mesh.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. Which topology is used most in banks?
+N062 · This is how it comes on the screen. One. Which topology is used most in banks?
 
 > 1 C: "1. Most used in banks?" · H: 4 s
 

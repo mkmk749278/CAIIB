@@ -308,7 +308,7 @@ N070 · The new one, Form one hundred and twenty-one.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five from the paper. One. Above what yearly interest amount is tax deducted for a person of forty?
+N071 · We go through it once at exam speed. One. Above what yearly interest amount is tax deducted for a person of forty?
 
 > 1 C: "1. Age 40: TDS above?" · H: 5 s
 
@@ -350,7 +350,7 @@ N080 · By the thirtieth of April.
 
 ## From memory
 
-N081 · The three papers are folded, so let us check three things from memory. One. Is the ten per cent taken from all the interest, or only from the part above the line?
+N081 · The three papers are folded. Three last things from you. One. Is the ten per cent taken from all the interest, or only from the part above the line?
 
 > 1 C: "Memory 1: 10 % of what?" · H: 6 s
 
@@ -358,7 +358,7 @@ N082 · From all of it. Two. Who signs a declaration that no tax should be deduc
 
 > 1 C: "Memory 2: declaration by whom?" · H: 7 s
 
-N083 · Somebody whose tax for the year is nil. And the last one. Which certificate does a bank give for tax on interest, by its old name?
+N083 · Somebody whose tax for the year is nil. The last one. Which certificate does a bank give for tax on interest, by its old name?
 
 > 1 C: "Memory 3: certificate for interest, old name?" · H: 6 s
 

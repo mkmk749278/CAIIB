@@ -258,7 +258,7 @@ N059 · No. It was in time.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. Third-party fraud, reported within three working days. What is the customer's liability?
+N060 · What could they ask from all this? Five things. One. Third-party fraud, reported within three working days. What is the customer's liability?
 
 > 1 C: "1. Reported in 3 working days → liability?" · H: 5 s
 

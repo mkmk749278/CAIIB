@@ -220,7 +220,7 @@ N049 · No. It is paid on demand.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. How many days after signing may we stamp a loan paper in India? A: thirty. B: sixty. C: not even one.
+N050 · Imagine the first screen of your exam. One. How many days after signing may we stamp a loan paper in India? A: thirty. B: sixty. C: not even one.
 
 > 1 C: "1. Stamping after execution: A 30 days · B 60 · C none" · H: 5 s
 

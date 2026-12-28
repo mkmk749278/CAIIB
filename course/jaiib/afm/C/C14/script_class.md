@@ -398,7 +398,7 @@ N093 · Puttable.
 
 ## Five questions, the way the paper asks them
 
-N094 · Nazir closes the trunk, and you get five questions, the way the paper asks them. First. A standard bond with a fixed coupon and no options. Its name?
+N094 · Nazir closes the trunk, and you get five questions. First. A standard bond with a fixed coupon and no options. Its name?
 
 > 1 C: "1. fixed COUPON, no OPTIONS = ?" · H: 6 s
 

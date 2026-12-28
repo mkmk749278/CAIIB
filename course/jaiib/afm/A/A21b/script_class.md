@@ -268,7 +268,7 @@ N061 · A copyright follows the same rule as a patent: take the shorter of the l
 
 ## Coonoor, Kabbinal Bank
 
-N062 · Now let us test you in a colder place. At Kabbinal Bank in Coonoor, Noor and Prakash read the balance sheet of a tea brand.
+N062 · Same rules, new faces, in a colder place. At Kabbinal Bank in Coonoor, Noor and Prakash read the balance sheet of a tea brand.
 
 > 1 C: "Kabbinal Bank, Coonoor"
 

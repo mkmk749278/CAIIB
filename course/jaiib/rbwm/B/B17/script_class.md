@@ -278,7 +278,7 @@ N063 · Many languages.
 
 ## Five questions, the way they come in the paper
 
-N064 · Now let us take five questions of the kind that come in the paper. One. Which bank has the passbook machine Swayam?
+N064 · How would this look in the exam hall? One. Which bank has the passbook machine Swayam?
 
 > 1 C: "1. SWAYAM belongs to?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · Rangarajan's.
 
 ## From memory
 
-N074 · Venkoba puts his magnifying glass away. Before we finish, let us check three things from memory. One. Name three parts of the India stack.
+N074 · Venkoba puts his magnifying glass away. Without looking back. One. Name three parts of the India stack.
 
 > 1 C: "Memory 1: India Stack, three parts?" · H: 9 s
 
@@ -328,7 +328,7 @@ N075 · For example Aadhaar, DigiLocker, UPI. Two. Who watches the risk, the fro
 
 > 1 C: "Memory 2: risk watched by?" · H: 6 s
 
-N076 · The middle office. And the last one. What do we call the little door between two programs?
+N076 · The middle office. The last one. What do we call the little door between two programs?
 
 > 1 C: "Memory 3: door between programs?" · H: 6 s
 

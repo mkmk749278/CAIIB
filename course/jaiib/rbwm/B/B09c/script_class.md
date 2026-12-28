@@ -272,7 +272,7 @@ N062 · A cash credit.
 
 ## Five questions, the way they come in the paper
 
-N063 · And now five short ones, as they come in the exam. One. What is the security of a gold loan called?
+N063 · Let us make sure these marks are yours. One. What is the security of a gold loan called?
 
 > 1 C: "1. Gold loan: which right?" · H: 5 s
 
@@ -314,7 +314,7 @@ N072 · On what he uses.
 
 ## From memory
 
-N073 · The bangles are in the safe, so let us check three things from memory. One. What are the three steps for gold, in per cent?
+N073 · The bangles are in the safe. Let us see what is left when the notes are shut. One. What are the three steps for gold, in per cent?
 
 > 1 C: "Memory 1: gold LTV, three steps?" · H: 10 s
 
@@ -322,7 +322,7 @@ N074 · Eighty-five, eighty, seventy-five. Two. And the highest part for listed 
 
 > 1 C: "Memory 2: listed shares?" · H: 5 s
 
-N075 · Sixty per cent. And the last one. Which two accounts are exceptions, where a loan account may have a debit card?
+N075 · Sixty per cent. One more. Which two accounts are exceptions, where a loan account may have a debit card?
 
 > 1 C: "Memory 3: debit card on a loan account: two exceptions?" · H: 8 s
 

@@ -318,7 +318,7 @@ N073 · The instalment goes down, and the total interest goes up.
 
 ## Five questions, the way the paper asks them
 
-N074 · Daniel wipes the table dry, and you get five questions, the way the paper asks them. First. In the formula for the E-M-I, which rate is the small r?
+N074 · Daniel wipes the table dry, and you get five questions. First. In the formula for the E-M-I, which rate is the small r?
 
 > 1 C: "1. EMI formula: r = ?" · H: 7 s
 

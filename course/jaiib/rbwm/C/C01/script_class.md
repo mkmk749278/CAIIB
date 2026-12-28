@@ -314,7 +314,7 @@ N071 · Control.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five questions from past papers now. One. What are the four stages, in order?
+N072 · Let me ask you like an examiner. One. What are the four stages, in order?
 
 > 1 C: "1. Four stages?" · H: 10 s
 
@@ -356,7 +356,7 @@ N081 · No.
 
 ## From memory
 
-N082 · Our tea has come. Before we finish, let us check three things from memory. One. Name the three legs of marketing.
+N082 · Our tea has come. Close your notes for this. One. Name the three legs of marketing.
 
 > 1 C: "Memory 1: three dimensions?" · H: 9 s
 
@@ -364,7 +364,7 @@ N083 · Customer orientation, integrated effort, and profit. Two. Who is the cus
 
 > 1 C: "Memory 2: customer = buys or uses?" · H: 5 s
 
-N084 · The one who buys. And the last one. What do we call it if the same product goes to new customers?
+N084 · The one who buys. What do we call it if the same product goes to new customers?
 
 > 1 C: "Memory 3: same product, new people?" · H: 6 s
 

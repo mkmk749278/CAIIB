@@ -324,7 +324,7 @@ N075 · She writes down that Leela does not want one, and she opens the account 
 
 ## Five questions, the way they come in the paper
 
-N076 · Five short ones, in the words of the paper. One. Which committee brought nomination into Indian banks? A: Talwar. B: Damodaran. C: Nayak.
+N076 · Your turn. I keep it short, and so do you. One. Which committee brought nomination into Indian banks? A: Talwar. B: Damodaran. C: Nayak.
 
 > 1 C: "1. Nomination: Talwar · Damodaran · Nayak?" · H: 6 s
 

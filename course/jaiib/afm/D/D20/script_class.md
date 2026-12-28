@@ -362,7 +362,7 @@ N084 · A budget centre with one responsible person.
 
 ## Five questions, the way the paper asks them
 
-N085 · Ezhumalai knocks on the wood of the desk for luck, and we take five questions, the way the paper asks them. First. How is a budget usually expressed?
+N085 · Ezhumalai knocks on the wood of the desk for luck, and we take five questions. First. How is a budget usually expressed?
 
 > 1 C: "1. BUDGET expressed in ?" · H: 8 s
 

@@ -194,7 +194,7 @@ N043 · That it was no waiver. He still owes the money.
 
 ## Five questions, the way they come in the paper
 
-N044 · Five from the paper. One. What comes off first in a doubtful loan: the security, or the cover of E-C-G-C?
+N044 · Now a few that cost no time, if you know them. One. What comes off first in a doubtful loan: the security, or the cover of E-C-G-C?
 
 > 1 C: "1. Deduct first: security or ECGC cover?" · H: 6 s
 

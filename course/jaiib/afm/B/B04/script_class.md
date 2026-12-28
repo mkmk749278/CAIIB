@@ -274,7 +274,7 @@ N063 · Goods for fifty thousand.
 
 ## Irinjalakuda, Karuvannur Bank
 
-N064 · Now let us test you with a furniture store. At Karuvannur Bank in Irinjalakuda, they are checking a loan file: Elsamma reads the numbers, and Hamza types.
+N064 · See how you do with a furniture store. At Karuvannur Bank in Irinjalakuda, they are checking a loan file: Elsamma reads the numbers, and Hamza types.
 
 > 1 C: "Karuvannur Bank, Irinjalakuda"
 

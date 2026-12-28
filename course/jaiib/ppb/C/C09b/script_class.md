@@ -272,7 +272,7 @@ N062 · She does not reply publicly there; instead, she asks him to delete his a
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. What must the customer give before an account aggregator may move any data?
+N063 · Now the exam side of all this. One. What must the customer give before an account aggregator may move any data?
 
 > 1 C: "1. AA: nothing without?" · H: 4 s
 

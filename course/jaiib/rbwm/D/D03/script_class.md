@@ -228,7 +228,7 @@ N051 · No. The money is locked for five years.
 
 ## Five questions, the way they come in the paper
 
-N052 · Let us take five questions of the kind that comes in the paper. One. Which life policy pays nothing if you live to the end of the term?
+N052 · Now the exam side of all this. One. Which life policy pays nothing if you live to the end of the term?
 
 > 1 C: "1. No maturity benefit?" · H: 5 s
 
@@ -270,7 +270,7 @@ N061 · Five years.
 
 ## From memory
 
-N062 · The boy has got the pen. Before we finish, let us check three things from memory. One. What are the four kinds of life insurance?
+N062 · The boy has got the pen. Three last things from you. One. What are the four kinds of life insurance?
 
 > 1 C: "Memory 1: four kinds?" · H: 9 s
 
@@ -278,7 +278,7 @@ N063 · Term, endowment, money back, unit-linked. Two. After how many years can 
 
 > 1 C: "Memory 2: health: only fraud after?" · H: 5 s
 
-N064 · After five years. And the last one. In group insurance, who holds the master policy?
+N064 · After five years. Now the third. In group insurance, who holds the master policy?
 
 > 1 C: "Memory 3: group: policy held by?" · H: 5 s
 

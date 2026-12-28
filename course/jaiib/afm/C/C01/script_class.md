@@ -268,7 +268,7 @@ N061 · No. Not in the long run.
 
 ## Masinagudi, Sigur Bank
 
-N062 · Now let us test you at the edge of the forest, where an elephant sometimes blocks the road. At Sigur Bank in Masinagudi, Rosamma checks loan forms, and Akbar reads them out.
+N062 · And now you, at the edge of the forest, where an elephant sometimes blocks the road. At Sigur Bank in Masinagudi, Rosamma checks loan forms, and Akbar reads them out.
 
 > 1 C: "Sigur Bank, Masinagudi"
 

@@ -302,7 +302,7 @@ N069 · Section thirty, sub-section one B.
 
 ## Palappilly, Chimmini Bank
 
-N070 · Now let us test you at the edge of a forest. At Chimmini Bank in Palappilly, Omana takes care of the papers, and Shafi wants to help.
+N070 · Now you do the work, at the edge of a forest. At Chimmini Bank in Palappilly, Omana takes care of the papers, and Shafi wants to help.
 
 > 1 C: "Chimmini Bank, Palappilly"
 

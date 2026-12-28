@@ -310,7 +310,7 @@ N071 · To act by them.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five from the paper. One. How many levels does Kohlberg's theory have?
+N072 · You have the picture. Here is what they make of it in the paper. One. How many levels does Kohlberg's theory have?
 
 > 1 C: "1. Kohlberg: levels?" · H: 4 s
 

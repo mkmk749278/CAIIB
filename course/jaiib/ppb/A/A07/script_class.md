@@ -282,7 +282,7 @@ N065 · No. All depositors sign the bond. The brother must sign too.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five short ones, as the paper asks them. One. Pushpa's account gives her a cheque book free of charge. With how many leaves in a year, at least?
+N066 · Now the exam side of all this. One. Pushpa's account gives her a cheque book free of charge. With how many leaves in a year, at least?
 
 > 1 C: "1. BSBD: free cheque leaves a year?" · H: 5 s
 

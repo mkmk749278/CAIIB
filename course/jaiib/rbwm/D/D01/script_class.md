@@ -288,7 +288,7 @@ N065 · No. The plan must be reviewed every year.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five questions from past papers now. One. What are the aims of wealth management?
+N066 · Now without the story, only the facts. One. What are the aims of wealth management?
 
 > 1 C: "1. Main aim?" · H: 9 s
 
@@ -330,7 +330,7 @@ N075 · For three to six months.
 
 ## From memory
 
-N076 · Her hand has left the lid. Before we finish, let us check three things from memory. One. What are the four pillars?
+N076 · Her hand has left the lid. Can you still say it? One. What are the four pillars?
 
 > 1 C: "Memory 1: four pillars?" · H: 9 s
 
@@ -338,7 +338,7 @@ N077 · Create, protect, grow, transfer. Two. What is the difference between ris
 
 > 1 C: "Memory 2: capacity · tolerance?" · H: 8 s
 
-N078 · Capacity is what she can afford to lose, tolerance is what she can bear to lose. And the last one. Where do you keep money that you need within a year?
+N078 · Capacity is what she can afford to lose, tolerance is what she can bear to lose. The last one. Where do you keep money that you need within a year?
 
 > 1 C: "Memory 3: needed in 1 year → where?" · H: 5 s
 

@@ -252,7 +252,7 @@ N057 · No. Only the days decide.
 
 ## Five questions, the way they come in the paper
 
-N058 · Let us take five questions of the kind that comes in the paper. One. How many days make a person a resident by the first test?
+N058 · These are real favourites of the examiners. One. How many days make a person a resident by the first test?
 
 > 1 C: "1. First test: days?" · H: 5 s
 
@@ -294,7 +294,7 @@ N067 · Ordinarily resident, not ordinarily resident, and non-resident.
 
 ## From memory
 
-N068 · The pencil is blunt. Before we finish, let us check three things from memory. One. For whom do only the hundred and eighty-two days count?
+N068 · The pencil is blunt. Think back to the start of the class. One. For whom do only the hundred and eighty-two days count?
 
 > 1 C: "Memory 1: only the 182-day test: who?" · H: 7 s
 
@@ -302,7 +302,7 @@ N069 · For somebody who leaves for a job abroad. Two. To be not ordinarily resi
 
 > 1 C: "Memory 2: non-resident in how many of 10 years?" · H: 5 s
 
-N070 · In nine. And the last one. Is the interest on an N-R-E account taxed in India?
+N070 · In nine. The last one. Is the interest on an N-R-E account taxed in India?
 
 > 1 C: "Memory 3: NRE interest taxed?" · H: 5 s
 

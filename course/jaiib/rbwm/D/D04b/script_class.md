@@ -292,7 +292,7 @@ N066 · No.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five questions from past papers now. One. How many unsold shares must an underwriter take?
+N067 · Here the paper likes to catch people. One. How many unsold shares must an underwriter take?
 
 > 1 C: "1. Unsold shares: underwriter takes?" · H: 7 s
 
@@ -334,7 +334,7 @@ N076 · Fifteen per cent.
 
 ## From memory
 
-N077 · Her cup is empty again. Before we finish, let us check three things from memory. One. How does book building find the price of a share?
+N077 · Her cup is empty again. Three things you should take home today. One. How does book building find the price of a share?
 
 > 1 C: "Memory 1: book building?" · H: 8 s
 
@@ -342,7 +342,7 @@ N078 · Investors bid within a price band, and the demand decides. Two. How much
 
 > 1 C: "Memory 2: small investors, at least?" · H: 5 s
 
-N079 · Thirty-five per cent. And the last one. What is the difference between a merger and an acquisition?
+N079 · Thirty-five per cent. Three. What is the difference between a merger and an acquisition?
 
 > 1 C: "Memory 3: merger · acquisition?" · H: 8 s
 

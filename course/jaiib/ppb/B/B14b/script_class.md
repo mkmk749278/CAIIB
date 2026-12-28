@@ -202,7 +202,7 @@ N045 · She writes principal debtor.
 
 ## Five questions, the way they come in the paper
 
-N046 · Five from the paper. One. How many parties does a contract of guarantee have?
+N046 · Now the questions that others got in the exam. One. How many parties does a contract of guarantee have?
 
 > 1 C: "1. Guarantee: parties?" · H: 4 s
 

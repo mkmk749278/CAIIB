@@ -358,7 +358,7 @@ N083 · Net interest income, thirty-five lakh.
 
 ## Five questions, the way they come in the paper
 
-N084 · Five from the paper. One. Which profit is the first level of profitability?
+N084 · Here is what you came for, the marks. One. Which profit is the first level of profitability?
 
 > 1 C: "1. First level?" · H: 5 s
 
@@ -400,7 +400,7 @@ N093 · Gross, operating, net.
 
 ## From memory
 
-N094 · The glasses are empty, so let us check three things from memory. One. Is profitability an amount in rupees or a percentage?
+N094 · The glasses are empty. Now it is only you and your memory. One. Is profitability an amount in rupees or a percentage?
 
 > 1 C: "Memory 1: profitability = ?" · H: 5 s
 
@@ -408,7 +408,7 @@ N095 · A percentage. Two. By what do we always divide for a gross profit margin
 
 > 1 C: "Memory 2: divide by ?" · H: 5 s
 
-N096 · By the sales. And the last one. Name two things that a firm can do with its profit.
+N096 · By the sales. Three. Name two things that a firm can do with its profit.
 
 > 1 C: "Memory 3: profit is used for?" · H: 9 s
 

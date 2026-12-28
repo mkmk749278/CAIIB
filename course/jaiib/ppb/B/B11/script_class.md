@@ -206,7 +206,7 @@ N046 · Eighty thousand rupees.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. What is the provision for a good loan to commercial real estate?
+N047 · A small round of old questions. One. What is the provision for a good loan to commercial real estate?
 
 > 1 C: "1. Standard CRE?" · H: 5 s
 

@@ -282,7 +282,7 @@ N064 · Non-volatile. Nothing that is stored there is deleted or written over.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. What does E-T-L stand for?
+N065 · One line of question, one line of answer. One. What does E-T-L stand for?
 
 > 1 C: "1. ETL = ?" · H: 5 s
 

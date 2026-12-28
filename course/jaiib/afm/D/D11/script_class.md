@@ -326,7 +326,7 @@ N076 · The set-up cost and the carrying cost.
 
 ## Musiri, Kallanai Bank
 
-N077 · Now let us test you in Musiri, on the bank of the Kaveri. At Kallanai Bank, Gunasekar has a customer who makes tyres for carts, and Thilagam wants to see every step of the sum.
+N077 · See how you do in Musiri, on the bank of the Kaveri. At Kallanai Bank, Gunasekar has a customer who makes tyres for carts, and Thilagam wants to see every step of the sum.
 
 > 1 C: "Kallanai Bank, Musiri"
 
@@ -364,7 +364,7 @@ N085 · Over-absorption of four thousand.
 
 ## Five questions, the way the paper asks them
 
-N086 · Thilagam puts a tick under every line, and we take five questions, the way the paper asks them. First. Which costing suits custom-made orders?
+N086 · Thilagam puts a tick under every line, and we take five questions. First. Which costing suits custom-made orders?
 
 > 1 C: "1. CUSTOM-MADE orders: ?" · H: 6 s
 

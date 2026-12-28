@@ -216,7 +216,7 @@ N048 · No. A State guarantee does not help here.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. A term loan is an N-P-A when it is overdue for: A, sixty days. B, more than ninety days. C, one hundred and eighty days. Which one is right?
+N049 · Let me ask you like an examiner. One. A term loan is an N-P-A when it is overdue for: A, sixty days. B, more than ninety days. C, one hundred and eighty days. Which one is right?
 
 > 1 C: "1. Term loan NPA: A 60 · B more than 90 · C 180 days" · H: 5 s
 

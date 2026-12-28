@@ -284,7 +284,7 @@ N064 · To the district commission.
 
 ## Five questions, the way they come in the paper
 
-N065 · And now five short exam-style questions to lock this in. One. What kind of body was B-C-S-B-I?
+N065 · Let us make sure these marks are yours. One. What kind of body was B-C-S-B-I?
 
 > 1 C: "1. BCSBI was?" · H: 7 s
 
@@ -326,7 +326,7 @@ N074 · One for customers, one for micro and small enterprises.
 
 ## From memory
 
-N075 · The frame is clean. Before we finish, let us check three things from memory. One. What are the five customer rights?
+N075 · The frame is clean. Let me hear it from you. One. What are the five customer rights?
 
 > 1 C: "Memory 1: five rights?" · H: 14 s
 
@@ -334,7 +334,7 @@ N076 · Fair treatment, transparency, suitability, privacy, and grievance redres
 
 > 1 C: "Memory 2: four grades?" · H: 9 s
 
-N077 · High, above average, average, below average. And the last one. Up to what amount can you go to the district commission?
+N077 · High, above average, average, below average. Three. Up to what amount can you go to the district commission?
 
 > 1 C: "Memory 3: District Commission up to?" · H: 5 s
 

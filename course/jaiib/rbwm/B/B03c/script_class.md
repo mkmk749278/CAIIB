@@ -298,7 +298,7 @@ N068 · No. No incentive from the insurer, not even as a gift.
 
 ## Five questions, the way they come in the paper
 
-N069 · Let us take five questions of the kind that comes in the paper. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access?
+N069 · Five little ones, straight to the point. One. A joint locker, both must sign, there is a nominee. One of the two dies. Who gets access?
 
 > 1 C: "1. Joint locker, nominee, one dies → access?" · H: 7 s
 
@@ -340,7 +340,7 @@ N078 · Not the bank. It only gets a fee.
 
 ## From memory
 
-N079 · The strong room is locked. Before we finish, let us check three things from memory. One. After how many years without rent may a locker be broken open?
+N079 · The strong room is locked. Try it with your eyes shut. One. After how many years without rent may a locker be broken open?
 
 > 1 C: "Memory 1: rent unpaid for ?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · Three years in a row. Two. An insurance company may not give money or gi
 
 > 1 C: "Memory 2: no incentive from the insurer to ?" · H: 6 s
 
-N081 · The staff of the bank. And the last one. An earthquake destroys the lockers. What does the bank pay?
+N081 · The staff of the bank. Three. An earthquake destroys the lockers. What does the bank pay?
 
 > 1 C: "Memory 3: earthquake → bank pays?" · H: 5 s
 

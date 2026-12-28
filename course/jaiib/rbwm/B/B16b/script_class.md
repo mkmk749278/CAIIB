@@ -272,7 +272,7 @@ N062 · A real bank with a licence.
 
 ## Five questions, the way they come in the paper
 
-N063 · And now five short ones, as they come in the exam. One. May an account aggregator store the customer's data?
+N063 · I give you the question, you give me the word. One. May an account aggregator store the customer's data?
 
 > 1 C: "1. AA stores data?" · H: 5 s
 
@@ -314,7 +314,7 @@ N072 · Money at once for its bills, without recourse.
 
 ## From memory
 
-N073 · Chethan is picking up slips. Before we finish, let us check three things from memory. One. Who are the four participants in the account aggregator system?
+N073 · Chethan is picking up slips. Take a breath and think back. One. Who are the four participants in the account aggregator system?
 
 > 1 C: "Memory 1: four parties?" · H: 9 s
 
@@ -322,7 +322,7 @@ N074 · The customer, the provider, the user, and the aggregator. Two. How much 
 
 > 1 C: "Memory 2: one lender, one borrower?" · H: 6 s
 
-N075 · Fifty thousand. And the last one. In a techfin, what came first, finance or technology?
+N075 · Fifty thousand. In a techfin, what came first, finance or technology?
 
 > 1 C: "Memory 3: TechFin: first came?" · H: 5 s
 

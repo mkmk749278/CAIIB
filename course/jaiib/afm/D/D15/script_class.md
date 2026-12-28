@@ -350,7 +350,7 @@ N081 · The production department.
 
 ## Paramakudi, Thamirai Bank
 
-N082 · Now let us test you in Paramakudi, where silk saris are woven. At Thamirai Bank, Ezhumalai is studying the figures of a weaving mill, and Panchavarnam puts questions to him over the loom noise.
+N082 · And now you, in Paramakudi, where silk saris are woven. At Thamirai Bank, Ezhumalai is studying the figures of a weaving mill, and Panchavarnam puts questions to him over the loom noise.
 
 > 1 C: "Thamirai Bank, Paramakudi"
 
@@ -388,7 +388,7 @@ N090 · Competitive.
 
 ## Five questions, the way the paper asks them
 
-N091 · Panchavarnam feels the silk between two fingers, and we take five questions, the way the paper asks them. First. When is a standard cost fixed, before or after the work?
+N091 · Panchavarnam feels the silk between two fingers, and we take five questions. First. When is a standard cost fixed, before or after the work?
 
 > 1 C: "1. STANDARD COST: BEFORE or AFTER?" · H: 6 s
 

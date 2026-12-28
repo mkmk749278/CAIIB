@@ -290,7 +290,7 @@ N066 · The price must be at arm's length, like for a stranger, and the Board mu
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. What do you do first in a conflict of interest?
+N067 · How would this look in the exam hall? One. What do you do first in a conflict of interest?
 
 > 1 C: "1. Conflict of interest: first step?" · H: 4 s
 

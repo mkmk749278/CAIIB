@@ -234,7 +234,7 @@ N053 · No. It goes only one way.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five short ones, as the paper asks them. One. How much may a resident send abroad in one financial year? A: fifty thousand dollars. B: two lakh fifty thousand. C: ten lakh.
+N054 · You have the picture. Here is what they make of it in the paper. One. How much may a resident send abroad in one financial year? A: fifty thousand dollars. B: two lakh fifty thousand. C: ten lakh.
 
 > 1 C: "1. LRS yearly limit?" · H: 5 s
 
