@@ -148,7 +148,7 @@ N041 · On the stock exchange, though, the firm on the roof is worth less than i
 > 5 C: "500 − 30% = ?" · H: 8 s
 
 N042 · Three hundred fifty.
-> 5 B: "HOLDING COMPANY DISCOUNT, typically 20% to 50% → ₹350 crore"
+> 5 B: "HOLDING COMPANY DISCOUNT, typically 15% to 40% → ₹350 crore"
 
 N043 · Why? The cash sits in the subsidiaries, not in the holding company. And a dividend on its way up can be taxed once more.
 > 5 C: "WHY: no direct access to cash · double tax · governance"
@@ -234,7 +234,7 @@ N067 · Preservation.
 
 ## Six stops of the lorry
 
-N068 · The lorry's driving back, this time full. Six stops.
+N068 · Contract, joint venture or marriage? Six quick questions.
 > 8 S: a lorry on a hill road with cartons
 
 N069 · One. No new firm, only a contract. What is it?
@@ -280,7 +280,7 @@ N081 · Tell it to yourself as if you were telling your aunt. Handshake, common 
 > 9 C: "4 ways → name and difference?" · H: 20 s
 
 N082 · An alliance is only paper. A joint venture is a third firm with two masters. A holding company commands with more than half. And in a merger, only one is left at the end.
-> 9 M: "ALLIANCE: contract, easy exit | JOINT VENTURE: joint control, deadlock → buy-sell, drag, tag, articles prevail · associate ≥ 20% of votes | HOLDING: > 50% or board, 3-part control test, max 2 layers, pyramid 51% × 51% = 26%, ring-fence, discount 20% to 50% | MANAGING: due diligence → closing → integration · absorption, preservation, symbiosis, holding · SBI 2017: people + NPAs"
+> 9 M: "ALLIANCE: contract, easy exit | JOINT VENTURE: joint control, deadlock → buy-sell, drag, tag, articles prevail · associate ≥ 20% of votes | HOLDING: > 50% or board, 3-part control test, max 2 layers, pyramid 51% × 51% = 26%, ring-fence, discount 15% to 40% | MANAGING: due diligence → closing → integration · absorption, preservation, symbiosis, holding · SBI 2017: people + NPAs"
 
 N083 · Look at the back of two biscuit packets at home. Under the brand there's often a small line, a subsidiary of. Read who's sitting on the roof.
 > 9 C: "Your task: find one holding company on a packet"

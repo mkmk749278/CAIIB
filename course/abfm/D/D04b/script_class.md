@@ -93,7 +93,7 @@ N023 · One thousand—ten shares at one hundred forty-four make fourteen hundre
 N024 · One thousand one hundred seventy-three rupees fifty-five.
 > 4 B: "₹1,173.55"
 
-N025 · And the partly convertible one? You cut it in two once more. The convertible part is valued like the C-C-D we just did, and the part that stays is valued like a plain bond. And look closely, after the change interest only comes on the part that stays. A paper of a thousand, four hundred turn after a year. On how much is there interest in the second year?
+N025 · And the partly convertible one, the P-C-D? You cut it in two once more. The convertible part is valued like the C-C-D we just did, and the part that stays is valued like a plain bond. And look closely, after the change interest only comes on the part that stays. A paper of a thousand, four hundred turn after a year. On how much is there interest in the second year?
 > 4 C: "PCD = part as CCD + part as BOND · ₹1,000, ₹400 converts after year 1 → interest in year 2 on ₹ ?" · H: 6 s
 
 N026 · On six hundred.

@@ -123,13 +123,13 @@ N033 · Turn a little. And the next picture.
 
 ## Which one for what?
 
-N034 · There isn't only one kind. For a table with rows, for example loan applications, the simple one is enough, as you've just calculated it.
+N034 · There isn't only one kind. For a table with rows, for example loan applications, the simple one is enough, as you've just calculated it. The numbers run only forward, so it's called feedforward.
 > 5 C: "TABLE data → simple FEEDFORWARD network"
 
 N035 · For pictures there's a special one. It goes over the picture with a small window, piece by piece, and looks for edges, spots and wrinkles. Convolutional neural network. C-N-N.
 > 5 C: "IMAGES → CONVOLUTIONAL NEURAL NETWORK ( CNN )"
 
-N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, R-N-N. So your phone guesses the next word while you type. Is that a network for pictures, or this one?
+N036 · For things that come one after the other there's another one. The temperature every hour, the words of a sentence, the price every day. It remembers what was just before, and it's called a recurrent neural network, R-N-N. A better kind with a longer memory is the L-S-T-M. So your phone guesses the next word while you type. Is that a network for pictures, or this one?
 > 5 C: "RECURRENT NEURAL NETWORK ( RNN ): remembers what was before · phone guesses the NEXT WORD → pictures or this one?" · H: 5 s
 
 N037 · This one. Recurrent means, it keeps coming back.
@@ -174,7 +174,7 @@ N048 · And if it's bad at home and bad in Guntur as well?
 N049 · Underfitting. It hasn't understood anything yet, it's too simple.
 > 6 C: "UNDERFITTING: model too simple"
 
-N050 · What helps against learning by heart? More pictures, from Guntur, from Byadgi. Stopping in time. A penalty for screws that are turned too far. And the one that the exam likes. It's called dropout. During practice, you switch off some of the cells by chance, each time different ones. Why does that help?
+N050 · What helps against learning by heart? More pictures, from Guntur, from Byadgi. Stopping in time. A penalty for weights that grow too large, regularisation. And the one that the exam likes. It's called dropout. During practice, you switch off some of the cells by chance, each time different ones. Why does that help?
 > 6 C: "against OVERFITTING: more, varied data · EARLY STOPPING · REGULARISATION · DROPOUT ( switch off random cells ) → why?" · H: 5 s
 
 N051 · No cell can rely on its neighbour, so all of them must learn something.

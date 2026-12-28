@@ -129,7 +129,7 @@ N035 · And they count in different things. The page counts pages, clicks, bounc
 N036 · Page, and app.
 > 4 C: "WEB · APP"
 
-N037 · Now a trap. A farmer opens Thulir's page on his telephone, in the browser. He hasn't got the app. Is that web analytics, or mobile app analytics?
+N037 · Now a trap. A farmer opens Thulir's page on his phone, in the browser. He hasn't got the app. Is that web analytics, or mobile app analytics?
 > 4 C: "phone, but in the BROWSER → web or app analytics?" · H: 6 s
 
 N038 · Web. It's not the telephone that counts, it's the browser.
@@ -168,7 +168,7 @@ N047 · And now the two mean questions. The first. Which of these isn't a benefi
 N048 · The guaranteed one. Analytics shows you what's likely. It guarantees nothing. As soon as it says guaranteed, or a hundred percent, or without risk, cross it out.
 > 5 C: "✗ GUARANTEES profit · ✗ 100% · ✗ zero risk"
 
-N049 · The second is finer. Which isn't a direct benefit? More insight into the work. More efficiency. Lower costs. Or satisfied customers. All four are good.
+N049 · The second is harder. Which isn't a direct benefit? More insight into the work. More efficiency. Lower costs. Or satisfied customers. All four are good.
 > 5 C: "NOT a DIRECT benefit: insight / efficiency / cost cut / CUSTOMER SATISFACTION ?" · H: 7 s
 
 N050 · The satisfied customers. They come too, but by a detour. First the work gets better, and then the customer's happy. So look for the word direct.
@@ -219,7 +219,7 @@ N063 · Nobody can guarantee that.
 
 ## The quick round
 
-N064 · Six short ones. One. The little note in the browser?
+N064 · Clicks and cookies. Six questions. One. The little note in the browser?
 > 7 C: "Q1. = ?" · H: 4 s
 
 N065 · Cookie.

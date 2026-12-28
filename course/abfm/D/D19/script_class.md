@@ -54,7 +54,7 @@ N011 · Now to the buyer's question. What does Thulir really bring to the enviro
 N012 · Such a list, costs and benefits for the environment, has the number fourteen thousand seven.
 > 3 C: "ISO 14007 = determining ENVIRONMENTAL COSTS and BENEFITS"
 
-N013 · Good, says the buyer, less smoke. How much is that in rupees? Now it gets harder. How do you put a price on smoke? For that there's the next number, fourteen thousand eight.
+N013 · Good, says the buyer, less smoke. In the paper it's called emissions. How much is that in rupees? Now it gets harder. How do you put a price on smoke? For that there's the next number, fourteen thousand eight.
 > 3 C: "ISO 14008 = MONETARY VALUATION of environmental impacts ( 2019 )"
 
 N014 · Seven makes the list. Eight writes the price on it. Think of the eight as two coins, one on top of the other.

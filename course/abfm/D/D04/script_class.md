@@ -51,10 +51,10 @@ N011 · A convertible debenture. And if there's nothing like it in the options, 
 
 ## Who decides when it wakes up?
 
-N012 · Now to Yazhini's question. There are four kinds, and they come in two pairs. The first pair asks, how much of it turns? If everything turns into shares, it's fully convertible. If one part turns, and the rest is paid back in money, it's?
+N012 · Now to Yazhini's question. There are four kinds, and they come in two pairs. The first pair asks, how much of it turns? If everything turns into shares, it's fully convertible, F-C-D. If one part turns, and the rest is paid back in money, it's?
 > 3 C: "how MUCH: all → FULLY, FCD · a part → ?" · H: 5 s
 
-N013 · Partly convertible. The part that stays a loan was called khoka in Mumbai, an empty box.
+N013 · Partly convertible, P-C-D. The part that stays a loan was called khoka in Mumbai, an empty box.
 > 3 C: "PARTLY, PCD: convertible part + non-convertible part ( 'KHOKA' ), repaid in cash"
 
 N014 · The second pair asks, must it? If the owner may choose, it's optionally convertible. If it turns by itself, on a fixed day, and nobody's asked?
@@ -114,7 +114,7 @@ N029 · Next, somebody must watch over the small investors. If the paper is offe
 N030 · For the private placement.
 > 5 C: "PRIVATE PLACEMENT, s. 42"
 
-N031 · Then the reserve. A firm that has to pay back debentures puts something aside for it each year, the debenture redemption reserve. Ten per cent for unlisted firms. In old books twenty-five. Now think. Thulir sells papers which all turn into shares. How much must it put aside?
+N031 · Then the reserve. A firm that has to pay back debentures puts something aside for it each year, the debenture redemption reserve, D-R-R. Ten per cent for unlisted firms. In old books twenty-five. Now think. Thulir sells papers which all turn into shares. How much must it put aside?
 > 5 C: "DEBENTURE REDEMPTION RESERVE: 10% of outstanding ( old: 25% ), unlisted · fully convertible → ?" · H: 6 s
 
 N032 · Nothing. Who's to be paid back? The reserve's only for what's paid back in cash.

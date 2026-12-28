@@ -33,7 +33,7 @@ N005 · Nobody else owns a piece. She keeps a hundred percent and decides alone.
 N006 · Second envelope, the aunt. There's only an idea and a drawing. Who gives money for that? People who trust you and not the figures. Friends, family. And places like the college workshop, or a grant from the State. That's the pre-seed stage.
 > 2 C: "2 PRE-SEED: idea, first model · FRIENDS, FAMILY, INCUBATORS, GRANTS"
 
-N007 · Third, the seed. Now you build a simple version that somebody can really use, and you look whether anyone wants it. The simple version has a name, minimum viable product. And when people want it so much that they come again, that's called product-market fit.
+N007 · Third, the seed. Now you build a simple version that somebody can really use, and you look whether anyone wants it. The simple version has a name, minimum viable product, M-V-P. And when people want it so much that they come again, that's called product-market fit.
 > 2 C: "3 SEED: build the MVP ( minimum viable product ) · test PRODUCT-MARKET FIT · research and trials · hardly any sales"
 
 N008 · At this point most firms still fail. So the cheques are small. Who writes them? Rich single persons, whom you call angels. Small funds. And schemes of the State.
@@ -93,7 +93,7 @@ N024 · No. It comes after the investor, and it doesn't replace him. Often the l
 N025 · Or you pay with your sales. An investor gives you one crore, and every month he gets, say, five percent of whatever you've sold. In a good month much, in a bad month little. When he's had one crore thirty back, it's over. Revenue-based financing.
 > 3 C: "REVENUE-BASED FINANCING: fixed % of monthly sales until a CAP, e.g. 1.2 × to 1.5 ×"
 
-N026 · And the internet? asks Kabir. A thousand people, a thousand rupees each. That's crowdfunding, and there are four kinds of it. Somebody gives you money as a present. Somebody pays for a dryer that you'll only build in winter. Somebody lends it to you, person to person. Or somebody gets shares.
+N026 · And the internet? asks Kabir. A thousand people, a thousand rupees each. That's crowdfunding, and there are four kinds of it. Somebody gives you money as a present. Somebody pays for a dryer that you'll only build in winter. Somebody lends it to you, person to person, P-to-P. Or somebody gets shares.
 > 3 C: "CROWDFUNDING: 1 DONATION · 2 REWARD ( pre-sale ) · 3 PEER-TO-PEER LENDING ( P2P ) · 4 EQUITY"
 
 N027 · Three of them are allowed in India. For the third one the platform needs a licence from R-B-I as a non-banking company. And the fourth one, shares to anybody through a website? SEBI says no. That would be a public issue without any of its protection.
@@ -246,7 +246,7 @@ N071 · Yes. An outsider, so six months are enough.
 
 ## The quick round
 
-N072 · Six short ones. One. The founder keeps a hundred percent. Which stage?
+N072 · Envelopes and angels. Six questions. One. The founder keeps a hundred percent. Which stage?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N073 · Bootstrapping.

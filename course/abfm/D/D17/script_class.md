@@ -48,7 +48,7 @@ N010 · Now a question that came twice, and once with a wrong key. Which one isn
 N011 · Visualising. Pictures help on the way, but they aren't one of the six. The printed key said modelling, and that's the fourth step.
 > 2 C: "✗ VISUALISATION · MODELLING is phase 4"
 
-N011a · There's an older road, too, with seven steps, called knowledge discovery in databases. Clean the data. Bring them together. Select what you need. Change them into the right shape. Then you mine. Then you check the patterns. And at last you show them, so that people understand. In a question about the right order, cleaning comes first, and showing comes last.
+N011a · And the older road with seven steps, K-D-D, you walked with Kabir's pen drive. In a question about the right order, remember its two ends. Cleaning comes first, and showing comes last.
 > 2 C: "KDD, 7 steps: CLEAN · INTEGRATE · SELECT · TRANSFORM · MINE · EVALUATE patterns · PRESENT"
 
 N012 · And if the bank is looking for dirty money, and nobody can say what that looks like? Then you stay with the second step for a long time. You look and look, before you build anything.
@@ -147,7 +147,7 @@ N039 · Of mining.
 N040 · Kabir has a model for the price of a dryer. He asks, what if only the steel gets ten percent more expensive? He turns one screw and looks at what happens.
 > 5 C: "change ONE input, watch the result = SENSITIVITY ANALYSIS"
 
-N041 · And if the steel gets dearer, and the wages, and the farmers buy less? Bad year, normal year, good year. Several at once.
+N041 · And if steel costs more, and the wages, and the farmers buy less? Bad year, normal year, good year. Several at once, that's called scenario analysis.
 > 5 C: "change SEVERAL together: worst, base, best = SCENARIO ANALYSIS"
 
 N042 · Only the interest rises by one percent. Everything goes wrong at the same time. Which one is the sensitivity?

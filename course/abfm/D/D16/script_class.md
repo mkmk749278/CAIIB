@@ -75,7 +75,7 @@ N019 · And now an exam question on which a wrong key was printed. A bank wants 
 N020 · Collect. Offers come at the end, when you know whom to send them to.
 > 3 C: "COLLECT customer data → analyse → segment → then offers"
 
-N021 · There's also a longer road, from the world of data mining, with seven steps. One is to clean. Two is to join. Three is to choose. Four is to bring into shape. In five, you dig. In six, you check whether the find's worth anything. In seven, you show it. Which of the seven is called data mining?
+N021 · There's also a longer road with seven steps, K-D-D, knowledge discovery in databases. One is to clean. Two is to join. Three is to choose. Four is to bring into shape. In five, you dig. In six, you check whether the find's worth anything. In seven, you show it. Which of the seven is called data mining?
 > 3 C: "KNOWLEDGE DISCOVERY ( KDD ): 1 CLEAN · 2 INTEGRATE · 3 SELECT · 4 TRANSFORM · 5 ? · 6 EVALUATE · 7 PRESENT" · H: 6 s
 
 N022 · The fifth, the digging. It's only one step on this road, not the whole of it.
@@ -135,7 +135,7 @@ N037 · So Kabir digs. Which dryers are they? Which district? Seventy of the nin
 N038 · Take care of a trap here. In March they also sold more ice cream. So does ice cream make sensors rust?
 > 5 C: "ice cream ↑ and rust ↑ in March → one causes the other?" · H: 5 s
 
-N039 · No. Two things rise together because it's getting hotter. That they go together doesn't mean that one comes from the other.
+N039 · No. Two things rise together because it's getting hotter. That they go together is correlation. It doesn't mean that one comes from the other.
 > 5 C: "CORRELATION is not CAUSE"
 
 N040 · A branch sees that its fee income has fallen. It looks at which customers have left, what they do, and what the rivals charge. Descriptive or diagnostic?
@@ -246,7 +246,7 @@ N072 · Prescriptive.
 
 ## The quick round
 
-N073 · Six short ones. One. The very first step of all, before you collect?
+N073 · From heap to finding. Six questions. One. The very first step of all, before you collect?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N074 · The question. In the exam it's called, define the problem.

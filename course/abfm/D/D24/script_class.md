@@ -189,7 +189,7 @@ N052 · Then it's over all the same. His own promise counts. The money goes back
 
 ## The quick round
 
-N053 · Six short ones. One. The birth paper, in America?
+N053 · The birth of a SPAC. Six questions. One. The birth paper, in America?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N054 · Certificate of incorporation.

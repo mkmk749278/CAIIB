@@ -81,7 +81,7 @@ N019 · Obtainable. What you can really get.
 N020 · The next slide decides nearly everything, and it's about one single customer. How much does it cost Thulir to win one farmer? That's the customer acquisition cost, C-A-C. A van, a tray of onions, a phone call. Four thousand rupees.
 > 4 C: "CUSTOMER ACQUISITION COST, CAC = ₹4,000"
 
-N021 · And how much does he bring in all his years, after all costs? That's called the lifetime value. The dryer, and the spare parts, and his brother who wants one as well. Fourteen thousand. How many times is that what he cost?
+N021 · And how much does he bring in all his years, after all costs? That's called the lifetime value, L-T-V. The dryer, and the spare parts, and his brother who wants one as well. Fourteen thousand. How many times is that what he cost?
 > 4 C: "LIFETIME VALUE, LTV = ₹14,000 · 14,000 ÷ 4,000 = ?" · H: 7 s
 
 N022 · Three and a half times. Three's considered healthy. And if it were less than one?
@@ -135,7 +135,7 @@ N035 · And what's the van for? To hand out loans? To check tax papers? Or to fi
 N036 · To find innovators.
 > 6 C: "SCOUT ideas, connect to INCUBATORS"
 
-N037 · Who's behind it, you know already, D-P-I-I-T. And now one that deceived even an answer key. There's a programme for women who found firms. It's called WING. In the key it said that it comes from SIDBI, the bank for small industries. True?
+N037 · Who's behind it, you know already, D-P-I-I-T. And now a trap. There's a programme for women who found firms. It's called WING. Many people think that it comes from SIDBI, the bank for small industries. True?
 > 6 C: "WING = WOMEN CAPACITY DEVELOPMENT PROGRAM · run by SIDBI / DPIIT?" · H: 6 s
 
 N038 · No. It comes from D-P-I-I-T as well, as a part of Startup India. In full, women capacity development program.

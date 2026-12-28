@@ -93,7 +93,7 @@ N023 · And if somebody mixes, half the money for schools, half for solar roofs?
 N024 · Both.
 > 4 C: "SUSTAINABILITY BOND = green + social"
 
-N025 · Now the white sheet, Kabir's. You can do what you like with the money. But you make a promise. In four years our factory makes thirty percent less smoke. If we don't manage it, we pay more interest.
+N025 · Now the white sheet, Kabir's. You can do what you like with the money. But you make a promise. In four years our factory cuts its emissions by thirty percent. If we don't manage it, we pay more interest.
 > 4 C: "SUSTAINABILITY-LINKED bond: money for ANYTHING · a TARGET is promised · missed → interest goes UP"
 
 N026 · That one's called a sustainability-linked bond. So the mixed one's a sustainability bond, and the one with the promise is sustainability-linked. Which of the two may pay wages with it?
@@ -171,7 +171,7 @@ N046 · So in the exam it says, bonds for renewable energy in which the investor
 N047 · Green Masala bonds.
 > 7 C: "GREEN MASALA BONDS"
 
-N048 · Before we look at the costs and benefits, one quick full form that showed up in the exam: S-E-C-I, the government body that floats solar power tenders. That's the Solar Energy Corporation of India. The trap in the options is the word securities.
+N048 · And who buys all this solar power? One name you should be able to spell out, S-E-C-I, the government body that floats solar power tenders. That's the Solar Energy Corporation of India. The trap in the options is the word securities.
 > 7 C: "SECI = SOLAR ENERGY CORPORATION OF INDIA · ✗ Securities"
 
 ## What does the leaf cost?
@@ -236,7 +236,7 @@ N067 · Greenium.
 
 ## The quick round
 
-N068 · Six short ones. One. Which box is the largest: green, climate, sustainable?
+N068 · Five sheets, five colours. Six questions. One. Which box is the largest: green, climate, sustainable?
 > 10 C: "Q1. = ?" · H: 4 s
 
 N069 · Sustainable.

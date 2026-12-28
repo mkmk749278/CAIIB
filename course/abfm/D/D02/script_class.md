@@ -72,7 +72,7 @@ N016 · The missed ones, yes. The surplus, no. It's presumed to be cumulative an
 N017 · Now to the meetings. The aunt doesn't want to argue. In most meetings she isn't allowed to, either. She only votes when it's about her own rights, or if the firm's to be closed, or its capital made smaller.
 > 4 C: "s. 47(2): VOTES only on her own RIGHTS · WINDING-UP · REDUCTION of capital"
 
-N018 · But suppose the dividend doesn't come. Not this year, and not next year. After two years without a dividend, she may vote on everything. A company hasn't paid for eighteen months. May she vote on a new director?
+N018 · But suppose the dividend doesn't come. Not this year, and not next year. After two years without a dividend, she may vote on everything, section forty-seven, two. A company hasn't paid for eighteen months. May she vote on a new director?
 > 4 C: "dividend unpaid for 2 YEARS → votes on ALL resolutions · 18 months → new director?" · H: 6 s
 
 N019 · No, not yet. Two years. This number was asked more than ten times, with one and three beside it.
@@ -102,7 +102,7 @@ N025 · So a redeemable preference share is one that's issued on the condition t
 N026 · And from what does the firm pay it back? Not from anything. From its profits, or from a new issue of shares that's made for this. Why isn't the company allowed to simply borrow a loan to pay back preference shares?
 > 5 C: "REDEEM only from: PROFITS · proceeds of a FRESH ISSUE → why not from a loan?" · H: 7 s
 
-N027 · Because capital protects the lenders. If shares go out, something of the same kind must come in. So if it pays from profits, it locks away the same amount, in a reserve of its own, the capital redemption reserve.
+N027 · Because capital protects the lenders. If shares go out, something of the same kind must come in. So if it pays from profits, it locks away the same amount, in a reserve of its own, the capital redemption reserve, C-R-R.
 > 5 C: "from profits → same nominal amount to CAPITAL REDEMPTION RESERVE, CRR"
 
 N028 · And only a share that's paid in full can be bought back. The aunt has paid seventy of every hundred. What does she do first?
@@ -198,7 +198,7 @@ N053 · When they're low. That's why it pays more interest than others. You're p
 N054 · The third. The bond must become shares, on a fixed day, nobody's asked. That's a mandatory convertible. And the fourth becomes shares only if the bank gets into trouble. It's called a contingent convertible, a coco.
 > 8 C: "MANDATORY CONVERTIBLE: converts for sure · CONTINGENT CONVERTIBLE, CoCo: converts when CAPITAL falls below a trigger"
 
-N055 · Two cousins are left, one from the start-ups and one that's green. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE. In India it's made as a compulsorily convertible preference share, one that must turn into shares. Why can't we simply copy the American paper in India?
+N055 · Two cousins are left, one from the start-ups and one that's green. Somebody gives money now, and gets shares when the next big investor sets a price. No interest, no end date. In America it's called a SAFE, and the Indian version iSAFE. In India it's made as a compulsorily convertible preference share, one that must turn into shares. Why can't we simply copy the American paper in India?
 > 8 C: "SAFE: money now, shares at the NEXT ROUND · iSAFE in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARE → why?" · H: 6 s
 
 N056 · Because our Companies Act doesn't recognise such a paper. It recognises shares and loans.

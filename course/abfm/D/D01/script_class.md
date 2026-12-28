@@ -60,7 +60,7 @@ N013 · So who belongs to the family? Kabir puts tea glasses on the table, from 
 N014 · Beside the bank's bench stands a loan which may turn into shares later. A convertible debenture. In the middle, the preference share. And far to the right, a slip of paper with which you may buy shares later at a fixed price. That's the warrant.
 > 3 C: "LOAN → CONVERTIBLE DEBENTURE → PREFERENCE SHARE → WARRANT → EQUITY"
 
-N015 · And if somebody sells such a bond abroad, in dollars, it's called a foreign currency convertible bond. Each of these gets a class of its own.
+N015 · And if somebody sells such a bond abroad, in dollars, it's called a foreign currency convertible bond, F-C-C-B. Each of these gets a class of its own.
 > 3 C: "also: FOREIGN CURRENCY CONVERTIBLE BOND, FCCB"
 
 N016 · Which of these is not a hybrid? Venture debt, mezzanine debt, convertible debt, or an ordinary share?

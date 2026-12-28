@@ -114,7 +114,7 @@ N030 · And why does R-B-I look so closely? Imagine that a firm can't pay the ba
 N031 · So the rule is this. If the bank holds more than five percent of the fund, and the fund has lent to a borrower of the bank, then the bank must set aside money for its whole share in it, in full.
 > 4 C: "bank > 5% of the scheme + fund's debt money in the bank's own debtor → 100% PROVISION on that share"
 
-N032 · R-B-I has caps for small people too, who lend to each other on the internet, person to person. One lender may lend fifty lakh in all, over all platforms. One borrower may borrow ten lakh. And between the same two people, fifty thousand at most.
+N032 · R-B-I has caps for small people too, who lend to each other on the internet, person to person, P-to-P. One lender may lend fifty lakh in all, over all platforms. One borrower may borrow ten lakh. And between the same two people, fifty thousand at most.
 > 4 C: "P2P LENDING: lender, all platforms ≤ ₹50 LAKH · borrower ≤ ₹10 LAKH · same pair ≤ ₹50,000 · ≤ 36 MONTHS"
 
 N033 · Kabir's cousin wants to lend two lakh to one single tailor on such a platform. May she?
@@ -147,10 +147,10 @@ N040 · How does he earn from it, then? By a discount. He gives twenty crore tod
 N041 · A hundred seventy rupees. That's eleven lakh seventy-six thousand four hundred seventy shares.
 > 5 B: "200 × 0.85 = ₹170 · 20,00,00,000 ÷ 170 = 11,76,470"
 
-N042 · And two roads for a firm that's in trouble or being sold. If a good firm is sick, it's nursed back to health: turnaround. And if the managers buy their own firm? That's a management buyout.
+N042 · And two roads for a firm that's in trouble or being sold. If a good firm is sick, it's nursed back to health: turnaround. And if the managers buy their own firm? That's a management buyout, an M-B-O.
 > 5 C: "TURNAROUND: rescue a sick firm with a good core · MANAGEMENT BUYOUT ( MBO ): its own managers buy it"
 
-N043 · In, not out, is the other case. New managers come from outside, buy the firm and take over. Management buy-in. The three senior engineers of a mill buy it themselves. Which is it?
+N043 · In, not out, is the other case. New managers come from outside, buy the firm and take over. Management buy-in, M-B-I. The three senior engineers of a mill buy it themselves. Which is it?
 > 5 C: "own managers = BUYOUT · managers from OUTSIDE = BUY-IN ( MBI ) · 3 senior engineers of the mill = ?" · H: 5 s
 
 N044 · Buyout. They were already there.

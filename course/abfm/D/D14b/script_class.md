@@ -150,7 +150,7 @@ N040 · Google has a ready-made one for that. You know TensorFlow, the tool of t
 N041 · It does more, it runs the whole chain, from the data to sending it out.
 > 6 C: "✗ the WHOLE production pipeline"
 
-N042 · The second tool comes from the harbour. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container.
+N042 · The second tool comes from the harbour. Imagine that every step of the chain sits in its own steel box, like on a ship. In the box is everything it needs. You can put it on any ship, it always works the same. Such a box is called a container, and the best-known tool for it is Docker, the word on Swathi's paper.
 > 6 C: "CONTAINER ( DOCKER ): a step packed with all it needs · runs the same everywhere"
 
 N043 · And Kubeflow puts these boxes into the right order. What do you gain by boxes? You can carry them elsewhere, so they're portable. You get the same result every time, so they're reproducible. And if you need more, you put more boxes there, so they're scalable.
@@ -207,7 +207,7 @@ N057 · Which one is more important? If wet chillies get into the sack as dry, e
 N058 · Precision. And with a serious illness it's the other way round. There you don't want to miss anybody.
 > 8 C: "false YES is costly → PRECISION · a MISS is costly → RECALL"
 
-N059 · And so that you don't test by luck, you divide the pictures into five heaps. Four for learning, one for testing. Then you swap, until every heap has had its turn. Cross-validation.
+N059 · And so that you don't test by luck, you divide the pictures into five heaps. Four for learning, one for testing. Then you swap, until every heap has had its turn. Cross-validation, with five heaps five-fold, with k heaps k-fold.
 > 8 C: "K-FOLD CROSS-VALIDATION: k heaps · train on k − 1, test on 1 · take turns"
 
 
@@ -249,7 +249,7 @@ N070 · AI Hub.
 
 ## The quick round
 
-N071 · Six short ones. One. A star adds up the way so far and what?
+N071 · The tools, quickly. Six questions. One. A star adds up the way so far and what?
 > 10 C: "Q1. = ?" · H: 4 s
 
 N072 · The estimate of the rest.

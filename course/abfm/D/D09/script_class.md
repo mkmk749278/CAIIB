@@ -69,13 +69,13 @@ N017 · Venture capital. Angels were before, and the grown-up firms are bought b
 
 ## The people who aren't there
 
-N018 · On Charulata's wall hangs a list with nine names. A pension fund, an insurer, two families. They've never been in this office. They give nearly all the money. In a fund these are called limited partners.
+N018 · On Charulata's wall hangs a list with nine names. A pension fund, an insurer, two families. They've never been in this office. They give nearly all the money. In a fund these are called limited partners, L-Ps.
 > 3 C: "LIMITED PARTNERS ( LPs ): pension funds, insurers, endowments, wealthy families · 95% to 99% of the money"
 
 N019 · Limited, because their risk is limited. They can lose what they promised, and no more. And in return they keep out of it. They don't choose any firms and don't sign any contracts.
 > 3 C: "LP: PASSIVE · loses at most what it COMMITTED"
 
-N020 · And who chooses? That's the general partner. That's Charulata's firm. It puts in a little itself, one to five per cent, and the nine on the list put in the rest. It manages the fund, and by the book its liability is unlimited.
+N020 · And who chooses? That's the general partner, the G-P. That's Charulata's firm. It puts in a little itself, one to five per cent, and the nine on the list put in the rest. It manages the fund, and by the book its liability is unlimited.
 > 3 C: "GENERAL PARTNER ( GP ): manages, decides, puts in 1% to 5% · unlimited liability"
 
 N021 · In India the form is different, mostly a trust or an L-L-P. But the two roles are the same, and the exam asks for the roles.
@@ -183,7 +183,7 @@ N051 · All of it.
 N052 · Charulata sells a share after four years. She put in ten crore, and she gets forty. How many times is that?
 > 6 B: "40 ÷ 10 = ?" · H: 4 s
 
-N053 · Four times. This number has a name too, multiple on invested capital. But it says nothing about the time. Four times in four years is good, in twenty years it's poor. So how much was it a year?
+N053 · Four times. This number has a name too, multiple on invested capital, M-O-I-C. But it says nothing about the time. Four times in four years is good, in twenty years it's poor. So how much was it a year?
 > 6 B: "MOIC = exit ÷ invested = 4.0 × · 4 YEARS → yearly return = ? ·"
 
 N054 · Kabir says, she gained three hundred percent, divided by four, that's seventy-five a year. Is that right?
@@ -195,7 +195,7 @@ N055 · No. Money earns on money, too. For four years you need the fourth root o
 N056 · Forty-one point four percent. Check it. One point four one four, multiplied by itself four times, gives four again.
 > 6 B: "√4 = 2 · √2 = 1.4142 · IRR = 41.4% · 1.4142⁴ = 4 ✓"
 
-N057 · And if it goes badly? Then she has a liquidation preference, the right to get her money back first. Her share is twenty percent, she put in ten crore, and Thulir is sold for thirty. She has to choose. Ten back, or twenty percent of thirty?
+N057 · And if it goes badly? You remember page three of her paper, the liquidation preference. Her money comes back first. Her share is twenty percent, she put in ten crore, and Thulir is sold for thirty. She has to choose. Ten back, or twenty percent of thirty?
 > 6 B: "1 × non-participating: ₹10 crore or 20% × 30 = ? → she takes ?" · H: 9 s
 
 N058 · Ten. The other would be only six. And if she has participating preference? Then she takes her ten crore back first, plus twenty percent of the twenty crore that are left. How much is that?
@@ -231,7 +231,7 @@ N066 · Three more things about angel funds. They may only put money into start-
 N067 · Older angel funds that still have non-accredited investors have time until the end of March twenty twenty-seven to comply. And since July twenty twenty-six they can file their offer document without a merchant banker.
 > 7 C: "funds registered up to 10 Sept 2025: time to 31 MARCH 2027 · placement memorandum: no MERCHANT BANKER needed since 14 July 2026"
 
-N067a · And many old papers still ask what an angel had to own. For a person it was two crore, without counting the house he lives in. For a company, ten crore of net worth. And each put in at least twenty-five lakh. That was the rule until September twenty twenty-five. Today an angel fund takes only accredited investors, and there's no minimum any more. If the options give only the old numbers, tick the old number.
+N067a · You know the new angel rule from the shoe box. But many old papers still ask what an angel had to own. For a person it was two crore, without counting the house he lives in. For a company, ten crore of net worth. And each put in at least twenty-five lakh. That was the rule until September twenty twenty-five. Today an angel fund takes only accredited investors, and there's no minimum any more. If the options give only the old numbers, tick the old number.
 > 7 C: "OLD (to Sep 2025): person ₹2 CRORE net tangible assets, without the home · company ₹10 CRORE net worth · minimum ₹25 LAKH → TODAY: ACCREDITED investors only, no minimum"
 
 
@@ -273,7 +273,7 @@ N078 · Forty lakh.
 
 ## The quick round
 
-N079 · Six short ones. One. The manager's share in the profit is called?
+N079 · Inside the fund. Six questions. One. The manager's share in the profit is called?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N080 · Carried interest.

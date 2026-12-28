@@ -288,7 +288,7 @@ N083 · No, that would be counting twice.
 
 ## Six tickets
 
-N084 · Six bus tickets, six quick questions, and then we get off.
+N084 · What nobody can touch, and what stands on land. Six quick questions.
 > 9 S: old bus tickets
 
 N085 · One. Insurance paid in advance. Intangible, or a current asset?

@@ -141,7 +141,7 @@ N038 · And one that hurts Yazhini. Her own shares only belong to her bit by bit
 N039 · Of course. Everything on these nine pages is a proposal.
 > 5 C: "✓ a TERM SHEET is negotiated"
 
-N040 · And in what form does the money come? Not as ordinary shares. As compulsorily convertible preference shares. They must turn into ordinary ones. You know why. Think of the first money back.
+N040 · And in what form does the money come? Not as ordinary shares. As compulsorily convertible preference shares, C-C-P-S. They must turn into ordinary ones. You know why. Think of the first money back.
 > 5 C: "form in India = COMPULSORILY CONVERTIBLE PREFERENCE SHARES, CCPS → why not equity?" · H: 6 s
 
 N041 · Because an ordinary share can't have the right to be paid first. A preference share can. And for a foreigner it still counts as a share.

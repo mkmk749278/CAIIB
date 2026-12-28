@@ -162,7 +162,7 @@ N045 · Kabir knows how far Thulir's water lasts. There's sixty lakh in the bank
 N046 · By five lakh. That's the net burn. And how many months does it last?
 > 5 C: "NET BURN 5 → 60 ÷ 5 = ?" · H: 6 s
 
-N047 · Twelve months. The runway. Like an aeroplane, before the end you must be in the air.
+N047 · Twelve months. The runway. The time until the money is gone. Like an aeroplane, before the end you must be in the air.
 > 5 B: "RUNWAY = CASH ÷ NET BURN = 12 months"
 
 N048 · A paper asked, which kind of firm has two troubles at once? Borrowing's expensive for it, and it can't really sell shares either. An old large one, or a start-up?

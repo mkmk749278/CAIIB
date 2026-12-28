@@ -30,7 +30,7 @@ N004 · Mr. Saldanha takes a screw from the bench. Imagine a firm that costs a h
 N005 · Ten times. And now comes the trick. I don't pay a hundred. I pay forty from the fund. The other sixty the firm borrows itself.
 > 2 B: "10 × · own money ₹40 crore + DEBT ₹60 crore, on the firm itself"
 
-N006 · That's a leveraged buyout. Leverage is the bar with which you lift a stone that would be too heavy for you. Five years go by. Nothing gets better. The firm still earns ten crore, and it's still worth ten times that. But every year it's paid off a bit of its debt. Now it owes only twenty-five.
+N006 · That's a leveraged buyout, an L-B-O. Leverage is the bar with which you lift a stone that would be too heavy for you. Five years go by. Nothing gets better. The firm still earns ten crore, and it's still worth ten times that. But every year it's paid off a bit of its debt. Now it owes only twenty-five.
 > 2 B: "LEVERAGED BUYOUT ( LBO ) · 5 years later: value still 100 · debt 60 → 25"
 
 N007 · Somebody buys it for a hundred. The bank gets its twenty-five first. How much is left for me? And how many times my forty is that?
@@ -249,7 +249,7 @@ N071 · An independent opinion on the price, and a vote of the investors.
 
 ## The quick round
 
-N072 · Six short ones. One. Promised, but not called yet?
+N072 · The big fund, and its words. Six questions. One. Promised, but not called yet?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N073 · Dry powder.

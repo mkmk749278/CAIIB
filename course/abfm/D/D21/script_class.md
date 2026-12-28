@@ -27,19 +27,19 @@ N003 · Three hundred thousand megawatts, Swathi had said. What has India promis
 N004 · Under the Paris Agreement, every country submitted its own climate promise—called an N-D-C, Nationally Determined Contribution. India filed its first in twenty fifteen, and a bolder update in twenty twenty-two.
 > 2 C: "INDIA'S PROMISES ( NDC ): 2015 → raised in 2022"
 
-N005 · The first promise. For every rupee that the country earns, it wants to make less smoke. In the old paper it said a third less by twenty thirty, thirty-three to thirty-five percent. Now it says forty-five.
+N005 · The first promise. For every rupee that the country earns, it wants fewer emissions. In the old paper it said a third less by twenty thirty, thirty-three to thirty-five percent. Now it says forty-five.
 > 2 C: "1 EMISSIONS per rupee of GDP, by 2030 v. 2005: 33–35% ( 2015 ) → 45% ( 2022 )"
 
-N006 · Less smoke per rupee. Does that mean less smoke altogether?
+N006 · Fewer emissions per rupee. Does that mean fewer emissions altogether?
 > 2 C: "less smoke PER RUPEE = less smoke altogether?" · H: 5 s
 
-N007 · Not necessarily. If the country earns twice as much, the smoke can still rise. That's why they call it intensity.
+N007 · Not necessarily. If the country earns twice as much, the total can still rise. That's why they call it emission intensity.
 > 2 C: "INTENSITY, not the total"
 
 N008 · The second. Of all power plants that stand in the country, half should work without coal, oil or gas. In the old paper it was forty percent.
 > 2 C: "2 POWER CAPACITY without fossil fuels, by 2030: 40% ( 2015 ) → about 50% ( 2022 )"
 
-N009 · Then in Glasgow the Prime Minister named five promises at once, the Panchamrit. Besides less smoke per rupee and half the power plants, there were three more. Five hundred thousand megawatts without coal by twenty thirty. That was asked twice, without any options.
+N009 · Then in Glasgow the Prime Minister named five promises at once, the Panchamrit. Besides fewer emissions per rupee and half the power plants, there were three more. Five hundred thousand megawatts without coal by twenty thirty. That was asked twice, without any options.
 > 2 C: "PANCHAMRIT, Glasgow 2021 · non-fossil capacity by 2030 = 500 GW"
 
 N010 · A billion tonnes less smoke by then than expected. And one day, as much smoke goes up as is caught again. That's net zero. When? Not twenty fifty, like in Europe.
@@ -51,13 +51,13 @@ N011 · Twenty seventy.
 N012 · And from the old paper there's one more promise, trees. Forests that take in two and a half to three billion tonnes more.
 > 2 C: "2015 also: FORESTS to absorb 2.5 to 3 BILLION TONNES more"
 
-N013 · Now the exam. Less smoke per rupee. More clean power. More forest. Which of these did India promise in twenty fifteen?
+N013 · Now the exam. Fewer emissions per rupee. More clean power. More forest. Which of these did India promise in twenty fifteen?
 > 2 C: "2015: less intensity / more non-fossil power / more forest → ?" · H: 5 s
 
 N014 · All three.
 > 2 C: "ALL 3"
 
-N015 · Old and new. Clean capacity, from forty percent to? And smoke per rupee, from thirty-three to thirty-five percent less, to?
+N015 · Old and new. Clean capacity, from forty percent to? And emissions per rupee, from thirty-three to thirty-five percent less, to?
 > 2 C: "capacity: 40 → ? · intensity: 33–35 → ?" · H: 6 s
 
 N016 · Fifty, and forty-five.
@@ -72,7 +72,7 @@ N018 · Two thousand eight. Long before the promises.
 
 ## India's own list
 
-N019 · What's green, and what isn't? For that you need a sorting list, a taxonomy. India didn't have one for a long time. It came out on the seventeenth of December twenty twenty-six, from the Finance Ministry.
+N019 · What's green, and what isn't? For that you need a sorting list, a taxonomy. India didn't have one for a long time. It came out on the seventeenth of December twenty twenty-six, from the Finance Ministry. Nobody is forced to use it yet, it's voluntary.
 > 3 C: "INDIA'S CLIMATE FINANCE TAXONOMY: 17 DECEMBER 2026, Ministry of Finance · VOLUNTARY"
 
 N020 · It thinks differently from Europe's list. It says, first of all we have to be able to live with the heat and the floods. Adaptation first.
@@ -135,7 +135,7 @@ N037 · Priority sector, under renewable energy.
 N038 · Besides that, the State helps in other ways. Farmers get help for solar pumps, that's PM-KUSUM. It pays for a part of plants that wouldn't pay for themselves, viability gap funding. And there's a mission for green hydrogen.
 > 5 C: "PM-KUSUM: solar PUMPS · VIABILITY GAP FUNDING · GREEN HYDROGEN MISSION: ₹19,744 crore, 5 million tonnes a year by 2030"
 
-N039 · And whoever makes less smoke than he's allowed to may sell the rest. That's the carbon market. Who looks after it? In the options you'll find R-B-I, SEBI, and the Bureau of Energy Efficiency.
+N039 · And whoever stays below his allowed emissions may sell the rest. That's the carbon market. Who looks after it? In the options you'll find R-B-I, SEBI, and the Bureau of Energy Efficiency.
 > 5 C: "CARBON CREDIT TRADING SCHEME ( CCTS ) is run by: RBI / SEBI / BUREAU OF ENERGY EFFICIENCY ?" · H: 4 s
 
 N040 · The Bureau of Energy Efficiency, B-E-E. The people who save energy.
@@ -243,7 +243,7 @@ N070 · On the first.
 
 ## The quick round
 
-N071 · Six short ones. One. Net zero, in which year?
+N071 · India and its numbers. Six questions. One. Net zero, in which year?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N072 · Twenty seventy.
