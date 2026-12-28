@@ -310,7 +310,7 @@ N071 · The nurse and the clerk. Both have a private employer, and both are orga
 
 ## Satna, Vindhya Bank
 
-N072 · For the next part we change the river and the town. In Satna, at Vindhya Bank, Kavita goes through a trainee's notes. Imran wrote them in the jeep, and it shows.
+N072 · Now Imran's notes. He is a trainee at Vindhya Bank, and he wrote them in a jeep, and it shows.
 
 > 1 C: "Vindhya Bank, Satna: notes from a jeep"
 

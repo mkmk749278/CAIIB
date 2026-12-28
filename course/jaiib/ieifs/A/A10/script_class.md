@@ -282,7 +282,7 @@ N064 · No. Above ten lakh is Tarun Plus, and for that he must first have paid b
 
 ## Ludhiana, Satluj Commercial Bank
 
-N065 · In Ludhiana, in the north, it is foggy, and the queue at Satluj Commercial Bank is just as long. Jaspreet serves the customers, and Wahid is new and stands beside her. Help him.
+N065 · Four more people in a queue, this time at Satluj Commercial Bank in Ludhiana. Wahid is new there. Help him.
 
 > 1 C: "Satluj Commercial Bank, Ludhiana"
 

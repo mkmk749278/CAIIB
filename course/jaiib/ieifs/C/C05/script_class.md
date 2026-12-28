@@ -122,11 +122,11 @@ N027 · A scheduled bank keeps its cash reserve under section forty-two of the R
 
 > 1 C: "CASH RESERVE: section 42 RBI ACT ↔ section 18 BANKING REGULATION ACT"
 
-N028 · And a non-scheduled bank cannot normally borrow from the Reserve Bank.
+N028 · What does it get for that? A scheduled bank can normally borrow from the Reserve Bank.
 
 > 1 C: "NON-SCHEDULED: normally NO LOANS from the RBI"
 
-N029 · And only the scheduled one can normally borrow from the Reserve Bank.
+N029 · A non-scheduled bank normally cannot.
 
 > 1 C: "NON-SCHEDULED: no normal borrowing from the RBI"
 

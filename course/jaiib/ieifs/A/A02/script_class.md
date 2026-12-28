@@ -320,7 +320,7 @@ N074 · Annadata, and Yuva.
 
 ## Ujjain, Shipra Mercantile Bank
 
-N075 · Now you are on your own, in another town. In Ujjain, at Shipra Mercantile Bank, Farida has to approve four notes by a new officer, Hariprasad. You are sitting beside her.
+N075 · Now four short notes for you. Hariprasad is a new officer at Shipra Mercantile Bank, and his manager Farida must sign what he has written. Read it before she does.
 
 > 1 C: "Shipra Mercantile Bank, Ujjain: four notes"
 

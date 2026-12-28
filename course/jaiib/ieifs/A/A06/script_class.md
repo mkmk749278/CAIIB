@@ -36,7 +36,7 @@ N006 · So the idea of planning came from an engineer, and long before freedom. 
 
 > 1 C: "1938: NATIONAL PLANNING COMMITTEE · chairman Jawaharlal Nehru"
 
-N007 · In the nineteen forties everybody was writing plans. Eight big businessmen wrote one, the Bombay Plan. It is strange, but the rich men themselves asked the State to build the heavy industry.
+N007 · In the nineteen forties everybody was writing plans. In nineteen forty-four eight big businessmen wrote one, the Bombay Plan. It is strange, but the rich men themselves asked the State to build the heavy industry.
 
 > 1 C: "1944: BOMBAY PLAN, by 8 industrialists"
 
@@ -302,7 +302,7 @@ N069 · The strategy. The vision is the long one, fifteen years.
 
 ## Surat, Tapi National Bank
 
-N070 · Now to Surat, to Tapi National Bank. Hiren has written a quiz for the staff, and Parveen reads his answers before the staff does.
+N070 · Now a quiz with mistakes in it. Hiren of Tapi National Bank has written it for the staff, and Parveen reads his answers before the staff does.
 
 > 1 C: "Tapi National Bank, Surat: a quiz for Friday"
 

@@ -86,7 +86,7 @@ N018 · It began in June twenty fifteen in five hundred cities and towns. Water 
 
 > 1 C: "25 June 2015 · 500 cities · water, sewerage, drains, parks"
 
-N019 · And his roof? For houses there is PM Awas Yojana, again with a half for villages and one for towns.
+N019 · And his roof? For houses there is Pradhan Mantri Awas Yojana, P-M-A-Y, again with a half for villages and one for towns.
 
 > 1 C: "PM AWAS YOJANA (PMAY): GRAMEEN and URBAN"
 
@@ -250,7 +250,7 @@ N057 · It grows very fast. This is the second stage.
 
 ## Rewa, Baghel Gramin Bank
 
-N058 · In Rewa, in a school yard, Baghel Gramin Bank holds a camp. Nirmala answers questions under a neem tree, and Akbar writes down the answers. Take her place for four of them.
+N058 · Now you take the chair. Baghel Gramin Bank holds a camp in a school yard in Rewa, and four people have a question.
 
 > 1 C: "Baghel Gramin Bank, Rewa: questions under a neem tree"
 

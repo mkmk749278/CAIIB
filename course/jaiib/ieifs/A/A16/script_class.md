@@ -208,7 +208,7 @@ N047 · But it also held up a mirror to the banks. Until then a bank could show 
 
 > 1 C: "... and honest books: income recognition, asset classification, provisions · capital of 8%"
 
-N048 · You know the call centre where Vikas works. It was built with a loan from one of the new private banks, and those exist because of this report.
+N048 · You know Vikas and his battery workshop. Today he can choose between many banks. Some of them are private banks that did not exist before nineteen ninety-one, and they exist because of this report.
 
 > 1 C: "New private banks from the mid-1990s"
 

@@ -3,7 +3,7 @@
 - Status: **c1.1 LOCKED (27 Dec 2026)** · 22 of 22 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 8.5 and 8.5 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1, B6.2 (open market operations, MSS, variable rate auctions, selective tools, transmission by EBLR and MCLR, the 2008 crisis).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026". RBI Interest Rates on Advances Directions, 2025.
-- Story: Tawa Bank, Itarsi: Mythili, Anusuya, Deshraj; Vikas and his brother Naveen. Case: Girna Commercial Bank, Jalgaon: Sulabha, Irfan.
+- Story: Tawa Bank, Itarsi: Mythili, Anusuya, Deshraj; Vikas and his brother Naveen. Case: Girna Commercial Bank, Jalgaon: Sushila, Pramod.
 - Greeting / goodbye: fresh for B14.
 
 ---
@@ -44,7 +44,7 @@ N008 · Outside means, the bank cannot change it. It may be the repo rate, or th
 
 > 1 C: "BENCHMARK: REPO RATE · 3-month or 6-month TREASURY BILL yield · another FBIL rate"
 
-N009 · New floating loans to people and to small firms must be of this kind. And the rate is adjusted at least every three months.
+N009 · And his rate is adjusted at least every three months.
 
 > 1 C: "NEW floating RETAIL and MSME loans · reset at least every 3 MONTHS"
 
@@ -266,7 +266,7 @@ N062 · Down.
 
 ## Jalgaon, Girna Commercial Bank
 
-N063 · Now let us test the whole road in another branch. In Jalgaon, Irfan calculates a rate for Girna Commercial Bank, and Sulabha checks him.
+N063 · Now let us test the whole road in another branch. In Jalgaon, Pramod calculates a rate for Girna Commercial Bank, and Sushila checks him.
 
 > 1 C: "Girna Commercial Bank, Jalgaon"
 

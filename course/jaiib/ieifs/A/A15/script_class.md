@@ -216,9 +216,9 @@ N049 · Interest and dividends are primary income. The money from the son is sec
 
 > 1 C: "PRIMARY INCOME: interest, dividends · SECONDARY INCOME: money sent home, gifts"
 
-N050 · And when a foreign fund buys Indian shares or bonds, that is not in the current account at all. It stands in the financial account.
+N050 · And when a foreign fund buys Indian shares or bonds, that is not in the current account at all. The newest books put it in a financial account. Our exam mostly knows only two parts, the current one and the capital one, and then it belongs to the capital account.
 
-> 1 C: "FINANCIAL ACCOUNT: FDI, FPI, loans"
+> 1 C: "CAPITAL ACCOUNT: FDI, FPI, loans (newest manual: FINANCIAL ACCOUNT)"
 
 N051 · In the second part, something stays behind. A foreigner buys a factory here, and afterwards he owns something in India. Or we take a loan abroad, and afterwards we owe something. This is the capital account.
 
@@ -280,7 +280,7 @@ N064 · Thirty lakh rupees, three times the amount.
 
 ## Indore, Satpura Commercial Bank
 
-N065 · In Indore they also have customers who trade with half the world. At Satpura Commercial Bank, Lubna is on the foreign desk, and Vinayak is learning it. He has four slips of paper for you.
+N065 · Four slips of paper for you. Vinayak is learning the foreign desk at Satpura Commercial Bank, and Lubna wants to know what he has got wrong.
 
 > 1 C: "Satpura Commercial Bank, Indore"
 

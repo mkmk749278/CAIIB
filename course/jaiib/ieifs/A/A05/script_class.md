@@ -286,7 +286,7 @@ N065 · The plan has four parts, by the way. What drives growth, infrastructure,
 
 ## Vellore, Palar Bank
 
-N066 · Let us leave Deshraj's family to their wedding plans now, and take the train south to Vellore to spot a few mistakes. At Palar Bank, Selvi and Yusuf are reading an old speech that is to go up on the wall, with a red pencil in hand.
+N066 · Let us leave Deshraj's family to their wedding plans now. At Palar Bank in Vellore, Selvi and Yusuf are reading an old speech that is to go up on the wall. Find the mistakes with them.
 
 > 1 C: "Palar Bank, Vellore: a red pencil"
 

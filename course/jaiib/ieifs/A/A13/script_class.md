@@ -96,7 +96,7 @@ N020 · Multimodal.
 
 ## On the rails
 
-N021 · Here comes our train. No smoke, no diesel, only a hum. Almost every main line in India now has electricity, ninety-nine and a half of every hundred kilometres.
+N021 · Here comes our train. No smoke, no diesel, only a hum. Almost all the broad-gauge lines in India now have electricity, ninety-nine point six per cent.
 
 > 1 C: "Broad gauge electrified: 99.6% (March 2026)"
 
@@ -248,7 +248,7 @@ N056 · Less waiting. The lorry needs three hours, and the waiting needed ten.
 
 ## Nagpur, Wainganga Bank
 
-N057 · In the middle of the country lies Nagpur, where everything crosses. At Wainganga Bank a project for a large warehouse is on the table, and Joseph has written a summary for Archana. She does not trust it.
+N057 · Now a summary with mistakes in it. Joseph of Wainganga Bank in Nagpur has written it, for a project of a large warehouse. Archana does not trust it.
 
 > 1 C: "Wainganga Bank, Nagpur: a logistics park"
 

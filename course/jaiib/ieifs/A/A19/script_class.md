@@ -124,9 +124,9 @@ N027 · So Dinesh is employed by this count. When you see a small unemployment f
 
 > 1 C: "Dinesh: EMPLOYED by the weekly count"
 
-N028 · Then there is the participation rate. Of a hundred grown people, how many work or look for work? Here it is about fifty-six.
+N028 · Then there is the participation rate. Of a hundred grown people, how many work or look for work? By the last seven days, about fifty-six. By the usual status it was fifty-nine, the figure you met with the five sectors. So look which of the two ways the question means.
 
-> 1 C: "LABOUR FORCE PARTICIPATION RATE (LFPR): working + looking for work · 55.7% (October 2026)"
+> 1 C: "LABOUR FORCE PARTICIPATION RATE (LFPR): working + looking for work · last 7 days: 55.7% (October 2026) · usual status: 59.3% (2025)"
 
 N029 · Those who do not even look are not in it. A student, or a grandmother.
 
