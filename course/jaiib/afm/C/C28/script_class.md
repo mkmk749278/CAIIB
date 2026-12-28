@@ -18,7 +18,7 @@ N002 · Arul says, that is possible. You pay the tea seller ten rupees today. Fo
 
 > 1 C: "pay 10 today → the RIGHT to buy at 80"
 
-N003 · That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two interest-rate contracts that banks use every day.
+N003 · That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two other derivative families, FRAs and swaps, that banks use every day.
 
 > 1 C: "1. FRA: one interest rate · 2. SWAP: many · 3. OPTION: the right to say no"
 
@@ -44,7 +44,7 @@ N008 · And now something strange. Nobody lends the crore. It is only there to c
 
 > 1 C: "NOTIONAL PRINCIPAL: only for the sum, never paid"
 
-N009 · Only the difference in interest is paid. If the market stands at nine on that day, the company gets one per cent, from the seller.
+N009 · Only the difference in interest is paid: if the market stands at nine on that day, the seller pays the company one per cent, and if the market falls below eight, the company pays the seller.
 
 > 1 C: "MARKET 9% > AGREED 8% → SELLER pays BUYER"
 
@@ -60,7 +60,7 @@ N012 · But this is paid at the start of the three months, not at the end. So br
 
 > 1 C: "paid at the START → discount it"
 
-N013 · So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five, which comes to about twenty-four thousand four hundred and fifty rupees.
+N013 · To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Divide twenty-five thousand by one point zero two two five, and you get about twenty-four thousand four hundred and fifty rupees.
 
 > 1 C: "25,000 ÷ 1.0225 = Rs 24,449.88"
 
@@ -106,7 +106,7 @@ N023 · The floating rate needs a base that nobody can bend, for example MIBOR, 
 
 > 1 C: "benchmark: OBJECTIVE and transparent, such as MIBOR"
 
-N024 · Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. The firm that pays fixed gets one per cent, for half a year.
+N024 · Let us calculate one half-year on ten crore, with fixed at eight per cent and floating at nine. The firm paying fixed owes eight and receives nine, so it gets the one per cent difference for half a year.
 
 > 1 C: "10 CRORE · FIXED 8% · FLOATING 9% · half a year"
 
@@ -294,7 +294,7 @@ N068 · If using the option right now would give you a profit, it is in the mone
 
 > 1 C: "IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM"
 
-N069 · For a call that means, the price is above the strike. For a put, the price is below it.
+N069 · So a call is in the money when the market price is above the strike, and a put is in the money when the market price is below the strike.
 
 > 1 C: "CALL, ITM: PRICE > STRIKE · PUT, ITM: PRICE < STRIKE"
 
@@ -376,11 +376,11 @@ N088 · A floor.
 
 > 1 C: "FLOOR"
 
-N089 · Traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices.
+N089 · Moving back to regular options for one quick exam term, traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices.
 
 > 1 C: "BUTTERFLY SPREAD: 4 options, 3 STRIKES"
 
-N090 · You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle.
+N090 · You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, a bet that the price will stay steady, so you earn the highest profit if it finishes right in the middle.
 
 > 1 C: "BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike"
 

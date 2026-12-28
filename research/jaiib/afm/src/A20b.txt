@@ -22,7 +22,7 @@ And in which method does this total grow every year? || Total GROWS every year: 
 The straight line method. || STRAIGHT LINE
 ## The taxman
 Nirmala opens the tax file. For your own books, she says, you may choose. For the income tax, an ordinary business may not. || Own books: choose · INCOME TAX: no free choice
-Income tax law works with written down value. It puts similar assets together into one block, with one rate for the whole block. || INCOME TAX → WDV on a BLOCK OF ASSETS
+Income tax law works with written down value. It groups similar assets, such as all computers or all vehicles, into one block with a single rate for the whole block. || INCOME TAX → WDV on a BLOCK OF ASSETS
 So for a general business, income tax law does not accept the straight line method, which is always listed as one of its main disadvantages. || STRAIGHT LINE: not accepted for general businesses under INCOME TAX
 What does a company do, then? It may use straight line in its own accounts, and calculate again for the tax. || Company: own accounts ≠ tax calculation
 Which method does income tax law recognise for general business assets? || INCOME TAX, general business: which method? || 7
@@ -31,7 +31,7 @@ Written down value. || WDV
 Let us be fair to both. What are the advantages of the straight line method? A child can calculate it. And it brings the book value exactly to zero, or to the scrap value. || STRAIGHT LINE + : simple · reaches ZERO or residual value
 What goes against straight line? The total yearly cost keeps rising, and income tax law does not accept it for ordinary businesses. || STRAIGHT LINE − : burden rises with repairs · not for tax
 And for the written down value? The even burden. And it writes off a larger share in the early years, so when a better model comes after three years, very little book value is left. || WDV + : even burden · fits things that are soon OUTDATED · accepted for tax
-Against it, a small book value always remains on the books. And to find the exact rate from cost, life and scrap, you need an n-th root formula, which a basic calculator cannot easily do. || WDV − : never zero · finding the RATE needs a root formula
+Against it, a small book value always remains on the books. And to find the exact rate from cost, life, and scrap value, you need a complicated root formula that a basic calculator cannot easily handle. || WDV − : never zero · finding the RATE needs a root formula
 Both methods share one weakness: the money locked up in buying the machine could have earned interest elsewhere, and neither method counts that lost interest. || BOTH: ignore the INTEREST on the money invested
 A complicated formula to find the rate. Is this a weakness of straight line or of written down value? || Needs a ROOT to find the rate: which method? || 8
 Of written down value. || WDV
@@ -47,7 +47,7 @@ Straight line. || STRAIGHT LINE
 ## The whole family
 Are these two the only methods? No. The accounting standard for fixed assets, AS Ten, does not force one on you. || AS 10: a VARIETY of methods is allowed
 It only asks that the method match how the asset is used up, and it names three: straight line, diminishing balance, which is just another name for written down value, and units of production, where you count what the machine makes. || AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION
-Textbooks also mention a few more names you should just recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for small items like loose tools, where you simply check their value again each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
+Textbooks also list five more names you only need to recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation, which is used for small items like loose tools by checking their value each year. || + SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)
 Three of these get a class of their own next, so do not learn them now. || (three of them: next class)
 But one idea is forbidden for machines: revenue-based depreciation, where you say, this year I sold for ten lakh, so I will take more depreciation. Sales depend on prices and luck, not on the wear of a machine. || NOT allowed by AS 10: depreciation based on REVENUE
 Straight line, units of production, revenue-based. Which one is not a proper method for a machine? || Straight line · units of production · REVENUE-based: not allowed for a machine? || 8
@@ -64,11 +64,11 @@ Twenty thousand. || Rs 20,000
 And the depreciation of the second year is two thirds of twenty thousand. || Year 2: 2/3 of 20,000
 How much is it? || How much? || 11
 Thirteen thousand three hundred and thirty-three. || 20,000 × 2 ÷ 3 = Rs 13,333.33
-Of all the methods, this one takes the most in the first two years. || HIGHEST in years 1 and 2
+Because the rate is doubled, this method writes off a much heavier chunk at the start. || HIGHEST in years 1 and 2
 Straight line, ordinary written down value, sum of the digits, double declining. Which takes the most in the first year? || Straight line · WDV · sum of the digits · double declining: MOST in year 1? || 8
 Double declining balance. || DOUBLE DECLINING BALANCE
 ## Part of a year
-Now that we have covered the methods, let us look at a quick timing rule: suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts? || Car, 1 OCTOBER, books close 31 MARCH
+Now that we have covered the methods, what if a business buys an asset in the middle of the year? Suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts? || Car, 1 OCTOBER, books close 31 MARCH
 In accounting, you simply count the months the asset was used. October to March is six months, so you charge half of the yearly depreciation. || ACCOUNTS: by the months (or days) → 6 ÷ 12 = HALF
 The car cost ten lakh, and the yearly rate is ten per cent, straight line. What is the first year's amount? || 10,00,000 · 10% straight line · from 1 October: year 1? || 11
 Fifty thousand. || 1,00,000 × 6 ÷ 12 = Rs 50,000
@@ -77,7 +77,7 @@ Three. || 3 of 12
 ## Changing your mind
 One last rule before we practise: after three years, Sankari wants to change from one method to the other. Is she allowed to do that? || Change of METHOD: allowed?
 Yes, if the new method fits the use of the machine better. And what about the three years behind her? They stay as they are. || YES, if it fits the use better
-AS Ten treats the change as a change in an estimate. You go on from today's book value, and only the coming years change. The old rule wanted every past year calculated again from the start, but that rule is gone. || CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE
+AS Ten treats this switch as a change in an accounting estimate, which simply means you continue from today's book value and change only the coming years. The old rule wanted every past year calculated again from the start, but that rule is gone. || CHANGE IN ESTIMATE → only the FUTURE · old rule (recalculate the past): GONE
 Is a change of method corrected in the past years, or only for the future? || Change of method: past years or future? || 8
 Only for the future. || FUTURE only (prospective)
 ## Gudalur, Pykara Bank

@@ -9,18 +9,18 @@
 ## Opening
 Isakki wants only the good half of a bet. If the mangoes become expensive, he wants to win. If they become cheap, he wants to go home. || win if the price RISES, go home if it FALLS
 Arul says, that is possible. You pay the tea seller ten rupees today. For that you may buy mangoes in May at eighty. You may, but you need not. || pay 10 today → the RIGHT to buy at 80
-That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two interest-rate contracts that banks use every day. || 1. FRA: one interest rate · 2. SWAP: many · 3. OPTION: the right to say no
+That mango deal is an option, and it is the largest part of today's class, but before we come back to Isakki, let us first look at two other derivative families, FRAs and swaps, that banks use every day. || 1. FRA: one interest rate · 2. SWAP: many · 3. OPTION: the right to say no
 ## One interest rate, fixed today
 Arul's company needs one crore in three months, for three months. It is afraid that the interest will rise by then. || 1 CRORE needed in 3 MONTHS, for 3 MONTHS
 So it agrees on the rate today. Eight per cent. This contract is a forward rate agreement, FRA. || FRA = FORWARD RATE AGREEMENT: fixes an INTEREST RATE for later
 It is written like this. Three by six. It begins after three months, and ends after six. || 3 × 6 FRA: starts in month 3, ends in month 6 = 3 MONTHS
 Many read a six-month loan into it. Wrong. Six minus three is three. || trap: not 6 months · 6 − 3 = 3
 And now something strange. Nobody lends the crore. It is only there to calculate with. We call it the notional principal. || NOTIONAL PRINCIPAL: only for the sum, never paid
-Only the difference in interest is paid. If the market stands at nine on that day, the company gets one per cent, from the seller. || MARKET 9% > AGREED 8% → SELLER pays BUYER
+Only the difference in interest is paid: if the market stands at nine on that day, the seller pays the company one per cent, and if the market falls below eight, the company pays the seller. || MARKET 9% > AGREED 8% → SELLER pays BUYER
 So who buys an FRA? Whoever fears that rates rise, a borrower. And whoever fears a fall sells it, a lender. || BUYER = borrower, fears a RISE · SELLER = lender, fears a FALL
 How much is it? One per cent of a crore is one lakh, for a year. For three months it is twenty-five thousand. || 1% × 1,00,00,000 × 90 ÷ 360 = Rs 25,000
 But this is paid at the start of the three months, not at the end. So bring it down to that day. || paid at the START → discount it
-So we discount that twenty-five thousand at the nine per cent market rate for three months: nine per cent divided by four is two point two five per cent, so we divide twenty-five thousand by one point zero two two five, which comes to about twenty-four thousand four hundred and fifty rupees. || 25,000 ÷ 1.0225 = Rs 24,449.88
+To find its value today, we discount that twenty-five thousand using the nine per cent market rate. For three months, nine per cent divided by four is two point two five per cent. Divide twenty-five thousand by one point zero two two five, and you get about twenty-four thousand four hundred and fifty rupees. || 25,000 ÷ 1.0225 = Rs 24,449.88
 A two by five FRA. How many months does it cover? || 2 × 5 FRA: how many MONTHS? || 7
 Three. || 5 − 2 = 3 MONTHS
 The agreed rate is seven, and the market stands at six. Who pays whom? || AGREED 7% · MARKET 6%: who PAYS? || 9
@@ -32,7 +32,7 @@ They exchange their interest payments. The first now pays fixed, and the second 
 Again there is only a notional principal. It is never exchanged. Both are in the same currency, and only the difference is paid. || same CURRENCY · PRINCIPAL not exchanged · only the net DIFFERENCE
 Fixed against floating is the simplest form. It is called plain vanilla, like the simplest ice cream. || PLAIN VANILLA = fixed for floating, same currency
 The floating rate needs a base that nobody can bend, for example MIBOR, the rate between banks in Mumbai. || benchmark: OBJECTIVE and transparent, such as MIBOR
-Let us calculate one half-year. Ten crore, fixed eight per cent, floating nine. The firm that pays fixed gets one per cent, for half a year. || 10 CRORE · FIXED 8% · FLOATING 9% · half a year
+Let us calculate one half-year on ten crore, with fixed at eight per cent and floating at nine. The firm paying fixed owes eight and receives nine, so it gets the one per cent difference for half a year. || 10 CRORE · FIXED 8% · FLOATING 9% · half a year
 That is five lakh. || 1% × 10,00,00,000 ÷ 2 = Rs 5,00,000
 Swaps are customised contracts traded over the counter, meaning directly between two parties; they are allowed in India, and the Reserve Bank regulates them, with no upper limit on the amount. || allowed in INDIA, regulated by RBI · no cap on NOTIONAL PRINCIPAL
 Small users may use swaps only to hedge their risk. Larger companies may go beyond simple hedging if they have a net worth of five hundred crore or a turnover of one thousand crore. || RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE
@@ -81,7 +81,7 @@ You received a premium, and you must buy if the option buyer wants to sell. || P
 ## In the money
 An option can be worth something today, or nothing. For this there are three expressions, and they are not hard. || MONEYNESS
 If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money. || IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM
-For a call that means, the price is above the strike. For a put, the price is below it. || CALL, ITM: PRICE > STRIKE · PUT, ITM: PRICE < STRIKE
+So a call is in the money when the market price is above the strike, and a put is in the money when the market price is below the strike. || CALL, ITM: PRICE > STRIKE · PUT, ITM: PRICE < STRIKE
 What you would gain now is the intrinsic value. It can be zero, but never below. || INTRINSIC VALUE: never NEGATIVE
 The premium is mostly higher than that, because there is still time in which something can happen. This is the time value. || PREMIUM = INTRINSIC VALUE + TIME VALUE
 A call with a strike of eighty, and a price of ninety-two. The premium is fifteen. Intrinsic value twelve, time value three. || 92 − 80 = 12 · 15 − 12 = 3
@@ -102,8 +102,8 @@ The rate climbs from seven to eleven per cent, and the cap is at nine. How much 
 Two per cent. || 11 − 9 = 2%
 Whoever fears falling rates, does he buy a cap or a floor? || fears FALLING rates: CAP or FLOOR? || 7
 A floor. || FLOOR
-Traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
-You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, and you earn the highest profit if the price stays in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
+Moving back to regular options for one quick exam term, traders also combine options into set patterns, and one famous pattern is the butterfly strategy, which uses four options across three strike prices. || BUTTERFLY SPREAD: 4 options, 3 STRIKES
+You buy one option at a lower strike, sell two at the middle strike, and buy one at a higher strike, a bet that the price will stay steady, so you earn the highest profit if it finishes right in the middle. || BUY 1 low · SELL 2 middle · BUY 1 high → best if PRICE = MIDDLE strike
 Gain and loss are both limited. || limited GAIN, limited LOSS
 ## Mecheri, Thoppaiyar Bank
 Now let us test you in Mecheri, where the sheep market is. At Thoppaiyar Bank, Stephen has written four customers on the board, and Tamilselvi hides the answers with her hand. || Thoppaiyar Bank, Mecheri

@@ -10,13 +10,13 @@
 Rafiq has laid the paper on my desk and put his reading glasses on top of it. Three lakh rupees, four years, thirteen per cent, from a finance company. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 You remember, he is Salma's uncle, and he is proud of the rate. I asked you what is not allowed on this paper. || What is not allowed here?
 Four years is fine. Thirteen per cent is not. A finance company may promise at most twelve and a half. || 4 years: allowed · 13%: NOT allowed, at most 12.5%
-Somebody who promises more than the law allows is either careless or in trouble. So today we read the rule book of these companies. || 1. Deposits 2. Profit and own money 3. Our bank and them 4. The customer 5. Complaints 6. The layers again
+Somebody who promises more than the law allows is either careless or in trouble. So today we cover five parts of the NBFC rule book: deposit limits, RBI Act sections and net owned fund, bank lending rules, customer rights and the ombudsman, and the four layers. || 1. Deposits 2. Profit and own money 3. Our bank and them 4. The customer 5. Complaints 6. The layers again
 ## Taking deposits
 Not every finance company may take deposits. It needs a special permission from the Reserve Bank for it. || PUBLIC DEPOSITS: only NBFCs that RBI has AUTHORISED
 And if it is allowed to take deposits, four key rules apply. First is the tenure: at least twelve months, and at most sixty. || TENURE: 12 to 60 MONTHS
 A deposit that you can take back on any day is never allowed. || NO demand deposits
 Second the rate, at most twelve and a half per cent. Interest may be paid or added once a month, but not every week. || RATE: at most 12.5% · paid or compounded NOT more often than MONTHLY
-Third, how much in all. One and a half times its net owned fund, its own money. || TOTAL DEPOSITS: at most 1.5 times NET OWNED FUND
+Third, how much total deposit can it take? Up to one and a half times its net owned fund, which is its own money. || TOTAL DEPOSITS: at most 1.5 times NET OWNED FUND
 And fourth, a part must stay safe. It keeps between five and twenty-five per cent of the deposits in government bonds and the like. The Reserve Bank says how much. || LIQUID ASSETS: 5% to 25% of deposits, in approved securities free of any charge
 It may not give presents for a deposit, no watch, no pressure cooker. And there is no deposit insurance, you know that. || NO GIFTS for deposits · NO DEPOSIT INSURANCE
 A company has a net owned fund of forty crore. How much may it take from the public? || Net owned fund 40 crore: deposits at most? || 12
@@ -31,7 +31,7 @@ First is Section forty-five I A, which says no company can start without a certi
 Second is Section forty-five I B, which covers the safe liquid part of the deposits we just talked about. || Section 45-IB: LIQUID ASSETS
 Third is Section forty-five I C, which deals with the savings of the company itself. Each year, before the owners get a dividend, twenty per cent of the net profit goes into a reserve fund. || Section 45-IC: RESERVE FUND, at least 20% of NET PROFIT, before any dividend
 Exam options often try to trap you with ten per cent, so remember twenty. If the company takes something out of this fund, it must tell the Reserve Bank within twenty-one days. || NOT 10% · use of the fund: report in 21 DAYS
-And if a company breaks the rules? The Reserve Bank can forbid it to take any deposit, and to sell anything it owns. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
+And if a company breaks the rules, the Reserve Bank can ban it from taking any deposit or selling its assets. || Breaks the rules → RBI can stop DEPOSITS and the SALE of its assets
 Now net owned fund. We need to know how to count it. Take the shares that the owners have paid for, and the free reserves, meaning past profits kept aside with no restriction. || OWNED FUND = paid-up equity + free reserves
 From this, take away old losses and paper-only items like goodwill, what is left is the owned fund. || − accumulated losses − deferred expenses − intangible assets
 Then look at what the company has lent to its sister companies and to other finance companies. What is more than ten per cent of the owned fund is deducted as well. || − money in GROUP COMPANIES and other NBFCs above 10% of owned fund = NET OWNED FUND
@@ -41,7 +41,7 @@ Two crore for a company that only brings lenders and borrowers together on a scr
 And three hundred crore for the two infrastructure finance NBFCs, the Infrastructure Finance Company or IFC, and the Infrastructure Debt Fund or IDF, that fund roads and power. || Rs 300 CRORE: INFRASTRUCTURE FINANCE COMPANY, INFRASTRUCTURE DEBT FUND
 The profit is fifty crore. How much must go into the reserve fund at least? || Net profit 50 crore: reserve fund? || 9
 Twenty per cent, so ten crore. || 20% = Rs 10 CRORE
-Owned fund two hundred crore, thirty-five with a sister firm. How much is the net owned fund? || Owned fund 200 · sister firm 35 crore: net? || 16
+Owned fund is two hundred crore, with thirty-five crore lent to a sister firm. How much is the net owned fund? || Owned fund 200 · sister firm 35 crore: net? || 16
 Twenty may stay, fifteen go off. A hundred and eighty-five crore. || 200 − (35 − 20) = Rs 185 CRORE
 How much net owned fund does a peer to peer platform need? || P2P: minimum? || 6
 Two crore. || Rs 2 CRORE
@@ -51,8 +51,8 @@ Earlier, there was a fixed cap based on a multiple of the finance company's own 
 But one limit stays. A bank may not put too much of its capital into one borrower, and this holds here too. || EXPOSURE LIMITS to one borrower or group: still there
 What a bank is not allowed to do has been asked nine times in past exams. First, a bridge loan, money given until other funds arrive, such as until their bonds are sold, is forbidden. || NO BRIDGE LOANS
 Taking shares and debentures as security from a finance company is also forbidden. || NO loans against SHARES and DEBENTURES
-Paying for the shares that they buy. Forbidden too. || NO finance for their INVESTMENT in shares
-And banks may not buy over trade bills that finance companies have already paid early at a discount, known as bill rediscounting, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
+Lending money to a finance company so it can buy shares in other firms is forbidden too. || NO finance for their INVESTMENT in shares
+Banks also cannot do bill rediscounting for finance companies, that is, buying trade bills they already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer. || NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES
 On the other hand, if a finance company, say, one giving solar loans, faces rising bad loans, a safer way to work with a bank is co-lending, where both lend together and share the risk. || Rising defaults → CO-LENDING with a bank, share the risk
 A finance company wants five crore until its bonds are sold next month. May we lend? || 5 crore until its bonds are sold: may we? || 7
 No. It is a bridge loan. || NO: BRIDGE LOAN
@@ -87,7 +87,7 @@ The peer to peer platform and the account aggregator stay in the base layer, alw
 The middle layer also holds housing finance companies, core investment companies, and the two infrastructure finance NBFCs, IFC and IDF, even if they are small. || MIDDLE: + HOUSING FINANCE, CORE INVESTMENT, INFRASTRUCTURE companies, any size
 And the upper layer has a clear line since June twenty twenty-six. One lakh crore of assets. Before that the Reserve Bank took the ten largest and a system of points. || UPPER: from Rs 1 LAKH CRORE (since 24 June 2026) · old: top 10 + scoring
 Any company placed in the upper layer gets three months to draw up a plan and twenty-four months to carry it out, and it stays under these rules for at least five years. || UPPER: plan in 3 MONTHS · comply in 24 MONTHS · stay at least 5 YEARS
-A housing finance company has four hundred crore. In which layer does it live? || Housing finance company, 400 crore: layer? || 8
+A housing finance company has four hundred crore in assets. Which layer does it fall into? || Housing finance company, 400 crore: layer? || 8
 In the middle layer. || MIDDLE LAYER
 From what asset size onwards does a company move into the upper layer? || Upper layer: from? || 6
 From one lakh crore. || Rs 1 LAKH CRORE
@@ -117,5 +117,5 @@ Fold the paper and put it away. Which are the numbers for a deposit, the time, t
 Twelve to sixty months, twelve and a half per cent, and one and a half times the net owned fund. || 12 to 60 MONTHS · 12.5% · 1.5 TIMES
 And how much for each day, if the papers come late? || Late papers: a day? || 6
 Five thousand rupees. || Rs 5,000
-Rafiq will ask for his money back. Then he took another paper out of his bag, brown and soft, a life policy from nineteen eighty-eight. || A life policy from 1988
+Rafiq decides to ask for his money back. Then he pulls another paper out of his bag, brown and soft, a life insurance policy from nineteen eighty-eight. || A life policy from 1988
 There was only one company for this in the whole country, he says. Why only one? And since when can he choose? Ask at home, somebody in your family has such a paper too. || Why only one? Since when can you choose?

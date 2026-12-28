@@ -36,7 +36,7 @@ N006 · In the upper block there are four heads. First the owners, shareholders'
 
 > 1 C: "I. (1) SHAREHOLDERS' FUNDS"
 
-N007 · Then money from people who have applied, but have no shares yet. You saw it last time.
+N007 · The second head is share application money pending allotment, which is money from people who have applied but have no shares yet.
 
 > 1 C: "(2) SHARE APPLICATION MONEY pending allotment"
 
@@ -156,7 +156,7 @@ N035 · Then come long investments. A house that the company owns only for the r
 
 > 1 C: "NON-CURRENT INVESTMENTS, with INVESTMENT PROPERTY"
 
-N036 · Now the lower drawer. Goods, that is inventories. Customers who have not paid, trade receivables.
+N036 · Next is the second head of the lower block, current assets. It holds unsold goods, called inventories, and money due from customers who have not paid yet, called trade receivables.
 
 > 1 C: "CURRENT ASSETS: INVENTORIES · TRADE RECEIVABLES (with bills receivable)"
 
@@ -222,7 +222,7 @@ N051 · Debentures that run seven years more?
 
 > 1 C: "Debentures, 7 years left?" · H: 6 s
 
-N052 · Non-current. And in the notes the one that ends last is named first.
+N052 · Non-current liabilities. And in the notes, debentures are listed in descending order of maturity, so the one that ends last is named first.
 
 > 1 C: "NON-CURRENT · in the notes: farthest maturity first"
 
@@ -236,7 +236,7 @@ N054 · It is not added to the balance sheet total. It is shown in the notes as 
 
 > 1 C: "CONTINGENT LIABILITY → NOTES TO ACCOUNTS only"
 
-N055 · A funny one belongs here. The company holds shares of another company, and has paid seven rupees out of ten.
+N055 · One tricky exam favourite belongs here. Suppose the company holds shares of another company and has paid seven rupees out of ten.
 
 > 1 C: "PARTLY PAID INVESTMENT: paid 7 of 10"
 
@@ -380,7 +380,7 @@ N088 · For a finance company.
 
 ## From memory
 
-N089 · Draw the two blocks in the air, one above the other.
+N089 · Picture the two blocks stacked one above the other in your mind.
 
 > 1 M: SCHEDULE III, vertical → EQUITY AND LIABILITIES: shareholders' funds · application money · non-current · current (borrowings, payables, other, provisions) → ASSETS: non-current (PPE, intangible, CWIP, investments) · current (stock, receivables, cash) → CURRENT = 12 months or operating cycle, the longer → contingent: notes only → OTHER INCOME vs REVENUE FROM OPERATIONS
 

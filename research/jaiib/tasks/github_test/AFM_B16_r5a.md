@@ -72,7 +72,7 @@ A bank's profit and loss account is called Form B, and it has four parts: income
 
 Let us go down once, in lakh. Interest earned twelve hundred, other income two hundred. That is fourteen hundred.
 
-Interest paid seven hundred, expenses three hundred, provisions one hundred and twenty. Eleven hundred and twenty. What is the net profit? (pause 9 seconds)
+Against fourteen hundred lakh of income, interest paid is seven hundred, expenses three hundred, and provisions one hundred and twenty, eleven hundred and twenty in all. What is the net profit? (pause 9 seconds)
 
 Two hundred and eighty lakh.
 
@@ -92,7 +92,7 @@ A bank wants to take something out of its reserves later. May the board decide t
 
 No. It needs the permission of the Reserve Bank.
 
-And there is a line that nobody may cross. All costs and all provisions stand above it, before the profit is shown. You cannot hide a bad loan by paying for it out of the reserve.
+And there is a strict rule about the profit line: all costs and all provisions must stand above it, before the net profit is shown. You cannot hide a bad loan by paying for it out of the reserve.
 
 Now look at a special year-end adjustment in a bank's income. Suppose a trader brings us a payment bill due in ninety days; we pay him early in March and take our ninety-day discount fee up front, but thirty of those days fall in April.
 
@@ -140,7 +140,7 @@ Even for good loans we put a little aside. Farm loans, small firms and home loan
 
 For medium firms and all other regular, good loans, called standard loans, the provision is zero point four per cent. For commercial real estate builders it is higher: one per cent, or zero point seven five per cent if the project is residential housing.
 
-Substandard, fifteen per cent of the whole loan. And if there was no security from the beginning, twenty-five.
+For a substandard asset, the provision is fifteen per cent of the whole loan. And if there was no security from the beginning, it is twenty-five per cent.
 
 We have a mortgage, says Thenmozhi. Can I deduct it, before I take the fifteen per cent? (pause 7 seconds)
 
@@ -148,7 +148,7 @@ No. Fifteen per cent of everything that is owed.
 
 But when it is doubtful, we cut the loan in two pieces. What the security covers, and what is bare.
 
-The bare part, one hundred per cent, at once.
+For the unsecured part, the bare portion with no security, the provision is one hundred per cent at once.
 
 And on the secured part, the provision rises with how long it stays doubtful: twenty-five per cent in the first year as doubtful, forty per cent from one to three years, and one hundred per cent after three years.
 
@@ -176,7 +176,7 @@ The second group is available for sale, for investments the bank may sell before
 
 Two old RBI limits have been removed under the new rules: the old twenty-five per cent cap on held to maturity investments, and the ninety-day holding limit for held for trading.
 
-SLR stands for Statutory Liquidity Ratio, the approved liquid securities a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments? (pause 6 seconds)
+SLR stands for Statutory Liquidity Ratio, the approved liquid securities like government bonds that a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments? (pause 6 seconds)
 
 No, non-SLR.
 

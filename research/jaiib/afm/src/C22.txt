@@ -8,12 +8,12 @@
 ===
 ## Opening
 The salesman from Coimbatore has polished shoes, and Sankari's yard is full of vinegar. Three lakh for this filling machine, he says, and it brings you one lakh twenty thousand every year. || MACHINE: Rs 3,00,000 · brings Rs 1,20,000 a year · 4 years
-Four years, that is four lakh eighty thousand. So you win one lakh eighty thousand, for nothing. Marimuthu wants to sign at once. || 4 × 1,20,000 = 4,80,000 − 3,00,000 = + 1,80,000?
+Four years, that is four lakh eighty thousand. So it sounds like you make a clear profit of one lakh eighty thousand. Marimuthu wants to sign at once. || 4 × 1,20,000 = 4,80,000 − 3,00,000 = + 1,80,000?
 But you know something that he does not say. A rupee in four years is not a rupee today. || a rupee LATER is worth LESS
 Let us judge this machine in four ways. Two are quick and a little blind. Two are better, and in the paper they bring the most marks. || 1. PAYBACK · 2. ARR · 3. NPV · 4. IRR + PROFITABILITY INDEX
 ## A decision for years
 Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Preparing them is called capital budgeting, or investment appraisal. || CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE
-You cannot easily go back. Whoever sells the machine after a month gets half the price. || hard to REVERSE, only with a heavy loss
+You cannot easily reverse it. If you try to sell the machine after a month, you get only half the price. || hard to REVERSE, only with a heavy loss
 How many limes to keep in store is not such a decision. That belongs to the working capital. || INVENTORY level = WORKING CAPITAL, not capital budgeting
 And we count cash, not book profit. What comes in because of the machine, after tax, and what goes out because of it. || use INCREMENTAL CASH FLOWS after tax, not accounting profit
 Money that is already spent does not count any more. But if you use a shed that you could have let out, its lost rent does count. || SUNK COST: ignore · OPPORTUNITY COST: include
@@ -25,7 +25,7 @@ False. || FALSE
 The first method is the simplest one business owners use: how many years will it take to recover my original investment? This is the payback period. || PAYBACK PERIOD = time until the investment is RECOVERED
 Three lakh, divided by one lakh twenty thousand. Two and a half years. || 3,00,000 ÷ 1,20,000 = 2.5 YEARS
 If the money comes in unevenly, you add it up year by year until the sum is full. || uneven inflows → add up year by year
-It is quick, and it tells you how long you must worry. But it has two blind eyes. || quick, shows LIQUIDITY · but …
+It is quick, and it tells you how long you must worry. But payback has two major blind spots. || quick, shows LIQUIDITY · but …
 It does not see that a later rupee is worth less. And it does not see what comes after the payback, even if the machine runs for ten years more. || ignores TIME VALUE of money · ignores cash AFTER the payback
 So it says nothing about how profitable the machine is over its whole life. || not a measure of total PROFITABILITY
 And which period is good? That is different from trade to trade. || acceptable period depends on the INDUSTRY
@@ -65,7 +65,7 @@ Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. 
 Is that enough for one lakh? Accept or reject? || 97,860 against 1,00,000: ACCEPT or REJECT? || 8
 Reject. The NPV is minus two thousand one hundred and forty. || NPV = −2,140 → REJECT
 Although a hundred and twenty thousand came back for one hundred. You see what time does. || time costs money
-Your turn. A machine costs fifty thousand, and brings sixty thousand five hundred, but only after two years. The rate is ten per cent. What is the NPV? || COST 50,000 · after 2 YEARS 60,500 · 10%: NPV? || 25
+Now try one yourself. A machine costs fifty thousand and brings sixty thousand five hundred after two years, at a ten per cent rate. What is the NPV? || COST 50,000 · after 2 YEARS 60,500 · 10%: NPV? || 25
 Zero. Sixty thousand five hundred by one point one, and once more by one point one, is fifty thousand. || 60,500 ÷ 1.1 ÷ 1.1 = 50,000 → NPV 0
 And which step does not belong to the NPV? Estimate the cash, discount it, take off the cost, or calculate the IRR? || NOT an NPV step: ESTIMATE, DISCOUNT, SUBTRACT, calculate IRR? || 9
 Calculating the IRR. || IRR

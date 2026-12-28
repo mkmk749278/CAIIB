@@ -8,7 +8,7 @@
 ===
 ## Opening
 Picture a rating ladder with eight rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
-Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away. || Above AA+: AAA · from BB on: keep away
+Before we climb the full ladder, keep two landmarks in mind: triple A sits one step above double A plus at the top, and from double B downwards, a careful investor like Mr Lakhera should keep away. || Above AA+: AAA · from BB on: keep away
 And nobody throws dice. Four or five people work for weeks, and then a committee votes. || Not dice: analysts + a RATING COMMITTEE
 Nisar needs forty crore for his factory, and he will sell bonds. So the agency comes to him. We go with it, and look at what it asks, how it decides, what the letters mean, and what the law wants of the agency. || 1. What they look at 2. The steps 3. The ladder 4. Outlook and watch 5. Rules and fees
 ## What do they look at?
@@ -29,7 +29,7 @@ It visits the factory and talks to the management. || 4. SITE VISIT and MANAGEME
 The analyst team studies everything thoroughly and writes a report for the rating committee. || 5. ANALYSIS · 6. REPORT to the RATING COMMITTEE
 And only this committee gives the letters. Not the man who visited him, and never the man who sold him the contract. || 7. The RATING COMMITTEE decides, nobody else
 Then Nisar is told. If he has new facts, he may ask them to look again. || 8. Told to the company, which may APPEAL
-And then it is published, and the watching begins. || 9. PUBLISHED + SURVEILLANCE
+And then the rating is published, and ongoing surveillance begins. || 9. PUBLISHED + SURVEILLANCE
 Who decides on the letters, the analyst or the rating committee? || Who decides the rating? || 6
 The rating committee. || RATING COMMITTEE
 What comes first, the management meeting or the publication? || First: management meeting or publication? || 6
@@ -71,7 +71,7 @@ The outlook. || OUTLOOK
 ## Rules and fees
 Now let us look at the rules. SEBI requires every rating agency to be financially strong and clean, with a net worth of twenty-five crore, though old books still say five. || NET WORTH: Rs 25 CRORE (old: Rs 5 crore)
 The promoter, that is the founder behind it, must hold at least twenty-six per cent. || PROMOTER: at least 26%
-And an agency cannot simply take a rating away while the bond is still running. || NO withdrawal while the bond is outstanding
+And an agency cannot simply withdraw a rating while the bond is still running. || NO withdrawal while the bond is outstanding
 The records are kept for five years after the bond is repaid. || RECORDS: 5 YEARS after maturity
 And who pays for all this? Not Mr Lakhera. Nisar pays, the company that is rated. || ISSUER PAYS
 First a fee that depends on the size of the issue. Then every year a smaller one for watching. || INITIAL FEE (by issue size) + yearly SURVEILLANCE FEE
@@ -102,10 +102,10 @@ Third. How much must the promoter hold at least? || 3. Promoter: at least? || 6
 Twenty-six per cent. || 26%
 Fourth. Which ending shows a guarantee from outside? || 4. Guarantee from outside: ending? || 6
 C-E. || (CE)
-Fifth. For which debts is A one? || 5. A1: for which debts? || 6
+Fifth. For which maturity of debts is A one used? || 5. A1: for which debts? || 6
 For debts of up to one year. || up to 1 YEAR
 ## From memory
-Look away from the ladder. What are the rungs, from above? || M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS || 13
+Look away from the ladder. What are the rungs, from top to bottom? || M: LOOK AT: business, finance (debt service coverage), management → COMMITTEE decides → AAA · AA · A · BBB | BB · B · C | D → SHORT: A1 to A4, D → OUTLOOK 1 to 2 years · WATCH 90 days → SEBI: 25 crore, 26% → ISSUER PAYS || 13
 Triple A, double A, single A, triple B. Then double B, single B, C, and D. || AAA AA A BBB · BB B C · D
 And where is the border? || Border? || 6
 Below triple B. || below BBB

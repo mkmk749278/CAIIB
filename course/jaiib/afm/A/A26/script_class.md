@@ -1,6 +1,6 @@
 # A26 · "The auditors come on Monday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 18 of 18 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 7.5 / 7.5 / 8.5 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: A11.1 A11.2 A11.4 A11.6 (audit and its types, risk based internal audit, internal audit function, inspection).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, sections 30 and 35; RBI Internal Audit Directions, 2025.
 - Story: Porunai Bank, Tenkasi, Monday: Zakira, Thenmozhi, Isakki the peon, the auditor Mr Ganapathy. Case: Agasthiya Bank, Bonacaud: Lissy, Naushad.
@@ -116,7 +116,7 @@ N025 · And if a loan is big, somebody has to re-verify the property ownership p
 
 > 1 C: "LEGAL AUDIT of title deeds: credit of Rs ? and above"
 
-N026 · Five crore and above. And again and again, until the loan is paid back.
+N026 · Five crore and above, and the title deeds are checked periodically until the loan is paid back.
 
 > 1 C: "Rs 5 CRORE and above · repeated until fully REPAID"
 
@@ -176,7 +176,7 @@ N039 · She asks two questions about each branch. How risky is the business? And
 
 > 1 C: "1. INHERENT BUSINESS RISK: low · medium · high | 2. CONTROL RISK: low · medium · high"
 
-N040 · Three answers here, three answers there. How many boxes does that make on her sheet?
+N040 · Three ratings for business risk on one side, and three ratings for control risk on the other. How many boxes does that make on her sheet?
 
 > 1 C: "3 × 3 = ? boxes" · H: 6 s
 
@@ -218,7 +218,7 @@ N049 · Her department does no daily work that it later has to check. It even ch
 
 > 1 C: "independent · no operating work · audits even RISK MANAGEMENT"
 
-N050 · First the branch itself takes care. Second is the risk management department. And third is internal audit. Together they are called the three lines of defence.
+N050 · First, the branch itself runs daily operations and does the first check. Second is the risk management department, and third is internal audit. Together they are called the three lines of defence.
 
 > 1 C: "1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT"
 
@@ -348,7 +348,7 @@ N080 · No. It also looks at the truth of the accounts, at controls, and at oper
 
 ## Five questions, the way the paper asks them
 
-N081 · The teas are finished, the bags are opened. Five questions. First. What is the formula for audit risk?
+N081 · The teas are finished and the bags are open, let us test you with five exam questions. First: what is the formula for audit risk?
 
 > 1 C: "1. AUDIT RISK = ?" · H: 9 s
 
@@ -390,7 +390,7 @@ N090 · The Governor of the Reserve Bank.
 
 ## From memory
 
-N091 · Collect the five cups with Isakki. For each cup, one kind of audit. Which ones do you remember?
+N091 · Help Isakki collect the five cups, one main type of bank audit for each cup. Which five do you remember?
 
 > 1 M: STATUTORY (law, true and fair) · INTERNAL (own, by risk) · CONCURRENT (daily) · REVENUE (leakage) · FORENSIC (fraud, court) · IS (computers) · LEGAL (title deeds, 5 crore +) → AUDIT RISK = inherent × control × detection → RBIA: 9 cells, both high = 100%, yearly → no outsourcing, head 3 years, ACB alone each quarter → s. 35 INSPECTION → BFS 1994, Governor · H: 14 s
 

@@ -38,7 +38,7 @@ D28 narration, exactly as spoken (pauses marked in brackets; the voice does not 
 
 Picture a rating ladder with eight rungs in front of you. Nobody has to climb it; we only use it to see how safe a bond is.
 
-Is there something above double A plus? Yes, one step, triple A. And from double B downwards, a careful investor like Mr Lakhera should keep away.
+Before we climb the full ladder, keep two landmarks in mind: triple A sits one step above double A plus at the top, and from double B downwards, a careful investor like Mr Lakhera should keep away.
 
 And nobody throws dice. Four or five people work for weeks, and then a committee votes.
 
@@ -76,7 +76,7 @@ And only this committee gives the letters. Not the man who visited him, and neve
 
 Then Nisar is told. If he has new facts, he may ask them to look again.
 
-And then it is published, and the watching begins.
+And then the rating is published, and ongoing surveillance begins.
 
 Who decides on the letters, the analyst or the rating committee? (pause 6 seconds)
 
@@ -154,7 +154,7 @@ Now let us look at the rules. SEBI requires every rating agency to be financiall
 
 The promoter, that is the founder behind it, must hold at least twenty-six per cent.
 
-And an agency cannot simply take a rating away while the bond is still running.
+And an agency cannot simply withdraw a rating while the bond is still running.
 
 The records are kept for five years after the bond is repaid.
 
@@ -212,11 +212,11 @@ Fourth. Which ending shows a guarantee from outside? (pause 6 seconds)
 
 C-E.
 
-Fifth. For which debts is A one? (pause 6 seconds)
+Fifth. For which maturity of debts is A one used? (pause 6 seconds)
 
 For debts of up to one year.
 
-Look away from the ladder. What are the rungs, from above? (pause 13 seconds)
+Look away from the ladder. What are the rungs, from top to bottom? (pause 13 seconds)
 
 Triple A, double A, single A, triple B. Then double B, single B, C, and D.
 

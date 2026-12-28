@@ -22,7 +22,7 @@ N003 · The value of his paper hangs on another price. That is what a derivative
 
 > 1 C: "DERIVATIVE: its value hangs on ANOTHER price"
 
-N004 · We look at what it is good for, at three kinds of people who trade in it, and then at the futures, with a sum that is settled every evening.
+N004 · We will look at why derivatives are used, three kinds of people who trade in them, and then futures contracts, including an example settled every evening.
 
 > 1 C: "1. WHAT it is · 2. WHO trades · 3. FUTURES or FORWARD · 4. the PRICE of a future"
 
@@ -100,11 +100,11 @@ N021 · Strict supervision. It lowers it.
 
 ## Two market places
 
-N022 · Now let us see where people trade in it. You can make a contract between two, as Sankari did with her bank. Over the counter.
+N022 · Now let us see where people trade in it. You can make a direct contract between two parties, just like Sankari made with her bank, and this is called over the counter.
 
 > 1 C: "OVER THE COUNTER, OTC: between TWO"
 
-N023 · Amount and day are as you like them. But if the other one fails, you stand there alone.
+N023 · Both parties can choose the amount and the date as they like, but if the other side defaults, you bear the loss alone.
 
 > 1 C: "TAILOR-MADE · COUNTERPARTY RISK"
 
@@ -112,7 +112,7 @@ N024 · Or you go to an exchange. There all contracts are the same, like bricks.
 
 > 1 C: "EXCHANGE: STANDARDISED contracts"
 
-N025 · And between buyer and seller stands a clearing house. It buys from the one and sells to the other. So nobody has to know the other.
+N025 · Between the buyer and the seller stands a clearing house, which becomes the buyer to the seller and the seller to the buyer, so neither side has to know the other.
 
 > 1 C: "CLEARING HOUSE between both → very little COUNTERPARTY RISK"
 
@@ -162,7 +162,7 @@ N036 · Many scold him. But without him the hedger would find nobody who takes t
 
 > 1 C: "he takes the other side → LIQUIDITY"
 
-N037 · The third one makes no guess about the future. He sees the same thing priced higher in one place than another, so he buys here and sells there at the same moment, he is an arbitrageur.
+N037 · The third one makes no guess about the future. He sees the same thing priced higher in one place than in another, so he buys in the cheaper market and sells in the costlier one at the same moment. He is an arbitrageur.
 
 > 1 C: "ARBITRAGEUR: buys low, sells high, at the SAME time, without risk"
 
@@ -212,7 +212,7 @@ N048 · If the deposit falls below a certain line, the maintenance margin, he mu
 
 > 1 C: "MAINTENANCE MARGIN = the lowest line → top up"
 
-N049 · Let us go along for two days. You buy a future on a thousand dollars at eighty-five.
+N049 · Let us follow a trade for two days: you buy a futures contract on one thousand dollars at eighty-five rupees per dollar.
 
 > 1 C: "BUY 1,000 dollars at 85.00"
 
@@ -246,7 +246,7 @@ N056 · You buy the same one.
 
 ## Future or forward?
 
-N057 · This comparison has come up nine times. So put the two next to each other.
+N057 · The comparison between a forward and a future has come up nine times in the exam, so let us put both side by side.
 
 > 1 C: "FORWARD | FUTURE"
 
@@ -316,7 +316,7 @@ N073 · The fees of the broker and the taxes on the trade do not belong to this 
 
 > 1 C: "NOT part: BROKERAGE, transaction TAXES"
 
-N074 · Spot four hundred, interest twelve, dividend five. What should the future cost?
+N074 · Suppose the spot price is four hundred rupees, interest is twelve rupees, and the dividend is five rupees. What should the futures contract cost?
 
 > 1 C: "SPOT 400 · INTEREST 12 · DIVIDEND 5: FUTURE = ?" · H: 11 s
 
@@ -372,7 +372,7 @@ N086 · Yes. Only sixteen hundred is left.
 
 ## Five questions, the way the paper asks them
 
-N087 · Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which act does the definition of a derivative for the Reserve Bank stand?
+N087 · Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which Act do we find the Reserve Bank's definition of a derivative?
 
 > 1 C: "1. DERIVATIVE defined in which ACT?" · H: 8 s
 
@@ -422,7 +422,7 @@ N098 · Forward versus future. Can you recall the four main differences?
 
 > 1 C: "FORWARD or FUTURE: 4 differences = ?" · H: 16 s
 
-N099 · Place, size, day of settlement, and the risk that the other side fails.
+N099 · Where it trades and its size, how often it is settled, the risk that the other side fails, and whether margin is needed.
 
 > 1 C: "PLACE · SIZE · SETTLEMENT · COUNTERPARTY RISK"
 

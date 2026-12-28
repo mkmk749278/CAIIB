@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · We may use this classroom until four, and Golu's school report is on the bench. Six subjects, six marks. Exactly what we need.
+N001 · Picture Golu's school report lying on this classroom bench, six subjects, six marks. That is exactly how we are going to learn how the Reserve Bank grades a bank.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
@@ -44,11 +44,11 @@ N008 · E is earnings. Does it make a profit, and from what?
 
 > 1 C: "E = EARNINGS"
 
-N009 · L is liquidity. Can it pay when people come?
+N009 · L is liquidity. Can the bank pay when depositors come to withdraw their money?
 
 > 1 C: "L = LIQUIDITY"
 
-N010 · And S is systems and controls. That is so in India. In the rest of the world S means how sensitive the bank is to the market.
+N010 · And S is systems and controls, that is what S means in India. In the rest of the world, S means how sensitive the bank is to the market.
 
 > 1 C: "S = SYSTEMS AND CONTROLS (India) · abroad: SENSITIVITY to market risk"
 
@@ -102,7 +102,7 @@ N022 · In two thousand two came the SARFAESI Act, which lets a bank take the se
 
 > 1 C: "2002: SARFAESI ACT, security WITHOUT a court"
 
-N023 · After the second Narasimham Committee asked for such a law, the T R Andhyarujina Committee prepared the legal groundwork, both for seizing collateral and for securitisation, which means bundling loans into tradable securities that investors can buy.
+N023 · After the second Narasimham Committee asked for such a law, the T R Andhyarujina Committee prepared the legal groundwork. It covered both seizing collateral and securitisation, which simply means bundling loans into tradable securities that investors can buy.
 
 > 1 C: "ANDHYARUJINA COMMITTEE: legal side of it"
 
@@ -160,7 +160,7 @@ N036 · Next, an important committee you will see in past papers: in January twe
 
 > 1 C: "P J NAYAK, 2014: GOVERNANCE of bank BOARDS"
 
-N037 · His answer. The government should not own the banks directly, but through a company. And this company should own less than half.
+N037 · His suggestion was clear: the government should not own public banks directly, but through a holding company, and its stake should stay below half.
 
 > 1 C: "BANK INVESTMENT COMPANY · government's part BELOW 50%"
 
@@ -180,7 +180,7 @@ N041 · And he measured unemployment by four things. By time, by income, by will
 
 > 1 C: "UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY"
 
-N042 · Of those four, remember the time rule especially: whoever works less than twenty-eight hours a week is severely short of work, while someone working twenty-eight to forty-eight hours is mildly underemployed.
+N042 · Out of those four, remember the time rule especially: someone working less than twenty-eight hours a week is severely underemployed, and someone working twenty-eight to forty-eight hours is mildly underemployed.
 
 > 1 C: "under 28 HOURS a week: intensely unemployed · 28 to 48: less so"
 
@@ -290,7 +290,7 @@ N067 · Yes, that is more than ninety days.
 
 ## Five questions, the way the paper asks them
 
-N068 · The bell will ring in a minute. First. In which year was RTGS introduced?
+N068 · Back in our classroom, the bell will ring in a minute, so let us do a quick rapid-fire. First, in which year was RTGS introduced?
 
 > 1 C: "1. RTGS: year?" · H: 6 s
 
@@ -332,7 +332,7 @@ N077 · The search engine.
 
 ## From memory
 
-N078 · Close the report and give it back to Golu. What are the six letters?
+N078 · Before we finish, let us test your memory on CAMELS. What are the six letters?
 
 > 1 M: CAMELS (Padmanabhan 1995): capital, asset quality, management, earnings, liquidity, systems → 1992 norms → 1993 tribunals → 2000 CIBIL → 2002 SARFAESI → 2004 90 days, RTGS → 2005 NEFT → 2014 NAYAK → FINTECH ↔ TECHFIN · NEO BANK · H: 14 s
 
@@ -352,6 +352,6 @@ N082 · Deshraj asks something quite different. All these reforms, he says, but 
 
 > 1 C: "The FIRST bank in India?"
 
-N083 · And which banks did the government take, in which year, and why? The watchman is jingling his keys, let us go.
+N083 · And which banks did the government nationalise, in which year, and why? That is what we will cover in the next class.
 
 > 1 C: "Nationalisation: which banks, when, why?"

@@ -32,7 +32,7 @@ N005 · All this is worth something only in the old regime. In the new one nearl
 
 > 1 C: "only in the OLD REGIME"
 
-N006 · And where in the sum are they taken off? First you add up the five heads. That is the gross total income. Then you take off the deductions. What remains is the total income.
+N006 · And where in the sum are they taken off? First you add up the five heads of income. That is the gross total income. Then you take off the deductions. What remains is the total income.
 
 > 1 C: "GROSS TOTAL INCOME − DEDUCTIONS = TOTAL INCOME"
 
@@ -102,7 +102,7 @@ N022 · One lakh five thousand.
 
 > 1 C: "Rs 1,05,000"
 
-N023 · And if he lets the life policy lapse in the first year? Then the deduction is lost. It has to stay alive.
+N023 · And if he lets the life policy lapse in the first year? Then the deduction is lost. The policy has to stay in force.
 
 > 1 C: "POLICY LAPSED: no DEDUCTION"
 
@@ -308,7 +308,7 @@ N071 · But do not mix it up. This section, the old eighty U, is for the person 
 
 > 1 C: "80U: the PERSON HIMSELF · 80DD: a disabled DEPENDANT"
 
-N072 · Its number today is one hundred and fifty-four.
+N072 · Eighty U's number today is one hundred and fifty-four.
 
 > 1 C: "SECTION 154 (old: 80U)"
 
@@ -330,7 +330,7 @@ N076 · One lakh twenty-five thousand.
 
 ## Pappireddipatti, Vaniyar Bank
 
-N077 · Now let us test you in Pappireddipatti, below the Shevaroy hills, where the bank smells of turmeric. At Vaniyar Bank, Velan has brought in his own shoebox, and Nallamma takes out one paper after the other.
+N077 · Now let us test these rules at Vaniyar Bank in Pappireddipatti, where Velan has brought in his own shoebox, and Nallamma takes out one paper after the other.
 
 > 1 C: "Vaniyar Bank, Pappireddipatti"
 

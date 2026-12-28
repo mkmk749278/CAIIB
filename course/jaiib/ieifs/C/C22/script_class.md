@@ -152,7 +152,7 @@ N034 · Yes. The order can go to any person.
 
 ## Ten chairs: IRDAI
 
-N035 · Now we move to the middle. IRDAI, the Insurance Regulatory and Development Authority of India, you know from the brown policy.
+N035 · Now we move to the middle chairs. IRDAI, the Insurance Regulatory and Development Authority of India, which you already met in our insurance class.
 
 > 1 C: "IRDAI = INSURANCE REGULATORY AND DEVELOPMENT AUTHORITY OF INDIA"
 
@@ -226,7 +226,7 @@ N052 · It began in two thousand three as an interim body without its own law. I
 
 > 1 C: "2003: interim · PFRDA ACT passed 19 SEPTEMBER 2013 · in force 1 FEBRUARY 2014"
 
-N053 · In the government it belongs to the Department of Financial Services in the Ministry of Finance.
+N053 · In the government, it comes under the Department of Financial Services in the Ministry of Finance.
 
 > 1 C: "DEPARTMENT OF FINANCIAL SERVICES, MINISTRY OF FINANCE"
 
@@ -238,7 +238,7 @@ N055 · PFRDA also regulates NPS Vatsalya, a pension account for children, and t
 
 > 1 C: "NPS VATSALYA (children) · UNIFIED PENSION SCHEME (UPS), 2025"
 
-N056 · More than two crore people are in the NPS. Since October twenty twenty-five there is also a door for those who bring your dinner on a scooter, NPS e-Shramik.
+N056 · More than two crore people are in the NPS. Since October twenty twenty-five, there is also a scheme for gig and delivery workers, like those who bring your dinner on a scooter, called NPS e-Shramik.
 
 > 1 C: "NPS: about 2.1 crore subscribers · NPS e-SHRAMIK: gig workers, October 2025"
 
@@ -254,7 +254,7 @@ N059 · Then the pension fund invests the money, while a trustee bank moves the 
 
 > 1 C: "PENSION FUND: invests · TRUSTEE BANK: moves the money"
 
-N060 · The custodian keeps the shares and bonds safe. And the NPS Trust owns everything, but for the members, not for itself.
+N060 · The custodian keeps the shares and bonds safe. And the NPS Trust holds all these assets in trust for the members, not for itself.
 
 > 1 C: "CUSTODIAN: keeps the securities · NPS TRUST: holds the assets for the members"
 
@@ -358,7 +358,7 @@ N084 · Fifth. In which year did the PFRDA Act come into force?
 
 > 1 C: "5. PFRDA Act in force since?" · H: 7 s
 
-N085 · Since twenty fourteen. It was passed the year before.
+N085 · In twenty fourteen. It was passed the year before.
 
 > 1 C: "1 FEBRUARY 2014"
 

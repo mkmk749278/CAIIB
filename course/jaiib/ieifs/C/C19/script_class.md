@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Smell this. That is how a paper smells that has been in a steel cupboard since nineteen eighty-eight.
+N001 · Smell this. That is how a paper smells after sitting in a steel cupboard since nineteen eighty-eight.
 
 > 1 C: "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026"
 
@@ -28,7 +28,7 @@ N004 · So we trace those three turns of the door, open, closed, and open again.
 
 ## Open, closed, open
 
-N005 · Insurance came by ship. In eighteen eighteen the British in Calcutta set up the Oriental Life Insurance Company. Life insurance, the first.
+N005 · Insurance came by ship. In eighteen eighteen, the British in Calcutta set up the Oriental Life Insurance Company, the first life insurer in India.
 
 > 1 C: "1818: ORIENTAL LIFE INSURANCE COMPANY, Calcutta = first LIFE insurer"
 
@@ -76,7 +76,7 @@ N016 · From that day LIC and GIC were not alone any more. New firms came, and t
 
 > 1 C: "End of the MONOPOLY → competition, choice"
 
-N017 · Even with private competition, LIC stayed huge, in two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady.
+N017 · Even with private competition, LIC stayed huge. In two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady.
 
 > 1 C: "2008 crisis: LIC BOUGHT shares when foreigners sold"
 
@@ -176,7 +176,7 @@ N040 · In the world we are number ten, with not even two per cent of all premiu
 
 > 1 C: "India: 10TH largest market · 1.8% of the world"
 
-N041 · Seventy-four insurers work here in April twenty twenty-six, and about eighty-three lakh people sell for them.
+N041 · As of April twenty twenty-six, seventy-four insurers operate in India, and about eighty-three lakh people sell for them.
 
 > 1 C: "74 INSURERS (April 2026) · 83 LAKH agents and other sellers · 22,076 offices"
 
@@ -184,7 +184,7 @@ N042 · Alongside the reinsurers, those that sell directly to the public include
 
 > 1 C: "26 LIFE · 26 GENERAL · 7 HEALTH only · 2 SPECIAL: ECGC (exports), AIC (agriculture)"
 
-N043 · And where should it go? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence.
+N043 · And where is it headed? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence.
 
 > 1 C: "INSURANCE FOR ALL BY 2047"
 

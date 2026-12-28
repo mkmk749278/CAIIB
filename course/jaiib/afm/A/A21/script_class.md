@@ -130,11 +130,11 @@ N029 · That is the whole method, and its name now makes sense. Sum of the years
 
 > 1 C: "SUM OF THE YEARS' DIGITS (SYD)"
 
-N030 · A machine for one lakh sixty thousand, residual value ten thousand, five years. One lakh fifty thousand must be spread.
+N030 · Take a machine that costs one lakh sixty thousand, with a residual value of ten thousand and a five-year life. That leaves one lakh fifty thousand to be spread.
 
 > 1 C: "1,60,000 − 10,000 = 1,50,000"
 
-N031 · One slice is one lakh fifty thousand divided by fifteen. Ten thousand. So the first year costs fifty thousand.
+N031 · One slice is one lakh fifty thousand divided by fifteen, which is ten thousand. So the first year's depreciation is fifty thousand.
 
 > 1 C: "1,50,000 ÷ 15 = 10,000 per slice → year 1: 5 slices = 50,000"
 
@@ -200,7 +200,7 @@ N046 · Sixty thousand. Three years are ahead, three out of fifteen.
 
 > 1 C: "3/15 × 3,00,000 = Rs 60,000"
 
-N047 · A laptop, one lakh twenty thousand, salvage twelve thousand, five years. What is the second year's depreciation?
+N047 · Now try a laptop costing one lakh twenty thousand, with a salvage or scrap value of twelve thousand and a five-year life. What is the second year's depreciation?
 
 > 1 C: "1,20,000 · salvage 12,000 · 5 years: year 2?" · H: 15 s
 
@@ -316,7 +316,7 @@ N074 · For both, a sinking fund makes the last day easy.
 
 > 1 C: "SINKING FUND prepares for that day"
 
-N075 · If the paper asks for the formula for the final fund value, let C be each year's payment, r the interest rate, and n the number of years. First take one plus r to the power n, and subtract one; then divide that by r, and multiply by C.
+N075 · If the paper asks for the final fund value formula, let C be each year's payment, r the interest rate, and n the number of years. Take one plus r to the power n, subtract one, divide that whole result by r, and multiply by C.
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 
@@ -414,7 +414,7 @@ N097 · One thousand five hundred. Three slices out of six.
 
 ## From memory
 
-N098 · Peel your lemon and think. In the units method, what do you divide by?
+N098 · Now pause and test yourself. In the units method, what do you divide by?
 
 > 1 M: UNITS: ÷ total units × this year's units, zero output = zero → SYD: sum n(n+1)/2, years AHEAD ÷ sum, accelerated, ends at residual → SINKING FUND: equal charge + equal cash OUTSIDE, interest back to fund, last year no purchase → bullet, balloon · H: 8 s
 

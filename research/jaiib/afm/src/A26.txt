@@ -35,7 +35,7 @@ It is planned by risk as well, like the internal audit that we come to in a mome
 For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
 Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting. || replaced by SIA 520
 And if a loan is big, somebody has to re-verify the property ownership papers, called title deeds, behind it. That is the legal audit. From what loan amount onwards does that apply, do you think? || LEGAL AUDIT of title deeds: credit of Rs ? and above
-Five crore and above. And again and again, until the loan is paid back. || Rs 5 CRORE and above · repeated until fully REPAID
+Five crore and above, and the title deeds are checked periodically until the loan is paid back. || Rs 5 CRORE and above · repeated until fully REPAID
 A loan of seven crore on a hotel. Is one look at the title deeds enough? || Loan 7 crore: title deeds checked ONCE, enough? || 8
 No. They are checked again from time to time until it is repaid. || NO: PERIODIC legal audit
 ## What can go wrong for an auditor
@@ -51,7 +51,7 @@ Now to the lady from head office. She has nine hundred branches and forty people
 But where should you look first: at a quiet rural branch, or at a busy branch handling foreign exchange where three officers have just resigned? || look first where the RISK is
 This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it. || RISK BASED INTERNAL AUDIT (RBIA)
 She asks two questions about each branch. How risky is the business? And how weak are the controls? Each answer is low, medium or high. || 1. INHERENT BUSINESS RISK: low · medium · high | 2. CONTROL RISK: low · medium · high
-Three answers here, three answers there. How many boxes does that make on her sheet? || 3 × 3 = ? boxes || 6
+Three ratings for business risk on one side, and three ratings for control risk on the other. How many boxes does that make on her sheet? || 3 × 3 = ? boxes || 6
 Nine. The risk matrix with nine cells. || RISK MATRIX: 9 CELLS
 In the worst corner both are high. That is extremely high risk, and there she does not take samples. She checks every single transaction. || both HIGH = EXTREMELY HIGH RISK → 100% of transactions tested
 How often must the bank make this assessment? || RISK ASSESSMENT: how often? || 7
@@ -62,7 +62,7 @@ The risk in the business, and the risk in the controls. || INHERENT BUSINESS RIS
 ## Free from everybody
 The lady gets no bonus when our branch gives more loans. Why not, asks Thenmozhi. Because then she would have a bias toward our loans. || pay NOT linked to the business she audits
 Her department does no daily work that it later has to check. It even checks the risk management department. || independent · no operating work · audits even RISK MANAGEMENT
-First the branch itself takes care. Second is the risk management department. And third is internal audit. Together they are called the three lines of defence. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
+First, the branch itself runs daily operations and does the first check. Second is the risk management department, and third is internal audit. Together they are called the three lines of defence. || 1st the business · 2nd RISK MANAGEMENT · 3rd INTERNAL AUDIT
 May the bank give this whole work to a firm outside? No. It may hire a specialist for something that it cannot do itself. But the report stays with its own people. || INTERNAL AUDIT cannot be OUTSOURCED · experts on contract allowed · report belongs to the bank's staff
 A retired officer of the bank can also be engaged to help with internal audit, for three years at most. || retired staff: maximum 3 YEARS
 At the top stands the head of internal audit, a senior executive. He or she stays for at least three years, if possible. || HEAD OF INTERNAL AUDIT: SENIOR EXECUTIVE · preferably at least 3 YEARS
@@ -96,7 +96,7 @@ Revenue audit. || REVENUE AUDIT
 Is bank audit done only to see whether rules are kept? Naushad says yes. Is he right? || "Bank audit is ONLY to check compliance": right? || 8
 No. It also looks at the truth of the accounts, at controls, and at operational lapses. || NO: also true and fair view, controls, efficiency
 ## Five questions, the way the paper asks them
-The teas are finished, the bags are opened. Five questions. First. What is the formula for audit risk? || 1. AUDIT RISK = ? || 9
+The teas are finished and the bags are open, let us test you with five exam questions. First: what is the formula for audit risk? || 1. AUDIT RISK = ? || 9
 Inherent times control times detection risk. || INHERENT × CONTROL × DETECTION
 Second. What is the primary purpose of a forensic audit? || 2. FORENSIC AUDIT: purpose? || 8
 To investigate fraud and gather evidence for a court. || investigate FRAUD, EVIDENCE for a court
@@ -107,7 +107,7 @@ No. || NO
 Fifth. Who is the chairperson of the Board for Financial Supervision? || 5. BFS: chaired by? || 6
 The Governor of the Reserve Bank. || RBI GOVERNOR
 ## From memory
-Collect the five cups with Isakki. For each cup, one kind of audit. Which ones do you remember? || M: STATUTORY (law, true and fair) · INTERNAL (own, by risk) · CONCURRENT (daily) · REVENUE (leakage) · FORENSIC (fraud, court) · IS (computers) · LEGAL (title deeds, 5 crore +) → AUDIT RISK = inherent × control × detection → RBIA: 9 cells, both high = 100%, yearly → no outsourcing, head 3 years, ACB alone each quarter → s. 35 INSPECTION → BFS 1994, Governor || 14
+Help Isakki collect the five cups, one main type of bank audit for each cup. Which five do you remember? || M: STATUTORY (law, true and fair) · INTERNAL (own, by risk) · CONCURRENT (daily) · REVENUE (leakage) · FORENSIC (fraud, court) · IS (computers) · LEGAL (title deeds, 5 crore +) → AUDIT RISK = inherent × control × detection → RBIA: 9 cells, both high = 100%, yearly → no outsourcing, head 3 years, ACB alone each quarter → s. 35 INSPECTION → BFS 1994, Governor || 14
 Statutory, internal, concurrent, revenue, forensic. And for computers and title deeds, two more. || + IS AUDIT · LEGAL AUDIT
 When does internal audit test every transaction? || RBIA: when 100% testing? || 7
 When both risks are high. || EXTREMELY HIGH RISK

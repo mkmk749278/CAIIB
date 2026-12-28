@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for D32.
 ===
 ## Opening
-Hop in, all of you, but do not start it, the jeep has no brakes today. We only need its dashboard. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
+Hop into the jeep, all of you, but do not start it because we only need its dashboard to understand how a mutual fund shows its risk and value. || JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · Rules as on 31 December 2026
 Asif's fund has a dial like this too, and its needle is on red. It says how dangerous the fund is, and not how good. That is the risk-o-meter. || RISK-O-METER: how much RISK, not how good
 And the number that changes every morning is the net asset value, the fund's assets minus its liabilities, divided by the number of units. || NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units
 We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me? || 1. NAV 2. Costs 3. The needle 4. Paying in 5. Return
@@ -39,7 +39,7 @@ The scheme, that is the other investors. || THE SCHEME
 Now look at the dial. It has six levels. It begins with low, and then low to moderate. || 1. LOW · 2. LOW TO MODERATE
 Then moderate, and moderately high. Then high, and at the end very high. || 3. MODERATE · 4. MODERATELY HIGH · 5. HIGH · 6. VERY HIGH
 Until twenty twenty there were five. Very high is new since January twenty twenty-one. || SIX levels since JANUARY 2021 (old: five)
-It is checked every month, with what is really in the pot, and shown within ten days. || Checked every MONTH, shown within 10 days
+It is checked every month against the fund's actual portfolio, and shown within ten days. || Checked every MONTH, shown within 10 days
 And beside it is a second dial for the benchmark, the market index the fund is measured against, so Asif can see whether his fund is wilder than the market. || Two dials: SCHEME and BENCHMARK
 What are these dangers? Share prices fall, that is market risk. Interest rates rise and bonds lose value, that is interest rate risk. || MARKET RISK · INTEREST RATE RISK
 A company does not pay, that is credit risk. And nobody wants to buy my bond today, that is liquidity risk. || CREDIT RISK · LIQUIDITY RISK
@@ -56,11 +56,11 @@ Asif pays five hundred on the fifth of every month. That is a systematic investm
 Now see what happens. He gets many units when they are cheap, and few when they are costly. So he does not have to guess the right day. || Cheap → MANY units · costly → FEW: RUPEE COST AVERAGING
 Let us count. Three times a thousand rupees. The unit costs ten, then twenty, then twenty-five. || Rs 1,000 at 10 · at 20 · at 25
 He gets a hundred, then fifty, then forty. Together a hundred and ninety units for three thousand rupees. || 100 + 50 + 40 = 190 units for Rs 3,000
-So on average he paid about fifteen rupees seventy-nine per unit, compared with an average price above eighteen, this benefit is called rupee cost averaging. || 3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33
+So on average he paid about fifteen rupees seventy-nine per unit, compared with a simple average price above eighteen rupees. This benefit is called rupee cost averaging. || 3,000 ÷ 190 = Rs 15.79 ↔ average price 18.33
 Nisar has one lakh at once, and he is afraid of the market. He puts it into a liquid fund, and every month a part moves over into a share fund. || SYSTEMATIC TRANSFER PLAN (STP): from one FUND to another
 This is a systematic transfer plan, S-T-P, mostly moving money from debt into equity inside the same fund house. || STP: same AMC, usually DEBT → EQUITY
 And Mr Lakhera, who is retired, takes out six thousand every month, a systematic withdrawal plan, S-W-P. || SYSTEMATIC WITHDRAWAL PLAN (SWP): money OUT at fixed times
-In, over, out. I, T, W. || I = IN · T = TRANSFER · W = WITHDRAWAL
+Remember it as in, over, out: I for S-I-P puts money in, T for S-T-P moves it over, and W for S-W-P takes it out. || I = IN · T = TRANSFER · W = WITHDRAWAL
 And once a year he should look at his mix. If shares have grown too large a part, he sells a few and buys bonds. This is called rebalancing. || REBALANCING: bring the mix back to the plan
 A fixed sum every month into a fund. Which plan? || Fixed sum into a fund: which plan? || 6
 S-I-P. || SIP
@@ -103,7 +103,7 @@ Rupee cost averaging. || RUPEE COST AVERAGING
 Fifth. Foreign investors sell, and the market falls less than people feared. Who steadied it? || 5. Foreigners sell: who steadies the market? || 8
 Mutual funds, with the monthly money of small savers. || MUTUAL FUNDS (domestic institutional investors)
 ## From memory
-Hands off the steering wheel, eyes on the roof. How do you find the net asset value? || M: NAV = (assets − liabilities) ÷ units · by 11 PM · decimals 2 and 4 → COST: no entry load, exit load to the scheme → NEEDLE: 6 levels, monthly → SIP in · STP over · SWP out → ABSOLUTE RETURN = gain ÷ start → CAGR = root of (end ÷ start) − 1 || 14
+Now look away from the dashboard and think. How do you find the net asset value? || M: NAV = (assets − liabilities) ÷ units · by 11 PM · decimals 2 and 4 → COST: no entry load, exit load to the scheme → NEEDLE: 6 levels, monthly → SIP in · STP over · SWP out → ABSOLUTE RETURN = gain ÷ start → CAGR = root of (end ÷ start) − 1 || 14
 Assets minus liabilities, divided by the number of units. || (ASSETS − LIABILITIES) ÷ UNITS
 And how do you get the growth per year for two years? || 2 years: CAGR? || 9
 End divided by beginning, the root, and minus one. || √(end ÷ start) − 1

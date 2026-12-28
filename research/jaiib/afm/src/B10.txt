@@ -14,7 +14,7 @@ Today Ponnusamy plays a game with you. He names a thing, and you must put it in 
 A company does not write left and right. It writes one block under the other. This is the vertical form. || VERTICAL FORM
 Above, where the money came from. Below, what it became. || 1. EQUITY AND LIABILITIES · 2. ASSETS
 In the upper block there are four heads. First the owners, shareholders' funds. || I. (1) SHAREHOLDERS' FUNDS
-Then money from people who have applied, but have no shares yet. You saw it last time. || (2) SHARE APPLICATION MONEY pending allotment
+The second head is share application money pending allotment, which is money from people who have applied but have no shares yet. || (2) SHARE APPLICATION MONEY pending allotment
 Then the long debts, and at last the short ones. || (3) NON-CURRENT LIABILITIES · (4) CURRENT LIABILITIES
 In the lower block there are only two. Non-current assets, and current assets. || II. ASSETS: (1) NON-CURRENT · (2) CURRENT
 Do you see the order? What stays longest comes first. That is the order of permanence. We bankers reverse this order and put cash first, by liquidity. || COMPANY: order of PERMANENCE ↔ BANK: order of LIQUIDITY, cash first
@@ -45,7 +45,7 @@ Goodwill. || GOODWILL
 A new kiln stands half finished in the yard. It does not work yet. Where do you put it? || half-finished kiln: where? || 7
 With the non-current assets, as capital work in progress. || CAPITAL WORK IN PROGRESS → NON-CURRENT
 Then come long investments. A house that the company owns only for the rent also belongs here, investment property. || NON-CURRENT INVESTMENTS, with INVESTMENT PROPERTY
-Now the lower drawer. Goods, that is inventories. Customers who have not paid, trade receivables. || CURRENT ASSETS: INVENTORIES · TRADE RECEIVABLES (with bills receivable)
+Next is the second head of the lower block, current assets. It holds unsold goods, called inventories, and money due from customers who have not paid yet, called trade receivables. || CURRENT ASSETS: INVENTORIES · TRADE RECEIVABLES (with bills receivable)
 Short-term investments, short-term loans that we gave, and cash and cash equivalents. || CURRENT INVESTMENTS · CASH AND CASH EQUIVALENTS · SHORT-TERM LOANS AND ADVANCES
 The cashier has a cheque in her hand, not paid in yet. Which drawer? || CHEQUES and DRAFTS in hand: under? || 7
 Cash and cash equivalents. || CASH AND CASH EQUIVALENTS
@@ -62,11 +62,11 @@ And application money that has to go back. Because it goes back, it is no longer
 The provision for income tax and the unclaimed dividend. Are they in the same drawer? || Provision for tax · unclaimed dividend: same drawer? || 9
 No. The tax is a short-term provision, the dividend is an other current liability. || SHORT-TERM PROVISIONS ≠ OTHER CURRENT LIABILITIES
 Debentures that run seven years more? || Debentures, 7 years left? || 6
-Non-current. And in the notes the one that ends last is named first. || NON-CURRENT · in the notes: farthest maturity first
+Non-current liabilities. And in the notes, debentures are listed in descending order of maturity, so the one that ends last is named first. || NON-CURRENT · in the notes: farthest maturity first
 ## In no drawer at all
 Some things stay outside. A customer sues the company for ten lakh, and the company says it owes nothing. || a CLAIM not accepted as a debt
 It is not added to the balance sheet total. It is shown in the notes as a contingent liability. || CONTINGENT LIABILITY → NOTES TO ACCOUNTS only
-A funny one belongs here. The company holds shares of another company, and has paid seven rupees out of ten. || PARTLY PAID INVESTMENT: paid 7 of 10
+One tricky exam favourite belongs here. Suppose the company holds shares of another company and has paid seven rupees out of ten. || PARTLY PAID INVESTMENT: paid 7 of 10
 The seven rupees is an investment. And what about the other three rupees? || paid 7 → INVESTMENTS · unpaid 3 → ? || 8
 A contingent liability. They have to be paid only if there is a call. || CONTINGENT LIABILITY
 ## Profit and loss
@@ -104,7 +104,7 @@ Four. || FOUR
 Fifth. Interest is revenue from operations. For which kind of company? || 5. INTEREST = revenue from operations: for whom? || 7
 For a finance company. || FINANCE COMPANY
 ## From memory
-Draw the two blocks in the air, one above the other. || M: SCHEDULE III, vertical → EQUITY AND LIABILITIES: shareholders' funds · application money · non-current · current (borrowings, payables, other, provisions) → ASSETS: non-current (PPE, intangible, CWIP, investments) · current (stock, receivables, cash) → CURRENT = 12 months or operating cycle, the longer → contingent: notes only → OTHER INCOME vs REVENUE FROM OPERATIONS
+Picture the two blocks stacked one above the other in your mind. || M: SCHEDULE III, vertical → EQUITY AND LIABILITIES: shareholders' funds · application money · non-current · current (borrowings, payables, other, provisions) → ASSETS: non-current (PPE, intangible, CWIP, investments) · current (stock, receivables, cash) → CURRENT = 12 months or operating cycle, the longer → contingent: notes only → OTHER INCOME vs REVENUE FROM OPERATIONS
 Name the four heads of the upper block. || Four heads of EQUITY AND LIABILITIES? || 10
 Shareholders' funds, application money, non-current liabilities, current liabilities. || SHAREHOLDERS' FUNDS · APPLICATION MONEY · NON-CURRENT · CURRENT LIABILITIES
 When is an asset current? || CURRENT ASSET: when? || 8

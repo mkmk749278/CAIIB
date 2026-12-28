@@ -1,6 +1,6 @@
 # C11 · "The boat on the river" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 6 of 6 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8.5 / 8 / 9 / 8.5 (clarity, flow, exam, keep watching)
 - Syllabus: C3.3, C3.4, C3.5 (fixed and floating rates, front-end and back-end interest, product method).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". RBI (Commercial Banks) Interest Rate on Advances Directions 2025 and Interest Rate on Deposits Directions 2025; the sums on a basic calculator.
 - Story: Tenkasi: Sankari, Zakira, Ponnusamy, Thenmozhi, Isakki. Case: Thenpennai Bank, Tirukoilur: Poongodi, Ignatius.
@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Floating rate, reset every three months. Sankari read this line under her own name, and she thought of a boat on the river. The picture is good, so we keep it.
+N001 · Floating rate, reset every three months. Sankari read this line under her own name on her loan paper, and she thought of a boat on the river. That is a good picture, so let us keep it.
 
 > 1 C: "FLOATING RATE = a boat on the water"
 
@@ -56,7 +56,7 @@ N011 · The repo rate is six per cent now. If the spread for Sankari is four per
 
 > 1 C: "REPO 6% + SPREAD 4% = 10%"
 
-N012 · In an older question you read the words base rate margin. It means the same thing, what the bank adds to its base rate to get the rate for the customer.
+N012 · In an older question, you may see the words base rate margin. It means the same thing: the extra rate the bank adds to its base rate to arrive at the rate for the customer.
 
 > 1 C: "BASE RATE MARGIN: what is ADDED to the base rate"
 
@@ -170,7 +170,7 @@ N038 · For the same stated interest rate, front-end interest always costs the b
 
 > 1 C: "same nominal rate: FRONT-END costs MORE"
 
-N039 · There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine is again eleven point one per cent.
+N039 · There is a formula as well: the rate as a decimal, divided by one minus the rate. Zero point one divided by zero point nine gives zero point one one one, which is again eleven point one per cent.
 
 > 1 C: "EFFECTIVE = r ÷ (1 − r) = 0.10 ÷ 0.90 = 11.11%"
 
@@ -228,7 +228,7 @@ N052 · Multiply each balance by ten days: two lakh, three lakh fifty thousand, 
 
 > 1 C: "2,00,000 + 3,50,000 + 2,50,000 = 8,00,000"
 
-N053 · Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-five, eighty-seven rupees and sixty-seven paise.
+N053 · Four per cent of it is thirty-two thousand. Divide that by three hundred and sixty-five, and you get eighty-seven rupees and sixty-seven paise.
 
 > 1 C: "8,00,000 × 4% = 32,000 ÷ 365 = Rs 87.67"
 
@@ -248,7 +248,7 @@ N057 · Cash credit and overdraft interest is calculated the same way, except th
 
 > 1 C: "same method: CASH CREDIT, OVERDRAFT"
 
-N058 · Now you. An overdraft stands at fifty thousand for twelve days, and at thirty thousand for eighteen days. What is the sum of the products?
+N058 · Now you try one. An overdraft stands at fifty thousand rupees for twelve days, and at thirty thousand rupees for eighteen days. What is the sum of the products?
 
 > 1 C: "50,000 × 12 days · 30,000 × 18 days: SUM of PRODUCTS?" · H: 20 s
 

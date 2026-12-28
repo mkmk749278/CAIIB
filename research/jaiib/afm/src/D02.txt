@@ -12,8 +12,8 @@ Nothing at all. And today you will see why, step by step, with the calculator. |
 We need four things for it: what is deducted first, the tax slabs, the rebate at the end, and the choice between the new and old tax regimes. || 1. STANDARD DEDUCTION · 2. SLABS · 3. REBATE, CESS · 4. NEW or OLD REGIME
 ## Two ways of paying
 There are two ways, and we call them regimes. The new one is the default regime. If you say nothing, you are automatically in it. || NEW REGIME = DEFAULT, section 202(1) (old: 115BAC)
-It stands in section two hundred and two. Older papers write one hundred and fifteen B-A-C. || SECTION 202 (old: 115BAC)
-It has low rates, but hardly anything may be taken off. || NEW: LOW rates, few DEDUCTIONS
+Under the new tax law, it is in section two hundred and two, while older papers still write section one hundred and fifteen B-A-C. || SECTION 202 (old: 115BAC)
+It has lower rates, but you can claim very few deductions. || NEW: LOW rates, few DEDUCTIONS
 Anyone who wants can choose the old regime. The rates are higher, but there you can claim deductions for your savings, your insurance and your rent. || OLD: HIGHER rates, many DEDUCTIONS, only if you CHOOSE it
 Thenmozhi says nothing to her bank about it. In which regime is she? || says NOTHING: which REGIME? || 6
 In the new one. || NEW REGIME
@@ -34,7 +34,7 @@ Many are afraid of the next step. If I get more pay, they say, then I pay ten pe
 Now Thenmozhi. Six lakh fifty thousand. Four lakh is free. Two lakh fifty thousand is left, at five per cent. How much is that? || 6,50,000 − 4,00,000 = 2,50,000 × 5% = ? || 11
 Twelve thousand five hundred. || Rs 12,500
 A taxable income of ten lakh. What is the tax under these slabs? || TAXABLE Rs 10 LAKH: ? || 15
-Forty thousand. Twenty for the step to eight lakh, and twenty for the two lakh above it. || 4 LAKH × 5% = 20,000 · 2 LAKH × 10% = 20,000 → Rs 40,000
+Forty thousand rupees. Twenty thousand for the step up to eight lakh, and twenty thousand for the two lakh above it. || 4 LAKH × 5% = 20,000 · 2 LAKH × 10% = 20,000 → Rs 40,000
 ## The rebate
 But I said she pays nothing. The reason is the rebate: if your taxable income is not more than twelve lakh, the government wipes out the tax. || REBATE, section 156 (old: 87A)
 It is the whole tax, but at most sixty thousand rupees. Look, that is exactly the tax on twelve lakh. || NEW REGIME: income up to Rs 12 LAKH → up to Rs 60,000
@@ -57,7 +57,7 @@ And now the last piece, which many forget. The health and education cess, four p
 Four per cent of ninety thousand is three thousand six hundred. So she pays ninety-three thousand six hundred. || 90,000 + 3,600 = Rs 93,600
 On the calculator, ninety thousand times one point zero four. || KEYS: 90000 × 1.04 = 93600
 And for the very rich there is an extra tax on the tax, the surcharge. In the new regime it is at most twenty-five per cent. In the old one it could go up to thirty-seven. || SURCHARGE: above Rs 50 LAKH · NEW: at most 25% · OLD: up to 37%
-Now you. A taxable income of thirteen lakh, in the new regime. What must be paid, with the cess? || TAXABLE Rs 13 LAKH: TAX + CESS = ? || 25
+Now you try one. A taxable income of thirteen lakh, in the new regime. What is the total tax to be paid, including the cess? || TAXABLE Rs 13 LAKH: TAX + CESS = ? || 25
 Seventy-eight thousand. Twenty, forty and fifteen thousand make seventy-five thousand. And four per cent of it is three thousand. || 75,000 + 3,000 = Rs 78,000
 What is the cess calculated on? || CESS 4% of ? || 6
 On the tax. || the TAX
@@ -98,7 +98,7 @@ One lakh twenty thousand. || 20,000 + 40,000 + 60,000 = Rs 1,20,000
 And with the cess? || + 4% = ? || 10
 One lakh twenty-four thousand eight hundred. || Rs 1,24,800
 ## Five questions, the way the paper asks them
-Devaraj has stopped sneezing, and we take five questions, the way the paper asks them. First. How much is the standard deduction for an employee in the new regime? || 1. STANDARD DEDUCTION, NEW regime? || 6
+With those three pay slips done, let us do five quick questions, just the way the paper asks them. First one: how much is the standard deduction for an employee in the new regime? || 1. STANDARD DEDUCTION, NEW regime? || 6
 Seventy-five thousand. || Rs 75,000
 Second. Up to which taxable income is there a rebate in the new regime? || 2. REBATE up to which INCOME? || 6
 Twelve lakh. || Rs 12 LAKH

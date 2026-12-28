@@ -29,7 +29,7 @@ And the debts? Each partner owes them together with the others, and each one owe
 So the bank can take the whole amount from one single partner. Marimuthu puts the board down again. || the bank may claim ALL from ONE partner
 At most fifty people may be partners. In the act you find one hundred, but the rule has fixed fifty. || maximum: 50 partners (Rule 10; the Act's ceiling: 100)
 Who registers such a firm? Not a ministry in Delhi. The registrar of firms of the state. || registered with: REGISTRAR OF FIRMS (STATE Government)
-It is not a must. But a firm that is not registered can hardly sue its own customer in court. || registration OPTIONAL · UNREGISTERED: cannot SUE to enforce a contract
+Registration is optional, but an unregistered firm cannot go to court to sue a customer on a contract. || registration OPTIONAL · UNREGISTERED: cannot SUE to enforce a contract
 Can a bank take the whole debt of the firm from one partner? || one partner: liable for the WHOLE debt? || 6
 Yes. Jointly and severally. || YES: JOINT and SEVERAL
 And how many partners may there be at most? || PARTNERSHIP: maximum? || 6
@@ -38,7 +38,7 @@ Fifty. || 50
 Then somebody had a good idea. Why not a partnership, in which nobody loses his house? Limited liability partnership. || 4. LIMITED LIABILITY PARTNERSHIP (LLP): Act of 2008
 It is a person of its own, a body corporate. If a partner dies or leaves, it lives on. Perpetual succession. || BODY CORPORATE · separate LEGAL PERSON · PERPETUAL SUCCESSION
 At least two partners, and no upper limit. || minimum 2 partners · NO maximum
-Two of them are designated, they answer to the law. Both are human beings, and at least one lives in India. || 2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India
+Two of them are designated partners who answer to the law. Both must be individuals, and at least one must be resident in India. || 2 DESIGNATED PARTNERS, individuals, 1 RESIDENT in India
 Here, resident means staying in India for at least one hundred and twenty days in the financial year. The old number was one hundred and eighty-two. || resident = at least 120 DAYS in the financial year (old: 182)
 What if one partner leaves and only one is left? For six months nothing happens. After six months, if he knows he is the only partner left, he becomes personally liable for any new debts the LLP takes on. || only ONE partner left for more than 6 MONTHS → personally liable for debts after that
 And the registration? This time it is the registrar of the central ministry, corporate affairs. || registered with: REGISTRAR under the MINISTRY OF CORPORATE AFFAIRS
@@ -47,8 +47,8 @@ The firm, the registrar of firms of the state. The LLP, the registrar under the 
 How many partners may an LLP have at most? || LLP: maximum? || 6
 There is no limit. || NO LIMIT
 ## The boards that end in Limited
-Now the painter needs more paint, for the names get longer. A company. It is always a person of its own, and the owners lose only what their shares cost. || 5. COMPANY: separate LEGAL PERSON · liability LIMITED to the shares
-A private company needs two members, and may have two hundred. It does not sell its shares to the public, and one cannot sell them on freely. || PRIVATE: 2 to 200 members · share transfer RESTRICTED · no offer to the PUBLIC
+Now the painter needs more paint, because the names are getting longer. A company is always a separate legal person, and the owners can lose only the amount they put into their shares. || 5. COMPANY: separate LEGAL PERSON · liability LIMITED to the shares
+A private company needs at least two members, and can have up to two hundred. It does not offer its shares to the public, and members cannot freely transfer their shares to anyone. || PRIVATE: 2 to 200 members · share transfer RESTRICTED · no offer to the PUBLIC
 A public company needs seven, and has no limit. || PUBLIC: minimum 7 · NO maximum
 And beware. If a public company owns a private one, the law treats the small one as public too. || subsidiary of a PUBLIC company = deemed PUBLIC
 Now, what if Sankari wants a company all by herself without a second member? Can the law allow that? || a company with ONE member? || 6
@@ -70,7 +70,7 @@ Now put the seven boards in two rows. Which three are not persons of their own? 
 The sole proprietorship, the family business and the partnership firm. || SOLE PROPRIETORSHIP · HUF · PARTNERSHIP FIRM
 ## When does a business live long?
 Now that all seven legal forms are clear, Sankari asks one practical finance question that decides survival for any of them: which business actually lasts the longest? || which business LASTS?
-That does not depend on the name. Her money has a price, the interest of the bank, and what she herself wants for her savings. Cost of capital. || COST OF CAPITAL: the price of all the money in the business
+That does not depend on the name. Her money has a price: the interest she pays the bank, plus the return she expects on her own savings. That is the cost of capital. || COST OF CAPITAL: the price of all the money in the business
 If the business earns more than this price, it lives. If it earns less, it eats itself up, slowly, even if there is a profit on paper. || survives in the long run: RETURN > COST OF CAPITAL
 The money costs twelve per cent, and the business earns ten. Can it last? || cost 12% · return 10%: can it LAST? || 7
 No. Not in the long run. || NO

@@ -22,7 +22,7 @@ N003 · No, he may not. The boy has half of a rule in his head. There is a limit
 
 > 1 C: "NO. The limit is for paying, not for depositing"
 
-N004 · Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we ask the same about our own bank, where it may stand, and how much it may lend.
+N004 · Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we check the same for our own bank, where it may open a counter, and how much it may lend.
 
 > 1 C: "1. Who makes it 2. What stands behind it 3. Who takes it back 4. Rules for our branch"
 
@@ -100,7 +100,7 @@ N021 · It begins with the two rupee note. A note of a thousand would be allowed
 
 > 1 C: "2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000"
 
-N022 · The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement.
+N022 · You already know section twenty-two is for notes and section twenty-four is for note sizes. Just before them are sections twenty and twenty-one, for the Central Government's account: by section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement.
 
 > 1 C: "SECTION 20: duty to do Government business · 21: right to do it · 21A: STATES by agreement · 22: NOTES"
 
@@ -138,7 +138,7 @@ N030 · That is very little for all the notes of India. But it is the law, and i
 
 > 1 C: "The rest (up to Rs 85 crore): foreign securities"
 
-N031 · You find it in section thirty-three of the same Act.
+N031 · You find this minimum reserve rule in section thirty-three of the same Act.
 
 > 1 C: "SECTION 33: what backs the notes"
 
@@ -198,7 +198,7 @@ N044 · And then in May twenty twenty-three they said goodbye to the two thousan
 
 > 1 C: "MAY 2023: Rs 2,000 notes WITHDRAWN"
 
-N045 · It was only taken out of circulation. It was still good money, you could bring it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act.
+N045 · It was only taken out of circulation. It was still good money, you could deposit or exchange it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act.
 
 > 1 C: "WITHDRAWAL, still LEGAL TENDER · Clean Note Policy, RBI Act, 1934"
 
@@ -274,7 +274,7 @@ N062 · Then comes a cushion for bad years, two and a half. So eleven and a half
 
 > 1 C: "+ CAPITAL CONSERVATION BUFFER 2.5% = 11.5%"
 
-N063 · Of the nine, at least seven must be the strongest kind of capital, which is there from the first day of a loss. It is called Tier one. And most of it, five and a half, must be ordinary shares and kept profits.
+N063 · Of the nine, at least seven must be the strongest kind of capital, which absorbs a loss first. It is called Tier one. And most of it, five and a half, must be ordinary shares and retained profits.
 
 > 1 C: "TIER 1: 7% · of this COMMON EQUITY TIER 1 (CET1): 5.5%"
 

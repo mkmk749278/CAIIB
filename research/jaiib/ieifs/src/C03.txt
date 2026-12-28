@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for C03.
 ===
 ## Opening
-We may use this classroom until four, and Golu's school report is on the bench. Six subjects, six marks. Exactly what we need. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
+Picture Golu's school report lying on this classroom bench, six subjects, six marks. That is exactly how we are going to learn how the Reserve Bank grades a bank. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 An inspector marks a bank in the same way, by six letters. CAMELS, like the animals. They came from Padmanabhan in ninety-five. || CAMELS: six marks for a bank · PADMANABHAN, 1995
 After the Narasimham prescriptions, how much of that reform medicine did Indian banks actually swallow between nineteen ninety-two and two thousand eight? Almost all of it, one step after another. || 1992 to 2008: the reforms, step by step
 So first the six letters, then the reforms in their order, then the key names that came after, and at the end the new digital terms of today. || 1. CAMELS 2. The reforms 3. Later committees 4. Fintech and techfin
@@ -16,8 +16,8 @@ C is capital adequacy. Has the bank enough of its owners' money for its risks? |
 A is asset quality. Are its loans good? If more and more loans go bad, it is this letter that suffers. || A = ASSET QUALITY · more bad loans → A gets worse
 M is management. Not money, as one option says. || M = MANAGEMENT (not "money")
 E is earnings. Does it make a profit, and from what? || E = EARNINGS
-L is liquidity. Can it pay when people come? || L = LIQUIDITY
-And S is systems and controls. That is so in India. In the rest of the world S means how sensitive the bank is to the market. || S = SYSTEMS AND CONTROLS (India) · abroad: SENSITIVITY to market risk
+L is liquidity. Can the bank pay when depositors come to withdraw their money? || L = LIQUIDITY
+And S is systems and controls, that is what S means in India. In the rest of the world, S means how sensitive the bank is to the market. || S = SYSTEMS AND CONTROLS (India) · abroad: SENSITIVITY to market risk
 Padmanabhan had been asked how the Reserve Bank should supervise the banks on the spot. This was his answer. || PADMANABHAN COMMITTEE: on-site BANK SUPERVISION
 What does M mean? || M in CAMELS? || 6
 Management. || MANAGEMENT
@@ -31,7 +31,7 @@ In ninety-three come the special courts for bank debts, the debt recovery tribun
 In the same years new private banks opened. HDFC Bank, ICICI Bank, and the one that is called Axis today. That is a reform by competition. || NEW PRIVATE BANKS: HDFC · ICICI · AXIS → a COMPETITIVE reform
 From two thousand onwards, banks got a credit bureau called CIBIL, which keeps track of who pays their loans. || 2000: CIBIL, credit information
 In two thousand two came the SARFAESI Act, which lets a bank take the security of a bad borrower without going to court. || 2002: SARFAESI ACT, security WITHOUT a court
-After the second Narasimham Committee asked for such a law, the T R Andhyarujina Committee prepared the legal groundwork, both for seizing collateral and for securitisation, which means bundling loans into tradable securities that investors can buy. || ANDHYARUJINA COMMITTEE: legal side of it
+After the second Narasimham Committee asked for such a law, the T R Andhyarujina Committee prepared the legal groundwork. It covered both seizing collateral and securitisation, which simply means bundling loans into tradable securities that investors can buy. || ANDHYARUJINA COMMITTEE: legal side of it
 Since March two thousand four a loan is bad if nothing is paid for ninety days. Before it was a hundred and eighty. || MARCH 2004: bad loan after 90 DAYS (old: 180)
 Then technology arrives: one central computer system linking all branches, called core banking, followed by RTGS in two thousand four for large instant payments, and NEFT a year later in two thousand five for smaller transfers. || CORE BANKING · RTGS 2004 · NEFT 2005
 Remember one exam trap across all these reforms: every reform wanted more competition, so any option saying less competition or fewer market forces is always false. || TRAP: "reduce market forces" is WRONG
@@ -46,12 +46,12 @@ Which came first, the tribunals or CIBIL? || First: tribunals or CIBIL? || 6
 The tribunals, in ninety-three. || TRIBUNALS, 1993
 ## Two more names
 Next, an important committee you will see in past papers: in January twenty fourteen, the Reserve Bank asked P J Nayak why public bank boards were so weak. || P J NAYAK, 2014: GOVERNANCE of bank BOARDS
-His answer. The government should not own the banks directly, but through a company. And this company should own less than half. || BANK INVESTMENT COMPANY · government's part BELOW 50%
+His suggestion was clear: the government should not own public banks directly, but through a holding company, and its stake should stay below half. || BANK INVESTMENT COMPANY · government's part BELOW 50%
 Until then, a small office should choose the top people. This was the Bank Boards Bureau. || BANK BOARDS BUREAU: chooses top management
 And the chairman and the chief executive should be two different people. || CHAIRMAN and CHIEF EXECUTIVE: two people
 Before we move to digital banking, let us quickly note one non-banking name that still pops up in this module's past papers: economist Raj Krishna, famous for calling India's slow three-and-a-half per cent growth the Hindu rate of growth. || RAJ KRISHNA: "HINDU RATE OF GROWTH", about 3.5%
 And he measured unemployment by four things. By time, by income, by willingness and by productivity. || UNEMPLOYMENT by TIME · INCOME · WILLINGNESS · PRODUCTIVITY
-Of those four, remember the time rule especially: whoever works less than twenty-eight hours a week is severely short of work, while someone working twenty-eight to forty-eight hours is mildly underemployed. || under 28 HOURS a week: intensely unemployed · 28 to 48: less so
+Out of those four, remember the time rule especially: someone working less than twenty-eight hours a week is severely underemployed, and someone working twenty-eight to forty-eight hours is mildly underemployed. || under 28 HOURS a week: intensely unemployed · 28 to 48: less so
 Which committee was about the boards of banks? || Boards of banks: committee? || 6
 The P J Nayak Committee. || P J NAYAK
 Who coined the phrase, Hindu rate of growth? || "Hindu rate of growth": who? || 6
@@ -80,7 +80,7 @@ L. || L, LIQUIDITY
 A borrower has paid nothing since the first of August. On the fifteenth of November, is his loan bad? || Nothing paid from 1 August to 15 November: bad loan? || 12
 Yes, that is more than ninety days. || 106 days → YES
 ## Five questions, the way the paper asks them
-The bell will ring in a minute. First. In which year was RTGS introduced? || 1. RTGS: year? || 6
+Back in our classroom, the bell will ring in a minute, so let us do a quick rapid-fire. First, in which year was RTGS introduced? || 1. RTGS: year? || 6
 Two thousand four. || 2004
 Second. What was the subject of the Andhyarujina Committee? || 2. Andhyarujina: subject? || 8
 The legal side of securitisation and of taking security. || SECURITISATION law → SARFAESI
@@ -91,9 +91,9 @@ Less than fifty per cent. || BELOW 50%
 Fifth. Which one is techfin, a small insurance app or a search engine that offers payments? || 5. TECHFIN: insurance app, or search engine with payments? || 8
 The search engine. || SEARCH ENGINE
 ## From memory
-Close the report and give it back to Golu. What are the six letters? || M: CAMELS (Padmanabhan 1995): capital, asset quality, management, earnings, liquidity, systems → 1992 norms → 1993 tribunals → 2000 CIBIL → 2002 SARFAESI → 2004 90 days, RTGS → 2005 NEFT → 2014 NAYAK → FINTECH ↔ TECHFIN · NEO BANK || 14
+Before we finish, let us test your memory on CAMELS. What are the six letters? || M: CAMELS (Padmanabhan 1995): capital, asset quality, management, earnings, liquidity, systems → 1992 norms → 1993 tribunals → 2000 CIBIL → 2002 SARFAESI → 2004 90 days, RTGS → 2005 NEFT → 2014 NAYAK → FINTECH ↔ TECHFIN · NEO BANK || 14
 Capital, asset quality, management, earnings, liquidity, systems and controls. || C A M E L S
 And what happened in two thousand four? || 2004: which two things? || 8
 Ninety days for bad loans, and RTGS. || 90 DAYS · RTGS
 Deshraj asks something quite different. All these reforms, he says, but which was the very first bank in India? || The FIRST bank in India?
-And which banks did the government take, in which year, and why? The watchman is jingling his keys, let us go. || Nationalisation: which banks, when, why?
+And which banks did the government nationalise, in which year, and why? That is what we will cover in the next class. || Nationalisation: which banks, when, why?

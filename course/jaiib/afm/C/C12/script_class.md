@@ -1,6 +1,6 @@
 # C12 · "The same amount, every year" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 31 of 31 past questions · last two fresh listeners 7 / 8 / 9 / 9 and 8 / 8 / 9 / 8.5 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C3.6 to C3.10 (ordinary annuity, annuity due, future value, present value, sinking fund, perpetuity).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Kuttalam: Sankari, Thenmozhi, Zakira, Ponnusamy, aunt Valliammai. Case: Vembar Bank, Vilathikulam: Jesintha, Nazar.
@@ -32,11 +32,11 @@ N005 · If the amounts differ, it is not an annuity, and you have to calculate e
 
 > 1 C: "unequal amounts ✗ → one by one"
 
-N006 · The rate has to stay the same, too. If each year has another rate, you also go one by one.
+N006 · The interest rate has to stay the same, too. If each year has a different rate, you again have to calculate year by year.
 
 > 1 C: "changing rates → one by one"
 
-N007 · Keep one small note for later classes: when interest rates differ across future periods, you will meet the term forward rate, which is a rate for a future period built into today's rates.
+N007 · Keep one small term in mind for later classes: when interest rates differ across future periods, the future rate implied by today's rates is called a forward rate.
 
 > 1 C: "FORWARD RATE: rate for a FUTURE period, implied in today's rates"
 
@@ -48,7 +48,7 @@ N009 · If the payment comes at the end of each period, it is an ordinary annuit
 
 > 1 C: "ORDINARY ANNUITY: at the END · loan INSTALMENTS, bond INTEREST"
 
-N010 · If it comes at the beginning, it is an annuity due. The rent is like that, or an insurance premium. First you pay, then you may live there.
+N010 · If it comes at the beginning, it is an annuity due. House rent is like that, or an insurance premium. First you pay, and then you stay there.
 
 > 1 C: "ANNUITY DUE: at the BEGINNING · RENT, LEASE, INSURANCE PREMIUM"
 
@@ -122,7 +122,7 @@ N027 · Many papers give you exactly this sum with two lakh rupees at the end of
 
 > 1 C: "Rs 2,00,000 a year · 10 years · 9%: 1.09¹⁰ = 2.367364"
 
-N028 · Minus one, by zero point zero nine, fifteen point one nine three. Times two lakh, about thirty lakh thirty-nine thousand rupees.
+N028 · Subtract one and divide by zero point zero nine, which gives fifteen point one nine three. Multiply by two lakh, and you get about thirty lakh thirty-nine thousand rupees.
 
 > 1 C: "(2.367364 − 1) ÷ 0.09 = 15.19293 × 2,00,000 = Rs 30,38,586"
 
@@ -164,7 +164,7 @@ N037 · And because you go backwards, you divide. Five lakh by four point six fo
 
 > 1 C: "DEPOSIT = TARGET ÷ FACTOR = 5,00,000 ÷ 4.641 = Rs 1,07,735"
 
-N038 · A car, a wedding, a machine, it is always the same sum.
+N038 · Whether you are saving for a car, a wedding, or a machine, the calculation is always the same.
 
 > 1 C: "car · machine: same sum"
 
@@ -306,7 +306,7 @@ N071 · And a shop needs sixty-six thousand two hundred rupees in three years, a
 
 > 1 C: "TARGET Rs 66,200 · 3 years · 10%: each year?" · H: 18 s
 
-N072 · Twenty thousand rupees. Sixty-six thousand two hundred by three point three one.
+N072 · Twenty thousand rupees. That is sixty-six thousand two hundred divided by three point three one.
 
 > 1 C: "SINKING FUND: 66,200 ÷ 3.31 = Rs 20,000"
 

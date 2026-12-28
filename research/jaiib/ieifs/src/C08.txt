@@ -10,7 +10,7 @@
 Hear that rattle? That is Ratan's tin box, three hundred coins of ten rupees. And he holds the five hundred rupee note in two fingers, because it is still a little wet. His goat has chewed it. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
 The boy at the counter said, coins only up to a thousand rupees, that is the law. And I asked you if he may send Ratan away. || "Coins only up to Rs 1,000": right?
 No, he may not. The boy has half of a rule in his head. There is a limit of a thousand rupees, but it is for the shop, not for the bank. || NO. The limit is for paying, not for depositing
-Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we ask the same about our own bank, where it may stand, and how much it may lend. || 1. Who makes it 2. What stands behind it 3. Who takes it back 4. Rules for our branch
+Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we check the same for our own bank, where it may open a counter, and how much it may lend. || 1. Who makes it 2. What stands behind it 3. Who takes it back 4. Rules for our branch
 ## Coins at the counter
 If you buy a cow and pay with coins, the farmer must take them up to one thousand rupees. Above that he may say no. || PAYING: coins of Re 1 and above are LEGAL TENDER up to Rs 1,000
 And if you have old fifty paise coins, he must take them only up to ten rupees. || 50 paise coins: up to Rs 10
@@ -31,7 +31,7 @@ Section twenty-two. || 22
 ## How large may a note be?
 The largest one in your purse today is five hundred. But how large could it be? Section twenty-four allows up to ten thousand rupees. || SECTION 24: notes from Rs 2 up to Rs 10,000
 It begins with the two rupee note. A note of a thousand would be allowed too, and one of five thousand, even if you never see them. || 2 · 5 · 10 · 20 · 50 · 100 · 500 · 1,000 · 5,000 · 10,000
-The number before twenty-four you know, section twenty-two, for the notes. Its two neighbours are about the account of the Central Government. By section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement. || SECTION 20: duty to do Government business · 21: right to do it · 21A: STATES by agreement · 22: NOTES
+You already know section twenty-two is for notes and section twenty-four is for note sizes. Just before them are sections twenty and twenty-one, for the Central Government's account: by section twenty the Reserve Bank must keep this account, and by section twenty-one nobody else may. For a state it does the same, but only by an agreement. || SECTION 20: duty to do Government business · 21: right to do it · 21A: STATES by agreement · 22: NOTES
 What is the largest note that the law allows? || Largest note allowed by law? || 6
 Ten thousand rupees. || Rs 10,000
 ## What stands behind it?
@@ -41,7 +41,7 @@ For each note that goes out, the Issue Department must hold something of value. 
 What does not lie in the Issue Department? Silver bars. And loans that the Reserve Bank has given to banks or governments. Those belong to the Banking Department. || NOT there: SILVER · LOANS AND ADVANCES
 And how much of it must be gold and foreign paper? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold. || MINIMUM RESERVE SYSTEM: Rs 200 CRORE, of which GOLD at least Rs 115 CRORE
 That is very little for all the notes of India. But it is the law, and in truth they hold far more. || The rest (up to Rs 85 crore): foreign securities
-You find it in section thirty-three of the same Act. || SECTION 33: what backs the notes
+You find this minimum reserve rule in section thirty-three of the same Act. || SECTION 33: what backs the notes
 It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country. || Notes can grow with the economy
 Gold, foreign securities, silver, rupee coins. Which one is not in the Issue Department? || Gold · foreign securities · silver · rupee coin: which is NOT an asset of the Issue Department? || 8
 Silver. || SILVER
@@ -57,7 +57,7 @@ No. It is only a matter of grace. || NO, only grace
 You remember the evening in November twenty sixteen. From midnight on, the old five hundred and thousand rupee notes were no longer money. || 8 NOVEMBER 2016
 Who can do that? Not the Reserve Bank alone. Its board recommends it, and the Central Government declares it in the Gazette. || SECTION 26(2): the CENTRAL GOVERNMENT declares it, on the RECOMMENDATION of RBI's Central Board
 And then in May twenty twenty-three they said goodbye to the two thousand rupee note. Many call this demonetisation too, but it was not. || MAY 2023: Rs 2,000 notes WITHDRAWN
-It was only taken out of circulation. It was still good money, you could bring it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act. || WITHDRAWAL, still LEGAL TENDER · Clean Note Policy, RBI Act, 1934
+It was only taken out of circulation. It was still good money, you could deposit or exchange it, and it was still legal tender. The reason was the Clean Note Policy, under the Reserve Bank of India Act. || WITHDRAWAL, still LEGAL TENDER · Clean Note Policy, RBI Act, 1934
 From the twenty-third of May people could change them, up to twenty thousand rupees at a time. That is ten notes. || Exchange: up to Rs 20,000 at a time, from 23 May 2023
 Who can declare that a note is no longer money? || Who can declare a note no longer legal tender? || 7
 The Central Government, when the board of the Reserve Bank recommends it. || CENTRAL GOVERNMENT, on the recommendation of RBI's Central Board
@@ -77,7 +77,7 @@ Behind the notes of the Reserve Bank there is gold. And what stands behind the l
 If a loan goes bad, the loss is taken from this money first, and not from the deposit of Munni Bai. So the rule says how much of it a bank must have. || LOSS → CAPITAL first → depositors are safe
 For every hundred rupees of risky loans, the world rule asks for eight rupees of capital. India asks for nine. || CAPITAL (CRAR): world 8% · INDIA 9%
 Then comes a cushion for bad years, two and a half. So eleven and a half in all. || + CAPITAL CONSERVATION BUFFER 2.5% = 11.5%
-Of the nine, at least seven must be the strongest kind of capital, which is there from the first day of a loss. It is called Tier one. And most of it, five and a half, must be ordinary shares and kept profits. || TIER 1: 7% · of this COMMON EQUITY TIER 1 (CET1): 5.5%
+Of the nine, at least seven must be the strongest kind of capital, which absorbs a loss first. It is called Tier one. And most of it, five and a half, must be ordinary shares and retained profits. || TIER 1: 7% · of this COMMON EQUITY TIER 1 (CET1): 5.5%
 Without the cushion, how much capital does India ask for on a hundred rupees of risky loans? || INDIA, without the buffer: ? || 6
 Nine rupees. || 9%
 Now a second rule, and it uses the same Tier one. Never put all eggs in one basket. One borrower may get at most one fifth of it, twenty per cent. || One borrower: at most 20% of TIER 1 CAPITAL

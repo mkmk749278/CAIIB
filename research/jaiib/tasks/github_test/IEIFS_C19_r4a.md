@@ -36,7 +36,7 @@ Be blunt. Praise only what truly works. Do not rewrite the whole lesson.
 
 C19 narration, exactly as spoken (pauses marked in brackets; the voice does not say them):
 
-Smell this. That is how a paper smells that has been in a steel cupboard since nineteen eighty-eight.
+Smell this. That is how a paper smells after sitting in a steel cupboard since nineteen eighty-eight.
 
 It is Rafiq's life policy, and Mythili's father has the same one in Salem. Both are from LIC, because nobody else was allowed to sell one.
 
@@ -44,7 +44,7 @@ I asked you to find out at home since when we can choose our insurer. The door o
 
 So we trace those three turns of the door, open, closed, and open again. Then we look at who may own an insurer, and at two numbers used to measure how well a country is insured.
 
-Insurance came by ship. In eighteen eighteen the British in Calcutta set up the Oriental Life Insurance Company. Life insurance, the first.
+Insurance came by ship. In eighteen eighteen, the British in Calcutta set up the Oriental Life Insurance Company, the first life insurer in India.
 
 In eighteen fifty came the first one for ships, fire and goods. Triton, also in Calcutta. Everything that is not life is called general insurance.
 
@@ -68,7 +68,7 @@ And he recommended setting up an independent regulator. It was created by law in
 
 From that day LIC and GIC were not alone any more. New firms came, and the customer could choose.
 
-Even with private competition, LIC stayed huge, in two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady.
+Even with private competition, LIC stayed huge. In two thousand eight, when foreigners sold Indian shares in panic, LIC bought and held the market steady.
 
 Which company began general insurance in India? (pause 6 seconds)
 
@@ -116,11 +116,11 @@ Rafiq says, but everybody insures the motorbike. True, and for a long time motor
 
 In the world we are number ten, with not even two per cent of all premiums.
 
-Seventy-four insurers work here in April twenty twenty-six, and about eighty-three lakh people sell for them.
+As of April twenty twenty-six, seventy-four insurers operate in India, and about eighty-three lakh people sell for them.
 
 Alongside the reinsurers, those that sell directly to the public include twenty-six life insurers, twenty-six general insurers, and seven standalone health insurers. Two have a special task, ECGC for exporters and AIC for crops.
 
-And where should it go? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence.
+And where is it headed? IRDAI wants every Indian insured by twenty forty-seven, when the country completes a hundred years of independence.
 
 For this, life policies and personal health policies are free of GST since September twenty twenty-five.
 

@@ -56,7 +56,7 @@ N011 · The second kind operates as a dedicated department inside a bank.
 
 > 1 C: "BANK primary dealer: a DEPARTMENT of a bank"
 
-N012 · A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty.
+N012 · A standalone primary dealer needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty crore.
 
 > 1 C: "SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)"
 
@@ -180,7 +180,7 @@ N041 · It costs nothing to open it, and nothing to keep it.
 
 > 1 C: "FEE: ZERO"
 
-N042 · He can hold it alone or with his wife, and he can name two people who get it after him.
+N042 · He can hold it alone or jointly with his wife, and he can name two nominees who get it after him.
 
 > 1 C: "Single or JOINT · up to 2 NOMINEES"
 
@@ -196,7 +196,7 @@ N045 · Not the bonds of a company, even if it is the best one in the country.
 
 > 1 C: "NOT corporate bonds"
 
-N046 · New ones he orders at the auction without quoting a price, accepting whatever price the auction sets. Old ones he buys on RBI's online trading screen, NDS-OM.
+N046 · Fresh bonds he orders at the auction without quoting a price, accepting whatever price the auction sets. Existing bonds he buys on RBI's online trading screen, NDS-OM.
 
 > 1 C: "AUCTION: non-competitive bid, taken by RBI · old bonds: NDS-OM"
 
@@ -262,7 +262,7 @@ N061 · If your paper asks about it, look at the options. The aim was long and s
 
 > 1 C: "Aim: LONG-TERM, stable money"
 
-N062 · And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water.
+N062 · And one bond has a colour. A green bond raises money only for clean projects like sun, wind, trains, and water.
 
 > 1 C: "GREEN BOND: money ONLY for climate-friendly projects"
 
@@ -362,7 +362,7 @@ N085 · Two.
 
 > 1 C: "2"
 
-N086 · Dipankar's dealer has a net owned fund of three hundred crore. How much may it borrow from companies?
+N086 · Now look at the primary dealer's balance sheet: it has a net owned fund of three hundred crore. How much may it borrow from companies?
 
 > 1 C: "Own funds 300 crore: ICD up to?" · H: 12 s
 

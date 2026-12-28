@@ -18,7 +18,7 @@ N002 · No, the computer is right. And today you learn to explain it to him.
 
 > 1 C: "the COMPUTER is right"
 
-N003 · Four main parts await us: what is free and taxed in a bank, when the buyer pays the tax instead of the seller, why a bank loses half of its credit along with leasing and TDS rules, and what happens to those who cheat.
+N003 · We will cover four main parts today: what is exempt and what is taxed in a bank, when the buyer pays the tax instead of the seller, how a bank claims half its credit, plus quick rules on leasing and TDS, and what happens when someone pays too little or cheats.
 
 > 1 C: "FREE → REVERSE CHARGE → HALF CREDIT → CHEATING"
 
@@ -28,7 +28,7 @@ N004 · The rule is short. What the bank earns as interest is free. On loans, on
 
 > 1 C: "INTEREST, DISCOUNT: EXEMPT"
 
-N005 · What the bank earns as a fee is taxed. For the loan file, for the locker, for a demand draft, for a transfer.
+N005 · What the bank earns as a fee is taxed at eighteen per cent, for the loan file, the locker, a demand draft, or a transfer.
 
 > 1 C: "FEES: 18%: PROCESSING FEE · LOCKER · DD · TRANSFER"
 
@@ -58,7 +58,7 @@ N011 · The one on the credit card.
 
 ## Where was the service given?
 
-N012 · A bank branch in Tenkasi charges a fee to a customer in Kerala. Is that a supply within the State, or across the border?
+N012 · Now, once a bank fee is taxed, which GST applies? Say a bank branch in Tenkasi charges a fee to a customer in Kerala, is that within the State, or across a State border?
 
 > 1 C: "BRANCH in TENKASI, CUSTOMER in KERALA"
 
@@ -66,7 +66,7 @@ N013 · What counts is the address of the customer in the books of the bank. Not
 
 > 1 C: "PLACE OF SUPPLY: CUSTOMER'S ADDRESS in the bank's records"
 
-N014 · So here it is Kerala, and IGST stands on the bill.
+N014 · So here the place of supply is Kerala, and IGST goes on the bill.
 
 > 1 C: "KERALA → IGST"
 
@@ -126,7 +126,7 @@ N027 · No, only cash.
 
 ## Half of the credit
 
-N028 · Our bank also buys things. Computers, paper, the work of the guards. And everywhere it pays GST. How much of it does it get back?
+N028 · Our bank also buys things, computers, paper, and security services. And everywhere it pays GST. How much of it does it get back?
 
 > 1 C: "BANK buys COMPUTERS, GUARDS: how much ITC?"
 
@@ -146,7 +146,7 @@ N032 · Because each State has its own registration. And if the Tenkasi branch w
 
 > 1 C: "each STATE: own REGISTRATION · BRANCH to BRANCH = SUPPLY"
 
-N033 · Now a month of our bank. File charges of two lakh in the State, and a fee of one lakh to a customer in Gujarat. How much GST has it collected?
+N033 · Now look at one month for our bank. It earns file charges of two lakh within the State, and a fee of one lakh from a customer in Gujarat. How much total GST has it collected?
 
 > 1 C: "FEES 2,00,000 + 1,00,000, 18%: GST?" · H: 12 s
 
@@ -370,7 +370,7 @@ N085 · One hundred per cent of the tax.
 
 ## From memory
 
-N086 · Put the loan statement beside the penalty list.
+N086 · Now step back and put the whole lesson together, from the loan statement to the penalty list.
 
 > 1 M: BANK: INTEREST free · FEES and CARD interest 18% → PLACE: customer's address → REVERSE CHARGE: buyer pays, in cash → ITC: 50%, own branches 100% → LEASE: service · HIRE PURCHASE: goods → TDS: government, 2% · TCS: platforms, 0.5% → 10% or 100%, PRISON up to 5 years
 
