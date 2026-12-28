@@ -115,7 +115,7 @@ N019 · Two-thirds. Sixty-six and two-thirds per cent.
 N019a · Individual post-shipment: seventy-five per cent, if she holds her own whole-turnover policy and the buyer isn't her associate. Otherwise sixty per cent, and nothing at all on an associate buyer if she has no policy.
 > 1 C: cover table adds "IN-PS 75 % (policyholder, non-associate) · 60 % otherwise; no cover on associates without a policy" [F8] · 2 B: circle "her own policy"
 
-N020 · Whole-turnover covers move in a band, set by the bank's own claims record. The bands stay on the board.
+N020 · Whole-turnover covers move in a band, set by the bank's own claims record: before shipment, fifty to seventy-five per cent; after shipment, fifty to ninety-five.
 > 1 C: cover table adds "WT-PC 50–75 % · WT-PS 50–95 % (by claim-premium ratio, premium paid, and whether the exporter holds a policy; ECGC terms Dec 2023)" [F9, F10]
 
 N021 · And for eligible small exporters' accounts, whole turnover now offers ninety per cent, so banks can lend to them cheaper.

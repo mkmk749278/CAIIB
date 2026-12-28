@@ -363,7 +363,7 @@ N071d · Question two, spot the false one. Which of the following is not true ab
 N071e · C is not true; running account facility is barred for sub-suppliers, who receive packing credit against an inland LC for the first stage of production only.
 > 1 N: C ✗ "sub-suppliers: inland LC, first stage, no running account"
 
-N071f · Question three, no options. A Moradabad brassware exporter holds a CIF order of eighty thousand dollars, including five thousand dollars of freight and insurance. The notional rate is eighty-two rupees per dollar, domestic cost is sixty-four lakh rupees, and margin is twenty per cent. Pause here if you'd like a little longer.
+N071f · Question three, no options. A Moradabad brassware exporter holds a CIF order of eighty thousand dollars, including five thousand dollars of freight and insurance. The notional rate is eighty-two rupees per dollar, domestic cost is sixty-four lakh rupees, and margin is twenty per cent. How much packing credit can she get, in lakh rupees? Pause here if you'd like a little longer.
 > 1 S: Q3 card "CIF $80,000 · F+I $5,000 · ₹82 · cost ₹64 lakh · margin 20 %" · H: 12 s
 
 N071g · Forty-nine point two zero lakh rupees. FOB is seventy-five thousand dollars, times eighty-two equals sixty-one point five zero lakh, which is lower than sixty-four lakh; less twenty per cent margin of twelve point three zero lakh leaves forty-nine point two zero lakh.

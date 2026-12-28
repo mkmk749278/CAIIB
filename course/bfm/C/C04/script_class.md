@@ -298,6 +298,13 @@ N078 · That moved SDF to five point seven five percent, MSF and Bank Rate to si
 N079 · Reserve Money, M-zero, is the central bank's base; Broad Money, M-three, is currency with the public plus demand, time, and other RBI deposits.
 > 1 N: "M0 = Base money · M3 = Currency + Demand + Time + Other RBI dep" [F36]
 
+N079a · Between the two sit the smaller measures. M-one is currency with the public plus demand deposits: money you can use at once, so it is called narrow money. Add post office savings, and you have M-two. Which is the least liquid, M-one or M-three?
+> 1 C: "M1 = currency + demand deposits + other deposits with RBI (narrow) · M2 = M1 + post office savings · M3 = M1 + time deposits (broad) · M4 = M3 + all post office deposits" · H: 5 s
+
+N079b · M-three, because a time deposit cannot be spent today.
+> 1 G: "Liquidity: M1 most → M4 least"
+
+
 N080 · The money multiplier equals M-three divided by M-zero, like a waterwheel turning reserves into deposits, though public cash hoarding slows its spin.
 > 1 S: waterwheel diagram M3 = m × M0 (limit: public cash & excess reserves) [F37]
 

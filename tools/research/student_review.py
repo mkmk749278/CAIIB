@@ -106,5 +106,6 @@ def refresh(job):
         c = re.match(r'### Class (\w+)', p)[1]; d = back.get(c, f'{c[0]}/{c}') if s == 'bfm' else f'{c[0]}/{c}'
         P[i] = p.split('\n')[0] + '\n' + spoken(f'{base}/{d}/script_class.md') + '\n\n'
     open(f, 'w').write(h + ''.join(P)); print(job, 'refreshed', len(P), 'classes')
-if '--refresh' in sys.argv: [refresh(j) for j in sys.argv[2:]]
+if __name__ != '__main__': pass
+elif '--refresh' in sys.argv: [refresh(j) for j in sys.argv[2:]]
 else: main()

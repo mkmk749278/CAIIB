@@ -79,7 +79,7 @@ N014 · Some books write it shorter: expected profit over risk-adjusted capital.
 > 1 N: "Short form: expected profit ÷ risk-adjusted capital · 3 ÷ 20 = 15 %" [F5]
 
 
-N015 · The meaning and formula of RAROC came in June twenty twenty-three.
+N015 · Both the meaning and the formula of RAROC have been asked.
 > 1 C: past-exam badge "Jun 2023: RAROC meaning and formula"
 
 
@@ -120,7 +120,7 @@ N024 · Quick check. A bank lifts its ROE, return on equity, by cutting equity a
 
 
 N025 · No. Leverage lifts ROE without charging for the extra risk. RAROC charges for it through capital.
-> 1 N: "No ✓ · leverage inflates ROE · RAROC charges risk via EC" [F11, F12]
+> 1 N: "No ✓ · leverage inflates ROE · RAROC charges risk via EC" [F11, F12] · 2 M: node "RAROC → 3 steps, hurdle"
 
 
 ## Chapter 2 · Same rate, different return, and the right price
@@ -166,7 +166,7 @@ N035 · At ten per cent, Loan B is underpriced by thirty-six basis points.
 
 
 N036 · RBI's lending-rate rules say the same in their own words: the credit risk premium must reflect the borrower's rating and expected loss.
-> 1 N: "Credit risk premium: from a rating / scoring model · reflects expected loss" [F15]
+> 1 N: "Credit risk premium: from a rating / scoring model · reflects expected loss" [F15] · 2 M: node "Risk-based price"
 
 
 ## Chapter 3 · Two desks, equal profit
@@ -220,7 +220,7 @@ N048 · Quick check. A desk's volatility doubles while profit and position stay 
 
 
 N049 · Halves. Risk capital doubles below the line.
-> 1 N: "RAPM ÷ 2 ✓" [F19]
+> 1 N: "RAPM ÷ 2 ✓" [F19] · 2 M: node "RAPM → z × σ × exposure"
 
 
 ## Chapter 4 · EVA: value after every cost
@@ -233,7 +233,7 @@ N051 · The cost of capital multiplies the capital, never the profit. Profit six
 > 1 C: keys "20 × 10 % = 2 · 60 − 2 = 58" · 2 C: trap card "10 % of profit → 54 ✗ · 10 % of capital → 58 ✓" [F24, F25]
 
 
-N052 · Short EVA numericals came in July twenty twenty-four and again in December twenty twenty-six.
+N052 · Short EVA numericals like this one keep coming.
 > 1 C: past-exam badge "Jul 2024 · Dec 2026: EVA numericals"
 
 
@@ -294,12 +294,12 @@ N066 · Quick check. A loan's RAROC exactly equals its hurdle. What is its EVA?
 
 
 N067 · Zero, when EVA is charged on that loan's capital at the hurdle rate: the return just covers the capital charge.
-> 1 N: "EVA = 0 ✓" [F26]
+> 1 N: "EVA = 0 ✓" [F26] · 2 M: node "EVA → profit − capital × cost"
 
 
 ## Close
 
-N068 · Now one full case, the way today's papers set it. South Bank's corporate desk.
+N068 · Now everything in one case: CAPM, WACC, EVA and RAROC, for South Bank's corporate desk.
 > 1 S: case folder "Corporate desk (illustrative)"
 
 
@@ -347,7 +347,7 @@ N068k · Over fifteen: nineteen point two per cent, six points above the hurdle.
 > 1 C: keys "2.88 ÷ 15 × 100 = 19.2" · 2 N: "19.2 % > 13.2 % → accept" [F9]
 
 
-N069 · Now seven questions the way past papers put them: sums with no options, a which-is-not, and statements to judge.
+N069 · Seven to close: sums with no options, a which-is-not, and statements to judge.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -416,5 +416,5 @@ N085 · RAROC: three steps, expected loss off the top, capital below, judged aga
 
 
 
-N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The OfficerOS revision class puts the whole map in one place.
+N086 · Return against risk, a fair price, and value after every cost: that completes Module D. The revision class puts the whole map in one place.
 > 1 S: notebook closes

@@ -181,7 +181,7 @@ N034 · Above seventy-five per cent, add eighty basis points and raise the borro
 N034a · Risk weight is how heavily a loan counts when the bank works out its capital. Fifty becomes seventy-five.
 > 1 N: "Risk weight 50% → 75%" [F15]
 
-N034b · The EBID table came as five-mark cases in July twenty twenty-four and again in June twenty twenty-five.
+N034b · This EBID table has come more than once as a five-mark case.
 > 1 C: badge "UFCE / EBID cases: Jul 2024 · Jun 2025"
 
 N034c · Two slips to avoid. Twenty basis points is zero point two zero per cent, not twenty per cent. And the add-on is charged on the borrower's whole loan with the bank, never on the possible loss.
@@ -233,7 +233,7 @@ N039 · Medium, zero point four zero. Builder's flats, zero point seven five. Ab
 
 
 
-N040 · Hold the standard-loan rule in one line: every healthy loan takes its sector rate, plus an EBID currency add-on on the whole loan if exposed.
+N040 · So every healthy loan takes its sector rate, plus an EBID currency add-on on the whole loan whenever the borrower has unhedged foreign exposure.
 > 1 M: node "Asset quality: UFCE" added [F11, F15]
 
 ## Chapter 2 · Sub-standard, doubtful and loss
@@ -325,7 +325,7 @@ N051 · Doubtful means twelve months in sub-standard. On the secured part, the r
 N051a · D-two, one to three years, forty per cent. D-three, beyond three years, one hundred per cent even on the secured part.
 > 1 N: "D2 (1–3 yrs) 40% · D3 (> 3 yrs) 100%" [F24]
 
-N051b · Full portfolio cases that mix standard, sub-standard, doubtful and loss came in December twenty twenty-three, July twenty twenty-four, and June and December twenty twenty-six.
+N051b · Full portfolio cases that mix standard, sub-standard, doubtful and loss come in paper after paper, so we do one today.
 > 1 C: badge "Portfolio cases: Dec 2023 · Jul 2024 · Jun 2026 · Dec 2026"
 
 
@@ -400,7 +400,7 @@ N063a · D-one: twelve months as sub-standard, then only eight months in doubtfu
 > 1 N: tick: "20 months as NPA − 12 sub-standard = 8 months doubtful = D1" [F24]
 
 
-N064 · Keep the ladder in one line: sub-standard ignores security, doubtful splits secured from unsecured, and loss takes every rupee.
+N064 · So sub-standard ignores security, doubtful splits secured from unsecured, and loss takes every rupee.
 > 1 M: node "Asset quality: provisions" added [F20, F23, F25]
 
 ## Chapter 3 · Fraud, wilful defaulters and accelerated provisioning
@@ -465,7 +465,7 @@ N071 · Lock in the jump: on the secured part, doubtful one jumps from twenty-fi
 N071z · Old questions also name non-cooperative borrowers in this table. RBI cancelled that category in July twenty twenty-four. So today think only of the repeat wilful defaulter.
 > 1 N: "Non-cooperative borrower ✗ withdrawn, July 2024" [Wilful Defaulters MD 2024 para 2(5)]
 
-N071a · This repeat-wilful-defaulter table has come up in July twenty twenty-four, December twenty twenty-five, June twenty twenty-six and December twenty twenty-six.
+N071a · This repeat-wilful-defaulter table has come up in four recent exams.
 > 1 C: badge "Asked: Jul 2024 · Dec 2025 · Jun 2026 · Dec 2026"
 
 N071b · Some recall notes say doubtful one is one hundred per cent on the secured part. It is forty; one hundred per cent on both parts starts in doubtful two.
@@ -504,7 +504,7 @@ N075b · If it is still not done a year after the review began, add fifteen per 
 > 1 N: "365 days from the start of the review period: +15% more = +35% · over the higher of held / required · total ≤ 100%" [F36, F46]
 
 
-N076 · New rules on expected credit loss, ECL, start on first April twenty twenty-seven. Until then, and in your exam, today's percentages apply.
+N076 · RBI's new Expected Credit Loss rules, ECL, start on first April twenty twenty-seven. Your May or June paper follows the rules as they stood on thirty-first December twenty twenty-six, so you answer with today's percentages.
 > 1 C: cut-off card ("31 Dec 2026 = IRACP 2025 · ECL 2026 = issued, coming 1 Apr 2027") [F41]
 
 
@@ -524,7 +524,7 @@ N079 · Five per cent on the standard loan, and first April twenty twenty-seven.
 > 1 N: ticks on "5%", "1 Apr 2027" [F33, F41]
 
 
-N080 · Hold the wilful-defaulter line sharp: repeat wilful defaulters cost five per cent while healthy, and one hundred per cent on both parts by doubtful two.
+N080 · With repeat wilful defaulters, remember two jumps: five per cent while standard, and one hundred per cent on both parts by doubtful two.
 > 1 M: node "Asset quality: wilful defaulters" added [F33, F34]
 
 ## Chapter 4 · PCR, floating provisions and a mixed check
@@ -552,7 +552,7 @@ N084 · Some exam options still print seventy per cent as RBI's floor.
 N085 · RBI sets no minimum today. Seventy per cent was a one-time target, for thirtieth September twenty ten.
 > 1 N: "No minimum PCR · 70% = one-time, 30 Sep 2010" [F38, F39]
 
-N085c · PCR and its denominator were asked in June and December twenty twenty-three, July twenty twenty-four, and December twenty twenty-four.
+N085c · PCR, and above all its denominator, is an old favourite of the paper setter.
 > 1 C: badge "PCR asked: Jun 2023 · Dec 2023 · Jul 2024 · Dec 2024" [F38]
 
 
@@ -606,7 +606,7 @@ N091 · One per cent. Fifteen per cent. And no, never written back.
 > 1 N: ticks on 1.00%, 15%, "never reversed" [F5, F20, F40]
 
 
-N092 · Keep the coverage line clean: PCR is NPA provisions over gross NPAs, standard provisions stay out, and RBI sets no minimum.
+N092 · For PCR, keep it simple: NPA provisions divided by gross NPAs, standard provisions stay out, and RBI sets no minimum floor.
 > 1 M: node "Asset quality: PCR" added [F38, F39]
 
 N092a · Now one full case, the kind the recent papers set. South Bank's Guntur branch, thirty-first December twenty twenty-six, figures in lakh.
@@ -701,5 +701,5 @@ N097a · Hold one question until then: when a bad loan has both security and a g
 > 1 C: card "Security first, or guarantee first?"
 
 
-N098 · Every loan carries its price tag, from a healthy home loan to a fraud. Let the percentages settle; on OfficerOS next, Divya brings the full case file.
+N098 · Every loan carries its price tag, from a healthy home loan to a fraud. Next class, Divya opens a full case file, with guarantees in it.
 > 1 S: notebook closes

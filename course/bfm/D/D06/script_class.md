@@ -79,7 +79,7 @@ N014a · And any currency that is five per cent or more of the bank's assets or 
 > 1 N: "Currency ≥ 5 % of assets or liabilities → its own DGA / TGA" [F2]
 
 
-N015 · December twenty twenty-three asked which method RBI uses for the sensitivity of the market value of equity. Duration gap analysis.
+N015 · One paper asked which method RBI uses for the sensitivity of the market value of equity. Duration gap analysis.
 > 1 C: past-exam badge "Dec 2023: method for MVE sensitivity → DGA"
 
 
@@ -209,7 +209,7 @@ N046 · Watch two slips. One hundred fifty basis points is one point five per ce
 > 1 C: trap card "150 bps = 1.5 % ✓ · 15 % ✗ · +gap & rates ↓ → MVE ↑" [F6, F32]
 
 
-N047 · Five-mark cases chaining the gap, leverage, MDE and the rupee hit to equity came in the June twenty twenty-six papers.
+N047 · This whole chain, gap, leverage, MDE and the rupee hit to equity, has come as a five-mark case.
 > 1 C: past-exam badge "Jun 2026: five-mark DGAP → leverage → MDE → ΔE cases"
 
 
@@ -393,7 +393,7 @@ N088 · So repo-linked loans feel RBI's move within three months, while MCLR loa
 > 1 G: "within 3 months" vs "next reset" · 2 M: node "EBLR: reset ≤ 3 months · MCLR: reset ≤ 1 year" [F22, F25]
 
 
-N089 · Now one full case, the way today's papers set it: every middle figure is yours to find.
+N089 · Now a full case at Coastal Bank. No figure in the middle is given; you find each one.
 > 1 S: case folder "Coastal Bank (illustrative)"
 
 
@@ -523,5 +523,5 @@ N108 · And for next class: South Bank's gap is too wide. Should it reshape its 
 > 1 C: preview card "Gap too wide → reshape or hedge?" · H: 4 s
 
 
-N109 · A rate move now carries two price tags: one on net worth, and one on every floating loan. In the next OfficerOS class, Mr. Venkat decides what to do about them.
+N109 · A rate move now carries two price tags: one on net worth, and one on every floating loan. Next class, Mr. Venkat decides what to do about them.
 > 1 S: notebook closes

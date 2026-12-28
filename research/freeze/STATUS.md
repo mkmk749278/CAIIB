@@ -79,3 +79,10 @@ Not mended, both right: 3 working days (today) and 5 calendar days (electronic f
 **Voice pages (28 Dec 2026):** all courses are now in ONE page, Voice studio (PLAYBOOK §9). It is rebuilt from the scripts, so every class in it carries today's words; the old eight pages stay as a copy and are not refreshed.
 
 **28 Dec 2026, noon: last two jobs, FREEZE_13 (Gemini 1) and FREEZE_14 (Gemini 2):** every point still open, one by one, with what we teach today. On 1 Jan 2027 look once more at what was issued on the last days of December.
+
+**28 Dec 2026, 1 PM IST: FREEZE_13 and FREEZE_14 read.** `freeze_check.py` found every readable quote on its official page. Right as taught: D-SIB add-ons, MSF 2 % and FALLCR 16 %, NSFR, IRRBB with no start date, CSR test, debenture reserve, Payments Regulatory Board, NARCL guarantee, deposit cover, diamond account 3 years, gold advance 11 days, no rebooking (Circular of 10 Oct 2026), CGTMSE ₹10 crore.
+- **UPI charge from 15 Oct 2026:** proved in the finance ministry's own FAQ (Q5: "take effect from 15th October 2026"). PPB C04c is right.
+- **FATCA / CRS form:** Form 166 under rule 239 of the Income-tax Rules 2026 (the department's pages "rule 239" and "form no 166"). PPB A03b now names both forms.
+- **HRA 50 %:** press says eight cities since 1 Apr 2026 (Bengaluru, Hyderabad, Pune, Ahmedabad new); AFM D02 says "in the largest cities fifty", which stays right.
+- **Not opened by us:** incometaxindia.gov.in refuses our machines (403). TCS "only on the part above ₹10 lakh" and the IFSC tax holiday (20 of 25 years) rest on Gemini's reading of that site.
+- **RBI, 24 Dec 2026:** three new payment Directions (ids 13806, 13807, 13808) gather old circulars; no exam figure changed. Looked at up to 28 Dec: do it once more on 1 Jan 2027, with the small-savings rates for January to March.
