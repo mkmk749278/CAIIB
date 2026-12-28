@@ -70,3 +70,5 @@ Not mended, both right: 3 working days (today) and 5 calendar days (electronic f
 **Voice pages to refresh after the last comparison:** PPB (A01, A03b, A04b, AR, B24, C04c), RBWM (C06), ABM (D07), BRBL (A09, A13, A24), BFM (D07), IE & IFS (D08, D31).
 
 **Read at the freeze:** Form 61B (PPB A03b) seems to be Form 166 in the Income-tax Rules 2026; only a draft form was found, so the class still says 61B.
+
+**28 Dec 2026, TWIN_14 and TWIN_18:** Gemini 2 could not open them through GitHub (115 and 145 KB). Cut by topic into TWIN_21 to 26 (`research/jaiib/session/tools/twinsplit.py`; every line placed). Keep a GitHub job file under about 70 KB.
