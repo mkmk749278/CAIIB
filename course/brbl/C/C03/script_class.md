@@ -18,7 +18,7 @@ N001 · The woman with the jute bags puts her bundle on the counter. There are f
 N002 · It's Rukmini. She has a shed at the edge of Raichur, nine women and nine sewing machines. Shivappa's mill takes nearly everything she makes. Imran wants to help at once. But that's, he says, no, wait. Are you a small enterprise, or what are you?
 > 1 S: a bundle of jute bags with a red thread, unpaid bills
 
-N003 · That's exactly the question. There's a law that protects her, but only if she has the right size. The sizes were asked in the papers more than forty times. So today, very slowly.
+N003 · That's exactly the question. There's a law that protects her, but only if she has the right size. There are six sizes to keep apart. So today, very slowly.
 > 1 C: "WHO IS MICRO, SMALL, MEDIUM? · asked 40+ times"
 
 
@@ -147,7 +147,7 @@ N040 · No. So the bags count as accepted, and on the day when they came.
 N041 · And if he does write in time, and she mends the thread? Then the day on which she's repaired it counts as the day of acceptance. After the acceptance, fifteen days go by. The next day is called the appointed day. The bags came on the first of June. Which day is the appointed day?
 > 5 C: "Accepted 1 June + 15 days = 16 June → APPOINTED DAY = ?" · H: 9 s
 
-N042 · The seventeenth of June. Fifteen full days bring you to the sixteenth, and then comes the next one. Next time you'll see what happens from then on.
+N042 · The seventeenth of June. Fifteen full days bring you to the sixteenth, and then comes the next one. What happens from then on, you'll see when Rukmini has her registration.
 > 5 B: "17 JUNE"
 
 

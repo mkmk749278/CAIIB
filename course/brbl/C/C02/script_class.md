@@ -42,7 +42,7 @@ N008 · A General Manager.
 
 ## The sieve
 
-N009 · The first thing isn't a summons, and it isn't a decision. In Chandigarh, they put the letter in a sieve. Can we take this at all? If so, it goes to the bank, for its answer. This was asked twice as, what does the Ombudsman do first?
+N009 · The first thing isn't a summons, and it isn't a decision. In Chandigarh, they put the letter in a sieve. Can we take this at all? If so, it goes to the bank, for its answer. So the sieve always comes first.
 > 3 C: "FIRST STEP: SCRUTINY, is it MAINTAINABLE? → then to the bank for its reply"
 
 N010 · Take five letters. You say to each, does it go through or not? First letter. I'd like to suggest that you paint your branch green. Through, or stopped?
@@ -120,7 +120,7 @@ N031 · No.
 N032 · And how much would it have been under the old scheme of twenty twenty-one?
 > 5 C: "2021 scheme: 20 + 1 = ?" · H: 8 s
 
-N033 · Twenty-one. That was twenty lakh for the loss, and one lakh for the trouble. Many old questions want only one of the two.
+N033 · Twenty-one. That was twenty lakh for the loss, and one lakh for the trouble. So listen which of the two is meant.
 > 5 C: "₹21 lakh ( old )"
 
 
@@ -135,13 +135,13 @@ N035 · Thirty. If he keeps silent, the award lapses.
 N036 · If he says yes, the bank has to do it. Also within how many days?
 > 6 C: "Bank COMPLIES within ? days of his acceptance" · H: 5 s
 
-N037 · Thirty again. So the award isn't binding on the bank until the customer's accepted it. In one paper that was one of the right statements.
+N037 · Thirty again. So the award isn't binding on the bank until the customer's accepted it.
 > 6 C: "30 DAYS · award binds the bank once the customer accepts"
 
 
 ## One step up
 
-N038 · And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In old books it's a Deputy Governor. So if both stand in the options, which one do you tick?
+N038 · And if either side isn't happy with the award? Then there's one step up. Inside the RBI there sits an Executive Director who's responsible for the protection of customers. He's the appellate authority. In old books it's a Deputy Governor. So who hears the appeal today?
 > 7 C: "APPELLATE AUTHORITY: Governor / Deputy Governor / EXECUTIVE DIRECTOR?" · H: 5 s
 
 N039 · The Executive Director, in charge of consumer education and protection.
@@ -159,7 +159,7 @@ N042 · If the bank wants to appeal, Imran can't just write a letter. Somebody a
 N043 · The chairman, or the managing director.
 > 7 C: "CHAIRMAN or MANAGING DIRECTOR / CEO"
 
-N044 · Now remember last time. The bank gave no papers, and lost because of it. Mister Ramesh Iyer against Suraksha Bank, it was asked twice. Can this bank appeal?
+N044 · Now remember last time. The bank gave no papers, and lost because of it. Can this bank appeal?
 > 7 C: "Bank sent NO documents, award against it → appeal?" · H: 6 s
 
 N045 · No. Not even with the signature of the chairman.

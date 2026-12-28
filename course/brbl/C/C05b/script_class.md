@@ -126,7 +126,7 @@ N032 · If the bond isn't listed, only sold privately to a rich friend? Does the
 N033 · No. Only listed ones.
 > 6 C: "✗ LISTED only"
 
-N034 · What default means has been asked five times in the exam. So what are door one and door two, in your own words?
+N034 · Now default. What are door one and door two, in your own words?
 > 6 C: "DEFAULT = ? or ?" · H: 9 s
 
 N035 · A secured loan isn't paid, and is an N-P-A. Or listed bonds aren't paid ninety days after a notice.

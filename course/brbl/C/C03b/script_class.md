@@ -33,7 +33,7 @@ N005 · From the very bottom of her bag Rukmini pulls out a paper, soft with fol
 N006 · No. Neither this one nor the form before it, the entrepreneur's memorandum. Since the first of July twenty twenty, there's only one. What's it called?
 > 2 C: "✗ old: ENTREPRENEUR'S MEMORANDUM, UDYOG AADHAAR · from 1 July 2020 only: ?" · H: 5 s
 
-N007 · Udyam. The names sound alike, and that's just what the examiner's counting on.
+N007 · Udyam. The older paper was called Udyog Aadhaar, and the two names are easily mixed up.
 > 2 C: "UDYAM REGISTRATION"
 
 
@@ -87,13 +87,13 @@ N020 · But voluntary doesn't mean that it doesn't matter. Whoever wants the lat
 N021 · Now the fourth chapter, the help. Who can start programmes for small firms, for training, for machines, for selling? The RBI, or the government in Delhi?
 > 5 C: "Programmes for MSMEs, s. 9: RBI / CENTRAL GOVERNMENT?" · H: 5 s
 
-N022 · The Central Government. It also sets up funds for it, and this money may be used for nothing else.
+N022 · The Central Government, under section nine. It also sets up funds for it, and this money may be used for nothing else.
 > 5 C: "CENTRAL GOVERNMENT · FUNDS, ss. 12 to 14: only for these programmes"
 
 N023 · And when a Government office buys uniforms or chairs, it can be told to take them from small firms first. From all three sizes?
 > 5 C: "GOVERNMENT PURCHASES, s. 11: preference for ?" · H: 6 s
 
-N024 · Only from micro and small. The medium ones go away empty-handed again.
+N024 · Only from micro and small, says section eleven. The medium ones go away empty-handed again.
 > 5 C: "MICRO and SMALL only ✗ medium"
 
 N025 · That's the second time already. Twice the medium one's left out. At the purchases of the State, and where else?
@@ -105,7 +105,7 @@ N026 · With the late payments.
 N027 · And for loans, the law only says that they should flow in time and grow. By whose guidelines?
 > 5 C: "CREDIT, s. 10: as per guidelines of ?" · H: 5 s
 
-N028 · The RBI's.
+N028 · The RBI's. That's section ten.
 > 5 C: "RESERVE BANK OF INDIA"
 
 
