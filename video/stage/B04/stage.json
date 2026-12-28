@@ -1,0 +1,8 @@
+{
+  "id": "B04",
+  "look": "room",
+  "audio": "BFM/B04/stage/master.wav",
+  "duration": 1793.64,
+  "entry": "b04_full.html",
+  "script": "course/bfm/B/B04/script_class.md"
+}
