@@ -92,7 +92,7 @@ def wait(slug):
         print(time.strftime("%H:%M"), out.strip().splitlines()[-1] if out.strip() else "?", flush=True)
         if any(k in out for k in ("COMPLETE", "ERROR", "CANCEL")):
             return
-        time.sleep(45)
+        time.sleep(300)  # every 45 s for hours made Kaggle refuse the download too (28 Dec 2026)
 
 
 if __name__ == "__main__":
