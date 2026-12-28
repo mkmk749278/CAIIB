@@ -47,7 +47,7 @@ Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05
 **Open point, two official texts:** forex hours. RBI press releases 2022-2023/1682 and 2025-2026/586 give OTC FCY/INR trades 9:00 AM to 3:30 PM (AFM C17); FEDAI Rule 1.1 (10th edition, 20 Aug 2026) gives
 9 AM to 5 PM for the onshore market (BFM A00, public, and C01). Each class cites its own source. Read both again at the freeze and let BFM C01 name both.
 
-## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 13, 15 to 17, 19 to 21, 23 to 26
+## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 13, 15 to 17, 19 to 26 (22 read twice, by two Geminis: no contradiction)
 Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25,000 (IE & IFS D35 right), export realisation 9 / 12 months (BFM A11, AR right), single access route and VRR withdrawn (IE & IFS D06, BFM C02b right).
 
 | Found | Proof (official) | Mended 28 Dec |
