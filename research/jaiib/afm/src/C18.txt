@@ -28,7 +28,7 @@ A fixed rate today for a payment in the future. || a FIXED RATE for a future pay
 Ponnusamy turns the screen to us. For the dollar it says eighty-two point five zero. And beside three months stand two small numbers, twenty, twenty-five. || SPOT 82.50 · 3 months: 20 / 25
 These are the forward points. They tell you how far the forward price is away from the spot price. Here they are paise. || FORWARD POINTS, swap points = difference between FORWARD and SPOT
 Do we add them, or take them off? The numbers themselves tell us. || + or − ?
-If they climb, small first and then large, you climb too. Add them. The dollar is then more expensive later, and we say, it is at a premium. || 20 / 25 ASCENDING → ADD → PREMIUM
+If the points go up, smaller number first and larger number second, you go up too and add them. The dollar is more expensive later, so we say it is at a premium. || 20 / 25 ASCENDING → ADD → PREMIUM
 If the points go down, larger number first and smaller number second, you go down too and subtract them. The dollar is cheaper later, so it is at a discount. || 25 / 20 DESCENDING → SUBTRACT → DISCOUNT
 So here, twenty and twenty-five, we climb. Eighty-two fifty plus twenty paise is eighty-two seventy, which is the bank's buying rate. || BUYING: 82.50 + 0.20 = Rs 82.70
 Adding twenty-five paise gives eighty-two seventy-five, which is the bank's selling rate. || SELLING: 82.50 + 0.25 = Rs 82.75
@@ -68,15 +68,15 @@ One rupee sixty. || 57,600 ÷ 36,000 = Rs 1.60
 And another one. Spot eighty-two, four per cent, ninety days? || SPOT 82 · 4% · 90 days: POINTS? || 18
 Eighty-two paise. || 29,520 ÷ 36,000 = Rs 0.82
 ## And backwards
-The paper also asks it the other way round. You see the points, and look for the per cent for a year. || POINTS → PER CENT a year
+The paper also asks this in reverse: you are given the forward points, and you have to find the annualised percentage for a year. || POINTS → PER CENT a year
 Spot is eighty-four, and the forward for three months is eighty-four point eight four. The difference is eighty-four paise. || SPOT 84 · 3 months 84.84 → difference 0.84
 Eighty-four paise of eighty-four rupees is one per cent. But that is for three months. In a year there are four of them, so four per cent. || 0.84 ÷ 84 = 1% × 4 = 4% a year
 As a formula. Points divided by spot, times the days of the year, divided by the days of the forward, times a hundred. || PER CENT a year = POINTS ÷ SPOT × (YEAR ÷ DAYS) × 100
-There was a sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a year of three hundred and sixty-five. The answer was five point three five per cent. || 0.0165 ÷ 1.25 × 365 ÷ 90 × 100 = 5.35%
+There was an exam sum with a spot of one point two five, points of zero point zero one six five, ninety days, and a three hundred and sixty-five day year. Putting those into the formula gave five point three five per cent. || 0.0165 ÷ 1.25 × 365 ÷ 90 × 100 = 5.35%
 Now you try an easy round-number sum. Spot is fifty, and the six-month forward is fifty-one. How many per cent a year is this premium? || SPOT 50 · 6 months 51: PREMIUM a year? || 18
 Four per cent. One by fifty is two per cent, and a year has two half-years. || 1 ÷ 50 = 2% × 2 = 4%
 ## When the price does not fit
-What if a bank gives another price than this rule? Then people come who look for a profit without risk. || forward price ≠ PARITY → ARBITRAGE
+What if a bank quotes a rate different from this fair price? Then traders step in looking for a risk-free profit. || forward price ≠ PARITY → ARBITRAGE
 Rupee interest nine per cent, dollar five, spot eighty-two. The fair price in one year is eighty-five twelve. But a bank pays eighty-six. || fair: 82 × 1.09 ÷ 1.05 = Rs 85.12 · offered Rs 86
 So somebody borrows eighty-two rupees at nine per cent, and must repay eighty-nine rupees thirty-eight after a year. || 1. BORROW Rs 82 at 9% → repay Rs 89.38
 He changes them into one dollar and puts it into a deposit. After a year it is one dollar and five cents. || 2. CHANGE into 1 dollar · 3. DEPOSIT at 5% → 1.05 dollars
@@ -104,7 +104,7 @@ Kathiravan has washed his face, and you get five questions, the way the paper as
 Forward rate. || FORWARD
 Second. The forward rate is higher than the spot rate, for the dollar. What do we say about the dollar? || 2. FORWARD > SPOT: the DOLLAR is at a ? || 7
 It is at a premium. || PREMIUM
-Third. What are forward points made from? || 3. FORWARD POINTS reflect ? || 8
+Third. What do forward points come from? || 3. FORWARD POINTS reflect ? || 8
 From the difference between the two interest rates. || INTEREST RATE DIFFERENCE
 Fourth. Points of forty, thirty-five. Add or take off? || 4. 40 / 35: + or − ? || 6
 Take off. || − DISCOUNT

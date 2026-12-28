@@ -36,6 +36,9 @@ for p,c,r,l in sorted(jobs,key=lambda j:(j[0]=='AFM',-int(j[2][1]),j[1],j[3])):
         rest[g].append(x)
 for g in L: L[g]=front[g]+rest[g]; print('front',g,len(front[g]))
 for i,x in enumerate(sorted((a for a in sys.argv[1:] if 'COVER' in a),reverse=True)): L['12'[i%2]].insert(0,x)
+import os
+for x in sorted(Path(f).stem for f in glob.glob('research/jaiib/tasks/github_test/FREEZE_*.md')):   # year-end sweeps come after the listens; odd = Gemini 1, even = Gemini 2, a finished lane helps the other
+    if not os.path.exists(f'.cache/freeze/{x}.md'): L['1' if int(x[-2:])%2 else '2'].append(x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:
     import subprocess
