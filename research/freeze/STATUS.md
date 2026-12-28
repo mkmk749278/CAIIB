@@ -47,7 +47,7 @@ Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05
 **Open point, two official texts:** forex hours. RBI press releases 2022-2023/1682 and 2025-2026/586 give OTC FCY/INR trades 9:00 AM to 3:30 PM (AFM C17); FEDAI Rule 1.1 (10th edition, 20 Aug 2026) gives
 9 AM to 5 PM for the onshore market (BFM A00, public, and C01). Each class cites its own source. Read both again at the freeze and let BFM C01 name both.
 
-## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 09, 11
+## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 13, 15, 16
 Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25,000 (IE & IFS D35 right), export realisation 9 / 12 months (BFM A11, AR right), single access route and VRR withdrawn (IE & IFS D06, BFM C02b right).
 
 | Found | Proof (official) | Mended 28 Dec |
@@ -57,8 +57,13 @@ Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25
 | Cash report: MORE than ₹10 lakh, not "and above" | PML Rules, rule 3; FIU-IND | ABM D07 |
 | Microfinance NBFC: 60 % of total assets since June 2025, not 75 % | RBI annual report text (PublicationsView 23638) and IE & IFS facts | BRBL A24 |
 | Payments bank leverage ratio = net worth ÷ outside liabilities | RBI Payments Banks Directions, Id 13097 | BFM D07 |
+| Commercial paper: no net worth rule for companies and NBFCs; ₹100 crore only for other bodies corporate, co-operative societies, LLPs | CP and NCD Directions 2024, Id 12592, para 3 | BRBL A13 |
+| GSTR-4 of a composition dealer: 30 June, not 30 April | PIB 2087659; CGST Rules, rule 62(1)(ii) | AFM D08 |
+| Form 60 is Form 97 in the Income-tax Rules 2026; RBI's KYC Directions still print Form 60 | CBDT page 'Form No. 97-98 (old Form No. 60-61)'; KYC Directions, para 76 | PPB A04b names both |
 | TReDS: five participants, with insurers and the credit guarantee trust | TReDS Directions 2026, Id 13526, para 12 | PPB B24 |
 
 Not mended, both right: 3 working days (today) and 5 calendar days (electronic frauds from 1 Jan 2027) in BRBL A12, RBWM C03, PPB A07b, C05c; NEFT with cash up to ₹50,000 for a walk-in customer (BFM C04b) and no cash from ₹50,000 upwards (BRBL B07, PPB A04b).
 
-**Voice pages to refresh after the last comparison:** PPB (A03b, AR, B24, C04c), RBWM (C06), ABM (D07), BRBL (A24), BFM (D07), IE & IFS (D08).
+**Voice pages to refresh after the last comparison:** PPB (A03b, A04b, AR, B24, C04c), RBWM (C06), ABM (D07), BRBL (A13, A24), BFM (D07), IE & IFS (D08).
+
+**Read at the freeze:** Form 61B (PPB A03b) seems to be Form 166 in the Income-tax Rules 2026; only a draft form was found, so the class still says 61B.

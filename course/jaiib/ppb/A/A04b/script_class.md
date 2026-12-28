@@ -196,9 +196,9 @@ N043a · And my supplier will not know that it came from me, says Veeresh. He wi
 
 > 1 C: "Purchaser's name MUST appear on the face of DD / PO / BC"
 
-N044 · The tax office wants a trail as well, and not only for drafts. Rule one hundred and fourteen B of the income tax rules is a list. For everything on that list the bank must take the PAN and verify it. Opening an account is on it. And if a customer has no PAN? Then he signs Form sixty.
+N044 · The tax office wants a trail as well, and not only for drafts. Rule one hundred and fourteen B of the income tax rules is a list. For everything on that list the bank must take the PAN and verify it. Opening an account is on it. And if a customer has no PAN? Then he signs Form sixty. The new income tax rules of twenty twenty-six call it Form ninety-seven, but RBI's own text still says Form sixty, so know both names.
 
-> 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN)"
+> 1 C: "Income Tax Rule 114B: verify PAN / e-PAN (or Form 60 if no PAN) · Income-tax Rules 2026: Form 60 is now FORM 97"
 
 N045 · Last errand. Veeresh wants a recurring deposit. Keerthana takes a new KYC form from the drawer. Thimmaiah says, first look at his customer number.
 
