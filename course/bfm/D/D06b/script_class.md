@@ -85,7 +85,7 @@ N016 · Loans turn floating, so income resets sooner. Fixed deposits get longer,
 > 1 S: two arrows "Loans → floating (income resets sooner) · deposits → 5-year fixed (cost locked)" [F6]
 
 
-N017 · December twenty twenty-three asked the reverse, asking which tactic is not appropriate for lowering liability sensitivity. Always read the word not twice.
+N017 · One paper asked the reverse: which tactic is not appropriate for lowering liability sensitivity? Always read the word not twice.
 > 1 C: past-exam badge "Dec 2023: inappropriate tactic for lowering liability sensitivity"
 
 
@@ -175,7 +175,7 @@ N038 · At the top, the Board: it owns the strategy, the policies, the risk appe
 > 1 S: rung 1 "Board: strategy · policy · appetite · limits" [F11]
 
 
-N039 · Next, the Board's Risk Management Committee, which looks at each risk and how risks feed each other.
+N039 · Next, the Risk Management Committee, which reports to the Board. It looks at each risk and how risks feed each other.
 > 1 S: rung 2 "Risk Management Committee (of the Board)" [F11]
 
 
@@ -228,7 +228,7 @@ N051 · Quick check. Who gives prior approval to the buckets and behaviour studi
 
 
 N052 · ALCO.
-> 1 N: "ALCO ✓" [F13]
+> 1 N: "ALCO ✓" [F13] · 2 M: node "Controls → 4 steps, one independent check"
 
 
 ## Chapter 3 · R-B-I's rules: in force today, and coming
@@ -306,12 +306,12 @@ N070 · Under the coming rules, which balance sheet does the change in economic 
 
 
 N071 · Run-off, without the bank's own equity. The constant balance sheet is for NII.
-> 1 N: "Run-off ✓ · constant = ΔNII" [F27]
+> 1 N: "Run-off ✓ · constant = ΔNII" [F27] · 2 M: node "IRRBB → today 11 buckets · coming 19"
 
 
 ## Close
 
-N072 · Now one full case, the way today's papers set it, with no options. Godavari Bank's figures.
+N072 · Let's test the outlier line on Godavari Bank's figures, with no options to lean on.
 > 1 S: case folder "Godavari Bank (illustrative)"
 
 
@@ -347,7 +347,7 @@ N072h · Two slips cost marks: dividing by assets instead of equity, and keying 
 > 1 C: trap card "÷ equity ✓ · ÷ assets ✗ · 200 bps = 2 % ✓" [F22]
 
 
-N073 · Now six questions the way past papers ask: a which-is-not, statements to judge, and a sum with no options.
+N073 · Now six questions to finish: a which-is-not, statements to judge, and a sum with no options.
 > 1 C: round card "Past-paper round · 6 questions" · H: 3 s
 
 
@@ -415,5 +415,5 @@ N089 · And for next class: two branches report the same profit, but one made it
 > 1 C: preview card "Same profit · one from treasury gains → which to plan on?" · H: 4 s
 
 
-N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. Next on OfficerOS, we see whether the profit it earns was worth the risk.
+N090 · Reshape, hedge, control, report: that is how a bank tames its rate risk. But was the profit it earned worth the risk? That is next class.
 > 1 S: notebook closes

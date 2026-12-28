@@ -102,7 +102,7 @@ N022 · Say loans follow the Treasury Bill rate, the rate on short government bo
 N022a · Bill rates rise a little, the repo rate much more, and the margin between them shrinks.
 > 1 S: two arrows "Loans: T-Bill +0.40 % · Deposits: repo +0.70 % → margin −0.30 %" (illustrative) [F5]
 
-N022b · Basis risk has been asked in almost every recent paper: June twenty twenty-three, July and December twenty twenty-four, December twenty twenty-five, and both twenty twenty-six papers.
+N022b · Basis risk has been asked in almost every recent paper, so be very sure of this one.
 > 1 C: past-exam badge "Basis risk: Jun 2023 · Jul & Dec 2024 · Dec 2025 · Jun & Dec 2026"
 
 N022c · The full exam wording: rates on different assets, liabilities and off-balance-sheet items change by different magnitudes.
@@ -143,7 +143,7 @@ N029 · Sixth, reinvestment risk. A bond's yearly interest is called its coupon.
 N029a · When coupons and loan repayments come back, the bank may have to lend them again at a lower rate.
 > 1 N: "Cash coming back → lent again lower" [F9]
 
-N029b · Do not mix this up with gap risk. July twenty twenty-four asked about a two-year loan funded by six-month deposits.
+N029b · Do not mix this up with gap risk. One paper asked about a two-year loan funded by six-month deposits.
 > 1 C: past-exam badge "Jul 2024: 2-year loan, 6-month deposits"
 
 N029c · That is gap or mismatch risk: the deposits must be renewed at new rates while the loan runs on. Reinvestment risk is about money coming back that must be lent again.
@@ -174,7 +174,7 @@ N035 · Basis risk: the same period, but different benchmarks moving by differen
 > 1 N: "Basis risk ✓" [F5] · 2 C: card "Also: maturing bond money lent again lower → reinvestment risk" [F9]
 
 
-N038 · Hold the look-alikes apart in one line: same period with different benchmarks is basis risk, while different periods on a bending curve is yield curve risk.
+N038 · Do not mix those two up: same period with different benchmarks is basis risk, while different periods on a bending curve is yield curve risk.
 > 1 G: "basis risk" · 2 G: "yield curve risk" [F5, F7]
 
 N038a · One recalled paper priced assets on the three-hundred-sixty-four-day Treasury Bill and liabilities on the one-hundred-eighty-two-day bill. RBI's own text puts two benchmarks of different maturities under yield curve risk.
@@ -272,7 +272,7 @@ N054 · Key in three thousand six hundred, plus nine hundred, plus seven hundred
 N055 · Five thousand eight hundred minus five thousand two hundred: plus six hundred crore. More assets reprice than liabilities.
 > 1 C: keys "5800 − 5200 = 600" · 2 B: box "Gap = +₹600 cr" [F17]
 
-N055a · Gap questions on RSA and RSL came in June twenty twenty-three and in both twenty twenty-six papers.
+N055a · Questions on RSA and RSL come up regularly, and lately more often.
 > 1 C: past-exam badge "RSA / RSL gap: Jun 2023 · Jun & Dec 2026"
 
 N055b · Some papers do not list the loans and deposits. They give the total balance sheet and the items that are not rate-sensitive.
@@ -346,7 +346,7 @@ N064 · Liability-sensitive: a negative gap. NII falls when rates rise and rises
 > 1 N: "Liability-sensitive (−Gap) ✓" [F17, F18] · 2 C: card "Separate gap per currency if ≥ 5 % of global assets or global liabilities; rest grouped" [F19]
 
 
-N067 · Keep the gap rule in one line: count only what reprices, and remember a positive gap wins only when rates rise.
+N067 · So for the repricing gap, count only what actually reprices, and remember a positive gap helps only when rates rise.
 > 1 G: "RSA − RSL" · 2 G: "wins only when rates rise" [F17, F18]
 
 ## Chapter 3 · The gap in rupees, and the margin
@@ -475,7 +475,7 @@ N090 · Divide by ten thousand, times one hundred: two point five per cent. That
 N091 · Skip the reversal and you get two point eight. Divide by earning assets and you get two point nine four. Both wrong.
 > 1 C: trap card "No reversal → 2.80 % ✗ · earning assets → 2.94 % ✗ · correct → 2.50 % ✓" [F24, F25]
 
-N091a · NII and NIM sums came in June twenty twenty-five, and as five-mark cases in both twenty twenty-six papers, the December ones often with no options.
+N091a · NII and NIM sums have grown from single questions into five-mark cases, often with no options.
 > 1 C: past-exam badge "NII / NIM sums: Jun 2025 · five-mark cases Jun & Dec 2026 · Dec often typed answers"
 
 N091b · So watch the units, crore against lakh. With no options, you cannot work backwards from the choices.
@@ -504,7 +504,7 @@ N098 · Which base gives the higher NIM, total assets or earning assets?
 > 1 C: card "Higher NIM: total or earning assets?" · 2 H: 3 s · H: 4 s
 
 
-N099 · Earning assets. The base is smaller, so the same NII gives a bigger percentage. Hold the margin rule clearly: reverse unpaid NPA interest first, and use average total assets unless earning assets are named.
+N099 · Earning assets. The base is smaller, so the same NII gives a bigger percentage. And use average total assets, unless the question names earning assets.
 > 1 N: "Earning assets → higher NIM ✓" [F24]
 
 
@@ -596,7 +596,7 @@ N110a · Old notes say it began in April twenty nineteen. It still has no start 
 > 1 C: trap card "IRRBB from 1 Apr 2019 ✗ · still issued, coming at 31 Dec 2026 ✓" [F32, F37]
 
 
-N111 · Hold the measurement ladder in one line: gap watches this year's profit, duration watches net worth, and simulation models both.
+N111 · Three tools, three questions: gap watches this year's profit, duration watches net worth, and simulation models both.
 > 1 S: three-step ladder "1. Gap → 2. Duration → 3. Simulation" [F29]
 
 
@@ -716,5 +716,5 @@ N125 · And next class asks two things: what happens to net worth itself when ra
 > 1 C: preview card "Rate move → net worth? Lending rates → how fast?"
 
 
-N126 · From six sources to one margin figure, the rate story adds up. Next on OfficerOS, Mr. Venkat puts a number on net worth itself.
+N126 · That covers the sources of rate risk, the gap, and the margin. Next class, Mr. Venkat measures what a rate move does to net worth itself.
 > 1 S: notebook closes

@@ -125,7 +125,7 @@ N028 · Let us walk through the whole schedule map in order, so you can picture 
 N029 · Form A has twelve schedules: Schedules one to five are Sources of Funds, and Schedules six to eleven are Uses, also called Application of Funds.
 > 1 N: "Sch 1–5: Capital & Liabilities · Sch 6–11: Assets" [F10] · B: box around 1–5 and 6–11
 
-N029a · This map comes up repeatedly: earlier papers asked one item at a time whether it is a source or an application, while December twenty twenty-six used match-the-answers tables and full balance-sheet cases.
+N029a · Earlier exams asked one schedule item at a time; recent papers give you match-the-following tables and full balance-sheet cases, so know every schedule cold.
 > 1 C: card "Sources vs Application: Dec 2023 one-liners → Dec 2026 match tables + cases"
 
 
@@ -162,7 +162,7 @@ N035 · Within three months from year-end, extendable by RBI by up to three furt
 > 1 N: "Q2: 3 months + up to 3 months extension ✓" [F6]
 
 
-N036 · Hold the legal frame in one line: the law fixes the layout, Form A has twelve schedules, Form B has four, and Bills for Collection sits unnumbered below the total.
+N036 · Before we open the schedules, keep the layout simple: Form A has twelve schedules, Form B has four, and Bills for Collection sits unnumbered below the total.
 > 1 C: takeaway bar "s. 29 → Form A (Sch 1–12) · Form B (Sch 13–16) · + Sch 17 / 18" [F1, F10]
 
 ## Chapter 2 · Each Item and Why It Behaves So
@@ -209,7 +209,7 @@ N045 · Also, RBI scrapped the Investment Fluctuation Reserve, a cushion against
 N045a · Put capital and the free reserves together and you get the bank's net worth, also called owned funds: paid-up capital, free reserves, share premium and any profit balance, minus accumulated losses and intangible assets.
 > 1 S: formula board "Net worth = paid-up capital + free reserves + share premium + P&L credit − accumulated losses − intangibles" [F41]
 
-N045b · A revaluation reserve stays out. So does anything in Schedules four and five, and anything below the total. Net worth came up in June twenty twenty-six, and as a five-mark case in December twenty twenty-six.
+N045b · A revaluation reserve stays out. So does anything in Schedules four and five, and anything below the total. This net worth sum is a regular in recent papers, once as a five-mark case.
 > 1 C: trap card "Revaluation reserve ✗ · Sch 4 / Sch 5 ✗ · Sch 12 ✗" · badge "Asked: Jun 2026 · Dec 2026 (5 marks)" [F41]
 
 
@@ -242,7 +242,7 @@ N051 · Now the right shelf, Uses of Funds. Schedule six is cash in hand and bal
 > 1 N: "Sch 6 Cash & RBI: non-earning; CRR 3% earns zero" [F18]
 
 
-N052 · That includes CRR, the Cash Reserve Ratio: three per cent of NDTL kept with RBI, earning nothing. Balances above it are a ready buffer.
+N052 · That includes CRR, the Cash Reserve Ratio, currently three per cent of NDTL kept with RBI, earning nothing, and any balance above it is a ready buffer.
 > 1 G: glow on "earns nothing" [F18]
 
 
@@ -307,7 +307,7 @@ N065 · The period: Call is overnight, Notice is two to fourteen days, and Term 
 > 1 N: "Q2: Call 1d · Notice 2–14d · Term 15d–1yr ✓" [F20]
 
 
-N066 · Hold both shelves in one line: Sources on the left balance cost and stability, Uses on the right balance liquidity, yield, and risk, and Schedule twelve stays outside the total.
+N066 · That is both sides of Form A: Sources on the left, Uses on the right, and Schedule twelve sitting outside the total.
 > 1 C: takeaway bar "Left = cost & stability · Right = liquidity, yield & risk" [F10–F25]
 
 N066f · And one line on growth: regulators limit how fast a balance sheet can grow through three norms, capital, liquidity and leverage. You already met each of them properly in Module B.
@@ -383,11 +383,11 @@ N077b · If the books owe money, that net credit is a liability here. If money i
 > 1 C: "Inter-office: net credit → Sch 5(II) · net debit → Sch 11(I) · never in Sch 4 or Sch 7" [F29]
 
 
-N078 · One coming change: from one April twenty twenty-seven, new Expected Credit Loss rules rename that line as provisions for loans in Stages one and two.
+N078 · Now a change that is issued but not in force on your cut-off date. From first April twenty twenty-seven, the new Expected Credit Loss rules rename that line as provisions for loans in Stages one and two.
 > 1 C: badge "Issued, coming (1 Apr 2027): Stage 1 & 2 ECL provisions in Sch 5" [F40]
 
-N078a · Stage one is a healthy loan; stage two shows early stress. Until then, today's name stands.
-> 1 N: "ECL Stage 1 = healthy · Stage 2 = early stress · issued, coming" [F40]
+N078a · Stage one is a healthy loan; stage two shows early stress. A May or June twenty twenty-seven paper goes by the rules of thirty-first December twenty twenty-six, so answer with today's name.
+> 1 N: "ECL Stage 1 = healthy · Stage 2 = early stress · issued, coming · May / June 2027 paper = rules of 31 Dec 2026" [F40]
 
 
 N079 · Fifth trap: the bank buys corporate debentures. Many officers put them in Advances because they fund a company.
@@ -433,7 +433,7 @@ N088 · Corporate debentures go to Schedule eight Investments, and net debit int
 > 1 N: "Q2: Debentures → Sch 8 · Net debit IOA → Sch 11 ✓" [F29, F30]
 
 
-N089 · Keep the placement rule crisp: place every item by what it legally is, not by what the branch calls it.
+N089 · Bottom line on placement: always go by what the item legally is, not what we casually call it in the branch.
 > 1 C: takeaway bar "Overdue FD → Sch 3 · Refinance → Sch 4 · Debentures → Sch 8" [F26, F28, F30]
 
 ## Chapter 4 · The P&L Heads Drill (Form B)
@@ -468,6 +468,9 @@ N094 · Schedule fourteen is Other Income: commission and brokerage, net profit 
 
 N094a · Careful: interest earned on bonds is Schedule thirteen. Profit from selling or revaluing those bonds is Schedule fourteen.
 > 1 C: "Bond interest → Sch 13 · bond sale / revaluation profit → Sch 14" [F33, F34]
+
+N094b · And a fee you may not expect: escrow. Two people make a deal, the bank holds the money in between, and it pays only when the agreed condition is met. For that work the bank earns a fee, without giving any loan.
+> 1 C: "Escrow agency: bank holds the money, releases it when the condition is met → fee income"
 
 
 N095 · Schedule fifteen is Interest Expended: on deposits, borrowings and refinance. Even interest paid to a bond's seller for days since its last coupon goes here.
@@ -529,7 +532,7 @@ N108 · Municipal tax goes under Schedule sixteen Rent, Taxes and Lighting, whil
 > 1 N: "5. Municipal tax → Sch 16(II) · Income tax → Provisions ✓" [F36, F38]
 
 
-N109 · Keep the profit-account line clear: provisions stand outside operating expenses, deducted on their own before net profit.
+N109 · Never forget this on Form B: Provisions and Contingencies sit outside Schedule sixteen and are deducted separately before net profit.
 > 1 C: takeaway bar "Sch 13 + 14 − Sch 15 − Sch 16 − Provisions = Net Profit" [F38, F39]
 
 N109a · One ratio joins the two forms: return on assets, net profit divided by total assets, or the year's average if the question gives it, times one hundred. It sets the year's profit against the book value of the assets that earned it.
@@ -537,6 +540,16 @@ N109a · One ratio joins the two forms: return on assets, net profit divided by 
 
 N109b · Take only the balance-sheet total; guarantees in Schedule twelve sit below it and never go into the sum. July twenty twenty-four asked this twice, as the ratio that adjusts profit for the book value of assets.
 > 1 C: trap card "Guarantees (Sch 12) never in the denominator" · badge "Asked Jul 2024 ×2" [F43]
+
+N109c · A bank reads its borrowers' accounts too, so take three words from that side. Interest coverage: how many times can the profit pay the interest? It is profit before interest and tax, divided by the interest. A company earns sixty crore and pays thirty in interest. How many times?
+> 1 B: "Interest coverage ratio = EBIT ÷ interest = 60 ÷ 30 = ?" · H: 6 s
+
+N109d · Two times. Below one and a half, bankers start to worry. Below one, the profit does not even pay the interest.
+> 1 G: "ICR = 2 times · below 1.5 = warning (common practice)"
+
+N109e · Going concern: we write the accounts as if the company will go on working for years, and not close down. And ERP is enterprise resource planning, one software for the whole company: money, people, stock.
+> 1 C: "Going concern = the business will continue for the foreseeable future · ERP = Enterprise Resource Planning (one system for the core business processes)"
+
 
 ## Close
 
@@ -621,5 +634,5 @@ N116 · And one question to carry into next class: when deposits are short-term 
 > 1 S: preview card "Short deposits vs long loans — who manages the mismatch?"
 
 
-N117 · That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch close; in the next OfficerOS class, Divya has a harder question waiting.
+N117 · That is a bank's balance sheet and profit account, shelf by shelf. Keep your sketch handy: next class, Divya asks how a bank lives with short deposits and long loans.
 > 1 S: closing card with complete two-shelf + dotted-shelf visual

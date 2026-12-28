@@ -86,9 +86,9 @@ N018 · One more duty comes with customers from abroad, and it is about tax. FAT
 
 > 1 C: "FATCA (US taxpayers) · CRS (multilateral auto-exchange of tax info)"
 
-N019 · Indian reporting banks register on the Income Tax e-filing portal and submit Form sixty-one B, or a nil report, using the Designated Director's digital signature. Do not mix up Form sixty-one B with Form sixty, the no-PAN declaration customers sign.
+N019 · Indian reporting banks register on the Income Tax e-filing portal and send a statement of these accounts, or a nil report, with the Designated Director's digital signature. The form has two names. Our books call it Form sixty-one B. In the Income-tax Rules of twenty twenty-six it is Form one hundred and sixty-six. Neither is Form sixty, the no-PAN declaration customers sign.
 
-> 1 C: "IT Rules 114F-114H -> Form 61B (NOT Form 60) · Designated Director's DSC · FEDAI spot rates · High-Level Monitoring Committee"
+> 1 C: "Form 61B (old rules, 114F-114H) = Form 166 (Income-tax Rules 2026, rule 239) · NOT Form 60 · Designated Director's DSC · FEDAI spot rates · High-Level Monitoring Committee"
 
 ---
 
@@ -334,9 +334,9 @@ N076 · Four. Under FATCA and CRS, which form do Indian reporting banks submit o
 
 > 1 C: "4. FATCA/CRS form & digital signature?" · H: 7 s
 
-N077 · Form sixty-one B, or a nil report, signed with the Designated Director's digital signature.
+N077 · Form sixty-one B, now Form one hundred and sixty-six, or a nil report, signed with the Designated Director's digital signature.
 
-> 1 C: "Form 61B · Designated Director's digital signature"
+> 1 C: "Form 61B = now Form 166 · Designated Director's digital signature"
 
 N078 · Five. Name the four recognised legal exceptions to a banker's duty of secrecy.
 

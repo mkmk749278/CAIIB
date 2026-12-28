@@ -162,6 +162,9 @@ N077: Minutes are published on the fourteenth day under Section forty-five ZL.
 N077a: On fourth December twenty twenty-six, the MPC raised the repo rate by fifty basis points to six percent. Five members voted for fifty basis points and one voted for twenty-five.
 N078: That moved SDF to five point seven five percent, MSF and Bank Rate to six point two five percent, and the stance stayed calibrated tightening.
 N079: Reserve Money, M-zero, is the central bank's base; Broad Money, M-three, is currency with the public plus demand, time, and other RBI deposits.
+N079a: Between the two sit the smaller measures. M-one is currency with the public plus demand deposits: money you can use at once, so it is called narrow money. Add post office savings, and you have M-two. Which is the least liquid, M-one or M-three?
+(pause 5 seconds)
+N079b: M-three, because a time deposit cannot be spent today.
 N080: The money multiplier equals M-three divided by M-zero, like a waterwheel turning reserves into deposits, though public cash hoarding slows its spin.
 N081: Cutting CRR by one hundred basis points on two hundred lakh crore rupees of NDTL injects two lakh crore rupees of primary liquidity and lifts the multiplier.
 N081a: The other way round: raising CRR cuts both a bank's liquidity and its profit, because CRR balances earn zero interest and cannot be lent.
@@ -416,3 +419,4 @@ N099: From the counter to the law: RTGS and NEFT carry rupees, INFINET and SFMS 
 N101: One quick review before next time: jot down the launch years of NDS, RTGS, NDS-OM, and NEFT without peeking.
 N102: Next class, we stay on Meera's bond desk to see why bond prices drop the moment RBI raises interest rates.
 N103: Next time you send an RTGS at the counter, you'll know every step behind it. Keep those four launch years ready for the next class.
+

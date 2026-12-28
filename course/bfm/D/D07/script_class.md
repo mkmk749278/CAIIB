@@ -106,7 +106,7 @@ N021 · Quick check. A net loss on selling investments: where does it show in Fo
 
 
 N022 · As a deduction in schedule fourteen, other income. And provisions sit above the line, before net profit.
-> 1 N: "Deduction in Sch 14 ✓ · provisions above the line" [F5, F7]
+> 1 N: "Deduction in Sch 14 ✓ · provisions above the line" [F5, F7] · 2 M: node "Six levers of profit"
 
 
 ## Chapter 2 · Who competes for that profit
@@ -137,6 +137,18 @@ N028 · From twenty twenty-five twenty-six, its priority sector target fell from
 
 N029 · Old and new figures sit side by side in the options. Seventy-five is the old one; sixty is today's.
 > 1 C: trap card "75 % ✗ (old) · 60 % ✓ (today)" [F14]
+
+N029a · Since we are on priority sector: the loan sizes that count were raised, and papers like the amounts. A school building, up to eight crore; it was five. A hospital in a smaller town, twelve crore. An education loan, twenty-five lakh; it was twenty.
+> 1 C: "PSL today: education ₹25 lakh (old 20) · school, drinking water, sanitation ₹8 crore (old 5) · health care in Tier II–VI centres ₹12 crore"
+
+N029b · Solar power: ten lakh for one household, thirty-five crore for a company that makes it.
+> 1 N: "Renewable energy: household ₹10 lakh · power generator ₹35 crore"
+
+N029c · And a bank that misses its target puts the missing money into a fund with NABARD, the RIDF. Is the D for Development, or for Deployment?
+> 1 C: "RIDF: Rural Infrastructure D… Fund?" · H: 5 s
+
+N029d · Development. Rural Infrastructure Development Fund. Deployment is the wrong option they plant.
+> 1 G: "RIDF = Rural Infrastructure Development Fund"
 
 
 N030 · And at least half its loan book must be loans of up to twenty-five lakh per borrower.
@@ -188,7 +200,7 @@ N039 · No. It raises money through bonds and loans from Government, banks and i
 
 
 N040 · And for scale, on the first of April twenty twenty, ten public sector banks merged into four, leaving twelve.
-> 1 N: "1 Apr 2020: 10 PSBs → 4 · 12 PSBs today" [F22]
+> 1 N: "1 Apr 2020: 10 PSBs → 4 · 12 PSBs today" [F22] · 2 M: node "Bank models → SFB · payments bank · NaBFID"
 
 
 ## Chapter 3 · Expected loss, unexpected loss, and capital
@@ -257,19 +269,19 @@ N054 · That is why banks use RAROC, risk-adjusted return on capital: a return m
 > 1 C: names-first card "RAROC = Risk-Adjusted Return on Capital" [F33]
 
 
-N055 · Do not mix it with RORAC, return on risk-adjusted capital. RAROC takes expected loss off the return, then divides by economic capital. RORAC divides an ordinary return by risk-adjusted capital.
+N055 · Do not mix it with RORAC, return on risk-adjusted capital. RAROC takes expected loss off the return, then divides by economic capital. RORAC divides an ordinary return by risk-adjusted capital. The family name for such measures is RAPM, risk-adjusted performance measurement.
 > 1 C: trap card "RAROC: (return − EL) ÷ economic capital · RORAC: plain return ÷ risk-adjusted capital" [F33]
 
 
-N056 · The full forms and that difference came in June twenty twenty-three.
+N056 · Papers ask the full forms and that difference.
 > 1 C: past-exam badge "Jun 2023: RAROC vs RORAC full forms"
 
 
-N057 · Two statements about RAROC came in July twenty twenty-four, in more than one shift. It puts every business line on an equal footing, and it matches revenue, cost and risk over one period.
+N057 · Two statements about RAROC came in several shifts of one exam. It puts every business line on an equal footing, and it matches revenue, cost and risk over one period.
 > 1 C: past-exam badge "Jul 2024 (several shifts): RAROC statements" · 2 N: "Equal footing for all business lines · revenue, cost and risk matched over one period" [F34]
 
 
-N058 · Both July and December twenty twenty-four asked why RAROC beats ROA, ROE, or return on capital: because it accounts for the risk taken to earn the return.
+N058 · And more than once they asked why RAROC beats ROA, ROE, or return on capital: because it accounts for the risk taken to earn the return.
 > 1 C: past-exam badge "Jul & Dec 2024: why RAROC beats ROA / ROE / ROC" [F35]
 
 
@@ -352,12 +364,12 @@ N077 · Quick check. As rho moves towards plus one, does the diversification ben
 
 
 N078 · It shrinks to nothing, because the losses arrive together.
-> 1 N: "Shrinks to zero ✓" [F30]
+> 1 N: "Shrinks to zero ✓" [F30] · 2 M: node "Aggregation → square root"
 
 
 ## Close
 
-N079 · Now one full case, the way today's papers set it. A zonal office has two desks and a planted distractor.
+N079 · Now a zonal office with two lending desks, and one figure that has no business being there. Find it.
 > 1 S: case folder "Zonal office (illustrative)"
 
 
@@ -397,7 +409,7 @@ N079i · RAROC: each desk's return against the capital its risk needs.
 > 1 N: "RAROC ✓" [F35]
 
 
-N080 · Now seven questions the way past papers put them: full forms, statements, a which-is-not, and sums with no options.
+N080 · Seven questions before the map: full forms, statements, a which-is-not, and sums with no options.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -473,5 +485,5 @@ N098 · And for next class: once capital is allocated to a business line, how do
 > 1 C: preview card "Allocated capital → does profit beat the hurdle?" · H: 4 s
 
 
-N099 · Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. In the next OfficerOS class, every rupee of it gets a return.
+N099 · Profit you can repeat, a loss curve with two halves, and capital that adds up by its square root. Next class, every rupee of that capital has to earn a return.
 > 1 S: notebook closes

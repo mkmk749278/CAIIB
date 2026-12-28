@@ -66,7 +66,7 @@ N014 · Before touching the calculator, read three things in every file: the age
 > 1 C: card "Scan: age · realisable value · deductions (suspense, cover)" [F10, F15]
 
 
-N015 · Our rule date is thirty-first December, twenty twenty-six. The provisioning rules in force are RBI's directions of twenty twenty-five.
+N015 · Which rules do we use today? The ones in force on thirty-first December, twenty twenty-six, because that is the cut-off for a May or June paper: RBI's provisioning directions of twenty twenty-five.
 > 1 N: "IRACP Directions, 2025 (updated 1 Oct 2026)" [F1]
 
 
@@ -163,10 +163,10 @@ N034a · A quick second one: a D-one loan of sixty lakh with forty lakh security
 N034b · Twenty lakh unsecured in full, plus forty times twenty-five per cent, ten. Thirty lakh, not fifteen.
 > 1 N: "60 − 40 = 20 · 40 × 25 % = 10 · 20 + 10 = 30 (60 × 25 % = 15 ✗)" [F10, F11]
 
-N034c · Splitting a doubtful loan into its secured and unsecured parts came up in December twenty twenty-three and again in December twenty twenty-six.
+N034c · This split into secured and unsecured parts is asked again and again.
 > 1 C: badge "Doubtful split asked: Dec 2023 · Dec 2026" [F10, F11]
 
-N034d · And July twenty twenty-four gave the date a loan turned NPA, not its asset class, so working out the age was part of the sum.
+N034d · One paper gave the date a loan turned NPA, not its asset class, so working out the age was part of the sum.
 > 1 C: card "Jul 2024: NPA date given → work out the age first" [F3]
 
 
@@ -192,7 +192,7 @@ N038a · PCR, the provisioning coverage ratio, is provisions divided by gross NP
 N038b · One boundary to guard: provisions on standard loans sit in Schedule five, under other liabilities and provisions. They are never taken off gross NPA for net NPA, and never added to the top of PCR.
 > 1 C: trap card "Standard provisions (Sch 5): not off gross NPA · not in PCR" [F13]
 
-N038c · Gross NPA, net NPA, and PCR were asked in December twenty twenty-three, July twenty twenty-four, and December twenty twenty-six.
+N038c · Gross NPA, net NPA and PCR usually come together, as three questions on one table.
 > 1 C: badge "Gross / net NPA · PCR: Dec 2023 · Jul 2024 · Dec 2026"
 
 N038d · Papers also want net NPA as a percentage. Take care with the lower number. It is net advances: all the loans, minus the provisions held for bad loans.
@@ -220,7 +220,7 @@ N042 · And does RBI demand a minimum PCR of seventy per cent today?
 > 1 N: "Q2: 70 % PCR compulsory?" · 2 H: 4 s · H: 4 s
 
 
-N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten; in the options, it is the trap. Hold the first rule in one line: always use realisable value, split every doubtful loan, and keep standard provisions out of PCR.
+N043 · No. There is no minimum now; each bank decides its own coverage. Seventy per cent was a one-time target for September twenty ten, so in the options it is a trap. Before we bring in guarantees: use realisable value, split every doubtful loan, and leave standard provisions out of PCR.
 > 1 N: "No regulatory minimum (IRACP 121) · 70 % = one-time target, Sep 2010 (D03)" [F13] · 2 N: board summary "Doubtful: split first · unsecured 100 % · secured by time in doubtful"
 
 ## Chapter 3 · Suspense, security, then cover
@@ -337,7 +337,7 @@ N061 · One more warning. LGD, loss given default, never enters today's provisio
 > 1 C: trap card "No LGD in an IRACP sum" [F19]
 
 
-N062 · LGD belongs to the coming ECL system from April twenty twenty-seven. Exam sums under today's rules never use it.
+N062 · LGD belongs to the ECL system that starts in April twenty twenty-seven. Under the rules your paper follows, a provisioning sum never uses it.
 > 1 N: "ECL (1 Apr 2027): stages 1 / 2 / 3, PD × LGD × EAD" [F19]
 
 
@@ -353,7 +353,7 @@ N065 · Eighteen lakh secured at the D-one rate, twenty-five per cent: four poin
 > 1 S: keys "18 × 25 % = 4.5 · 15 + 4.5 = 19.5" · 2 B: box "₹19.50 L" [F11, F16]
 
 
-N066 · If you got twenty point five lakh, the suspense was left in. Hold the order in one line: suspense first, then realisable security, then guarantee cover.
+N066 · If you got twenty point five lakh, you left the interest suspense in. Always follow the same order: deduct suspense first, then realisable security, then apply guarantee cover.
 > 1 C: card "₹20.50 L ✗ (suspense left in) · order: suspense → security → cover" [F15, F16] · 2 N: board summary "Suspense → security → cover"
 
 ## Chapter 4 · Fix the loan: restructuring
@@ -404,7 +404,7 @@ N075a · A default during either watch means a fresh plan. Fifteen per cent extr
 > 1 N: "Default in the monitoring period or after upgrade before the specified period ends → fresh plan + 15 % additional at the end of the 30-day review period (RSA 61, 62, 64)" [F25, F39]
 
 
-N075b · Hold the two watch numbers apart: ten per cent repaid plus one clean year lifts the loan, while twenty per cent repaid ends the watch.
+N075b · Two numbers to watch, and they do different jobs: ten per cent repaid plus one clean year lifts the loan, while twenty per cent repaid ends the watch.
 > 1 B: board "10 % → upgrade · 20 % → watch ends" [F22, F25]
 
 
@@ -524,7 +524,7 @@ N090 · Is NARCL outside the ARC rules because the government backs it?
 > 1 N: "Q2: NARCL outside the ARC rules?" · 2 H: 4 s · H: 4 s
 
 
-N091 · No. It is an ARC like any other, registered with RBI. Only the guarantee on its receipts sets it apart. Keep all three roads straight: restructure with a watch, file under section seven with a three-hundred-thirty-day cap, or sell to an ARC.
+N091 · No. It is an ARC like any other, registered with RBI; only the government guarantee on its receipts sets it apart. Those are the three roads after an NPA: restructure with a watch, file under section seven with a three-hundred-thirty-day cap, or sell to an ARC.
 > 1 N: "NARCL = registered ARC ✓ · difference: GoI guarantee" [F33, F41] · 2 N: board summary "Restructure (10 % / 20 %) · tribunal (180 / 330) · sale (15 / 85)"
 
 ## Close
@@ -536,7 +536,7 @@ N092 · One mixed question. A D-two loan has interest suspense, security, and EC
 N093 · Suspense first, then security, then cover. And no: a plain NPA needs every overdue rupee paid; a restructured one needs its watch.
 > 1 N: "Suspense → security → ECGC · entire arrears / monitoring period" [F15, F16, F20, F22]
 
-N093a · Now Divya's last file is the kind the papers set most: December twenty twenty-three, and over and over in December twenty twenty-six, standard and bad loans in one table. South Bank's Guntur branch, thirty-first March twenty twenty-six, in crore.
+N093a · Now Divya's last file, the kind the papers love most: standard and bad loans in one table. South Bank's Guntur branch, thirty-first March twenty twenty-six, in crore.
 > 1 S: case board "South Bank Guntur · 31 Mar 2026 · ₹ cr" · badge "Dec 2023 · Dec 2026 (many)"
 
 N093b · Standard loans: farm credit and individual housing, two hundred; small and micro enterprises, one hundred; medium enterprises, fifty; CRE residential housing, forty; ordinary CRE, sixty.
@@ -616,5 +616,5 @@ N098 · And one puzzle to bring with you: when interest rates rise one per cent,
 > 1 C: preview card "Rates +1 %: bank A gains, bank B loses. Why?"
 
 
-N099 · Three files, two guarantees, and three roads out: that is the bad-loan story told. In the next OfficerOS class, Mr. Venkat from treasury picks up the rate question.
+N099 · Three files, two guarantees and three roads out. That finishes the bad loans. Next class, Mr. Venkat from treasury picks up the interest-rate question.
 > 1 S: notebook closes

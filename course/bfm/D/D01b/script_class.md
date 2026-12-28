@@ -134,7 +134,7 @@ N026a · Two bucket tables matter. The rate sensitivity statement starts with a 
 N026b · In the structural liquidity statement, the net cumulative negative mismatch, where cumulative cash outflows exceed cumulative inflows up to that bucket, may not cross five per cent of cumulative outflows for the next day, ten per cent for two to seven days, fifteen per cent for eight to fourteen days, and twenty per cent for fifteen to thirty days.
 > 1 S: cap table "SLS negative mismatch caps: next day 5 % · 2–7 d 10 % · 8–14 d 15 % · 15–30 d 20 % of outflows" [F13]
 
-N026c · These buckets came up in the December twenty twenty-six papers, so keep the two tables apart: the twenty-eight-day bucket belongs to rates, the four caps to liquidity.
+N026c · Recent papers asked these buckets too, so keep the two tables apart: the twenty-eight-day bucket belongs to rates, the four caps to liquidity.
 > 1 C: card "Asked Dec 2026 · 28-day bucket = rates · 4 caps = liquidity"
 
 
@@ -154,7 +154,7 @@ N030 · Over one year and up to three years: the time it has left, since a fixed
 > 1 N: "3. Over 1 yr to 3 yrs (time left) ✓" [F12, F13]
 
 
-N031 · Hold the first line clearly: ALM runs both shelves together, protecting earnings and net worth, not just cash.
+N031 · Remember, ALM is not just about keeping cash for tomorrow, it manages both shelves together to protect earnings and net worth.
 > 1 B: box ALM hub; completed notes dim to grey
 
 ## Chapter 2 · ALCO, treasury and derivatives in ALM
@@ -178,7 +178,7 @@ N035 · At the top sits the Board of Directors, holding overall responsibility, 
 > 1 G: Board tier · 2 N: "Board: approves policies & limits; annual review" [F17]
 
 
-N036 · Below the Board sits the Risk Management Committee: the chief executive and the heads of the credit, market and operational risk committees. It weighs liquidity risk and how it interacts with the other risks.
+N036 · Below the Board sits the Risk Management Committee: the chief executive and the heads of the credit, market and operational risk committees. It weighs liquidity risk and how it interacts with the other risks. This is a committee of executives; the Board has its own Risk Management Committee, the one from Module B.
 > 1 G: RMC tier [F18]
 
 
@@ -200,7 +200,7 @@ N039 · The Board and ALCO get mixed up easily. The Board approves policies and 
 N040 · ALCO keeps the bank inside the Board's limits and decides the desired maturity profile, funding mix, deposit and loan pricing, cash-flow projections, stress tests, meaning what-if checks for a bad day, and transfer pricing policy.
 > 1 N: "ALCO decides: maturity/funding mix · pricing · stress tests · FTP policy" [F20]
 
-N040a · ALCO's role is among the most asked points in this lesson: June twenty twenty-three, with a three-mark case, July twenty twenty-four several times, and December twenty twenty-four.
+N040a · ALCO's role is among the most asked points in this lesson, once as a three-mark case.
 > 1 C: badge "ALCO asked: Jun 2023 (3-mark case) · Jul 2024 ×4 · Dec 2024"
 
 N040b · Watch the swaps examiners set: Board approval passed off as ALCO's job, or credit and operational risk policies slipped into ALCO's list.
@@ -229,7 +229,7 @@ N044 · Now meet Mr. Venkat, South Bank's treasury head. ALCO decides the strate
 N045 · Treasury holds the high quality liquid assets, HQLA, such as cash and unencumbered Government securities, carries out ALCO's decisions in Indian and foreign markets, gives market prices for pricing, and hedges only the mismatch left after natural offsets, where existing assets and liabilities already cancel each other out.
 > 1 N: "Treasury: fund pool · executes ALCO · pricing input · hedges residual risk" [F25]
 
-N045a · Treasury's core functions came as a theory question in December twenty twenty-six.
+N045a · Treasury's core functions have come as a plain theory question.
 > 1 C: badge "Treasury functions: Dec 2026" [F25]
 
 
@@ -274,7 +274,7 @@ N053 · No. Rates are uniform across branches for similar deposits on the same d
 > 1 N: "3. No negotiation; uniform ✓" [F24]
 
 
-N054 · Keep the governance line sharp: the Board draws the walls, ALCO steers inside them, and Treasury executes and hedges what is left.
+N054 · Three different jobs, then: the Board approves the policies and limits, ALCO steers the mix and pricing inside them, and Treasury executes and hedges what is left.
 > 1 B: box governance flow; notes dim to grey
 
 ## Chapter 3 · The policy environment and market codes
@@ -347,7 +347,7 @@ N068 · FIMMDA's. FEDAI's code covers foreign exchange, built on the global code
 > 1 N: "2. FIMMDA (debt/IRD) · FEDAI (FX) ✓" [F33, F34]
 
 
-N069 · Keep the folder rule plain: six written policies approved at the top, reviewed every year, with FIMMDA and FEDAI codes beside them.
+N069 · So six written policies approved by the Board and reviewed every year, with the FIMMDA and FEDAI market codes alongside them.
 > 1 B: box six folders; notes dim to grey
 
 ## Chapter 4 · Transfer pricing and mixed-risk case
@@ -369,7 +369,7 @@ N072a · Ownership sits at two levels: ALCO decides the transfer pricing policy,
 N072b · In exam options you may see either; both are right at their level.
 > 1 G: both lines
 
-N072c · Transfer pricing itself was asked in December twenty twenty-five.
+N072c · And yes, transfer pricing itself has been asked.
 > 1 C: badge "FTP asked: Dec 2025"
 
 
@@ -472,7 +472,7 @@ N088b · When rates rise instead, the deposit side bites: replacing deposits cos
 > 1 N: "Rates up → refinancing risk (mirror)" [F10]
 
 
-N089 · Hold the transfer-pricing rule in one line: the margin splits three ways, the branch keeps credit risk, and Treasury keeps rate and liquidity risk.
+N089 · With transfer pricing, remember two things: the margin splits three ways, and the branch keeps credit risk while rate and liquidity risk move to Treasury.
 > 1 B: box three-way bar; notes dim to grey
 
 ## Close
@@ -590,5 +590,5 @@ N097 · Next class moves to loan quality, tracing when a missed instalment turns
 > 1 S: preview card "Next: Standard → SMA → NPA"
 
 
-N098 · Now you know who steers the shelves and how the margin is shared. Draw the three slices once, and we meet again on OfficerOS over loan accounts.
+N098 · Draw those three slices once more. Next class we go to a branch and follow a loan from its first missed day.
 > 1 S: end card; mind map fades out

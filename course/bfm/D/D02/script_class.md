@@ -184,7 +184,7 @@ N036 · No. Gold is not on the list; only deposits, those certificates and insur
 N036s · And a forward or another derivative? If the customer owes the bank money on it, and doesn't pay for ninety days after the due date, that is an NPA too. Two months is not enough. A paper asked exactly that.
 > 1 C: "Derivative: positive mark-to-market value unpaid for 90 days from the due date → NPA · 2 months ✗"
 
-N037 · Hold the first rule in one line: repayment record decides, borrower by borrower, and an NPA's interest counts only in cash.
+N037 · So the repayment record decides, the borrower is classified as a whole, and an NPA's interest counts only when the cash arrives.
 > 1 G: chapter 1 summary glows [F8, F9, F12]
 
 ## Chapter 2 · SMA, the day-end rule, and CRILC
@@ -204,10 +204,10 @@ N040 · Before ninety days comes an early flag. SMA, special mention account, me
 N041 · For a term loan: SMA zero is up to thirty days; SMA one, over thirty up to sixty; SMA two, over sixty up to ninety.
 > 1 S: 90-day clock with amber bands "SMA-0 (≤ 30 d) · SMA-1 (> 30–60 d) · SMA-2 (> 60–90 d)" [F16]
 
-N041a · These buckets are among the most asked lines in this lesson: twenty twenty, June twenty twenty-three, June twenty twenty-five and December twenty twenty-six.
+N041a · These buckets have been asked again and again, right up to the latest papers.
 > 1 C: badge "SMA buckets asked: 2020 · Jun 2023 · Jun 2025 · Dec 2026" [F16]
 
-N041b · June twenty twenty-three asked it as a fill-in-the-blank with no options, so the exact first day of each bucket matters, not just the range.
+N041b · Once it was a fill-in-the-blank with no options, so know the exact first day of each bucket, not just the range.
 > 1 C: card "Jun 2023: fill the blank, no options → know the first day of each bucket"
 
 
@@ -287,7 +287,7 @@ N059 · None yet. A cash credit has no SMA zero, so SMA one waits for more than 
 > 1 N: "None (no SMA-0 for CC / OD)" [F17]
 
 
-N060 · Keep the flagging rule tight: flags trigger at day-end by exact days, cash credit skips SMA zero, and five crore and up goes to CRILC.
+N060 · So for SMA: flags trigger at day-end by exact days, cash credit skips SMA zero, and exposures of five crore and up go to CRILC.
 > 1 G: chapter 2 summary glows [F17, F19, F21]
 
 ## Chapter 3 · Special cases: crops, OD/CC, working capital, credit cards, and upgrades
@@ -315,7 +315,7 @@ N065 · Farm loans run on the farmer's calendar. A crop season is the time up to
 N066 · Short-duration crops, season up to one year, like paddy: NPA after two crop seasons overdue.
 > 1 N: "Short duration (≤ 1 yr): 2 crop seasons overdue" [F22]
 
-N066a · Crop seasons came up in December twenty twenty-three, July twenty twenty-four and June twenty twenty-six. The July paper gave dates: a paddy loan given on first June twenty twenty-three, falling due at harvest on first June twenty twenty-four.
+N066a · Crop seasons keep coming up. One paper gave dates: a paddy loan given on first June twenty twenty-three, falling due at harvest on first June twenty twenty-four.
 > 1 C: badge "Crop seasons: Dec 2023 · Jul 2024 · Jun 2026" · 2 S: timeline "Loan 1 Jun 2023 → due 1 Jun 2024" [F22]
 
 N066b · With the one-year season that paper set, two seasons overdue after that is first June twenty twenty-six: NPA thirty-six months after the loan was given. Count from the due date, never from the day of the loan.
@@ -404,7 +404,7 @@ N082a · Do it within three months of the due date. Left unreviewed for one hund
 N083 · Mr. Ravi's card. His statement shows a minimum amount due, the least he must pay. Unpaid ninety days after the due date: NPA.
 > 1 G: folder 3 (Mr. Ravi) stamped "NPA (106 d)" in red [F29]
 
-N083a · This card rule was asked again and again in July twenty twenty-four, and once more in December twenty twenty-five.
+N083a · This card rule was asked in shift after shift of one exam, and has come back since.
 > 1 C: badge "Card NPA asked: Jul 2024 (many) · Dec 2025"
 
 
@@ -455,7 +455,7 @@ N093 · No. Every overdue rupee, on every loan, must be cleared first.
 > 1 N: "No (entire interest + principal, all facilities)" [F30]
 
 
-N094 · Hold the special-case rule: crops count seasons, cash credit has three tests, unreviewed limits fail at one hundred eighty days, and only full arrears lift a loan.
+N094 · To sum up the special cases: farm loans count crop seasons, cash credit has three out-of-order tests, unreviewed limits turn NPA at one hundred eighty days, and only full payment of all arrears upgrades an account.
 > 1 G: chapter 3 summary glows [F22, F24, F27, F30]
 
 ## Chapter 4 · NPA classes, security erosion, and ECL coming
@@ -548,15 +548,15 @@ N114 · Doubtful, D-one: past twelve months in sub-standard, first year as doubt
 > 1 N: "Doubtful (D1)" [F33]
 
 
-N115 · And is ECL in force on thirty-first December twenty twenty-six?
-> 1 C: card "ECL in force 31 Dec 2026?" · 2 H: 3 s · H: 4 s
+N115 · And on what date do RBI's Expected Credit Loss Directions take effect?
+> 1 C: card "ECL: in force from?" · 2 H: 3 s · H: 4 s
 
 
-N116 · No. It starts on first April twenty twenty-seven.
+N116 · First April twenty twenty-seven. That is after your cut-off, thirty-first December twenty twenty-six, so a May or June paper still wants today's classification.
 > 1 N: "No: in force 1 Apr 2027 (issued, coming)" [F38] · 2 B: box "31 Dec 2026 = IRACP 2025 · ECL = issued, coming" [F3]
 
 
-N117 · Keep the ageing rule crisp: twelve months sub-standard, then doubtful; a security collapse jumps steps; ECL waits for April twenty twenty-seven.
+N117 · Keep the ageing rules straight: twelve months sub-standard before doubtful, severe security erosion skips steps, and Expected Credit Loss starts on first April twenty twenty-seven.
 > 1 G: chapter 4 summary glows [F32, F35, F36, F38]
 
 ## Close
@@ -647,5 +647,5 @@ N125 · Next class asks what happens once Krishna Hardware turns sub-standard: h
 > 1 C: preview card "Next: sub-standard provision on day one?"
 
 
-N126 · That is the calendar every loan lives by, from the first missed day to the loss shelf. Keep your dates exact; provisions are waiting in the next OfficerOS class.
+N126 · That is the calendar every loan lives by, from the first missed day to the loss shelf. Next class, we put rupees against every one of these loans.
 > 1 S: closing card with the completed Asset Quality branch

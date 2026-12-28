@@ -319,7 +319,7 @@ N070 · He comes home with two thousand six hundred dollars in notes, and some c
 N071 · He may keep up to two thousand dollars in notes and traveller's cheques, for his next trip. Coins, any amount.
 > 1 C: card "keep: notes + TCs up to USD 2,000 · coins: no limit" [F55] · 2 B: box "2,000"
 
-N072 · The other six hundred he must surrender, that is, sell to a bank or money changer, within one hundred and eighty days of coming home.
+N072 · The other six hundred he must surrender, that is, sell to a bank or money changer, within one hundred and eighty days of coming home. He may take rupee cash for it, since it is not above one thousand dollars; above that, only by cheque, draft or transfer.
 > 1 S: keys "2600 − 2000 = 600" · 2 C: card "surrender: within 180 days of return · selling back: rupee cash up to USD 1,000 a deal" [F54, F57] [numericals Q2]
 
 N073 · Older books say ninety days for notes. Today that's only for firms and companies. For an individual: one hundred and eighty.
@@ -375,7 +375,7 @@ N078i · Step three. He comes back with two thousand nine hundred dollars in not
 N078j · Notes plus cheques: three thousand three hundred and fifty. He keeps two thousand and all the coins, and surrenders one thousand three hundred and fifty within one hundred and eighty days.
 > 1 S: keys "2900 + 450 = 3350 − 2000 = 1350" · 2 N: "surrender USD 1,350 in 180 days ✓" [F54, F55]
 
-N078k · And when a resident sells forex back, rupee cash is allowed only up to one thousand dollars a transaction. One thousand three hundred and fifty is more, so pay by account-payee cheque, draft or transfer.
+N078k · One thousand three hundred and fifty is above the thousand-dollar line, so no rupee cash. Pay by account-payee cheque, draft or transfer.
 > 1 C: card "resident selling forex back: rupee cash up to USD 1,000 a transaction · above: cheque, DD, transfer" [F57]
 
 N082a · Before we rebuild the map, a past-exam round of five.

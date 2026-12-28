@@ -200,7 +200,7 @@ N030a · Also barred: buying Indian companies' FCCBs in the overseas secondary m
 N031 · And above two lakh fifty thousand? Three cases go higher, without RBI: medical treatment, studies, and emigration.
 > 1 C: card "above USD 250,000 without RBI: medical treatment · studies · emigration" [F36] · 2 B: box "medical · studies · emigration"
 
-N032 · The bank releases on an estimate: from the hospital, or the university. Falls sick while abroad? The bank can still release.
+N032 · The bank releases on an estimate: from the hospital, or the university. For emigration, only what the new country asks for, plus incidental expenses there; never extra money to earn immigration points. Falls sick while abroad? The bank can still release.
 > 1 C: card "medical, studies: on the estimate · sick abroad: no RBI approval needed" · 2 N: "attendant: up to USD 250,000" [F36, F38]
 
 N032b · Up to two lakh fifty thousand dollars, no estimate is needed. Above it, the estimate does the work. December twenty twenty-five asked about a resident needing three lakh fifteen thousand dollars for surgery in the US, on a doctor's estimate: the bank can release it all, without RBI.
