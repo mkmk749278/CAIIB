@@ -1,0 +1,11 @@
+// run from the repo root: NODE_PATH=$(npm root -g) node tools/stage/fit.js C02b (fonts first: video/stage/_shared/ensure_fonts.sh)
+// every beat of a stage bundle: text wider than its box, text outside the page, texts on top of each other
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const id=process.argv[2];const b=await chromium.launch({args:['--allow-file-access-from-files']});
+const p=await b.newPage({viewport:{width:1280,height:720}});await p.goto(`file://${process.cwd()}/video/stage/${id}/${id.toLowerCase()}_full.html`);await p.evaluate(()=>document.fonts.ready);
+const T=new Set();for(const f of fs.readdirSync(`${process.cwd()}/video/stage/${id}/chapters`)){for(const m of fs.readFileSync(`${process.cwd()}/video/stage/${id}/chapters/${f}`,'utf8').matchAll(/"(?:t|t0|[a-zA-Z0-9]*At|start)": ([\d.]+)/g))T.add((+m[1]+0.6).toFixed(2))}
+const seen=new Set();for(const t of [...T].sort((a,b)=>a-b)){const r=await p.evaluate(t=>{window.renderAt(+t);const o=[];const X=[...document.querySelectorAll('svg text')].filter(e=>e.textContent.trim()&&!e.closest('[data-calc-key]'));const R=[...document.querySelectorAll('svg rect')].map(e=>e.getBoundingClientRect());
+for(const e of X)if(!/DM Sans|Mono|mono|Caveat/.test(getComputedStyle(e).fontFamily))o.push('FONT '+getComputedStyle(e).fontFamily.slice(0,30));const L=document.querySelector('[data-calc-display]');if(L&&!L.getAttribute('data-typed'))o.push('CALC shows nothing typed');
+const B=X.map(e=>[e.textContent.trim(),e.getBoundingClientRect()]);for(const [s,q] of B){if(q.left<20||q.right>1260||q.bottom>712)o.push('PAGE '+s);let best=null;for(const r of R){const cx=(q.left+q.right)/2,cy=(q.top+q.bottom)/2;if(cx>r.left&&cx<r.right&&cy>r.top&&cy<r.bottom&&(!best||r.width*r.height<best.width*best.height))best=r}
+if(best&&best.width>50&&(q.left<best.left+8||q.right>best.right-8))o.push(`WIDE ${s} by ${Math.round(Math.max(best.left+8-q.left,q.right-best.right+8))}`)}
+for(let i=0;i<B.length;i++)for(let j=i+1;j<B.length;j++){const a=B[i][1],c=B[j][1];const w=Math.min(a.right,c.right)-Math.max(a.left,c.left),h=Math.min(a.bottom,c.bottom)-Math.max(a.top,c.top);if(w>4&&h>12)o.push(`OVER ${B[i][0]} | ${B[j][0]}`)}return o},t);
+for(const x of r)if(!seen.has(x)){seen.add(x);console.log(t,x)}}console.log(T.size,'beats');await b.close()})()
