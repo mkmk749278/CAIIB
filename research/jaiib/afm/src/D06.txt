@@ -57,7 +57,7 @@ Forty-eight. || 48
 Before you fill in any of these returns, check what the tax department already knows about you. There is a statement showing your salary, your interest, and the tax already deducted. || ANNUAL STATEMENT: what the STATE already knows
 It used to be form twenty-six A-S, and later the annual information statement, A-I-S. Now it is form one hundred and sixty-eight. || OLD: 26AS, AIS → now FORM 168
 Before we move to refunds, one quick exam-trap warning about two look-alike three-letter names. I-T-R is this income tax return, while S-T-R is something quite different, a suspicious transaction report. || ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT
-A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm. || STR: BANK → FIU-IND, within 7 DAYS
+A bank sends that to the Financial Intelligence Unit, promptly, as soon as it is satisfied that something is suspicious. || STR: BANK → FIU-IND, PROMPTLY
 Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit? || STR goes to ? || 7
 To the Financial Intelligence Unit. || FIU-IND
 ## Money that comes back

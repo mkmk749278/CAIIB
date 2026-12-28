@@ -126,9 +126,9 @@ N028 · And if it is only two lakh, but it looks suspicious? Which report, and h
 
 > 1 C: "Suspicious → report? within?" · H: 7 s
 
-N029 · A suspicious transaction report, within seven working days, and not a word to the customer.
+N029 · A suspicious transaction report, promptly, as soon as the Principal Officer is satisfied that it is suspicious. And not a word to the customer.
 
-> 1 C: "STR: 7 WORKING DAYS · no tipping off"
+> 1 C: "STR: PROMPTLY · no tipping off · ✗ 7 working days (old)"
 
 ## Eleven o'clock: whose name is on the board
 
@@ -532,7 +532,7 @@ N125 · One, notes and lien. Two, cheques. Three, those from abroad. Four, sendi
 
 N126 · Keerthana gives you the key of the drawer. You have earned it, she says. All day long you have taken in, and guarded, and given back.
 
-> 1 M: centre "AR: one day at the counter" · "9 Relations: debtor / creditor, bailee, lessor, agent, trustee" · "10 KYC: OVD without PAN, small account, CTR 10 lakh, STR 7 days" · "11 Accounts: minor 10 / 18, partners 50, HUF by birth, MOA / AOA" · "12 Sleep: 2 years, 10 years DEA, 4 nominees, nisi / absolute" · "1 Notes 5 = FIR, lien s. 171" · "2 Cheques: s. 31, 85, 131, 138" · "3 NRE, NRO, FCNR, LRS 2.5 lakh" · "4 RTGS 2 lakh, NEFT 48, locker 100 ×" · "5 Ombudsman 30 lakh, consumer 2 years, RTI 30 days"
+> 1 M: centre "AR: one day at the counter" · "9 Relations: debtor / creditor, bailee, lessor, agent, trustee" · "10 KYC: OVD without PAN, small account, CTR 10 lakh, STR promptly" · "11 Accounts: minor 10 / 18, partners 50, HUF by birth, MOA / AOA" · "12 Sleep: 2 years, 10 years DEA, 4 nominees, nisi / absolute" · "1 Notes 5 = FIR, lien s. 171" · "2 Cheques: s. 31, 85, 131, 138" · "3 NRE, NRO, FCNR, LRS 2.5 lakh" · "4 RTGS 2 lakh, NEFT 48, locker 100 ×" · "5 Ombudsman 30 lakh, consumer 2 years, RTI 30 days"
 
 N127 · But a man is still standing outside, although the shutter is almost down. He smells of cardamom. He does not want to bring anything. He wants something from us. What would you ask him first?
 

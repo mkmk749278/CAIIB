@@ -158,9 +158,9 @@ N036 · Does an STR need five lakh or ten lakh rupees? No. There is no monetary 
 
 > 1 C: "STR threshold: NONE (never ₹5L or ₹10L)"
 
-N037 · And when does the STR clock start? The Principal Officer must file it with the Director of FIU-IND within seven working days of arriving at satisfaction that the transaction is suspicious. Count seven working days from satisfaction, never from the transaction date.
+N037 · And when does the STR clock start? The moment the Principal Officer is satisfied that the transaction is suspicious, the report must go to the Director of FIU-IND promptly. Older books say within seven working days. That limit was struck out in October twenty twenty-three.
 
-> 1 C: "STR deadline: within 7 working days of SATISFACTION (not transaction date)"
+> 1 C: "STR: PROMPTLY, once SATISFIED that it is suspicious · ✗ '7 working days' (removed 17 Oct 2023)"
 
 N038 · Three strict rules guard every STR. First, the Principal Officer must never sit on a late file, because each day's delay in reporting or correcting a transaction with FIU-IND counts as a separate violation.
 
@@ -174,13 +174,13 @@ N040 · Third, a bank must not freeze or restrict an account merely because an S
 
 > 1 C: "STR filing alone does NOT freeze or restrict the account"
 
-N041 · On the second of May, a customer splits an odd cash deposit. After checking the file, the Principal Officer concludes on the tenth of May that it is suspicious. From which date do the seven working days run? And must the bank freeze his account right away?
+N041 · On the second of May, a customer splits an odd cash deposit. After checking the file, the Principal Officer concludes on the tenth of May that it is suspicious. When must the report go? And must the bank freeze his account right away?
 
 > 1 C: "Check: Txn May 2 · Suspicion confirmed May 10 -> deadline & account status?" · H: 8 s
 
-N042 · Within seven working days from May ten, the date of satisfaction, not May two. And no, the bank must not freeze his account merely for filing an STR, nor tip him off.
+N042 · Promptly from May ten, the date of satisfaction, not May two. If the options print only seven working days, that is the old rule, counted from May ten. And no, the bank must not freeze his account merely for filing an STR, nor tip him off.
 
-> 1 C: "7 working days from May 10 · Do NOT freeze or tip off"
+> 1 C: "PROMPTLY from May 10 · Do NOT freeze or tip off"
 
 ---
 
@@ -290,9 +290,9 @@ N066 · Fourth. Name the two compliance breaches committed by branch manager Pra
 
 > 1 C: "Q4: Two breaches by Pradeep?" · H: 8 s
 
-N067 · First, he tipped off the customer by revealing the flag. Second, he missed the STR deadline of seven working days from July two, the date he confirmed suspicion.
+N067 · First, he tipped off the customer by revealing the flag. Second, he sat on the report for fifteen working days. From July two, the date he confirmed suspicion, it had to go promptly.
 
-> 1 C: "A4: 1. Tipping off · 2. Missed 7-working-day STR deadline from July 2"
+> 1 C: "A4: 1. Tipping off · 2. STR not filed PROMPTLY after July 2"
 
 N068 · Fifth. The trader threatens to sue teller Shilpa and the bank for filing an STR in good faith. Are they legally protected?
 
@@ -372,7 +372,7 @@ N084 · From any amount. There is no limit at all.
 
 N085 · That completes the dirty-money shield. Daily sanctions checks and no shell banks. Five FIU-IND reports with exact limits and clocks. Clear penalties with good-faith protection. And four lawful doors out of banker's secrecy.
 
-> 1 M: centre "FIU Reports, Sanctions & Secrecy" · "Sanctions & Global: UAPA/UNSC/DPRK daily; freeze no delay/notice; WMD s.12A CNO = Dir FIU-IND (2 working days); FATF 1989 EDD (not trade ban); no shell banks; senior mgmt + Board correspondent approval; FATCA/CRS Form 61B + FEDAI rates" · "5 FIU-IND Reports (FINnet): CTR >₹10L cash; NTR >₹10L NPO; CBWTR >₹5L wire; CCR any fake note (all monthly by 15th); STR no limit, 7 working days of satisfaction; no tipping off; no auto-freeze" · "Penalties & Safe Harbour: PMLA s.4 3–7 yrs RI (10 yrs NDPS) + mandatory fine (no ₹5L cap); s.13 ₹10k–₹1L/failure + warnings/directions; unpaid >6m tax arrears; s.14 good-faith protection" · "Secrecy: Contractual duty (no cross-sell); 4 Tournier exceptions (law, public duty, bank interest, consent); PMLA s.12(2) confidentiality"
+> 1 M: centre "FIU Reports, Sanctions & Secrecy" · "Sanctions & Global: UAPA/UNSC/DPRK daily; freeze no delay/notice; WMD s.12A CNO = Dir FIU-IND (2 working days); FATF 1989 EDD (not trade ban); no shell banks; senior mgmt + Board correspondent approval; FATCA/CRS Form 61B + FEDAI rates" · "5 FIU-IND Reports (FINnet): CTR >₹10L cash; NTR >₹10L NPO; CBWTR >₹5L wire; CCR any fake note (all monthly by 15th); STR no limit, PROMPTLY on satisfaction; no tipping off; no auto-freeze" · "Penalties & Safe Harbour: PMLA s.4 3–7 yrs RI (10 yrs NDPS) + mandatory fine (no ₹5L cap); s.13 ₹10k–₹1L/failure + warnings/directions; unpaid >6m tax arrears; s.14 good-faith protection" · "Secrecy: Contractual duty (no cross-sell); 4 Tournier exceptions (law, public duty, bank interest, consent); PMLA s.12(2) confidentiality"
 
 N086 · One small thought before tomorrow. A daily-wage labourer walks up to Keerthana's window with no Passport, no Aadhaar, and no Voter ID, only a ration card and a photograph. Must Keerthana turn him away, or can Gowri still open an account for him?
 

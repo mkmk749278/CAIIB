@@ -202,9 +202,9 @@ N046 · Before we move to refunds, one quick exam-trap warning about two look-al
 
 > 1 C: "ITR = income tax RETURN · STR = SUSPICIOUS TRANSACTION REPORT"
 
-N047 · A bank sends that to the Financial Intelligence Unit, within seven days after the suspicion is firm.
+N047 · A bank sends that to the Financial Intelligence Unit, promptly, as soon as it is satisfied that something is suspicious.
 
-> 1 C: "STR: BANK → FIU-IND, within 7 DAYS"
+> 1 C: "STR: BANK → FIU-IND, PROMPTLY"
 
 N048 · Where is an S-T-R sent, to the income-tax department or to the Financial Intelligence Unit?
 
