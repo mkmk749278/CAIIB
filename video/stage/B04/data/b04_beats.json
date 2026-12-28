@@ -1,0 +1,221 @@
+{
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Picture",
+      "what": "Herstatt 1974 settlement diagram"
+    },
+    {
+      "t": 33.2,
+      "band": 3,
+      "line_id": "N003",
+      "word": "They",
+      "what": "New York USD frozen",
+      "hold_end": 32.98,
+      "answer": "No USD"
+    },
+    {
+      "t": 57.7,
+      "band": 3,
+      "line_id": "N004",
+      "word": "That",
+      "what": "BIS in Basel, Switzerland"
+    },
+    {
+      "t": 94.84,
+      "band": 3,
+      "line_id": "N005a",
+      "word": "One",
+      "what": "SD = 1.63 reveal",
+      "hold_end": 94.55,
+      "answer": "1.63"
+    },
+    {
+      "t": 118.16,
+      "band": 3,
+      "line_id": "N006a",
+      "word": "About",
+      "what": "Annual vol = 7.91% reveal",
+      "hold_end": 117.85,
+      "answer": "7.91%"
+    },
+    {
+      "t": 144.4,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Hold",
+      "what": "Failure -> Rule pattern"
+    },
+    {
+      "t": 168.18,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Three",
+      "what": "Reason 1: Protect Depositors",
+      "hold_end": 167.83,
+      "answer": "Protect Depositors"
+    },
+    {
+      "t": 215.9,
+      "band": 3,
+      "line_id": "N021",
+      "word": "So",
+      "what": "More Risk -> More Capital"
+    },
+    {
+      "t": 274.68,
+      "band": 3,
+      "line_id": "N025",
+      "word": "No.",
+      "what": "BCBS has no power of law",
+      "hold_end": 274.46,
+      "answer": "RBI Adopts"
+    },
+    {
+      "t": 386.14,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Basel",
+      "what": "Basel I 8% CRAR"
+    },
+    {
+      "t": 423.36,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Cash,",
+      "what": "Four Risk Weight shelves"
+    },
+    {
+      "t": 483.12,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Now",
+      "what": "Worked CRAR 10%"
+    },
+    {
+      "t": 578.22,
+      "band": 3,
+      "line_id": "N044",
+      "word": "If",
+      "what": "Tier 2 cap trap reveal",
+      "hold_end": 578.0,
+      "answer": "8.57%"
+    },
+    {
+      "t": 660.35,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Market",
+      "what": "1996 Market Risk Amendment",
+      "hold_end": 659.96,
+      "answer": "1996 Market Risk"
+    },
+    {
+      "t": 734.97,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Multiply",
+      "what": "Multiply by sqrt(10)",
+      "hold_end": 734.64,
+      "answer": "\u221a10"
+    },
+    {
+      "t": 798.07,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Fifteen",
+      "what": "Worked Market Risk 187.5 cr",
+      "hold_end": 797.8,
+      "answer": "\u20b9187.5 crore"
+    },
+    {
+      "t": 836.03,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Twenty",
+      "what": "Bad trading day 20 cr",
+      "hold_end": 835.55,
+      "answer": "Yesterday Wins"
+    },
+    {
+      "t": 932.37,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Basel",
+      "what": "Basel II Three Pillars"
+    },
+    {
+      "t": 1014.51,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Under",
+      "what": "Foundation vs Advanced IRB"
+    },
+    {
+      "t": 1165.97,
+      "band": 3,
+      "line_id": "N086",
+      "word": "The",
+      "what": "2007-09 GFC -> Basel III",
+      "hold_end": 1165.79,
+      "answer": "2007\u201309 Crisis"
+    },
+    {
+      "t": 1244.71,
+      "band": 3,
+      "line_id": "N090",
+      "word": "In",
+      "what": "Basel III in India 1 Apr 2013"
+    },
+    {
+      "t": 1363.53,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Cash",
+      "what": "Coastal Bank Credit RWA 200 cr",
+      "hold_end": 1363.14,
+      "answer": "\u20b9200 crore"
+    },
+    {
+      "t": 1408.73,
+      "band": 3,
+      "line_id": "N101",
+      "word": "One",
+      "what": "Coastal Bank Market RWA 56.25 cr",
+      "hold_end": 1408.37,
+      "answer": "\u20b956.25 crore"
+    },
+    {
+      "t": 1444.23,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Total",
+      "what": "Coastal Bank CRAR 10.93%",
+      "hold_end": 1443.76,
+      "answer": "10.93%"
+    },
+    {
+      "t": 1670.09,
+      "band": 3,
+      "line_id": "N114",
+      "word": "Now",
+      "what": "50-Year Timeline from Memory"
+    },
+    {
+      "t": 1747.83,
+      "band": 3,
+      "line_id": "N120",
+      "word": "So",
+      "what": "Class Mind Map"
+    },
+    {
+      "t": 1783.33,
+      "band": 3,
+      "line_id": "N123",
+      "word": "That's",
+      "what": "OfficerOS End Card"
+    }
+  ]
+}
