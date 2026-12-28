@@ -136,9 +136,9 @@ N030 · Three.
 
 ## The second tray, bonds
 
-N031 · Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them.
+N031 · Tray two is debt funds, which invest in bonds. SEBI lists seventeen kinds, and the exam asks about three of them. Before February twenty twenty-six it was sixteen.
 
-> 1 C: "DEBT FUNDS: 16 kinds"
+> 1 C: "DEBT FUNDS: 17 kinds (old, to Feb 2026: 16; new: SECTORAL DEBT FUND)"
 
 N032 · A liquid fund buys only short-term debt papers that mature within ninety-one days, ideal for money you need next month.
 
@@ -152,7 +152,7 @@ N034 · A floater fund has at least sixty-five per cent in bonds whose interest 
 
 > 1 C: "FLOATER FUND: at least 65% in FLOATING RATE paper"
 
-N035 · And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector.
+N035 · And one rule for a normal debt fund: not more than twenty per cent of the money may go into any one sector. Only the new sectoral debt fund is made for a single sector.
 
 > 1 C: "ONE SECTOR: at most 20% of the fund"
 
@@ -184,7 +184,7 @@ N042 · Their interest rate moves with the market.
 
 > 1 C: "FLOATING RATE"
 
-N043 · How much of a debt fund may go into one sector?
+N043 · How much of a normal debt fund may go into one sector?
 
 > 1 C: "One sector: at most?" · H: 6 s
 
@@ -198,9 +198,9 @@ N045 · The third tray is mixed, like a plate with sweet and salty. Shares and b
 
 > 1 C: "HYBRID: shares + bonds"
 
-N046 · The fourth tray is solution-oriented funds, built for one goal like retirement or children's education.
+N046 · The fourth tray is new. A life cycle fund has a fixed end date, and it moves your money step by step from shares to safer papers as that date comes near. Until February twenty twenty-six this tray had another name, solution-oriented funds, for retirement and for children. SEBI has stopped those.
 
-> 1 C: "SOLUTION-ORIENTED: RETIREMENT · CHILDREN"
+> 1 C: "LIFE CYCLE FUNDS: end date after 5 to 30 years (since 26 February 2026) · old, stopped: SOLUTION-ORIENTED (retirement, children)"
 
 N047 · And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty.
 
@@ -362,7 +362,7 @@ N084 · Second. Into how many groups does SEBI sort open-ended funds?
 
 N085 · Five.
 
-> 1 C: "EQUITY · DEBT · HYBRID · SOLUTION · OTHER"
+> 1 C: "EQUITY · DEBT · HYBRID · LIFE CYCLE (old: SOLUTION) · OTHER"
 
 N086 · Third. Which share fund mixes large, mid and small as it likes, with sixty-five per cent in shares?
 
@@ -392,11 +392,11 @@ N091 · Gold, silver or commodity contracts.
 
 N092 · The box is tied. Before you open it, which five trays did we see?
 
-> 1 M: STRUCTURE: open-ended · close-ended (listed) · interval → SHARES: large 80%, multi 25+25+25, flexi 65%, ELSS 3 years → BONDS: liquid 91 days, gilt 80%, floater 65%, sector 20% → HYBRID → SOLUTION → OTHER: index 95%, fund of funds 95% → NFO: 15 days, Rs 10 · H: 13 s
+> 1 M: STRUCTURE: open-ended · close-ended (listed) · interval → SHARES: large 80%, multi 25+25+25, flexi 65%, ELSS 3 years → BONDS: liquid 91 days, gilt 80%, floater 65%, sector 20% → HYBRID → LIFE CYCLE (old: solution) → OTHER: index 95%, fund of funds 95% → NFO: 15 days, Rs 10 · H: 13 s
 
-N093 · Shares, bonds, mixed, for one goal, and the others.
+N093 · Shares, bonds, mixed, life cycle, and the others.
 
-> 1 C: "EQUITY · DEBT · HYBRID · SOLUTION · OTHER"
+> 1 C: "EQUITY · DEBT · HYBRID · LIFE CYCLE (old: SOLUTION) · OTHER"
 
 N094 · And what is the difference between multi cap and flexi cap?
 

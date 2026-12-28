@@ -118,9 +118,9 @@ N026 · Basavaraj says the profit is sure. Gowri asks him one thing. And if the 
 
 > 1 C: "Price falls → the depositors' money is lost"
 
-N027 · So Section eight of the BR Act says no. A bank may not buy, sell or barter goods. There is one exception. It may sell goods that it holds as security, when the borrower does not pay. That is called realising the security.
+N027 · So Section eight of the BR Act says no. A bank may not buy, sell or barter goods. The exception you will meet most: it may sell goods that it holds as security, when the borrower does not pay. That is called realising the security.
 
-> 1 C: "Section 8: No buying, selling, or bartering goods · Exception: realising pledged/hypothecated security"
+> 1 C: "Section 8: No buying, selling, or bartering goods · Main exception: realising pledged/hypothecated security · also: for customers, with bills of exchange"
 
 N028 · A farmer has left twenty bags of groundnuts with Kadamba Bank for a loan, and he does not repay. A junior clerk at the next desk says, we may not sell goods, so the bags must stay here for ever. Is he right?
 

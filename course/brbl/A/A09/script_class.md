@@ -59,7 +59,7 @@ N013 · So Seethamma counts the notes on the table, fourteen thousand. Now, who 
 N014 · So we are the debtor, and she is the creditor. And when she takes a loan one day, it turns around. Then we are the creditor.
 > 3 C: "DEPOSIT: bank = DEBTOR, customer = CREDITOR · LOAN: bank = creditor, customer = debtor"
 
-N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor. One old answer key says trustee. That is wrong.
+N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor. One old answer key says trustee. As long as bailee is among the options, that is wrong.
 > 3 C: "SAFE CUSTODY: bank = BAILEE, customer = BAILOR (Contract Act, s. 148) · ✗ trustee"
 
 N016 · And if she rents a locker, she puts the things in by herself. It is like a room which you rent. We are the lessor, the one who gives it on rent. She is the lessee.

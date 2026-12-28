@@ -40,11 +40,11 @@ Multi cap. || MULTI CAP
 For how many years is the money locked in the E-L-S-S? || ELSS: locked for? || 6
 Three. || 3 YEARS
 ## The second tray, bonds
-Tray two is debt funds, which invest in bonds. SEBI lists sixteen kinds, and the exam asks about three of them. || DEBT FUNDS: 16 kinds
+Tray two is debt funds, which invest in bonds. SEBI lists seventeen kinds, and the exam asks about three of them. Before February twenty twenty-six it was sixteen. || DEBT FUNDS: 17 kinds (old, to Feb 2026: 16; new: SECTORAL DEBT FUND)
 A liquid fund buys only short-term debt papers that mature within ninety-one days, ideal for money you need next month. || LIQUID FUND: papers up to 91 DAYS
 A gilt fund buys government bonds, at least eighty per cent. No borrower can fail there, but the price may move. || GILT FUND: at least 80% GOVERNMENT SECURITIES
 A floater fund has at least sixty-five per cent in bonds whose interest rate moves with the market. || FLOATER FUND: at least 65% in FLOATING RATE paper
-And one rule for all debt funds: not more than twenty per cent of the money may go into any one sector. || ONE SECTOR: at most 20% of the fund
+And one rule for a normal debt fund: not more than twenty per cent of the money may go into any one sector. Only the new sectoral debt fund is made for a single sector. || ONE SECTOR: at most 20% of the fund
 How are they taxed? The gain is added to your income, and you pay your normal rate. The old rule of twenty per cent tax with inflation indexation is gone for units bought from April twenty twenty-three onwards. || TAX on debt funds: YOUR SLAB RATE (old: 20% with indexation, bought before April 2023)
 Which fund buys mainly government bonds? || Mainly government bonds: which fund? || 6
 A gilt fund. || GILT
@@ -52,11 +52,11 @@ A liquid fund. Papers of up to how many days? || Liquid fund: up to how many day
 Ninety-one. || 91 DAYS
 What is special about the bonds in a floater fund? || Floater fund: what kind of bonds? || 7
 Their interest rate moves with the market. || FLOATING RATE
-How much of a debt fund may go into one sector? || One sector: at most? || 6
+How much of a normal debt fund may go into one sector? || One sector: at most? || 6
 Twenty per cent. || 20%
 ## The other three trays
 The third tray is mixed, like a plate with sweet and salty. Shares and bonds together, a hybrid fund. || HYBRID: shares + bonds
-The fourth tray is solution-oriented funds, built for one goal like retirement or children's education. || SOLUTION-ORIENTED: RETIREMENT · CHILDREN
+The fourth tray is new. A life cycle fund has a fixed end date, and it moves your money step by step from shares to safer papers as that date comes near. Until February twenty twenty-six this tray had another name, solution-oriented funds, for retirement and for children. SEBI has stopped those. || LIFE CYCLE FUNDS: end date after 5 to 30 years (since 26 February 2026) · old, stopped: SOLUTION-ORIENTED (retirement, children)
 And the fifth is called others, but it is asked most. An index fund simply buys what is in an index, for example all fifty companies of the Nifty. || INDEX FUND: copies an INDEX, at least 95%
 Nobody has to choose there, so it is cheap. || PASSIVE → low cost
 A fund of funds does not buy shares. It buys units of another fund, at least ninety-five per cent. || FUND OF FUNDS: buys OTHER FUNDS, at least 95%
@@ -98,7 +98,7 @@ Two thousand five hundred. || 2,500 UNITS
 Gopal weighs our box, so five more. First. By what do we divide funds into open-ended and close-ended? || 1. Open-ended, close-ended: sorted by? || 7
 By their structure, that is by their maturity. || STRUCTURE / MATURITY
 Second. Into how many groups does SEBI sort open-ended funds? || 2. SEBI: how many groups? || 6
-Five. || EQUITY · DEBT · HYBRID · SOLUTION · OTHER
+Five. || EQUITY · DEBT · HYBRID · LIFE CYCLE (old: SOLUTION) · OTHER
 Third. Which share fund mixes large, mid and small as it likes, with sixty-five per cent in shares? || 3. Any mix, 65% in shares: which fund? || 7
 Flexi cap. || FLEXI CAP
 Fourth. In which group is a large cap fund? || 4. Large cap fund: group? || 6
@@ -106,8 +106,8 @@ Equity. || EQUITY
 Fifth. What does a commodity fund buy? || 5. Commodity fund buys? || 6
 Gold, silver or commodity contracts. || GOLD · SILVER · commodities
 ## From memory
-The box is tied. Before you open it, which five trays did we see? || M: STRUCTURE: open-ended · close-ended (listed) · interval → SHARES: large 80%, multi 25+25+25, flexi 65%, ELSS 3 years → BONDS: liquid 91 days, gilt 80%, floater 65%, sector 20% → HYBRID → SOLUTION → OTHER: index 95%, fund of funds 95% → NFO: 15 days, Rs 10 || 13
-Shares, bonds, mixed, for one goal, and the others. || EQUITY · DEBT · HYBRID · SOLUTION · OTHER
+The box is tied. Before you open it, which five trays did we see? || M: STRUCTURE: open-ended · close-ended (listed) · interval → SHARES: large 80%, multi 25+25+25, flexi 65%, ELSS 3 years → BONDS: liquid 91 days, gilt 80%, floater 65%, sector 20% → HYBRID → LIFE CYCLE (old: solution) → OTHER: index 95%, fund of funds 95% → NFO: 15 days, Rs 10 || 13
+Shares, bonds, mixed, life cycle, and the others. || EQUITY · DEBT · HYBRID · LIFE CYCLE (old: SOLUTION) · OTHER
 And what is the difference between multi cap and flexi cap? || Multi cap ↔ flexi cap? || 9
 Multi cap needs a quarter in each size. Flexi cap is free. || 25% EACH ↔ FREE
 Asif has decided. Five hundred rupees every month into one fund. But every morning the app shows another number, and beside it a clock with a needle on red. || Rs 500 a month · a number every day · a needle on red

@@ -60,7 +60,7 @@ N012 · On this road he must give at least seventy-five per cent of the shares t
 
 > 1 C: "SECOND ROAD: at least 75% to QUALIFIED INSTITUTIONAL BUYERS (QIBs)"
 
-N013 · And the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months.
+N013 · On either road, the promoter, the founder, may not run away. Twenty per cent of the company must stay in his hands, and he cannot sell it for eighteen months.
 
 > 1 C: "PROMOTER: at least 20%, LOCKED IN for 18 MONTHS"
 
@@ -94,7 +94,7 @@ N020 · Eighteen months.
 
 ## Who gets how much?
 
-N021 · Now the shares are shared out. There are three groups. Small people up to two lakh, the retail investors. Rich people and firms over that. And the large institutions.
+N021 · Now let us see how the shares are divided among three groups of buyers: small retail investors putting in up to two lakh, rich individuals and firms above that, and large institutions.
 
 > 1 C: "RETAIL (RII) · NON-INSTITUTIONAL (NII) · INSTITUTIONS (QIB)"
 
@@ -160,7 +160,7 @@ N036 · Nisar cannot do this alone. First he needs a merchant banker, who leads 
 
 > 1 C: "MERCHANT BANKER = LEAD MANAGER, registered with SEBI"
 
-N037 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories.
+N037 · Then somebody who writes down who ordered, and who gets what. That is the registrar to the issue, and it must be connected with both of India's electronic share depositories, where shares are kept in digital form.
 
 > 1 C: "REGISTRAR TO THE ISSUE: connected with ALL depositories"
 
@@ -188,7 +188,7 @@ N043 · Only the new money counts. If old owners sell their shares at the same t
 
 > 1 C: "OFFER FOR SALE: old owners sell, NOT counted"
 
-N044 · And where do the shares lie in the end? In a depository. You never talk to it yourself, but to its agent, called a depository participant, for example our bank.
+N044 · And where are the shares finally kept? In a depository. You never talk to it yourself, only to its agent, called a depository participant, for example our bank.
 
 > 1 C: "DEPOSITORY (NSDL, CDSL) = PRINCIPAL · DEPOSITORY PARTICIPANT = AGENT"
 
@@ -280,7 +280,7 @@ N065 · No. Retail ends at two lakh.
 
 ## Only for the large ones
 
-N066 · A listed company needs money fast. A public offer takes months. Before two thousand six many went abroad for it.
+N066 · Now leave new issues aside and think of a company that is already listed and needs money fast. A public offer takes months, so before two thousand six many went abroad for it.
 
 > 1 C: "Fast money for LISTED companies"
 
@@ -304,11 +304,11 @@ N071 · If a company sells convertible debentures to the public, it needs three 
 
 > 1 C: "PUBLIC ISSUE: RATING · DEBENTURE TRUSTEE · DEBENTURE REDEMPTION RESERVE (where required)"
 
-N072 · Once shares and debentures are listed, people trade them every day, and those trades must be paid for. The word for this is netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
+N072 · Once shares and debentures are listed, people trade them every day, and instead of paying for every trade separately, the amounts owed both ways are cancelled out. That is called netting. Suppose you owe me fifty and I owe you eighty; we do not pay both ways, I just give you thirty, and that is bilateral netting.
 
 > 1 C: "BILATERAL NETTING: two parties pay only the DIFFERENCE"
 
-N073 · On the stock exchange it is done with all at once, through the clearing house. That is multilateral. Bilateral netting is only for certain contracts that two institutions make directly with each other.
+N073 · On the stock exchange it is done across all traders at once, through the clearing house that settles trades. That is multilateral. Bilateral netting is only for certain contracts that two institutions make directly with each other.
 
 > 1 C: "Exchange: MULTILATERAL NETTING through the clearing corporation · BILATERAL: only permitted contracts between two institutions"
 
@@ -368,7 +368,7 @@ N086 · Not possible, only by ASBA.
 
 ## Five questions, the way the paper asks them
 
-N087 · Rukhmini gets nothing until Friday, so she stays for five questions. First. What does the first A in ASBA stand for?
+N087 · Rukhmini's shares will not arrive until Friday, so she stays for five quick questions. First. What does the first A in ASBA stand for?
 
 > 1 C: "1. ASBA: the first A?" · H: 6 s
 
