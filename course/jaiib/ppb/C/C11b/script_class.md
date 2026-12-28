@@ -268,7 +268,7 @@ N061 · C, identity theft.
 
 ## Five questions, the way they come in the paper
 
-N062 · Five from the paper. One. What does R-T-O stand for?
+N062 · Here the paper likes to catch people. One. What does R-T-O stand for?
 
 > 1 C: "1. RTO = ?" · H: 5 s
 

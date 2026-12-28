@@ -330,7 +330,7 @@ N076 · The rent has been posted on the wrong side.
 
 ## Theni, Nandalar Bank
 
-N077 · Now let us test you with four slips from another desk. At Nandalar Bank in Theni, Yamuna goes through the books of a cardamom dealer.
+N077 · Now show what you can do with four slips from another desk. At Nandalar Bank in Theni, Yamuna goes through the books of a cardamom dealer.
 
 > 1 C: "Nandalar Bank, Theni"
 

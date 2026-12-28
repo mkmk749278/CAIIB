@@ -248,7 +248,7 @@ N056 · Too low.
 
 ## Five questions, the way they come in the paper
 
-N057 · Five from the paper. One. What does the D-S-C-R tell us? A: if he can pay instalment and interest. B: if he has cash today.
+N057 · Here the paper likes to catch people. One. What does the D-S-C-R tell us? A: if he can pay instalment and interest. B: if he has cash today.
 
 > 1 C: "1. DSCR shows: A ability to pay instalment + interest · B cash today" · H: 5 s
 

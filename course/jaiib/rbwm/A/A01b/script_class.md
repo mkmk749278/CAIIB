@@ -372,7 +372,7 @@ N086 · Too few branches, and a high cost for every new customer.
 
 ## Five questions, the way they come in the paper
 
-N087 · Five from the paper. One. According to the Boston Consulting Group, what share of the world's banking revenue is from retail?
+N087 · Five marks are waiting here. One. According to the Boston Consulting Group, what share of the world's banking revenue is from retail?
 
 > 1 C: "1. BCG: retail share worldwide?" · H: 5 s
 
@@ -414,7 +414,7 @@ N096 · Standard Chartered.
 
 ## From memory
 
-N097 · The tiffin box is empty, so let us check three things from memory. One. What does T-A-T mean?
+N097 · The tiffin box is empty. Tell me from your head. One. What does T-A-T mean?
 
 > 1 C: "Memory 1: TAT?" · H: 5 s
 
@@ -422,7 +422,7 @@ N098 · Turnaround time. Two. What did Indian banks mostly lend to before ninete
 
 > 1 C: "Memory 2: before 1991, lending to?" · H: 6 s
 
-N099 · Industry and companies, and the priority sector. And the last one. What do we call the advantage of having many young workers in a country?
+N099 · Industry and companies, and the priority sector. Three. What do we call the advantage of having many young workers in a country?
 
 > 1 C: "Memory 3: many young workers = ?" · H: 6 s
 

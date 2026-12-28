@@ -212,7 +212,7 @@ N047 · No. It speaks of what people do.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five from the paper. One. How many parties are in a contract of indemnity?
+N048 · What could they ask from all this? Five things. One. How many parties are in a contract of indemnity?
 
 > 1 C: "1. Indemnity: parties?" · H: 4 s
 

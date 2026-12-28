@@ -358,7 +358,7 @@ N082 · The bank must keep its share until the loans are paid.
 
 ## Five questions, the way they come in the paper
 
-N083 · Let us take five questions of the kind that comes in the paper. One. What does M-R-R stand for?
+N083 · Don't write, just answer. One. What does M-R-R stand for?
 
 > 1 C: "1. MRR?" · H: 6 s
 
@@ -400,7 +400,7 @@ N092 · It is bankruptcy remote.
 
 ## From memory
 
-N093 · The shade has moved. Before we finish, let us check three things from memory. One. Which loans have ten per cent, though they are short?
+N093 · The shade has moved. Think back to the start of the class. One. Which loans have ten per cent, though they are short?
 
 > 1 C: "Memory 1: short, but 10 %?" · H: 7 s
 
@@ -408,7 +408,7 @@ N094 · Farm loans that are paid in one sum at the end. Two. How many layers mus
 
 > 1 C: "Memory 2: layers, at least?" · H: 5 s
 
-N095 · Two. And the last one. What are the two bolts that RBI has put on the door?
+N095 · Two. Three. What are the two bolts that RBI has put on the door?
 
 > 1 C: "Memory 3: the two bolts?" · H: 7 s
 

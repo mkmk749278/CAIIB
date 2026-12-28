@@ -282,7 +282,7 @@ N065 · He must. That is what her clean paper is for.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five short ones, as the paper asks them. One. Which of these is not a negotiable instrument? A: a bill of exchange. B: a fixed deposit receipt. C: a cheque.
+N066 · Now forget the branch for a minute. You are in the exam hall. One. Which of these is not a negotiable instrument? A: a bill of exchange. B: a fixed deposit receipt. C: a cheque.
 
 > 1 C: "1. NOT a negotiable instrument?" · H: 5 s
 

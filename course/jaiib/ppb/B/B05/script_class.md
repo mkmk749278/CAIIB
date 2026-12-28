@@ -214,7 +214,7 @@ N048 · That it must be two people, a maker and a checker.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. Until what time in the evening may an agent call?
+N049 · I give you the question, you give me the word. One. Until what time in the evening may an agent call?
 
 > 1 C: "1. Recovery calls: latest time?" · H: 4 s
 

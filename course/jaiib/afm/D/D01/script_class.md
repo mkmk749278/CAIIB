@@ -356,7 +356,7 @@ N082 · No.
 
 ## Coonoor, Kundah Bank
 
-N083 · Now let us test you in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars.
+N083 · See how you do in Coonoor, between tea bushes and mist. At Kundah Bank, Ibrahim reads four slips from customers, and Yuvarani has the jars.
 
 > 1 C: "Kundah Bank, Coonoor"
 
@@ -394,7 +394,7 @@ N091 · No. It takes twenty-four.
 
 ## Five questions, the way the paper asks them
 
-N092 · The mist comes in through the door, and here are five questions, the way the paper asks them. First. How many heads of income are there?
+N092 · The mist comes in through the door, and here are five questions. First. How many heads of income are there?
 
 > 1 C: "1. HEADS OF INCOME: how many?" · H: 6 s
 

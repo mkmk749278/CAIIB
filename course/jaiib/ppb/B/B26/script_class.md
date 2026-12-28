@@ -284,7 +284,7 @@ N065 · One lakh eighty thousand.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. How many members does a self help group normally have?
+N066 · Imagine the first screen of your exam. One. How many members does a self help group normally have?
 
 > 1 C: "1. SHG: normal size?" · H: 5 s
 

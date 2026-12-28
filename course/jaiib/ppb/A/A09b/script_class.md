@@ -324,7 +324,7 @@ N075 · No. From twenty thousand it is always crossed account payee.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five short ones, as the paper asks them. One. How often must a detailed report on customer service come before the Board? A: every month. B: every six months. C: every year.
+N076 · Here is what you came for, the marks. One. How often must a detailed report on customer service come before the Board? A: every month. B: every six months. C: every year.
 
 > 1 C: "1. Review memo to the Board: monthly · 6-monthly · yearly?" · H: 5 s
 

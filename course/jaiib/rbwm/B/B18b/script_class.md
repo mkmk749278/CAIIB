@@ -258,7 +258,7 @@ N058 · Loss. It is under a tenth.
 
 ## Five questions, the way they come in the paper
 
-N059 · Let us take five questions of the kind that comes in the paper. One. For how long is an asset substandard, at most?
+N059 · Cover your notes for these. One. For how long is an asset substandard, at most?
 
 > 1 C: "1. Substandard: up to?" · H: 5 s
 
@@ -300,7 +300,7 @@ N068 · The bank, its auditors, or RBI.
 
 ## From memory
 
-N069 · Two weddings are waiting. Before we finish, let us check three things from memory. One. Short crop and long crop, how many seasons each?
+N069 · Two weddings are waiting. Tell me, as if I had missed this class. One. Short crop and long crop, how many seasons each?
 
 > 1 C: "Memory 1: short crop · long crop?" · H: 7 s
 
@@ -308,7 +308,7 @@ N070 · Two and one. Two. What must be paid so that an N-P-A becomes standard ag
 
 > 1 C: "Memory 2: to become standard again?" · H: 6 s
 
-N071 · Everything that is overdue, interest and principal. And the last one. Which write-off lets the borrower go free?
+N071 · Everything that is overdue, interest and principal. Which write-off lets the borrower go free?
 
 > 1 C: "Memory 3: borrower free after which write-off?" · H: 6 s
 

@@ -372,7 +372,7 @@ N086 · Earn more fees, for example from insurance and lockers.
 
 ## Five questions, the way they come in the paper
 
-N087 · Five from the paper. One. Gross profit minus operating expenses. What is that?
+N087 · Pick up your pen. Five answers, one line each. One. Gross profit minus operating expenses. What is that?
 
 > 1 C: "1. Gross profit − operating expenses = ?" · H: 5 s
 
@@ -414,7 +414,7 @@ N096 · Spread minus burden.
 
 ## From memory
 
-N097 · The peda box is nearly empty, so let us check three things from memory. One. In a bank, what do we take away from the operating profit to reach the net profit?
+N097 · The peda box is nearly empty. Three things you should take home today. One. In a bank, what do we take away from the operating profit to reach the net profit?
 
 > 1 C: "Memory 1: operating profit − ? = net profit" · H: 8 s
 
@@ -422,7 +422,7 @@ N098 · Provisions and contingencies, and tax. Two. Operating profit nine lakh, 
 
 > 1 C: "Memory 2: 9 − 2 − 1 = ?" · H: 8 s
 
-N099 · Six lakh. And the last one. Which profit do people call the bottom line?
+N099 · Six lakh. And three. Which profit do people call the bottom line?
 
 > 1 C: "Memory 3: bottom line?" · H: 5 s
 

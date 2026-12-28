@@ -338,7 +338,7 @@ N078 · The total cost of ownership, over the whole life of the machine.
 
 ## Five questions, the way they come in the paper
 
-N079 · Five from the paper. One. Who sets the transfer price?
+N079 · You have the picture. Here is what they make of it in the paper. One. Who sets the transfer price?
 
 > 1 C: "1. Who sets the FTP rate?" · H: 5 s
 
@@ -380,7 +380,7 @@ N088 · Hub and spoke.
 
 ## From memory
 
-N089 · The door is open again, so let us check three things from memory. One. Why does a bank use funds transfer pricing?
+N089 · The door is open again. Now you are the teacher. One. Why does a bank use funds transfer pricing?
 
 > 1 C: "Memory 1: why FTP?" · H: 8 s
 
@@ -388,7 +388,7 @@ N090 · To measure the true profit of each branch fairly. Two. Name one advantag
 
 > 1 C: "Memory 2: advantage of a good layout?" · H: 7 s
 
-N091 · Customers flow, staff save time, space is used, costs go down. Any one is right. And the last one. What is redesigning the steps of the work called?
+N091 · Customers flow, staff save time, space is used, costs go down. Any one is right. Three. What is redesigning the steps of the work called?
 
 > 1 C: "Memory 3: redesign of steps = ?" · H: 6 s
 

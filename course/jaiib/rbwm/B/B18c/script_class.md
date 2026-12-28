@@ -258,7 +258,7 @@ N058 · All five.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. Which rate for commercial real estate, if it is healthy?
+N059 · Take these five as a warm-up for the real day. One. Which rate for commercial real estate, if it is healthy?
 
 > 1 C: "1. CRE, standard?" · H: 5 s
 
@@ -300,7 +300,7 @@ N068 · Five.
 
 ## From memory
 
-N069 · Savitha closes the umbrella, so let us check three things from memory. One. What is done first with a doubtful loan?
+N069 · Savitha closes the umbrella. Do you have it without the board? One. What is done first with a doubtful loan?
 
 > 1 C: "Memory 1: doubtful: first step?" · H: 6 s
 
@@ -308,7 +308,7 @@ N070 · You split it into the secured part and the unsecured part. Two. The thre
 
 > 1 C: "Memory 2: D1, D2, D3?" · H: 7 s
 
-N071 · Twenty-five, forty, a hundred. And the last one. When is a loan called unsecured?
+N071 · Twenty-five, forty, a hundred. Now the third. When is a loan called unsecured?
 
 > 1 C: "Memory 3: unsecured means?" · H: 7 s
 

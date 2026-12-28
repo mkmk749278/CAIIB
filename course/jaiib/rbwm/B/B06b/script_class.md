@@ -274,7 +274,7 @@ N062 · Yes. He is in contact with the paper through the pen. Two witnesses conf
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. From which age on may a minor run an account alone?
+N063 · This is how it comes on the screen. One. From which age on may a minor run an account alone?
 
 > 1 C: "1. Minor alone: from age?" · H: 5 s
 
@@ -316,7 +316,7 @@ N072 · With his toe, or any other mark.
 
 ## From memory
 
-N073 · The high chair is empty, so let us check three things from memory. One. What does a bank need when a child turns eighteen?
+N073 · The high chair is empty. Can you still say it? One. What does a bank need when a child turns eighteen?
 
 > 1 C: "Memory 1: at 18, the bank needs?" · H: 10 s
 
@@ -324,7 +324,7 @@ N074 · A new signature, a new photograph, and new instructions. Two. Can the mo
 
 > 1 C: "Memory 2: mother as guardian, father alive?" · H: 5 s
 
-N075 · Yes. And the last one. How many witnesses are needed for a toe print?
+N075 · Yes. Three. How many witnesses are needed for a toe print?
 
 > 1 C: "Memory 3: toe impression: witnesses?" · H: 5 s
 

@@ -298,7 +298,7 @@ N068 · The plain rate for one year.
 
 ## Five questions, the way they come in the paper
 
-N069 · Let us take five questions of the kind that comes in the paper. One. What is the shortest time for a fixed deposit in rupees?
+N069 · Now a few that cost no time, if you know them. One. What is the shortest time for a fixed deposit in rupees?
 
 > 1 C: "1. Shortest?" · H: 5 s
 
@@ -340,7 +340,7 @@ N078 · The bank itself.
 
 ## From memory
 
-N079 · His pockets are empty. Before we finish, let us check three things from memory. One. How long must an N-R-E deposit stay at the least?
+N079 · His pockets are empty. Without looking back. One. How long must an N-R-E deposit stay at the least?
 
 > 1 C: "Memory 1: NRE term deposit: at least?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · One year. Two. Compounding by the month, or by the year, which one bring
 
 > 1 C: "Memory 2: monthly or yearly: which brings LESS?" · H: 5 s
 
-N081 · By the year. And the last one. What is the automatic move from savings into a deposit called?
+N081 · By the year. Three. What is the automatic move from savings into a deposit called?
 
 > 1 C: "Memory 3: automatic move into an FD = ?" · H: 5 s
 

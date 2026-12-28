@@ -236,7 +236,7 @@ N053 · Sixty lakh.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five from the paper. One. In a letter of credit, with what does a bank deal: goods, or documents?
+N054 · Now without the story, only the facts. One. In a letter of credit, with what does a bank deal: goods, or documents?
 
 > 1 C: "1. Banks deal in: goods or documents?" · H: 4 s
 

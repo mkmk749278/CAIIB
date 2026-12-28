@@ -324,7 +324,7 @@ N074 · The card, yes. The data, no.
 
 ## Five questions, the way they come in the paper
 
-N075 · Five from the paper. One. Which technique is behind tap and pay?
+N075 · Five marks are waiting here. One. Which technique is behind tap and pay?
 
 > 1 C: "1. Tap and pay: technology?" · H: 6 s
 
@@ -366,7 +366,7 @@ N084 · A token.
 
 ## From memory
 
-N085 · The mangoes are sold, so let us check three things from memory. One. When did N-P-C-I bring RuPay?
+N085 · The mangoes are sold. This much you should know in your sleep. One. When did N-P-C-I bring RuPay?
 
 > 1 C: "Memory 1: RuPay since?" · H: 5 s
 
@@ -374,7 +374,7 @@ N086 · In twenty twelve. Two. How much for each day, if a failed withdrawal com
 
 > 1 C: "Memory 2: late reversal: a day?" · H: 5 s
 
-N087 · A hundred rupees. And the last one. What is a new card not able to do, before you switch it on?
+N087 · A hundred rupees. Three. What is a new card not able to do, before you switch it on?
 
 > 1 C: "Memory 3: new card cannot do ?" · H: 7 s
 

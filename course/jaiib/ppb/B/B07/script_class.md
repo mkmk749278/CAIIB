@@ -240,7 +240,7 @@ N055 · Seventy-five per cent.
 
 ## Five questions, the way they come in the paper
 
-N056 · Five from the paper. One. A loan on a life policy is based on: A, the sum assured. B, the surrender value. Which one?
+N056 · Cover your notes for these. One. A loan on a life policy is based on: A, the sum assured. B, the surrender value. Which one?
 
 > 1 C: "1. Loan on a life policy: A sum assured · B surrender value" · H: 5 s
 

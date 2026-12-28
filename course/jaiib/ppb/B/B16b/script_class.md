@@ -220,7 +220,7 @@ N049 · The pair of sight and usance, and it is a usance letter.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. Which letter pays for storage at the port too?
+N050 · Five times the examiner knocks. One. Which letter pays for storage at the port too?
 
 > 1 C: "1. Advance + warehousing?" · H: 5 s
 

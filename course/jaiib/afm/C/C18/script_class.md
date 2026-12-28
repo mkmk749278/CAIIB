@@ -366,7 +366,7 @@ N085 · Two per cent. One third of a per cent, times six.
 
 ## Five questions, the way the paper asks them
 
-N086 · Kathiravan has washed his face, and you get five questions, the way the paper asks them. First. A deal that is settled after more than two working days. What is its rate called?
+N086 · Kathiravan has washed his face, and you get five questions. First. A deal that is settled after more than two working days. What is its rate called?
 
 > 1 C: "1. settled later than T + 2 = ?" · H: 6 s
 

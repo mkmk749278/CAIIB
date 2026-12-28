@@ -334,7 +334,7 @@ N078 · The repayment of a debt, or a new asset.
 
 ## Kotagiri, Moyar Bank
 
-N079 · Now let us test you in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine.
+N079 · Now you work it out, in the hills. At Moyar Bank in Kotagiri, Fathima and Suresh look at a carrot washing machine.
 
 > 1 C: "Moyar Bank, Kotagiri"
 

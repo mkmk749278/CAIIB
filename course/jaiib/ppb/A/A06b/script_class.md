@@ -278,7 +278,7 @@ N053 · The registration certificate, the bye-laws, and the resolution of the ma
 
 ## Five questions, the way they come in the paper
 
-N054 · Now five short ones, as the paper asks them. One. Which paper is the conclusive proof that a company exists?
+N054 · One line of question, one line of answer. One. Which paper is the conclusive proof that a company exists?
 
 > 1 C: "1. Conclusive proof of a company's legal existence?" · H: 5 s
 

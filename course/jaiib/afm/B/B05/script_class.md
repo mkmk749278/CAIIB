@@ -288,7 +288,7 @@ N066 · No.
 
 ## Pulpally, Kabani Commercial Bank
 
-N067 · Now let us test you with pepper farmers. At Kabani Commercial Bank in Pulpally, Mariyam has four applications, and Biju must say what they are.
+N067 · This time you decide, with pepper farmers. At Kabani Commercial Bank in Pulpally, Mariyam has four applications, and Biju must say what they are.
 
 > 1 C: "Kabani Commercial Bank, Pulpally"
 

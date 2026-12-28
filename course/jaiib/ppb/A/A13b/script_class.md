@@ -238,7 +238,7 @@ N051 · Yes. It is far below one million dollars.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five short ones, as the paper asks them. One. Which ministry looks after the Foreign Contribution Act? A: Finance. B: External Affairs. C: Home.
+N052 · Let us see what stayed with you. One. Which ministry looks after the Foreign Contribution Act? A: Finance. B: External Affairs. C: Home.
 
 > 1 C: "1. FCRA: which ministry?" · H: 5 s
 

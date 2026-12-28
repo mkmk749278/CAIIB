@@ -260,7 +260,7 @@ N059 · That it is responsible itself.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. Trading in shares with news that is not public. What is it called?
+N060 · I give you the question, you give me the word. One. Trading in shares with news that is not public. What is it called?
 
 > 1 C: "1. Trading with unpublished news → ?" · H: 5 s
 

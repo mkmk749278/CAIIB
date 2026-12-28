@@ -282,7 +282,7 @@ N065 · Keeping the books clean is one side of discipline; banks also have staff
 
 ## Attur, Swetanadhi Bank
 
-N066 · Now let us test you in a town of tapioca mills. At Swetanadhi Bank in Attur it is also evening, Parvathi closes, and Jaffer learns.
+N066 · Now you alone, in a town of tapioca mills. At Swetanadhi Bank in Attur it is also evening, Parvathi closes, and Jaffer learns.
 
 > 1 C: "Swetanadhi Bank, Attur"
 

@@ -286,7 +286,7 @@ N065 · No. Private banks may take part.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. Which body is the national nodal agency of the P-M-E-G-P?
+N066 · Take these five as a warm-up for the real day. One. Which body is the national nodal agency of the P-M-E-G-P?
 
 > 1 C: "1. PMEGP: national nodal agency?" · H: 5 s
 

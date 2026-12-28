@@ -292,7 +292,7 @@ N067 · Nothing, he came in time. And within ten working days.
 
 ## Five questions, the way they come in the paper
 
-N068 · Here are five as the paper asks them. One. On what is the interest of a savings account calculated? A: the lowest balance of the month. B: the balance of every day. C: the average of the first and the last day.
+N068 · Five marks are waiting here. One. On what is the interest of a savings account calculated? A: the lowest balance of the month. B: the balance of every day. C: the average of the first and the last day.
 
 > 1 C: "1. SB interest basis: A. monthly minimum · B. daily balance · C. average of first and last" · H: 7 s
 

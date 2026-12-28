@@ -220,7 +220,7 @@ N049 · She purchases it.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. Bill discounting is: fund based, or non-fund based?
+N050 · Now the exam side of all this. One. Bill discounting is: fund based, or non-fund based?
 
 > 1 C: "1. Bill discounting: fund-based or non-fund?" · H: 4 s
 

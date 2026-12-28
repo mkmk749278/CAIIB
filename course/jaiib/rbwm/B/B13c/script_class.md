@@ -292,7 +292,7 @@ N066 · Fifty thousand at the most.
 
 ## Five questions, the way they come in the paper
 
-N067 · Now five quick questions, the way the exam asks them. One. What is the limit for one payment by star ninety-nine hash?
+N067 · Here the paper likes to catch people. One. What is the limit for one payment by star ninety-nine hash?
 
 > 1 C: "1. *99#: limit?" · H: 5 s
 
@@ -334,7 +334,7 @@ N076 · America.
 
 ## From memory
 
-N077 · The bus rattles. Before we finish, let us check three things from memory. One. How much can one completely offline payment be, and how much in all?
+N077 · The bus rattles. Now the other way round, you explain and I listen. One. How much can one completely offline payment be, and how much in all?
 
 > 1 C: "Memory 1: offline: each? in all?" · H: 8 s
 
@@ -342,7 +342,7 @@ N078 · Five hundred, and two thousand. Two. Since when can ordinary people use 
 
 > 1 C: "Memory 2: retail e₹ since?" · H: 6 s
 
-N079 · Since December twenty twenty-two. And the last one. In which direction does the money transfer service work?
+N079 · Since December twenty twenty-two. Now the third. In which direction does the money transfer service work?
 
 > 1 C: "Memory 3: MTSS: which direction?" · H: 5 s
 

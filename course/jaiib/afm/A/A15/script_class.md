@@ -246,7 +246,7 @@ N056 · The cheque that is not presented.
 
 ## Villupuram, Varahanadhi Commercial Bank
 
-N057 · Now let us test you alone with a new firm. In Villupuram, Joseph at Varahanadhi Commercial Bank has the books of a groundnut trader, and Kalpana wants the figures.
+N057 · See how you do alone with a new firm. In Villupuram, Joseph at Varahanadhi Commercial Bank has the books of a groundnut trader, and Kalpana wants the figures.
 
 > 1 C: "Varahanadhi Commercial Bank, Villupuram"
 

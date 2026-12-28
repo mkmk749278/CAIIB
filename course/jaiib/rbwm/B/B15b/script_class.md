@@ -262,7 +262,7 @@ N059 · No.
 
 ## Five questions, the way they come in the paper
 
-N060 · And now five short ones, as they come in the exam. One. In which town is I-D-R-B-T?
+N060 · These are real favourites of the examiners. One. In which town is I-D-R-B-T?
 
 > 1 C: "1. IDRBT is in?" · H: 5 s
 
@@ -304,7 +304,7 @@ N069 · Infrastructure, platform and software as a service.
 
 ## From memory
 
-N070 · The groundnuts are nearly finished. Before we finish, let us check three things from memory. One. Which came first, the letter or the road?
+N070 · The groundnuts are nearly finished. Let me hear it from you. One. Which came first, the letter or the road?
 
 > 1 C: "Memory 1: first: SFMS or INFINET?" · H: 6 s
 
@@ -312,7 +312,7 @@ N071 · The road, INFINET. Two. Who owns IFTAS?
 
 > 1 C: "Memory 2: IFTAS belongs to?" · H: 5 s
 
-N072 · RBI. And the last one. Community cloud. Is that a service model, or a deployment model?
+N072 · RBI. Three. Community cloud. Is that a service model, or a deployment model?
 
 > 1 C: "Memory 3: "community": service model or form?" · H: 7 s
 

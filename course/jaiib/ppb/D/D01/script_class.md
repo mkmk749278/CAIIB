@@ -296,7 +296,7 @@ N067 · All the others who trust the bank, depositors, staff, the town.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. Inner convictions of a person. Are those ethics, or values?
+N068 · Pick up your pen. Five answers, one line each. One. Inner convictions of a person. Are those ethics, or values?
 
 > 1 C: "1. Inner convictions → ethics or values?" · H: 4 s
 

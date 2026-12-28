@@ -310,7 +310,7 @@ N071 · Wrong. Nineteen ninety-four.
 
 ## Bonacaud, Agasthiya Bank
 
-N072 · Now let us test you between tea bushes and mist. At Agasthiya Bank in Bonacaud, Lissy opens the door for the guests, and Naushad guesses who they are.
+N072 · Your turn, between tea bushes and mist. At Agasthiya Bank in Bonacaud, Lissy opens the door for the guests, and Naushad guesses who they are.
 
 > 1 C: "Agasthiya Bank, Bonacaud"
 

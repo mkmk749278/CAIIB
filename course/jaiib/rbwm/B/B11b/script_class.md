@@ -342,7 +342,7 @@ N079 · No. Interest from the first day.
 
 ## Five questions, the way they come in the paper
 
-N080 · Five from the paper. One. How long is the interest-free period, usually?
+N080 · Ready for the short questions? One. How long is the interest-free period, usually?
 
 > 1 C: "1. Interest-free period?" · H: 6 s
 
@@ -384,7 +384,7 @@ N089 · Two hundred and fifty.
 
 ## From memory
 
-N090 · Both bills lie open now, so let us check three things from memory. One. Two per cent a month. How much is it in a year, simply?
+N090 · Both bills lie open now. Say it as you would say it to a colleague. One. Two per cent a month. How much is it in a year, simply?
 
 > 1 C: "Memory 1: 2 % a month = ? a year" · H: 6 s
 
@@ -392,7 +392,7 @@ N091 · Twenty-four. Two. At least how many times must the bank let you change y
 
 > 1 C: "Memory 2: change of billing date: at least?" · H: 5 s
 
-N092 · Once. And the last one. On what is the minimum amount calculated, on the bill or on the limit?
+N092 · Once. Three. On what is the minimum amount calculated, on the bill or on the limit?
 
 > 1 C: "Memory 3: MAD on?" · H: 5 s
 

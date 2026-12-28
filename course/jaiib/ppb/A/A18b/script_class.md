@@ -234,7 +234,7 @@ N053 · No. He pays only for two messages.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five short ones, as the paper asks them. One. How many digits does an M-M-I-D have?
+N054 · Let me ask you like an examiner. One. How many digits does an M-M-I-D have?
 
 > 1 C: "1. MMID: digits?" · H: 4 s
 

@@ -264,7 +264,7 @@ N060 · No. The car itself must be insured, fully, with the bank's name.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. What is the moratorium of a car loan?
+N061 · What could they ask from all this? Five things. One. What is the moratorium of a car loan?
 
 > 1 C: "1. Car loan: moratorium?" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · Unsecured.
 
 ## From memory
 
-N071 · The ribbon lies on the floor, so let us check three things from memory. One. Which three amounts make the on-road price?
+N071 · The ribbon lies on the floor. Three things you should take home today. One. Which three amounts make the on-road price?
 
 > 1 C: "Memory 1: on-road price = ?" · H: 9 s
 
@@ -314,7 +314,7 @@ N072 · The shop price, the road tax, and the insurance. Two. Who has the car du
 
 > 1 C: "Memory 2: possession?" · H: 5 s
 
-N073 · The borrower. And the last one. Why does a bank work with car dealers?
+N073 · The borrower. Now the third. Why does a bank work with car dealers?
 
 > 1 C: "Memory 3: why dealers?" · H: 7 s
 

@@ -214,7 +214,7 @@ N048 · No. At least eight per cent of something else is missing.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. Which bank has the highest target: a commercial bank, a Small Finance Bank, or a Regional Rural Bank?
+N049 · Past papers liked these points. One. Which bank has the highest target: a commercial bank, a Small Finance Bank, or a Regional Rural Bank?
 
 > 1 C: "1. Highest PSL target?" · H: 5 s
 

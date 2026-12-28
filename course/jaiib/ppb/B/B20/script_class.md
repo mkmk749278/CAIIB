@@ -206,7 +206,7 @@ N046 · It does not count.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. Up to what amount does an education loan count?
+N047 · Here is what you came for, the marks. One. Up to what amount does an education loan count?
 
 > 1 C: "1. Education loan up to?" · H: 5 s
 

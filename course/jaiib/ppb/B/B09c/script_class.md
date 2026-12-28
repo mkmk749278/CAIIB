@@ -198,7 +198,7 @@ N044 · A mortgage by conditional sale.
 
 ## Five questions, the way they come in the paper
 
-N045 · Five from the paper. One. What charge is there on land and buildings?
+N045 · In the exam you get less than a minute for one. Let us try. One. What charge is there on land and buildings?
 
 > 1 C: "1. Charge on land and buildings?" · H: 4 s
 

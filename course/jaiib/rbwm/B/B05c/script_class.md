@@ -306,7 +306,7 @@ N070 · Never.
 
 ## Five questions, the way they come in the paper
 
-N071 · And now five short ones, as they come in the exam. One. Which paper of a company shows who may operate the account?
+N071 · Don't write, just answer. One. Which paper of a company shows who may operate the account?
 
 > 1 C: "1. Company: who may operate? Which paper?" · H: 6 s
 
@@ -348,7 +348,7 @@ N080 · No.
 
 ## From memory
 
-N081 · The chair may go home now, so let us check three things from memory. One. What does jointly and severally mean?
+N081 · The chair may go home now. Let me hear it from you. One. What does jointly and severally mean?
 
 > 1 C: "Memory 1: jointly and severally = ?" · H: 7 s
 
@@ -356,7 +356,7 @@ N082 · All together, and each one alone, for the whole debt. Two. When does a p
 
 > 1 C: "Memory 2: power of attorney ends when ?" · H: 7 s
 
-N083 · When the giver dies, or loses his mind, or is insolvent. And the last one. How many people does a public company need at the least?
+N083 · When the giver dies, or loses his mind, or is insolvent. One more. How many people does a public company need at the least?
 
 > 1 C: "Memory 3: public company: at least ?" · H: 5 s
 

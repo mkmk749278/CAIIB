@@ -242,7 +242,7 @@ N054 · Pay the sum back, with the interest for one day. No penalty.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five from the paper. One. Which one is always without recourse? A: factoring. B: forfaiting.
+N055 · Five marks are waiting here. One. Which one is always without recourse? A: factoring. B: forfaiting.
 
 > 1 C: "1. Always without recourse: A factoring · B forfaiting" · H: 5 s
 

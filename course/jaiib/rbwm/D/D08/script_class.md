@@ -326,7 +326,7 @@ N075 · Wait. Fifty-seven lakh would grow only to about sixty-one lakh fifty-six
 
 ## Five questions, the way they come in the paper
 
-N076 · Now five quick questions, the way the exam asks them. One. After how many months is the gain on a house long-term?
+N076 · How would this look in the exam hall? One. After how many months is the gain on a house long-term?
 
 > 1 C: "1. House: long-term after?" · H: 5 s
 
@@ -368,7 +368,7 @@ N085 · No.
 
 ## From memory
 
-N086 · The box of sweets is half empty. Before we finish, let us check three things from memory. One. What is the rate for a short-term gain on listed shares?
+N086 · The box of sweets is half empty. Before you go, tell me this much. One. What is the rate for a short-term gain on listed shares?
 
 > 1 C: "Memory 1: short-term, listed shares?" · H: 5 s
 
@@ -376,7 +376,7 @@ N087 · Twenty per cent. Two. When you sell something that you inherited, whose 
 
 > 1 C: "Memory 2: inherited: whose years count?" · H: 6 s
 
-N088 · Yours, and those of the previous owner. And the last one. For which assets can indexation still be used?
+N088 · Yours, and those of the previous owner. Now the third. For which assets can indexation still be used?
 
 > 1 C: "Memory 3: indexation still possible for?" · H: 7 s
 

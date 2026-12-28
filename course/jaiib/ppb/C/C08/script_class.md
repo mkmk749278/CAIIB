@@ -278,7 +278,7 @@ N063 · Too early. It must wait for six months.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five from the paper. One. Who issues the digital rupee?
+N064 · Five times the examiner knocks. One. Who issues the digital rupee?
 
 > 1 C: "1. e₹ issued by?" · H: 4 s
 

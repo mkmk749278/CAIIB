@@ -204,7 +204,7 @@ N045 · The oldest.
 
 ## Five questions, the way they come in the paper
 
-N046 · Five from the paper. One. Which Act governs the assignment of a debt? A: the SARFAESI Act. B: the Transfer of Property Act. C: the Sale of Goods Act.
+N046 · Try to be faster than me. One. Which Act governs the assignment of a debt? A: the SARFAESI Act. B: the Transfer of Property Act. C: the Sale of Goods Act.
 
 > 1 C: "1. Assignment of a debt: A SARFAESI · B Transfer of Property · C Sale of Goods" · H: 6 s
 

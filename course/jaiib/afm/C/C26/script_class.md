@@ -342,7 +342,7 @@ N078 · Only a micro, small or medium enterprise.
 
 ## Perambalur, Marudaiyar Bank
 
-N079 · Now let us test you with four branch cases at Marudaiyar Bank in Perambalur, where George sorts requests, and Selvanayaki asks him, which way fits?
+N079 · Now you work it out, with four branch cases at Marudaiyar Bank in Perambalur, where George sorts requests, and Selvanayaki asks him, which way fits?
 
 > 1 C: "Marudaiyar Bank, Perambalur"
 
@@ -380,7 +380,7 @@ N087 · Forfaiting.
 
 ## Five questions, the way the paper asks them
 
-N088 · George closes the last file, and now five questions, the way the paper asks them. First. After how many days may a commercial paper be bought back at the earliest?
+N088 · George closes the last file, and now five questions. First. After how many days may a commercial paper be bought back at the earliest?
 
 > 1 C: "1. CP BUYBACK: after ?" · H: 7 s
 

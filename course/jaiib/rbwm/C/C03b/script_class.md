@@ -250,7 +250,7 @@ N056 · The second factor.
 
 ## Five questions, the way they come in the paper
 
-N057 · And now five short ones, as they come in the exam. One. What are the three ways of mobile banking?
+N057 · The same things once more, in the words of the paper. One. What are the three ways of mobile banking?
 
 > 1 C: "1. Three ways of mobile banking?" · H: 8 s
 
@@ -292,7 +292,7 @@ N066 · Up to five thousand.
 
 ## From memory
 
-N067 · The rubber band is back on. Before we finish, let us check three things from memory. One. For how long may a bank serve only one telephone company?
+N067 · The rubber band is back on. Try it with your eyes shut. One. For how long may a bank serve only one telephone company?
 
 > 1 C: "Memory 1: one operator only: how long?" · H: 5 s
 
@@ -300,7 +300,7 @@ N068 · Six months. Two. What is the monthly limit for sending cash to someone w
 
 > 1 C: "Memory 2: cash-out: a month?" · H: 5 s
 
-N069 · Twenty-five thousand. And the last one. Which three roles in security must be separate?
+N069 · Twenty-five thousand. Three. Which three roles in security must be separate?
 
 > 1 C: "Memory 3: three separate roles?" · H: 9 s
 

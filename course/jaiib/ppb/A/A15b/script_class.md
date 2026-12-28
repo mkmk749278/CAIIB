@@ -210,7 +210,7 @@ N047 · It does not help her.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five short ones, as the paper asks them. One. How many days does the drawer have to pay after he got the notice? A: seven. B: fifteen. C: thirty.
+N048 · Five little ones, straight to the point. One. How many days does the drawer have to pay after he got the notice? A: seven. B: fifteen. C: thirty.
 
 > 1 C: "1. Drawer pays within?" · H: 5 s
 

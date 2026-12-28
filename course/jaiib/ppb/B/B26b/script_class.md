@@ -262,7 +262,7 @@ N059 · No. The first one has two to three years.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. How large is the revolving fund for one group today?
+N060 · Say each answer aloud, even on the bus. One. How large is the revolving fund for one group today?
 
 > 1 C: "1. Revolving fund today?" · H: 5 s
 

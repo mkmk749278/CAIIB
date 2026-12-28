@@ -230,7 +230,7 @@ N052 · That is wrong. If the draft is genuine, he must be paid.
 
 ## Five questions, the way they come in the paper
 
-N053 · Five short ones, as the paper asks them. One. What must a customer sign, before he gets a second draft? A: a guarantee. B: an indemnity. C: a bailment.
+N053 · Try to be faster than me. One. What must a customer sign, before he gets a second draft? A: a guarantee. B: an indemnity. C: a bailment.
 
 > 1 C: "1. Duplicate DD: which contract?" · H: 5 s
 

@@ -334,7 +334,7 @@ N076 · One per cent less interest.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five questions from past papers now. One. What is the moratorium of an education loan?
+N077 · Now the questions that others got in the exam. One. What is the moratorium of an education loan?
 
 > 1 C: "1. Education loan: moratorium?" · H: 6 s
 
@@ -376,7 +376,7 @@ N086 · Seven and a half lakh.
 
 ## From memory
 
-N087 · The letter is folded again, so let us check three things from memory. One. How much of a default does the government guarantee bear?
+N087 · The letter is folded again. And what is in your head now? One. How much of a default does the government guarantee bear?
 
 > 1 C: "Memory 1: guarantee covers?" · H: 5 s
 
@@ -384,7 +384,7 @@ N088 · Seventy-five per cent. Two. Up to what percentage of the tuition fee can
 
 > 1 C: "Memory 2: books, computer: up to?" · H: 5 s
 
-N089 · Twenty per cent. And the last one. Who always signs together with the student?
+N089 · Twenty per cent. Three. Who always signs together with the student?
 
 > 1 C: "Memory 3: joint borrower?" · H: 5 s
 

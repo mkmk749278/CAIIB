@@ -310,7 +310,7 @@ N071 · No. The bank deducts the tax, and that is enough.
 
 ## Five questions, the way the paper asks them
 
-N072 · The little train whistles, and we take five questions, the way the paper asks them. First. Who files form two?
+N072 · The little train whistles, and we take five questions. First. Who files form two?
 
 > 1 C: "1. ITR-2: WHO?" · H: 8 s
 

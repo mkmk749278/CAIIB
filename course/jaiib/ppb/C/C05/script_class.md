@@ -282,7 +282,7 @@ N064 · Tokens.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. Which card has a microprocessor chip in it?
+N065 · Suppose the paper opens in front of you today. One. Which card has a microprocessor chip in it?
 
 > 1 C: "1. Card with a microprocessor chip?" · H: 4 s
 

@@ -208,7 +208,7 @@ N047 · Four per cent. Eleven points are missing.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five from the paper. One. Bank credit minus rediscounted bills. What do we call it?
+N048 · Here the paper likes to catch people. One. Bank credit minus rediscounted bills. What do we call it?
 
 > 1 C: "1. Bank credit − bills rediscounted = ?" · H: 5 s
 

@@ -352,7 +352,7 @@ N081 · In twenty twenty-nine.
 
 ## Five questions, the way they come in the paper
 
-N082 · Five from the paper. One. How many officially valid documents are there?
+N082 · In the exam you get less than a minute for one. Let us try. One. How many officially valid documents are there?
 
 > 1 C: "1. How many OVDs?" · H: 4 s
 
@@ -394,7 +394,7 @@ N091 · Yes.
 
 ## From memory
 
-N092 · Nine papers, two piles, so let us check three things from memory. One. Name four of the six documents.
+N092 · Nine papers, two piles. Now you tell me. One. Name four of the six documents.
 
 > 1 C: "Memory 1: four of the six OVDs?" · H: 14 s
 
@@ -402,7 +402,7 @@ N093 · Passport, driving licence, Aadhaar, voter card, job card, letter of the 
 
 > 1 C: "Memory 2: upload within ?" · H: 5 s
 
-N094 · Ten. And the last one. May we tell a customer that he is high risk?
+N094 · Ten. Three. May we tell a customer that he is high risk?
 
 > 1 C: "Memory 3: tell him he is high risk?" · H: 5 s
 

@@ -216,7 +216,7 @@ N048 · On Friday.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. S-M-A two is: A, up to thirty days. B, thirty-one to sixty. C, sixty-one to ninety. Which one is right?
+N049 · Let me play the examiner. One. S-M-A two is: A, up to thirty days. B, thirty-one to sixty. C, sixty-one to ninety. Which one is right?
 
 > 1 C: "1. SMA-2: A up to 30 · B 31–60 · C 61–90 days" · H: 5 s
 

@@ -234,7 +234,7 @@ N053 · No, thirty.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five from the paper. One. How much may a bank lend on listed shares?
+N054 · Take these five as a warm-up for the real day. One. How much may a bank lend on listed shares?
 
 > 1 C: "1. Loan on listed shares: maximum?" · H: 5 s
 

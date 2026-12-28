@@ -278,7 +278,7 @@ N063 · No. The bank is responsible for its agent.
 
 ## Five questions, the way they come in the paper
 
-N064 · Let us take five questions of the kind that comes in the paper. One. How is a direct selling agent paid?
+N064 · Suppose the paper opens in front of you today. One. How is a direct selling agent paid?
 
 > 1 C: "1. DSA paid by?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · The direct selling agent.
 
 ## From memory
 
-N074 · Vikram folds up his table. Before we finish, let us check three things from memory. One. What are the three ways to reach the customer?
+N074 · Vikram folds up his table. Now the other way round, you explain and I listen. One. What are the three ways to reach the customer?
 
 > 1 C: "Memory 1: three delivery models?" · H: 8 s
 
@@ -328,7 +328,7 @@ N075 · Own staff, outsourced agents, and partnerships. Two. Which work may a ba
 
 > 1 C: "Memory 2: never outsourced?" · H: 7 s
 
-N076 · Internal audit, for example, or compliance. And the last one. Where must the code of conduct for selling agents be published?
+N076 · Internal audit, for example, or compliance. One more. Where must the code of conduct for selling agents be published?
 
 > 1 C: "Memory 3: code for DSAs is found?" · H: 5 s
 

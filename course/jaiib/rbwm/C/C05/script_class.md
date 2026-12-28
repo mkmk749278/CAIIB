@@ -278,7 +278,7 @@ N063 · Minus five.
 
 ## Five questions, the way they come in the paper
 
-N064 · Five questions from past papers now. One. What is the long-term aim of C-R-M?
+N064 · Let us earn some marks. One. What is the long-term aim of C-R-M?
 
 > 1 C: "1. Long-term aim of CRM?" · H: 7 s
 
@@ -320,7 +320,7 @@ N073 · No. It tries to minimise it.
 
 ## From memory
 
-N074 · Chethan has been measured. Before we finish, let us check three things from memory. One. C-R-M is a strategy that brings together which three things?
+N074 · Chethan has been measured. Three questions, no notes. One. C-R-M is a strategy that brings together which three things?
 
 > 1 C: "Memory 1: strategy of three things?" · H: 8 s
 
@@ -328,7 +328,7 @@ N075 · People, processes, technology. Two. What is up-selling?
 
 > 1 C: "Memory 2: up-selling?" · H: 6 s
 
-N076 · Offering a higher version of the same product. And the last one. Which customers are left out of the net promoter score?
+N076 · Offering a higher version of the same product. And number three. Which customers are left out of the net promoter score?
 
 > 1 C: "Memory 3: NPS leaves out?" · H: 6 s
 

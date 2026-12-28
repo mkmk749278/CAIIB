@@ -446,7 +446,7 @@ N104 · Per passenger-kilometre.
 
 ## Five questions, the way the paper asks them
 
-N105 · Karpagam lets him breathe, and we take five questions, the way the paper asks them. First. What makes up the prime cost?
+N105 · Karpagam lets him breathe, and we take five questions. First. What makes up the prime cost?
 
 > 1 C: "1. PRIME COST = ?" · H: 9 s
 

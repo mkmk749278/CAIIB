@@ -224,7 +224,7 @@ N050 · Four per cent, and ten crore.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. A substandard asset has been an N-P-A for: A, up to six months. B, up to twelve months. C, up to eighteen months. Which one is right?
+N051 · This is how it comes on the screen. One. A substandard asset has been an N-P-A for: A, up to six months. B, up to twelve months. C, up to eighteen months. Which one is right?
 
 > 1 C: "1. Substandard: A 6 · B 12 · C 18 months" · H: 5 s
 

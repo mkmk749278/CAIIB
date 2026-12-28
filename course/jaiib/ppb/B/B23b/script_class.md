@@ -252,7 +252,7 @@ N057 · That the council is only for micro and small suppliers.
 
 ## Five questions, the way they come in the paper
 
-N058 · Five from the paper. One. What is the longest credit period that can be agreed with a micro supplier?
+N058 · Now forget the branch for a minute. You are in the exam hall. One. What is the longest credit period that can be agreed with a micro supplier?
 
 > 1 C: "1. Longest agreed period?" · H: 5 s
 

@@ -296,7 +296,7 @@ N068 · With G-S-T-R three B.
 
 ## Meykarungulam, Kovilur Bank
 
-N069 · Now let us test you in Meykarungulam, a small place between palm trees. At Kovilur Bank, Pandiyan is looking at three loan files, and Kathija wants to know whether their GST papers can be right.
+N069 · Now you do the work, in Meykarungulam, a small place between palm trees. At Kovilur Bank, Pandiyan is looking at three loan files, and Kathija wants to know whether their GST papers can be right.
 
 > 1 C: "Kovilur Bank, Meykarungulam"
 
@@ -334,7 +334,7 @@ N077 · The tenth.
 
 ## Five questions, the way the paper asks them
 
-N078 · Pandiyan stamps the files, and we take five questions, the way the paper asks them. First. The registration limit for services?
+N078 · Pandiyan stamps the files, and we take five questions. First. The registration limit for services?
 
 > 1 C: "1. SERVICES: LIMIT?" · H: 6 s
 

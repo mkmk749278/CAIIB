@@ -218,7 +218,7 @@ N049 · They stay closed until it is decided.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper now. One. Who has the right to information? A: every person in India. B: every citizen. C: every company.
+N050 · Now I ask, and you answer before I do. One. Who has the right to information? A: every person in India. B: every citizen. C: every company.
 
 > 1 C: "1. Right to information: A every person · B every citizen · C every company" · H: 6 s
 

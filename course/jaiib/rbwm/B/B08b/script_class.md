@@ -296,7 +296,7 @@ N067 · No, nothing at all.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. On which amount is pre-E-M-I interest calculated?
+N068 · Suppose the paper opens in front of you today. One. On which amount is pre-E-M-I interest calculated?
 
 > 1 C: "1. Pre-EMI interest on?" · H: 6 s
 
@@ -338,7 +338,7 @@ N077 · A top-up loan.
 
 ## From memory
 
-N078 · The shoes are ruined, so let us check three things from memory. One. Which loan, besides one for a house in construction, is paid out in parts?
+N078 · The shoes are ruined. Do you have it without the board? One. Which loan, besides one for a house in construction, is paid out in parts?
 
 > 1 C: "Memory 1: also paid in parts?" · H: 5 s
 
@@ -346,7 +346,7 @@ N079 · The education loan. Two. Within how many months after the house is ready
 
 > 1 C: "Memory 2: completion certificate within?" · H: 5 s
 
-N080 · Three. And the last one. For whom is step-down good?
+N080 · Three. And three. For whom is step-down good?
 
 > 1 C: "Memory 3: step-down for?" · H: 5 s
 

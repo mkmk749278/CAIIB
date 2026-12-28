@@ -314,7 +314,7 @@ N071 · Thirty rupees.
 
 ## Five questions, the way they come in the paper
 
-N072 · Five questions from past papers now. One. What is the main advantage of a mutual fund over a single share?
+N072 · Five marks are waiting here. One. What is the main advantage of a mutual fund over a single share?
 
 > 1 C: "1. Fund against single shares: main gain?" · H: 6 s
 
@@ -356,7 +356,7 @@ N081 · An index fund.
 
 ## From memory
 
-N082 · The notes are in the envelope. Before we finish, let us check three things from memory. One. How do you calculate the net asset value?
+N082 · The notes are in the envelope. Tell me, as if I had missed this class. One. How do you calculate the net asset value?
 
 > 1 C: "Memory 1: NAV?" · H: 8 s
 
@@ -364,7 +364,7 @@ N083 · Assets minus what the fund owes, divided by the number of units. Two. Fo
 
 > 1 C: "Memory 2: withdrawal plan: for?" · H: 6 s
 
-N084 · For somebody who needs a regular income, like a retired person. And the last one. Which charge has been abolished, the entry load or the exit load?
+N084 · For somebody who needs a regular income, like a retired person. Three. Which charge has been abolished, the entry load or the exit load?
 
 > 1 C: "Memory 3: abolished: entry or exit load?" · H: 5 s
 

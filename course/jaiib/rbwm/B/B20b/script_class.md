@@ -264,7 +264,7 @@ N060 · No. Ten per cent. He has paid almost everything.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. From what loan amount does SARFAESI apply?
+N061 · Try to be faster than me. One. From what loan amount does SARFAESI apply?
 
 > 1 C: "1. SARFAESI: dues above?" · H: 5 s
 
@@ -306,7 +306,7 @@ N070 · Farm land.
 
 ## From memory
 
-N071 · Our feet are dry again, so let us check three things from memory. One. What share must still be due?
+N071 · Our feet are dry again. Let us see what is left when the notes are shut. One. What share must still be due?
 
 > 1 C: "Memory 1: still due, at least?" · H: 6 s
 
@@ -314,7 +314,7 @@ N072 · A fifth. Two. In what two forms does an A-R-C usually pay for a bad loan
 
 > 1 C: "Memory 2: ARC pays in?" · H: 7 s
 
-N073 · In cash and security receipts. And the last one. What makes the bank first in the queue, before the taxes?
+N073 · In cash and security receipts. Three. What makes the bank first in the queue, before the taxes?
 
 > 1 C: "Memory 3: first before taxes, if?" · H: 6 s
 

@@ -284,7 +284,7 @@ N065 · For soap, yes. A service needs seven.
 
 ## Five questions, the way they come in the paper
 
-N066 · Let us take five questions of the kind that comes in the paper. One. Which three Ps are added for services?
+N066 · This is how it comes on the screen. One. Which three Ps are added for services?
 
 > 1 C: "1. Three added Ps?" · H: 9 s
 
@@ -326,7 +326,7 @@ N075 · No.
 
 ## From memory
 
-N076 · The napkin has dried. Before we finish, let us check three things from memory. One. The first four Ps?
+N076 · The napkin has dried. Say it as you would say it to a colleague. One. The first four Ps?
 
 > 1 C: "Memory 1: the 4 Ps?" · H: 9 s
 
@@ -334,7 +334,7 @@ N077 · Product, price, place, promotion. Two. What do we mean when we say a ser
 
 > 1 C: "Memory 2: inseparable?" · H: 7 s
 
-N078 · It is made and used at the same moment. And the last one. Which P has lost its walls?
+N078 · It is made and used at the same moment. The last one. Which P has lost its walls?
 
 > 1 C: "Memory 3: P without walls?" · H: 5 s
 

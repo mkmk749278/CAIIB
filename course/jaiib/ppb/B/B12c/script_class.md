@@ -225,7 +225,7 @@ N050 · One crore.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. How many days does the notice under Section thirteen, sub-section two, give?
+N051 · The same things once more, in the words of the paper. One. How many days does the notice under Section thirteen, sub-section two, give?
 
 > 1 C: "1. s. 13(2) notice: days?" · H: 5 s
 

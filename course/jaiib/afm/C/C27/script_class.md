@@ -334,7 +334,7 @@ N077 · The brokerage.
 
 ## Palacode, Nagavathi Bank
 
-N078 · Now let us test you with tomatoes in Palacode. At Nagavathi Bank, Haroon has a crate under his desk, and Kavinila asks him one thing after the other.
+N078 · Same rules, new faces, with tomatoes in Palacode. At Nagavathi Bank, Haroon has a crate under his desk, and Kavinila asks him one thing after the other.
 
 > 1 C: "Nagavathi Bank, Palacode"
 
@@ -372,7 +372,7 @@ N086 · Yes. Only sixteen hundred is left.
 
 ## Five questions, the way the paper asks them
 
-N087 · Haroon wipes tomato juice from the slip, and you get five questions, the way the paper asks them. First. In which Act do we find the Reserve Bank's definition of a derivative?
+N087 · Haroon wipes tomato juice from the slip, and you get five questions. First. In which Act do we find the Reserve Bank's definition of a derivative?
 
 > 1 C: "1. DERIVATIVE defined in which ACT?" · H: 8 s
 

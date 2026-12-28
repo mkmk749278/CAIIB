@@ -284,7 +284,7 @@ N065 · Three hundred and sixty rupees.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. How many notes does a Bulk Note Acceptor take at one time?
+N066 · The same things once more, in the words of the paper. One. How many notes does a Bulk Note Acceptor take at one time?
 
 > 1 C: "1. BNA: notes at one time?" · H: 5 s
 

@@ -288,7 +288,7 @@ N066 · Multiple costing.
 
 ## Usilampatti, Sweta Bank
 
-N067 · Now let us test you in Usilampatti, on a market day. At Sweta Bank, Susila has customers of every kind, and Jothi asks her about the right costing for each.
+N067 · Now try yourself in Usilampatti, on a market day. At Sweta Bank, Susila has customers of every kind, and Jothi asks her about the right costing for each.
 
 > 1 C: "Sweta Bank, Usilampatti"
 
@@ -326,7 +326,7 @@ N075 · Multiple costing.
 
 ## Five questions, the way the paper asks them
 
-N076 · The market bell rings, and we take five questions, the way the paper asks them. First. Which costing is for buses, hotels and hospitals?
+N076 · The market bell rings, and we take five questions. First. Which costing is for buses, hotels and hospitals?
 
 > 1 C: "1. BUS · HOTEL · HOSPITAL: ?" · H: 6 s
 

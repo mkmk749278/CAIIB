@@ -390,7 +390,7 @@ N090 · The rule is, closing minus opening, plus depreciation.
 
 ## Manjoor, Mukurthi Bank
 
-N091 · Now let us test you, chalk in hand. At Mukurthi Bank in Manjoor, Leela and Anwar sort the bills of a vegetable cold store.
+N091 · Now you alone, chalk in hand. At Mukurthi Bank in Manjoor, Leela and Anwar sort the bills of a vegetable cold store.
 
 > 1 C: "Mukurthi Bank, Manjoor"
 

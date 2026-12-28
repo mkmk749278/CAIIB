@@ -288,7 +288,7 @@ N066 · The market price of the share.
 
 ## Five questions, the way they come in the paper
 
-N067 · Now for five questions of the kind that come in the paper. One. What is the basic aim of investing?
+N067 · Past papers liked these points. One. What is the basic aim of investing?
 
 > 1 C: "1. Basic aim of investment?" · H: 6 s
 
@@ -330,7 +330,7 @@ N076 · The passive one.
 
 ## From memory
 
-N077 · Lokesh wraps his framed share up again. Before we finish, let us check three things from memory. One. Which risk can you reduce by diversification?
+N077 · Lokesh wraps his framed share up again. Now it is only you and your memory. One. Which risk can you reduce by diversification?
 
 > 1 C: "Memory 1: goes away by diversification?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Unsystematic risk. Two. In the Treynor ratio, what do we divide by?
 
 > 1 C: "Memory 2: Treynor divides by?" · H: 5 s
 
-N079 · By beta. And the last one. What does an investment manager write down first?
+N079 · By beta. And number three. What does an investment manager write down first?
 
 > 1 C: "Memory 3: investment manager's first step?" · H: 6 s
 

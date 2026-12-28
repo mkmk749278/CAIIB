@@ -224,7 +224,7 @@ N050 · One hundred and twenty-five per cent.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. What is the highest L-T-V for a home loan of twenty-five lakh?
+N051 · Your turn. I keep it short, and so do you. One. What is the highest L-T-V for a home loan of twenty-five lakh?
 
 > 1 C: "1. Home loan Rs 25 lakh: max LTV?" · H: 5 s
 

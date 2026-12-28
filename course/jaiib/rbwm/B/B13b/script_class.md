@@ -338,7 +338,7 @@ N077 · No. It is in his bank account.
 
 ## Five questions, the way they come in the paper
 
-N078 · Let us take five questions of the kind that comes in the paper. One. By what is a customer identified in U-P-I?
+N078 · Past papers liked these points. One. By what is a customer identified in U-P-I?
 
 > 1 C: "1. UPI: customer identified by?" · H: 6 s
 
@@ -380,7 +380,7 @@ N087 · It is blocked.
 
 ## From memory
 
-N088 · The coconut is empty. Before we finish, let us check three things from memory. One. Name the four who take part in a U-P-I payment.
+N088 · The coconut is empty. Try it with your eyes shut. One. Name the four who take part in a U-P-I payment.
 
 > 1 C: "Memory 1: four parties?" · H: 11 s
 
@@ -388,7 +388,7 @@ N089 · The two apps, and the two banks. Two. Do you type the secret number when
 
 > 1 C: "Memory 2: PIN to receive?" · H: 5 s
 
-N090 · Never. And the last one. How fast must a failed IMPS payment come back?
+N090 · Never. How fast must a failed IMPS payment come back?
 
 > 1 C: "Memory 3: failed IMPS: back within?" · H: 5 s
 

@@ -336,7 +336,7 @@ N078 · He corrects it, and both sides read one lakh fifty thousand.
 
 ## Sankarankovil, Shanmuganadhi Bank
 
-N079 · Now let us test you in another town. At Shanmuganadhi Bank in Sankarankovil, Kanagavalli checks the papers of a cloth shop that wants a loan. Prabhu holds the shop's trial balance.
+N079 · This time you decide, in another town. At Shanmuganadhi Bank in Sankarankovil, Kanagavalli checks the papers of a cloth shop that wants a loan. Prabhu holds the shop's trial balance.
 
 > 1 C: "Shanmuganadhi Bank, Sankarankovil"
 

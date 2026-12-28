@@ -292,7 +292,7 @@ N067 · No. It is a depository participant.
 
 ## Five questions, the way they come in the paper
 
-N068 · And now five short ones, as they come in the exam. One. What are the names of the two depositories?
+N068 · Take these five as a warm-up for the real day. One. What are the names of the two depositories?
 
 > 1 C: "1. Two depositories?" · H: 6 s
 
@@ -334,7 +334,7 @@ N077 · At least five hundred crore.
 
 ## From memory
 
-N078 · The frame hangs straight again. Before we finish, let us check three things from memory. One. Who gets the dividend on electronic shares, the depository or you?
+N078 · The frame hangs straight again. Now the other way round, you explain and I listen. One. Who gets the dividend on electronic shares, the depository or you?
 
 > 1 C: "Memory 1: dividend goes to?" · H: 5 s
 
@@ -342,7 +342,7 @@ N079 · You do. Two. What are the three kinds of factoring?
 
 > 1 C: "Memory 2: three kinds of factoring?" · H: 8 s
 
-N080 · With recourse, without recourse, and with limited recourse. And the last one. Where is the sale of bills registered?
+N080 · With recourse, without recourse, and with limited recourse. Three. Where is the sale of bills registered?
 
 > 1 C: "Memory 3: registered with?" · H: 5 s
 

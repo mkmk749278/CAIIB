@@ -186,7 +186,7 @@ N041 · The bank.
 
 ## Five questions, the way they come in the paper
 
-N042 · Five from the paper. One. Why was CERSAI set up? A: to fix interest rates. B: to stop several loans on one property.
+N042 · Don't write, just answer. One. Why was CERSAI set up? A: to fix interest rates. B: to stop several loans on one property.
 
 > 1 C: "1. Purpose of CERSAI: A interest rates · B stop multiple loans on one asset" · H: 6 s
 

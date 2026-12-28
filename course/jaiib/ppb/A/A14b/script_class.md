@@ -226,7 +226,7 @@ N051 · More easily. It stays liable even if nobody tells it. That is the facult
 
 ## Five questions, the way they come in the paper
 
-N052 · Five short ones, as the paper asks them. One. Which crossing is not in the Negotiable Instruments Act? A: special. B: account payee. C: not negotiable.
+N052 · Cover your notes for these. One. Which crossing is not in the Negotiable Instruments Act? A: special. B: account payee. C: not negotiable.
 
 > 1 C: "1. Not recognised by the NI Act?" · H: 6 s
 

@@ -316,7 +316,7 @@ N072 · The delivery gap. The rule is there, and nobody keeps it.
 
 ## Five questions, the way they come in the paper
 
-N073 · Now five quick questions, the way the exam asks them. One. What does a customer mainly expect when he buys a service that he cannot touch?
+N073 · How would this look in the exam hall? One. What does a customer mainly expect when he buys a service that he cannot touch?
 
 > 1 C: "1. Intangible service: main expectation?" · H: 7 s
 
@@ -358,7 +358,7 @@ N082 · Gap five, the customer's gap.
 
 ## From memory
 
-N083 · The notebook is shut, so let us check three things from memory. One. Which word is made of the five first letters?
+N083 · The notebook is shut. Say it as you would say it to a colleague. One. Which word is made of the five first letters?
 
 > 1 C: "Memory 1: five letters?" · H: 5 s
 
@@ -366,7 +366,7 @@ N084 · RATER. Two. What are the three parts of empathy?
 
 > 1 C: "Memory 2: inside empathy?" · H: 10 s
 
-N085 · Access, communication, and understanding the customer. And the last one. In which market do banks work today, a buyer's or a seller's?
+N085 · Access, communication, and understanding the customer. Three. In which market do banks work today, a buyer's or a seller's?
 
 > 1 C: "Memory 3: today's market?" · H: 5 s
 

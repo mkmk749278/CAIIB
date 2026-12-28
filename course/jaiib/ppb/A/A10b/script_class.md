@@ -312,7 +312,7 @@ N072 · The scooter. The amount has spoken for him.
 
 ## Five questions, the way they come in the paper
 
-N073 · Five short ones, in the words of the paper. One. Which is the banker's general lien? A: Section one hundred and seventy. B: Section one hundred and seventy-one.
+N073 · Quick answers now, one breath each. One. Which is the banker's general lien? A: Section one hundred and seventy. B: Section one hundred and seventy-one.
 
 > 1 C: "1. General lien: s. 170 or s. 171?" · H: 5 s
 

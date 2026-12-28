@@ -208,7 +208,7 @@ N046 · Against his money.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. How many days of grace does a usance bill have?
+N047 · One line of question, one line of answer. One. How many days of grace does a usance bill have?
 
 > 1 C: "1. Usance bill: days of grace?" · H: 4 s
 

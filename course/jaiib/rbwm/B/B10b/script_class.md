@@ -296,7 +296,7 @@ N068 · Yes. Four lakh is exactly ten per cent of forty.
 
 ## Five questions, the way they come in the paper
 
-N069 · Five questions from past papers now. One. What kind of benchmark is compulsory for new floating loans to individuals?
+N069 · Now without the story, only the facts. One. What kind of benchmark is compulsory for new floating loans to individuals?
 
 > 1 C: "1. New floating retail loans: benchmark?" · H: 6 s
 
@@ -338,7 +338,7 @@ N078 · Ten per cent.
 
 ## From memory
 
-N079 · Suresh has folded his papers. Before we finish, let us check three things from memory. One. What does the bank add to the benchmark to get the customer's rate?
+N079 · Suresh has folded his papers. Think back to the start of the class. One. What does the bank add to the benchmark to get the customer's rate?
 
 > 1 C: "Memory 1: benchmark + ?" · H: 5 s
 
@@ -346,7 +346,7 @@ N080 · The spread. Two. In co-lending, within how many days must the partner's 
 
 > 1 C: "Memory 2: transfer within?" · H: 5 s
 
-N081 · Fifteen. And the last one. What does the negative carry in the M-C-L-R come from?
+N081 · Fifteen. Three. What does the negative carry in the M-C-L-R come from?
 
 > 1 C: "Memory 3: negative carry on ?" · H: 6 s
 

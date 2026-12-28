@@ -284,7 +284,7 @@ N065 · Eight thousand seven hundred and fifty rupees.
 
 ## Five questions, the way they come in the paper
 
-N066 · Now five questions, the way the paper asks them. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
+N066 · The same things once more, in the words of the paper. One. A home loan of twenty-five lakh. What is the minimum margin of the borrower?
 
 > 1 C: "1. Loan Rs 25 lakh: minimum margin?" · H: 6 s
 
@@ -326,7 +326,7 @@ N075 · A quarter of one per cent.
 
 ## From memory
 
-N076 · The wedding card is in the file. Before we finish, let us check three things from memory. One. What is the longest time for a home loan, usually?
+N076 · The wedding card is in the file. Tell me, as if I had missed this class. One. What is the longest time for a home loan, usually?
 
 > 1 C: "Memory 1: longest tenure?" · H: 5 s
 
@@ -334,7 +334,7 @@ N077 · Thirty years. Two. How do we find the risk weighted assets of a loan?
 
 > 1 C: "Memory 2: RWA = ?" · H: 7 s
 
-N078 · The loan, times its risk weight. And the last one. If house and income give two different amounts, which one is right?
+N078 · The loan, times its risk weight. Three. If house and income give two different amounts, which one is right?
 
 > 1 C: "Memory 3: two amounts → which?" · H: 5 s
 

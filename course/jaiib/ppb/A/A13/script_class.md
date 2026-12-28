@@ -248,7 +248,7 @@ N055 · No. He never lived abroad. For his left-over dirhams there is the small 
 
 ## Five questions, the way they come in the paper
 
-N056 · Five short ones, as the paper asks them. One. How much of his export earnings may a man put into an E-E-F-C account? A: fifty per cent. B: seventy per cent. C: one hundred per cent.
+N056 · How would this look in the exam hall? One. How much of his export earnings may a man put into an E-E-F-C account? A: fifty per cent. B: seventy per cent. C: one hundred per cent.
 
 > 1 C: "1. EEFC: 50 / 70 / 100 %?" · H: 5 s
 

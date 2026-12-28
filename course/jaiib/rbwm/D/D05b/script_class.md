@@ -292,7 +292,7 @@ N067 · No. The higher return is only possible, not certain.
 
 ## Five questions, the way they come in the paper
 
-N068 · Now five quick questions, the way the exam asks them. One. What is the basic trade-off of an investor?
+N068 · Pick up your pen. Five answers, one line each. One. What is the basic trade-off of an investor?
 
 > 1 C: "1. Basic trade-off?" · H: 5 s
 
@@ -334,7 +334,7 @@ N077 · On asset allocation.
 
 ## From memory
 
-N078 · The rain has stopped. Before we finish, let us check three things from memory. One. What are the four tools of the manager?
+N078 · The rain has stopped. Let us see what is left when the notes are shut. One. What are the four tools of the manager?
 
 > 1 C: "Memory 1: four elements?" · H: 10 s
 
@@ -342,7 +342,7 @@ N079 · Asset allocation, diversification, rebalancing, tax-loss harvesting. Two
 
 > 1 C: "Memory 2: beta = 1?" · H: 6 s
 
-N080 · The share moves just like the market. And the last one. At which correlation does diversification not help at all?
+N080 · The share moves just like the market. Three. At which correlation does diversification not help at all?
 
 > 1 C: "Memory 3: no help if correlation is?" · H: 6 s
 

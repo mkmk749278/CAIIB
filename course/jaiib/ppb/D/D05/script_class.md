@@ -294,7 +294,7 @@ N067 · Whether the rules are kept, and whether the customers are satisfied.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. How do you recognise somebody's work ethics: by his certificates, or by the way he handles his duties?
+N068 · Let us see what stayed with you. One. How do you recognise somebody's work ethics: by his certificates, or by the way he handles his duties?
 
 > 1 C: "1. Work ethics seen in: certificates or handling of duties?" · H: 5 s
 

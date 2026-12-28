@@ -214,7 +214,7 @@ N048 · For fourteen.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five short ones, as the paper asks them. One. Until which age can one join the Atal Pension Yojana?
+N049 · Now a few that cost no time, if you know them. One. Until which age can one join the Atal Pension Yojana?
 
 > 1 C: "1. APY: maximum entry age?" · H: 5 s
 

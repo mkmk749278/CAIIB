@@ -186,7 +186,7 @@ N041 · Given it more time, up to ninety days.
 
 ## Five questions, the way they come in the paper
 
-N042 · Five from the paper. One. Who decides about the insolvency of a single person? A: N-C-L-T. B: D-R-T. C: the High Court.
+N042 · Suppose the paper opens in front of you today. One. Who decides about the insolvency of a single person? A: N-C-L-T. B: D-R-T. C: the High Court.
 
 > 1 C: "1. Individual: A NCLT · B DRT · C High Court" · H: 5 s
 

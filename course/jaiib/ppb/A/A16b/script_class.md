@@ -238,7 +238,7 @@ N054 · No, and he must go to the record room. The collecting bank keeps it for 
 
 ## Five questions, the way they come in the paper
 
-N055 · Five short ones, as the paper asks them. One. How many pictures are taken of a cheque, and which one is grey?
+N055 · Say each answer aloud, even on the bus. One. How many pictures are taken of a cheque, and which one is grey?
 
 > 1 C: "1. CTS: images? grey one?" · H: 6 s
 

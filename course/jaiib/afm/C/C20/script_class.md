@@ -366,7 +366,7 @@ N084 · Like equity.
 
 ## Sattur, Tirumani Bank
 
-N085 · Now let us test you with a match factory in Sattur. At Tirumani Bank, Subbulakshmi reads the file, and Ezhil is not allowed to light the lamp.
+N085 · Now show what you can do with a match factory in Sattur. At Tirumani Bank, Subbulakshmi reads the file, and Ezhil is not allowed to light the lamp.
 
 > 1 C: "Tirumani Bank, Sattur · match factory"
 
@@ -404,7 +404,7 @@ N093 · They cost about as much as equity.
 
 ## Five questions, the way the paper asks them
 
-N094 · Subbulakshmi opens a window, and you get five questions, the way the paper asks them. First. Which source has no tax shield, a bond or a preference share?
+N094 · Subbulakshmi opens a window, and you get five questions. First. Which source has no tax shield, a bond or a preference share?
 
 > 1 C: "1. NO TAX SHIELD: BOND or PREFERENCE SHARE?" · H: 7 s
 

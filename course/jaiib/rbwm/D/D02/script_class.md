@@ -268,7 +268,7 @@ N061 · No. It belongs to category one.
 
 ## Five questions, the way they come in the paper
 
-N062 · Now five quick questions, the way the exam asks them. One. Which alternative asset is known for using borrowed money?
+N062 · Ready for the short questions? One. Which alternative asset is known for using borrowed money?
 
 > 1 C: "1. Alternative asset that uses leverage?" · H: 6 s
 
@@ -310,7 +310,7 @@ N071 · One crore rupees.
 
 ## From memory
 
-N072 · The cow is packed up again. Before we finish, let us check three things from memory. One. Which category of alternative investment fund may borrow for its trading?
+N072 · The cow is packed up again. Without looking back. One. Which category of alternative investment fund may borrow for its trading?
 
 > 1 C: "Memory 1: leverage: which category?" · H: 5 s
 
@@ -318,7 +318,7 @@ N073 · Category three. Two. Why did the government create the gold bond?
 
 > 1 C: "Memory 2: why gold bonds?" · H: 7 s
 
-N074 · To reduce the import of physical gold. And the last one. When is the gain on a gold bond tax-free?
+N074 · To reduce the import of physical gold. And three. When is the gain on a gold bond tax-free?
 
 > 1 C: "Memory 3: gain tax-free when?" · H: 8 s
 

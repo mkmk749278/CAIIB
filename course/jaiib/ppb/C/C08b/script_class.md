@@ -302,7 +302,7 @@ N069 · Data security.
 
 ## Five questions, the way they come in the paper
 
-N070 · Five from the paper. One. What are Siri and Alexa examples of?
+N070 · Ready for the short questions? One. What are Siri and Alexa examples of?
 
 > 1 C: "1. Siri, Alexa = ?" · H: 5 s
 

@@ -276,7 +276,7 @@ N063 · One thousand. Two of the four months are still to come.
 
 ## Pandalur, Pandiyar Bank
 
-N064 · Now let us test you far up in the hills. At Pandiyar Bank in Pandalur, Rosamma studies a bill, and Ilyas has a doubt.
+N064 · Now try yourself far up in the hills. At Pandiyar Bank in Pandalur, Rosamma studies a bill, and Ilyas has a doubt.
 
 > 1 C: "Pandiyar Bank, Pandalur"
 

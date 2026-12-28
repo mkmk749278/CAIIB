@@ -302,7 +302,7 @@ N069 · An F-C-N-R fixed deposit in dollars.
 
 ## Five questions, the way they come in the paper
 
-N070 · Five short ones, as the paper asks them. One. An F-C-N-R account can be opened as: A, savings. B, current. C, recurring. D, fixed deposit?
+N070 · If you can do these five, this part is safe. One. An F-C-N-R account can be opened as: A, savings. B, current. C, recurring. D, fixed deposit?
 
 > 1 C: "1. FCNR(B): SB · CA · RD · FD?" · H: 5 s
 

@@ -234,7 +234,7 @@ N053 · Minus ten lakh. Short-term money has gone into long-term assets.
 
 ## Five questions, the way they come in the paper
 
-N054 · Five from the paper. One. Current assets, less current liabilities. What is that?
+N054 · Here is what you came for, the marks. One. Current assets, less current liabilities. What is that?
 
 > 1 C: "1. CA − CL = ?" · H: 4 s
 

@@ -316,7 +316,7 @@ N073 · By the thirty-first of July.
 
 ## Sulur, Kowsika Bank
 
-N074 · Now let us test you in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line.
+N074 · And now you, in Sulur, near the airfield. At Kowsika Bank, Musthafa has the TDS list on his desk, and Rajathi checks him, line by line.
 
 > 1 C: "Kowsika Bank, Sulur"
 
@@ -354,7 +354,7 @@ N082 · Twenty thousand. Two per cent of the ten lakh above the line.
 
 ## Five questions, the way the paper asks them
 
-N083 · Rajathi signs the list, and we take five questions, the way the paper asks them. First. Above what bank interest amount is TDS deducted for a senior citizen?
+N083 · Rajathi signs the list, and we take five questions. First. Above what bank interest amount is TDS deducted for a senior citizen?
 
 > 1 C: "1. SENIOR CITIZEN, BANK INTEREST: above ?" · H: 7 s
 

@@ -300,7 +300,7 @@ N068 · What other banks do, and what changes in the market.
 
 ## Five questions, the way they come in the paper
 
-N069 · Now let us try five questions like the ones in the paper. One. What are the four parts of a marketing information system?
+N069 · Now I ask, and you answer before I do. One. What are the four parts of a marketing information system?
 
 > 1 C: "1. Four parts of an MKIS?" · H: 11 s
 
@@ -342,7 +342,7 @@ N078 · Centralised.
 
 ## From memory
 
-N079 · The jasmine is nearly gone. Before we finish, let us check three things from memory. One. What are the five jobs of the system?
+N079 · The jasmine is nearly gone. You go home with three answers. One. What are the five jobs of the system?
 
 > 1 C: "Memory 1: five functions?" · H: 14 s
 
@@ -350,7 +350,7 @@ N080 · Collect, process, analyse, store, disseminate. Two. Which part shows res
 
 > 1 C: "Memory 2: results · happenings?" · H: 7 s
 
-N081 · Internal records show results, marketing intelligence shows happenings. And the last one. Which part is used the least?
+N081 · Internal records show results, marketing intelligence shows happenings. Which part is used the least?
 
 > 1 C: "Memory 3: least used?" · H: 5 s
 

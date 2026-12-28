@@ -366,7 +366,7 @@ N085 · One thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N086 · Vetri rubs out his notes, and you get five questions, the way the paper asks them. First. What is the yield to maturity?
+N086 · Vetri rubs out his notes, and you get five questions. First. What is the yield to maturity?
 
 > 1 C: "1. YIELD TO MATURITY = ?" · H: 9 s
 

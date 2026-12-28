@@ -288,7 +288,7 @@ N066 · If a bank withdraws money from a reserve, which needs the Reserve Bank's
 
 ## Mala, Vazhachal Bank
 
-N067 · Now let us test you with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out each item, and Kunjali sorts it into the right box.
+N067 · Now you alone, with the boxes of a coir mill. At Vazhachal Bank in Mala, Thresiamma reads out each item, and Kunjali sorts it into the right box.
 
 > 1 C: "Vazhachal Bank, Mala"
 

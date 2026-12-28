@@ -256,7 +256,7 @@ N058 · No. Only the borrower.
 
 ## Five questions, the way they come in the paper
 
-N059 · And now five short ones, as they come in the exam. One. An award of the Lok Adalat is like the decree of which court?
+N059 · Imagine the first screen of your exam. One. An award of the Lok Adalat is like the decree of which court?
 
 > 1 C: "1. Award = decree of?" · H: 5 s
 
@@ -298,7 +298,7 @@ N068 · The Legal Services Authorities Act of nineteen eighty-seven.
 
 ## From memory
 
-N069 · The judge has finished his orange. Before we finish, let us check three things from memory. One. At what levels are there Lok Adalats?
+N069 · The judge has finished his orange. Three things you should take home today. One. At what levels are there Lok Adalats?
 
 > 1 C: "Memory 1: levels?" · H: 8 s
 
@@ -306,7 +306,7 @@ N070 · National, state, district, taluk. Two. Within how many days should a tri
 
 > 1 C: "Memory 2: DRT decides within?" · H: 5 s
 
-N071 · A hundred and eighty. And the last one. What is the minimum part of the debt a borrower must still deposit when he appeals?
+N071 · A hundred and eighty. One more. What is the minimum part of the debt a borrower must still deposit when he appeals?
 
 > 1 C: "Memory 3: deposit, never below?" · H: 6 s
 

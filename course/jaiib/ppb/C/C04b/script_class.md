@@ -266,7 +266,7 @@ N060 · None.
 
 ## Five questions, the way they come in the paper
 
-N061 · Five from the paper. One. How many free transactions does a savings customer get at his own bank's A-T-Ms?
+N061 · We go through it once at exam speed. One. How many free transactions does a savings customer get at his own bank's A-T-Ms?
 
 > 1 C: "1. Own bank: free per month?" · H: 4 s
 

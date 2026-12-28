@@ -242,7 +242,7 @@ N054 · Because hers must turn first.
 
 ## Five questions, the way they come in the paper
 
-N055 · Five short ones, as the paper asks them. One. Who cannot hire a locker? A: a trust. B: a minor. C: a firm.
+N055 · This is how it comes on the screen. One. Who cannot hire a locker? A: a trust. B: a minor. C: a firm.
 
 > 1 C: "1. Not eligible for a locker?" · H: 5 s
 

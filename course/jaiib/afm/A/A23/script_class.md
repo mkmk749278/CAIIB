@@ -324,7 +324,7 @@ N074 · No.
 
 ## Valparai, Sholayar Bank
 
-N075 · Now let us test you behind another counter. At Sholayar Bank in Valparai, Vimala holds a bill, and Karim asks the questions.
+N075 · See how you do behind another counter. At Sholayar Bank in Valparai, Vimala holds a bill, and Karim asks the questions.
 
 > 1 C: "Sholayar Bank, Valparai"
 

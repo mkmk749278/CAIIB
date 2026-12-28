@@ -274,7 +274,7 @@ N062 · To its member banks.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five from the paper. One. Which network is a closed user group for RBI and the banks?
+N063 · Now a few that cost no time, if you know them. One. Which network is a closed user group for RBI and the banks?
 
 > 1 C: "1. CUG of RBI and banks?" · H: 5 s
 

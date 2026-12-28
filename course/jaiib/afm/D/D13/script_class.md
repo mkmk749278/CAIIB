@@ -326,7 +326,7 @@ N076 · At cost.
 
 ## Bodi, Vaigaiyar Bank
 
-N077 · Now let us test you in Bodi, where it smells of cardamom in every street. At Vaigaiyar Bank, Anbu has the books of a soap factory, and Paavai brings the calculator.
+N077 · Now show what you can do in Bodi, where it smells of cardamom in every street. At Vaigaiyar Bank, Anbu has the books of a soap factory, and Paavai brings the calculator.
 
 > 1 C: "Vaigaiyar Bank, Bodi"
 
@@ -364,7 +364,7 @@ N085 · Two hundred.
 
 ## Five questions, the way the paper asks them
 
-N086 · Anbu washes his hands with a sample, and we take five questions, the way the paper asks them. First. Paper, retail, handmade paintings. Which one uses process costing?
+N086 · Anbu washes his hands with a sample, and we take five questions. First. Paper, retail, handmade paintings. Which one uses process costing?
 
 > 1 C: "1. PAPER · RETAIL · PAINTINGS: PROCESS COSTING?" · H: 7 s
 

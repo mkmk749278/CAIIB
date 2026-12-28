@@ -244,7 +244,7 @@ N055 · That the code is only paper.
 
 ## Five questions, the way they come in the paper
 
-N056 · Five from the paper. One. Which code has rules that can be enforced?
+N056 · Quick answers now, one breath each. One. Which code has rules that can be enforced?
 
 > 1 C: "1. Enforceable rules → which code?" · H: 5 s
 

@@ -314,7 +314,7 @@ N072 · No. If he sells it within three years, the benefit is taken back.
 
 ## Five questions, the way they come in the paper
 
-N073 · And now five short ones, as they come in the exam. One. Within how many months must you buy the fifty-four E-C bonds?
+N073 · Let us see what stayed with you. One. Within how many months must you buy the fifty-four E-C bonds?
 
 > 1 C: "1. 54EC bonds: within?" · H: 5 s
 
@@ -356,7 +356,7 @@ N082 · Within two years.
 
 ## From memory
 
-N083 · Lokesh has left the bathroom. Before we finish, let us check three things from memory. One. For a new house, how many years do you have before the sale, after the sale, and for building?
+N083 · Lokesh has left the bathroom. This much you should know in your sleep. One. For a new house, how many years do you have before the sale, after the sale, and for building?
 
 > 1 C: "Memory 1: before · after · build?" · H: 7 s
 
@@ -364,7 +364,7 @@ N084 · One, two and three years. Two. When must the whole sale money go into th
 
 > 1 C: "Memory 2: whole sale money counts when?" · H: 7 s
 
-N085 · When you sold something other than a house, like gold or shares. And the last one. For how many years are the bonds locked?
+N085 · When you sold something other than a house, like gold or shares. Three. For how many years are the bonds locked?
 
 > 1 C: "Memory 3: bonds locked for?" · H: 5 s
 

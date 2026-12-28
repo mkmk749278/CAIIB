@@ -3,7 +3,8 @@
 | Subject | Student (words of all classes in order) | Repeated lines mended | Exam from the classes only | Changed classes heard again |
 |---|---|---|---|---|
 | BFM | A (15 waits), B, C, D answered (`research/review/bfm/`) | B, C and D mended 28 Dec 2026; A good as it is (every class 8 or more; only faults mended) | jobs `EXAM_BFM_…` (43 parts, 2,379 questions) written | B and D with Gemini 1, C with Gemini 2: `STUDENT2_BFM_…` |
-| RBWM, PPB, AFM, IE & IFS, ABM, ABFM, BRBL | waits | | | |
+| RBWM, PPB, AFM | waits | openers varied 28 Dec 2026 (see below) | | |
+| IE & IFS, ABM, ABFM, BRBL | waits | | | |
 
 Module A videos are public: a changed class A goes into the app, and to YouTube later (owner, 28 Dec).
 
@@ -18,3 +19,7 @@ Module A videos are public: a changed class A goes into the app, and to YouTube 
 - **Module D (28 Dec):** satisfaction 8.5, no sum wrong. The closing slogans ("hold … in one line", 23 of them), the recital of past exam months and the OfficerOS goodbyes are gone. D01 to D04 and DR say that a May / June 2027 paper follows the rules of 31 Dec 2026 (expected credit loss starts later). New things stood in the revision class DR (priority-sector amounts, RIDF, interest coverage, going concern, ERP, escrow, M1 to M3): they are now taught in D07, D01 and C04. RAPM is named in D07 before the quiz asks it. Map nodes in D06b, D07, D07b.
 - **Module A, faults only:** A11b N071f asks its question again (lost on 18 Dec too), A15b N020 speaks the cover bands, A16 N032 the emigration rule and A16b N072 the thousand-dollar cash rule before the case asks them. The style edits of the review are in `research/review/bfm/STUDENT_BFM_A_*.md`: use them only when a class is recorded again.
 - **Exam:** `student_exam.py bfm` writes the jobs, `student_exam.py bfm --read` sets the answers against the recalled key (`.cache/exam_key_bfm.json`, rebuilt by the first command). A recalled key is a lead, not proof.
+
+## RBWM, PPB, AFM, 28 Dec 2026: the same frame in every class
+Counted over all classes: RBWM asked "let us check three things from memory" and said "And the last one" in 107 of 107 classes, and opened its quiz with five stock sentences; PPB opened its quiz with "Five from the paper" in 93 and "five short ones, as the paper asks them" in 25 of 147; AFM said "Now let us test you" in 56 and "the way the paper asks them" in 43 of 105.
+All varied (`research/review/vary.py`, 535 lines, only the opening words; no question, figure or answer touched): about 40 quiz openers and 26 recall openers, none more than three or four times in a subject, never in neighbouring classes. IE & IFS, ABM, ABFM, BRBL have no such frame in most classes. These three may be recorded now as far as this fault goes; the student's review of each subject still follows.

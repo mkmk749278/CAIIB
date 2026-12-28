@@ -220,7 +220,7 @@ N049 · Too small. The bank's money must stay out of it.
 
 ## Five questions, the way they come in the paper
 
-N050 · Five from the paper. One. Who was the chairman of the nineteen seventy-four committee?
+N050 · Quick answers now, one breath each. One. Who was the chairman of the nineteen seventy-four committee?
 
 > 1 C: "1. 1974 study group: chairman?" · H: 4 s
 

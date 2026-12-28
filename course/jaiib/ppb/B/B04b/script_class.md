@@ -206,7 +206,7 @@ N046 · Above the nine, yes. But with the cushion it needs eleven and a half.
 
 ## Five questions, the way they come in the paper
 
-N047 · Five from the paper. One. How much of the core capital may a group get?
+N047 · You have the picture. Here is what they make of it in the paper. One. How much of the core capital may a group get?
 
 > 1 C: "1. Group limit?" · H: 4 s
 

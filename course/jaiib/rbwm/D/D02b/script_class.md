@@ -296,7 +296,7 @@ N067 · No. The company decides.
 
 ## Five questions, the way they come in the paper
 
-N068 · And now five short ones, as they come in the exam. One. What is special about a convertible bond?
+N068 · One line of question, one line of answer. One. What is special about a convertible bond?
 
 > 1 C: "1. Convertible: special feature?" · H: 7 s
 
@@ -338,7 +338,7 @@ N077 · With RBI.
 
 ## From memory
 
-N078 · The page has filled up. Before we finish, let us check three things from memory. One. Regular, mandatory, reverse. Who decides in each of these convertibles?
+N078 · The page has filled up. Tell me from your head. One. Regular, mandatory, reverse. Who decides in each of these convertibles?
 
 > 1 C: "Memory 1: who decides: regular · mandatory · reverse?" · H: 10 s
 
@@ -346,7 +346,7 @@ N079 · In the regular one the investor, in the mandatory one nobody, in the rev
 
 > 1 C: "Memory 2: duration?" · H: 6 s
 
-N080 · How strongly the price of a bond moves when interest rates change. And the last one. What is special about a perpetual bond?
+N080 · How strongly the price of a bond moves when interest rates change. What is special about a perpetual bond?
 
 > 1 C: "Memory 3: perpetual?" · H: 5 s
 

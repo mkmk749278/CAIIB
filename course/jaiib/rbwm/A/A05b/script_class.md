@@ -314,7 +314,7 @@ N072 · The calls. They stop bad loans early. Without the help desk, he loses cu
 
 ## Five questions, the way they come in the paper
 
-N073 · Five from the paper. One. Is competition from fintechs a macroeconomic factor or an industry-specific one?
+N073 · If you can do these five, this part is safe. One. Is competition from fintechs a macroeconomic factor or an industry-specific one?
 
 > 1 C: "1. Fintech competition → ?" · H: 6 s
 
@@ -356,7 +356,7 @@ N082 · R-A-R-O-C, the risk-adjusted return on capital.
 
 ## From memory
 
-N083 · The letter is full of writing on both sides, so let us check three things from memory. One. What are the three circles around our profit?
+N083 · The letter is full of writing on both sides. Think back to the start of the class. One. What are the three circles around our profit?
 
 > 1 C: "Memory 1: three groups of factors?" · H: 11 s
 
@@ -364,7 +364,7 @@ N084 · The whole economy, the industry, and our own bank. Two. What do we call 
 
 > 1 C: "Memory 2: customers leaving = ?" · H: 5 s
 
-N085 · Churn. And the last one. We have deposits of fifty crore and loans of thirty-five. What is the credit deposit ratio?
+N085 · Churn. One more. We have deposits of fifty crore and loans of thirty-five. What is the credit deposit ratio?
 
 > 1 C: "Memory 3: 35 ÷ 50 % = ?" · H: 12 s
 

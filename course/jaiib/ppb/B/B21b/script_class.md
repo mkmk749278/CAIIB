@@ -222,7 +222,7 @@ N050 · She can.
 
 ## Five questions, the way they come in the paper
 
-N051 · Five from the paper. One. Who fixes the price per acre?
+N051 · These are real favourites of the examiners. One. Who fixes the price per acre?
 
 > 1 C: "1. Scale of finance is fixed by?" · H: 5 s
 

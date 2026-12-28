@@ -292,7 +292,7 @@ N067 · No. It is final.
 
 ## Five questions, the way they come in the paper
 
-N068 · Five from the paper. One. What do the first three digits of the M-I-C-R code show?
+N068 · Now the questions that others got in the exam. One. What do the first three digits of the M-I-C-R code show?
 
 > 1 C: "1. MICR: first three digits?" · H: 5 s
 

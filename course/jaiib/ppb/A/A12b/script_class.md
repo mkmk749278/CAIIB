@@ -256,7 +256,7 @@ N058 · No. Up to five years rent is free for everybody. To buy, she must ask.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five short ones, as the paper asks them. One. What may an N-R-I not buy? A: a flat. B: a shop. C: a farm house.
+N059 · I give you the question, you give me the word. One. What may an N-R-I not buy? A: a flat. B: a shop. C: a farm house.
 
 > 1 C: "1. NRI may NOT buy?" · H: 5 s
 

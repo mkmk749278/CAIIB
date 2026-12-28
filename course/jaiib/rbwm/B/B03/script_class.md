@@ -312,7 +312,7 @@ N071 · Depth.
 
 ## Five questions, the way they come in the paper
 
-N072 · Now five quick questions, the way the exam asks them. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit?
+N072 · Cover your notes for these. One. Which of these is an asset product: fixed deposit, credit card, recurring deposit?
 
 > 1 C: "1. Which is an ASSET product?" · H: 5 s
 
@@ -354,7 +354,7 @@ N081 · Every quarter, or more often.
 
 ## From memory
 
-N082 · The pencil is blunt, so let us check three things from memory. One. What are the four words of the product mix?
+N082 · The pencil is blunt. This much you should know in your sleep. One. What are the four words of the product mix?
 
 > 1 C: "Memory 1: product mix?" · H: 12 s
 
@@ -362,7 +362,7 @@ N083 · Width, length, depth, consistency. Two. A deposit into which you pay a l
 
 > 1 C: "Memory 2: a little each month → ?" · H: 5 s
 
-N084 · Recurring deposit. And the last one. How much extra may the staff of a bank get?
+N084 · Recurring deposit. How much extra may the staff of a bank get?
 
 > 1 C: "Memory 3: extra for staff?" · H: 5 s
 

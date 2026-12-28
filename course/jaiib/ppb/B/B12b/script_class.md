@@ -198,7 +198,7 @@ N044 · No. A road may be up to three years late.
 
 ## Five questions, the way they come in the paper
 
-N045 · Five from the paper. One. What is the lowest net owned fund of an A-R-C?
+N045 · We go through it once at exam speed. One. What is the lowest net owned fund of an A-R-C?
 
 > 1 C: "1. ARC: minimum net owned fund?" · H: 5 s
 

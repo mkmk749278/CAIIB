@@ -312,7 +312,7 @@ N071 · Prescriptive.
 
 ## Five questions, the way they come in the paper
 
-N072 · Let us take five questions of the kind that comes in the paper. One. What does R-F-M stand for?
+N072 · You have the picture. Here is what they make of it in the paper. One. What does R-F-M stand for?
 
 > 1 C: "1. RFM?" · H: 7 s
 
@@ -354,7 +354,7 @@ N081 · The people who will use it.
 
 ## From memory
 
-N082 · The tea is cold. Before we finish, let us check three things from memory. One. Besides the price, what else belongs to the total cost of ownership?
+N082 · The tea is cold. You go home with three answers. One. Besides the price, what else belongs to the total cost of ownership?
 
 > 1 C: "Memory 1: TCO, besides the price?" · H: 7 s
 
@@ -362,7 +362,7 @@ N083 · Annual maintenance, training, upgrades, and disposal at the end. Two. Th
 
 > 1 C: "Memory 2: four levels?" · H: 10 s
 
-N084 · Descriptive, diagnostic, predictive, prescriptive. And the last one. If a supplier makes a mistake, who answers to RBI?
+N084 · Descriptive, diagnostic, predictive, prescriptive. Three. If a supplier makes a mistake, who answers to RBI?
 
 > 1 C: "Memory 3: supplier's mistake → who answers?" · H: 5 s
 

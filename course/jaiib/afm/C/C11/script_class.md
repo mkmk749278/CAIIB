@@ -304,7 +304,7 @@ N070 · Eight lakh.
 
 ## Five questions, the way the paper asks them
 
-N071 · Ignatius wipes his glasses, and now it is your turn alone. Five questions, the way the paper asks them. First. What is the base rate margin?
+N071 · Ignatius wipes his glasses, and now it is your turn alone. Five questions. First. What is the base rate margin?
 
 > 1 C: "1. BASE RATE MARGIN = ?" · H: 9 s
 

@@ -282,7 +282,7 @@ N065 · No. No right, only the refund rules.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five short ones, as the paper asks them. One. What is the highest value of a note that RBI may print by law? A: two thousand. B: five thousand. C: ten thousand.
+N066 · Here the paper likes to catch people. One. What is the highest value of a note that RBI may print by law? A: two thousand. B: five thousand. C: ten thousand.
 
 > 1 C: "1. Highest note by law: Rs 2,000 · 5,000 · 10,000?" · H: 5 s
 

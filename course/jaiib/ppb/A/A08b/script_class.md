@@ -318,7 +318,7 @@ N073 · The nominee, and the whole forty-five thousand. The order came too late.
 
 ## Five questions, the way they come in the paper
 
-N074 · Five short ones, as the paper asks them. One. A garnishee order is issued under which rule? A: Order forty-six, Rule twenty-one. B: Order twenty-one, Rule forty-six.
+N074 · Past papers liked these points. One. A garnishee order is issued under which rule? A: Order forty-six, Rule twenty-one. B: Order twenty-one, Rule forty-six.
 
 > 1 C: "1. Order 46 Rule 21 · or Order 21 Rule 46?" · H: 6 s
 

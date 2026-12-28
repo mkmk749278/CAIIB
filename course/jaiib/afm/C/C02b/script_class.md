@@ -368,7 +368,7 @@ N085 · The creator of value.
 
 ## Cumbum, Mullaiyar Bank
 
-N086 · Now let us test you in Cumbum, where the grapes grow. At Mullaiyar Bank, Sekar has a grape juice company before him that wants a large loan, and Nadhiya asks the questions.
+N086 · Your turn, in Cumbum, where the grapes grow. At Mullaiyar Bank, Sekar has a grape juice company before him that wants a large loan, and Nadhiya asks the questions.
 
 > 1 C: "Mullaiyar Bank, Cumbum"
 
@@ -406,7 +406,7 @@ N094 · To divide the two tasks.
 
 ## Five questions, the way the paper asks them
 
-N095 · Nadhiya puts a grape in her mouth, and we take five questions, the way the paper asks them. First. What is agency conflict?
+N095 · Nadhiya puts a grape in her mouth, and we take five questions. First. What is agency conflict?
 
 > 1 C: "1. AGENCY CONFLICT = ?" · H: 9 s
 

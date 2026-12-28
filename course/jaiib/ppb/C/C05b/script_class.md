@@ -256,7 +256,7 @@ N058 · No. Each of them must have agreed first.
 
 ## Five questions, the way they come in the paper
 
-N059 · Five from the paper. One. How much may be loaded into a small P-P-I in one month?
+N059 · Let us earn some marks. One. How much may be loaded into a small P-P-I in one month?
 
 > 1 C: "1. Small PPI: load per month?" · H: 5 s
 

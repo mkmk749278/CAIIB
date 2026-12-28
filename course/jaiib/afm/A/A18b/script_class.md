@@ -294,7 +294,7 @@ N067 · No, it is optional.
 
 ## Batlagundu, Manjalar Bank
 
-N068 · Now let us test you with a banana trader. At Manjalar Bank in Batlagundu, Mumtaz reads his year-end papers, and Kathir helps.
+N068 · And now you, with a banana trader. At Manjalar Bank in Batlagundu, Mumtaz reads his year-end papers, and Kathir helps.
 
 > 1 C: "Manjalar Bank, Batlagundu"
 

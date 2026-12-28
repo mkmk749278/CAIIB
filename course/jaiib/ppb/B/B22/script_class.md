@@ -214,7 +214,7 @@ N048 · Twelve per cent. No, it needs fifteen.
 
 ## Five questions, the way they come in the paper
 
-N049 · Five from the paper. One. Which one may not accept demand deposits: a bank, or a finance company?
+N049 · If you can do these five, this part is safe. One. Which one may not accept demand deposits: a bank, or a finance company?
 
 > 1 C: "1. No demand deposits: bank or NBFC?" · H: 4 s
 

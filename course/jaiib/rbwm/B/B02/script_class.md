@@ -334,7 +334,7 @@ N077 · In the introduction no product has a profit. The break-even comes with t
 
 ## Five questions, the way they come in the paper
 
-N078 · Five from the paper. One. Which product is the least differentiated?
+N078 · Let us see what stayed with you. One. Which product is the least differentiated?
 
 > 1 C: "1. Least differentiated?" · H: 5 s
 
@@ -376,7 +376,7 @@ N087 · The contribution.
 
 ## From memory
 
-N088 · The basket is half empty, so let us check three things from memory. One. Name Levitt's four levels, from the smallest box.
+N088 · The basket is half empty. Look away from the screen for this. One. Name Levitt's four levels, from the smallest box.
 
 > 1 C: "Memory 1: four levels?" · H: 12 s
 
@@ -384,7 +384,7 @@ N089 · Generic, expected, augmented, potential. Two. In which stage do we first
 
 > 1 C: "Memory 2: break-even first in ?" · H: 5 s
 
-N090 · In growth. And the last one. Is a savings account young, mature or old?
+N090 · In growth. Three. Is a savings account young, mature or old?
 
 > 1 C: "Memory 3: savings account: which stage?" · H: 5 s
 

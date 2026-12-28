@@ -282,7 +282,7 @@ N064 · No. Only through a group company, and with the approval of RBI.
 
 ## Five questions, the way they come in the paper
 
-N065 · And now five short ones, as they come in the exam. One. What is the minimum investment for portfolio management?
+N065 · Here is what you came for, the marks. One. What is the minimum investment for portfolio management?
 
 > 1 C: "1. PMS minimum?" · H: 5 s
 
@@ -324,7 +324,7 @@ N074 · SEBI.
 
 ## From memory
 
-N075 · Her hair is dry now. Before we finish, let us check three things from memory. One. In portfolio management, in whose name are the shares?
+N075 · Her hair is dry now. And what is in your head now? One. In portfolio management, in whose name are the shares?
 
 > 1 C: "Memory 1: PMS: shares in whose name?" · H: 5 s
 
@@ -332,7 +332,7 @@ N076 · In the name of the client. Two. Can you name one thing that the manager 
 
 > 1 C: "Memory 2: he may never?" · H: 7 s
 
-N077 · Borrow, or promise a return. And the last one. What is the difference between non-discretionary and advisory?
+N077 · Borrow, or promise a return. Three. What is the difference between non-discretionary and advisory?
 
 > 1 C: "Memory 3: non-discretionary · advisory?" · H: 8 s
 

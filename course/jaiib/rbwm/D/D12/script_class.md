@@ -272,7 +272,7 @@ N062 · No. He stays in his house. The bank only keeps the deeds.
 
 ## Five questions, the way they come in the paper
 
-N063 · Now let us try five exam-style questions. One. Which Act defines a mortgage, and in which section?
+N063 · Say each answer aloud, even on the bus. One. Which Act defines a mortgage, and in which section?
 
 > 1 C: "1. Mortgage: Act, section?" · H: 6 s
 
@@ -314,7 +314,7 @@ N072 · The simple one.
 
 ## From memory
 
-N073 · The ribbon has been tied again. Before we finish, let us check three things from memory. One. What are the six kinds of mortgage?
+N073 · The ribbon has been tied again. Now you tell me. One. What are the six kinds of mortgage?
 
 > 1 C: "Memory 1: six kinds?" · H: 14 s
 
@@ -322,7 +322,7 @@ N074 · Simple, conditional sale, usufructuary, English, deposit of title deeds,
 
 > 1 C: "Memory 2: two letters?" · H: 6 s
 
-N075 · The letter of intent, and the letter of confirmation. And the last one. Once the borrower repays everything, he can get his house back. What is this right called?
+N075 · The letter of intent, and the letter of confirmation. Once the borrower repays everything, he can get his house back. What is this right called?
 
 > 1 C: "Memory 3: right to get it back?" · H: 5 s
 

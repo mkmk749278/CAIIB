@@ -368,7 +368,7 @@ N085 · None.
 
 ## Five questions, the way the paper asks them
 
-N086 · Velan packs his box again, and we take five questions, the way the paper asks them. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
+N086 · Velan packs his box again, and we take five questions. First. The limit for eighty C, eighty C-C-C and eighty C-C-D one together?
 
 > 1 C: "1. 80C + 80CCC + 80CCD(1): LIMIT?" · H: 7 s
 

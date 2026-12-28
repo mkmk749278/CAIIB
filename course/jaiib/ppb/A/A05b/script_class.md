@@ -221,7 +221,7 @@ N041b · She pays the ten thousand. That is an everyday thing. The loan needs Ba
 
 ## Five questions, the way they come in the paper
 
-N042 · Now five short ones, as the paper asks them. One. Two people open a joint account and leave the box empty: who must sign? And another form says, either A or B or survivor. May B draw money while A is alive?
+N042 · Five times the examiner knocks. One. Two people open a joint account and leave the box empty: who must sign? And another form says, either A or B or survivor. May B draw money while A is alive?
 
 > 1 C: "1. Box left blank: who signs? · 'Either A or B or Survivor': may B act alone?" · H: 10 s
 

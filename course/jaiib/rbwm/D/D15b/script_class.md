@@ -324,7 +324,7 @@ N075 · No. The fund is only for the new press.
 
 ## Five questions, the way they come in the paper
 
-N076 · Five questions from past papers now. One. In which method is the depreciation the same amount every year?
+N076 · A small round of old questions. One. In which method is the depreciation the same amount every year?
 
 > 1 C: "1. Same amount every year?" · H: 5 s
 
@@ -366,7 +366,7 @@ N085 · The economic life.
 
 ## From memory
 
-N086 · The bucket is half full. Before we finish, let us check three things from memory. One. How do you calculate straight line depreciation?
+N086 · The bucket is half full. Tell me from your head. One. How do you calculate straight line depreciation?
 
 > 1 C: "Memory 1: straight line = ?" · H: 8 s
 
@@ -374,7 +374,7 @@ N087 · Cost minus scrap value, divided by the years. Two. In which method does 
 
 > 1 C: "Memory 2: never zero?" · H: 5 s
 
-N088 · In the written down value method. And the last one. If the sinking fund factor is given, how do you get the yearly payment?
+N088 · In the written down value method. Three. If the sinking fund factor is given, how do you get the yearly payment?
 
 > 1 C: "Memory 3: yearly sum = factor × ?" · H: 6 s
 

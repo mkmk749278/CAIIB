@@ -334,7 +334,7 @@ N076 · An exception report.
 
 ## Five questions, the way they come in the paper
 
-N077 · Five questions from past papers now. One. Name the five elements of an M-I-S.
+N077 · In the exam you get less than a minute for one. Let us try. One. Name the five elements of an M-I-S.
 
 > 1 C: "1. Five elements of an MIS?" · H: 10 s
 
@@ -376,7 +376,7 @@ N086 · An M-I-S committee.
 
 ## From memory
 
-N087 · It is six minutes to twelve. Before we finish, let us check three things from memory. One. What are Simon's four steps?
+N087 · It is six minutes to twelve. Now you are the teacher. One. What are Simon's four steps?
 
 > 1 C: "Memory 1: Simon's four steps?" · H: 10 s
 
@@ -384,7 +384,7 @@ N088 · Intelligence, design, choice, review. Two. What does an exception report
 
 > 1 C: "Memory 2: exception reporting is silent about?" · H: 7 s
 
-N089 · Everything that is within the limits. And the last one. What do you ask first when you build an M-I-S?
+N089 · Everything that is within the limits. Three. What do you ask first when you build an M-I-S?
 
 > 1 C: "Memory 3: first step in building?" · H: 6 s
 

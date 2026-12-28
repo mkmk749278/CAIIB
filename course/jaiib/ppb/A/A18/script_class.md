@@ -230,7 +230,7 @@ N052 · He has. Thirty minutes were allowed. For the rest his bank pays him the 
 
 ## Five questions, the way they come in the paper
 
-N053 · Five short ones, as the paper asks them. One. In how many batches does NEFT settle in a day?
+N053 · Don't write, just answer. One. In how many batches does NEFT settle in a day?
 
 > 1 C: "1. NEFT: batches a day?" · H: 4 s
 

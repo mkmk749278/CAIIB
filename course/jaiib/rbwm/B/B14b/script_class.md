@@ -296,7 +296,7 @@ N067 · His K-Y-C papers must be checked again.
 
 ## Five questions, the way they come in the paper
 
-N068 · Let us take five questions of the kind that comes in the paper. One. Who runs NACH?
+N068 · Pick up your pen. Five answers, one line each. One. Who runs NACH?
 
 > 1 C: "1. NACH run by?" · H: 5 s
 
@@ -338,7 +338,7 @@ N077 · N-P-C-I Bharat Bill Pay.
 
 ## From memory
 
-N078 · The wall is empty. Before we finish, let us check three things from memory. One. When did E-C-S end?
+N078 · The wall is empty. One more look inside your own head. One. When did E-C-S end?
 
 > 1 C: "Memory 1: ECS ended?" · H: 6 s
 
@@ -346,7 +346,7 @@ N079 · In January twenty twenty. Two. Which part of NACH works with Aadhaar num
 
 > 1 C: "Memory 2: Aadhaar part of NACH?" · H: 5 s
 
-N080 · The Aadhaar payment bridge. And the last one. Which bank says yes or no to a mandate, the customer's or the company's?
+N080 · The Aadhaar payment bridge. One more. Which bank says yes or no to a mandate, the customer's or the company's?
 
 > 1 C: "Memory 3: who accepts the mandate?" · H: 6 s
 

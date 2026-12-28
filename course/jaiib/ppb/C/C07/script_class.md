@@ -258,7 +258,7 @@ N059 · By Tuesday.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. What is the highest amount for one I-M-P-S?
+N060 · Now I ask, and you answer before I do. One. What is the highest amount for one I-M-P-S?
 
 > 1 C: "1. IMPS: limit?" · H: 4 s
 

@@ -292,7 +292,7 @@ N067 · Seventy-four per cent.
 
 ## Edappal, Tirur Bank
 
-N068 · Now let us test you at a coconut market. At Tirur Bank in Edappal, Fathima reads the papers of an oil company, and Shaji answers.
+N068 · Now try yourself at a coconut market. At Tirur Bank in Edappal, Fathima reads the papers of an oil company, and Shaji answers.
 
 > 1 C: "Tirur Bank, Edappal"
 

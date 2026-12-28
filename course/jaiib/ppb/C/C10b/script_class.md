@@ -282,7 +282,7 @@ N064 · No. Nobody is trying to log in.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. What does a D-D-O-S attack mainly do?
+N065 · Your turn. I keep it short, and so do you. One. What does a D-D-O-S attack mainly do?
 
 > 1 C: "1. DDoS: main effect?" · H: 5 s
 

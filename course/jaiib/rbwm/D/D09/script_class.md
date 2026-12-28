@@ -278,7 +278,7 @@ N063 · No. It needs one thousand crore.
 
 ## Five questions, the way they come in the paper
 
-N064 · Let us take five questions of the kind that comes in the paper. One. Financial services beside deposits and loans. What are they called?
+N064 · Now forget the branch for a minute. You are in the exam hall. One. Financial services beside deposits and loans. What are they called?
 
 > 1 C: "1. Selling others' products?" · H: 5 s
 
@@ -320,7 +320,7 @@ N073 · A family floater.
 
 ## From memory
 
-N074 · The policy is back in its cover. Before we finish, let us check three things from memory. One. Which exam must a clerk pass to sell mutual funds?
+N074 · The policy is back in its cover. What do you still know? One. Which exam must a clerk pass to sell mutual funds?
 
 > 1 C: "Memory 1: to sell funds: certificate?" · H: 6 s
 
@@ -328,7 +328,7 @@ N075 · NISM Series five A. Two. Within how many days must a death claim be paid
 
 > 1 C: "Memory 2: death claim: days?" · H: 6 s
 
-N076 · Fifteen days without, forty-five with. And the last one. Which part of a house is not insured?
+N076 · Fifteen days without, forty-five with. One more. Which part of a house is not insured?
 
 > 1 C: "Memory 3: home insurance: not covered?" · H: 5 s
 

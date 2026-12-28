@@ -222,7 +222,7 @@ N050 · Acquisition.
 
 ## Wadakkanchery, Keecheri Bank
 
-N051 · Now let us test you where they dry areca nuts. At Keecheri Bank in Wadakkanchery, Rosy checks new companies, and Ashraf fills in the numbers.
+N051 · Now show what you can do where they dry areca nuts. At Keecheri Bank in Wadakkanchery, Rosy checks new companies, and Ashraf fills in the numbers.
 
 > 1 C: "Keecheri Bank, Wadakkanchery"
 

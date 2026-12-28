@@ -396,7 +396,7 @@ N092 · Project A.
 
 ## Manapparai, Ponnaniyar Bank
 
-N093 · Now let us test you in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
+N093 · And now you, in Manapparai, where the murukku comes from. At Ponnaniyar Bank, a snack maker wants a new frying line, and Anbarasi and Rafeek are checking the numbers over a plate of murukku.
 
 > 1 C: "Ponnaniyar Bank, Manapparai · frying line"
 
@@ -434,7 +434,7 @@ N101 · No. The IRR belongs to the machine, not to the bank. It stays.
 
 ## Five questions, the way the paper asks them
 
-N102 · Brush the crumbs off, and here are five questions, the way the paper asks them. First. Which two methods ignore the time value of money?
+N102 · Brush the crumbs off, and here are five questions. First. Which two methods ignore the time value of money?
 
 > 1 C: "1. no TIME VALUE: which two?" · H: 9 s
 

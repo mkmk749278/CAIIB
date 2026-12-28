@@ -260,7 +260,7 @@ N059 · Microwave. The towers must see each other.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. Which medium is immune to electromagnetic interference?
+N060 · A small round of old questions. One. Which medium is immune to electromagnetic interference?
 
 > 1 C: "1. Immune to EMI?" · H: 4 s
 

@@ -210,7 +210,7 @@ N047 · No. Never for shares.
 
 ## Five questions, the way they come in the paper
 
-N048 · Five from the paper. One. What is the limit for a single finance company, in per cent of tier one?
+N048 · I give you the question, you give me the word. One. What is the limit for a single finance company, in per cent of tier one?
 
 > 1 C: "1. Single NBFC: % of Tier 1?" · H: 5 s
 

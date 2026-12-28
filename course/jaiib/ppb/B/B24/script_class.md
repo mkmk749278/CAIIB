@@ -284,7 +284,7 @@ N065 · That the trust stops at ten crore.
 
 ## Five questions, the way they come in the paper
 
-N066 · Five from the paper. One. How many kinds of participants are there on TReDS?
+N066 · Cover your notes for these. One. How many kinds of participants are there on TReDS?
 
 > 1 C: "1. TReDS: how many participants?" · H: 4 s
 

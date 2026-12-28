@@ -314,7 +314,7 @@ N071 · The shadow credit must come within ten working days, while the inquiry c
 
 ## Five questions, the way they come in the paper
 
-N072 · Now five quick questions, the way the exam asks them. One. Reported within three working days, a theft by a stranger. The liability?
+N072 · We go through it once at exam speed. One. Reported within three working days, a theft by a stranger. The liability?
 
 > 1 C: "1. Third-party breach, 3 working days → liability?" · H: 5 s
 
@@ -356,7 +356,7 @@ N081 · The bank.
 
 ## From memory
 
-N082 · The shutter is up. Before we finish, let us check three things from memory. One. The three lids?
+N082 · The shutter is up. What do you still know? One. The three lids?
 
 > 1 C: "Memory 1: three caps?" · H: 7 s
 
@@ -364,7 +364,7 @@ N083 · Five, ten and twenty-five thousand. Two. When does the customer bear not
 
 > 1 C: "Memory 2: zero even without reporting?" · H: 6 s
 
-N084 · If the bank is to blame. And the last one. What is the difference between vishing and smishing?
+N084 · If the bank is to blame. Now the third. What is the difference between vishing and smishing?
 
 > 1 C: "Memory 3: vishing · smishing?" · H: 7 s
 

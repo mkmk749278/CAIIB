@@ -226,7 +226,7 @@ N051 · Four lakh fifty thousand.
 
 ## Five questions, the way they come in the paper
 
-N052 · Five from the paper. One. What do we call the money that a business needs from day to day?
+N052 · Your turn. I keep it short, and so do you. One. What do we call the money that a business needs from day to day?
 
 > 1 C: "1. Funds for daily operations?" · H: 4 s
 

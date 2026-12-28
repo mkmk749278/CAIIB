@@ -272,7 +272,7 @@ N062 · No. Every fraud must be reported.
 
 ## Five questions, the way they come in the paper
 
-N063 · Five questions from past papers now. One. The name CERSAI begins with two words. What are they?
+N063 · Try to be faster than me. One. The name CERSAI begins with two words. What are they?
 
 > 1 C: "1. CERSAI: the full name begins with?" · H: 6 s
 
@@ -314,7 +314,7 @@ N072 · Within fourteen days.
 
 ## From memory
 
-N073 · The gentleman is waiting for the police now. Before we finish, let us check three things from memory. One. What does the CERSAI register prevent?
+N073 · The gentleman is waiting for the police now. Let me hear it from you. One. What does the CERSAI register prevent?
 
 > 1 C: "Memory 1: CERSAI prevents?" · H: 6 s
 
@@ -322,7 +322,7 @@ N074 · That somebody gets several loans on the same property. Two. After the la
 
 > 1 C: "Memory 2: deeds back within?" · H: 5 s
 
-N075 · Within thirty days. And the last one. How does a bank pay out a loan for a house under construction?
+N075 · Within thirty days. The last one. How does a bank pay out a loan for a house under construction?
 
 > 1 C: "Memory 3: under construction: paid out?" · H: 5 s
 

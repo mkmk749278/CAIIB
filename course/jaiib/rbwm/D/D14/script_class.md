@@ -306,7 +306,7 @@ N070 · That is the rate for a year. He must use the rate for one month.
 
 ## Five questions, the way they come in the paper
 
-N071 · Five questions from past papers now. One. What does n stand for in the E-M-I formula?
+N071 · Let me ask you like an examiner. One. What does n stand for in the E-M-I formula?
 
 > 1 C: "1. n = ?" · H: 5 s
 
@@ -348,7 +348,7 @@ N080 · Lower. But the total interest becomes higher.
 
 ## From memory
 
-N081 · The ink is still on his palm. Before we finish, let us check three things from memory. One. The rate is twelve per cent a year. What is r in the formula?
+N081 · The ink is still on his palm. Take a breath and think back. One. The rate is twelve per cent a year. What is r in the formula?
 
 > 1 C: "Memory 1: 12 % a year → r?" · H: 5 s
 
@@ -356,7 +356,7 @@ N082 · Zero point zero one. Two. When a floating rate rises, which three choice
 
 > 1 C: "Memory 2: rate rises: three choices?" · H: 7 s
 
-N083 · A higher instalment, a longer time, or both. And the last one. What is the E-M-I formula?
+N083 · A higher instalment, a longer time, or both. What is the E-M-I formula?
 
 > 1 C: "Memory 3: EMI = ?" · H: 9 s
 

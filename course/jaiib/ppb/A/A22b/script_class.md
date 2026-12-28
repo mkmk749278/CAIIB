@@ -228,7 +228,7 @@ N051 · The two-year limit is over. Only with a very good reason.
 
 ## Five questions, the way they come in the paper
 
-N052 · Here are five, just as the paper asks them. One. Who looks after misleading advertisements? A: the State Commission. B: the C-C-P-A. C: the District Council.
+N052 · What could they ask from all this? Five things. One. Who looks after misleading advertisements? A: the State Commission. B: the C-C-P-A. C: the District Council.
 
 > 1 C: "1. Misleading ads: A State Commission · B CCPA · C District Council" · H: 6 s
 

@@ -282,7 +282,7 @@ N064 · In the master file.
 
 ## Five questions, the way they come in the paper
 
-N065 · Five from the paper. One. A row of digits and letters that finds errors in data. What is it called?
+N065 · Don't write, just answer. One. A row of digits and letters that finds errors in data. What is it called?
 
 > 1 C: "1. Finds data errors?" · H: 5 s
 

@@ -292,7 +292,7 @@ N066 · Siphoning. And yes, as it is above twenty-five lakh.
 
 ## Five questions, the way they come in the paper
 
-N067 · Five from the paper. One. Between which hours may an agent call?
+N067 · Five little ones, straight to the point. One. Between which hours may an agent call?
 
 > 1 C: "1. Agents: hours?" · H: 6 s
 
@@ -334,7 +334,7 @@ N076 · The board.
 
 ## From memory
 
-N077 · The march is beginning again, so let us check three things from memory. One. Which three things does the agent carry?
+N077 · The march is beginning again. Now it is only you and your memory. One. Which three things does the agent carry?
 
 > 1 C: "Memory 1: agent carries?" · H: 9 s
 
@@ -342,7 +342,7 @@ N078 · The notice, his authorisation and his card. Two. Within how many months 
 
 > 1 C: "Memory 2: wilful: decide within?" · H: 5 s
 
-N079 · Six. And the last one. When may the bank not send an agent at all?
+N079 · Six. Three. When may the bank not send an agent at all?
 
 > 1 C: "Memory 3: no agent at all while?" · H: 6 s
 

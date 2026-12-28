@@ -262,7 +262,7 @@ N059 · A loan of eight lakh.
 
 ## Five questions, the way they come in the paper
 
-N060 · Five from the paper. One. What is the bank in a bank guarantee: surety, or creditor?
+N060 · Now I ask, and you answer before I do. One. What is the bank in a bank guarantee: surety, or creditor?
 
 > 1 C: "1. Bank in a BG: surety or creditor?" · H: 4 s
 

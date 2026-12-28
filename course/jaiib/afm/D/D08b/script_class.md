@@ -328,7 +328,7 @@ N075 · Up to five years.
 
 ## Five questions, the way the paper asks them
 
-N076 · The auditor closes his bag, and we take five questions, the way the paper asks them. First, what is the GST rate on a loan processing fee?
+N076 · The auditor closes his bag, and we take five questions. First, what is the GST rate on a loan processing fee?
 
 > 1 C: "1. PROCESSING FEE: RATE?" · H: 6 s
 
