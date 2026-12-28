@@ -28,13 +28,13 @@ Now divide by the average of what came in and what goes out. Ninety-six and a hu
 Eight by ninety-eight, that is eight point one six per cent. || 8 ÷ 98 = 8.16%
 The formula looks long, but it only says this: interest after tax, plus the yearly share of the loss, divided by the average of net proceeds and repayment value. || Kd = [INTEREST × (1 − TAX) + (REPAID − RECEIVED) ÷ YEARS] ÷ AVERAGE
 Be careful with one thing. The tax belongs only to the interest, not to those four rupees. Unless the question says so. || tax only on the INTEREST
-You receive ninety-five and give back a hundred and five after five years. How much is it for each year? || received 95 · repay 105 · 5 YEARS: a year? || 10
+Suppose you receive ninety-five rupees and pay back a hundred and five after five years. How much is that extra repayment cost each year? || received 95 · repay 105 · 5 YEARS: a year? || 10
 Two rupees. || 10 ÷ 5 = Rs 2
 ## In the middle
 Now let us look at preference shares. The holder gets a fixed dividend, and he gets it before the ordinary shareholders. || PREFERENCE SHARE: fixed DIVIDEND, before equity
 But it is a dividend. It is paid from the profit after tax. So there is no tax shield here, and you never multiply by one minus tax. || paid AFTER tax → NO TAX SHIELD → never × (1 − TAX)
 This is one of the mistakes that cost the most marks in this chapter. So say it once aloud, no tax with preference shares. || trap: tax on PREFERENCE DIVIDEND
-A share of a hundred, a dividend of twelve, and ninety-six came in. Twelve by ninety-six is twelve and a half per cent. || Kp = DIVIDEND ÷ NET PROCEEDS = 12 ÷ 96 = 12.5%
+Take a preference share of a hundred rupees with a twelve-rupee dividend, where ninety-six rupees came in. Twelve divided by ninety-six is twelve and a half per cent. || Kp = DIVIDEND ÷ NET PROCEEDS = 12 ÷ 96 = 12.5%
 If it is paid back, you do as with the bond. Received ninety-six, repaid a hundred and four, in four years. That is two rupees a year. || received 96 · repay 104 · 4 years → Rs 2 a year
 Twelve plus two is fourteen, divided by the average of ninety-six and a hundred and four, which is a hundred, giving fourteen per cent. || (12 + 2) ÷ 100 = 14%
 There is also a rule of bankers for these shares. If they must be paid back within twelve years, we count them as debt. If later, or never, as equity. || PREFERENCE SHARES repaid WITHIN 12 YEARS → DEBT · later or never → EQUITY
@@ -55,7 +55,7 @@ Next year's dividend is five rupees, the price fifty, the growth four per cent. 
 The trap is the small word next. If the question gives you the dividend that was just paid, you must first let it grow by one year. || given D0, just paid → D1 = D0 × (1 + g)
 Ten rupees was just paid, and growth is five per cent, so next year is ten rupees fifty. Divided by the price of a hundred and five, that is ten per cent, plus five gives fifteen per cent. || 10 × 1.05 = 10.50 · 10.50 ÷ 105 = 10% + 5% = 15%
 And if the dividend is given in per cent, it is per cent of the face value, not of the price. Twelve per cent of a face value of ten rupees is one rupee twenty. || DIVIDEND 12% of FACE VALUE 10 = Rs 1.20
-In that exam sum, the price was ninety-eight and the growth four per cent, so one rupee twenty divided by ninety-eight plus four per cent gave only five point two two per cent. || 1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%
+In a past exam sum with those numbers, the price was ninety-eight and growth was four per cent, so one rupee twenty divided by ninety-eight plus four per cent gave only five point two two per cent. || 1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%
 You can turn the formula round, and ask for the price. Dividend by the difference between cost and growth. || P0 = D1 ÷ (Ke − g)
 Dividend next year eight rupees, required return fourteen per cent, growth six. What is the share worth? || D1 = 8 · Ke 14% · g 6%: PRICE? || 15
 A hundred rupees. Eight, divided by eight per cent. || 8 ÷ 0.08 = Rs 100
@@ -84,9 +84,9 @@ Fifteen and a half per cent. || 5.5 + 1.25 × 8 = 5.5 + 10 = 15.5%
 Safe twelve per cent, market sixteen, beta one point zero five. What does equity cost? || Rf 12% · Rm 16% · BETA 1.05: Ke = ? || 16
 Sixteen point two per cent. || 12 + 1.05 × 4 = 16.2%
 Now read slowly. If a question says, the market risk premium is eight per cent, then the subtraction is already done. Do not take off the safe rate again. || "MARKET RISK PREMIUM 8%" → already Rm − Rf → do NOT subtract again
-Safe six per cent, market risk premium eight per cent, beta one. What is it? || Rf 6% · RISK PREMIUM 8% · BETA 1: Ke = ? || 12
+The safe rate is six per cent, the market risk premium is eight per cent, and beta is one. What is the cost of equity? || Rf 6% · RISK PREMIUM 8% · BETA 1: Ke = ? || 12
 Fourteen per cent. || 6 + 1 × 8 = 14%
-And you can also turn the formula round to find beta. Cost of equity sixteen, safe six, market fourteen: that is ten above safe for the share and eight for the market, so ten divided by eight gives a beta of one point two five. || BETA = (Ke − Rf) ÷ (Rm − Rf) = 10 ÷ 8 = 1.25
+And you can also turn the formula round to find beta. If cost of equity is sixteen, the safe rate is six, and the market return is fourteen, take six off both: sixteen minus six is ten for the share, and fourteen minus six is eight for the market, so ten divided by eight gives a beta of one point two five. || BETA = (Ke − Rf) ÷ (Rm − Rf) = 10 ÷ 8 = 1.25
 ## Is the share cheap?
 With CAPM you can also judge a price. It tells you what a share should bring for its risk. Compare this with what it really brings. || CAPM = what it SHOULD bring · compare with what it BRINGS
 Safe five per cent, market twelve, beta one point two five. It should bring thirteen point seven five. || should: 5 + 1.25 × 7 = 13.75%
@@ -122,7 +122,7 @@ Twelve per cent. || 5% + 7% = 12%
 Fifth. Which one does not belong to the cost of equity? Gordon, CAPM, earnings yield, or the interest tax shield? || 5. NOT for EQUITY: GORDON, CAPM, EARNINGS YIELD, TAX SHIELD? || 9
 The tax shield. It belongs to debt. || INTEREST TAX SHIELD
 ## From memory
-Look away from the slate now. || M: DEBT: interest × (1 − tax) ÷ net proceeds → PREFERENCE: dividend ÷ net proceeds, no tax → EQUITY: GORDON D1 ÷ P0 + g · EARNINGS EPS ÷ price · CAPM Rf + beta × (Rm − Rf) → brings more than it should: UNDERPRICED → RETAINED EARNINGS: never free
+Now, without looking at any notes, let us check two formulas from memory. || M: DEBT: interest × (1 − tax) ÷ net proceeds → PREFERENCE: dividend ÷ net proceeds, no tax → EQUITY: GORDON D1 ÷ P0 + g · EARNINGS EPS ÷ price · CAPM Rf + beta × (Rm − Rf) → brings more than it should: UNDERPRICED → RETAINED EARNINGS: never free
 Say the formula of CAPM once aloud. || CAPM = ? || 9
 The risk-free rate, plus beta, times market return minus risk-free rate. || Rf + BETA × (Rm − Rf)
 And Gordon's? || GORDON = ? || 8
