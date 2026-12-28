@@ -75,5 +75,8 @@ About 115 classes. **How a class must differ from CAIIB:** one question kind, so
 ## Next
 1. The 2027-28 IBPS calendar (January) and the SBI clerk notification; the prelims booklets of 2026.
 2. Check the topic list against official samples and a public syllabus of each kind (leads only), and set the order.
-3. Two pilot classes (one maths, one puzzle) with ten questions each and a clock; two Geminis as students; the owner watches before anything else is written.
-4. A checker that solves every sum and every puzzle by program: one right option, no second solution.
+3. **Two pilot classes are written (28 Dec 2026):** `course/bankjobs/M01/` (percent as slices) and `R01/` (eight people, eight floors), ten questions each in `practice.md`; every sum and puzzle solved by `tools/check/bankjobs_pilot.py` (one solution each). Jobs `BANK_M01_1/2`, `BANK_R01_1/2` ask both Geminis to hear them as students. Then the owner judges a built video before anything else is written.
+4. The checker grows with every class: one right option, no second solution.
+
+## From the captions (123 files read by title, two analyses read, 28 Dec 2026; leads only)
+Prelims papers of 2026 (rural banks), as teachers report the kinds: puzzles (floors, circle, days, numbers, ranking), blood relations, directions, letter series, inequalities, syllogism, coding, one word game; maths: two or three sets of data (bar, table, story), missing number, simplification, word problems. Maths was called long and full of calculation. Teachers advise: look at all puzzles first and choose, do not start with the first one. Most classes on offer are in Hindi; few in simple English.
