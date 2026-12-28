@@ -102,6 +102,14 @@ N022 · Earlier, settlement took two working days.
 
 > 1 C: "Old: T+2"
 
+N022a · You buy and sell many times in a day, and so do lakhs of others. Nobody pays for each trade separately. Suppose you owe me fifty and I owe you eighty. I just give you thirty. This is called netting.
+
+> 1 C: "NETTING: pay only the DIFFERENCE · 80 - 50 = 30"
+
+N022b · On the exchange it is done for all traders together, through the clearing corporation that stands in the middle. That is multilateral netting. Netting between only two, bilateral netting, is allowed only for trades between two institutions.
+
+> 1 C: "EXCHANGE: MULTILATERAL netting through the CLEARING CORPORATION · BILATERAL: only between two INSTITUTIONS"
+
 N023 · And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories.
 
 > 1 C: "DEMAT ACCOUNT at a DEPOSITORY"
