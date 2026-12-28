@@ -1,0 +1,6 @@
+{
+  "name": "caiib-bfm-c02b-stage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic 1280x720 clean-look HTML stage for C02b: RBI Liquidity Tools, Global Links & Benchmarks"
+}
