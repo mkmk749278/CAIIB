@@ -466,14 +466,14 @@
     const cy = 418;
     const r = hasSide ? 148 : 180;
     let out = `
-      <circle cx="${cx}" cy="${cy}" r="56" fill="rgba(242,184,75,0.20)" stroke="${PALETTE.goldBright}" stroke-width="4"/>
-      <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="${TYPE.font}" font-size="30" font-weight="800" fill="${PALETTE.goldBright}">BASEL</text>
-      <text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="${TYPE.font}" font-size="30" font-weight="800" fill="${PALETTE.goldBright}">III</text>
+      <circle cx="${cx}" cy="${cy}" r="64" fill="rgba(242,184,75,0.20)" stroke="${PALETTE.goldBright}" stroke-width="4"/>
+      <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">BASEL</text>
+      <text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">III</text>
     `;
     CAP_BRANCHES.forEach((b, idx) => {
       const rad = (b.angle * Math.PI) / 180;
-      const x1 = cx + Math.cos(rad) * 58;
-      const y1 = cy + Math.sin(rad) * 58;
+      const x1 = cx + Math.cos(rad) * 66;
+      const y1 = cy + Math.sin(rad) * 66;
       const x2 = cx + Math.cos(rad) * r;
       const y2 = cy + Math.sin(rad) * r;
       const isLit = idx < litCount;
