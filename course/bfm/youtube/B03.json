@@ -1,0 +1,64 @@
+{
+ "title": "CAIIB BFM Module B, Class 3: Mean, Variance, Standard Deviation and Volatility on a Basic Calculator",
+ "intro": "Two branches run the same average cash shortfall, ₹5,000 a day. One of them should worry you more. Which one, and by how much?\n\nEverything here is worked on the ordinary calculator allowed in the exam hall:\n• Mean and deviation, and why the deviations always add to zero\n• Variance and standard deviation in a three-column table\n• The population and sample divisor, and the shortcut formula\n• Expected return and variance when the question gives probabilities\n• Coefficient of variation: choosing between two portfolios\n• The bell curve: 68, 95 and 99.7 per cent, and the one-tail multipliers\n• Daily to annual volatility and back, with the square root of time\n• A four-step branch case and eight exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Two branches, one average"
+  ],
+  [
+   "Chapter 1",
+   "Mean and deviation"
+  ],
+  [
+   "Chapter 2",
+   "Variance and standard deviation"
+  ],
+  [
+   "Chapter 3",
+   "Choosing a portfolio, the bell curve"
+  ],
+  [
+   "Chapter 4",
+   "Volatility and the square root of time"
+  ],
+  [
+   "Mixed practice",
+   "Eight exam questions"
+  ],
+  [
+   "The map",
+   "Four branches from memory"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The branches, funds and borrowers in the sums are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or any bank.\n\nKeep a pen and a 12-digit calculator with you and pause at every sum. Next class: why banks need capital at all, from Basel One to Basel Three.\n\n#CAIIB #BFM #Statistics",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "standard deviation",
+  "variance calculation",
+  "coefficient of variation",
+  "volatility square root of time",
+  "normal distribution",
+  "CAIIB numericals",
+  "basic calculator tricks",
+  "risk management",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "Tonight's two sums: the standard deviation of 8, 10 and 12, and the annual volatility when it is 0.5% a day over 250 trading days. Write your answers here.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Same average.\nWhich is riskier?",
+  "hand": "on a basic calculator",
+  "art": "√T",
+  "artsub": "daily to annual",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 3"
+  ]
+ }
+}
