@@ -72,10 +72,10 @@ Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25
 
 Not mended, both right: 3 working days (today) and 5 calendar days (electronic frauds from 1 Jan 2027) in BRBL A12, RBWM C03, PPB A07b, C05c; NEFT with cash up to ₹50,000 for a walk-in customer (BFM C04b) and no cash from ₹50,000 upwards (BRBL B07, PPB A04b).
 
-**Voice pages to refresh after the last comparison:** PPB (A01, A03b, A04b, AR, B24, C04c), RBWM (C06), ABM (D07), BRBL (A09, A13, A24), BFM (D07), IE & IFS (D08, D31).
-
 **Read at the freeze:** Form 61B (PPB A03b) seems to be Form 166 in the Income-tax Rules 2026; only a draft form was found, so the class still says 61B.
 
 **28 Dec 2026, TWIN_14 and TWIN_18:** Gemini 2 could not open them through GitHub (115 and 145 KB). Cut by topic into TWIN_21 to 26 (`research/jaiib/session/tools/twinsplit.py`; every line placed). Keep a GitHub job file under about 70 KB.
 
 **Voice pages (28 Dec 2026):** all courses are now in ONE page, Voice studio (PLAYBOOK §9). It is rebuilt from the scripts, so every class in it carries today's words; the old eight pages stay as a copy and are not refreshed.
+
+**28 Dec 2026, noon: last two jobs, FREEZE_13 (Gemini 1) and FREEZE_14 (Gemini 2):** every point still open, one by one, with what we teach today. On 1 Jan 2027 look once more at what was issued on the last days of December.
