@@ -38,5 +38,39 @@ The papers other than English also come in the state's language. A local languag
 - **Candidates may not disclose the questions of the test (official notification, rules on misconduct).** So we do not ask candidates for questions and do not collect or publish recalled questions as "asked in the exam". We work from the official pattern, sample questions in the official information handouts, and our own questions by type.
 - Current affairs go stale: a monthly job, not a recorded class.
 
-## Still to read in the official papers
-SBI PO, SBI Junior Associate, Regional Rural Banks, RBI Assistant / Grade B; the IBPS information handouts; the 2027-28 calendar (not out on 28 Dec 2026; coaching sites print guesses).
+## Owner's choices (28 Dec 2026)
+Clerk and officer together · simple English, one recording · everything free at first (payment decided later).
+
+## Two more exams the same base serves (official papers, read 28 Dec 2026)
+**SBI Probationary Officer, Main (booklet for 12 Sep 2026, sbi.bank.in):** Reasoning and Computer Aptitude 40 questions / 60 marks / 50 min; Data Analysis 30 / 60 / 45 (**an on-screen calculator is allowed here only**); General, Economy, Banking 60 / 60 / 45; English 40 / 20 / 40; then writing, 30 marks in 30 min: an email, a situation analysis, a report or a precis. Five options in every question. Rough work on their sheet; no own calculator.
+
+**Regional Rural Banks (CRP RRBs-XV, notification 2026), Office Assistant and Officer Scale I:** Prelims only Reasoning 40 / 40 / 25 min and maths 40 / 40 / 20 min, **no English**. Main: Reasoning 40 / 50 / 30, Computer 40 / 20 / 15, General Awareness 40 / 40 / 15, English **or** Hindi 40 / 40 / 30, maths 40 / 50 / 30.
+
+IBPS dates 2026 (official calendar of 16 Jan 2026): officer prelims 22 and 23 Aug, main 4 Oct; clerk prelims 10 and 11 Oct, main 27 Dec; rural bank prelims 21 Nov to 13 Dec. The 2027-28 calendar should come in January 2027: check ibps.in.
+
+## Question kinds IBPS and SBI show themselves (sample questions in the official booklets)
+- **Reasoning:** odd one out, analogy, letters of a word rearranged, inference, coded signs, is the information enough, two statements and two conclusions.
+- **Maths:** tables of figures, percentages, multiples, profit, reading ranks from a table.
+- **English:** fill the gap, find the error, same meaning, opposite meaning, passage.
+- **Awareness:** institutions, economy, people, monetary policy.
+The booklets call these "illustrative": the real paper is harder. Puzzles, seating, series, approximation and the rest are not in the samples; our list below is a first draft from general knowledge of the exam and must be checked.
+
+## First map of the course (draft, 28 Dec 2026; not decided)
+| Part | For | What | Classes, rough |
+|---|---|---|---|
+| 0 Start | all | the exams, who can apply, the clock, the penalty, a study plan, a first test | 3 |
+| 1 Maths base | all | fast sums, percent, ratio, average, profit, interest, time and work, speed, series, equations, approximation, simple tables | 25 |
+| 2 Reasoning base | all | order and ranking, directions, blood relations, coding, inequalities, syllogism, seating, puzzles | 22 |
+| 3 English base | all | grammar that is tested, errors, gaps, cloze, passages, word order, vocabulary by use | 20 |
+| 4 Main level | officer first, clerk too | harder puzzles, input-output, data sufficiency, argument questions, data interpretation, probability | 20 |
+| 5 Banking and economy | main | RBI, bank types, accounts, payments, loans, money market, budget words, computer basics; short new scripts on facts already checked for JAIIB and CAIIB | 18 |
+| 6 Writing and interview | officer | essay, comprehension, email, situation, report, precis, interview | 8 |
+| Every month | main | current affairs and RBI news | 1 a month |
+
+About 115 classes. **How a class must differ from CAIIB:** one question kind, solved slowly once, then the fast way, then three by the student against a clock, then when to skip it. The tests in our app belong to every class from the first day.
+
+## Next
+1. The 2027-28 IBPS calendar (January) and the SBI clerk notification; the prelims booklets of 2026.
+2. Check the topic list against official samples and a public syllabus of each kind (leads only), and set the order.
+3. Two pilot classes (one maths, one puzzle) with ten questions each and a clock; two Geminis as students; the owner watches before anything else is written.
+4. A checker that solves every sum and every puzzle by program: one right option, no second solution.
