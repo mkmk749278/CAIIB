@@ -107,11 +107,11 @@ N023 · Once the road opens, this minimum goes away. A bank may then sell its pa
 
 > 1 C: "N: 'Para 15: Pre-DCCO lender floor lifts after Actual DCCO (enables loan transfer / take-out)'"
 
-N024 · One quick check on the land gate: a private hospital — not a PPP project — asks for its first construction disbursement with sixty per cent of its land registered. Can the bank disburse?
+N024 · Now try the land gate. A private hospital, not a PPP project, asks for its first construction disbursement with sixty per cent of its land registered. Can the bank pay out?
 
 > 1 C: "C: 'Quick Check: Non-PPP project has 60% land registered — can the bank disburse?'" · H: 5 s
 
-N025 · No — all projects outside PPP infrastructure need at least seventy-five per cent land availability before disbursement.
+N025 · No. Every project outside PPP infrastructure needs at least seventy-five per cent of the land before disbursement.
 
 > 1 C: "G: 'Answer: No — 75% minimum required for non-PPP projects'"
 
@@ -161,7 +161,7 @@ N036 · No. In HAM, NHAI takes the toll and the traffic risk. The builder must o
 
 > 1 C: "G: 'Answer: No — traffic risk sits with NHAI, not the builder'"
 
-N036a · Before we open the file of the delayed road, take three government names that come in papers. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
+N036a · Before we open the file of the delayed road, three government names. The National Infrastructure Pipeline is the big list of projects. PM Gati Shakti is one digital map, where roads, rail, ports and power are planned together. And Viability Gap Funding is a grant.
 
 
 > 1 C: "National Infrastructure Pipeline: list of projects · PM Gati Shakti: one planning map · Viability Gap Funding: grant"
@@ -263,7 +263,7 @@ N058 · When the project opens, the bank takes this extra part back.
 
 > 1 C: "G: 'Hook 3: Three for roads, two for the rest — add three-seven-five or five-six-two-five each quarter'"
 
-N058a · And the old flat five per cent for a moved date? You may still see it among the options. It has gone.
+N058a · And the old flat five per cent for a moved date? You may still see it among the options. The rules of October twenty twenty-five removed it.
 
 > 1 C: "Flat 5 % for DCCO extension ✗ · now 0.375 % / 0.5625 % per quarter"
 
@@ -411,6 +411,6 @@ N095 · Now a question for next time. A loan is sanctioned. Which papers, and wh
 
 > 1 C: "C: 'C17 Homework: What legal documents & third-party guarantee clauses ensure court-enforceable recovery?'"
 
-N096 · Vaishali clips the fifteen-month note onto the blue folder. Next time we open the bank's security vault in Kolhapur.
+N096 · Vaishali clips the fifteen-month note onto the blue folder. Next time we open the cabinet with the loan papers, back in Kolhapur.
 
 > 1 C: "S: Kolhapur closing · approved deferment note clipped to blue folder beside security vault key"

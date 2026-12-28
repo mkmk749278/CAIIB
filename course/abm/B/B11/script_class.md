@@ -44,11 +44,11 @@ N003 · Suhas awarded Mihir ninety-five out of a hundred on every single paramet
 
 > 1 S: split frame · Mihir sheet "95/100 on all traits" · Nirmala asking "Is this rating fair?"
 
-N004 · Welcome to class. Settle in, keep a basic calculator within reach, and let us unpack how banks judge work, where human rating breaks down, and how to make an appraisal actually fair.
+N004 · Keep a basic calculator within reach. We are going to see how banks judge work, where human rating breaks down, and how to make an appraisal actually fair.
 
 > 1 C: title card "Is This Rating Fair?" · subtitle "Appraisal Systems, Rater Errors & Performance Review"
 
-N005 · Last time we saw that every performance bonus — from a public sector officer's incentive to a private bank chief's deferred shares — sits on top of a performance rating. By the end of this class, you will be able to pick the right appraisal method for a bank desk, calculate a weighted score cleanly, spot all six rater errors in a case, and run a fair review conversation.
+N005 · Last time we saw that every performance bonus, from a public sector officer's incentive to a private bank chief's deferred shares, sits on top of a performance rating. So today: which method fits which desk, a weighted score worked out cleanly, six errors in one manager's week, and one honest review talk.
 
 > 1 N: bridge from B10b (pay rests on ratings) · goal card: methods, weighted score, 6 errors, review talk
 
@@ -98,7 +98,7 @@ N016 · Step six: take action. Based on that discussion, the bank initiates corr
 
 > 1 M: Rung 6 "6. Take action (rewards / corrective action: immediate vs basic)" [F1] [F2]
 
-N017 · Hold those six steps in one clean line: Set, Share, Measure, Compare, Talk, Act — six steps in order.
+N017 · The order is natural if you think of a real year. Set the targets, share them, measure the work, compare it, talk about it, and act.
 
 > 1 C: hook card 1 "Set, Share, Measure, Compare, Talk, Act — six steps in order"
 
@@ -230,7 +230,7 @@ N048 · Across the year, Nirmala checks and corrects her own progress. Drucker c
 
 > 1 B: "MBO: manager = coach · focus on results + employee participation" [F1] [F2]
 
-N049 · Watch one subtle exam distinction here. Do not mix up Drucker's Management by Objectives with Edwin Locke's Goal-Setting Theory from our motivation class. Locke's theory explains why specific, challenging goals motivate an individual; MBO is an organisation-wide management and appraisal system linking corporate, branch, and individual targets.
+N049 · One pair can fool you here: Drucker's Management by Objectives, and Edwin Locke's Goal-Setting Theory. Locke is a motivation theory. He says specific, challenging goals make one person work harder. MBO is a management and appraisal system for the whole organisation, linking corporate, branch and individual targets.
 
 > 1 C: distinction "Locke = motivation theory · Drucker MBO (1954) = organisation-wide appraisal & management system" [F6]
 

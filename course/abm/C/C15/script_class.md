@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Morning sun hits the Shiroli road outside Bhima Bank's Kolhapur branch, and welcome to our class on long-term credit.
+N001 · Morning sun hits the Shiroli road outside Bhima Bank's Kolhapur branch. Today nobody talks about sixty days. Today we talk about years.
 
 > 1 S: "Bhima Bank, Kolhapur branch · C Edition card: 'CAIIB ABM · Module C · Term Loans, DPGs & Loan vs. Project Appraisal (RBI Non-Fund Based Credit Facilities Directions 2025 · Credit Facilities Directions 2025, project finance)'"
 
@@ -275,15 +275,15 @@ N060a · Two numbers bankers like to see: a debt-to-equity ratio not above two t
 
 > 1 C: "Usual comfort: debt–equity ≤ 2 : 1 (infrastructure up to 3 : 1) · DSCR about 1.5 · bank practice, not an RBI limit"
 
-N060b · While you check financial viability, keep one Government scheme in mind, because papers ask it. A factory's numbers can get a boost from the Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
+N060b · One Government scheme can lift a factory's numbers, so it belongs here. The Production Linked Incentive scheme, PLI for short. A factory that makes phones or medicines sells more than before, and gets a part of the extra sales as a reward. In a bank the same three letters mean the staff's bonus.
 
 > 1 C: "PLI = Production Linked Incentive: % of incremental sales, chosen sectors · (HR: Performance Linked Incentive)"
 
-N060s · The numbers of PLI are asked too. It is for fourteen sectors of manufacturing, and the Government has set aside about one point nine seven lakh crore rupees.
+N060s · PLI covers fourteen sectors of manufacturing, and the Government has set aside about one point nine seven lakh crore rupees for it.
 
 > 1 C: "PLI: 14 sectors · about ₹1.97 lakh crore · reward on extra sales over a base year"
 
-N061 · Coming back to our four pillars, notice one exam trap on where tools sit: break even and sensitivity analysis belong to commercial and financial viability, not technical feasibility.
+N061 · Back to our four pillars. Where do break-even and sensitivity analysis sit? In financial appraisal. They use the sales figures of the commercial side, but they are never part of technical feasibility.
 
 > 1 B: "Exam caution: Break-even & sensitivity = commercial/financial, not technical"
 
@@ -393,7 +393,7 @@ N086 · Outlay of funds on day one—and the bank's DPG liability reduces progre
 
 > 1 M: centre "Term Loans and DPG" · "Term Loan Repayment: Repaid from future cash accruals, not asset; Cash accruals = PAT plus depreciation (trap); Moratorium pauses principal, never pauses interest (trap); Repayment: equal principal, EMI, step-up, ballooning" · "Margin, Security, ALM: Promoter margin: upfront, staged, or proportionate; Security: hypothecation of machines, mortgage land; Any sound business entity can borrow; Short deposits funding long loans creates ALM" · "Deferred Payment Guarantee: Backs multi-year instalments for capital machinery; Differs from term loan in day-one outlay; Appraise like term loan, full cash default; Liability shrinks as each instalment is paid" · "Term vs Project Appraisal: Term Loan Appraisal: existing firm, one asset; Project Finance: 51% plus from project cash; Four pillars: technical, market, managerial, financial; Break-even and sensitivity sit in market/financial" · "Benchmarks and PLI Scheme: Typical debt-to-equity 2:1, infrastructure often 3:1; Typical DSCR around 1.5, banking habit; PLI: 14 sectors, Rs 1.97 lakh crore"
 
-N087 · Carry this question into our next class: Sarang Pumps' winding machine promises extra cash for four years. How does an officer test, on a basic calculator, whether that cash covers the bank every single year?
+N087 · Sarang Pumps' winding machine promises extra cash for four years. How does an officer test, on a basic calculator, whether that cash covers the bank every single year? And whether the machine is worth buying at all?
 
 > 1 C: "Homework: 'Does the machine's cash cover the bank in every one of the four years?' · DSCR · NPV · IRR · Break-even · Sensitivity"
 

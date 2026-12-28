@@ -30,7 +30,7 @@ N005 · Omkar has not done either yet. Let us do both with him.
 
 > 1 C: "Goal: Spot creative accounting red flags · Apply Companies Act s. 2(76) & s. 188 · Check AS 18 & Ind AS 24"
 
-N006 · By the end, you will know the common tricks, who is a related party under Indian law and who is not, and how to tell whether a deal inside the family was fair and properly approved.
+N006 · Today: the common tricks, who is a related party under Indian law and who is not, and how to tell whether a deal inside the family was fair and properly approved.
 
 > 1 M: "Today's path: 1. Window dressing → 2. Profit vs Cash & AS checks → 3. Who is a related party → 4. Section 188 & Round-trip sales"
 
@@ -308,7 +308,7 @@ N074 · Vaishali closes Koyna Foundry's file: the thirty-first March balance she
 
 ## Chapter Five: Five-Question Exam Case Study
 
-N075 · Let us move to a fresh credit desk — Bhadravati Bank in Belagavi — where Credit Officer Avinash and Senior Manager Usha are reviewing the annual renewal file of Malaprabha Cables Limited, a public company, promoted by Mister Vasant.
+N075 · Another desk now, at Bhadravati Bank in Belagavi. Credit Officer Avinash and Senior Manager Usha are reviewing the annual renewal file of Malaprabha Cables Limited, a public company, promoted by Mister Vasant.
 
 > 1 S: Bhadravati Bank, Belagavi · Avinash & Usha reviewing Malaprabha Cables Ltd
 
@@ -390,7 +390,7 @@ N094 · Avoid falling for the economic-dependence trap: supplying one hundred pe
 
 ## Chapter Six: Past-Exam Style Rapid Round
 
-N095 · Usha has her answers. Now six quick ones on the small numbers and rules, the kind that past papers like.
+N095 · Usha has her answers. Now six quick ones on the small numbers and rules.
 
 > 1 C: "Rapid Exam Round — 6 Fresh Questions"
 
@@ -458,10 +458,10 @@ N110 · The next time you pick up a renewal file at your branch, pull the bank s
 
 > 1 N: "Desk habit: Check 28 March to 5 April cash credit movement before trusting 31 March ratios"
 
-N111 · Now that you can trust the numbers on a borrower's balance sheet, here is the question we carry into our next class: how does money flow day to day through raw material, production, stock and debtors?
+N111 · Now you can trust the numbers on a borrower's balance sheet. But a balance sheet stands still. How does money move day to day, through raw material, production, stock and debtors?
 
 > 1 C: "Next class puzzle: How does money flow day-to-day through raw material, production, stock, and debtors?"
 
-N112 · Keep that fifth-of-April habit in your pocket, and I will meet you back in Kolhapur when raw material starts moving through the shop floor.
+N112 · Ask for the statement of the fifth of April on your next renewal. We go back to Kolhapur, to see raw material start moving through the shop floor.
 
 > 1 S: Kolhapur branch desk · Koyna Foundry file closed; fresh working-capital folder opening

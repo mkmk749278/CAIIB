@@ -65,7 +65,7 @@ N014 · Quick check on the four buckets. A bank officer snaps at a borrower beca
 N015 · Organisational. Targets and staffing come straight from the bank's own structure and management.
 > 1 N: "Organisational ✓ (inside the bank's control)"
 
-N015a · One of the causes is disputed: the nature of the job. We put it with the bank, because the bank makes the job. Some past papers put it with the environment. So read the options first, and only choose environment if organisational is not there.
+N015a · One of the causes is disputed: the nature of the job. We put it with the bank, because the bank makes the job. Some papers put it with the environment. So read the options first, and choose environment only if organisational is not there.
 
 > 1 C: "Nature of the job: organisational · some old keys: environmental → look at the options"
 
@@ -88,7 +88,7 @@ N021 · Fourth, the Collegial model: we are partners solving this together. It r
 > 1 G: "Collegial: Partnership → Teamwork → Self-discipline & responsibility" [F19]
 
 N022 · Lock all four in one breath: Autocratic orders, Custodial pays, Supportive backs you, Collegial partners with you.
-> 1 C: "Memory hook: Autocratic orders · Custodial pays · Supportive backs you · Collegial partners with you"
+> 1 C: "Autocratic orders · Custodial pays · Supportive backs you · Collegial partners with you"
 
 N023 · Quick check. A bank offers generous housing loans and lifetime job security, so staff rarely resign, yet nobody volunteers a single new idea in meetings. Which of the four models is running that bank?
 > 1 N: "Check: generous benefits + security + passive staff → which OB model?" · H: 5 s
@@ -198,7 +198,7 @@ N045 · Quick check on those three pioneers first. Which theorist used factor an
 N046 · Raymond Cattell. Allport gave the three layers; Eysenck gave the three PEN dimensions; Cattell gave the sixteen factors.
 > 1 N: "Cattell (16PF) ✓" [F6]
 
-N046a · Pause on the trait ladder for one quick contrast on where traits come from: trait theorists say much of it is inborn, while Albert Bandura says something else. We look at others, we see what brings them praise, and we copy it. That is social learning.
+N046a · But are traits born or learnt? Trait theorists say much of it is inborn. Albert Bandura says something else. We look at others, we see what brings them praise, and we copy it. That is social learning.
 
 > 1 C: "Trait theory: heredity counts a lot · Social learning (Bandura): we learn by watching others"
 
@@ -232,8 +232,8 @@ N051 · A is Agreeableness — warm, cooperative, trusting, eager to keep harmon
 N052 · And N is Neuroticism — the tendency toward emotional instability, worry, and stress under pressure. When a sudden inspection hits, a high-N officer loses sleep and panics; a low-N officer stays emotionally steady, like Harish.
 > 1 G: "N · Neuroticism (anxiety, emotional instability under stress)" [F8]
 
-N053 · Lock the five traits with one short line: OCEAN keeps five traits afloat — Open, Careful, Outgoing, Kind, Tense.
-> 1 C: "Memory hook: OCEAN = Open · Careful · Outgoing · Kind · Tense"
+N053 · The first letters spell OCEAN. Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism. Put one colleague's face on each, and they will stay with you.
+> 1 C: "OCEAN = Open · Careful · Outgoing · Kind · Tense"
 
 N054 · Two on this part. First: an officer stays calm in a sudden audit, and rarely worries. Is she high or low on Neuroticism? Second: whose model has Openness, Eysenck's PEN or the Big Five?
 > 1 N: "(1) calm under audit → high / low Neuroticism? · (2) Openness → PEN or Big Five?" · H: 9 s
@@ -267,7 +267,7 @@ N061a · The name of this whole idea is the psychoanalytic theory. If an option 
 N062 · Second, Erik Erikson, who trained in Freud's circle in Vienna, looked beyond childhood and argued that personality keeps growing across eight psychosocial stages across a whole lifetime.
 > 1 M: Erikson 8-stage timeline (4 childhood + 4 from adolescence onward) [F11]
 
-N062a · At every stage there is one struggle that must be settled. Erikson calls it a psychosocial crisis, and the books also call it a period of creative tension. A paper gave both, and the answer was both.
+N062a · At every stage there is one struggle that must be settled. Erikson calls it a psychosocial crisis, and the books also call it a period of creative tension. If the options give you both names, both are right.
 > 1 C: "Each Erikson stage = a definite psychosocial crisis = a period of creative tension (both)"
 
 N063 · Four of the eight belong to childhood, and each one can go well or go wrong. A baby whose mother comes when he cries learns Trust. If he can't rely on anybody, he learns Mistrust. A small child who may try things alone gains Autonomy. If he is always laughed at, he feels Shame and Doubt.
@@ -332,7 +332,7 @@ N077 · And C is Conventional — structured, rule-following people who thrive o
 > 1 G: "C · Conventional (orderly, rules, records) → Sunita" [F13]
 
 N078 · Say all six in one rhythm. Hands fix and minds probe. Art creates and hearts help. Leaders sell, and clerks keep things in order. And in the exam's own words: Realistic and Investigative, Artistic and Social, Enterprising and Conventional.
-> 1 C: "Memory hook: Hands fix (R) · Minds probe (I) · Art creates (A) · Hearts help (S) · Leaders sell (E) · Clerks order (C)"
+> 1 C: "Hands fix (R) · Minds probe (I) · Art creates (A) · Hearts help (S) · Leaders sell (E) · Clerks order (C)"
 
 N079 · Mixed check on Holland. One officer loves troubleshooting branch server racks and backup power panels, while his colleague prefers designing fresh visual posters and customer onboarding stories. Name each one's Holland type.
 > 1 N: "Mixed check: (1) troubleshooting server racks & power panels · (2) designing visual posters & stories" · H: 6 s
@@ -430,7 +430,7 @@ N104 · Investigative.
 
 ## Close
 
-N105 · That brings us to the end of week one in Davanagere. We covered four big parts today. Before I say them, try to name them.
+N105 · The first week in Davanagere is over, and four officers look a little calmer across the table. What are the four things we used to understand them?
 > 1 S: Davanagere conference room · 4 officers looking calmer across the table · H: 12 s
 
 N106 · First is why people behave as they do: the person, the setting, and the boss's way of treating them. Second is the two sides of the brain and Type A versus Type B. Third is traits from Allport to OCEAN with MBTI beside them. Last is what grows inside us and which job fits us — Freud, Erikson, Rogers, and Holland.

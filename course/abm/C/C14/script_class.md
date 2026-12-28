@@ -14,7 +14,7 @@ N001 · A sealed government envelope lands on Omkar's desk at Bhima Bank in Kolh
 
 > 1 C: "S: Bhima Bank Kolhapur credit desk · C: Title card — C14: Bank Guarantees & Letters of Credit · Rule note: RBI NFB Directions 2025 (eff. 1 Apr 2026) · RBI 13156 · ICC UCP 600 · May / June 2027"
 
-N002 · Leave your bag on the chair and come and see it. That envelope brings us straight to last time's question — how Bank Guarantees and Letters of Credit work when a customer wants the bank's written promise instead of cash today.
+N002 · Come and see it. That envelope brings us straight to last time's question: how Bank Guarantees and Letters of Credit work, when a customer wants the bank's written promise instead of cash today.
 
 > 1 C: "C: C13 Homework Answer — Non-fund limits lend the bank's promise first, not cash"
 
@@ -22,7 +22,7 @@ N003 · Both are non-fund-based credit facilities. The bank does not hand out ca
 
 > 1 C: "C: Non-Fund Based (NFB) = Bank's written promise · No cash out on Day 1"
 
-N004 · By the end of this class, you will be able to handle an invoked guarantee at the counter, trace a Letter of Credit step by step, calculate an LC limit on your basic calculator, and spot when a promise turns into a live loan.
+N004 · So we start with a guarantee that is being called. Then we follow a Letter of Credit step by step, calculate an LC limit on your basic calculator, and see when a promise turns into a live loan.
 
 > 1 C: "M: What you will do today — Invoked BG · Broker BG card · LC flow & limit sum · Devolvement · Salem case"
 
@@ -576,7 +576,7 @@ N104 · Next time you see a Bank Guarantee or Letter of Credit register at your 
 
 > 1 C: "N: Branch desk habit — check expiry, margin, and devolvement risk"
 
-N105 · Carry one question with you to our next class: working capital finances day-to-day inventory and receivables, so think about what changes when a borrower asks for a term loan for a machine.
+N105 · Working capital finances the stock and the receivables of today. What changes when a borrower asks for a term loan for a machine?
 
 > 1 C: "C: C14 Homework → Next Class (C15): Term Loans & Deferred Payment Guarantees"
 

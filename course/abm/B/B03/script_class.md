@@ -114,7 +114,7 @@ N038 · Those eight are the deep values. But how does a bank find out what its b
 N039 · The framework to know comes from George Litwin and Robert Stringer, in nineteen sixty-eight. It has nine dimensions, and we will learn all nine, including the one that quick summaries often drop: Risk.
 > 1 C: header "Litwin & Stringer (1968) · All 9 Climate Dimensions" · Risk badge highlighted
 
-N040 · Why do people forget one or two when they try to mug up nine random words? Because nine loose words slip out of memory under exam pressure. So let us lock all nine into three tiny groups of three — our own memory hook for this class.
+N040 · Nine loose words slip out of your memory under exam pressure. So put them into three small groups of three.
 > 1 M: 3x3 grid splitting into three colour-coded rows of three
 
 N041 · Group one is the Three Rules of the Desk: Structure, Responsibility, and Standards. Structure is how clear the rules, roles, and red tape are; Responsibility is feeling you are your own boss on your desk without double-checking every step; Standards is the pride and pressure to do high-quality work.
@@ -179,7 +179,7 @@ N057 · Horizon two is Education. In Nadler's definition, Education is learning 
 N058 · Horizon three is Development. In Nadler's definition, Development is broad, long-term personal and organisational growth that is NOT tied to any single current or future job. When the bank puts Imran through strategic leadership readings, cross-functional projects, and coaching to deepen his judgement over a decade, that is Development.
 > 1 G: Horizon 3 "Development = Not Tied to One Job · Long-Term Growth"
 
-N059 · Lock all three in with our second memory hook: Training fixes today's desk, Education prepares tomorrow's named desk, and Development grows the person beyond any single desk.
+N059 · So where does each one point? Training fixes today's desk, Education prepares tomorrow's named desk, and Development grows the person beyond any single desk.
 > 1 C: memory hook card "Today's desk = Training · Tomorrow's named desk = Education · Beyond any single desk = Development"
 
 N060 · And if a match-the-following question includes Learning as a fourth item alongside those three, remember Learning is the overarching umbrella — the relatively permanent change in knowledge, skill, or behaviour that powers all three.
@@ -217,7 +217,7 @@ N071 · Pedagogy is the art and science of teaching children. It assumes the lea
 N072 · Andragogy is the art and science of helping adults learn. Working bankers are not blank slates; they bring years of lived experience, want to know why a topic matters, prefer self-directed learning, and approach learning to solve real workplace problems right now.
 > 1 G: right side "Andragogy: Adult · Self-Directed · Problem-Based · Experiential"
 
-N073 · Lock that pair with our third memory hook: Pedagogy leads the child by the syllabus; Andragogy partners with the adult on the problem. So if an exam asks which type of learning should be applied in the workplace, your answer is Andragogy — adult, self-directed, experiential learning.
+N073 · Two teachers, then. Pedagogy leads the child by the syllabus; Andragogy partners with the adult on the problem. So if an exam asks which type of learning should be applied in the workplace, your answer is Andragogy — adult, self-directed, experiential learning.
 > 1 C: memory hook card "Pedagogy = Child + Syllabus · Andragogy = Adult + Problem"
 
 N074 · Knowles outlined six core principles of adult learning, and every one of them shows up in Lakshmi's room with Imran. First, Need to Know — adults want to know why they are learning something before investing effort. Second, Self-Concept — adults see themselves as responsible, self-directed people, not passive pupils.
@@ -256,7 +256,7 @@ N081 · So good trainers and good theories are there. But Lakshmi's old workshop
 N082 · Step one, Training Needs Analysis. She does not ask what Imran would like to attend. She compares what his counter needs with what he can do today, and finds the gap: he knows the rules, but he freezes in front of a person. Step two, Design. She writes down what he must be able to do at the end, and chooses the content and the trainer for that.
 > 1 G: steps 1–2 "Training Needs Analysis (TNA)" & "Training Design & Trainer Prep"
 
-N082p · Now, when Lakshmi writes down what Imran must do in that design step, she has to be careful not to mix up three similar terms, and exams test them too. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular seat must do: this officer, at this branch.
+N082p · When Lakshmi writes down what Imran must do in that design step, she keeps three levels apart. A company function is a whole area of the bank, like credit or human resources. A job function is the kind of work done inside it, like appraising loans. A position function is what one particular seat must do: this officer, at this branch.
 > 1 C: "Company function = an area of the bank · Job function = a kind of work · Position function = the duties of one chair"
 
 N083 · With the design clear, we move to step three of the loop, which is Delivery, the training itself. Step four is Evaluation: did the gap close? And that answer goes back into the next needs analysis, so the loop never really ends.
@@ -271,7 +271,7 @@ N085 · The second is away from the counter, somewhere safe. That is off-the-job
 N085a · While those two lists are fresh, watch out for two classic exam terms that fit right into them. Demonstration: the trainer does the job in front of you, at the desk itself. That is on-the-job. Vestibule training: a copy of the counter is built in another room, with the same machine and the same forms, but no real customer. That is off-the-job.
 > 1 C: "On-the-job: coaching, apprenticeship, rotation, demonstration · Off-the-job: vestibule (a copy of the workplace), role play, lecture"
 
-N085b · A paper gave five names: coaching, vestibule, demonstration, role playing, apprenticeship. Which three are on-the-job?
+N085b · Now sort five names. Coaching, vestibule, demonstration, role playing, apprenticeship. Which three are on-the-job?
 > 1 C: "coaching · vestibule · demonstration · role playing · apprenticeship: which three are on-the-job?" · H: 10 s
 
 N085c · Coaching, demonstration and apprenticeship. In the other two, nobody is at the real desk.
@@ -334,7 +334,7 @@ N097 · And at the top sits Rung four: Results. Results measure hard organisatio
 N098 · Rungs three and four — Behaviour and Results — are external criteria, measured back in the real workplace. That is why Lakshmi's mystery happened: the bank celebrated Rung one Reaction, never tested Rung two Learning, and forgot to support Rung three Behaviour back at the branch — so Rung four Results never moved.
 > 1 B: bracket around Rungs 3 & 4 labelled "External (Back at Branch)" · glowing gap between Rung 2 and Rung 3
 
-N099 · Lock all four rungs in exact order with our fourth and final memory hook: Smile in the room, Score on the test, Shift at the desk, Show in the branch numbers. Smile is Reaction, Score is Learning, Shift is Behaviour, Show is Results.
+N099 · Here is the whole ladder, bottom to top. A smile in the room: that is Reaction. A score on the test: Learning. A shift at the desk: Behaviour. And it shows in the branch numbers: Results.
 > 1 C: memory hook card "1 Smile (Reaction) → 2 Score (Learning) → 3 Shift (Behaviour) → 4 Show (Results)"
 
 N100 · Watch the one confusion that traps officers in case studies: mixing up Level Two Learning with Level Three Behaviour. Ask one simple question — where did you observe it? If it happened in a classroom test or demo, it is Level Two Learning; if it happened on the live branch desk weeks later, it is Level Three Behaviour.
@@ -426,5 +426,5 @@ N128 · One small thing for your own branch. Take the last training you attended
 N129 · Before we close, carry one puzzle with you for next time: same training, same skills — why do two officers handle an angry customer so differently?
 > 1 S: transition card "Same training, same skills — why do two officers react so differently?" · H: 3 s
 
-N130 · Keep Lakshmi's four-rung ladder in your pocket, and we will see what happens inside two officers' heads when a tough customer walks up to the counter.
+N130 · Next time we stay near that counter. A tough customer walks up, two officers hear the same words, and one snaps while the other goes quiet. Why?
 > 1 C: closing card "Next: Attitudes & Self-Development" · fade out

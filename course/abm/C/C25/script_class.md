@@ -22,7 +22,7 @@ N006 · Vaishali tells him, bring your calendar and a calculator. Today you will
 
 > 1 C: "Today: count the days, then count the money"
 
-N006a · All these rules have one short name in papers, IRAC: Income Recognition and Asset Classification.
+N006a · All these rules together have one short name, IRAC: Income Recognition and Asset Classification.
 
 
 > 1 C: "IRAC = Income Recognition and Asset Classification"
@@ -94,7 +94,7 @@ N026 · Farm loans follow the crop, not the ninety days. For a short crop, it is
 N026a · Two more go into this list: a bill purchased or discounted by the bank that stays unpaid for more than ninety days, and a limit that nobody has renewed for one hundred eighty days after its due date.
 > 1 C: "Bill overdue over 90 days → NPA · limit not renewed within 180 days of the due date → NPA"
 
-N026b · The computer checks these signs every day. But the management sits down with the list of bad loans every quarter. Papers have asked how often, and they want quarterly.
+N026b · The computer checks these signs every day. But the management sits down with the list of bad loans every quarter. Daily for the computer, quarterly for the management.
 
 > 1 C: "NPA marking: daily, by the system · review of NPAs: quarterly"
 
@@ -300,7 +300,7 @@ N066c · Sixteen lakh is uncovered. The trust takes seventy-five per cent of it,
 
 > 1 B: "20 − 4 = 16 · 75 % = 12 · left 4 · 40 % × 4 = 1.6 · total 5.6 lakh"
 
-N066d · Now step away from loans for one special provision that still shows up in this chapter. A bank keeps its own account abroad, called a Nostro. Sometimes a debit there does not match our books, and nobody can explain it. After two years, the bank must provide for it in full.
+N066d · One last provision is not about loans at all. A bank keeps its own account abroad, called a Nostro. Sometimes a debit there does not match our books, and nobody can explain it. After two years, the bank must provide for it in full.
 
 
 > 1 C: "Nostro: unmatched debit, more than 2 years → 100 % provision"

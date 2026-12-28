@@ -77,7 +77,7 @@ N014 · Now ask yourself: why does Ujjain branch actually gain from this mix? Lo
 N015 · A diverse staff understands those customers better, brings wider ideas to credit decisions, and reduces groupthink, where people who think alike nod along to a bad call.
 > 1 N: "Business case: mirrors customers · wider views · cuts groupthink · resolves conflict" [F1] [F2]
 
-N016 · Past exams have linked diversity management directly to resolving workplace conflict and building stronger teams. Still, putting different people in one room is only half the job.
+N016 · Done well, managing diversity settles conflicts at work and builds stronger teams. Still, putting different people in one room is only half the job.
 > 1 C: "Diversity = who is in the room · Inclusion = who is accepted, heard, and treated fairly" [F1] [F2]
 
 N017 · Diversity is who sits in the room. Inclusion is whether every officer is accepted, heard, and treated fairly once they are inside.
@@ -172,7 +172,7 @@ N045 · It also covers pressure at work tied to such conduct, like promising her
 N046 · And it covers interfering with her work to create an intimidating or hostile environment, or humiliating treatment likely to affect her health or safety.
 > 1 N: "s. 3(2) hostile environment: work interference · intimidating/hostile environment · humiliating treatment" [F6]
 
-N046a · Which section puts that protection into law? Section three. It says plainly that no woman shall be subjected to sexual harassment at any workplace. Past papers have asked for that section number.
+N046a · Which section puts that protection into law? Section three. It says plainly that no woman shall be subjected to sexual harassment at any workplace. Keep that number.
 > 1 C: "s. 3: No woman shall be subjected to sexual harassment at any workplace" · 1 N: "Asked in past exams: which section?"
 
 N047 · Prakash's repeated remarks make Kavya dread walking past the operations counter. So her complaint stands on two legs: unwelcome remarks, and a hostile place to work.

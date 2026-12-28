@@ -167,7 +167,7 @@ N049 · India has four of them: CIBIL, Equifax, Experian, and CRIF High Mark.
 
 > 1 C: "TransUnion CIBIL · Equifax · Experian · CRIF High Mark"
 
-N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, with three fourths of it, fifteen crore, paid up. Some exam notes mention one hundred crore for the net owned fund, but that figure is not in the Act.
+N049a · How much capital does such a bureau need? In the Act of two thousand five it is an authorised capital of thirty crore and an issued capital of twenty crore, with three fourths of it, fifteen crore, paid up. If you read one hundred crore somewhere, that figure is not in the Act.
 
 > 1 C: "CIC, Act of 2005: authorised ₹30 crore · issued ₹20 crore · 75 % paid up · (one recalled answer: ₹100 crore)"
 
@@ -221,7 +221,7 @@ N062 · Six days late. Six hundred rupees.
 
 ## Big borrowers: CRILC and LEI
 
-N063 · The bureaus hold everybody, from your credit card to a big factory. For big borrowers alone, RBI has its own record too. It is called CRILC, the Central Repository of Information on Large Credits.
+N063 · The bureaus hold everybody, from your credit card to a big factory. For big borrowers alone, from five crore, there is RBI's own record, which you know from our monitoring class. CRILC, the Central Repository of Information on Large Credits.
 
 > 1 C: "CRILC: Central Repository of Information on Large Credits"
 
@@ -238,7 +238,7 @@ N065a · The urban co-operative banks send it too, but only once a quarter, with
 
 > 1 C: "Urban co-operative banks: quarterly · within 30 days"
 
-N065b · Current accounts have a lower reporting limit. There, a balance of one crore rupees is enough to report, whether credit or debit. One paper asked just this number, without options. So: five crore for exposure, one crore for a current account.
+N065b · Current accounts have a lower reporting limit, as you saw with the consortium. There, a balance of one crore rupees is enough to report, whether credit or debit. So: five crore for exposure, one crore for a current account.
 
 
 > 1 C: "Exposure ₹5 crore · current account balance ₹1 crore"
@@ -247,7 +247,7 @@ N067 · But companies have similar names. How do you know that it is the same Sa
 
 > 1 C: "Same name, same company?"
 
-N068 · For that there is a number, the Legal Entity Identifier, LEI. It has twenty letters and digits, and no two companies in the world have the same one.
+N068 · For that there is a number you have met before, the Legal Entity Identifier, LEI. It has twenty letters and digits, and no two companies in the world have the same one.
 
 > 1 C: "Legal Entity Identifier (LEI): 20 characters, one per entity in the world"
 

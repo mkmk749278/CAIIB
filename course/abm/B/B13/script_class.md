@@ -50,7 +50,7 @@ N004 · Good to have you in class today. Last time we mapped competencies and us
 
 > 1 N: title banner "Is Every Quarrel Bad? Conflict: Concept, Types, Reasons & Phases"
 
-N005 · That brings us straight to the question we carried out of our last class: is every quarrel inside a bank bad, and how does a quiet disagreement grow into an open fight? By the end of this class, you will be able to judge whether a conflict helps or harms a branch, classify its type and structural cause, and trace its exact stages across every framework the exam tests.
+N005 · We left one question open. Is every quarrel inside a bank bad, and how does a quiet disagreement grow into an open fight? Let us see when a branch argument helps and when it hurts, what causes it, and how its stages run in every list the exam uses.
 
 > 1 C: "Goal: judge functional vs dysfunctional conflict · classify types & structural causes · trace all 3 phase lists"
 
@@ -182,7 +182,7 @@ N036 · Do not let an exam option fool you into thinking Approach–Avoidance ha
 
 > 1 B: trap badge "Approach–Approach, Avoidance–Avoidance & Approach–Avoidance = INTRAPERSONAL (one person)" [F5] [F6]
 
-N037 · Keep all three straight in one line: Two goods, two bads, one mixed bag — Approach, Avoidance, Both.
+N037 · So count what is on the table. Two goods, approach-approach. Two bads, avoidance-avoidance. One mixed bag, approach-avoidance.
 
 > 1 C: hook card 2 "Two goods, two bads, one mixed bag — Approach, Avoidance, Both"
 
@@ -342,7 +342,7 @@ N075 · Stage five is Conflict Aftermath. Every quarrel leaves a footprint. If R
 
 > 1 G: station 5 "5. Conflict Aftermath: genuine resolution OR suppressed resentment feeding the next Latent stage" [F9]
 
-N076 · Lock Pondy's five stages into memory with one line: Head perceives before the gut feels — Latent, Perceived, Felt, Manifest, Aftermath.
+N076 · In Pondy, the head notices before the gut feels. So Perceived comes before Felt: Latent, Perceived, Felt, Manifest, Aftermath.
 
 > 1 C: hook card 3 "Head perceives before the gut feels — Latent, Perceived, Felt, Manifest, Aftermath"
 
@@ -512,7 +512,7 @@ N116 · Triggering Event. And without prelude conditions already present in the 
 
 ## Close
 
-N117 · Before we wrap up, name the four big parts of our Rajkot day to yourself.
+N117 · Now walk back through our day in Rajkot. What are its four parts?
 
 > 1 S: blank Mind Map with "Conflict in a Bank" at centre and 4 empty branches · H: 11 s
 
@@ -522,15 +522,15 @@ N118 · Here are all four parts of our Rajkot day together. You have the concept
 
 > 1 M: centre "Workplace Conflict Basics" · "Concept and Views: Managers spend ~20% time handling conflict; Traditional suppress, Human Relations accept, Interactionist channel; Inverted-U curve: moderate functional conflict peaks performance; Hocker-Wilmot: conflict is universal and inevitable" · "Conflict Levels: Intrapersonal Lewin: Approach-Approach, Avoidance-Avoidance, Approach-Avoidance; Interpersonal two people, Intergroup teams, Interorganisational institutions; All three Lewin shapes sit inside (trap)" · "Focus and Content: Harvard types: Task, Relationship, Value conflict; Value includes personal, ethical, cultural beliefs (trap); Goal outcomes, Cognitive ideas, Affective feelings, Behavioural" · "Structural Causes: Scarce shared resources and high task interdependence; Jurisdictional ambiguity over unclear task ownership; Clashing scorecards, communication gaps, status differences; Perception drives reaction, Facts guide manager response" · "Three Phase Tracks: Pondy 1967: Latent, Perceived, Felt, Manifest, Aftermath; Thomas 1976: Frustration, Conceptualisation, Behaviour, Outcome; Prelude, Triggering Event, Initiation, Differentiation, Resolution"
 
-N119 · Carry four short lines with you. The three views in order are suppress it, accept it, channel it. The three shapes inside one head are two goods, two bads and one mixed bag. For Pondy's five, the head perceives before the gut feels. And with the phase lists, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
+N119 · And with the phase lists, the first word tells you whose list it is. Latent means Pondy. Frustration means Thomas. Prelude means the five-phase communication track.
 
-> 1 C: 4-hook summary card
+> 1 C: "Latent → Pondy · Frustration → Thomas · Prelude → five-phase communication track"
 
 N120 · One small thing to do on your next working day: the next time two desks disagree at your branch, pause for ten seconds and ask yourself silently whether it is a healthy task debate worth protecting, or a personal clash that needs cooling down.
 
 > 1 C: homework card "Next working day: spot one branch disagreement — Functional Task debate or Dysfunctional Relationship clash?" · C: "You can now (B6.1–B6.5): Separate Functional vs Dysfunctional · Classify conflict types & structural causes · Decode Pondy, Thomas & Prelude phase lists"
 
-N121 · And carry this question into our next class. Once a quarrel is out in the open, which way out do you pick — compete, accommodate, avoid, compromise, or collaborate — and how do you negotiate a settlement that holds?
+N121 · Next time, the quarrel is out in the open. Which way out do you pick: compete, accommodate, avoid, compromise, or collaborate? And how do you negotiate a settlement that holds?
 
 > 1 S: preview card "Next class: Follett's 3 Methods, Thomas–Kilmann's 5 Modes, Blake & Mouton Grid & Negotiation (BATNA, ZOPA, LTR)"
 

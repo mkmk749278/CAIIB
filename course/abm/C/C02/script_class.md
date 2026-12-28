@@ -35,7 +35,7 @@ N006 · Branch Manager Vaishali pauses beside Omkar and asks one quiet question:
 
 > 1 C: "G: Vaishali's question — 'Who has the legal power to bind the borrower?'" · H: 3 s
 
-N007 · By the end of this class, you will match every borrower type to its signing check, separate fund-based credit from non-fund-based promises, and spot the six guardrails of a bank's Credit Policy.
+N007 · Today we match every borrower type to its signing check, separate fund-based credit from non-fund-based promises, and look at the six guardrails of a bank's Credit Policy.
 
 > 1 C: "N: Goal: Borrower signing checks · Fund vs Non-Fund · Credit Policy guardrails"
 
@@ -53,7 +53,7 @@ N010 · Why does age matter so much? Because the law protects people who cannot 
 
 > 1 C: "C: Indian Contract Act, 1872 (s. 11) · Adult + Sound mind + Not disqualified"
 
-N010a · Quick sidebar on the four laws we will use today, since papers like to ask their years: the Contract Act is eighteen seventy-two, Partnership is nineteen thirty-two, the LLP Act is two thousand eight, and the Companies Act is two thousand thirteen. Now back to age.
+N010a · Four laws are on the desk today, and the exam asks their years. The Contract Act is eighteen seventy-two, Partnership is nineteen thirty-two, the LLP Act is two thousand eight, and the Companies Act is two thousand thirteen. Now back to age.
 
 > 1 C: "Contract Act 1872 · Partnership Act 1932 · LLP Act 2008 · Companies Act 2013"
 
@@ -295,7 +295,7 @@ N065 · The senior-most managing member, called the Karta, may borrow for legal 
 
 > 1 C: "N: Karta = unlimited personal liability · Coparceners = limited to joint family share"
 
-N065a · Watch one exam trap with the Act's name: the Hindu Succession Act only decides who inherits property — it does not create the family business, so any option claiming an HUF is governed only by this Act is wrong.
+N065a · Do not be fooled by the Act's name. The Hindu Succession Act only decides who inherits property. It does not create the family business. So any option saying an HUF is governed only by this Act is wrong.
 
 > 1 C: "'HUF governed solely by the Hindu Succession Act' ✗ · Hindu law as a whole"
 

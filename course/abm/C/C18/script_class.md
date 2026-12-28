@@ -76,7 +76,7 @@ N017 · The Letter of Continuity.
 
 > 1 G: "Letter of Continuity"
 
-N017a · An overdraft has a small cousin too, and past papers use its short name, CTOD. It is a clean temporary overdraft. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
+N017a · An overdraft has a small cousin too, a clean temporary overdraft, CTOD for short. The customer needs money for a few days, and the bank gives it with no security. Clean means nothing stands behind it, only the bank's trust in him.
 
 
 > 1 C: "CTOD: clean temporary overdraft · short time · no security"
@@ -133,7 +133,7 @@ N026 · Why? People had repaid every rupee, and still waited months for their ow
 
 > 1 N: "Why RBI stepped in: protect borrowers after full repayment"
 
-N027 · So once a personal loan is fully repaid, the bank must return the original property papers and remove its charge within thirty days. Past exams have asked this number.
+N027 · So once a personal loan backed by property, such as a housing loan, is fully repaid, the bank must return the original property papers and remove its charge within thirty days.
 
 > 1 C: "RBI Property Document Release · 30 days after full repayment / settlement"
 

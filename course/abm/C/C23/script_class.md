@@ -162,7 +162,7 @@ N038a · Before we leave the rating sheet, two famous scoring models. One is for
 
 > 1 N: "Altman Z-score: < 1.81 Distress · 1.81–2.99 Grey · > 2.99 Safe" [F14]
 
-N038c · One paper gave the five ratios and the five weights, and asked for the score. Multiply each pair and add. Working capital to total assets has a weight of one point two, retained earnings to total assets one point four, earnings before interest and tax to total assets three point three, market value of equity to liabilities zero point six, and sales to total assets one.
+N038c · Now the score itself, with five ratios and five weights. Multiply each pair and add. Working capital to total assets has a weight of one point two, retained earnings to total assets one point four, earnings before interest and tax to total assets three point three, market value of equity to liabilities zero point six, and sales to total assets one.
 
 
 > 1 B: "Z = 1.2 × WC/TA + 1.4 × RE/TA + 3.3 × EBIT/TA + 0.6 × equity value/liabilities + 1.0 × sales/TA"

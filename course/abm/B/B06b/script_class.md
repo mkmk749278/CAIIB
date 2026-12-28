@@ -81,8 +81,8 @@ N019 · Negative reinforcement increases a good behaviour by removing something 
 N020 · Punishment does the opposite: it tries to stop or reduce an unwanted habit by adding a penalty, like a written warning for leaking customer data. Extinction removes the payoff altogether — ignoring attention-seeking interruptions in a meeting until the habit dies out.
 > 1 G: "Punishment: reduce bad habit · Extinction: withhold reward until habit fades" [F15]
 
-N021 · One line for Skinner: positive adds a prize, negative lifts a pain, and both make the habit grow. Punishment pushes a habit down. Extinction lets it starve.
-> 1 C: "Memory hook: Positive adds a prize · Negative lifts a pain · Punishment pushes down · Extinction starves"
+N021 · So positive and negative reinforcement do the same job. Both make a habit grow, one by adding a prize, the other by taking away a pain. Punishment pushes a habit down. Extinction gives it no reaction at all, and it fades.
+> 1 C: "Positive adds a prize · Negative lifts a pain · Punishment pushes down · Extinction starves"
 
 N022 · Third comes Albert Bandura's Social Learning Theory. Bandura pointed out that we do not have to learn every lesson by trial and error. We learn deeply by watching role models and copying what works — called observational learning or modeling.
 > 1 N: "Bandura (Social Learning Theory): observational learning & modeling by watching others" [F15]
@@ -145,7 +145,7 @@ N039 · Fifth is Referent power — influence earned through genuine respect, wa
 N040 · Some papers use one more label, outside French and Raven's five: Reflected power. It is borrowed. A person has no rank of his own, but he stands close to somebody who has.
 > 1 N: "Exam-paper extra term: Reflected Power = informal clout borrowed via proximity to a senior executive" [F20]
 
-N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. Beyond the French and Raven list, recent papers also use four looser names.
+N040a · Raven himself later added a sixth one, Informational power. You hold a fact or an argument that others need. Outside that list, you will also meet four looser names.
 
 > 1 C: "Raven's later sixth: Informational power · 'emotional power' is not in the five"
 
@@ -165,8 +165,8 @@ N040e · Collaborative. The strength came from joining, not from anybody's chair
 
 > 1 G: "Collaborative ✓"
 
-N041 · Lock French and Raven's five in one rhythm: Title gives Legitimate, Prizes give Reward, Fear gives Coercive, Skill gives Expert, Respect gives Referent.
-> 1 C: "Memory hook: Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
+N041 · Look at the five in two groups. Legitimate, Reward and Coercive come with your chair. Expert and Referent come with you, from your skill and from the respect people have for you.
+> 1 C: "Title = Legitimate · Prizes = Reward · Fear = Coercive · Skill = Expert · Respect = Referent"
 
 N041a · Since power is what you hold and leadership is how you use it, stay with our Davanagere floor for two leadership styles that exams test right alongside power. A transactional leader works by exchange. Finish the target, get the reward. Miss it, and he corrects you.
 
@@ -176,17 +176,17 @@ N041b · A transformational leader changes what people want. He gives them a pic
 
 > 1 C: "Transformational leader: vision · new ideas · care for each person · example"
 
-N041i · Alongside those two, exams also test an older list of three styles that asks a simpler question: who makes the decisions? In the autocratic style, the boss decides alone. In the democratic or participative style, he asks the team first. In the laissez-faire style he leaves it to them, and stays out.
-
-> 1 C: "Who decides? Autocratic: the boss alone · Democratic / participative: boss with the team · Laissez-faire (free rein): the team"
-
-N041c · Now test transactional and transformational on our floor. Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
+N041c · Listen to two of our officers. Girish tells the team, clear forty files and you leave early on Saturday. Harish says, let us become the desk that no customer has to chase. Who is transactional, and who is transformational?
 
 > 1 B: "Girish: 40 files → early Saturday · Harish: the desk no customer has to chase" · H: 6 s
 
-N041d · Girish is transactional there, and Harish transformational. A good branch needs both.
+N041d · Girish is transactional there, and Harish transformational. A good branch needs both. Now leave rewards and vision, and ask a simpler thing.
 
 > 1 G: "Girish = transactional · Harish = transformational"
+
+N041i · Who makes the decisions? That gives an older list of three styles. In the autocratic style, the boss decides alone. In the democratic or participative style, he asks the team first. In the laissez-faire style he leaves it to them, and stays out.
+
+> 1 C: "Who decides? Autocratic: the boss alone · Democratic / participative: boss with the team · Laissez-faire (free rein): the team"
 
 N042 · To make sure the leadership styles did not push the five power bases out of your head, here is a quick check on French and Raven. First: branch officers willingly adopt Harish's new audit routine simply because they deeply admire his integrity and want to work like him. Second: a manager warns clerks that anyone leaving before seven in the evening will get an adverse remark in their file. Name each base of power.
 > 1 N: "Check: (1) followed out of admiration for Harish · (2) threat of adverse file remark" · H: 6 s
@@ -220,8 +220,8 @@ N050 · Stage four is Performing. By week three, the team runs like clockwork. T
 N051 · And stage five is Adjourning, added by Tuckman in nineteen seventy-seven. The backlog is cleared, the task force wraps up its final report, celebrates the win, and the four officers disband back to their regular desks.
 > 1 G: "5. Adjourning (1977): task complete, wrap-up, celebration & disbanding" [F17]
 
-N052 · Hear the five stages as one simple story: meet is Forming, clash is Storming, agree is Norming, deliver is Performing, and part is Adjourning.
-> 1 C: "Memory hook: Meet (Forming) · Clash (Storming) · Agree (Norming) · Deliver (Performing) · Part (Adjourning)"
+N052 · You have lived all five in some project. First the group meets, and is polite: Forming. Then it clashes: Storming. It agrees on its rules: Norming. It delivers: Performing. And it parts: Adjourning.
+> 1 C: "Meet (Forming) · Clash (Storming) · Agree (Norming) · Deliver (Performing) · Part (Adjourning)"
 
 N053 · Quick check on Tuckman. First: during week one, two officers argue loudly over who controls the sanction checklist and refuse to compromise. Second: after hitting every target, the temporary project committee hands over its playbook and formally dissolves. Name both stages.
 > 1 N: "Check: (1) loud conflict over control · (2) project complete & committee dissolves" · H: 6 s

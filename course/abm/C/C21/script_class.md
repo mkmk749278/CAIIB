@@ -142,7 +142,7 @@ N034 · The fourth tool looks at the business itself. Many banks take a report e
 
 > 1 C: "Tool 4A — QIS (Forms I, II, III) & MSOD: Quarterly funds-flow and operational tracking for large working capital borrowers"
 
-N034a · An older name also comes in the options: Monthly Select Operational Data, or MSOD. It is the same idea, but every month: a few figures of sales, stock and dues from the borrower. If a list of monitoring tools has it, do not strike it off.
+N034a · There was also an older, monthly version: Monthly Select Operational Data, or MSOD. The same idea, a few figures of sales, stock and dues from the borrower. If a list of monitoring tools has it, do not strike it off.
 
 > 1 C: "Post-sanction follow-up · MSOD (monthly) · QIS (quarterly) · audited balance sheet (yearly)"
 
@@ -186,7 +186,7 @@ N043 · If it then suspects fraud, it marks the account as a Red Flagged Account
 
 > 1 C: "Red Flagged Account (RFA) Reporting (2025 Directions): Aggregate exposure ≥ ₹3 crore · report on CRILC within 7 days of red flagging"
 
-N044 · Five crore for the monthly report. Three crore and seven days for a red flag. Exams like to exchange these two. And some old papers still say fifty crore for the red flag; that is history.
+N044 · Five crore for the monthly report. Three crore and seven days for a red flag. Do not let a question exchange these two. And fifty crore for the red flag is history.
 
 > 1 B: "₹5 crore → monthly CRILC register · ₹3 crore & 7 days → Red Flagged Account on CRILC"
 

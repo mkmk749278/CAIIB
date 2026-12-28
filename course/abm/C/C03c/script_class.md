@@ -54,7 +54,7 @@ N010 · The oldest was the Benchmark Prime Lending Rate. It ended in the middle 
 
 > 1 C: "BPLR: till 30 June 2010 · Base Rate: 1 July 2010 to 31 March 2016, reviewed every quarter"
 
-N010a · Before we move past the Base Rate, hold on to one detail about that oldest benchmark, BPLR. A question from twenty twenty-five asked what the Benchmark Prime Lending Rate was made of. Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
+N010a · The oldest one, BPLR, deserves one more look. What was the Benchmark Prime Lending Rate made of? Three things. What the money really costs the bank, what running the bank costs, and a small margin for provisions, capital and profit.
 
 > 1 C: "BPLR = actual cost of funds + operating expenses + minimum margin (provisions, capital charge, profit)"
 
@@ -164,11 +164,11 @@ N034 · A bank does not have one MCLR. It has at least five. For one night, one 
 
 > 1 C: "MCLR: overnight · 1 month · 3 months · 6 months · 1 year"
 
-N035 · It looks at them again every month, and prints them on a day that everybody knows before.
+N035 · The bank looks at its MCLR again every month, and publishes it on a fixed date that everybody knows before.
 
 > 1 C: "MCLR: reviewed and published every month"
 
-N036 · But your loan does not move every month. In the contract stands a reset date. Until that day your rate sleeps. Between two such days there may be one year at most.
+N036 · But your loan does not move every month. Your loan agreement has a reset date. Until that day your rate sleeps. And between two such days there may be one year at most.
 
 > 1 C: "Reset under MCLR: once a year or more often · between two resets no change"
 
@@ -304,7 +304,7 @@ N066 · The last one. Old loans on the Base Rate may live on until they are paid
 
 ## Two hooks on one wall
 
-N067 · Draw it before you sleep. In the middle a wall with two hooks. On the left, inside the bank, MCLR with its four parts. On the right, outside, the repo rate and its friends. From both hangs a rope, and in the rope sits the risk of the customer.
+N067 · Draw it before you sleep. A wall with two hooks. The left hook is inside the bank: MCLR with its four parts. The right one is outside: the repo rate and its friends. And on both hangs the same spread, with the customer's own risk in it.
 
 > 1 M: centre "Rate = hook + rope" · left "MCLR, 1 April 2016: funds · CRR carry · operating · tenor" · "monthly review, reset ≤ 1 year" · right "External, October 2019: repo · T-Bill · FBIL" · "retail + MSME, reset ≤ 3 months" · rope "strategy + risk premium"
 

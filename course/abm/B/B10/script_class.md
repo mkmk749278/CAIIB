@@ -32,7 +32,7 @@
 
 ## Warm-up
 
-N001 · Welcome back. Pull up a chair, keep a simple calculator beside you, and let us ask the most human question in any bank branch: what is a job actually worth?
+N001 · Keep a simple calculator beside you today. We have a very human question: what is a job actually worth?
 
 > 1 S: title card "What Is This Job Worth?" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
@@ -157,7 +157,7 @@ N029 · Method Four is Factor Comparison. Instead of abstract points, Lokesh tak
 
 > 1 G: box 4 "4. Factor Comparison (Quantitative): price key benchmark jobs factor-by-factor in rupees"
 
-N030 · Keep all four methods straight in one short line: Rank the whole, Grade the slot, Point the factors, Compare the key.
+N030 · Ranking and Grading look at the whole job. Point Rating and Factor Comparison break it into factors.
 
 > 1 C: hook card 1 "Rank the whole, Grade the slot, Point the factors, Compare the key"
 
@@ -181,7 +181,7 @@ N034a · But how does Lokesh know what other banks pay for the same seat? He ask
 
 > 1 C: "Benchmarking pay: salary survey = most popular, most reliable (asked)"
 
-N034b · While we are on market pay, watch one quick exam pairing on pay words: older papers pair wages with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. A paper gave four such pairs and asked for the wrong one. It was supervisor with remuneration.
+N034b · Pay words have their own old pairs in the exam. Wages go with the unskilled worker, salary with the clerk and the supervisor, and remuneration with top management. So supervisor with remuneration is the wrong pair.
 
 > 1 C: "Unskilled → wages · Clerical, supervisory → salary · Top management → remuneration"
 
@@ -223,7 +223,7 @@ N043 · Finally, Rung Four at the top: Living Wage, set out as a constitutional 
 
 > 1 G: rung 4 "4. Living Wage (Article 43 ideal): comfort, leisure, education & social security" [F1]
 
-N044 · Hold all four rungs in one rhythm: Survive on Minimum, Feed on Need-Based, Balance on Fair, Flourish on Living.
+N044 · Walk up the ladder once. Minimum is the legal floor. Need-Based fills a family's basket. Fair looks at what the industry can pay. And Living is the ideal in the Constitution.
 
 > 1 C: hook card 2 "Survive on Minimum, Feed on Need-Based, Balance on Fair, Flourish on Living"
 
@@ -240,7 +240,7 @@ N045b · Three rules from these old Acts live on in the Code. Monthly wages must
 
 > 1 C: "Pay by the 7th of next month · deductions at most 50 % · overtime at least 2 × normal rate"
 
-N045c · And minimum wages must be reviewed or revised at least once in five years. Watch one more exam trap: if a question asks whether compensation is governed by the Payment of Wages Act, the Payment of Bonus Act, or the Industrial Disputes Act, the answer is all of them, because the Industrial Disputes Act covers layoff and retrenchment pay.
+N045c · And minimum wages must be reviewed or revised at least once in five years. Is compensation only about the wage and bonus laws? No. The Industrial Disputes Act belongs there too, because it covers layoff and retrenchment pay. So if a question lists all three, take all of them.
 
 > 1 C: "Minimum wage revised within 5 years · Compensation: Wages Act + Bonus Act + Industrial Disputes Act (lay-off, retrenchment) = all"
 
@@ -456,6 +456,6 @@ N095 · Pause for a moment, with your notes closed, and trace Pranav's afternoon
 
 > 1 M: centre "Feedback Evaluation and Pay" · "Listening Tools: Formal surveys, appraisals, informal open-door chats; Exit interview captures candid departing feedback; Climate survey excludes financial audit (trap); 360-degree feedback gathers multi-rater workplace views" · "Job Evaluation Methods: Prices the seat, never the person (trap); Non-quantitative whole-job: Ranking and Job Grading; Quantitative factor-based: Point Rating, Factor Comparison; Salary survey checks market pay most reliably" · "Four Wage Concepts: Minimum Wage mandatory regardless capacity to pay; Need-Based 1957 ILC: 3 units, 20% extras; Fair Wage 1948 capped by paying capacity; Living Wage Article 43 comfort, leisure, security" · "Code on Wages 2019: Effective Nov 2025, merges 4 wage Acts; Pay 7th, max 50% cuts, 2x overtime; Review minimum wages every 5 years; Central Floor Wage: no state pays below" · "Pay Terms Compa-Ratio: Wages hours, Salary months, Remuneration everything; Fixed, Variable, Cafeteria Pay form Total Rewards; Compa-Ratio = actual salary/midpoint * 100" · "Bank PLI Slabs: 2020 Note: <5% nil, 5-10% 5 days; >10-15% 10 days, >15% 15 days; No Net Profit caps at 5 days; 2024 9th Note: continuous 5-15, 5/8 parameters"
 
-N096 · Carry our four memory lines with you — and carry one unsettling question into the next class. Modest PLI works well in a public sector bank; but what happens when a private bank's top executive demands a giant all-cash bonus today for loans that might blow up three years from now? That boardroom clash is next.
+N096 · So Pranav knows now what his seat is worth. Modest PLI works well in a public sector bank. But what happens when a private bank's top executive demands a giant all-cash bonus today, for loans that might blow up three years from now? That boardroom clash is next.
 
-> 1 C: 4-hook summary card · S: preview card "Next class (B10b): RBI Compensation Rules for Private Banks & Mandatory Leave"
+> 1 S: preview card "Next class (B10b): RBI Compensation Rules for Private Banks & Mandatory Leave"

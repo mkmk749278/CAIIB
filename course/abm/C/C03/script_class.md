@@ -15,7 +15,7 @@ N001 · Pull your chair up to the credit counter with me; it is a chilly January
 
 > 1 S: title card "Priority Sector Lending: Targets, Categories, and Shortfall" · subtitle "CAIIB Advanced Bank Management · Module C · RBI Master Directions 2025 (Updated 11 Sep 2026) · May / June 2027"
 
-N002 · Before we open that email, remember the three things our last class left you with: a target, a ceiling, and a ban.
+N002 · Last time we asked what can still stop a loan when the borrower is good and the papers are right. The answer is RBI, in three ways: a target, a ceiling, and a ban.
 
 > 1 N: "C02 recap: Reserve Bank of India credit directions = a target, a ceiling, a ban"
 
@@ -93,7 +93,7 @@ N015 · Why does RBI also compare ANBC against CEOBSE? Because some banks—espe
 
 > 1 N: "CEOBSE prevents banks with heavy off-balance sheet business from escaping PSL (interbank off-balance sheet excluded)" [F2]
 
-N016 · Keep one short line in your pocket for every priority sector sum: higher of ANBC or CEOBSE, from last year's same date.
+N016 · For every priority sector sum it is the same: the higher of ANBC or CEOBSE, from last year's same date.
 
 > 1 G: memory hook "Higher of ANBC or CEOBSE, from last year's same date"
 
@@ -581,7 +581,7 @@ N124 · Education up to twenty-five lakh, housing fifty-forty-five-thirty-five o
 
 > 1 M: centre "Priority Sector Lending" · "Target Base ANBC: Higher of ANBC or CEOBSE (trap); Preceding year date never total deposits; Bank credit minus bills plus RIDF bonds; Subtract exempt bonds never deduct provisions" · "Domestic Bank Targets: Forty percent total eighteen percent Agriculture; Fourteen percent NCF ten percent SMF; Marginal one hectare small two hectares; Seven point five Micro twelve Weaker" · "Weaker and On-Lending: SC ST women artisans two lakh; KVI micro PwDs transgenders minorities SHGs; One main category overlaps sub-targets; NBFC agri ten business twenty five percent" · "Housing and Social Limits: Housing fifty forty-five thirty-five lakh tiers; House cost sixty-three fifty-seven forty-four lakh; Staff housing loans strictly barred (trap); Education twenty-five lakh social eight twelve crore" · "Other Key Limits: Zero loan charges up to fifty thousand; Renewable thirty-five crore rooftop ten lakh; Start-ups fifty crore agri infra hundred crore; Warehouse receipts e-NWR ninety ordinary sixty lakh" · "Other Bank Categories: Foreign under twenty branches thirty-two export; RRBs seventy-five percent fifteen weaker cap; SFBs sixty percent eighteen seven-point-five twelve; UCBs sixty percent no agriculture target" · "Shortfall PSLCs RIDF: Four-quarter average e-Kuber PSLCs twenty-five lakh; Four PSLC types expire March thirty-one; PSLC zero asset or risk transfer; RIDF Bank Rate minus two three four"
 
-N125 · Here is one question to carry from Kolhapur to our next class. Omkar's best borrower repays on time, every time, and wants ten times more. Is there a point where RBI tells the bank to stop, however good the borrower is?
+N125 · That was the floor. Now think of the roof. Omkar's best borrower repays on time, every time, and wants ten times more. Is there a point where RBI tells the bank to stop, however good the borrower is?
 
 > 1 S: Kolhapur desk closes · homework card "Omkar's best borrower repays on time, every time, and wants ten times more. Is there a point where RBI tells the bank to stop, however good the borrower is?"
 

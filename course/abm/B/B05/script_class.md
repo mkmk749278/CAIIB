@@ -18,7 +18,7 @@
 
 ## Warm-up
 
-N001 · Hello, and welcome back. Wherever you are listening from, take a breath and let us trace how a banking career really unfolds.
+N001 · Today is about you. Let us trace how a banking career really unfolds.
 > 1 S: title card "Career Path, Talent Management, and Succession Planning" · subtitle "CAIIB Advanced Bank Management · Module B · May / June 2027"
 
 N002 · Last time we left Karthik and Ananya at Narmada Bank's Mysuru branch with a small piece of homework: draw the four panes of the Johari Window, showing what you and others know and what stays hidden, then write down one habit to invite feedback on and one thing to share openly at the desk.
@@ -330,7 +330,7 @@ N108 · Refreezing makes it stay. The new rule goes into the promotion policy an
 N109 · So three steps means Lewin. And if a question speaks of eight steps, that is another thinker, John Kotter.
 > 1 B: comparison note "Lewin = 3 steps (Unfreeze → Change → Refreeze) · Kotter = 8 steps"
 
-N110 · Our last memory line: Unfreeze the old, Move to the new, Refreeze to make it stay.
+N110 · So the order is simple. Unfreeze the old, move to the new, and refreeze to make it stay.
 > 1 C: hook card 4 "Unfreeze the old, Move to the new, Refreeze to make it stay"
 
 N111 · Back in Mysuru, a second email arrives. Karthik's transfer is cancelled, and he joins the pool for the treasury post with the retiring head as his mentor for two years. Ananya gets three years of planned postings — credit, operations, and retail — on her way to a branch of her own. Two officers, two different ladders.
@@ -435,15 +435,15 @@ N143 · Exploration, Establishment, Maintenance, Disengagement.
 
 ## Close
 
-N144 · Before we close, go back over it yourself. Five big parts, from the stages of a career to a block of ice. Try to name them before I do.
+N144 · Now close your eyes for a moment. We went from the stages of a career all the way to a block of ice. Name the five big parts on that road.
 > 1 M: empty map, five branches · H: 10 s
 
 N145 · One is the stages and Driver's four pictures of a career. Two is Schein's anchors and the promise nobody wrote down. Three is the four roles from Apprentice to Sponsor. Four is talent: Kahn's three conditions, Ulrich's three Cs, and the three Cs that keep people. Five is succession, replacement, and Lewin's block of ice.
 > 1 M: reveal all 5 nodes "Career Stages & Driver" · "Schein Anchors & Contract" · "4 Career Roles" · "Talent, Kahn & Both 3 Cs" · "Succession & Lewin"
 > 1 M: centre "Careers and Talent Management" · "Career Stages: Planning individual, Management bank, Development shared; Exploration under 30, Establishment 30-45; Maintenance 45-60, Disengagement over 60; Hall model divides career into 5 stages" · "Driver Career Concepts: Linear upward climb in hierarchy; Steady-state deep craft, not frequent shifts (trap); Spiral moves across related fields; Transitory frequent moves across unrelated fields" · "Anchors and Contract: Schein eight career anchors, five original; Technical, Managerial, Autonomy, Security, Entrepreneurial; Three added Service, Pure Challenge, Lifestyle; Rousseau Psychological Contract Transactional vs Relational" · "Four Career Roles: Dalton, Thompson, and Price four roles; Apprentice works under dependence; Colleague works with independence; Mentor guides juniors, Sponsor sets direction" · "Talent and Engagement: McKinsey 1997 War for Talent, Hankin; Kahn 1990 Meaningfulness, Safety, and Availability; Ulrich Competence x Commitment x Contribution (trap); Retention 3 Cs Compensation, Career, Culture" · "Succession and Knowledge: Succession long-term pool 2-5 years; Replacement short-term stand-in chart; Career-linked training cuts staff attrition; Knowledge Management people, process, structure, tech, culture" · "Change Models: Kurt Lewin three-step change model; Unfreezing, Changing or Moving, and Refreezing; John Kotter eight-step change model"
 
-N146 · Take the four lines with you. A working life has four chapters, from Explore to Disengage. The Apprentice learns and the Colleague stands alone. The Mentor lifts juniors and the Sponsor steers the bank. Head is Competence, Hands are Commitment, Heart is Contribution. Multiply them, never add. And for any change, unfreeze the old and move to the new. Then refreeze, to make it stay.
-> 1 C: 4-hook summary card
+N146 · If you remember one thing from each: the Mentor lifts juniors, and the Sponsor steers the bank. Competence, Commitment and Contribution are multiplied, never added. And a change is not finished until you refreeze it.
+> 1 C: "Mentor lifts juniors · Sponsor steers the bank · Competence × Commitment × Contribution · Unfreeze → Move → Refreeze"
 
 N147 · Something small to do before your next working day. Write down the one anchor you would not give up, and one skill you want to go deeper in this year.
 > 1 C: homework card "Pick your #1 Schein Career Anchor + 1 skill to deepen in the next 12 months" · C: "You can now (B2.4, B2.6 & B2.7): Map career stages, Driver concepts & Schein anchors · Apply Ulrich's 3 Cs & Kahn's engagement · Separate Succession vs Replacement & apply Lewin's 3 steps"
@@ -451,5 +451,5 @@ N147 · Something small to do before your next working day. Write down the one a
 N148 · And one question to carry until then. Karthik snaps and Ananya goes silent, in the same branch, on the same bad day. Why do two officers behave so differently? What shapes a personality, and what turns a group of officers into a real team?
 > 1 S: preview card "Next class: Personality, Erikson's stages, Holland's RIASEC & Team Development"
 
-N149 · Keep that note open on your desk, and I will see you in the next class.
+N149 · Keep the name of your anchor somewhere safe. Karthik and Ananya are waiting for us.
 > 1 S: closing card with complete Two-Track Roadmap + Ulrich 3 Cs bar

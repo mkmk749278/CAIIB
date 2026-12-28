@@ -206,7 +206,7 @@ N057 · First, audit season arrives on top of monthly deposit targets, KYC remed
 N058 · Pause for an important exam watch-out here. In Pareek's actual framework, too many expectations is role overload, while conflicting expectations from different people is role expectation conflict.
 > 1 N: Exam watch-out callout: 'Too many expectations' -> RO in Pareek; watch options for REC
 
-N059 · So if a question says too many expectations and offers role overload, pick role overload. Choose role expectation conflict only when the question speaks of people pulling you in opposite directions, or when role overload is not among the options.
+N059 · So if a question says too many expectations and offers role overload, pick role overload. Choose role expectation conflict when people pull you in opposite directions, or when role overload is not among the options.
 > 1 N: Decision rule card: RO if offered; check for competing senders if REC is keyed
 
 N060 · Second, Nandita is told to double gold-loan turnaround speed, yet her branch has no approved appraiser and two slow terminals that freeze every afternoon. Missing external support — people, tools, budget, or information — is resource inadequacy.
