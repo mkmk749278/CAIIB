@@ -32,13 +32,13 @@ N005 · Does the person collecting the money need to show an identity card? The 
 N006 · And if in one minute three cheques come in, and the money is enough for only two? Which goes first? The biggest?
 > 2 C: "Several cheques, money for some only → the LARGEST first?" · H: 5 s
 
-N007 · The Act says nothing about it. Usually one takes them as they came, and in such a way that as few as possible are returned.
+N007 · The Act says nothing about it. Usually a bank takes them as they came, and in such a way that as few as possible are returned.
 > 2 C: "✗ no statutory priority · order of presentation, fewest dishonours, bank's policy"
 
 N008 · And if a girl of fourteen brings a cheque in her own name? She may.
 > 2 C: "MINOR as payee: may present and give a valid discharge (s. 26)"
 
-N009 · But if it says five crore, one asks questions first. Whose is it, and what for? You learnt that at the beginning.
+N009 · But if it says five crore, you ask questions first. Whose is it, and what for? You learnt that at the beginning.
 > 2 C: "₹5 crore presented by a minor → KYC, source, purpose checks first"
 
 

@@ -125,10 +125,10 @@ N033 · The designated director, and the principal officer.
 
 ## Where the reports go
 
-N034 · And now what the bank must do each day. First, write everything down, so that one could build each transaction again from the papers. In cash, or not in cash.
+N034 · And now what the bank must do each day. This is section twelve. First, write everything down, so that anybody could build each transaction again from the papers. In cash, or not in cash.
 > 6 C: "s. 12: maintain RECORDS so that individual transactions can be RECONSTRUCTED"
 
-N035 · Second, report certain ones. To whom? The director. And here everybody thinks of the Enforcement Directorate, with its officers at the door. But it is the Financial Intelligence Unit in Delhi, F-I-U.
+N035 · Second, report certain ones. To whom? To the Director. And here everybody thinks of the Enforcement Directorate, with its officers at the door. No. It is the Director of the Financial Intelligence Unit, India, in Delhi. FIU-IND.
 > 6 C: "Report to: Director, FINANCIAL INTELLIGENCE UNIT - INDIA (FIU-IND) · ✗ Enforcement Directorate"
 
 N036 · One reads, the other knocks. F-I-U collects and evaluates. The Directorate investigates.
@@ -143,7 +143,7 @@ N037 · And the director may ask for any record at any time, and for anything mo
 N038 · What if Nikhil simply forgets? Then the director may look into it. He may write a warning. He may order, do it like this. He may have reports sent to him on what the bank does.
 > 7 C: "s. 13(2): WARNING · DIRECTION · periodic compliance REPORTS · MONETARY PENALTY"
 
-N039 · And he may ask for money. At least ten thousand rupees, at most one lakh. And this is for each failure.
+N039 · And under section thirteen he may fine the bank. At least ten thousand rupees, at most one lakh. And that is for each failure.
 > 7 C: "₹10,000 to ₹1 LAKH for EACH FAILURE"
 
 N040 · From whom? From the bank. But also from the designated director, or from an employee. So from Nikhil too.

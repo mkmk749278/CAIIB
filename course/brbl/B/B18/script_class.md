@@ -140,7 +140,7 @@ N037 · No, and it's a favourite trap. A deposit isn't a thing. It's a debt that
 N038 · To transfer such a claim to somebody else is to assign it. Section one hundred thirty. How? With a handshake?
 > 6 C: "ASSIGNMENT, s. 130 TRANSFER OF PROPERTY ACT: how?" · H: 5 s
 
-N039 · No. In writing, and signed by the one who gives it.
+N039 · No. In writing, and signed by the person who makes it over.
 > 6 C: "WRITTEN instrument SIGNED by the transferor or his agent · ✗ oral"
 
 N040 · Whether the bank pays something for the transfer or not does not matter. But one more step is missing. The hotel knows nothing yet. And if it now pays Lobo in good faith?
@@ -158,7 +158,7 @@ N043 · No. Between those two it's complete with the signature. The letter only 
 N044 · If the hotel doesn't pay, may the bank go to court in its own name?
 > 6 C: "Bank sues in its OWN name?" · H: 4 s
 
-N045 · Yes. It needn't ask Lobo.
+N045 · Yes. It doesn't have to ask Lobo.
 > 6 C: "✓ without the transferor's consent"
 
 N046 · But it gets nothing better than what Lobo had. The hotel says, ten thousand of that was for torn nets, he still owes me those. How much does the bank get then?
@@ -167,14 +167,14 @@ N046 · But it gets nothing better than what Lobo had. The hotel says, ten thous
 N047 · Fifty thousand.
 > 6 B: "60,000 − 10,000 = ₹50,000"
 
-N048 · With a cheque it would have been different. Who takes a cheque in good faith, as a holder in due course, doesn't care about the old quarrels. Whoever takes an assigned claim takes it subject to all existing defects and claims.
+N048 · With a cheque it would have been different. A holder in due course, who took the cheque in good faith, is not touched by old quarrels. But if you take an assigned claim, you take it with all its old defects. The law calls them equities.
 > 6 C: "s. 132: subject to all LIABILITIES and EQUITIES at the date of transfer · contrast HOLDER IN DUE COURSE"
 
 
 ## A life in a paper
 
 N049 · Life insurance too is given as security. But not by section one hundred thirty. It has its own rule in the Insurance Act. Which section?
-> 7 C: "LIFE INSURANCE POLICY → which law?"
+> 7 C: "LIFE INSURANCE POLICY → which law, which section?" · H: 5 s
 
 N050 · Section thirty-eight. And marine and fire insurance policies are also outside section one hundred thirty.
 > 7 C: "INSURANCE ACT, 1938, s. 38 · s. 130 does not apply to MARINE and FIRE policies"

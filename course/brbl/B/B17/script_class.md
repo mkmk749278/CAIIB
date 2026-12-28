@@ -17,7 +17,7 @@ N001 · Nikhil has put on two jackets, and still his teeth chatter. Around him s
 N002 · And who has the key, asks Leelavathi from the door? She has stayed outside, for good reason.
 > 1 S: a cold store with a padlock
 
-N003 · This one question decides everything today. Who has the key? If the bank has it, it's called one thing. If Jacinta has it, it's called another. Twenty old questions, and nearly all can be answered with the key.
+N003 · This one question decides everything today. Who has the key? If the bank has it, it's called one thing. If Jacinta has it, it's called another. Nearly every question of this chapter can be answered with the key.
 > 1 C: "WHO HOLDS POSSESSION? · bank: PLEDGE · borrower: HYPOTHECATION"
 
 
@@ -26,7 +26,7 @@ N003 · This one question decides everything today. Who has the key? If the bank
 N004 · You give somebody a thing as security for your debt. He keeps it, you pay, he gives it back. That is a pledge. Section one hundred seventy-two of the Contract Act.
 > 2 C: "PLEDGE, s. 172 INDIAN CONTRACT ACT: BAILMENT of goods as SECURITY for a debt or promise"
 
-N005 · A bailment only means, I hand you a thing, and you give it back to me later. Whoever gives is the pawnor. Whoever takes is the pawnee. The one with two E takes.
+N005 · Bailment only means, I hand you a thing, and you give it back to me later. The one who gives is the pawnor. The one who takes is the pawnee. The one with two E's takes.
 > 2 C: "PAWNOR: gives (borrower) · PAWNEE: takes (bank)"
 
 N006 · Must the bank carry forty tons of fish to the counter for that?
@@ -47,7 +47,7 @@ N010 · And now a trickier one. A borrower pledges his machine, but goes on work
 N011 · It can be one. What counts is who really controls it.
 > 2 C: "✓ can be a valid pledge: constructive possession"
 
-N012 · And why do banks love gold so much? One knows at once what it's worth. It takes little room, and doesn't spoil. And one can sell it on any day.
+N012 · And why do banks love gold so much? You know at once what it's worth. It takes little room, and doesn't spoil. And you can sell it on any day.
 > 2 C: "GOLD: easy VALUATION · DURABLE, small · LIQUID"
 
 N013 · Fourth advantage, its price never falls. Right?
@@ -146,7 +146,7 @@ N040 · The fish of today isn't the fish of next week. So the charge floats over
 N041 · A rice mill. Half the rice is already husked, the other half is still running. Work in progress. How does one take this as security? This question came five times.
 > 6 C: "WORK IN PROGRESS → which charge?" · H: 6 s
 
-N042 · Hypothecation. One can't lock up something that's just running through a machine.
+N042 · Hypothecation. You can't lock up something that's just running through a machine.
 > 6 C: "HYPOTHECATION · also raw material in process, showroom stock"
 
 N043 · Cars in a showroom?
@@ -173,10 +173,10 @@ N048 · And if still nothing comes, it may take the goods, and sell them. Withou
 N049 · With a pledge, reasonable notice. With hypothecation, sixty days. If the borrower is a company, the charge must also be registered with the Registrar of Companies. That is a class of its own.
 > 7 C: "PLEDGE: reasonable notice · HYPOTHECATION: 60 days · COMPANY: register the charge (Companies Act, s. 77)"
 
-N050 · And one more thing that isn't a thing. A hotel in Goa still owes Jacinta six lakh. May this debt be security?
+N050 · And one more security, which you cannot touch at all. A hotel in Goa still owes Jacinta six lakh. May this debt be security?
 > 7 C: "BOOK DEBTS (money customers owe) → security?" · H: 5 s
 
-N051 · Yes. But one can't put it into a safe. It is made over in writing, assigned, and the hotel is told. Companies usually hypothecate it.
+N051 · Yes. But you can't put it into a safe. She assigns it, that means she makes it over in writing, under section one hundred thirty, and the hotel is told. Companies usually hypothecate it.
 > 7 C: "✓ ACTIONABLE CLAIM · ASSIGNED in writing (s. 130, Transfer of Property Act), notice to the debtor · or hypothecated · ✗ no pledge"
 
 
@@ -233,7 +233,7 @@ N066 · Two. Hypothecation is defined in which Act?
 N067 · SARFAESI.
 > 9 C: "SARFAESI ACT, 2002"
 
-N068 · Three. Until when may the pawnor redeem?
+N068 · Three. Till when may the pawnor redeem?
 > 9 C: "Q3. Redeem until?" · H: 4 s
 
 N069 · The actual sale.

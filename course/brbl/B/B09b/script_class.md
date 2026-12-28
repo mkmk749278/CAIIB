@@ -17,7 +17,7 @@ N001 · Babanna is a deck hand. For two months he hauled in nets at night, and a
 N002 · Nikhil gives it back to him, with a small slip on it. Funds insufficient. Is that all, asks Babanna?
 > 1 S: a cheque with a return slip pinned to it
 
-N003 · No, says Leelavathi, the real process is only beginning now. Come, sit down. We'll write three numbers on the back of your hand. Thirty, fifteen, one. More than fifty old questions hang on them.
+N003 · No, says Leelavathi, the real process is only beginning now. Come, sit down. We'll write three numbers on the back of your hand. Thirty, fifteen, one. Most questions on this chapter hang on them.
 > 1 C: "s. 138, NEGOTIABLE INSTRUMENTS ACT · 30 · 15 · 1"
 
 
@@ -53,10 +53,10 @@ N011 · Doesn't help him. Section one hundred forty.
 N012 · Now the back of the hand. First, the cheque must be brought to the bank within three months.
 > 3 C: "0. PRESENT within 3 MONTHS of the cheque date"
 
-N013 · Then the thirty. From the day on which the slip came from the bank, Babanna has thirty days to write to the boat owner. In writing. Pay me.
+N013 · Then the thirty. From the day the return memo comes from the bank, Babanna has thirty days to write to the boat owner. It must be in writing: my cheque bounced, pay me.
 > 3 C: "1. WRITTEN DEMAND NOTICE within 30 DAYS of receiving the RETURN MEMO"
 
-N014 · Then the fifteen. From the day on which the owner gets the letter, he has fifteen days to pay. If he pays, everything is good.
+N014 · Then the fifteen. From the day the owner gets the letter, he has fifteen days to pay. If he pays, the matter ends there.
 > 3 C: "2. Drawer has 15 DAYS from RECEIPT of the notice to PAY"
 
 N015 · If he doesn't, the crime is complete only then. On the sixteenth day. This is called the cause of action.
@@ -71,13 +71,13 @@ N017 · Thirty days to write, fifteen to pay, one month to complain. Who gets th
 N018 · The one who wrote the cheque.
 > 3 C: "The DRAWER's: to pay"
 
-N019 · Now with a calendar. The slip came on the fifth of March. Until when must the letter be written?
+N019 · Now with a calendar. The return memo came on the fifth of March. By when must the notice go out?
 > 3 C: "Return memo 5 March → notice by?" · H: 8 s
 
 N020 · Until the fourth of April.
 > 3 B: "5 MARCH + 30 days = 4 APRIL"
 
-N021 · He sends the notice, and the owner gets the letter on the twentieth of March. Until when may he pay?
+N021 · He sends the notice, and the owner gets the letter on the twentieth of March. By when may he pay?
 > 3 C: "Notice received 20 March → pay by?" · H: 8 s
 
 N022 · Until the fourth of April. So the cause of action arises on the fifth.
@@ -116,10 +116,10 @@ N031 · Not every judge can try this case. At least a judicial magistrate of the
 N032 · The trial should go quickly. A summary trial, heard day by day, and finished in six months, if possible.
 > 4 C: "SUMMARY TRIAL (s. 143) · endeavour: 6 MONTHS"
 
-N033 · Babanna can give his evidence in writing. And the slip from the bank is proof enough that the cheque bounced.
+N033 · Babanna can give his evidence on paper, in an affidavit. And the bank's return memo is enough to show that the cheque bounced. The other side would have to prove that it did not.
 > 4 C: "Evidence by AFFIDAVIT (s. 145) · bank's RETURN MEMO = prima facie proof (s. 146)"
 
-N034 · And the two may still settle it between themselves, at any time. Then the case is over.
+N034 · And the two may still settle it between themselves, at any time. The exam word for this is compoundable. Then the case is over.
 > 4 C: "s. 147: every offence is COMPOUNDABLE"
 
 
@@ -137,7 +137,7 @@ N037 · And may a bank whose borrower's cheque bounced go two ways? To the crimi
 N038 · Yes, both. The Debts Recovery Tribunal takes claims of twenty lakh rupees and above.
 > 5 C: "✓ both · DRT: ₹20 LAKH and above"
 
-N039 · While we are on loan recovery, remember one quick limitation rule that often appears alongside it. A loan claim normally lasts three years. A loan was given in January twenty nineteen, and the borrower paid instalments until September twenty twenty-two. In November twenty twenty-two he says, the three years are over. Is he right?
+N039 · The tribunal brings up one more date: how old may a loan be? A claim normally lives for three years. A loan was given in January twenty nineteen, and the borrower paid instalments until September twenty twenty-two. In November twenty twenty-two he says, the three years are over. Is he right?
 > 5 C: "Loan 1 Jan 2019 · last EMI Sept 2022 → time-barred in Nov 2022?" · H: 9 s
 
 N040 · No. Each part payment made in time starts three new years. So they run again from September twenty twenty-two.
@@ -146,7 +146,7 @@ N040 · No. Each part payment made in time starts three new years. So they run a
 
 ## Twenty at most, twenty at least
 
-N041 · A court case takes long, and Babanna needs rice now. Therefore, since twenty eighteen, there are two sections, and more than twenty old questions came from them alone.
+N041 · A court case takes long, and Babanna needs rice now. Therefore, since twenty eighteen, there are two more sections, and they are easy to mix up.
 > 6 C: "Amendment 2018: s. 143A · s. 148"
 
 N042 · The first is section one hundred forty-three A. In the first court, while the case still runs. If the drawer says, I'm not guilty, the court may already order him to pay something. At most twenty per cent of the cheque.

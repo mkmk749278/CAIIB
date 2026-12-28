@@ -26,7 +26,7 @@ N003 · And do I go to prison now, asks Melwyn? Here Yusuf puts down his pen. Th
 N004 · Under the old Act he would have been a criminal. Under FEMA, he gets a bill. How high may it be?
 > 2 C: "s. 13: PENALTY (civil)"
 
-N005 · If one can count the amount, up to three times. Eight hundred dollars at ninety rupees comes to seventy-two thousand. So at the most?
+N005 · If the amount can be counted, up to three times. Eight hundred dollars at ninety rupees comes to seventy-two thousand. So at the most?
 > 2 C: "₹72,000 involved → maximum penalty?" · H: 7 s
 
 N006 · Two lakh sixteen thousand.
@@ -38,7 +38,7 @@ N007 · And if there's nothing to count? Somebody has forgotten to send in a for
 N008 · And if he goes on with it, day after day? For each day after the first, up to five thousand.
 > 2 C: "CONTINUING: up to ₹5,000 a DAY, after the FIRST day"
 
-N009 · Three times. Two lakh. Five thousand. More than twenty old questions want nothing else. So say it back.
+N009 · Three times. Two lakh. Five thousand. The exam comes back to these three again and again. So say them back.
 > 2 C: "Countable? · not countable? · per day?" · H: 9 s
 
 N010 · Three times. Two lakh. Five thousand.
@@ -137,7 +137,7 @@ N037 · Yes, he still owes it. Prison doesn't pay the bill.
 
 ## The ladder
 
-N038 · And if Melwyn believes that he's in the right? Then he climbs a ladder. On the lowest rung sits the Adjudicating Authority. It may only begin if an officer sends it a complaint in writing.
+N038 · And if Melwyn believes that he's in the right? Then he climbs a ladder. On the lowest rung sits the Adjudicating Authority, under section sixteen. It may begin only if an officer sends it a complaint in writing, and it tries to finish within one year.
 > 6 C: "ADJUDICATING AUTHORITY (s. 16): only on a WRITTEN COMPLAINT · aims to finish in 1 YEAR"
 
 N039 · He may bring a lawyer with him, or a chartered accountant.
@@ -146,7 +146,7 @@ N039 · He may bring a lawyer with him, or a chartered accountant.
 N040 · If the order comes from a junior officer, an Assistant Director or a Deputy Director, he goes first to the Special Director for Appeals. He has forty-five days for it.
 > 6 C: "Order by ASSISTANT or DEPUTY DIRECTOR → SPECIAL DIRECTOR (APPEALS): 45 DAYS"
 
-N041 · From him, or from the higher officers directly, one goes to the Appellate Tribunal. Again forty-five days.
+N041 · From him, or straight from the higher officers, the case goes to the Appellate Tribunal. Again forty-five days. The tribunal tries to decide within one hundred eighty days.
 > 6 C: "→ APPELLATE TRIBUNAL: 45 DAYS · aims to decide in 180 DAYS"
 
 N042 · There he must first deposit the penalty. Unless that would be too hard for him.
@@ -194,7 +194,7 @@ N054 · Question three. What does the application cost?
 N055 · Ten thousand, plus tax.
 > 7 C: "₹10,000 + GST"
 
-N056 · Question four. The order comes. Until when must he pay?
+N056 · Question four. The order comes. By when must he pay?
 > 7 C: "4. Pay within?" · H: 5 s
 
 N057 · Fifteen days.

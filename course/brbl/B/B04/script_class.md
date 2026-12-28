@@ -23,7 +23,7 @@ N003 · Is it him? With one man, that's soon done. But what if a company stands 
 
 ## When do I have to look?
 
-N004 · Now, when do you actually have to check K-Y-C? Not for every person who walks in to ask for a pen — three moments are in the rule.
+N004 · The rules call this Customer Due Diligence, CDD in short. When must you do it? Not for every person who walks in to ask for a pen. Three moments are in the rule.
 > 2 C: "CUSTOMER DUE DILIGENCE (CDD): when? (PML Rule 9)"
 
 N005 · Somebody opens an account. Somebody sends money abroad, or receives money from abroad. Here any amount counts.
@@ -212,7 +212,7 @@ N058 · Question four. The trust is rated high risk. How often are its papers re
 N059 · Every two years.
 > 9 C: "2 YEARS"
 
-N060 · Question five. In December twenty twenty-nine the account is closed, and the relationship is over. Until when do the papers stay?
+N060 · Question five. In December twenty twenty-nine the account is closed, and the relationship is over. Till when do the papers stay?
 > 9 C: "5. Closed December 2029 → keep until?" · H: 6 s
 
 N061 · Until December twenty thirty-four.

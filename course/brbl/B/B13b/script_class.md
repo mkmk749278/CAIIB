@@ -11,7 +11,7 @@
 
 ## Three people from the white car
 
-N001 · They have black bags, and no time for tea. Nikhil draws them the way to the big house on a deposit slip. Left at the ice factory, then up the hill. When the car is gone, everybody breathes out.
+N001 · They have black bags, and no time for tea. On the back of a deposit slip, Nikhil draws them the way to the big house. Left at the ice factory, then up the hill. When the car is gone, everybody breathes out.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Which one was the boss, asks Nikhil? For this class it's not a silly question. In front of each door in this Act stands a different rank.
@@ -89,7 +89,7 @@ N023 · On the first of May.
 N024 · And if a court stops everything meanwhile? This time doesn't count. And after the stop is lifted, they get at least thirty days more.
 > 3 C: "COURT STAY: excluded · plus at least 30 DAYS after it is lifted"
 
-N025 · Is there a way back for the owner? Yes, two. He may appeal to the tribunal.
+N025 · Can the owner do anything? Yes, two things. He can appeal to the Appellate Tribunal, within forty-five days.
 > 3 C: "APPEAL → APPELLATE TRIBUNAL (45 days), ✗ not the Special Director"
 
 N026 · Or he discloses everything and brings the money back to India. Then the seizure may be lifted, at any time.
@@ -233,7 +233,7 @@ N066 · Assistant director. Joint director. Competent Authority. Adjudicating Au
 N067 · Tell somebody the story with the house in Dubai, and why the house in Malpe is gone.
 > 8 C: "Your task: explain s. 37A with one story"
 
-N068 · In the evening the white car comes past once more, slower. One of the three puts his arm out of the window, and gives Nikhil his deposit slip back. A good drawing, he says.
+N068 · In the evening the white car passes again, slowly. One of the three puts his arm out of the window and gives Nikhil his deposit slip back. A good map, he says.
 > 8 S: a hand with a slip of paper, a harbour road
 
 N069 · And as Nikhil still stands at the door, Jacinta comes running, with her telephone in the air. I sent it, she calls. Four hours ago. And he says that nothing has arrived.

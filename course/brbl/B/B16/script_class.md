@@ -17,7 +17,7 @@ N001 · Jacinta unties the ribbon as if it were a bandage. Twelve cents of land,
 N002 · Nobody's taking anything away, says Leelavathi. You'll go on drying your fish there. We only want to have something in our hand, in case things go wrong.
 > 1 S: a roll of land papers with a red ribbon
 
-N003 · How does one hold land in one's hand? There are six ways to do it. The banks love just one of them. And each paper has a case about it with two dates.
+N003 · How can a bank hold land in its hand? There are six ways to do it. The banks love just one of them. And each paper has a case about it with two dates.
 > 1 C: "MORTGAGE: 6 kinds · the banks' favourite · two dates, two banks"
 
 
@@ -26,7 +26,7 @@ N003 · How does one hold land in one's hand? There are six ways to do it. The b
 N004 · Section fifty-eight of the Transfer of Property Act defines it. A mortgage is the transfer of an interest in a certain piece of land, so that a debt is safe.
 > 2 C: "s. 58, TRANSFER OF PROPERTY ACT: transfer of an INTEREST in SPECIFIC IMMOVEABLE property, to SECURE a debt"
 
-N005 · Listen to it. An interest. Not the whole ownership. It was asked twice, and each time that was the trap.
+N005 · Catch that word. An interest. Not the whole ownership. The exam puts ownership among the options, and that is the trap.
 > 2 C: "✗ not full OWNERSHIP"
 
 N006 · Only for a debt that already exists?
@@ -86,7 +86,7 @@ N021 · Which of these must go to the registry? From a hundred rupees on, all of
 N022 · That's why the banks love number five. No registry, little stamp duty, and the customer stays in his house.
 > 4 C: "EQUITABLE: ✓ no compulsory registration · ✓ low stamp duty · ✓ borrower keeps POSSESSION"
 
-N023 · And under a hundred rupees? There one could also simply hand over the land. Only the simple mortgage must be registered even then. Because with it nothing is handed over.
+N023 · And under a hundred rupees? There you could also simply hand over the land. Only the simple mortgage must be registered even then. Because with it nothing is handed over.
 > 4 C: "Below ₹100: registered, OR delivery of the property · SIMPLE mortgage: always registered"
 
 N024 · If somebody doesn't pay, what may the lender ask the court for? Two words. Sale, the land is sold. Foreclosure, the owner loses his right to redeem it.
@@ -134,7 +134,7 @@ N036 · The land lies in a village. The papers are handed over in a notified tow
 N037 · Yes. The place of handing over counts, not the place of the land.
 > 5 C: "✓ place of DEPOSIT, ✗ place of the land"
 
-N038 · And if the papers have lain with us for years, for an old loan, must Jacinta take them back and give them again?
+N038 · And if the papers have been with us for years, for an old loan, must Jacinta take them back and give them again?
 > 5 C: "Deeds already with the bank for an old loan → hand them back and again?" · H: 6 s
 
 N039 · No. It's enough if both agree that they're now for the new loan too.
@@ -170,7 +170,7 @@ N047 · And where's your original, asks Leelavathi? Jacinta blushes. At home, in
 N048 · Is the copy enough then?
 > 6 C: "Original at home → copy enough?" · H: 4 s
 
-N049 · No. Fetch the tin.
+N049 · No. She must go home and bring the tin.
 > 6 C: "✗"
 
 
@@ -188,10 +188,10 @@ N052 · Bank A. A registered paper doesn't beat an older deposit.
 N053 · And now it becomes nasty. Bank B signs its deed on the twenty-eighth of January. Bank A gets the papers on the first of February. And only on the eleventh of February B goes to the registry. Who comes first?
 > 7 C: "B: SIGNED 28 January, REGISTERED 11 February · A: deposit 1 February → first?" · H: 10 s
 
-N054 · Bank B. A registered paper counts from the day on which it was signed, not from the day at the registry.
+N054 · Bank B. A registered paper counts from the day it was signed, not from the day at the registry.
 > 7 C: "BANK B · REGISTRATION ACT, s. 47: works from the date of EXECUTION"
 
-N055 · And when does the older bank lose its place all the same? If it has committed fraud, or been grossly negligent. If it gave the papers back to the customer, for example, and so he could fool the next one.
+N055 · And when does the older bank lose its place all the same? If it has cheated, or told something false, or been grossly negligent. For example, it gave the papers back to the customer, and so he could fool the next bank. Section seventy-eight.
 > 7 C: "s. 78: earlier lender POSTPONED for FRAUD, MISREPRESENTATION or GROSS NEGLECT"
 
 

@@ -98,7 +98,7 @@ N025 · So far everything speaks for Nikhil. And now look at the chain. How did 
 N026 · She gave it to us so that we keep it safe. Not as security. This is safe custody. May the bank keep it for a debt?
 > 4 C: "Valuables given for SAFE CUSTODY → lien?" · H: 6 s
 
-N027 · No. Whoever takes something with the words, I'll look after it for you, can't suddenly say, now it's mine.
+N027 · No. If you say, I'll look after it for you, you can't suddenly say, now it's mine.
 > 4 C: "✗ SAFE CUSTODY · ✗ contents of a LOCKER"
 
 N028 · A customer goes, and forgets his bag with bonds on the counter. Lien?
@@ -158,7 +158,7 @@ N044 · No.
 N045 · If a case is already running in court, the same thing exists there as well. You sue me for ten, and I say, but you still owe me four. That stands in the Civil Procedure Code, Order eight, Rule six.
 > 5 C: "LEGAL SET-OFF: CIVIL PROCEDURE CODE, ORDER 8, RULE 6 · money suit"
 
-N046 · When must one say it? At once, in the first written answer. And the sum must be certain. My feelings were hurt, let's say two lakh, does that work?
+N046 · When must you claim it? At once, in the first written statement. And the sum must be certain. My feelings were hurt, let's say two lakh, does that work?
 > 5 C: "Unascertained DAMAGES → set-off?" · H: 5 s
 
 N047 · No. Only sums that are already certain.
@@ -194,7 +194,7 @@ N055 · Yes. Because now the claim of the firm is his alone.
 
 ## Case: Hattiangadi Hill Bank
 
-N056 · Five marks from the hills. Ismail owes the Hattiangadi Hill Bank two lakh, since April. Betty looks at what of his lies with the bank.
+N056 · Five marks from the hills. Ismail owes the Hattiangadi Hill Bank two lakh, since April. Betty looks at what the bank holds of his.
 > 7 C: "Case · Hattiangadi Hill Bank · Ismail owes ₹2 lakh, due · Betty"
 
 N057 · Question one. Shares, that he left for an overdraft, which is long paid. May the bank keep them?

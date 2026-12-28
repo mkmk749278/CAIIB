@@ -140,7 +140,7 @@ N036 · He writes, pay Kamala, and his name. That's in full. Now only she can pa
 N037 · He writes, pay Kamala only. That is restrictive. This word stops the journey. A restrictive indorsement.
 > 7 C: "3 RESTRICTIVE: 'Pay Kamala ONLY' → no further negotiation"
 
-N038 · He writes, without recourse. Then he says, if the paper isn't paid, don't come to me.
+N038 · He writes, sans recourse. That is French for without recourse. He is saying, if this paper isn't paid, don't come to me.
 > 7 C: "4 SANS RECOURSE, 'without recourse': the indorser is not liable"
 
 N039 · He writes, pay Kamala when her son is married. That is conditional.
@@ -170,7 +170,7 @@ N045 · A boy of sixteen has written a cheque and given it to Lobo. Have a guess
 N046 · No. It binds all the others who signed. Only not the boy.
 > 8 C: "s. 26: binds ALL parties EXCEPT the minor"
 
-N047 · And for these papers, the law presumes many things until somebody proves the opposite. That something was given for it. That the date is right. That the stamp was there. And that whoever has it came by it honestly.
+N047 · And under section one hundred eighteen, the law presumes many things about these papers, until somebody proves the opposite. That consideration was given for it. That the date is right. That the stamp was there. And that the holder is a holder in due course.
 > 8 C: "s. 118, PRESUMPTIONS: CONSIDERATION · DATE · time of transfer · order of indorsements · STAMP · holder in due course"
 
 N048 · Does the law also presume that there is enough money in the account?

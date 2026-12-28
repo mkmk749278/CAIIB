@@ -155,10 +155,10 @@ N040 · Valid. The RBI has never prescribed a colour. Somebody else may fill it 
 N041 · But if you can see that the three is blue and the five thousand behind it green, as if somebody had added it later?
 > 8 C: "'3' in blue, '5000' in green, looks added later → ?" · H: 5 s
 
-N042 · Then you don't pay. It isn't the colour. It's the tampering that one sees.
+N042 · Then you don't pay. It isn't the colour. It's the tampering that you can see.
 > 8 C: "✗ visible TAMPERING of the amount"
 
-N043 · In the clearing by image, C-T-S, it is even stricter. Nothing on the cheque may be corrected, except to renew the date. One needs a new cheque.
+N043 · In the clearing by image, C-T-S, it is even stricter. Nothing on the cheque may be corrected, except to renew the date. For any other change, the customer writes a new cheque.
 > 8 C: "CTS-2010: NO corrections, except DATE validation"
 
 N044 · And there are changes that the Act allows itself. Crossing a cheque. Making the crossing stricter. Turning a blank endorsement into a full endorsement. Filling in an empty, stamped paper.
@@ -185,7 +185,7 @@ N049 · What if Nikhil had paid, and had seen nothing, because there was nothing
 N050 · The same if somebody wiped off a crossing so well that nothing can be seen.
 > 9 C: "Same: crossing OBLITERATED, not visible"
 
-N051 · But if one could see it, there's no umbrella.
+N051 · But if the change could be seen, there's no umbrella.
 > 9 C: "✗ alteration APPARENT → no protection"
 
 N052 · Today the paying bank often sees only the picture. So whoever sends it must take care that it is the same as the paper. And whoever receives it checks with the sender.

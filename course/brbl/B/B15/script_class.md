@@ -35,7 +35,7 @@ N006 · Too early. Thirty days, that would be the first of July.
 N007 · If the RBI has something against it, it says so within two weeks. Then the provider has two weeks for his answer.
 > 2 C: "RBI objects within 2 WEEKS · provider answers within 2 WEEKS"
 
-N008 · Next, a present for all of us. When you pay by U-P-I at the vegetable stall, may the bank take something from you for it?
+N008 · Next, a gift to all of us, in section ten A. When you pay by U-P-I at the vegetable stall, may the bank take a charge from you?
 > 2 C: "UPI or RuPay debit card payment → charge?" · H: 5 s
 
 N009 · No. For RuPay debit cards, and for U-P-I up to two thousand rupees, nobody may charge anything, neither the one who pays nor the one who gets it.
@@ -143,13 +143,13 @@ N038 · Started without authorisation. The highest fine?
 N039 · A crore.
 > 6 C: "₹1 CRORE"
 
-N040 · All that is for the criminal court. But the RBI can also impose a penalty itself, without going to court. Up to ten lakh, or twice the amount, if one can count it. Until January twenty twenty-four it was five.
+N040 · All that is for the criminal court. But the RBI can also impose a penalty itself, without going to court. Up to ten lakh, or twice the amount, if it can be counted. Until January twenty twenty-four it was five.
 > 6 C: "s. 30, RBI'S OWN PENALTY: up to ₹10 LAKH, or TWICE the amount · + ₹25,000 a day (✗ old ₹5 lakh)"
 
 N041 · It must be paid within thirty days. If not, the RBI may take it from the account that this firm has with it.
 > 6 C: "Pay within 30 DAYS · else RBI may DEBIT the current account, sell securities, or go to the civil court"
 
-N042 · One can also admit it here, which is called compounding, and get it cheaper. A quarter less. But whoever does it again within five years pays half as much more.
+N042 · The firm can also admit it here, and pay less. This is called compounding. A quarter less. But a firm that does it again within five years pays half as much more.
 > 6 C: "COMPOUNDING (s. 31), RBI framework January 2025: 25% LESS · repeated within 5 YEARS: 50% MORE · decided in 6 MONTHS"
 
 N043 · The RBI has worked out eight lakh. The firm compounds, for the first time. How much?
@@ -158,7 +158,7 @@ N043 · The RBI has worked out eight lakh. The firm compounds, for the first tim
 N044 · Six lakh.
 > 6 B: "8 − 2 (a quarter) = ₹6 lakh"
 
-N045 · And the one who lied, can he also buy himself free? The rule is, what is punished with prison and with a fine together has no such door. Does he have one?
+N045 · And the one who lied, can he compound too? The rule is, if the law gives both prison and a fine for something, there is no compounding. So can he?
 > 6 C: "False statement: compoundable?" · H: 5 s
 
 N046 · So no. For him there's only the court.
@@ -173,7 +173,7 @@ N047 · If another Act says something different, which one wins?
 N048 · This one.
 > 7 C: "s. 32: OVERRIDING effect"
 
-N049 · And the small rules under it are made by the RBI. They must lie before both Houses of Parliament for thirty days.
+N049 · And the detailed regulations under the Act are made by the RBI. They must lie before both Houses of Parliament for thirty days.
 > 7 C: "REGULATIONS (s. 38): by RBI · laid before each House for 30 SESSION DAYS"
 
 
@@ -206,7 +206,7 @@ N057 · Question four. A wallet firm has paid the wages of its staff from the cu
 N058 · Forbidden.
 > 8 C: "✗ s. 23A"
 
-N059 · Question five. The RBI writes a bill of its own to it. If nothing can be counted, how high at most?
+N059 · Question five. The RBI itself puts a penalty on the firm. If the amount cannot be counted, what is the maximum?
 > 8 C: "5. s. 30: maximum, if not quantifiable?" · H: 5 s
 
 N060 · Ten lakh.

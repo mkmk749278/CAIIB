@@ -11,7 +11,7 @@
 
 ## The last cheque in the box
 
-N001 · It is for twenty-five lakh. It has two lines across it, and account payee only. Everything looks right. Only the name says nothing to Leelavathi. Suvarna Traders. Who's that?
+N001 · It is for twenty-five lakh. It has two lines across it, and account payee only. Everything looks right. Only the name, Leelavathi has never heard. Suvarna Traders. Who's that?
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module B · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Opened three weeks ago, says Nikhil. While you were on leave. The gentleman was in a great hurry, and he promised to bring the electricity bill later.
@@ -53,7 +53,7 @@ N011 · The law has a word for it. Conversion. It was asked twice what it means.
 N012 · Mind the sound of it. It has nothing to do with changing a bearer cheque into an order cheque.
 > 3 C: "✗ not 'converting' bearer into order"
 
-N013 · And it's a hard thing. It doesn't help to say, I didn't know. Whoever does it must pay the true owner.
+N013 · And the liability is strict. It doesn't help to say, I didn't know. Whoever does it must pay the true owner.
 > 3 C: "STRICT LIABILITY to the true owner"
 
 N014 · That would be the end of all banks. Every day you fetch hundreds of cheques. So the Act opens an umbrella.
@@ -83,7 +83,7 @@ N020 · Crossed. For a customer. Good faith. Without negligence.
 N021 · And if all four are there, then you pay nothing to the true owner, although the money went to the wrong man.
 > 4 C: "→ no liability to the TRUE OWNER, even if the customer's title was defective"
 
-N022 · And for a crossed bank draft? Exactly the same.
+N022 · And for a crossed bank draft? Exactly the same. Section one hundred thirty-one A.
 > 4 C: "Crossed BANK DRAFTS: same protection (s. 131A)"
 
 N023 · And if you'd already credited the money to his account, before the cheque was cleared? Is the umbrella gone then, because you were no longer a mere messenger?
@@ -110,7 +110,7 @@ N028 · A man opens an account with a false identity card. The clerk could have 
 N029 · Not protected. The hole was there since the first day.
 > 5 C: "✗ s. 131 lost"
 
-N030 · A second hole. The cheque says, account payee only, and a name. And you put it into an account with quite a different name. Is the bank protected?
+N030 · A second hole. The cheque says, account payee only, and a name. And you credit it to somebody else's account. Is the bank protected?
 > 5 C: "ACCOUNT PAYEE cheque credited to a THIRD PARTY → ?" · H: 5 s
 
 N031 · Careless. Protection gone.
