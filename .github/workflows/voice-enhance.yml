@@ -1,0 +1,102 @@
+# Resemble Enhance on GitHub runners, one runner per recorded part (29 Dec 2026: the cloud container stops whenever the
+# session is idle, and Kaggle queues for hours). A part is about 10 minutes of voice and takes 1 to 3 hours on 4 cores.
+# Only parts whose cleaned take is not in Drive yet are done. The voice never becomes an artifact: Drive only.
+name: voice-enhance
+on:
+  workflow_dispatch:
+    inputs:
+      takes:
+        description: "Classes or single parts, e.g. 'C04 C02:1 B13b:3'"
+        required: true
+      subject:
+        description: "Drive folder of the subject"
+        default: "BFM"
+      args:
+        description: "Extra resemble-enhance options, e.g. '--tau 0.1'"
+        default: ""
+permissions:
+  contents: read
+env:
+  GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      parts: ${{ steps.l.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - id: l
+        env:
+          TAKES: ${{ inputs.takes }}
+          SUBJECT: ${{ inputs.subject }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          S = os.environ["SUBJECT"]
+          assert re.fullmatch(r"[A-Z]+", S)
+          def ls(p):
+              r = subprocess.run(["tools/drive/drive.sh", "ls", p], capture_output=True, text=True)
+              return set(re.findall(r"\bpart_(\d+)\.(?:mp3|wav)", r.stdout))
+          out = []
+          for t in os.environ["TAKES"].split():
+              m = re.fullmatch(r"([A-Z][A-Za-z0-9]*)(?::(\d+))?", t)
+              assert m, t
+              raw, done = ls(f"{S}/{m[1]}/voice"), ls(f"{S}/{m[1]}/voice_enhanced")
+              for n in sorted(raw if not m[2] else raw & {m[2]}):
+                  if n not in done and {"id": m[1], "n": n} not in out:
+                      out.append({"id": m[1], "n": n})
+          print(out)
+          assert out, "nothing to do"
+          open(os.environ["GITHUB_OUTPUT"], "a").write("parts=" + json.dumps(out) + "\n")
+          PY
+  enhance:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        part: ${{ fromJSON(needs.list.outputs.parts) }}
+    name: ${{ matrix.part.id }} part ${{ matrix.part.n }}
+    env:
+      ID: ${{ matrix.part.id }}
+      N: ${{ matrix.part.n }}
+      SUBJECT: ${{ inputs.subject }}
+      RE_ARGS: ${{ inputs.args }}
+      DS_BUILD_OPS: "0"
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Tools
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          pip install -q uv
+          uv venv -q -p 3.11 re
+          P="uv pip install -q --python re/bin/python"
+          $P --index-url https://download.pytorch.org/whl/cpu torch==2.1.1 torchaudio==2.1.1
+          $P --no-deps resemble-enhance==0.0.1
+          $P 'numpy<2' setuptools deepspeed==0.12.4 celluloid==0.2.0 librosa==0.10.1 omegaconf==2.3.0 rich tqdm \
+             resampy==0.4.2 tabulate scipy soundfile matplotlib pandas ptflops huggingface_hub
+          re/bin/python - <<'PY'
+          import pathlib, resemble_enhance.enhancer.download as d
+          from huggingface_hub import snapshot_download
+          snapshot_download("ResembleAI/resemble-enhance", local_dir=str(d.REPO_DIR), allow_patterns=["enhancer_stage2/*"])
+          p = pathlib.Path(d.__file__); s = p.read_text()
+          t = s.replace('logger.info("Downloading the model...")', 'return REPO_DIR / "enhancer_stage2"')
+          assert t != s
+          p.write_text(t)
+          PY
+      - name: Clean the voice
+        run: |
+          mkdir -p raw in out
+          GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
+          ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
+          re/bin/resemble-enhance in out --device cpu $RE_ARGS
+      - name: Same length and sound as the recording, then to Drive
+        run: |
+          d() { ffprobe -v error -show_entries format=duration -of csv=p=0 "$1"; }
+          a=$(d "in/part_$N.wav"); b=$(d "out/part_$N.wav")
+          v=$(ffmpeg -hide_banner -i "out/part_$N.wav" -af volumedetect -f null - 2>&1 | sed -n 's/.*mean_volume: \(.*\) dB/\1/p')
+          echo "raw $a s, cleaned $b s, mean $v dB"
+          python3 -c "import sys;a,b,v=map(float,sys.argv[1:]);sys.exit(abs(a-b)>0.5 or v<-45)" "$a" "$b" "$v"
+          tools/drive/drive.sh push "$SUBJECT/$ID/voice_enhanced" "out/part_$N.wav"

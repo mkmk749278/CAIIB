@@ -562,7 +562,7 @@ desktop-only, so the Gemini Android app):** Gemini writes a lesson's picture cod
 `tools/video/estimate_timeline.py <ID>`. Pilot C07; judge after it (if Claude's checking costs about what writing it
 would, stop).
 ElevenLabs take per part (owner generates from the voice page, drops `part_N.mp3` in Drive `BFM/<video>/voice/`) →
-Resemble Enhance on Kaggle (`tools/voice/kaggle_enhance.py from-drive <video>` → `BFM/<video>/voice_enhanced/`;
+Resemble Enhance on GitHub runners (29 Dec 2026: Actions → `voice-enhance`, input `takes` = `C04 C02:1`, one runner a part, skips what Drive has; the cloud container stops when idle, Kaggle queues for hours; the old way: `tools/voice/kaggle_enhance.py from-drive <video>`) → `BFM/<video>/voice_enhanced/` (
 owner, 2026-11-20; it never changes a take's licence, so sold lessons still need Creator-plan takes). **Only enhanced
 takes are used, re-generated lines included** (owner, 2026-11-21: the raw ElevenLabs voice, Prithvi, has a hiss that
 tires the ear; enhancement removes it). `flow_voice.py` refuses a raw take (`--raw-ok` only for old tests). **Every
