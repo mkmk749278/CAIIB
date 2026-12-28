@@ -15,7 +15,7 @@
 N001 · He has it with him, in a plastic sleeve. The certificate of his A-R-C, a sheet with the stamp of the Reserve Bank. Savitri holds it against the light like a banknote. Mister Damle isn't offended. I'd do the same, he says.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · How much money does it take to get such a sheet? This one number was asked more than twenty times, and in the books there are four wrong ones. After that, what the RBI checks, what he must ask for beforehand, and where he goes if somebody takes the sheet away from him.
+N002 · How much money does it take to get such a sheet? This is the number the exam wants most, and in the books there are four old ones. After that, what the RBI checks, what he must ask for beforehand, and where he goes if somebody takes the sheet away from him.
 > 1 C: "NET OWNED FUND · REGISTRATION · PRIOR APPROVAL · CANCELLATION"
 
 
@@ -33,7 +33,7 @@ N004 · No. Three hundred all the time, not only on the first day.
 N005 · And if such a company doesn't only buy loans, but wants to take over a whole sick firm in an insolvency? Then it needs much more, a thousand crore. You'll meet insolvency again in a few classes.
 > 2 C: "To be a RESOLUTION APPLICANT in insolvency: ≥ ₹1,000 CRORE"
 
-N007 · The papers like to put another question beside it. How much paid-up capital must a normal company have at the start? In old books it's one lakh for a private one, and five lakh for a public one. In twenty fifteen this was dropped altogether. Two friends start a private company with ten thousand rupees. May they?
+N007 · The papers like to put another question beside it. How much paid-up capital must a normal company have at the start? In old books it's one lakh for a private one, and five lakh for a public one. In twenty fifteen this was dropped altogether. Two friends start a private company with ten thousand rupees. Can they?
 > 2 C: "Minimum paid-up capital ( old: PRIVATE ₹1 lakh, PUBLIC ₹5 lakh ): dropped 29 May 2015 · start with ₹10,000 → ?" · H: 6 s
 
 N008 · Yes. There's no minimum any more. But an A-R-C is something else.
@@ -105,7 +105,7 @@ N025 · Suppose he appoints a new chief on Monday, and writes to the RBI on Frid
 N026 · No. Prior means before.
 > 5 C: "✗ prior approval"
 
-N027 · And something's on its way. The RBI wrote it on the twenty-second of December. From the first of July twenty twenty-seven, each of these companies needs two independent heads. One sees to it that the rules are kept, that's compliance. And the other one checks the firm's own books and work from inside. For what?
+N027 · And something's on its way. The RBI wrote it on the twenty-second of December, twenty twenty-six. From the first of July twenty twenty-seven, each of these companies needs two independent heads. One sees to it that the rules are kept, that's compliance. And the other one checks the firm's own books and work from inside. For what?
 > 5 C: "Coming 1 JULY 2027: Chief COMPLIANCE Officer and Head of ?" · H: 5 s
 
 N028 · Internal audit. That's been issued, but it isn't in force yet.
@@ -141,7 +141,7 @@ N036 · No. That was dropped in two thousand four. Only against cancellation.
 N037 · And the people who hold his receipts? Is their money gone with the sheet?
 > 6 C: "Certificate cancelled → investors' money?" · H: 5 s
 
-N038 · No. In the eyes of the law he remains an A-R-C, until he's paid everything back with interest.
+N038 · No. In the eyes of the law the company remains an A-R-C, until it's paid everything back with interest.
 > 6 C: "DEEMED ARC until all is repaid with interest"
 
 
@@ -183,7 +183,7 @@ N049 · Yes, with interest. Until then it counts as an A-R-C.
 
 ## Six stamps on the sheet
 
-N050 · Six small stamps on his sheet. Read each one out.
+N050 · Six quick ones about his licence.
 > 8 S: a certificate with six stamps
 
 N051 · One. The net owned fund?
@@ -231,11 +231,11 @@ N063 · Put the sheet back into its sleeve, and say what it stands for. The numb
 N064 · Three hundred crore, and a thousand for insolvency. Fifteen per cent capital. The higher of fifteen and two and a half in receipts. Ask first about management, office and name. And if it's cancelled, thirty days to the Central Government.
 > 9 M: "NET OWNED FUND ₹300 crore ( old 2, 100, 200 ) · resolution applicant ₹1,000 crore · CAPITAL 15% · private / public company: no minimum | SKIN IN THE GAME: higher of 15% of the bank's receipts, 2.5% of all · realise in 5 years, ≤ 8 | REGISTRATION s. 3: RBI, no losses 3 years, fit sponsors, hearing before rejection, no appeal | PRIOR APPROVAL: management ( director, MD, CEO ), office, name | from 1 JULY 2027: compliance and audit heads | CANCELLED s. 4: Central Government, 30 days ( bank: same ) · deemed ARC till repaid"
 
-N065 · Before you trust somebody, ask to see the sheet. Whoever's got one shows it gladly.
+N065 · And if an A-R-C ever comes to your branch, do what Savitri did. Ask for the certificate first.
 > 9 C: "Your task: check one licence today"
 
 N066 · Savitri hands back the sleeve. Good, she says. Now the number. Mister Damle writes it on a napkin and pushes it across. Imran reads it and thinks that a digit's missing.
 > 9 S: a napkin with a number, pushed across a table
 
-N067 · But how will you collect it, she asks. He folds his hands. There are seven ways, he says. Only one of them hurts.
+N067 · But how will you collect it, she asks. He folds his hands. There are seven ways, he says. Four are gentle, and three aren't.
 > 9 C: "Next time: what the ARC may do, and who else must be told"

@@ -30,7 +30,7 @@ N004 · In the hall there's a fan, and a woman behind a high table, the presidin
 N005 · Whether the bank kept to the law, and to the rules. That's what it says in section seventeen, two, today. And what stood in the same place once?
 > 2 C: "the ACT and the RULES · old s. 17(2) = ?" · H: 6 s
 
-N006 · The deposit of seventy-five per cent. The old sentence was thrown out, and the new one put in its place. If the question is, does section seventeen, two still exist? Yes, but with a different rule inside it.
+N006 · The deposit of seventy-five per cent. The Supreme Court called it unfair and struck it down, and this check came in its place. If the question is, does section seventeen, two still exist? Yes, but with a different rule inside it.
 > 2 C: "old: 75% deposit ( struck down 2004 ) → new: DRT checks the measures"
 
 N007 · And if the bank did everything right? Then it may go through one of its doors, or through two of them, one after another. And if it didn't?
@@ -48,7 +48,7 @@ N009 · Suddenly there's a man named Gopalappa standing there. He says he's rent
 N010 · No. The lease was made after the notice.
 > 3 C: "✗ made AFTER the demand notice"
 
-N011 · There are four such weak leases, and the tribunal may test them all. One has simply run out. One goes against the Transfer of Property Act. One goes against the mortgage contract. And the fourth you've just heard.
+N011 · There are four such weak leases, and the tribunal can test them all. One has simply run out. One goes against the Transfer of Property Act, section sixty-five A. One goes against the mortgage contract. And the fourth you've just heard.
 > 3 C: "s. 17(4A), weak leases: 1 EXPIRED · 2 against s. 65A, TRANSFER OF PROPERTY ACT · 3 against the MORTGAGE terms · 4 after the NOTICE"
 
 N012 · Shivappa is ashamed. That was my cousin's idea, he says.
@@ -114,10 +114,10 @@ N030 · And as long as it lives, whoever files something has to give her a copy.
 
 ## What does a mistake cost?
 
-N031 · In the afternoon the order comes. The bank's step is invalid. The Kannada newspaper was two days late. The bank must do it again, and do it right. And it has to pay Shivappa compensation, and his costs. This was asked three times. Is there a fixed percentage for it?
+N031 · In the afternoon the order comes. The bank's step is invalid. The Kannada newspaper was two days late. The bank must do it again, and do it right. And it has to pay Shivappa compensation, and his costs. Is there a fixed percentage for it?
 > 7 C: "Possession NOT lawful → asset returned + COMPENSATION and COSTS, s. 19 · fixed percentage?" · H: 5 s
 
-N033 · No. The tribunal decides it. And not only the borrower can get it, everybody who was wronged.
+N033 · No. The tribunal decides it. And not only the borrower can get it, anybody who was harmed by the wrong step can.
 > 7 C: "✗ decided by the tribunal · borrower or ANY aggrieved person"
 
 N034 · For Shivappa it's twelve thousand rupees, for the lawyer and the journeys. He'd thought that it'd be more. Imran had thought that it'd hurt less.
@@ -162,7 +162,7 @@ N045 · No.
 
 ## Six turns of the fan
 
-N046 · The fan in the hall turns slowly. Six turns, six answers.
+N046 · Six quick ones on the two tribunals.
 > 9 S: a ceiling fan
 
 N047 · One. Within how many days does a borrower go to the first room, the D-R-T?
@@ -210,7 +210,7 @@ N059 · Hang four clocks on one wall. First room, upper room, magistrate, caveat
 N060 · Forty-five to come in, sixty to decide, four months at the most. Thirty to go up, with half, and never below a quarter. The magistrate, thirty, sixty at most. And the caveat ninety.
 > 10 M: "DRT s. 17: apply in 45 DAYS, no deposit · checks the MEASURES against Act and rules · decides in 60 days, ≤ 4 months, then DRAT may push | LEASES: expired, against s. 65A, against mortgage, after notice | DRAT s. 18: 30 DAYS · borrower deposits 50% of the LOWER figure, never below 25% · bank may appeal too | MAGISTRATE 30 → 60 | CAVEAT 90 | 1993 Act: bank's case 3 years · Recovery Officer's order: to the DRT in 30 days | BANK WRONG: s. 19, return + compensation + costs"
 
-N061 · Everybody makes a nine-day mistake once. Write it down for yourself, with the date. Then it was good for something.
+N061 · Two days late in one newspaper, and the whole step was gone. When you handle such a notice, count the days twice.
 > 10 C: "Your task: one mistake, written down with its date"
 
 N062 · Outside it's raining. Shivappa and Imran wait under the same roof for the same bus to Raichur. I'd rather have had five more good months than twelve thousand rupees, says Shivappa.

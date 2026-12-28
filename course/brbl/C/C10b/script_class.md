@@ -78,7 +78,7 @@ N018 · Since the law was widened, others may file as well. A private lender, wh
 N019 · No. He gets his place in the line. But taking possession under this Act is still not for him.
 > 4 C: "✗ priority only, no enforcement"
 
-N020 · And the tax office, if it seizes a house? It pays no fee, you know that. But the law wants it to be seen there. So must it file, or may it?
+N020 · And the tax office, if it seizes a house? For that, there's no fee at all. But the law wants it to be seen there. So must it file, or is it free to choose?
 > 4 C: "TAX ATTACHMENT → file: MUST / MAY?" · H: 5 s
 
 N021 · It must, with the name of the taxpayer, and the sum. And a private person with a court order?
@@ -99,7 +99,7 @@ N024 · No. He keeps it.
 N025 · Fathima puts her finger on the most important sentence of this chapter. If a bank's forgotten to file. It has the deeds, it's sent the notice, sixty days are over. May it enforce?
 > 5 C: "Security NOT registered with CERSAI → enforce under SARFAESI?" · H: 6 s
 
-N026 · No. Not one step. That's section twenty-six D, and it was asked four times.
+N026 · No. Not one step. That's section twenty-six D.
 > 5 C: "✗ s. 26D: NO REGISTRATION, NO ENFORCEMENT"
 
 N027 · So filing has no time limit. But without it, there's no enforcement. That's how you put the two together.
@@ -108,7 +108,7 @@ N027 · So filing has no time limit. But without it, there's no enforcement. Tha
 
 ## Before the State
 
-N028 · Now somebody knocks. A lady from the tax office. The mill also owes tax, thirty lakh. The State always comes first, she says, that's how it's been since the kings. Is she right?
+N028 · Now somebody knocks. A lady from the tax office. The mill also owes tax, thirty lakh. The Government always comes first, she says. Is she right?
 > 6 C: "TAX DUES ₹30 lakh against a REGISTERED secured creditor → first = ?" · H: 7 s
 
 N029 · Not here. If the bank's security is in the register, then it comes before all other debts, and before taxes too. Section twenty-six E.
@@ -159,7 +159,7 @@ N042 · No. They're his.
 
 ## Six places in the line
 
-N043 · Six people stand in a line. Tell each one where he belongs.
+N043 · Six quick ones on who comes first.
 > 8 S: six people queuing at a counter
 
 N044 · One. The one who'd like to look into the register. May he?
@@ -192,22 +192,22 @@ N052 · Five. Bank in the register against local taxes. Who's first?
 N053 · The bank.
 > 8 C: "BANK"
 
-N054 · Six. What if insolvency is pending?
+N054 · Six. Does this first place also hold in an insolvency?
 > 8 C: "Q6. INSOLVENCY → s. 26E still decides?" · H: 5 s
 
-N055 · Then no. Then the insolvency law counts.
+N055 · No. There the insolvency law decides the order.
 > 8 C: "✗ the Code decides"
 
 
 ## Four sentences for the wall
 
-N056 · Four short sentences, and you've got the whole register. Who looks, what counts, what if not, and the State. How do they go?
+N056 · Four short sentences, and you've got the whole register. Who looks, what counts, what if not, and the Government. How do they go?
 > 9 C: "WHO LOOKS · WHAT COUNTS · IF NOT · THE STATE → ?" · H: 20 s
 
 N057 · Anybody may look, for ten rupees. The time of filing counts. Without an entry, there's no enforcement. And whoever's in it comes before the State, except in insolvency.
 > 9 M: "INSPECT s. 26: any person, fee ₹10, also online | PRIORITY s. 26C: date and time of FILING · before later security, sale, attachment · ordinary business safe · old rule: earlier title-deed mortgage before a later registered deed | OTHERS s. 26B: other creditors: place in the line, no enforcement · tax attachment must be filed, private may · correction s. 26A by Central Government, rights in between safe | s. 26D: NO REGISTRATION, NO ENFORCEMENT | s. 26E: registered creditor before all taxes, except under the insolvency law"
 
-N058 · Next time somebody offers you a house, or a piece of land, spend the ten rupees. Just once.
+N058 · If you ever buy a house yourself, you know what to do first. Ten rupees, and you see whether a bank is already sitting on it.
 > 9 C: "Your task: one search, ten rupees"
 
 N059 · The manager of the Town Co-operative Bank is already standing at the door. He turns round once more. And if I'd simply written in the form that there's nobody else, he asks, although I knew? Savitri isn't smiling any more.

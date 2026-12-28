@@ -12,7 +12,7 @@
 
 ## The neighbour
 
-N001 · The neighbour's called Mallikarjun, and he smells of groundnuts, even on Sundays. He's got eleven people and an oil press from his father's time. He can't keep up with the bank. If a stranger comes and runs my press, he says, by the second day it'll stand still. She only listens to me.
+N001 · The neighbour's called Mallikarjun. He's got eleven people and an oil press from his father's time. It's a small private company, and it can't keep up with the bank. If a stranger comes and runs my press, he says, by the second day it'll stand still. She only listens to me.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · That's why there's a smaller way for small firms. It's been there since twenty twenty-one. You make the deal first, and then you go to the tribunal with it. Like food that's been cooked at home and only needs warming. And in the second half of today, it gets uncomfortable. What happens to those who cheat?
@@ -39,7 +39,7 @@ N007 · Before he goes there, he needs two groups behind him. His shareholders, 
 N008 · Three quarters. And the lenders who aren't related to him, by value. Until May twenty twenty-six it had to be sixty-six per cent. Now fifty-one is enough. And he must not have gone through this same door within the last three years.
 > 2 C: "3/4 of the shareholders · unrelated FINANCIAL CREDITORS ≥ 51% ( old 66 ) · none in the last 3 YEARS"
 
-N009 · Suppose he did it once before, in the summer of twenty twenty-four. May he come again in twenty twenty-six?
+N009 · Suppose he did it once before, in the summer of twenty twenty-four. Can he come again in twenty twenty-six?
 > 2 C: "Last pre-packaged process: 2024 → again in 2026?" · H: 5 s
 
 N010 · No. Three years must lie in between.
@@ -87,16 +87,16 @@ N020 · A hundred eighty.
 N021 · Now to the uncomfortable half. Two things changed in May twenty twenty-six. Many small prison sentences turned into money. And there's a new penalty for people who only want to annoy.
 > 5 C: "PENALTIES: 1 starting a case · 2 hiding things · 3 breaking the plan"
 
-N022 · Somebody starts an insolvency only to destroy a rival. That's fraud. The tribunal can make him pay from one lakh up to one crore.
+N022 · Somebody starts an insolvency only to destroy a rival. That's fraud, section sixty-five. The tribunal can make him pay from one lakh up to one crore.
 > 5 C: "FRAUDULENT start of a process: ₹1 LAKH to ₹1 CRORE"
 
-N023 · And the new one. Somebody keeps bringing nonsense, only to hold things up. The law calls such an application frivolous. Strange as it is, here the upper limit's higher, two crore. So which costs more at most, the fraud or the nonsense?
+N023 · And the new one. Somebody keeps bringing nonsense, only to hold things up. The law calls such an application frivolous, section sixty-four A. Strange as it is, here the upper limit's higher, two crore. So which costs more at most, the fraud or the nonsense?
 > 5 C: "FRIVOLOUS or VEXATIOUS application: up to ₹2 CRORE → fraud / nonsense, which costs more?" · H: 5 s
 
-N024 · The nonsense. Two crore against one.
+N024 · The nonsense. Up to two crore, and for the fraud one crore.
 > 5 C: "₹2 CRORE"
 
-N025 · Next. It's night, and the director's driving the new lorry over to his cousin's. He's hiding what belongs to the firm. It takes very little for that to be a crime, ten thousand rupees are enough. And also if he did it earlier, up to twelve months before the start.
+N025 · Next. It's night, and the director's driving the new lorry over to his cousin's. He's hiding what belongs to the firm. Section sixty-eight. It takes very little for that to be a crime, ten thousand rupees are enough. And also if he did it earlier, up to twelve months before the start.
 > 6 C: "HIDES the firm's property worth ≥ ₹10,000 · also in the 12 MONTHS before"
 
 N026 · For this, there's still prison. Three to five years, and a fine up to one crore. The same for false books, for things left out on purpose, for lies told to creditors.
@@ -174,7 +174,7 @@ N047 · Two crore forty lakh.
 
 ## Six drops of oil
 
-N048 · Six drops fall from the press.
+N048 · Six quick ones on both halves.
 > 8 S: drops of oil under an old press
 
 N049 · One. How many days does the small clock have?
@@ -222,7 +222,7 @@ N061 · Put the two ways side by side. For whom, from how much, how many days, a
 N062 · The big one's for every company, from one crore, a hundred eighty days, and a professional runs it. The small one's for M-S-M-Es, from ten lakh, a hundred twenty days, and the owner stays.
 > 9 M: "PRE-PACKAGED: MSME company or LLP · default ≥ ₹10 lakh · 3/4 shareholders · unrelated lenders 51% ( old 66% ) · 3 years gap | BASE PLAN 2 days · committee 7 + 7 · plan 90 + NCLT 30 = 120 · BOARD stays, 66% to remove it · SWISS CHALLENGE | s. 65 malicious start ₹1 lakh – 1 crore · s. 64A frivolous – 2 crore ( new ) | s. 68 hiding ≥ ₹10,000, 12 months before, 3–5 years · false books, omissions, lies 3–5 years | lender's false data: fine only · professional 6 months | broken plan: 1 crore or 20%, higher | s. 66 directors contribute"
 
-N063 · Do you know a small firm that needs help? There's a way for it that hardly anybody knows. Now you know it.
+N063 · Many small firms have never heard of this way. Perhaps one of them banks with you.
 > 9 C: "Your task: tell one small business owner about it"
 
 N064 · Mallikarjun's brought a bottle of oil, still warm. He puts it on Fathima's desk, looks at Shivappa, and asks, and at yours, what happened there on the first day?

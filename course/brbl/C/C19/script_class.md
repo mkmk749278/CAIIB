@@ -15,7 +15,7 @@
 N001 · In front of the tall house there really are four trees. Shivappa counts them, because it's his habit to count what's standing in a row. So these are your pillars, he says. Fathima laughs. No, those are rain trees. But let's give each one a name, then you'll never forget them again.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · What are the four pillars of the insolvency code? That came in the paper again and again, and nearly always with one in the row that doesn't belong there. Today each one gets a name, a job, and a boss. And after that, the way of the appeal, that was asked fourteen times.
+N002 · What are the four pillars of the insolvency code? The exam asks it again and again, and nearly always with one in the row that doesn't belong there. Today each one gets a name, a job, and a boss. And after that, the way of the appeal.
 > 1 C: "FOUR PILLARS of the IBC · one wrong option in every list · appeals"
 
 
@@ -69,7 +69,7 @@ N015 · The information utility. India has one of them, called NeSL. Does it dec
 N016 · No. It keeps, checks and hands over. Deciding is what the fourth one does. You can guess who it needs its permission from. From whom?
 > 4 C: "✗ stores, authenticates, provides · registered by ?" · H: 4 s
 
-N017 · The Board. If a new information utility applies for registration, the Board has to confirm within seven days that it has received the application. Now don't throw it together with the other numbers here. The seven are for confirming, and the six months?
+N017 · The Board. If a new information utility applies for registration, the Board has to confirm within seven days that it has received the application. Now keep the numbers apart. Seven days is for confirming, and what was the six months for?
 > 4 C: "IBBI · application acknowledged within 7 DAYS · and 6 MONTHS = ?" · H: 6 s
 
 N018 · For taking over the Board.
@@ -156,7 +156,7 @@ N041 · And there is one order that is very hard to challenge. If the tribunal o
 N042 · Five marks from Byadgi. Byadgi Chilli Exports Limited is in insolvency. Kasturi would like to run the process. She's a member of an agency, but she isn't registered with the Board yet. Moinuddin, who's run it so far, has caused a loss of twelve lakh, and gained fifteen lakh himself. The owner appeals against an order of the company law tribunal on the fifty-second day.
 > 8 C: "Case · Byadgi Chilli Exports Limited · Kasturi: member of an agency, not registered with the IBBI · Moinuddin: loss ₹12 lakh, gain ₹15 lakh · appeal on day 52"
 
-N043 · Question one. May Kasturi begin?
+N043 · Question one. Can Kasturi begin?
 > 8 C: "1. Agency only → may work?" · H: 5 s
 
 N044 · No. She needs the Board too.
@@ -189,10 +189,10 @@ N052 · From the information utility.
 
 ## Six leaves
 
-N053 · Six leaves lie on the path. Pick them up.
+N053 · Six quick ones on the pillars.
 > 9 S: six leaves on a path
 
-N054 · One. Which of these is not a pillar — the information utility, the committee of creditors, or the Board?
+N054 · One. Which of these is not a pillar? The information utility, the lenders' committee, or the Board?
 > 9 C: "Q1. Not a pillar: UTILITY / COMMITTEE OF CREDITORS / IBBI?" · H: 5 s
 
 N055 · The committee of creditors.
@@ -204,7 +204,7 @@ N056 · Two. How many members does the Board have?
 N057 · Ten.
 > 9 C: "10"
 
-N058 · Three. Who watches over the resolution professionals?
+N058 · Three. Who watches over the insolvency professionals?
 > 9 C: "Q3. Regulator of the professionals = ?" · H: 4 s
 
 N059 · The I-B-B-I.
@@ -237,7 +237,7 @@ N066 · Walk along the four trees in your head. Say each one's name, what it doe
 N067 · The Board makes the rules. The professionals run the firm, and belong to an agency. The information utility keeps the records. All of these stand under the Board. And the judges decide, the company law tribunal and the Debts Recovery Tribunal.
 > 10 M: "1 IBBI: regulator · 10 members ( 1 + 3 + 1 RBI + 5 ) · Central Government removes, supersedes 6 months · CAG audit | 2 INSOLVENCY PROFESSIONALS + AGENCIES: agency membership AND IBBI registration | 3 INFORMATION UTILITY: NeSL · stores, authenticates · 7 days | 4 ADJUDICATING AUTHORITY: NCLT, DRT | COMPLAINTS to IBBI · whole-time members · 3 × loss or gain, higher | APPEALS: NCLT → NCLAT 30 + 15 · NCLAT → SUPREME COURT 45 + 15, law only · liquidation order: irregularity or fraud"
 
-N068 · Look at your own team. Who makes the rules, who does the work, who keeps the records, who decides? If one's missing, you know why it wobbles.
+N068 · Say the four names once more on the way home. If an option says committee, it's the odd one.
 > 10 C: "Your task: the four roles in your own team"
 
 N069 · Shivappa pats the fourth tree. And how do I get in there now, he asks. I sit at the second table. Do people like me have to knock differently?

@@ -15,7 +15,7 @@
 N001 · The napkin is still lying there. Twenty-two per cent of the debt, it says on it. Savitri has laid a saucer on top so that it doesn't fly away. We'll talk about the number later, she says. First tell me what would happen to Mister Shivappa.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · That's a good question for a class. Suppose the bank sells today. Which papers does it need, who has to be told, and what may the buyer do with a rice mill? And who decides if the two sides quarrel afterwards? This last one was asked eleven times.
+N002 · That's a good question for a class. Suppose the bank sells today. Which papers does it need, who has to be told, and what can the buyer do with a rice mill? And who decides if the two sides quarrel afterwards? The exam loves this last one.
 > 1 C: "THE SALE · who is TOLD · SEVEN MEASURES · who settles QUARRELS"
 
 
@@ -69,7 +69,7 @@ N017 · And suppose nobody's told him. He comes to our counter with ten lakh, an
 N018 · The buyer's. We only hold it in trust, and have to hand it over at once.
 > 3 C: "held IN TRUST for the ARC → hand over at once"
 
-N019 · Savitri writes in her own hand on a slip of paper, if we ever sell, tell him first. The law doesn't require it. I do.
+N019 · Savitri writes on a slip of paper, if we ever sell, tell him first. The law doesn't ask for it. But then he knows whom to pay.
 > 3 S: a handwritten slip under a paperclip
 
 
@@ -96,7 +96,7 @@ N026 · Sixty-two. That's enough. The other scheme doesn't matter.
 
 ## Seven ways
 
-N027 · Now to the mill. You said there are seven ways, says Imran, and only one hurts. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it.
+N027 · Now to the mill. You said there are seven ways, says Imran. Mister Damle lays seven sugar packets in a row. Four are gentle. He gives him more time, that's rescheduling. He agrees with him on a smaller sum, that's settlement. He leases the business to somebody, or sells it.
 > 5 C: "1 RESCHEDULE · 2 SETTLE · 3 SELL or LEASE the business"
 
 N027a · And in the fourth, the mill can't pay a part of the debt, but it can give a part of itself. What does the debt turn into?
@@ -108,7 +108,7 @@ N028 · Shares. Then the mill partly belongs to him, and he earns along with it.
 N029 · The other three are the hard ones. He enforces the security. He takes possession. And he takes over?
 > 5 C: "5 ENFORCE the security · 6 take POSSESSION · 7 take over ?" · H: 6 s
 
-N030 · The management. And which one hurts, asks Imran. The one where we lock the gate, says Mister Damle, and puts one sugar packet back into his pocket.
+N030 · The management. That's the one with the gate locked, says Imran. Yes, says Mister Damle, and we try the gentle ones first.
 > 5 C: "7 the MANAGEMENT · all under RBI's directions"
 
 N031 · Besides those seven reconstruction measures, an A-R-C can also take up three other roles: recovery agent for a bank, receiver appointed by a court, or manager of a secured asset. But as a manager only if he doesn't have to answer for its debts with his own money, the law calls that a pecuniary liability. A hotel offers him the job, and he'd have to pay its old electricity bills himself. May he?
@@ -186,7 +186,7 @@ N052 · Conciliation, or an arbitrator.
 
 ## Six packets of sugar
 
-N053 · Six sugar packets are left. Each has a question on the back.
+N053 · Six quick ones about the sale.
 > 9 S: six sugar packets
 
 N054 · One. Must the borrower be told?
@@ -234,7 +234,7 @@ N066 · Suppose the mill were sold. Trace the whole journey, from the sale contr
 N067 · Everything passes over, without stamp duty, even the cases. The borrower may be told, and then he pays the new one. Four gentle ways and three hard ones, from more time up to taking over the management. Bank and buyer go to arbitration.
 > 10 M: "SALE: agreement or bonds · all rights and security pass · no stamp duty ( s. 8F ) · cases go on, bank's consent · several DRTs → DRAT joins them | NOTICE s. 6: may · told: pays the ARC · not told: bank holds in trust | RECEIPTS: no registration, separate accounts, meeting 75% of THAT scheme | 7 MEASURES s. 9: reschedule, settle, sell or lease, shares, enforce, possession, management | OTHER WORK: agent, receiver, manager without money liability | QUARREL s. 11: bank, ARC, investor → arbitration; borrower → DRT | RBI: directions, information, inspection, removal after hearing"
 
-N068 · Think of one person who'd want to know before you decide something about them. Tell them today, even if no law says so.
+N068 · So for the exam, notice to the borrower is a may, not a must. And at the bank, tell him anyway.
 > 10 C: "Your task: tell one person first"
 
 N069 · Savitri lifts the saucer off the napkin. Twenty-two per cent, she says, and shakes her head. We'll try it ourselves. Mister Damle isn't cross. He leaves his card there, and the last packet of sugar.

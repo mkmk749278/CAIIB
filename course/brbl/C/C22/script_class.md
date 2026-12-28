@@ -15,7 +15,7 @@
 N001 · Usually the telephones ring all day long at Golden Grain. Drivers, lawyers, a bank. On the day when the tribunal said yes, they rang one more time. Then a woman with a grey folder came in, sat down on the owner's chair and said, from now on, please only speak to me. And suddenly it was quiet.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Three things begin on this day. The quiet. The woman with the folder. And after a few weeks, a table where people vote. Whoever knows what counts at this table with fifty-one, with sixty-six and with ninety, has answered ten past questions.
+N002 · Three things begin on this day. The quiet. The woman with the folder. And after a few weeks, a table where people vote. Whoever knows what counts at this table with fifty-one, with sixty-six and with ninety, knows half of this class already.
 > 1 C: "MORATORIUM · INTERIM RESOLUTION PROFESSIONAL · COMMITTEE OF CREDITORS: 51% / 66% / 90%"
 
 
@@ -24,13 +24,13 @@ N002 · Three things begin on this day. The quiet. The woman with the folder. An
 N003 · The quiet has a name, it's in every paper. What's it called?
 > 2 C: "On ADMISSION all actions against the firm stop = ?" · H: 5 s
 
-N004 · Moratorium. As long as it lasts, nobody may pull at the firm. No new case, and the running ones stand still. And our bank with its glue, may it still paste a notice on Golden Grain's warehouse?
+N004 · Moratorium, section fourteen. As long as it lasts, nobody can pull at the firm. No new case, and the running ones stand still. And our bank, can it still paste a notice on Golden Grain's warehouse?
 > 2 C: "MORATORIUM, s. 14 · SARFAESI action → allowed?" · H: 5 s
 
 N005 · No. The glue has to wait. And the landlord wants his building back, in which the firm's sitting. Can he throw it out?
 > 2 C: "✗ · OWNER takes back premises used by the firm → ?" · H: 5 s
 
-N006 · No, not now. And the firm itself, may it quickly sell a lorry to somebody?
+N006 · No, not now. And the firm itself, can it quickly sell a lorry to somebody?
 > 2 C: "✗ · the firm sells or gives away assets → ?" · H: 5 s
 
 N007 · No. The quiet counts for both sides.
@@ -42,7 +42,7 @@ N008 · What about electricity and water? Can they be turned off?
 N009 · No. But what the firm uses from now on, it has to pay for.
 > 2 C: "✗ · current bills must be paid"
 
-N010 · And now the question with the trap. The owner's brother stood guarantor for the loan. May the bank go to him while it's quiet?
+N010 · And now the question with the trap. The owner's brother stood guarantor for the loan. Can the bank go to him while it's quiet?
 > 2 C: "Bank against the GUARANTOR during the moratorium → ?" · H: 6 s
 
 N011 · Yes. The quiet's only for the firm, not for its guarantor.
@@ -75,7 +75,7 @@ N018 · The tribunal. The Board only suggests.
 N019 · The first thing she does is put an advertisement in the newspaper, within three days. Come and tell me what the firm owes you. It says who she is, and by when people have to come. Then the slips come in. In the past she only collected them. Since May twenty twenty-six, she also has to check them, and work out what they're worth if that isn't clear.
 > 3 C: "PUBLIC ANNOUNCEMENT within 3 DAYS · CLAIMS: collect, and since 26 MAY 2026 also VERIFY and value"
 
-N020 · Shivappa's slip says two crore ten lakh. The books say one crore ninety. May she simply file it as it is?
+N020 · Shivappa's slip says two crore ten lakh. The books say one crore ninety. Can she simply file it as it is?
 > 3 C: "Claim ₹2.10 crore · books ₹1.90 crore → only file it?" · H: 6 s
 
 N020a · No. Today she has to look into it.
@@ -99,7 +99,7 @@ N024 · She does. But there's one thing that she can't do. She can't simply deci
 N025 · Now the table itself. It's called the Committee of Creditors. All the financial creditors sit there. Only one kind stays out, although it lent money. You met it at the wall. Who?
 > 4 C: "COMMITTEE = all FINANCIAL CREDITORS, except ?" · H: 5 s
 
-N026 · The related parties. The director's brother with his loan. There's one exception. A bank once turned its loan into shares, and has been related to the firm since then. If it's under a regulator, may it stay?
+N026 · The related parties. The director's brother with his loan. There's one exception. A bank once turned its loan into shares, and has been related to the firm since then. If it's under a regulator, can it stay?
 > 4 C: "RELATED PARTY ✗ · regulated BANK related only by DEBT TURNED INTO SHARES → ?" · H: 6 s
 
 N027 · Yes.
@@ -132,7 +132,7 @@ N034 · Fifty-one per cent. For the big things it's sixty-six. The first big thi
 N035 · Resolution professional. Sixty-six also to replace her, at any time. For extending the process by ninety days more. For the plan. And for dangerous steps in daily business. For example, if she raises fresh funds, or does business with the owner's family. What if she does that without asking?
 > 5 C: "RESOLUTION PROFESSIONAL · 66% also: extension, plan, INTERIM FINANCE, related-party deals · without approval = ?" · H: 6 s
 
-N036 · It's void.
+N036 · It's void. That's section twenty-eight.
 > 5 C: "VOID, s. 28"
 
 N037 · And there's one number that's even higher than sixty-six. If everybody wants to stop, and take the whole application back, ninety per cent must say yes. Why so high, do you think?
@@ -177,7 +177,7 @@ N047 · No. He's a related party.
 N048 · Question two. Take the calculator. How many per cent of the votes does the first bank have now?
 > 7 C: "2. 33 ÷ ( 33 + 21 ) = ?%" · H: 16 s
 
-N049 · Thirty-three out of fifty-four. A good sixty-one per cent.
+N049 · Thirty-three out of fifty-four. That's a little over sixty-one per cent.
 > 7 B: "33 ÷ 54 = 61.11%"
 
 N050 · Question three. The first bank alone wants to replace Sumangala. Is that enough?
@@ -186,7 +186,7 @@ N050 · Question three. The first bank alone wants to replace Sumangala. Is that
 N051 · No.
 > 7 C: "✗"
 
-N052 · Question four. May the suppliers come to the meeting?
+N052 · Question four. Can the suppliers come to the meeting?
 > 7 C: "4. 8 ÷ 80 = ?% ≥ 10%?" · H: 8 s
 
 N053 · Yes. It's exactly ten per cent. But without a vote.
@@ -201,10 +201,10 @@ N055 · No.
 
 ## Six calls
 
-N056 · Six people telephone. What does the woman with the folder say?
+N056 · Six quick ones about the first weeks.
 > 8 S: an old office telephone
 
-N057 · One. An electricity company wants to switch off, although everything's been paid since the first day. May it?
+N057 · One. An electricity company wants to switch off, although everything's been paid since the first day. Can it?
 > 8 C: "Q1. Cut the power?" · H: 4 s
 
 N058 · No.
@@ -234,10 +234,10 @@ N065 · Five. Who sets up the committee?
 N066 · The interim professional.
 > 8 C: "INTERIM RESOLUTION PROFESSIONAL"
 
-N067 · Six. She took up fresh money without asking. What's that decision worth?
+N067 · Six. She took up fresh money without asking the committee. Is that valid?
 > 8 C: "Q6. No approval → ?" · H: 4 s
 
-N068 · Nothing. It's void.
+N068 · No. It's void.
 > 8 C: "VOID"
 
 
@@ -249,7 +249,7 @@ N069 · Tell it from the first day on. What stops, who comes, who sits at the ta
 N070 · All cases against the firm stop, but not those against the guarantor. The interim professional comes, and the directors have no say. At the table sit the lenders who aren't related. Fifty-one for ordinary things. Sixty-six for the professional, the time, the plan and dangerous steps. Ninety for turning back.
 > 9 M: "MORATORIUM, s. 14: suits, SARFAESI, owner's recovery, asset sales stop · essential supplies go on if paid · GUARANTOR not protected · ends with plan or liquidation | INTERIM PROFESSIONAL: named by lender, else IBBI in 10 days · directors suspended · announcement · claims verified, valued · sets up the committee | COMMITTEE: unrelated financial creditors · suppliers ≥ 10% attend, no vote · none: 18 + 1 + 1 | 51% ordinary · 66% professional, extension, plan, s. 28 ( else void ) · 90% withdrawal | first meeting 7 days | home buyers: > 50% of votes cast"
 
-N071 · In your next meeting, look who may speak, and who may vote. These aren't always the same people.
+N071 · Fifty-one, sixty-six, ninety. For each one, find an example in your head before the next class.
 > 9 C: "Your task: who speaks, who votes?"
 
 N072 · The woman with the grey folder shuts it. Nobody makes a better offer any more. The number on the cardboard clock is one digit now.

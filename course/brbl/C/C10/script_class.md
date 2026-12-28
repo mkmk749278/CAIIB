@@ -15,13 +15,13 @@
 N001 · Eleven twenty in the morning. That's what it says on the screen, behind a date from four years ago. Imran has written it down on the back of Mister Damle's card, and underlined it. It could be worth four crore, he says.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Because the Town Co-operative Bank has a paper on the same mill. Two banks, one gate. Who comes first? To answer that, there's a register for the whole country. Today we'll see what it is, what has to go in, what it costs, and how one gets out of it again. The clock's for next time.
+N002 · Because the Town Co-operative Bank has a paper on the same mill. Two banks, one gate. Who comes first? To answer that, there's a register for the whole country. Today we'll see what it is, what has to go in, what it costs, and how you get out of it again. The clock's for next time.
 > 1 C: "THE CENTRAL REGISTRY: what it is · what goes in · fees · how it is cleared"
 
 
 ## Six letters that nobody can spell out
 
-N003 · Everyone in the bank says CERSAI, and hardly anybody knows what it means. In the paper, the full form was asked three times. I'll say it once slowly. Central Registry, of Securitisation, Asset Reconstruction, and Security Interest, of India.
+N003 · Everyone in the bank says CERSAI, and hardly anybody knows what it means. The exam asks for the full form, so I'll say it once slowly. Central Registry, of Securitisation, Asset Reconstruction, and Security Interest, of India.
 > 2 C: "CERSAI = Central Registry of Securitisation Asset Reconstruction and Security Interest of India"
 
 N004 · Now you. Which three things stand between Central Registry and India?
@@ -33,7 +33,7 @@ N005 · Securitisation, asset reconstruction, and security interest. It was set 
 N006 · The SARFAESI Act, section twenty.
 > 2 C: "SARFAESI ACT, s. 20 · CENTRAL GOVERNMENT"
 
-N008 · Why does one need it? In the past somebody could take his title deeds, and copies of them, to three banks, and all three gave a loan on the same house. The exam calls this multiple financing. Today the second bank looks first. Whom does that look protect, the borrower or the lenders?
+N008 · Why do we need it? In the past a borrower could take his title deeds, and copies of them, to three banks, and all three gave a loan on the same house. The exam calls this multiple financing. Today the second bank looks first. Whom does that look protect, the borrower or the lenders?
 > 2 C: "Purpose: stops MULTIPLE FINANCING on the same property → protects ?" · H: 6 s
 
 N009 · The lenders. And it isn't only for houses. Machines, stock, trade marks, they can all go in.
@@ -63,13 +63,13 @@ N014 · The Central Government again. The book is kept at the head office, and t
 N015 · The bank writes three kinds of things into it. If loans are sold and turned into receipts. If they're reconstructed. And, the most frequent, if somebody gives a security. When Shivappa left his title deeds here, what had to be filed?
 > 4 C: "File: securitisation · reconstruction · creation of ?" · H: 5 s
 
-N016 · The security interest. This is section twenty-three. And now the question that's been asked nine times. Think carefully before you say thirty. Within how many days must it be filed?
+N016 · The security interest. This is section twenty-three. And now think carefully before you say thirty. Within how many days must it be filed?
 > 4 C: "s. 23: create or modify a security interest → within ? days" · H: 7 s
 
 N017 · There's no limit any more. The thirty-day limit was in the old law, and it has been removed. If thirty days is in the options and no limit as well, then take no limit.
 > 4 C: "NO TIME LIMIT today · old: 30 DAYS, + 30 with a fee"
 
-N018 · Then one could take one's time, says Imran. You could, says Savitri. But you'll see next time what each hour can cost.
+N018 · So we can take our time, says Imran. By the law, yes, says Savitri. But next time you'll see what one hour can cost.
 > 4 S: an hourglass beside a computer
 
 N019 · And if we give him more on the same mill later, two crore instead of one? That's a change. Who has to file it, Shivappa or we?
@@ -144,7 +144,7 @@ N041 · To the Central Registrar.
 
 ## Six entries
 
-N042 · Six entries on the screen. Fill in what's missing.
+N042 · Six to finish. Fill in what's missing.
 > 8 S: a screen with six lines
 
 N043 · One. Which section set up the registry?
@@ -192,7 +192,7 @@ N055 · Turn the screen off. What does CERSAI stand for? And how does something 
 N056 · Central Registry of Securitisation, Asset Reconstruction and Security Interest of India. In by the bank, for fifty or a hundred rupees, without a limit. Out within thirty days, for nothing.
 > 9 M: "CERSAI = Central Registry of Securitisation Asset Reconstruction and Security Interest of India · SARFAESI ACT, s. 20 · CENTRAL GOVERNMENT | WHY: stops several loans on one asset · in addition to ROC, Registration Act | REGISTRY office s. 20 · REGISTRAR person s. 21 · REGISTER record s. 22 | IN s. 23: securitisation, reconstruction, security interest · NO LIMIT ( old 30 ) · changes too, by the creditor | FEE: ₹50 up to 5 lakh, ₹100 above, ₹500 securitisation, satisfaction nil | OUT s. 25: 30 DAYS · complaint → 14 days"
 
-N057 · Have you repaid a loan yourself? Then look whether it's really gone from the register. It costs less than a cup of tea.
+N057 · Have you repaid a home loan yourself? Then check that the bank has taken it out of the register.
 > 9 C: "Your task: is your own old loan cleared?"
 
 N058 · Imran finds the second line. The Town Co-operative Bank, two years after ours, at four in the afternoon.
