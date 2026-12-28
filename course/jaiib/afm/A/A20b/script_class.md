@@ -1,6 +1,6 @@
 # A20b · "The taxman and the repair man" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 10 of 10 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: A6.6, A6.9 and A6.10 (choice of method, advantages and limits, double declining balance, part of a year).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · rules as on 31 December 2026". AS 10; Companies Act, 2013, Schedule II; income-tax law (Income-tax Act, 2025, from 1 April 2026) uses written down value on blocks of assets. Calculator: basic, 12 digits.
 - Story: Sankari's workshop, Kuttalam: Sankari, Marimuthu, Nirmala (tax adviser), Thenmozhi. Case: Pykara Bank, Gudalur: Ambika, Jamal.
@@ -18,7 +18,7 @@ N002 · Eighteen thousand a year in equal parts, or twenty thousand in the first
 
 > 1 C: "Equal parts, or more at first: which one?"
 
-N003 · The answer comes from two people. The repair man, and the taxman. After this class you can say for any asset which method suits it, and why.
+N003 · The answer comes from two people: the repair man and the taxman. After this class you can say for any asset which method suits it, and why.
 
 > 1 C: "The REPAIR man · the TAXMAN"
 
@@ -108,7 +108,7 @@ N023 · Both methods share one weakness: the money locked up in buying the machi
 
 > 1 C: "BOTH: ignore the INTEREST on the money invested"
 
-N024 · A complicated formula to find the rate. Is this a weakness of straight line or of written down value?
+N024 · Needing a complicated formula to find the rate, is that a weakness of straight line or of written down value?
 
 > 1 C: "Needs a ROOT to find the rate: which method?" · H: 8 s
 
@@ -180,7 +180,7 @@ N040 · The revenue-based one.
 
 > 1 C: "REVENUE-based"
 
-N041 · One quick trap from past papers: you may see FIFO, First In First Out, in the options. Is FIFO a method of depreciation?
+N041 · One quick trap from past papers, take a guess: you may see FIFO, First In First Out, in the options; is FIFO a method of depreciation?
 
 > 1 C: "FIFO: a method of depreciation?" · H: 6 s
 

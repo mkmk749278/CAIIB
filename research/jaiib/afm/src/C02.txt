@@ -27,7 +27,7 @@ Inside the business is the profit that nobody took out, called retained earnings
 Outside the business comes everything else. Shares, debentures and loans. Public deposits and an overdraft. Factoring, which means selling unpaid bills for cash. And the credit that the garlic dealer gives, called trade credit. || EXTERNAL: shares · DEBENTURES · term loans · public deposits · overdraft · TRADE CREDIT · FACTORING
 Debentures, trade credit, factoring, retained earnings. Which one comes from inside? || Debentures · trade credit · factoring · RETAINED EARNINGS: which is INTERNAL? || 7
 Retained earnings. || RETAINED EARNINGS
-Now a simple rule for the match. Long things need long money, short things need short money. || LONG-TERM asset ← LONG-TERM money
+Now remember one simple rule for matching assets with funds. Long things need long money, short things need short money. || LONG-TERM asset ← LONG-TERM money
 A firm needs one hundred crore for land, a building and heavy machines. Trade credit, public deposits, or long-term debentures? || Rs 100 crore for LAND, BUILDING, MACHINES: trade credit, public deposits or long-term DEBENTURES? || 8
 Long-term debentures. Or shares. || LONG-TERM DEBENTURES or EQUITY
 ## What is it all for?
@@ -49,7 +49,7 @@ Sankari has already paid eight thousand for a study of the market. Must she coun
 No. It is gone, whatever she does. A sunk cost. || NO: SUNK COST
 But if she could rent out the shed where the machine will stand, she loses that rent. This she must count. Opportunity cost. || lost RENT of the shed: COUNT: OPPORTUNITY COST
 The third. Profit is an opinion, cash is a fact. You cannot pay for the garlic with depreciation. || rule 3: CASH FLOW, not accounting profit
-But depreciation makes the tax smaller, and so it saves cash after all. || DEPRECIATION: no cash out, but it SAVES TAX
+Still, because depreciation is deducted before calculating tax, it lowers your tax bill and saves real cash after all. || DEPRECIATION: no cash out, but it SAVES TAX
 Which one is worth more, a thousand rupees today or a thousand in one year? || Rs 1,000 TODAY or in 1 YEAR: worth more? || 6
 Today's. || TODAY
 ## The price of fear
@@ -60,7 +60,7 @@ So what she demands has two parts. What she gets without any risk, and something
 Those fears cover the business itself, taking on too many loans, having to sell in a hurry, and dealing with people who do not pay. || premium for: BUSINESS · FINANCIAL · LIQUIDITY · DEFAULT risk
 Does a higher risk promise a higher return? || higher risk = GUARANTEED higher return? || 6
 No. It is only expected. || NO: EXPECTED
-And here is a question about banks. Bad loans, wild markets, stolen passwords, strict rules. Which one does not make a bank riskier? || Bad loans · volatile markets · cyber attacks · STRICT REGULATION: which does NOT raise risk? || 8
+Now let us apply this idea of risk to a bank. Bad loans, wild markets, stolen passwords, strict rules, which one does not make a bank riskier? || Bad loans · volatile markets · cyber attacks · STRICT REGULATION: which does NOT raise risk? || 8
 Strict rules. They hold the risk down. || STRICT REGULATION
 ## Two kinds of risk
 If the lid of one jar is loose, only that jar goes bad. But if the monsoon fails, everybody's mangoes are gone. || one JAR ↔ the MONSOON
@@ -88,10 +88,10 @@ He owns five boats in five harbours, so a storm in Colachel does not ruin him. W
 Diversification. || DIVERSIFICATION
 But diesel becomes more expensive for all boats in India. Which kind of risk is it? || DIESEL price up for everybody: which risk? || 6
 Systematic risk. || SYSTEMATIC
-Risk-free rate six, market eleven, beta zero point eight. Ansar calculates ten. Right? || risk-free 6% · market 11% · beta 0.8: 10%? || 11
+Here the risk-free rate is six per cent, the market return is eleven per cent, and beta is zero point eight. Ansar calculates ten per cent, is he right? || risk-free 6% · market 11% · beta 0.8: 10%? || 11
 Right. Five times zero point eight is four, plus six. || 6 + 0.8 × 5 = 10%
 ## Five questions, the way the paper asks them
-Sankari has folded the letter very small, so let us do five quick questions. First. Which four decisions does financial management take? || 1. The FOUR decisions? || 9
+Now let us pause Sankari's story for a moment and do five quick exam-style questions. First. Which four decisions does financial management take? || 1. The FOUR decisions? || 9
 Investment, financing, dividend and liquidity. || INVESTMENT · FINANCING · DIVIDEND · LIQUIDITY
 Second. Which source of money is internal? || 2. One INTERNAL source? || 6
 Retained earnings. || RETAINED EARNINGS

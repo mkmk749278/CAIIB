@@ -1,6 +1,6 @@
 # D32 · "The needle on red" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 27 of 27 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 8 / 8 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D13.8 to D13.14 (risks, risk-o-meter, NAV, expenses, loads, SIP / STP / SWP, returns, role in the market).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". SEBI (Mutual Funds) Regulations and Master Circular, 2026.
 - Story: Nisar's jeep in the garage, Itarsi: Mythili, Deshraj, Anusuya; Asif. Case: Vamsadhara Commercial Bank, Srikakulam: Padma, Rizwan.
@@ -22,7 +22,7 @@ N003 · And the number that updates every working day is the net asset value, th
 
 > 1 C: "NET ASSET VALUE (NAV) = (assets − liabilities) ÷ units"
 
-N004 · We begin with this number, because it is a sum in the exam. Then costs, then the needle, then the ways to pay in, and at last, what did it bring me?
+N004 · We begin with this number, because it comes as a sum in the exam. Then we cover costs, the risk-o-meter needle, the ways to invest, and finally how to measure your returns.
 
 > 1 C: "1. NAV 2. Costs 3. The needle 4. Paying in 5. Return"
 
@@ -140,7 +140,7 @@ N031 · And beside it is a second dial for the benchmark, the market index the f
 
 > 1 C: "Two dials: SCHEME and BENCHMARK"
 
-N032 · What are these dangers? Share prices fall, that is market risk. Interest rates rise and bonds lose value, that is interest rate risk.
+N032 · What are these risks? When share prices fall, that is market risk. When interest rates rise and bonds lose value, that is interest rate risk.
 
 > 1 C: "MARKET RISK · INTEREST RATE RISK"
 
@@ -336,7 +336,7 @@ N078 · No. It is only less risky.
 
 ## Five questions, the way the paper asks them
 
-N079 · It is hot under this roof, so quickly. First. By when must the net asset value be published?
+N079 · Back in Asif's jeep, it is hot under this roof, so let us take five quick questions. First. By when must the net asset value be published?
 
 > 1 C: "1. NAV: by what time?" · H: 6 s
 
@@ -390,7 +390,7 @@ N091 · And how do you get the growth per year for two years?
 
 > 1 C: "2 years: CAGR?" · H: 9 s
 
-N092 · End divided by beginning, the root, and minus one.
+N092 · End divided by beginning, take the square root, and minus one.
 
 > 1 C: "√(end ÷ start) − 1"
 

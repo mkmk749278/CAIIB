@@ -86,7 +86,7 @@ N018 · Retained earnings.
 
 > 1 C: "RETAINED EARNINGS"
 
-N019 · Now a simple rule for the match. Long things need long money, short things need short money.
+N019 · Now remember one simple rule for matching assets with funds. Long things need long money, short things need short money.
 
 > 1 C: "LONG-TERM asset ← LONG-TERM money"
 
@@ -170,7 +170,7 @@ N038 · The third. Profit is an opinion, cash is a fact. You cannot pay for the 
 
 > 1 C: "rule 3: CASH FLOW, not accounting profit"
 
-N039 · But depreciation makes the tax smaller, and so it saves cash after all.
+N039 · Still, because depreciation is deducted before calculating tax, it lowers your tax bill and saves real cash after all.
 
 > 1 C: "DEPRECIATION: no cash out, but it SAVES TAX"
 
@@ -212,7 +212,7 @@ N048 · No. It is only expected.
 
 > 1 C: "NO: EXPECTED"
 
-N049 · And here is a question about banks. Bad loans, wild markets, stolen passwords, strict rules. Which one does not make a bank riskier?
+N049 · Now let us apply this idea of risk to a bank. Bad loans, wild markets, stolen passwords, strict rules, which one does not make a bank riskier?
 
 > 1 C: "Bad loans · volatile markets · cyber attacks · STRICT REGULATION: which does NOT raise risk?" · H: 8 s
 
@@ -320,7 +320,7 @@ N074 · Systematic risk.
 
 > 1 C: "SYSTEMATIC"
 
-N075 · Risk-free rate six, market eleven, beta zero point eight. Ansar calculates ten. Right?
+N075 · Here the risk-free rate is six per cent, the market return is eleven per cent, and beta is zero point eight. Ansar calculates ten per cent, is he right?
 
 > 1 C: "risk-free 6% · market 11% · beta 0.8: 10%?" · H: 11 s
 
@@ -330,7 +330,7 @@ N076 · Right. Five times zero point eight is four, plus six.
 
 ## Five questions, the way the paper asks them
 
-N077 · Sankari has folded the letter very small, so let us do five quick questions. First. Which four decisions does financial management take?
+N077 · Now let us pause Sankari's story for a moment and do five quick exam-style questions. First. Which four decisions does financial management take?
 
 > 1 C: "1. The FOUR decisions?" · H: 9 s
 

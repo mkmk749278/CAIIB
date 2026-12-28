@@ -8,7 +8,7 @@
 ===
 ## Opening
 Hear that rattle? That is Ratan's tin box, three hundred coins of ten rupees. And he holds the five hundred rupee note in two fingers, because it is still a little wet. His goat has chewed it. || JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · Rules as on 31 December 2026
-The boy at the counter said, coins only up to a thousand rupees, that is the law. And I asked you if he may send Ratan away. || "Coins only up to Rs 1,000": right?
+The boy at the counter said coins are taken only up to a thousand rupees, because that is the law. And I asked you if he may send Ratan away. || "Coins only up to Rs 1,000": right?
 No, he may not. The boy has half of a rule in his head. There is a limit of a thousand rupees, but it is for the shop, not for the bank. || NO. The limit is for paying, not for depositing
 Today we empty this box. We see who makes the money, what stands behind it, and who may take it away again. And at the end we check the same for our own bank, where it may open a counter, and how much it may lend. || 1. Who makes it 2. What stands behind it 3. Who takes it back 4. Rules for our branch
 ## Coins at the counter
@@ -19,7 +19,7 @@ So we count Ratan's three hundred coins. It takes a while, and Deshraj does it w
 A customer wants to put five thousand rupees in coins into his account. Up to how much must we take? || Rs 5,000 in coins, for deposit: how much must we take? || 6
 All of it. || ALL OF IT
 ## Who makes the money?
-Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times. || SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES
+Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, so it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times. || SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES
 But there is one small note that is not from it. The one rupee note. It is made by the government, and so are all the coins. || Re 1 NOTE and COINS: GOVERNMENT OF INDIA (Finance Ministry)
 They only go through the Reserve Bank's hands on their way to you. || Put into circulation through RBI
 Look closely at a one rupee note. It carries the signature of the finance secretary, and not the governor. || Re 1 note: signed by the FINANCE SECRETARY
@@ -36,10 +36,10 @@ What is the largest note that the law allows? || Largest note allowed by law? ||
 Ten thousand rupees. || Rs 10,000
 ## What stands behind it?
 Now let us look at that five hundred rupee note. It is only a piece of paper, so what makes it worth five hundred? || What makes paper worth Rs 500?
-In the Reserve Bank there are two departments, like two rooms. The Issue Department has only one work, to issue the notes. Everything else is done by the Banking Department. || ISSUE DEPARTMENT: only notes · BANKING DEPARTMENT: the rest
+In the Reserve Bank there are two departments, like two rooms. The Issue Department has only one job, to issue the notes. Everything else is done by the Banking Department. || ISSUE DEPARTMENT: only notes · BANKING DEPARTMENT: the rest
 For each note that goes out, the Issue Department must hold something of value. Gold coins and gold bars, foreign securities, rupee coins, and securities of our government. || ISSUE DEPARTMENT ASSETS (Section 33): GOLD coin and bullion · FOREIGN SECURITIES · RUPEE COIN · RUPEE SECURITIES
 What does not lie in the Issue Department? Silver bars. And loans that the Reserve Bank has given to banks or governments. Those belong to the Banking Department. || NOT there: SILVER · LOANS AND ADVANCES
-And how much of it must be gold and foreign paper? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold. || MINIMUM RESERVE SYSTEM: Rs 200 CRORE, of which GOLD at least Rs 115 CRORE
+And how much of it must be in gold and foreign securities? Two hundred crore at least, and of this at least one hundred and fifteen crore in gold. || MINIMUM RESERVE SYSTEM: Rs 200 CRORE, of which GOLD at least Rs 115 CRORE
 That is very little for all the notes of India. But it is the law, and in truth they hold far more. || The rest (up to Rs 85 crore): foreign securities
 You find this minimum reserve rule in section thirty-three of the same Act. || SECTION 33: what backs the notes
 It is called the minimum reserve system, because only this minimum is fixed. The number of notes can grow with the country. || Notes can grow with the economy
@@ -108,7 +108,7 @@ The loans. || LOANS AND ADVANCES
 ## From memory
 The tin box is empty, and Ratan leaves it to us as a present. Who makes what, the notes, the one rupee note, and the coins? || M: OUR MONEY → MADE BY: RBI notes (22), Re 1 note and coins by the government → SIZE: up to Rs 10,000 (24) → BEHIND IT: Issue Department, Rs 200 crore, gold 115 (33) → TORN: grace only (28) → TAKEN BACK: Central Government on RBI Board's advice (26) → COINS: shop up to Rs 1,000, bank no limit || 12
 Notes by the Reserve Bank. The one rupee note and the coins by the government. || NOTES: RBI · Re 1 and COINS: GOVERNMENT
-How much must lie behind the notes at least? || Minimum reserve? || 6
+What is the minimum reserve that must stand behind the notes? || Minimum reserve? || 6
 Two hundred crore, with one hundred and fifteen in gold. || Rs 200 CRORE, gold 115
 One picture before you go. Next to the station there is a small finance company. It has framed a paper from the Reserve Bank, and hung it in the window. || A finance company with a paper from RBI in the window
 What gives the Reserve Bank power over a company that is not even a bank? And could the Reserve Bank buy this company, if it wanted to? || RBI's power over a non-bank? May RBI BUY it?

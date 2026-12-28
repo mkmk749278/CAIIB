@@ -1,6 +1,6 @@
 # C18 · "Thirteen per cent is too much" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 33 of 33 past questions · last two fresh listeners 8 / 8 / 9 / 8 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.6, C6.8 to C6.12 (NBFC rules: deposits, reserve fund, net owned fund, bank finance, fair practices, ombudsman, layers).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module C · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Rafiq (Salma's uncle). Case: Noyyal Commercial Bank, Tiruppur: Nithya, Sundaram.
@@ -110,7 +110,7 @@ N024 · Now net owned fund. We need to know how to count it. Take the shares tha
 
 > 1 C: "OWNED FUND = paid-up equity + free reserves"
 
-N025 · From this, take away old losses and paper-only items like goodwill, what is left is the owned fund.
+N025 · From this, subtract old losses and paper-only items like goodwill. What is left is the owned fund.
 
 > 1 C: "− accumulated losses − deferred expenses − intangible assets"
 
@@ -146,7 +146,7 @@ N033 · Owned fund is two hundred crore, with thirty-five crore lent to a sister
 
 > 1 C: "Owned fund 200 · sister firm 35 crore: net?" · H: 16 s
 
-N034 · Twenty may stay, fifteen go off. A hundred and eighty-five crore.
+N034 · Twenty crore may stay, and fifteen crore comes off. That leaves a hundred and eighty-five crore.
 
 > 1 C: "200 − (35 − 20) = Rs 185 CRORE"
 
@@ -374,7 +374,7 @@ N087 · Ten days, five thousand each. Fifty thousand rupees.
 
 ## Five questions, the way the paper asks them
 
-N088 · Rafiq cleans his glasses, he wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year?
+N088 · Rafiq cleans his glasses. He wants to hear five quick questions too. First. How much of the profit goes into the reserve fund every year?
 
 > 1 C: "1. Reserve fund: share of net profit?" · H: 6 s
 
@@ -416,7 +416,7 @@ N097 · Three hundred crore.
 
 ## From memory
 
-N098 · Fold the paper and put it away. Which are the numbers for a deposit, the time, the rate and the total?
+N098 · Fold the paper and put it away. What are the three limits for a deposit: the tenure, the rate, and the total?
 
 > 1 M: NBFC RULES → DEPOSITS: 12 to 60 months, 12.5%, 1.5 times own money, 5 to 25% liquid → PROFIT: 20% to reserve → OWN MONEY: 10 crore, 2 (P2P, AA), 300 (infrastructure) → BANKS: no bridge loan, no shares as security → CUSTOMER: 21 days, 30 days, 5,000 a day, 8 to 7 → OMBUDSMAN: 30 days, 30 lakh + 3 lakh → UPPER LAYER: 1 lakh crore · H: 14 s
 
