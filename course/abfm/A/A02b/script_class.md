@@ -12,7 +12,7 @@
 
 ## Opening & Warm-Up (Hubballi Regional Office)
 
-N001 · Morning sun cuts across the Hubballi Regional Office of Mandovi Bank, and three troubles land on the counter in the same hour: a sudden RBI circular, a rival bank's zero-fee app, and a salary-day queue stretching past the glass door.
+N001 · Three troubles before ten o'clock in Hubballi. A circular from the RBI. A rival bank with an app that costs nothing. And it is salary day, so the queue goes out of the door.
 > 1 C: "Hubballi RO · 3 simultaneous hits: RBI circular, rival app, salary-day queue"
 
 N002 · Ranjani, the new regional head, looks up from her tea and asks Ketan how his third old boss would handle a morning like this without panicking.
@@ -270,5 +270,5 @@ N077 · Ranjani adds one small thing before your next shift: pick one recurring 
 N078 · Harsha copies down the homework for the next class: Your bank has both a fast-growing digital-lending vertical and a slow, loss-making rural courier tie-up. How does top management decide which business gets more money and which one gets sold?
 > 1 C: "A03 Homework: digital-lending vertical vs rural courier tie-up"
 
-N079 · Ranjani shuts her notebook with a satisfied nod while Ketan leaves the Hubballi blinds wide open to the street. Step into the lobby, notice what is moving outside, and carry that open window with you.
+N079 · Ranjani goes home. Ketan leaves the blinds open, and he does not say why. Tomorrow, before you sit down, look out of your own branch for one minute. What has changed on the street?
 > 1 C: "Closing · Hubballi blinds stay open"

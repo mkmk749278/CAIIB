@@ -78,7 +78,7 @@ N017 · Twenty years, section fifty-five, two years, section forty-seven. Keep t
 N018 · And from which money may you pay it back? Only from profits, or from new shares. And only if the old ones were fully paid.
 > 4 C: "Redeemed from: PROFITS available for dividend, or a FRESH ISSUE · only FULLY PAID shares"
 
-N019 · If you take the profits, you must put the same amount into a reserve, the capital redemption reserve. And it is locked. Only bonus shares may come out of it.
+N019 · If you take the profits, you must put the same amount into a reserve, the capital redemption reserve, C-R-R. Not the C-R-R of the Reserve Bank, only the same three letters. And it is locked. Only bonus shares may come out of it.
 > 4 C: "Out of profits → same nominal amount to CAPITAL REDEMPTION RESERVE (CRR) → only for BONUS shares"
 
 N020 · A sum like one from the paper. Preference shares of forty crore are paid back, with ten per cent premium. And three crore dividend is still open. How much money goes out?
@@ -171,7 +171,7 @@ N044a · The officer looks at three more figures. How much of the machine she pa
 N045 · And how is the rate itself set? If a small or medium firm takes a floating rate, it must be linked to a benchmark outside the bank, such as the repo rate. A large company may still have the bank's own rate, M-C-L-R.
 > 7 C: "FLOATING loans to MICRO, SMALL, MEDIUM firms and retail: EXTERNAL BENCHMARK (repo...) · others: may be MCLR"
 
-N046 · Before we calculate Shailaja's monthly instalment, note one quick term from home loans that came twice in the exam: a prime mortgage. A home loan for somebody with a good credit score and a clean history. The opposite is subprime.
+N046 · And then there is the borrower himself. The better his history, the less the bank fears. A home loan for somebody with a good credit score and a clean history is called a prime mortgage. It came twice in the exam. The opposite is subprime.
 > 7 C: "PRIME MORTGAGE: high credit score, strong history, low risk · ✗ subprime"
 
 
@@ -207,7 +207,7 @@ N054 · Two other things can happen to a loan. First, it can become shares. If a
 N055 · Is that allowed without asking the old shareholders first? Yes, if they agreed to it by special resolution when the loan was taken. Section sixty-two, sub-section three.
 > 9 C: "s. 62(3): allowed, if the option was approved by SPECIAL RESOLUTION before the loan was raised"
 
-N056 · Second. A trader has a cash credit account. Year after year it is overdrawn, and the lower part never comes back. Then the bank carves this part out and turns it into an instalment loan. A working capital term loan.
+N056 · Second. A trader has a cash credit account. Year after year it is overdrawn, and the lower part never comes back. Then the bank carves this part out and turns it into an instalment loan. A working capital term loan, W-C-T-L.
 > 9 C: "2. WORKING CAPITAL TERM LOAN (WCTL): the irregular part of the CASH CREDIT → a loan with fixed instalments"
 
 N057 · Old notes write that it must be done within ninety days. This comes from older circulars that no longer apply.

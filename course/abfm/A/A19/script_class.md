@@ -137,7 +137,7 @@ N037 · The other kind comes from outside. Salary, a prize, or the fear of a let
 N038 · What happens if somebody pays Harsha for each picture? It may be that he soon paints only for the money. Paying can push out the joy.
 > 5 C: "OVERJUSTIFICATION effect: outside reward can weaken inner motivation"
 
-N039 · Deci and Ryan made a theory of it, the self-determination theory. Every human being needs three things. Autonomy, so he decides by himself. Competence, he is good at something. And relatedness, he feels close to the others.
+N039 · Deci and Ryan made a theory of it, the self-determination theory, S-D-T. Every human being needs three things. Autonomy, to decide for oneself. Competence, to be good at something. And relatedness, to feel close to the others.
 > 5 C: "SELF-DETERMINATION THEORY · DECI and RYAN: AUTONOMY · COMPETENCE · RELATEDNESS"
 
 N040 · And between outside and inside, there are four steps. External, I do it for the prize. Introjected, I do it because otherwise I feel ashamed. Identified, I do it because I find it important. And integrated, I do it because it is a part of me.
@@ -152,7 +152,7 @@ N042 · The third, identified. It still counts as extrinsic, although it comes f
 
 ## A better job, and other gifts
 
-N043 · Two men, Hackman and Oldham, asked, can you build the work itself so that people like to do it? They found five things.
+N043 · Hackman and Oldham asked, can you build the work itself so that people like to do it? They found five things, and they called it the job characteristics model, J-C-M.
 > 6 B: five empty boxes
 
 N044 · Variety, do you need different skills for it? Identity, do you see it from the beginning to the end? Significance, does it matter to somebody? Autonomy, may you decide? And feedback, do you see how good it was?

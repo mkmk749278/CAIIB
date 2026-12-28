@@ -153,10 +153,10 @@ N041 · Thirty-five, fifteen, five. The more you know, the smaller the error.
 N042 · And when it's built, you ask, did we stay within it? This is cost efficiency. What the budget allowed, divided by what was really spent. Sixty-three lakh allowed, sixty spent. One hundred and five per cent. More than a hundred is good here.
 > 6 B: "COST EFFICIENCY = ALLOWED ÷ ACTUAL × 100 = 63 ÷ 60 × 100 = 105% → under budget"
 
-N043 · Sales eight lakh forty thousand. Goods for forty thousand came back. And the goods that were sold cost five lakh twenty thousand.
+N043 · And one more percentage, from the sales side. Sales eight lakh forty thousand. Goods for forty thousand came back. And the goods that were sold cost five lakh twenty thousand. How much of each rupee stays as gross profit, in per cent?
 > 6 C: "Sales ₹8,40,000 · returns ₹40,000 · cost of goods ₹5,20,000 → gross profit ratio?" · H: 28 s
 
-N044 · First take off the returns, eight lakh. Two lakh eighty thousand is left. Thirty-five per cent.
+N044 · First take off the returns, eight lakh. Then take off the cost of the goods, and two lakh eighty thousand is left. By eight lakh. Thirty-five per cent, the gross profit ratio.
 > 6 B: "NET SALES 8,00,000 − 5,20,000 = 2,80,000 · 2,80,000 ÷ 8,00,000 = 35%"
 
 

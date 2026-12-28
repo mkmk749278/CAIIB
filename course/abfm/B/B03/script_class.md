@@ -102,7 +102,7 @@ N025 · Loans from abroad, the RBI, under FEMA. And the special capital papers o
 N026 · Among these there is one for banks only, with a terrible name. Perpetual non-cumulative preference shares. It came in two shifts, so let us take it to pieces.
 > 5 C: "PNCPS = PERPETUAL NON-CUMULATIVE PREFERENCE SHARES (banks only)"
 
-N027 · Perpetual, it never ends. Non-cumulative, a lost dividend stays lost. So the bank can lose it like its own money. And that's why it counts as good capital, additional Tier one.
+N027 · Perpetual, it never ends. Non-cumulative, a lost dividend stays lost. So the bank can lose it like its own money. And that's why it counts as good capital, additional Tier one, A-T-one.
 > 5 C: "Never repaid + missed dividend lost → counts as ADDITIONAL TIER 1 (AT1)"
 
 N028 · The holder may not give it back. The bank may call it back, after five years at the earliest. And together with the perpetual bonds it may be at most one and a half per cent of the risk-weighted assets. The wrong option said two.
@@ -150,7 +150,7 @@ N040 · And one last turn. If a company has loans and a lot of cash lying about,
 
 ## Is there a best mix?
 
-N041 · The loan is the cheapest, says Shailaja. So why not nine crore from Tejas? Two professors thought about this in nineteen fifty-eight. Modigliani and Miller.
+N041 · The loan is the cheapest, says Shailaja. So why not nine crore from Tejas? Two professors thought about this in nineteen fifty-eight. Modigliani and Miller, M-M in the books.
 > 7 C: "MODIGLIANI and MILLER (MM), 1958"
 
 N042 · They said, a cake doesn't grow because you cut it differently. In a world without taxes, without bankruptcy, and without fees, it doesn't matter how much is loan and how much is share.

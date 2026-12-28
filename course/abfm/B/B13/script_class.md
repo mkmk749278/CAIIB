@@ -44,7 +44,7 @@ N009 · And yet most people keep their money at home, everywhere in the world. P
 
 ## How much, and from which side?
 
-N010 · How much may Shailaja send out in a year, as a private person? You know that from the forex classes, it's the liberalised remittance scheme. How much is it?
+N010 · How much may Shailaja send out in a year, as a private person? There is a Reserve Bank scheme for that, the liberalised remittance scheme, L-R-S. Perhaps you have filled the form for a customer. How much is it?
 > 3 C: "LIBERALISED REMITTANCE SCHEME (LRS), resident INDIVIDUAL → per financial year?" · H: 5 s
 
 N011 · Two hundred and fifty thousand dollars. Per person, and per financial year. Not per transfer.

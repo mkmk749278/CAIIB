@@ -14,7 +14,7 @@
 N001 · Say something, whispers Shailaja, he's waiting. She holds her hand over the phone, and in it the dealer from Belagavi is humming a song. Tejas looks at the cost sheet. Eight thousand five hundred per pump, it says. So at seven thousand we lose fifteen hundred on each. Say no.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module B · May / June 2027 · rules up to 31 December 2026"
 
-N002 · Say yes, says Dattatreya. And eats a groundnut.
+N002 · Say yes, says Dattatreya, and eats a groundnut.
 > 1 S: a telephone covered by a hand
 
 N003 · Two men, one sheet, two answers. Who's right hangs on a single question. Which of these costs will actually change if I say yes? By the end you'll ask that by yourself, with every special offer, and with every old machine.

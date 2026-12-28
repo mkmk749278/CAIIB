@@ -119,7 +119,7 @@ N032 · One point two two. Each with its weight.
 
 ## Too cheap or too dear
 
-N033 · Draw a graph. Along the bottom, beta. Up the side, the return. All fair shares sit on this line. It's called the security market line.
+N033 · Draw a graph. Along the bottom, beta. Up the side, the return. All fair shares sit on this line. It's called the security market line, S-M-L.
 > 5 B: "SECURITY MARKET LINE (SML): x = BETA · y = EXPECTED RETURN"
 
 N034 · Now a share must bring sixteen by this line. And you expect twenty from it. It sits above the line. Buy or sell?
@@ -134,7 +134,7 @@ N036 · And one below the line?
 N037 · Too expensive. Sell.
 > 5 C: "OVERVALUED → SELL"
 
-N038 · There's a second line that sounds nearly the same. The capital market line. Along its bottom stands the total risk, the standard deviation, and only the best portfolios sit on it.
+N038 · There's a second line that sounds nearly the same. The capital market line, C-M-L. Along its bottom stands the total risk, the standard deviation, and only the best portfolios sit on it.
 > 5 C: "CAPITAL MARKET LINE (CML): x = STANDARD DEVIATION, total risk · only EFFICIENT portfolios"
 
 N039 · Security market line. Beta or standard deviation?

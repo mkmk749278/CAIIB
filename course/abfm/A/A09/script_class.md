@@ -77,7 +77,7 @@ N019 · As the house grows, he does not know everything any more. So he brings i
 N020 · And now the trap. The word staff here does not mean all employees. It means the advisers. The lawyer says to the branch manager, I would not sign that. May she forbid it? No. She advises, and he decides.
 > 3 C: "STAFF = advisers · advisory authority, NOT command over the line"
 
-N021 · One man wanted it differently, and you know him, with his stopwatch. Taylor called it functional foremanship. Let every specialist give orders in his field. So one worker has four bosses, one for speed, one for repair, and so on. That is a lot of knowledge. And it breaks unity of command.
+N021 · One man wanted it differently, and you know him, with his stopwatch. Taylor called it functional foremanship. Every specialist gives orders in his own field. You remember how many there were, eight foremen, four for the planning and four on the shop floor. So one worker hears eight bosses. That is a lot of knowledge. And it breaks unity of command.
 > 3 C: "FUNCTIONAL organisation (F. W. TAYLOR): several specialist supervisors for one worker · expertise, but violates UNITY OF COMMAND"
 
 N022 · Some things you do not want to leave to one single person. A very big loan, for example. Then five of them sit down together and decide as a group. That is the committee. You see more sides. But decisions take a long time, one loud voice can dominate, and if things go wrong, nobody takes responsibility.
@@ -146,7 +146,7 @@ N040 · Two units of a bank. In one they count and pack notes, every day the sam
 N041 · The notes, mechanistic. The app, organic.
 > 5 C: "Notes: mechanistic · app: organic"
 
-N042 · And before we go back to the wall, one more drawing. The people of McKinsey said, a structure alone is not enough. Seven things in a house must fit together, and in English they all begin with S.
+N042 · And before we go back to the wall, an old friend. McKinsey's seven S. You know them from the strategy class, and here they come back for one reason. A structure alone is not enough. Seven things must fit together.
 > 5 C: "McKINSEY 7-S: seven elements that must fit together"
 
 N043 · Three of them you can write on paper. Strategy, structure, systems. They are called hard.
@@ -263,7 +263,7 @@ N076 · A chart for the first. A manual for the second.
 
 ## Five while the tea is hot
 
-N077 · Ganapati comes back for the cups. Five short ones, says Ketan, and he may listen.
+N077 · Ganapati comes back for the cups. Ketan has five questions, and he may listen.
 > 9 S: Ganapati leans in the door
 
 N078 · One. Which sentence about the formal organisation is wrong? It has clear duties, it has written rules, or it has no fixed chain of command.

@@ -210,6 +210,8 @@ N059 · For example like this. Our customers give us seven point two out of ten 
 N060 · And then somebody must look at it on the way. Every three months, or six, or twelve. Not to shout at people. To help early, and to see whether the goal itself still makes sense. If nobody ever looks, the best MBO dies in a drawer.
 > 1 C: "Periodic review: every 3, 6 or 12 months · results on track? · objective still valid?"
 
+## Chapter 7 · Limitations of MBO in real banks
+
 N061 · So everything is fine now, says Harsha. Ketan smiles into his tea. In June he went with Ranjani to another branch. The young manager there said yes to everything. Three hundred? Yes, madam. Four hundred? Yes, madam.
 > 1 S: another branch, a young manager who says yes to everything
 
@@ -222,11 +224,13 @@ N063 · And how free is he really? The bank's own goal is already fixed above hi
 N064 · Then there is a danger that you know from the sales counter. What you can count wins. So everybody runs after the accounts of this quarter, and nobody asks whether the customers will still be here in five years.
 > 1 C: "Limit 3: short-term numbers push out long-term quality"
 
-N065 · And it costs time, and a lot of paper. And for some people you do not find any number. What will you count for the lawyer in the head office? The letters that he writes?
+N065 · And it costs time, and a lot of paper. And for some people you do not find any number. What will you count for the lawyer in the head office? The letters that she writes?
 > 1 C: "Limit 4: paperwork and time · Limit 5: hard to set numbers for staff and advisory jobs"
 
 N066 · But if somebody says, a weakness of MBO is that the people below have no say, do not tick it. That they have a say is the whole idea.
 > 1 C: "FALSE limit: 'people below have no say' · participation is the core of MBO"
+
+## Chapter 8 · Case study: Vedavati Commercial Bank, Davangere
 
 N067 · Now a five-mark case in Davangere, at the Vedavati Commercial Bank. Pavithra runs the branch, and Lalitha looks after the customers. Head office has just sent a sentence for the wall. The first friend of every small business in the middle of Karnataka.
 > 1 C: "Case · Vedavati Commercial Bank, Davangere · Pavithra, Lalitha · 'The first friend of every small business in central Karnataka'"
@@ -236,9 +240,7 @@ N068 · Three papers lie on Pavithra's table. One says that she may renew a smal
 
 ---
 
-## Chapter 7 · Limitations of MBO in real banks
-
-N069 · Before Deepavali there will be a big drive for small shops, once, with its own money. And with Lalitha she has agreed on the deposits and the recovery for this quarter. In the middle of it they want to sit down again.
+N069 · Before Deepavali there will be a big drive for small shops, once, with its own money. And Pavithra and Lalitha have agreed on the deposits and the recovery for this quarter. In the middle of it they want to sit down again.
 > 1 C: "One-time festive drive with its own money · quarterly goals agreed with Lalitha · meeting at mid-quarter"
 
 N070 · Question one. The sentence for the wall. Vision or mission?
@@ -254,8 +256,6 @@ N073 · The renewal is a policy, because Pavithra has to judge. The vault is a r
 > 1 C: "Renewal = policy (judgement) · vault = rule"
 
 ---
-
-## Chapter 8 · Case study: Vedavati Commercial Bank, Davangere
 
 N074 · Question three. In step three of the checklist, there is one fixed way to check who the customer is. What do you call this one fixed way? And what is the whole checklist?
 > 1 C: "3. The fixed way to do step 3? · the whole checklist?" · H: 8 s
@@ -274,6 +274,8 @@ N078 · Question five. What is it called, what Pavithra does with Lalitha? And w
 
 N079 · Management by Objectives. And they meet so that they can still correct something, and see whether the goal still makes sense.
 > 1 C: "MBO · periodic review: correct in time, is the goal still valid?"
+
+## Chapter 9 · Five exam-style questions on points not yet checked
 
 N080 · Back in the regional office it is evening, and Ketan has five more before the bus goes.
 > 1 S: evening in the regional office
@@ -300,8 +302,6 @@ N087 · Four. The S in SMART. Specific, simple, or strategic?
 > 1 C: "Q4. S in SMART: specific · simple · strategic?" · H: 4 s
 
 ---
-
-## Chapter 9 · Five exam-style questions on points not yet checked
 
 N088 · Specific, whichever book you hold.
 > 1 C: "S = Specific"

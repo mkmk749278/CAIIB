@@ -129,7 +129,7 @@ N034 · It gets weaker. The one with the higher interest stands at a discount in
 N035 · There's a second way to look ahead. Not by interest, but by prices. If tea here gets costlier by five per cent a year, and over there by three, then the rupee loses its power faster.
 > 5 C: "Inflation: India 5%, USA 3%"
 
-N036 · The same formula, only with inflation in the place of interest. Purchasing power parity.
+N036 · The same formula, only with inflation in the place of interest. Purchasing power parity, P-P-P.
 > 5 C: "PURCHASING POWER PARITY: S₁ = SPOT × (1 + INFLATION home) ÷ (1 + INFLATION foreign)"
 
 N037 · Ninety, times one point zero five, divided by one point zero three. What do you get?

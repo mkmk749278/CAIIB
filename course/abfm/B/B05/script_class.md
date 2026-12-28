@@ -51,7 +51,7 @@ N011 · Shailaja loses ten per cent, and he loses twenty. There is the empty gar
 
 ## How long is the second bar?
 
-N012 · You can guess it. E-B-I-T, divided by E-B-T, that's what is left after interest. Eight by four, two. The degree of financial leverage.
+N012 · You can guess it. E-B-I-T, divided by E-B-T, that's what is left after interest. Eight by four, two. The degree of financial leverage, D-F-L.
 > 3 B: "DEGREE OF FINANCIAL LEVERAGE (DFL) = EBIT ÷ (EBIT − INTEREST) = EBIT ÷ EBT = 8 ÷ 4 = 2"
 
 N013 · E-B-T is only earnings before tax, so interest is off, tax not yet.
@@ -162,7 +162,7 @@ N044 · And with Tejas's five crore, at twelve percent? The interest is sixty la
 N045 · One more sentence that was asked. A firm takes debentures, and pays thirty-two thousand rupees more interest each year. Which leverage rises, the financial or the operating one?
 > 6 C: "+ ₹32,000 debenture interest → which leverage rises?" · H: 7 s
 
-N046 · Only the financial one. In the workshop nothing has changed, so the operating one stays. But the combined one is the two multiplied, so it goes up with the financial one.
+N046 · Only the financial one. In the workshop nothing has changed, so the operating one stays. And if you put both together, the total goes up too. That is our next class.
 > 6 C: "FINANCIAL ↑ (and the combined one) · OPERATING unchanged"
 
 N046a · And the opposite was asked too. A firm brings in more of its owners' money and pays back loans. Then the interest gets less, and this leverage falls. More equity never lifts it.

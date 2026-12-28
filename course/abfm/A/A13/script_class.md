@@ -3,7 +3,7 @@
 - Status: **LOCKED (25 Dec 2026)** · two different listeners: Gemini 3 r2: 8 / 8 / 9 / 9 · Gemini 1 r3: 8 / 8.5 / 9 / 8.5; their points mended
 - Syllabus: A4.7, A4.8 — Recruitment and selection.
 - Rule / Edition note (opening card): "CAIIB Advanced Business and Financial Management · Module A · May / June 2027".
-- Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Savita, Shilpa); see `story_A.md`. Case: Hiranyakeshi Commercial Bank, Nipani (Leela, Yusuf).
+- Story: Mandovi Bank, Hubballi (Ranjani, Harsha, Ketan, Lata, Shilpa); see `story_A.md`. Case: Hiranyakeshi Commercial Bank, Nipani (Leela, Yusuf).
 - Greeting / goodbye: fresh (checked against `greetings.md`).
 
 ---
@@ -44,8 +44,8 @@ N009 · Harsha did only the last one. Now he sits in front of nine hundred lette
 
 ## First look in your own house
 
-N010 · While he sorts, Savita comes in with tea. She has been sitting at the counter for six years. Did you know, she asks, that I once studied for the loan work? Harsha puts his cup down. The right one was in the next room.
-> 3 S: Savita with tea, and a certificate
+N010 · While he sorts, Lata comes in with tea. She has been sitting at the counter for six years. Did you know, she asks, that I once studied for the loan work? Harsha puts his cup down. The right one was in the next room.
+> 3 S: Lata with tea, and a certificate
 
 N011 · That is internal recruitment, from your own people. There are two ways. Somebody goes to another place at the same level, that is a transfer. Or somebody goes up, that is a promotion.
 > 3 C: "INTERNAL sources: TRANSFER (horizontal) · PROMOTION (vertical: more responsibility and pay)"
@@ -56,8 +56,8 @@ N012 · What is good about it? You know her, with her good sides and the bad one
 N013 · And what is bad? If you only ever take your own people, nobody comes with a new idea. One paper had a strong word for it, inbreeding. And if everybody goes up after five years anyway, why should anyone still make an effort?
 > 3 C: "− no new blood ('INBREEDING') · lethargy with time-bound promotion · less competition · frequent transfers disturb work"
 
-N014 · So one loan chair goes to Savita. And her own seat at the counter? Kundgol has a cashier more than it needs, and he comes over. A promotion and a transfer, in one morning.
-> 3 C: "Savita: PROMOTION · cashier from Kundgol: TRANSFER"
+N014 · So one loan chair goes to Lata. And her own seat at the counter? Kundgol has a cashier more than it needs, and he comes over. A promotion and a transfer, in one morning.
+> 3 C: "Lata: PROMOTION · cashier from Kundgol: TRANSFER"
 
 
 ## And now outside
@@ -116,7 +116,7 @@ N030 · And now something strange, it also stands on the list, although nobody i
 N031 · And the last one turns everything on its head. Normally you apply to the bank. In reverse recruiting, the bank applies to you. Please come to us, look what we can offer you.
 > 5 C: "REVERSE recruiting: the EMPLOYER pitches the role and benefits to qualified people, without waiting for applications …"
 
-N032 · Some people use this word for something else. There, the one who looks for work pays somebody to look for him. If the paper asks, take the first meaning, but do not be surprised by the second one.
+N032 · Some people use reverse recruiting for something else. There, somebody who looks for work pays a person to find it. If the paper asks, take the first meaning, but do not be surprised by the second one.
 > 5 C: "… second use: the JOB SEEKER pays a recruiter to run the search"
 
 N033 · And if one question asks, which of these is a type of recruitment, retained, contingency, outplacement? The answer is all of them.
@@ -323,7 +323,7 @@ N093 · Retained, before. Contingency, when it has worked. And outplacement, the
 N094 · How did you come to your bank? Which road was it, and on which step were you most afraid?
 > 11 C: "Your task: name your own source and your 8 steps"
 
-N095 · Friday evening, three names are up on the notice board next to Savita's. Harsha looks at them for a long time. And the other eight hundred and ninety-seven, he asks? They all get a letter, says Ranjani. A friendly one.
+N095 · Friday evening, three names are up on the notice board next to Lata's. Harsha looks at them for a long time. And the other eight hundred and ninety-seven, he asks? They all get a letter, says Ranjani. A friendly one.
 > 11 S: four names on the wall
 
 N096 · On Monday the three stand there, in new shoes. One of them holds the cash bundle the wrong way round. Shilpa looks at Ranjani. Ranjani takes off her watch, and lays it on the table.

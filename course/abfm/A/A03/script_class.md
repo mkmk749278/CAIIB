@@ -22,7 +22,7 @@ N003 · Ketan sets down a steel tumbler of filter coffee and shakes his head. Ru
 
 > 1 C: "Short-term branch running vs 10-year direction"
 
-N004 · Glad you could join us in Hubballi today. By the time we close, you will be able to separate long-range direction from daily work, trace the four steps of strategic management, place decisions at the right level, and name the big corporate moves a board can make.
+N004 · So, ten years. That is far away. First we separate the far plan from the daily work. Then come the four steps of strategic management, and which decision belongs to which level. And at the end, the big moves that only a board can make.
 
 > 1 C: "Strategic Management: Direction · 4-Step Process · 3 Levels · Grand Moves"
 
@@ -355,7 +355,7 @@ N082 · Environmental Scanning, Strategy Formulation, Strategy Implementation, a
 
 N083 · Now see the whole class as one picture in four parts. Where the firm is headed. The four-step loop from scanning to evaluation. The three levels from corporate down to functional. And the big corporate moves with Ansoff's grid. If you can say two things about each part, you have it.
 
-> 1 M: centre "Strategic Management (Steps 1–4)" · "Direction: Vision (destination), Mission (how), Objectives (measurable) · Plans ≥1 yr vs ≤1 yr · NCERT (3 dims) · Carpenter & Sanders · Strategy Diamond (Arenas, Vehicles, Differentiators, Staging, Economic Logic)" · "4-Step Process (Wheelen & Hunger): 1 Scanning (SWOT: internal S/W, external O/T; Kodak inertia) → 2 Formulation → 3 Implementation → 4 Evaluation & Control (parallel in reality; Fred David = 3; no Foundation)" · "3 Levels: Corporate (whole portfolio) > Business (SBU competition) > Functional (dept execution) · No Social strategy · Tactical/Operational = planning" · "Corporate Moves: Stability (No change, Pause, Profit) · Growth (Integration, Diversification, Cooperation, Internationalisation) · Retrenchment (Turnaround, Divestment/Spin-off, Liquidation) · Combination (Simultaneous/Sequential) · Ansoff (Penetration, Market Dev, Product Dev, Diversification)"
+> 1 M: centre "Strategic Management (Steps 1–4)" · "Direction: Vision (destination), Mission (how), Objectives (measurable) · Plans ≥1 yr vs ≤1 yr · Strategy: 3 dimensions · Carpenter & Sanders · Strategy Diamond (Arenas, Vehicles, Differentiators, Staging, Economic Logic)" · "4-Step Process (Wheelen & Hunger): 1 Scanning (SWOT: internal S/W, external O/T; Kodak inertia) → 2 Formulation → 3 Implementation → 4 Evaluation & Control (parallel in reality; Fred David = 3; no Foundation)" · "3 Levels: Corporate (whole portfolio) > Business (SBU competition) > Functional (dept execution) · No Social strategy · Tactical/Operational = planning" · "Corporate Moves: Stability (No change, Pause, Profit) · Growth (Integration, Diversification, Cooperation, Internationalisation) · Retrenchment (Turnaround, Divestment/Spin-off, Liquidation) · Combination (Simultaneous/Sequential) · Ansoff (Penetration, Market Dev, Product Dev, Diversification)"
 
 N084 · One small puzzle to take with you before our next session. Look back at Mandovi Bank's three units—the steady retail arm, the booming digital payments unit, and the loss-making courier unit. How does a board actually sort which unit deserves fresh capital, and once the retail arm stays, how does it beat rival banks?
 

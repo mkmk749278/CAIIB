@@ -336,11 +336,11 @@ N082 · Because the output kept rising even when the engineers dimmed the lights
 
 > 1 C: "Ans Q5: output rose even when lights dimmed"
 
-N083 · Harsha closes his notebook smiling. Look how clearly the clock and the family sit side by side, he says.
+N083 · Harsha closes his notebook. Upstairs somebody is still counting slips, and downstairs somebody is singing.
 
 > 1 C: "Mind map synthesis" 1 M: "A02 Mind Map · Classical (Taylor 1911: stopwatch, 11 moves, piece-rate | Fayol 1916/1929: 14 flexible rules, scalar chain, gang plank, command vs direction, Esprit de Corps | Weber 1922: legal-rational bureaucracy | Gulick 4Ps | Simon proverbs) · Neoclassical (Follett: dominance/compromise/integration | Hawthorne 1924–32: MIT 1924, Mayo 1927, Illumination, Relay, Bank Wiring 1931–32)"
 
-N084 · For one small thing to do today, sketch a two-column page contrasting Taylor and Fayol with one branch example under each, and notice one informal norm inside your own team.
+N084 · One small thing for today. Take a page with two columns, Taylor and Fayol, and write one example from your own branch under each. And look for one rule in your team that nobody ever wrote down.
 
 > 1 C: "Small step: 2-column sketch + spot 1 team norm"
 

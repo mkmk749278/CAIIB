@@ -120,7 +120,7 @@ N030 · This is where Shailaja frowns. If I sell new shares to strangers, she sa
 N031 · Section sixty-two. Remember this number, it came four times. If a company issues new shares, it must offer them first to those who are already in. Each one gets as many as fits his part. A rights issue.
 > 6 C: "s. 62: FURTHER ISSUE of shares: 1. existing shareholders, in proportion = RIGHTS ISSUE"
 
-N032 · Or it gives them to its employees, as an option. An option means, you may buy later at a price fixed today, but you needn't.
+N032 · Or it gives them to its employees, as an option, E-S-O-P. An option means, you may buy later at a price fixed today, but you needn't.
 > 6 C: "2. EMPLOYEES: ESOP (employee stock option), a right, not a duty"
 
 N033 · Or it gives them to certain chosen people. A preferential issue. For the last two, the Board alone isn't enough. The shareholders must agree by special resolution.
@@ -207,7 +207,7 @@ N057 · From free reserves you can also give bonus shares. But what are free res
 
 ## Is it free?
 
-N058 · Then our own four crore costs nothing, says Shailaja. And she says it quite happily. Dattatreya puts down his pen. That, he says, is the most expensive mistake in the book.
+N058 · Then our own four crore costs nothing, says Shailaja, quite happily. Dattatreya puts down his pen. That, he says, is the most expensive mistake in the book.
 > 9 S: a pen laid down beside a sum
 
 N059 · Whose money is it? The shareholders'. If you had paid it out, they could have bought other shares with it, and earned fourteen per cent. Now they can't. So you must earn fourteen for them.

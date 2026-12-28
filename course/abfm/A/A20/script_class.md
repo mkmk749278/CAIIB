@@ -128,7 +128,7 @@ N033 · This is control before the work. Feedforward control. It looks at what g
 N034 · While it is cooking, he tastes it and adds a little salt. That is control during the work, concurrent control.
 > 5 C: "2. CONCURRENT: DURING the work"
 
-N035 · It has two children. In the first you turn the wheel a little while you drive, more salt, less fire. Steering. In the second there is a gate. Without a yes, you may not go on to the next step. Screening.
+N035 · This control has two forms. In the first you turn the wheel a little while you drive, more salt, less fire. That is steering control. In the second there is a gate. Without a yes, you may not go on to the next step. Screening control.
 > 5 C: "STEERING: adjust while it runs · SCREENING: YES / NO gate before the next stage"
 
 N036 · And when the guests have gone, he asks how it was. For this wedding it is too late. But the next one gets better. Feedback control.
@@ -242,7 +242,7 @@ N068 · Feedback control.
 
 ## Five at the board
 
-N069 · Harsha wipes the board clean. Five short ones for him, and for you.
+N069 · Harsha wipes the board clean. Now without the board.
 > 9 S: a clean board
 
 N070 · One. The five steps begin with what, and end with what?

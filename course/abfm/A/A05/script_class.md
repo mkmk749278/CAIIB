@@ -48,7 +48,7 @@ N009 · Only the size is different. The top plans for the whole bank, and that i
 
 > 1 C: "Top: strategic (whole organisation) · Middle: tactical (department) · Front line: operational (day to day)"
 
-N010 · The time goes with it. A strategic plan looks five years ahead or more. A tactical one, from one year to five. And an operational one, from a few hours up to a year: who sits at which counter, how much cash we order.
+N010 · The time goes with it. For this pyramid of three levels, a strategic plan looks five years ahead or more. A tactical one, from one year to five. And an operational one, up to a year: who sits at which counter, how much cash we order. You remember the slide from Panaji, where everything over one year was strategic. That was the cut with only two pieces. Three levels in the question, then take five years.
 
 > 1 C: "Long-range (>5 yrs, Strategic) · Medium-range (1–5 yrs, Tactical) · Short-range (hours–1 yr, Operational)"
 

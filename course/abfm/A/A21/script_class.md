@@ -95,7 +95,7 @@ N024 · And if that ratio is too high? Somebody orders a flat ten per cent cost 
 N025 · The same lazy habit sits in budgets too. Every year Ketan's budget looks like the year before, plus five per cent. Why, asks Ranjani? Because it was always so.
 > 4 C: "Incremental budget: last year + a little"
 
-N026 · There is a harder way. You begin with an empty sheet. Every rupee must explain itself again, as if there had been no last year. Zero-based budgeting. It came up in the nineteen seventies.
+N026 · There is a harder way. You begin with an empty sheet. Every rupee must explain itself again, as if there had been no last year. Zero-based budgeting, Z-B-B. It came up in the nineteen seventies.
 > 4 C: "ZERO-BASED BUDGETING (ZBB, 1970s): every expense JUSTIFIED from ZERO each year"
 
 N027 · In this way they found out that they were paying rent for a cupboard in Dharwad. Nobody knew what was in it.
@@ -224,7 +224,7 @@ N063 · The bludgeon approach.
 
 ## Five before the tent comes down
 
-N064 · It is Saturday, half past one, and it smells of coriander. Five short ones while they fold the tent.
+N064 · It is Saturday, half past one, and it smells of coriander. They fold the tent, and we go once through the money.
 > 9 S: a tent being folded
 
 N065 · One. You want the break-even point in units. Fixed cost is divided by what?

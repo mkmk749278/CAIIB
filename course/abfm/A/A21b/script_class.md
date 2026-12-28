@@ -86,13 +86,13 @@ N021 · In the first test, every fifth customer file comes over with a mistake. 
 N022 · Whoever looks only at the end pays twice. Once for the mistake, and once for finding it. Deming says, stop depending on mass inspection. Build the quality in, from the beginning. In the exam, somebody wants an inspection every evening at the end of the line. And he breaks exactly this point.
 > 4 C: "DEMING, 14 points: CEASE DEPENDENCE ON MASS INSPECTION: build quality INTO the process"
 
-N023 · And his circle was asked too. Plan, do, check, act. And then again from the front.
+N023 · And his circle was asked too. Plan, do, check, act. P-D-C-A. And then again from the front.
 > 4 C: "PDCA cycle: PLAN · DO · CHECK · ACT"
 
-N024 · The whole firm working together, a little better every day, that is total quality management. T-Q-M. It has come more often than anything else in this class.
+N024 · The whole firm working together, a little better every day. You know the name by now, total quality management, T-Q-M. This time we open it properly, because it has come more often than anything else in this class.
 > 4 C: "TQM: TOTAL QUALITY MANAGEMENT = continuous improvement by the WHOLE organisation"
 
-N025 · Eight things belong to it. Let us walk through our change-over with them. It begins with the customer. Everybody takes part. You look at the process, not at the guilty man. And everything hangs together in one system.
+N025 · Eight principles belong to it. Let us walk through our change-over with them. It begins with the customer. Everybody takes part. You look at the process, not at the guilty man. And everything hangs together in one system.
 > 4 C: "1. CUSTOMER-FOCUSED · 2. TOTAL EMPLOYEE INVOLVEMENT · 3. PROCESS-CENTRED · 4. INTEGRATED SYSTEM"
 
 N026 · You go about it with a plan. You never stop getting better. You decide by facts. And you talk to each other.
@@ -107,7 +107,7 @@ N028 · Then Crosby. For him, quality means conformance to requirements. You del
 N029 · Six Sigma counts it. Three point four mistakes in a million chances. And it goes in five steps, in short D-M-A-I-C. Define, measure, analyse, improve, control.
 > 4 C: "SIX SIGMA: 3.4 defects per million · DMAIC: DEFINE, MEASURE, ANALYSE, IMPROVE, CONTROL"
 
-N030 · And sometimes a little better isn't enough. The form has eleven signatures, says Deepa, because it always had eleven. Throw it away, and begin with an empty sheet. Business process reengineering.
+N030 · And sometimes a little better isn't enough. The form has eleven signatures, says Deepa, because it always had eleven. Throw it away, and begin with an empty sheet. Business process reengineering, B-P-R.
 > 4 C: "BPR, BUSINESS PROCESS REENGINEERING (Hammer and Champy): RADICAL redesign FROM SCRATCH (✗ small steps)"
 
 N031 · Customer focus, employee involvement, customization, continual improvement. Which one does not belong to T-Q-M?
@@ -128,7 +128,7 @@ N034 · Business process reengineering.
 N035 · The head office wants to know every month if Hubballi is doing well. And it looks only at the profit. That is like driving and looking only into the mirror. Profit tells you what was.
 > 5 S: a car, the driver looks only into the mirror
 
-N036 · Kaplan and Norton said, open four windows. Money, how do we look to the owners? The customer, how do we look to him?
+N036 · You have seen Kaplan and Norton's scorecard before, from the side of the employee. Now the whole bank stands on it. Open the four windows. Money, how do we look to the owners? The customer, how does the customer see us?
 > 5 C: "BALANCED SCORECARD (Kaplan and Norton, 1992): 1. FINANCIAL · 2. CUSTOMER"
 
 N037 · The third looks inside, what must we do well in our own work? And the fourth, what are we still learning, and are we growing? This is the balanced scorecard.
@@ -194,7 +194,7 @@ N054 · At the same time the branches are being trained, for four weeks. Both ca
 N055 · Question one. What time do we expect for the programming?
 > 7 C: "1. (3 + 4 × 5 + 13) ÷ 6 = ?" · H: 14 s
 
-N056 · Thirty-six divided by six. Six weeks.
+N056 · Three, plus four times five, plus thirteen. That is thirty-six. Divided by six, six weeks.
 > 7 C: "36 ÷ 6 = 6 weeks"
 
 N057 · Question two. How long does the whole project take at least?
@@ -266,7 +266,7 @@ N076 · Cover up your notes. The four windows of the scorecard?
 N077 · Financial, customer, internal process, learning and growth.
 > 9 C: "Financial · customer · internal process · learning and growth"
 
-N078 · And the eight things of T-Q-M? Take your time.
+N078 · And the eight principles of T-Q-M? Take your time.
 > 9 C: "TQM: 8 elements?" · H: 18 s
 
 N079 · Customer, everybody, process, one system. A plan, always better, facts, and talking to each other.

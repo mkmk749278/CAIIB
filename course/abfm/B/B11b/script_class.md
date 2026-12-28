@@ -225,7 +225,7 @@ N062 · A cheap loan which the government over there gives only for this factory
 
 ## Case: Agumbe Rain Instruments
 
-N063 · A case, five marks. We go to where it rains most. Meghana has a firm in Meghalaya, and wants to build a second one in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
+N063 · A case, five marks. We go to Agumbe, where it rains more than almost anywhere in Karnataka. Meghana makes rain gauges there, and wants to build a second plant in Texas. Two million dollars. The dollar stands at eighty. Oscar has worked out everything in dollars.
 > 10 C: "Case · Agumbe Rain Instruments · outlay USD 20 lakh · spot ₹80 · Meghana, Oscar"
 
 N064 · Question one. In dollars, the net present value is one hundred and fifty thousand. In rupees?

@@ -65,7 +65,7 @@ N015 · If there is a security, it must be large enough for the principal and th
 N016 · Ten and thirty here, twenty and thirty for preference shares. Write that down side by side.
 > 3 C: "Secured debentures 10 / 30 years · preference shares 20 / 30 years"
 
-N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve. Today a listed company, a bank, or a registered finance company doesn't need one. Other companies still set aside ten per cent.
+N017 · And must the company save up for the day when it pays back? It was like that for all once, with a debenture redemption reserve, D-R-R. Today a listed company, a bank, or a registered finance company, an N-B-F-C, doesn't need one. Other companies still set aside ten per cent.
 > 3 C: "DEBENTURE REDEMPTION RESERVE (DRR): listed companies, banks, NBFCs: 0% · unlisted companies: 10% of outstanding debentures"
 
 N018 · More than how many people make a trustee a must? And how long may a normal secured debenture run?
