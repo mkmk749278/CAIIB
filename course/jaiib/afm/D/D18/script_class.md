@@ -40,7 +40,7 @@ N007 · At the three hundredth jar the rent is paid. She has gained nothing, and
 
 > 1 C: "BREAK-EVEN POINT: NO PROFIT, NO LOSS"
 
-N008 · At that point, total sales equal all costs put together, both fixed and variable.
+N008 · At that point, total sales equal all costs put together, both fixed costs like rent that stay the same, and variable costs like mangoes that rise with every jar.
 
 > 1 C: "TOTAL SALES = TOTAL COST, FIXED + VARIABLE"
 
@@ -168,7 +168,7 @@ N038 · First add the fixed costs together and the variable costs together. How 
 
 > 1 C: "UNITS?" · H: 16 s
 
-N039 · Five thousand. Twenty-five thousand, divided by five.
+N039 · Five thousand. Fixed cost is ten thousand plus fifteen thousand, which is twenty-five thousand; variable cost is fifteen plus five, which is twenty; so contribution is twenty-five minus twenty, or five rupees, and twenty-five thousand divided by five is five thousand.
 
 > 1 C: "25,000 ÷ 5 = 5,000"
 
@@ -220,7 +220,7 @@ N050 · Four hundred.
 
 ## Two lines that cross
 
-N051 · Thenmozhi draws it on a page. Below, the number of jars. On the left, the rupees.
+N051 · Now let us see this same break-even point as a chart. Thenmozhi draws it on a page: along the bottom, the number of jars, and up the left side, the rupees.
 
 > 1 C: "BREAK-EVEN CHART: JARS → · RUPEES ↑"
 
@@ -304,7 +304,7 @@ N070 · The third. The profit at that point is always zero, and it moves nothing
 
 ## What we have silently assumed
 
-N071 · Ponnusamy has listened and shakes his head. In real life it is not so smooth.
+N071 · Now let us pause and ask what assumptions we made here. Ponnusamy has been listening and shakes his head: in real life, it is not so smooth.
 
 > 1 C: "real life is not so SMOOTH"
 
@@ -372,7 +372,7 @@ N086 · He covers his costs, but he does not reach the profit he needs. The plan
 
 ## Five questions, the way the paper asks them
 
-N087 · Sulaiman puts a drumstick on her desk as a present, she gives it back, and we take five questions, the way the paper asks them. First. What is the break-even point?
+N087 · With Sulaiman's loan plan settled, let us wrap up with five quick exam-style questions. First, what is the break-even point?
 
 > 1 C: "1. BREAK-EVEN POINT = ?" · H: 9 s
 
@@ -418,7 +418,7 @@ N097 · The wall with the strokes is full.
 
 > 1 M: FIXED COST ÷ CONTRIBUTION per unit = UNITS · FIXED COST ÷ P/V = RUPEES → TARGET: + PROFIT on top → CHART: lines cross, WIDE ANGLE good → UP with COST, DOWN with PRICE, NO effect: SALES, SHARE PRICE
 
-N098 · The two formulas, in units and in rupees. How do they go?
+N098 · Before we close, recall both main formulas, break-even in units, and break-even in rupees. What are they?
 
 > 1 C: "BREAK-EVEN: UNITS = ? · RUPEES = ?" · H: 14 s
 

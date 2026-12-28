@@ -14,7 +14,7 @@ Let us judge this machine in four ways. Two are quick and a little blind. Two ar
 ## A decision for years
 Buying a machine, building a factory, replacing old equipment. Such decisions tie up a lot of money for a long time. Evaluating and choosing them is called capital budgeting, or investment appraisal. || CAPITAL BUDGETING = INVESTMENT APPRAISAL = long-term CAPITAL EXPENDITURE
 You cannot easily reverse it. If you try to sell the machine after a month, you get only half the price. || hard to REVERSE, only with a heavy loss
-How many limes to keep in store is not such a decision. That belongs to the working capital. || INVENTORY level = WORKING CAPITAL, not capital budgeting
+How many limes to keep in store is not a capital budgeting decision, that is day-to-day working capital. || INVENTORY level = WORKING CAPITAL, not capital budgeting
 And we count cash, not book profit. What comes in because of the machine, after tax, and what goes out because of it. || use INCREMENTAL CASH FLOWS after tax, not accounting profit
 Money that is already spent does not count any more. But if you use a shed that you could have let out, its lost rent does count. || SUNK COST: ignore · OPPORTUNITY COST: include
 Factory expansion, replacing a machine, a new factory, the level of the stock. Which one is not a capital investment decision? || NOT capital investment: EXPANSION, REPLACEMENT, NEW FACTORY, STOCK LEVEL? || 9
@@ -61,7 +61,7 @@ The rule is short. NPV above zero, accept. NPV below zero, reject. || NPV > 0 �
 And exactly zero? Then the project earns just what the money costs. That is no loss. || NPV = 0 → earns exactly the COST OF CAPITAL
 Now one with uneven years, as the paper likes it. It costs one lakh. The first year brings thirty thousand, then forty, then fifty, at ten per cent. || COST 1,00,000 · 30,000 · 40,000 · 50,000 · 10%
 The factors are zero point nine zero nine, zero point eight two six, and zero point seven five one. || 0.909 · 0.826 · 0.751
-Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. Thirty-seven thousand five hundred and fifty. || 27,270 · 33,040 · 37,550 = 97,860
+That gives twenty-seven thousand two hundred and seventy for the first year, thirty-three thousand and forty for the second, and thirty-seven thousand five hundred and fifty for the third. || 27,270 · 33,040 · 37,550 = 97,860
 Is that enough for one lakh? Accept or reject? || 97,860 against 1,00,000: ACCEPT or REJECT? || 8
 Reject. The NPV is minus two thousand one hundred and forty. || NPV = −2,140 → REJECT
 Even though one lakh twenty thousand came back on an outlay of one lakh, it still falls short. You see what time does. || time costs money
@@ -88,11 +88,11 @@ Eleven point seven five per cent. || 3,000 ÷ 4,000 = 0.75 → 11.75%
 ## A sum that looks impossible
 One past exam sum does not even give you the initial outlay. Fifty-five thousand a year for five years, an IRR of fifteen per cent, and a cost of capital of eleven. What is the NPV? || 55,000 a year · 5 YEARS · IRR 15% · COST 11% · price: ?
 But the IRR tells you the price. At fifteen per cent everything together is worth exactly what the project costs. || at the IRR: PRESENT VALUE = PRICE
-The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Those two factor sums are three point six nine five nine and three point three five two two, so the difference is zero point three four three seven. || 3.6959 − 3.3522 = 0.3437
+The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Instead of multiplying twice, just subtract those two factors, three point six nine five nine minus three point three five two two gives zero point three four three seven. || 3.6959 − 3.3522 = 0.3437
 Times fifty-five thousand is about eighteen thousand nine hundred. That is the NPV. || 0.3437 × 55,000 ≈ Rs 18,900
 ## How much for one rupee?
 There is a close cousin of NPV called the profitability index. Instead of subtracting, you divide: how much present value do I get for each rupee I spend? || PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY
-Six lakh by five lakh is one point two. Above one means, accept. || 6,00,000 ÷ 5,00,000 = 1.2 > 1 → ACCEPT
+If the present value is six lakh and the cost is five lakh, six lakh divided by five lakh gives one point two, and any index above one means accept. || 6,00,000 ÷ 5,00,000 = 1.2 > 1 → ACCEPT
 So three signs say the same thing. NPV above zero, IRR above the cost, index above one. || NPV > 0 · IRR > COST · PI > 1 → ACCEPT
 The present value is four lakh fifty thousand, and the outlay five lakh. What is the index, and what do you do? || PRESENT VALUE 4,50,000 · OUTLAY 5,00,000: PI? || 12
 Zero point nine. Reject. || 0.9 < 1 → REJECT
@@ -102,7 +102,7 @@ The small one has a high rate, and the large one brings more rupees. What does t
 And of two good projects, you take the one with the higher NPV. Five lakh is better than four lakh fifty thousand. || the HIGHER NPV
 There is a reason in the theory too. The NPV assumes that the money that comes back is invested at the cost of capital. The IRR assumes that it earns the IRR again, and that is often too hopeful. || REINVESTMENT: NPV at COST OF CAPITAL · IRR at the IRR itself
 And if the cash flow turns negative again in later years, say for a big repair or shutdown cost, there can even be more than one IRR. || unusual cash flows → several IRRs
-What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity. || UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain
+What if you can pick only one of two machines, mutually exclusive choices, and they have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure called the equivalent annual annuity to compare them. || UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain
 A proposal has a positive NPV, but the IRR is below a target that the company has set for itself. What does the owner's wealth say? || NPV positive · IRR below the own target: decide? || 9
 Accept. The NPV counts. || ACCEPT
 Project A has an NPV of five lakh, and project B four lakh fifty thousand. You may take only one. Which one? || A: 5,00,000 · B: 4,50,000 · only ONE: which? || 7

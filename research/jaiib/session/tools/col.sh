@@ -5,3 +5,6 @@ echo open $(wc -l < .cache/open.txt); grep -v LISTEN .cache/open.txt | tr '\n' '
 # 27 Dec 2026: past-question answers from Drive (jobs JAIIB_<PAPER>_COVER_Z<class>)
 C=$(grep from_ .cache/ls.txt | grep -oE '^JAIIB_(IEIFS|AFM)_COVER_Z\w+' | sort -u | while read n; do [ -s .cache/cov_in/${n#JAIIB_}.md ] || echo $n; done)
 [ -n "$C" ] && { rm -rf .cache/cvt; bash .cache/get.sh .cache/cvt $C; for n in $C; do cat .cache/cvt/${n}__* | sed -E 's/ *`?((IEIFS|AFM)-[0-9]{4})([`* ]*\\?\|)/\n\1\3/g' > .cache/cov_in/${n#JAIIB_}.md && echo "cover in $n"; done; }
+
+# 28 Dec 2026: year-end sweeps that went through Drive
+for x in $(cat .cache/freeze_drive.txt 2>/dev/null); do [ -s .cache/freeze/FREEZE_$x.md ] && continue; rm -rf .cache/fzt; bash .cache/get.sh .cache/fzt JAIIB_FREEZE_$x; ls .cache/fzt/* >/dev/null 2>&1 && cat .cache/fzt/* > .cache/freeze/FREEZE_$x.md && echo "freeze $x in"; done
