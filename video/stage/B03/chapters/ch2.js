@@ -61,7 +61,7 @@
       const bodyShow = (d.body && d.body.length >= 2 && si === 0 && !inHold) ? [d.body[0]] : d.body;
       const hiLine = (nSteps > 1 && si >= 1 && bodyShow && bodyShow.length > 0) ? (si % bodyShow.length) : -1;
       out += U.card(140, 150, 1000, 380, d.card_title, bodyShow, {
-        tone: curTone, titleSize: 46, bodySize: 42, align: "center", lines: (d.body || []).length,
+        tone: curTone, titleSize: 46, bodySize: 42, align: "center",
         strokeW: (si % 2 === 1) ? 4.5 : 2.5,
         highlightLine: hiLine,
       });
@@ -137,8 +137,8 @@
     } else if (sc.kind === "steps") {
       out += U.heading(d.title, U.C.gold);
       const totalSt = d.steps.length;
-      const actIdx = (nSteps === 1 || inHold)
-        ? d.active
+      const actIdx = (nSteps === 1 || inHold || si >= nSteps - 1)
+        ? (totalSt - 1)
         : Math.min(totalSt - 1, si);
       const showSteps = d.steps.map((st, idx) => {
         if (!inHold && idx === actIdx && si >= totalSt) {

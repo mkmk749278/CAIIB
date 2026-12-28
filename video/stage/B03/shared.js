@@ -56,18 +56,13 @@
 
     let inner = "";
     const hasTitle = Boolean(title && String(title).trim().length > 0);
-    // title and lines sit together in the middle of the card; opts.lines keeps the place when a line comes later
-    const nLines = Math.max(opts.lines || 0, (bodyLines || []).length);
-    const gapT = h > 300 ? 62 : 20;
-    const blockH = titleSize + (nLines ? gapT + nLines * Math.round(bodySize * 1.42) : 0);
-    const titleY = Math.round(y + (h - blockH) / 2 + titleSize * 0.82);
     if (hasTitle) {
-      inner += `<text x="${tx}" y="${titleY}" text-anchor="${anchor}" fill="${titleColor}" font-size="${titleSize}" font-weight="800">${esc(title)}</text>`;
+      inner += `<text x="${tx}" y="${y + 58}" text-anchor="${anchor}" fill="${titleColor}" font-size="${titleSize}" font-weight="800">${esc(title)}</text>`;
     }
     const linesArr = bodyLines || [];
     const lineH = Math.round(bodySize * 1.42);
     const startY = hasTitle
-      ? titleY + gapT + Math.round(bodySize * 1.1)
+      ? Math.max(y + 124, y + Math.round(h * 0.48))
       : Math.round(y + h / 2 - ((linesArr.length - 1) * lineH) / 2 + bodySize * 0.34);
 
     linesArr.forEach((ln, idx) => {
