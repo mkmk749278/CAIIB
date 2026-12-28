@@ -192,7 +192,7 @@ N052 · One thing is left, a small one. Yazhini has registered the name Thulir a
 N053 · The first is a discount. A recognised start-up pays only half of the official fee. It doesn't pay the rest, neither now nor later.
 > 8 C: "DISCOUNT: 50% off the official trademark FEE · recognised start-ups"
 
-N054 · The second is quite ordinary. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Private expenses are not allowed, and neither are big purchases that last many years.
+N054 · The second is quite ordinary, section thirty-four, one. What a firm spends for its business, it takes off its profit. A start-up may do that, and so may the tea shop. It's not a present, it's how profit is calculated. Private expenses are not allowed, and neither are big purchases that last many years.
 > 8 C: "EXPENSE: section 34(1) ( old 37(1) ): spent wholly for BUSINESS → deductible for EVERY taxpayer · not private, not capital"
 
 N054a · The paper once asked it with the trade mark, in three sentences. What the filing of a trade mark costs, the firm takes off its profit. That sentence is safe. An extra present from the tax office, for everybody and for filings in every country, that isn't there.

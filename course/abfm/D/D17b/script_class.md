@@ -213,7 +213,7 @@ N060 · No. There are copies on others.
 
 ## The quick round
 
-N061 · Six short ones. One. Who wrote down the first three Vs?
+N061 · Big data, small answers. Six questions. One. Who wrote down the first three Vs?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N062 · Doug Laney.

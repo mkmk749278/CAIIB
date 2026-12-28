@@ -107,7 +107,7 @@ N029 · Four main sections, then. Seventy, free of tax. Ninety, what cost means.
 N030 · Seventy-three.
 > 4 C: "47 → 70 · 49 → 73 · 55 → 90 · 72A → 116"
 
-N031 · And there's another way to sell. The whole business goes in one go, for one single price, without putting a price on each machine. That's called a slump sale, section seventy-seven. The gain is only long-term if you've had the business for more than thirty-six months. A firm has had its bakery for thirty months, and sells it like this. Long-term?
+N031 · And there's another way to sell. The whole business goes in one go, for one single price, without putting a price on each machine. That's called a slump sale, section seventy-seven, the old fifty B. The gain is only long-term if you've had the business for more than thirty-six months. A firm has had its bakery for thirty months, and sells it like this. Long-term?
 > 4 C: "SLUMP SALE ( s. 77 ): whole business, one LUMP SUM · long-term if held > 36 MONTHS · 30 months → ?" · H: 7 s
 
 N032 · No. Thirty-six months are needed, and not twelve, as with shares on the stock exchange.
@@ -161,7 +161,7 @@ N046 · In a demerger it's simple. The loss goes with the part that made it. And
 N047 · It's divided by the assets, what goes and what stays.
 > 5 C: "split in the ratio of ASSETS moved and retained"
 
-N048 · And if the government merges a sick bank by force into another one? This has a section of its own. The old number was seventy-two double A.
+N048 · And if the government merges a sick bank by force into another one? This has a section of its own. The old number was seventy-two double A, the new one is a hundred and seventeen.
 > 5 C: "Compulsory BANK amalgamation, Banking Regulation Act s. 45 → old s. 72AA → new s. 117"
 
 
@@ -230,7 +230,7 @@ N067 · Five lakh.
 
 ## Six stamps
 
-N068 · Six stamps on six papers.
+N068 · What does the tax office want? Six quick questions.
 > 8 S: a rubber stamp and an ink pad
 
 N069 · One. Which section lets the losses go across, by its old number?

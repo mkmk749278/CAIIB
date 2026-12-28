@@ -132,7 +132,7 @@ N036 · One paper had one crore as an answer here. Is that right?
 N037 · No. It's ten lakh.
 > 4 C: "₹10 LAKH"
 
-N038 · Is it only for women, or for people from Scheduled Castes and Tribes? That was printed somewhere as an answer. What do you say?
+N038 · Is it only for women, or for people from Scheduled Castes and Tribes? It stands among the options now and then. What do you say?
 > 4 C: "Seed Fund only for WOMEN and SC / ST founders?" · H: 5 s
 
 N039 · No, it's for every recognised start-up that fits. Whoever writes that has mixed it up with another window, and we're coming to that at once.
@@ -141,10 +141,10 @@ N039 · No, it's for every recognised start-up that fits. Whoever writes that ha
 
 ## Who carries the money there
 
-N040 · The money doesn't go straight from Delhi to the firm. In between there's somebody whom you already know. An incubator, the warm box for eggs. The D-P-I-I-T sets up a committee of experts, and that committee chooses the incubators.
+N040 · The money doesn't go straight from Delhi to the firm. In between there's somebody whom you already know. An incubator. The D-P-I-I-T sets up a committee of experts, the E-A-C, and that committee chooses the incubators.
 > 5 C: "DPIIT → EXPERTS ADVISORY COMMITTEE ( EAC ) → chooses INCUBATORS, watches over the scheme"
 
-N041 · And every incubator has its own small committee. In it are a venture capitalist, professors, and two people who've founded firms successfully. This one chooses the start-ups. So who chooses whom?
+N041 · And every incubator has its own small committee, the I-S-M-C. In it are a venture capitalist, professors, and two people who've founded firms successfully. This one chooses the start-ups. So who chooses whom?
 > 5 C: "EAC chooses ? · committee inside the incubator ( ISMC ) chooses ?" · H: 6 s
 
 N042 · The committee in Delhi chooses the incubators. The committee in the incubator chooses the start-ups.
@@ -213,7 +213,7 @@ N060 · SAMRIDH, BIG, NIDHI.
 N061 · And while we're on farming, one more name that the exam asks only for its full form. S-F-A-C. It belongs to the ministry of agriculture, and runs the electronic market for farmers, e-NAM. Small Farmers' Agri-Business Consortium. It once gave venture money too, but that's closed.
 > 7 C: "SFAC = SMALL FARMERS' AGRI-BUSINESS CONSORTIUM · runs e-NAM · its venture capital assistance: closed"
 
-N061a · And one for women who found a firm, asked for its full form too. WING. It's the Women Capacity Development Program. It comes from the D-P-I-I-T, not from SIDBI, and it gives workshops and mentors, no money.
+N061a · And WING again, because the paper wants its full form too. It's the Women Capacity Development Program. It comes from the D-P-I-I-T, not from SIDBI, and it gives workshops and mentors, no money.
 > 6 C: "WING = WOMEN CAPACITY DEVELOPMENT PROGRAM · DPIIT, not SIDBI · workshops, mentoring"
 
 
@@ -255,7 +255,7 @@ N072 · Nine crore. Seventy-five percent, because it's above ten crore.
 
 ## The quick round
 
-N073 · Six short ones. One. In which year did the Seed Fund begin?
+N073 · Four windows, one queue. Six questions. One. In which year did the Seed Fund begin?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N074 · Twenty twenty-one. Startup India itself, twenty sixteen.

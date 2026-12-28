@@ -63,7 +63,7 @@ N014 · Twenty-five crore. Nobody's sold one more packet for that.
 
 ## A slice on the stock exchange
 
-N015 · Second way. You keep the division, but take it to the stock exchange, and sell a fifth of it to the public. The money comes in, and you still give the orders. That was the most asked word in this whole chapter. Equity carve-out.
+N015 · Second way. You keep the division, but take it to the stock exchange, and sell a fifth of it to the public. Usually it's between fifteen and thirty per cent. The money comes in, and you still give the orders. That was the most asked word in this whole chapter. Equity carve-out.
 > 4 C: "EQUITY CARVE-OUT = partial IPO of a subsidiary, usually 15% to 30% · parent keeps CONTROL"
 
 N016 · Say it once more by yourself. One firm sells the whole mill to a stranger for cash. Another sells twenty per cent of its subsidiary in an I-P-O, and keeps the control. What are the two called?
@@ -249,7 +249,7 @@ N070 · No. Only sixty per cent would go along, and it needs seventy-five.
 
 ## Six peppercorns
 
-N071 · Six peppercorns, small and sharp.
+N071 · Ways to let go of a business. Six quick questions.
 > 10 S: peppercorns on a palm
 
 N072 · One. Keep the old, get the new, no cash. What is it?

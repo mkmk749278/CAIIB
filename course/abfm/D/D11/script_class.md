@@ -48,7 +48,7 @@ N010 · It only tells its banks how much they may put into them.
 
 ## The first drawer
 
-N011 · Mr. Ponnappa opens the top one. In here go the funds that the country likes. They put money into something that helps others, too. Young firms. Small enterprises. Roads and power lines. Social projects.
+N011 · Mr. Ponnappa opens the top one. In here go the funds that the country likes. They put money into something that helps others, too. Young firms. Small enterprises, the S-M-E funds. Roads and power lines. Social projects.
 > 3 C: "CATEGORY I: the economy gains · START-UPS ( venture capital, ANGEL funds ) · SME · INFRASTRUCTURE · SOCIAL IMPACT"
 
 N012 · Which of the seven brochures belongs in here? One shows a rocket and says, we put money into young medical firms. The other says, we buy whole cement works.
@@ -240,7 +240,7 @@ N068 · PIPE, usually six months.
 
 ## The quick round
 
-N069 · Six short ones. One. How many categories?
+N069 · Three drawers, small numbers. Six questions. One. How many categories?
 > 9 C: "Q1. = ?" · H: 3 s
 
 N070 · Three.

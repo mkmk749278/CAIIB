@@ -93,7 +93,7 @@ N023 · A power company borrows. Its coal plant has to close in ten years. Does 
 N024 · It has four pillars. Governance, who's in charge of it at the top? Strategy, how does it change your plans? Risk management, what can happen? And metrics and targets, how do you measure it?
 > 4 C: "4 PILLARS: GOVERNANCE · STRATEGY · RISK MANAGEMENT · METRICS and TARGETS"
 
-N025 · In twenty twenty-three its job was done, and the I-S-S-B took over, the International Sustainability Standards Board. It wrote two standards. S-one for sustainability in general, and S-two only for?
+N025 · In twenty twenty-three its job was done, and the I-S-S-B took over, the International Sustainability Standards Board. It wrote two standards. I-F-R-S S-one for sustainability in general, and S-two only for?
 > 4 C: "since 2023: ISSB, IFRS S1 = sustainability in general · IFRS S2 = ?" · H: 4 s
 
 N026 · The climate. The four pillars live on in there.
@@ -126,16 +126,16 @@ N033 · The second. Disorderly.
 
 ## Whose smoke is it?
 
-N034 · Now to you, Swathi. How much smoke does your bank make? She thinks. We've a generator, and the current for the air conditioners.
+N034 · Now to you, Swathi. How much smoke does your bank make, how high are its emissions? She thinks. We've a generator, and the current for the air conditioners.
 > 6 C: "smoke of a BANK = ?"
 
-N035 · The smoke out of your own fire, your generator, is called scope one. The smoke of the power station from which you buy your current is scope two.
+N035 · The emissions from your own fire, your generator, are called scope one. The emissions of the power station from which you buy your current are scope two.
 > 6 C: "SCOPE 1: own fire, own cars · SCOPE 2: bought ELECTRICITY"
 
-N036 · And then there's the smoke of everybody whom you deal with. For a bank, these are its borrowers. The brick kiln, the lorries, the cement works. All these are scope three. Which one's the largest in a bank?
+N036 · And then there are the emissions of everybody whom you deal with. For a bank, these are its borrowers. The brick kiln, the lorries, the cement works. All these are scope three. Which one's the largest in a bank?
 > 6 C: "SCOPE 3: the whole chain, for a bank its BORROWERS → largest = ?" · H: 5 s
 
-N037 · The third, by a long way. For this smoke that your bank has funded, there's a way of counting called P-C-A-F.
+N037 · The third, by a long way. For these emissions that your bank has funded, there's a way of counting called P-C-A-F, the Partnership for Carbon Accounting Financials.
 > 6 C: "SCOPE 3 = FINANCED EMISSIONS · counted by PCAF"
 
 N038 · Now Thulir as a firm. A farmer who buys its dryer burns coal in it. The firm's own lorry burns diesel. And it buys electricity. Which scope is each of them for Thulir?
@@ -150,7 +150,7 @@ N040 · Now three lists from around the world that the exam likes. First, for la
 
 ## Europe's list, and fifteen
 
-N041 · Second, Europe has made a law with a classification list of what counts as green. There are six aims on it. Something's green if it helps one of them, and does no serious harm to the five others.
+N041 · Second, Europe has made a law with a classification list of what counts as green, the E-U Taxonomy. There are six aims on it. Something's green if it helps one of them, and does no serious harm to the five others.
 > 7 C: "EU TAXONOMY: 6 aims · helps one, NO SIGNIFICANT HARM to the others · minimum social safeguards · binding LAW"
 
 N042 · A dam gives clean power. For that a rare fish dies out. Green by this list?
@@ -210,7 +210,7 @@ N058 · Adaptation. The wind turbines are mitigation.
 
 ## The quick round
 
-N059 · Six short ones. One. In which year was the Paris Agreement?
+N059 · Paris, pillars and scopes. Six questions. One. In which year was the Paris Agreement?
 > 9 C: "Q1. = ?" · H: 4 s
 
 N060 · Twenty fifteen.

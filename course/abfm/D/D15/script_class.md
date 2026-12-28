@@ -90,7 +90,7 @@ N023 · They all sell at once. Then prices fall within minutes. A flash crash.
 
 ## Seven sentences from R-B-I
 
-N024 · With machines that lend and trade at this speed, somebody has to make rules for the banks. In August twenty twenty-five a committee of R-B-I handed in its report. The chair was Doctor Pushpak Bhattacharyya. It's got a nice short name, FREE-A-I.
+N024 · With machines that lend and trade at this speed, somebody has to make rules for the banks. In August twenty twenty-five a committee of R-B-I handed in its report. The chair was Doctor Pushpak Bhattacharyya. It's got a nice short name, FREE-A-I. Framework for responsible and ethical enablement of A-I.
 > 4 C: "FREE-AI REPORT, 13 AUGUST 2025 · DR. PUSHPAK BHATTACHARYYA · "Framework for Responsible and Ethical Enablement of AI""
 
 N025 · It has seven principles, and they're called sutras. It has six pillars, and twenty-six recommendations.

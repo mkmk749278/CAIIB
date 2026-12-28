@@ -240,7 +240,7 @@ N070 · Only the cement firm. It's over half.
 
 ## Six bills
 
-N071 · Six bills, six quick questions.
+N071 · Up years, down years, holding companies. Six quick questions.
 > 7 S: six old bills in a row
 
 N072 · One. Medicine, cyclical or defensive?

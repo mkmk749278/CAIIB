@@ -132,7 +132,7 @@ N035 · The net worth. Five hundred crore are needed, and Malnad has two hundred
 N036 · So the capital market. Bonds of the company which can't be turned into shares. Funds buy them. What are they called?
 > 5 C: "Bonds that never become shares = ?" · H: 5 s
 
-N037 · Non-convertible debentures. Or new shares, sold quickly to big investors only, without a long prospectus. Three letters, Q-I-P, Qualified Institutional Placement. Or a rights issue. If you take up your rights, does your part shrink?
+N037 · Non-convertible debentures, N-C-Ds. Or new shares, sold quickly to big investors only, without a long prospectus. Three letters, Q-I-P, Qualified Institutional Placement. Or a rights issue. If you take up your rights, does your part shrink?
 > 5 C: "NCD · QIP: only qualified institutions, fast · RIGHTS ISSUE: you subscribe fully → diluted?" · H: 6 s
 
 N038 · No.
@@ -165,7 +165,7 @@ N046 · Simply cross-border.
 N046a · And one more word from this corner. An Indian firm of which foreigners hold more than half, or which they control, is called foreign owned or controlled, F-O-C-C. If it buys another Indian firm, the law looks through it. That counts as foreign money too, indirectly.
 > 6 C: "FOCC = FOREIGN OWNED (more than 50%) or CONTROLLED company · its purchase in India = INDIRECT foreign investment (downstream)"
 
-N047 · Now Nazeer dreams. In two years, a shop for spices in Hamburg. He buys a small unlisted firm there, or five per cent of it. Is that overseas direct investment, or only portfolio?
+N047 · Now Nazeer dreams. In two years, a shop for spices in Hamburg. He buys a small unlisted firm there, or five per cent of it. Is that overseas direct investment, O-D-I, or only portfolio?
 > 6 C: "5% of an UNLISTED foreign company = direct / portfolio?" · H: 6 s
 
 N048 · Direct. In an unlisted one, every share counts as direct. In a listed one, only from which part on?

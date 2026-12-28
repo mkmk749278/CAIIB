@@ -54,7 +54,7 @@ N010 · The daily work. That's never his.
 N011 · Nazeer wants to see the list of customers. What does Rohini make him sign before that?
 > 4 C: "Before showing the customer list → ?" · H: 6 s
 
-N012 · A promise to keep everything secret. The non-disclosure agreement.
+N012 · A promise to keep everything secret. The non-disclosure agreement, N-D-A.
 > 4 C: "1 NON-DISCLOSURE AGREEMENT ( NDA )"
 
 N013 · Then comes a sheet with a price on it, and with the plan for the next weeks. The letter of intent. Can Rohini go to court with this price?

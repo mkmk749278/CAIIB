@@ -87,7 +87,7 @@ N021 · From now on they played against people. Nineteen ninety-seven, chess. Th
 N022 · Twenty eleven, a quiz on American television. The machine was called Watson. From the same house, I-B-M.
 > 4 C: "WATSON ( IBM ), 2011: won the quiz JEOPARDY"
 
-N023 · Twenty twelve, pictures. A program recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine called AlphaGo won at Go, a game that's much larger than chess.
+N023 · Twenty twelve, pictures. A program called AlexNet recognised cats, ships and mushrooms much better than all before. With it, deep learning began. And in twenty sixteen a machine called AlphaGo won at Go, a game that's much larger than chess.
 > 4 C: "ALEXNET, 2012: images, start of DEEP LEARNING · ALPHAGO, 2016: beat LEE SEDOL at GO"
 
 N024 · And then something that isn't a game. Twenty seventeen, a new design for machines that work with language. The transformer. Every chat program on your telephone stands on it today.
@@ -228,7 +228,7 @@ N064 · No. It can do only one task—that's narrow A-I. And it's designed to ac
 
 ## The quick round
 
-N065 · Six short ones. One. In Dartmouth, Newell and Simon showed the first program that could prove theorems, the Logic Theorist. Dartmouth, which year was that?
+N065 · Who, when, and which box? Six questions. One. In Dartmouth, Newell and Simon showed the first program that could prove theorems, the Logic Theorist. Dartmouth, which year was that?
 > 9 C: "Q1. LOGIC THEORIST ( NEWELL, SIMON ), DARTMOUTH = ?" · H: 5 s
 
 N066 · Nineteen fifty-six.

@@ -225,7 +225,7 @@ N064 · It's part of the value chain, from two percent on.
 
 ## The quick round
 
-N065 · Six short ones. One. B-R-S-R, which watchman?
+N065 · Reports and watchmen. Six questions. One. B-R-S-R, which watchman?
 > 8 C: "Q1. = ?" · H: 4 s
 
 N066 · SEBI.

@@ -219,7 +219,7 @@ N062 · Yes. There he only needs three million of the eight, that's thirty-seven
 
 ## The quick round
 
-N063 · Six short ones. One. Who has to agree to the merger?
+N063 · The big wedding. Six questions. One. Who has to agree to the merger?
 > 8 C: "Q1. = ?" · H: 3 s
 
 N064 · The SPAC's shareholders.

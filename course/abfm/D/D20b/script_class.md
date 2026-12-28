@@ -51,7 +51,7 @@ N011 · Eighteen crore. May the bank buy shares with it meanwhile?
 N012 · No. Only very safe Level One High Quality Liquid Assets—H-Q-L-A—that the bank can turn into cash at once, and for a year at most.
 > 2 C: "park only in LEVEL 1 liquid assets · original term ≤ 1 YEAR"
 
-N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. Collected minus lent equals unallocated—that simple tally goes into the bank's public disclosure.
+N013 · Collected eighty, lent sixty-two, waiting eighteen. That's what the bank has to publish. A is collected, B is lent, and C, what waits, is A minus B.
 > 2 C: "to disclose: A raised · B allocated · C = A − B"
 
 
@@ -81,7 +81,7 @@ N020 · Sort them, first way or second way. A cyclone. A tax on smoke. Less rain
 N021 · Physical, transition, physical, transition.
 > 3 C: "PHYSICAL · TRANSITION · PHYSICAL · TRANSITION"
 
-N022 · And where does it hit the bank? Not in a new box called climate. It comes in by the old doors. The trader doesn't pay, that's credit risk. Prices fall, that's market risk.
+N022 · And where does it hit the bank? Not in a new box called climate. It comes in by the old doors. The trader doesn't pay, that's credit risk. Prices fall, that's market risk. The branch stands under water, that's operational risk. And whoever only paints himself green loses his good name, reputational risk.
 > 3 C: "comes through the OLD doors: CREDIT · MARKET · LIQUIDITY · OPERATIONAL · REPUTATION"
 
 N023 · Everybody wants his deposit back after the flood. Which door's that?

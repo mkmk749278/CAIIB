@@ -96,7 +96,7 @@ N025 · The A, the actuators.
 N026 · And the first letter is the most dangerous. Suppose I tell it only, catch as many as you can. What does it do?
 > 3 C: "P = "catch as many as possible" → the agent does ?" · H: 6 s
 
-N027 · It blocks everybody. Then no thief gets through, and no customer either. It does what you measure, not what you mean.
+N027 · It blocks everybody. Then no thief gets through, and no customer either. It does what you measure, not what you mean. That's called reward hacking.
 > 3 C: "wrong MEASURE → REWARD HACKING"
 
 N028 · There are five kinds, each a little cleverer. The first one only sees this moment. Too hot, off. It remembers nothing. A simple reflex agent.
@@ -153,7 +153,7 @@ N043 · How many ways can such an arm move? Hold your hand in the air. Forwards 
 N044 · Six. That's called six degrees of freedom.
 > 4 C: "6 DEGREES OF FREEDOM"
 
-N045 · If you know all the angles of the joints, you can easily work out where the hand is. The other way round it's hard. The onion lies there, so at what angles should the joints be set? There are many answers, or none at all.
+N045 · If you know all the angles of the joints, you can easily work out where the hand is. The other way round it's hard, and it's called inverse kinematics. The onion lies there, so at what angles should the joints be set? There are many answers, or none at all.
 > 4 C: "angles → hand position = FORWARD, easy · position → angles = INVERSE KINEMATICS, hard"
 
 N046 · Next the machine should drive through the store alone. It's never been there. It has to draw a map, and at the same time know where it is on the map. Like you in a strange town at night. That is called SLAM—simultaneous localisation and mapping.
@@ -231,7 +231,7 @@ N067 · No. That's R-P-A.
 
 ## The quick round
 
-N068 · Six short ones. One. Who founded cybernetics, and in which year?
+N068 · Arms, angles and bots. Six questions. One. Who founded cybernetics, and in which year?
 > 7 C: "Q1. = ?" · H: 4 s
 
 N069 · Norbert Wiener, nineteen forty-eight.

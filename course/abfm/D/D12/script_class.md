@@ -66,7 +66,7 @@ N015 · And then she finds a letter. Four crore of G-S-T that nobody has paid, f
 N016 · She takes it off as well, like a debt. So altogether, the price comes down by twenty-eight crore.
 > 3 B: "24 + 4 = ₹28 crore · "debt-like item""
 
-N017 · The second one opens the contracts. Who owns how many shares? Is anyone suing you? Are there customers who may leave if the owner changes? And above all, to whom do your ideas belong?
+N017 · The second one opens the contracts. Who owns how many shares? Is anyone suing you? Are there customers who may leave if the owner changes? And above all, to whom do your ideas belong, your intellectual property, I-P?
 > 3 C: "LEGAL: shareholders' list, court cases, licences, contracts that end on a CHANGE OF CONTROL · INTELLECTUAL PROPERTY"
 
 N018 · Who wrote the program in your camera? he asks. Yazhini smiles. A friend from college, for a weekend and two biryanis. And where's the paper in which he hands it over to Thulir?
@@ -84,7 +84,7 @@ N021 · The third one rings up customers, without saying who sent him. Would you
 N022 · Dangerous. If one goes, the firm falters.
 > 3 C: "CUSTOMER CONCENTRATION = red flag"
 
-N023 · And he talks to the cook, because he also looks at people, wages and safety. Is the provident fund paid? Which of the people mustn't leave? And he checks the program for security gaps.
+N023 · And he talks to the cook, because he also looks at people, wages and safety, and at what the firm does to nature. All this together is called E-S-G, environmental, social and governance. Is the provident fund paid? Which of the people mustn't leave? And he checks the program for security gaps.
 > 3 C: "also: TAX · TECHNOLOGY, cyber security · PEOPLE · ENVIRONMENT, safety, labour ( ESG )"
 
 
@@ -99,7 +99,7 @@ N025 · You pay less. That was the land. Or you say, first put it in order, and 
 N026 · The condition. He signs, then the money flows.
 > 4 C: "2 CONDITION PRECEDENT"
 
-N027 · Or you buy the firm, and the old owner promises to pay if a hidden claim or penalty comes up later. And so that he really does, a part of the price stays locked with a third party for a year. That's called escrow.
+N027 · Or you buy the firm, and the old owner promises to pay if a hidden claim or penalty comes up later. And so that he really does, a part of the price stays locked with a third party for a year. That's called escrow. There's also an insurance against such a broken promise, representation and warranty insurance. Then the insurer pays, and the seller gets his whole price at once.
 > 4 C: "3 INDEMNITY: the seller pays if it happens · part of the price in ESCROW"
 
 N028 · And the fourth answer?
@@ -261,7 +261,7 @@ N073 · Six short ones. One. In which stage do you check, before or after the te
 N074 · After.
 > 10 C: "AFTER the term sheet, BEFORE closing"
 
-N075 · Two. Instead of locking money away in escrow for the seller's promises, the parties can buy a special policy called representation and warranty insurance. Who would like that more, the seller or the taxman?
+N075 · Two. No escrow, but an insurance on the promises. Who would like that more, the seller or the taxman?
 > 10 C: "Q2. REPRESENTATION and WARRANTY INSURANCE instead of money held back → who likes it?" · H: 5 s
 
 N076 · The seller. He gets his whole price at once.
