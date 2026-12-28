@@ -656,3 +656,4 @@ N058: Lalitamma reads aloud what she has written in the blue book for today. If 
 [MIND MAP ON SCREEN: centre "B22c: microfinance and co-lending" · "Microfinance: no collateral · household up to Rs 3 lakh · repayments max 50 %" · "NBFC-MFI: qualifying assets 60 % · own funds 7 → 10 crore by March 2027 · no rate cap, not usurious · no deposits" · "Payments Bank: no loans" · "Co-lending since 1 Jan 2026: 10 % each · blended rate · 15 days · same NPA · 5 % guarantee"]
 N059: One of the women sells pickles. She has two helpers now, and a machine that closes the jars. Is she still a poor household, or is she already an enterprise? Who decides that?
 N060: At the end the women sing. Our clerk Thimmaiah knows the song, and now he must sing too.
+

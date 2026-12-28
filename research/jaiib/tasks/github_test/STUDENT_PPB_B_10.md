@@ -160,7 +160,7 @@ N074: Multiply by four. And the last one: what is deducted from the sales before
 (pause 5 seconds)
 N075: The exports.
 N076: Nagaveni writes it on the wall with chalk, above the drums. My machine and my sales, both are looked at. If one of them grows over the line, I move up. My land does not count, and what I send abroad does not count. My second shop does. And the paper from the website is free.
-[MIND MAP ON SCREEN: centre "B23: who is micro, small, medium" · "MSMED Act 2006" · "Since 1 April 2025: micro 2.5 / 10 · small 25 / 100 · medium 125 / 500 crore (turnover = 4 × investment)" · "Old 2020: 1 / 5 · 10 / 50 · 50 / 250" · "Higher category wins · same PAN clubbed" · "Investment: WDV from ITR, no land, building, furniture · exports out of turnover" · "Udyam certificate (free) · Udyam Assist for informal · traders only for PSL ·]
+[MIND MAP ON SCREEN: centre "B23: who is micro, small, medium" · "MSMED Act 2006" · "Since 1 April 2025: micro 2.5 / 10 · small 25 / 100 · medium 125 / 500 crore (turnover = 4 × investment)" · "Old 2020: 1 / 5 · 10 / 50 · 50 / 250" · "Higher category wins · same PAN clubbed" · "Investment: WDV from ITR, no land, building, furniture · exports out of turnover" · "Udyam certificate (free) · Udyam Assist for informal · traders only for PSL · 3 years benefits after moving up"]
 N077: Then she shows us a bill. Four hundred jars, sent to a big shop in Ballari ten weeks ago. They have eaten the pickle, and they have not paid. May they take as long as they like?
 N078: We go home with three jars. Gowri's is already open before we reach the bus.
 
@@ -273,7 +273,7 @@ N070: Seventy-five per cent. And the last. How much of the loans to micro and sm
 (pause 5 seconds)
 N071: Sixty per cent.
 N072: Nagaveni explains it to Lalitamma at the door. If I write nothing, they have fifteen days. If I write something, forty-five, and never more. After that it costs them three times the Bank Rate, and the tax office gives them nothing back. If they fight, there is a council, and it is quick. And the bank should give me money for my drums without asking for my house.
-[MIND MAP ON SCREEN: centre "B23b: paid in time, and a loan" · "No written date 15 days · written max 45 days · appointed day = day after 15" · "Late: 3 × Bank Rate, compound, monthly rests, not tax-deductible" · "Council (micro and small suppliers): 90 days · buyer deposits 75 %" · "Bank: all MSME loans priority sector · Rs 20 lakh without collateral · + 20 % a year · 60 % to micro · debtors up to 180 days" · "Revival framework up to 25]
+[MIND MAP ON SCREEN: centre "B23b: paid in time, and a loan" · "No written date 15 days · written max 45 days · appointed day = day after 15" · "Late: 3 × Bank Rate, compound, monthly rests, not tax-deductible" · "Council (micro and small suppliers): 90 days · buyer deposits 75 %" · "Bank: all MSME loans priority sector · Rs 20 lakh without collateral · + 20 % a year · 60 % to micro · debtors up to 180 days" · "Revival framework up to 25 crore · SRI Fund 50,000 crore · National Board every 3 months"]
 N073: Still, forty-five days is long when you must buy mangoes tomorrow. Could she sell the bill to somebody today, and get the money at once?
 N074: Thimmaiah wants to move the jar into his drawer. Gowri is quicker.
 
@@ -395,7 +395,7 @@ N078: Ninety, eighty-five, seventy-five. And the last one. Do we calculate the s
 (pause 5 seconds)
 N079: On the amount not paid, the amount in default.
 N080: Nagaveni and Sumangala wait for the same bus, and they compare. I sold a bill, says Nagaveni. The hotel said yes, three banks wanted it, and nobody can come back to me. And I got a machine without a house, says Sumangala. A trust stands behind the bank. But not behind me. I must pay.
-[MIND MAP ON SCREEN: centre "B24: a bill sold, a loan guaranteed" · "TReDS: sellers only MSMEs · buyers companies, PSUs, government · financiers" · "Factoring unit by seller (factoring) or buyer (reverse) · without recourse · buyer's acceptance is final" · "RBI, PSS Act 2007, net worth 25 crore" · "CGTMSE: up to 10 crore, collateral-free, for the lender" · "Cover: women, Agniveer 90 · micro up to 5 lakh, SC/ST 85 · NE up to 80 · others 7]
+[MIND MAP ON SCREEN: centre "B24: a bill sold, a loan guaranteed" · "TReDS: sellers only MSMEs · buyers companies, PSUs, government · financiers" · "Factoring unit by seller (factoring) or buyer (reverse) · without recourse · buyer's acceptance is final" · "RBI, PSS Act 2007, net worth 25 crore" · "CGTMSE: up to 10 crore, collateral-free, for the lender" · "Cover: women, Agniveer 90 · micro up to 5 lakh, SC/ST 85 · NE up to 80 · others 75 %" · "Fee 0.37 % to 1.20 % a year"]
 N081: On the bus a man asks them, and where do I go? I have only a cart with pani puri, and I need forty thousand rupees.
 N082: Nagaveni pays the driver in jars, in part. He did not object, and he has accepted.
 
@@ -519,7 +519,7 @@ N078: Thirty-five per cent, and five per cent. And the last. How long is the gif
 (pause 5 seconds)
 N079: Three years.
 N080: Kotresh and Devamma share the last plate. I take a baby loan without security, he says. I pay it back myself. I get a gift, says she. But it is locked away for three years. And first I sit in a class for two weeks. So we both have a loan, but only one of us has a present.
-[MIND MAP ON SCREEN: centre "B24b: MUDRA and PMEGP" · "PMMY, 8 April 2015, no collateral: Shishu 50,000 · Kishore 5 lakh · Tarun 10 lakh · Tarun Plus 20 lakh (after a repaid Tarun)" · "Not for crops · allied yes · CGFMU cover" · "KVIC: statutory, Act of 1956 · khadi 4 %" · "PMEGP: PMRY + REGP, 2008-09 · KVIC nodal · 50 / 20 lakh" · "Margin money: general 15 / 25, own 10 · special 25 / 35, own 5 % · 3-year lock-in" · "Class VIII above 10 ]
+[MIND MAP ON SCREEN: centre "B24b: MUDRA and PMEGP" · "PMMY, 8 April 2015, no collateral: Shishu 50,000 · Kishore 5 lakh · Tarun 10 lakh · Tarun Plus 20 lakh (after a repaid Tarun)" · "Not for crops · allied yes · CGFMU cover" · "KVIC: statutory, Act of 1956 · khadi 4 %" · "PMEGP: PMRY + REGP, 2008-09 · KVIC nodal · 50 / 20 lakh" · "Margin money: general 15 / 25, own 10 · special 25 / 35, own 5 % · 3-year lock-in" · "Class VIII above 10 / 5 lakh · two weeks of training · second loan 1 crore / 25 lakh"]
 N081: In Devamma's village there are families who have even less than she has. They have no idea for a business, and no bank account. Is there something for them too?
 N082: Our clerk Thimmaiah has eaten fourteen pani puris. He calls it a field inspection.
 
@@ -650,6 +650,7 @@ N085: Ten lakh. And the last. Who may use the overdraft, from which age to which
 (pause 6 seconds)
 N086: From eighteen to sixty-five.
 N087: Kariyamma says it to a new woman, who has just sat down. Nobody gives you a cow here. You save with us, for some months. Then there is a small fund that goes round. Then the bank comes, and it takes seven per cent and no paper for your hut. And open an account first. It costs nothing, and the card has an insurance in it.
-[MIND MAP ON SCREEN: centre "B25: missions and an account" · "DAY-NRLM: rural, MoRD, 1 April 2013, replaced SGSY · no capital subsidy" · "Revolving fund 20,000-30,000 · no collateral up to 20 lakh, no margin up to 10 lakh · 7 % up to 3 lakh" · "SC/ST 50 · minorities 15 · disabled 3 %" · "DAY-NULM ended 30 Sep 2024 (old: 2 lakh / 10 lakh, no education)" · "SVANidhi 15 / 25 / 50 thousand" · "PMJDY 28 Aug 2014: overdraft 10,000, 2,000 free,]
+[MIND MAP ON SCREEN: centre "B25: missions and an account" · "DAY-NRLM: rural, MoRD, 1 April 2013, replaced SGSY · no capital subsidy" · "Revolving fund 20,000-30,000 · no collateral up to 20 lakh, no margin up to 10 lakh · 7 % up to 3 lakh" · "SC/ST 50 · minorities 15 · disabled 3 %" · "DAY-NULM ended 30 Sep 2024 (old: 2 lakh / 10 lakh, no education)" · "SVANidhi 15 / 25 / 50 thousand" · "PMJDY 28 Aug 2014: overdraft 10,000, 2,000 free, 18-65, card cover 2 lakh" · "PMSBY 20 · PMJJBY 436 · APY 1,000-5,000"]
 N088: The new woman looks at the notebooks. How many may we be, she asks? Who writes this, and what if one does not pay?
 N089: Thimmaiah wants to know what is in the box besides books. Tamarind sweets, says Kariyamma. They are also a revolving fund.
+

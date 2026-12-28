@@ -526,7 +526,7 @@ N078: Two thousand, and ten thousand. And the last. For which two ways of paying
 (pause 6 seconds)
 N079: RuPay debit card, and U-P-I up to two thousand rupees.
 N080: Savitri explains it to her daughter behind the counter. The big machine at the bank eats two hundred notes. The clever one also gives. From us people may take two thousand, if they have a debit card. And when they pay with a card, the bank takes a little from us, but with U-P-I nothing, as long as it is not more than two thousand. So smile when they take out the phone.
-[MIND MAP ON SCREEN: centre "C04c: cash machines and shops" · "BNA: 200 mixed notes, counts, sorts, credits at once, deposit only, no RBI permission" · "Recycler: takes and gives, keeps bad notes · cardless Rs 20,000 a day" · "PoS: contactless Rs 5,000 · cash 2,000 / 10,000 a month, 1 %, no credit card" · "MDR paid by shop: 0.40 % (max 200) / 0.90 % (max 1,000) · RuPay debit zero, UPI zero up to 2,000, then 0.40 % (max 300)" · "Failed: T]
+[MIND MAP ON SCREEN: centre "C04c: cash machines and shops" · "BNA: 200 mixed notes, counts, sorts, credits at once, deposit only, no RBI permission" · "Recycler: takes and gives, keeps bad notes · cardless Rs 20,000 a day" · "PoS: contactless Rs 5,000 · cash 2,000 / 10,000 a month, 1 %, no credit card" · "MDR paid by shop: 0.40 % (max 200) / 0.90 % (max 1,000) · RuPay debit zero, UPI zero up to 2,000, then 0.40 % (max 300)" · "Failed: T + 5, then Rs 100 a day"]
 N081: Murugesh looks at the card in his hand. It has a small golden square, a stripe on the back, and sixteen numbers. What is all that good for?
 N082: There is one laddu left, and three hands go for it. Contactless, says Savitri, and takes it herself.
 
@@ -768,3 +768,4 @@ N073: Vidya writes it on the back of the birthday card. This here can be filled 
 [MIND MAP ON SCREEN: centre "C05b: prepaid money, digital banking" · "PPI by banks and authorised non-banks" · "Gift: Rs 10,000, once, no cash" · "Small: 10,000 a month, 1.2 lakh a year, balance 10,000, full-KYC in 24 months" · "Full-KYC: 2 lakh" · "Internet = browser · mobile = app, USSD, SMS" · "View only / transactional · explicit consent · not recovery of loans" · "Two factors, one dynamic · virtual keyboard · log-out"]
 N074: Then her phone buzzes. Four thousand rupees debited, at a shop in Surat. She has never been to Surat.
 N075: Nobody eats now. Gowri has already picked up the phone.
+

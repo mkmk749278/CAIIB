@@ -823,3 +823,4 @@ N074: Shivappa has drawn it on the back of an envelope. A road, a letter, a swit
 [MIND MAP ON SCREEN: centre "B15b: the banks' own roads" · "IDRBT: RBI, March 1996, Hyderabad, Saraf 1994, certifying authority, bank.in" · "INFINET 1999: closed road" · "SFMS 2001: the letter, like SWIFT" · "NFS 2004: ATMs, NPCI since 2009, interchange" · "IBCC 2013 · IaaS, PaaS, SaaS" · "IFTAS: RBI since 2019 · UPI is NPCI's"]
 N075: And one thing is left to do in our branch. The computer that burnt last week must be replaced. Poornima has a catalogue. With what does one begin, when a bank buys technology?
 N076: The postbag stays with us for now. The bag hangs on a nail beside the door, and Lokesh keeps his sweets in it.
+

@@ -805,3 +805,4 @@ N087: Purushottam rubs out the balcony with his shoe. Too expensive, he says. An
 [MIND MAP ON SCREEN: centre "D08b: saving the tax" · "54 → 82: home to home, 1, 2, 3 years, the gain, 10 crore" · "54EC → 85: land, building to bonds, 6 months, 50 lakh, 5 years" · "54F → 86: other to home, whole money" · "54B → 83: town field to field, 2 years" · "Hold the new house 3 years"]
 N088: Then he wants to know something else. He has an insurance policy from our bank. Did the bank make this product itself?
 N089: In the evening the cleaner comes. She sweeps round the flat.
+

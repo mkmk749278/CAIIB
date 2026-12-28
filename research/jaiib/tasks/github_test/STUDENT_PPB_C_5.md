@@ -451,6 +451,7 @@ N092: Six.
 **Evening**
 N093: It is dark. Thimmaiah has counted. Twenty-three machines, and two of them he had never noticed.
 N094: Pampapati has kept a list too, with a pencil. In my time, he says, there were three machines in this bank. The clock, the fan, and me.
-[MIND MAP ON SCREEN: centre "CR: a day of machines" · "Core: CORE, TBA, Rangarajan, UPS, maker-checker, files" · "Networks: hub, switch, router · star, mesh · fibre · INFINET, SWIFT" · "ATM: brown, white, 5 / 3 free, 10 hours · BNA, recycler, PoS 2,000" · "Cards: chip, charge, 5,000 tap, PPI, 3 days, T + 5" · "NEFT, RTGS, IMPS, UPI 12, NACH, e-RUPI" · "e₹, AI, blockchain, ETL, AA" · "Smishing, DDoS, CIA, IS audit, keys, RTO / RPO, 6 hour]
+[MIND MAP ON SCREEN: centre "CR: a day of machines" · "Core: CORE, TBA, Rangarajan, UPS, maker-checker, files" · "Networks: hub, switch, router · star, mesh · fibre · INFINET, SWIFT" · "ATM: brown, white, 5 / 3 free, 10 hours · BNA, recycler, PoS 2,000" · "Cards: chip, charge, 5,000 tap, PPI, 3 days, T + 5" · "NEFT, RTGS, IMPS, UPI 12, NACH, e-RUPI" · "e₹, AI, blockchain, ETL, AA" · "Smishing, DDoS, CIA, IS audit, keys, RTO / RPO, 6 hours"]
 N095: He has one last question. All that is so quick now, and so clever. If there is a mistake in it, and nobody has seen it, which machine tells you to be honest?
 N096: Thimmaiah looks at his phone. It says, you have walked nine thousand steps. It does not say where to.
+

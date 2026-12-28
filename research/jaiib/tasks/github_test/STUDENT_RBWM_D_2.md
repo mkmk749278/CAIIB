@@ -797,3 +797,4 @@ N078: Mr Srinivas has sorted the box. He hands back the parking ticket. This one
 [MIND MAP ON SCREEN: centre "D06: tax basics" · "Direct: own · indirect: passed on" · "Outside GST: liquor, 5 fuels, stamp duty, customs" · "Act of 2025 from 1 April 2026 · one tax year" · "Person: 7 kinds, 2(31) → 2(77)" · "PAN 5-4-1 · TAN 4-5-1" · "Advance tax 15, 45, 75, 100"]
 N079: Now Ganesh thinks of his brother. He works in Dubai, and he is home for five months this year. Must he pay tax here too?
 N080: He takes the empty box back. It will do for next year.
+

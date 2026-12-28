@@ -670,3 +670,4 @@ N086: Which one of me did you delete, asks Rahmath. The one with the locker, say
 [MIND MAP ON SCREEN: centre "C05b: building it" · "Identify, differentiate, interact, customise" · "Strategy, people, process, technology" · "Aims, team, data, tool, pilot, roll out, monitor" · "Warehouse keeps, mining finds" · "Fails: no boss, only IT, dirty data" · "Not direct: compliance"]
 N087: But what if a customer complains, and the bank does not answer at all? Where can he go, and what does it cost him?
 N088: It is still there. But the key now fits in only one of the two names.
+

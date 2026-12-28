@@ -157,7 +157,7 @@ N070: Two rupees. And the last. Is stock part of the sum for a term loan?
 (pause 5 seconds)
 N071: No. Only the fixed things.
 N072: Imtiaz drinks from one of his cups, and it holds. I add up everything, he says, and the paper for the first weeks too. I bring more of my own. Ten thousand boxes, and I lose nothing any more. And each year I need one and a half rupees in my hand for every rupee I owe you.
-[MIND MAP ON SCREEN: centre "B02c: can the project carry the loan?" · "Project cost = fixed assets + pre-operative + contingencies + margin for working capital = means of finance" · "Term loan about 75 % of FIXED assets · debt–equity up to 2:1" · "Break-even = fixed costs ÷ contribution per unit" · "DSCR = (PAT + depreciation + interest) ÷ (instalment + interest) · 1.5 to 2, never below 1" · "FACR 1.25+ · NPV above 0 · IRR above cost · s]
+[MIND MAP ON SCREEN: centre "B02c: can the project carry the loan?" · "Project cost = fixed assets + pre-operative + contingencies + margin for working capital = means of finance" · "Term loan about 75 % of FIXED assets · debt–equity up to 2:1" · "Break-even = fixed costs ÷ contribution per unit" · "DSCR = (PAT + depreciation + interest) ÷ (instalment + interest) · 1.5 to 2, never below 1" · "FACR 1.25+ · NPV above 0 · IRR above cost · sensitivity"]
 N073: He gets his loan. But his paper lies in the store for a month, and the cups another two weeks, and the tea shops pay after forty days. For how many days is his money away from home?
 N074: Gowri keeps the last cup for her pencils. It says forty on it, crossed out, and thirty-one beside it.
 
@@ -608,7 +608,7 @@ N068: On your own deposit, or for the staff. And the last. Which two things does
 (pause 7 seconds)
 N069: The bank's own work and profit, and the customer's risk.
 N070: Rudresh does the sum himself, on a paper bag. RBI's rate is six, that is the same for everybody like me. Four are for your work and for my risk. If RBI goes down, I go down within three months. And if I send my list late, I pay a fine, but no interest grows on it.
-[MIND MAP ON SCREEN: centre "B04: the price of a loan" · "Rate = benchmark + spread (mark-up + risk premium)" · "BPLR 2003 → base rate July 2010 (floor) → MCLR April 2016 → external Oct 2019" · "MCLR: internal, 4 parts, 5 tenors, monthly" · "External: repo, 3 or 6-month T-bill, FBIL · retail, MSME floating · reset 3 months" · "Exempt: own deposit, staff · not gold loans" · "Monthly rests, farm yearly / crop · penal charge, never compound]
+[MIND MAP ON SCREEN: centre "B04: the price of a loan" · "Rate = benchmark + spread (mark-up + risk premium)" · "BPLR 2003 → base rate July 2010 (floor) → MCLR April 2016 → external Oct 2019" · "MCLR: internal, 4 parts, 5 tenors, monthly" · "External: repo, 3 or 6-month T-bill, FBIL · retail, MSME floating · reset 3 months" · "Exempt: own deposit, staff · not gold loans" · "Monthly rests, farm yearly / crop · penal charge, never compounded"]
 N071: He is content. But Mrs D'Souza calls, and she wants more. Eleven hundred crore, all from our bank. Our manager Gowri says no before she has finished. Why can a bank be too small for a customer?
 N072: For his next visit Rudresh brings eight buns for Gowri's office. One and a half of them are for the steel mill, he says.
 
@@ -713,3 +713,4 @@ N062: On her way out Mrs D'Souza says it to her two directors. We are one custom
 [MIND MAP ON SCREEN: centre "B04b: too big for one bank" · "One customer 20 % of Tier 1 (25 % with the Board) · group 25 %" · "10 % or more = large exposure · loans + guarantees" · "Capital market: 40 % in all, 20 % direct" · "Directors: s. 20, all kinds" · "CRAR = capital ÷ RWA: 9 % (Tier 1 7, CET1 5.5) + buffer 2.5 = 11.5 · CET1 8" · "Central Government in rupees: weight 0"]
 N063: She takes one thousand crore from us, and one hundred from another bank. The papers are signed. Is Gowri's work done now? Or does it only begin?
 N064: When they have gone, Thimmaiah looks at the safe. It has a dent, he says. Nobody believes him.
+

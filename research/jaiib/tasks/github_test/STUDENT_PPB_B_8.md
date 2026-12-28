@@ -547,7 +547,7 @@ N059: Eight, twelve, thirty-five crore. And the last. Whose housing loan never c
 (pause 5 seconds)
 N060: The bank's own staff.
 N061: Sakamma sells one basket to the Doddamanis, and tells them what she understood. If you borrow thirty-five here, you are on the sheet with the house. For forty you must move to the city. My baskets are on the sheet of the small workshops. And the red line under my name means that they must not forget me.
-[MIND MAP ON SCREEN: centre "B20: priority sector limits" · "Housing: 50 / 45 / 35 lakh (cost 63 / 57 / 44) · repair 15 / 12 / 10 · not own staff" · "Agriculture: corporate 4 crore · infrastructure 100 crore · receipts 90 / 60 lakh" · "Education 25 lakh · MSME all, start-up 50 crore" · "Social 8 crore, health 12 · renewable 35 crore, household 10 lakh" · "Weaker: small farmers, artisans 2 lakh, SC / ST, SHG, women 2 lakh, distressed 1 la]
+[MIND MAP ON SCREEN: centre "B20: priority sector limits" · "Housing: 50 / 45 / 35 lakh (cost 63 / 57 / 44) · repair 15 / 12 / 10 · not own staff" · "Agriculture: corporate 4 crore · infrastructure 100 crore · receipts 90 / 60 lakh" · "Education 25 lakh · MSME all, start-up 50 crore" · "Social 8 crore, health 12 · renewable 35 crore, household 10 lakh" · "Weaker: small farmers, artisans 2 lakh, SC / ST, SHG, women 2 lakh, distressed 1 lakh"]
 N062: Now think of our neighbour, a bank with only glass towers for customers. It finds no farmer at all, and in March it is far below forty. Another bank has far too many farmers. Could the one help the other, without giving away one single farmer?
 N063: When it rains in through the window, the sheet with the word agriculture gets wet first. Of course, says Nagappa.
 
@@ -659,3 +659,4 @@ N068: Nagappa wants to know if he has been sold. No, says Thimmaiah. You are sti
 [MIND MAP ON SCREEN: centre "B20b: side roads to 40 %" · "PSLC: right to count, risk stays · 4 kinds · Rs 25 lakh lots · e-Kuber · expires 31 March" · "Co-lending: both share, interface named in the agreement" · "On-lending: farm 10 lakh, MSE 20, housing 20 · max 5 %" · "IBPC: risk shared · securitisation, not NBFC gold loans" · "Districts: 125 / 100 / 90 %" · "No charges up to Rs 50,000 · receipt, reasons"]
 N069: And Nagappa has a wish of his own. Every season he fills in the same forms, for seed, for water, for the harvest. Is there no card for a farmer, like Velu's, only with onions on it?
 N070: Mister Bhandari buys three kilos of onions. For the office, he says. So that they see one.
+

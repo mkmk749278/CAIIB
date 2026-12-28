@@ -483,6 +483,7 @@ N114: A savings account, its own cheques, and deposit insurance.
 N115: Blow out the candle now. If any part of this loan journey felt unclear, go back and revise only that lesson.
 N116: First ask, then count, then agree on the price. Hold something in the hand, write it down, and watch. And if it coughs, act early.
 N117: Rudresh has paid his last instalment this morning. He gets his papers back, and a letter that he owes us nothing. He has framed it, next to the picture of the first oven.
-[MIND MAP ON SCREEN: centre "BR: the life of a loan" · "Before: who, what for, how repaid · 20 % of Tier 1 · DSCR" · "Working capital: 20 % of projected sales, Tandon II, drawing power" · "Price: external benchmark, KFS" · "Security: pledge, hypothecation, mortgage, assignment, CERSAI" · "SMA 30 / 60 / 90 → NPA → 15 / 25, 25 / 40 / 100 %" · "SARFAESI 60 days, DRT 45 days, IBC 1 crore, Lok Adalat" · "LC papers, BG default" · "PSL 40 / 18 ]
+[MIND MAP ON SCREEN: centre "BR: the life of a loan" · "Before: who, what for, how repaid · 20 % of Tier 1 · DSCR" · "Working capital: 20 % of projected sales, Tandon II, drawing power" · "Price: external benchmark, KFS" · "Security: pledge, hypothecation, mortgage, assignment, CERSAI" · "SMA 30 / 60 / 90 → NPA → 15 / 25, 25 / 40 / 100 %" · "SARFAESI 60 days, DRT 45 days, IBC 1 crore, Lok Adalat" · "LC papers, BG default" · "PSL 40 / 18 / 10, KCC, MSME 45 days, SHG 10–20"]
 N118: And then somebody asks something quite simple. All this, every rupee and every signature, where is it really? In the cupboard? In the computer? And if the power fails?
 N119: The cake is gone. Our clerk Thimmaiah calls it a loss asset, fully written off.
+

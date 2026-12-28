@@ -322,3 +322,4 @@ N091: Venkoba counts. It is correct.
 N092: And with this, our course comes to an end too. From the first deposit to the last house. You know Chethan, Rahmath, Poornima and Lokesh now, and you know much more than on the first day.
 N093: What is left for you to do? Take one revision map a day, and say aloud what is on it. Then practise with the questions.
 N094: At half past five Poornima pulls down the shutter. Halfway, she stops, and looks out. You can still come in, she says.
+

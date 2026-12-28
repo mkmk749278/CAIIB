@@ -158,7 +158,7 @@ N072: Because its promise is a contract of its own. And the last. How do we look
 (pause 5 seconds)
 N073: Like somebody who wants a term loan.
 N074: Yamunappa explains it to his little son, with the bus in his hand. If my bridge falls down, the bank does not build. It pays. It pays at once, even if I shout. Then I owe the bank. So I had better build well. And the lady with the machine has five promises, one for each year.
-[MIND MAP ON SCREEN: centre "B15b: bank guarantee" · "Bank = surety, customer = principal debtor, beneficiary = creditor · counter-guarantee, margin, commission" · "Financial: money duty · performance: work · bank only pays" · "Amount + expiry · irrevocable, unconditional, independent" · "Invoked: pay without demur, only a court order stops it · then a loan, NPA with his account" · "DPG: instalments for machines, co-acceptance, like a te]
+[MIND MAP ON SCREEN: centre "B15b: bank guarantee" · "Bank = surety, customer = principal debtor, beneficiary = creditor · counter-guarantee, margin, commission" · "Financial: money duty · performance: work · bank only pays" · "Amount + expiry · irrevocable, unconditional, independent" · "Invoked: pay without demur, only a court order stops it · then a loan, NPA with his account" · "DPG: instalments for machines, co-acceptance, like a term loan" · "LC pays when all goes well (UCP 600), BG on default"]
 N075: His cousin with the dates has heard the end of it. So my bank pays when the papers are right, he says. But what if the papers are right, and the boxes are full of sand?
 N076: The cardboard bridge stays with us until Monday. Nobody may put a teacup on it. No performance guarantee, says Thimmaiah.
 
@@ -687,3 +687,4 @@ N064: Jayaraj tells his men how it works, and they listen, because it is their w
 [MIND MAP ON SCREEN: centre "B17b: bill finance" · "Usance → discount, upfront · sight → purchase · under LC → negotiation · again → rediscounting (usance, banks' bills)" · "Discount = amount × rate × days ÷ 365" · "Accommodation bills: prohibited · services: unsecured, no rediscount · no repo" · "Bank = holder in due course · recourse to the drawer" · "D/A: credit risk · co-acceptance: non-fund"]
 N065: One of the nine, the youngest, stays behind. He got a letter: a credit card, free for life. Shall I take it, he asks? What would you tell him to read first?
 N066: Selvam holds the door for him. His own bill is in the waste basket, in two pieces.
+

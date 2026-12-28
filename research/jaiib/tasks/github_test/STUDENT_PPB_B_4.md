@@ -245,7 +245,7 @@ N059: A registered gift out of love, and an agency. And the last. Who has to pay
 (pause 6 seconds)
 N060: I must, the principal.
 N061: Kashamma has listened to all of it. So if I say yes and you say yes, we have a deal, more or less. If my brother sells for me, it is as if I had sold. And if you keep my bangles, they are still mine, and you had better keep them dry.
-[MIND MAP ON SCREEN: centre "B08: contract, agency, bailment" · "Contract: s. 2(h), s. 10: offer + acceptance, free consent, competent, consideration, lawful object · writing not needed" · "Void: minor, drunk · minor's necessaries from property" · "Agency s. 182: no consideration s. 185, principal indemnifies s. 222–223" · "Bailment s. 148: bailor, bailee, prudent care s. 151, possession only" · "No consideration: love and affection s. 2]
+[MIND MAP ON SCREEN: centre "B08: contract, agency, bailment" · "Contract: s. 2(h), s. 10: offer + acceptance, free consent, competent, consideration, lawful object · writing not needed" · "Void: minor, drunk · minor's necessaries from property" · "Agency s. 182: no consideration s. 185, principal indemnifies s. 222–223" · "Bailment s. 148: bailor, bailee, prudent care s. 151, possession only" · "No consideration: love and affection s. 25(1), agency"]
 N062: Tomorrow Somappa will come back, sober, and he wants eight lakh. Our manager Gowri will put a whole heap of papers in front of him. One of them must have a stamp. When do we put it on: before he signs, or can it wait until next week?
 N063: Thimmaiah puts a glass of buttermilk next to the sleeping man. And he puts the pen back into his own pocket.
 
@@ -443,7 +443,7 @@ N055: When the bank takes the goods into its hands. And the last. Which paper do
 (pause 5 seconds)
 N056: A trust receipt.
 N057: Mailari has understood it better than his father. Our bricks are here, and they are promised to the bank. The aunt's bangles are there, and they are promised too. If you have it, it is a pledge. If I have it, it is the long word.
-[MIND MAP ON SCREEN: centre "B09: pledge and hypothecation" · "Pledge s. 172: bailment as security · pawnor / pawnee · bank has it, borrower owns it" · "Delivery s. 149: actual or keys, attornment, document of title" · "Default: sue, or sell after notice s. 176" · "Trust receipt: goods released, held in trust" · "Hypothecation, SARFAESI s. 2(1)(n): borrower has and owns · stock, machines, vehicles, future goods · possession taken → like ]
+[MIND MAP ON SCREEN: centre "B09: pledge and hypothecation" · "Pledge s. 172: bailment as security · pawnor / pawnee · bank has it, borrower owns it" · "Delivery s. 149: actual or keys, attornment, document of title" · "Default: sue, or sell after notice s. 176" · "Trust receipt: goods released, held in trust" · "Hypothecation, SARFAESI s. 2(1)(n): borrower has and owns · stock, machines, vehicles, future goods · possession taken → like a pledge · secret sale: recall, seize, police"]
 N058: One thing is still open from last time. He owes us money, and we happen to have his cheque in our hands. May we keep it? Think about it on the way back.
 N059: Somappa gives each of you a brick to take home. It is hot, and it is hypothecated, so please bring it back.
 
@@ -543,7 +543,7 @@ N058: The debtor, the creditor, then the oldest debt. And the last. Is a notice 
 (pause 5 seconds)
 N059: No. A signed paper is enough.
 N060: Before he goes, Irfan repeats it slowly. The bank may keep what it already has. It may count my money against my debt. When I pay, I say for which loan. Unpaid bills I can sign over. But my box is my box.
-[MIND MAP ON SCREEN: centre "B09b: lien, set-off, assignment" · "General lien s. 171: keep what came as banker, implied pledge · not: safe custody, locker, trust" · "Set-off: balance against due debt, same name, same right" · "Appropriation ss. 59–61: debtor, creditor, oldest" · "Assignment, TPA s. 130: book debts, claims · written + signed · notice not needed, but wise · only rights · life policy: Insurance Act s. 38" · "NSC pledged: ba]
+[MIND MAP ON SCREEN: centre "B09b: lien, set-off, assignment" · "General lien s. 171: keep what came as banker, implied pledge · not: safe custody, locker, trust" · "Set-off: balance against due debt, same name, same right" · "Appropriation ss. 59–61: debtor, creditor, oldest" · "Assignment, TPA s. 130: book debts, claims · written + signed · notice not needed, but wise · only rights · life policy: Insurance Act s. 38" · "NSC pledged: bank before nominee"]
 N061: Of the four charges only one is left, and it is the heaviest. Our manager Gowri's brother wants a loan on his house. But he wants to go on living in it. And he says, take the papers of the house, that will be enough. Is it?
 N062: Irfan drives off. On his van it says, tyres for every road. Thimmaiah notes the number, because the van is hypothecated too.
 
@@ -643,3 +643,4 @@ N059: Ambakka counts them on six guavas. One, you stay and promise. Two, you giv
 [MIND MAP ON SCREEN: centre "B09c: mortgage, TPA s. 58" · "Interest in immovable property · mortgagor / mortgagee" · "Simple: stays, personal promise, registered + 2 witnesses, sale by court" · "Equitable: title deeds, notified towns, suit for sale, 12 years" · "Usufructuary: possession + rents" · "Conditional sale: same document, foreclosure" · "English: absolute transfer, reconveyed" · "Anomalous: the rest"]
 N060: But suppose Raghavendra makes a colour copy of the folder, a very good one. And he takes it to a second bank across the street. How could that bank find out that we were first?
 N061: Thimmaiah gets a bag of guavas for the branch. Gowri may not have any, he says. Conflict of interest.
+

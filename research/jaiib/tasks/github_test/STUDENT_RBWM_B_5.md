@@ -434,7 +434,7 @@ N089: Twenty per cent. Three. Who always signs together with the student?
 (pause 5 seconds)
 N090: A parent.
 N091: Hanumappa puts his thumb under the paper. Then he asks Rahmath how long it takes to become a doctor. Four and a half years, she says. He nods. I have been breaking stones for thirty.
-[MIND MAP ON SCREEN: centre "B09b: education loan" · "India 10, abroad 20 lakh · priority up to 25" · "Margin: nil to 4 lakh · 5 % India · 15 % abroad" · "Security: none to 7.5 lakh (75 % guarantee) · above: collateral + future income · parent joint borrower" · "Pause: course + 1 year · then up to 15 years · simple interest · 1 % concession" · "CSIS: income 4.5 lakh, full interest in the pause · Vidyalaxmi: listed colleges, 8 lakh, 3 %" ]
+[MIND MAP ON SCREEN: centre "B09b: education loan" · "India 10, abroad 20 lakh · priority up to 25" · "Margin: nil to 4 lakh · 5 % India · 15 % abroad" · "Security: none to 7.5 lakh (75 % guarantee) · above: collateral + future income · parent joint borrower" · "Pause: course + 1 year · then up to 15 years · simple interest · 1 % concession" · "CSIS: income 4.5 lakh, full interest in the pause · Vidyalaxmi: listed colleges, 8 lakh, 3 %" · "Skill loan 7.5 lakh"]
 N092: A woman comes tomorrow with four gold bangles and wants cash for ten days. How much of their value may we lend her? Is it the same for a little gold and for a lot?
 N093: On the table lies the letter from the college. Hanumappa has left it there for us, so that we can read it too.
 
@@ -692,7 +692,7 @@ N087: One and a half to two. And number three. Which work does the central loan 
 (pause 5 seconds)
 N088: Marketing, looking for customers.
 N089: Suresh has his loan, and Nagesh too. In both files there is a note in Usha's handwriting. I have never seen you, it says, but I have the feeling that I know you.
-[MIND MAP ON SCREEN: centre "B10: journey of a file" · "Ask · test · decide · sign · pay · watch" · "Stand-alone (manager) · centralised RLPC: same rules, faster, no marketing" · "Due diligence: is it true? RERA, dealer's bill, no KYC by agents" · "FOIR = fixed payments ÷ net income, lower is better · DSCR 1.5 to 2, higher is better" · "KFS: simple, 3 working days, no hidden fee · APR = all in" · "Penal charges, not interest · papers in ]
+[MIND MAP ON SCREEN: centre "B10: journey of a file" · "Ask · test · decide · sign · pay · watch" · "Stand-alone (manager) · centralised RLPC: same rules, faster, no marketing" · "Due diligence: is it true? RERA, dealer's bill, no KYC by agents" · "FOIR = fixed payments ÷ net income, lower is better · DSCR 1.5 to 2, higher is better" · "KFS: simple, 3 working days, no hidden fee · APR = all in" · "Penal charges, not interest · papers in 30 days, else Rs 5,000 a day"]
 N090: One thing Usha did not tell us. She wrote, the rate is repo plus two and a half. Who decides what the repo rate is, and why must a loan hang on it?
 N091: The string of the file is torn. Rahmath ties a knot into it. The sixth, she says.
 
@@ -820,6 +820,7 @@ N081: Fifteen. Three. What does the negative carry in the M-C-L-R come from?
 (pause 6 seconds)
 N082: From the C-R-R, which earns nothing.
 N083: At noon there is pumpkin curry for everybody. Mr D'Costa brings the rice. Ten per cent of the plates are his, he says, that is the rule.
-[MIND MAP ON SCREEN: centre "B10b: rate and co-lending" · "MCLR (2016): cost of new funds + CRR carry + running costs + tenor" · "External benchmark: repo, T-bill · compulsory for individuals and MSMEs, floating" · "Rate = benchmark + spread · reset ≤ 3 months" · "EPI: any interval · EMI: monthly" · "Co-lending: bank's money + NBFC's reach, agreed before" · "Now: each ≥ 10 %, all loans, 15 days, 5 % loss guarantee · old: NBFC 20 %, prior]
+[MIND MAP ON SCREEN: centre "B10b: rate and co-lending" · "MCLR (2016): cost of new funds + CRR carry + running costs + tenor" · "External benchmark: repo, T-bill · compulsory for individuals and MSMEs, floating" · "Rate = benchmark + spread · reset ≤ 3 months" · "EPI: any interval · EMI: monthly" · "Co-lending: bank's money + NBFC's reach, agreed before" · "Now: each ≥ 10 %, all loans, 15 days, 5 % loss guarantee · old: NBFC 20 %, priority only"]
 N084: Look at the cards in your wallet until we meet again. With one card you spend your own money, and with the other one you spend ours. How do you know which is which?
 N085: Suresh asks for the recipe. Repo plus two and a half, says Rahmath, and salt.
+

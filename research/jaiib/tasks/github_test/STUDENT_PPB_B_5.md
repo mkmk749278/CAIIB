@@ -343,7 +343,7 @@ N063: All that is late, interest and principal, in all his loans. And the last. 
 (pause 6 seconds)
 N064: Minus what we have put aside for the bad loans.
 N065: Keerthana writes it into her book in her own way. One year in the first box, then the second, and the third one is for tears. If the security is gone, they fall faster. Nobody climbs up with half the money. Interest counts only when I can touch it. And the net is what still hurts.
-[MIND MAP ON SCREEN: centre "B10b: three boxes, two ratios" · "Substandard: up to 12 months · doubtful: D1 up to 1 yr, D2 1–3, D3 over 3 · loss: identified, not written off" · "Erosion: under 50 % → doubtful · under 10 % → loss" · "Upgrade: all arrears, all facilities" · "Income: standard accrual, NPA cash · memorandum · exception: deposits, NSC, KVP, policies" · "Gross ratio = gross NPA ÷ gross advances · net = − NPA provisions, never s]
+[MIND MAP ON SCREEN: centre "B10b: three boxes, two ratios" · "Substandard: up to 12 months · doubtful: D1 up to 1 yr, D2 1–3, D3 over 3 · loss: identified, not written off" · "Erosion: under 50 % → doubtful · under 10 % → loss" · "Upgrade: all arrears, all facilities" · "Income: standard accrual, NPA cash · memorandum · exception: deposits, NSC, KVP, policies" · "Gross ratio = gross NPA ÷ gross advances · net = − NPA provisions, never standard provisions"]
 N066: We kept saying that the bank puts money aside. But how much? For Channappa, in the first box, with good security. And how much for a loan that is in the last box?
 N067: Mister Inamdar takes his umbrella and leaves the boxes here. You will need them, he says. Nobody finds it funny.
 
@@ -740,6 +740,7 @@ N057: Three years, and two years. And the last. What does an A-R-C give besides 
 (pause 5 seconds)
 N058: Security receipts.
 N059: Siddappa and Mister Venkatramana talk on the stairs. So you buy sick loans, says the one, and I weld broken gates. We both live on things that somebody else has given up. If the bank gives me new dates, I am marked as sick for a while. And if it sells me, I belong to you. Better pay your instalment, says the man in the tie.
-[MIND MAP ON SCREEN: centre "B12b: second chance or sale" · "Resolution plan: regularise · restructure · new owner · sale · Rs 100 crore+: independent evaluation" · "Restructured → substandard at once · calamity: stays standard, +5 %" · "DCCO: infra 3 years, others 2 · CDR ended 2018" · "ARC: Companies Act, registered by RBI (SARFAESI s. 3), Rs 300 crore, 15 % · security receipts to qualified buyers" · "Bank to bank: old 24 months · toda]
+[MIND MAP ON SCREEN: centre "B12b: second chance or sale" · "Resolution plan: regularise · restructure · new owner · sale · Rs 100 crore+: independent evaluation" · "Restructured → substandard at once · calamity: stays standard, +5 %" · "DCCO: infra 3 years, others 2 · CDR ended 2018" · "ARC: Companies Act, registered by RBI (SARFAESI s. 3), Rs 300 crore, 15 % · security receipts to qualified buyers" · "Bank to bank: old 24 months · today buyer holds 6 months" · "Legal / non-legal"]
 N060: But one borrower does not talk, does not pay, and does not open the door. And his shop is mortgaged to us. Must we wait for a judge, or can we lock that shop ourselves?
 N061: Siddappa pays half an instalment on his way out. It is crumpled, and Gowri smooths every note with her hand.
+

@@ -22,7 +22,7 @@ def spoken(f):
             out.append(f'{m[1]}: {m[2]}')
         elif m := re.match(r'^(M\w*|R\w*\d\w*)\s*·\s*(.+)', l): out.append(f'{m[1]} (another voice): {m[2]}')
         elif l.startswith('>'):
-            if m := re.search(r'(?:^|·|>)\s*(?:\d+\s+)?M:\s*(.*?)(?=\s·\s(?:\d+\s+)?[A-Z]:\s|$)', l): out.append(f'[MIND MAP ON SCREEN: {m[1][:420]}]')
+            if m := re.search(r'(?:^|·|>)\s*(?:\d+\s+)?M:\s*(.*?)(?=\s·\s(?:\d+\s+)?[A-Z]:\s|$)', l): out.append(f'[MIND MAP ON SCREEN: {m[1][:2500]}]')
             if m := re.search(r'\bH:\s*([\d.]+)\s*s', l): out.append(f'(pause {m[1]} seconds)')
     return '\n'.join(out)
 

@@ -702,3 +702,4 @@ N083: Mr Anantha gets up, with dust on his nose. The flat is worth its price, he
 [MIND MAP ON SCREEN: centre "D15: what is it worth?" · "Cost · comparison · income (rent ÷ rate)" · "Yield = rent ÷ price" · "Land: market price, no wear · FSI" · "Belts: 100 %, 2/3, 1/2" · "Fields: sales, crop" · "Independent valuer, two from 50 crore"]
 N084: But the building loses value every year. How much is that in a year? And who pays for a new house one day?
 N085: Purushottam puts the marble in his pocket.
+

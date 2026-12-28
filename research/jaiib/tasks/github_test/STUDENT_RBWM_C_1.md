@@ -648,3 +648,4 @@ N075: Mylarappa scratches off the sticker. It was from his granddaughter, a smal
 [MIND MAP ON SCREEN: centre "C02c: machines without a bank" · "White: non-bank owns and runs, 1 : 2 : 3, Rs 100 crore, Indicash 2013, no charge" · "Brown: bank's name, rented machine" · "POS cash: Rs 2,000 · Rs 10,000 a month · 1 %" · "Strange sticker: stop, report" · "Merchant: KYC"]
 N076: And at night Zubeida gets a message, your account is blocked, press here. She presses. Who bears the loss? Think about it until our next class.
 N077: The goat now lies in front of the flour mill. There it is even cooler.
+
