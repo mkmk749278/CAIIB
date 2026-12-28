@@ -236,10 +236,10 @@
 
   function fourBoxes(filledCount, focusIdx = -1) {
     const boxes = [
-      { x: 90,  y: 120, title: "1. Borrowers",   body: ["Centre 0% · State BG 20%", "Big unrated 150%"], tone: "gold" },
-      { x: 660, y: 120, title: "2. Loan Types",  body: ["Retail 75% · Personal 125%", "Cards 150% · Housing by LTV"], tone: "teal" },
-      { x: 90,  y: 375, title: "3. Off-Balance", body: ["Financial 100% · Bid 50%", "Trade LC 20% · then × RW"], tone: "gold" },
-      { x: 660, y: 375, title: "4. Security",    body: ["Collateral: after haircut", "Guarantee: swaps weight"], tone: "teal" },
+      { x: 90,  y: 120, title: "1. Borrowers",   body: ["Centre 0%", "Big unrated 150%"], tone: "gold" },
+      { x: 660, y: 120, title: "2. Loan Types",  body: ["Retail 75% · Cards 150%"], tone: "teal" },
+      { x: 90,  y: 375, title: "3. Off-Balance", body: ["Amount × CCF × RW"], tone: "gold" },
+      { x: 660, y: 375, title: "4. Security",    body: ["Haircut · Swap weight"], tone: "teal" },
     ];
     let out = heading("Four Pieces · Credit RWA", C.gold, 78);
     boxes.forEach((b, i) => {

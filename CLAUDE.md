@@ -163,6 +163,7 @@ Never a new loose doc.
   in `video/stage/ORDER.txt` with Gemini (brief + email); if that lesson's stage audio is missing it says so on #244
   and Claude builds it (`tools/stage/stage_audio.py` + the OfficerOS closing clip). Claude sends the owner the master
   link; the owner uploads to YouTube.
+- **Before any master is dispatched after a hand edit (29 Dec 2026, two masters failed on small things, an hour each):** `pip install websockets`, fonts by `video/stage/_shared/ensure_fonts.sh`, then `CHROME_BIN=/opt/pw-browsers/chromium python3 tools/stage/checks/run_checks.py --bundle video/stage/<ID> --skip-cut --script <script_class.md> --out .cache/chk.json` (one minute) and `tools/stage/fit.js <ID>`.
 - **Look for AR and Module B on: the clean look of the FIRST A05 cut (owner, 2026-12-23 evening: "This is not a movie… animated characters also
   not good, keep simple things on screen, they have to understand concept… first cut is better").** Plain dark background, one idea at a time, large
   cards, balance, arrows and sums that build with the voice. No people, rooms, decoration or caption strip. Skill v3 section "Which look?"; reference
