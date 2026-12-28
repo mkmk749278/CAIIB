@@ -32,7 +32,7 @@ N005 · Own money forty crore. So at most two hundred and eighty crore borrowed.
 N006 · From the middle layer on, it is counted as in a bank, capital against risk-weighted assets. Fifteen per cent in all. And at least ten of it must be the good capital, Tier one.
 > 2 C: "MIDDLE LAYER and above: CAPITAL RATIO 15% · TIER 1 at least 10%"
 
-N007 · One question from an old paper. What is the minimum, Tier one and Tier two together? The answer key said twelve. It is fifteen.
+N007 · So what is the minimum, Tier one and Tier two together? You will often hear twelve. It is fifteen.
 > 2 C: "Tier 1 + Tier 2 = 15% (✗ 12%)"
 
 N008 · Where does the twelve come from then? From the gold loan companies. Their Tier one alone must be twelve. The total is fifteen for them too.
@@ -104,7 +104,7 @@ N027 · Now, bad loans. At our bank, a loan is bad if nothing has been paid for 
 N028 · The small ones on the ground floor got three steps. One hundred and fifty days, by March twenty twenty-four. One hundred and twenty, by March twenty twenty-five.
 > 4 C: "BASE LAYER steps: > 150 days (31 Mar 2024) · > 120 days (31 Mar 2025)"
 
-N029 · And ninety, by the thirty-first of March twenty twenty-six. This last date came six times in old papers. Today it is over, and ninety days holds for all.
+N029 · And ninety, by the thirty-first of March twenty twenty-six. So today ninety days holds for all.
 > 4 C: "> 90 days by 31 MARCH 2026 → today: in force for ALL"
 
 N030 · And for the good loans too, they must put something aside. Ground floor a quarter per cent. Middle floor, zero point four.

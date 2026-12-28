@@ -80,13 +80,13 @@ N018 · And now another one. Of its assets sixty per cent are loans. But of its 
 N019 · No. Both must be above fifty.
 > 4 C: "✗ both tests needed"
 
-N020 · Whoever is one needs a certificate. From whom, and under which law? This came three times. From the RBI, under section forty-five I-A of the RBI Act. Not the Banking Regulation Act.
+N020 · Whoever is one needs a certificate. From whom, and under which law? From the RBI, under section forty-five I-A of the RBI Act. Not the Banking Regulation Act.
 > 4 C: "CERTIFICATE OF REGISTRATION from RBI · s. 45-IA, RBI ACT, 1934 (✗ Banking Regulation Act)"
 
 N021 · And the RBI can take it away again. If the company stops its business, breaks the conditions, or hides its books. Then it may appeal within thirty days to the Central Government.
 > 4 C: "Cancelled by RBI, after a hearing · APPEAL: CENTRAL GOVERNMENT, 30 DAYS"
 
-N022 · There is a new exception, and it came up already. Some companies only move the money of one family. They take no money from the public, and they have no customers. The rule book calls it an N-B-F-C without public funds and customer interface. If their group stays below one thousand crore, they need no certificate.
+N022 · There is a new exception. Some companies only move the money of one family. They take no money from the public, and they have no customers. The rule book calls it an N-B-F-C without public funds and customer interface, in short, Type One. If their group stays below one thousand crore, they need no certificate.
 > 4 C: "TYPE I NBFC: no PUBLIC FUNDS + no CUSTOMER INTERFACE + group assets below ₹1,000 CRORE → no registration needed"
 
 N023 · But the RBI may still look at them, and punish them. The exemption isn't a hiding place.
@@ -131,7 +131,7 @@ N033 · Now to the floors. Eleven finance companies in Puttur, and one giant in 
 N034 · On the ground floor, the base layer, live the small ones. They take no deposits, and have less than one thousand crore.
 > 6 C: "BASE LAYER (BL): non-deposit-taking, assets BELOW ₹1,000 CRORE"
 
-N035 · One floor up, the middle layer. From one thousand crore on. And a company that takes deposits always lives here, even if it is tiny. Remember this sentence, it alone has decided many questions.
+N035 · One floor up, the middle layer. From one thousand crore on. And a company that takes deposits always lives here, even if it is tiny. Remember this sentence, it decides more cases than any number.
 > 6 C: "MIDDLE LAYER (ML): ₹1,000 CRORE and above · + EVERY DEPOSIT-TAKING NBFC, whatever its size"
 
 N036 · Above it the upper layer. Here something important has changed. Before, the RBI counted points, and the ten largest were always in. Since June twenty twenty-six it is simple. One lakh crore and more.
@@ -146,7 +146,7 @@ N038 · And right at the top there is a floor where nobody lives. The top layer 
 N039 · If several companies belong to one group, you add up their assets. Four companies with three hundred crore each are twelve hundred. So all of them live one floor higher.
 > 6 B: "4 × ₹300 crore = ₹1,200 crore → MIDDLE layer · group assets are ADDED"
 
-N040 · Now two from old papers. The first one takes no deposits, and has seven hundred and fifty crore. The second one takes deposits, and has eight hundred crore. On which floor does each live?
+N040 · Now two companies at the door. The first one takes no deposits, and has seven hundred and fifty crore. The second one takes deposits, and has eight hundred crore. On which floor does each live?
 > 6 C: "A: no deposits, ₹750 crore · B: takes deposits, ₹800 crore → layer?" · H: 10 s
 
 N041 · The first in the base layer. The second in the middle layer, because it takes deposits.
@@ -158,7 +158,7 @@ N041 · The first in the base layer. The second in the middle layer, because it 
 N042 · Some stay on the same floor for ever, no matter how big they grow. It depends on what they do.
 > 7 S: a house of four floors, some doors without stairs
 
-N043 · Always on the ground floor, four. The people-to-people platform, P-two-P. The account aggregator. The holding company of a bank. And the family company without public money and customers.
+N043 · Always on the ground floor, four. The people-to-people platform, P-two-P. The account aggregator. The holding company of a bank, the N-O-F-H-C. And the family company without public money and customers, Type One.
 > 7 C: "ALWAYS BASE: P2P · ACCOUNT AGGREGATOR (AA) · NOFHC (non-operative financial holding company) · Type I"
 
 N044 · Why are they allowed to stay below? Because they hardly risk anything of their own. The platform brings two people together. The aggregator only passes on account data, with permission.
@@ -173,7 +173,7 @@ N046 · And three can live on the middle or upper floor, but never on the ground
 N047 · All others go by their size.
 > 7 C: "By size: ICC, MFI, Factor, mortgage guarantee company"
 
-N048 · The account aggregator came five times. On which floor does it live, even with two thousand crore?
+N048 · And the account aggregator. On which floor does it live, even with two thousand crore?
 > 7 C: "Account aggregator, any size → layer?" · H: 5 s
 
 N049 · On the ground floor, the base layer.
@@ -209,7 +209,7 @@ N057 · And fourth, the aggregator. With your consent, and only with it, it brin
 N058 · And one more to remember. The factor, who buys unpaid bills, has a fifty-fifty rule of his own. Half of the assets and half of the income must come from factoring.
 > 8 C: "NBFC-FACTOR: at least 50% of assets AND 50% of income from factoring"
 
-N059 · And one rule for all kinds, it came three times. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system. They had three years for that, until the thirtieth of September twenty twenty-five. On the upper floor, seventy per cent of the branches had to be ready one year earlier.
+N059 · And one rule for all kinds. A finance company on the middle or upper floor with ten branches or more needs a core system, as a bank has. All branches linked on one central system. They had three years for that, until the thirtieth of September twenty twenty-five. On the upper floor, seventy per cent of the branches had to be ready one year earlier.
 > 8 C: "CORE SYSTEM (CFSS, like CBS): middle and upper layer, 10 OR MORE branches · by 30 September 2025"
 
 N060 · Kanakapura Finance is on the middle floor and has nine branches. In June it opens two more. Does it need the core system then? And how much may a family earn for a micro loan?

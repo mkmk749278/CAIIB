@@ -35,7 +35,7 @@ N006 · The Act is a little younger, from nineteen seventy-six, but it counts fr
 N007 · And whom are they for? The small farmer, the farm worker, the potter, the small shop. Of every hundred rupees of loans, seventy-five must go to the priority sector. With a normal bank it's forty.
 > 2 C: "PRIORITY SECTOR target: 75% (normal bank 40%) · small farmers, labourers, artisans, small entrepreneurs"
 
-N008 · And of course they take deposits from everybody. Once a paper had the sentence, they can't accept deposits from the public. That was the wrong one.
+N008 · And of course they take deposits from everybody, not only from farmers.
 > 2 C: "RRBs accept PUBLIC DEPOSITS ✓ · business: ss. 5(b), 6(1) BR Act, in the NOTIFIED AREA"
 
 
@@ -47,11 +47,11 @@ N009 · Now to the three letters. Whoever wants to found such a bank needs a big
 N010 · Not the RBI, and not the State. And because an Act made it, it is a statutory body, and not a company.
 > 3 C: "✗ RBI ✗ State Government · body corporate under a SPECIAL ACT (✗ company)"
 
-N011 · And the licence? Here two questions from old papers pull in different directions. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They draw their authority directly from the Gazette notification.
+N011 · And the licence? Here these banks are different from us. Section twenty-two, the licensing section of the Banking Regulation Act, doesn't apply to these banks. They draw their authority directly from the Gazette notification.
 > 3 C: "s. 22 licence does NOT apply to RRBs (s. 51 BR Act) → the GAZETTE notification establishes them"
 
-N012 · But if a question only wants to know who gives licences to banks, and the choices are the sponsor bank, NABARD and the RBI, then tick the RBI, as the old answer key does. Never the sponsor.
-> 3 C: "Asked 'who licenses?' (options: sponsor, NABARD, RBI) → old answer key: RBI · never the sponsor"
+N012 · But that is only for these banks. Who gives licences to banks in general? The RBI. Never the sponsor bank, and never NABARD.
+> 3 C: "Asked 'who licenses?' (options: sponsor, NABARD, RBI) → RBI · never the sponsor"
 
 N013 · And who gives the money? Of every hundred rupees of capital, the Central Government gives fifty. The sponsor bank thirty-five. The State Government fifteen.
 > 3 C: "CAPITAL: CENTRAL GOVERNMENT 50% · SPONSOR BANK 35% · STATE GOVERNMENT 15%"
@@ -98,7 +98,7 @@ N024 · A sponsor doesn't only pay. It trains the people, and it helps with advi
 N025 · And it looks over its shoulder. It watches how things go, inspects and audits. But this doesn't replace the inspection of the RBI.
 > 5 C: "s. 24A: sponsor MONITORS, inspects, internal audit · RBI's own inspection remains"
 
-N026 · And it chooses the chairman. This is asked, and many people tick the Government. The sponsor bank appoints him, for up to five years.
+N026 · And it chooses the chairman. Many people think that the Government does it. No, the sponsor bank appoints him, for up to five years.
 > 5 C: "CHAIRMAN: appointed by the SPONSOR BANK, up to 5 YEARS (✗ Government ✗ RBI)"
 
 N027 · If he is one of its own officers, it asks NABARD first. If he comes from outside, the Central Government must agree first.
@@ -125,7 +125,7 @@ N032 · The two from the Central Government sit for three years, and at most for
 N033 · You know this from the other banks. If someone is absent without leave more than three meetings in a row, he is out. And decisions are taken by majority.
 > 6 C: "Absent without leave from MORE THAN 3 consecutive meetings → seat vacant"
 
-N034 · And because the exam likes to turn these two round, once more. Rules are made by the Central Government. Regulations by the Board, when the Government has agreed, and after a talk with NABARD and the sponsor.
+N034 · These two are easily turned round, so once more. Rules are made by the Central Government. Regulations by the Board, when the Government has agreed, and after a talk with NABARD and the sponsor.
 > 6 C: "RULES: Central Government (s. 29) · REGULATIONS: the BOARD, with Central Government's previous sanction (s. 30)"
 
 N035 · How many people does the RBI send to this Board? And how much of the capital does it hold?

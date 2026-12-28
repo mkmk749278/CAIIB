@@ -23,7 +23,7 @@ N003 · When may the Government do it? What happens to the deposits, and to the 
 
 ## Twice is enough
 
-N004 · The section is thirty-six A-E of the Banking Regulation Act. If they give you amalgamation, moratorium and merger next to it, then this one is the acquisition of a bank by the Government.
+N004 · The section is thirty-six A-E of the Banking Regulation Act. It has nothing to do with a merger or a moratorium. This is the Government, buying a bank.
 > 2 C: "s. 36AE, BR ACT: ACQUISITION of a bank's undertaking by the CENTRAL GOVERNMENT (✗ amalgamation ✗ moratorium)"
 
 N005 · Undertaking, that means the whole business, with everything in it. The branches, the loans, the deposits, the debts.
@@ -50,7 +50,7 @@ N010 · No. Once is not enough.
 N011 · There is one day on which everything changes hands. The law calls it the appointed day. In the morning the bank belongs to its shareholders, and in the evening to the Government.
 > 3 C: "APPOINTED DAY: assets and liabilities VEST in the Central Government"
 
-N012 · Or it goes to another bank at once, if the Government says so. In a real question, the Government did not want to keep the bank and gave it straight to a public sector bank. Is this allowed? Yes. This one is then called the transferee bank.
+N012 · Or it goes to another bank at once, if the Government says so. It need not keep the bank even for a day, it can give it straight to a public sector bank. This one is then called the transferee bank.
 > 3 C: "… or directly in a TRANSFEREE BANK"
 
 N013 · Seethamma's cousin has a deposit there. Will she get her money? Yes. Every contract lives on, as if nothing had happened. Only another name stands on the door.

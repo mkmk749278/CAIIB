@@ -29,7 +29,7 @@ N004 · This is the call money market. Banks lend to each other there without se
 N005 · Until tomorrow, that is call money. One day. From two to fourteen days, it is notice money. And from fifteen days up to one year, term money.
 > 2 C: "CALL: overnight, 1 day · NOTICE: 2 to 14 days · TERM: 15 days to 1 year"
 
-N006 · One old answer key says that call money is from one to fourteen days, and notice money from fifteen days. That is wrong. Call is one night.
+N006 · So call is one night, and only one. The fourteen days belong to notice money.
 > 2 C: "✗ 'call = 1 to 14 days' · ✓ call = overnight"
 
 N007 · How much may a bank borrow there? The commercial banks set the limit in their own Board, since twenty twenty-three. The small finance banks may do this too now, but only since the thirtieth of November twenty twenty-six. All of it stays inside the RBI's ceiling for debts between banks.
@@ -56,7 +56,7 @@ N012 · And when a big company does the same, without going to a bank at all, it
 N013 · They ask for the figures of both again and again, and the good thing is, they are nearly the same. The smallest piece is five lakh, and then always five lakh more. From seven days up to one year. And both come only in demat form, on the computer. There is no paper any more.
 > 3 C: "BOTH: ₹5 LAKH and multiples · 7 DAYS to 1 YEAR · DEMAT form only"
 
-N014 · Earlier a C-D began at one lakh. And if an option says that commercial paper runs up to three years, it is wrong.
+N014 · Earlier a C-D began at one lakh. And commercial paper never runs for longer than one year.
 > 3 C: "Old CD minimum: ₹1 lakh · ✗ CP up to 3 years"
 
 N015 · So who may issue a C-D? The normal banks, the regional rural banks and the small finance banks. And one exception to remember. The big financial institutions, like NABARD, may give out a C-D as well, but a long one. From one year up to three.
@@ -101,7 +101,7 @@ N026 · With all these papers somebody borrows money, and the interest rate can 
 N027 · Between two private people, such a contract can be a wager, and a court does not help you with a wager. So the RBI Act says in section forty-five V, it is valid if at least one of the two is a bank or somebody else under the eye of the RBI.
 > 4 C: "s. 45V: valid if at least ONE party is RBI, a scheduled bank or an agency regulated by RBI"
 
-N028 · And who sets the rules for all this, for call money and C-D and derivatives? The RBI, by section forty-five W of the RBI Act. One answer key said, section forty-five M-A of the Banking Regulation Act. Don't believe it.
+N028 · And who sets the rules for all this, for call money and C-D and derivatives? The RBI, by section forty-five W of the RBI Act. So look for it in the RBI's own Act, not in the Banking Regulation Act.
 > 4 C: "s. 45W, RBI ACT: policy and directions on interest rates, money market, FX, derivatives · ✗ 's. 45MA, BR Act'"
 
 N029 · Only what is traded and settled on the stock exchange stays with SEBI.
@@ -140,7 +140,7 @@ N038 · What is not insured? The money of governments, ours and foreign ones. Th
 
 ## Who stands behind it?
 
-N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corporation? One paper asked who runs it, and offered the Finance Ministry and the insurance regulator. It is neither. All its shares belong to the RBI, and the chairman of its Board is the Governor or a Deputy Governor.
+N039 · So who is this DICGC, the Deposit Insurance and Credit Guarantee Corporation? It is not the Finance Ministry, and not the insurance regulator. All its shares belong to the RBI, and the chairman of its Board is the Governor or a Deputy Governor.
 > 6 C: "DICGC: statutory corporation (DICGC Act, 1961) · 100% owned by RBI · chair: RBI Governor or a DEPUTY GOVERNOR"
 
 N040 · Its directors are appointed for three years, and may serve six at most. And it keeps three separate funds: one for deposit insurance, one for credit guarantees, and one general fund.
@@ -191,7 +191,7 @@ N052 · Seethamma has gone, and she is content. But Mubina is not. An insurance 
 N053 · You compare the best capital, tier one, with everything that the bank has lent or promised, its total exposure, without any weighting for risk. This is the leverage ratio. The world rules of Basel ask for three per cent. In India, three and a half per cent is the minimum for a normal bank. For the biggest ones it is four.
 > 8 C: "LEVERAGE RATIO = TIER 1 capital ÷ total EXPOSURE · India: 3.5% · D-SIBs: 4% · (world minimum 3%)"
 
-N054 · Careful with this word if the question is about an ordinary company. There leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. Look at what they give you in the question.
+N054 · Careful with this word if the question is about an ordinary company. There leverage means something else. You divide all assets by the owners' equity, which is the equity multiplier. Or the debt by the owners' equity. So first look whose leverage it is.
 > 8 C: "Company accounts: EQUITY MULTIPLIER = assets ÷ equity · DEBT-EQUITY = debt ÷ equity · DEBT-ASSETS = debt ÷ assets"
 
 N055 · A normal bank has tier one capital of seven hundred crore, and a total exposure of seventeen thousand five hundred. Is it enough?

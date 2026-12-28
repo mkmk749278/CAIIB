@@ -23,7 +23,7 @@ N003 · Half true, says Mubina. You have two masters. Today we look at both of t
 
 ## Society, and bank
 
-N004 · We are a company, with shareholders. A cooperative bank isn't a company, it is a cooperative society. In the exam they ask it just like that, what kind of organisation is it?
+N004 · We are a company, with shareholders. A cooperative bank isn't a company, it is a cooperative society.
 > 2 C: "Legal form of a co-operative bank = CO-OPERATIVE SOCIETY (✗ company)"
 
 N005 · And where does it get its birth certificate? If it works in one state only, from the State, under the State's own law. If it works in more than one, then under the Multi-State Co-operative Societies Act of two thousand two.
@@ -107,7 +107,7 @@ N027 · And sitting on two chairs is not allowed. With one exception, and it is 
 N028 · If the Board fails, the RBI can send it home. At a bank registered under the law of one State, it talks to the State Government first.
 > 5 C: "RBI may SUPERSEDE the Board · state-registered bank: CONSULT the State Government"
 
-N029 · And its balance sheet? In the form of the third schedule of the Banking Regulation Act. Just like ours. There is also a Schedule Three in the Companies Act, and it's waiting for you in the options.
+N029 · And its balance sheet? In the form of the third schedule of the Banking Regulation Act. Just like ours. The Companies Act has a Schedule Three as well, but that one is for other companies.
 > 5 C: "Accounts: THIRD SCHEDULE, BR ACT (s. 29 + s. 56) · ✗ Schedule III, Companies Act"
 
 N030 · Even the Bankers' Books Evidence Act of eighteen ninety-one applies to them. A certified copy from the ledger counts in court.

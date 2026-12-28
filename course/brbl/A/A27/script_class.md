@@ -29,13 +29,13 @@ N004 · For this there is a council. The Financial Stability and Development Cou
 N005 · In two thousand eight a committee under Raghuram Rajan wrote a report about how finance in India should be reformed. One of its ideas was this council.
 > 2 C: "Idea: RAGHURAM RAJAN Committee, 2008"
 
-N006 · The Government set it up in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee. The council took its place.
+N006 · The Government set it up in December twenty ten. Before that there was an older body, with a very long name, the High Level Coordination Committee on Financial Markets. The council took its place.
 > 2 C: "Set up: 30 DECEMBER 2010 · replaced the HIGH LEVEL COORDINATION COMMITTEE on Financial Markets (HLCCFM)"
 
-N007 · Now the most important trap. Did Parliament make a law for it? No. The Government set it up by a simple notification. So the council isn't a statutory body. Three times a paper asked which sentence was wrong, and this was the one.
+N007 · Now be careful. Did Parliament make a law for it? No. The Government set it up by a simple notification. So the council isn't a statutory body.
 > 2 C: "NOT a STATUTORY body: set up by a Government NOTIFICATION, no Act of Parliament"
 
-N008 · And who is its promoter? A strange word for a council, but it was asked twice. The Government of India. Not the RBI.
+N008 · And who is its promoter? A strange word for a council. The Government of India. Not the RBI.
 > 2 C: "PROMOTER: GOVERNMENT OF INDIA (Ministry of Finance) · ✗ RBI ✗ SEBI"
 
 N009 · At the head of the table sits the Finance Minister of the Union. Around the table sit the heads of the regulators, and the secretaries of the ministries.
@@ -62,7 +62,7 @@ N014 · They see to it that the regulators don't work against each other.
 N015 · And because the name also says development, they should bring finance to everybody, so that more people have an account, and more people understand what they sign.
 > 3 C: "4. Development of the sector · FINANCIAL LITERACY · FINANCIAL INCLUSION"
 
-N016 · And now comes what they don't do. Here the points are lost. They don't set the repo rate. That's for the six people of the Monetary Policy Committee.
+N016 · And now comes what they don't do. They don't set the repo rate. That's for the six people of the Monetary Policy Committee.
 > 3 C: "✗ REPO RATE, monetary policy → RBI / MPC"
 
 N017 · They don't manage the liquidity, they don't bring money into the market or take it out. That's for the RBI, each day. And they don't inspect a single bank. That's for the RBI's own Board for Financial Supervision.
@@ -74,7 +74,7 @@ N018 · Four things. Bring the regulators together. Watch the large groups. Mana
 N019 · Managing the liquidity.
 > 3 C: "✗ Managing liquidity"
 
-N020 · One old answer key said that financial stability wasn't its work. But it is in the name. Don't let that confuse you.
+N020 · And financial stability, is that its work? Of course. It is in the name.
 > 3 C: "Financial stability = the FIRST job of the FSDC"
 
 
@@ -89,7 +89,7 @@ N022 · Big table, the minister. Small table, the Governor. If you take only one
 N023 · Who else sits there? The heads of SEBI, of insurance, of pensions. The head of the insolvency board, and of the authority for GIFT City. And several secretaries of the Government, with its chief economic adviser.
 > 4 C: "Members: heads of SEBI, IRDAI, PFRDA, IBBI, IFSCA · secretaries (Finance, DEA, DFS, Revenue, MCA, MeitY) · CHIEF ECONOMIC ADVISER"
 
-N024 · And who does the office work? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, in the Ministry of Finance.
+N024 · And who does the office work? This is the secretariat. For the small table, a department of the RBI. For the big one, the Department of Economic Affairs, D-E-A, in the Ministry of Finance.
 > 4 C: "SECRETARIAT: big table = Ministry of Finance (DEA) · small table = RBI, Financial Stability Department"
 
 N025 · Under the small table there are working groups. One helps the regulators with technical questions. One is for financial inclusion and literacy, and a deputy governor leads it. And one looks only at the large groups.
@@ -210,7 +210,7 @@ N059 · And three things that the council never does?
 > 8 C: "FSDC never → 3?" · H: 9 s
 
 N060 · The repo rate, the liquidity, and inspecting a single bank.
-> 8 M: "FSDC: Dec 2010, Rajan Committee, replaced HLCCFM, NOT statutory, promoter Government of India, chair FM, secretariat DEA | does: stability, macro-prudential, conglomerates, coordination, literacy | not: repo, liquidity, inspection | Sub-Committee: RBI Governor | s. 45Y Joint Committee: statutory, 7, 3 months, binding"
+> 8 M: "FSDC: Dec 2010, Rajan Committee, replaced the High Level Coordination Committee, NOT statutory, promoter Government of India, chair FM, secretariat DEA | does: stability, macro-prudential, conglomerates, coordination, literacy | not: repo, liquidity, inspection | Sub-Committee: RBI Governor | s. 45Y Joint Committee: statutory, 7, 3 months, binding"
 
 N061 · And now something larger. You have finished the first module. The RBI and its powers, licence and owners, deposits and accounts, control and mergers, the State Bank and the small ones, finance companies and reforms. Take a sheet tonight and write down what you still know of each.
 > 8 C: "Module A done: one sheet from memory, all topics · then look up the gaps"

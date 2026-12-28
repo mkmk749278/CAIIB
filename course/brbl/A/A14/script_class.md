@@ -29,7 +29,7 @@ N004 · A shop may draw its balance sheet nearly as it likes. A bank may not. Th
 N005 · And the form is at the end of the Act, in the Third Schedule. Form A is the balance sheet. Form B is the profit and loss account.
 > 2 C: "THIRD SCHEDULE: FORM A = Balance Sheet · FORM B = Profit and Loss Account"
 
-N006 · This is asked in nearly every exam, in many different ways. Which Act, which section, which schedule. Section twenty-nine, Third Schedule. Say it once aloud.
+N006 · Which Act, which section, which schedule? You will need all three. Section twenty-nine, Third Schedule, Banking Regulation Act. Say it once aloud.
 > 2 C: "Section 29 · Third Schedule"
 
 N007 · Each form has numbered pages attached to it, and these are called schedules too. Don't let that confuse you. From one to twelve they belong to the balance sheet. From thirteen to sixteen to the profit and loss account.
@@ -53,7 +53,7 @@ N012 · A bank has given a guarantee of fifty lakh for a builder. In which sched
 N013 · In the twelfth. And fourteen belongs to the profit and loss account, to form B.
 > 2 C: "Schedule 12 · Form B"
 
-N014 · And one more name from the balance sheet. The capital that the owners paid in, and the profit which was kept in the bank over the years, the retained earnings. Together, this is the shareholders' equity. That was a real question too.
+N014 · And one more name from the balance sheet. The capital that the owners paid in, and the profit which was kept in the bank over the years, the retained earnings. Together, this is the shareholders' equity.
 > 2 C: "PAID-UP CAPITAL + RETAINED EARNINGS = SHAREHOLDERS' EQUITY (net worth)"
 
 N015 · And what belongs in which statement? In the balance sheet, there is what we have and what we owe. In the profit and loss account, what we earned and what we spent. If somebody says that the balance sheet shows only the assets, he has mixed them up.
@@ -83,7 +83,7 @@ N020 · Now the sheet is right. Who signs it? In Puttur it is first of all the m
 N021 · How many of them? At least three. If a bank has only three directors, or fewer, then all of them.
 > 4 C: "s. 29(2), INDIAN bank: MANAGER or principal officer + at least 3 DIRECTORS (all, if there are 3 or fewer)"
 
-N022 · Many answer keys simply say, three. That is half of it. The manager must sign too. If there is an option with the manager and three directors, then take this one.
+N022 · So three directors alone are only half of it. The manager must sign too.
 > 4 C: "✗ '3 directors' alone · ✓ manager + 3 directors"
 
 N023 · And the bank from Singapore? Its directors are far away. There the manager of its principal office in India signs.
@@ -131,7 +131,7 @@ N035 · If the RBI has a question about it, and the bank sends an answer, then t
 N036 · A regional rural bank sends one copy more, to NABARD.
 > 5 C: "Regional rural bank: a copy to NABARD too"
 
-N037 · Three sections stand in a row, and one exam wanted them sorted. Twenty-nine, you make the accounts. Thirty, somebody audits them. Thirty-one, you send them in.
+N037 · Three sections stand in a row, and they follow the work. Twenty-nine, you make the accounts. Thirty, somebody audits them. Thirty-one, you send them in.
 > 5 C: "s. 29: ACCOUNTS · s. 30: AUDIT · s. 31: SUBMISSION"
 
 
@@ -140,7 +140,7 @@ N037 · Three sections stand in a row, and one exam wanted them sorted. Twenty-n
 N038 · Everybody can read the balance sheet. But not everything is told in it. In Mangaluru, there is a dispute between a bank and its staff about the bonus. The union says, you have hidden reserves, show us. Have a guess. Must the bank do so?
 > 6 C: "Industrial dispute: 'Show us your secret reserves' → must the bank?" · H: 5 s
 
-N039 · No. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The industrial tribunal can ask the RBI, and what the RBI writes is final.
+N039 · No, says section thirty-four A. If it is about hidden reserves, or about provisions for bad loans, it need not show them. The industrial tribunal can ask the RBI, and what the RBI writes is final.
 > 6 C: "s. 34A: CONFIDENTIAL: undisclosed reserves, provisions for bad debts · the tribunal may ask RBI → its certificate is FINAL"
 
 N040 · That holds not only for private banks. The State Bank has this protection too, and so do the public sector banks, the rural banks, NABARD and others.

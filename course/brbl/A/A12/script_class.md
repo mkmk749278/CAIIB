@@ -95,7 +95,7 @@ N024 · These rules are for the ordinary commercial banks. Small finance banks, 
 N025 · A co-operative bank can do it as well, also with approval. It needs core banking, enough capital for its rules, and a net worth of fifty crore. If its licence asks for more than fifty, then that.
 > 4 C: "CO-OPERATIVE BANK, transactional: prior approval · core banking, IPv6-ready · minimum CRAR · net worth: ₹50 CRORE or the licence requirement, the HIGHER (31 March)"
 
-N026 · In old papers, the bank also had to have a capital ratio of ten per cent, and bad loans under seven per cent. This was the old list. If a question still has only the old figures, you know them.
+N026 · In old papers, the bank also had to have a capital ratio of ten per cent, and bad loans under seven per cent. This was the old list. Today neither of them decides.
 > 4 C: "Older list: CRAR ≥ 10% · net worth ₹50 crore · gross NPA < 7%, net NPA ≤ 3% · profit last year and in 3 of the last 4"
 
 N027 · Vikrant would like to make it easy. Whoever opens an account gets the app at once, whether she wants it or not. May he do it?
@@ -152,7 +152,7 @@ N042 · The bank has forty-five days to decide. If the money went abroad, sixty.
 N043 · Now the old rule, for everything up to the end of twenty twenty-six. There, one counted three working days. Whoever reported a third-party case by then paid nothing. From the fourth to the seventh day she paid a part, for a normal savings account at most ten thousand.
 > 5 C: "OLDER RULE (2017, transactions to 31 Dec 2026): ≤ 3 WORKING days: zero · 4 to 7: up to ₹5,000 (basic account), ₹10,000 (savings), ₹25,000 (big card / current) · credit in 10 working days"
 
-N044 · Three working days, the old one. Five calendar days, the new one. Look at the date in the question.
+N044 · Three working days, the old one. Five calendar days, the new one, from the first of January twenty twenty-seven.
 > 5 C: "Old: 3 WORKING days · new: 5 CALENDAR days"
 
 
@@ -167,7 +167,7 @@ N046 · He was a general manager in another bank, and he has never worked here. 
 N047 · Girija cannot write to him. If the bank wants to reject a complaint, or gives her only a part of it, the case goes to the Internal Ombudsman automatically. He looks at it before the answer goes out.
 > 6 C: "No direct complaints · every REJECTED or PARTLY resolved complaint goes to the IO automatically (within 20 days)"
 
-N048 · Can the bank overrule his decision? Only one person can, the director in charge of customer service. And there is no appeal against him. One paper asked just that. But the customer must be told that she can go on, to the RBI.
+N048 · Can the bank overrule his decision? Only one person can, the director in charge of customer service. And the bank cannot appeal against him. But the customer must be told that she can go on, to the RBI.
 > 6 C: "IO overruled only by the COMPETENT AUTHORITY (director in charge of customer service) · NO appeal against the IO · customer told: RBI Ombudsman"
 
 N049 · And this is the second door, the ombudsman of the RBI. It costs nothing. The scheme is new, since the first of July twenty twenty-six. Older complaints still go by the one from twenty twenty-one.

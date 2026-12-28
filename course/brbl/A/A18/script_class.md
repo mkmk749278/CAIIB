@@ -29,7 +29,7 @@ N004 · Think of a staircase with four steps. The higher you stand, the more exp
 N005 · On the lowest step stands Vikrant. The RBI wants to see a book, and doesn't get it. Up to twenty lakh rupees. And if you go on refusing, fifty thousand more for every day.
 > 2 C: "s. 46(2): BOOK or information not produced: up to ₹20 LAKH per offence + ₹50,000 a DAY"
 
-N006 · Vikrant goes pale. Two thousand, he says, in my old question paper it said two thousand rupees, and no prison. Yes, once. That was changed in twenty thirteen. If you find only the old sums in the question, take the two thousand. If twenty lakh is there, pick twenty lakh.
+N006 · Vikrant goes pale. Two thousand, he says, in my old question paper it said two thousand rupees, and no prison. Yes, once. That was changed in twenty thirteen. If you find only the old sums in a question, take the two thousand. If twenty lakh is there, pick twenty lakh.
 > 2 C: "Old paper: ₹2,000, no imprisonment → since 2013: ₹20 lakh + ₹50,000 a day"
 
 N007 · On the second step is a bank which was told not to take any new deposits, and took them all the same. The price is twice the deposits.
@@ -56,7 +56,7 @@ N013 · Eighty lakh.
 
 ## The sum with the days
 
-N014 · The third step often comes as a calculation. Let us take one from a real paper. The sum in question was one crore and thirty lakh. And it went on for fourteen days.
+N014 · The third step is a calculation. The sum in question was one crore and thirty lakh. And it went on for fourteen days.
 > 3 B: "Amount: ₹1.30 crore · continuing: 14 days"
 
 N015 · First you take it twice. Two crore sixty. Compare that with one crore, and take the bigger one. Two crore sixty.
@@ -86,13 +86,13 @@ N021 · On the first road, the RBI punishes by itself, without a court. Section 
 N022 · Then the bank must pay within fourteen days. If it doesn't, the RBI goes to the civil court, and the penalty is collected like a judgment.
 > 4 C: "Pay within 14 DAYS of the demand notice · otherwise through the principal CIVIL COURT, like a decree"
 
-N023 · The other road goes to the criminal court. But who may walk there? Not a customer who is angry, and not the police. Only an officer whom the RBI has authorised, and in writing. For some banks, NABARD has the same power.
+N023 · The other road goes to the criminal court, and it stands in section forty-seven. Who may walk there? Not a customer who is angry, and not the police. Only an officer whom the RBI has authorised, and in writing. For some banks, NABARD has the same power.
 > 4 C: "Road 2, s. 47: COURT, only on WRITTEN COMPLAINT by an authorised officer of RBI (or NABARD)"
 
 N024 · And now the important thing. If the RBI has punished you, no court can punish you for the same thing any more. And if the complaint is already in court, the RBI can't impose a penalty itself.
 > 4 C: "s. 47A(4): RBI penalty → NO court complaint for the same contravention · and the other way round"
 
-N025 · In the exam there was a pair of sentences. One, after a penalty of the RBI there is no complaint in court. Two, a court acts only if an RBI officer complains. Are both true? And is the second the reason for the first?
+N025 · Now two sentences. One, after a penalty of the RBI there is no complaint in court. Two, a court acts only if an RBI officer complains. Are both true? And is the second the reason for the first?
 > 4 C: "A: after s. 47A penalty, no court complaint · R: court acts only on RBI officer's complaint → ?" · H: 11 s
 
 N026 · Both are true. But the second does not explain the first. It's only that nobody is to be punished twice.
@@ -110,7 +110,7 @@ N029 · And everybody who works in a bank, from the chairman to the clerk, is a 
 
 ## The other two lists
 
-N030 · Two more price lists hang beside it. They look similar, but the numbers are smaller. And here the exam likes to mix them.
+N030 · Two more price lists hang beside it. They look similar, but the numbers are smaller. So always look first which Act is meant.
 > 5 S: three price lists side by side
 
 N031 · First the Reserve Bank of India Act. Whoever lies here on purpose can also go to prison for three years, and he pays a fine as well.

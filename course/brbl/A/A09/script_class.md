@@ -32,7 +32,7 @@ N005 · From his own relatives he may borrow, and from a bank. But not from Seet
 N006 · And if he hides his books under the bed? Then a court can let the police search for them. Who asks the court for it? An officer of the RBI, or an officer of the state. Both of them may.
 > 2 C: "s. 45T: search warrant · asked for by an authorised officer of RBI or of the STATE GOVERNMENT"
 
-N007 · Then there are the finance companies. Some of them, you know, may take deposits, if they have permission. But one thing they can never give you, a cheque book for it. Money that you take out by cheque, that is for banks.
+N007 · Then there are the finance companies. Some of them, you know, may take deposits, if they have permission. But one thing they can never give you, a cheque book for it. Money that you take out by cheque, that is for banks, says section forty-nine A.
 > 2 C: "s. 49A, BR Act: deposits WITHDRAWABLE BY CHEQUE: only …"
 
 N008 · Who else may do it? The RBI itself and the State Bank, and somebody whom the Central Government has named for it. The savings schemes of the government too, like the one at the post office.
@@ -41,7 +41,7 @@ N008 · Who else may do it? The RBI itself and the State Bank, and somebody whom
 N009 · An investment firm, XYZ Capital, opens accounts for its customers and gives them cheque books. It says, we have a very good lawyer. Is it allowed?
 > 2 C: "XYZ Capital: deposits with cheque books → allowed?" · H: 7 s
 
-N010 · No. Only if the Central Government had named it for that. This was a whole case in the exam.
+N010 · No. Only if the Central Government had named it for that.
 > 2 C: "s. 49A: not unless notified by the Central Government"
 
 N011 · And what if a finance company which may take deposits does not pay back at the end? There is a tribunal for company matters, the National Company Law Tribunal, or NCLT. It can order the company to pay, even if nobody has complained.
@@ -59,7 +59,7 @@ N013 · So Seethamma counts the notes on the table, fourteen thousand. Now, who 
 N014 · So we are the debtor, and she is the creditor. And when she takes a loan one day, it turns around. Then we are the creditor.
 > 3 C: "DEPOSIT: bank = DEBTOR, customer = CREDITOR · LOAN: bank = creditor, customer = debtor"
 
-N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor. One old answer key says trustee. As long as bailee is among the options, that is wrong.
+N015 · She takes a gold chain from her neck. Can you keep that for me as well? Now it is not money any more. We do not owe her a chain, we keep her chain, exactly this one, and we give it back. Then we are the bailee, and she is the bailor.
 > 3 C: "SAFE CUSTODY: bank = BAILEE, customer = BAILOR (Contract Act, s. 148) · ✗ trustee"
 
 N016 · And if she rents a locker, she puts the things in by herself. It is like a room which you rent. We are the lessor, the one who gives it on rent. She is the lessee.
@@ -74,7 +74,7 @@ N018 · A bailee, a creditor, and a debtor.
 N019 · How does such a relationship end? If the customer dies, if he is insolvent, or if it is proved that he is of unsound mind. If the bank itself is closed, or a company is dissolved. And of course if both agree, and he closes the account.
 > 3 C: "ENDS: death (company: dissolution) · insolvency · proved insanity · winding up of the bank · closing the account"
 
-N020 · But now a paper comes from a court. This man has debts, do not pay him his money. A garnishee order. Is it over between him and the bank? No. The money is only frozen. They put this among the options because it looks so dangerous.
+N020 · But now a paper comes from a court. This man has debts, do not pay him his money. A garnishee order. Is it over between him and the bank? No. It looks dangerous, but the money is only frozen.
 > 3 C: "GARNISHEE order (court), ATTACHMENT order (income tax): money FROZEN, relationship does NOT end"
 
 N021 · The tax office can freeze an account as well, and it goes further. The court takes what is in the account today. The tax office takes that, and also what comes in tomorrow.
@@ -167,7 +167,7 @@ N046 · And then the bank has three months at most to send it off. That is what 
 N047 · Can Seethamma still get it? Yes, also after twelve years, also after twenty. She goes to the bank in Mangaluru, not to the RBI. The bank pays her, and then it asks the fund to give it back. It may do that once a month, in the first ten working days.
 > 6 C: "Claim: ANY TIME, through the BANK · bank's refund claim: once a month, first 10 WORKING DAYS"
 
-N048 · And does it grow there? A little. Three per cent, simple interest. Before that it was three and a half, and at the beginning four. If they offer you SEBI as the manager of the fund, no. The RBI keeps it, and a committee named by the RBI looks after it.
+N048 · And does it grow there? A little. Three per cent, simple interest. Before that it was three and a half, and at the beginning four. And SEBI has nothing to do with it. The RBI keeps it, and a committee named by the RBI looks after it.
 > 6 C: "Interest from the Fund: 3% SIMPLE (since 11 May 2021; earlier 3.5%, 4%) · run by RBI and its committee, not SEBI"
 
 N049 · And what is it used for? The name says it, for the good of the depositors, so that they are educated and aware.
@@ -176,7 +176,7 @@ N049 · And what is it used for? The name says it, for the good of the depositor
 N050 · Now the questions with foreign money. Somebody has forgotten a dollar account. Does it travel in dollars? No. On the day when it goes, it is changed into rupees at the rate of that day. And if he comes later, the fund gives rupees back.
 > 6 C: "Foreign currency: converted to RUPEES at the rate on the DATE OF TRANSFER · refund by the Fund in rupees only"
 
-N051 · And travellers cheques, which nobody has ever used? They stay with the bank, since such a cheque has no expiry date. Some old answer keys say yes here, and they are wrong. But what is left on a prepaid card of the bank, that goes.
+N051 · And travellers cheques, which nobody has ever used? They stay with the bank, since such a cheque has no expiry date. But what is left on a prepaid card of the bank, that goes.
 > 6 C: "TRAVELLERS CHEQUES: NOT transferred (no maturity) · balance on a bank's PREPAID CARD: transferred"
 
 N052 · Two things must not be mixed with it. An account is called inoperative after only two years, but its money stays in the bank. And once a year, within thirty days after December, every bank sends the RBI a list of all accounts which have slept for ten years. That is section twenty-six of the Banking Regulation Act. The fund is in twenty-six A.

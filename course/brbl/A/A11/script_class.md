@@ -56,7 +56,7 @@ N013 · And what if somebody already had a loan, and then he becomes a director?
 N014 · Then a director of the bank says, my firm owes you two crore, let us give up half of it, the Board has voted for it. May the Board forget it?
 > 2 C: "Director's firm owes the bank ₹2 crore · the Board votes to forgive half → valid?" · H: 6 s
 
-N015 · No. A debt of a director or his firm may only be forgiven if the RBI has agreed before. Otherwise it is void, as if nobody had said it.
+N015 · No. A debt of a director or his firm may only be forgiven if the RBI has agreed before. Otherwise it is void, as if nobody had said it. That is section twenty A.
 > 2 C: "s. 20A: REMISSION of such a debt needs PRIOR APPROVAL OF RBI · otherwise VOID"
 
 N016 · And the wife of the finance chief? He is not a director at all. Here comes a new rule, from April twenty twenty-six. She is a related party. Such loans are not forbidden, but above a certain amount they need approval from the Board or a Board committee.
@@ -92,7 +92,7 @@ N024 · One thousand two hundred, and one thousand five hundred crore.
 N025 · Often several banks lend to one company. They do it together, as a consortium, or each one for itself. And what if the company tells each of them a different story? Therefore it must sign that the banks may share what they know about it. This goes before the duty of secrecy.
 > 3 C: "CONSORTIUM / MULTIPLE BANKING: borrower authorises banks to EXCHANGE credit information · periodic diligence reports"
 
-N026 · And the RBI can always step in. You know section twenty-one already. It says for what you may lend and how much, and with what margin and interest. And the same for guarantees. It is binding, and not advice. If a sentence in the paper says, only advice, this is the wrong one.
+N026 · And the RBI can always step in. You know section twenty-one already. It says for what you may lend and how much, and with what margin and interest. And the same for guarantees. And it is an order, not advice.
 > 3 C: "s. 21: purposes · margins · maximum advances · maximum guarantees · interest and terms → BINDING"
 
 
@@ -107,7 +107,7 @@ N028 · Not in the eyes of the law. The market value of the security must never 
 N029 · Next, a quick insurance point linked to small business loans. Sometimes a small firm depends entirely on one person who has the ideas and the customers. If he dies, the firm dies. So the firm takes a life insurance on him. That is keyman insurance.
 > 4 C: "KEYMAN INSURANCE: a business insures the life of a key person"
 
-N030 · And the money that comes then, is it free of tax, as in a normal life insurance? No. This one is taxed. That is the point they ask.
+N030 · And the money that comes then, is it free of tax, as in a normal life insurance? No. This one is taxed.
 > 4 C: "Keyman policy proceeds: NOT exempt from income tax (excluded from s. 10(10D) of the 1961 Act)"
 
 N031 · And now a cash credit, where the security moves every day, because it is stock on a shelf. A trader has stock worth two hundred and forty lakh, but forty lakh is unpaid stock and twenty lakh is old, unsaleable stock.
@@ -167,7 +167,7 @@ N046 · But there is a famous case, Corporation Bank against Gowda, from ninetee
 N047 · And how does a bank get to its price? Since April twenty sixteen it had to calculate what new money costs it today. Not the old deposits from five years ago. This is the MCLR, the marginal cost of funds based lending rate.
 > 6 C: "MCLR: Marginal Cost of funds based Lending Rate, since 1 APRIL 2016"
 
-N048 · It has four parts, and one paper asked which one does not belong there. What the new money costs, the marginal cost of funds. What the bank loses because it must keep cash with the RBI, the negative carry on CRR. What the bank itself costs to run, the operating cost. And a bit more for a longer time, the tenor premium.
+N048 · It has four parts. What the new money costs, the marginal cost of funds. What the bank loses because it must keep cash with the RBI, the negative carry on CRR. What the bank itself costs to run, the operating cost. And a bit more for a longer time, the tenor premium.
 > 6 C: "MCLR = 1. MARGINAL COST OF FUNDS · 2. negative carry on CRR · 3. OPERATING COSTS · 4. TENOR PREMIUM"
 
 N049 · And what is not in it? The risk of the customer himself. That comes on top, in the spread. So your neighbour with nine per cent is simply the smaller risk.
