@@ -1,6 +1,6 @@
 # C20 · "What each rupee costs" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 21 of 21 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 7 / 9 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.10 to C6.12 (cost of debt, preference shares, equity, retained earnings; CAPM, Gordon model, earnings yield).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Kuttalam: Ponnusamy, Sankari, aunt Valliammai, Arul, Thenmozhi, Isakki. Case: Tirumani Bank, Sattur: Subbulakshmi, Ezhil.
@@ -90,7 +90,7 @@ N019 · Be careful with one thing. The tax belongs only to the interest, not to 
 
 > 1 C: "tax only on the INTEREST"
 
-N020 · You receive ninety-five and give back a hundred and five after five years. How much is it for each year?
+N020 · Suppose you receive ninety-five rupees and pay back a hundred and five after five years. How much is that extra repayment cost each year?
 
 > 1 C: "received 95 · repay 105 · 5 YEARS: a year?" · H: 10 s
 
@@ -112,7 +112,7 @@ N024 · This is one of the mistakes that cost the most marks in this chapter. So
 
 > 1 C: "trap: tax on PREFERENCE DIVIDEND"
 
-N025 · A share of a hundred, a dividend of twelve, and ninety-six came in. Twelve by ninety-six is twelve and a half per cent.
+N025 · Take a preference share of a hundred rupees with a twelve-rupee dividend, where ninety-six rupees came in. Twelve divided by ninety-six is twelve and a half per cent.
 
 > 1 C: "Kp = DIVIDEND ÷ NET PROCEEDS = 12 ÷ 96 = 12.5%"
 
@@ -192,7 +192,7 @@ N043 · And if the dividend is given in per cent, it is per cent of the face val
 
 > 1 C: "DIVIDEND 12% of FACE VALUE 10 = Rs 1.20"
 
-N044 · In that exam sum, the price was ninety-eight and the growth four per cent, so one rupee twenty divided by ninety-eight plus four per cent gave only five point two two per cent.
+N044 · In a past exam sum with those numbers, the price was ninety-eight and growth was four per cent, so one rupee twenty divided by ninety-eight plus four per cent gave only five point two two per cent.
 
 > 1 C: "1.20 ÷ 98 + 4% = 1.22% + 4% = 5.22%"
 
@@ -304,7 +304,7 @@ N070 · Now read slowly. If a question says, the market risk premium is eight pe
 
 > 1 C: ""MARKET RISK PREMIUM 8%" → already Rm − Rf → do NOT subtract again"
 
-N071 · Safe six per cent, market risk premium eight per cent, beta one. What is it?
+N071 · The safe rate is six per cent, the market risk premium is eight per cent, and beta is one. What is the cost of equity?
 
 > 1 C: "Rf 6% · RISK PREMIUM 8% · BETA 1: Ke = ?" · H: 12 s
 
@@ -312,7 +312,7 @@ N072 · Fourteen per cent.
 
 > 1 C: "6 + 1 × 8 = 14%"
 
-N073 · And you can also turn the formula round to find beta. Cost of equity sixteen, safe six, market fourteen: that is ten above safe for the share and eight for the market, so ten divided by eight gives a beta of one point two five.
+N073 · And you can also turn the formula round to find beta. If cost of equity is sixteen, the safe rate is six, and the market return is fourteen, take six off both: sixteen minus six is ten for the share, and fourteen minus six is eight for the market, so ten divided by eight gives a beta of one point two five.
 
 > 1 C: "BETA = (Ke − Rf) ÷ (Rm − Rf) = 10 ÷ 8 = 1.25"
 
@@ -446,7 +446,7 @@ N103 · The tax shield. It belongs to debt.
 
 ## From memory
 
-N104 · Look away from the slate now.
+N104 · Now, without looking at any notes, let us check two formulas from memory.
 
 > 1 M: DEBT: interest × (1 − tax) ÷ net proceeds → PREFERENCE: dividend ÷ net proceeds, no tax → EQUITY: GORDON D1 ÷ P0 + g · EARNINGS EPS ÷ price · CAPM Rf + beta × (Rm − Rf) → brings more than it should: UNDERPRICED → RETAINED EARNINGS: never free
 
