@@ -95,7 +95,7 @@ N020 · Next, safe custody. Suppose a customer hands over share certificates or 
 
 > 1 C: "Safe custody: Bank = Bailee · Customer = Bailor (s. 148, Indian Contract Act, 1872)"
 
-N021 · Now suppose the customer hands it over with an instruction: hold these certificates for my granddaughter until she turns twenty-one. That is a specific trust, and the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. If a question leaves out bailee, trustee is the word it wants. Pawnee, pledger and mortgagee belong to loans.
+N021 · Now suppose the customer hands it over with an instruction: hold these certificates for my granddaughter until she turns twenty-one. That is a specific trust, and the bank acts as a trustee. So the first word for safe custody is bailee, and the second is trustee. If bailee is not on offer, take trustee. Pawnee, pledger and mortgagee belong to loans.
 
 > 1 C: "Safe custody: Bailee (or Trustee if entrusted under a trust) · Never pawnee, pledger, or mortgagee"
 
@@ -343,7 +343,7 @@ N077 · Proposal one, from Giridhar: buy and resell five hundred tonnes of cotto
 
 > 1 C: "1. Cotton bales vs gold bullion under s. 8?" · H: 8 s
 
-N078 · Reject the cotton bales, and allow the gold bullion. Cotton bales are movable goods, so trading in them is barred by section eight. Gold bullion is expressly excluded from goods under the explanation to section eight, and dealing in bullion is allowed under section six one. If you barred both, look again at the word goods.
+N078 · Reject the cotton bales, and allow the gold bullion. Cotton bales are movable goods, so trading in them is barred by section eight. Gold bullion is expressly excluded from goods under the explanation to section eight, and dealing in bullion is allowed under section six one. So the whole answer hangs on one small word, goods.
 
 > 1 C: "Cotton bales: barred (goods) · Gold bullion: allowed (excluded from 'goods' in s. 8)"
 
@@ -381,7 +381,7 @@ N086 · Hemavathi is a private banking company, incorporated under the Companies
 
 ## Five quick exam-style questions
 
-N087 · Now five rapid exam-style questions on points the case did not touch. First: section five b or five c, which one defines a banking company? And must a deposit always be repayable on demand?
+N087 · Now five quick questions on points the case did not touch. First: section five b or five c, which one defines a banking company? And must a deposit always be repayable on demand?
 
 > 1 C: "Q1. Section for banking? For banking company? Repayable only on demand?" · H: 10 s
 
@@ -427,7 +427,7 @@ N099 · Now put the pen down and picture the whole class on one page, in five pa
 
 > 1 M: centre "Banking & Bank Forms" · "1. Core Definition: s.5(b) public money, lending/investment, demand or otherwise; s.5(c) excludes own-trade" · "2. Counter Roles: deposit debtor, loan creditor, safe custody bailee/trustee, KYC AML/CFT, BSBDA" · "3. Permitted Business: BR & RBI Acts, s.6(1) M&A allowed, s.6(2) fence, no managing agent/sec-treasurer" · "4. Name & Bars: s.7 'bank' + 2 exemptions, s.8 no goods (shares/bullion out), s.9 property 7+5 yrs (own use out)" · "5. Legal Forms: SBI 1955 (Imperial Bank), 1970/1980 Acts, RRB 1976, 1959 repealed 2018, Companies Act, Co-ops"
 
-N100 · One small task before we meet again: Kumaradhara Bank will be a Companies Act company, so write down who stands above it as the referee, who owns that referee, and how much of Kumaradhara's deposits must sit idle with that referee.
+N100 · One small task before we meet again. Above Kumaradhara Bank stands a referee. Find out two things about it. Is it a government department or a company? And does it pay interest on the cash that a bank parks with it?
 
 > 1 C: "Your task: Who is the referee above Kumaradhara? Who owns it? What deposits sit idle there?" · H: 3 s
 

@@ -23,7 +23,7 @@ N003 · Why does the law look at a cake at all? Because a bank works with the mo
 
 ## How much may I own?
 
-N004 · Anasuya founds the bank, so she is the promoter. That is a word with a law behind it, and the paper has asked for it. A promoter is somebody who is named as one, in the prospectus or in the yearly return of the company.
+N004 · Anasuya founds the bank, so she is the promoter. That is a word with a law behind it. A promoter is somebody who is named as one, in the prospectus or in the yearly return of the company.
 > 2 C: "PROMOTER, Companies Act 2013, s. 2(69): (a) named in the prospectus or the annual return"
 
 N005 · Or somebody who has the company in his hand, as a shareholder, or as a director, or in some other way. Or somebody who sits at home and has no title at all, but the Board always does what he says.
@@ -62,7 +62,7 @@ N014 · This is about the rice mill now. The owner has a cheque in his pocket, s
 N015 · No. Whoever wants to have five per cent or more of a bank needs the prior approval of the RBI. Five per cent of the shares, or five per cent of the votes. Section twelve B.
 > 3 C: "s. 12B(1): 5% OR MORE of paid-up share capital or voting rights → PRIOR approval of RBI"
 
-N016 · Exactly five is already inside. Many old answer keys print more than five, and one even printed ten. The words in the law are, five per cent or more.
+N016 · Exactly five is already inside. Many old answer keys print, more than five. The words in the law are, five per cent or more.
 > 3 C: "Exactly 5% needs approval · keys that say 'more than 5%' or '10%' are wrong"
 
 N017 · The rice miller thinks for a moment. Then I take three, he says, and my wife takes three. That is an old trick, and the law knows it. It puts everything together, his own, that of his relatives and his firms, and of everybody who acts with him.
@@ -98,7 +98,7 @@ N025 · It would be, in a cloth shop. In a bank, nobody's voice counts for more 
 N026 · Here many books give ten per cent. Where does that come from? The Act itself starts with ten. But it lets the RBI go up to twenty-six. And in July twenty sixteen, the RBI did that, for everybody.
 > 4 C: "Act: 10%, RBI may raise it up to 26% → RBI raised it to 26% in July 2016"
 
-N027 · So an old paper says, ten per cent without permission, and up to twenty-six with permission. It sounds clever, and it is over. You do not need a new permission to vote with your shares, once you had the right to buy them.
+N027 · So the old answer, ten per cent without permission and up to twenty-six with permission, sounds clever, and it is over. You do not need a new permission to vote with your shares, once you had the right to buy them.
 > 4 C: "'10% without permission, 26% with' = OUTDATED"
 
 N028 · Mister Mehta owns twenty-four per cent of a bank, and all approvals are there. And Anasuya owns forty. With how much does each of them vote?
@@ -113,7 +113,7 @@ N030 · So keep the owning and the voting in two pockets. In the pocket for owni
 N031 · What about preference shares? You met them with the ladder. They get their dividend first, and normally they have no vote. In a usual company, they may vote after two years without a dividend. In a bank they may not, even then.
 > 4 C: "Preference shareholders of a bank: no general voting right, even if dividend is unpaid for 2 years"
 
-N032 · Is there a separate cap of ten per cent for their votes? No. That is an invention of some answer keys. The cap looks at all the votes together.
+N032 · Is there a separate cap of ten per cent for their votes? No. The cap looks at all the votes together, whatever kind of share they come from.
 > 4 C: "No separate 10% cap for preference shareholders"
 
 N033 · Two small rules are left at this table. Somebody goes to court and says, the shares in Vikrant's name are really mine. The court does not even listen. Whoever stands in the register is the owner.
@@ -134,7 +134,7 @@ N036 · Anasuya looks at the cake for a long time. Then she turns it around. And
 N037 · For some things, yes. The first door is the easiest. Everything that a bank may do anyway, it may also do through a subsidiary. The list from our first class, section six.
 > 5 C: "Subsidiary, door 1: business that a bank itself may do (s. 6(1))"
 
-N038 · The second door is a bank abroad. For that you need the RBI's permission before, in writing. The third is a company for credit information, the kind that knows who has paid his loans.
+N038 · The second door is a bank abroad. For that you need the RBI's permission before, in writing. The third is a credit information company, the kind that knows who has paid his loans.
 > 5 C: "Door 2: banking OUTSIDE India, prior written permission of RBI · Door 3: credit information company (CIC Act, 2005)"
 
 N039 · And the last is for things which nobody has thought of yet. Something that helps banking to spread, or is good for the public. Here even the RBI is not enough. It approves, and before that the Central Government must have agreed.

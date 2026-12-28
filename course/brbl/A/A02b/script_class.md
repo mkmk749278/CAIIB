@@ -125,7 +125,7 @@ N027 · Anasuya closes that page and opens her own cash sheet. I want people to 
 
 > 1 C: "How does a bank become a Scheduled Bank?"
 
-N028 · It is a list at the back of this very Act, the Second Schedule. The exam has asked for that number again and again, so keep it: the second. A bank that is on the list is a scheduled bank.
+N028 · It is a list at the back of this very Act, the Second Schedule. The second, not the first. A bank that is on the list is a scheduled bank.
 
 > 1 C: "Second Schedule, RBI Act 1934 (s. 42(6)) = Scheduled Banks"
 
@@ -315,7 +315,7 @@ N072 · Fifth, one for the calculator. The NDTL is twenty-four thousand crore ru
 
 > 1 C: "Exam Q5: NDTL ₹24,000 cr · CRR 3% · Daily min 90%?" · H: 20 s
 
-N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. In November the daily floor was still ninety-nine per cent, and the answer would be different. So always look at the date in the question.
+N073 · Three per cent is seven hundred and twenty crore. Ninety per cent of that is six hundred and forty-eight crore. In November the daily floor was still ninety-nine per cent, and the answer would be different. So first look for the date, then calculate.
 
 > 1 C: "CRR = ₹720 cr · Daily min (90%) = ₹648 cr"
 

@@ -57,7 +57,7 @@ N011 · There is also a duty that comes every year, fire or no fire. The RBI wri
 
 > 1 C: "Annual report to Central Govt · Trend and Progress of Banking in India"
 
-N012 · Must it write that report, or does it only like to? It must. And now a surprise. The order is not in its own Act, but in the red book, the Banking Regulation Act, section thirty-six. The question papers like that surprise.
+N012 · Must it write that report, or does it only like to? It must. And now a surprise. The order is not in its own Act, but in the red book, the Banking Regulation Act, section thirty-six.
 
 > 1 C: "Mandatory under BR Act, 1949 s. 36(2) (NOT RBI Act)"
 

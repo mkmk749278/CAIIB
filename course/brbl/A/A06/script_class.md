@@ -17,10 +17,10 @@ N001 · Anasuya comes in with a school notebook under her arm. On the first page
 N002 · Vikrant adds it up on his calculator. Six hundred crore, he says. For the licence we need one thousand. So we are not there yet. But let us see what this money is, what it must look like, and when you get something back from it.
 > 1 C: "How much money? · in what shape? · when do the owners get something back?"
 
-N003 · One thousand crore is what you remember from the licence. It must be paid-up, really on the table, and it must be equity with voting rights. No loan, and no promise. And if a paper calls it net worth, or net owned fund, it means the same thousand.
+N003 · One thousand crore is what you remember from the licence. It must be paid-up, really on the table, and it must be equity with voting rights. No loan, and no promise. Some call it net worth, or net owned fund. It is the same thousand.
 > 1 C: "Universal Bank: ₹1,000 crore initial paid-up voting equity capital / net worth"
 
-N004 · If the law wants one thousand, says Anasuya, why does your old book say five hundred? Because the book is from twenty sixteen. In the exam the old figure still stands among the options. You leave it there.
+N004 · If the law wants one thousand, says Anasuya, why does your old book say five hundred? Because the book is from twenty sixteen. The old figure may still stand among your options. You leave it there.
 > 1 C: "Old book (2016): ₹500 crore → today ₹1,000 crore"
 
 N005 · Two more things travel with the thousand. For the first three years, the bank must hold thirteen rupees of its own money for every hundred of risk that it takes. This is the capital ratio, the CRAR. And within six years its shares must be on the stock exchange.
@@ -29,7 +29,7 @@ N005 · Two more things travel with the thousand. For the first three years, the
 N006 · For the smaller hill, the Small Finance Bank, it is three hundred crore. Vikrant looks through his old papers and counts. They asked for this one figure more often than for anything else in the whole subject.
 > 1 C: "Small Finance Bank: ₹300 crore"
 
-N007 · So hold it well, because three old answers run around with it. One hundred, in the first rules. Two hundred, in the second. If the printed key says two hundred, the key is old.
+N007 · So hold it well, because two old answers run around with it. One hundred, in the first rules. Two hundred, in the second. If a printed key says two hundred, the key is old.
 > 1 C: "SFB: ₹100 cr (2014) → ₹200 cr (2019) → ₹300 cr (2025)"
 
 N008 · And one hundred and fifty is not old. It is for a city co-operative bank that turns into a Small Finance Bank. It may begin with that, and in five years it must stand at three hundred.
@@ -71,7 +71,7 @@ N018 · So with one thousand crore paid-up, how high may Anasuya's sign be? Go u
 N019 · Two thousand subscribed, and four thousand authorised. Not ten.
 > 2 C: "1,000 × 2 = 2,000 × 2 = 4,000"
 
-N020 · And now one down the ladder. This is a sum from a real paper. The authorised capital is ten crore. How much must be subscribed, and how much paid-up, at the least?
+N020 · And now one down the ladder. The authorised capital is ten crore. How much must be subscribed, and how much paid-up, at the least?
 > 2 C: "Authorised ₹10 crore → minimum subscribed? minimum paid-up?" · H: 10 s
 
 N021 · Five crore, and two and a half crore.
@@ -125,7 +125,7 @@ N034 · A bank from abroad has to put down more. Fifteen lakh, and with Mumbai o
 N035 · Now only one State, without the two cities. Think of a small bank in Lucknow. One lakh for the main office. For every other branch in the same district ten thousand, because that is next door. For every branch in another district of the State, twenty-five thousand.
 > 4 C: "One State, no Mumbai/Kolkata: ₹1,00,000 main office + ₹10,000 each, same district + ₹25,000 each, other districts"
 
-N036 · Do the one from the paper. The main office is in Lucknow, and there are two more branches, both in other districts of Uttar Pradesh.
+N036 · Now a bank with its main office in Lucknow. It has two more branches, both in other districts of Uttar Pradesh.
 > 4 C: "Lucknow + 2 branches in other districts of UP → minimum?" · H: 12 s
 
 N037 · One lakh fifty thousand. One lakh for Lucknow, and two times twenty-five thousand.
@@ -158,7 +158,7 @@ N045 · If there is already enough lying there, can somebody let it off the year
 N046 · Why does this money lie there at all? Think of the day when the foreign bank packs its suitcases. Then the people here to whom it owes something come first. All its creditors in India.
 > 4 C: "Foreign bank leaves: first charge on the deposit = all its creditors in INDIA"
 
-N047 · And today? The RBI asks a foreign bank for twenty-five million dollars for its branches. The lakhs are only for the exam.
+N047 · And today? The RBI asks a foreign bank for twenty-five million dollars for its branches. The lakhs still stand in the old section, and that is why a question can ask for them.
 > 4 C: "Operative today: US$25 million assigned capital for foreign bank branches"
 
 N048 · A foreign bank has offices in Mumbai and in Kolkata, and last year it made ten crore profit in India. What is its floor under section eleven? And how much of the profit goes to the RBI?

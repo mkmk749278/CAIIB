@@ -32,7 +32,7 @@ N005 · And clause c is the company that does it, the banking company. So b is t
 N006 · Then we begin on Friday, says Anasuya, and the letter of the RBI will come later. No, says Mubina. Not one deposit before the letter. No company may do banking in India without a licence from the RBI.
 > 2 S: Mubina stopping Anasuya from taking deposits early
 
-N007 · This is section twenty-two, and it stands in the red book, the Banking Regulation Act. The question nearly always gives you the right number with the wrong Act, the RBI Act. The RBI gives the licence, but the section is not in its own Act.
+N007 · This is section twenty-two, and it stands in the red book, the Banking Regulation Act. Careful, the RBI Act has a section twenty-two as well, but that one is about printing notes. The RBI gives the licence, but the section is not in its own Act.
 > 1 C: "Licence: s. 22(1) of the BANKING REGULATION Act, 1949 (not the RBI Act)"
 
 N008 · And what does the RBI look for, when it reads our form? Think like a widow who wants to bring her savings to us. Her first question is, will I get it back? In full, and on the day when I ask for it. That is the RBI's first question too.
@@ -60,7 +60,7 @@ N013 · It does not. The home country must not discriminate against Indian banks
 N014 · And when we have it, says Anasuya, it is ours for ever. Mubina shakes her head. The RBI can cancel it. When the bank stops doing banking. When it breaks a condition of the licence. Or when one of those checks is not true any more.
 > 3 C: "s. 22(4): RBI may cancel licence if business ceases, conditions breached, or s. 22(3)/(3A) fails"
 
-N015 · And if we only move our registered office from Karnataka to Kerala? No, that is not a reason to lose it. The paper likes to put it among the reasons.
+N015 · And if we only move our registered office from Karnataka to Kerala? No, that is not a reason to lose it. The bank is as sound in Kerala as it was in Karnataka.
 > 1 C: "NOT a ground: shifting the registered office from one State to another"
 
 N016 · Before the RBI cancels for a broken condition, it gives the bank a fair chance to put it right. But suppose that every day costs the depositors money. Then it need not wait.
@@ -140,7 +140,7 @@ N036 · There a finance company needs only five good years, and so does a microf
 N037 · How did this begin? The rules for new full banks came in twenty thirteen, and those for the small ones a year later. At first there was one last day, and after that the door was closed. Today you may apply on any day, for both. That is called on tap.
 > 1 C: "Universal: Feb 2013 → on tap Aug 2016 · SFB: Nov 2014 (₹100 cr) → on tap Dec 2019 (₹200 cr)"
 
-N038 · Today a small one needs three hundred crore. An urban co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. So if you see one of those two, leave it.
+N038 · Today a small one needs three hundred crore. An urban co-operative bank that wants to turn into one may start with one hundred and fifty. In the old rules it was one hundred, and then two hundred. Those two are gone.
 > 1 C: "SFB today (Nov 2025): ₹300 crore · urban co-operative bank converting: ₹150 crore · old: ₹100 cr (2014), ₹200 cr (2019)"
 
 N038a · What kind of company must it be? A public limited company, never a private one. And it may not set up any subsidiary, no daughter company at all.
@@ -296,7 +296,7 @@ N081 · Now look away from the screen. Somebody loses a licence, and somebody is
 > 1 C: "Cancelled → ? · Refused → ? · Universal Bank ₹? · SFB ₹?" · H: 15 s
 
 N082 · Lost: to the Central Government, thirty days. Refused: to the RBI's Central Board, one month. And one thousand crore for the full bank, three hundred for the small one.
-> 10 M: Full A05 Mind Map confirmed
+> 10 M: "The LICENCE, s. 22 BR Act | RBI checks: depositors paid in full · affairs · management · capital and earnings · foreign bank: fair to our banks | cancelled → Central Government 30 days · refused → RBI Central Board 1 month, again after 3 years · after it no CRR, SLR | Universal: ₹1,000 crore · 10 years · large industrial house ✗, only 10 % · promoter 40 % for 5 years → 26 % in 15 | Small Finance: ₹300 crore ( UCB ₹150 ) · 5 years · to Universal: ₹50,000 crore assets | branches, s. 23: yes before · 1 in 4 rural · outlet 4 hours, 5 days · RRB through NABARD | foreign: branches OR own company"
 
 N083 · Is there a shop near you with a bank's name on a small board? Look when it opens and when it closes. Then decide for yourself whether it counts, four hours on five days.
 > 1 C: "Your task: one BC point near you · 4 hours × 5 days?"

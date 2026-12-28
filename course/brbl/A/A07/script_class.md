@@ -38,7 +38,7 @@ N007 · And now the part that they ask. The lawyers and accountants would fill t
 N008 · The second thing that you want is that they do not sit there for their own shop. Somebody who has a big piece of a trading company, or works for one, would soon lend to it. So at least fifty-one per cent must be free of such ties.
 > 2 C: "Also at least 51%: no substantial interest in, not employee or manager of, not proprietor of a trading, commercial or industrial concern"
 
-N009 · Two kinds of business are exempt from this. A small-scale industry, and a company that works for charity and not for profit. So the owner of a small workshop is not shut out. That was a question once, who is not disqualified?
+N009 · Two kinds of business are exempt from this. A small-scale industry, and a company that works for charity and not for profit. So the owner of a small workshop is not shut out.
 > 2 C: "Exempt: SMALL-SCALE industrial concern · section 8 (old: section 25) non-profit company"
 
 N010 · And what is a big piece? The law calls it substantial interest. In a company, more than two crore rupees of its shares, or more than ten per cent of them. The smaller one of the two counts. And you add what the wife or husband and the minor children hold.
@@ -80,10 +80,10 @@ N020 · And how long may somebody sit on a plastic chair? If you sit for twenty 
 N021 · In a co-operative bank it is ten years, since the first of August twenty twenty-five. Before that, eight stood there too. And the eight years are not for the chairman and not for the whole-time directors. They have clocks of their own.
 > 3 C: "Co-operative bank: 10 years (since 1 Aug 2025; earlier 8) · chairman and whole-time directors: other rules"
 
-N022 · One old answer key says, there is no limit, only after nine years he is not independent any more. That is wrong for a bank. For all other companies there is a law for the independent director, somebody who has no ties with the company. He may stay for five years, and then one more term of five years. After that, he must stay away for three years.
+N022 · Do not carry this over to other companies. There the independent director, somebody who has no ties with the company, has a law of his own. He may stay for five years, and then one more term of five years. After that, he must stay away for three years. In a bank, an ordinary director has the eight, and that is all.
 > 3 C: "Companies Act s. 149: independent director 5 + 5 years, then 3 years away · bank director: 8 years"
 
-N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director counts as one of them. Older answer keys still say, only one.
+N023 · And who works there the whole day? Of the directors, a few are not only guests at the meeting. They run the bank every day, and these are the whole-time directors. A private bank needs at least two of them, and the Managing Director counts as one of them. In the older rule it was only one.
 > 3 C: "Private banks and Indian subsidiaries of foreign banks: at least 2 WHOLE-TIME DIRECTORS, incl. the MD and CEO (not payments banks, local area banks)"
 
 N024 · A lady has been an ordinary director for eight years, first in Mangaluru, and always in the same bank. She is brilliant. May she stay a ninth year?
@@ -137,7 +137,7 @@ N037 · And if he wants to teach at an evening school, without pay? He may ask t
 N038 · And for life? Mubina laughs. Five years, and then you look at him again. If he was good, he can have five more. But never more than five at a time.
 > 5 C: "Whole-time chairman / MD: not over 5 YEARS at a time · can be re-appointed"
 
-N039 · That is why the paper loves these two numbers together. The ordinary director, eight years without a break. The Managing Director, five years at a time. In one key they stood exactly the wrong way round.
+N039 · So keep the two clocks apart. The ordinary director, eight years without a break. The Managing Director, five years at a time.
 > 5 C: "Ordinary director: 8 continuous years · MD / whole-time chairman: 5 years at a time"
 
 N040 · When his time is over, does he take his umbrella and go? And who signs on the next morning? So he stays until the new one has come, if the RBI agrees. And if he falls ill or dies? Then somebody may stand in for him, for four months at most. For that too you need the RBI.
@@ -155,7 +155,7 @@ N042 · The RBI's prior approval is missing. And a whole-time Managing Director 
 N043 · Suppose the cousin is there after all, and he gives loans to everybody who buys tiles from him. The RBI thinks he is not fit. Can it send him home tomorrow?
 > 6 C: "Chairman or MD not fit and proper → what may the RBI do?"
 
-N044 · Not tomorrow. First it must listen to him, and also to the bank. That is the point which the paper asks. What must the RBI always do before it removes somebody? Give a chance to be heard.
+N044 · Not tomorrow. First it must listen to him, and also to the bank. The law calls it a reasonable opportunity of being heard. Without that, nobody is removed under section ten B.
 > 6 C: "s. 10B(6): first a REASONABLE OPPORTUNITY OF BEING HEARD, to the person and the bank"
 
 N045 · Then it writes to the bank, take another one. The bank has two months. If it does not do it, the RBI removes him and puts somebody else there.
@@ -191,7 +191,7 @@ N053 · Five, and three. Each of them at a time.
 N054 · And there is a third way for the RBI to come to the table. It does not remove anybody. It takes a chair, puts it beside the others, and says, this lady sits here from now on. She is an additional director.
 > 7 C: "ADDITIONAL DIRECTOR, s. 36AB: appointed by the RBI by order in writing"
 
-N055 · Why? Because it is in the interest of the depositors, the bank itself, or banking policy. Who appoints her? The RBI. Not the government, not the shareholders. That was asked just like that.
+N055 · Why? Because it is in the interest of the depositors, the bank itself, or banking policy. Who appoints her? The RBI. Not the government, not the shareholders.
 > 7 C: "In the interest of: the bank, its depositors, banking policy, the public"
 
 N056 · How long? As long as the RBI likes, but three years at the most, and then again if it is necessary. And if she decides something in good faith and it goes wrong, she is not liable for it.
@@ -212,7 +212,7 @@ N059 · Of ten.
 N060 · Now away from the big table, down to the staff. The cousin has a friend, and he would like to manage the whole bank for us as a company, for a share of the profit. In old India this was common. It was called a managing agent.
 > 8 C: "s. 10: a bank shall NOT employ or be managed by a MANAGING AGENT"
 
-N061 · Many of them sucked the companies dry. So it is forbidden. And there are three kinds of people whom a bank may not employ. Somebody who is insolvent, who could not pay his own debts. Somebody whom a criminal court has punished for a dishonest thing. The law says, an offence of moral turpitude.
+N061 · Many of them drained the companies. So section ten forbids it. And there are three kinds of people whom a bank may not employ. Somebody who is insolvent, who could not pay his own debts. Somebody whom a criminal court has punished for a dishonest thing. The law says, an offence of moral turpitude.
 > 8 C: "Not employ: INSOLVENT · convicted of an offence involving MORAL TURPITUDE …"
 
 N062 · And somebody who is paid by a share of the profit or by commission. Why? He would sell anything to anybody. But the bonus of the staff is allowed. And the broker, or the auctioneer, who sells something for the bank by contract, may have his commission.

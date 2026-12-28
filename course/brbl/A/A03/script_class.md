@@ -48,7 +48,7 @@ N009 · She tries one more door. A small private company gets many reliefs under
 
 > 1 C: "BR Act s. 49: Companies Act private-company exemptions do NOT apply to a private banking company"
 
-N010 · Does anybody at all escape this book? Yes, the small village society, the Primary Agricultural Credit Society, and the co-operative societies for long loans to farmers. But there is a price. They may not call themselves a bank, and nobody may draw a cheque on them.
+N010 · Does anybody at all escape this book? You met them in our first class. The small village society, the Primary Agricultural Credit Society, and the co-operative societies for long loans to farmers. But there is a price. They may not call themselves a bank, and nobody may draw a cheque on them.
 
 > 1 C: "BR Act s. 3: PACS & long-term agri co-ops excluded if no banking words & no cheque drawee role"
 
@@ -82,7 +82,7 @@ N017 · And if we fail next year, asks Mubina, who gets the forty? The other ban
 
 > 1 C: "s. 14: ABSOLUTE bar on charging unpaid capital (invalid; even RBI cannot certify)"
 
-N018 · Then on something else, says Anasuya. On everything that the bank owns, whatever it is on that day. That is called a floating charge. Here the law is a little softer. It is possible, but the RBI must first certify in writing that it does not hurt the depositors.
+N018 · Then on something else, says Anasuya. On everything that the bank owns, whatever it is on that day. That is called a floating charge. Here the law is a little softer, in section fourteen A. It is possible, but the RBI must first certify in writing that it does not hurt the depositors.
 
 > 1 C: "s. 14A(1): Floating charge needs PRIOR written RBI certificate (not detrimental to depositors)"
 
@@ -182,7 +182,7 @@ N041 · That was for the customers, says Anasuya. Now my old question, please. W
 
 > 1 C: "Statutory Liquidity Ratio (SLR) under BR Act s. 24"
 
-N042 · That is the Statutory Liquidity Ratio, SLR. Think of a morning when a rumour runs through the town and everybody wants his money. Then a bank needs things that it can turn into cash at once: cash itself, gold, and approved securities. The RBI fixes how much. It can go up to forty per cent of the liabilities, and since two thousand seven the law has no lowest figure.
+N042 · That is the Statutory Liquidity Ratio, SLR, section twenty-four. Think of a morning when a rumour runs through the town and everybody wants his money. Then a bank needs things that it can turn into cash at once: cash itself, gold, and approved securities. The RBI fixes how much. It can go up to forty per cent of the liabilities, and since two thousand seven the law has no lowest figure.
 
 > 1 C: "s. 24(2A): SLR ceiling = 40% of DTL in India · No statutory floor (removed in 2007)"
 
