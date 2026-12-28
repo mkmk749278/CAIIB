@@ -1,0 +1,68 @@
+{
+ "title": "CAIIB BFM Module C, Class 10: Stop-Loss, BPV, VaR, NOOPL, Gap Limits and Settlement Risk",
+ "intro": "By noon a government bond desk has lost ₹2 crore. Nobody cheated and nobody defaulted. Who has the power to stop the dealer, and at exactly which number?\n\nInside this class:\n• Why a trading desk can lose faster than any branch loan\n• Stop-loss: who sets it, who watches it, and the basis-point sum behind the trigger\n• Forex limits: overnight open position, aggregate and individual gaps\n• Replacement cost against full principal, Herstatt risk, CLS and the three DvP models\n• VaR in plain words, back-testing, stress testing and the square root of ten\n• A four-step desk case and four exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "₹2 crore gone by noon"
+  ],
+  [
+   "Chapter 1",
+   "Why a desk needs tighter brakes"
+  ],
+  [
+   "Chapter 2",
+   "Front, Mid and Back Office"
+  ],
+  [
+   "Chapter 3",
+   "Stop-loss and BPV"
+  ],
+  [
+   "Chapter 4",
+   "Forex limits before closing"
+  ],
+  [
+   "Chapter 5",
+   "When the other bank fails"
+  ],
+  [
+   "Chapter 6",
+   "VaR, back-testing, stress testing"
+  ],
+  [
+   "Exam cards",
+   "Seven rules, a case and four questions"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. South Bank, Coastal Bank and the people in the story are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or CCIL.\n\nNext in the Module C playlist: the bank's investment buckets, HTM, AFS and FVTPL.\n\n#CAIIB #BFM #TreasuryRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module C",
+  "treasury risk management",
+  "stop loss limit",
+  "basis point value",
+  "value at risk",
+  "NOOPL",
+  "aggregate gap limit",
+  "settlement risk",
+  "Herstatt risk",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "C",
+ "pinned": "A ₹50 crore bond book has Modified Duration 6 and a stop-loss of ₹75 lakh. How many basis points can yields rise before the desk must cut? Show your BPV first.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "₹2 crore gone\nby noon.",
+  "hand": "who stops the desk?",
+  "art": "40 bps",
+  "artsub": "where the fuse blows",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 10"
+  ]
+ }
+}
