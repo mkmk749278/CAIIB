@@ -25,7 +25,7 @@ Most companies have a third kind of money, preference shares. Nothing changes. T
 Before you begin, look at the debt. Is its cost given before tax or after tax? If before, take the tax off first. || step 1: DEBT before tax → × (1 − TAX)
 Here is one from the paper. Equity forty per cent, at fifteen. Preference shares twenty per cent, at ten. Debt forty per cent, at eight before tax. The tax rate is thirty per cent. || EQUITY 40% at 15 · PREFERENCE 20% at 10 · DEBT 40% at 8 before tax · TAX 30%
 First the debt. With thirty per cent tax, you keep seventy per cent of the cost, so eight times zero point seven is five point six. || 8 × 0.70 = 5.6%
-Now add. Two point two four for the debt, two for the preference shares, six for the equity. Ten point two four per cent. || 2.24 + 2.00 + 6.00 = 10.24%
+Now multiply each weight by its cost and add: forty per cent of five point six gives two point two four for the debt, two for the preference shares, and six for the equity. Ten point two four per cent. || 2.24 + 2.00 + 6.00 = 10.24%
 The tax touches only the debt. Not the preference shares, and not the equity. || TAX only on DEBT
 Now you, with paper. Equity fifty per cent, at sixteen. Preference ten per cent, at twelve. Debt forty per cent, at nine before tax, and the tax is twenty-five per cent. What is the WACC? || EQUITY 50% at 16 · PREFERENCE 10% at 12 · DEBT 40% at 9 before tax · TAX 25%: WACC? || 30
 Eleven point nine per cent. The debt costs six point seven five after tax. || 8.00 + 1.20 + 2.70 = 11.9%
@@ -34,7 +34,7 @@ Twelve per cent. || 7.5 + 4.5 = 12%
 And if the firm changes to thirty per cent equity and seventy per cent debt? || EQUITY 30% · DEBT 70%: WACC? || 16
 Ten point eight per cent. It falls, because there is more of the cheap money. || 4.5 + 6.3 = 10.8%
 ## Up to a point
-So does more debt always make the average fall? You know the answer from the U shape. || more DEBT → WACC falls … always?
+So does more debt always make the average fall? No, the average follows a U shape. || more DEBT → WACC falls … always?
 The ratio of debt to equity goes from one to one, to two to one. At first the average falls, because debt after tax is cheaper than equity. || DEBT : EQUITY 1 : 1 → 2 : 1 → WACC normally FALLS
 But if the debt becomes too much, the bank asks for more, and so do the shareholders. Then the average climbs again. || beyond the optimal point: Kd and Ke rise → WACC RISES
 What is this number good for? It is the bar that a new project has to jump over. If it brings less than the WACC, the firm becomes poorer. || WACC = minimum return, HURDLE RATE for new projects
@@ -55,7 +55,7 @@ Mind the reserves here, the past profits kept in the business. In book value you
 Which weights are preferred in theory, book value or market value? || preferred: BOOK or MARKET VALUE? || 7
 Market value. || MARKET VALUE
 ## What moves it from inside and outside
-Some things push the WACC up and down, and the firm can do nothing about them. Interest rates in the market, the tax rate, inflation, and the reward that the market asks for risk. || EXTERNAL: MARKET INTEREST RATES, TAX RATE, INFLATION, MARKET RISK PREMIUM
+Some things push the WACC up and down, and the firm cannot control them: market interest rates, the tax rate, inflation, and the extra return the market demands for risk. || EXTERNAL: MARKET INTEREST RATES, TAX RATE, INFLATION, MARKET RISK PREMIUM
 And three things it has in its own hands. Its capital structure, its dividends, and the projects that it chooses. || INTERNAL: CAPITAL STRUCTURE policy, DIVIDEND policy, INVESTMENT policy
 If the government raises the tax rate, what happens to the cost of debt after tax? It falls, because interest saves you tax, and that tax shield grows. || TAX RATE rises → Kd after tax FALLS → WACC falls
 Dividend policy, capital structure, investment policy, market interest rates. Which one is not internal? || NOT INTERNAL: DIVIDEND, CAPITAL STRUCTURE, INVESTMENT, MARKET INTEREST? || 9
@@ -88,20 +88,20 @@ Yes. It brings more than its own cost. || YES: 9% > 7%
 ## What the issue costs
 Selling new shares or bonds costs money, for the agents, the lawyers and the printing. We call these flotation costs, or issue costs. || FLOTATION COST: underwriting, brokerage, legal, listing, printing
 So less money comes in, and each rupee that does come in costs more. || lower NET PROCEEDS → HIGHER cost
-Cost of equity is next year's dividend divided by the share price, plus growth. Here, ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent. || D1 10 · P0 100 · g 5% → 15%
+Cost of equity is next year's dividend divided by the share price, plus growth. Suppose the dividend is ten rupees on a hundred-rupee share: ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent. || D1 10 · P0 100 · g 5% → 15%
 But five per cent goes to the agents, so only ninety-five rupees comes in. Ten divided by ninety-five is ten point five three per cent, and adding five per cent growth gives fifteen point five three per cent. || 10 ÷ (100 × 0.95) + 5% = 10.53 + 5 = 15.53%
 In the formula, you multiply the price by one minus the flotation cost. || Ke = D1 ÷ [P0 × (1 − F)] + g
 Kept profit has no issue costs. Only new money from outside has them. || RETAINED EARNINGS: no FLOTATION COST
 There is also a short exam sum for flotation cost on WACC. If WACC is fifteen per cent and flotation cost is five per cent, fifteen divided by zero point nine five gives fifteen point seven nine per cent. || ADJUSTED WACC = 15 ÷ (1 − 0.05) = 15.79%
 Now you. The WACC is eighteen per cent, and the flotation cost ten. What is it after the adjustment? || WACC 18% · FLOTATION 10%: ADJUSTED? || 13
 Twenty per cent. || 18 ÷ 0.90 = 20%
-In practice there is a second way. You leave the rate alone, and take the issue costs off as cash on the first day of the project. || or: FLOTATION COST = cash outflow on day one of the project
+In practice there is a second way. You leave the rate alone, and deduct the issue costs as an upfront cash expense on the first day of the project. || or: FLOTATION COST = cash outflow on day one of the project
 ## Three beliefs that are wrong
 Here are three sentences that sound right. Listen, and shake your head. || true or false?
-One. Kept profit and depreciation are free money. Wrong. The owners could have used it elsewhere. || 1. RETAINED EARNINGS, DEPRECIATION are free → FALSE
+One. Retained earnings and depreciation are free money. Wrong. The owners could have invested that money elsewhere. || 1. RETAINED EARNINGS, DEPRECIATION are free → FALSE
 Two. We have an old loan at six per cent, so we count six for the new project. Wrong. What counts is what the money costs today. || 2. old rate for new projects → FALSE: use TODAY's cost
 Three. We pay for this machine with a loan, so it only has to bring what the loan costs. Wrong too. || 3. financed by debt, so the bar is Kd → FALSE: use the WACC
-Because debt that you take today is missing tomorrow. The whole mix carries each project. || debt used today is not there tomorrow
+Because borrowing today uses up your borrowing capacity for tomorrow. The whole mix carries each project. || debt used today is not there tomorrow
 Marimuthu wants a new boiler, paid with a loan at ten per cent. It brings eleven. Sankari's WACC is thirteen. Good or not? || LOAN 10% · BOILER 11% · WACC 13%: good? || 9
 Not good. It has to bring thirteen. || NO: 11% < 13%
 ## Tirukoilur, Pennai Bank

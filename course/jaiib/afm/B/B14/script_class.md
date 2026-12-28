@@ -1,6 +1,6 @@
 # B14 · "The house with its own law" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 24 of 24 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 7 / 7 / 9 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B6.1 to B6.4 (banking; legal requirements for a bank's accounts; how banks keep books; ledgers).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · rules as on 31 December 2026". Banking Regulation Act, 1949, sections 5, 6, 8, 15, 17, 24, 29 to 31, 44A; Rule 15 of the 1949 Rules; RBI Financial Statements Directions, 2025.
 - Story: Porunai Bank, Tenkasi, evening closing: Zakira, Thenmozhi, Ponnusamy, Isakki. Case: Swetanadhi Bank, Attur: Parvathi, Jaffer.
@@ -18,7 +18,7 @@ N002 · Which law do our accounts follow? The Banking Regulation Act of nineteen
 
 > 1 C: "BANKING REGULATION ACT, 1949"
 
-N003 · First the law, with its numbers, for the examiner loves section numbers here. Then we follow one single slip of paper through this hall until it lands in the balance sheet.
+N003 · First the law and its section numbers, because the examiner loves testing them here. Then we follow one single slip of paper through this hall until it lands in the balance sheet.
 
 > 1 C: "1 the LAW and its sections · 2 the way of a SLIP · 3 the BOOKS"
 
@@ -160,7 +160,7 @@ N036 · Two more rules from this act, and then we go to the slips. Each month a 
 
 > 1 C: "SECTION 24(3): monthly return of LIQUID ASSETS, within 20 DAYS"
 
-N037 · And if two banks want a voluntary merger, that falls under section forty-four A. More than half of each bank's shareholders by headcount, holding at least two-thirds of the share value, must approve it, and then the Reserve Bank gives its sanction.
+N037 · And if two banks want a voluntary merger under section forty-four A, both banks need two approvals from shareholders: more than half of the shareholders by headcount, who together hold at least two-thirds of the share value, and after that, the Reserve Bank gives its sanction.
 
 > 1 C: "SECTION 44A: majority in NUMBER + 2/3 in VALUE of each bank's shareholders + RBI SANCTION"
 
@@ -244,7 +244,7 @@ N056 · And between them there is a messenger, the day book. It adds up all slip
 
 > 1 C: "DAY BOOK: the day's TOTALS per head"
 
-N057 · So the route of an entry is: the slip, then the customer's ledger and daily cash register, then the day book, and finally the general ledger.
+N057 · So after the slip, an entry passes through three stations: first the customer's subsidiary ledger alongside the daily cash register, then the day book, and finally the general ledger.
 
 > 1 C: "VOUCHER → SUBSIDIARY LEDGER / CASH SCROLL → DAY BOOK → GENERAL LEDGER"
 
@@ -276,7 +276,7 @@ N064 · Then the totals of the general ledger go into form A and form B. That is
 
 > 1 C: "GENERAL LEDGER → FORM A · FORM B"
 
-N065 · Before our case study, one quick term linked to keeping the bank's books clean: a bank also has staff who check that all rules are followed, such as know your customer and anti-money-laundering rules, and this work is called compliance.
+N065 · Keeping the books clean is one side of discipline; banks also have staff who verify that every rule, such as know your customer and anti-money-laundering rules, is followed, and that work is called compliance.
 
 > 1 C: "COMPLIANCE: KYC and ANTI-MONEY LAUNDERING norms"
 
@@ -324,7 +324,7 @@ N075 · No. In the subsidiary ledger.
 
 ## Five questions, the way the paper asks them
 
-N076 · Ponnusamy has found the three hundred, a seven that looked like a four. So, first. How many copies go to the Reserve Bank?
+N076 · Ponnusamy has found the three hundred, a seven that looked like a four. Now let us do five quick revision questions. First. How many copies go to the Reserve Bank?
 
 > 1 C: "1. ACCOUNTS to the RBI: how many copies?" · H: 6 s
 

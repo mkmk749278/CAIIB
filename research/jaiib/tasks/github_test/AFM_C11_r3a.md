@@ -8,7 +8,7 @@ The students watch a video, so a picture is on the screen while the voice speaks
 **Part 2: the fixes.** For each fault that matters, one line edit: `OLD: "<the exact sentence>"` then `NEW: "<better sentence>"` and one line why. Simple Indian English, words a teacher would say. Never change a fact, a name, a year, a count or a pause. A new line must not say, or hint at, the answer to a later question. Always give the five weakest lines, also when the scores are high: a report without any OLD / NEW edit is not counted.
 **Part 3: the pauses.** For every "(pause N seconds)": is the answer already given in the lines before it, or is the pause too short to think? List only the faults.
 
-Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C11_r3a.md` on the branch `gemini/listen-1`.
+Save your answer as `research/jaiib/tasks/github_test/answers/AFM_C11_r3a.md` on the branch `gemini/listen-2`.
 
 ---
 
@@ -48,7 +48,7 @@ A floating rate moves with something outside. Another name for it is variable ra
 
 The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark.
 
-For example the repo rate of the Reserve Bank, or the yield of treasury bills for three or six months.
+For example, the repo rate at which the Reserve Bank lends to banks, or the yield of short-term government treasury bills for three or six months.
 
 Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them.
 
@@ -88,7 +88,7 @@ Once in three months.
 
 The boat can also rise. If the rate goes up, Sankari has to pay more. Either her instalment gets bigger, or she pays for more months.
 
-But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
+But there is a limit. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month.
 
 Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen.
 
@@ -138,7 +138,7 @@ Then you add all the products, multiply by the rate, and divide by a hundred and
 
 Isakki's own account in April. For ten days there are twenty thousand rupees in it, then for ten days thirty-five thousand, and for the last ten days twenty-five thousand.
 
-Two lakh, and three lakh fifty thousand, and two lakh fifty thousand. Together eight lakh.
+Multiply each balance by ten days: two lakh, three lakh fifty thousand, and two lakh fifty thousand. Together, eight lakh.
 
 Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-five, eighty-seven rupees and sixty-seven paise.
 
@@ -158,7 +158,7 @@ Now use your calculator: what is the interest at nine per cent? (pause 18 second
 
 Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five.
 
-Now let us test it on the other side of the hills, in Tirukoilur. At Thenpennai Bank, Poongodi puts four papers on the counter, and Ignatius has to answer without a book.
+Now let us test these rules with four quick branch cases. At Thenpennai Bank in Tirukoilur, Poongodi puts four papers on the counter, and Ignatius has to answer without a book.
 
 A small rice mill has a floating loan. The repo rate is six per cent, the spread three and a half. What does the mill pay? (pause 8 seconds)
 
@@ -188,7 +188,7 @@ Third. Somebody says, banks take front-end interest on all loans. Right or wrong
 
 Wrong. Most loans have back-end interest.
 
-Fourth. Four per cent, the sum of the products is eight lakh. What do you divide by at the end? (pause 7 seconds)
+Fourth. You take four per cent of the eight lakh sum of products. What do you divide by at the end? (pause 7 seconds)
 
 By three hundred and sixty-five.
 

@@ -9,9 +9,9 @@
 ## Opening
 Pull your chair a little closer, Mr Ganapathy speaks softly. This letter gives me three years with your bank, he says, not one day more. || JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026
 An auditor who stays too long becomes a friend. And a friend does not ask hard questions. All the rules of this class come from this one thought. || too long → a friend → no hard questions
-Who appoints him, how many of them a bank needs, when he has to leave, and what he hands in at the end. Before that, a word on his colleague who sits here every day. || 1 CONCURRENT auditor · 2 STATUTORY auditor · 3 the long report
+We will see who appoints the statutory auditor, how many audit firms a bank needs, when they have to leave, and what reports they hand in at the end. Before that, a word on his colleague who sits here every day. || 1 CONCURRENT auditor · 2 STATUTORY auditor · 3 the long report
 ## The one who is always here
-The concurrent auditor checks a loan on Tuesday that was given on Monday. The time between the act and the check should be as short as possible. || CONCURRENT AUDIT: shortens the time between a TRANSACTION and its CHECK
+The concurrent auditor checks a loan on Tuesday that was given on Monday. The gap between the transaction and its check should be as short as possible. || CONCURRENT AUDIT: shortens the time between a TRANSACTION and its CHECK
 So a mistake is found while it is still small. It is part of the early warning system of the bank. || EARLY WARNING of errors and fraud
 A small error is put right on the spot. A serious one goes at once to the head office or the controlling office. || small → on the SPOT · serious → HEAD OFFICE / CONTROLLING OFFICE at once
 And a fraud is reported at once to the internal audit department, to the vigilance officer and to the branch manager. || FRAUD → INTERNAL AUDIT dept · CHIEF VIGILANCE OFFICER · branch manager
@@ -35,7 +35,7 @@ And now to Mr Ganapathy himself. Statutory audit. A statute is a law. So the ban
 For banks, the law is section thirty of the Banking Regulation Act. || BANKING REGULATION ACT, SECTION 30
 Who prepares the accounts, he asks Thenmozhi. You, she says. No. The bank prepares them, and I give an opinion on them. || the BANK prepares · the AUDITOR gives an OPINION
 His opinion is whether they give a true and fair view, and whether laws and standards were followed. He also looks at the controls. || TRUE AND FAIR VIEW · laws, standards · controls
-In a bank he looks closely at the loans and advances, along with priority sector lending, C-R-R, S-L-R, capital adequacy, and whether Reserve Bank guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
+In a bank he looks closely at the loans and advances, along with key regulatory checks like priority sector lending, C-R-R, S-L-R, and capital adequacy, to see whether Reserve Bank guidelines were followed. || LOANS · PRIORITY SECTOR · CRR · SLR · CAPITAL · RBI rules
 His report is printed with the accounts, so everybody can read it. || the report is PUBLIC
 And he must be a chartered accountant, or a firm in which most of the partners in India are chartered accountants. || CHARTERED ACCOUNTANT, or a firm with a majority of CA partners in India
 The exam paper likes to give you three wrong statements on this. The management decides how often it is done. The auditor prepares the accounts. Its first aim is to make the work more efficient. All three are wrong. || ✗ management sets how often · ✗ auditor prepares the accounts · ✗ first aim is efficiency
@@ -71,7 +71,7 @@ Our bank has assets of forty thousand crore. How many firms does it need at leas
 Two. || 2
 And how many can it have at most? || At most? || 6
 Four. || 4
-They cannot visit every branch. So they take the twenty branches with the biggest loans. Together these must hold at least fifteen per cent of all loans. || TOP 20 BRANCHES by advances, covering at least 15% of all advances
+Now, the statutory auditors cannot visit every single branch. So they cover the twenty branches with the biggest loans, which together must hold at least fifteen per cent of all loans. || TOP 20 BRANCHES by advances, covering at least 15% of all advances
 ## What he leaves behind
 After the financial year ends, he hands in two reports. The short one is the opinion that everybody can read. || 1. the AUDIT REPORT: the opinion
 Then there is a long one. It lists every weakness he has found, in loans, in controls, and in internal audit. It is called the long form audit report. || 2. LONG FORM AUDIT REPORT (LFAR): gaps and WEAK AREAS in operations, risk, controls
@@ -81,7 +81,7 @@ The Board reads it, writes its view, and sends it to the Reserve Bank. Within ho
 The accounts themselves also go to the Reserve Bank, with the auditor's report, in three copies. Within three months of the end of the year. || ACCOUNTS + audit report: 3 COPIES to RBI within 3 MONTHS (can be extended by 3 more)
 And if the statutory auditor's work is found unsatisfactory, the bank must report this to the Reserve Bank within two months after the audit. || serious lapse by the AUDITOR → bank reports to RBI within 2 MONTHS
 Sometimes the Reserve Bank is not satisfied with the audit, so it can order a special audit of a single transaction or of a whole period, in the interest of the public or the depositors. || SPECIAL AUDIT: ordered by the RBI · section 30(1B) · any transaction or period
-Under which section does the Reserve Bank order a special audit? || SPECIAL AUDIT: which section? || 8
+We already saw section thirty covers statutory audit. Can you guess the exact section under which the Reserve Bank orders a special audit? || SPECIAL AUDIT: which section? || 8
 Section thirty, sub-section one B. || SECTION 30(1B)
 ## Palappilly, Chimmini Bank
 Now let us test you at the edge of a forest. At Chimmini Bank in Palappilly, Omana takes care of the papers, and Shafi wants to help. || Chimmini Bank, Palappilly
@@ -105,7 +105,7 @@ Fifteen thousand crore. || Rs 15,000 CRORE
 Fifth. In which report does he write down the weak areas of the bank? || 5. WEAK AREAS of the bank: in which report? || 7
 In the long form audit report. || LFAR
 ## From memory
-Carry his bag to the door. What are the numbers for the statutory auditor, in and out? || M: CONCURRENT: soon after the act, 3 years a branch, 5 a bank, age 70 → STATUTORY = law, s. 30, CA, opinion true and fair → private: SHAREHOLDERS, public: BOARD, always RBI first → 3 IN, 6 OUT → 15,000 crore = joint, 2 firms; max 4 · 6 · 8 · 12 → top 20 branches, 15% → LFAR 60 days, accounts 3 months, special audit 30(1B) || 13
+Carry his bag to the door. What are the tenure numbers for a statutory auditor, how many years in, and how many years out? || M: CONCURRENT: soon after the act, 3 years a branch, 5 a bank, age 70 → STATUTORY = law, s. 30, CA, opinion true and fair → private: SHAREHOLDERS, public: BOARD, always RBI first → 3 IN, 6 OUT → 15,000 crore = joint, 2 firms; max 4 · 6 · 8 · 12 → top 20 branches, 15% → LFAR 60 days, accounts 3 months, special audit 30(1B) || 13
 Three years in, six years out. || 3 IN · 6 OUT
 Who must agree before a bank sends its auditor away? || Before REMOVAL: who must agree? || 6
 The Reserve Bank. || RBI

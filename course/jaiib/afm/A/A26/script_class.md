@@ -90,13 +90,13 @@ N019 · No. Its purpose is an opinion on the accounts.
 
 > 1 C: "NO"
 
-N020 · And the internal audit? It helps to improve the controls, the handling of risk, and the daily work.
+N020 · And what about internal audit? Its purpose is to help improve the bank's controls, risk handling, and daily operations.
 
 > 1 C: "INTERNAL AUDIT: improves CONTROLS, RISK MANAGEMENT, OPERATIONS"
 
 ## Two more for the list
 
-N021 · Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit.
+N021 · Computers need a check too: who is allowed to enter the system, is the data accurate, and does the bank keep running when the power fails? That is the information systems audit, or IS audit.
 
 > 1 C: "INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity"
 
@@ -276,7 +276,7 @@ N063 · The bank gets a copy of the report.
 
 > 1 C: "bank gets a COPY of the report"
 
-N064 · And if it turns out that a bank harms its depositors? Then the Central Government has two weapons.
+N064 · And if the inspection shows that a bank is harming its depositors, the Central Government has two strong powers.
 
 > 1 C: "affairs harm the DEPOSITORS → CENTRAL GOVERNMENT may:"
 
@@ -338,7 +338,7 @@ N078 · Revenue audit.
 
 > 1 C: "REVENUE AUDIT"
 
-N079 · Is bank audit done only to see whether rules are kept? Naushad says yes.
+N079 · Is bank audit done only to see whether rules are kept? Naushad says yes. Is he right?
 
 > 1 C: ""Bank audit is ONLY to check compliance": right?" · H: 8 s
 
@@ -364,7 +364,7 @@ N084 · To investigate fraud and gather evidence for a court.
 
 > 1 C: "investigate FRAUD, EVIDENCE for a court"
 
-N085 · Third. Whose duty is it to check whether accounting policies are followed, the bookkeeper's or the auditor's?
+N085 · Third. Whose duty is it to check whether the bank's rules and accounting policies are followed, the staff who write the books or the auditor?
 
 > 1 C: "3. Checks that ACCOUNTING POLICIES are followed: bookkeeper or AUDITOR?" · H: 7 s
 

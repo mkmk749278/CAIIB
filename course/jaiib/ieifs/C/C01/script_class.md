@@ -98,11 +98,11 @@ N021 · IRDAI for insurance. And PFRDA for pensions.
 
 > 1 C: "IRDAI: insurance · PFRDA: pensions"
 
-N022 · Within institutions, there are two exam terms you must keep apart. First, some bodies never collect deposits from the public: these are non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds.
+N022 · Within institutions, remember an intermediary is a middleman who collects money from the public and passes it on. Some bodies never collect public deposits, so they are called non-intermediary institutions, mostly development bodies that lend for long-term growth using their own or government funds.
 
 > 1 C: "NON-INTERMEDIARY INSTITUTIONS: finance development, NO public deposits"
 
-N023 · By contrast, non-bank financial intermediaries, such as finance companies, mutual funds, and specialist funds that buy bad loans, do pool money from others and channel it without being banks, and all of them are regulated.
+N023 · By contrast, non-bank financial intermediaries do act as middlemen: finance companies, mutual funds, and specialist funds that buy bad loans pool money from others and channel it without being banks, and all of them are regulated.
 
 > 1 C: "NON-BANK, but REGULATED: NBFC · mutual fund · asset reconstruction company · infrastructure debt fund"
 
@@ -148,7 +148,7 @@ N033 · How do you bring Munni Bai from the neem tree to the bank counter? With 
 
 > 1 C: "PRADHAN MANTRI JAN DHAN YOJANA: 28 August 2014, ZERO BALANCE"
 
-N034 · With it comes a RuPay card with accident cover of two lakh, and an overdraft of up to ten thousand.
+N034 · With it comes a RuPay card with accident cover of two lakh, and an overdraft of up to ten thousand, which means she can withdraw up to that amount extra when she needs it.
 
 > 1 C: "RuPay card · accident cover Rs 2 LAKH · overdraft up to Rs 10,000"
 
@@ -198,7 +198,7 @@ N045 · Since that act no company may do banking without a licence from the Rese
 
 > 1 C: "No banking without an RBI LICENCE"
 
-N046 · The second drawer runs from fifty-one through the middle of the eighties, right up to the reforms ahead, and here the government takes the lead.
+N046 · The second drawer runs from nineteen fifty-one to the middle of the eighties, before the big reforms began, and here the government takes the lead.
 
 > 1 C: "PHASE 2: 1951 to mid-1980s, the GOVERNMENT leads"
 
@@ -242,7 +242,7 @@ N056 · In the third.
 
 > 1 C: "PHASE 3"
 
-N057 · Third phase, after independence. Is this pair right?
+N057 · Suppose the exam pairs the third phase with post-independence, is that pair right?
 
 > 1 C: ""Phase 3 = after independence": right?" · H: 7 s
 
@@ -260,7 +260,7 @@ N060 · In the second.
 
 ## Srinagar in Garhwal, Mandakini Commercial Bank
 
-N061 · Now we take the four drawers to another bank, up in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
+N061 · Now let us test these rules at another bank, up in the mountains. In Srinagar in Garhwal, Hema has a box of old papers at Mandakini Commercial Bank, and Bhuvan sorts them.
 
 > 1 C: "Mandakini Commercial Bank, Srinagar (Garhwal)"
 

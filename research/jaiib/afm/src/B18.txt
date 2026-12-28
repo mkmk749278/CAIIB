@@ -77,13 +77,13 @@ A payment is posted at once, in real time. But some work waits for the night and
 The night work is called end of day. And in the morning the date is changed, beginning of day. || EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY
 Between the systems the data should run through without a human hand. Straight through processing. || STP: STRAIGHT THROUGH PROCESSING: no manual touch
 The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives. || OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)
-And watch out for one tricky exam question: none of these internal accounts always needs a reference number just to open it on screen. || recalled answer: none of these needs one fixed reference number for access
+And watch out for one tricky exam question: opening these internal accounts on screen does not always require a separate reference number. || recalled answer: none of these needs one fixed reference number for access
 Interest for all savings accounts, real time or batch? || interest on ALL savings accounts: real time or batch? || 6
 Batch, at the end of the day. || BATCH, EOD
-And if the hall itself goes dark? There is a second hall, in another city. At least every half year the bank must practise the move, for a full working day. || DISASTER RECOVERY site: DRILL at least every HALF-YEAR
-How long may it take until we work again? That is recovery time. How much data may be lost? That is recovery point, and it should be almost nothing. || RTO: TIME until we work again · RPO: DATA that may be lost, near ZERO
+And if the data centre itself goes dark? There is a second hall in another city, called the disaster recovery site. At least every half year the bank must practise the move, for a full working day. || DISASTER RECOVERY site: DRILL at least every HALF-YEAR
+How long may it take until we work again? That is the recovery time objective, or RTO. How much data may be lost? That is the recovery point objective, or RPO, and it should be almost nothing. || RTO: TIME until we work again · RPO: DATA that may be lost, near ZERO
 ## Nannilam, Vettar Bank
-Now let us test you in a town with two temples and one generator. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns. || Vettar Bank, Nannilam
+Now let us test these core banking rules at another branch. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns. || Vettar Bank, Nannilam
 The line to the data centre is cut. Sikandar looks for the balances on the computer of the branch. Will he find them? || line cut: balances on the BRANCH computer? || 7
 No. They live only in the data centre. || NO: only in the DATA CENTRE
 A salesman promises that with core banking the bank can charge a fee for each click, and that this is its real benefit. Is it? || "benefit of CBS: a FEE for every transaction": right? || 7
@@ -107,7 +107,7 @@ Fifth. Which committee planned the first computers in Indian banks? || 5. First 
 The Rangarajan Committee. || RANGARAJAN COMMITTEE, 1983-84
 ## From memory
 Blow out the candle, and think of the dark hall far away. || M: ONE ENTRY updates all books → same double entry → quick, but power, cost, attacks · GIGO, logical errors → MAKER-CHECKER, AUDIT TRAIL → ANALOG / DIGITAL / HYBRID → READY · CUSTOMISED · TAILOR-MADE → RANGARAJAN 1983, 1988 → ALPM → TBA → CBS → LAN, WAN → real time, EOD batch → drill half-yearly
-What were the three stations from one machine to core banking? || ALPM → ? → ? || 9
+What were the three stages from one machine to core banking? || ALPM → ? → ? || 9
 The ledger posting machine, total branch automation, core banking. || ALPM · TOTAL BRANCH AUTOMATION · CORE BANKING
 What does an audit trail tell you? || AUDIT TRAIL: what does it show? || 8
 Who changed something, when, and what stood there before. || WHO · WHEN · OLD and NEW value

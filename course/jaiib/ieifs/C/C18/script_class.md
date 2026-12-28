@@ -110,7 +110,7 @@ N024 · Now net owned fund. We need to know how to count it. Take the shares tha
 
 > 1 C: "OWNED FUND = paid-up equity + free reserves"
 
-N025 · From this take away old losses, and things that are only on paper, like goodwill.
+N025 · From this, take away old losses and paper-only items like goodwill, what is left is the owned fund.
 
 > 1 C: "− accumulated losses − deferred expenses − intangible assets"
 
@@ -164,7 +164,7 @@ N037 · These companies borrow from banks, and then lend on. How much may we giv
 
 > 1 C: "Bank → NBFC → customer"
 
-N038 · Once it was so many times their own money. This ceiling is gone. Today our own board makes a policy.
+N038 · Earlier, there was a fixed cap based on a multiple of the finance company's own money. This ceiling is gone. Today our own board makes a policy.
 
 > 1 C: "Old ceiling linked to net owned fund: WITHDRAWN → BOARD-APPROVED POLICY"
 
@@ -176,7 +176,7 @@ N040 · What a bank is not allowed to do has been asked nine times in past exams
 
 > 1 C: "NO BRIDGE LOANS"
 
-N041 · Taking shares and debentures as security from them. Forbidden.
+N041 · Taking shares and debentures as security from a finance company is also forbidden.
 
 > 1 C: "NO loans against SHARES and DEBENTURES"
 
@@ -184,11 +184,11 @@ N042 · Paying for the shares that they buy. Forbidden too.
 
 > 1 C: "NO finance for their INVESTMENT in shares"
 
-N043 · And banks may not buy over trade bills that finance companies have already paid early at a discount, except when a maker of lorries or scooters has sold to its dealer.
+N043 · And banks may not buy over trade bills that finance companies have already paid early at a discount, known as bill rediscounting, except when a maker of lorries or scooters has sold to its dealer.
 
 > 1 C: "NO rediscounting of their bills, except maker-to-dealer bills for VEHICLES"
 
-N044 · On the other hand, if a finance company giving solar loans sees rising bad loans, a safer way to work with a bank, and a common exam answer, is co-lending, where both lend together to share the risk.
+N044 · On the other hand, if a finance company, say, one giving solar loans, faces rising bad loans, a safer way to work with a bank is co-lending, where both lend together and share the risk.
 
 > 1 C: "Rising defaults → CO-LENDING with a bank, share the risk"
 
@@ -298,7 +298,7 @@ N069 · For the core investment company.
 
 ## The building once more
 
-N070 · Remember the four regulatory layers we climbed earlier for finance companies? Now let us see which specialised companies sit in each layer.
+N070 · Remember the four regulatory layers from our earlier class, base, middle, upper, and top, with all deposit-taking companies in the middle layer? Now let us see which specialised companies sit in each layer.
 
 > 1 C: "BASE · MIDDLE · UPPER · TOP"
 

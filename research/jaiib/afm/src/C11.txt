@@ -14,7 +14,7 @@ Today we get into this boat. Then we look at a trick with interest that is taken
 A fixed rate stays the same for the whole time of the loan. If interest rates in the country rise, Sankari is safe. If they fall, she gets nothing from it. || FIXED: same rate all the time · safe if rates RISE · no gain if they FALL
 A floating rate moves with something outside. Another name for it is variable rate, and the paper has asked for that name. || FLOATING = VARIABLE rate: moves with a BENCHMARK
 The water on which the boat floats is called the benchmark. For most small borrowers it must be something that everybody can see, an external benchmark. || BENCHMARK · EXTERNAL benchmark
-For example the repo rate of the Reserve Bank, or the yield of treasury bills for three or six months. || REPO RATE · 3-MONTH, 6-MONTH TREASURY BILL yield · other benchmarks of FBIL
+For example, the repo rate at which the Reserve Bank lends to banks, or the yield of short-term government treasury bills for three or six months. || REPO RATE · 3-MONTH, 6-MONTH TREASURY BILL yield · other benchmarks of FBIL
 Who must be linked to it? Floating loans to persons and families, and floating loans to micro, small and medium enterprises. Sankari's pickle workshop is one of them. || for floating RETAIL loans and floating MSME loans
 And how often must the bank check the benchmark and reset the rate? At least once in three months. || RESET: at least once in 3 MONTHS
 On top of the benchmark the bank puts its own part, the spread. It is also called the margin. || LENDING RATE = BENCHMARK + SPREAD (margin)
@@ -36,7 +36,7 @@ How often must a rate with an external benchmark be reset at least? || EXTERNAL 
 Once in three months. || every 3 MONTHS
 ## When the water rises
 The boat can also rise. If the rate goes up, Sankari has to pay more. Either her instalment gets bigger, or she pays for more months. || rate UP → bigger INSTALMENT or more MONTHS
-But there is a border. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month. || INSTALMENT must cover the month's INTEREST
+But there is a limit. The instalment must at least cover the interest of the month. Otherwise the loan balance would actually grow, even though she pays every month. || INSTALMENT must cover the month's INTEREST
 Such a growing loan is called negative amortisation. When a bank extends a loan's tenure, it must make sure this does not happen. || NEGATIVE AMORTISATION: the loan GROWS while you pay · not allowed to happen
 May she change from the boat to the stone, from floating to fixed? A bank may offer this choice at a reset, if its board has a policy for it. || SWITCH to FIXED at a reset: the bank MAY offer it (board policy)
 A twenty twenty-three book may say the bank must offer this option, but that rule has changed, today the word is may. || 2023: "shall offer" → now: "MAY offer"
@@ -63,7 +63,7 @@ Now let us move to our third topic, savings account interest. Because your balan
 On each daily balance, for as many days as it stood there. You multiply the balance by its days, and this is called a product. || PRODUCT = BALANCE × DAYS
 Then you add all the products, multiply by the rate, and divide by a hundred and by three hundred and sixty-five. || INTEREST = SUM OF PRODUCTS × RATE ÷ (100 × 365)
 Isakki's own account in April. For ten days there are twenty thousand rupees in it, then for ten days thirty-five thousand, and for the last ten days twenty-five thousand. || APRIL: 20,000 × 10 · 35,000 × 10 · 25,000 × 10
-Two lakh, and three lakh fifty thousand, and two lakh fifty thousand. Together eight lakh. || 2,00,000 + 3,50,000 + 2,50,000 = 8,00,000
+Multiply each balance by ten days: two lakh, three lakh fifty thousand, and two lakh fifty thousand. Together, eight lakh. || 2,00,000 + 3,50,000 + 2,50,000 = 8,00,000
 Four per cent of it is thirty-two thousand. Divided by three hundred and sixty-five, eighty-seven rupees and sixty-seven paise. || 8,00,000 × 4% = 32,000 ÷ 365 = Rs 87.67
 In the old days the bank took the lowest balance between the tenth and the last day of the month. Isakki would have got interest for twenty thousand only. This rule ended in twenty ten. || old rule: LOWEST balance from the 10th to the end ✗ (ended 2010)
 Today it is always the daily product. Up to one lakh rupees a bank must pay the same rate to everybody. Above that it may pay different rates. || SAVINGS: DAILY PRODUCT · up to Rs 1 LAKH: UNIFORM rate · above: may DIFFER
@@ -74,7 +74,7 @@ Eleven lakh forty thousand. Six lakh and five lakh forty thousand. || 6,00,000 +
 Now use your calculator: what is the interest at nine per cent? || at 9%: INTEREST? || 18
 Two hundred and eighty-one rupees. Eleven lakh forty thousand times nine, divided by a hundred and by three hundred and sixty-five. || 11,40,000 × 9% = 1,02,600 ÷ 365 = Rs 281.10
 ## Tirukoilur, Thenpennai Bank
-Now let us test it on the other side of the hills, in Tirukoilur. At Thenpennai Bank, Poongodi puts four papers on the counter, and Ignatius has to answer without a book. || Thenpennai Bank, Tirukoilur
+Now let us test these rules with four quick branch cases. At Thenpennai Bank in Tirukoilur, Poongodi puts four papers on the counter, and Ignatius has to answer without a book. || Thenpennai Bank, Tirukoilur
 A small rice mill has a floating loan. The repo rate is six per cent, the spread three and a half. What does the mill pay? || REPO 6% + SPREAD 3.5%: RATE? || 8
 Nine and a half per cent. || 9.5%
 The mill asks after five months why its rate has not been reset since the beginning. Is the mill right? || no RESET for 5 months: right to complain? || 8
@@ -90,7 +90,7 @@ Second. In which business is interest taken off at the beginning? In a home loan
 In bill discounting. || BILL DISCOUNTING
 Third. Somebody says, banks take front-end interest on all loans. Right or wrong? || 3. FRONT-END on all loans? || 7
 Wrong. Most loans have back-end interest. || WRONG
-Fourth. Four per cent, the sum of the products is eight lakh. What do you divide by at the end? || 4. PRODUCTS 8,00,000 × 4% ÷ ? || 7
+Fourth. You take four per cent of the eight lakh sum of products. What do you divide by at the end? || 4. PRODUCTS 8,00,000 × 4% ÷ ? || 7
 By three hundred and sixty-five. || 365
 Fifth. Which benchmark is made inside the bank, the repo rate or the M-C-L-R? || 5. INTERNAL benchmark: REPO or MCLR? || 7
 The M-C-L-R. || MCLR

@@ -278,7 +278,7 @@ N064 · The bank also keeps internal accounts for temporary or open items, such 
 
 > 1 C: "OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)"
 
-N065 · And watch out for one tricky exam question: none of these internal accounts always needs a reference number just to open it on screen.
+N065 · And watch out for one tricky exam question: opening these internal accounts on screen does not always require a separate reference number.
 
 > 1 C: "recalled answer: none of these needs one fixed reference number for access"
 
@@ -290,17 +290,17 @@ N067 · Batch, at the end of the day.
 
 > 1 C: "BATCH, EOD"
 
-N068 · And if the hall itself goes dark? There is a second hall, in another city. At least every half year the bank must practise the move, for a full working day.
+N068 · And if the data centre itself goes dark? There is a second hall in another city, called the disaster recovery site. At least every half year the bank must practise the move, for a full working day.
 
 > 1 C: "DISASTER RECOVERY site: DRILL at least every HALF-YEAR"
 
-N069 · How long may it take until we work again? That is recovery time. How much data may be lost? That is recovery point, and it should be almost nothing.
+N069 · How long may it take until we work again? That is the recovery time objective, or RTO. How much data may be lost? That is the recovery point objective, or RPO, and it should be almost nothing.
 
 > 1 C: "RTO: TIME until we work again · RPO: DATA that may be lost, near ZERO"
 
 ## Nannilam, Vettar Bank
 
-N070 · Now let us test you in a town with two temples and one generator. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns.
+N070 · Now let us test these core banking rules at another branch. At Vettar Bank in Nannilam, Hemalatha looks at the screens, and Sikandar learns.
 
 > 1 C: "Vettar Bank, Nannilam"
 
@@ -392,7 +392,7 @@ N091 · Blow out the candle, and think of the dark hall far away.
 
 > 1 M: ONE ENTRY updates all books → same double entry → quick, but power, cost, attacks · GIGO, logical errors → MAKER-CHECKER, AUDIT TRAIL → ANALOG / DIGITAL / HYBRID → READY · CUSTOMISED · TAILOR-MADE → RANGARAJAN 1983, 1988 → ALPM → TBA → CBS → LAN, WAN → real time, EOD batch → drill half-yearly
 
-N092 · What were the three stations from one machine to core banking?
+N092 · What were the three stages from one machine to core banking?
 
 > 1 C: "ALPM → ? → ?" · H: 9 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Here is your salary slip, Isakki, and here is the place where it lies in the accounts of the bank. Sixteen.
+N001 · Here is your salary slip, Isakki. In a bank's accounts, every item goes into a numbered box called a schedule, and your salary sits in schedule sixteen.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -48,7 +48,7 @@ N009 · And sixteen, operating expenses. The largest line in it is you, Isakki, 
 
 > 1 C: "16. OPERATING EXPENSES: 1st line: PAYMENTS TO EMPLOYEES (salary, bonus, provident fund, pension, gratuity)"
 
-N010 · Rent, light, paper, advertisements, depreciation, the auditor's fee, insurance.
+N010 · Other running costs sit here too: rent, electricity, advertisements, the auditor's fee, insurance, and depreciation, which is the yearly fall in the value of the bank's buildings and equipment.
 
 > 1 C: "rent · printing · advertising · DEPRECIATION · audit fees · insurance · repairs"
 
@@ -102,7 +102,7 @@ N022 · Three hundred and thirty.
 
 > 1 C: "Rs 330 LAKH"
 
-N023 · A quarter goes into the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty?
+N023 · By law, a quarter of profit must be locked away in a safety fund called the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty?
 
 > 1 C: "STATUTORY RESERVE 25%: of 330 or of 280?" · H: 8 s
 
@@ -132,7 +132,7 @@ N029 · And there is a line that nobody may cross. All costs and all provisions 
 
 ## A bill that sleeps over the year end
 
-N030 · Now look at a special year-end adjustment in a bank's income. Suppose a trader brought us a bill in March, and we deducted our ninety-day discount fee up front, but thirty of those days fall in April.
+N030 · Now look at a special year-end adjustment in a bank's income. Suppose a trader brings us a payment bill due in ninety days; we pay him early in March and take our ninety-day discount fee up front, but thirty of those days fall in April.
 
 > 1 C: "BILL DISCOUNTED for 90 days · 30 days after 31 March"
 
@@ -178,7 +178,7 @@ N040 · One lakh thirty-three thousand. The two thousand does not belong to this
 
 ## When is a loan bad?
 
-N041 · Now to the line without a number. Two weeks ago the paper mill missed its instalment. When does the loan become bad, a non-performing asset?
+N041 · Now let us come back to provisions and contingencies, that line without a schedule number. Suppose a customer like a paper mill missed its loan instalment two weeks ago. When does the loan become bad, a non-performing asset?
 
 > 1 C: "NON-PERFORMING ASSET (NPA): when?"
 
@@ -224,7 +224,7 @@ N051 · Even for good loans we put a little aside. Farm loans, small firms and h
 
 > 1 C: "STANDARD: 0.25%: agriculture, micro and small, individual housing"
 
-N052 · For medium firms and all other standard loans, the provision is zero point four per cent. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing.
+N052 · For medium firms and all other regular, good loans, called standard loans, the provision is zero point four per cent. For commercial real estate builders it is higher: one per cent, or zero point seven five per cent if the project is residential housing.
 
 > 1 C: "0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part"
 
@@ -272,7 +272,7 @@ N063 · Thirty lakh. Together fifty.
 
 > 1 C: "30 × 100% = 30 → total Rs 50 LAKH"
 
-N064 · If the bad loan was a fraud, the bank may spread the provision over four quarters, as long as it reported the fraud in time.
+N064 · One quick extra rule on provisions: if the bad loan was actually a fraud, the bank does not have to take the whole hit at once; it may spread the provision over four quarters, as long as it reported the fraud in time.
 
 > 1 C: "FRAUD: provision over up to 4 QUARTERS, if reported in time"
 
@@ -286,7 +286,7 @@ N066 · No. Only when an instalment is missed on its day.
 
 ## The investments
 
-N067 · Now one more special item, this time on the investments side, which sits in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups.
+N067 · That finishes bad loans and provisions. Now let us shift from loans to one last special item, the bank's investments, which sit in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups.
 
 > 1 C: "INVESTMENTS since 1 April 2024: three categories"
 
@@ -294,7 +294,7 @@ N068 · First is held to maturity: the bank plans to keep it until it ends, so t
 
 > 1 C: "HELD TO MATURITY (HTM): AMORTISED COST, not marked to market"
 
-N069 · The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books.
+N069 · The second group is available for sale, for investments the bank may sell before maturity, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books.
 
 > 1 C: "AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)"
 
@@ -312,7 +312,7 @@ N072 · No, non-SLR.
 
 ## Pattukkottai, Agniyar Bank
 
-N073 · Now let us test you where the coconuts are stacked at the roadside. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates.
+N073 · Now let us put all of this to a quick test with a branch case. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates.
 
 > 1 C: "Agniyar Bank, Pattukkottai"
 
@@ -396,7 +396,7 @@ N092 · Agriculture, small firms, and individual housing.
 
 ## From memory
 
-N093 · Put the slip away, and tell me what goes through the house.
+N093 · Put the slip away, and let us do two quick revision questions before we close.
 
 > 1 M: 13 INTEREST EARNED · 14 OTHER INCOME → 15 INTEREST EXPENDED · 16 OPERATING EXPENSES → PROVISIONS (no number) → NET PROFIT → 25% STATUTORY RESERVE → NPA > 90 days, cash basis → SUBSTANDARD 15 / 25% · DOUBTFUL 25 / 40 / 100% + bare part 100% · LOSS 100% → REBATE = liability
 

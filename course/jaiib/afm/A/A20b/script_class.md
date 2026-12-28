@@ -70,7 +70,7 @@ N014 · Income tax law works with written down value. It puts similar assets tog
 
 > 1 C: "INCOME TAX → WDV on a BLOCK OF ASSETS"
 
-N015 · So for a general business, the straight line method is not accepted there. This stands against it in every list of its disadvantages.
+N015 · So for a general business, income tax law does not accept the straight line method, which is always listed as one of its main disadvantages.
 
 > 1 C: "STRAIGHT LINE: not accepted for general businesses under INCOME TAX"
 
@@ -104,7 +104,7 @@ N022 · Against it, a small book value always remains on the books. And to find 
 
 > 1 C: "WDV − : never zero · finding the RATE needs a root formula"
 
-N023 · Both methods share one weakness. The money in the machine could have earned interest, and neither of them counts that.
+N023 · Both methods share one weakness: the money locked up in buying the machine could have earned interest elsewhere, and neither method counts that lost interest.
 
 > 1 C: "BOTH: ignore the INTEREST on the money invested"
 
@@ -160,7 +160,7 @@ N035 · It only asks that the method match how the asset is used up, and it name
 
 > 1 C: "AS 10 names: STRAIGHT LINE · DIMINISHING BALANCE · UNITS OF PRODUCTION"
 
-N036 · Textbooks add a few more names you should recognise: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for loose tools, where you simply value them again each year.
+N036 · Textbooks also mention a few more names you should just recognise for now: sum of the years' digits, sinking fund, annuity, machine hour rate, and revaluation for small items like loose tools, where you simply check their value again each year.
 
 > 1 C: "+ SUM OF THE YEARS' DIGITS · SINKING FUND · ANNUITY · MACHINE HOUR RATE · REVALUATION (loose tools)"
 
@@ -184,7 +184,7 @@ N041 · One quick trap from past papers: you may see FIFO, First In First Out, i
 
 > 1 C: "FIFO: a method of depreciation?" · H: 6 s
 
-N042 · No, that is for the value of stock.
+N042 · No, that is for valuing inventory, the stock of goods.
 
 > 1 C: "NO: for STOCK"
 
@@ -240,7 +240,7 @@ N054 · Double declining balance.
 
 ## Part of a year
 
-N055 · Before our last rule, one quick timing check: Marimuthu's car came on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year does it carry in the accounts?
+N055 · Now that we have covered the methods, let us look at a quick timing rule: suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts?
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
@@ -326,7 +326,7 @@ N074 · Twenty-five per cent. One eighth is twelve and a half, doubled.
 
 ## Five questions, the way the paper asks them
 
-N075 · Nirmala closes her tax file, and you open your ears. First. Which method never brings the book value to zero?
+N075 · Nirmala closes her tax file, and now it is time for five quick questions. First. Which method never brings the book value to zero?
 
 > 1 C: "1. NEVER reaches zero: which method?" · H: 6 s
 
@@ -368,7 +368,7 @@ N084 · The straight line method.
 
 ## From memory
 
-N085 · Fold your hands behind your head. Which method do you give to a building, and which to a lorry?
+N085 · Let us do three final recap questions without looking at any notes. Which method do you give to a building, and which to a lorry?
 
 > 1 M: STRAIGHT LINE: simple, reaches zero, burden rises, not for tax → building, furniture, lease → WDV: even burden, for tax, never zero, root for the rate → machines, vehicles, computers → DOUBLE DECLINING = 2 ÷ life, highest early → AS 10: variety, NOT revenue-based → change = future only → part year = months · H: 10 s
 

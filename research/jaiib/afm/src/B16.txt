@@ -7,7 +7,7 @@
 - Greeting / goodbye: fresh for B16.
 ===
 ## Opening
-Here is your salary slip, Isakki, and here is the place where it lies in the accounts of the bank. Sixteen. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
+Here is your salary slip, Isakki. In a bank's accounts, every item goes into a numbered box called a schedule, and your salary sits in schedule sixteen. || JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026
 Four numbers carry the whole profit of a bank, thirteen to sixteen. Two for what comes in, two for what goes out. || FORM B: 13 and 14 IN · 15 and 16 OUT
 And then comes one line without a schedule number, called provisions and contingencies, and there most of the marks are hidden: the money we put aside for bad loans and taxes. || + PROVISIONS AND CONTINGENCIES: no number
 ## Thirteen to sixteen
@@ -17,7 +17,7 @@ If it sells a bond, a building or gold with a gain, that is here too. And always
 Now what goes out. Fifteen, interest expended. To Muthammal for her deposit, to the Reserve Bank for a loan. || 15. INTEREST EXPENDED: on deposits · RBI and inter-bank borrowings
 Thirteen minus fifteen has its own name, net interest income. It is the heart of the bank. || 13 − 15 = NET INTEREST INCOME (NII)
 And sixteen, operating expenses. The largest line in it is you, Isakki, and all of us. || 16. OPERATING EXPENSES: 1st line: PAYMENTS TO EMPLOYEES (salary, bonus, provident fund, pension, gratuity)
-Rent, light, paper, advertisements, depreciation, the auditor's fee, insurance. || rent · printing · advertising · DEPRECIATION · audit fees · insurance · repairs
+Other running costs sit here too: rent, electricity, advertisements, the auditor's fee, insurance, and depreciation, which is the yearly fall in the value of the bank's buildings and equipment. || rent · printing · advertising · DEPRECIATION · audit fees · insurance · repairs
 Commission on a draft. Which schedule? || COMMISSION on remittances: Schedule? || 6
 Fourteen. || 14
 Interest paid on savings accounts? || INTEREST PAID on deposits: Schedule? || 6
@@ -31,7 +31,7 @@ Interest paid seven hundred, expenses three hundred, provisions one hundred and 
 Two hundred and eighty lakh. || Rs 280 LAKH
 From last year, another fifty lakh has carried over. How much is available in total? || + brought forward 50 = ? || 6
 Three hundred and thirty. || Rs 330 LAKH
-A quarter goes into the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty? || STATUTORY RESERVE 25%: of 330 or of 280? || 8
+By law, a quarter of profit must be locked away in a safety fund called the statutory reserve. Now stop. A quarter of three hundred and thirty, or of two hundred and eighty? || STATUTORY RESERVE 25%: of 330 or of 280? || 8
 Of two hundred and eighty. Only this year's profit counts. || 25% × 280 = Rs 70 LAKH
 A quarter of two hundred and eighty is seventy lakh, so subtracting seventy from three hundred and thirty leaves two hundred and sixty lakh to carry into the balance sheet. || 330 − 70 = Rs 260 LAKH carried forward
 The Banking Regulation Act itself asks only for twenty per cent, in section seventeen. The Reserve Bank has raised it to twenty-five. || BR ACT section 17: 20% · RBI: 25%
@@ -39,7 +39,7 @@ A bank wants to take something out of its reserves later. May the board decide t
 No. It needs the permission of the Reserve Bank. || prior RBI APPROVAL
 And there is a line that nobody may cross. All costs and all provisions stand above it, before the profit is shown. You cannot hide a bad loan by paying for it out of the reserve. || ABOVE THE LINE: all expenses and provisions, before net profit · reserves: only BELOW the line
 ## A bill that sleeps over the year end
-Now look at a special year-end adjustment in a bank's income. Suppose a trader brought us a bill in March, and we deducted our ninety-day discount fee up front, but thirty of those days fall in April. || BILL DISCOUNTED for 90 days · 30 days after 31 March
+Now look at a special year-end adjustment in a bank's income. Suppose a trader brings us a payment bill due in ninety days; we pay him early in March and take our ninety-day discount fee up front, but thirty of those days fall in April. || BILL DISCOUNTED for 90 days · 30 days after 31 March
 Has the bank already earned the part for April? || discount for APRIL: earned by 31 March? || 6
 No. It is income received too early. So we take it out of this year's income. Rebate on bills discounted, or unexpired discount. || REBATE ON BILLS DISCOUNTED = UNEXPIRED DISCOUNT
 Because it is income received in advance, we show it as a liability under schedule five, other liabilities and provisions, and deduct it from interest earned. || Dr INTEREST AND DISCOUNT (less in 13) · Cr REBATE ON BILLS DISCOUNTED (in 5)
@@ -51,7 +51,7 @@ And now you can solve what the paper likes to ask. Interest one lakh, discount t
 What is the total income? || TOTAL INCOME = ? || 14
 One lakh thirty-three thousand. The two thousand does not belong to this year. || 1,00,000 + 20,000 − 2,000 + 10,000 + 5,000 = Rs 1,33,000
 ## When is a loan bad?
-Now to the line without a number. Two weeks ago the paper mill missed its instalment. When does the loan become bad, a non-performing asset? || NON-PERFORMING ASSET (NPA): when?
+Now let us come back to provisions and contingencies, that line without a schedule number. Suppose a customer like a paper mill missed its loan instalment two weeks ago. When does the loan become bad, a non-performing asset? || NON-PERFORMING ASSET (NPA): when?
 If interest or principal is overdue for more than ninety days. || overdue for MORE than 90 DAYS
 Until then we write its interest as income, even if it has not been paid. That is accrual. || STANDARD: interest on ACCRUAL basis
 From then on only what really comes in counts, cash. And any interest we already booked, but never received, we reverse. Even if the government has guaranteed the loan. || NPA: only on CASH basis · unpaid interest already booked: REVERSED · also with a GOVERNMENT guarantee
@@ -63,7 +63,7 @@ Interest on a bad loan. Accrual or cash? || interest on an NPA: accrual or cash?
 Cash. || CASH
 ## How much do we put aside?
 Even for good loans we put a little aside. Farm loans, small firms and home loans, a quarter per cent. || STANDARD: 0.25%: agriculture, micro and small, individual housing
-For medium firms and all other standard loans, the provision is zero point four per cent. Loans to commercial real estate builders carry one per cent, or zero point seven five per cent if the builder's project is residential housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
+For medium firms and all other regular, good loans, called standard loans, the provision is zero point four per cent. For commercial real estate builders it is higher: one per cent, or zero point seven five per cent if the project is residential housing. || 0.40%: medium and all others · 1.00%: commercial real estate · 0.75%: its residential housing part
 Substandard, fifteen per cent of the whole loan. And if there was no security from the beginning, twenty-five. || SUBSTANDARD: 15% of the total · UNSECURED: 25% (infrastructure with escrow: 20%)
 We have a mortgage, says Thenmozhi. Can I deduct it, before I take the fifteen per cent? || deduct the SECURITY before taking 15%? || 7
 No. Fifteen per cent of everything that is owed. || NO: on the TOTAL outstanding
@@ -75,18 +75,18 @@ Eighty lakh, doubtful for two years. The security is worth fifty lakh. How much 
 Twenty lakh. || 50 × 40% = Rs 20 LAKH
 And on the rest? || unsecured 30 lakh? || 6
 Thirty lakh. Together fifty. || 30 × 100% = 30 → total Rs 50 LAKH
-If the bad loan was a fraud, the bank may spread the provision over four quarters, as long as it reported the fraud in time. || FRAUD: provision over up to 4 QUARTERS, if reported in time
+One quick extra rule on provisions: if the bad loan was actually a fraud, the bank does not have to take the whole hit at once; it may spread the provision over four quarters, as long as it reported the fraud in time. || FRAUD: provision over up to 4 QUARTERS, if reported in time
 And a staff home loan, where the interest is paid only after the principal? Is the interest overdue from the first quarter? || STAFF HOUSING LOAN, interest after principal: overdue at once? || 7
 No. Only when an instalment is missed on its day. || NO: only on default on the due date
 ## The investments
-Now one more special item, this time on the investments side, which sits in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups. || INVESTMENTS since 1 April 2024: three categories
+That finishes bad loans and provisions. Now let us shift from loans to one last special item, the bank's investments, which sit in schedule eight of the balance sheet. Since April twenty twenty-four, a bank sorts its investments into three groups. || INVESTMENTS since 1 April 2024: three categories
 First is held to maturity: the bank plans to keep it until it ends, so today's market price does not matter, and it stays at amortised cost, its purchase cost adjusted steadily over time. || HELD TO MATURITY (HTM): AMORTISED COST, not marked to market
-The second group is available for sale, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books. || AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)
+The second group is available for sale, for investments the bank may sell before maturity, and the third is fair value through profit and loss, which includes held for trading, where today's market price directly affects the books. || AVAILABLE FOR SALE (AFS) · FAIR VALUE THROUGH PROFIT AND LOSS (FVTPL), with HELD FOR TRADING (HFT)
 Two old RBI limits have been removed under the new rules: the old twenty-five per cent cap on held to maturity investments, and the ninety-day holding limit for held for trading. || gone: HTM limit 25% ✗ · HFT 90 days ✗
 SLR stands for Statutory Liquidity Ratio, the approved liquid securities a bank is required to hold. Now tell me, do units of a mutual fund count as SLR investments? || MUTUAL FUND units: SLR or non-SLR? || 6
 No, non-SLR. || NON-SLR
 ## Pattukkottai, Agniyar Bank
-Now let us test you where the coconuts are stacked at the roadside. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates. || Agniyar Bank, Pattukkottai
+Now let us put all of this to a quick test with a branch case. At Agniyar Bank in Pattukkottai, Selvarani prepares the year end, and Rahim calculates. || Agniyar Bank, Pattukkottai
 A secured loan of fifty lakh has been bad for eight months. The provision? || SECURED, NPA for 8 months, 50 lakh: provision? || 10
 Seven lakh fifty thousand. || 15% × 50 = Rs 7.5 LAKH
 Another one, ten lakh, has been doubtful for two years, security six lakh. || DOUBTFUL 2 years · 10 lakh · security 6 lakh
@@ -108,7 +108,7 @@ A liability. || LIABILITY
 Fifth. On which loans is the provision a quarter per cent? || 5. PROVISION 0.25%: which standard loans? || 8
 Agriculture, small firms, and individual housing. || AGRICULTURE · SMALL FIRMS · INDIVIDUAL HOUSING
 ## From memory
-Put the slip away, and tell me what goes through the house. || M: 13 INTEREST EARNED · 14 OTHER INCOME → 15 INTEREST EXPENDED · 16 OPERATING EXPENSES → PROVISIONS (no number) → NET PROFIT → 25% STATUTORY RESERVE → NPA > 90 days, cash basis → SUBSTANDARD 15 / 25% · DOUBTFUL 25 / 40 / 100% + bare part 100% · LOSS 100% → REBATE = liability
+Put the slip away, and let us do two quick revision questions before we close. || M: 13 INTEREST EARNED · 14 OTHER INCOME → 15 INTEREST EXPENDED · 16 OPERATING EXPENSES → PROVISIONS (no number) → NET PROFIT → 25% STATUTORY RESERVE → NPA > 90 days, cash basis → SUBSTANDARD 15 / 25% · DOUBTFUL 25 / 40 / 100% + bare part 100% · LOSS 100% → REBATE = liability
 What are thirteen, fourteen, fifteen and sixteen? || 13 · 14 · 15 · 16? || 12
 Interest earned, other income, interest expended, operating expenses. || INTEREST EARNED · OTHER INCOME · INTEREST EXPENDED · OPERATING EXPENSES
 And the three steps of a doubtful loan with security? || DOUBTFUL, secured part: three steps? || 9

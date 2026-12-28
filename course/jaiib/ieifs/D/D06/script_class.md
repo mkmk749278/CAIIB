@@ -68,7 +68,7 @@ N014 · And at least half of all that it invests must be in government bonds, on
 
 > 1 C: "At least 50% of investments in GOVERNMENT SECURITIES, at any time"
 
-N015 · A bank wanting to run a primary dealer department needs stricter numbers: a net owned fund of a thousand crore, a capital ratio of at least nine per cent, net bad loans under three per cent, and three years of profit.
+N015 · A bank wanting to run a primary dealer department needs stricter numbers: a thousand crore in net owned fund and at least a nine per cent capital ratio, plus net bad loans under three per cent and three years of profit.
 
 > 1 C: "BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS"
 
@@ -84,7 +84,7 @@ N018 · What may such a dealer not do? Take deposits from the public.
 
 > 1 C: "NOT allowed: PUBLIC DEPOSITS"
 
-N019 · And one number to keep handy: a primary dealer may borrow in the call money market up to two hundred and twenty-five per cent of its net owned fund.
+N019 · And one number to keep handy: a primary dealer may borrow in the call money market, which is overnight borrowing, up to two hundred and twenty-five per cent of its net owned fund.
 
 > 1 C: "Call and notice money: up to 225% of net owned fund"
 
@@ -138,7 +138,7 @@ N031 · And FEDAI, which sounds similar, is the association for foreign exchange
 
 > 1 C: "FEDAI: foreign exchange, 1958"
 
-N032 · Earlier FIMMDA also published daily market rates, whereas today the main benchmark rates are published by FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra margin, the credit spread, on company bonds.
+N032 · Earlier FIMMDA also published daily market rates; today the main benchmark rates come from FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra interest margin, called the credit spread, on company bonds.
 
 > 1 C: "Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA"
 
@@ -250,7 +250,7 @@ N058 · And out of its non-government bond holdings, at most ten per cent may be
 
 > 1 C: "UNLISTED: up to 10% of its non-government bonds"
 
-N059 · Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to stay for three years, and some limits did not count for them.
+N059 · Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to keep their money invested for three years, and in return, some regular foreign-investment limits were relaxed for them.
 
 > 1 C: "VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits"
 
@@ -342,7 +342,7 @@ N080 · No.
 
 ## Silchar, Barak Valley Bank
 
-N081 · Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in rainy Silchar, where Ananya sorts a retired doctor's questions while Dipankar checks a primary dealer's balance sheet beside her.
+N081 · Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in Silchar, with a retired doctor's questions and a primary dealer's balance sheet.
 
 > 1 C: "Barak Valley Bank, Silchar"
 

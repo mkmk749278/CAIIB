@@ -22,11 +22,11 @@ The second kind operates as a dedicated department inside a bank. || BANK primar
 A company of its own needs a net owned fund of a hundred and fifty crore. If it does other business too, such as company bonds, it needs two hundred and fifty. || SPD: net owned fund Rs 150 CRORE (core) · Rs 250 CRORE (with other business)
 Its capital must be at least fifteen per cent of its risk-weighted assets, that is, its holdings adjusted for how risky they are. || Capital ratio (CRAR): 15%
 And at least half of all that it invests must be in government bonds, on every single day. || At least 50% of investments in GOVERNMENT SECURITIES, at any time
-A bank wanting to run a primary dealer department needs stricter numbers: a net owned fund of a thousand crore, a capital ratio of at least nine per cent, net bad loans under three per cent, and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
+A bank wanting to run a primary dealer department needs stricter numbers: a thousand crore in net owned fund and at least a nine per cent capital ratio, plus net bad loans under three per cent and three years of profit. || BANK: net owned fund Rs 1,000 CRORE · CRAR 9% · net NPA under 3% · profit for 3 YEARS
 The final approval comes from a department with a long name, the Internal Debt Management Department of the Reserve Bank. || Final permission: INTERNAL DEBT MANAGEMENT DEPARTMENT (IDMD), RBI
 But a bank first asks the department of regulation, whether it may do this business at all. || BANK: first the DEPARTMENT OF REGULATION, then IDMD
 What may such a dealer not do? Take deposits from the public. || NOT allowed: PUBLIC DEPOSITS
-And one number to keep handy: a primary dealer may borrow in the call money market up to two hundred and twenty-five per cent of its net owned fund. || Call and notice money: up to 225% of net owned fund
+And one number to keep handy: a primary dealer may borrow in the call money market, which is overnight borrowing, up to two hundred and twenty-five per cent of its net owned fund. || Call and notice money: up to 225% of net owned fund
 Since which year do we have primary dealers? || Primary dealers since? || 6
 Since nineteen ninety-five. || 1995
 How much net owned fund does a standalone dealer need, if it does only the core business? || SPD, core business only: own funds? || 7
@@ -40,7 +40,7 @@ It is a club of banks, dealers, insurers and public institutions. It started on 
 It prepares standard contract formats and market practices that members agree to follow. But it is not a government body, and it cannot punish by law. || Voluntary, SELF-REGULATORY · NOT a statutory regulator
 Two exam comparisons on dates: FIMMDA is older than FEMA, the foreign exchange act, by one year. || FIMMDA 1998 → FEMA 1999
 And FEDAI, which sounds similar, is the association for foreign exchange dealers, and it is forty years older than FIMMDA. || FEDAI: foreign exchange, 1958
-Earlier FIMMDA also published daily market rates, whereas today the main benchmark rates are published by FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra margin, the credit spread, on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
+Earlier FIMMDA also published daily market rates; today the main benchmark rates come from FBIL, Financial Benchmarks India, while FIMMDA still publishes the extra interest margin, called the credit spread, on company bonds. || Benchmarks (MIBOR, G-Sec yields): now FBIL · corporate bond spreads: FIMMDA
 Is FIMMDA a regulator by law, like SEBI? || FIMMDA: regulator by law? || 6
 No, it is an association. || NO: SELF-REGULATORY ASSOCIATION
 Which one is older, FIMMDA or FEMA? || Older: FIMMDA or FEMA? || 6
@@ -69,7 +69,7 @@ So both move together. If the government's interest rate, or yield, goes up, the
 To keep the market transparent, whenever two traders deal in such a corporate bond, they must report the trade to the stock exchange within fifteen minutes. || Trades reported within 15 MINUTES, to stock exchanges
 May a primary dealer buy them? Yes, with two conditions. First, the bond must have a credit rating. || PRIMARY DEALER: only RATED bonds
 And out of its non-government bond holdings, at most ten per cent may be in bonds that are not listed. || UNLISTED: up to 10% of its non-government bonds
-Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to stay for three years, and some limits did not count for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
+Foreign funds buy here as well. For long-term foreign investors, there was a special option called the voluntary retention route. They promised to keep their money invested for three years, and in return, some regular foreign-investment limits were relaxed for them. || VOLUNTARY RETENTION ROUTE (VRR): long-term foreign money, at least 3 YEARS, fewer limits
 In December twenty twenty-six the Reserve Bank closed this door for new money. Those who are already inside may stay until their promise ends. || WITHDRAWN on 4 DECEMBER 2026 · old commitments run on
 If your paper asks about it, look at the options. The aim was long and steady money, not quick money. || Aim: LONG-TERM, stable money
 And one bond has a colour. A green bond brings money only for clean things, sun, wind, trains, water. || GREEN BOND: money ONLY for climate-friendly projects
@@ -93,7 +93,7 @@ A hundred and fifty per cent, one thousand two hundred crore. || 150% × 800 = R
 May it lend to another company in this way? || SPD lends by ICD? || 6
 No. || NO
 ## Silchar, Barak Valley Bank
-Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in rainy Silchar, where Ananya sorts a retired doctor's questions while Dipankar checks a primary dealer's balance sheet beside her. || Barak Valley Bank, Silchar
+Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in Silchar, with a retired doctor's questions and a primary dealer's balance sheet. || Barak Valley Bank, Silchar
 The doctor asks, can I buy the bond of a tea company in my new account at the Reserve Bank? || Retail Direct: bond of a tea company? || 7
 No. Only government papers and gold bonds. || NO
 And how many people can he name to get it after him? || Nominees: up to? || 6

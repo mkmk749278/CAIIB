@@ -1,6 +1,6 @@
 # C07 · "Forty paise, ten paise" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 19 of 19 past questions · last two fresh listeners 8 / 9 / 9 / 9 and 8 / 8.5 / 9.5 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C2.5 (gross, operating and net profit ratios, return on capital, return on equity, DuPont).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge; every sum solved in two ways, on a basic calculator.
 - Story: Porunai Bank, Tenkasi: Sankari, Zakira, Thenmozhi, Marimuthu, cousin Arul. Case: Perinjankutty Bank, Adimali: Lissy, Nazar.
@@ -114,7 +114,7 @@ N025 · Twenty-four.
 
 > 1 C: "24%"
 
-N026 · Sales one thousand, cost six hundred and fifty, operating expenses one hundred and fifty. The operating ratio?
+N026 · Try a quick check: sales are one thousand, cost of goods is six hundred and fifty, and operating expenses are one hundred and fifty. What is the operating ratio?
 
 > 1 C: "SALES 1,000 · COST 650 · EXPENSES 150: OPERATING RATIO?" · H: 9 s
 
@@ -132,7 +132,7 @@ N029 · One lakh fifty thousand. The net profit, profit after tax.
 
 > 1 C: "NET PROFIT (PAT) 1,50,000"
 
-N030 · And per rupee of sales?
+N030 · And out of Sankari's fifteen lakh of sales, what percentage is that?
 
 > 1 C: "NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ?" · H: 8 s
 
@@ -210,7 +210,7 @@ N048 · Thirty per cent. That is Sankari's return on equity, or ROE.
 
 > 1 C: "30%"
 
-N049 · Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her.
+N049 · 
 
 > 1 C: "borrowed money costs LESS than 26.67% → more for the OWNER"
 
@@ -264,7 +264,7 @@ N061 · So a jeweller earns with the margin, a vegetable shop with the speed, an
 
 > 1 C: "jeweller: MARGIN · vegetable shop: SPEED · bank: LEVERAGE"
 
-N062 · Margin five per cent, turnover two, multiplier two. The return on equity?
+N062 · Suppose net margin is five per cent, asset turnover is two, and the equity multiplier is two. What is the return on equity?
 
 > 1 C: "5% × 2 × 2 = ?" · H: 9 s
 

@@ -26,7 +26,7 @@ No. Daily. || WRONG: DAILY
 Each slip, called a voucher, has a side. Ask only one thing. What happens to the account of the customer? || VOUCHER: which side?
 He takes money out, so he has less with us. A withdrawal form, a cheque, a draft that we pay. These are debit vouchers. || DEBIT VOUCHERS: CHEQUE · WITHDRAWAL FORM · PAID DRAFT, PAY ORDER · DEBIT NOTE
 A credit voucher is for money coming into the bank or into a customer's account, for example a pay-in slip, a tax challan, or a form applying for a demand draft. || CREDIT VOUCHERS: PAY-IN SLIP · CHALLAN · APPLICATION for a DRAFT
-A challan, that is such a payment form for taxes or fees. || CHALLAN = form for paying taxes or fees
+A challan is simply a payment form used to deposit taxes or fees. || CHALLAN = form for paying taxes or fees
 Mr Ram puts fifty thousand into his savings account. Which voucher is it? || Ram deposits 50,000: which voucher? || 7
 A credit voucher. || CREDIT voucher
 Interest is added to an account. Debit or credit voucher? || INTEREST added to his account: which voucher? || 7
@@ -36,7 +36,7 @@ Debit voucher. || DEBIT voucher
 ## One paper with two sides
 There is a third kind, and it is the favourite of the exam. Suppose we give a guarantee for a customer. No money moves today. But we may have to pay one day. || BANK GUARANTEE: no money moves today
 We must not forget it. So we write it on both sides at the same time, with the same amount. In case we have to pay, the customer owes it to us. That is one side. We owe it to somebody. That is the other. || the customer's liability to us = our liability to the other
-Such an entry is called a contra entry. Contra means, one against the other. They stand below the balance sheet, not in it, and they do not change its total. || CONTRA ENTRY: equal Dr and Cr · BELOW the balance sheet, totals unchanged
+Such an entry is called a contra entry. Contra means, one against the other. They are off-balance-sheet items, they stand below the balance sheet, not in it, and they do not change its total. || CONTRA ENTRY: equal Dr and Cr · BELOW the balance sheet, totals unchanged
 The paper for it is a composite voucher. It has the debit and the credit in one. || COMPOSITE VOUCHER: Dr and Cr in ONE paper
 Three things are written like this. A letter of credit, a bank guarantee, and a bill that we only collect. || LETTER OF CREDIT · BANK GUARANTEE · BILLS FOR COLLECTION
 When the guarantee ends, both sides are taken out again. || at the end: REVERSED
@@ -45,7 +45,7 @@ The letter of credit. || LETTER OF CREDIT
 Does a bank guarantee raise the total of the balance sheet on the day when we give it? || Guarantee given: BALANCE SHEET total higher? || 8
 No. It stands below, as a contra item. || NO
 ## From leather to the computer
-Blow the dust off this one. In it Ponnusamy wrote every customer by hand. That was the first stage. || STAGE 1: MANUAL ledgers, bound books
+Now let us see how bank books evolved. Blow the dust off this old leather register, in it Ponnusamy wrote every customer by hand. That was the first stage. || STAGE 1: MANUAL ledgers, bound books
 Then came Advanced Ledger Posting Machines, ALPMs, that printed ledger cards, and later a standalone computer in each branch. That was the second stage. || STAGE 2: LEDGER POSTING MACHINES · branch computer = TOTAL BRANCH AUTOMATION
 And today all branches work in one common system, at the same moment. Core banking. || STAGE 3: CORE BANKING SOLUTION: all branches, one database, real time
 Now one click makes all the entries. The customer's account, the general ledger, the entry between branches. And at night the system closes the day. || one entry → customer + general ledger + inter-branch, at once · DAY END in the evening
@@ -78,7 +78,7 @@ Deposits in cash, one lakh eighty thousand. The draft, forty thousand two hundre
 Two lakh twenty thousand two hundred. || 2,20,200
 A trader took out ninety-five thousand, and the electricity bill was five thousand two hundred. How much went out? || OUT: 95,000 + 5,200 = ? || 9
 One lakh two hundred. || 1,00,200
-So how much must be in the box now? || Closing cash? || 11
+Starting from two lakh fifty thousand, how much must be in the box now? || Closing cash? || 11
 Three lakh seventy thousand. || 2,50,000 + 2,20,200 − 1,00,200 = Rs 3,70,000
 Ponnusamy counts the notes and nods. If there were one note less, nobody would go home. || counted = book
 ## Once a year
@@ -88,7 +88,7 @@ It has to be a true and fair view. If a bank borrows deposits for one night, onl
 Which form is the balance sheet of a bank? || BALANCE SHEET of a bank: Form A or B? || 6
 Form A. || FORM A
 ## Vattavada, Idamalai Bank
-Now let us step away from our own counter for a quick branch drill at Idamalai Bank in the garlic-growing hills of Vattavada, where Annamma sits at the cash and Rafiq checks her. || Idamalai Bank, Vattavada
+Now let us step away from our own counter for a quick branch drill at Idamalai Bank in Vattavada, where Annamma sits at the cash and Rafiq checks her. || Idamalai Bank, Vattavada
 A farmer hands in a cheque of his own and takes twelve thousand in cash. Which voucher is it? || Own cheque, 12,000 cash taken: which voucher? || 7
 A debit voucher. || DEBIT voucher
 Annamma pays a customer in Kochi, at another branch, from the farmer's account. Whom does she credit? || Farmer's account → customer of ANOTHER branch: she credits? || 9

@@ -24,7 +24,7 @@ The master budget. || MASTER BUDGET
 To which kind does the capital budget belong? || CAPITAL BUDGET: which KIND? || 7
 To the functional budgets. || FUNCTIONAL
 ## How much to make
-In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June one hundred shall be there for July. || JUNE: SELL 600 · OPENING 80 · CLOSING wanted 100
+In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June, one hundred should remain on the shelf for July. || JUNE: SELL 600 · OPENING 80 · CLOSING wanted 100
 How many must she make? || MAKE = ? || 13
 Six hundred and twenty. || 600 + 100 − 80 = 620
 So the rule. Sales, plus the stock you want at the end, minus the stock you already have. || PRODUCTION = SALES + CLOSING STOCK − OPENING STOCK
@@ -73,7 +73,7 @@ It was developed by Peter Pyhrr, in nineteen sixty-nine, at Texas Instruments in
 Does zero mean that everybody gets nothing? || ZERO = no MONEY? || 6
 No. You only start your reasons at zero. || NO: the REASONS start at ZERO
 It has four steps. First, you divide the work into small parts about which management can decide, called decision units. || 1. DECISION UNITS
-For each one you write a package. What it costs, what it gives, and what would happen with less or more. || 2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level
+For each one you write a decision package. What it costs, what it gives, and what would happen with less or more. || 2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level
 Then you rank these packages, and from the top down you allocate money to them until it is used up. || 3. RANK · 4. ALLOCATE until the MONEY is used up
 It suits best where nobody sees the use directly. Training, advertising, research, public offices. || best for TRAINING, ADVERTISING, RESEARCH, GOVERNMENT
 For routine items like mangoes she does not need it, a standard cost card is enough there. And because zero-based budgeting involves so much paperwork, firms do not do it everywhere every year. || much PAPERWORK · not for DIRECT MATERIAL
@@ -89,7 +89,7 @@ So it is built on the aim of the spending, not only on the list of expenses. || 
 It does not forget the money, it ties it to the result. || links MONEY and RESULT
 And programme budgeting looks further. It takes a large programme, for example health in the villages, and puts all the expenses for it together, whichever department they come from. || PROGRAMME BUDGETING, PPBS: by PROGRAMME, across DEPARTMENTS
 You read in it what is being carried out, what it costs, and what is expected from it. || shows: WHAT is carried out · its COST · expected RESULTS
-What it does not show is work that is left undone, and that exact point has been asked five times. || NOT: what is NOT carried out
+What it does not show is unfinished or pending work that is left undone, and that exact point has been asked five times. || NOT: what is NOT carried out
 Both are at home in government, in public companies, and in charities, where profit is not the measure. || GOVERNMENT · PUBLIC SECTOR · NON-PROFIT
 The head of a town wants better water for the people. Which method do you recommend? || better WATER for a TOWN: which METHOD? || 8
 Performance budgeting. || PERFORMANCE BUDGETING
@@ -101,7 +101,7 @@ He wants to sell two thousand packets, has three hundred, and wants to keep two 
 One thousand nine hundred. || 2,000 + 200 − 300 = 1,900
 He has fifteen thousand rupees, receives sixty thousand, and pays eighty-two thousand. The end of the month? || 15,000 + 60,000 − 82,000 = ? || 11
 Seven thousand rupees short. || − Rs 7,000
-In his eighty-two thousand stand four thousand for the wear of his boat. What do you do with them? || incl. WEAR of the BOAT 4,000: ? || 10
+Inside his eighty-two thousand, four thousand is included for the wear of his boat. What do you do with it? || incl. WEAR of the BOAT 4,000: ? || 10
 Take them out, that is depreciation. So only three thousand are missing. || DEPRECIATION out → − Rs 3,000
 He asks for fifty thousand. What does Jothi say to him? || asks for 50,000: ? || 9
 That his own sheet shows a need of three thousand for this month, and she looks at the next months with him first. || NEED per his SHEET: 3,000 · check the next MONTHS

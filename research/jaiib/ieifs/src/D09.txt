@@ -15,7 +15,7 @@ First, the stock exchanges where trading happens, then settlement timing, the ci
 A hundred and fifty years ago some brokers met under a banyan tree in Bombay. From this came the oldest stock exchange in Asia, BSE, in eighteen seventy-five. || BSE (BOMBAY STOCK EXCHANGE), 1875: OLDEST IN ASIA
 Then Calcutta, in nineteen hundred and eight. || CALCUTTA STOCK EXCHANGE, 1908
 In nineteen ninety came an exchange for small and medium companies that the big exchanges did not want. It was the Over the Counter Exchange of India. || OTCEI = OVER THE COUNTER EXCHANGE OF INDIA, 1990: SMALL and MEDIUM companies
-Two years later the National Stock Exchange, NSE. || NSE (NATIONAL STOCK EXCHANGE), 1992
+Two years later, in nineteen ninety-two, came the National Stock Exchange, or NSE. || NSE (NATIONAL STOCK EXCHANGE), 1992
 And in Gujarat's GIFT City, India's international financial hub, there are two more exchanges; the first one there was India INX, and it belongs to BSE. || GIFT CITY: INDIA INX (promoted by BSE), the FIRST international exchange · NSE IX
 More than twenty past questions want them in the right order. BSE, Calcutta, the one over the counter, NSE, and GIFT City at the end. || ORDER: BSE 1875 → CALCUTTA 1908 → OTCEI 1990 → NSE 1992 → GIFT CITY 2016, 2017
 All of them are regulated by SEBI. || REGULATOR: SEBI
@@ -33,7 +33,7 @@ For the five hundred largest companies you can also choose the same day, T plus 
 Earlier, settlement took two working days. || Old: T+2
 And where does the share lie? Not in a cupboard. It is an entry in a demat account, at one of two depositories. || DEMAT ACCOUNT at a DEPOSITORY
 The older one is NSDL, National Securities Depository Limited, started in nineteen ninety-six. It was promoted by IDBI, UTI and NSE. || NSDL, 1996: promoted by IDBI, UTI and NSE
-The other is CDSL, promoted by BSE. || CDSL: promoted by BSE
+The other is CDSL, Central Depository Services Limited, promoted by BSE. || CDSL: promoted by BSE
 How do you see which one yours is? Look at the number. With CDSL it has sixteen digits, only digits. || CDSL number: 16 DIGITS (8 for the participant + 8 for you)
 With NSDL it begins with two letters, I and N. || NSDL number: begins with IN
 Rukhmini buys on a Thursday, and Friday is a holiday. When does she get her shares? || Bought on Thursday, Friday is a holiday: settled on? || 9
@@ -59,7 +59,7 @@ If the company is closed, you are the last one to get something. || Paid LAST on
 Then the preference share. It has a fixed dividend, and it is paid before the equity shares. But normally it has no vote. || PREFERENCE SHARE: FIXED dividend, paid BEFORE equity, normally NO vote
 There is one exception, and it is asked. If no dividend is paid for two years, the preference shareholder may vote on everything. || Dividend unpaid for 2 YEARS → VOTE on all matters
 In some preference shares, unpaid dividends add up, so what was not paid this year must be paid later; these are cumulative. || CUMULATIVE: unpaid dividend is carried forward
-The debenture you know. A lender, not an owner. || DEBENTURE: CREDITOR, fixed interest
+A debenture, as you know, makes you a lender to the company, not an owner, so you get interest and no voting right. || DEBENTURE: CREDITOR, fixed interest
 And there are baskets. An ETF is an Exchange Traded Fund, a basket of shares that you buy like one share. A REIT is a Real Estate Investment Trust, a basket of office buildings. And an InvIT is an Infrastructure Investment Trust, a basket of roads and power lines. || ETF = EXCHANGE TRADED FUND · REIT = REAL ESTATE INVESTMENT TRUST · InvIT = INFRASTRUCTURE INVESTMENT TRUST
 You can also buy bonus shares, given free to owners, and rights shares, offered first to existing owners, once they are listed, but not a treasury bill, because that belongs to the money market. || Rights and bonus shares: tradable · T-bill, CP, CD: MONEY market
 Now let us try a quick share-profit calculation like the exam asks. Rukhmini bought fifty shares at two hundred and forty rupees, and paid sixty rupees of charges. || 50 × 240 + 60
@@ -72,7 +72,7 @@ Yes, on everything. || YES
 A hundred shares are bought at a hundred and eighty, with charges of two hundred. They are sold at two hundred. What is the gain? || 100 at 180, charges 200, sold at 200: profit? || 18
 The cost is eighteen thousand two hundred, the sale twenty thousand. A gain of one thousand eight hundred. || 20,000 − 18,200 = Rs 1,800
 ## Words that the exam loves
-Now let us run through a few market terms the exam loves. First, you had the green shoe in the last class: up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
+Now let us run through a few market terms the exam loves. First, a quick reminder of the green shoe option from the last class: up to fifteen per cent extra shares can be issued to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more. || GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION
 A new word is the anchor investor. It is a large institution that buys one working day before the public offer opens. || ANCHOR INVESTOR: a qualified institution, buys 1 WORKING DAY BEFORE the issue opens
 Just as an anchor steadies a ship, an anchor investor gives other investors confidence. It must take at least ten crore, or two crore in an issue of a small company. || At least Rs 10 CRORE · small-company issue: Rs 2 CRORE
 When you buy or sell a share on the exchange, a small tax is charged, the securities transaction tax. It is a direct tax. || SECURITIES TRANSACTION TAX (STT): DIRECT tax on trades on an exchange
@@ -81,7 +81,7 @@ A share costs a hundred in Mumbai and a hundred and two elsewhere at the same se
 A speculator is different. He takes a risk and hopes. || SPECULATION: takes a RISK
 Another term you will hear often is large-cap, which means the hundred largest listed companies; their prices usually move more calmly than small ones. || LARGE-CAP: top 100 by market value, steadier
 And how do you say how fast a share has grown over some years? With the compound annual growth rate, C-A-G-R. || CAGR = COMPOUND ANNUAL GROWTH RATE
-From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Press the square root key to get one point two, subtract one, and that is twenty per cent a year. || 144 ÷ 100 = 1.44 → √ = 1.2 → 20% a year
+From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Because it is two years, press the square root key to get one point two, subtract one to get point two, and that is twenty per cent a year. || 144 ÷ 100 = 1.44 → √ = 1.2 → 20% a year
 Not twenty-two. Half of forty-four forgets that the gain itself has grown. || NOT 44 ÷ 2 = 22
 When does an anchor investor buy, before the issue opens or after it closes? || Anchor investor: before opening or after closing? || 7
 One working day before it opens. || 1 WORKING DAY BEFORE
@@ -90,7 +90,7 @@ Direct. || DIRECT TAX
 A share grew from four hundred to four hundred and eighty-four in two years. What is its compound annual growth rate, or CAGR? || 400 → 484 in 2 years: CAGR? || 18
 One point two one, and the root of it is one point one. Ten per cent. || √1.21 = 1.1 → 10%
 ## Sagar, Bewas Commercial Bank
-Now let us test these rules with a quick branch case. By the lake in Sagar, Shruti has brought her whole folder to Bewas Commercial Bank, and Nikhil goes through it with her. || Bewas Commercial Bank, Sagar
+Now let us test these rules with a quick branch case. At Bewas Commercial Bank in Sagar, Shruti has brought her whole folder to check a few rules. || Bewas Commercial Bank, Sagar
 She bought shares on Tuesday. When are they hers? || Bought on Tuesday: settled on? || 6
 On Wednesday. || WEDNESDAY
 Her account number has sixteen digits and no letters. Which depository is it? || 16 digits, no letters: which depository? || 6

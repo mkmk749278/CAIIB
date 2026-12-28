@@ -1,6 +1,6 @@
 # D20 · "Twelve months on one sheet" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 9 / 8 / 9 / 9 and 7 / 8 / 9 / 8.5 and 9 / 8.5 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D7.1 to D7.3, D7.5, D7.6 (budget, budgetary control, budget manual, fixed and flexible budgets, advantages, limits, installing the system).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets and budgetary control.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi. Case: Nanguneri (Alagar Bank): Ezhumalai, Paavai.
@@ -186,7 +186,7 @@ N042 · A workshop runs at eighty per cent, with eight thousand pieces. The mate
 
 > 1 C: "80%: 8,000 UNITS · MATERIAL 80,000 · POWER 26,000 (10,000 FIXED) · RENT 40,000"
 
-N043 · Next month it shall run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now?
+N043 · Next month it will run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now?
 
 > 1 C: "100%: 10,000 UNITS · MATERIAL?" · H: 11 s
 
@@ -248,7 +248,7 @@ N057 · And they see early in which month the money will run short.
 
 > 1 C: "CASH shortage seen EARLY"
 
-N058 · When actuals come in, large differences catch the eye so managers focus on them, and the small ones can be left alone.
+N058 · When actuals come in, large differences catch the eye so managers focus on them and leave the small ones alone, this is called management by exception.
 
 > 1 C: "MANAGEMENT BY EXCEPTION"
 
@@ -302,7 +302,7 @@ N070 · And one must know what holds the whole firm back. With most it is the sa
 
 > 1 C: "PRINCIPAL BUDGET FACTOR: SALES, MACHINE or MATERIAL"
 
-N071 · The paper calls this the principal budget factor.
+N071 · The paper calls this the principal budget factor, or key factor.
 
 > 1 C: "PRINCIPAL BUDGET FACTOR, also LIMITING FACTOR"
 
@@ -324,7 +324,7 @@ N075 · A rolling budget.
 
 ## Nanguneri, Alagar Bank
 
-N076 · Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
+N076 · Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions.
 
 > 1 C: "Alagar Bank, Nanguneri"
 

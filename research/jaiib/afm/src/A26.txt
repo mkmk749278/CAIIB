@@ -28,9 +28,9 @@ Which two are right? || Which TWO are right? || 10
 The first and the third. || 1 and 3
 Is finding fraud also the main purpose of the statutory audit, that yearly check of the accounts? || FRAUD detection = main purpose of the STATUTORY audit? || 7
 No. Its purpose is an opinion on the accounts. || NO
-And the internal audit? It helps to improve the controls, the handling of risk, and the daily work. || INTERNAL AUDIT: improves CONTROLS, RISK MANAGEMENT, OPERATIONS
+And what about internal audit? Its purpose is to help improve the bank's controls, risk handling, and daily operations. || INTERNAL AUDIT: improves CONTROLS, RISK MANAGEMENT, OPERATIONS
 ## Two more for the list
-Computers need a check too. Who may enter the system, are the data right, does the bank keep running when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
+Computers need a check too: who is allowed to enter the system, is the data accurate, and does the bank keep running when the power fails? That is the information systems audit, or IS audit. || INFORMATION SYSTEMS (IS) AUDIT: access · data · continuity
 It is planned by risk as well, like the internal audit that we come to in a moment. || risk based too
 For internal audit in a computerised setting, the Institute of Chartered Accountants has a specific standard. Older exam papers call it standard fourteen. || ICAI: Standard on Internal Audit, SIA 14 = Internal Audit in an INFORMATION TECHNOLOGY environment
 Today it has been replaced by standard number five hundred and twenty, still on internal audit in a computerised setting. || replaced by SIA 520
@@ -77,7 +77,7 @@ Isakki whispers, and what if the Reserve Bank comes? That is not an audit. That 
 An audit asks, are the accounts true and fair, do the controls work? An inspection asks, do you keep to the rules, are your loans healthy? || AUDIT: true and fair, controls · INSPECTION: rules kept, quality of assets
 The right to do it stands in the Banking Regulation Act, section thirty-five. The Reserve Bank may inspect any bank at any time. And if the Central Government asks for it, it must. || SECTION 35: RBI MAY inspect at any time · MUST if the CENTRAL GOVERNMENT directs
 The bank gets a copy of the report. || bank gets a COPY of the report
-And if it turns out that a bank harms its depositors? Then the Central Government has two weapons. || affairs harm the DEPOSITORS → CENTRAL GOVERNMENT may:
+And if the inspection shows that a bank is harming its depositors, the Central Government has two strong powers. || affairs harm the DEPOSITORS → CENTRAL GOVERNMENT may:
 It can forbid the bank to take new deposits. And it can tell the Reserve Bank to go to court and have the bank closed, that is, wound up. || 1. PROHIBIT fresh deposits · 2. direct RBI to apply for WINDING UP
 What is section thirty-five about? || SECTION 35, Banking Regulation Act: about? || 7
 Inspection of banks. || INSPECTION
@@ -93,14 +93,14 @@ The second says, last year your control was good and your business simple, so I 
 Risk based internal audit. || RISK BASED INTERNAL AUDIT
 The third says, thirty accounts were charged nine per cent instead of ten. Which audit is he from? || Interest charged too LOW on 30 accounts: found by? || 7
 Revenue audit. || REVENUE AUDIT
-Is bank audit done only to see whether rules are kept? Naushad says yes. || "Bank audit is ONLY to check compliance": right? || 8
+Is bank audit done only to see whether rules are kept? Naushad says yes. Is he right? || "Bank audit is ONLY to check compliance": right? || 8
 No. It also looks at the truth of the accounts, at controls, and at operational lapses. || NO: also true and fair view, controls, efficiency
 ## Five questions, the way the paper asks them
 The teas are finished, the bags are opened. Five questions. First. What is the formula for audit risk? || 1. AUDIT RISK = ? || 9
 Inherent times control times detection risk. || INHERENT × CONTROL × DETECTION
 Second. What is the primary purpose of a forensic audit? || 2. FORENSIC AUDIT: purpose? || 8
 To investigate fraud and gather evidence for a court. || investigate FRAUD, EVIDENCE for a court
-Third. Whose duty is it to check whether accounting policies are followed, the bookkeeper's or the auditor's? || 3. Checks that ACCOUNTING POLICIES are followed: bookkeeper or AUDITOR? || 7
+Third. Whose duty is it to check whether the bank's rules and accounting policies are followed, the staff who write the books or the auditor? || 3. Checks that ACCOUNTING POLICIES are followed: bookkeeper or AUDITOR? || 7
 The auditor's. || AUDITOR
 Fourth. May a bank outsource its internal audit? || 4. INTERNAL AUDIT: outsource it? || 6
 No. || NO

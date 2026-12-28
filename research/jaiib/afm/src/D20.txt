@@ -53,7 +53,7 @@ And for how many levels of work is a fixed budget made? || FIXED BUDGET: how man
 For one. || ONE
 ## Now flex one yourself
 A workshop runs at eighty per cent, with eight thousand pieces. The material costs eighty thousand. The electricity costs twenty-six thousand, and ten thousand of that is fixed. The rent is forty thousand. || 80%: 8,000 UNITS · MATERIAL 80,000 · POWER 26,000 (10,000 FIXED) · RENT 40,000
-Next month it shall run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now? || 100%: 10,000 UNITS · MATERIAL? || 11
+Next month it will run at one hundred per cent. That is ten thousand pieces. First the material. How much is it now? || 100%: 10,000 UNITS · MATERIAL? || 11
 One lakh. Ten rupees for each piece. || Rs 1,00,000
 Now the electricity, remember ten thousand was fixed, and sixteen thousand was variable, which is two rupees a piece. How much is the full bill at ten thousand pieces now? || POWER: 10,000 + 10,000 × 2 = ? || 12
 Thirty thousand. || Rs 30,000
@@ -69,7 +69,7 @@ Twenty thousand. || Rs 20,000
 Zakira has seen both, firms with a budget and firms without. What does she like about it? || GOOD
 They think before they spend. Sales and production talk to each other. Everybody knows for what he answers. || LOOK AHEAD · COORDINATION · RESPONSIBILITY
 And they see early in which month the money will run short. || CASH shortage seen EARLY
-When actuals come in, large differences catch the eye so managers focus on them, and the small ones can be left alone. || MANAGEMENT BY EXCEPTION
+When actuals come in, large differences catch the eye so managers focus on them and leave the small ones alone, this is called management by exception. || MANAGEMENT BY EXCEPTION
 And if the people from the shop floor help to write it, they stand behind it. That is participative budgeting, from below upwards. || PARTICIPATIVE, BOTTOM-UP: people SUPPORT it
 Only take care that nobody builds himself a cushion. Whoever says he can sell four hundred, and knows that it will be six hundred. That is budgetary slack. || BUDGETARY SLACK: low TARGETS, padded COSTS
 Now an exam trap. Four advantages are named, and one of them is no advantage. That all power comes together at the top. || "CENTRALISATION OF AUTHORITY": NOT an advantage
@@ -83,13 +83,13 @@ Now suppose one of our bank's business customers wants to set up a budgeting sys
 The chief must want it himself. Otherwise the sheets end in a drawer. || SUPPORT of the TOP MANAGEMENT
 Then the chart with the responsibilities, the committee and the officer, a clean set of accounts, and the manual. || ORGANISATION CHART · COMMITTEE + OFFICER · good ACCOUNTS · MANUAL
 And one must know what holds the whole firm back. With most it is the sales, with some a machine or a material. || PRINCIPAL BUDGET FACTOR: SALES, MACHINE or MATERIAL
-The paper calls this the principal budget factor. || PRINCIPAL BUDGET FACTOR, also LIMITING FACTOR
+The paper calls this the principal budget factor, or key factor. || PRINCIPAL BUDGET FACTOR, also LIMITING FACTOR
 Finally the period. Mostly a year, cut into months or quarters. || BUDGET PERIOD: 1 YEAR, in MONTHS, QUARTERS
 Or a rolling budget. When one quarter is over, a new one is added at the other end. So you always look a whole year ahead. || ROLLING, CONTINUOUS BUDGET: 1 QUARTER ends, 1 is ADDED
 A budget which always has the next twelve months before it. What is it called? || always 12 MONTHS ahead: ? || 7
 A rolling budget. || ROLLING BUDGET
 ## Nanguneri, Alagar Bank
-Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri, where windmills turn over the dry land. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. || Alagar Bank, Nanguneri
+Now let us step out of Sankari's workshop for a quick drill at Alagar Bank in Nanguneri. Paavai is looking at a wooden-door maker's plan, and Ezhumalai asks the questions. || Alagar Bank, Nanguneri
 He planned one hundred doors, with two lakh for wood. He made seventy, and the wood cost one lakh forty-five thousand. Has he saved? || PLAN: 100 DOORS, WOOD 2,00,000 · ACTUAL: 70, 1,45,000: SAVED? || 16
 No. Seventy doors should have cost one lakh forty thousand. He spent five thousand too much. || 70 × 2,000 = 1,40,000: 5,000 TOO MUCH
 Which kind of budget did you use for that? || which BUDGET? || 6

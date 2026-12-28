@@ -1,6 +1,6 @@
 # D21 · "With what do we pay in July?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 31 of 31 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 7.5 / 7.5 / 9 / 8.5 and 9 / 9 / 9.5 / 9.5 (clarity, flow, exam, keep watching)
 - Syllabus: D7.4, D7.7, D7.8 (functional budgets, production, cash and master budget, zero based, performance and programme budgeting).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module D · May / June 2027 · rules as on 31 December 2026". ICMAI and CIMA terminology on budgets; zero-based budgeting after Peter Pyhrr.
 - Story: Kuttalam and Tenkasi: Sankari, Marimuthu, Esakkiammal, Zakira, Thenmozhi, Ponnusamy. Case: Radhapuram (Melagiri Bank): Jothi, Sulaiman.
@@ -74,7 +74,7 @@ N015 · To the functional budgets.
 
 ## How much to make
 
-N016 · In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June one hundred shall be there for July.
+N016 · In June she wants to sell six hundred jars. Eighty are still on the shelf from May. And at the end of June, one hundred should remain on the shelf for July.
 
 > 1 C: "JUNE: SELL 600 · OPENING 80 · CLOSING wanted 100"
 
@@ -264,7 +264,7 @@ N061 · It has four steps. First, you divide the work into small parts about whi
 
 > 1 C: "1. DECISION UNITS"
 
-N062 · For each one you write a package. What it costs, what it gives, and what would happen with less or more.
+N062 · For each one you write a decision package. What it costs, what it gives, and what would happen with less or more.
 
 > 1 C: "2. DECISION PACKAGES: MINIMUM · CURRENT · HIGHER level"
 
@@ -326,7 +326,7 @@ N076 · You read in it what is being carried out, what it costs, and what is exp
 
 > 1 C: "shows: WHAT is carried out · its COST · expected RESULTS"
 
-N077 · What it does not show is work that is left undone, and that exact point has been asked five times.
+N077 · What it does not show is unfinished or pending work that is left undone, and that exact point has been asked five times.
 
 > 1 C: "NOT: what is NOT carried out"
 
@@ -372,7 +372,7 @@ N087 · Seven thousand rupees short.
 
 > 1 C: "− Rs 7,000"
 
-N088 · In his eighty-two thousand stand four thousand for the wear of his boat. What do you do with them?
+N088 · Inside his eighty-two thousand, four thousand is included for the wear of his boat. What do you do with it?
 
 > 1 C: "incl. WEAR of the BOAT 4,000: ?" · H: 10 s
 

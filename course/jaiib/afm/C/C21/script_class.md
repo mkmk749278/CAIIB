@@ -1,6 +1,6 @@
 # C21 · "The average that is not in the middle" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 13 of 13 past questions · last two fresh listeners 8.5 / 8.5 / 9.5 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C6.13 to C6.20 (weights, weighted average cost of capital, marginal cost, capital budget, divisions, flotation cost, misconceptions).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
 - Story: Tenkasi and Kuttalam: Sankari, Ponnusamy, Arul, Zakira, Marimuthu, Isakki. Case: Pennai Bank, Tirukoilur: Kalaiselvi, Jerina.
@@ -78,7 +78,7 @@ N016 · First the debt. With thirty per cent tax, you keep seventy per cent of t
 
 > 1 C: "8 × 0.70 = 5.6%"
 
-N017 · Now add. Two point two four for the debt, two for the preference shares, six for the equity. Ten point two four per cent.
+N017 · Now multiply each weight by its cost and add: forty per cent of five point six gives two point two four for the debt, two for the preference shares, and six for the equity. Ten point two four per cent.
 
 > 1 C: "2.24 + 2.00 + 6.00 = 10.24%"
 
@@ -112,7 +112,7 @@ N024 · Ten point eight per cent. It falls, because there is more of the cheap m
 
 ## Up to a point
 
-N025 · So does more debt always make the average fall? You know the answer from the U shape.
+N025 · So does more debt always make the average fall? No, the average follows a U shape.
 
 > 1 C: "more DEBT → WACC falls … always?"
 
@@ -192,7 +192,7 @@ N043 · Market value.
 
 ## What moves it from inside and outside
 
-N044 · Some things push the WACC up and down, and the firm can do nothing about them. Interest rates in the market, the tax rate, inflation, and the reward that the market asks for risk.
+N044 · Some things push the WACC up and down, and the firm cannot control them: market interest rates, the tax rate, inflation, and the extra return the market demands for risk.
 
 > 1 C: "EXTERNAL: MARKET INTEREST RATES, TAX RATE, INFLATION, MARKET RISK PREMIUM"
 
@@ -316,7 +316,7 @@ N072 · So less money comes in, and each rupee that does come in costs more.
 
 > 1 C: "lower NET PROCEEDS → HIGHER cost"
 
-N073 · Cost of equity is next year's dividend divided by the share price, plus growth. Here, ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent.
+N073 · Cost of equity is next year's dividend divided by the share price, plus growth. Suppose the dividend is ten rupees on a hundred-rupee share: ten divided by a hundred is ten per cent, plus five per cent growth gives fifteen per cent.
 
 > 1 C: "D1 10 · P0 100 · g 5% → 15%"
 
@@ -344,7 +344,7 @@ N079 · Twenty per cent.
 
 > 1 C: "18 ÷ 0.90 = 20%"
 
-N080 · In practice there is a second way. You leave the rate alone, and take the issue costs off as cash on the first day of the project.
+N080 · In practice there is a second way. You leave the rate alone, and deduct the issue costs as an upfront cash expense on the first day of the project.
 
 > 1 C: "or: FLOTATION COST = cash outflow on day one of the project"
 
@@ -354,7 +354,7 @@ N081 · Here are three sentences that sound right. Listen, and shake your head.
 
 > 1 C: "true or false?"
 
-N082 · One. Kept profit and depreciation are free money. Wrong. The owners could have used it elsewhere.
+N082 · One. Retained earnings and depreciation are free money. Wrong. The owners could have invested that money elsewhere.
 
 > 1 C: "1. RETAINED EARNINGS, DEPRECIATION are free → FALSE"
 
@@ -366,7 +366,7 @@ N084 · Three. We pay for this machine with a loan, so it only has to bring what
 
 > 1 C: "3. financed by debt, so the bar is Kd → FALSE: use the WACC"
 
-N085 · Because debt that you take today is missing tomorrow. The whole mix carries each project.
+N085 · Because borrowing today uses up your borrowing capacity for tomorrow. The whole mix carries each project.
 
 > 1 C: "debt used today is not there tomorrow"
 

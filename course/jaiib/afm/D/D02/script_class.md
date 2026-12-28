@@ -138,7 +138,7 @@ N030 · And with a salary? Add the seventy-five thousand. Up to twelve lakh seve
 
 > 1 C: "SALARY up to Rs 12.75 LAKH → NO TAX"
 
-N031 · The rebate is only for people who are resident here. And it is not for a gain on shares, which has its own rate.
+N031 · The rebate is only for people who are resident here. And it is not for capital gains on shares, which have their own rate.
 
 > 1 C: "only a RESIDENT INDIVIDUAL · not on income with SPECIAL RATES"
 
@@ -288,7 +288,7 @@ N066 · The allowance that she really gets. The rent that she pays, less ten per
 
 > 1 C: "1. HRA received · 2. RENT − 10% of SALARY · 3. 40% of SALARY (METROS 50%)"
 
-N067 · Suppose her salary for this purpose is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent.
+N067 · Suppose her basic salary for this HRA calculation is four lakh eighty thousand. She gets one lakh eighty thousand as allowance, and pays one lakh forty-four thousand in rent.
 
 > 1 C: "SALARY 4,80,000 · HRA 1,80,000 · RENT 1,44,000"
 
@@ -308,7 +308,7 @@ N071 · Ninety-six thousand, the smallest.
 
 > 1 C: "EXEMPT Rs 96,000"
 
-N072 · Anyone who pays rent without receiving HRA can still claim a deduction under another section, but again only in the old regime.
+N072 · Anyone who pays rent without receiving HRA can still claim a separate rent deduction, but again only in the old regime.
 
 > 1 C: "no HRA: deduction for RENT (old: 80GG), OLD regime"
 
@@ -318,7 +318,7 @@ N073 · In the old regime there is also professional tax, which can be deducted 
 
 ## Vilathikulam, Vaippar Bank
 
-N074 · Now let us test you in Vilathikulam, where the chillies are drying on the road. At Vaippar Bank, Devaraj sneezes, and Poongodi hands him three pay slips.
+N074 · Now let us practise on three pay slips at another branch. At Vaippar Bank in Vilathikulam, Poongodi hands Devaraj three pay slips to calculate.
 
 > 1 C: "Vaippar Bank, Vilathikulam"
 

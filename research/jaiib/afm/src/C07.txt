@@ -34,12 +34,12 @@ Interest is left out of the operating ratio, and so is a one-time loss from sell
 And sometimes they ask only for the operating expense ratio. That is without the cost of goods. Three lakh sixty thousand divided by fifteen lakh. || OPERATING EXPENSE RATIO = OPERATING EXPENSES ÷ SALES
 How many per cent? || 3,60,000 ÷ 15,00,000 = ? || 9
 Twenty-four. || 24%
-Sales one thousand, cost six hundred and fifty, operating expenses one hundred and fifty. The operating ratio? || SALES 1,000 · COST 650 · EXPENSES 150: OPERATING RATIO? || 9
+Try a quick check: sales are one thousand, cost of goods is six hundred and fifty, and operating expenses are one hundred and fifty. What is the operating ratio? || SALES 1,000 · COST 650 · EXPENSES 150: OPERATING RATIO? || 9
 Eighty per cent. || 80%
 ## The last stop
 Now our bank takes its interest, sixty thousand. And the tax office thirty thousand. What is left of two lakh forty thousand? || 2,40,000 − 60,000 − 30,000 = ? || 8
 One lakh fifty thousand. The net profit, profit after tax. || NET PROFIT (PAT) 1,50,000
-And per rupee of sales? || NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ? || 8
+And out of Sankari's fifteen lakh of sales, what percentage is that? || NET PROFIT RATIO = 1,50,000 ÷ 15,00,000 = ? || 8
 Ten per cent. Ten paise of the coin belongs to Sankari. || 10%
 Marimuthu stares at the coin. Ten? Yes, ten. || of Rs 1: 10 paise
 A piece of land was sold once, and the net profit jumps to thirty per cent. Should we be glad? || a ONE-TIME sale of land: net profit jumps: a good sign? || 8
@@ -59,7 +59,7 @@ Twenty-six point six seven per cent. Return on capital employed, or return on in
 Now what about return on equity, the return for Sankari alone? For that we take what is left after interest and tax, and divide by only her five lakh. || RETURN ON EQUITY (ROE) = PAT ÷ EQUITY
 One lakh fifty thousand divided by five lakh? || 1,50,000 ÷ 5,00,000 = ? || 8
 Thirty per cent. That is Sankari's return on equity, or ROE. || 30%
-Why is thirty more than twenty-six? Because our money costs her less than it earns for her. The difference goes to her. || borrowed money costs LESS than 26.67% → more for the OWNER
+ || borrowed money costs LESS than 26.67% → more for the OWNER
 Our loan costs fifteen per cent, and the business earns more than twenty-six; using borrowed money to lift her own return like this is good leverage. If the business earned only ten, the loan would eat into her own return. || return ABOVE the cost of debt: ROE rises · BELOW: ROE falls
 Ten lakh put into a project, and one lakh fifty thousand of profit. The return on investment? || PROFIT 1,50,000 ÷ INVESTMENT 10,00,000 = ? || 8
 Fifteen per cent. || 15%
@@ -73,7 +73,7 @@ Third, the borrowed part, called the equity multiplier: how many rupees of asset
 Ten per cent, times one point two five, times two point four. How much is it? || 10% × 1.25 × 2.4 = ? || 11
 Thirty per cent, the same as before. || 30% ✓
 So a jeweller earns with the margin, a vegetable shop with the speed, and a bank with the third lever. || jeweller: MARGIN · vegetable shop: SPEED · bank: LEVERAGE
-Margin five per cent, turnover two, multiplier two. The return on equity? || 5% × 2 × 2 = ? || 9
+Suppose net margin is five per cent, asset turnover is two, and the equity multiplier is two. What is the return on equity? || 5% × 2 × 2 = ? || 9
 Twenty per cent. || 20%
 ## Adimali, Perinjankutty Bank
 Now let us test these ratios on a real branch case between cardamom and waterfalls. At Perinjankutty Bank in Adimali, Lissy reads the accounts of two spice shops, and Nazar has the calculator. || Perinjankutty Bank, Adimali

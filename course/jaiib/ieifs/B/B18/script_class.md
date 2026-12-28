@@ -1,6 +1,6 @@
 # B18 · "The big purse" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 17 of 17 past questions · last two fresh listeners 9 / 9 / 9 / 9 and 8 / 8 / 8 / 8 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: B8.1 to B8.3 (Union Budget: articles, receipts, expenditure, bills, Plan and Non-Plan, Railway Budget).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module B · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya. Customer: Nathu (railway family). Case: Narmada Union Bank, Vidisha: Raghav, Sunita.

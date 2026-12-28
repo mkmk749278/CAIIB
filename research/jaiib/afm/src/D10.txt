@@ -25,7 +25,7 @@ The wages of the watchman at the gate, direct or indirect? || WATCHMAN: DIRECT o
 Indirect. || INDIRECT
 ## Three pots of overheads
 The overheads have three pots, and it depends on what the money was for. || OVERHEADS by FUNCTION
-For making, that is the factory pot. For leading and writing, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads. || FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION
+For making, that is the factory pot. For office management and paperwork, the administration pot. And for selling and delivering, the third pot, selling and distribution overheads. || FACTORY · ADMINISTRATION · SELLING AND DISTRIBUTION
 Where does the rent of a warehouse for finished jars belong? The jars are made already. They only wait for the customer. || WAREHOUSE for FINISHED goods: which POT? || 9
 With distribution. || DISTRIBUTION
 And the commission of the salesman, and the advertisement? || COMMISSION, ADVERTISING: which POT? || 7
@@ -103,7 +103,7 @@ By the activities that each product really uses. || ACTIVITIES used, COST DRIVER
 Is it a method or a technique? || ABC: METHOD or TECHNIQUE? || 6
 A technique. || TECHNIQUE
 ## The standards of the cost accountants
-Like the other accountants, the cost accountants too have standards. They come from their own institute, I-C-M-A-I, and are called C-A-S. || COST ACCOUNTING STANDARDS, CAS: issued by ICMAI
+Like the other accountants, the cost accountants too have standards. They come from the Institute of Cost Accountants of India, ICMAI, and are called C-A-S. || COST ACCOUNTING STANDARDS, CAS: issued by ICMAI
 Today there are twenty-five. Older papers say twenty-four. || CAS-1 to CAS-25 (old: 24)
 C-A-S one is about classification of costs, C-A-S two is about capacity, and C-A-S three is about production overheads. || CAS-1: CLASSIFICATION · CAS-2: CAPACITY · CAS-3: PRODUCTION OVERHEADS
 For the exam, remember three more key numbers: C-A-S four is cost of production, six is material cost, and seven is employee cost. || CAS-4: COST OF PRODUCTION · CAS-6: MATERIAL · CAS-7: EMPLOYEES
@@ -111,7 +111,7 @@ At the end of the list, number twenty-four is about revenue in the cost statemen
 Which standard is about the classification of costs? || CLASSIFICATION OF COST: CAS-? || 6
 Number one. || CAS-1
 ## Lalgudi, Korayar Bank
-Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, among the banana fields, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster. || Korayar Bank, Lalgudi
+Now let us step out of Sankari's workshop and practise at Korayar Bank in Lalgudi, where Kaleel has the papers of three borrowers and Karpagam asks him, faster and faster. || Korayar Bank, Lalgudi
 A maker of banana chips has bananas for eighty thousand, wages for frying of thirty thousand, and rent of ten thousand. The prime cost? || BANANAS 80,000 · FRYING WAGES 30,000 · RENT 10,000: PRIME COST? || 13
 One lakh ten thousand. || Rs 1,10,000
 A press prints wedding cards, each time different. Which method? || WEDDING CARDS: METHOD? || 7

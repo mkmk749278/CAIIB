@@ -1,6 +1,6 @@
 # D09 · "Friday, Saturday, Sunday, Monday" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 34 of 34 past questions · last two fresh listeners 8 / 7 / 8 / 8 and 9 / 8 / 9 / 9 and 8 / 8 / 9 / 8 (clarity, flow, exam, keep watching)
 - Syllabus: D4.2, D4.3, D4.5 (stock exchanges, settlement, demat, circuit breakers, instruments, terms).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026". The Securities Markets Code, 2025 is a Bill, not yet law.
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customer Rukhmini. Case: Bewas Commercial Bank, Sagar: Nikhil, Shruti.
@@ -40,7 +40,7 @@ N007 · In nineteen ninety came an exchange for small and medium companies that 
 
 > 1 C: "OTCEI = OVER THE COUNTER EXCHANGE OF INDIA, 1990: SMALL and MEDIUM companies"
 
-N008 · Two years later the National Stock Exchange, NSE.
+N008 · Two years later, in nineteen ninety-two, came the National Stock Exchange, or NSE.
 
 > 1 C: "NSE (NATIONAL STOCK EXCHANGE), 1992"
 
@@ -110,7 +110,7 @@ N024 · The older one is NSDL, National Securities Depository Limited, started i
 
 > 1 C: "NSDL, 1996: promoted by IDBI, UTI and NSE"
 
-N025 · The other is CDSL, promoted by BSE.
+N025 · The other is CDSL, Central Depository Services Limited, promoted by BSE.
 
 > 1 C: "CDSL: promoted by BSE"
 
@@ -210,7 +210,7 @@ N048 · In some preference shares, unpaid dividends add up, so what was not paid
 
 > 1 C: "CUMULATIVE: unpaid dividend is carried forward"
 
-N049 · The debenture you know. A lender, not an owner.
+N049 · A debenture, as you know, makes you a lender to the company, not an owner, so you get interest and no voting right.
 
 > 1 C: "DEBENTURE: CREDITOR, fixed interest"
 
@@ -260,7 +260,7 @@ N060 · The cost is eighteen thousand two hundred, the sale twenty thousand. A g
 
 ## Words that the exam loves
 
-N061 · Now let us run through a few market terms the exam loves. First, you had the green shoe in the last class: up to fifteen per cent of extra shares, to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
+N061 · Now let us run through a few market terms the exam loves. First, a quick reminder of the green shoe option from the last class: up to fifteen per cent extra shares can be issued to keep the price steady after listing. That rule has come up in twenty past questions, so it is worth repeating once more.
 
 > 1 C: "GREEN SHOE OPTION: over-allotment up to 15%, PRICE STABILISATION"
 
@@ -296,7 +296,7 @@ N069 · And how do you say how fast a share has grown over some years? With the 
 
 > 1 C: "CAGR = COMPOUND ANNUAL GROWTH RATE"
 
-N070 · From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Press the square root key to get one point two, subtract one, and that is twenty per cent a year.
+N070 · From a hundred to a hundred and forty-four in two years. Divide end by start to get one point four four. Because it is two years, press the square root key to get one point two, subtract one to get point two, and that is twenty per cent a year.
 
 > 1 C: "144 ÷ 100 = 1.44 → √ = 1.2 → 20% a year"
 
@@ -330,7 +330,7 @@ N077 · One point two one, and the root of it is one point one. Ten per cent.
 
 ## Sagar, Bewas Commercial Bank
 
-N078 · Now let us test these rules with a quick branch case. By the lake in Sagar, Shruti has brought her whole folder to Bewas Commercial Bank, and Nikhil goes through it with her.
+N078 · Now let us test these rules with a quick branch case. At Bewas Commercial Bank in Sagar, Shruti has brought her whole folder to check a few rules.
 
 > 1 C: "Bewas Commercial Bank, Sagar"
 

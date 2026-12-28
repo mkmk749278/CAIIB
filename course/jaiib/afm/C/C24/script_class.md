@@ -132,7 +132,7 @@ N029 · How do you recognise a finance lease? The lease covers most of the life 
 
 > 1 C: "signs: most of the ECONOMIC LIFE · PRESENT VALUE of rents ≈ FAIR VALUE"
 
-N030 · Or it becomes yours at the end, or you may buy it for a song. Or it was built only for you.
+N030 · Or ownership passes to you at the end, or you may buy it at a very low price. Or the machine was specially built only for you.
 
 > 1 C: "or: OWNERSHIP passes · bargain purchase OPTION · specialised asset"
 
@@ -162,7 +162,7 @@ N036 · By who carries the risks and rewards of ownership.
 
 ## Wet, dry, and with three people
 
-N037 · Now let us look at the other kinds. The nicest pair comes from aeroplanes. Dry and wet.
+N037 · Besides finance and operating, let us look at the other kinds of leases you should know for the exam, starting with a pair from aeroplanes: dry lease and wet lease.
 
 > 1 C: "AVIATION, SHIPPING: DRY and WET"
 
@@ -190,7 +190,7 @@ N043 · And what if a company already owns a building, and needs cash? It sells 
 
 > 1 C: "SALE AND LEASEBACK: sell your own asset, then rent it"
 
-N044 · If both live in India, it is a domestic lease. If one sits abroad, a cross-border lease.
+N044 · If both the lessor and the lessee are based in India, it is a domestic lease. If one of them is based abroad, it is a cross-border lease.
 
 > 1 C: "DOMESTIC · CROSS-BORDER"
 
@@ -382,7 +382,7 @@ N089 · First way, lease. Sixty thousand of rent, at the end of each of two year
 
 > 1 C: "LEASE: 60,000 × 0.70 = Rs 42,000 a year"
 
-N090 · At seven per cent for two years, the present value annuity factor is one point eight zero eight; forty-two thousand times that gives seventy-five thousand nine hundred and thirty-six.
+N090 · To bring both years of rent into today's money at seven per cent, we multiply the forty-two thousand by a combined discount number called the present value annuity factor, which is one point eight zero eight, giving seventy-five thousand nine hundred and thirty-six.
 
 > 1 C: "0.9346 + 0.8734 = 1.8080 × 42,000 = Rs 75,936"
 

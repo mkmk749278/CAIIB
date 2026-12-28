@@ -26,7 +26,7 @@ Muthammal could turn the cream into butter. Then it brings five hundred and fift
 Yes. One hundred and fifty more comes in, and only ninety goes out. || + 150 > 90 → YES
 And the two hundred and forty rupees of joint cost? They play no part here. They are already spent, a sunk cost, whatever she does. || JOINT COST: SUNK, does NOT count
 So only one thing is compared. What comes in additionally, and what goes out additionally. || only EXTRA INCOME ↔ EXTRA COST
-If the butter brought only four hundred and sixty, with the same work of ninety. What then? || BUTTER 460, WORK 90: ? || 10
+What if the butter brought only four hundred and sixty rupees, with the same ninety rupees of extra work? What should she do then? || BUTTER 460, WORK 90: ? || 10
 Then she sells the cream. || + 60 < 90 → SELL the CREAM
 ## Things that fall off at the side
 Now to the sugar mill. It wants sugar. But at the side, molasses runs out, a dark syrup, and nobody can prevent it. Compared with sugar it is worth little. That is a by-product. || BY-PRODUCT: small VALUE, comes along by itself · MOLASSES
@@ -45,12 +45,12 @@ Joint products. || JOINT PRODUCTS
 Now we leave factories behind. Isakki takes the bus to Tenkasi every morning, the bus makes nothing, yet its owner still needs to know what to charge. || BUS: makes NOTHING, but has COSTS
 This is service costing. In the books it is also called operating costing. || SERVICE COSTING = OPERATING COSTING
 Transport, hospitals, hotels, power stations, canteens. And banks. || TRANSPORT · HOSPITAL · HOTEL · POWER · CANTEEN · BANK
-A bank too wants to know what a single withdrawal at the machine costs, or one account. || BANK: cost per ATM TRANSACTION, per ACCOUNT, per LOAN
+A bank too wants to know what a single ATM withdrawal costs, or what it costs to run one account. || BANK: cost per ATM TRANSACTION, per ACCOUNT, per LOAN
 The costs fall into three heaps. Those that run even when the bus stands still, insurance, tax, garage. These are the standing charges. || 1. STANDING, FIXED: INSURANCE · ROAD TAX · GARAGE
 Those that come when it runs, above all diesel. These are the running charges. || 2. RUNNING: DIESEL · OIL
-And repairs and tyres sit in between as semi-variable repair costs. || 3. MAINTENANCE: REPAIRS · TYRES
-Now, per what? Per kilometre is not enough, because a full bus gives more service than an empty one. So you multiply. Passengers times kilometres. || PASSENGER-KILOMETRE = PASSENGERS × KILOMETRES
-Isakki's bus runs one hundred and fifty kilometres a day, on twenty days. It has fifty seats, and on average it is eighty per cent full. How many kilometres are that in a month? || 150 KM × 20 DAYS = ? || 9
+And repairs and tyres sit in between as semi-variable maintenance charges. || 3. MAINTENANCE: REPAIRS · TYRES
+Now, what cost unit do we use? Cost per kilometre alone is not enough, because a full bus gives more service than an empty one. So you multiply passengers by kilometres. || PASSENGER-KILOMETRE = PASSENGERS × KILOMETRES
+Isakki's bus runs one hundred and fifty kilometres a day, for twenty days a month. It has fifty seats, and on average it is eighty per cent full. How many kilometres is that in a month? || 150 KM × 20 DAYS = ? || 9
 Three thousand. || 3,000 KM
 And how many passengers sit in it on average? || 50 × 80% = ? || 8
 Forty. || 40 PASSENGERS
