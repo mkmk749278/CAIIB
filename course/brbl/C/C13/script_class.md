@@ -15,7 +15,7 @@
 N001 · How long does it take there? Savitri doesn't answer at once. She takes the calendar off the nail and turns back the pages. My first case at an ordinary court began in the year when my daughter was born, she says. When we got the judgment, she could drive. Shivappa laughs, and then he doesn't laugh any more.
 > 1 C: "CAIIB BRBL · Banking Regulations and Business Laws · Module C · May / June 2027 · rules up to 31 December 2026"
 
-N002 · That's exactly why a court was invented that does nothing but bank debts. The Debts Recovery Tribunal. We'll look at who may go there, from what amount, and with what kind of debt. The amount alone was asked seventeen times.
+N002 · That's exactly why a court was invented that does nothing but bank debts. The Debts Recovery Tribunal. We'll look at who may go there, from what amount, and with what kind of debt. The amount is what the exam asks most.
 > 1 C: "THE DEBTS RECOVERY TRIBUNAL: why · from what amount · who · which debt"
 
 
@@ -62,13 +62,13 @@ N015 · Both together. This case came in the exam. A bank gave fifteen lakh. Tod
 N016 · Twenty-one lakh. Yes.
 > 3 B: "21 ≥ 20 ✓"
 
-N017 · And three banks that have lent together, a consortium? Eight lakh, seven lakh, six lakh. None of them gets to twenty by itself. May they?
+N017 · And three banks that have lent together, a consortium? Eight lakh, seven lakh, six lakh. None of them gets to twenty by itself. Can they go there?
 > 3 C: "CONSORTIUM: 8 + 7 + 6 = ? lakh" · H: 8 s
 
 N018 · Yes. You add them up. Twenty-one.
 > 3 B: "21 ≥ 20 ✓ · counted together"
 
-N019 · Careful, here's the trap. With the glue, it was above one lakh. With the tribunal, it's from twenty lakh. And if a borrower complains to the tribunal about the glue, does he need the twenty lakh?
+N019 · Careful, here's the trap. With SARFAESI, it was above one lakh. With the tribunal, it's from twenty lakh. And if a borrower complains to the tribunal about a SARFAESI step, does he need the twenty lakh?
 > 3 C: "Borrower's complaint under SARFAESI s. 17 → ₹20 lakh needed?" · H: 6 s
 
 N020 · No. This limit is only for the bank that wants its money.
@@ -77,7 +77,7 @@ N020 · No. This limit is only for the bank that wants its money.
 
 ## Who has a key?
 
-N021 · Not everybody may go there. The nationalised banks, the private ones, State Bank, the Regional Rural Banks, all of them can. A co-operative bank only if it works in more than one State. That's been so since twenty thirteen. The Town Co-operative Bank here has three branches, all in Raichur. May it?
+N021 · Not every lender can go there. The nationalised banks, the private ones, State Bank, the Regional Rural Banks, all of them can. A co-operative bank only if it works in more than one State. That's been so since twenty thirteen. The Town Co-operative Bank here has three branches, all in Raichur. Can it go there?
 > 4 C: "✓ banks, SBI, RRBs · MULTI-STATE co-operative bank ✓ since 2013 · three branches, all in Raichur → ?" · H: 6 s
 
 N022 · No. It isn't a multi-State one.
@@ -98,13 +98,13 @@ N025 · The asset reconstruction company, and the debenture trustee.
 N026 · What kind of debt can a bank claim there? Every debt from banking business. Does it need a security?
 > 5 C: "DEBT: must it be secured?" · H: 5 s
 
-N027 · No. That's a big difference from the glue. The tribunal takes debts without security too.
+N027 · No. That's a big difference from SARFAESI. The tribunal takes debts without security too.
 > 5 C: "✗ SECURED or UNSECURED"
 
-N028 · And with listed bonds that aren't paid, the trustee has to send a notice first, and wait. Here it isn't sixty days as with the glue, but ninety. You've met this ninety before. With which word?
+N028 · And with listed bonds that aren't paid, the trustee has to send a notice first, and wait. Here it isn't sixty days, as in the SARFAESI notice, but ninety. If they still don't pay after the ninety days, what does the Act call that?
 > 5 C: "DEBT SECURITIES, listed: unpaid 90 DAYS after the trustee's notice · same 90 as in ?" · H: 6 s
 
-N029 · Default. The second door to it.
+N029 · Default. The same word as for a loan that turned N-P-A.
 > 5 C: "DEFAULT, door 2"
 
 N030 · Two things must be true on the day when the bank files. The debt must still exist. And it must still be something the law allows one to recover. So what mustn't have happened to it?
@@ -179,7 +179,7 @@ N050 · Before the same tribunal.
 
 ## Six leaves of the calendar
 
-N051 · Savitri holds six old calendar leaves in her hand. A question on each.
+N051 · Six quick ones on the tribunal.
 > 8 S: six calendar leaves
 
 N052 · One. In what year was the tribunal's Act made?

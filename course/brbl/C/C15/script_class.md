@@ -21,7 +21,7 @@ N002 · Every application at the tribunal begins with this question. Why here? S
 
 ## Why here?
 
-N003 · There are several tribunals. Which one's the right one? In the past one had to go to where the borrower was. He lived there, or he had his business there. Or it had happened there, the thing that the quarrel's about. The law calls that the cause of action.
+N003 · There are several tribunals. Which one's the right one? In the past the bank had to go where the borrower was. He lived there, or he had his business there. Or where the thing happened that the case is about. The law calls that the cause of action.
 > 2 C: "OLD ways: where the DEFENDANT lives or works · where the CAUSE OF ACTION arose"
 
 N004 · Since twenty sixteen, there's a third way, and it makes life easier for the bank. It may go where something of its own is. What?
@@ -63,13 +63,13 @@ N014 · Still in time.
 
 ## Out again
 
-N015 · And if we file, and then think, we'd rather go with the glue? May we withdraw the application?
+N015 · And if we file, and then think, we'd rather go with SARFAESI? Can we withdraw the application?
 > 4 C: "WITHDRAW the application to use SARFAESI → ?" · H: 5 s
 
 N016 · Yes, but only with the tribunal's permission. It must decide on this within thirty days, and if it says no, it writes down why.
 > 4 C: "with PERMISSION · decided within 30 DAYS · refusal with written reasons"
 
-N018 · But must we withdraw at all, to use the glue? People argued about that for years, until a judgment called Transcore. You've met the name. What did it say about the two ways?
+N018 · But must we withdraw at all, to use SARFAESI? People argued about that for years, until a judgment called Transcore. You've met the name. What did it say about the two ways?
 > 4 C: "TRANSCORE: withdraw first → must / not needed?" · H: 6 s
 
 N019 · They may run side by side. Nobody has to withdraw first.
@@ -78,7 +78,7 @@ N019 · They may run side by side. Nobody has to withdraw first.
 
 ## Two tribunals, one case
 
-N020 · Now comes the question that was asked eleven times. A borrower has three cases in three tribunals. He'd like to have them in one. Who can move a case from one tribunal to another? The Presiding Officer, the Chairperson of the appellate tribunal, or the Government?
+N020 · Now comes the question the exam likes best here. A borrower has three cases in three tribunals. He'd like to have them in one. Who can move a case from one tribunal to another? The Presiding Officer, the Chairperson of the appellate tribunal, or the Government?
 > 5 C: "TRANSFER of a case: PRESIDING OFFICER / DRAT CHAIRPERSON / GOVERNMENT?" · H: 7 s
 
 N021 · The Chairperson of the appellate tribunal. And only the Chairperson. If somebody asks, or by their own decision.
@@ -96,7 +96,7 @@ N024 · And if the two tribunals don't belong to the same appellate tribunal? On
 N025 · Then it doesn't work. The Chairperson can only move something within their own area.
 > 5 C: "✗ only within own jurisdiction"
 
-N026 · The Chairperson's also something like a head teacher for the lower tribunals. Reads their figures, calls them together, writes a report on each Presiding Officer once a year. And if one of them behaves badly, can the Chairperson dismiss them?
+N026 · The Chairperson also watches over the lower tribunals. Reads their figures, calls them together, writes a report on each Presiding Officer once a year. And if one of them behaves badly, can the Chairperson dismiss them?
 > 5 C: "CHAIRPERSON: superintendence, annual reports · may REMOVE a Presiding Officer?" · H: 5 s
 
 N027 · No. The Chairperson writes a report to the Central Government.
@@ -117,7 +117,7 @@ N032 · Suppose the letter comes on the first of October. October has thirty-one
 N033 · On the thirty-first of October. And on the fifteenth of November at the latest.
 > 6 B: "31 OCTOBER · 15 NOVEMBER"
 
-N033a · And if somebody always asks for another day? That's called an adjournment. The Presiding Officer may give one only for a good reason, and must write the reason down. It can cost money. And how often can one side get it, three times or five?
+N033a · And if one side keeps asking for another date? That's called an adjournment. The Presiding Officer may give one only for a good reason, and must write the reason down. It can cost money. And how often can one side get it, three times or five?
 > 5 C: "ADJOURNMENT: sufficient cause · reasons in WRITING · costs · at most ? times" · H: 5 s
 
 N033b · Three times at most.
@@ -180,7 +180,7 @@ N049 · No.
 
 ## Six ticks
 
-N050 · The pencil makes six more ticks. Each one's a question.
+N050 · Six quick ones on the first half of the way.
 > 9 S: a pencil making ticks in a margin
 
 N051 · One. Until when may a second bank join?
@@ -225,8 +225,8 @@ N062 · Yes.
 N063 · Go along the way with your finger. Where, what goes in, who else, and then the letter. What do you say at each stop?
 > 10 C: "WHERE · WHAT · WHO ELSE · THE LETTER → ?" · H: 20 s
 
-N064 · Where the borrower is, or where it happened, or where the branch is. The account, the security, and what it's worth. Another bank can join until the final order. And with the letter there are thirty days, fifteen more at most, and nothing's sold outside ordinary business.
-> 10 M: "WHERE s. 19: defendant · cause of action · BRANCH with the account ( 2016 ) | WHAT: certified account, security + value, other assets, fee, refund if settled | JOIN: another bank before the final order | WITHDRAW: permission, 30 days · SARFAESI side by side ( TRANSCORE ) | TRANSFER s. 17A: only DRAT CHAIRPERSON, notice + hearing, own area | SUMMONS: 30 + 15 = 45 days · no sale or lease without approval, ordinary business ✓, proceeds to the bank"
+N064 · Where the borrower is, or where it happened, or where the branch is. The account, the security, and what it's worth. Another bank can join until the final order. And with the letter there are thirty days, fifteen more at most. Three adjournments for each side. And nothing's sold outside ordinary business.
+> 10 M: "WHERE s. 19: defendant · cause of action · BRANCH with the account ( 2016 ) | WHAT: certified account, security + value, other assets, fee, refund if settled | JOIN: another bank before the final order | WITHDRAW: permission, 30 days · SARFAESI side by side ( TRANSCORE ) | TRANSFER s. 17A: only DRAT CHAIRPERSON, notice + hearing, own area | SUMMONS: 30 + 15 = 45 days · ADJOURNMENTS: 3 at most for each side · no sale or lease without approval, ordinary business ✓, proceeds to the bank"
 
 N065 · When you get a letter with a date on it, count straight away. Write the last day in big numbers on the envelope.
 > 10 C: "Your task: last day on the envelope"

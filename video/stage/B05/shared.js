@@ -402,9 +402,9 @@
   function dsibLadderSvg(t, sc, stepOn) {
     const showTotals = Boolean(sc.showTotals);
     const buckets = [
-      { b: 'Bucket 5', pct: '1.00%', bank: 'Empty deterrent', tone: 'coral' },
+      { b: 'Bucket 5', pct: showTotals ? '9.00%' : '1.00%', bank: 'Empty deterrent', tone: 'coral' },
       { b: 'Bucket 4', pct: showTotals ? '8.80%' : '0.80%', bank: 'SBI', tone: 'gold' },
-      { b: 'Bucket 3', pct: '0.60%', bank: '—', tone: 'neutral' },
+      { b: 'Bucket 3', pct: showTotals ? '8.60%' : '0.60%', bank: '—', tone: 'neutral' },
       { b: 'Bucket 2', pct: showTotals ? '8.40%' : '0.40%', bank: 'HDFC Bank', tone: 'teal' },
       { b: 'Bucket 1', pct: showTotals ? '8.20%' : '0.20%', bank: 'ICICI Bank', tone: 'gold' },
     ];
@@ -467,7 +467,8 @@
     const r = hasSide ? 148 : 180;
     let out = `
       <circle cx="${cx}" cy="${cy}" r="56" fill="rgba(242,184,75,0.20)" stroke="${PALETTE.goldBright}" stroke-width="4"/>
-      <text x="${cx}" y="${cy + 12}" text-anchor="middle" font-family="${TYPE.font}" font-size="32" font-weight="800" fill="${PALETTE.goldBright}">BASEL III</text>
+      <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="${TYPE.font}" font-size="30" font-weight="800" fill="${PALETTE.goldBright}">BASEL</text>
+      <text x="${cx}" y="${cy + 30}" text-anchor="middle" font-family="${TYPE.font}" font-size="30" font-weight="800" fill="${PALETTE.goldBright}">III</text>
     `;
     CAP_BRANCHES.forEach((b, idx) => {
       const rad = (b.angle * Math.PI) / 180;

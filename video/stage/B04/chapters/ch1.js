@@ -35,8 +35,8 @@
       out += card({
         x: 760, y: 165, w: 420, h: 225,
         head: 'New York 10:30 AM',
-        big: t >= t3 ? 'No USD' : 'USD Due',
-        body: t >= t3 ? 'Frozen' : 'Due later',
+        big: 'USD Due',
+        body: t >= t3 ? 'Never came' : 'Due later',
         tone: t >= t3 ? 'coral' : 'teal',
         p: step(t, t1c),
         strike: t >= t3b,

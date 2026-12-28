@@ -237,7 +237,7 @@
     "title": "Maximum Exposure (Non-D-SIB)",
     "question": "Non-D-SIB \u00b7 Tier 1 = \u20b94,200 Cr \u00b7 Min 3.5%. Max exposure?",
     "given": [
-      "Max Exposure = Tier 1 \u00f7 0.035",
+      "Which figure goes below the line?",
       "Pause if needed"
     ],
     "long_pause": true,

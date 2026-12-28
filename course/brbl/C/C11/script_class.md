@@ -24,18 +24,18 @@ N002 · Who did something wrong here, and who may punish whom? With this Act, mo
 N003 · First two amounts out of the past, because they still sit in the options. If a bank didn't file something in the register, it once cost up to five thousand rupees a day. For the bank, and for each officer who was responsible as well.
 > 2 C: "OLD, s. 27: no filing with CERSAI → up to ₹5,000 a DAY, bank and officers"
 
-N004 · Since the law was changed in twenty sixteen, this counts as deleted. You know from last time what hurts today instead. What can a bank not do, if it hasn't filed?
+N004 · The amendment of twenty sixteen removed it. You know from last time what hurts today instead. What can a bank not do, if it hasn't filed?
 > 2 C: "Since the 2016 amendment: s. 27 omitted · today's price for not filing = ?" · H: 6 s
 
 N005 · It can't enforce. No entry, no glue. That's worse than five thousand rupees.
 > 2 C: "NO ENFORCEMENT, s. 26D"
 
-N006 · The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if both old amounts stand in the options, cross them out.
+N006 · The second old amount was for a reconstruction company that didn't obey the RBI. Five lakh, and ten thousand a day. That's gone too. So if an option gives you one of these old amounts, cross it out.
 > 2 C: "OLD, s. 28: ₹5 lakh + ₹10,000 a day → ✗ omitted, replaced by s. 30A"
 
 ## One crore or double
 
-N008 · And this is the new one, it's been asked seven times. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher.
+N008 · And this is the one that counts today. A reconstruction company, or anybody else, doesn't obey a direction of the RBI. Then it can cost up to one crore rupees, or double the amount it was about, whichever is higher.
 > 3 C: "s. 30A: up to ₹1 CRORE or 2 × the amount, whichever is HIGHER"
 
 N008a · And if it doesn't stop, up to one lakh a day comes on top, for each day after the first.
@@ -59,7 +59,7 @@ N014 · Double would only be seventy lakh. A crore is higher. So a hundred, and 
 
 ## Thirty days, and then?
 
-N015 · Who decides that? An officer whom the board of the Reserve Bank has chosen for this, or several of them. Can he write out the bill straight away?
+N015 · Who decides that? An officer whom the RBI's Board appoints for it, or a few officers together. Can they fix the penalty straight away?
 > 4 C: "ADJUDICATING AUTHORITY, chosen by the RBI's Central Board → first ?" · H: 6 s
 
 N016 · No. First a show cause notice, with the amount in it. Then he has to listen.
@@ -101,7 +101,7 @@ N025 · And if you don't owe anything at all? Then you say so, on oath. But it m
 N026 · So far it was money. There's also prison. Whoever goes against this Act, up to how long?
 > 6 C: "s. 29: contravention → prison up to ?" · H: 5 s
 
-N027 · One year, or a fine, or both. So it isn't always prison. And does it also count if one only tried it, or only helped?
+N027 · One year, or a fine, or both. So it isn't always prison. And what about somebody who only tried it, or only helped?
 > 6 C: "1 YEAR, or FINE, or BOTH · attempt? helping?" · H: 5 s
 
 N028 · Yes, both. Attempting and abetting carry the same punishment.
@@ -176,7 +176,7 @@ N048 · No.
 
 ## Six fines
 
-N049 · Now six quick ones. Shivappa keeps count on his fingers.
+N049 · Six quick ones on the penalties.
 > 9 S: a man counting on his fingers
 
 N050 · One. The highest penalty by the RBI is one crore or?
@@ -224,10 +224,10 @@ N062 · There are two roads in this chapter. One goes to the RBI, and one to the
 N063 · On the RBI's road, there's the money. One crore or double, one lakh a day, thirty days, and then the licence is gone. On the court's road there's one year, or a fine, but only if an authorised officer complains.
 > 10 M: "OLD: s. 27 ₹5,000 a day, s. 28 ₹5 lakh + 10,000 a day: omitted | RBI, s. 30A: ₹1 crore or 2 ×, higher · ₹1 lakh a day after the first · notice, hearing · 30 days, else registration cancelled · appeal 30 days, RBI's appellate authority | RECOVERY s. 30D: RBI account, securities, notice to those who owe money | COURT, s. 29: 1 year, or fine, or both · attempt, abetment · s. 30: authorised officer, first class magistrate | NOT BOTH | COMPANY s. 33: person in charge, director, partner · defence: no knowledge, due diligence"
 
-N064 · If you sign for somebody this week, ask yourself one thing. Did I know it, or did I only not ask?
+N064 · One crore or double, and one lakh a day. If you keep only two numbers from today, keep these.
 > 10 C: "Your task: ask before you sign"
 
-N065 · The manager of the Town Co-operative Bank stands up. It was our young man, he says to Shivappa. I'm sorry. Shivappa puts on his cap. That's all right, he says. But the land with the well, you didn't write that down either, did you?
+N065 · And my form, asks Shivappa, is that a crime under this Act? No, says Savitri. This Act punishes those who break this Act. But a loan that's left out of a form is a loan the next bank can't see. The manager of the Town Co-operative Bank stands up and says sorry. Shivappa puts on his cap. That's all right. But the land with the well? You didn't write that down either.
 > 10 S: two men facing each other, one with a cap
 
 N066 · What land, ask both managers at once.

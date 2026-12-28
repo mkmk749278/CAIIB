@@ -41,7 +41,7 @@
       out += card({ x: 90, y: 165, w: 340, h: 170, head: '1. Credit', body: '1988', tone: 'teal', p: step(t, t73) });
       out += card({ x: 470, y: 165, w: 340, h: 170, head: '2. Market', body: '1996', tone: 'teal', p: step(t, t73 + 2.0) });
       out += card({ x: 850, y: 165, w: 340, h: 170, head: '3. Operational', body: 'New in Basel II', tone: 'gold', p: step(t, t73 + 4.5) });
-      out += card({ x: 220, y: 395, w: 840, h: 155, head: 'Excluded from Op Risk', body: 'Strategic & Reputational', tone: 'coral', p: step(t, t73 + 11.5), strike: true, strikeP: step(t, t73 + 12.5) });
+      out += card({ x: 220, y: 395, w: 840, h: 155, head: 'Excluded from Op Risk', body: 'Strategic & Reputational', tone: 'coral', p: step(t, t73 + 11.5) });
       return out;
     }
 

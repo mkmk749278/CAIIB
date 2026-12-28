@@ -16,7 +16,7 @@
       out += card({ x: 470, y: 175, w: 340, h: 215, head: 'Tier 1', big: '≥ 4%', body: 'Half of 8%', tone: 'teal', p: step(t, t33 + 5.0) });
       out += card({ x: 850, y: 175, w: 340, h: 215, head: 'Risk Covered', big: 'Credit', body: 'Credit only', tone: 'gold', p: step(t, t34) });
       if (t >= t34b) {
-        out += card({ x: 240, y: 440, w: 800, h: 120, head: 'No Market/Op Risk', tone: 'coral', p: step(t, t34b), strike: true, strikeP: step(t, t34b + 0.5) });
+        out += card({ x: 240, y: 440, w: 800, h: 120, head: 'Market and operational risk: left out', tone: 'coral', p: step(t, t34b) });
       }
       return out;
     }
