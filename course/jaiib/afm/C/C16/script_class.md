@@ -386,7 +386,7 @@ N090 · Eight thousand eight hundred rupees.
 
 ## Five questions, the way the paper asks them
 
-N091 · Kasim wipes the board, and you get five questions. First. How are the price of a bond and its yield related?
+N091 · Five short ones, and then we are nearly done. First. How are the price of a bond and its yield related?
 
 > 1 C: "1. PRICE and YIELD: relation?" · H: 6 s
 

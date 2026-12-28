@@ -328,7 +328,7 @@ N075 · The Reserve Bank gives the licence for it, under the Payment and Settlem
 
 > 1 C: "authorised by RBI · PAYMENT AND SETTLEMENT SYSTEMS ACT, 2007"
 
-N076 · Only micro, small and medium enterprises can sell there. And if the buyer fails, nobody comes back to them.
+N076 · Only micro, small and medium enterprises, M-S-M-Es, can sell there. And if the buyer fails, nobody comes back to them.
 
 > 1 C: "SELLERS: only MSMEs · WITHOUT RECOURSE to the seller"
 
@@ -380,7 +380,7 @@ N087 · Forfaiting.
 
 ## Five questions, the way the paper asks them
 
-N088 · George closes the last file, and now five questions. First. After how many days may a commercial paper be bought back at the earliest?
+N088 · Five questions, and take your time with each. First. After how many days may a commercial paper be bought back at the earliest?
 
 > 1 C: "1. CP BUYBACK: after ?" · H: 7 s
 

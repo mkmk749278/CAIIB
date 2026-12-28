@@ -390,7 +390,7 @@ N091 · That his own sheet shows a need of three thousand for this month, and sh
 
 ## Five questions, the way the paper asks them
 
-N092 · It smells of salt and sun in the branch, and we take five questions. First. Which budget looks like a balance sheet and a profit and loss account?
+N092 · Five short ones, and then we are nearly done. First. Which budget looks like a balance sheet and a profit and loss account?
 
 > 1 C: "1. BALANCE SHEET + PROFIT AND LOSS: which BUDGET?" · H: 8 s
 

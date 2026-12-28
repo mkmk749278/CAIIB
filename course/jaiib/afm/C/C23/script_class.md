@@ -196,7 +196,7 @@ N044 · Deferred payment guarantee.
 
 ## The letter of credit
 
-N045 · The second promise you know from trade. In a letter of credit, the bank promises to pay the seller if his papers are in order.
+N045 · The second promise you know from trade. In a letter of credit, an L-C, the bank promises to pay the seller if his papers are in order.
 
 > 1 C: "LETTER OF CREDIT, LC = pays against correct DOCUMENTS"
 
@@ -376,13 +376,13 @@ N087 · Now let us test you in Hosur, where roses grow and bearings are turned. 
 
 > 1 C: "Markandeya Bank, Hosur"
 
-N088 · The first file is a lathe workshop. Profit after tax eight lakh, depreciation four, interest three, principal due seven. What is the DSCR?
+N088 · The first file is a lathe workshop. Profit after tax twelve lakh, depreciation five, interest three, principal due seven. What is the DSCR? You know the formula from Sankari's seven years.
 
-> 1 C: "PROFIT 8 · DEPRECIATION 4 · INTEREST 3 · PRINCIPAL 7: DSCR?" · H: 18 s
+> 1 C: "PROFIT 12 · DEPRECIATION 5 · INTEREST 3 · PRINCIPAL 7: DSCR?" · H: 18 s
 
-N089 · One point five. Fifteen by ten.
+N089 · Two. Twenty by ten.
 
-> 1 C: "15 ÷ 10 = 1.5"
+> 1 C: "20 ÷ 10 = 2"
 
 N090 · The workshop also wants money for steel bars for two months. Should Basheer add it to the term loan?
 
@@ -410,7 +410,7 @@ N095 · Yes. Up to three years is allowed.
 
 ## Five questions, the way the paper asks them
 
-N096 · Basheer has a plaster on his finger, and you have five questions. First. Interest during the term, and all of the principal at the end?
+N096 · Five of the kind that brings marks. First. Interest during the term, and all of the principal at the end?
 
 > 1 C: "1. INTEREST only, all PRINCIPAL at the end = ?" · H: 7 s
 

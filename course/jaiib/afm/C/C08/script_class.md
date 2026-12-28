@@ -204,7 +204,7 @@ N046 · Divide. How many times the earnings has he paid?
 
 > 1 C: "80 ÷ 5 = ?" · H: 7 s
 
-N047 · Sixteen times. The price-earnings ratio.
+N047 · Sixteen times. The price-earnings ratio, the P-E.
 
 > 1 C: "PRICE-EARNINGS RATIO (P/E) = MARKET PRICE ÷ EPS = 16"
 
@@ -219,10 +219,6 @@ N049 · If nothing changes, he waits sixteen years for the share to earn back it
 N050 · Or earnings are very low just this year. Then the ratio is high too, and that is not good news.
 
 > 1 C: "… or the EPS is very LOW this year"
-
-N051 · Turn the ratio over, earnings divided by price, and you have the earnings yield.
-
-> 1 C: "EARNINGS YIELD = EPS ÷ PRICE, the P/E turned over"
 
 N052 · Price seventy, earnings eight. The ratio?
 

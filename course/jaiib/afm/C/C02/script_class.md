@@ -254,7 +254,7 @@ N058 · The second theory uses a number called beta, which shows how much a shar
 
 > 1 C: "BETA: how strongly a share moves with the market (systematic risk)"
 
-N059 · The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model.
+N059 · The return that I may expect is the safe rate, plus beta times what the market pays above the safe rate. The capital asset pricing model, C-A-P-M.
 
 > 1 C: "CAPM: RISK-FREE + BETA × (MARKET − RISK-FREE)"
 
@@ -274,7 +274,7 @@ N063 · The third theory is the efficient market hypothesis: share prices alread
 
 > 1 C: "EFFICIENT MARKET HYPOTHESIS: WEAK: past prices · SEMI-STRONG: all PUBLIC information · STRONG: public and PRIVATE"
 
-N064 · The fourth theory is about the mix of debt and equity: two economists called Modigliani and Miller said a cake does not grow if you cut it differently, so in a perfect world without tax, it does not matter for a firm's value how much of it is borrowed.
+N064 · The fourth theory is about the mix of debt and equity: two economists called Modigliani and Miller, M-M in the books, said a cake does not grow if you cut it differently, so in a perfect world without tax, it does not matter for a firm's value how much of it is borrowed.
 
 > 1 C: "MODIGLIANI-MILLER: no tax, perfect market → firm value does NOT depend on DEBT / EQUITY"
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Walk on the planks only, please, because the cement is wet. Sankari is building a real workshop now, and Arockiam the mason has just finished the floor.
+N001 · The cement is still wet. Sankari is building a real workshop now, and Arockiam the mason has just finished the floor.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -372,6 +372,6 @@ N087 · Before we go, Sankari puts her hand on the wall. This wall has two sides
 
 > 1 C: "Every wall has TWO sides"
 
-N088 · That is a good beginning for the next time. Every deal has two sides, and one little equation holds the whole house up. Shoes off at the door, please, you have cement on them.
+N088 · That is a good beginning for the next time. Every deal has two sides, and one little equation holds the whole house up.
 
 > 1 C: "Two sides, one EQUATION: next"

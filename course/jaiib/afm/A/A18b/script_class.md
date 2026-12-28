@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The street is still wet, and the first bus of the morning has brought all of us back. Sit down, and dry your shoes under the fan.
+N001 · The street is still wet, and the first bus of the morning has brought all of us back to the store.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -332,7 +332,7 @@ N076 · Lower by twenty thousand.
 
 ## Five questions, the way the paper asks them
 
-N077 · The first member is already knocking at the store. Five quick questions. First. Interest is due to you, but not yet received. What is the entry?
+N077 · Now you alone, five questions. First. Interest is due to you, but not yet received. What is the entry?
 
 > 1 C: "1. Interest due, not received: entry?" · H: 10 s
 
@@ -398,6 +398,6 @@ N092 · It cost fifty thousand three years ago, he says. Nobody would give us ha
 
 > 1 C: "Rs 50,000 in the book, three years old: still true?"
 
-N093 · Good question, says Zakira, and hands you a cloth for the dusty scale.
+N093 · Good question, says Zakira. It is the best one of the whole year.
 
 > 1 C: "What happens to a thing that loses value every year?"

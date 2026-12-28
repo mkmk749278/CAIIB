@@ -336,7 +336,7 @@ N078 · Twenty per cent.
 
 ## Five questions, the way the paper asks them
 
-N079 · Pushpam rolls up the plan of the bus stand, and we take five questions. First. For which work is contract costing used?
+N079 · Now without my help. Five questions. First. For which work is contract costing used?
 
 > 1 C: "1. CONTRACT COSTING for ?" · H: 8 s
 

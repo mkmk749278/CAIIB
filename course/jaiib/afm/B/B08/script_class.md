@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Move closer, please, for Arul speaks quietly when he is proud. His cement company offered new shares once, and far more people sent money than there were shares.
+N001 · Arul speaks quietly when he is proud. His cement company offered new shares once, and far more people sent money than there were shares.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -342,7 +342,7 @@ N079 · No, it is deducted from the capital.
 
 ## Five questions, the way the paper asks them
 
-N080 · Keep those numbers in mind for a quick five-question revision. First. What is over-subscription?
+N080 · Five exam questions, one after the other. First. What is over-subscription?
 
 > 1 C: "1. OVER-SUBSCRIPTION?" · H: 7 s
 

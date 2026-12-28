@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Hold the envelope while Sankari locks her bicycle. In it lies the bill for sixty thousand, accepted by Mr Selvaraj, and we carry it into our own bank.
+N001 · In Sankari's envelope lies the bill for sixty thousand, accepted by Mr Selvaraj. She locks her bicycle, and we go with her into our own bank.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -348,7 +348,7 @@ N080 · No. Only when the bank has collected it.
 
 ## Five questions, the way the paper asks them
 
-N081 · Before Ponnusamy finishes stamping the bill, let us take five quick questions. First. The drawer endorses a bill of twenty thousand to Z. What does he debit?
+N081 · Time to test it, with five questions. First. The drawer endorses a bill of twenty thousand to Z. What does he debit?
 
 > 1 C: "1. Bill 20,000 endorsed to Z: drawer DEBITS?" · H: 8 s
 
@@ -426,6 +426,6 @@ N099 · So I write a bill on Marimuthu, he signs, the bank pays, and nobody has 
 
 > 1 C: "a bill WITHOUT any sale?"
 
-N100 · Take a seat, this may take a while.
+N100 · This, she says, needs a class of its own.
 
 > 1 C: "A bill with nothing behind it?"

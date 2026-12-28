@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Stand in the middle of the room, away from the walls, they are still wet. Marimuthu says the paint is an asset. Zakira says it is an expense. Both are quite sure.
+N001 · The walls are still wet. Marimuthu says the paint is an asset. Zakira says it is an expense. Both are quite sure.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -436,7 +436,7 @@ N101 · She takes three lakh off.
 
 ## Five questions, the way the paper asks them
 
-N102 · The paint is almost dry. Five questions, five throws. First. Freight on a new machine. Capital or revenue?
+N102 · Five exam questions, one after the other. First. Freight on a new machine. Capital or revenue?
 
 > 1 C: "1. FREIGHT on a new machine?" · H: 6 s
 
@@ -502,6 +502,6 @@ N117 · But he can pay only after the season, in three months. Sankari looks at 
 
 > 1 C: "pays in THREE MONTHS · she needs money NOW"
 
-N118 · Zakira takes a sheet of paper out of her bag. There is an old trick, she says. Bring him a chair.
+N118 · Zakira takes a sheet of paper out of her bag. There is an old trick, she says.
 
 > 1 C: "A sheet of paper that solves both?"

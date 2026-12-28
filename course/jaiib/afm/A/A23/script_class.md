@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The chair is there, Mr Selvaraj sits down, and Zakira lays an empty sheet between him and Sankari. He wants to pay later, she wants money now.
+N001 · Mr Selvaraj sits down, and Zakira lays an empty sheet between him and Sankari. He wants to pay later, she wants money now.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -362,7 +362,7 @@ N083 · It is dishonoured, by non-payment.
 
 ## Five questions, the way the paper asks them
 
-N084 · Mr Selvaraj looks at his watch, so quickly now. First. How many parties are in a promissory note, and how many in a bill?
+N084 · Now without my help. Five questions. First. How many parties are in a promissory note, and how many in a bill?
 
 > 1 C: "1. PARTIES: note? bill?" · H: 7 s
 
@@ -436,6 +436,6 @@ N101 · Three months, he says, so I go to him on that very day. Not quite, says 
 
 > 1 C: "Three months later, and still too early?"
 
-N102 · Keep the bill flat, the ink is wet.
+N102 · There are three more days, and nobody has told him.
 
 > 1 C: "On which day exactly must he pay?"

@@ -312,7 +312,7 @@ N072 · Twenty thousand rupees. That is sixty-six thousand two hundred divided b
 
 ## Five questions, the way the paper asks them
 
-N073 · Nazar gets a cup of tea, and you get five questions. First. A fixed sum, paid regularly over a certain time. What is this called?
+N073 · The paper would ask it like this. First. A fixed sum, paid regularly over a certain time. What is this called?
 
 > 1 C: "1. FIXED sum, REGULAR, for a time = ?" · H: 6 s
 
@@ -340,9 +340,9 @@ N079 · Fourth. Four items: sinking fund, loan instalment, present value of rent
 
 > 1 C: "4. NOT annuity: SINKING FUND · INSTALMENT · RENT · ACCOUNTING RATE OF RETURN?" · H: 10 s
 
-N080 · The accounting rate of return. It works with profits from the books, and does not care when the money comes.
+N080 · The accounting rate of return. You will meet it when Sankari looks at a machine. It is a percentage worked out from the books, not a sum that comes again and again.
 
-> 1 C: "ACCOUNTING RATE OF RETURN: no time value"
+> 1 C: "ACCOUNTING RATE OF RETURN: a % from the books, no regular sum"
 
 N081 · Fifth. The present value factor for five years is given as five point six. Can that be right?
 

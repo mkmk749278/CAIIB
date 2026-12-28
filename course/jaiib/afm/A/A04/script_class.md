@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Wash your hands and sit on the floor, in a half circle, because we need space for jars. We are at Marimuthu's house, and the shelf here is new.
+N001 · We are at Marimuthu's house today, on the floor, because we need space for jars. The shelf here is new.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -78,7 +78,7 @@ N016 · Now that we know what stock is, let us put a price on it. Here is the ma
 
 > 1 C: "LOWER of COST and NET REALISABLE VALUE"
 
-N017 · What you would really get is the net realisable value. It is the selling price minus what it still costs you to finish and sell it.
+N017 · What you would really get is the net realisable value, N-R-V. It is the selling price minus what it still costs you to finish and sell it.
 
 > 1 C: "NET REALISABLE VALUE (NRV) = selling price − cost to finish and sell"
 
@@ -328,7 +328,7 @@ N076 · No, the shoes still belong to the factory.
 
 ## Five questions, the way the paper asks them
 
-N077 · Put the jars back on the shelf gently while we go on, please. First. In which standard do you find FIFO and the weighted average?
+N077 · Five short ones, and then we are nearly done. First. In which standard do you find FIFO and the weighted average?
 
 > 1 C: "1. FIFO and weighted average: AS?" · H: 6 s
 
@@ -390,6 +390,6 @@ N091 · The insurance has paid, and Sankari wants to buy a proper machine for fi
 
 > 1 C: "A filling machine from Germany, price in euros"
 
-N092 · What belongs to the cost of this machine? The freight? The training of her helper? The interest on our loan? Mind the last jar, Thenmozhi, it is behind you.
+N092 · What belongs to the cost of this machine? The freight? The training of her helper? The interest on our loan?
 
 > 1 C: "Freight? Training? Interest? What belongs to the cost?"

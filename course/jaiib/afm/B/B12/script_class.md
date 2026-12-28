@@ -324,7 +324,7 @@ N075 · Wrong. For a company that is not in finance it is financing.
 
 ## Five questions, the way the paper asks them
 
-N076 · Dry your hands, and answer. First. Which accounting standard is about cash flow?
+N076 · Five questions, and take your time with each. First. Which accounting standard is about cash flow?
 
 > 1 C: "1. CASH FLOW STATEMENTS: which AS?" · H: 6 s
 

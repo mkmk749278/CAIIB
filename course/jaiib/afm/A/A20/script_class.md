@@ -212,7 +212,7 @@ N048 · So fifty-one thousand two hundred is left at the end of the third year.
 
 > 1 C: "Left Rs 51,200"
 
-N049 · The value that is still in the book has been written down each year. That gives the method its name. Written down value method.
+N049 · The value that is still in the book has been written down each year. That gives the method its name. Written down value method, W-D-V.
 
 > 1 C: "WRITTEN DOWN VALUE METHOD (WDV)"
 
@@ -418,7 +418,7 @@ N097 · No. It never reaches zero.
 
 ## Five questions, the way the paper asks them
 
-N098 · Marimuthu brings lemon water, so let us do five quick questions. First. Which method gives the same amount every year?
+N098 · Five short ones, and then we are nearly done. First. Which method gives the same amount every year?
 
 > 1 C: "1. SAME amount every year: which method?" · H: 6 s
 
@@ -492,6 +492,6 @@ N115 · Sankari has both sheets before her. The first year costs eighteen thousa
 
 > 1 C: "Year 1: 18,000 or 20,000. Which one should she take?"
 
-N116 · The lemons do not care. But the taxman and the repair man do. Take a jar along for your lunch.
+N116 · The lemons do not care. But the taxman and the repair man do.
 
 > 1 C: "Which method suits which thing?"

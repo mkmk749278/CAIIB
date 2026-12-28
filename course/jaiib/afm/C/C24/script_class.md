@@ -454,7 +454,7 @@ N106 · A wet lease.
 
 ## Five questions, the way the paper asks them
 
-N107 · Farook brushes cotton off his shirt, and here are five questions. First. Who receives the lease rent?
+N107 · Time to test it, with five questions. First. Who receives the lease rent?
 
 > 1 C: "1. who RECEIVES the rent?" · H: 6 s
 

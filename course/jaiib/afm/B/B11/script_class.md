@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Put the telephone in the middle, so that Arul can hear us. He is back in Chennai, and Thenmozhi still sits over his report, with her finger under the three signatures.
+N001 · Arul is back in Chennai, so today he is a voice on the telephone. Thenmozhi still sits over his report, with her finger under the three signatures.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -348,7 +348,7 @@ N080 · Yes.
 
 ## Five questions, the way the paper asks them
 
-N081 · Arul answers with you, let us see who is faster. First. In which form does a company show its balance sheet?
+N081 · Time to test it, with five questions. First. In which form does a company show its balance sheet?
 
 > 1 C: "1. FORM of a company balance sheet?" · H: 6 s
 

@@ -86,7 +86,7 @@ N018 · An FRA is for one time. But a loan runs for years. For that there is the
 
 > 1 C: "SWAP = an exchange of PAYMENTS over many dates"
 
-N019 · Take two firms. The first one has a loan with a floating rate, and sleeps badly. The second one has a fixed rate, and believes that rates will fall.
+N019 · Take two firms. The first one has a loan with a floating rate, and it fears that rates will climb. The second one has a fixed rate, and believes that rates will fall.
 
 > 1 C: "FIRM 1: FLOATING rate · FIRM 2: FIXED rate"
 
@@ -122,7 +122,7 @@ N027 · Small users may use swaps only to hedge their risk. Larger companies may
 
 > 1 C: "RETAIL users: only HEDGING · others: net worth Rs 500 CRORE or turnover Rs 1,000 CRORE"
 
-N028 · What do the two parties exchange in an interest rate swap?
+N028 · What do the two parties exchange in an interest rate swap, an I-R-S?
 
 > 1 C: "INTEREST RATE SWAP: exchange of ?" · H: 7 s
 
@@ -290,7 +290,7 @@ N067 · An option can be worth something today, or nothing. For this there are t
 
 > 1 C: "MONEYNESS"
 
-N068 · If using the option right now would give you a profit, it is in the money. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money.
+N068 · If using the option right now would give you a profit, it is in the money, I-T-M. If using it right now would give you a worse price than the market, it is out of the money. And if it makes no difference, it is at the money.
 
 > 1 C: "IN THE MONEY, ITM · OUT OF THE MONEY, OTM · AT THE MONEY, ATM"
 

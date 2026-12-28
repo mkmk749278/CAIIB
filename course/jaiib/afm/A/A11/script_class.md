@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Watch your toes, somebody is pushing a cart of drumsticks through. We are in the vegetable market at six in the morning, and I want to show you a scale.
+N001 · Six in the morning in the vegetable market, and somebody is pushing a cart of drumsticks through. I want to show you a scale.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -224,19 +224,11 @@ N051 · On the cash basis there is nothing prepaid and nothing outstanding.
 
 > 1 C: "CASH BASIS: no prepaid, no outstanding items"
 
-N052 · With accrual there is. Salary that is due and not yet paid, debit salary, credit outstanding salary. Income that is earned and not yet received, debit accrued income, credit income.
+N052 · With accrual there is. Salary that is due and not yet paid is written down as a cost, and also as something we owe. Income that is earned and not yet received is written down as well.
 
-> 1 C: "arrears: Dr SALARY, Cr OUTSTANDING SALARY · Dr ACCRUED INCOME, Cr INCOME"
+> 1 C: "SALARY DUE, NOT PAID: cost + owed · INCOME EARNED, NOT RECEIVED: written too"
 
-N053 · An entry with more than two accounts is a compound entry. And each entry goes the same way, first the journal, then the ledger, then the trial balance, then the final accounts.
-
-> 1 C: "COMPOUND ENTRY: more than two accounts · JOURNAL → LEDGER → TRIAL BALANCE → FINAL ACCOUNTS"
-
-N054 · A trade discount is taken off before the entry, and is never booked. A cash discount for paying early is booked, as a loss for the one who gives it.
-
-> 1 C: "TRADE DISCOUNT: not recorded · CASH DISCOUNT: recorded"
-
-N055 · One more old rule goes with this. A thing stands in the books at what it cost, not at what it would bring today. That is the cost concept.
+N055 · One more old rule goes with this, you met it on Sankari's floor. A thing stands in the books at what it cost, not at what it would bring today. That is the cost concept.
 
 > 1 C: "COST CONCEPT: recorded at the PRICE PAID"
 
@@ -316,7 +308,7 @@ N073 · Five lakh.
 
 ## Five questions, the way the paper asks them
 
-N074 · Muthammal has a short break, so let us run through five quick questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
+N074 · Let us see what has stayed with you. Five questions. First. Every transaction has two equal sides, a debit and a credit of the same size. Under which concept?
 
 > 1 C: "1. Every debit has an equal credit: which concept?" · H: 7 s
 
@@ -378,6 +370,6 @@ N088 · On the way back Thenmozhi carries the brinjal. Now I know that there are
 
 > 1 C: "Which side? DEBIT or CREDIT?"
 
-N089 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost. Put the bag on the shady side of the bench.
+N089 · For that you must first know what kind of thing you have in your hand. A person, a thing, or a cost.
 
 > 1 C: "PERSON, THING or COST? next"

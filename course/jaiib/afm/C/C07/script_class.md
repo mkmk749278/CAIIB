@@ -194,7 +194,7 @@ N044 · Divided by nine lakh?
 
 > 1 C: "2,40,000 ÷ 9,00,000 = ?" · H: 10 s
 
-N045 · Twenty-six point six seven per cent. Return on capital employed, or return on investment.
+N045 · Twenty-six point six seven per cent. Return on capital employed, R-O-C-E, or return on investment.
 
 > 1 C: "RETURN ON CAPITAL EMPLOYED (ROCE) = RETURN ON INVESTMENT (ROI) = EBIT ÷ CAPITAL EMPLOYED = 26.67%"
 

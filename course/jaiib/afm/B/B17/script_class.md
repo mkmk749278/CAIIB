@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Close the window, the monsoon is blowing the pages about. Thenmozhi has the thick chapter open, and on its first page stands the name of a town in Switzerland.
+N001 · The monsoon is blowing the pages about. Thenmozhi has the thick chapter open, and on its first page stands the name of a town in Switzerland.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 
@@ -124,7 +124,7 @@ N027 · One key idea from Ind AS is coming soon, all the same. Today we put mone
 
 > 1 C: "today: INCURRED LOSS: after the default"
 
-N028 · The new way asks on the first day, how much could we lose here? Expected credit loss.
+N028 · The new way asks on the first day, how much could we lose here? Expected credit loss, E-C-L.
 
 > 1 C: "new: EXPECTED CREDIT LOSS (ECL): before the default"
 
@@ -174,7 +174,7 @@ N039 · Now, how do we protect these systems? One password is not enough, so we 
 
 > 1 C: "TWO-FACTOR / MULTI-FACTOR authentication · ENCRYPTION · digital certificates (PKI)"
 
-N040 · A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, which only barks and warns you, and an intrusion prevention system, which bites and blocks the attack.
+N040 · A firewall stands at the gate. Behind it sit two watchdogs: an intrusion detection system, I-D-S, which only barks and warns you, and an intrusion prevention system, I-P-S, which bites and blocks the attack.
 
 > 1 C: "FIREWALL · IDS = detects, ALERTS · IPS = BLOCKS"
 
@@ -194,7 +194,7 @@ N044 · A committee of the board meets at least every quarter, the IT strategy c
 
 > 1 C: "IT STRATEGY COMMITTEE of the BOARD: at least QUARTERLY"
 
-N045 · Every six months the bank lets good hackers look for holes, called vulnerability assessment. And once a year they must really try to break in, called penetration testing.
+N045 · Every six months the bank lets good hackers look for holes, called vulnerability assessment, V-A. And once a year they must really try to break in, called penetration testing, P-T.
 
 > 1 C: "VULNERABILITY ASSESSMENT: every 6 MONTHS · PENETRATION TESTING: every 12 MONTHS"
 
@@ -320,7 +320,7 @@ N074 · Wrong. The bank must still disclose its strategy and progress.
 
 ## Five questions, the way the paper asks them
 
-N075 · The wind has died down, so let us do five quick questions. First. What is pillar three about?
+N075 · Now you alone, five questions. First. What is pillar three about?
 
 > 1 C: "1. PILLAR 3 = ?" · H: 6 s
 

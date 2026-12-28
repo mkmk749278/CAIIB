@@ -196,7 +196,7 @@ N044 · Yes, a cheque of twelve thousand.
 
 ## The statement, and why we need it
 
-N045 · Sankari has drunk her water, and she smiles again. Now we list all of these on one sheet, with each reason and its amount side by side. This is the bank reconciliation statement.
+N045 · Sankari has drunk her water, and she smiles again. Now we list all of these on one sheet, with each reason and its amount side by side. This is the bank reconciliation statement, B-R-S.
 
 > 1 C: "BANK RECONCILIATION STATEMENT (BRS)"
 
@@ -288,7 +288,7 @@ N066 · An overdraft.
 
 ## Five questions, the way the paper asks them
 
-N067 · Sankari wants to join in too, so here are five quick questions for all of us. First. What do we call the passbook, compared with the cash book?
+N067 · Five questions, and take your time with each. First. What do we call the passbook, compared with the cash book?
 
 > 1 C: "1. The passbook compared with the cash book is …?" · H: 7 s
 

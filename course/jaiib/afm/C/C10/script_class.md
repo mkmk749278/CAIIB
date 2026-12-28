@@ -338,7 +338,7 @@ N078 · Three hundred and sixty rupees.
 
 ## Five questions, the way the paper asks them
 
-N079 · Aslam may put the calculator down. Five questions. First. What is the effective annual rate, in one sentence?
+N079 · Time to test it, with five questions. First. What is the effective annual rate, in one sentence?
 
 > 1 C: "1. EFFECTIVE ANNUAL RATE = ?" · H: 9 s
 

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Mind the needles on that bench, and look at these two shops. In both of them Thenmozhi can get a coat for the training, but the two tailors work in quite different ways.
+N001 · Two shops stand side by side. In both of them Thenmozhi can get a coat for the training, but the two tailors work in quite different ways.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -308,6 +308,6 @@ N071 · The coat is ready. While Thenmozhi pays, Kabir tells her that he sends h
 
 > 1 C: "Kabir sells cheaply to his brother's shop in Dubai: no tax there"
 
-N072 · Ponnusamy raises an eyebrow. We have to talk about this price. And please leave the pins here.
+N072 · Ponnusamy raises an eyebrow. We have to talk about this price.
 
 > 1 C: "A price inside the family: who checks it?"

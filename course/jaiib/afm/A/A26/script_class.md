@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Straighten the chairs, they are here. Four people with four bags, and Isakki brings five teas, because he counts himself.
+N001 · They are here. Four people with four bags, and Isakki brings five teas, because he counts himself.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -168,7 +168,7 @@ N037 · But where should you look first: at a quiet rural branch, or at a busy b
 
 > 1 C: "look first where the RISK is"
 
-N038 · This is risk based internal audit. The more that can go wrong in a branch, the sooner and the deeper head office checks it.
+N038 · This is risk based internal audit, R-B-I-A. The more that can go wrong in a branch, the sooner and the deeper head office checks it.
 
 > 1 C: "RISK BASED INTERNAL AUDIT (RBIA)"
 
@@ -196,7 +196,7 @@ N044 · At least once a year.
 
 > 1 C: "at least ANNUALLY"
 
-N045 · The Board of the bank decides on the policy. It may leave the yearly plan to its Audit Committee.
+N045 · The Board of the bank decides on the policy. It may leave the yearly plan to the Audit Committee of the Board, the A-C-B.
 
 > 1 C: "BOARD: policy · ANNUAL AUDIT PLAN may go to the AUDIT COMMITTEE of the Board (ACB)"
 
@@ -348,7 +348,7 @@ N080 · No. It also looks at the truth of the accounts, at controls, and at oper
 
 ## Five questions, the way the paper asks them
 
-N081 · The teas are finished and the bags are open, let us test you with five exam questions. First: what is the formula for audit risk?
+N081 · Five questions, the way the paper asks them. First: what is the formula for audit risk?
 
 > 1 C: "1. AUDIT RISK = ?" · H: 9 s
 
@@ -414,6 +414,6 @@ N096 · It is a letter, and the Reserve Bank had to agree before he was allowed 
 
 > 1 C: "an appointment that needs the RBI's approval"
 
-N097 · How does somebody become the auditor of a bank, asks Thenmozhi, and for how long? Pull up a chair, he says.
+N097 · How does somebody become the auditor of a bank, asks Thenmozhi, and for how long? He hands her the letter.
 
 > 1 C: "Who chooses him, and when must he leave?"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The seat next to Kabir is free. He has already drawn the bill on a paper napkin, ninety thousand rupees, on Marimuthu, for three months.
+N001 · Kabir has already drawn his bill, on a paper napkin. Ninety thousand rupees, on Marimuthu, for three months.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -314,7 +314,7 @@ N072 · No.
 
 ## Five questions, the way the paper asks them
 
-N073 · Kabir folds his napkin into a boat. Five questions. First. Two other names for an accommodation bill?
+N073 · Five questions, and take your time with each. First. Two other names for an accommodation bill?
 
 > 1 C: "1. ACCOMMODATION BILL: two other names?" · H: 8 s
 
@@ -384,6 +384,6 @@ N089 · Thenmozhi has watched all this from behind the counter. Every shop has i
 
 > 1 C: "Every shop has its books. Where are the BANK's?"
 
-N090 · Ponnusamy gets up and opens a small door behind the counter that you never noticed. After you.
+N090 · Ponnusamy gets up and opens a small door behind the counter that you never noticed.
 
 > 1 C: "A door behind the counter: the back office"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Move the lunch box a little, Nirmala needs space for her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them.
+N001 · Nirmala has spread out her files. She does the taxes for half of Kuttalam, and Sankari's two sheets lie between them.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -240,7 +240,7 @@ N054 · Double declining balance.
 
 ## Part of a year
 
-N055 · Now that we have covered the methods, what if a business buys an asset in the middle of the year? Suppose Marimuthu buys a car on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts?
+N055 · One thing you know already, Marimuthu's car. Bought on the first of October, and our accounting year ends on the thirty-first of March. How much of the first year's depreciation goes into the accounts?
 
 > 1 C: "Car, 1 OCTOBER, books close 31 MARCH"
 
@@ -326,7 +326,7 @@ N074 · Twenty-five per cent. One eighth is twelve and a half, doubled.
 
 ## Five questions, the way the paper asks them
 
-N075 · Nirmala closes her tax file, and now it is time for five quick questions. First. Which method never brings the book value to zero?
+N075 · Here come the exam questions, five of them. First. Which method never brings the book value to zero?
 
 > 1 C: "1. NEVER reaches zero: which method?" · H: 6 s
 
@@ -400,6 +400,6 @@ N092 · At the door stands a man with a counter in his hand. He sells a labellin
 
 > 1 C: "A machine that counts BOTTLES, not years"
 
-N093 · Let him in, but keep your chair.
+N093 · Bottles instead of years. Can one do that? One can.
 
 > 1 C: "How do you depreciate by what a machine makes?"

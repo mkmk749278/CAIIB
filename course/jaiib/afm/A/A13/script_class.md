@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Sit down between the baskets, and mind the tin, please, everything is in it. Notes, coins, two cheques, and a bus ticket.
+N001 · Everything of today is in one tin. Notes, coins, two cheques, and a bus ticket.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -202,7 +202,7 @@ N046 · When Sankari fills the tin, petty cash is debited, and cash is credited.
 
 > 1 C: "PETTY CASH Dr, CASH Cr · balance = CURRENT ASSET, debit"
 
-N047 · And at the end of the week the small bills are booked. Each expense is debited, tea, stamps, bus, and cash is credited with the same sum.
+N047 · The small bills of the week are then booked. Each expense is debited, tea, stamps, bus. And when Sankari puts the same sum back into the tin, cash is credited.
 
 > 1 C: "REFILL: EXPENSE accounts Dr → To CASH / BANK"
 
@@ -262,7 +262,7 @@ N060 · In the purchases return book.
 
 ## Five questions, the way the paper asks them
 
-N061 · Esakkiammal rolls up the mats, and we do five questions. First. What is the normal closing balance of the cash account?
+N061 · Five of the kind that brings marks. First. What is the normal closing balance of the cash account?
 
 > 1 C: "1. Cash account: normal balance?" · H: 6 s
 
@@ -324,6 +324,6 @@ N075 · Sankari wants to learn more. Tomorrow it will rain, and nobody will come
 
 > 1 C: "Tomorrow: every deal of the month, one by one"
 
-N076 · Then we will write real entries, line by line, with debit and with credit. Esakkiammal, the bus ticket is under your foot.
+N076 · Then we will write real entries, line by line, with debit and with credit.
 
 > 1 C: "Real journal entries: next"

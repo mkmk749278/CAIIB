@@ -220,7 +220,7 @@ N050 · Four times.
 
 > 1 C: "INTEREST COVERAGE RATIO = 4 times"
 
-N051 · Interest coverage. Take the profit before interest and tax, never the one after tax. For interest is paid before the tax comes.
+N051 · Interest coverage. Take the profit before interest and tax, E-B-I-T, never the one after tax, the P-A-T. For interest is paid before the tax comes.
 
 > 1 C: "INTEREST COVERAGE = EBIT ÷ INTEREST · not PAT"
 
@@ -348,7 +348,7 @@ N081 · Forty lakh.
 
 ## Five questions, the way the paper asks them
 
-N082 · Sankari has bitten her thumbnail off, so let us hurry. First. The formula of debt-equity?
+N082 · Five exam questions, one after the other. First. The formula of debt-equity?
 
 > 1 C: "1. DEBT-EQUITY = ?" · H: 7 s
 

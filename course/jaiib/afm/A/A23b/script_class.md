@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Take the calendar down from the nail and lay it next to the bill of exchange. Marimuthu wants to collect the money three months from today, on the very day, and Zakira says that this is too early.
+N001 · Marimuthu has the calendar and the bill of exchange in front of him. He wants to collect the money three months from today, on the very day, and Zakira says that this is too early.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -100,7 +100,7 @@ N021 · On the sixteenth of June.
 
 > 1 C: "16 JUNE"
 
-N022 · The next one. Try the next one: drawn on the twelfth of January for three months after date.
+N022 · Try the next one. Drawn on the twelfth of January for three months after date.
 
 > 1 C: "12 January · 3 months"
 
@@ -334,7 +334,7 @@ N077 · On Saturday the eighth, if that is a business day.
 
 ## Five questions, the way the paper asks them
 
-N078 · Marimuthu has a pencil behind his ear and wants to answer first. Be faster. First. What are the three extra days called?
+N078 · Five of the kind that brings marks. First. What are the three extra days called?
 
 > 1 C: "1. The three extra days: name?" · H: 6 s
 
@@ -400,6 +400,6 @@ N093 · No, she says. This afternoon I go to the bank with it. She wants to know
 
 > 1 C: "To the bank with it: what goes into the book?"
 
-N094 · Put the bill between two books, so that it does not get a fold.
+N094 · The bill travels now, and in every book it leaves a line.
 
 > 1 C: "Which entries does a bill make?"

@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Dry the table first. Then Arul draws three columns on a sheet: One Person Company, Private Company, and Public Company.
+N001 · Arul draws three columns on a sheet. One Person Company, Private Company, and Public Company.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module B · May / June 2027 · Rules as on 31 December 2026"
 

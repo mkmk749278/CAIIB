@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Pull down the shutter halfway, so that no more customers come. The fan is on, the calculator is here, and Sankari has brought roasted peanuts.
+N001 · The shutter is halfway down, the fan is on, and Sankari has brought roasted peanuts. Now we calculate.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -342,6 +342,6 @@ N079 · He still has a big ledger open. All pages are added up, but the two side
 
 > 1 C: "Ponnusamy's ledger: the two sides differ by Rs 90"
 
-N080 · What does such a list prove, and what does it hide from you? Switch the fan off when you go.
+N080 · What does such a list prove, and what does it hide from you?
 
 > 1 C: "The trial balance: next"

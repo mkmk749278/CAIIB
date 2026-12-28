@@ -334,7 +334,7 @@ N077 · The tenth.
 
 ## Five questions, the way the paper asks them
 
-N078 · Pandiyan stamps the files, and we take five questions. First. The registration limit for services?
+N078 · Five questions. Say the answer aloud if you are alone. First. The registration limit for services?
 
 > 1 C: "1. SERVICES: LIMIT?" · H: 6 s
 

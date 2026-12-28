@@ -102,7 +102,7 @@ N022 · You can also turn the formula round. If the rate is missing, take the in
 
 > 1 C: "RATE = INTEREST × 100 ÷ (P × T)"
 
-N023 · And if the simple interest for four years is given, divide by four first. One year of simple interest is the same as the first year of compound interest.
+N023 · And if the simple interest for four years is given, divide by four first, and you have the interest of one year.
 
 > 1 C: "SI for 4 years ÷ 4 = 1 year = first year's CI"
 
@@ -164,7 +164,7 @@ N037 · How far ahead after two years? Principal times the rate as a decimal, ti
 
 > 1 C: "2 YEARS: CI − SI = P × r × r = 10,000 × 0.1 × 0.1 = Rs 100"
 
-N038 · Some papers give you the simple interest for four years and the compound interest for another time. Then begin with the simple one. Divide it by four, and you have the interest of one year.
+N038 · Some papers give you the simple interest for four years and the compound interest for another time. Then begin with the simple one, as before. Divide it by four, and you have the interest of one year. It is the same as the first year of compound interest.
 
 > 1 C: "simple interest of 4 YEARS ÷ 4 = interest of YEAR 1 → principal × rate"
 
@@ -374,7 +374,7 @@ N087 · Ten thousand rupees. Twelve thousand one hundred divided by one point tw
 
 ## Five questions, the way the paper asks them
 
-N088 · Put the calculator away for the first two, please. Here are five questions. First. On which amount is simple interest calculated?
+N088 · Five of the kind that brings marks. First. On which amount is simple interest calculated?
 
 > 1 C: "1. SIMPLE INTEREST: on which amount?" · H: 7 s
 

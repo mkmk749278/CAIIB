@@ -218,7 +218,7 @@ N049 · Fifteen per cent.
 
 ## Way two, the earnings
 
-N050 · The second way is short. You take the earnings per share of next year, and divide by the price. This is the earnings yield.
+N050 · The second way is short. You take the earnings per share, E-P-S, of next year, and divide by the price. This is the earnings yield.
 
 > 1 C: "EARNINGS YIELD: Ke = EPS ÷ PRICE"
 
@@ -404,7 +404,7 @@ N093 · They cost about as much as equity.
 
 ## Five questions, the way the paper asks them
 
-N094 · Subbulakshmi opens a window, and you get five questions. First. Which source has no tax shield, a bond or a preference share?
+N094 · Let us see what has stayed with you. Five questions. First. Which source has no tax shield, a bond or a preference share?
 
 > 1 C: "1. NO TAX SHIELD: BOND or PREFERENCE SHARE?" · H: 7 s
 

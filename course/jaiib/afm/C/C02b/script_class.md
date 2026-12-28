@@ -406,7 +406,7 @@ N094 · To divide the two tasks.
 
 ## Five questions, the way the paper asks them
 
-N095 · Nadhiya puts a grape in her mouth, and we take five questions. First. What is agency conflict?
+N095 · Here come the exam questions, five of them. First. What is agency conflict?
 
 > 1 C: "1. AGENCY CONFLICT = ?" · H: 9 s
 

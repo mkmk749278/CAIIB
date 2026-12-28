@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · Stay seated, because a visitor with a bottle counter in his hand is already inside. His name is Mr Rajan, and he sells labelling machines that count every bottle.
+N001 · The visitor with the bottle counter is inside. His name is Mr Rajan, and he sells labelling machines that count every bottle.
 
 > 1 C: "JAIIB Accounting & Financial Management for Bankers · Module A · May / June 2027 · Rules as on 31 December 2026"
 
@@ -320,7 +320,7 @@ N075 · If the paper asks for the final fund value formula, let C be each year's
 
 > 1 C: "A = C × [(1 + r)ⁿ − 1] ÷ r"
 
-N076 · In words, it is what equal yearly payments grow to with compound interest. You meet it again in module B.
+N076 · In words, it is what equal yearly payments grow to with compound interest. You meet it again in module C.
 
 > 1 C: "= future value of equal yearly payments (Module B)"
 
@@ -372,7 +372,7 @@ N087 · Units of production.
 
 ## Five questions, the way the paper asks them
 
-N088 · Mr Rajan has sold his machine and is writing the bill. Five questions until he is ready. First. How do you find the depreciation per unit?
+N088 · Five questions. Say the answer aloud if you are alone. First. How do you find the depreciation per unit?
 
 > 1 C: "1. Depreciation PER UNIT: how?" · H: 9 s
 
@@ -446,6 +446,6 @@ N105 · Sankari turns the paper round. Where is this software, she asks? I see n
 
 > 1 C: "An asset that nobody can touch?"
 
-N106 · Give her a lemon, and we will tell her.
+N106 · She has just asked for the next class.
 
 > 1 C: "Assets without a body: next"

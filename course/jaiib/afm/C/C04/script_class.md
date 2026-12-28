@@ -374,7 +374,7 @@ N087 · How old is the stock?
 
 ## Five questions, the way the paper asks them
 
-N088 · Clear the calculator, press C, and go. First, what is the formula for the current ratio?
+N088 · Let us see what has stayed with you. Five questions. First, what is the formula for the current ratio?
 
 > 1 C: "1. CURRENT RATIO = ?" · H: 7 s
 
@@ -418,7 +418,7 @@ N097 · Up.
 
 N098 · Now pause without looking at any figures, and recall the two main shortcuts.
 
-> 1 M: CURRENT = assets ÷ liabilities, norm 2 : 1 → QUICK = assets − STOCK − PREPAID ÷ liabilities, norm 1 : 1 (liquid, acid test) → gap × liabilities = STOCK → WORKING CAPITAL = (ratio − 1) × liabilities → improve: long-term money, sell idle assets, pay creditors if above 1
+> 1 M: CURRENT = assets ÷ liabilities, norm 2 : 1 → QUICK = (assets − STOCK − PREPAID) ÷ liabilities, norm 1 : 1 (liquid, acid test) → gap × liabilities = STOCK → WORKING CAPITAL = (ratio − 1) × liabilities → improve: long-term money, sell idle assets, pay creditors if above 1
 
 N099 · How do you find the stock from the two ratios?
 
