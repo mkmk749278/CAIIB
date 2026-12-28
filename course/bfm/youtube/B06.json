@@ -1,0 +1,68 @@
+{
+ "title": "CAIIB BFM Module B, Class 7: Credit Risk Weights, CCF, Haircuts and CRM with Solved Sums",
+ "intro": "One corporate file: a term loan, a letter of credit and a bank guarantee. How much capital does it eat? By the end you can work it out with a basic calculator.\n\nInside this class:\n• Risk weights by borrower: governments, banks, companies, NBFCs\n• Why a double B company can weigh more than an unrated one, and where RBI closes that door\n• Housing loans by size and LTV, retail, personal, gold and bad loans\n• Off-balance-sheet items: 100%, 50% and 20% conversion factors\n• Collateral haircuts, guarantees and the maturity mismatch sum\n• The Godavari Steels file, solved from start to finish\n• A round of exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "One file, three facilities"
+  ],
+  [
+   "Chapter 1",
+   "Who is the borrower?"
+  ],
+  [
+   "Chapter 2",
+   "What kind of loan is it?"
+  ],
+  [
+   "Chapter 3",
+   "Off-balance-sheet items"
+  ],
+  [
+   "Chapter 4",
+   "Collateral and guarantees"
+  ],
+  [
+   "A branch case",
+   "Godavari Steels"
+  ],
+  [
+   "Past-exam round",
+   "Practice questions"
+  ],
+  [
+   "Putting it on the scale",
+   "The four steps"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. Godavari Steels and the other borrowers are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nWhat counts as capital is in Class 6 of the Module B playlist; market risk comes next.\n\n#CAIIB #BFM #CreditRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "credit risk",
+  "risk weighted assets",
+  "RWA calculation",
+  "credit conversion factor",
+  "credit risk mitigation",
+  "haircut",
+  "CRAR",
+  "LTV risk weight housing loan",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "Try this one: a ₹40 crore performance guarantee for an unrated company. What are the risk-weighted assets, and which two numbers did you multiply?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "One loan file.\nHow much capital?",
+  "hand": "weigh it step by step",
+  "art": "RWA",
+  "artsub": "amount × CCF × weight",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 7"
+  ]
+ }
+}
