@@ -41,6 +41,11 @@ for x in sorted(Path(f).stem for f in glob.glob('research/jaiib/tasks/github_tes
     if not os.path.exists(f'.cache/freeze/{x}.md') and not (os.path.exists('.cache/freeze_drive.txt') and x[-2:] in open('.cache/freeze_drive.txt').read().split()): L['1' if int(x[-2:])%2 else '2'].append(x)
 for x in sorted(Path(f).stem for f in glob.glob('research/jaiib/tasks/github_test/TWIN_*.md')):   # 28 Dec 2026: our courses against each other, after the sweeps
     if not os.path.exists(f'.cache/freeze/{x}.md'): L['1' if int(x[-2:])%2 else '2'].append(x)
+ST={'BFM':{'C':'1','A':'1','B':'2','D':'2'}}   # 28 Dec 2026: the whole subject as a student; one Gemini per module, parts in order, modules in this order
+for sub,o in ST.items():
+    for m,g in o.items():
+        for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
+            if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:
     import subprocess
