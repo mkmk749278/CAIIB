@@ -66,9 +66,9 @@ N013 · If the bank wants to reject a complaint, or accept only a part of it, th
 
 > 1 C: "Rejected or partly accepted → AUTO-ESCALATED within 20 DAYS"
 
-N014 · Which banks need an internal ombudsman? Commercial banks with ten or more banking outlets.
+N014 · Which banks need an internal ombudsman? Banks with ten or more banking outlets. Since January twenty twenty-six this holds for small finance banks and payments banks too, not only for commercial banks.
 
-> 1 C: "Commercial banks with 10 or MORE outlets (not small finance, payments, local area banks)"
+> 1 C: "10 or MORE outlets: COMMERCIAL, SMALL FINANCE and PAYMENTS banks (Directions of 14 January 2026) · old: not small finance, payments banks"
 
 N015 · And the customer does not write to him. The bank itself sends him the case.
 

@@ -32,7 +32,7 @@ N005 · A trade receivable is just money that a customer still owes you. And dis
 
 > 1 C: "Receivable = unpaid bill · discounting = cash today, minus a charge"
 
-N006 · Three kinds of participants meet there. First the sellers, and they must be micro, small or medium enterprises. Nobody else may sell.
+N006 · Five kinds of participants may join, and three of them do the trade. First the sellers, and they must be micro, small or medium enterprises. Nobody else may sell.
 
 > 1 C: "1. SELLERS: ONLY MSMEs"
 
@@ -40,9 +40,9 @@ N007 · Second the buyers of the goods. Companies, government departments, publi
 
 > 1 C: "2. BUYERS: companies, government departments, PSUs"
 
-N008 · Third, those who have the money. Banks, and factoring companies. They are the financiers.
+N008 · Third, those who have the money. Banks, and factoring companies. They are the financiers. The other two protect them against loss: insurance companies, and the government's credit guarantee trust.
 
-> 1 C: "3. FINANCIERS: banks, NBFC-Factors, others permitted by RBI"
+> 1 C: "3. FINANCIERS: banks, NBFC-Factors, others permitted by RBI · also: 4. INSURANCE COMPANIES 5. CREDIT GUARANTEE FUND TRUST (TReDS Directions 2026)"
 
 N009 · A car company with a turnover of nine thousand crore wants to use this market. Can it come as a seller, or as a buyer?
 

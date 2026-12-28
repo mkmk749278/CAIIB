@@ -31,7 +31,7 @@ Quotes on the official pages: 10: 3 of 4; 11: 12 of 12; 12: all but one (AIFI ro
 
 New voice files made for the corrected classes; the PPB and AFM voice pages follow when all twelve sweeps are in.
 
-## 28 Dec 2026, 11:10 AM IST: sweeps 02 (capital), 05 (payments), 07 (securities)
+## 28 Dec 2026, 10:53 AM IST: sweeps 02 (capital), 05 (payments), 07 (securities)
 Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05.9, 07.9 and 07.10 are broken CSV rows, not used).
 
 | Rule | Scripts |
@@ -46,3 +46,19 @@ Quotes on the official pages: 02: 11 of 11; 05: 7 of 10; 07: 9 of 11 (05.7 to 05
 
 **Open point, two official texts:** forex hours. RBI press releases 2022-2023/1682 and 2025-2026/586 give OTC FCY/INR trades 9:00 AM to 3:30 PM (AFM C17); FEDAI Rule 1.1 (10th edition, 20 Aug 2026) gives
 9 AM to 5 PM for the onshore market (BFM A00, public, and C01). Each class cites its own source. Read both again at the freeze and let BFM C01 name both.
+
+## 28 Dec 2026, before noon IST: sweeps 04, 06, 08, 09 (all twelve are in) and course comparisons TWIN_01 to 09, 11
+Sweeps: every readable quote stands on the official page. EPF wage ceiling ₹25,000 (IE & IFS D35 right), export realisation 9 / 12 months (BFM A11, AR right), single access route and VRR withdrawn (IE & IFS D06, BFM C02b right).
+
+| Found | Proof (official) | Mended 28 Dec |
+|---|---|---|
+| UPI: no longer free for every shop. Up to ₹2,000 nothing; above it 0.40 %, max ₹300, since 15 Oct 2026; customers pay nothing | PIB release 2310586 (rates); the start date is from the press of 15 Sep 2026, read it in NPCI's circular at the freeze | PPB C04c |
+| Internal ombudsman also in small finance and payments banks with 10 or more outlets | RBI Directions of 14 Jan 2026, Id 13272 and 13273, para 3 | RBWM C06 |
+| Cash report: MORE than ₹10 lakh, not "and above" | PML Rules, rule 3; FIU-IND | ABM D07 |
+| Microfinance NBFC: 60 % of total assets since June 2025, not 75 % | RBI annual report text (PublicationsView 23638) and IE & IFS facts | BRBL A24 |
+| Payments bank leverage ratio = net worth ÷ outside liabilities | RBI Payments Banks Directions, Id 13097 | BFM D07 |
+| TReDS: five participants, with insurers and the credit guarantee trust | TReDS Directions 2026, Id 13526, para 12 | PPB B24 |
+
+Not mended, both right: 3 working days (today) and 5 calendar days (electronic frauds from 1 Jan 2027) in BRBL A12, RBWM C03, PPB A07b, C05c; NEFT with cash up to ₹50,000 for a walk-in customer (BFM C04b) and no cash from ₹50,000 upwards (BRBL B07, PPB A04b).
+
+**Voice pages to refresh after the last comparison:** PPB (A03b, AR, B24, C04c), RBWM (C06), ABM (D07), BRBL (A24), BFM (D07), IE & IFS (D08).
