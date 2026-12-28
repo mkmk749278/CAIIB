@@ -19,7 +19,7 @@ N002 · First, let us check the homework from our last session on point estimate
 
 > 1 B: "Homework recap: n = 64 SME loans, x̄ = ₹45L, σ = ₹16L"
 
-N003 · You had a branch sample of sixty-four Small and Medium Enterprise loans with a sample mean of forty-five lakh rupees and a population standard deviation of sixteen lakh rupees, and I asked why reporting forty-five lakh rupees alone to the Credit Committee is risky.
+N003 · You had a branch sample of sixty-four SME loans with a sample mean of forty-five lakh rupees and a population standard deviation of sixteen lakh rupees, and I asked why reporting forty-five lakh rupees alone to the Credit Committee is risky.
 
 > 1 G: "x̄ = ₹45L alone — zero width!"
 
@@ -35,15 +35,15 @@ N006 · Regional Credit Head Kalpana has just called Branch Manager Alka with tw
 
 > 1 N: "Kalpana wants two intervals + minimum sample sizes"
 
-N007 · First, for those sixty-four Small and Medium Enterprise loans averaging forty-five lakh rupees, she wants both a ninety-five per cent and a ninety-nine per cent Confidence Interval for the true average loan size.
+N007 · First, for those sixty-four SME loans averaging forty-five lakh rupees, she wants both a ninety-five per cent and a ninety-nine per cent Confidence Interval for the true average loan size.
 
 > 1 C: "Request 1: 95% & 99% CI for Mean (n = 64, x̄ = ₹45L, σ = ₹16L)"
 
-N008 · Second, Operations Officer Farooq just audited two hundred savings accounts and found forty missing updated Know Your Customer records, so Kalpana wants a ninety-five per cent Confidence Interval for the branch's true mismatch rate, plus the exact sample size needed next quarter to hold the error within plus or minus four per cent.
+N008 · Second, Operations Officer Farooq just audited two hundred savings accounts and found forty missing updated KYC records, so Kalpana wants a ninety-five per cent Confidence Interval for the branch's true mismatch rate, plus the exact sample size needed next quarter to hold the error within plus or minus four per cent.
 
 > 1 C: "Request 2: 95% CI for Proportion (x = 40, n = 200) + Required n for E = ±4%"
 
-N009 · By the end of this class, you will build confidence intervals for both a mean and a proportion, work backwards from a given interval, compute required sample sizes without falling into the rounding trap, and handle a five-question case study with ease.
+N009 · We'll build the interval for an average and for a share, read one backwards, and find out how many files Farooq has to check. There's a trap in the rounding.
 
 > 1 M: "Lesson roadmap: Meaning & Width → Z Values → Mean CI → Proportion CI → Sample Size → Working Backwards → Type I & II → Case Study"
 
@@ -157,7 +157,7 @@ N035 · Plus or minus two Standard Errors corresponds to ninety-five point five 
 
 ## Part 3 · Confidence Interval for a Population Mean
 
-N036 · Now let us sit beside Dheeraj and solve Kalpana's first request for Gomti Bank's sixty-four Small and Medium Enterprise loans.
+N036 · Now let us sit beside Dheeraj and solve Kalpana's first request for Gomti Bank's sixty-four SME loans.
 
 > 1 S: "Gomti Bank Mean CI Board: n = 64, x̄ = ₹45L, σ = ₹16L"
 
@@ -247,11 +247,11 @@ N052b · Ten divided by five is two. Two times two point zero six four is four p
 
 ## Part 4 · Confidence Interval for a Population Proportion
 
-N053 · Now Alka turns to Operations Officer Farooq for Kalpana's second request: the Know Your Customer compliance audit.
+N053 · Now Alka turns to Operations Officer Farooq for Kalpana's second request: the KYC compliance audit.
 
 > 1 S: "Gomti Bank Proportion Board: n = 200 accounts, x = 40 missing KYC"
 
-N054 · Farooq checked two hundred savings accounts and found forty accounts with incomplete Know Your Customer records, giving a sample proportion of forty divided by two hundred, which is zero point two zero, or twenty per cent.
+N054 · Farooq checked two hundred savings accounts and found forty accounts with incomplete KYC records, giving a sample proportion of forty divided by two hundred, which is zero point two zero, or twenty per cent.
 
 > 1 B: "p̂ = 40 ÷ 200 = 0.20 (20%) | q̂ = 1 − 0.20 = 0.80 (80%)"
 
@@ -259,7 +259,7 @@ N055 · The proportion Confidence Interval uses the same skeleton—point estima
 
 > 1 C: "Formula: p̂ ± Z_(α/2) × √[ p̂ × (1 − p̂) ÷ n ]"
 
-N056 · Let us punch Farooq's numbers straight through a basic eight-function calculator with no brackets needed: press zero point two zero, times zero point eight zero, divided by two hundred, equals—you see zero point zero zero zero eight on screen.
+N056 · Let us punch Farooq's numbers straight through a basic calculator with no brackets needed: press zero point two zero, times zero point eight zero, divided by two hundred, equals, you see zero point zero zero zero eight on screen.
 
 > 1 B: "Keys: 0.2 × 0.8 ÷ 200 = → 0.0008"
 
@@ -305,7 +305,7 @@ N065 · Kalpana's final question is one that appears frequently in bank audits a
 
 > 1 S: "Sample Size Board: Solving for n given target E"
 
-N066 · Let us solve the mean version first: Kalpana wants a ninety-five per cent Confidence Interval for Small and Medium Enterprise loans, where population Standard Deviation is sixteen lakh rupees, with a Margin of Error no larger than two point five zero lakh rupees.
+N066 · Let us solve the mean version first: Kalpana wants a ninety-five per cent Confidence Interval for SME loans, where population Standard Deviation is sixteen lakh rupees, with a Margin of Error no larger than two point five zero lakh rupees.
 
 > 1 B: "Mean target: 95% (Z = 1.96), σ = ₹16L, E = ₹2.50L"
 
@@ -325,7 +325,7 @@ N070 · If Dheeraj inspects only one hundred and fifty-seven loans, his Margin o
 
 > 1 B: "Required n = 158 SME loans"
 
-N071 · Now look at the proportion version for Farooq's Know Your Customer audit: Kalpana wants a ninety-five per cent Confidence Interval within plus or minus four percent—zero point zero four—and she tells Farooq to assume no prior estimate of the mismatch rate is available.
+N071 · Now look at the proportion version for Farooq's KYC audit: Kalpana wants a ninety-five per cent Confidence Interval within plus or minus four per cent, zero point zero four, and she tells Farooq to assume no prior estimate of the mismatch rate is available.
 
 > 1 C: "Formula (Proportion): n = Z² × p × q ÷ E² | No prior p → use conservative p = 0.50, q = 0.50"
 
@@ -411,7 +411,7 @@ N088 · That is a Type One error—rejecting what is true is always Type One.
 
 > 1 B: "Reject true H₀ → Type I Error (α)"
 
-N088a · Before our case study, one more test. Today's story does not need it, but past exams have asked for its name. To compare the means of two groups, a t-test or Z-test is enough. Now take the average deposits of three branches or more. To compare them all at once we use Analysis of Variance, or ANOVA. It works with the F ratio: the variation between the groups, divided by the variation inside the groups.
+N088a · One name from past exams, before the case. To compare the means of two groups, a t-test or a Z-test is enough. But the average deposits of three branches, all at once? Then it's Analysis of Variance, ANOVA. It works with the F ratio, the variation between the groups, divided by the variation inside them.
 
 
 > 1 C: "ANOVA: 3 or more means at once · F = variation between groups ÷ variation within groups"
@@ -522,7 +522,7 @@ N111 · Half the sum of the two limits gives the point estimate, half the gap gi
 
 > 1 G: "(L+U)÷2 = center | (U−L)÷2 = E | Reject true H₀ = Type I error"
 
-> 1 M: centre "Confidence Intervals" · "Meaning and Width: Point estimate plus-minus Z × SE; 95% describes method, not moving mean; Higher confidence widens net, SE unchanged; Bigger sample tightens net, 4x halves error" · "Critical Z Values: 90% two-sided Z = 1.645; 95% two-sided Z = 1.96 (trap); 99% two-sided Z = 2.58; 1SE 68.3%, 2SE 95.5%, 3SE 99.7%" · "CI for Mean: x-bar plus-minus Z × sigma/root(n); Apply FPC if without replacement and >5%; Small n<30, unknown sigma uses t(n-1)" · "CI for Proportion: p-hat = x / n; SE = root(p-hat(1-p-hat)/n); Interval = p-hat plus-minus Z × SE" · "Minimum Sample Size: Mean n = (Z×sigma/E)²; Proportion worst-case p = q = 0.50; Always round sample size up (trap)" · "Reverse CI and Errors: Point estimate = half sum of limits; Margin of Error = half limit gap; Type 1 alpha rejects true null; Type 2 beta misses false null"
+> 1 M: centre "Confidence Intervals" · "Meaning and Width: Point estimate plus-minus Z × SE; 95% describes method, not moving mean; Higher confidence widens net, SE unchanged; Bigger sample tightens net, 4x halves error" · "Critical Z Values: 90% two-sided Z = 1.645; 95% two-sided Z = 1.96 (trap); 99% two-sided Z = 2.58; 1SE 68.3%, 2SE 95.5%, 3SE 99.7%" · "CI for Mean: x-bar plus-minus Z × sigma/root(n); Apply FPC if without replacement and >5%; Small n<30, unknown sigma uses t(n-1)" · "CI for Proportion: p-hat = x / n; SE = root(p-hat(1-p-hat)/n); Interval = p-hat plus-minus Z × SE; Check np and nq at least 5" · "Minimum Sample Size: Mean n = (Z×sigma/E)²; Proportion worst-case p = q = 0.50; Always round sample size up (trap)" · "Reverse CI and Errors: Point estimate = half sum of limits; Margin of Error = half limit gap; Type 1 alpha rejects true null; Type 2 beta misses false null; 3 or more means: ANOVA, F ratio"
 
 N112 · Two slips cost marks here. One is taking one point six four five for a ninety-five per cent Confidence Interval. The other is rounding a sample size down, when it must always go up.
 
@@ -532,6 +532,6 @@ N113 · Here is your homework for our next class: if a ninety-five per cent Conf
 
 > 1 C: "Homework for A18: 95% CI = [₹38L, ₹46L] → Find x̄ and E"
 
-N114 · Keep one point nine six close at hand; next time we put two columns side by side and ask whether they move together.
+N114 · One point nine six, and always round the sample up. Next time, two columns side by side. Do they move together?
 
 > 1 S: "Closing slate · End of A17"

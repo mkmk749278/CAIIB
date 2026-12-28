@@ -160,7 +160,7 @@ N035 · Now Alka looks closer at Gomti Bank's two thousand loan files and spots 
 
 > 1 M: "2×2 Grid: Box 3 glows — Stratified Random Sampling"
 
-N036 · There are one thousand one hundred Retail loans, six hundred Micro, Small and Medium Enterprises—or MSME—loans, and only three hundred Agriculture loans.
+N036 · There are one thousand one hundred Retail loans, six hundred MSME loans, and only three hundred Agriculture loans.
 
 > 1 C: "Board table (4 rows): Retail 1,100 | MSME 600 | Agriculture 300 | Total N = 2,000 | Planned n = 100"
 
@@ -256,7 +256,7 @@ N058 · Four names appear regularly in multiple-choice questions, and all four f
 
 > 1 B: "1. Convenience = easiest to reach (front drawer / walk-ins)"
 
-N059 · Second is Judgment Sampling—also called Purposive or Selective Sampling. Here an expert deliberately chooses specific cases based on personal experience, such as an auditor hand-picking ten branches she suspects have weak Know Your Customer—or KYC—controls.
+N059 · Second is Judgment Sampling, also called Purposive or Selective Sampling. Here an expert deliberately chooses specific cases based on personal experience, such as an auditor hand-picking ten branches she suspects have weak KYC controls.
 
 > 1 B: "2. Judgment / Purposive / Selective = expert hand-picks specific units"
 
@@ -348,7 +348,7 @@ N078 · Let us put numbers on Gomti Bank's daily deposit desk. Suppose the popul
 
 > 1 C: "Board: σ = ₹36 lakh | n = 81 days | Find SE(x̄)"
 
-N079 · On your basic eight-function calculator, take the square root of the sample size first. Press eighty-one, then press the square root key: you get nine. Now press thirty-six, divide by nine, equals: you get four.
+N079 · On your basic calculator, take the square root of the sample size first. Press eighty-one, then press the square root key: you get nine. Now press thirty-six, divide by nine, equals: you get four.
 
 > 1 B: "Method 1: √81 = 9 → SE = 36 ÷ 9 = ₹4.00 lakh | Keys: 81 √ (9); 36 ÷ 9 = (4)"
 
@@ -527,7 +527,7 @@ N115 · Standard Error drops to exactly half, because dividing by the square roo
 
 > 1 B: "Tick 3: 4× n → SE halves; σ unchanged ✓"
 
-> 1 M: centre "Sampling and Error" · "Census vs Sample: Census checks all N, zero sampling error; Sampling error from partial subset n; Non-sampling error spoils even a census (trap)" · "Simple and Systematic: SRS gives equal chance, needs frame; Systematic interval k = N / n; Random start between 1 and k; Fails when list has matching periodicity" · "Stratified vs Cluster: Strata homogeneous inside, sample every group; Proportionate share = n × group/N; Clusters mixed inside, pick whole groups (trap); Cluster cuts travel cost, higher error" · "Non-Probability Methods: No known chance, no Standard Error; Convenience picks easiest, Judgment by expert; Quota fills counts without random draw; Snowball uses referrals, TRP uses household meters" · "Parameter vs Statistic: Parameter describes population mu and sigma; Statistic describes sample x-bar and s; Sample mean x-bar is unbiased for mu" · "Standard Error: SE = sigma / root(n); SD watches file, SE watches average; Halving SE needs four times sample; Factor m smaller needs m² sample"
+> 1 M: centre "Sampling and Error" · "Census vs Sample: Census checks all N, zero sampling error; Sampling error from partial subset n; Non-sampling error spoils even a census (trap)" · "Simple and Systematic: SRS gives equal chance, needs frame; Systematic interval k = N / n; Random start between 1 and k; Fails when list has matching periodicity" · "Stratified vs Cluster: Strata homogeneous inside, sample every group; Proportionate share = n × group/N; Clusters mixed inside, pick whole groups (trap); Cluster cuts travel cost, higher error" · "Non-Probability Methods: No known chance, no Standard Error; Convenience picks easiest, Judgment by expert; Quota fills counts without random draw; Snowball uses referrals, TRP uses household meters" · "Parameter vs Statistic: Parameter describes population mu and sigma; Statistic describes sample x-bar and s; Sample mean x-bar is unbiased for mu" · "Standard Error: SE = sigma / root(n); SD watches file, SE watches average; Halving SE needs four times sample; Factor m smaller needs m² sample; Proportion: SE = root(pq/n)"
 
 N116 · Now here is your homework to bring to our next class, where Alka asks why the bell curve works for an average even when the loans themselves are lopsided.
 
@@ -537,6 +537,6 @@ N117 · If a sample of twenty-five gives a Standard Error of six lakh rupees, wh
 
 > 1 N: "Save answer for A15 warm-up"
 
-N118 · Push that front drawer shut, and let the random numbers choose; I will see you when the averages start to form a bell.
+N118 · Leave the front drawer shut and let the random numbers choose. Next time, the averages begin to form a bell.
 
 > 1 S: "Gomti Bank desk lights dim; closing slate"

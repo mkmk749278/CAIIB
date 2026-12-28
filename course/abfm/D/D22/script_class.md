@@ -105,7 +105,7 @@ N027 · Who gives the marks for that? Rating houses for E-S-G. They have to be r
 N028 · So that nobody holds all the strings.
 > 4 C: "no common control"
 
-N029 · Now something quite different, the social stock exchange. A school for the blind can sell a paper there that pays no interest, and the money doesn't come back either. Who buys something like that?
+N029 · Now something quite different, the social stock exchange. A school for the blind can sell a paper there that pays no interest, and the money doesn't come back either, zero coupon and zero principal. Who buys something like that?
 > 4 C: "SOCIAL STOCK EXCHANGE · ZERO COUPON ZERO PRINCIPAL paper: no interest, no repayment → buyer = ?" · H: 5 s
 
 N030 · Somebody who wants to give. It's a donation with a receipt and a report.
@@ -135,7 +135,7 @@ N036 · The fourth. Green deposits, but only by a plan, with checks. And are the
 N037 · Yes, just like any deposit.
 > 5 C: "✓ like other deposits"
 
-N038 · And the fifth is a trap. Many say, for green loans, banks should need less capital. Has R-B-I done that?
+N038 · And the fifth is a trap. Many say, for green loans, banks should need less capital, a lower risk weight. Has R-B-I done that?
 > 5 C: "VIEW 5: LESS CAPITAL for green loans?" · H: 5 s
 
 N039 · No. A green loan can go bad, too. Capital goes by the risk, and not by the colour.
@@ -165,7 +165,7 @@ N045 · And now what India has begun with others. In Gurugram there's the Intern
 N046 · And for bridges and hospitals that don't fall down in the next storm there's a second alliance. C-D-R-I. What does the D stand for?
 > 6 C: "CDRI = COALITION FOR ? RESILIENT INFRASTRUCTURE" · H: 4 s
 
-N047 · Disaster.
+N047 · Disaster. The Coalition for Disaster Resilient Infrastructure, begun in twenty nineteen.
 > 6 C: "DISASTER · 2019"
 
 N048 · And the exam asks about C-O-P, the big global climate conference held every year. What's its main message? Money for the climate has to come from many, from states and from private firms, and it has to flow faster.

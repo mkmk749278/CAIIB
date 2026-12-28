@@ -223,7 +223,7 @@ N050 · Now press divide by six, equals: you get twenty-nine. So Dheeraj's unbia
 
 > 1 B: "Keys: 174 ÷ 6 = (29) → Point estimate of μ = ₹29.00 lakh ✓"
 
-N051 · Next, Kalpana asks how widely vehicle-loan sizes vary around that average—she wants an unbiased point estimate of population variance sigma squared and population standard deviation—or SD—sigma.
+N051 · Next, Kalpana asks how widely vehicle-loan sizes vary around that average—she wants an unbiased point estimate of population variance sigma squared and population standard deviation, sigma.
 
 > 1 C: "Board: Unbiased Sample Variance s² = Σ(x − x̄)² ÷ (n − 1) | Sample SD s = √s²"
 
@@ -289,7 +289,7 @@ N067 · The same check works here: the five squares add to one thousand twenty, 
 
 ## Point Estimate of a Population Proportion
 
-N068 · Not every banking question asks for a rupee average. Often Head Office asks for a share or defect rate—like the proportion of Know Your Customer files with address mismatches, or the share of loans overdue beyond thirty days.
+N068 · Not every banking question asks for a rupee average. Often Head Office asks for a share or defect rate—like the proportion of KYC files with address mismatches, or the share of loans overdue beyond thirty days.
 
 > 1 C: "Board: Point Estimate of Population Proportion: p̂ = x ÷ n"
 
@@ -297,7 +297,7 @@ N069 · The unbiased point estimate of an unknown population proportion small p 
 
 > 1 B: "Formula: p̂ = x ÷ n (unbiased estimator of p)"
 
-N070 · Watch Farooq's compliance check at Gomti Bank. He inspects one hundred fifty randomly selected Know Your Customer files and finds eighteen files with minor address mismatches.
+N070 · Watch Farooq's compliance check at Gomti Bank. He inspects one hundred fifty randomly selected KYC files and finds eighteen files with minor address mismatches.
 
 > 1 S: "Farooq tallying 18 flagged KYC folders out of 150"
 
@@ -427,16 +427,16 @@ N100 · A point estimate gives only a single number with no built-in measure of 
 
 > 1 B: "Tick 4: Point estimate has no precision band → leads to Interval Estimation in A17 ✓"
 
-> 1 M: centre "Point Estimation" · "Estimator vs Estimate: Estimator is formula, a random variable; Estimate is specific value from sample; Recipe vs dish on the plate" · "Point vs Interval: Point gives one single best-guess number; No built-in signal of sampling error; Interval gives range with confidence level" · "Four Estimator Qualities: Unbiased: E(theta-hat) = theta at fixed n; Efficient: smallest variance among unbiased; Consistent: closes in as n grows (trap); Sufficient: uses every drop of sample info" · "Mean and Variance Estimates: Sample mean x-bar estimates population mu; Unbiased s² divides by n-1 (trap); Dividing by n underestimates true variance; Sample SD s = root(s²)" · "Proportion Point Estimate: Sample proportion p-hat = x / n; Unbiased estimate of population proportion p; Small sample best mean estimate is x-bar"
+> 1 M: centre "Point Estimation" · "Estimator vs Estimate: Estimator is formula, a random variable; Estimate is specific value from sample; Recipe vs dish on the plate" · "Point vs Interval: Point gives one single best-guess number; No built-in signal of sampling error; Interval gives range with confidence level" · "Four Estimator Qualities: Unbiased: E(theta-hat) = theta at fixed n; Efficient: smallest variance among unbiased, BLUE = best linear unbiased; Consistent: closes in as n grows (trap); Sufficient: uses every drop of sample info" · "Mean and Variance Estimates: Sample mean x-bar estimates population mu; Unbiased s² divides by n-1 (trap); Dividing by n underestimates true variance; Sample SD s = root(s²)" · "Proportion Point Estimate: Sample proportion p-hat = x / n; Unbiased estimate of population proportion p; Small sample best mean estimate is x-bar"
 
 N101 · That brings us straight to your homework for our next class, where we will build confidence intervals step by step.
 
 > 1 C: "Homework card: 'A branch's point estimate of average SME loan size is ₹45 lakh from a sample of n = 64 loans (σ = ₹16 lakh). Why is ₹45 lakh alone risky to report to the Credit Committee without a ± margin of error?'"
 
-N102 · Here is your question: a branch's point estimate of average Small and Medium Enterprises—or SME—loan size is forty-five lakh rupees from a sample of sixty-four loans, with population standard deviation sixteen lakh rupees. Why is forty-five lakh rupees alone risky to report to the Credit Committee without a plus-or-minus margin of error? Think through the Standard Error as well before our next session, and we will open with the answer.
+N102 · Here is your question: a branch's point estimate of average SMEs—or SME—loan size is forty-five lakh rupees from a sample of sixty-four loans, with population standard deviation sixteen lakh rupees. Why is forty-five lakh rupees alone risky to report to the Credit Committee without a plus-or-minus margin of error? Think through the Standard Error as well before our next session, and we will open with the answer.
 
 > 1 N: "Save answer for A17 warm-up"
 
-N103 · Leave the dish on the plate for now; next time we put a safety lane around it.
+N103 · One number, and nobody knows how far off it is. Next time we put a safety lane around it.
 
 > 1 S: "Gomti Bank desk closes; end slate"

@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Welcome back to Gomti Bank's Lucknow branch — before we start today's topic, Dheeraj closes last class's Poisson homework: with a variance of sixteen, the mean is also sixteen because mean equals variance, and the standard deviation is the square root of sixteen, which is four.
+N001 · Dheeraj closes last class's Poisson homework. With a variance of sixteen, the mean is also sixteen, because the two are equal, and the standard deviation is the square root of sixteen, which is four.
 
 > 1 S: Lucknow credit desk; Dheeraj closes Poisson notebook · N: "Poisson: Variance = 16 → Mean = 16, SD = √16 = 4"
 
@@ -26,11 +26,11 @@ N004 · She wants two numbers from Alka before the afternoon review: what share 
 
 > 1 N: "Kalpana asks: (1) Share > 24 days? (2) Slowest 5% day cut-off?"
 
-N005 · Glad to have you alongside us in Lucknow for this class — settle in with a quiet desk and a simple calculator, and let us trace how a single bell-shaped curve answers both of Kalpana's questions.
+N005 · One curve answers both of Kalpana's questions. It looks like a bell.
 
 > 1 C: "CAIIB Advanced Bank Management · Module A · Normal Distribution & Z Table (OpenStax Introductory Business Statistics 2e §6.1 · Introductory Statistics 2e Ch. 6 Review) · May / June 2027"
 
-N006 · By the end of this class, you will be able to turn any normal figure into a z-score, read upper tails, lower tails, and middle slices from a centre-based table without slipping on subtraction, and work backwards from a percentage to an exact branch cut-off.
+N006 · We'll turn any figure into a z-score, read tails and slices from the table, and then walk backwards, from a percentage to the exact day.
 
 > 1 M: Lesson compass — "Bell & Bands · Z-Score · Tails & Slices · Reverse Cut-Off"
 
@@ -385,7 +385,7 @@ N087 · Press fifteen minus twelve equals three, divide by two point five equals
 
 > 1 B: Keys — "15 − 12 = [3] ÷ 2.5 = [1.20] → 0.5 − 0.3849 = [0.1151] = 11.51% ✓"
 
-N088 · The near miss is stopping at zero point three eight four nine, or thirty-eight point four nine per cent — that is the centre slice from twelve lakh to fifteen lakh, not the stockout tail above fifteen lakh.
+N088 · A common mistake is stopping at zero point three eight four nine, or thirty-eight point four nine per cent, that is the centre slice from twelve lakh to fifteen lakh, not the stockout tail above fifteen lakh.
 
 > 1 C: "Q1 Near miss: 38.49% is 12L–15L centre slice, not >15L tail"
 
@@ -497,7 +497,7 @@ N114 · Because the normal bell is perfectly symmetric around its single central
 
 ## Close
 
-N115 · Pause for a moment and pull back the four core ideas from today's desk before I name them.
+N115 · Four ideas carried the day. Try them yourself first.
 
 > 1 S: 4-branch recall diagram with "Normal Curve" at centre · H: 12 s
 
@@ -511,6 +511,6 @@ N117 · Try this small homework on your own desk before we meet again: if exam s
 
 > 1 C: homework card "Normal μ = 60, σ = 10 → (1) z for 75? (2) % between 50 and 70?" · C: "Next class: Credit Risk, Value at Risk & Option Valuation"
 
-N118 · Keep that sketch-before-you-subtract habit beside your calculator, and next time we put this exact bell curve to work measuring how much money a bank's loan book and trading desk can lose on a bad day.
+N118 · Sketch before you subtract. Next time, this same bell tells a bank how much it can lose on a bad day.
 
 > 1 S: closing card with Lucknow Bell Curve + Four Area Recipes

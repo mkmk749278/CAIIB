@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Good to be back at the Lucknow counter with you. First, the homework from our previous session: a loan table whose last bracket reads above sixty days. Range breaks, because there is no highest figure. Quartile deviation still works, because it uses only the middle fifty per cent.
+N001 · First your homework, the table whose last bracket reads above sixty days. The range breaks, because there's no highest figure. Quartile deviation still works, because it only needs the middle fifty per cent.
 
 > 0 C: edition card "CAIIB ABM · Standard Deviation, Variance & Coefficient of Variation · May / June 2027" · 1 S: Lucknow branch desk; Kalpana placing Lucknow and Kanpur collection sheets before Alka, Dheeraj and Farooq
 
@@ -20,7 +20,7 @@ N002 · Now Kalpana lays two collection reports side by side on Alka's desk. Luc
 
 N003 · Today you will learn to measure spread with variance and standard deviation on a basic calculator, for a short list of figures and for a grouped table. Then we will see what happens to the spread when every figure is shifted or scaled, when two groups are merged into one, and when we only have a sample. And at the end the coefficient of variation will settle Kalpana's two-branch contest.
 
-> 1 M: 4-branch lesson map — "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Coefficient of Variation"
+> 1 M: 6-branch lesson map — "Ungrouped SD & Variance" · "Grouped Table SD" · "Zero SD, Shift & Scale" · "Combined SD" · "Standard Error" · "Coefficient of Variation"
 
 ## Part 1: Why Standard Deviation Beats Range — Ungrouped Variance and SD
 
@@ -44,7 +44,7 @@ N008 · Because Variance is in squared units — rupees squared, which no branch
 
 > 1 N: "Variance: squared units · SD = √Variance: same units as original data · Never negative"
 
-N009 · Let us work a full ungrouped sum together on your basic eight-function calculator — remember, no brackets and no x-squared button, so whenever we square a number, we press multiply and type that exact number again.
+N009 · Let us work a full ungrouped sum together on your exam calculator — remember, no brackets and no x-squared button, so whenever we square a number, we press multiply and type that exact number again.
 
 > 1 C: Teacher Sum T1 "5 daily ATM cash-out alerts: 14, 18, 22, 26, 30 → Find Variance & SD"
 
@@ -392,7 +392,7 @@ N086 · Because the mean stands below the line, and nothing can be divided by ze
 
 ## Close
 
-N087 · Before we close the Lucknow desk: six tools carried this lesson. Say as many as you can from memory first.
+N087 · Six things today. How many come back to you without the notes?
 
 > 1 S: 6-branch Mind Map with "SD & CV" at centre · H: 14 s
 
@@ -402,7 +402,7 @@ N088 · First, ungrouped variance and standard deviation — dividing by N for a
 
 > 1 M: centre "Standard Deviation and CV" · "Ungrouped Variance SD: Population divides by N, sample n-1 (trap); Variance never negative, SD = square root; Shortcut: sum x² - n*mean²" · "Grouped Standard Deviation: Sum f*(m-mean)² divided by total N; Shortcut: sum f*m² - N*mean²" · "Shift Scale Combined: Identical values give zero spread; Adding constant leaves SD and variance unchanged; Multiply by k: SD*|k|, variance*k²; Combined variance adds within and between groups" · "CV and Standard Error: CV = (SD/Mean)*100, lower CV steadier (trap); Coefficient of SD = SD/Mean, needs Mean>0; Back-solve Mean = (SD/CV)*100; Standard Error = SD / sqrt(n)"
 
-N090 · One quick practice sum for your desk before we meet again: two equity funds both show an identical coefficient of variation of twenty-five per cent, but Fund One averages twelve per cent return while Fund Two averages sixteen per cent return. Work out the standard deviation of each fund on your basic calculator.
+N090 · At home, turn the CV round. Two equity funds both show an identical coefficient of variation of twenty-five per cent, but Fund One averages twelve per cent return while Fund Two averages sixteen per cent return. Work out the standard deviation of each fund on your basic calculator.
 
 > 1 C: homework card "Both funds CV = 25% · Fund 1 Mean = 12% · Fund 2 Mean = 16% → Find SD of each" · C: "You can now (A3.10): Compute population & sample SD/Variance (raw & grouped) · Apply shift & scale rules · Compare consistency via CV & back-solve Mean/SD"
 
@@ -410,6 +410,6 @@ N091 · Kalpana closes both Lucknow and Kanpur folders, satisfied that Kanpur is
 
 > 1 S: preview card "Next class (A08): Skewness & Kurtosis — Measuring Distribution Shape"
 
-N092 · Keep checking relative wobble before you judge any two branches on raw spread, and I will meet you back at Lucknow next time to read the shape behind the numbers.
+N092 · Never compare the spread alone, always hold it against the mean. Next time, the shape behind the numbers.
 
 > 1 S: closing card with Two-Branch Target Boards + CV Consistency Gauge

@@ -30,7 +30,7 @@ N005 · Same average, completely different credit risk — and that scatter or s
 
 > 5 C: "Dispersion = degree to which data spread about an average"
 
-N006 · By the end of this class, you will be able to measure spread with the range, the quartile deviation, and the mean deviation — plus their unit-free coefficients — and know exactly when each one helps or misleads a banker.
+N006 · Three ways to measure that swing today, the range, the quartile deviation and the mean deviation. Each has a version without a unit. And each has a day when it misleads a banker.
 
 > 6 M: Lesson compass — "Absolute vs Relative · Range · Quartile Deviation · Mean Deviation"
 
@@ -184,7 +184,7 @@ N042 · Why must we drop the minus signs and take absolute values? Remember from
 
 > 42 B: Recall — "Σ(x − x̄) = 0 always → must drop signs |x − x̄|"
 
-N043 · Let us work Dheeraj's five weekly automated teller machine cash-refill gaps in lakh rupees, now standing on the board: ten, twelve, fourteen, eighteen, and twenty-six.
+N043 · Let us work through Dheeraj's five weekly ATM cash-refill gaps in lakh rupees, now on the board: ten, twelve, fourteen, eighteen, and twenty-six.
 
 > 43 B: "5 Weekly ATM Refill Gaps (₹ lakh): 10, 12, 14, 18, 26"
 
@@ -270,7 +270,7 @@ N063 · Now step out of Lucknow into a five-question branch case at Betwa Bank's
 
 > 63 S: Betwa Bank, Jhansi branch — Brijesh, Priyanka, and Nilesh reviewing two desk reports
 
-N064 · The Jhansi summary stands on the board: the retail desk clears loans in five to forty-five days because of one court-stuck file, with first quartile ten days and third quartile eighteen days; the micro, small, and medium enterprises desk runs eight to thirty-two days, with first quartile twelve days and third quartile twenty-six days.
+N064 · The Jhansi summary is on the board: the retail desk clears loans in five to forty-five days because of one court-stuck file, with first quartile ten days and third quartile eighteen days; the MSME desk runs eight to thirty-two days, with first quartile twelve days and third quartile twenty-six days.
 
 > 64 B: "Jhansi Retail: S=5, L=45, Q1=10, Q3=18 · Jhansi MSME: S=8, L=32, Q1=12, Q3=26 (days)"
 
@@ -278,7 +278,7 @@ N065 · Question one for Priyanka: using strictly the absolute range, compute th
 
 > 65 B: "Q1: Compare Range of Retail (5–45) vs MSME (8–32)" · H: 10 s
 
-N066 · Retail range is forty-five minus five, which is forty days, while the small-enterprise range is thirty-two minus eight, which is twenty-four days — so by range alone, the retail desk looks far more scattered. The near miss is picking the small-enterprise desk by glancing only at its higher starting figure of eight instead of subtracting largest minus smallest.
+N066 · Retail range is forty-five minus five, which is forty days, while the MSME range is thirty-two minus eight, which is twenty-four days, so by range alone, the retail desk looks far more scattered. Do not pick the MSME desk just because its lowest figure is eight; always subtract smallest from largest.
 
 > 66 C: "Q1 Ans: Retail Range = 40 days vs MSME = 24 days → Retail looks wider"
 
@@ -328,22 +328,22 @@ N077 · The range, because it relies exclusively on the single highest and singl
 
 > 77 C: "Ans 1: Range (uses only L and S)"
 
-N077a · Before we move to question two, note one quick exam twist: if range is not in the options, choose variance — which we will cover next class — because it squares every distance, making one far value very large.
+N077a · And if range is not in the options, choose variance — which we will cover next class — because it squares every distance, making one far value very large.
 
 
 > 1 C: "Most affected by extremes: range · not in the options? → variance"
 
-N077b · We called such a far value an outlier, one figure very different from all the others.
+N077b · You know the word outlier. But when is a value far enough away to be one?
 
 
 > 1 S: dots together, one dot far away "outlier"
 
-N077c · There is a simple rule to spot one. Take the gap from the first quartile to the third quartile, and multiply it by one point five. Go that far below the first quartile, and that far above the third. Anything outside those fences is an outlier.
+N077c · There's a fence for it. Take the interquartile range, and multiply it by one point five. Go that far below the first quartile, and that far above the third. Whatever sits outside the fence is an outlier.
 
 
 > 1 C: "Outlier: below Q1 − 1.5 × IQR, or above Q3 + 1.5 × IQR"
 
-N077d · The first quartile is ten days, and the third is eighteen. One file took thirty-five days. Is it an outlier?
+N077d · In a list of clearing times, the first quartile is ten days, and the third is eighteen. One file took thirty-five days. Is it an outlier?
 
 
 > 1 C: "Q1 = 10 · Q3 = 18 · one file: 35 days · outlier?" · H: 15 s
@@ -395,7 +395,7 @@ N087 · Because it artificially ignores plus and minus signs by taking absolute 
 
 ## Close
 
-N088 · Before we close Lucknow's spread ledger, pause and name the four dispersion tools we practiced today.
+N088 · Which tools have we used on these two branches? Four of them.
 
 > 88 M: Four-item closing recall prompt · H: 8 s
 
@@ -405,10 +405,10 @@ N089 · They are the range, the interquartile range and quartile deviation, the 
 
 > 1 M: centre "Range Quartile Mean Deviation" · "Absolute vs Relative: Absolute keeps units, relative is unit-free; Smaller relative measure means steadier consistency" · "Range: Range = Largest minus Smallest; Coefficient = (L-S)/(L+S); Wrecked by outliers, fails on open-ended tables" · "IQR and Quartile Deviation: IQR = Q3-Q1, QD halves it (trap); Coefficient of QD = (Q3-Q1)/(Q3+Q1); Only spread working on open-ended tables; Outlier fences sit 1.5*IQR beyond Q1, Q3" · "Mean Deviation: MD = sum |x-avg|/N, grouped uses f*m; Least when measured from Median (trap); Coefficient = MD divided by average used; Ignores minus signs, cannot combine algebraically"
 
-N090 · One quick homework thought for your notebook before next class: if a branch loan-turnaround table has an open-ended top class reading above sixty days, explain in one sentence why you can still compute quartile deviation even though you cannot compute range.
+N090 · Think about this at home. If a branch loan-turnaround table has an open-ended top class reading above sixty days, explain in one sentence why you can still compute quartile deviation even though you cannot compute range.
 
 > 90 N: "Homework: Open-ended 'Above 60 days' → Why QD works when Range fails"
 
-N091 · Next time, we stop ignoring minus signs and square every deviation instead, stepping into the measure of spread that papers ask most: variance, standard deviation, and coefficient of variation. Keep that difference-over-sum habit warm, and I will meet you when we square the deviations.
+N091 · Next time, we stop ignoring minus signs and square every deviation instead, stepping into the measure of spread that papers ask most: variance, standard deviation, and coefficient of variation.
 
 > 91 S: Alka closes the two-branch spread memo; next class preview on Standard Deviation

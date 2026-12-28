@@ -33,7 +33,7 @@ N005 · What is statistics doing on that desk? The word itself comes from the st
 
 > 1 N: "Definition card — Statistics (OpenStax Introductory Statistics 2e, §1.1) | Collection → Analysis → Interpretation → Presentation | Goal: Understand the data, not just punch formulas"
 
-N006 · Look at the four practical functions statistics performs for Alka that morning. First, it simplifies a messy heap of raw vouchers and loan files into one readable summary. Second, it lets Alka compare this week against last month, or Lucknow against Kanpur. Third, it helps test relationships and forecast trends — for instance, whether deposit growth is keeping pace with credit demand. Fourth, it guides branch policy under uncertainty.
+N006 · So what does that one sheet do for Alka this morning? It turns a heap of vouchers and loan files into something she can read at a glance. It lets her compare, this week with last month, Lucknow with Kanpur. It shows a trend, whether deposits keep pace with credit. And it helps her to decide when nobody can be sure.
 
 > 1 N: "4-bullet card — Four Functions of Statistics (A1.2) | 1. Simplifies raw mass into one readable table | 2. Permits comparison across time or branches | 3. Tests relationships and forecasts trends | 4. Guides policy under uncertainty (Descriptive vs Inferential)"
 

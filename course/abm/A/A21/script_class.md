@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Welcome back to Gomti Bank's Lucknow desk; today the sales team is already passing around sweets over a forty-eight per cent quarterly jump, and we are about to test whether that jump is real growth or just the festival calendar.
+N001 · Sweets are going round the Lucknow desk today. Forty-eight per cent up in one quarter. Is that growth, or is it only the festival?
 
 > 1 S: title card "Seasonal Index, Irregular Variation & Forecasting" · Gomti Bank, Lucknow branch · Opening note: "CAIIB Advanced Bank Management · Module A · Seasonal Index, Irregular Variation & Forecasting (NIST §6.4.3.1 · FGCU Forecasting Module 2 · Wikipedia Seasonality & MAE · Statology MAPE) · May / June 2027"
 
@@ -34,7 +34,7 @@ N006 · Alka raises an eyebrow and asks Dheeraj, did our branch truly surge by f
 
 > 1 C: Lucknow 2-year quarterly disbursements on board (₹ crore) — Year 1: Q1 80, Q2 100, Q3 120, Q4 100 · Year 2: Q1 88, Q2 108, Q3 128, Q4 116
 
-N007 · By the end of this class, you will be able to build a seasonal index, strip seasonality out of raw figures, turn an annual target into quarterly quotas, spot irregular shocks, run single exponential smoothing, and grade any forecast using three standard error measures.
+N007 · We'll measure the season and take it out, turn a yearly target into fair quarterly quotas, and make a forecast that learns from its last mistake. Then we give marks to the forecast.
 
 > 1 C: goal banner "Seasonal Index → Deseasonalise → Quarterly Quotas → Irregular Shocks → Exponential Smoothing → MAD, MSE & MAPE"
 
@@ -68,7 +68,7 @@ N014 · Step three: divide each quarter's average by the grand average and multi
 
 > 1 C: formula "SI = (Quarter Average ÷ Grand Average) × 100"
 
-N015 · On your basic eight-function calculator, one step per line. First quarter: eighty-four divided by one hundred five equals zero point eight zero; times one hundred equals eighty point zero zero.
+N015 · On your basic calculator, one step per line. First quarter: eighty-four divided by one hundred five equals zero point eight zero; times one hundred equals eighty point zero zero.
 
 > 1 N: "Q1 SI: 84 ÷ 105 = 0.80 → × 100 = 80.00"
 
@@ -368,7 +368,7 @@ N080 · Four quarterly indices must sum to four hundred, so the adjustment facto
 
 > 1 N: "400 ÷ 392 = 1.020408 · 120 × 1.020408 = 122.45"
 
-N081 · The near miss is leaving one hundred twenty untouched because three hundred ninety-two looks close to four hundred — whenever quarterly indices miss four hundred, always scale them by four hundred over the raw sum.
+N081 · The trap is leaving one hundred twenty untouched because three hundred ninety-two looks close to four hundred, whenever quarterly indices miss four hundred, always scale them by four hundred over the raw sum.
 
 > 1 C: near miss note "Raw sum ≠ 400 → always multiply by 400 ÷ sum"
 
@@ -474,7 +474,7 @@ N096 · Four hundred. We divide to take the season out, and multiply to build a 
 
 > 1 C: reveal all 4 nodes "1. Seasonal Index (400 / 1,200)" · "2. Deseasonalise (÷) & Quotas (×)" · "3. Irregular & Exp. Smoothing" · "4. MAD, MSE & MAPE"
 
-> 1 M: centre "Seasonality and Smoothing" · "Seasonal Index Rules: Simple averages vs ratio-to-moving-average CMA; 4 quarters sum to 400; 12 months sum to 1200; Scale by 400 / raw sum" · "Deseasonalise vs Quota: Deseasonalise = Actual / SI x 100; Multiplying instead of dividing (trap); Quarterly quota = Avg quarter x SI/100" · "Time-Series Components: Seasonal repeats within one calendar year; Cyclical swings span several years; Irregular = strike/flood, never project; Additive subtracts, multiplicative divides by TxSxC" · "Exponential Smoothing: Next F = alpha*D + (1-alpha)*F; Error form = F + alpha(D-F); Alpha lies in (0, 1]; Small alpha = smoother line (trap)" · "Forecast Error Measures: Forecast error e = Actual - Forecast; MAD = average of absolute errors; MSE = average of squared errors; MAPE = avg(|e|/Actual)%, breaks at zero"
+> 1 M: centre "Seasonality and Smoothing" · "Seasonal Index Rules: Simple averages vs ratio-to-moving-average CMA; 4 quarters sum to 400; 12 months sum to 1200; Scale by 400 / raw sum" · "Deseasonalise vs Quota: Deseasonalise = Actual / SI x 100; Multiplying instead of dividing (trap); Quarterly quota = Avg quarter x SI/100" · "Time-Series Components: Seasonal repeats within one calendar year; Cyclical swings span several years; Irregular = strike/flood, never project; Additive subtracts, multiplicative divides by TxSxC" · "Exponential Smoothing: Next F = alpha*D + (1-alpha)*F; Error form = F + alpha(D-F); Alpha lies in (0, 1]; Small alpha = smoother line (trap)" · "Forecast Error Measures: Forecast error e = Actual - Forecast; MAD = average of absolute errors; MSE = average of squared errors; MAPE = avg(|e|/Actual)%, breaks at zero" · "ARMA, ARIMA: past values plus past errors; Modified mean drops highest and lowest ratio"
 
 N097 · And keep one last rule: a strike or a flood of this year never goes into next year's target.
 
@@ -488,6 +488,6 @@ N099 · Back in Lucknow, Alka sends Kalpana the deseasonalised report and realis
 
 > 1 S: preview card "Next class: Linear Programming by Graph"
 
-N100 · Strip the festival out before you pour the sweets, and next time we put two loan products on one graph to find the exact profit-maximising mix.
+N100 · Take the festival out before you hand round the sweets. Next time, two loan products on one graph, and the best mix of both.
 
 > 1 S: closing card with Lucknow Quarterly Seasonal Index Bar + Exponential Smoothing Balance Beam

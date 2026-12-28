@@ -118,10 +118,10 @@ N032 · The two sides meet at one place, though. Udai Pareek, the scholar who he
 N033 · It works the other way too. Shanthi is an HR person, but for Joseph she is simply his manager. She gives him work, checks how long it takes, and keeps him growing: a higher qualification, a study circle, time with technical experts.
 > 1 N: "HR managers also build their own team: qualifications, study circles, technical exposure"
 
-N033a · And one thing more: a real problem to solve as a small project. So there are four ways to develop HR people: a higher qualification, a study circle, technical experts, and project study. A past question listed all four, and all four were right.
+N033a · And one thing more: a real problem to solve as a small project. So there are four ways to develop HR people: a higher qualification, a study circle, technical experts, and project study. If a question lists all four, all four are right.
 > 1 C: "Higher qualification · study circle · technical experts · problem-based project study: all four"
 
-N034 · Let us lock the Line-versus-Staff idea with our second hook.
+N034 · Line or staff? One short sentence keeps them apart.
 > 1 S: simple road graphic with HR laying the road and a branch manager driving
 
 N035 · HR builds the road; line managers drive the car.
@@ -142,7 +142,7 @@ N039 · Managerial attributes cover running the function smoothly — planning, 
 N040 · Personality attributes cover the inner human qualities of the HR professional — empathy, objectivity and fairness, openness to feedback, integrity, and one phrase that has been asked in past exams more than once: concern for excellence.
 > 1 N: bucket 3 "Personality: empathy, objectivity & fairness, integrity, CONCERN FOR EXCELLENCE"
 
-N040a · A past matching question gave one more sign of a good personality. When the team wins, he shares the credit. When it fails, he does not point at others.
+N040a · Here is one more sign of a good personality. When the team wins, he shares the credit. When it fails, he does not point at others.
 > 1 C: "Shares credit · accepts the team's failure"
 
 N041 · Now come back to concern for excellence, because it is easy to file in the wrong place. A manager also cares about good work, so why not Managerial? Because Managerial is about organising the work. Wanting it to be excellent, even when nobody is checking, is the person.
@@ -225,7 +225,7 @@ N061 · Those two HR practices are fighting each other. Training says take care;
 N062 · A strategy succeeds only when you combine both: vertical or external fit with business strategy, and horizontal or internal fit across HR practices.
 > 1 G: both beams glowing together "Success = Vertical Fit + Horizontal Fit" [F2]
 
-N063 · Lock that in with our third memory hook: Vertical aims up at business goals; horizontal links practices side by side.
+N063 · Two directions, then. Vertical aims up at business goals; horizontal links practices side by side.
 > 1 C: memory hook 3 "Vertical aims up at business goals; horizontal links practices side by side"
 
 N064 · Let us test that bridge on a live example. Suppose Narmada Bank decides to expand rural agri-finance, so HR shifts recruitment toward agriculture graduates. Which fit is that? And if HR also aligns its rural posting allowance, agri-training, and seasonal appraisal cycle so none of them clash, which fit is that?
@@ -293,7 +293,7 @@ N083 · On the twenty-first of November, two thousand and twenty-five, the Gover
 N084 · Those four codes are the Code on Wages, the Industrial Relations Code, the Occupational Safety, Health and Working Conditions Code — shortened to OSHWC Code — and the Code on Social Security. Today we focus closely on the two codes that reshape HR administration and welfare directly: the OSHWC Code and the Code on Social Security.
 > 1 M: 4 Code tiles; "OSHWC Code, 2020" and "Code on Social Security, 2020" highlighted [F5]
 
-N084a · But first a word on the Industrial Relations Code, because a past paper asked about it. It took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
+N084a · But first a word on the Industrial Relations Code. It took the place of three old Acts. A paper asked only the year of one: the Trade Unions Act is from nineteen twenty-six. The Standing Orders Act is nineteen forty-six, and the Industrial Disputes Act is nineteen forty-seven.
 
 > 1 C: "Industrial Relations Code replaced: Trade Unions Act 1926 · Standing Orders Act 1946 · Industrial Disputes Act 1947"
 
@@ -331,7 +331,7 @@ N093 · There is a second part to Rule fifty-seven that catches senior officers 
 N094 · Why? Because workers must trust the Welfare Officer as a neutral welfare bridge, not fear them as a prosecutor in a departmental inquiry.
 > 1 N: "Welfare Officer = neutral welfare bridge, never a disciplinary prosecutor" [F7]
 
-N095 · Lock it with our fourth memory hook: two fifty, and only in a factory, a mine or a plantation.
+N095 · So remember, two fifty, and only in a factory, a mine or a plantation.
 > 1 C: memory hook 4 "Two fifty, and only in a factory, a mine or a plantation"
 
 N096 · Now turn to the second major code on Shanthi's desk: the Code on Social Security of two thousand and twenty, which also took effect on the twenty-first of November, two thousand and twenty-five. It merges nine existing social security laws into one framework.

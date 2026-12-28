@@ -30,7 +30,7 @@ N005 · And now the last class of this paper. Eleven dollars fifty came nine tim
 
 ## The ticket
 
-N006 · The ticket's called a warrant. With it you may buy a share later at a fixed price. The share cost ten dollars at the listing. The price on the ticket's fifteen percent above that. How much is it?
+N006 · The ticket's called a warrant. With it you may buy a share later at a fixed price, the exercise price or strike price. The share cost ten dollars at the listing. The price on the ticket's fifteen percent above that. How much is it?
 > 2 B: "10 × 1.15 = ?" · H: 5 s
 
 N007 · Eleven dollars fifty.
@@ -126,10 +126,10 @@ N034 · How do you protect yourself against an empty box? You find a buyer befor
 N035 · How is this early agreement different from a PIPE? Think about timing: when does a PIPE investor sign?
 > 4 C: "PIPE signs when?" · H: 5 s
 
-N036 · Late, when the firm's known. The forward purchase is early, and blind.
+N036 · Late, when the firm's known. The forward purchase agreement, F-P-A, is early, and blind.
 > 4 C: "FPA: EARLY, target unknown · PIPE: LATE, target known"
 
-N037 · And if you go to one of the public and say, please don't take your money out, I'll give you some of my shares for it? That exists, too. A non-redemption agreement.
+N037 · And if you go to one of the public and say, please don't take your money out, I'll give you some of my shares for it? That exists, too. A non-redemption agreement, N-R-A.
 > 4 C: "holder promises NOT to redeem, gets something for it = NON-REDEMPTION AGREEMENT"
 
 N038 · A fund signs on the day of the listing. A fund signs three weeks before the merger. A fund promises to stay. Give me the three names.
@@ -159,16 +159,16 @@ N044 · Both wrong. It's an option to sell more, so that the price stays calm.
 N045 · The second file, the trust agreement, says what may happen with the box. The third, the warrant agreement, is about the tickets, with the eleven fifty.
 > 5 C: "2 TRUST AGREEMENT: the locked box · 3 WARRANT AGREEMENT: price, dates"
 
-N046 · The fourth's a letter. In it the sponsor and his people promise three things. We vote yes. We take nothing out of the box. And we don't sell for a year.
+N046 · The fourth's a letter. In it the sponsor and his people promise three things. We vote yes. We take nothing out of the box, we waive that right. And we don't sell for a year.
 > 5 C: "4 SPONSOR LETTER AGREEMENT: votes YES · gives up the TRUST · LOCK-IN"
 
-N047 · And a fourth thing. If a printer wasn't paid, and wants to get at the box, the sponsor pays it himself. The exam asks, with whom does the SPAC sign this letter? With the State? With the target? Or with its sponsor and its directors?
+N047 · And a fourth thing. If a printer wasn't paid, and wants to get at the box, the sponsor pays it himself. That's his indemnity. The exam asks, with whom does the SPAC sign this letter? With the State? With the target? Or with its sponsor and its directors?
 > 5 C: "letter with INDEMNITY for claims against the trust: signed with the target / SPONSOR, officers and DIRECTORS ?" · H: 6 s
 
 N048 · With the sponsor, its officers and directors.
 > 5 C: "SPONSOR, OFFICERS, DIRECTORS"
 
-N049 · In the fifth file, the sponsor buys his own private warrants, and that cash pays the SPAC's running costs. The sixth file is an office services agreement that pays a small monthly rent for the sponsor's office. Does he get a salary, too?
+N049 · In the fifth file, the sponsor buys his own private warrants, a private placement, and that cash pays the SPAC's running costs. The sixth file is an office services agreement that pays a small monthly rent for the sponsor's office. Does he get a salary, too?
 > 5 C: "5 PRIVATE PLACEMENT + registration rights · 6 ADMINISTRATIVE SERVICES: small office fee → salary for the sponsor?" · H: 4 s
 
 N050 · No. His wages are the cheap shares.
@@ -180,10 +180,10 @@ N051 · And the seventh is the oldest, the birth paper. What the company's for, 
 N052 · Certificate of incorporation. In the exam it's also called the charter.
 > 5 C: "CERTIFICATE OF INCORPORATION ( CHARTER ) · India: MEMORANDUM and ARTICLES"
 
-N053 · Eleven fifty, the locked box, the promise to vote yes, and the green shoe: can you match each one to its file number from one to four?
+N053 · Eleven fifty, the locked box, the promise to vote yes, and the green shoe: which paper is each one in? Say the name, not the number.
 > 5 C: "11.50 = ? · locked box = ? · promise to vote yes = ? · green shoe = ?" · H: 15 s
 
-N054 · Three, two, four, one.
+N054 · The warrant agreement, the trust agreement, the sponsor letter, and the underwriting agreement.
 > 5 C: "WARRANT · TRUST · SPONSOR LETTER · UNDERWRITING"
 
 

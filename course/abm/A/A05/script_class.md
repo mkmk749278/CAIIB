@@ -30,7 +30,7 @@ N005 · Remember that single corporate trust account in our very first class tha
 
 > 5 G: Link arrow from ₹4 crore bungalow loan to the inflated ₹56L mean
 
-N006 · By the end of this class, you will be able to find the median, the quartiles and the mode of any raw or grouped banking table, even when one frequency is missing. You will also estimate a missing average from the other two.
+N006 · Today we find the median, the quartiles and the mode, in a plain list and in a table, even when one frequency is missing. And you'll see how two averages give away the third.
 
 > 6 M: Lesson compass — "Median · Quartiles · Mode · Missing Frequency · Empirical Estimate"
 
@@ -403,7 +403,7 @@ N092 · Question one for Pankaj: total divided by two is thirty, which lands in 
 
 > 92 B: "Q1: Inclusive median class 21–30 → What exact L?" · H: 5 s
 
-N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap between twenty and twenty-one, Pankaj must subtract zero point five to reach the true lower boundary twenty point five. The near miss is twenty-one, which forgets that zero point five boundary adjustment and pushes every answer half a lakh too high.
+N093 · Twenty point five lakh. Because Kota's brackets are inclusive with a gap between twenty and twenty-one, Pankaj must subtract zero point five to reach the true lower boundary of twenty point five. Do not plug twenty-one straight in, forgetting that half-unit adjustment pushes every answer half a lakh too high.
 
 > 93 C: "Q1 Ans: L = 20.5 (not 21 — inclusive gap adjustment)"
 
@@ -495,7 +495,7 @@ N114 · Two mean equals three median minus mode: three times twenty is sixty, mi
 
 ## Close
 
-N115 · Before we close today's notebook, name the four tools we built today.
+N115 · What did we find today, besides the mean? Four answers, please.
 
 > 115 M: Four-item closing recall prompt · H: 12 s
 
@@ -505,10 +505,10 @@ N116 · They are the raw and grouped median, the three quartiles, the raw and gr
 
 > 1 M: centre "Median Quartiles and Mode" · "Raw Median: Sort data in order first (trap); Middle value, or average of two middle; Positional average, ignores extreme outliers" · "Three Quartiles: Three cuts split data into four parts; Q1 at 25%, Q2 median, Q3 75%; Raw positions: (n+1)/4 and 3(n+1)/4" · "Raw Mode: Most frequent value, works on categories; Bimodal has two modes, never average (trap)" · "Grouped Median Quartiles: L + ((N/2-cf)/f)*h, use preceding cf; Subtract 0.5 for inclusive class boundaries; Works cleanly on open-ended class tables; Q1 uses N/4, Q3 uses 3N/4" · "Grouped Mode Empirical: Mode = L + ((f1-f0)/(2f1-f0-f2))*h; Needs equal exclusive classes, peel L, h; Mode = 3 Median - 2 Mean; Empirical rule fits moderately skewed data only"
 
-N117 · One quick homework sum for your own notebook before next class: in a moderately skewed branch deposit book, the arithmetic mean is forty-two thousand rupees and the median is thirty-nine thousand rupees — estimate the mode using the empirical relation.
+N117 · Your homework needs no table. In a moderately skewed branch deposit book, the arithmetic mean is forty-two thousand rupees and the median is thirty-nine thousand rupees — estimate the mode using the empirical relation.
 
 > 117 N: "Homework: Mean = ₹42,000, Median = ₹39,000 → Estimate Mode"
 
-N118 · Next time, two branches post the same average loan size, yet one branch stays steady while the other swings wildly from month to month, so we turn to dispersion. Close your Lucknow notebook for today, and I will meet you back at the desk when we measure spread.
+N118 · Next time, two branches post the same average loan size, yet one branch stays steady while the other swings wildly from month to month, so we turn to dispersion. Two branches, one average, and only one of them lets Alka sleep.
 
 > 118 S: Alka folds the Lucknow sanction sheet; next class preview on spread

@@ -19,7 +19,7 @@ N002 · Before Alka opens the brochure, let us quickly check our practice sum fr
 
 > 1 N: "Previous homework check: (15 × 20 − 15 + 45) ÷ 15 = 330 ÷ 15 = ₹22L ✓"
 
-N003 · Welcome back to the Lucknow desk — pull up a chair and keep your basic calculator within reach. Today you will learn the two averages that step in whenever the arithmetic mean misleads a banker — one for compounding growth, one for fixed-rupee investments and equal-distance trips — and how all three averages line up together.
+N003 · There are two more averages, and they step in where the arithmetic mean misleads. One is for growth that compounds. One is for fixed rupees and for equal distances. At the end, all three stand in one line.
 
 > 1 M: 4-branch lesson map — "GM & CAGR" · "12-Press Any Root" · "Harmonic Mean" · "AM ≥ GM ≥ HM & GM² = AM × HM"
 
@@ -53,7 +53,7 @@ N010 · Multiply the two growth factors: one point two five times zero point eig
 
 > 1 B: "1.25 × 0.80 = 1.00 → √1.00 = 1.00 → 1.00 − 1 = 0%"
 
-N011 · Notice a clean rule right away. For two observations, taking the square root once gives the geometric mean. For four observations, taking the square root twice — square root, then square root again — gives the fourth root directly on your basic eight-function calculator, with no fancy keys needed at all.
+N011 · Notice a clean rule right away. For two observations, taking the square root once gives the geometric mean. For four observations, taking the square root twice — square root, then square root again — gives the fourth root directly on your basic calculator, with no fancy keys needed at all.
 
 > 1 N: "n = 2 → press √ once · n = 4 → press √ twice (since √(√x) = x to the power 1/4)"
 
@@ -89,7 +89,7 @@ N019 · Two traps here. First, never multiply the raw percentages directly — i
 
 > 1 C: trap box "Trap 1: Convert rates to (1+r) first · Trap 2: Subtract 1 at the end"
 
-N020 · Keep this first line in mind: growth multiplies — add one, multiply, take the root, then drop one.
+N020 · Remember: growth multiplies — add one, multiply, take the root, then drop one.
 
 > 1 C: hook card 1 "Growth multiplies — add one, multiply, take the root, then drop one"
 
@@ -103,7 +103,7 @@ N022 · Let us check your screen. Growth factors are one point two five and one 
 
 ## Part 2: Any Root on a Basic Calculator — The Twelve-Press Method
 
-N023 · Farooq leans over Dheeraj's desk and asks: square root once handles two years, and square root twice handles four years — what if the question gives three years, five years, or six years, and all we have is a basic eight-function calculator with no power key and no logarithm button?
+N023 · Farooq leans over Dheeraj's desk and asks: square root once handles two years, and square root twice handles four years — what if the question gives three years, five years, or six years, and all we have is a basic calculator with no power key and no logarithm button?
 
 > 1 S: Lucknow desk; Farooq holding up a basic 8-function calculator (+ − × ÷ % √)
 
@@ -143,7 +143,7 @@ N032 · First build the product of growth factors: one point one zero times one 
 
 > 1 B: "1.10 × 1.20 × 1.15 = 1.518 → √ ×12 → − 1 → ÷ 3 → + 1 → ×= ×12 → 1.14928 → CAGR = 14.93% (exact 14.93%) ✓"
 
-N033 · Keep this second memory line in rhythm: twelve roots, minus one, divide by n, add one, twelve squares.
+N033 · Remember the rhythm: twelve square roots, minus one, divide by n, add one, then twelve squares.
 
 > 1 C: hook card 2 "Twelve roots, minus one, divide by n, add one, twelve squares"
 
@@ -491,7 +491,7 @@ N104 · Two reasons. First, every average must lie inside the data range, and tw
 
 ## Close
 
-N105 · Before we close today's desk, four big tools carried this whole class. Pull all four names back from memory first.
+N105 · Four tools today. Say them before I do.
 
 > 1 S: 4-branch Mind Map with "GM & HM" at centre · H: 12 s
 
@@ -505,7 +505,7 @@ N107 · Keep those four one-liners handy in your margin notes whenever you pract
 
 > 1 C: 4-hook summary card
 
-N108 · One quick desk sum before we meet again: Gomti Bank's cash van drives an equal distance out at thirty kilometres per hour and back at sixty kilometres per hour. Work out the round-trip average speed on your basic calculator.
+N108 · For the way home: Gomti Bank's cash van drives an equal distance out at thirty kilometres per hour and back at sixty kilometres per hour. Work out the round-trip average speed on your basic calculator.
 
 > 1 C: homework card "Equal distance: 30 km/h out · 60 km/h back → Round-trip avg speed?" · C: "You can now (A3.3–A3.4): Compute GM, CAGR & grouped GM · Find any root via 12-press method · Compute HM & grouped HM · Apply AM ≥ GM ≥ HM & GM² = AM × HM"
 
@@ -513,6 +513,6 @@ N109 · Kalpana folds her brochure and nods. Then she asks one more thing: what 
 
 > 1 S: preview card "Next class (A05): Median, Quartiles & Mode — Positional Averages"
 
-N110 · Keep that grow-with-geometric, fixed-rupee-with-harmonic habit at your desk, and I will see you at Lucknow next time for the middle customer and the busiest counter.
+N110 · Growth, geometric. Fixed rupees, harmonic. Next time, the middle customer in the queue and the busiest counter.
 
 > 1 S: closing card with Growth-Factor Chain + Three-Mean Ladder

@@ -14,7 +14,7 @@ N001 · At Gomti Bank's Lucknow branch, Credit Officer Dheeraj folds away the th
 
 > 1 S: title card "From Single Odds to Expected Rupees" · subtitle "CAIIB Advanced Bank Management · Module A · May / June 2027"
 
-N002 · Remember how cleanly that tree worked: sixty per cent Branch Desk at two per cent Non-Performing Assets, or NPAs, gave twelve bad loans, and forty per cent Direct Selling Agents, or DSAs, at five per cent gave twenty bad loans — so twenty divided by thirty-two showed that sixty-two point five per cent of bad loans came from external agents.
+N002 · Remember how cleanly that tree worked: sixty per cent Branch Desk at two per cent NPAs gave twelve bad loans, and forty per cent DSAs at five per cent gave twenty bad loans, so twenty divided by thirty-two showed that sixty-two point five per cent of bad loans came from external agents.
 
 > 1 N: "Last class recall: 20 ÷ (12 + 20) = 20 ÷ 32 = 62.5% posterior DSA share"
 
@@ -26,7 +26,7 @@ N004 · Alka looks across at Dheeraj and Operations Officer Farooq and asks the 
 
 > 1 N: "Alka's two questions: Expected return E(X) & Uncertainty SD(X)"
 
-N005 · Pull a chair beside Alka's desk in Lucknow, and let us turn uncertain future outcomes into one expected figure and one clear measure of risk.
+N005 · Let us turn those uncertain future outcomes into one expected figure and one clear measure of risk.
 
 > 1 C: "Allowed exam calculator: + − × ÷ % √ · 12 digits · no brackets · no x² key"
 
@@ -355,7 +355,7 @@ N064 · Now let us step out of Lucknow and test our full toolkit at a fresh bran
 
 > 1 S: Subarnarekha Bank, Jamshedpur branch · Dipankar, Barnali and Pranjal reviewing POS support sheets
 
-N065 · Jamshedpur has rolled out a Point of Sale, or POS, card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with probability zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
+N065 · Jamshedpur has rolled out a POS card-machine scheme for small merchants, and the board shows the three-row daily service-ticket table. Tickets X run from zero to two, with probability zero point two zero for zero tickets, zero point five zero for one ticket, and a missing value k for two tickets.
 
 > 1 C: "Jamshedpur POS Tickets (X): 0 (P = 0.20) · 1 (P = 0.50) · 2 (P = k)"
 
@@ -403,7 +403,7 @@ N076 · Question five. Using Standard Deviation of X equal to zero point seven z
 
 > 1 C: "Case Q5: C = 100 + 400X · SD(X) = 0.70 · Find SD(C)" · H: 10 s
 
-N077 · The fixed one hundred rupee shift drops out completely. Multiply four hundred times zero point seven zero: two hundred and eighty rupees. The near miss is three hundred and eighty rupees, from mistakenly adding the fixed one hundred rupee fee onto the standard deviation.
+N077 · The fixed one hundred rupee shift drops out completely. Multiply four hundred times zero point seven zero: two hundred and eighty rupees. Many officers slip here and pick three hundred and eighty rupees by adding the fixed one hundred rupee fee onto the standard deviation.
 
 > 1 B: "Q5 Answer: SD(C) = 400 × 0.70 = ₹280 (fixed +100 drops out!)"
 
@@ -463,7 +463,7 @@ N090 · The probability that X is three or less. Capital F is the cumulative fun
 
 ## Close
 
-N091 · Before we close today's notebook, pause for a moment and recall the four core steps we used to judge any uncertain bank product today.
+N091 · You get a new product with three possible outcomes. What do you do, in which order? Four steps.
 
 > 1 C: "Final Recall: Name the 4 steps to evaluate a discrete random variable" · H: 12 s
 
@@ -481,6 +481,6 @@ N094 · Today we finished with a single yes-or-no borrower EMI check; next class
 
 > 1 C: "Next class (A11): Binomial & Poisson Distributions"
 
-N095 · Keep that weighted-average-and-spread habit open on your desk, and I will meet you in Lucknow when one yes-or-no check repeats ten times.
+N095 · Weigh first, then add. Next time, one yes-or-no check, ten times in a row.
 
 > 1 S: Closing card · "CAIIB ABM · Module A · Random Variables, Expectation & Standard Deviation"

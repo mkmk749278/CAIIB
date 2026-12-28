@@ -46,7 +46,7 @@ N009 · Alka smiles and says, before we promise Kalpana a forecasting formula ne
 
 > 1 C: today's goal "Read a scatter diagram · Compute Pearson r (pairs, totals, covariance) & Spearman ρ (with and without ties) · Interpret r² · Separate SE(r) from PE"
 
-N010 · By the end of this class, you will be able to read a scatter diagram and compute correlation from raw pairs, totals, covariance, or ranks. You will also explain what the square of correlation really tells you and separate standard error from probable error.
+N010 · First we only look at the dots. Then we compute the correlation, from raw pairs, from totals and from ranks. And at the end you'll know what its square really says.
 
 > 1 C: hold goal banner
 
@@ -150,7 +150,7 @@ N034 · Square each dx on the board — from sixteen down to zero and back to si
 
 > 1 N: "Σdx² = 40 · Σdy² = 198 · Σ(dx·dy) = 88"
 
-N035 · Now run those three totals on your basic eight-function calculator, one step per line. Forty times one hundred and ninety-eight equals seven thousand nine hundred twenty.
+N035 · Now run those three totals on your basic calculator, one step per line. Forty times one hundred and ninety-eight equals seven thousand nine hundred twenty.
 
 > 1 N: "40 × 198 = 7,920"
 
@@ -274,7 +274,7 @@ N059 · Square each d and add them up: zero plus one plus one plus one plus one 
 
 > 1 N: "6 × 4 = 24 · 5 × (25 − 1) = 120 · 24 ÷ 120 = 0.20 · ρ = 1 − 0.20 = +0.80"
 
-N060 · Now a twist: what if two sub-branches get the same score and tie for second place? Two rules fire together. First, give both tied items the average of the ranks they share — second and third average to two point five, and the next item jumps to rank four. Second, add a tie adjustment of m cubed minus m divided by twelve to the sum of d squared, where m is the number of tied items in that group. Carry this third line: share the rank, then add m cubed minus m over twelve.
+N060 · Now a twist: what if two sub-branches get the same score and tie for second place? Two rules apply together. First, give both tied items the average of the ranks they share, second and third average to two point five, and the next item jumps to rank four. Second, add a tie adjustment of m cubed minus m divided by twelve to the sum of d squared, where m is the number of tied items in that group. Share the rank, then add m cubed minus m over twelve.
 
 > 1 C: memory hook 3 "Share the rank, then add (m³ − m) ÷ 12 · For m = 2 → 0.5 · For m = 3 → 2"
 
@@ -418,7 +418,7 @@ N088 · Uday is wrong. There is a clear, strong curved relationship between foot
 
 > 1 C: Q1 answer "Wrong — r ≈ 0 means no LINEAR link only; a strong curved (U-shaped) link exists"
 
-N089 · The near miss is treating a correlation near zero as proof of zero relationship of any kind — always check the scatter diagram for curvature before dismissing a link.
+N089 · Many read zero as no link at all. But a curve can give zero, too, so look at the dots first.
 
 > 1 C: near miss note "r = 0 ⇒ no linear link ≠ no link at all"
 
@@ -454,7 +454,7 @@ N097 · Watch out for dropping the minus sign on the numerator and reporting plu
 
 > 1 C: Q3 trap note "Keep the minus sign (−80) and multiply ΣX², ΣY², ΣXY by n first"
 
-N098 · Question four. In Wainganga Bank's credit-monitoring review, the correlation between weekly borrower visits and overdue non-performing asset percentage is minus zero point nine zero. Kiran makes two claims: first, that ninety per cent of the variation in overdue percentage is explained by borrower visits; second, that sending officers on more visits automatically causes overdues to drop. What is wrong with each claim, and what is the true explained percentage?
+N098 · Question four. In Wainganga Bank's credit-monitoring review, the correlation between weekly borrower visits and overdue NPA percentage is minus zero point nine zero. Kiran makes two claims: first, that ninety per cent of the variation in overdue percentage is explained by borrower visits; second, that sending officers on more visits automatically causes overdues to drop. What is wrong with each claim, and what is the true explained percentage?
 
 > 1 C: Q4 "r = −0.90 (visits vs NPA %) · Claim 1: '90% explained' · Claim 2: 'Visits cause lower NPA' → Correct both" · H: 10 s
 
@@ -488,7 +488,7 @@ N105 · Five clean answers at Amravati — Rohini signs off the quarterly note, 
 
 ## Closing
 
-N106 · To close, try a quick recall without looking back. Name the four main tools we used today to judge how two columns move together.
+N106 · How do you judge whether two columns move together? You have four tools now.
 
 > 1 C: blank 4-slot recall card · H: 12 s
 
@@ -496,7 +496,7 @@ N107 · First is the scatter diagram: plot the dots first to spot direction, str
 
 > 1 C: reveal all 4 nodes "1. Scatter Diagram" · "2. Pearson r (−1 to +1)" · "3. Spearman ρ (+ tie term)" · "4. r², SE(r) & PE"
 
-> 1 M: centre "Correlation Analysis" · "Scatter Diagram: Plot dots first before calculating; Shows direction, strength, curves, outliers; U-shape curve gives near-zero r (trap)" · "Pearson r Basics: Lies between -1 and +1; Pure unitless number, symmetric x-y; Correlation never proves causation (trap); r = Covariance / (SDx x SDy)" · "Pearson r Formulas: Deviation: Sum(dx dy)/sqrt(Sum dx² Sum dy²); Raw: (n SumXY - SumX SumY)/denominator" · "Spearman Rank rho: rho = 1 - 6Sum(d²)/(n(n²-1)); Tie add-on = (m³ - m)/12; m=2 adds 0.5, m=3 adds 2" · "r-Squared and Error: r² = explained variance, never negative; SE(r) = sqrt((1 - r²)/(n - 2)); PE = 0.6745(1 - r²) / sqrt(n); Significant when |r| > 6 PE"
+> 1 M: centre "Correlation Analysis" · "Scatter Diagram: Plot dots first before calculating; Shows direction, strength, curves, outliers; U-shape curve gives near-zero r (trap)" · "Pearson r Basics: Lies between -1 and +1; Pure unitless number, symmetric x-y; Correlation never proves causation (trap); r = Covariance / (SDx x SDy)" · "Pearson r Formulas: Deviation: Sum(dx dy)/sqrt(Sum dx² Sum dy²); Raw: (n SumXY - SumX SumY)/denominator" · "Spearman Rank rho: rho = 1 - 6Sum(d²)/(n(n²-1)); Tie add-on = (m³ - m)/12; m=2 adds 0.5, m=3 adds 2" · "r-Squared and Error: r² = explained variance, never negative; SE(r) = sqrt((1 - r²)/(n - 2)); PE = 0.6745(1 - r²) / sqrt(n); Significant when |r| > 6 PE, or by t = r/SE(r)"
 
 N109 · One short homework sum before our next class. Pearson r is minus zero point seven zero. What is the coefficient of determination, and what percentage of the variation in Y stays unexplained by X?
 
@@ -506,6 +506,6 @@ N110 · Back in Lucknow, Alka sends Kalpana the confirmed correlation of plus ze
 
 > 1 S: preview card "Next class: Linear Regression and Standard Error of Estimate"
 
-N111 · Keep squaring r before you speak in percentages, and next time we draw the best-fit line through Lucknow's five dots to forecast next month's deposits.
+N111 · Square r before you speak in per cent. Next time we draw the line through Lucknow's five dots.
 
 > 1 S: closing card with Lucknow 5-dot scatter plot + −1 to +1 bar

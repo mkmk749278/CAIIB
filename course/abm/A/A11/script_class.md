@@ -61,7 +61,7 @@ N012 · Remember from our probability class that n C r counts how many ways r su
 
 > 1 G: "nCr = ways to arrange r successes | p to the power r · q to the power n−r = chance of one sequence"
 
-N013 · Let us work Credit Officer Dheeraj's first small batch right now on a basic eight-function calculator with no power key and no brackets.
+N013 · Let us work Dheeraj's first small batch right now on a basic calculator with no power key and no brackets.
 
 > 1 S: "Teacher Sum 1: Lucknow small batch — n = 5 loans, p = 0.10 (default), q = 0.90"
 
@@ -495,7 +495,7 @@ N112 · Skewness equals q minus p divided by the square root of n p q, and it eq
 
 > 1 G: "Skewness = (q − p) ÷ √(npq); equals 0 when p = 0.50"
 
-N113 · Before we close today's notebook, recall four things: the Binomial conditions and spread, the Binomial mode, the Poisson mean and its scaling, and the bridge from Binomial to Poisson.
+N113 · Before the homework, four things from memory. The conditions of the Binomial, its mode, the mean of the Poisson, and the bridge between the two.
 
 > 1 C: "Closing recall: 4 core rules of A11" · H: 12 s
 
@@ -517,6 +517,6 @@ N117 · Today we counted discrete whole numbers; next class, Alka opens a file o
 
 > 1 N: "Next class bridge: A12 Normal Distribution & Z-Table"
 
-N118 · Keep that Binomial-versus-Poisson split clear in your head, and I will meet you in our next class.
+N118 · A fixed number of trials, Binomial. A count without an upper limit, Poisson. Next time, a curve.
 
 > 1 S: "Closing slate · End of A11"

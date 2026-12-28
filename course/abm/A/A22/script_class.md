@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Welcome back — before we step into Monday morning's loan desk, let us quickly check the exponential smoothing homework from last time.
+N001 · First the smoothing homework, then Monday morning at the loan desk.
 
 > 1 S: "Opening board: ABM Lesson A22 — Linear Programming with a Graph. C Warm-up card: A21 Homework check."
 
@@ -30,7 +30,7 @@ N005 · This week, credit officer Dheeraj and his team have exactly one hundred 
 
 > 1 C: "Capacity card: Credit officer hours <= 100 | Audit hours <= 110."
 
-N006 · Alka's branch can process two loan products. Housing loans earn fifty thousand rupees per file after direct costs — which the papers call its contribution. Micro, small, and medium enterprise loans — or MSME loans — earn forty thousand rupees per file.
+N006 · Alka's branch can process two loan products. Housing loans earn fifty thousand rupees per file after direct costs, which the papers call its contribution. MSME loans earn forty thousand rupees per file.
 
 > 1 C: "Product card: Housing Loan (x) = ₹50,000 net | MSME Loan (y) = ₹40,000 net."
 

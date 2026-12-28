@@ -57,7 +57,7 @@ N012 · The money comes in, and on the very same day all of it goes into a locke
 N013 · So what are the two important steps after it's been founded? Collect the money and lock it away. And then?
 > 3 C: "2 KEY STEPS after formation: 1 IPO + money into TRUST · 2 = ?" · H: 5 s
 
-N014 · Look for a firm, and join with it. That came three times, in just these words. And one rule goes with it. In the offer paper he must declare that he hasn't chosen a firm yet.
+N014 · Look for a firm, and join with it. That came three times, in just these words. And one rule goes with it. In the offer document he must declare that he hasn't chosen a firm yet.
 > 3 C: "2 FIND a TARGET and merge"
 
 N015 · In GIFT City there are numbers for the listing. It must collect at least fifty million dollars. Whoever takes part does so with at least a hundred thousand. So for whom's that made, for you and me?
@@ -153,7 +153,7 @@ N041 · And one name from ordinary share sales comes up in this chapter, althoug
 
 ## Rustom's calendar
 
-N042 · A case, five marks. Rustom founds the Narmada First Acquisition in GIFT City. He wants to collect three hundred million dollars. Leena writes the offer paper. In it he promises to finish within thirty months.
+N042 · A case, five marks. Rustom founds the Narmada First Acquisition in GIFT City. He wants to collect three hundred million dollars. Leena writes the offer document. In it he promises to finish within thirty months.
 > 7 C: "NARMADA FIRST ACQUISITION, GIFT CITY: issue 300 million dollars · promised: 30 months"
 
 N043 · One. May he promise thirty months?

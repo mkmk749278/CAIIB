@@ -60,16 +60,16 @@ N014 · On the fifth come those who bring fresh money at the last moment, the PI
 N015 · No. Whoever's signed here pays. That's why they're so important when others run away.
 > 2 C: "✗ no redemption right · fill the gap"
 
-N016 · On the sixth sits the one with the key, the keeper of the box. And on the seventh the watchman. In America that's the S-E-C, in GIFT City?
+N016 · On the sixth sits the one with the key, the keeper of the box, the trustee. And on the seventh the watchman. In America that's the S-E-C, in GIFT City?
 > 2 C: "6 TRUSTEE / CUSTODIAN: holds the key · 7 REGULATOR: US SEC · GIFT CITY = ?" · H: 4 s
 
 N017 · I-F-S-C-A.
 > 2 C: "IFSCA"
 
-N018 · Now the exam's joke. Which of these doesn't sit at the table: sponsor, target company, public investors, or an automatic club on the blockchain with a pot of coins?
+N018 · Now an easy one from the exam. Which of these doesn't sit at the table: sponsor, target company, public investors, or a D-A-O, a decentralised autonomous organisation, a club on the blockchain that runs by itself?
 > 2 C: "NOT a party: SPONSOR / TARGET / PUBLIC INVESTORS / a DAO with a liquidity pool ?" · H: 6 s
 
-N019 · The club with the coins. The other three are the basic ones.
+N019 · The D-A-O. The other three are the basic ones.
 > 2 C: "✗ DAO, liquidity pool · FOUNDATIONAL: sponsor, target, public investors"
 
 N020 · And who is barred from sponsoring a SPAC in GIFT City? A wilful defaulter who deliberately refuses to repay loans, someone debarred from the market, or a fugitive economic offender. One such sponsor out of three, is that enough?
@@ -207,7 +207,7 @@ N059 · Nothing.
 N060 · Six short ones. One. Who has the key to the box?
 > 6 C: "Q1. = ?" · H: 3 s
 
-N061 · An independent keeper.
+N061 · An independent keeper, the trustee.
 > 6 C: "TRUSTEE / CUSTODIAN"
 
 N062 · Two. PIPE investors, may they redeem?

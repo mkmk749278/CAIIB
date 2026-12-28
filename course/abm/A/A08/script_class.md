@@ -10,7 +10,7 @@
 
 ## Warm-up
 
-N001 · Set your notebook beside Dheeraj at Gomti Bank's Lucknow branch, where he has just finished checking last class's equity-fund homework. Both funds shared a twenty-five per cent coefficient of variation: Fund One averaged twelve per cent, so its standard deviation came to three per cent, while Fund Two averaged sixteen per cent, so its standard deviation came to four per cent.
+N001 · Let us check last class's equity-fund homework first. Both funds had a twenty-five per cent coefficient of variation: Fund One averaged twelve per cent, giving a standard deviation of three per cent, while Fund Two averaged sixteen per cent, giving a standard deviation of four per cent.
 
 > 1 C: A07 homework check card "CV = 25% · Fund 1 Mean = 12% → SD = 3% · Fund 2 Mean = 16% → SD = 4%"
 
@@ -44,7 +44,7 @@ N008 · Now clear Picture one and bring up Picture two: a positively skewed curv
 
 > 1 S: Picture 2 — Positively (Right) Skewed Curve "Bulk on LEFT · Long tail on RIGHT · Mode < Median < Mean"
 
-N009 · Because those few jumbo values pull the arithmetic mean furthest toward the right tail while the mode stays at the tall peak on the left, the three averages always line up in one fixed order for positive skewness: mean is greater than median, and median is greater than mode. At Lucknow, Alka's home-loan and default-loss sheets look just like this — most accounts are modest on the left, while a handful of huge defaults stretch the right tail.
+N009 · Because those few jumbo values pull the arithmetic mean furthest toward the right tail while the mode stays at the tall peak on the left, in a single-peaked positively skewed curve the three averages line up in one clear order: mean is greater than median, and median is greater than mode. At Lucknow, Alka's home-loan and default-loss sheets look just like this, most accounts are modest on the left, while a handful of huge defaults stretch the right tail.
 
 > 1 C: branch tag on Picture 2 "Lucknow Home Loans & Loss Book: Mean > Median > Mode · Bulk sits on LEFT"
 
@@ -274,7 +274,7 @@ N063 · Question one for Anwesha: look at Fund Alpha's mean of twenty and median
 
 > 1 C: Case Q1 "Fund Alpha: Mean = 20, Median = 18 → Skew direction & bulk side?" · H: 7 s
 
-N064 · Positively skewed, with the bulk sitting to the left of the mean. Because the mean of twenty exceeds the median of eighteen, a right tail of high yield jumps pulls the average up while most daily readings cluster to the left. The near miss is saying the bulk sits on the right — always remember skewness is named after the tail, not the hump.
+N064 · Positively skewed, with the bulk sitting to the left of the mean. Because the mean of twenty exceeds the median of eighteen, a right tail of high yield jumps pulls the average up while most daily readings cluster to the left. A common mistake is saying the bulk sits on the right, always remember skewness is named after the tail, not the hump.
 
 > 1 C: Q1 answer "Mean (20) > Median (18) → Positively Skewed · Bulk on LEFT (Tail on RIGHT)"
 
@@ -372,11 +372,11 @@ N086 · First is Karl Pearson's skewness in both its mode and median forms, incl
 
 > 1 M: centre "Skewness and Kurtosis" · "Distribution Tilt: Symmetrical: Mean = Median = Mode; Positive skew: tail right, Mean>Median>Mode (trap); Negative skew: tail left, Mean<Median<Mode" · "Karl Pearson Skewness: Mode form: (Mean - Mode) / SD; Median form: 3(Mean-Median)/SD, range -3 to +3; Back-solve missing Mean from Pearson formula" · "Bowley Quartile Skewness: Formula: (Q3+Q1-2*Median)/(Q3-Q1); Ranges -1 to +1, handles open-ended tables" · "Moment Skewness: beta1 = mu3²/mu2³, sign from mu3 (trap); gamma1 = mu3 / SD³" · "Kurtosis Peak Shape: beta2 = mu4/mu2² = mu4/SD⁴ (square mu2); Mesokurtic: beta2 = 3, excess = 0; Leptokurtic > 3: tall peak, fat tails; Platykurtic < 3: flat peak, thin tails"
 
-N087 · Keep our four memory lines steady: skewness is named after the long tail, never the hump; positive skew puts bulk on the left and mean above median above mode; beta-one is a square so take the sign from mu-three; square mu-two for beta-two, and compare beta-two with three while comparing excess kurtosis with zero.
+N087 · Four slips cost marks here. Skewness is named after the long tail, not the hump. With a positive skew the bulk sits on the left, and the mean comes last. Beta-one is a square, so take the sign from mu-three. And beta-two is compared with three, but excess kurtosis with zero.
 
 > 1 C: 4-hook summary card
 
-N088 · One quick homework sum for your own notebook before next class: a symmetrical credit-loss series has standard deviation five — so second central moment mu-two equals twenty-five — and fourth central moment mu-four equals one thousand eight hundred seventy-five. Compute beta-two, find the excess kurtosis, and classify the curve.
+N088 · Take this one home. A symmetrical credit-loss series has standard deviation five — so second central moment mu-two equals twenty-five — and fourth central moment mu-four equals one thousand eight hundred seventy-five. Compute beta-two, find the excess kurtosis, and classify the curve.
 
 > 1 C: homework card "Symmetric series: σ = 5 (μ₂ = 25), μ₄ = 1,875 → Find β₂, Excess Kurtosis & curve type" · C: "You can now (A3.11): Compute Pearson, Bowley & moment skewness · Classify positive/negative skew & bulk side · Compute β₂ & excess kurtosis and classify Mesokurtic/Leptokurtic/Platykurtic"
 
@@ -384,6 +384,6 @@ N089 · Every tool we have built from our very first Lucknow class through today
 
 > 1 S: preview card "Next class (A09): From Past Data to Future Uncertainty — Probability"
 
-N090 · Keep checking the tail and the peak whenever two portfolios share the same average and spread, and I will meet you at the next class when chance enters the ledger.
+N090 · Same average, same spread? Then look at the tail and the peak. Next time, chance.
 
 > 1 S: closing card with Tilt & Peak Silhouettes + Bridge to Probability

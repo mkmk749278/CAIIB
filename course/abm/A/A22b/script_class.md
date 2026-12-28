@@ -107,7 +107,7 @@ N023 · Your turn for a quick ratio test. Suppose an entering column has three r
 
 > 1 C: "Learner Drill 1 (Ratio Test): s1 (a=4, RHS=80) | s2 (a=-2, RHS=60) | s3 (a=3, RHS=90)" · H: 12 s
 
-N024 · Let us check together. First, skip row S two completely because minus two is negative. The near miss is dividing sixty by minus two and picking a negative ratio as the smallest.
+N024 · Let us check together. First, skip row S two completely because minus two is negative. The trap is dividing sixty by minus two and picking a negative ratio as the smallest.
 
 > 1 B: "Cross out row s2 (negative entry -> skipped)."
 
@@ -316,7 +316,7 @@ N069 · That closes our linear programming pair. To wrap up today before simulat
 
 > 1 C: "Homework card (A22b): Entering column has a1 = -2 (RHS = 40) and a2 = +5 (RHS = 100). Which row leaves, and what is the minimum ratio?"
 
-> 1 M: centre "Simplex Method" · "Standard Form: <= adds slack S, profit 0; >= subtracts surplus, adds artificial variable; = constraint adds artificial variable; Initial table starts at origin (0,0)" · "Entering Variable: Z-C row, most negative enters; Z-C optimal when all >= 0; C-Z row, largest positive enters; C-Z optimal when all <= 0" · "Leaving Row Ratio: Ratio = RHS / positive key entry; Smallest positive ratio leaves basis; Skip zero or negative entries (trap); All entries <= 0 means unbounded" · "Pivot and Update: New pivot row = Old / pivot; Other row = Old minus coeff*new; Zero out rest of key column" · "Optimal and Shadow Price: Shadow price sits under slack column; Extra profit per extra resource unit (trap); Unused resource gives zero shadow price"
+> 1 M: centre "Simplex Method" · "Standard Form: <= adds slack S, profit 0; >= subtracts surplus, adds artificial variable; = constraint adds artificial variable; Initial table starts at origin (0,0)" · "Entering Variable: Z-C row, most negative enters; Z-C optimal when all >= 0; C-Z row, largest positive enters; C-Z optimal when all <= 0" · "Leaving Row Ratio: Ratio = RHS / positive key entry; Smallest positive ratio leaves basis; Skip zero or negative entries (trap); All entries <= 0 means unbounded" · "Pivot and Update: New pivot row = Old / pivot; Other row = Old minus coeff*new; Zero out rest of key column" · "Optimal and Shadow Price: Shadow price sits under slack column; Extra profit per extra resource unit (trap); Unused resource gives zero shadow price; Dual gives the same Z" · "Messages: artificial left in basis = infeasible; Zero under a non-basic = many optima; Zero RHS = degenerate; Big M punishes artificials"
 
 N070 · In a simplex maximisation table where the entering column has entries minus two with right hand side forty, and plus five with right hand side one hundred, which row leaves the basis and what is the minimum ratio?
 
