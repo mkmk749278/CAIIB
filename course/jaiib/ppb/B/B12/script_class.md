@@ -14,7 +14,7 @@ N001 · Siddappa coughs. He sits in front of you at Kadamba Bank in Hosapete, we
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 
-N002 · His instalment coughs too. It was due a month ago. You were asked which signs come before the ninetieth day, and who must be told.
+N002 · His loan is not well either. An instalment was due a month ago. You were asked which signs come before the ninetieth day, and who must be told.
 
 > 1 C: "Homework: signs before the 90th day? who must be told?"
 
@@ -88,7 +88,7 @@ N018 · Mrs D'Souza's steel mill borrows from five banks. If she is late at one 
 
 > 1 C: "One borrower, many banks"
 
-N019 · So RBI has made a common book for large loans, in twenty fourteen. It is called CRILC.
+N019 · So RBI has made a common book for large loans, in twenty fourteen. You have heard its name before, CRILC. Today we look at who writes into it, and when.
 
 > 1 C: "CRILC: CENTRAL REPOSITORY OF INFORMATION ON LARGE CREDITS · set up by RBI, 2014"
 

@@ -48,7 +48,7 @@ N009 · For whom do we do that? For a customer who has a loan account with us. F
 
 > 1 C: "Only for customers with a FUNDED facility · exceptions: full eligible collateral, counter-guarantee, no-objection of his bank"
 
-N010 · Who gains from the letter of credit most, if the buyer turns out to be a cheat: the seller, or the buyer?
+N010 · Suppose the buyer turns out to be a cheat. Whom does the letter of credit protect most, the seller or the buyer?
 
 > 1 C: "Buyer does not pay → who is protected?" · H: 5 s
 
@@ -176,7 +176,7 @@ N039 · From the day of the order until the ship leaves it is thirty days. Then 
 
 > 1 C: "Lead time 30 days + usance 60 days = 90 days"
 
-N040 · How often does that go into a year of three hundred and sixty days? Four times.
+N040 · How often does that go into a year? For letters of credit we take three hundred and sixty days. So, four times.
 
 > 1 C: "360 ÷ 90 = 4 cycles"
 

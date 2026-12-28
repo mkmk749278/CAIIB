@@ -264,7 +264,7 @@ N060 · We cut it into the covered part and the other part.
 
 > 1 C: "Split: secured / unsecured"
 
-N061 · Basamma shakes her tin and says it better than the circular. For the good days, a pinch. In the first bad year, fifteen, or twenty-five if you have nothing in your hand. Then the part that hangs in the air is gone, and what you hold is worth less every year. And in the end you keep the tin and forget the man.
+N061 · Basamma shakes her tin once more. For the good days, a pinch. In the first bad year, fifteen, or twenty-five if you have nothing in your hand. Then the part without security is covered in full, and what you hold is worth less every year. And in the end you keep a hundred for a hundred.
 
 > 1 M: centre "B11: provisions" · "Standard: 0.25 farm, home, micro + small · 0.40 medium, others · 0.75 CRE-RH · 1.00 CRE · 2.00 teaser" · "Substandard: 15 secured · 25 unsecured · 20 infra with escrow" · "Doubtful: unsecured part 100 · secured part 25 / 40 / 100" · "Loss 100" · "Coming 1 Apr 2027: ECL, 3 stages"
 

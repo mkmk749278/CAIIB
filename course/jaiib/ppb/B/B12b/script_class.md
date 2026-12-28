@@ -264,6 +264,6 @@ N060 · But one borrower does not talk, does not pay, and does not open the door
 
 > 1 C: "Homework: shop mortgaged, owner does not pay → can the bank take it without a court?"
 
-N061 · Siddappa pays half an instalment on his way out. It is crumpled, and Gowri smooths every note with her hand.
+N061 · Siddappa pays half an instalment on his way out, and Gowri writes him a receipt.
 
 > 1 C: "Next: the tribunal and SARFAESI"

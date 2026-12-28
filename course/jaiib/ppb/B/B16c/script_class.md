@@ -10,7 +10,7 @@
 
 ## Opening
 
-N001 · The envelope is here. It is thick and yellow, it comes from Basra, and it lies unopened on Keerthana's desk at Kadamba Bank in Hosapete. She has washed her hands. Come closer, but do not breathe on it.
+N001 · The envelope is here. It is thick and yellow, it comes from Basra, and it lies unopened on Keerthana's desk at Kadamba Bank in Hosapete. Come closer, we open it together.
 
 > 1 C: "JAIIB Principles & Practices of Banking · Module B · May / June 2027"
 

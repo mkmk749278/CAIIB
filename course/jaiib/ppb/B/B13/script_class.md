@@ -118,7 +118,7 @@ N025 · And if one of the lenders is not happy with the plan? He may appeal. But
 
 ## Shorter ways
 
-N026 · For micro, small, and medium companies there is a shorter way, where they bring a ready plan like a packed lunch box. It is called pre-packaged insolvency, and it must finish in one hundred and twenty days.
+N026 · For micro, small, and medium companies there is a shorter way, where the company brings a plan that it has already agreed with its lenders. It is called pre-packaged insolvency, and it must finish in one hundred and twenty days.
 
 > 1 C: "PRE-PACKAGED process (PPIRP), for MSMEs: 120 DAYS · plan within 90 days"
 
@@ -126,7 +126,7 @@ N027 · Old papers ask for one more, the fast-track process, ninety days. That w
 
 > 1 C: "FAST-TRACK process: 90 days · OMITTED since 26 May 2026"
 
-N028 · And a new one came in with the same Act, a creditor-initiated process that lenders can start. If you see that phrase in the paper, it is not a printing mistake.
+N028 · And a new one came in with the same Act, a creditor-initiated insolvency resolution process, C-I-I-R-P, that lenders can start. If you see those five letters in the paper, with two I's, it is not a printing mistake.
 
 > 1 C: "NEW 2026: CREDITOR-INITIATED Insolvency Resolution Process (CIIRP)"
 
