@@ -285,7 +285,7 @@ N081 · More.
 
 ## Six slips
 
-N082 · Six slips of paper, six quick questions.
+N082 · Options, and what they cost. Six quick questions.
 > 10 S: small slips on a table
 
 N083 · One. Cash is added on its own. What mustn't stay in the profit?

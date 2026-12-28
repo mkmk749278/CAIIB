@@ -171,7 +171,7 @@ N048 · Fifteen hundred instead of one hundred twenty. More than twelve times.
 N049 · Why does such a firm nearly always make losses at first? For each new customer it pays, advertising, vouchers, a free delivery. This is the customer acquisition cost, C-A-C, the cost of winning a customer. And it all goes into the costs straight away.
 > 5 C: "CUSTOMER ACQUISITION COST ( CAC ): expensed at once → early losses → ✗ P/E"
 
-N050 · Then the customer stays for years, and brings a bit each time. This is his lifetime value, or L-T-V. Winning one costs four hundred rupees. He brings a hundred fifty each year, for four years, all in all six hundred. Without interest, worth it?
+N050 · Then the customer stays for years, and brings a bit each time. This is his lifetime value, L-T-V, in some books C-L-V. Winning one costs four hundred rupees. He brings a hundred fifty each year, for four years, all in all six hundred. Without interest, worth it?
 > 5 C: "CUSTOMER LIFETIME VALUE 600 vs CAC 400 → worth it?" · H: 6 s
 
 N051 · Yes. Two hundred remain.

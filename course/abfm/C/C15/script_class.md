@@ -174,7 +174,7 @@ N049 · Their provident fund and gratuity.
 N050 · There are two ways to sell. One writes a list, roaster so much, land so much. Or everything as it runs, for one single sum. This second one has a funny name. Guess, slump sale or bulk sale?
 > 5 C: "Whole running unit for ONE LUMP SUM = ?" · H: 5 s
 
-N051 · Slump sale. The whole undertaking, as a going concern, and not a price for each single thing.
+N051 · Slump sale. The Income-tax Act has its own section for it, seventy-seven. The whole undertaking, as a going concern, and not a price for each single thing.
 > 5 C: "SLUMP SALE: undertaking as a GOING CONCERN, lump sum, no individual values · other way: ITEMISED ASSET SALE"
 
 N052 · And if the contract gives the land a price of its own, and the machines another?
@@ -258,7 +258,7 @@ N075 · A special resolution.
 
 ## Six marbles
 
-N076 · Six marbles, six quick questions.
+N076 · Swap ratios again, as the paper asks them. Six quick questions.
 > 8 S: glass marbles in a palm
 
 N077 · One. Target thirty, buyer one hundred fifty. The ratio by price?

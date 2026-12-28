@@ -180,7 +180,7 @@ N048 · This was asked three times with other numbers. Tax twenty per cent, half
 N049 · Ten.
 > 7 B: "0.40 ÷ 0.04 = 10"
 
-N050 · If the reinvestment rate isn't given, find it by dividing the growth rate by the return on invested capital. For EBITDA, we multiply by one extra bracket in front: one minus depreciation's share of EBITDA. Kudla, two out of ten.
+N050 · If the reinvestment rate, R-I-R, isn't given, find it by dividing the growth rate by the return on invested capital. For EBITDA, we multiply by one extra bracket in front: one minus depreciation's share of EBITDA. Kudla, two out of ten.
 > 7 C: "JUSTIFIED EV/EBITDA = ( 1 − D&A ÷ EBITDA ) × ( 1 − TAX ) × ( 1 − g ÷ ROIC ) ÷ ( WACC − g )"
 
 N051 · So zero point eight, times the seven point one four. What's that?
@@ -294,7 +294,7 @@ N084 · Three hundred sixty for the whole firm. Two hundred eighty for the share
 
 ## Six stops
 
-N085 · Six stops with the autorickshaw, and then home.
+N085 · Now the whole firm, not the share. Six quick questions.
 > 10 S: an autorickshaw counting stops
 
 N086 · One. Cash in the enterprise value, plus or minus?

@@ -75,7 +75,7 @@ N018 · Some open as soon as the new owner arrives, even if the man keeps his ch
 N019 · That he's dismissed.
 > 3 C: "+ DISMISSAL without cause"
 
-N020 · And in India the parachute is small. The Companies Act allows such money only for the managing director, a whole-time director or the manager. For how many years at most, three or five?
+N020 · And in India the parachute is small. The Companies Act, section two hundred and two, allows such money only for the managing director, a whole-time director or the manager. For how many years at most, three or five?
 > 3 C: "Companies Act s. 202: only MD, WHOLE-TIME DIRECTOR, MANAGER · at most 3 / 5 years?" · H: 5 s
 
 N021 · Three. Or only until the end of the contract, if that comes sooner. And whoever leaves of his own will gets nothing.

@@ -126,7 +126,7 @@ N033 · External. Or economic obsolescence.
 N034 · What's left?
 > 5 C: "15 − 3 − 1.5 − 0.5 = ?" · H: 12 s
 
-N035 · Ten crore. This is the depreciated replacement cost.
+N035 · Ten crore. This is the depreciated replacement cost, D-R-C.
 > 5 B: "15 − 5 = ₹10 crore = DEPRECIATED REPLACEMENT COST"
 
 N036 · And the depreciation from the books? That's only wear, by a rule. The other two don't appear in the books' depreciation.
@@ -231,7 +231,7 @@ N065 · Twenty-five.
 
 ## Six beams
 
-N066 · Six low beams, six quick questions. Duck in time.
+N066 · Six quick questions, and the beam is watching.
 > 9 S: a row of low wooden beams
 
 N067 · One. An exact copy. Which cost?

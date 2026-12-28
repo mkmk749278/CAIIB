@@ -303,7 +303,7 @@ N089 · Her cup with the pot's rate. For her cash he needs the cost of equity.
 
 ## Six drops
 
-N090 · Six drops from Rustom's umbrella, six quick questions.
+N090 · You've earned a cup. After six quick questions.
 > 9 S: drops from an umbrella on the floor
 
 N091 · One. Which model uses the weighted average cost of capital, the enterprise model or the equity model?

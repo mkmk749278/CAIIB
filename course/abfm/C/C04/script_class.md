@@ -33,7 +33,7 @@ N005 · The one without. But is it the better shop?
 N006 · No. Both sell equally well. The interest only says how the shop was paid for. So we leave it out at first.
 > 2 C: "INTEREST = how it is FINANCED, not how it WORKS"
 
-N007 · Kudla's operating profit is eight crore. That's before interest and tax. A quarter goes in tax. What would remain, if there were no loan at all?
+N007 · Kudla's operating profit is eight crore. That's before interest and tax, EBIT. A quarter goes in tax. What would remain, if there were no loan at all?
 > 2 C: "OPERATING PROFIT (EBIT) 8 × ( 1 − 25% ) = ?" · H: 6 s
 
 N008 · Six crore. This is the net operating profit after tax. In short, NOPAT.
@@ -129,7 +129,7 @@ N034 · No. It costs interest. So it's capital like any other.
 N035 · Six earned, forty stuck in it. The return?
 > 5 C: "6 ÷ 40 = ?" · H: 5 s
 
-N036 · Fifteen per cent. This is the return on invested capital.
+N036 · Fifteen per cent. This is the return on invested capital, R-O-I-C.
 > 5 B: "RETURN ON INVESTED CAPITAL (ROIC) = NOPAT ÷ INVESTED CAPITAL = 15%"
 
 N037 · We've calculated with twelve per cent for what the money costs. So is this firm worth more because it exists, or less?
@@ -231,7 +231,7 @@ N066 · Nine.
 
 ## Six bites
 
-N067 · Six bites into the pencil, six quick ones.
+N067 · Six quick ones on profit and cash.
 > 8 S: six tooth marks on a pencil
 
 N068 · One. NOPAT. Operating profit times what?

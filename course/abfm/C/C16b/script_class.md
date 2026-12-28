@@ -135,7 +135,7 @@ N036 · And still a professor once said that such debts are good for managers. W
 
 ## What does the bank say?
 
-N037 · Now everybody looks at Akash. Two doors stand between him and the loan. The first is in the Companies Act. A public company may not help somebody with money to buy its own shares. Kudla Foods Limited is a public company, even though it isn't listed. May the roasting hall serve as a pledge for Nazeer's purchase of its shares?
+N037 · Now everybody looks at Akash. Two doors stand between him and the loan. The first is in the Companies Act, section sixty-seven. A public company may not help somebody with money to buy its own shares. Kudla Foods Limited is a public company, even though it isn't listed. May the roasting hall serve as a pledge for Nazeer's purchase of its shares?
 > 6 C: "Companies Act s. 67(2): a PUBLIC company may not give FINANCIAL HELP to buy its own shares → Kudla?" · H: 7 s
 
 N038 · No. A private company may, under conditions.
@@ -252,7 +252,7 @@ N072 · Management buyout.
 
 ## Six monthly payments
 
-N073 · Six quick ones, like six monthly payments.
+N073 · Borrowed money, six quick questions.
 > 9 S: six coins in a row
 
 N074 · One. Which floor gets its money last?

@@ -12,7 +12,7 @@
 
 ## A price every minute
 
-N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his phone against the sugar bowl so that everybody can watch. That's how it's done, he says.  Two crore shares, a hundred rupees each, and the thing is finished.
+N001 · One hundred. Ninety-nine ninety. One hundred again. Nazeer has leaned his phone against the sugar bowl so that everybody can watch. That's how it's done, he says. Two crore shares, a hundred rupees each, and the thing is finished.
 > 1 C: "CAIIB ABFM · Advanced Business and Financial Management · Module C · May / June 2027 · rules up to 31 December 2026"
 
 N002 · Almost, says Padmini. You've left out half.

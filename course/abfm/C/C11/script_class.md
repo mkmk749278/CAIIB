@@ -282,7 +282,7 @@ N082 · Because deposits are raw material for a bank, and interest is part of th
 
 ## Six umbrellas
 
-N083 · Six umbrellas, six quick questions.
+N083 · Banks, start-ups and firms in trouble. Six quick questions.
 > 9 S: umbrellas on a stand
 
 N084 · One. The fund brings six crore, the firm is then worth twenty-four. Which share does it get?
