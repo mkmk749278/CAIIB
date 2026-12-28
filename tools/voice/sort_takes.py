@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """sort_takes.py bfm [--dry]: put every new recording into its own class folder, whatever folder or name it was uploaded with (28 Dec 2026, owner: "most blocks are in the C01 voice folder").
 Looks at each file in Drive <SUBJECT>/*/voice, and in the folders Priyanka and Kishore beside the subjects, that is not called part_N.*, hears which class and part it is (take_id.py) and copies it to <SUBJECT>/<class>/voice/part_N.mp3.
-The uploaded file is never moved, renamed or deleted. A take with old or cut words is not filed, only reported. A new take in the class's own folder replaces the earlier copy; a second take from another
+The uploaded file is never moved, renamed or deleted. A take with old or cut words is not filed, only reported. A new take in the class's own folder, or in a person's upload folder, replaces the earlier copy (kept in voice/_earlier for the upload folders); a second take from another
 class's folder is only reported (28 Dec: B04b's b2 was B04's part 2 read again).
 What was already looked at is kept in Drive <SUBJECT>/_shared/takes_seen.json, so each file is heard once. Run tools/voice/studio/build.py first."""
 import json, subprocess, sys, pathlib, tempfile
@@ -26,7 +26,10 @@ for x in new:
     if dry: continue
     here = x['Path'].split('/')[0]
     if ok and here != c and rc('lsf', f'gd:{T}/{c}/voice/part_{n}.mp3').stdout.strip():
-        print(f'   SECOND TAKE of {k}, found in the folder {here}: the one already filed stays; look which is right'); ok = None
+        if here in ('Priyanka', 'Kishore'):  # both people upload here: a later take is a re-recording and replaces the filed one, which is kept in voice/_earlier
+            if rc('copyto', f'gd:{T}/{c}/voice/part_{n}.mp3', f'gd:{T}/{c}/voice/_earlier/part_{n}_until_{when.replace(":", "")}.mp3').returncode: print('   could not keep the earlier take; next run again'); continue
+            print(f'   RE-RECORDED {k}: replaces the filed take (kept in voice/_earlier). Enhance and check it again')
+        else: print(f'   SECOND TAKE of {k}, found in the folder {here}: the one already filed stays; look which is right'); ok = None
     if ok:
         o = d / f'{c}_part_{n}.mp3'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), *(['-c:a', 'copy'] if x['Name'].endswith('.mp3') or '.' not in x['Name'] else ['-b:a', '128k']), '-f', 'mp3', str(o)], check=True)
         if rc('copyto', str(o), f'gd:{T}/{c}/voice/part_{n}.mp3').returncode: print('   Drive did not take it; next run again'); continue
