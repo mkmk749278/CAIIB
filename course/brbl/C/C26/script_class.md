@@ -42,7 +42,7 @@ N008 · His heirs. And for a child, the parents.
 N009 · And is a bank a service? Your account, your loan?
 > 2 C: "BANKING = a SERVICE under the Act?" · H: 4 s
 
-N010 · Yes, it says so expressly. But if somebody does something for free, or if you hire a cook only for yourself, that isn't a service here.
+N010 · Yes, it says so expressly. But if somebody does something for free, that isn't a service here. And your own cook at home, that's a contract of personal service, and it's out too.
 > 2 C: "✓ banking, insurance, transport, telecom · ✗ free service · ✗ PERSONAL SERVICE contract"
 
 
@@ -123,7 +123,7 @@ N031 · Sixty lakh.
 N032 · The star gets a ban as well. No advertising for one year, and the second time for up to three. Unless he'd checked before whether it's true. An actress cooked with the pot for a month, and has the bills and photos. Later it turns out that the pot is bad. Is she banned?
 > 7 C: "ENDORSER banned: 1 YEAR · again up to 3 YEARS · defence: DUE DILIGENCE · she tested it for a month → ?" · H: 6 s
 
-N033 · No. She had verified the claim beforehand. Who'd test a cooker first, before he smiles? But that's exactly what the law wants.
+N033 · No. She had verified the claim beforehand. And that's exactly what the law wants from her.
 > 7 C: "✗ DUE DILIGENCE protects"
 
 N034 · And the firm that knowingly put the lie on the carton can go to court for it, even to prison. Up to two years the first time, and up to five the next.
@@ -174,7 +174,7 @@ N047 · By the ninth of September. To the National Commission.
 
 ## Six lids
 
-N048 · Six lids. Which one fits?
+N048 · Six quick ones on consumers.
 > 9 S: six steel lids on a shelf
 
 N049 · One. A bus company was three hours late and said nothing. What's that called?
@@ -222,7 +222,7 @@ N061 · Tell Huliyappa three things. Why is he a consumer? Who can be liable? An
 N062 · He's a consumer because he lives on his own work. The factory's liable, and the dealer too, because he drilled into it. And the film star's a matter for the Central Consumer Protection Authority.
 > 10 M: "CONSUMER: for payment, also online · ✗ resale, commercial purpose · ✓ self-employment | 6 RIGHTS | DEFICIENCY · UNFAIR CONTRACT ( terms ) · UNFAIR TRADE PRACTICE ( conduct ), 30 days return | PRODUCT LIABILITY: maker · dealer only if altered, own warranty, maker unknown | COUNCILS advise: Minister 1 a year · State 2 · COLLECTOR 2 | CCPA: recall, refund · ₹10 lakh, again 50 · endorser 1 year, up to 3 · prison 2, again 5 · appeal NATIONAL COMMISSION 30 days"
 
-N063 · Look at one advertisement tonight, and ask, how would I prove that?
+N063 · When you see an advertisement tonight, think, what could they prove of that?
 > 10 C: "Your task: one claim, one question"
 
 N064 · Good, says Huliyappa. But from the film star, I won't get my four thousand back. And my arm hurts. Imran takes a sheet. Then we'll write a complaint, he says. Where do you live?

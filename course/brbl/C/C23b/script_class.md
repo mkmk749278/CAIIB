@@ -21,7 +21,7 @@ N002 · The paper calls it a waterfall. It's come fifteen times. The money runs 
 
 ## The first two steps
 
-N003 · On the uppermost step stand those without whom nothing would've worked. The liquidator with her folder, the auction, and the fresh money that was lent on the way. What's this step called?
+N003 · Section fifty-three gives the order. On the top step stand those without whom nothing would've worked. The liquidator with his folder, the auction, and the fresh money that was lent on the way. What's this step called?
 > 2 C: "STEP 1 = ?" · H: 5 s
 
 N004 · The costs of the process and of the liquidation.
@@ -39,7 +39,7 @@ N007 · No. Both get the same share of what they're owed.
 N008 · But since May twenty twenty-six, there's a limit for the banks. The security was worth fourteen crore, the loan was forty. How much of its loan can the bank claim on this second step?
 > 2 C: "Loan ₹40 crore, security worth ₹14 crore → on STEP 2 with ₹ ? crore" · H: 7 s
 
-N009 · With fourteen. Only as much as the security was worth. The other twenty-six go further down.
+N009 · Fourteen crore. Only as much as the security was worth. The other twenty-six go further down.
 > 2 B: "up to the VALUE OF THE SECURITY: 14 · rest 40 − 14 = 26 → unsecured"
 
 
@@ -54,13 +54,13 @@ N011 · On the fourth, those who lent money without any security. The bank's oth
 N012 · And only now, on the fifth step, somebody comes who usually likes to be right at the front. Who?
 > 3 C: "STEP 5 = ? for 2 years" · H: 5 s
 
-N013 · The State, with its taxes. For the last two years. So does the tax stand before or after somebody who lent money without any security?
+N013 · The Government, with its taxes. For the last two years. So does the tax stand before or after somebody who lent money without any security?
 > 3 C: "GOVERNMENT DUES, 2 years · before or after UNSECURED FINANCIAL CREDITORS?" · H: 6 s
 
 N014 · After them. That's the favourite trap. One more claimant stands on the fifth step too: a bank that sold its security on its own and didn't recover the full amount.
 > 3 C: "AFTER · step 5 also: SHORTFALL of a bank that sold by itself"
 
-N015 · In an older judgment, the State had said, by our law we have a charge, so we belong on the second step, beside the banks. People argued about it for years. Since May twenty twenty-six, that's settled. The State stays on the fifth.
+N015 · In an older judgment, a State Government had said, by our law we have a charge, so we belong on the second step, beside the banks. People argued about it for years. Since May twenty twenty-six, that's settled. The Government stays on the fifth.
 > 4 C: "Old: State with a charge = SECURED CREDITOR? · settled since 26 MAY 2026: STEP 5"
 
 ## The last three
@@ -116,7 +116,7 @@ N030 · Dissolution. The order goes to the Registrar of Companies within seven d
 N032 · Before we take the calculator again, two short points from the syllabus. In old books there's a fast track. Ninety days for small companies, forty-five more at most. It was taken out of the Act on the twenty-sixth of May twenty twenty-six.
 > 6 C: "FAST TRACK process, 90 + 45 days: ✗ omitted 26 MAY 2026"
 
-N033 · In its place there's something new, a process that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. The Act has it, but the Government still has to name the day on which it begins. So if a lender comes today, may he use the fast track, the new one, or neither?
+N033 · In its place there's something new, a process that lenders can start mostly without the tribunal. A hundred fifty days, forty-five more at most. The Act has it, but the Government still has to name the day on which it begins. So if a lender comes today, can he use the fast track, the new one, or neither?
 > 6 C: "New CREDITOR-INITIATED process: 150 + 45 days · enacted, not notified → usable today: old / new / neither?" · H: 7 s
 
 N034 · Neither.
@@ -149,7 +149,7 @@ N041 · Seven.
 
 ## Case: Yelburga Oil Seeds
 
-N042 · Five marks from Yelburga. Yelburga Oil Seeds Limited's been sold for fourteen crore. The costs were two crore. The workmen are owed three crore for the last two years. Kaveramma's bank gave up its security, and is owed twenty-one crore. The security was worth at least that much. The State wants four crore tax for the last two years. Samson lent the firm one crore without any security.
+N042 · Five marks from Yelburga. Yelburga Oil Seeds Limited's been sold for fourteen crore. The costs were two crore. The workmen are owed three crore for the last two years. Kaveramma's bank gave up its security, and is owed twenty-one crore. The security was worth at least that much. The Government wants four crore in tax for the last two years. Samson lent the firm one crore without any security.
 > 8 C: "Case · Yelburga Oil Seeds Limited · sale ₹14 crore · costs ₹2 crore · workmen ₹3 crore · Kaveramma's bank ₹21 crore, security given up, worth ≥ 21 · State ₹4 crore · Samson ₹1 crore unsecured"
 
 N043 · Question one. How much is left after the costs?
@@ -176,7 +176,7 @@ N049 · Question four. And Kaveramma's bank?
 N050 · Ten crore fifty lakh.
 > 8 B: "₹10.50 crore · 1.50 + 10.50 = 12 ✓"
 
-N051 · Question five. Samson, or the State, who'd have been next, if there'd been something left?
+N051 · Question five. Samson, or the Government, who'd have been next, if there'd been something left?
 > 8 C: "5. Unsecured LENDER / STATE → first?" · H: 5 s
 
 N052 · Samson. The fourth step comes before the fifth.
@@ -185,7 +185,7 @@ N052 · Samson. The fourth step comes before the fifth.
 
 ## Six stones
 
-N053 · Pick up six stones and put each one on its step.
+N053 · Six quick ones, then we're through.
 > 9 S: six pebbles on stone steps
 
 N054 · One. The auctioneer's bill. Which step?
@@ -230,10 +230,10 @@ N065 · Preference.
 N066 · Walk down the stairs. What stands on each of the eight steps?
 > 10 C: "STEPS 1 to 8 = ?" · H: 30 s
 
-N067 · Costs. Workmen for twenty-four months, with the banks that gave up their security. Employees for twelve months. Lenders without security. The State for two years, with the banks that fell short. All the rest. Preference shares. Ordinary shares.
+N067 · Costs. Workmen for twenty-four months, with the banks that gave up their security. Employees for twelve months. Lenders without security. The Government for two years, with the banks that fell short. All the rest. Preference shares. Ordinary shares.
 > 10 M: "s. 53 WATERFALL: 1 COSTS · 2 WORKMEN 24 months + SECURED who gave up security ( to its value, 26 May 2026 ) · 3 EMPLOYEES 12 months · 4 UNSECURED LENDERS · 5 GOVERNMENT 2 years + shortfall of banks that sold by themselves · 6 REST, suppliers · 7 PREFERENCE · 8 EQUITY | equal proportion within a step | DISSOLUTION → REGISTRAR 7 days | FAST TRACK 90 + 45 omitted · CREDITOR-INITIATED 150 + 45 not yet in force | VOLUNTARY: no default · majority of directors · 4 weeks · 2/3 creditors 7 days · 1 year · 14 days"
 
-N068 · Draw eight steps on a slip of paper, and put it into your book. Tomorrow you fill them in without looking.
+N068 · Write the eight steps down tomorrow morning without looking. If you get the order right, you've got the marks.
 > 10 C: "Your task: 8 empty steps, tomorrow from memory"
 
 N069 · Shivappa sits down on the sixth step. It's dry and warm from the sun. I've got four hundred bags, he says, and next week I'm paying your bank its next instalment.
