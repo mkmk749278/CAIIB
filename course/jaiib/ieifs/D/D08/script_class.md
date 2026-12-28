@@ -1,6 +1,6 @@
 # D08 · "Three, fifteen and one" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 14 of 14 past questions · last two fresh listeners 8.5 / 8.5 / 9 / 9 and 9 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: D4.4, D4.7 to D4.9 (IPO eligibility, allocation, intermediaries, ASBA, QIP, debentures; netting is in D09).
 - Rule / Edition note (opening card): "JAIIB Indian Economy & Indian Financial System · Module D · May / June 2027 · rules as on 31 December 2026".
 - Story: Tawa Bank, Itarsi: Mythili, Deshraj, Anusuya; customers Nisar and Rukhmini. Case: Bina Commercial Bank, Vidisha: Pranav, Kavita.
@@ -98,7 +98,7 @@ N021 · Now let us see how the shares are divided among three groups of buyers: 
 
 > 1 C: "RETAIL (RII) · NON-INSTITUTIONAL (NII) · INSTITUTIONS (QIB)"
 
-N022 · On the normal road the small ones are protected. At least thirty-five per cent for them.
+N022 · On the normal road small investors are protected. At least thirty-five per cent is kept for them.
 
 > 1 C: "NORMAL ROAD: RETAIL at least 35%"
 
@@ -114,11 +114,11 @@ N025 · Listen to the words at least and at most. Half of the wrong options only
 
 > 1 C: "AT LEAST or AT MOST?"
 
-N026 · Two more conditions before the shares can be traded. At least a thousand people must get shares. And the National Stock Exchange lists only a company with a paid-up capital, the share money its owners have really paid in, of ten crore or more.
+N026 · The shares are divided. Before they can be traded, two more conditions. At least a thousand people must get shares. And the National Stock Exchange lists only a company with a paid-up capital, the share money its owners have really paid in, of ten crore or more.
 
 > 1 C: "At least 1,000 allottees · NSE: paid-up capital at least Rs 10 CRORE"
 
-N027 · Now the price. It has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
+N027 · And at what price? That has a rule too, and you know it from the last class. The top of the price band may be at most twenty per cent above the bottom. A band from one hundred may go up to one hundred and twenty, not more.
 
 > 1 C: "PRICE BAND: highest price at most 120% of the lowest · 100 to 120"
 
@@ -156,7 +156,7 @@ N035 · To keep the price steady after listing.
 
 ## The people around the table
 
-N036 · Nisar cannot do this alone. First he needs a merchant banker, registered with SEBI, who leads everything.
+N036 · So many rules, and Nisar cannot do all this alone. First he needs a merchant banker, registered with SEBI, who leads everything.
 
 > 1 C: "MERCHANT BANKER = LEAD MANAGER, registered with SEBI"
 
@@ -180,13 +180,13 @@ N041 · The issue closes, and Nisar has the money. Who checks whether he really 
 
 > 1 C: "Who checks the use of the money?"
 
-N042 · If the new money is over a hundred crore, a monitoring agency must do it. It is a rating agency registered with SEBI, and it reports every quarter. Earlier it was a bank.
+N042 · If the new money is over a hundred crore, a monitoring agency must do it. It is a credit rating agency registered with SEBI, and it reports every quarter. Earlier it was a bank.
 
 > 1 C: "FRESH ISSUE over Rs 100 CRORE → MONITORING AGENCY = CREDIT RATING AGENCY (old: banks, Rs 500 crore) · QUARTERLY report"
 
-N043 · Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count.
+N043 · Only the new money counts. If old owners sell their shares at the same time, this is an offer for sale, and it does not count. And if the whole issue is only such a sale by old owners, the rule that at most half of the assets may be cash does not apply either.
 
-> 1 C: "OFFER FOR SALE: old owners sell, NOT counted"
+> 1 C: "OFFER FOR SALE: old owners sell, NOT counted · pure offer for sale: no 50% cash limit"
 
 N044 · And where are the shares finally kept? In a depository. You never talk to it yourself, only to its agent, called a depository participant, for example our bank.
 
@@ -310,7 +310,7 @@ N072 · He can. He borrows it. A long-term loan that a company takes from many i
 
 > 1 C: "DEBENTURE: a long-term LOAN from investors · interest + repayment"
 
-N073 · But read the paper well, for there are two kinds. A convertible debenture can be changed into shares later, so the lender may still become an owner.
+N073 · But he must look carefully, for there are two kinds. A convertible debenture can be changed into shares later, so the lender may still become an owner.
 
 > 1 C: "CONVERTIBLE: can become SHARES later"
 
@@ -406,7 +406,7 @@ N095 · Fifteen per cent of the issue.
 
 > 1 C: "15%"
 
-N096 · Fourth. From which amount of new money is a monitoring agency needed?
+N096 · Fourth. Above what amount of new money is a monitoring agency needed?
 
 > 1 C: "4. Monitoring agency: over?" · H: 6 s
 
