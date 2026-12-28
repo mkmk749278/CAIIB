@@ -62,7 +62,7 @@ How do we bring order into forty ratios? There are two ways. The old one asks on
 
 Both in the balance sheet, then it is a balance sheet ratio. Current assets and current liabilities, for example.
 
-Both in the profit and loss account, like profit and sales. A profit and loss ratio.
+When both figures come from the profit and loss account, like profit and sales, we call it a profit and loss ratio.
 
 And if one figure comes from the balance sheet and the other from the profit and loss account, that is a composite ratio: sales from one statement, stock from the other.
 
@@ -112,7 +112,7 @@ It lets you compare a small shop with a large one. It helps you to plan. And it 
 
 But it shows only the fever, not the illness.
 
-Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio.
+Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, which pools commercial property, its board must fix its own minimum debt service coverage ratio.
 
 The Reserve Bank does not give one number for everybody.
 
@@ -164,7 +164,7 @@ Someone who buys a share looks at the return on equity and at the price-earnings
 
 And the owner inside looks at the turnover of stock and the operating ratio, for these she can change herself.
 
-Similarly, when a bank lends to a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans.
+And when a bank lends to a specialised borrower like a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans.
 
 Now let us test these rules at a branch between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks.
 
@@ -214,7 +214,7 @@ Which five questions can a ratio answer? (pause 13 seconds)
 
 Liquidity, solvency, activity, profitability and market value.
 
-And can you name any two limits that ratios have? (pause 9 seconds)
+And can you name any two limitations that ratios have? (pause 9 seconds)
 
 Window dressing, and old prices.
 

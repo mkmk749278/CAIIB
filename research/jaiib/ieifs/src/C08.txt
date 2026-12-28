@@ -19,7 +19,7 @@ So we count Ratan's three hundred coins. It takes a while, and Deshraj does it w
 A customer wants to put five thousand rupees in coins into his account. Up to how much must we take? || Rs 5,000 in coins, for deposit: how much must we take? || 6
 All of it. || ALL OF IT
 ## Who makes the money?
-Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times. || SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES
+Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times. || SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES
 But there is one small note that is not from it. The one rupee note. It is made by the government, and so are all the coins. || Re 1 NOTE and COINS: GOVERNMENT OF INDIA (Finance Ministry)
 They only go through the Reserve Bank's hands on their way to you. || Put into circulation through RBI
 Look closely at a one rupee note. It carries the signature of the finance secretary, and not the governor. || Re 1 note: signed by the FINANCE SECRETARY
@@ -85,7 +85,7 @@ And a family of companies that belong together may get at most one quarter, twen
 Our Tier one capital is a thousand crore. How much may one borrower get? || TIER 1 = Rs 1,000 CRORE · one borrower: ? || 10
 One fifth, two hundred crore. || 200 CRORE
 ## Morena, Chambal Mercantile Bank
-Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer. || Chambal Mercantile Bank, Morena
+Now let us test these rules at another branch in Morena, where Manoj handles four customers during a busy week. || Chambal Mercantile Bank, Morena
 A bus conductor brings two thousand five hundred rupees in five rupee coins, for his account. Does Manoj take them? || Rs 2,500 in coins, for the account? || 6
 Yes, all of them. || YES
 A woman has burnt a note in the oven, and says, the law gives me a new one. Is that right? || "The law gives me a new note": right? || 6

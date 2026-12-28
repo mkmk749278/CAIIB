@@ -160,7 +160,7 @@ N036 · FIMMDA.
 
 ## Mr Wadhwa's account
 
-N037 · He is through. Look at the screen. RBI Retail Direct, since twenty twenty-one.
+N037 · Meanwhile, Mr Wadhwa has finished opening his account: RBI Retail Direct, which started in twenty twenty-one.
 
 > 1 C: "RBI RETAIL DIRECT SCHEME, 2021"
 
@@ -238,7 +238,7 @@ N055 · So both move together. If the government's interest rate, or yield, goes
 
 > 1 C: "Government and corporate yields: POSITIVE correlation"
 
-N056 · To keep the market transparent, whenever two traders deal in such a corporate bond, they must report the trade to the stock exchange within fifteen minutes.
+N056 · To keep the market transparent, whenever two traders strike a corporate bond deal directly with each other, they must report the trade to the stock exchange within fifteen minutes.
 
 > 1 C: "Trades reported within 15 MINUTES, to stock exchanges"
 
@@ -342,7 +342,7 @@ N080 · No.
 
 ## Silchar, Barak Valley Bank
 
-N081 · Now let us leave Mr Wadhwa typing for a minute and test these rules at Barak Valley Bank in Silchar, with a retired doctor's questions and a primary dealer's balance sheet.
+N081 · Now let us leave Mr Wadhwa at his account for a minute and test these rules at Barak Valley Bank in Silchar, with a retired doctor's questions and a primary dealer's balance sheet.
 
 > 1 C: "Barak Valley Bank, Silchar"
 
@@ -438,7 +438,7 @@ N103 · A hundred and fifty per cent of its net owned fund.
 
 > 1 C: "150% of NET OWNED FUND"
 
-N104 · All these papers have one thing in common, somebody must pay back. Nisar listens at the door with oil on his hands. His workshop shall become a factory.
+N104 · All these papers have one thing in common, somebody must pay back. Nisar listens at the door with oil on his hands. His workshop is going to become a factory.
 
 > 1 C: "Every bond must be paid back"
 

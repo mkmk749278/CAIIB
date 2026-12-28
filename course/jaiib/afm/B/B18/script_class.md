@@ -98,7 +98,7 @@ N021 · So we need helpers. One person types the entry, and another person check
 
 > 1 C: "MAKER-CHECKER: two persons"
 
-N022 · And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail.
+N022 · And the machine writes a diary showing who changed what, when, and what the old value was. This diary is called the audit trail.
 
 > 1 C: "AUDIT TRAIL: user · time · OLD value · NEW value"
 
@@ -110,7 +110,7 @@ N024 · In the audit trail.
 
 > 1 C: "AUDIT TRAIL"
 
-N025 · A wrong account code. Which kind of error is it?
+N025 · Entering a wrong account code, which kind of error is that?
 
 > 1 C: "WRONG ACCOUNT CODE: which error?" · H: 6 s
 
@@ -250,7 +250,7 @@ N057 · And what travels to your phone travels in a secret code, encrypted. You 
 
 > 1 C: "WEB: HTTPS, encrypted (TLS)"
 
-N058 · A branch in Tenkasi and the data centre in Mumbai. Which net?
+N058 · Connecting a branch in Tenkasi to the data centre in Mumbai, which network is that?
 
 > 1 C: "Tenkasi ↔ Mumbai: LAN, MAN or WAN?" · H: 6 s
 
@@ -266,7 +266,7 @@ N061 · A payment is posted at once, in real time. But some work waits for the n
 
 > 1 C: "REAL TIME: customer transactions ↔ BATCH: grouped work"
 
-N062 · The night work is called end of day. And in the morning the date is changed, beginning of day.
+N062 · The night work is called end of day. And in the morning, changing the date to start the new working day is called beginning of day.
 
 > 1 C: "EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY"
 
@@ -278,7 +278,7 @@ N064 · The bank also keeps internal accounts for temporary or open items, such 
 
 > 1 C: "OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)"
 
-N065 · And watch out for one tricky exam question: opening these internal accounts on screen does not always require a separate reference number.
+N065 · And watch out for one tricky exam question: when you open these internal accounts on screen in core banking, the system does not always ask for a separate reference number.
 
 > 1 C: "recalled answer: none of these needs one fixed reference number for access"
 

@@ -32,7 +32,7 @@ Gross profit is net sales minus cost of goods sold. Keep that formula in mind fo
 Mr Sharma has opening stock fifty thousand, purchases eighty thousand, closing stock forty-five thousand. He sold for one lakh ten thousand. || Opening 50,000 · purchases 80,000 · closing 45,000 · sales 1,10,000
 His gross profit? || GROSS PROFIT? || 14
 Twenty-five thousand. The goods cost him eighty-five thousand. || 1,10,000 − 85,000 = Rs 25,000
-Now with wages and fuel. Opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, fuel fifteen thousand. || Opening 17,000 · purchases 52,000 · wages 46,500 · fuel 15,000
+Now try one with wages and fuel, which are both direct expenses: opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, and fuel fifteen thousand. || Opening 17,000 · purchases 52,000 · wages 46,500 · fuel 15,000
 All of this together makes how much? || Together? || 13
 One lakh thirty thousand five hundred. || Rs 1,30,500
 On the other side of the trading account, we put sales of one lakh forty-five thousand and closing stock of twenty-five thousand. Together, that makes one lakh seventy thousand. || sales 1,45,000 + closing 25,000 = 1,70,000
@@ -46,7 +46,7 @@ What did she really earn? || NET PROFIT? || 11
 One lakh thirty-five thousand. || 2,50,000 + 25,000 − 1,40,000 = Rs 1,35,000
 Sankari is silent for a moment. Then she writes the number on her palm. || Rs 1,35,000
 Gross profit, plus other income, minus indirect expenses. || NET PROFIT = GROSS PROFIT + OTHER INCOME − INDIRECT EXPENSES
-A bigger one. Sales five lakh, cost of goods two lakh fifty thousand, running expenses one lakh twenty thousand, interest ten thousand, other income eight thousand. || Sales 5,00,000 · COGS 2,50,000 · operating expenses 1,20,000 · interest 10,000 · other income 8,000
+Try a bigger net profit sum: sales are five lakh, cost of goods is two lakh fifty thousand, running expenses are one lakh twenty thousand, interest is ten thousand, and other income is eight thousand. || Sales 5,00,000 · COGS 2,50,000 · operating expenses 1,20,000 · interest 10,000 · other income 8,000
 Net profit? || NET PROFIT? || 16
 One lakh twenty-eight thousand. || 2,50,000 − 1,20,000 − 10,000 + 8,000 = Rs 1,28,000
 Now watch a classic exam trap: goods bought for fifty thousand, sold for sixty thousand, and indirect expenses of ten thousand. Gross profit is ten thousand, so what is the net profit? || Bought 50,000 · sold 60,000 · expenses 10,000: net profit? || 9
@@ -104,4 +104,4 @@ The sales. || SALES = 100
 Sankari still looks at her palm. Not bad, says Zakira, but for ten lakh I need more than one woman with a good heart. || a loan of ten lakh: only ONE person behind it?
 If you break your leg tomorrow, who runs the business? Who signs? Who pays us? || What if she cannot work?
 Then we make a company, says Marimuthu, as if it were tea. Zakira looks at him. Which kind? || WHICH KIND of company?
-Wipe your palm later. || What does a company change?
+Keep that profit figure on your palm for now, we will answer Zakira's question next time. || What does a company change?

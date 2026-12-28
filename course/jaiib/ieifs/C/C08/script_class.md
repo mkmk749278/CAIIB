@@ -54,7 +54,7 @@ N010 · All of it.
 
 ## Who makes the money?
 
-N011 · Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two, which has been asked many times.
+N011 · Now, who issues our currency notes? The Reserve Bank, you might say, and that is nearly right. It is the central bank, it works for the country and not for profit. It alone may issue the bank notes of India, under section twenty-two of the Reserve Bank of India Act, which has been asked many times.
 
 > 1 C: "SECTION 22: RBI has the SOLE RIGHT to issue BANK NOTES"
 
@@ -304,7 +304,7 @@ N069 · One fifth, two hundred crore.
 
 ## Morena, Chambal Mercantile Bank
 
-N070 · Now we use these rules in another branch, in Morena, where it is a busy week. Four people come to Manoj, and Shaheen lets him answer.
+N070 · Now let us test these rules at another branch in Morena, where Manoj handles four customers during a busy week.
 
 > 1 C: "Chambal Mercantile Bank, Morena"
 

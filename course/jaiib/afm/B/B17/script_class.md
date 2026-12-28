@@ -146,7 +146,7 @@ N032 · Stage two.
 
 ## What must be hidden
 
-N033 · Now from showing to hiding. A strange young man came yesterday and asked Isakki for the wifi password. Isakki gave him tea, and nothing else.
+N033 · That finishes what a bank must show to the market. Now we shift to the second half of the chapter, protecting bank systems and customer data. A strange young man came yesterday and asked Isakki for the wifi password, and Isakki gave him tea and nothing else.
 
 > 1 C: "protect the bank's DATA"
 
@@ -244,11 +244,11 @@ N056 · Next, how does money move electronically across these channels? You need
 
 > 1 C: "NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement"
 
-N057 · RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty.
+N057 · RTGS settles payments at once, one by one, for large sums from two lakh upwards, and it has run day and night since December twenty twenty.
 
 > 1 C: "RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020"
 
-N058 · And IMPS, at once too, for up to five lakh.
+N058 · IMPS also settles payments at once, for amounts up to five lakh.
 
 > 1 C: "IMPS: at once, up to Rs 5 LAKH"
 
@@ -264,7 +264,7 @@ N061 · With electronic banking, customers must also beware of two common scams.
 
 > 1 C: "PHISHING: false mail or link · VISHING: false phone CALL"
 
-N062 · And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest?
+N062 · And remember the little lock on a web page, HTTPS: it proves the line is encrypted, but does it prove the page is honest?
 
 > 1 C: "HTTPS: proves an honest page?" · H: 7 s
 

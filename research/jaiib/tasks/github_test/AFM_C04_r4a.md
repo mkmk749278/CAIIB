@@ -42,7 +42,7 @@ Can you pay the garlic dealer with jars? No, she says, he has enough pickles.
 
 There lies the whole class of today. Two ratios, almost the same. One counts the jars, the other does not. And from these two the paper makes more sums than from anything else in ratios.
 
-What will turn into money within a year? Cash, the bank account, the debtors, the stock. Current assets. In her case six lakh.
+What will turn into money within a year? Cash, the bank account, the debtors, and the stock. Together these are current assets, and in her case they total six lakh.
 
 And what must be paid within a year? The dealer, the overdraft, the bills. Current liabilities, three lakh.
 
@@ -154,7 +154,7 @@ And the assets? (pause 8 seconds)
 
 One lakh.
 
-And the last form. Ratio one point three three, liabilities fifteen thousand. One point three three is four thirds. What is the working capital? (pause 13 seconds)
+And here is the last type: current ratio is one point three three, which is four thirds, and liabilities are fifteen thousand. What is the working capital? (pause 13 seconds)
 
 Five thousand. The assets are twenty thousand.
 
@@ -174,7 +174,7 @@ Now one lakh fifty thousand stands against fifty thousand. What is the ratio? (p
 
 Three. It went up.
 
-And the working capital? Before one lakh, afterwards one lakh. Unchanged.
+And what about the working capital? It was one lakh before, and it is still one lakh afterwards, unchanged.
 
 But this works only if the ratio was above one. If it was below, paying makes it worse.
 
@@ -194,7 +194,7 @@ The quick ratio? (pause 12 seconds)
 
 One point three seven five.
 
-Another dealer. Current ratio two, liabilities eighty thousand. The current assets? (pause 8 seconds)
+Take another dealer with a current ratio of two and liabilities of eighty thousand. What are his current assets? (pause 8 seconds)
 
 One lakh sixty thousand.
 

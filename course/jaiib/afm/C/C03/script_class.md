@@ -66,7 +66,7 @@ N013 · Both in the balance sheet, then it is a balance sheet ratio. Current ass
 
 > 1 C: "both from the BALANCE SHEET: current ratio, debt-equity"
 
-N014 · Both in the profit and loss account, like profit and sales. A profit and loss ratio.
+N014 · When both figures come from the profit and loss account, like profit and sales, we call it a profit and loss ratio.
 
 > 1 C: "both from the PROFIT AND LOSS: gross profit, net profit ratio"
 
@@ -170,7 +170,7 @@ N038 · But it shows only the fever, not the illness.
 
 > 1 C: "shows SYMPTOMS, not CAUSES"
 
-N039 · Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio.
+N039 · Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, which pools commercial property, its board must fix its own minimum debt service coverage ratio.
 
 > 1 C: "lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark"
 
@@ -278,7 +278,7 @@ N064 · And the owner inside looks at the turnover of stock and the operating ra
 
 > 1 C: "MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital"
 
-N065 · Similarly, when a bank lends to a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans.
+N065 · And when a bank lends to a specialised borrower like a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans.
 
 > 1 C: "loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY"
 
@@ -384,7 +384,7 @@ N089 · Liquidity, solvency, activity, profitability and market value.
 
 > 1 C: "LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET"
 
-N090 · And can you name any two limits that ratios have?
+N090 · And can you name any two limitations that ratios have?
 
 > 1 C: "two LIMITS?" · H: 9 s
 

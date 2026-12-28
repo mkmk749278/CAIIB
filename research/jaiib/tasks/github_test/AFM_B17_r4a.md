@@ -100,7 +100,7 @@ A loan is still paid on time, but the borrower's biggest customer is bankrupt, a
 
 Stage two.
 
-Now from showing to hiding. A strange young man came yesterday and asked Isakki for the wifi password. Isakki gave him tea, and nothing else.
+That finishes what a bank must show to the market. Now we shift to the second half of the chapter, protecting bank systems and customer data. A strange young man came yesterday and asked Isakki for the wifi password, and Isakki gave him tea and nothing else.
 
 Good. Three words describe what he has protected. Confidentiality, nobody sees what he should not see.
 
@@ -148,9 +148,9 @@ What it is good at is speed. You open the account in minutes, without a branch, 
 
 Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day.
 
-RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty.
+RTGS settles payments at once, one by one, for large sums from two lakh upwards, and it has run day and night since December twenty twenty.
 
-And IMPS, at once too, for up to five lakh.
+IMPS also settles payments at once, for amounts up to five lakh.
 
 A customer wants to send twelve lakh, and it must be there in a minute. Which one? (pause 7 seconds)
 
@@ -158,7 +158,7 @@ RTGS.
 
 With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing.
 
-And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest? (pause 7 seconds)
+And remember the little lock on a web page, HTTPS: it proves the line is encrypted, but does it prove the page is honest? (pause 7 seconds)
 
 No. A thief can buy a lock too.
 
