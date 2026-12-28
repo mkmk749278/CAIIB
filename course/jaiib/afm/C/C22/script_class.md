@@ -1,6 +1,6 @@
 # C22 · "Is the machine worth it?" · CLASS EDITION (c1, with cue sheet)
 
-- Status: draft for the listeners
+- Status: **c1.1 LOCKED (28 Dec 2026)** · 42 of 42 past questions · last two fresh listeners 8 / 8 / 9 / 9 and 8 / 9 / 9 / 9 (clarity, flow, exam, keep watching)
 - Syllabus: C7.1 (capital budgeting: payback, accounting rate of return, NPV, IRR, profitability index).
 - Rule / Edition note (opening card): "JAIIB Accounting & Financial Management for Bankers · Module C · May / June 2027 · rules as on 31 December 2026". General knowledge of financial management; every sum solved in two ways, on a basic calculator.
 - Story: Kuttalam: Sankari, Marimuthu, a salesman from Coimbatore, Ponnusamy, Thenmozhi, aunt Valliammai. Case: Ponnaniyar Bank, Manapparai: Anbarasi, Rafeek.
@@ -36,7 +36,7 @@ N006 · You cannot easily reverse it. If you try to sell the machine after a mon
 
 > 1 C: "hard to REVERSE, only with a heavy loss"
 
-N007 · How many limes to keep in store is not such a decision. That belongs to the working capital.
+N007 · How many limes to keep in store is not a capital budgeting decision, that is day-to-day working capital.
 
 > 1 C: "INVENTORY level = WORKING CAPITAL, not capital budgeting"
 
@@ -218,7 +218,7 @@ N050 · The factors are zero point nine zero nine, zero point eight two six, and
 
 > 1 C: "0.909 · 0.826 · 0.751"
 
-N051 · Twenty-seven thousand two hundred and seventy. Thirty-three thousand and forty. Thirty-seven thousand five hundred and fifty.
+N051 · That gives twenty-seven thousand two hundred and seventy for the first year, thirty-three thousand and forty for the second, and thirty-seven thousand five hundred and fifty for the third.
 
 > 1 C: "27,270 · 33,040 · 37,550 = 97,860"
 
@@ -322,7 +322,7 @@ N075 · But the IRR tells you the price. At fifteen per cent everything together
 
 > 1 C: "at the IRR: PRESENT VALUE = PRICE"
 
-N076 · The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Those two factor sums are three point six nine five nine and three point three five two two, so the difference is zero point three four three seven.
+N076 · The project brings fifty-five thousand times the five-year annuity factor at eleven per cent, and it costs fifty-five thousand times the five-year annuity factor at fifteen per cent. Instead of multiplying twice, just subtract those two factors, three point six nine five nine minus three point three five two two gives zero point three four three seven.
 
 > 1 C: "3.6959 − 3.3522 = 0.3437"
 
@@ -336,7 +336,7 @@ N078 · There is a close cousin of NPV called the profitability index. Instead o
 
 > 1 C: "PROFITABILITY INDEX, PI = PRESENT VALUE of inflows ÷ OUTLAY"
 
-N079 · Six lakh by five lakh is one point two. Above one means, accept.
+N079 · If the present value is six lakh and the cost is five lakh, six lakh divided by five lakh gives one point two, and any index above one means accept.
 
 > 1 C: "6,00,000 ÷ 5,00,000 = 1.2 > 1 → ACCEPT"
 
@@ -374,7 +374,7 @@ N087 · And if the cash flow turns negative again in later years, say for a big 
 
 > 1 C: "unusual cash flows → several IRRs"
 
-N088 · What if two mutually exclusive machines have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure to compare them, called the equivalent annual annuity.
+N088 · What if you can pick only one of two machines, mutually exclusive choices, and they have unequal lives, say three years versus five years? Then you convert each NPV into a yearly figure called the equivalent annual annuity to compare them.
 
 > 1 C: "UNEQUAL LIVES → EQUIVALENT ANNUAL ANNUITY, or replacement chain"
 

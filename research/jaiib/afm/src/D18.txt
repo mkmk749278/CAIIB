@@ -15,7 +15,7 @@ More than twenty past questions ask for just this point, and most of them are sm
 Six thousand rupees of rent, twenty rupees from each jar. How many jars? || 6,000 ÷ 20 = ? || 9
 Three hundred. || 300 JARS
 At the three hundredth jar the rent is paid. She has gained nothing, and she has lost nothing. This is the break-even point. || BREAK-EVEN POINT: NO PROFIT, NO LOSS
-At that point, total sales equal all costs put together, both fixed and variable. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
+At that point, total sales equal all costs put together, both fixed costs like rent that stay the same, and variable costs like mangoes that rise with every jar. || TOTAL SALES = TOTAL COST, FIXED + VARIABLE
 In other words, that twenty rupees left from each jar, which we call contribution, equals the fixed cost. || CONTRIBUTION = FIXED COST
 So the first formula for break-even in units is what we have just done: fixed cost divided by contribution per unit. || BREAK-EVEN in UNITS = FIXED COST ÷ CONTRIBUTION per UNIT
 Not divided by the selling price. Suppose each jar sells for fifty rupees. All fifty do not go towards rent, because thirty rupees go towards mangoes and labour, leaving twenty. || not ÷ PRICE ✗
@@ -48,7 +48,7 @@ Six lakh rupees. Ten thousand pieces, times sixty. || 2,00,000 ÷ 20 = 10,000 ×
 Find the units first here. The P/V ratio would be thirty-three point three three per cent, which gives an awkward decimal. || crooked RATIO: go via the UNITS
 Now one with four costs. Factory overheads, meaning general factory running costs, are ten thousand, and selling overheads are fifteen thousand, both fixed. For each piece, variable cost is fifteen rupees for making and five for selling, and the selling price is twenty-five. || FIXED 10,000 + 15,000 · VARIABLE 15 + 5 · PRICE 25
 First add the fixed costs together and the variable costs together. How many pieces is that? || UNITS? || 16
-Five thousand. Twenty-five thousand, divided by five. || 25,000 ÷ 5 = 5,000
+Five thousand. Fixed cost is ten thousand plus fifteen thousand, which is twenty-five thousand; variable cost is fifteen plus five, which is twenty; so contribution is twenty-five minus twenty, or five rupees, and twenty-five thousand divided by five is five thousand. || 25,000 ÷ 5 = 5,000
 And the sixth. An app costs forty thousand to build. Each download brings five rupees and costs two. How many downloads? || FIXED 40,000 · PRICE 5 · VARIABLE 2: DOWNLOADS? || 14
 Thirteen thousand three hundred and thirty-three, and a little more. To cover everything you need one more, thirteen thousand three hundred and thirty-four. || 40,000 ÷ 3 = 13,333.33 → full cover: 13,334 · options often 13,333
 ## Backwards
@@ -62,7 +62,7 @@ And if you want a certain profit, you treat it like one more rent: fixed cost pl
 Sankari wants two thousand rupees a month for herself. Six and two are eight thousand. How many jars? || (6,000 + 2,000) ÷ 20 = ? || 10
 Four hundred. || 400 JARS
 ## Two lines that cross
-Thenmozhi draws it on a page. Below, the number of jars. On the left, the rupees. || BREAK-EVEN CHART: JARS → · RUPEES ↑
+Now let us see this same break-even point as a chart. Thenmozhi draws it on a page: along the bottom, the number of jars, and up the left side, the rupees. || BREAK-EVEN CHART: JARS → · RUPEES ↑
 One line starts at zero and climbs steeply. These are the sales. || SALES LINE: from 0
 The other starts at six thousand, because the rent is there from the beginning, and climbs more gently. That is the total cost. || TOTAL COST LINE: from 6,000
 At three hundred jars they cross. On the left of it is loss, on the right profit. || they CROSS at 300 · left LOSS, right PROFIT
@@ -84,7 +84,7 @@ That second one has been asked four times. A maker of school bags sees no change
 Here are three statements. A higher cost raises the point. It does not depend on how much you sell. A higher profit brings it down. Which one is wrong? || 1. COST ↑ → HIGHER · 2. not from SALES · 3. PROFIT ↑ → LOWER: WRONG? || 14
 The third. The profit at that point is always zero, and it moves nothing. || 3 is WRONG
 ## What we have silently assumed
-Ponnusamy has listened and shakes his head. In real life it is not so smooth. || real life is not so SMOOTH
+Now let us pause and ask what assumptions we made here. Ponnusamy has been listening and shakes his head: in real life, it is not so smooth. || real life is not so SMOOTH
 He is right. We have assumed that every cost is either fixed or variable. || costs: FIXED or VARIABLE
 We also assume that the selling price and variable cost per piece do not change, that the product mix, the share of different items sold, stays the same, and that everything made is also sold. || PRICE, UNIT COST constant · SAME MIX · MADE = SOLD
 Still, it is very useful for setting prices, planning the year's budget, and deciding staff bonuses. || USES: PRICING · PROFIT PLANNING · INCENTIVES
@@ -102,7 +102,7 @@ Five thousand. || 5,000
 The mill can grind four thousand packets a year. What do you say to him? || CAPACITY 4,000: ? || 10
 He covers his costs, but he does not reach the profit he needs. The plan must be changed first. || over BREAK-EVEN, under his TARGET
 ## Five questions, the way the paper asks them
-Sulaiman puts a drumstick on her desk as a present, she gives it back, and we take five questions, the way the paper asks them. First. What is the break-even point? || 1. BREAK-EVEN POINT = ? || 9
+With Sulaiman's loan plan settled, let us wrap up with five quick exam-style questions. First, what is the break-even point? || 1. BREAK-EVEN POINT = ? || 9
 Where total revenue equals total cost. || TOTAL REVENUE = TOTAL COST
 Second. Price fifty, variable cost thirty, fixed cost six lakh. How many units? || 2. PRICE 50 · VARIABLE 30 · FIXED 6,00,000: ? || 13
 Thirty thousand. || 6,00,000 ÷ 20 = 30,000
@@ -114,7 +114,7 @@ Fifth. The P/V ratio is thirty per cent, selling price is fifty, and fixed cost 
 Four thousand. || 60,000 ÷ 15 = 4,000
 ## From memory
 The wall with the strokes is full. || M: FIXED COST ÷ CONTRIBUTION per unit = UNITS · FIXED COST ÷ P/V = RUPEES → TARGET: + PROFIT on top → CHART: lines cross, WIDE ANGLE good → UP with COST, DOWN with PRICE, NO effect: SALES, SHARE PRICE
-The two formulas, in units and in rupees. How do they go? || BREAK-EVEN: UNITS = ? · RUPEES = ? || 14
+Before we close, recall both main formulas, break-even in units, and break-even in rupees. What are they? || BREAK-EVEN: UNITS = ? · RUPEES = ? || 14
 Fixed cost by contribution per unit. And fixed cost by P/V ratio. || F ÷ C per UNIT · F ÷ P/V
 Which three things move the point? || what MOVES it: 3? || 10
 Fixed cost, variable cost per piece, and price. || FIXED COST · VARIABLE COST · PRICE
