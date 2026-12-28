@@ -128,7 +128,6 @@ window.C02B_CHAPTERS[4] = [
     ],
     "calc": {
       "t": 779.164,
-      "maxDecimals": 2,
       "presses": [
         {
           "t": 779.224,
