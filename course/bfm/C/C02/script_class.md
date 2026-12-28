@@ -42,7 +42,7 @@ N010 · Three rungs sit here by tenor. Call Money is unsecured borrowing or lend
 N011 · Notice Money is unsecured funds for two to fourteen days, inclusive. Term Money is fifteen days up to one year.
 > 1 S: rung 2 "Notice · 2–14 days" [F2] · 2 S: rung 3 "Term · 15 days–1 year" [F3] · 3 B: underline "unsecured" [F12]
 
-N012 · Back to our four p.m. scene. Call Money and Notice Money are restricted strictly to banks and standalone Primary Dealers, specialist dealers authorised by RBI to underwrite government bonds.
+N012 · Back to Deccan Bank and its five hundred crore. Call Money and Notice Money are restricted strictly to banks and standalone Primary Dealers, specialist dealers authorised by RBI to underwrite government bonds.
 > 1 C: card "Call / Notice: SCBs (excl. LABs) · SFBs · RRBs · co-op banks · PBs · standalone PDs" [F4]
 
 N013 · Term Money opened wider on thirty November twenty twenty-six: All India Financial Institutions, or AIFIs like NABARD and SIDBI, and most Non-Banking Financial Companies, or NBFCs, may now both borrow and lend there.
@@ -54,7 +54,7 @@ N013a · Companies may lend in Term Money, but never borrow. Payments Banks may 
 N014 · So Deccan Bank borrows overnight in Call Money. Godavari Textiles cannot enter Call Money, yet it may lend its three-month surplus in Term Money.
 > 1 G: rung 1 glows · 2 B: strike "Godavari Textiles" off the Call rung; arrow to the Term rung "lend ✓" [F4]
 
-N015 · Many officers assume interbank lending is risk-free because both sides are regulated banks. Wrong: because Call, Notice, and Term Money carry zero collateral, the lender takes direct counterparty credit risk.
+N015 · Do not assume interbank lending is risk-free just because both sides are regulated banks: Call, Notice, and Term Money carry zero collateral, so the lender takes direct counterparty credit risk.
 > 1 N: thought bubble "interbank = risk-free?" · 2 B: strike it · 3 N: "unsecured → counterparty credit risk" [F12]
 
 N017 · To contain that risk, RBI sets borrowing limits, and it updated the entire table on thirty November twenty twenty-six.
@@ -111,7 +111,7 @@ N030 · Nine hundred crore rupees: four hundred times two point two five, which 
 N031 · Three operational rules close this rung. Deals struck outside NDS Call, the Negotiated Dealing System for Call Money, must be reported there within fifteen minutes.
 > 1 N: "NDS-CALL membership for all · OTC deals reported ≤ 15 min" [F13]
 
-N031a · Financial Benchmarks India Limited, or FBIL, publishes overnight MIBOR, the Mumbai Interbank Outright Rate, from NDS Call trades; that rate also serves as the floating leg in India's Overnight Index Swaps, contracts where banks swap a fixed rate for the daily overnight rate.
+N031a · Financial Benchmarks India Private Limited, or FBIL, publishes overnight MIBOR, the Mumbai Interbank Outright Rate, from NDS Call trades; that rate also serves as the floating leg in India's Overnight Index Swaps, contracts where banks swap a fixed rate for the daily overnight rate.
 > 1 C: "Overnight MIBOR: FBIL, from NDS-Call trades · floating leg of OIS"
 
 N032 · Deals rarely cancel. Notice or Term deals may end early at an agreed price; Term only after fourteen days.
@@ -248,7 +248,7 @@ N059 · T plus zero or T plus one, settled on Delivery versus Payment.
 N059a · Third, which older instrument did TREPS replace in twenty eighteen?
 > 1 N: "Third which older instrument did" · H: 4 s
 
-N060 · CBLO. On the secured side, then: market repo runs one day to one year on Delivery versus Payment, never against related-entity securities; Municipal bonds carry a minimum two percent haircut; and TREPS replaced CBLO.
+N060 · CBLO. So on the secured side, market repo runs one day to one year on Delivery versus Payment, never against related-entity securities; Municipal bonds carry a minimum two percent haircut; and TREPS replaced CBLO.
 > 1 N: "CBLO ✓" · 2 S: chapter summary card fills; previous notes dim [F21, F23, F28]
 
 ## Chapter 3 · Commercial Paper and Certificate of Deposit
@@ -280,7 +280,7 @@ N067a · Co-operative societies and Limited Liability Partnerships, or LLPs, may
 N068 · General trusts are not eligible, and every fund-based credit facility the issuer holds from banks, AIFIs, and NBFCs must be classified as Standard.
 > 1 N: "Facilities (banks/AIFIs/NBFCs) = Standard" [F30]
 
-N068a · Older notes still quote a four-crore tangible net worth and a sanctioned working-capital limit for CP issuers. Today's rules have no such floor for companies: the one hundred crore net worth applies to co-ops, LLPs, and certain statutory bodies, while every fund-based facility must be Standard.
+N068a · Older notes still quote a four-crore tangible net worth and a sanctioned working-capital limit for CP issuers. Today's rules have no such floor for companies: the one hundred crore net worth applies to co-ops, LLPs, and other bodies set up by a law, while every fund-based facility must be Standard.
 > 1 T: "CP issuer needs ₹4 cr TNW + WC limit ✗ (old) · ₹100 cr net worth: co-ops / LLPs / other bodies, not companies"
 
 N069 · The minimum credit rating is A-three. Watch this twenty twenty-four trap: old notes teach dual credit ratings when a year's issues reach one thousand crore rupees, adopting the lower rating.
@@ -307,7 +307,7 @@ N075 · CP proceeds ordinarily fund current assets and operating expenses, certi
 N076 · Call or put options, underwriting, and co-acceptance are barred, and related parties cannot invest in the CP.
 > 1 N: "No options · no related-party buyers · 6-mo default ban" [F35, F36]
 
-N076a · If an issuer defaults on a CP, it cannot issue a fresh CP until full repayment or six months from default, whichever comes earlier.
+N076a · If an issuer defaults on a CP, it cannot issue a fresh CP until full repayment or six months from default, whichever comes earlier. Yes, earlier. It sounds kind to a defaulter, but it is RBI's own wording, so don't let an option with later pull you.
 > 1 N: "If an issuer defaults on"
 
 N078 · Keep this investor cap clear: total primary CP subscription by all individuals and HUFs combined cannot exceed twenty-five percent of the issue size.
@@ -364,7 +364,7 @@ N089a · Third, can a Small Finance Bank buy back its own CD after ten days?
 N090 · Yes, issuing banks may buy back CDs after seven days at market price offered to all investors; only AIFIs are barred.
 > 1 N: "Yes — banks allowed ≥ 7d ✓" [F40]
 
-N091 · Hold the paper rung clearly: CP is corporate discount paper rated at least A-three with a bank IPA and twenty-five percent individual cap.
+N091 · CP, then, is corporate discount paper rated at least A-three, with a bank IPA and a twenty-five percent cap for all individuals and HUFs together.
 > 1 S: chapter summary card fills; previous notes dim [F32, F33, F37, F39]
 
 N091a · CD is bank or AIFI paper with no loans against it, and banks may buy back after seven days while AIFIs never can.
@@ -408,7 +408,7 @@ N101 · No, both are strictly barred.
 N101a · Third, to absorb durable liquidity through an OMO, does RBI buy or sell government securities?
 > 1 N: "Third to absorb durable liquidity" · H: 4 s
 
-N102 · It sells outright. Keep that top shelf clean: rediscounting takes only genuine usance trade bills held by other banks, never accommodation or services bills and never as repo collateral, while RBI buys bonds in OMO to inject liquidity and sells to absorb it.
+N102 · It sells outright. So the bill you rediscount must be a genuine usance trade bill held by another bank, never accommodation or services bills and never as repo collateral. And in OMO, RBI buys bonds outright to inject liquidity and sells to absorb it.
 > 1 N: "Sells ✓" · 2 S: chapter summary card fills [F41, F42, F45]
 
 N102a · Now let us work one full Friday afternoon case at Deccan Bank's treasury, framed like the December twenty twenty-six repo case blocks. Deal one is a fourteen-day market repo, borrowing against one hundred and sixty crore rupees of CP at six point five zero percent with a one point five percent haircut.
@@ -476,7 +476,7 @@ N102t · Option C, one and three. Discounted or rediscounted bills can never be 
 
 ## Close
 
-N107 · Close the notebook with four short rungs in mind: unsecured Call, Notice, and Term run by tenor, with Board caps for commercial and Small Finance Banks.
+N107 · What stays from the ladder? First, unsecured Call, Notice, and Term run by tenor, with Board caps for commercial and Small Finance Banks.
 > 1 M: rungs 1–4 fill in bright ink [F1–F3, F23]
 
 N108 · Market repo runs up to a year on Delivery versus Payment and bars related-entity collateral, while TREPS replaced CBLO.
@@ -497,5 +497,5 @@ N110 · Before our next session, work one short limit check: an Urban Co-operati
 N111 · And one thought for next class: when the overnight call rate climbs above RBI's policy repo rate, which RBI window puts a ceiling on it?
 > 1 C: next-class teaser "Call rate > Repo rate → which ceiling window?" · H: 3 s
 
-N112 · You now know where a bank goes when it is short for one night, or for one year. Rest well tonight; next class, we see how RBI steers all these rates.
+N112 · You now know where a bank goes when it is short for one night or for one year. Next class, we see how RBI steers all these rates.
 > 1 S: notebook closes gently; fade out

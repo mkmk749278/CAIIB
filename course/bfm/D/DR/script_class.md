@@ -332,7 +332,7 @@ N073 · Twenty-five.
 
 > 1 G: "25 % (infrastructure with escrow 20 %)"
 
-N074 · Five. The name of a borrower is on the list of wilful defaulters, and not once but twice. His loan with us is still healthy. How much provision does it need?
+N074 · Five. A company's director is on the list of wilful defaulters, and not once but twice. The company's loan with us is still healthy. How much provision does it need?
 
 > 1 N: "Q5 · Standard loan, repeat wilful defaulter" · H: 6 s
 

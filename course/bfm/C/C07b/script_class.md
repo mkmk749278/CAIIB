@@ -28,13 +28,13 @@ N002 · Hold on to your answer. First, last class's broker-cap sum: the bank's b
 N004 · Two hundred crore rupees, five percent of four thousand.
 > 1 S: keys "4000 × 5 % = 200" [F11]
 
-N005 · Brokers bring the bonds in. Now we follow every investment after it arrives: which shelf it goes on, how losses hit profit, and why the trading drawer carries capital behind it.
+N005 · Brokers bring the bonds in. Now we follow every investment after it arrives: which bucket it goes into, how losses hit profit, and why the trading book needs capital behind it.
 > 1 S: camera pulls back from Meera's desk to a big cupboard
 
 N010 · By investments, today, we mean everything the bank buys with its spare money, apart from its loans.
 > 1 C: card "Investments = bonds · shares · mutual fund units · … (not loans)" · 2 N: "Outside the buckets: own subsidiaries, joint ventures, associates" [F27]
 
-N011 · That is mostly government and company bonds, but also shares and mutual fund units. So the cupboard holds more than bonds.
+N011 · That is mostly government and company bonds, but also shares and mutual fund units. So the investment portfolio includes more than just bonds.
 
 N012 · Where an investment sits decides two things: how often its price is checked, and whether a fall in that price cuts this year's profit.
 > 1 S: three empty buckets inside the cupboard · 2 M: branch root "Investment buckets"
@@ -44,7 +44,7 @@ N012 · Where an investment sits decides two things: how often its price is chec
 N013 · These bucket rules began in April twenty twenty-four. RBI now keeps them in one rulebook, the Investment Portfolio Directions of twenty twenty-five.
 > 1 S: chapter title "1 · Three buckets" · 2 C: card "Framework since 1 Apr 2024 · now in the Investment Portfolio Directions 2025" [F27]
 
-N014 · The bank always holds its securities electronically, in demat form, never as paper certificates.
+N014 · The bank always holds its securities electronically, in demat form or in RBI's SGL account, never as paper certificates.
 > 1 C: card "Securities only in demat (electronic) form" [F27]
 
 N015 · And on the day it buys one, it decides and records which bucket it goes into.
@@ -92,7 +92,7 @@ N029 · Your turn. A convertible bond can be turned into shares later. Can it go
 N030 · No. Because it can turn into shares, it fails SPPI and goes into FVTPL.
 > 1 N: "Convertible → fails SPPI → FVTPL ✓" [F28, F31] · 2 M: node "SPPI test"
 
-N030a · Keep one boundary clear: a bank's own subsidiaries, joint ventures, and associates sit outside all three buckets.
+N030a · One boundary to note: a bank's own subsidiaries, joint ventures, and associates do not sit in any of these three buckets.
 > 1 N: "Own subsidiaries / JVs / associates → outside HTM · AFS · FVTPL" [F27]
 
 ## Chapter 2 · How often each bucket is checked, and where the change goes
@@ -234,7 +234,7 @@ N077 · If an option says the trading book is HFT plus AFS, that is the old rule
 
 N078 · The capital kept for the bonds and shares in that drawer is called the capital charge for market risk.
 
-N079 · So HTM stays at cost, AFS parks swings in its reserve, and FVTPL, with its daily HFT trading drawer, hits profit straight away.
+N079 · So HTM stays at cost, AFS holds price changes in the AFS Reserve, and FVTPL, including daily-valued HFT, goes straight to profit.
 
 ## Exam cards
 
@@ -312,7 +312,7 @@ N100s · As non-performing too. And it works the other way round as well: a bad 
 N100t · And a bad bond stands apart. The bank cannot set its fall against another bond's gain.
 > 1 C: "NPI: kept apart, no netting of gains and losses" [para 100]
 
-N100u · One more limit people forget. Bonds that are not listed on an exchange may be at most ten percent of the bank's non-SLR investments, counted on last thirty-first March.
+N100u · One more limit people forget. A bond that is not listed on an exchange is hard to price and hard to sell. So such bonds may be at most ten percent of the bank's non-SLR investments, counted on last thirty-first March.
 > 1 C: "Unlisted non-SLR: up to 10 % of total non-SLR, as on last 31 March" [para 90(2)]
 
 N100a · Now put the buckets to work on one case, with a distractor number you must ignore. South Bank opens the year with HTM bonds of fifteen thousand crore rupees, inside a total investment book of fifty thousand crore.
@@ -339,7 +339,7 @@ N100g · Step three: the bank holds net long dollar positions, meaning it owns m
 N100h · Eighteen crore rupees. Forex capital covers the whole bank, so two hundred crore times nine percent.
 > 1 N: "200 × 9% = ₹18 cr ✓ (whole bank)" [F26]
 
-N100i · Four exam-style questions before we close. Question one, three statements. One: a bank's investment in its own subsidiary sits in HTM. Two: investments are held only in demat form. Three: a move from AFS to HTM needs the Board and RBI, and applies only from the next reporting period. Which are correct?
+N100i · Four exam-style questions before we close. Question one, three statements. One: a bank's investment in its own subsidiary sits in HTM. Two: investments are held only in electronic form, never on paper. Three: a move from AFS to HTM needs the Board and RBI, and applies only from the next reporting period. Which are correct?
 > 1 S: board "Past-exam forms" · 2 N: "1 subsidiary in HTM · 2 demat only · 3 move: Board + RBI, prospective" [F27, F32] · H: 9 s
 
 N100j · Two and three. Subsidiaries sit outside the three buckets.
@@ -387,5 +387,5 @@ N108 · This year it has already sold three hundred crore rupees of HTM bonds, n
 N109 · Bring next time the exact rupee amount it can still sell this year without RBI's approval.
 > 1 C: homework card adds "→ how much more without RBI approval?"
 
-N110 · The manager's April question has its answer: no, he can't hide the loss. Enjoy the evening; next class, the bank starts using derivatives.
+N110 · The manager's April question has its answer: no, he can't hide the loss. Next class, the bank starts using derivatives.
 > 1 S: full branch glows; fade out

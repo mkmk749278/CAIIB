@@ -18,7 +18,7 @@
 ## Warm-up
 
 
-N001 · Last class we measured credit risk on paper; tonight we walk into the branch file room to see how a bank actually controls it before and after disbursement.
+N001 · Last class we measured credit risk. Tonight we open the branch loan files to see how a bank controls it before and after disbursement.
 > 1 C: Rule-version card (as at 31 Dec 2026) · 2 S: notebook page; title "Credit risk controlled"
 
 
@@ -45,7 +45,7 @@ N007 · Tonight's rules are daily branch bread and butter, and exam favourites t
 > 1 N: "Exam signal: SMA · LEF · LRM"
 
 
-N008 · By the end of tonight's class you will know how to police a single loan file, spot early stress before default, guard the whole portfolio, and run an independent loan review.
+N008 · Tonight we follow one loan file, spot early stress before default, guard the whole portfolio, and end with a review by someone who never sold the loan.
 > 1 N: "Goal: transaction · monitoring · portfolio · LRM"
 
 
@@ -322,7 +322,7 @@ N066a · Does the limit apply to everybody? Think of the biggest borrower in the
 N066b · Money that banks lend each other within the day is outside too, and so are food credit and the deposits kept with NABARD or SIDBI for a priority sector shortfall.
 > 1 N: "Also outside: intra-day interbank · food credit · PSL shortfall deposits (NABARD, NHB, SIDBI, MUDRA)" [CRM-C25 para 8]
 
-N066c · And a finance company, an NBFC? It is inside, and RBI holds one company to twenty percent of Tier One capital. A gold loan company is much tighter, seven point five percent, and that one rule is still written on capital funds.
+N066c · And a finance company, an NBFC? It is inside, and RBI holds one company to twenty percent of Tier One capital. A gold loan company is much tighter, seven point five percent. That is a separate, older rule, so it is still written on capital funds.
 > 1 C: "One NBFC: 20 % · gold loan NBFC: 7.5 % of capital funds" [CRM-C25 paras 79-80]
 
 N066d · Check yourself. One company borrows with a full guarantee of the Government of India. Does it eat into the bank's large exposure limit?
@@ -423,7 +423,7 @@ N080 · It is the Loan Review Mechanism, LRM, also called Credit Audit: an indep
 N081 · LRM serves five core objectives: catch early signs of weakness in loan accounts, maintain rating integrity, check adequacy of loan-loss provisions, check compliance with policy and regulations, and keep top management briefed.
 > 1 C: card "5 objectives: weak loans · portfolio · provisions · compliance · top mgmt" [F24]
 
-N081a · The primary objective of the Loan Review Mechanism has appeared in past exams too.
+N081a · Past papers also ask directly for the primary objective of the Loan Review Mechanism.
 > 1 C: badge "Asked: LRM objective"
 
 N081b · When asked for the main objective of LRM, pick early detection of weakness and deterioration in loan accounts, rather than routine sanction checking or factory inspections.
@@ -559,11 +559,11 @@ N100c · And behind it all, let an independent Loan Review Mechanism audit thirt
 > 1 N: "And behind it all let"
 
 
-N101 · With those four layers in place, you can police a single loan file, tag EWS and SMA accurately, compute Large Exposures limits, and outline an LRM cycle without missing a trap.
+N101 · You can now follow one loan file from sanction to review, tag EWS and SMA accurately, work out Large Exposures limits, and outline an LRM cycle.
 > 1 C: "You can now" card (B5.3, B5.4, B5.5, B5.6)
 
 
-N102 · One quick number to carry to next class: a bank has Tier One capital of ten thousand crore, and one single borrower owes two thousand one hundred crore. Check whether that sits inside the normal limit, and if not, what allows it.
+N102 · One question stays open until next class. A bank has Tier One capital of ten thousand crore, and one single borrower owes two thousand one hundred crore. Is that inside the normal limit, and if not, what allows it?
 > 1 C: homework card "Tier 1 ₹10,000 cr · Exposure ₹2,100 cr → within 20%? If not, what allows it?"
 
 
@@ -571,6 +571,6 @@ N103 · Next class we learn how banks pass credit risk on, through collateral, s
 > 1 S: preview card "Next class: CRM, securitisation & credit derivatives"
 
 
-N104 · From one branch file to the whole portfolio: that is how a bank controls credit risk. Close the file for now; next class, we hand some of that risk to others.
+N104 · That was credit risk control, from one branch file to the whole portfolio. Close the file for now. Next class, we hand some of that risk to others.
 > 1 S: closing card; map stays visible
 

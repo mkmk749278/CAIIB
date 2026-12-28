@@ -46,10 +46,20 @@ for sub,o in ST.items():
     for m,g in o.items():
         for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
             if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
-ST2={'BFM':{'B':'1','C':'2'}}   # the mended modules once more, by the other Gemini
+ST2={'BFM':{'B':'1','C':'2','D':'1'}}   # the mended modules once more, by the other Gemini
 for sub,o in ST2.items():
     for m,g in o.items():
         for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT2_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
+            if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
+EX={'BFM':{'A':'2','D':'2','C':'1','B':'1'}}   # past questions solved from the classes alone
+for sub,o in EX.items():
+    for m,g in o.items():
+        for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/EXAM_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
+            if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
+SJ={'RBWM':{'A':'1','B':'1','C':'1','D':'1'},'PPB':{'A':'2','B':'2','C':'2','D':'2'}}   # after BFM: one Gemini per whole subject
+for sub,o in SJ.items():
+    for m,g in o.items():
+        for x in sorted((Path(f).stem for f in glob.glob(f'research/jaiib/tasks/github_test/STUDENT_{sub}_{m}_*.md')),key=lambda x:int(x.split('_')[-1])):
             if not os.path.exists(f'.cache/freeze/{x}.md'): L[g].append(x)
 for g in L: print(g,len(L[g]),*L[g])
 if 'go' in sys.argv:

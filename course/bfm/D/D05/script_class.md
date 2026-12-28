@@ -40,13 +40,13 @@ N004 · The other eighty-five per cent comes as security receipts: six hundred m
 > 1 C: card "600 − 90 = 510 · or 600 × 85 % = 510 · SRs paid as recoveries come in"
 
 
-N008 · By the end, you will name the source of a rate problem, build a gap, and turn it into rupees and a margin.
+N008 · Where does a rate problem come from, how big is the gap, and what does it cost in rupees and in margin? Three questions, in that order.
 > 1 N: goal bar "Sources → Gap → ΔNII & NIM → What gap misses" · 2 C: exam-signal badge "Gap, NII, NIM: seen in 4 of 7 recent cycles"
 
 ## Opening · Two banks, one rate move
 
 
-N013 · Sahana, our Bengaluru branch officer, asks whether higher rates always help a bank. Mr. Venkat smiles: it depends on which side changes its rate first, the repricing gap we build today.
+N013 · Sahana, our Bengaluru branch officer, asks whether higher rates always help a bank. Mr. Venkat smiles. It depends on which side changes its rate first, and that is the repricing gap.
 > 1 G: "repricing gap"
 
 ## Chapter 1 · Why rate risk matters, and its six sources
@@ -654,7 +654,7 @@ N120j · Average: eleven thousand five hundred plus twelve thousand five hundred
 N120k · Two traps avoided: the forty crore came out first, and because the question named earning assets, we used their average, not the fifteen thousand crore balance sheet.
 > 1 C: trap card "Reverse the 40 first ✓ · earning assets because the question says so ✓ · not ÷ 15,000" [F24, F25]
 
-N120l · Now seven questions the way past papers put them: statements to judge, a which-is-not, and numericals with no options.
+N120l · Seven questions now, and two of them give you no options.
 > 1 C: round card "Past-paper round · 7 questions"
 
 N120m · First, three statements on basis risk. Statement one: it covers off-balance-sheet items too. Statement two: it arises when benchmarks move by different magnitudes. Statement three: basis risk arises only when assets and liabilities have different maturities. Which are true?
@@ -700,7 +700,7 @@ N120z · Plus two per cent. NII rises five crore, and five over two hundred fift
 > 1 C: keys "500 × 1 % = 5 · 5 ÷ 250 × 100 = 2" · 2 N: "+2 % ✓" [F20]
 
 
-N121 · Before the board fills in, say the five things today's rate-risk class added, one by one.
+N121 · What did today's rate-risk class add? Five things. Say them, one by one.
 > 1 M: rate-risk branch with 5 empty boxes · 2 H: 5 s · H: 5 s
 
 

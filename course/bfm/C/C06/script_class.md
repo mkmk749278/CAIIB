@@ -37,7 +37,7 @@ N004 · And reaching back two classes to payment plumbing: when Meera buys a G-s
 N005 · T plus one, the next working day, through CCIL.
 > 1 N: "Outright G-sec: T+1 via CCIL ✓" [F28]
 
-N006 · Duration or Basis Point Value came up in seven of the last nine exam cycles through December twenty twenty-six, often as a linked case study.
+N006 · Duration or Basis Point Value has come in almost every recent paper, often as a linked case study.
 > 1 C: exam-signal card "Duration / MD / BPV: 7 of the last 9 recalled cycles · cases Jun 2023, Dec 2025, Jun 2026"
 
 N007 · Tonight we measure bond risk in years, in percentages, and in rupees on an ordinary basic calculator.
@@ -57,7 +57,7 @@ N015 · Many officers hear duration and think maturity. Our two three-year bonds
 N016 · Bond B pays nothing until year three. All its present value sits at year three, so its balance point is exactly three years.
 > 1 N: "Zero-coupon bond: D = Maturity = 3.0000 yrs" [F4]
 
-N017 · Keep this core rule close: duration is always less than or equal to maturity, and equals maturity only for a zero-coupon bond.
+N017 · Duration is always less than or equal to maturity, and equals maturity only for a zero-coupon bond.
 > 1 C: rule card "D ≤ Maturity · D = Maturity ONLY for zero-coupon (incl. STRIPS)" [F4, F25]
 
 N018 · If maturity stays the same, does a higher coupon make duration longer or shorter?
@@ -396,7 +396,7 @@ N083u · Four. Zero point six times three is one point eight, plus zero point fo
 
 ## Close
 
-N087 · All four risk tools now sit together: Macaulay duration in years, Modified Duration in percent with frequency matched, BPV in rupees on market value, and weighted portfolio duration.
+N087 · Macaulay duration in years, Modified Duration in percent with frequency matched, BPV in rupees on market value, and weighted portfolio duration: you have all four risk tools now.
 > 1 M: the closing map fills on the voice: "Macaulay · years", "Modified · % · match frequency", "BPV · ₹ · market value", "portfolio · weighted"; the whole map glows once · 2 C: "You can now (C5.3): D, MD, %ΔP, BPV, Portfolio MD, immunisation"
 
 N087a · Value at Risk belongs to the risk module, and full balance-sheet duration gap waits for Module D.

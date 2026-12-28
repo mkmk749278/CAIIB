@@ -447,7 +447,7 @@ N089l · If this were its banking book, at the two-hundred-basis-point shock, ni
 
 ## Close
 
-N090 · Now seven questions the way past papers put them: a which-is-not, numericals with no options, a short case, and statements to judge.
+N090 · Seven for you, sums and statements mixed.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 
@@ -507,7 +507,7 @@ N104 · Three years. The five required are overnight, one month, three months, s
 > 1 N: "3 years ✓ (optional) · required: overnight, 1 m, 3 m, 6 m, 1 y" [F20]
 
 
-N105 · Four things went up on the board today. Say each one aloud before I point to it.
+N105 · Four things went up on the board today. Which ones?
 > 1 M: rate-risk branch with 4 empty boxes · 2 H: 5 s · H: 5 s
 
 

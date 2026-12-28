@@ -44,7 +44,7 @@ N006 · Today we put exact dates on when a missed instalment makes a loan an SMA
 > 1 S: 90-day clock: green → amber (SMA) → red (NPA) [F4, F16]
 
 
-N008 · By the end, you will put any loan on its right shelf and know when its interest counts.
+N008 · The exact day a loan changes its shelf, and the exact day its interest stops counting: that is today's work.
 > 1 N: goal line "Any loan → right shelf · when interest counts" · 2 C: exam-signal badge "6 of 7 cycles · 29 recalled items"
 
 
@@ -181,7 +181,7 @@ N035 · Next: a loan against gold ornaments is ninety-five days overdue, with pl
 N036 · No. Gold is not on the list; only deposits, those certificates and insurance policies are.
 > 1 N: "NPA (gold ornaments not exempt)" [F10]
 
-N036s · And a forward or another derivative? If the customer owes the bank money on it, and doesn't pay for ninety days after the due date, that is an NPA too. Two months is not enough. A paper asked exactly that.
+N036s · And a forward or another derivative? If the customer owes the bank money on it and doesn't pay for ninety days after the due date, that is an NPA too. A paper offered two months. Two months is not enough.
 > 1 C: "Derivative: positive mark-to-market value unpaid for 90 days from the due date → NPA · 2 months ✗"
 
 N037 · So the repayment record decides, the borrower is classified as a whole, and an NPA's interest counts only when the cash arrives.
@@ -243,7 +243,7 @@ N049 · Thirty plus thirty is sixty. May has thirty-one days, so day-end on thir
 > 1 N: "30 Apr + 30 d = 30 May (SMA-2) · keys: 30 + 30 = 60" [F19]
 
 
-N050 · Sixty plus thirty is ninety. One day left in May, plus twenty-nine in June: twenty-ninth June, NPA.
+N050 · Sixty plus thirty is ninety. One day left in May, plus twenty-nine in June: when the bank closes on the twenty-ninth of June, the ninety days are full, and the account is NPA. That is how RBI itself counts, day-end by day-end.
 > 1 N: "30 May + 30 d = 29 Jun (NPA) · keys: 60 + 30 = 90 · 31 − 30 = 1 · 30 − 1 = 29" [F19]
 
 
@@ -350,7 +350,7 @@ N071a · Drawing power is what it may actually draw today: its stock's value min
 > 1 S: lower line "Drawing power ₹18 L" · C: card "Ceiling = lower of limit (₹20 L) and drawing power (₹18 L)" [F17, F24]
 
 
-N072 · In exam words, such an account becomes NPA when it is out of order. Out of order means any one of three things has happened.
+N072 · The official word for a bad cash credit is out of order. Any one of three things is enough.
 > 1 C: names-first card "Out of order: ANY ONE of 3 tests" [F24]
 
 
@@ -623,7 +623,7 @@ N119r · No to both. The upgrade needs every rupee of arrears paid, and a write-
 > 1 N: "No · no (SNFA rule from 1 Oct 2026)" [F30, F15]
 
 
-N120 · Sahana's year-end notes need three headings from today. Name all three to yourself before checking mine.
+N120 · Sahana's year-end notes need three headings. Which three would you write?
 > 1 M: asset quality branch with 3 empty boxes · 2 H: 5 s · H: 5 s
 
 

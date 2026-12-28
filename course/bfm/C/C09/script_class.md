@@ -40,7 +40,7 @@ N006 · An obligation, and the seller has one too. Tonight's tool gives one side
 N007 · Calls, puts, moneyness and option payoffs come up in almost every sitting we have recalls for, as quick checks and as full case sets.
 > 1 C: exam-signal badge "Tested Jun 2023–Dec 2026: calls, puts, ITM/ATM/OTM, intrinsic value, strike, covered call"
 
-N008 · Tonight we read calls and puts, split an option premium, work out payoff versus net profit, and hedge while keeping upside.
+N008 · In this class we cover calls and puts, split an option premium, separate payoff from net profit, and see how to hedge while keeping upside.
 > 1 N: goal bar "Styles → Moneyness & Premium → Payoff & Profit → Hedging"
 
 ## Chapter 1 · Call, Put, and Option Styles
@@ -107,7 +107,7 @@ N034 · So the buyer holds the right with capped loss, the seller carries the ob
 
 ## Chapter 2 · Moneyness and the Two Halves of Premium
 
-N035 · Now moneyness. Quick bridge: what is the maximum amount an option seller can ever earn?
+N035 · Now moneyness. But tell me first: what is the maximum amount an option seller can ever earn?
 > 1 S: chapter title "2 · Moneyness and the Two Halves of Premium" · 2 S: recall card · H: 4 s
 
 N036 · Only the premium received upfront. Now compare spot price against strike price, which markets call moneyness.
@@ -170,7 +170,7 @@ N050 · Five things drive the premium: spot, strike, time to expiry, volatility,
 N051 · Higher volatility lifts both call and put premiums, because wider swings raise payoff odds while losses stay capped.
 > 1 N: "Volatility ↑ → Call ↑ AND Put ↑ (positive Vega)" [F14, F16, F31]
 
-N051a · The direction of each driver matters too. A higher spot lifts a call and lowers a put, so a put's value moves against the share price. A higher strike does the reverse. More time to expiry lifts both.
+N051a · The direction of each driver matters too. A higher spot lifts a call and lowers a put, so a put's value moves against the share price. A higher strike does the reverse. More time to expiry lifts both. And a higher interest rate lifts the call a little and lowers the put.
 > 1 N: "Spot ↑: call ↑ put ↓ · strike ↑: call ↓ put ↑ · time ↑: both ↑" [F14]
 
 N052 · Watch one trap: is an option premium calculated like a forward premium, from the interest-rate difference alone?
@@ -197,7 +197,7 @@ N053e · There is also a rule that ties a call and a put together, when they hav
 N053f · Try it. The call costs seven rupees. The strike is one hundred and five, one year away, and interest is five percent. The share is at one hundred and two. What should the put cost?
 > 1 C: "Call 7 · strike 105, one year, 5 % · spot 102 · put = ?" · H: 14 s
 
-N053g · Today's value of the strike is one hundred. Seven plus one hundred is one hundred and seven. Take away one hundred and two, and the put is five rupees.
+N053g · First bring the strike back to today: one hundred and five divided by one point zero five is one hundred. Seven plus one hundred is one hundred and seven. Take away one hundred and two, and the put is five rupees.
 > 1 B: calculator "105 ÷ 1.05 = 100 · 7 + 100 − 102 = ₹5"
 
 N054 · Quick check on moneyness. First: spot is four hundred eighty, strike five hundred. Is a put In-the-Money or Out-of-the-Money?
@@ -217,7 +217,7 @@ N060 · Puts flip moneyness, intrinsic value stops at zero, and higher volatilit
 
 ## Chapter 3 · Payoff, Profit, and the Four Positions
 
-N061 · Payoffs next. Quick bridge: on expiry day, what is any option's time value?
+N061 · Before the payoffs, one question. On expiry day, what is any option's time value?
 > 1 S: chapter title "3 · Payoff, Profit, and the Four Positions" · 2 S: recall card · H: 4 s
 
 N062 · Zero. So on expiry day, payoff equals intrinsic value alone.
@@ -303,7 +303,7 @@ N086 · Net profit always counts the premium. And a naked call writer's risk has
 
 ## Chapter 4 · Hedging, Vanilla vs Structured, and Embedded Options
 
-N087 · Last piece, hedging strategies. Quick bridge: if a call expires Out-of-the-Money, who keeps the premium?
+N087 · Last piece, hedging strategies. If a call expires Out-of-the-Money, who keeps the premium?
 > 1 S: chapter title "4 · Hedging, Vanilla vs Structured, and Embedded Options" · 2 S: recall card · H: 4 s
 
 N088 · The seller. Now ask why treasurers pay option premium instead of booking a free forward.
@@ -446,7 +446,7 @@ N110 · We built this class in four steps. What were they?
 N110a · One: calls, puts, and European style. Two: moneyness and premium split. Three: payoffs and profit. Four: hedging strategies and RBI's vanilla-versus-structured rule.
 > 1 M: full branch reveals "Styles · Moneyness & premium · Four payoffs · Hedging & structures", each label lighting up as it is named
 
-N111 · You can now read calls and puts, split a premium, solve payoffs and covered calls, and tell vanilla from structured.
+N111 · Calls and puts, premiums, payoffs, covered calls, and vanilla against structured. That is the whole option page of the exam.
 > 1 N: "C6.3 & C5.4 Options complete · Scope: RBI rules & 2026 changes in next class"
 
 N112 · One practice sum before next time: Mr. Iqbal holds one hundred shares bought at five hundred and buys one hundred puts at strike five hundred, premium twelve.

@@ -37,7 +37,7 @@ N004 · And reaching back to monetary policy: after December's policy meeting, w
 N005 · Six percent, up half a percent. Rising rates are exactly what worries Meera's desk tonight.
 > 1 N: "Repo 6.00 % (+50 bps, 4 Dec 2026) · SDF 5.75 % · MSF / Bank Rate 6.25 % ✓"
 
-N009 · A recent paper asked how derivatives hedge a bank's asset-liability mismatch; tonight we lock in that decision grid alongside three worked sums.
+N009 · A recent paper asked how derivatives hedge a bank's asset-liability mismatch, so we'll build the pay-or-receive rule alongside three worked sums.
 > 1 N: "Dec 2025 memory-based paper (FP1 Q96): derivatives to hedge the ALM mismatch · 3 worked sums today"
 
 ## Chapter 1 · FRAs, Interest Rate Swaps, and FBIL
@@ -141,7 +141,7 @@ N037 · One myth to clear: some classes say only banks can use MIBOR swaps, neve
 N038 · False. Any resident, including corporates, can enter MIBOR or SORR swaps. Retail users may transact for hedging only.
 > 1 B: strike through myth · 2 N: "Any resident may use MIBOR/SORR · Retail = hedge only" [F11]
 
-N038a · Non-retail firms, such as companies with at least five hundred crore net worth, face no purpose limit, with one exception: Modified MIFOR is a rupee rate built from the dollar overnight rate and dollar-rupee forward premium, and swaps on it are hedging only for everyone. Standard rupee rate swaps are reported to CCIL, the Clearing Corporation of India, within thirty minutes.
+N038a · Non-retail firms, such as companies with at least five hundred crore net worth, face no purpose limit, with one exception: Modified MIFOR is built from the dollar overnight rate and dollar-rupee forward premium, so because it carries foreign-exchange risk, swaps on it are hedging only for everyone. Standard rupee rate swaps are reported to CCIL, the Clearing Corporation of India, within thirty minutes.
 > 1 N: "Non-retail (₹500 cr NW or ₹1,000 cr turnover): no purpose limit · retail: hedging only · Modified MIFOR: SCBs / AD SPDs only, hedging only · traps: 'MIFOR = LIBOR-based, interbank-only' ✗ (ceased 30 Jun 2023) · 'corporates hedge only / plain vanilla only' ✗ old [F10, F11, F17]"
 
 N040 · Quick check on FRAs and swaps. First: why do we discount an FRA payoff?
@@ -153,12 +153,12 @@ N041 · Because it settles upfront at the start of the forward period. Second: c
 N043 · Yes. Any resident, even a retail user, can hedge with a MIBOR OIS.
 > 1 N: "2: Yes, for hedging ✓ [F11]"
 
-N043a · So an FRA is one discounted period, while an IRS is many net periods with zero principal exchange.
+N043a · So an FRA covers one period and is paid at the start of it, discounted. An IRS runs over many periods, net, and the principal never moves.
 > 1 M: map adds "FRA" and "IRS" [F4, F5]
 
 ## Chapter 2 · The Decision Grid and Swaps in ALM
 
-N044 · Now to Asset Liability Management. Quick bridge: which body publishes the floating benchmarks required for Indian rupee swaps?
+N044 · Swaps now go to work in Asset Liability Management. But first, which body publishes the floating benchmarks required for Indian rupee swaps?
 > 1 S: chapter title "2 · Decision Grid and Swaps in ALM" · H: 4 s
 
 N045 · FBIL. Now let us answer Meera's opening dilemma at South Bank.
@@ -211,7 +211,7 @@ N060a · Fear rising rates, pay fixed. Fear falling rates, receive fixed.
 
 ## Chapter 3 · Currency Swaps, Five Swap Types, and FX Swap Funding
 
-N061 · Currency swaps next. Quick bridge: which derivative closes a multi-period rupee repricing gap?
+N061 · Currency swaps next. One question before we leave the rupee: which derivative closes a multi-period rupee repricing gap?
 > 1 S: chapter title "3 · Currency Swaps and FX Swap Funding" · H: 4 s
 
 N062 · An interest rate swap. Now a South Bank client, Marina Motors, has a five-year dollar loan and earns only rupees.
@@ -283,7 +283,7 @@ N081 · A Principal-Only Swap. Second: does a ninety-day dollar-rupee FX swap ex
 N082 · No, an FX swap exchanges principal only on its near and far legs.
 > 1 N: "2: No, principal only ✓" [F35]
 
-N082a · POS, COS, or a full swap: whichever matches the exact cash flows at risk.
+N082a · Pick POS, COS, or a full cross-currency swap depending on whether principal, coupons, or both are exposed.
 > 1 M: map adds "Currency swaps" [F31]
 
 N082b · Now a full swap case, like the five-mark one in December twenty twenty-six. Coastal Bank has one hundred fifty crore rupees of five-year fixed loans earning nine point two zero percent, funded by six-month deposits moving with a floating benchmark.
@@ -351,10 +351,10 @@ N087g · Question four, no options: Bank X is the swap seller at six point eight
 N087h · Bank X pays four lakh, ninety-eight thousand, six hundred thirty rupees and fourteen paise. The seller receives fixed and pays floating, and floating is forty basis points higher.
 > 1 N: "Bank X pays 25 cr × 0.40% × 182 ÷ 365 = ₹4,98,630.14 ✓"
 
-N087i · Question five: spot the false statement among these three. One: RBI bars banks from swapping Tier Two rupee bonds into floating foreign-currency liabilities. Two: standard rupee rate swaps are reported to CCIL within thirty minutes. Three: banks may swap Tier Two bonds freely. Which one is false?
+N087i · Question five: spot the false statement among these three. One: RBI bars banks from swapping Tier Two rupee bonds into floating foreign-currency liabilities. Two: standard rupee rate swaps are reported to CCIL within thirty minutes. Three: a retail firm may swap a rupee loan into foreign currency without a natural hedge. Which one is false?
 > 1 N: "False? Tier 2 swap barred · CCIL report in 30 min · Tier 2 swaps free" [F33, F12] · H: 6 s
 
-N087j · The last. Banks cannot swap their Tier one or Tier two bonds that way.
+N087j · The last. A retail firm needs a natural hedge for that, dollar income for example.
 > 1 N: "'Tier 2 swaps free' ✗" [F12]
 
 ## Close

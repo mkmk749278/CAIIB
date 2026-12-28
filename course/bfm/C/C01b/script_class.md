@@ -40,13 +40,13 @@ N005 · A self-regulatory association of authorised dealer banks, set up in nine
 N006 · Treasury organisation, functional segregation, and RBI's twenty twenty-six rupee limit rules have shown up across recent exam cycles.
 > 1 C: Importance Map badge "Recent cycles · segregation & 2026 NOP-INR" [F19]
 
-N007 · Tonight we walk through four parts: how treasury is organised, the three offices, dealing-room limits, and forex risks.
+N007 · Four things today: how a bank organises its treasury, the three offices, the limits dealers work under, and the risks in forex trading.
 > 1 S: Mind Map C centre "The bank's trading desk" with 4 empty branches
 
 
 ## Opening
 
-N010 · If you wondered whether having the dealing manager sign confirmations just speeds things up, keep watching; RBI draws a hard wall right between trading and confirming.
+N010 · It looks as if the dealing manager only saved time. But RBI draws a hard wall right between trading and confirming.
 > 1 B: underline "Serious control breakdown" [F9, F11]
 
 
@@ -106,7 +106,7 @@ N025 · RBI's twenty twenty-five Investment Directions mandate four-way separati
 N026 · In forex dealing, RBI's Internal Control Guidelines split the department into three distinct offices: Front Office, Mid Office, and Back Office.
 > 1 N: ring 1 "Front Office" · ring 2 "Mid Office" · ring 3 "Back Office" [F5]
 
-N027 · At a branch, people sometimes picture Back Office as simple filing and Mid Office as another trading desk. Both pictures are wrong.
+N027 · At a branch, people sometimes picture Back Office as simple filing and Mid Office as another trading desk. Neither is true.
 > 1 C: Misconception card struck through "Back = only paper · Mid = trades ✗" [F6, F7, F9]
 
 N028 · Front Office is the dealing room: dealers execute trades and primary-auction bids strictly within delegated limits.
@@ -151,7 +151,7 @@ N035 · Back Office is the operations engine: it handles independent counterpart
 N035a · Back Office also reconciles Nostro accounts, our bank's foreign-currency accounts abroad, alongside Public Debt Office or PDO government-bond accounts, and flags operational or rate breaches.
 > 1 N: "Back Office also reconciles Nostro"
 
-N036 · Keep this boundary sharp: Back Office confirms deals independently, and Mid or Back Office values positions, never the dealer.
+N036 · Remember this rule: Back Office confirms deals independently, and Mid or Back Office values positions, never the dealer.
 > 1 C: Trap card "Confirm = Back Office (never dealer) · Value = Mid/Back" [F7, F9]
 
 N036a · The Front-versus-Back-Office line was asked as early as June twenty twenty-three, and in December twenty twenty-five it came back as a full dealing-room case study.
@@ -271,7 +271,7 @@ N065 · Now two current twenty twenty-six rules. RBI's direction of twenty-seven
 N065a · And since June twenty twenty-six, swaps struck with RBI under its special swap windows for FCNR B deposits, External Commercial Borrowings, and overseas borrowings stay outside that cap.
 > 1 N: "excluded from NOP-INR: swaps under RBI's FCNR(B) and ECB / OFCB swap facilities (A.P. (DIR) 13, 8 Jun 2026; MD Annex I A(iii))" [F19]
 
-N067 · Also note one issued rule coming into force on the first of April twenty twenty-seven: RBI revamps how the open position is computed, while the forex capital charge stays at nine percent.
+N067 · And what does this position cost in capital? Nine percent of the overall net open position. RBI changes the way the position is computed from the first of April twenty twenty-seven; that is after your cut-off date, so a May or June paper still uses the method you just learned.
 > 1 C: Issued, coming card "from 1 Apr 2027: one NOP onshore + offshore, spot rates, gold added · capital charge still 9 % of NOP" [F20]
 
 N068 · Next, the Board-approved Aggregate Gap Limit, which caps maturity mismatches across foreign-currency cash flows, cannot exceed six times total capital.
@@ -286,7 +286,7 @@ N069 · Head Office reports daily forex turnover in Form FTD and gaps, positions
 N070 · Securities trades per approved broker are capped at five percent of annual brokered turnover; Primary Dealers are exempt, and brokers never settle deals.
 > 1 N: "Broker cap = 5% of brokered turnover · PDs exempt · no settlement" [F24]
 
-N071 · On daily dealing-room hygiene, keep four controls together: Electronic Data Processing or EDP access set by non-dealers, auto-stamped trade times, two-month voice recordings, and compulsory continuous annual leave for dealers of at least two weeks.
+N071 · On daily dealing-room hygiene, remember four controls: Electronic Data Processing or EDP access set by non-dealers, auto-stamped trade times, two-month voice recordings, and compulsory continuous annual leave for dealers of at least two weeks, backed by dealer rotation to uncover concealed positions.
 > 1 N: "Controls: non-dealer EDP · 2m voice tapes · 2-wk annual leave" [F25, F26, F27]
 
 N072 · On periodic checks, run rate-scan reports to spot off-market deals, monthly FEDAI revaluation, monthly concurrent audit, and an annual dealing-room system audit.
@@ -412,7 +412,7 @@ N093 · ISDA, IFEMA, and ICOM.
 N093a · Third, can a resident remit margin under LRS to an overseas forex platform?
 > 1 N: "Third can a resident remit" · H: 4 s
 
-N094 · No, it is prohibited under FEMA. Keep this summary sharp: pre-settlement loses replacement cost, settlement or Herstatt risk loses full principal until Payment-versus-Payment removes it, ISDA and IFEMA cut legal risk, and absence from RBI's Alert List never means a platform is authorised.
+N094 · No, it is prohibited under FEMA. So pre-settlement loses replacement cost. Settlement or Herstatt risk loses the full principal, until Payment-versus-Payment removes it. ISDA and IFEMA cut legal risk. And a name missing from RBI's Alert List does not mean that the platform is authorised.
 > 1 N: "Q3: Prohibited under FEMA ✓" [F39]
 
 
@@ -472,7 +472,7 @@ N099 · Four parts went up on the board tonight. Say each one out loud before we
 N100 · Organisation, Three Offices, Dealer Limits, and Forex Risks. You already worked full Value at Risk calculations back in Module B.
 > 1 M: full branch filled "Organisation · Three offices · Dealer limits · Forex risks"
 
-N100a · As you close your notebook, keep three clean walls in mind: Front trades, Mid reports outside the treasury head, and Back owns every confirmation.
+N100a · The three walls once more: Front trades, Mid reports outside the treasury head, and Back confirms every deal.
 > 1 N: "As you close your notebook"
 
 N100b · Separate Nostro cash from currency exposure, never net longs against shorts in shorthand, and expect daylight limits to sit above overnight.
@@ -493,5 +493,5 @@ N101a · Add euro short four million at ninety-two rupees, and pound short three
 N102 · And one thought to carry into our next class: when a bank's treasury needs overnight rupee cash at four p.m., which money-market instruments can it tap within minutes?
 > 1 C: Next-class teaser "Overnight rupee cash at 4 p.m. — which instruments?" · H: 3 s
 
-N103 · So nobody in that room can hide a trade any more. Rest well; next class, we go into the money market.
+N103 · So nobody in that room can hide a trade any more. Rest well. Next class, we go into the money market.
 > 1 S: end card "Next class: Money-market instruments"

@@ -10,7 +10,7 @@ full cue sheet [S/N/G/B/H | visual | F#].
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Picture month-end at your bank's asset-liability management desk: your Dubai branch is sitting on surplus US dollars, while a large rupee fixed deposit matures in Mumbai next week.
+N001 · It is month-end on the ALM desk. Your Dubai branch is sitting on extra US dollars, while a large rupee fixed deposit matures in Mumbai next week.
 > [S | Title card: "Liquidity Risk 2: RBI's Rules" + Rule Cut-off 31 Dec 2026 | —]
 
 N002 · Can the bank simply use those Dubai dollars to offset the rupee shortfall on its liquidity return to RBI?
@@ -19,12 +19,15 @@ N002 · Can the bank simply use those Dubai dollars to offset the rupee shortfal
 N003 · No. Each currency sits in its own water tank, because US dollars in Dubai cannot automatically plug a rupee gap when currency markets freeze under stress.
 > [S | Reveal: Bank-specific >= 5 business days; Market-wide & Combined >= 1 calendar month | —]
 
-N004 · Before we open RBI's full liquidity rulebook, a quick check on the exercise from last class: bank-specific stress tests must run for at least five business days, while general market and combined stress require at least one calendar month.
-> [B | Mind-map B branch 10: "Liquidity: RBI's Rules" highlighted | —]
+N004 · First, the homework. How long must a bank-specific stress test run at least, and how long a general market or a combined one?
+> 1 S: homework card "minimum length of a stress test: bank-specific ? · market / combined ?" · H: 6 s
+
+N004a · At least five business days if only the bank is in trouble. At least one calendar month for the general market, and for both together.
+> 1 S: answer card "bank-specific: 5 business days · market / combined: 1 calendar month"
 
 ## Opening & Branch Moment (1:15 – 2:30)
 
-N005 · Today we turn those principles into hard numbers: RBI's seven stock ratios, the inter-bank borrowing cap, the Structural Liquidity Statement buckets, overseas broad norms, currency rules, and the five supervisory returns.
+N005 · Today RBI puts hard numbers on that framework: its seven stock ratios, the inter-bank cap, the maturity ladder, the rules for overseas branches and currencies, and the five returns a bank files.
 > [B | ALM Cell desk: Month-end filing, Dubai branch USD deposits + Rupee bulk deposit maturing next week | F14]
 
 N008 · Keep one common mix-up out of your head from the start: a high illiquid-assets-to-total-assets ratio means less liquidity, not more, because loans and mandatory reserves are hard to turn into cash.
@@ -232,7 +235,7 @@ N050 · So a ten percent currency gets its own tank, with zero netting across cu
 N051 · Now let us see how all of these numbers reach RBI on time, and who audits them behind the scenes.
 > [H | Recall Q from Ch3: "Must overseas subsidiaries of Indian banks be self-reliant?" | F12]
 
-N053 · Returning to our month-end asset-liability desk, RBI collects the Structural Liquidity Statement in five distinct parts.
+N053 · Now, how does this ladder actually reach RBI? Through five separate parts of the Structural Liquidity Statement.
 > [S | 5-Part SLS Return Matrix: A1, A2, A3, B, C | F14]
 
 N054 · Parts A one for domestic currency, A two for foreign currency in Indian operations, and A three for combined Indian operations are all filed fortnightly, as of the fifteenth and the last day of the month, within seven days.
@@ -250,7 +253,7 @@ N055b · Examiners like to frame this as an incorrect-statement or except-style 
 N056 · Alongside filing, an independent internal review checks the accuracy of the liquidity management information system, or MIS.
 > 1 S: card "Independent review of liquidity MIS" [F16]
 
-N057 · That gives our officer the exact filing calendar for every currency and entity, keeping regulatory penalties off the desk.
+N057 · Seven days, fifteen days, twenty-one days: that is the whole filing calendar.
 > [N | Light remark on month-end deadlines | F15]
 
 N058 · Every day's structural liquidity output feeds into timely MIS reports for the Asset-Liability Management Committee, or ALCO, and the Board, highlighting limit utilisation and funding trends.
@@ -337,11 +340,11 @@ N034i · Step four, test the two-to-seven-day cap: divide one hundred and eighty
 N034j · Yes: twelve percent, breaching the ten percent tolerance limit by two percentage points and requiring ALCO action.
 > 1 N: "12 % ✗ breach by 2 points"
 
-N034k · Step five, roll forward to Days eight to fourteen: inflows are seven hundred and fifty crore and outflows are nine hundred crore, which is a standalone gap of minus one hundred and fifty crore. Adding that to our seven-day running totals gives a cumulative gap of three hundred and thirty crore on cumulative outflows of two thousand four hundred crore.
+N034k · Step five, roll forward to Days eight to fourteen: inflows are seven hundred and fifty crore and outflows are nine hundred crore, a standalone gap of minus one hundred and fifty crore. Add both to the totals you have, one hundred and eighty crore of gap and one thousand five hundred crore of outflows. What are the new totals?
 > 1 S: "Step 5: cumulative to day 14" · H: 6 s
 
-N034m · Now test the fifteen percent cap: divide three hundred and thirty by two thousand four hundred, and multiply by one hundred. Pause if you need a second. Is the fourteen-day cumulative mismatch within the fifteen percent limit?
-> 1 N: "Now test the fifteen percent" · H: 14 s
+N034m · The gap is three hundred and thirty crore on outflows of two thousand four hundred crore. Now test the fifteen percent cap: divide three hundred and thirty by two thousand four hundred, and multiply by one hundred. Is the fourteen-day cumulative mismatch within the limit?
+> 1 N: "330 of 2,400 · cap 15 %" · H: 14 s
 
 N034l · Yes: thirteen point seven five percent, safely inside the fifteen percent cap. Notice the trap: the standalone eight-to-fourteen-day bucket looked high at sixteen point six seven percent, but RBI tests only the cumulative ratio.
 > 1 N: "330 ÷ 2,400 = 13.75 % ✓ (bucket alone 16.67 %)"
@@ -404,8 +407,8 @@ N073b · A ten percent currency gets its own tank with zero netting, stricter of
 N074 · Next class, we move to Basel Three's thirty-day survival test: the Liquidity Coverage Ratio and the April twenty twenty-six run-off changes.
 > [S | Next-class teaser card: LCR, HQLA, Haircuts, FALLCR & 1 Apr 2026 Run-offs | —]
 
-N075 · One short exercise to carry into next class: write out the four cumulative mismatch limits and the periodicity of all five SLS parts from memory.
+N075 · On a blank sheet, for next time: the four cumulative mismatch limits, and how often each of the five SLS parts is filed.
 > [S | Homework card | —]
 
-N076 · These were dry numbers, and you stayed with them. Put the ratios away for the evening; next class, we see if a bank can survive thirty bad days.
+N076 · These were dry numbers, and you stayed with them. Put the ratios away for the evening. Next time we see if a bank can survive thirty bad days.
 > [S | Goodbye card | —]

@@ -10,7 +10,7 @@
 
 ## Warm-up & Opening
 
-N001 · Last class we passed credit risk off the balance sheet; tonight we turn to operational risk, the risk triggered when internal routines or external shocks break down.
+N001 · Last class we saw how banks pass credit risk on. Tonight we turn to operational risk, what happens when internal routines or external shocks break down.
 > [S | notebook page; title card "B12 · Operational risk" · N: rule-version badge "RBI Rules as at 31 December 2026"]
 
 
@@ -22,7 +22,7 @@ N003 · CDS and TRS are unfunded. CDS moves credit risk alone; TRS moves credit 
 > 1 S: the column fills as spoken "CDS: unfunded, credit only · TRS: unfunded, credit + market · CLN: funded, double risk · CSO: pays on spread"
 
 
-N004 · Operational risk has appeared in seven of the last eight papers, most often testing the seven event types, the eight business lines, and their betas.
+N004 · Operational risk has come in seven of the last eight papers, mostly as the seven event types, the eight business lines, and their betas.
 > 1 S: exam weight badge "Seen 7/8"
 
 
@@ -78,7 +78,7 @@ N013a · Under Execution, Delivery, and Process Management, a classic branch sli
 N013b · Because the slip happens while entering and executing the transaction, it is an execution error, not external fraud or market risk.
 > 1 N: "Execution error (EDPM), not fraud, not market risk"
 
-N013c · A treasury buy-versus-sell execution error came up in the June twenty twenty-six exam.
+N013c · June twenty twenty-six even tested a treasury dealer keying a buy instead of a sell, straight execution error.
 > 1 C: badge "Asked: Jun 2026"
 
 
@@ -360,7 +360,7 @@ N061 · One quick event check before our exam round: a bank's core banking syste
 N062 · Business disruption and system failures.
 > 1 N: "Q1: Business disruption & system failures ✓" · 2 S: Practice Q2 "Live warning signals against a limit?" · H: 4 s
 
-N064a · Six questions in the paper's own style now. Question one: a forex dealer instructed to sell two lakh fifty thousand euros accidentally enters a buy order in the system. Name the error type and Basel event category.
+N064a · Let us try six exam-style questions now. Question one: a forex dealer instructed to sell two lakh fifty thousand euros accidentally enters a buy order in the system. Name the error type and Basel event category.
 > 1 C: title card "Past-exam round · Q1: sell keyed as buy" · H: 6 s
 
 N064b · Execution error under Execution, Delivery, and Process Management, because reversing a trade direction is an internal order-execution failure.
@@ -415,7 +415,7 @@ N068 · Fifteen percent BIA in force today, Basel Three Standardised Approach ar
 > 1 M: node 4 fills "BIA 15 % · 1 Apr 2027 SA · RTO · RPO"; the whole map glows once; the Module B map gets branch 7 "Operational risk" · H: 1 s
 
 
-N069 · One short exercise to carry to next class: jot down all seven Basel event types from memory with one real branch example beside each.
+N069 · Try this on the bus: all seven Basel event types from memory, with one real branch example beside each.
 > 1 S: homework card "List 7 event types + 1 bank example each"
 
 
@@ -423,5 +423,5 @@ N070 · Next class we enter liquidity risk: a rumour on WhatsApp, a Monday morni
 > 1 N: next-class teaser "Next: Liquidity Risk (flows, stress tests & CFP)"
 
 
-N071 · A forged cheque, a dead ATM network, a flooded data centre: you can now name, measure and plan for each. Step away from the screen for a while; next class, we meet a bank that is profitable yet runs short of cash.
+N071 · A forged cheque, a dead ATM network, a flooded data centre: you can now name, measure and plan for each. Step away from the screen for a while. Next class, we meet a bank that is profitable yet runs short of cash.
 > 1 S: close card "B12 complete"

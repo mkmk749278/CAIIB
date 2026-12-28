@@ -149,10 +149,10 @@ N039 · Over INFINET, the Indian Financial Network, a private Closed User Group 
 > 1 C: card "INFINET = Indian Financial Network (Closed User Group MPLS network)" [F15] · 2 B: underline "Closed User Group"
 > 1 S: highway lane labelled "INFINET · MPLS · CUG" [F15]
 
-N041 · INFINET was built in nineteen ninety-nine by IDRBT, the Institute for Development and Research in Banking Technology in Hyderabad, and is now operated round the clock by IFTAS, Indian Financial Technology and Allied Services.
+N041 · INFINET was built in nineteen ninety-nine by IDRBT, the Institute for Development and Research in Banking Technology in Hyderabad, and is now operated round the clock by IFTAS, Indian Financial Technology and Allied Services, a wholly owned RBI subsidiary.
 > 1 N: "Built by: IDRBT (1999) · Operated by: IFTAS (wholly owned RBI subsidiary)" [F15] · then 1 C: card "IFTAS = Indian Financial Technology & Allied Services · wholly owned RBI subsidiary · runs INFINET & SFMS 24x7" [F15, F16]
 
-N041a · Three names, three clear jobs: IDRBT built the wires, IFTAS runs them today, and RBI owns and operates RTGS itself.
+N041a · IDRBT built the wires, IFTAS runs them today, and RBI owns and operates RTGS itself.
 > 1 C: card "IDRBT built · IFTAS runs · RBI owns + operates RTGS" [F15, F16]
 
 N043 · If INFINET is the private road, the locked envelopes travelling on it are SFMS, the Structured Financial Messaging System.
@@ -161,10 +161,10 @@ N043 · If INFINET is the private road, the locked envelopes travelling on it ar
 N044 · Also created by IDRBT and operated by IFTAS, SFMS carries RTGS, NEFT, and government payment messages inside India.
 > 1 N: "SFMS = domestic secure messaging for RTGS, NEFT, Govt payments" [F16]
 
-N045 · Here is the clean contrast: SFMS is India's domestic messaging standard, while SWIFT carries cross-border messages worldwide.
+N045 · The split is simple: SFMS is India's domestic messaging standard, while SWIFT carries cross-border messages worldwide.
 > 1 C: card "SFMS (over INFINET) = domestic India · SWIFT = cross-border global" [F17]
 
-N046 · Keep the boundary sharp: neither SFMS nor SWIFT settles money. They carry authenticated instructions; bank and RBI accounts settle later.
+N046 · Neither SFMS nor SWIFT settles money. They carry authenticated instructions; bank and RBI accounts settle later.
 > 1 N: "Limit: messaging ≠ settlement (funds settle in RBI / Nostro books)" [F17]
 
 N047 · Quick check on the wires. Which organisation operates INFINET and SFMS twenty-four by seven today?
@@ -250,7 +250,7 @@ N070 · Next, calculate sell inflow: one hundred eighty times one hundred one, d
 N071 · Subtract from three hundred crore: Meera's bank pays one hundred eighteen point two zero crore rupees net, not three hundred crore gross.
 > 1 S: keys "300 − 181.8 = 118.2" · 2 B: box "Net cash paid: ₹118.20 cr" [F23] · H: 2 s
 
-N072 · G-secs settle in one time zone, so DvP Three works cleanly. Cross-border forex is harder: dollars settle in New York hours after rupees in Mumbai, so a mid-day counterparty failure creates principal risk.
+N072 · G-secs settle in one time zone, so DvP Three works well. Cross-border forex is harder: dollars settle in New York hours after rupees in Mumbai, so a counterparty that fails at midday takes the whole principal with it. That is the Herstatt risk you know.
 > 1 C: card "FX time-zone gap → principal/settlement risk (no automatic DvP across currencies)" [F24]
 
 N073 · Once trades settle, each type of security sits in its own electronic vault.
@@ -392,7 +392,7 @@ N098q · Question six, no options: a client sends thirty-six lakh fifty thousand
 N098r · Three thousand two hundred rupees exactly. Repo plus two is eight percent: thirty-six lakh fifty thousand times zero point zero eight, times four, divided by three hundred sixty-five.
 > 1 N: "36,50,000 × 8% × 4 ÷ 365 = ₹3,200 ✓" [F6]
 
-N099 · From the counter to the law: RTGS and NEFT carry rupees, INFINET and SFMS carry the messages, NDS-OM and CCIL settle bonds net on DvP Three, and the PSS Act stands behind it all with the six-member PRB.
+N099 · Trace the whole chain once: RTGS and NEFT carry rupees, INFINET and SFMS carry the messages, NDS-OM and CCIL settle bonds net on DvP Three, and the PSS Act stands behind it all with the six-member PRB.
 > 1 M: the closing map fills on the voice: "RTGS · NEFT", "INFINET · SFMS", "NDS-OM · CCIL · DvP-III · T+1", "PSS Act s. 23 · PRB 6"; the whole map glows once · H: 2 s
 
 N101 · One quick review before next time: jot down the launch years of NDS, RTGS, NDS-OM, and NEFT without peeking.

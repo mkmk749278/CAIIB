@@ -10,12 +10,12 @@ full cue sheet [S/N/G/B/H | visual | F#].
 
 ## Warm-up & Homework Check (0:00 – 1:15)
 
-N001 · Last class we wrapped up operational risk; tonight we face a risk that can sink a perfectly profitable bank before lunch: liquidity risk.
+N001 · Last class we finished operational risk. Tonight we face a risk that can sink a perfectly profitable bank before lunch, liquidity risk.
 > [S | Title card: "Liquidity Risk: Part 1" + Rule Cut-off 31 Dec 2026 | —]
 
 
 N002 · First, the seven Basel operational risk event types from last class. How many can you name?
-> [S | Homework checklist card: 7 Basel Operational Risk Event Types | —]
+> [S | Homework checklist card: 7 Basel Operational Risk Event Types | H: 8 s]
 
 
 N003 · Three are about people and conduct: internal fraud like rogue trading, external fraud like forged cheques, and employment disputes.
@@ -25,7 +25,7 @@ N003a · Next four, business and systems: client mis-selling, physical asset dam
 > 1 N: "Next four business and systems"
 
 
-N004 · Liquidity risk has appeared in six of the last eight papers, so locking in tonight's forms, governance, and stress horizons pays off directly.
+N004 · Liquidity risk came in six of the last eight papers. They ask its forms, its governance, and the stress horizons, and those are our three stops tonight.
 > 1 B: mind-map branch "Liquidity: Managing" highlighted; badge "seen 6/8 cycles"
 
 ## Opening & Branch Moment (1:15 – 2:30)
@@ -104,7 +104,7 @@ N015b · Because the bank cannot liquidate the holding near fair value, that fre
 N015c · Note also that a bank's trading book carries four risks side by side: market risk, liquidity risk, credit or default risk, and operational risk.
 > 1 N: "Trading book: market · liquidity · credit · operational"
 
-N015d · That call-money and bond-freeze scenario came up in July twenty twenty-four, while the four-risk trading-book mix appeared in December twenty twenty-six.
+N015d · July twenty twenty-four actually gave that call-money and bond-freeze scenario for market liquidity risk, and December twenty twenty-six tested those four trading-book risks together.
 > 1 C: badge "Asked: Jul 2024 · Dec 2026"
 
 
@@ -198,7 +198,7 @@ N033 · The Asset-Liability Management Committee, ALCO, headed by the CEO, CMD, 
 N033a · Specifically, ALCO enforces the Board-approved risk tolerance limits and executes the bank's liquidity risk strategy.
 > 1 N: "ALCO enforces Board limits, runs the liquidity strategy"
 
-N033b · ALCO responsibilities and Board-approved liquidity risk tolerance appeared in past exams in June twenty twenty-three and December twenty twenty-four.
+N033b · Both June twenty twenty-three and December twenty twenty-four tested ALCO responsibilities versus Board-approved liquidity risk tolerance.
 > 1 C: badge "Asked: Jun 2023 · Dec 2024"
 
 N033c · Statement questions like to swap these two: the Board sets and approves the policy and risk tolerance, whereas ALCO implements the strategy and enforces those Board limits.
@@ -383,7 +383,7 @@ N074 · Second, besides the Board, who must be informed immediately when stress 
 N075 · RBI's Department of Supervision.
 > [N | Answer Q2: Department of Supervision, RBI | F13]
 
-N050a · Now work a four-step liquidity case where we bring in each set of numbers right at the step you need it.
+N050a · Now a four-step liquidity case, with each set of numbers just when you need it. Write along if you can.
 > 1 C: title card "Case: funding gap + stressed ladder"
 
 N050b · Start with a branch funding mismatch: a branch funds a five-year corporate term loan of eight hundred lakh rupees using a two-year fixed deposit of eight hundred lakh rupees, and because of a one-year moratorium, only thirty-five percent of the loan principal is scheduled for repayment by Year two.
@@ -474,9 +474,9 @@ N077 · Next class we open RBI's quantitative liquidity rulebook: the seven stoc
 > [S | Next-class teaser card: Stock ratios, Structural Liquidity Statement, Broad Norms & Overseas rules | —]
 
 
-N078 · One short exercise to carry to next class: jot down the three stress-test scenarios and their exact minimum horizons from memory.
+N078 · For next class, three scenarios and their exact minimum horizons. Say them once tonight without looking.
 > [S | Homework card | —]
 
 
-N079 · Queues, ladders, stress, and a plan for the worst week. Enough for tonight; next class, RBI puts numbers on all of it.
+N079 · Queues, ladders, stress, and a plan for the worst week. Enough for tonight. Next class, RBI puts numbers on all of it.
 > [S | Goodbye card | —]

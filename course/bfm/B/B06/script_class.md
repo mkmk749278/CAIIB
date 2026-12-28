@@ -50,7 +50,7 @@ N004 · So the risk weight decides how much capital a loan eats. Today we trace 
 N005 · The starting rule is simple. Risk-weighted assets, RWA, equal the exposure times its risk weight. And that weight depends first on who the borrower is.
 > 1 C: formula card "R-W-A = exposure × risk weight" [F2] · 2 S: the scale; a tag "who is the borrower?"
 
-N005a · That works straight away for a loan. A guarantee is not a loan yet, so first we turn it into a loan-like amount. That is chapter three.
+N005a · That works straight away for a loan. A guarantee is not a loan yet, so first we turn it into a loan-like amount. That comes after the loans.
 > 1 S: two trays "on the balance sheet · off it → converted first" [F2, F20]
 
 N006 · India uses the standardised approach for credit risk. That means RBI prescribes the risk weights, mostly from the borrower's external credit rating given by an approved agency.
@@ -71,7 +71,7 @@ N010 · Two more from the guarantee family. The Credit Guarantee Fund Trust for 
 N010a · And foreign governments? Here the rating counts. Triple A down to double A is zero percent. Single A is twenty, triple B is fifty, double B and single B are one hundred, and anything below single B is one hundred and fifty. Unrated is one hundred. So India's own Government bonds need no rating, but a foreign government's bonds do.
 > 1 C: ladder card "Foreign government: AAA–AA 0 · A 20 · BBB 50 · BB–B 100 · below B 150 · unrated 100" [CA25 para 37, Table 5]
 
-N010b · One surprise in this family. The World Bank, the Asian Development Bank and the IMF look as safe as anything, so many officers write zero. RBI's text says twenty percent.
+N010b · One surprise in this family. The World Bank, the Asian Development Bank and the IMF look completely safe, so many officers write zero. RBI's own rules put them at twenty percent, whatever Basel's list or an older book says.
 > 1 C: trap card "World Bank · ADB · IMF · BIS = 20 % (not 0)" [CA25 para 41]
 
 N011 · Now loans to other banks, and here is a quiet surprise. A loan to another Indian bank is not weighted by its credit rating. It is weighted by that bank's own capital position. A scheduled Indian bank meeting its minimum common equity and its full conservation buffer gets twenty percent; weaker capital means a higher weight. A foreign bank goes by its rating, and an unrated foreign bank takes fifty percent.
@@ -89,7 +89,7 @@ N014 · Two quick tie-break rules on ratings. A plus or a minus does not change 
 N014a · For short-term facilities of one year or less, you do not have to learn new numbers: the short-term ladder uses the exact same five weights, twenty, thirty, fifty, one hundred, and one hundred and fifty, mapped to A one plus, A one, A two, A three, and below A three. One exam favourite: cash credit always uses the long-term rating, even though it is renewed every year.
 > 1 S: a second ladder "A1+ 20 · A1 30 · A2 50 · A3 100 · A4 & D 150 · unrated 100" · 2 C: card "cash credit → long-term rating" [F8, F10]
 
-N015 · Try one on your calculator, and run the keys once on your own; I can wait if you pause. A loan of two hundred crore to a company rated double A. Work out its risk-weighted assets, and the capital needed at the nine percent minimum. This kind of sum, turning a top-rated corporate loan into capital, appeared in June twenty twenty-six.
+N015 · Try this one on your calculator, pause if you want extra time. A loan of two hundred crore to a company rated double A: find its risk-weighted assets and the capital needed at the nine percent minimum. A sum just like this appeared in June twenty twenty-six.
 > 1 S: try card "₹200 cr · AA · R-W-A? · capital at 9 %?" · 2 C: past-exam tag "Jun 2026 · AAA 20 % → capital" · H: 12 s
 
 N016 · Check your figure. Double A carries thirty percent, so two hundred times zero point three gives sixty crore of risk-weighted assets. Then sixty times nine percent, zero point zero nine, gives five point four crore of capital.
@@ -113,7 +113,7 @@ N018 · Now look at which rating agencies count. RBI accredits seven Indian agen
 N019 · Notice what they are accredited for: capital adequacy, meaning their ratings determine the bank's risk weights.
 > 1 C: card "accredited for: capital adequacy · ratings → risk weights" [F11]
 
-N020 · In July twenty twenty-four, the paper asked which agency was not an Indian one, hiding Standard and Poor's among CRISIL, CARE, and ICRA.
+N020 · July twenty twenty-four tested that exact list by slipping Standard and Poor's among CRISIL, CARE, and ICRA and asking which one wasn't Indian.
 > 1 C: past-exam tag "Jul 2024 · not domestic: S&P"
 
 N020b · And one older paper asked which Indian agency RBI does not accept. The answer then was Brickwork. That was only for a time. Today it is back on the list.
@@ -242,7 +242,7 @@ N057 · Zero percent. Anything off the books is multiplied twice, first by its c
 N058 · Notice one pair the exam keeps testing: financial guarantee at one hundred percent, versus performance guarantee and bid bond at fifty percent.
 > 1 S: the C-C-F cards, figures hidden · H: 3 s
 
-N060 · A bid bond's conversion factor was asked in December twenty twenty-five and again in June twenty twenty-six. A guarantee for money is one hundred; a guarantee for a job is fifty.
+N060 · Bid bonds came up in both December twenty twenty-five and June twenty twenty-six. Remember it plainly: a guarantee for money is one hundred percent, and a guarantee for completing a job is fifty.
 > 1 C: past-exam tag "Dec 2025 · Jun 2026 · bid bond 50 %"
 
 N061 · Now the fourth piece: security. Banks hold collateral on many loans, and under RBI rules only certain approved collateral cuts capital, and only after a haircut, which is a safety markdown in case the security's price falls before the bank can sell it.
@@ -323,8 +323,8 @@ N081a · Under that same April twenty twenty-seven framework, most undrawn commi
 N082 · Quick eligibility check before our full branch case. Can equity shares reduce a loan's capital charge under RBI's rules?
 > 1 S: question card · H: 4 s
 
-N083 · No, equity shares are not on RBI's eligible collateral list. Borrower, off-balance-sheet item, security: we have everything we need, so let us bring back Godavari Steels.
-> 1 S: answer "✓ no" · H: 3 s
+N083 · No, equity shares are not on RBI's eligible collateral list. So collateral cuts the exposure after its haircuts, and a guarantee swaps the weight. Now all four pieces are ready, and Godavari Steels can come back.
+> 1 S: answer "✓ no" · 2 M: lesson-map node 4 "security: E* = loan − cut-down security · guarantee swaps the weight" · H: 1 s
 
 ## A branch case
 
@@ -406,7 +406,7 @@ N106 · Eligible collateral cuts exposure after its haircut, plus eight percent 
 
 ## Close
 
-N107 · With those four lines, you can weigh any corporate file like Godavari Steels from top to bottom and compute its capital charge cleanly.
+N107 · With those four steps, you can take any corporate file like Godavari Steels and work out its capital charge cleanly.
 > 1 C: "you can now" list "weights by borrower and type · C-C-F · collateral and haircuts · guarantees · one customer's capital" (B3.7, B3.8, D2.2)
 
 N108 · One thought to carry into next class. Suppose your bank's trading desk holds one hundred crore of Government of India bonds held for trading. Their credit risk weight is zero. Think about whether that means they need no capital at all, and what happens to their market value if interest rates rise.

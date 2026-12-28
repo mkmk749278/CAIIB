@@ -67,7 +67,7 @@ N017 · The ceiling is the Marginal Standing Facility, or MSF, at six point two 
 N018 · So Raghav's overnight borrowing cost cannot climb past six point two five percent because eligible banks can always tap MSF at that ceiling.
 > 1 B: box "MSF 6.25%" · 2 G: opening card resolves to B ✓ [F2, F9]
 
-N019 · Pause on a classic trap. Many assume that because SDF absorbs cash from banks, RBI must hand over Government securities as collateral. Is that true?
+N019 · Now a trap. SDF takes cash from the banks. Does RBI have to hand over Government securities as collateral for it?
 > 1 N: thought bubble "SDF needs G-sec collateral?" · H: 4 s
 
 N020 · No. Fixed-rate reverse repo needed collateral. SDF needs zero collateral, none at all.
@@ -76,7 +76,7 @@ N020 · No. Fixed-rate reverse repo needed collateral. SDF needs zero collateral
 N021 · SDF replaced fixed-rate reverse repo as the corridor floor in April twenty twenty-two, enabled by the twenty eighteen amendment to Section seventeen of the RBI Act.
 > 1 N: "SDF: Sec 17 RBI Act (2018) · floor since 8 Apr 2022" [F5, F6]
 
-N022 · Note three crisp terms for SDF: a one-crore rupee minimum, no upper cap, and balances count toward SLR, the Statutory Liquidity Ratio, never toward CRR, the Cash Reserve Ratio.
+N022 · Three points on SDF: a one-crore rupee minimum, no upper cap, and balances count toward SLR, the Statutory Liquidity Ratio, never toward CRR, the Cash Reserve Ratio.
 > 1 N: "SDF: min ₹1 cr · no cap · SLR ✓ · CRR ✗" [F7, F8]
 
 N023 · All LAF participants, including Standalone Primary Dealers, those specialist bond dealers that underwrite government debt, may place overnight deposits in SDF.
@@ -85,7 +85,7 @@ N023 · All LAF participants, including Standalone Primary Dealers, those specia
 N024 · At the ceiling, MSF lets eligible banks borrow overnight by dipping up to two percent of their Net Demand and Time Liabilities, or NDTL, into their stipulated SLR.
 > 1 N: "MSF: overnight · SLR dip up to 2% of NDTL" [F9]
 
-N025 · That NDTL is measured at the end of the second preceding fortnight, and dipping up to two percent needs no SLR default waiver.
+N025 · That NDTL is taken from the end of the second preceding fortnight, two fortnights back; why so far back, we see in the CRR and SLR class. And dipping up to two percent needs no SLR default waiver.
 > 1 N: "NDTL = end of 2nd preceding fortnight · no waiver" [F9]
 
 N026 · Watch the Covid trap: the temporary three-percent dip ended in December twenty twenty-one. Two percent is the current rule.
@@ -189,7 +189,7 @@ N056a · In statement questions, watch for two common swaps: multiple-price allo
 N057 · For durable liquidity, RBI keeps three tools: Open Market Operations, long-term VRR or VRRR beyond fourteen days, and forex swap auctions.
 > 1 N: "Durable tools: OMOs · LT VRR/VRRR (>14d) · FX swaps" [F15]
 
-N058 · On four November twenty twenty-six, RBI also constituted the Technical Consultative Committee for Financial Markets, which meets at least once a quarter.
+N058 · On four November twenty twenty-six, RBI also set up the Technical Consultative Committee for Financial Markets, where it hears the market's advice. It meets at least once a quarter.
 > 1 C: "TCCFM (4 Nov 2026) · Chair: DG FMRD · quarterly" [F21]
 
 N059 · Quick check on auctions. In a VRRR absorption auction, do the highest bids or the lowest bids win first?
@@ -260,7 +260,7 @@ N069 · Old notes still quote a fifteen percent cap for corporate bonds and list
 N070 · Both are gone. On four December twenty twenty-six, the Voluntary Retention Route closed to new money, while existing commitments simply run out their retention period.
 > 1 C: trap card "15 % corporate ✗ · Voluntary Retention Route open ✗ (closed 4 Dec 2026; existing commitments to end of retention) · Single Access Route ✓" [F25]
 
-N072 · Bridge three covers banks and equities. A bank's overseas borrowing cap is one hundred percent of unimpaired Tier One capital, or ten million dollars, whichever is higher.
+N072 · Bridge three covers banks and equities. The overseas borrowing cap you know from our first class: one hundred percent of unimpaired Tier One capital, or ten million dollars, whichever is higher.
 > 1 N: "AD Cat-I overseas borrowing: max(100% Tier I, USD 10m)" [F27]
 
 N073 · Borrowing above fifty percent of Tier One requires a Board policy, twelve percent Capital to Risk-weighted Assets Ratio, CRAR, and at least three-year maturity. Export-credit borrowings sit outside this cap.
@@ -299,7 +299,7 @@ N082 · The Fully Accessible Route, FAR. Next: does overseas borrowing for expor
 N083 · No. Export-credit borrowings sit outside that ceiling.
 > 1 N: "Q2: Outside ceiling ✓" [F27]
 
-N084 · FAR has no cap on specified G-secs, corporate bonds use the Single Access Route, and ADR holders bear the rupee risk. Three different routes, three different rules.
+N084 · FAR has no cap on specified G-secs, corporate bonds use the Single Access Route, and ADR holders bear the rupee risk. Don't let the paper swap them.
 > 1 S: chapter 3 summary bar locks
 
 ## Chapter 4 · Benchmarks
@@ -328,7 +328,7 @@ N089a · The fifth is SARON for Swiss francs, which like SOFR is secured by repo
 N090 · In India, FBIL Modified MIFOR replaced MIFOR, combining compounded Adjusted SOFR, dollar overnight rates compounded over the term, with the FBIL Forward Premia curve.
 > 1 N: "Modified MIFOR = Adjusted SOFR + FBIL Forward Premia" [F34]
 
-N091 · FBIL, Financial Benchmarks India Limited, is regulated under RBI's twenty twenty-three Financial Benchmark Administrators Directions, which require five crore rupees net worth for significant benchmarks.
+N091 · FBIL, Financial Benchmarks India Private Limited, is regulated under RBI's twenty twenty-three Financial Benchmark Administrators Directions. Anyone who runs a significant benchmark needs a net worth of at least five crore rupees.
 > 1 N: "FBIL · FBA Directions 2023 · ₹5 cr net worth (significant)" [F35]
 
 N092 · FBIL administers all six Significant Benchmarks. The first three are Overnight MIBOR, the Dollar-Rupee Reference Rate, and T-Bill rates.
@@ -403,14 +403,14 @@ N104h · Question four, pick the false statement: A, the Fully Accessible Route 
 N104i · Option C. FIMMDA is a market body; FBIL administers the significant benchmarks.
 > 1 N: "Q4 → C"
 
-N105 · Back to Raghav's six forty-five screen: MSF caps his cost at six point two five percent, seven-day VRR and VRRR steer the week, FAR and Single Access carry foreign debt flows, and SOFR, Modified MIFOR, and SORR anchor the benchmarks.
+N105 · Back to Raghav's six forty-five screen: MSF caps his overnight cost at six point two five percent, and seven-day VRR and VRRR steer the week, while FAR and the Single Access Route carry foreign debt flows, and SOFR, Modified MIFOR, and SORR anchor the benchmarks.
 > 1 S: Mind Map C with 4 blank slots on Money Market branch · H: 5 s
 
-N106 · All four pieces sit cleanly on the money-market map now: the corridor, the auction engine, global links, and the benchmarks.
+N106 · That finishes the money-market map: the corridor, the auction engine, global links, and the benchmarks.
 > 1 M: all 4 nodes fill in: "corridor · liquidity framework · global links · benchmarks"
 
 N107 · One practice sum to try before next class: compute one day's interest on one hundred crore rupees at SDF, five point seven five percent, versus MSF, six point two five percent. Next time we turn a Treasury Bill price into its annualised yield.
 > 1 C: homework "₹100 cr × 1 day: SDF vs MSF" · next-class teaser "91-day T-Bill price → yield"
 
-N108 · Close the notebook for tonight. Keep that interest gap; the next class starts with it, and then the government's auction.
+N108 · Work out that interest gap before we meet again. The next class starts with it, and then comes the government's auction.
 > 1 S: trading desk light dims

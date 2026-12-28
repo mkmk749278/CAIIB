@@ -30,7 +30,7 @@
 
 ## Warm-up
 
-N001 · Picture a branch that meets every Pillar One ratio, yet half its loans sit in one struggling industry and interest rates jump overnight against its fixed deposits. Neither of those risks carries a Pillar One capital charge.
+N001 · Suppose a bank meets every Pillar One ratio, yet half its loans sit in one struggling industry and interest rates jump overnight against its fixed deposits. Neither of those risks carries a Pillar One capital charge.
 > 1 S: notebook page opens; the rule-version card · 2 S: two mirrors facing each other, both blank · 3 N: "Module B · class 5"
 
 N002 · That takes us straight to last class's thinking exercise: Pillar One holds capital for three risks. Which three?
@@ -56,7 +56,7 @@ N007 · In India, RBI calls Pillar Two the Supervisory Review and Evaluation Pro
 N008 · Pillar Two closes three kinds of gap: risks Pillar One counts only partly, like credit concentration; risks Pillar One does not count at all, like interest rate risk in the banking book or strategic risk; and forces outside the bank, like the business cycle.
 > 1 S: three gap cards "not fully counted: concentration · not counted at all: banking-book rates, strategic · outside the bank: business cycle" [F4, F15]
 
-N008a · Pillar Two has one more job. Some banks use their own models under Pillar One, and somebody must keep checking that those models still deserve it.
+N008a · Pillar Two has one more job: when banks use their own internal models under Pillar One, the supervisor must keep checking that those models still deserve approval.
 > 1 C: fourth row under the three gaps "own models under Pillar 1 → still good enough?" [F4]
 
 N009 · Watch a common coaching-key slip: some notes say Pillar Two asks for capital against credit, market and operational risk. That is Pillar One's list. Pillar Two's answer is all material risks, meaning those three plus everything Pillar One misses.
@@ -109,7 +109,7 @@ N023 · The Internal Capital Adequacy Assessment Process, ICAAP. Say the full fo
 N024 · Under it, the bank makes its own assessment of all its risks and holds enough capital for them, on top of its Pillar One calculation.
 > 1 C: rule card "ICAAP = the bank's own assessment of all its risks · capital in addition to Pillar 1" [F17]
 
-N025 · ICAAP was asked in every shift of July twenty twenty-four, and again in December twenty twenty-six, mostly who approves it and what goes into the document.
+N025 · ICAAP came up in every shift of July twenty twenty-four and again in December twenty twenty-six. Mostly they ask who approves it and what goes into the document.
 > 1 C: past-exam tags "Jul 2024 · every shift" · "Dec 2026 · who approves · the document"
 
 N026 · Every bank must maintain an ICAAP at two levels: solo, for each banking entity in the group, and consolidated, for the group as a whole. Even a foreign bank operating in branch mode here must prepare one for its Indian business.
@@ -151,7 +151,7 @@ N036 · Then comes the paper itself. The Board-approved ICAAP document goes to R
 N037 · It has eight sections, running from the executive summary to how the bank uses the ICAAP inside daily decisions. RBI expects it to drive real capital allocation, pricing and budgets, not sit unread in a file.
 > 1 S: a document with eight tabs "summary · background · financial and capital position · capital adequacy · sensitivities and scenarios · aggregation · testing · use" [F25] · 2 B: underline "use"
 
-N037c · It reads like a story. A summary, and the background of the bank. Where it stands today and where it wants to go. How much capital that needs. What could go wrong, and how the risks add up. Who has tested it. And how the bank really uses it.
+N037c · The eight sections read in order. The summary, and the background of the bank. Where it stands today and where it wants to go. How much capital that needs. What could go wrong, and how the risks add up. Who has tested it. And how the bank really uses it.
 > 1 C: "ICAAP document: 1 Executive summary · 2 Background · 3 Current and projected positions · 4 Capital adequacy · 5 Key sensitivities and future scenarios · 6 Aggregation and diversification · 7 Testing and adoption · 8 Use of the ICAAP" [CA25, Chapter V D]
 
 N037d · The last one has a name of its own, the use test. If nobody opens the paper before giving a big loan, the bank has failed the use test.

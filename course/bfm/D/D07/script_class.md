@@ -138,7 +138,7 @@ N028 · From twenty twenty-five twenty-six, its priority sector target fell from
 N029 · Old and new figures sit side by side in the options. Seventy-five is the old one; sixty is today's.
 > 1 C: trap card "75 % ✗ (old) · 60 % ✓ (today)" [F14]
 
-N029a · Since we are on priority sector: the loan sizes that count were raised, and papers like the amounts. A school building, up to eight crore; it was five. A hospital in a smaller town, twelve crore. An education loan, twenty-five lakh; it was twenty.
+N029a · One minute for the priority sector itself, because papers like its amounts, and they were raised. A school building, up to eight crore; it was five. A hospital in a smaller town, twelve crore. An education loan, twenty-five lakh; it was twenty.
 > 1 C: "PSL today: education ₹25 lakh (old 20) · school, drinking water, sanitation ₹8 crore (old 5) · health care in Tier II–VI centres ₹12 crore"
 
 N029b · Solar power: ten lakh for one household, thirty-five crore for a company that makes it.
@@ -409,7 +409,7 @@ N079i · RAROC: each desk's return against the capital its risk needs.
 > 1 N: "RAROC ✓" [F35]
 
 
-N080 · Seven questions before the map: full forms, statements, a which-is-not, and sums with no options.
+N080 · Seven questions before the map. Have the calculator ready for the sums.
 > 1 C: round card "Past-paper round · 7 questions" · H: 3 s
 
 

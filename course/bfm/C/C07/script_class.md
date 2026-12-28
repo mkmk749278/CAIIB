@@ -29,7 +29,7 @@ N002 · Nobody cheated her, and no borrower defaulted. New bonds simply started 
 N003 · Two questions hit the desk right away: who has the authority to stop Meera, and at what exact number?
 > 1 C: card "Treasury = invests and trades the bank's money" · H: 4 s
 
-N004 · Keep that open alongside one more question as we follow an afternoon on South Bank's treasury floor: once she is stopped, is the bank safe for the rest of the day?
+N004 · Keep one more question in mind too: once Meera is stopped, is the bank actually safe for the rest of the day?
 > 1 S: screen "Meera's bonds · down ₹2.00 crore · 12:00 PM · illustrative" · H: 3 s
 
 N006 · You already know the bond seesaw from our last two classes: when market yields rise, bond prices fall, and that is where Meera's two crore went this morning.
@@ -70,7 +70,7 @@ N024 · So a desk needs two things that a branch loan does not.
 
 N025 · It needs someone who watches it all day, and a loss figure, fixed in advance, at which it must stop.
 
-N026 · Let's meet the watcher first.
+N026 · First, who is watching her book?
 > 1 S: a ring drawn round the desk, still empty
 
 ## Chapter 2 · Who stops her: three offices
@@ -81,7 +81,7 @@ N027 · Recall the three-office walls from our treasury organisation class: Meer
 N036 · Because Farhan's Mid-Office reports to ALCO, the Asset Liability Committee, independently of the treasury, and not to Meera's treasury head, he can stop her the same day.
 > 1 G: question card "Who stops Meera?" glows; "Farhan · Mid-Office" written in · 2 M: node "three offices"
 
-N037 · But a watcher needs something to watch for. He needs a number, fixed before the loss begins.
+N037 · Watching alone is not enough. Farhan needs a clear rupee limit fixed before any loss starts.
 
 ## Chapter 3 · At what number: the stop-loss
 
@@ -106,7 +106,7 @@ N043 · That committee approves the stop-loss limits every year.
 
 N044 · And ALCO, the committee of senior managers that Farhan reports to, makes sure the limits are kept.
 
-N045 · Keep the two committees straight: the Board's Risk Management Committee sets the limits, and ALCO, the senior managers, monitors that they are kept.
+N045 · Don't mix up the two committees: the Board's Risk Management Committee sets the limits, and ALCO, the senior managers, watches that they are kept.
 > 1 C: card "Board's RMC fixes limits · ALCO sees they are kept" [F5]
 
 N046 · Farhan watches the number. When it is reached, the position is cut, or the matter goes straight up to ALCO and the bank's top managers.
@@ -139,7 +139,7 @@ N063a · Divide two crore by five lakh: forty basis points.
 
 N064 · And that is exactly what happened this morning.
 
-N065 · Yields rose forty basis points, her loss reached two crore by noon, the fuse blew, and Farhan stopped her.
+N065 · Yields rose forty basis points, her loss hit two crore by noon, and Farhan stepped in to cut the position.
 > 1 N: "Trigger at 40 bps ✓" [F37]
 
 N066 · A common slip gives four instead of forty.
@@ -170,7 +170,7 @@ N074 · Liquidity simply means how easily you can turn something into cash.
 N075 · What if nobody wants to buy her bonds at a fair price?
 > H: 3 s
 
-N076 · That is market liquidity risk, meaning trouble exiting an asset quickly without a steep discount. It has a bigger cousin, which we will meet shortly.
+N076 · That is market liquidity risk, meaning trouble exiting an asset quickly without a steep discount. There is a second, bigger kind of liquidity risk too, which we will look at shortly.
 > 1 N: "Market liquidity = cannot sell at a fair price" [F14]
 
 ## Chapter 4 · Half past four: the forex desk before closing
@@ -279,8 +279,8 @@ N122 · Now the loss is the whole eight crore fifty lakh, the full amount paid.
 N123 · Same deal, two very different losses. Ten lakh if it fails before settlement day; eight crore fifty lakh if it fails on the day.
 > 1 C: card "Pre-settlement → replacement cost (₹10 lakh) · Settlement → full principal (₹8.5 crore)" [F16, F17] · 2 M: node "other side fails"
 
-N124 · But how can money go out and nothing come back? Each currency is paid in its own country, in that country's working hours. You met this in our treasury organisation class as Herstatt risk, after a German bank was shut in nineteen seventy-four. For forex, CLS cures it with Payment versus Payment, and for Indian bonds, CCIL uses Delivery versus Payment, whose three models you met in the payment-systems class.
-> 1 S: two clocks "Frankfurt afternoon" · "New York morning" [F17]
+N124 · But how can money go out and nothing come back? Each currency is paid in its own country, in that country's working hours. You met this in our treasury organisation class as Herstatt risk, after a German bank was shut in nineteen seventy-four. For forex, CLS cures it with Payment versus Payment. For Indian bonds, CCIL uses Delivery versus Payment, and it has three models. One: bonds and money both gross. Two: bonds gross, money net. Three: both net.
+> 1 S: two clocks "Frankfurt afternoon" · "New York morning" · 2 N: "DvP 1 gross / gross · DvP 2 bonds gross, money net · DvP 3 net / net" [F17]
 
 N130 · And what control keeps any single counterparty failure small?
 > H: 4 s
@@ -343,7 +343,7 @@ N148 · The bank's own capital absorbs those extreme losses, and that is what we
 
 ## Exam cards
 
-N149 · Farhan's afternoon is over. Before our closing case, seven short rules around his desk that the exam likes.
+N149 · Farhan's day is over. Before our closing case, seven short rules from around his desk that come up often.
 > 1 S: chapter title "Exam cards" · cards fan out on the notebook page
 
 N150 · All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
@@ -535,7 +535,7 @@ N201 · Bring next time the maximum amount one ordinary broker may receive.
 
 N202 · And carry this question forward: before any bond reaches Meera's desk, the bank must decide which investment bucket it belongs in.
 
-N203 · Next class we open the bank's bond cupboard and see why that choice changes profit every quarter.
+N203 · Next class we look at the bank's investment buckets and see why that choice changes profit every quarter.
 > 1 S: preview card "Next class: which book does each bond belong in, and why?"
 
 N204 · Tonight you sat in Farhan's chair. Step away from the screen for a while; that broker cap opens our next class.

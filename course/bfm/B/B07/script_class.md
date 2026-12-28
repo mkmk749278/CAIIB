@@ -77,7 +77,7 @@ N011 · One sharp edge case. Suppose a bond has matured and the issuer has not p
 N012 · No. Once a bond matures, there is no market price left to move, only the question of whether the issuer pays. So it carries credit-risk capital only, and after ninety days unpaid it is weighted like a non-performing asset, an NPA.
 > 1 C: card "matured, unpaid → credit risk only · after 90 days → weighted like an N-P-A" [F5]
 
-N013 · For this charge, RBI prescribes the standardised approach, using the duration method for interest rates. Put together, it is called the standardised duration approach. That exact name came up in December twenty twenty-three and keeps reappearing in exam recalls.
+N013 · For this charge, RBI prescribes the standardised duration approach, the standardised approach using the duration method for interest rates. Remember that exact name; it came up in December twenty twenty-three.
 > 1 C: card "India: standardised approach · interest rates by the duration method → 'standardised duration approach'" [F7] · 2 C: past-exam tag "Dec 2023 · RBI's approach for market risk → standardised duration"
 
 N014 · Basel also permits banks to use internal models, and a second Basel method called the maturity method. In India, neither is used for Pillar One market-risk capital.
@@ -301,10 +301,10 @@ N081 · Step three: convert that twenty-one crore scaled charge into market-risk
 N082 · Twenty-one times twelve point five equals two hundred and sixty-two point five crore of market-risk RWA, ready to add straight into the bank's total RWA alongside loans.
 > 1 S: the calculator "21 × 12.5 = 262.5" · 2 S: answer box "market R-W-A ₹262.5 cr" [F28]
 
-N083 · Two traps were waiting there: charging forex on the sixty-crore actual instead of the higher hundred-crore limit, and multiplying by twelve point five before scaling.
+N083 · Don't let two easy slips catch you here: charging forex on the sixty-crore actual when the hundred-crore limit is higher, or multiplying by twelve point five before scaling.
 > 1 C: trap card "forex on the actual when the limit is higher ✗ · skipping the scalars ✗"
 
-N083a · One more desk, and this time only the ladder, because the paper has set the zones as a case. Vertical matching is done and cost zero point two seven crore. Here is what is left, in crore. Zone one: three and a half long, one and a half short. Zone two: one long, two point two short. Zone three: half long, one short.
+N083a · Take a pen for one more desk, and this time only the ladder, because the paper has set the zones as a case. Vertical matching is done and cost zero point two seven crore. Here is what is left, in crore. Zone one: three and a half long, one and a half short. Zone two: one long, two point two short. Zone three: half long, one short.
 > 1 C: three zone boxes "Z1 L 3.5 · S 1.5 | Z2 L 1.0 · S 2.2 | Z3 L 0.5 · S 1.0" · 2 S: tag "vertical done: 0.27" [F19, F20]
 
 N083b · Start inside each zone. What does the matching cost, and what is left in each?

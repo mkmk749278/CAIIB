@@ -62,7 +62,7 @@ N012 · Only to lend, and only in Term Money. It can never borrow here. It is in
 
 > 1 N: "Companies: Term Money, lending only"
 
-N013 · Nisha has an old book in her bag. It says, a bank may borrow at most one hundred per cent of its capital in Call Money. Put it away, says Meera. Today the Board of each bank sets that limit.
+N013 · Nisha has an old book in her bag. It says, a bank may borrow at most one hundred per cent of its capital in Call Money. Put it away, says Meera. For a commercial bank like ours, its own Board sets that limit today.
 
 > 1 N: "Old: 100 % / 125 % · Today: Board-approved limits"
 
@@ -76,7 +76,7 @@ N015 · The floor is the Standing Deposit Facility, the SDF, at five point seven
 
 ## Branch Three · Auctions and Bills
 
-N016 · Half past ten, a Treasury bill auction. Three banks win, at three different prices. Does everybody pay his own price, or do they all pay the same?
+N016 · Half past ten, a Treasury bill auction. Three banks win at three different prices. Does each bank pay its own price, or do they all pay the same?
 
 > 1 M: branch 3 "Auctions and bills" · 1 B: "Own price, or one price for all?" · H: 6 s
 
@@ -352,7 +352,7 @@ N080 · The last day of the second fortnight before this one.
 
 > 1 G: "Last day of the second preceding fortnight"
 
-N081 · Four. Who has built the network for the messages of Indian banks, INFINET?
+N081 · Four. Who built INFINET, the messaging network for Indian banks?
 
 > 1 N: "Q4 · INFINET: built by?" · H: 5 s
 

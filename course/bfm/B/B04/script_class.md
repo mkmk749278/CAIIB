@@ -279,7 +279,7 @@ N079 · As for scope, it applies to a banking group on a consolidated basis, tak
 N080 · India adopted Basel Two in two steps. Foreign banks here, and Indian banks with branches abroad, from the thirty-first of March, two thousand eight. All other commercial banks by the thirty-first of March, two thousand nine. Local area banks and regional rural banks were left out.
 > 1 S: milestone "2008 · 2009 India" · 2 C: card "31 Mar 2008: foreign banks, Indian banks abroad · 31 Mar 2009: all other commercial banks · not L-A-Bs, R-R-Bs" [F27]
 
-N081 · Indian banks started at the simple end: Standardised Approach for credit risk and Basic Indicator for operational risk. And RBI kept its minimum CRAR at nine per cent, one percentage point above Basel's eight.
+N081 · Indian banks started at the simple end: Standardised Approach for credit risk and Basic Indicator for operational risk. And RBI kept its minimum CRAR at nine per cent, one percentage point above Basel's eight. Which multiplier goes with that, twelve point five or another one, we settle in the market-risk class.
 > 1 C: card "India start: Standardised (credit) · Basic Indicator (operational) · C-R-A-R ≥ 9%" · 2 B: circle "9%" [F27, F28]
 
 N082 · Pause on Basel Two for a moment: which pillar handles public disclosure, and under Advanced IRB, which inputs does the bank estimate itself?
@@ -403,7 +403,7 @@ N118 · Two thousand four brings Basel Two with three pillars and operational ri
 
 ## Close
 
-N120 · That covers why banks are regulated, what each Basel accord added and why, when each reached India, and how to work a Basel One CRAR and a nineteen ninety-six market-risk charge on a basic calculator.
+N120 · So now you know why banks are regulated, what each Basel accord added and when it reached India, and how to work a Basel One CRAR and a nineteen ninety-six market-risk charge on a basic calculator.
 > 1 C: "you can now" list "why regulate · each accord and its failure · India's dates · C-R-A-R with the Tier 2 cap · the 1996 charge" (B3.1–B3.6, D2.1)
 
 N121 · One thinking exercise before next class: Pillar One holds capital for three risks. Name them, then name one risk your own branch faces that none of the three covers.

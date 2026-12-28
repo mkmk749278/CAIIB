@@ -43,7 +43,7 @@ N005 · Questions on ALCO, the Asset Liability Management Committee, come up in 
 > 1 N: "Exam note: ALCO & ALM asked repeatedly" · 2 S: small calculator icon in corner
 
 
-N006 · By the end, you will know who steers the balance sheet, the six policies they work under, and how a margin is shared three ways.
+N006 · Who steers the balance sheet? Which six policies do they work under? And how is a margin shared three ways? Those are our questions today.
 > 1 N: "Goal: ALM hub · ALCO & Treasury · 6 policies · 3-way FTP"
 
 ## Opening
@@ -62,7 +62,7 @@ N013 · It is wider. ALM covers cash, interest rates, foreign exchange, and mark
 > 1 B: strike through thought bubble · 2 C: card "ALM = liquidity + IRR + FX + market risks" [F1]
 
 
-N014 · Hold the core definition: ALM manages both shelves together, tying every asset, liability, income, and expense decision to the bank's plan.
+N014 · ALM, then, manages both shelves together, tying every asset, liability, income, and expense decision to the bank's plan.
 > 1 S: ALM hub drawn in centre connecting Assets, Liabilities, Income, Expense [F1, F8] · 2 M: node "ALM (objectives, why now)"
 
 
@@ -178,7 +178,7 @@ N035 · At the top sits the Board of Directors, holding overall responsibility, 
 > 1 G: Board tier · 2 N: "Board: approves policies & limits; annual review" [F17]
 
 
-N036 · Below the Board sits the Risk Management Committee: the chief executive and the heads of the credit, market and operational risk committees. It weighs liquidity risk and how it interacts with the other risks. This is a committee of executives; the Board has its own Risk Management Committee, the one from Module B.
+N036 · Below the Board sits an executive Risk Management Committee: the chief executive and the heads of the credit, market and operational risk committees. It weighs liquidity risk and how it interacts with the other risks. Don't mix it up with the Board's own Risk Management Committee, the one from Module B.
 > 1 G: RMC tier [F18]
 
 
@@ -279,11 +279,11 @@ N054 · Three different jobs, then: the Board approves the policies and limits, 
 
 ## Chapter 3 · The policy environment and market codes
 
-N055 · Before the policy folders open: which tool hedges a foreign-currency mismatch on the balance sheet?
+N055 · Before the policy folders open: which swap hedges a foreign-currency mismatch on the balance sheet?
 > 1 S: chapter title "3 · The policy environment and market codes" · H: 4 s
 
 
-N056 · A currency swap. And every treasury and ALM action sits inside a written policy, never an ad hoc deal.
+N056 · A currency swap. Now, Treasury doesn't take any of these calls off the cuff, every move sits inside a written policy.
 > 1 N: "Currency swap ✓" [F27] · 2 S: six policy folders on Board table · 3 M: node "Policies"
 
 
@@ -566,7 +566,7 @@ N093x · Seven. A three-year loan at nine point five zero per cent, three-year t
 N093y · One point seven zero per cent, and the credit risk stays with the branch. Rate and liquidity risk move to Treasury.
 > 1 N: "1.70 % · credit risk stays with the branch" [F37, F38]
 
-N093z · Now tell Divya, in a few words each, what the five parts of today's map do.
+N093z · Tell Divya, in a few words each, what the five parts of today's map do.
 > 1 S: blank mind map with 5 empty slots · H: 5 s
 
 

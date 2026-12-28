@@ -32,13 +32,13 @@ N001 · Picture a bank's board meeting at the start of the year. The chairman lo
 N002 · Who should answer him: the risk department, because risk is their job, or the people who sanction the loans, because they take the risk every day? What would you tell the chairman?
 > 1 N: "last time: the risks → today: who manages them, and how" · H: 4 s
 
-N003 · Today we build the full risk management framework, who sets the limits, who challenges them, the three lines of defence, and the what-if stress tests, and by chapter three you'll have the chairman's answer.
+N003 · Today we build the full risk management framework: who sets the limits, who challenges them, the three lines of defence, and the stress tests. On the way you'll find the chairman's answer.
 > 1 C: goal card "today: who does what · three lines · the stress test and its two kinds" · 2 B: underline "who does what"
 
 N004 · Committees, enterprise risk management, and stress tests turn up in almost every paper, and if you joined us from last class, remember our closing question about who manages risk inside a bank.
 > 1 S: exam chips "committees · ERM · stress tests" [fact sheet, exam evidence]
 
-N005 · I'll keep pausing so you can answer out loud before we check together. Keep a notebook nearby.
+N005 · Keep a notebook handy and answer out loud whenever I pause.
 > 1 S: the pause icon "answer out loud"; the notebook slides in at the margin · H: 2 s
 
 N006 · First, three quick checks from our risk-types class. One. Rates on two different benchmarks move by different amounts. Which risk?
@@ -170,7 +170,7 @@ N043 · Most people guess executives. Let's check what RBI's rules actually say.
 N044 · Let's build the tree. At the top sits the Board. RBI says the Board carries the primary responsibility: it understands the risks and sets the limits by looking at how much risk the bank can bear.
 > 1 S: a box "Board" draws [F8] · 2 B: underline "main responsibility"
 
-N044c · The exam often asks who approves the bank's risk policy, it came up in December twenty twenty-three and again in December twenty twenty-six.
+N044c · They've asked who approves the bank's risk policy repeatedly, including December twenty twenty-three and December twenty twenty-six.
 > 1 S: exam chips "Dec 2023 · Dec 2026" [recalls]
 
 N044d · Watch the trap here. The options will name a Board committee, the chief risk officer, or the managing director as the one who approves. It is always the Board of Directors that approves the policy, and senior management that carries it out.
@@ -224,7 +224,7 @@ N054 · Now the balance-sheet committee, ALCO. It is headed by the CEO, the chai
 N055 · Its members can include the heads of treasury, credit, investment, international banking, risk and economic research. ALCO decides the mix of deposits and loans and the funding plan, within the Board's limits.
 > 1 S: ALCO chairs "treasury · credit · investment · international · risk · research" · 2 N: "funding mix · maturity profile · within Board limits" [F12]
 
-N055a · When the treasury makes a plan for interest rate risk, three things must lie on the table together. How much risk the Board wants. Where the bank's assets and liabilities stand today. And how strongly its income moves when rates move.
+N055a · When treasury plans for interest rate risk, it looks at three things together: how much risk the Board wants, where assets and liabilities stand today, and how strongly income moves when rates move.
 > 1 C: "Interest rate risk plan = risk appetite + ALM position + rate sensitivity" [pq 3]
 
 N056 · And it has a support group of operating staff. The ALM support group, where ALM means asset liability management, prepares the reports and simulations for ALCO.
@@ -394,7 +394,7 @@ N097 · Now, the exam asks about one famous framework. COSO. It stands for the C
 N098 · COSO defined ERM in two thousand four as a process, run by the board, management and staff, applied in setting strategy and across the business. It spots events that may affect the firm and keeps risk within its appetite.
 > 1 C: card "COSO 2004: ERM = a process · board, management, staff · strategy setting · within risk appetite" [F21]
 
-N098c · And why does this body exist at all? To give companies good advice: frameworks for internal control, for managing risk, for governance, and for stopping fraud.
+N098c · Why does COSO exist? To give organisations practical frameworks for internal control, risk management, governance, and fraud prevention.
 > 1 N: "COSO's mission: internal control · ERM · governance · fraud deterrence" [pq 50]
 
 N098a · Notice the word process. ERM runs all year, not once a year.
@@ -424,7 +424,7 @@ N103 · Five, risk response, our four from the start: avoid, reduce, share, acce
 N104 · Seven, information and communication. Eight, monitoring.
 > 1 S: rung 7 "information and communication", rung 8 "monitoring" [F23]
 
-N105 · Write the eight in your notebook. Internal environment. Objective setting. Event identification. Risk assessment. Risk response. Control activities. Information and communication. Monitoring.
+N105 · Those eight components are internal environment, objective setting, event identification, risk assessment, risk response, control activities, information and communication, and monitoring. Pause if you want to write them down.
 > 1 S: the margin notebook gets the eight as each is spoken · H: 10 s
 
 N105a · COSO's four objectives and eight components are tested very often, right through June twenty twenty-five.
@@ -504,7 +504,7 @@ N124 · And the story can be historical, something that happened, like a market 
 N125 · Sensitivity moves one lever; a scenario moves many levers in one story. Historical means it happened; hypothetical means it could.
 > 1 G: the two branches and the two tags in turn
 
-N125a · Stress testing, sensitivity analysis and scenario analysis come back often, in papers from July twenty twenty-four through June twenty twenty-six.
+N125a · Expect questions on sensitivity versus scenario analysis; they showed up from July twenty twenty-four right through June twenty twenty-six.
 > 1 S: exam chips "Jul 2024 · Dec 2025 · Jun 2026" [recalls]
 
 N125b · In statement questions, watch for two traps: a false line calling stress testing merely a regulatory formality, or a swap that calls a multi-variable story a sensitivity test.
@@ -549,28 +549,28 @@ N135b · Prompt Corrective Action, PCA, was asked in both June and December twen
 N135c · So what does RBI look at before it steps in? Three things. The capital. The bad loans, by the net N-P-A ratio. And the leverage ratio. Profit used to be on this list too. Since January twenty twenty-two it is not.
 > 1 C: "PCA watches: Capital (CRAR / CET1) · Net NPA · Leverage" · 2 B: strike "ROA (profit) – till 2021" [RBI/2021-22/118]
 
-N135d · For each of them there are three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on step one. From nine, on step two. From twelve, on step three.
+N135d · For each of them RBI sets three risk thresholds, like three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on threshold one. From nine, on threshold two. From twelve, on threshold three.
 > 1 S: staircase · 2 B: "Net NPA: 6 % → Threshold 1 · 9 % → 2 · 12 % → 3" [RBI/2021-22/118 Annex C]
 
-N135i · For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent; we build that number in the Basel classes. Up to two and a half points below it is step one. Up to four points below is step two. More than four, step three.
+N135i · For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent; we build that number in the Basel classes. Up to two and a half points below it is threshold one. Up to four points below is threshold two. More than four, threshold three.
 > 1 S: staircase · 2 B: "CRAR + buffer 11.5 %: up to 250 bps below → 1 · 250 to 400 → 2 · over 400 → 3" [RBI/2021-22/118 Annex C]
 
-N135j · So a bank at eight per cent is three and a half points short: step two. The leverage ratio works the same way, with half a point for each step. And the C-E-T one ratio has its own limits too. A fall in either one, total capital or C-E-T one, is enough.
+N135j · So a bank at eight per cent is three and a half points short: threshold two. The leverage ratio works the same way, with half a point for each threshold. And common equity tier one, C-E-T one, the bank's purest capital, has its own limits too. A fall in either one, total capital or C-E-T one, is enough.
 > 1 B: "11.5 − 8 = 3.5 points → Threshold 2" · 2 C: "Leverage: up to 50 bps below → 1 · 50 to 100 → 2 · over 100 → 3 · CET1: 162.5 / 312.5 bps · CRAR or CET1, either triggers" [Annex C]
 
-N135e · And what happens there? On the first step, no free hand with dividends, and the owners must bring capital. On the second, no new branches as the bank likes. On the third, limits on big spending also.
+N135e · And what happens there? On the first threshold, no free hand with dividends, and the owners must bring capital. On the second, no new branches as the bank likes. On the third, limits on big spending also.
 > 1 C: "Step 1: dividend restricted, owners bring capital · Step 2: + branch expansion · Step 3: + capital expenditure" [Annex G]
 
 N135f · How does the bank come down again? Four quarters in a row with no breach, and one of these results must be the audited one for the year. And RBI itself must feel sure.
 > 1 C: "Exit: 4 clean quarters in a row, one audited annual + RBI's comfort" [Annex F]
 
-N135g · Try one. A bank has net N-P-As of nine and a half per cent. Which step, and may it open branches as it likes?
+N135g · Try one. A bank has net N-P-As of nine and a half per cent. Which risk threshold, and may it open branches as it likes?
 > 1 C: "Net NPA 9.5 % → step ? · new branches ?" · H: 5 s
 
-N135h · Step two. And no, branch expansion is restricted from there.
+N135h · Threshold two. And no, branch expansion is restricted from there.
 > 1 G: "Threshold 2 → branch expansion restricted"
 
-N136 · It depends on reliable data from the bank, so that RBI's off-site checks, done from its own office, can be trusted.
+N136 · Risk-based supervision depends on reliable data from the bank, so that RBI's off-site checks, done from its own office, can be trusted.
 > 1 N: "needs a robust off-site system and good data" [F33]
 
 N137 · Three checks on stress tests and supervision. A test moves only the exchange rate, nothing else. Sensitivity or scenario?
@@ -626,7 +626,7 @@ N141k · At twelve point five per cent, it stays above the eleven point five per
 
 ## Mixed practice
 
-N147a · Now six questions in the way recent papers ask them. Question one, statement form. Statement one: stress testing looks forward, at unlikely but plausible shocks. Statement two: it is run only as a regulatory formality. Statement three: a sensitivity test moves several variables together. Which statements are correct?
+N147a · Now six questions in the way recent papers ask them. First, three statements. One: stress testing looks forward, at unlikely but plausible shocks. Two: it is run only as a regulatory formality. Three: a sensitivity test moves several variables together. Which are correct?
 > 1 C: practice card "Past-exam round · 6" · 2 S: Q1 with three statements · H: 6 s
 
 N147b · Statement one only. Stress testing uncovers real weaknesses for the Board to act on, and a sensitivity test moves one variable; several together is a scenario.
@@ -684,7 +684,7 @@ N153 · Sensitivity moves one lever, scenario moves many levers in one story, hi
 
 ## Close
 
-N154 · That's the framework covered: the risk process, the four responses, appetite versus tolerance and capacity, and the committee tree with the CRO rules.
+N154 · So that gives you the full risk framework: the process, the four responses, the capacity-appetite-tolerance dial, and the committee tree with the CRO rules.
 > 1 C: "you can now" list: "process · responses · appetite, tolerance, capacity · committees · CRO" (B1.2, B1.3)
 
 N155 · You can name the three lines, the four parts of integrated risk management, COSO's lists, the stress test and its two kinds, and how risk-based supervision works. That covers the risk management framework in the syllabus.

@@ -2,8 +2,8 @@
 
 | Subject | Student (words of all classes in order) | Repeated lines mended | Exam from the classes only | Changed classes heard again |
 |---|---|---|---|---|
-| BFM | A (15 waits), B, C, D answered (`research/review/bfm/`) | B, C and D mended 28 Dec 2026; A good as it is (every class 8 or more; only faults mended) | jobs `EXAM_BFM_…` (43 parts, 2,379 questions) written | B and D with Gemini 1, C with Gemini 2: `STUDENT2_BFM_…` |
-| RBWM, PPB, AFM | waits | openers varied 28 Dec 2026 (see below) | | |
+| BFM | all four modules answered (`research/review/bfm/`) | A faults only; B, C, D mended twice, 28 Dec 2026 | first 439 answers in: 354 sure; the rest are nearly all topics of another class | B 8.0–9.0, C 7.0–8.0, D 8.0–9.0: all points mended 28 Dec |
+| RBWM, PPB, AFM | RBWM and PPB jobs written, AFM waits | openers varied 28 Dec 2026 (see below) | | |
 | IE & IFS, ABM, ABFM, BRBL | waits | | | |
 
 Module A videos are public: a changed class A goes into the app, and to YouTube later (owner, 28 Dec).
@@ -19,6 +19,12 @@ Module A videos are public: a changed class A goes into the app, and to YouTube 
 - **Module D (28 Dec):** satisfaction 8.5, no sum wrong. The closing slogans ("hold … in one line", 23 of them), the recital of past exam months and the OfficerOS goodbyes are gone. D01 to D04 and DR say that a May / June 2027 paper follows the rules of 31 Dec 2026 (expected credit loss starts later). New things stood in the revision class DR (priority-sector amounts, RIDF, interest coverage, going concern, ERP, escrow, M1 to M3): they are now taught in D07, D01 and C04. RAPM is named in D07 before the quiz asks it. Map nodes in D06b, D07, D07b.
 - **Module A, faults only:** A11b N071f asks its question again (lost on 18 Dec too), A15b N020 speaks the cover bands, A16 N032 the emigration rule and A16b N072 the thousand-dollar cash rule before the case asks them. The style edits of the review are in `research/review/bfm/STUDENT_BFM_A_*.md`: use them only when a class is recorded again.
 - **Exam:** `student_exam.py bfm` writes the jobs, `student_exam.py bfm --read` sets the answers against the recalled key (`.cache/exam_key_bfm.json`, rebuilt by the first command). A recalled key is a lead, not proof.
+
+- **Second hearing (28 Dec, 1:15 to 2:15 PM IST):** about 330 lines of B, C and D mended (`STUDENT2_BFM_*.md`). Real faults closed: B01 N121 left a question without its answer; B02 PCA now says "risk threshold"; B05 "pre-specified trigger"; B09 / B10 one Board committee, who approves which limit; homework in B13b, B14, B14b is asked, then answered; C05 / C07b G-secs sit in RBI's SGL account, not demat; C07 names the three DvP models before it tests them; C08b question five; C09b Imran, not Meera, is the forex dealer; FBIL is "Private Limited" everywhere; D02 why day 90 counts; D04 a new second sum.
+- **Checked, left as it was:** C02 N076a, CP default "full repayment or six months, whichever is **earlier**": word for word RBI's Commercial Paper Directions of 3 Jan 2024 (NotificationUser Id 12592). A line now says so.
+- **Recorded parts keep their old words:** B03 (all), B04 part 1, B04b part 3.
+- **Module A:** A22 N043 (the seller never pays the insurance premium on TReDS), A09 N046a and N047 (three jobs of a bill of lading; its date and the on-board date) for the next version.
+- **Exam:** a class pair is judged alone, so most HALF / NOT TAUGHT answers name a topic of another class (forwards in A05, UCP days in A09, LRS in A16). Look only for topics that no class teaches.
 
 ## RBWM, PPB, AFM, 28 Dec 2026: the same frame in every class
 Counted over all classes: RBWM asked "let us check three things from memory" and said "And the last one" in 107 of 107 classes, and opened its quiz with five stock sentences; PPB opened its quiz with "Five from the paper" in 93 and "five short ones, as the paper asks them" in 25 of 147; AFM said "Now let us test you" in 56 and "the way the paper asks them" in 43 of 105.

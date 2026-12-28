@@ -13,12 +13,12 @@
 
 ## Warm-up & Opening
 
-N001 · Last class we controlled loans inside the branch; tonight we see how a bank passes credit risk on to someone else.
+N001 · Last class we controlled loans inside the branch. Tonight we look at how a bank passes credit risk on to someone else.
 > 1 S: notebook page; title card "B11b · Credit risk passed on" · 2 N: rule-version badge "RBI Rules as at 31 December 2026"
 
 
 N002 · First, the Large Exposures question from last class: a bank has ten thousand crore of Tier One capital and lends two thousand one hundred crore to one borrower. Is it allowed?
-> 1 S: homework check card "Tier 1 = ₹10,000 cr · Exposure = ₹2,100 cr"
+> 1 S: homework check card "Tier 1 = ₹10,000 cr · Exposure = ₹2,100 cr" · H: 6 s
 
 
 N003 · Two thousand one hundred divided by ten thousand is twenty-one percent. That crosses the normal twenty percent ceiling, so only the Board's exceptional approval, up to twenty-five percent, allows it.
@@ -57,7 +57,7 @@ N010a · Remember from capital adequacy: collateral counts only after haircuts, 
 > 1 N: recall "collateral after haircuts · +8 % off if currencies differ" (B06)
 
 
-N010f · Collateral haircut adjustments have come up in past exams, including December twenty twenty-three and July twenty twenty-four.
+N010f · December twenty twenty-three and July twenty twenty-four both tested collateral haircut adjustments.
 > 1 C: badge "Asked: Dec 2023 · Jul 2024"
 
 N010g · Watch the usual slip: candidates forget the extra eight percent currency-mismatch haircut when a rupee loan is backed by dollar collateral, or subtract the haircut from the loan exposure instead of reducing the collateral value.
@@ -140,7 +140,7 @@ N028 · Here is the classic exception: Residential Mortgage-Backed Securities, R
 N028a · Under RBI's Securitisation Directions, these exact five percent and ten percent MRR slabs apply equally to NBFCs and other regulated lending institutions acting as originators, not just commercial banks.
 > 1 N: "Same MRR slabs for NBFCs"
 
-N028b · MRR percentages across short-tenor pools, long-tenor pools, and RMBS have appeared in past exams in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four, and June twenty twenty-five.
+N028b · All three were asked, short pools, long pools and RMBS, in June twenty twenty-three, December twenty twenty-three, December twenty twenty-four, and June twenty twenty-five.
 > 1 C: badge "Asked: Jun 2023 · Dec 2023 · Dec 2024 · Jun 2025"
 
 N028c · Watch how questions frame this: some papers ask for the MRR as a typed figure with no options, and an RMBS question may name an NBFC originator to tempt you into picking ten percent instead of five.
@@ -182,7 +182,7 @@ N036 · Even though twenty years exceeds twenty-four months, RMBS takes the five
 N037 · Notice how thirty crore on six hundred crore is smaller than forty crore on four hundred crore: residential housing gets the five percent break.
 > 1 G: compare "₹40 cr (Auto) vs ₹30 cr (RMBS)"
 
-N037a · Now work a three-step securitisation case where you filter out an ineligible pool first and bring in numbers as you need them.
+N037a · This one needs a pen: a three-step securitisation case where you filter out an ineligible pool first and bring in numbers as you need them.
 > 1 C: title card "Case: four pools"
 
 N037b · A bank's treasury desk proposes securitising one thousand five hundred crore across four pools. Pool A has four hundred and fifty crore of thirty-month bullet-principal corporate loans, and Pool B has five hundred and twenty crore of fifteen-year housing loans as RMBS.
@@ -259,7 +259,7 @@ N046 · Compare that with a Total Return Swap, TRS: here, the payer passes all c
 N047 · In return, the receiver pays a floating benchmark rate plus a spread, and absorbs any bond price drop or default loss.
 > 1 N: "TRS = Credit + Market risk" [F12]
 
-N047a · The difference between a CDS and a TRS, along with why a protection buyer enters a CDS, has come up in past exams, including December twenty twenty-three.
+N047a · December twenty twenty-three tested both CDS versus TRS and why a protection buyer enters a CDS in the first place.
 > 1 C: badge "Asked: Dec 2023"
 
 N047b · Watch the phrasing trap: a CDS buyer's aim is to shift credit risk while keeping the underlying loan and client relationship on the balance sheet, not to sell the asset or pass on market price risk.
@@ -277,7 +277,7 @@ N049 · Because the investor pays principal upfront, a CLN is funded, and that i
 N050 · Know the CLN structure for the exam even though it is less common in Indian markets. Fourth is a Credit Spread Option, CSO.
 > 1 S: card "Credit Spread Option: pays when credit spread widens past strike" [F14]
 
-N050a · Credit Linked Notes and how they differ from an unfunded CDS have appeared in past exams, including June twenty nineteen and December twenty twenty-six.
+N050a · June twenty nineteen and December twenty twenty-six both asked how a Credit Linked Note differs from an unfunded CDS.
 > 1 C: badge "Asked: Jun 2019 · Dec 2026"
 
 N050b · See the difference: an unfunded CDS uses periodic basis-point fees and exposes the seller only to the reference entity, whereas a funded CLN takes cash upfront and exposes the investor to both the note issuer and the reference entity.
@@ -321,7 +321,7 @@ N059 · First big shift: earlier rules permitted only single-name CDS, whereas t
 > 1 N: "2022: single-name CDS → 2026: CDS + TRS" [F16]
 
 
-N060 · Second, permitted market-makers are scheduled commercial banks, standalone primary dealers, upper and middle layer NBFCs including housing finance companies, and all-India financial institutions.
+N060 · Second, who can act as market-makers? Scheduled commercial banks, standalone primary dealers, upper and middle layer NBFCs including housing finance companies, and all-India financial institutions.
 > 1 S: two-box chart · Green "Market-makers: SCBs, SPDs, UL/ML NBFCs (incl. HFCs), AIFIs" [F17]
 
 
@@ -461,7 +461,7 @@ N080a · Both CDS and TRS are permitted, individuals are barred, SFBs and Paymen
 > 1 M: node 4 fills; the whole map glows once; the Module B map gets branch 6 "Credit risk: measure · control · pass on" · H: 1 s
 
 
-N081 · One short exercise to carry to next class: sketch a four-row note comparing CDS, TRS, CLN, and Credit Spread Options on what risk each transfers and whether it is funded.
+N081 · Draw a small table for next time, four rows: CDS, TRS, CLN, and Credit Spread Options. Beside each, what risk it transfers and whether it is funded.
 > 1 S: homework card "Draw a small table: CDS vs TRS vs CLN vs CSO"
 
 
@@ -469,7 +469,7 @@ N082 · Next class we shift from credit risk to operational risk, from a forged 
 > 1 N: next-class teaser "Next: Operational Risk (7 event types, 8 business lines)"
 
 
-N083 · The bank can pass its credit risk on, but never all of it. Let those four instruments settle; next class, a forged cheque takes us into operational risk.
+N083 · The bank can pass its credit risk on, but never all of it. Let those four instruments settle. Next class starts with a forged cheque.
 > 1 S: close card "B11b complete"
 
 

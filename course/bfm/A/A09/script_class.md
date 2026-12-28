@@ -212,7 +212,10 @@ N045 · On the other documents, general terms are fine. An invoice above the cre
 N046 · Second, the bill of lading. Signed by the carrier, the ship's master, or an agent for either. Shipped on board a named vessel. And the full set of originals.
 > 1 S: desk card 2 "B/L: carrier / master / named agent signs · on board · full set" [F13]
 
-N047 · The on-board date is the shipment date. Now, the bill of lading says two cartons torn. Can it still be clean?
+N046a · Why is this one paper so important? It does three jobs. It is a receipt for the goods. It shows the contract of carriage. And it is a document of title: whoever holds the originals can claim the goods.
+> 1 S: bill of lading · 2 N: "receipt · contract of carriage · document of title"
+
+N047 · The date on which it was issued and the day the goods went on board may differ. If there is an on-board date, that is the shipment date. Now, the bill of lading says two cartons torn. Can it still be clean?
 > 1 N: "on-board date = shipment date" [F13] · 2 S: a stamp "2 cartons torn" · H: 3 s
 
 N048 · No. Clean means no note of damaged goods or packing. The word "clean" needn't appear. Goods carried on deck, out in the open: not acceptable.
