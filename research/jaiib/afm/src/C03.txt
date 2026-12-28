@@ -22,7 +22,7 @@ With last year, inside the firm. With the neighbour, between firms. Or with your
 ## Sorting them by paper
 How do we bring order into forty ratios? There are two ways. The old one asks only, on which paper did I find the two figures? || TRADITIONAL grouping: by STATEMENT
 Both in the balance sheet, then it is a balance sheet ratio. Current assets and current liabilities, for example. || both from the BALANCE SHEET: current ratio, debt-equity
-Both in the profit and loss account, like profit and sales. A profit and loss ratio. || both from the PROFIT AND LOSS: gross profit, net profit ratio
+When both figures come from the profit and loss account, like profit and sales, we call it a profit and loss ratio. || both from the PROFIT AND LOSS: gross profit, net profit ratio
 And if one figure comes from the balance sheet and the other from the profit and loss account, that is a composite ratio: sales from one statement, stock from the other. || one from EACH: COMPOSITE (mixed): turnover ratios, return on capital
 Net profit divided by sales. Which of the three? || NET PROFIT ÷ SALES: which group? || 6
 A profit and loss ratio. || PROFIT AND LOSS ratio
@@ -49,7 +49,7 @@ Ponnusamy looks over his glasses. In my time we smelled a bad firm, he says. A r
 It makes a long account short. It shows which way the firm is going, over five years. || SIMPLIFY accounts · show the TREND
 It lets you compare a small shop with a large one. It helps you to plan. And it warns early. || COMPARE firms · PLAN and forecast · EARLY WARNING
 But it shows only the fever, not the illness.  || shows SYMPTOMS, not CAUSES
-Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, its board must fix its own minimum debt service coverage ratio. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
+Before we look at where ratios can mislead you, note three Reserve Bank credit rules that exams link to these checks: first, if a bank lends to a real estate investment trust, a REIT, which pools commercial property, its board must fix its own minimum debt service coverage ratio. || lending to REITs / InvITs: BOARD-APPROVED policy with DSCR benchmark
 The Reserve Bank does not give one number for everybody. || RBI prescribes NO single DSCR number
 And for large projects the bank keeps an electronic record, with debt-equity and coverage. If they change, it must be corrected within fifteen days. || PROJECT FINANCE: electronic database: D/E, DSCR · changes within 15 DAYS
 One more thing for the exporters. The bank fixes a maximum limit for working capital, but a genuine export order may go above it. || EXPORT credit: additional need met even ABOVE the calculated maximum (MPBF)
@@ -77,7 +77,7 @@ So which one is now the most important? || TERM LOAN: the most important ratio? 
 The debt service coverage ratio. || DEBT SERVICE COVERAGE RATIO (DSCR)
 Someone who buys a share looks at the return on equity and at the price-earnings ratio. || INVESTOR → RETURN ON EQUITY, earnings per share, PRICE-EARNINGS
 And the owner inside looks at the turnover of stock and the operating ratio, for these she can change herself. || MANAGEMENT → TURNOVER ratios, OPERATING RATIO, return on capital
-Similarly, when a bank lends to a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans. || loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY
+And when a bank lends to a specialised borrower like a housing finance company, it looks at long-term debt to equity, its past track record, and how well that company recovers its own loans. || loan to a HOUSING FINANCE company: LONG-TERM DEBT-EQUITY · track record · RECOVERY
 ## Sirkazhi, Uppanar Bank
 Now let us test these rules at a branch between two rivers and a temple tank. At Uppanar Bank in Sirkazhi, Renuka divides, and Haneef asks. || Uppanar Bank, Sirkazhi
 A rice mill wants cash for three months, for paddy. Haneef calculates only the debt-equity ratio. || cash for 3 MONTHS · only DEBT-EQUITY checked
@@ -105,7 +105,7 @@ The accounting policies. || ACCOUNTING POLICIES
 Push the folder aside and recall these two points from memory. || M: RATIO: 2 related figures: proportion, %, times → by PAPER: balance sheet · profit and loss · composite → by QUESTION: LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET → uses: trend, compare, warn → lies: window dressing, old prices, other policies, no quality → supplier: liquidity · term lender: DSCR · investor: ROE, P/E
 Which five questions can a ratio answer? || the FIVE functional groups? || 13
 Liquidity, solvency, activity, profitability and market value. || LIQUIDITY · SOLVENCY · ACTIVITY · PROFITABILITY · MARKET
-And can you name any two limits that ratios have? || two LIMITS? || 9
+And can you name any two limitations that ratios have? || two LIMITS? || 9
 Window dressing, and old prices. || WINDOW DRESSING · HISTORICAL COST
 Come in, Sankari. She puts the folder down, and her hands smell of mustard oil. || Sankari's folder
 Zakira opens it and asks the shortest question that a bank has. Can you pay on Monday? || next: LIQUIDITY: CURRENT and QUICK ratio

@@ -82,7 +82,7 @@ His gross profit? (pause 14 seconds)
 
 Twenty-five thousand. The goods cost him eighty-five thousand.
 
-Now with wages and fuel. Opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, fuel fifteen thousand.
+Now try one with wages and fuel, which are both direct expenses: opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, and fuel fifteen thousand.
 
 All of this together makes how much? (pause 13 seconds)
 
@@ -108,7 +108,7 @@ Sankari is silent for a moment. Then she writes the number on her palm.
 
 Gross profit, plus other income, minus indirect expenses.
 
-A bigger one. Sales five lakh, cost of goods two lakh fifty thousand, running expenses one lakh twenty thousand, interest ten thousand, other income eight thousand.
+Try a bigger net profit sum: sales are five lakh, cost of goods is two lakh fifty thousand, running expenses are one lakh twenty thousand, interest is ten thousand, and other income is eight thousand.
 
 Net profit? (pause 16 seconds)
 
@@ -214,4 +214,4 @@ If you break your leg tomorrow, who runs the business? Who signs? Who pays us?
 
 Then we make a company, says Marimuthu, as if it were tea. Zakira looks at him. Which kind?
 
-Wipe your palm later.
+Keep that profit figure on your palm for now, we will answer Zakira's question next time.

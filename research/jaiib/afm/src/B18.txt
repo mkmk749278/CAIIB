@@ -30,10 +30,10 @@ Debit and credit are equal. No red light comes on. The balance sheet is wrong al
 This is a logical error. The machine believes what you tell it. || LOGICAL ERROR: wrong code, wrong sign, wrong formula
 People who work with computers say, garbage in, garbage out. || GIGO: GARBAGE IN, GARBAGE OUT
 So we need helpers. One person types the entry, and another person checks and approves it. Maker and checker. || MAKER-CHECKER: two persons
-And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail. || AUDIT TRAIL: user · time · OLD value · NEW value
+And the machine writes a diary showing who changed what, when, and what the old value was. This diary is called the audit trail. || AUDIT TRAIL: user · time · OLD value · NEW value
 Somebody has changed an amount at eleven at night. Where do you see who it was? || who CHANGED an entry at 11 pm? || 6
 In the audit trail. || AUDIT TRAIL
-A wrong account code. Which kind of error is it? || WRONG ACCOUNT CODE: which error? || 6
+Entering a wrong account code, which kind of error is that? || WRONG ACCOUNT CODE: which error? || 6
 A logical error. || LOGICAL ERROR
 ## A few words from inside
 Before we look at how bank data is stored, remember one basic classification the exam asks: there are three kinds of computers. One measures things that flow, like heat or pressure. Think of an old thermometer. Analog. || ANALOG: continuous quantities: temperature, pressure, voltage · science, engineering
@@ -70,14 +70,14 @@ So she can go to any branch, or to a cash machine in Delhi at midnight. She is a
 And how do we reach the hall? The screens in this room are tied together by a small net, LAN, local area network. || LAN: inside ONE branch or building
 All branches connect to the data centre through a wide area network, or WAN, while a network covering a single city is a metropolitan area network, or MAN. || WAN: branches ↔ data centre, across the country · MAN: one CITY
 And what travels to your phone travels in a secret code, encrypted. You see it by the letters HTTPS. || WEB: HTTPS, encrypted (TLS)
-A branch in Tenkasi and the data centre in Mumbai. Which net? || Tenkasi ↔ Mumbai: LAN, MAN or WAN? || 6
+Connecting a branch in Tenkasi to the data centre in Mumbai, which network is that? || Tenkasi ↔ Mumbai: LAN, MAN or WAN? || 6
 WAN, wide area network. || WAN
 In the hall many programs run on UNIX, some of them in a very old language, COBOL. It is older than Ponnusamy's service, and just as reliable. || UNIX / Linux, mainframe · COBOL · RDBMS
 A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest. || REAL TIME: customer transactions ↔ BATCH: grouped work
-The night work is called end of day. And in the morning the date is changed, beginning of day. || EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY
+The night work is called end of day. And in the morning, changing the date to start the new working day is called beginning of day. || EOD: END OF DAY: interest accrual, balancing · BOD: BEGINNING OF DAY
 Between the systems the data should run through without a human hand. Straight through processing. || STP: STRAIGHT THROUGH PROCESSING: no manual touch
 The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives. || OFFICE accounts: SUSPENSE · INTER-OFFICE · POINTING (item matched with item)
-And watch out for one tricky exam question: opening these internal accounts on screen does not always require a separate reference number. || recalled answer: none of these needs one fixed reference number for access
+And watch out for one tricky exam question: when you open these internal accounts on screen in core banking, the system does not always ask for a separate reference number. || recalled answer: none of these needs one fixed reference number for access
 Interest for all savings accounts, real time or batch? || interest on ALL savings accounts: real time or batch? || 6
 Batch, at the end of the day. || BATCH, EOD
 And if the data centre itself goes dark? There is a second hall in another city, called the disaster recovery site. At least every half year the bank must practise the move, for a full working day. || DISASTER RECOVERY site: DRILL at least every HALF-YEAR

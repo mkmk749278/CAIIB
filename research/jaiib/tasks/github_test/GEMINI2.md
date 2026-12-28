@@ -10,8 +10,7 @@ For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive
    on the page has an answer. If the app stops you, the owner writes `go on`: read this page again and take the first job without an answer.
 
    `AFM_D03_r4a`, `AFM_B10_r3a`, `AFM_C22_r3a`, `AFM_D04_r3a`, `IEIFS_C18_r7b`, `IEIFS_C08_r6b`, `IEIFS_D29_r5b`, `IEIFS_D32_r4b`, `AFM_A20b_r5b`,
-   `AFM_A26b_r5b`, `AFM_B04_r4b`, `AFM_B17_r4b`, `AFM_B18_r4b`, `AFM_C03_r4b`, `AFM_C04_r4b`, `AFM_B11_r3b`, `AFM_C02_r3b`, `AFM_C18_r3b`,
-   `AFM_C24_r3b`, `AFM_D18_r3b`
+   `AFM_A26b_r5b`, `AFM_B11_r3b`, `AFM_C02_r3b`, `AFM_C18_r3b`, `AFM_C24_r3b`, `AFM_D18_r3b`
 
 3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
    On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.

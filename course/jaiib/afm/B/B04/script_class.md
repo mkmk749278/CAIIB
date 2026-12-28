@@ -106,7 +106,7 @@ N023 · Twenty-five thousand. The goods cost him eighty-five thousand.
 
 > 1 C: "1,10,000 − 85,000 = Rs 25,000"
 
-N024 · Now with wages and fuel. Opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, fuel fifteen thousand.
+N024 · Now try one with wages and fuel, which are both direct expenses: opening stock seventeen thousand, purchases fifty-two thousand, wages forty-six thousand five hundred, and fuel fifteen thousand.
 
 > 1 C: "Opening 17,000 · purchases 52,000 · wages 46,500 · fuel 15,000"
 
@@ -160,7 +160,7 @@ N036 · Gross profit, plus other income, minus indirect expenses.
 
 > 1 C: "NET PROFIT = GROSS PROFIT + OTHER INCOME − INDIRECT EXPENSES"
 
-N037 · A bigger one. Sales five lakh, cost of goods two lakh fifty thousand, running expenses one lakh twenty thousand, interest ten thousand, other income eight thousand.
+N037 · Try a bigger net profit sum: sales are five lakh, cost of goods is two lakh fifty thousand, running expenses are one lakh twenty thousand, interest is ten thousand, and other income is eight thousand.
 
 > 1 C: "Sales 5,00,000 · COGS 2,50,000 · operating expenses 1,20,000 · interest 10,000 · other income 8,000"
 
@@ -382,6 +382,6 @@ N089 · Then we make a company, says Marimuthu, as if it were tea. Zakira looks 
 
 > 1 C: "WHICH KIND of company?"
 
-N090 · Wipe your palm later.
+N090 · Keep that profit figure on your palm for now, we will answer Zakira's question next time.
 
 > 1 C: "What does a company change?"

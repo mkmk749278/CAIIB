@@ -43,7 +43,7 @@ The Reserve Bank issued these rules in April twenty twenty-six, and they apply f
 A loan is still paid on time, but the borrower's biggest customer is bankrupt, and his risk has clearly grown. Which stage would it be? || paid on time, but RISK clearly UP: which stage? || 8
 Stage two. || STAGE 2
 ## What must be hidden
-Now from showing to hiding. A strange young man came yesterday and asked Isakki for the wifi password. Isakki gave him tea, and nothing else. || protect the bank's DATA
+That finishes what a bank must show to the market. Now we shift to the second half of the chapter, protecting bank systems and customer data. A strange young man came yesterday and asked Isakki for the wifi password, and Isakki gave him tea and nothing else. || protect the bank's DATA
 Good. Three words describe what he has protected. Confidentiality, nobody sees what he should not see. || C: CONFIDENTIALITY: no unauthorised eyes
 Integrity, nobody changes a figure in secret. And availability, the system is there when you need it. || I: INTEGRITY: not altered · A: AVAILABILITY: there when needed
 Their first letters are C, I, A, and the three together are called the CIA triad. || the CIA TRIAD
@@ -68,12 +68,12 @@ A neo bank. || NEO BANK
 In India it cannot have a licence of its own. So behind every neo bank stands a real bank with a licence. || no separate digital-only LICENCE in India → works with a LICENSED bank
 What it is good at is speed. You open the account in minutes, without a branch, and every payment is on your screen at once. || fast ONBOARDING · no BRANCHES, low cost · REAL-TIME view
 Next, how does money move electronically across these channels? You need three names. First, NEFT settles in half-hourly batches, like trains running day and night, forty-eight batches a day. || NEFT: 24 × 7, 48 half-hourly BATCHES, net settlement
-RTGS goes at once, one by one, for large sums from two lakh. Day and night since December twenty twenty. || RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020
-And IMPS, at once too, for up to five lakh. || IMPS: at once, up to Rs 5 LAKH
+RTGS settles payments at once, one by one, for large sums from two lakh upwards, and it has run day and night since December twenty twenty. || RTGS: REAL TIME, gross, from Rs 2 LAKH, 24 × 7 since 14 Dec 2020
+IMPS also settles payments at once, for amounts up to five lakh. || IMPS: at once, up to Rs 5 LAKH
 A customer wants to send twelve lakh, and it must be there in a minute. Which one? || Rs 12 LAKH, at once: which? || 7
 RTGS. || RTGS
 With electronic banking, customers must also beware of two common scams. When a fraudster writes to you with a false link, that is phishing; when they call you on the phone, that is vishing. || PHISHING: false mail or link · VISHING: false phone CALL
-And the little lock on a web page, HTTPS, only says that the line is encrypted. Does it prove that the page is honest? || HTTPS: proves an honest page? || 7
+And remember the little lock on a web page, HTTPS: it proves the line is encrypted, but does it prove the page is honest? || HTTPS: proves an honest page? || 7
 No. A thief can buy a lock too. || NO: only the LINE is encrypted
 ## Mannargudi, Vennar Bank
 Now let us test you where the canals run full. At Vennar Bank in Mannargudi, Kalpana prepares the results, and Yasin looks after the computers. || Vennar Bank, Mannargudi

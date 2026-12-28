@@ -24,7 +24,7 @@ N003 · There lies the whole class of today. Two ratios, almost the same. One co
 
 ## Two rupees for one
 
-N004 · What will turn into money within a year? Cash, the bank account, the debtors, the stock. Current assets. In her case six lakh.
+N004 · What will turn into money within a year? Cash, the bank account, the debtors, and the stock. Together these are current assets, and in her case they total six lakh.
 
 > 1 C: "CURRENT ASSETS: cash, bank, debtors, stock, prepaid expenses = 6,00,000"
 
@@ -256,7 +256,7 @@ N059 · One lakh.
 
 > 1 C: "Rs 1,00,000"
 
-N060 · And the last form. Ratio one point three three, liabilities fifteen thousand. One point three three is four thirds. What is the working capital?
+N060 · And here is the last type: current ratio is one point three three, which is four thirds, and liabilities are fifteen thousand. What is the working capital?
 
 > 1 C: "CURRENT RATIO 1.33 (= 4/3) · LIABILITIES 15,000: WORKING CAPITAL?" · H: 13 s
 
@@ -298,7 +298,7 @@ N069 · Three. It went up.
 
 > 1 C: "3 : 1 ↑"
 
-N070 · And the working capital? Before one lakh, afterwards one lakh. Unchanged.
+N070 · And what about the working capital? It was one lakh before, and it is still one lakh afterwards, unchanged.
 
 > 1 C: "WORKING CAPITAL: 1,00,000 → 1,00,000: unchanged"
 
@@ -340,7 +340,7 @@ N079 · One point three seven five.
 
 > 1 C: "55,000 ÷ 40,000 = 1.375 : 1"
 
-N080 · Another dealer. Current ratio two, liabilities eighty thousand. The current assets?
+N080 · Take another dealer with a current ratio of two and liabilities of eighty thousand. What are his current assets?
 
 > 1 C: "CURRENT 2 · LIABILITIES 80,000: ASSETS?" · H: 8 s
 

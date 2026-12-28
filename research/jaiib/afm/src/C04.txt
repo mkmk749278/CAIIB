@@ -11,7 +11,7 @@ Can you pay on Monday? Sankari counts on her fingers. Cash, a little. The hotels
 Can you pay the garlic dealer with jars? No, she says, he has enough pickles. || jars are not MONEY
 There lies the whole class of today. Two ratios, almost the same. One counts the jars, the other does not. And from these two the paper makes more sums than from anything else in ratios. || CURRENT RATIO counts stock · QUICK RATIO does not
 ## Two rupees for one
-What will turn into money within a year? Cash, the bank account, the debtors, the stock. Current assets. In her case six lakh. || CURRENT ASSETS: cash, bank, debtors, stock, prepaid expenses = 6,00,000
+What will turn into money within a year? Cash, the bank account, the debtors, and the stock. Together these are current assets, and in her case they total six lakh. || CURRENT ASSETS: cash, bank, debtors, stock, prepaid expenses = 6,00,000
 And what must be paid within a year? The dealer, the overdraft, the bills. Current liabilities, three lakh. || CURRENT LIABILITIES: creditors, overdraft, bills payable = 3,00,000
 Now divide the first by the second. What do you get? || CURRENT RATIO = 6,00,000 ÷ 3,00,000 = ? || 8
 Two. We say, two to one. || 2 : 1
@@ -71,7 +71,7 @@ So how much is one part? || 1 part = 60,000 ÷ 1.5 = ? || 9
 Forty thousand. These are the liabilities. || LIABILITIES = Rs 40,000
 And the assets? || CURRENT ASSETS = 2.5 × 40,000 = ? || 8
 One lakh. || Rs 1,00,000
-And the last form. Ratio one point three three, liabilities fifteen thousand. One point three three is four thirds. What is the working capital? || CURRENT RATIO 1.33 (= 4/3) · LIABILITIES 15,000: WORKING CAPITAL? || 13
+And here is the last type: current ratio is one point three three, which is four thirds, and liabilities are fifteen thousand. What is the working capital? || CURRENT RATIO 1.33 (= 4/3) · LIABILITIES 15,000: WORKING CAPITAL? || 13
 Five thousand. The assets are twenty thousand. || 20,000 − 15,000 = Rs 5,000
 If you use one point three three on your calculator instead of four thirds, the extra zero point three three times fifteen thousand gives four thousand nine hundred and fifty. Pick the option closest to it. || with 1.33: 4,950 → choose the nearest option
 ## How can she make it better?
@@ -82,7 +82,7 @@ And there is another way that surprises people. Pay a short-term debt. || pay of
 Say she has two lakh of assets and one lakh of debts, two to one. She pays fifty thousand to the dealer. || 2,00,000 : 1,00,000 = 2 → pays 50,000
 Now one lakh fifty thousand stands against fifty thousand. What is the ratio? || 1,50,000 ÷ 50,000 = ? || 8
 Three. It went up. || 3 : 1 ↑
-And the working capital? Before one lakh, afterwards one lakh. Unchanged. || WORKING CAPITAL: 1,00,000 → 1,00,000: unchanged
+And what about the working capital? It was one lakh before, and it is still one lakh afterwards, unchanged. || WORKING CAPITAL: 1,00,000 → 1,00,000: unchanged
 But this works only if the ratio was above one. If it was below, paying makes it worse. || ratio above 1: rises · below 1: FALLS · exactly 1: stays
 Assets eighty thousand, debts one lakh. She pays forty thousand. Is the ratio better now? || 80,000 : 1,00,000 = 0.8 → pays 40,000: better? || 12
 No, worse. Forty against sixty thousand, that is zero point six seven. || 40,000 ÷ 60,000 = 0.67 ↓
@@ -93,7 +93,7 @@ Now let us practise these same ratios on another loan file. At Kothaiyar Bank in
 Current assets eighty thousand, stock twenty thousand, prepaid five thousand, liabilities forty thousand. || assets 80,000 · stock 20,000 · prepaid 5,000 · liabilities 40,000
 The quick ratio? || QUICK? || 12
 One point three seven five. || 55,000 ÷ 40,000 = 1.375 : 1
-Another dealer. Current ratio two, liabilities eighty thousand. The current assets? || CURRENT 2 · LIABILITIES 80,000: ASSETS? || 8
+Take another dealer with a current ratio of two and liabilities of eighty thousand. What are his current assets? || CURRENT 2 · LIABILITIES 80,000: ASSETS? || 8
 One lakh sixty thousand. || Rs 1,60,000
 His quick ratio is one point five. How much are the quick assets? || QUICK 1.5: QUICK ASSETS? || 8
 One lakh twenty thousand. || Rs 1,20,000

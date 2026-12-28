@@ -78,13 +78,13 @@ People who work with computers say, garbage in, garbage out.
 
 So we need helpers. One person types the entry, and another person checks and approves it. Maker and checker.
 
-And the machine writes a diary. Who changed what, when, and what stood there before. This diary is called the audit trail.
+And the machine writes a diary showing who changed what, when, and what the old value was. This diary is called the audit trail.
 
 Somebody has changed an amount at eleven at night. Where do you see who it was? (pause 6 seconds)
 
 In the audit trail.
 
-A wrong account code. Which kind of error is it? (pause 6 seconds)
+Entering a wrong account code, which kind of error is that? (pause 6 seconds)
 
 A logical error.
 
@@ -150,7 +150,7 @@ All branches connect to the data centre through a wide area network, or WAN, whi
 
 And what travels to your phone travels in a secret code, encrypted. You see it by the letters HTTPS.
 
-A branch in Tenkasi and the data centre in Mumbai. Which net? (pause 6 seconds)
+Connecting a branch in Tenkasi to the data centre in Mumbai, which network is that? (pause 6 seconds)
 
 WAN, wide area network.
 
@@ -158,13 +158,13 @@ In the hall many programs run on UNIX, some of them in a very old language, COBO
 
 A payment is posted at once, in real time. But some work waits for the night and runs in one group, called batch processing, for all accounts together, such as interest.
 
-The night work is called end of day. And in the morning the date is changed, beginning of day.
+The night work is called end of day. And in the morning, changing the date to start the new working day is called beginning of day.
 
 Between the systems the data should run through without a human hand. Straight through processing.
 
 The bank also keeps internal accounts for temporary or open items, such as suspense, inter-office, and pointing accounts, where each entry waits until its matching entry arrives.
 
-And watch out for one tricky exam question: opening these internal accounts on screen does not always require a separate reference number.
+And watch out for one tricky exam question: when you open these internal accounts on screen in core banking, the system does not always ask for a separate reference number.
 
 Interest for all savings accounts, real time or batch? (pause 6 seconds)
 
