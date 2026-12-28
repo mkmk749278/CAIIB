@@ -121,7 +121,7 @@ N053: The papers of a widow were complete on the first of the month, and there i
 N054: By the sixteenth.
 
 **Bhimadole, Upputeru Commercial Bank**
-N055: Now some practice. In Bhimadole, Lokeshwari of Upputeru Commercial Bank sells the products of three insurers and two mutual funds.
+N055: In Bhimadole, Lokeshwari of Upputeru Commercial Bank sells the products of three insurers and two mutual funds.
 N056: A customer asks, will your bank pay me if the fund loses money?
 (pause 5 seconds)
 N057: No. The risk is the customer's.
@@ -255,7 +255,7 @@ N061: Raju takes both insurance schemes, for twenty rupees and four hundred and 
 N062: Four hundred and fifty-six rupees.
 
 **Nuzvid, Budameru Commercial Bank**
-N063: Now some practice. In Nuzvid, Deepthi of Budameru Commercial Bank has four cases on her desk.
+N063: In Nuzvid, Deepthi of Budameru Commercial Bank has four cases on her desk.
 N064: A man joined Jeevan Jyoti at forty-eight, and paid every year. At fifty-two he died of a heart attack. Does his widow get the money?
 (pause 8 seconds)
 N065: Yes, two lakh rupees. The cover lasts until fifty-five.
@@ -379,7 +379,7 @@ N057: And the last one is gold. A bank can take gold as a deposit, just like mon
 N058: The medium-term and long-term gold deposits ended in March twenty twenty-five. A bank may still offer the short-term gold deposits of up to three years.
 
 **Wyra, Errupalem Commercial Bank**
-N059: Now some practice. In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day.
+N059: In Wyra, Navya of Errupalem Commercial Bank answers questions at the counter all day.
 N060: A teacher has an empty demat account, and she is afraid of a fine for low balance. Is there one?
 (pause 5 seconds)
 N061: No. A demat account has no minimum balance.
@@ -620,7 +620,7 @@ N050: Three loans. One is for a flat to live in, one is for repairs, and one is 
 N051: The shop. Commercial property gets none of it.
 
 **Sankhavaram, Talperu Commercial Bank**
-N052: Now some practice. In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime.
+N052: In Sankhavaram, Bhargavi of Talperu Commercial Bank helps families with their home loan tax. All of them are in the old regime.
 N053: Two sisters took a loan together, and both own the house. The interest is three lakh sixty thousand, and each pays half. How much can they deduct together?
 (pause 9 seconds)
 N054: All of it. Each of them pays one lakh eighty thousand, and that is below two lakh.
@@ -741,7 +741,7 @@ N052: A bank wants to have a house sold through the court. The money was due thi
 N053: Yes. The limit was twelve years.
 
 **Sabbavaram, Megadrigedda Commercial Bank**
-N054: Now some practice. In Sabbavaram, four people bring title deeds to Poojitha of Megadrigedda Commercial Bank.
+N054: In Sabbavaram, four people bring title deeds to Poojitha of Megadrigedda Commercial Bank.
 N055: A widow leaves her deeds at the bank only for safe keeping. Is this a mortgage?
 (pause 7 seconds)
 N056: No. The intention to create a security is missing.

@@ -134,7 +134,7 @@ N061: Before we practise, note one nine-letter marketing checklist from the text
 N062: Then come people, appetite and geography. And the last three are attributes, training and education.
 
 **Hunsur, Samudravalli Commercial Bank**
-N063: Now some practice. In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
+N063: In Hunsur, Deeksha of Samudravalli Commercial Bank has to wake up a sleepy branch.
 N064: Mr Pais, the manager, wants to print two thousand leaflets today. What does she ask him to do first?
 (pause 6 seconds)
 N065: Analysis.
@@ -258,7 +258,7 @@ N055: Two teachers ask for the same personal loan. One always paid on time, the 
 N056: The risk.
 
 **Ponnampet, Lakshmantirtha Commercial Bank**
-N057: Now some practice. In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
+N057: In Ponnampet, Harshitha of Lakshmantirtha Commercial Bank walks through her branch, and names what she sees.
 N058: A clerk speaks Kodava with an old lady. Which P?
 (pause 5 seconds)
 N059: People.
@@ -373,7 +373,7 @@ N047: A bank puts up nine kiosks in a district. How many new banking outlets has
 N048: None.
 
 **Kushalnagar, Harangi Commercial Bank**
-N049: Now some practice. In Kushalnagar, Prajwal of Harangi Commercial Bank walks round his branch with a list.
+N049: In Kushalnagar, Prajwal of Harangi Commercial Bank walks round his branch with a list.
 N050: The notice board hangs behind a cupboard, and can only be read from one metre away. From how far must it be readable?
 (pause 6 seconds)
 N051: Three to five metres.
@@ -486,7 +486,7 @@ N045: A machine was empty for six hours in May, and another one for fourteen. Fo
 N046: For the second.
 
 **Napoklu, Kakkabbe Commercial Bank**
-N047: Now some practice. In Napoklu, Bopanna of Kakkabbe Commercial Bank has four notes from customers on his desk.
+N047: In Napoklu, Bopanna of Kakkabbe Commercial Bank has four notes from customers on his desk.
 N048: The first. No cash on the tenth of June, and the money came back on the fifteenth. Does the customer get something for it?
 (pause 8 seconds)
 N049: No. It was within five days.
@@ -605,7 +605,7 @@ N050: A new lamp shop wants to accept online payments. What must the bank or pay
 N051: It must check who the merchant is, by K-Y-C.
 
 **Gonikoppal, Barapole Commercial Bank**
-N052: Now some practice. In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market.
+N052: In Gonikoppal, Muthamma of Barapole Commercial Bank answers questions at the coffee market.
 N053: A coffee picker says, there is no bank's name on this machine. Is it a fraud?
 (pause 6 seconds)
 N054: No. It is a white label A-T-M.

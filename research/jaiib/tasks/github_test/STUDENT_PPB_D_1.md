@@ -239,7 +239,7 @@ N045: A statement says, Clause forty-nine weakened business ethics in India. Tru
 N046: False.
 
 **Nilambur, Chaliyar Commercial Bank**
-N047: Now some practice. Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
+N047: Take the broom along, somebody may need it. In Nilambur, among teak trees, Beena of Chaliyar Commercial Bank has three letters on her desk this morning.
 N048: In the first one the head office sends a new book, with the words, we act with respect. No punishment is in it. Which of the two books is it?
 (pause 6 seconds)
 N049: The code of ethics.
@@ -626,7 +626,7 @@ N061: A friend asks you for the balance of his wife's account. Friendship, or se
 N062: Secrecy.
 
 **Sattur, Vaippar Commercial Bank**
-N063: Now some practice. Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
+N063: Decide for somebody else. In Sattur, where they make matches, Muthu of Vaippar Commercial Bank is the youngest manager, and three things lie on the desk.
 N064: Thilaga has seen that her best friend makes mistakes in the cash book, and somebody asks her about it. Which of the four pairs is it?
 (pause 6 seconds)
 N065: Truth against loyalty.

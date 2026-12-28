@@ -127,7 +127,7 @@ N054: A bank ignored three letters from the ombudsman, and it lost the case. Now
 N055: No. It did not send its papers in time.
 
 **Peddapuram, Pampanadi Commercial Bank**
-N056: Now some practice. In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder.
+N056: In Peddapuram, Sahasra of Pampanadi Commercial Bank has four complaints in her folder.
 N057: A customer complained twelve days ago, and now he threatens to go to the ombudsman. Can he go there today?
 (pause 5 seconds)
 N058: Not yet. The bank has thirty days.
@@ -253,7 +253,7 @@ N054: A case is about eighty lakh rupees. Which commission takes it?
 N055: The state commission.
 
 **Araku, Gosthani Commercial Bank**
-N056: Now some practice. In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it.
+N056: In Araku, Likhitha of Gosthani Commercial Bank also has an old frame on the wall, and visitors ask her about it.
 N057: A student asks, does this board still rate the banks?
 (pause 5 seconds)
 N058: No. It has been dissolved.
@@ -383,7 +383,7 @@ N058: A bank buys new computers for nine crore, but its managers still decide by
 N059: The managers do not use the information. Computers alone are not a system.
 
 **Salur, Vegavathi Commercial Bank**
-N060: Now some practice. In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk to classify and one comment from his manager to examine.
+N060: In Salur, Rohith of Vegavathi Commercial Bank has three papers on his desk to classify and one comment from his manager to examine.
 N061: The first is a list of all complaints of last month. Which part?
 (pause 5 seconds)
 N062: Internal records.

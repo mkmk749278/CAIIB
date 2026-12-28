@@ -364,7 +364,7 @@ N053: Two networks speak different languages. Which helper now?
 N054: The gateway.
 
 **Selu, Jamb Commercial Bank**
-N055: Now some practice. You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
+N055: You could open such a cupboard yourself by now. Do it in Selu, where Komal of Jamb Commercial Bank waits for a technician who does not come.
 N056: The branch can print, and all its computers can see each other. But the data centre does not answer. Which box does she check first?
 (pause 7 seconds)
 N057: The router. It is the door to the outside.
@@ -600,7 +600,7 @@ N049: It keeps a message, and sends it on later. Is that the multiplexer, or the
 N050: The message switch.
 
 **Sengaon, Kayadhu Commercial Bank**
-N051: Now some practice. On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
+N051: On the other side of the country there are hills as well. In Sengaon, Bhimrao of Kayadhu Commercial Bank has a new branch, and the wrong cables.
 N052: The cable runs beside the generator. The builder has pulled unshielded copper. Why does Bhimrao shake his head?
 (pause 7 seconds)
 N053: Because of the noise. The generator disturbs it.

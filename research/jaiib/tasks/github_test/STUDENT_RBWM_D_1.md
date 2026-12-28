@@ -126,7 +126,7 @@ N055: In four years the well will cost nine lakh. By then there will be seven la
 N056: Two lakh.
 
 **Chodavaram, Sarada Commercial Bank**
-N057: Now some practice. In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank.
+N057: In Chodavaram, a dentist with forty-five lakh in savings sits in front of Manaswini of Sarada Commercial Bank.
 N058: Mr Fonseca, the manager, says, offer him our new fund at once. What should she do first?
 (pause 6 seconds)
 N059: Ask about his situation and his goals.
@@ -370,7 +370,7 @@ N051: Two sisters hold gold bonds until the end. One bought hers at issue, eight
 N052: The second one.
 
 **Kurupam, Janjhavathi Commercial Bank**
-N053: Now some practice. In Kurupam, Sirisha of Janjhavathi Commercial Bank has visitors with unusual questions.
+N053: In Kurupam, Sirisha of Janjhavathi Commercial Bank has visitors with unusual questions.
 N054: A man brings a box of old stamps. Is this an alternative asset?
 (pause 5 seconds)
 N055: Yes.
@@ -500,7 +500,7 @@ N057: Another bond pays five per cent, and the investor may change it into share
 N058: A regular convertible.
 
 **Nandigam, Nagavati Commercial Bank**
-N059: Now some practice. In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds.
+N059: In Nandigam, four people ask Hemanth of Nagavati Commercial Bank about bonds.
 N060: A father wants no interest now, but one large amount when his daughter turns eighteen. Which bond suits him?
 (pause 7 seconds)
 N061: A zero coupon bond.
@@ -607,7 +607,7 @@ N041: A man received his policy on the first of May. On the twentieth he regrets
 N042: Yes. He has thirty days.
 
 **Seethampeta, Sileru Commercial Bank**
-N043: Now some practice. In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank.
+N043: In Seethampeta, four people with four worries come to Pranathi of Sileru Commercial Bank.
 N044: A young father wants the largest cover that he can get for three hundred rupees a month. Which policy suits him?
 (pause 5 seconds)
 N045: Term insurance.
@@ -744,7 +744,7 @@ N061: Who regulates such a trust, RBI or SEBI?
 N062: SEBI.
 
 **Mandasa, Mahendratanaya Commercial Bank**
-N063: Now some practice. In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
+N063: In Mandasa, Tarun of Mahendratanaya Commercial Bank has a list of customers and their wishes.
 N064: A coconut trader wants a regular income, and some growth. Which fund suits him?
 (pause 5 seconds)
 N065: A hybrid fund.

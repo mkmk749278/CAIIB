@@ -114,7 +114,7 @@ N049: Two payments by U-P-I failed on the same day. One was to his brother, the 
 N050: The one to the brother in one day, the one to the chemist in five.
 
 **Nagda, Chambal Commercial Bank**
-N051: Now some practice. The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
+N051: The telephone rings in another branch. In Nagda, Mohit of Chambal Commercial Bank has three people on the line and a calendar on the wall.
 N052: Champa read out her code to a man who said that he was from the bank. Eight thousand rupees is gone, and she calls after ten minutes. Who bears the loss?
 (pause 6 seconds)
 N053: She does. It was her own mistake.
@@ -238,7 +238,7 @@ N057: Back in India, there is also a back-office system no customer sees, where 
 N058: And who settles, when banks buy bonds of the government from each other? The Clearing Corporation of India. Paper and money change hands in the same moment.
 
 **Balotra, Luni Commercial Bank**
-N059: Now some practice, at another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
+N059: At another branch. In Balotra, where cloth is printed and hung over the river, Subhadra of Luni Commercial Bank sits below a clock without hands.
 N060: A man wants to send one lakh ninety thousand by R-T-G-S. What does she tell him?
 (pause 5 seconds)
 N061: That it begins at two lakh. She takes N-E-F-T.
@@ -706,7 +706,7 @@ N053: Two banks merge. One runs a core banking software called Finacle, and the 
 N054: The systems.
 
 **Sujanpur, Beas Commercial Bank**
-N055: Now some practice. Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
+N055: Take your ten rupees with you, and come to Sujanpur, on the river. There Rajni at Beas Commercial Bank has a wallet on her phone that some people do not believe in.
 N056: Baldev, a shopkeeper, says, this digital rupee is only a voucher, I need not take it. What does she answer?
 (pause 5 seconds)
 N057: It is legal tender, like a note.

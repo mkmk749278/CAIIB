@@ -124,7 +124,7 @@ N055: Yellamma wants to pay back the moneylender with a loan from the group. Is 
 N056: It is allowed.
 
 **Pulgaon, Bor Commercial Bank**
-N057: Now some practice. Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
+N057: Another village tree, another notebook. In Pulgaon, Tanuja of Bor Commercial Bank has two groups before her desk, and one of them has brought its goat.
 N058: Shantabai's group has twenty-three women, and they want to stay together without any papers. Can they?
 (pause 6 seconds)
 N059: No. An unregistered group may have twenty at the most.
