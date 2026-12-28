@@ -199,6 +199,7 @@ def decide(jobs, st, now):
     # 26 Dec 2026: Gemini 2 (Drive refused every save) and Gemini 4 (nothing woke it) saved nothing for 10 hours and still held six jobs each, 70 minutes
     # at a time. One that has not answered for `cold` hours holds one job only, as a test, and no stage video; its next answer makes it warm again.
     cold = lambda g: bool(G[g].get('free_at')) and now - G[g]['free_at'] > CFG.get('cold_hours', 4) * 3600
+    left_out = lambda g, j: bool(CFG['geminis'].get(g, {}).get('skip')) and bool(re.match(CFG['geminis'][g]['skip'], j['slug']))  # jobs this Gemini gets through GitHub instead (owner, 28 Dec 2026)
     cap = lambda g: 1 if cold(g) else CFG.get('hold', 2)
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
@@ -236,7 +237,7 @@ def decide(jobs, st, now):
             # the class was mended since; one that did not pass it may hear the new words, one that passed it never counts as the second
             if not new_ears or now - j['asked'] > FRESH: old = set(PASSED[cls(j['slug'])])
         elif not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
