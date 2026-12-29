@@ -1,0 +1,26 @@
+{
+  "bundle": "stage_work/kit/video/stage/B09b",
+  "lesson_id": "B09b",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 777,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 2001,
+        "beats_checked": 272,
+        "sentences_checked": 224
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
