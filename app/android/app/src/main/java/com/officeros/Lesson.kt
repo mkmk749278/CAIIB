@@ -39,12 +39,12 @@ class Tube(ctx: Context, video: String, at: Int, private val onTime: (Int) -> Un
         settings.apply { javaScriptEnabled = true; domStorageEnabled = true; mediaPlaybackRequiresUserGesture = false; allowFileAccess = false; allowContentAccess = false }
         addJavascriptInterface(object {
             @JavascriptInterface fun time(s: Double) { post { onTime(s.toInt()) } }
-            @JavascriptInterface fun state(s: Int) { post { keepScreenOn = s == 1 || s == 3; onState(s) } }
-            @JavascriptInterface fun error(@Suppress("UNUSED_PARAMETER") s: Int) { post { failed() } }
+            @JavascriptInterface fun state(s: Int) { android.util.Log.i("officeros", "player state $s"); post { keepScreenOn = s == 1 || s == 3; onState(s) } }
+            @JavascriptInterface fun error(s: Int) { android.util.Log.w("officeros", "YouTube refused the player: $s"); post { failed() } }
         }, "App")
         webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean { if (r.isForMainFrame && r.hasGesture() && r.url.scheme == "https") ctx.open(r.url.toString()); return r.isForMainFrame }
-            override fun onReceivedError(v: WebView, r: WebResourceRequest, e: WebResourceError) { if (r.url.toString().endsWith("iframe_api")) failed() }
+            override fun onReceivedError(v: WebView, r: WebResourceRequest, e: WebResourceError) { android.util.Log.w("officeros", "not loaded: ${r.url} ${e.description}"); if (r.url.toString().endsWith("iframe_api")) failed() }
             override fun onRenderProcessGone(v: WebView, d: RenderProcessGoneDetail): Boolean { failed(); return true }
         }
         webChromeClient = object : WebChromeClient() {
