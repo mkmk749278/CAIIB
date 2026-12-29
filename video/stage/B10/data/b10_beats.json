@@ -1,0 +1,1305 @@
+{
+  "lesson": "B10",
+  "beats": [
+    {
+      "t": 4.1,
+      "line_id": "N001",
+      "note": "Walk to credit desk"
+    },
+    {
+      "t": 11.78,
+      "line_id": "N002",
+      "note": "₹50 cr · 1% daily vol · 99%"
+    },
+    {
+      "t": 18.66,
+      "line_id": "N002",
+      "note": "Find 1-day & 4-day VaR"
+    },
+    {
+      "t": 34.64,
+      "line_id": "N003",
+      "note": "1-day VaR = ₹1.165 cr"
+    },
+    {
+      "t": 40.58,
+      "line_id": "N003",
+      "note": "4-day VaR = ₹2.33 cr"
+    },
+    {
+      "t": 50.32,
+      "line_id": "N004",
+      "note": "Who supplies LGD?"
+    },
+    {
+      "t": 61.92,
+      "line_id": "N005",
+      "note": "Regulator supplies LGD"
+    },
+    {
+      "t": 70.24,
+      "line_id": "N006",
+      "note": "Expected Loss sums"
+    },
+    {
+      "t": 72.24,
+      "line_id": "N006",
+      "note": "Altman Z-Score"
+    },
+    {
+      "t": 73.64,
+      "line_id": "N006",
+      "note": "CreditMetrics & KMV"
+    },
+    {
+      "t": 78.14,
+      "line_id": "N007",
+      "note": "Governance -> Expected Loss -> Scoring"
+    },
+    {
+      "t": 87.42,
+      "line_id": "N007",
+      "note": "Grab a pen for second half"
+    },
+    {
+      "t": 94.36,
+      "line_id": "N009",
+      "note": "Hosur Precision: 1% PD"
+    },
+    {
+      "t": 98.44,
+      "line_id": "N009",
+      "note": "Krishnapatnam: 5% PD"
+    },
+    {
+      "t": 101.74,
+      "line_id": "N011",
+      "note": "Same ₹20 cr, different EL"
+    },
+    {
+      "t": 109.26,
+      "line_id": "N011",
+      "note": "Capital or pricing & provisions?"
+    },
+    {
+      "t": 125.82,
+      "line_id": "N012",
+      "note": "Credit quality deteriorates"
+    },
+    {
+      "t": 129.52,
+      "line_id": "N013",
+      "note": "Myth: credit risk lives only in loans"
+    },
+    {
+      "t": 137.74,
+      "line_id": "N014",
+      "note": "5 places credit risk arises"
+    },
+    {
+      "t": 142.12,
+      "line_id": "N015",
+      "note": "1-2: Direct loans & BG/LC"
+    },
+    {
+      "t": 151.46,
+      "line_id": "N016",
+      "note": "3: Treasury counterparty"
+    },
+    {
+      "t": 155.46,
+      "line_id": "N016",
+      "note": "4: Securities settlement"
+    },
+    {
+      "t": 158.98,
+      "line_id": "N016",
+      "note": "5: Cross-border sovereign"
+    },
+    {
+      "t": 167.34,
+      "line_id": "N017",
+      "note": "1. Default risk"
+    },
+    {
+      "t": 175.46,
+      "line_id": "N017a",
+      "note": "Overdue instalments = credit risk"
+    },
+    {
+      "t": 192.12,
+      "line_id": "N017b",
+      "note": "Flag credit risk before NPA"
+    },
+    {
+      "t": 207.76,
+      "line_id": "N017c",
+      "note": "Payment delays = Credit risk"
+    },
+    {
+      "t": 213.7,
+      "line_id": "N017d",
+      "note": "Don't misclassify as liquidity/ops"
+    },
+    {
+      "t": 224.46,
+      "line_id": "N018",
+      "note": "Component 2: downgrade/spread"
+    },
+    {
+      "t": 245.52,
+      "line_id": "N019",
+      "note": "2025 Dir (Oct 26) -> 2002 Guidance"
+    },
+    {
+      "t": 250.08,
+      "line_id": "N020",
+      "note": "4 stages: ID, measure, monitor, mitigate"
+    },
+    {
+      "t": 256.52,
+      "line_id": "N020",
+      "note": "3 blocks: Policy, Org, Ops"
+    },
+    {
+      "t": 268.6,
+      "line_id": "N021",
+      "note": "Tier 1: Board at apex"
+    },
+    {
+      "t": 275.16,
+      "line_id": "N022",
+      "note": "Board sets appetite & limits"
+    },
+    {
+      "t": 284.68,
+      "line_id": "N023",
+      "note": "Tier 2: RMCB"
+    },
+    {
+      "t": 291.6,
+      "line_id": "N023",
+      "note": "Non-exec majority"
+    },
+    {
+      "t": 295.72,
+      "line_id": "N023",
+      "note": "Meets quarterly, quorum 3"
+    },
+    {
+      "t": 298.64,
+      "line_id": "N024",
+      "note": "Independent director chairs RMCB"
+    },
+    {
+      "t": 324.6,
+      "line_id": "N026",
+      "note": "Who sets prudential limits?"
+    },
+    {
+      "t": 327.98,
+      "line_id": "N026",
+      "note": "Opt: Credit Dept"
+    },
+    {
+      "t": 329.1,
+      "line_id": "N026",
+      "note": "Opt: CRMC"
+    },
+    {
+      "t": 334.38,
+      "line_id": "N027",
+      "note": "Answer: CRMC, never Credit Dept"
+    },
+    {
+      "t": 338.52,
+      "line_id": "N027",
+      "note": "CRMC implements policy & limits"
+    },
+    {
+      "t": 358.32,
+      "line_id": "N028",
+      "note": "CRMC = Committee sets limits"
+    },
+    {
+      "t": 364.32,
+      "line_id": "N028",
+      "note": "CRMD = Department enforces"
+    },
+    {
+      "t": 385.58,
+      "line_id": "N029",
+      "note": "Fixed tenure, zero business targets"
+    },
+    {
+      "t": 401.22,
+      "line_id": "N030",
+      "note": "Quarterly RMCB without MD/CEO"
+    },
+    {
+      "t": 410.62,
+      "line_id": "N031",
+      "note": "Performance guarantee?"
+    },
+    {
+      "t": 417.44,
+      "line_id": "N032",
+      "note": "Yes, if crystallised"
+    },
+    {
+      "t": 421.92,
+      "line_id": "N032",
+      "note": "Governance Check 2"
+    },
+    {
+      "t": 423.26,
+      "line_id": "N032",
+      "note": "Bond drops on downgrade"
+    },
+    {
+      "t": 427.52,
+      "line_id": "N032",
+      "note": "Which component?"
+    },
+    {
+      "t": 433.8,
+      "line_id": "N033",
+      "note": "Downgrade / credit-spread risk"
+    },
+    {
+      "t": 436.28,
+      "line_id": "N033",
+      "note": "Governance Check 3"
+    },
+    {
+      "t": 437.86,
+      "line_id": "N033",
+      "note": "CRO as CFO or Audit?"
+    },
+    {
+      "t": 447.16,
+      "line_id": "N034",
+      "note": "No"
+    },
+    {
+      "t": 448.96,
+      "line_id": "N034",
+      "note": "RBI prohibits dual hatting"
+    },
+    {
+      "t": 461.34,
+      "line_id": "N035",
+      "note": "Board sets appetite"
+    },
+    {
+      "t": 463.12,
+      "line_id": "N035",
+      "note": "RMCB coordinates"
+    },
+    {
+      "t": 465.12,
+      "line_id": "N035",
+      "note": "CRMC sets limits"
+    },
+    {
+      "t": 467.88,
+      "line_id": "N035",
+      "note": "CRMD & CRO independent"
+    },
+    {
+      "t": 481.28,
+      "line_id": "N036",
+      "note": "Who approves appetite?"
+    },
+    {
+      "t": 482.38,
+      "line_id": "N036",
+      "note": "Opt: Board"
+    },
+    {
+      "t": 483.18,
+      "line_id": "N036",
+      "note": "Opt: CRMC"
+    },
+    {
+      "t": 488.38,
+      "line_id": "N037",
+      "note": "Board approves appetite"
+    },
+    {
+      "t": 496.96,
+      "line_id": "N037",
+      "note": "5 pre-sanction tools"
+    },
+    {
+      "t": 501.22,
+      "line_id": "N038",
+      "note": "Independent appraisal & KYC"
+    },
+    {
+      "t": 504.0,
+      "line_id": "N038",
+      "note": "Audited financials & bureau CIR"
+    },
+    {
+      "t": 511.04,
+      "line_id": "N038",
+      "note": "Industry & concentration checks"
+    },
+    {
+      "t": 514.36,
+      "line_id": "N039",
+      "note": "Appraisal must be bank's own"
+    },
+    {
+      "t": 525.52,
+      "line_id": "N039",
+      "note": "700/750 cut-offs are internal, not RBI"
+    },
+    {
+      "t": 540.46,
+      "line_id": "N040",
+      "note": "Summary grade for selection & pricing"
+    },
+    {
+      "t": 554.84,
+      "line_id": "N041",
+      "note": "Internal scale 1-9, distinct from AAA"
+    },
+    {
+      "t": 564.78,
+      "line_id": "N042",
+      "note": "Only large or all?"
+    },
+    {
+      "t": 572.18,
+      "line_id": "N043",
+      "note": "All exposures"
+    },
+    {
+      "t": 584.2,
+      "line_id": "N043",
+      "note": "Approval stays with risk staff"
+    },
+    {
+      "t": 590.82,
+      "line_id": "N044",
+      "note": "1. Financial (D/E, DSCR)"
+    },
+    {
+      "t": 591.6,
+      "line_id": "N044",
+      "note": "2. Business risk"
+    },
+    {
+      "t": 592.92,
+      "line_id": "N044",
+      "note": "3. Industry risk"
+    },
+    {
+      "t": 606.12,
+      "line_id": "N045",
+      "note": "4. Management risk"
+    },
+    {
+      "t": 611.5,
+      "line_id": "N046",
+      "note": "Opt: Credit rating"
+    },
+    {
+      "t": 612.64,
+      "line_id": "N046",
+      "note": "Opt: Credit scoring"
+    },
+    {
+      "t": 614.44,
+      "line_id": "N046",
+      "note": "Standalone for retail?"
+    },
+    {
+      "t": 622.56,
+      "line_id": "N047",
+      "note": "Credit scoring"
+    },
+    {
+      "t": 628.28,
+      "line_id": "N047",
+      "note": "Corporates mix quant + qual"
+    },
+    {
+      "t": 636.28,
+      "line_id": "N048",
+      "note": "Separate models for peculiar sectors"
+    },
+    {
+      "t": 644.66,
+      "line_id": "N048",
+      "note": "Rating migration across grades"
+    },
+    {
+      "t": 652.88,
+      "line_id": "N049",
+      "note": "3 routes: Internal, External SA, IRB"
+    },
+    {
+      "t": 671.52,
+      "line_id": "N050",
+      "note": "4 corporate families?"
+    },
+    {
+      "t": 679.04,
+      "line_id": "N051",
+      "note": "Financial, Business, Industry, Mgmt"
+    },
+    {
+      "t": 683.28,
+      "line_id": "N051",
+      "note": "Rating Check 2"
+    },
+    {
+      "t": 686.7,
+      "line_id": "N051",
+      "note": "Grade 2 to Grade 5?"
+    },
+    {
+      "t": 694.0,
+      "line_id": "N052",
+      "note": "Rating migration"
+    },
+    {
+      "t": 695.06,
+      "line_id": "N052",
+      "note": "Rating Check 3"
+    },
+    {
+      "t": 696.2,
+      "line_id": "N052",
+      "note": "Sourcing RM approves?"
+    },
+    {
+      "t": 705.64,
+      "line_id": "N053",
+      "note": "No — must be segregated"
+    },
+    {
+      "t": 713.0,
+      "line_id": "N054",
+      "note": "All exposures, internal scale"
+    },
+    {
+      "t": 720.52,
+      "line_id": "N054",
+      "note": "4 families for corporates"
+    },
+    {
+      "t": 727.08,
+      "line_id": "N054",
+      "note": "Scoring for retail"
+    },
+    {
+      "t": 729.46,
+      "line_id": "N054",
+      "note": "Track migration"
+    },
+    {
+      "t": 735.464,
+      "line_id": "N055",
+      "note": "Steel & real estate same model?"
+    },
+    {
+      "t": 744.564,
+      "line_id": "N056",
+      "note": "No — segment-wise models"
+    },
+    {
+      "t": 752.044,
+      "line_id": "N056",
+      "note": "Return to opening puzzle"
+    },
+    {
+      "t": 756.824,
+      "line_id": "N057",
+      "note": "Trap: capital covers Expected Loss"
+    },
+    {
+      "t": 766.244,
+      "line_id": "N058",
+      "note": "EL = normal cost -> pricing & provisions"
+    },
+    {
+      "t": 783.164,
+      "line_id": "N060",
+      "note": "UL absorbed by bank capital"
+    },
+    {
+      "t": 794.404,
+      "line_id": "N061",
+      "note": "PD: Probability of Default"
+    },
+    {
+      "t": 801.864,
+      "line_id": "N062",
+      "note": "PD = 1-yr default likelihood"
+    },
+    {
+      "t": 810.404,
+      "line_id": "N062",
+      "note": "LGD = 1 − Recovery Rate"
+    },
+    {
+      "t": 817.757,
+      "line_id": "N062a",
+      "note": "Tested Jun 2023 & Jun 2026"
+    },
+    {
+      "t": 822.304,
+      "line_id": "N062b",
+      "note": "Watch two common slips"
+    },
+    {
+      "t": 842.384,
+      "line_id": "N063",
+      "note": "EAD = Drawn + Undrawn × CCF"
+    },
+    {
+      "t": 844.304,
+      "line_id": "N064",
+      "note": "Hosur: EAD 20, PD 1%, LGD 40%"
+    },
+    {
+      "t": 856.765,
+      "line_id": "N065",
+      "note": "Hosur EL = ₹0.08 cr (₹8 lakh)"
+    },
+    {
+      "t": 860.004,
+      "line_id": "N066",
+      "note": "Krishnapatnam setup"
+    },
+    {
+      "t": 865.964,
+      "line_id": "N066",
+      "note": "Press 20 × 5% × 60%"
+    },
+    {
+      "t": 872.244,
+      "line_id": "N067",
+      "note": "Krishnapatnam EL = ₹0.60 cr (₹60 lakh)"
+    },
+    {
+      "t": 884.744,
+      "line_id": "N068",
+      "note": "EAD ₹50 cr · PD 2% · Recovery 65%"
+    },
+    {
+      "t": 890.044,
+      "line_id": "N068",
+      "note": "Compute Expected Loss"
+    },
+    {
+      "t": 901.724,
+      "line_id": "N069",
+      "note": "50 × 2% × 35% = ₹0.35 cr (₹35 lakh)"
+    },
+    {
+      "t": 911.044,
+      "line_id": "N069",
+      "note": "LGD = 100% − 65% = 35%"
+    },
+    {
+      "t": 913.384,
+      "line_id": "N070",
+      "note": "65 lakh = recovery trap"
+    },
+    {
+      "t": 917.804,
+      "line_id": "N070",
+      "note": "Always subtract recovery from 100%"
+    },
+    {
+      "t": 923.664,
+      "line_id": "N071",
+      "note": "Three loans: 0.24, 0.45, 0.36 cr"
+    },
+    {
+      "t": 934.344,
+      "line_id": "N072",
+      "note": "Simple sum = ₹1.05 cr"
+    },
+    {
+      "t": 946.984,
+      "line_id": "N073",
+      "note": "Correlation matters for UL only"
+    },
+    {
+      "t": 968.244,
+      "line_id": "N073b",
+      "note": "Facility 1: Term Loan"
+    },
+    {
+      "t": 969.224,
+      "line_id": "N073b",
+      "note": "Facility 2: Cash Credit"
+    },
+    {
+      "t": 972.444,
+      "line_id": "N073b",
+      "note": "Facility 3: Guarantee"
+    },
+    {
+      "t": 976.084,
+      "line_id": "N073b",
+      "note": "One facility at a time"
+    },
+    {
+      "t": 979.884,
+      "line_id": "N073e",
+      "note": "₹40 cr · PD 2% · Rec 60% -> LGD 40%"
+    },
+    {
+      "t": 986.824,
+      "line_id": "N073e",
+      "note": "Work 40 × 2% × 40%"
+    },
+    {
+      "t": 1000.444,
+      "line_id": "N073f",
+      "note": "₹0.32 cr = ₹32 lakh"
+    },
+    {
+      "t": 1004.044,
+      "line_id": "N073g",
+      "note": "Total EAD?"
+    },
+    {
+      "t": 1004.604,
+      "line_id": "N073g",
+      "note": "₹15 cr drawn + ₹25 cr undrawn @ 20% CCF"
+    },
+    {
+      "t": 1024.664,
+      "line_id": "N073h",
+      "note": "EAD = 15 + 5 = ₹20 cr"
+    },
+    {
+      "t": 1032.804,
+      "line_id": "N073i",
+      "note": "Now EL at PD 2%, LGD 40%"
+    },
+    {
+      "t": 1041.964,
+      "line_id": "N073j",
+      "note": "EL = ₹0.16 cr (₹16 lakh)"
+    },
+    {
+      "t": 1046.924,
+      "line_id": "N073k",
+      "note": "₹30 cr face @ 50% CCF"
+    },
+    {
+      "t": 1050.684,
+      "line_id": "N073k",
+      "note": "Guarantee EAD?"
+    },
+    {
+      "t": 1057.664,
+      "line_id": "N073l",
+      "note": "EAD = ₹15 cr"
+    },
+    {
+      "t": 1062.004,
+      "line_id": "N073m",
+      "note": "LGD 50%, PD 2%"
+    },
+    {
+      "t": 1080.124,
+      "line_id": "N073n",
+      "note": "EL = ₹0.15 cr (₹15 lakh)"
+    },
+    {
+      "t": 1085.184,
+      "line_id": "N073o",
+      "note": "Add 32 + 16 + 15 lakh"
+    },
+    {
+      "t": 1089.824,
+      "line_id": "N073o",
+      "note": "Total EL?"
+    },
+    {
+      "t": 1099.324,
+      "line_id": "N073p",
+      "note": "Total = ₹0.63 cr (₹63 lakh)"
+    },
+    {
+      "t": 1102.364,
+      "line_id": "N073q",
+      "note": "EAD shifts by facility before EL"
+    },
+    {
+      "t": 1120.444,
+      "line_id": "N074",
+      "note": "Spread reflects rating, EL, collateral"
+    },
+    {
+      "t": 1138.564,
+      "line_id": "N075",
+      "note": "Hike only if borrower risk worsens"
+    },
+    {
+      "t": 1142.784,
+      "line_id": "N076",
+      "note": "RAROC prices UL against hurdle"
+    },
+    {
+      "t": 1158.624,
+      "line_id": "N077",
+      "note": "Issued 27 Apr 2026"
+    },
+    {
+      "t": 1173.009,
+      "line_id": "N078",
+      "note": "Effective 1 Apr 2027"
+    },
+    {
+      "t": 1178.784,
+      "line_id": "N078",
+      "note": "31 Dec 2026 rules govern"
+    },
+    {
+      "t": 1191.284,
+      "line_id": "N079",
+      "note": "What absorbs UL?"
+    },
+    {
+      "t": 1192.884,
+      "line_id": "N079",
+      "note": "Opt: Provisions"
+    },
+    {
+      "t": 1193.924,
+      "line_id": "N079",
+      "note": "Opt: Bank capital"
+    },
+    {
+      "t": 1199.084,
+      "line_id": "N080",
+      "note": "Bank capital"
+    },
+    {
+      "t": 1200.144,
+      "line_id": "N080",
+      "note": "EL Check 2"
+    },
+    {
+      "t": 1201.404,
+      "line_id": "N080",
+      "note": "EAD ₹10 cr · PD 3% · LGD 50%"
+    },
+    {
+      "t": 1207.544,
+      "line_id": "N080",
+      "note": "EL in lakh?"
+    },
+    {
+      "t": 1216.006,
+      "line_id": "N081",
+      "note": "₹15 lakh"
+    },
+    {
+      "t": 1218.124,
+      "line_id": "N081",
+      "note": "EL Check 3"
+    },
+    {
+      "t": 1223.324,
+      "line_id": "N081",
+      "note": "Funding cost rise?"
+    },
+    {
+      "t": 1228.944,
+      "line_id": "N082",
+      "note": "No — only borrower deterioration"
+    },
+    {
+      "t": 1238.004,
+      "line_id": "N083",
+      "note": "EL = PD × LGD × EAD"
+    },
+    {
+      "t": 1247.044,
+      "line_id": "N083",
+      "note": "Pricing/provisions = EL; Capital = UL"
+    },
+    {
+      "t": 1261.024,
+      "line_id": "N084",
+      "note": "Recovery 70% -> LGD?"
+    },
+    {
+      "t": 1267.579,
+      "line_id": "N085",
+      "note": "30%"
+    },
+    {
+      "t": 1270.144,
+      "line_id": "N085",
+      "note": "Three classic models"
+    },
+    {
+      "t": 1278.864,
+      "line_id": "N086",
+      "note": "JP Morgan 1997"
+    },
+    {
+      "t": 1284.424,
+      "line_id": "N086a",
+      "note": "Asked Jun 23 & Jun 26"
+    },
+    {
+      "t": 1295.344,
+      "line_id": "N086b",
+      "note": "Trap: call option = KMV"
+    },
+    {
+      "t": 1301.784,
+      "line_id": "N087",
+      "note": "Tracks downgrades, not just default"
+    },
+    {
+      "t": 1304.424,
+      "line_id": "N087",
+      "note": "1-yr rating transition matrix"
+    },
+    {
+      "t": 1323.144,
+      "line_id": "N088",
+      "note": "Forward spreads + correlations"
+    },
+    {
+      "t": 1330.244,
+      "line_id": "N089",
+      "note": "KMV: equity = call option on assets"
+    },
+    {
+      "t": 1341.964,
+      "line_id": "N090",
+      "note": "Distance to Default -> EDF"
+    },
+    {
+      "t": 1360.024,
+      "line_id": "N090a",
+      "note": "CreditRisk+ (1997)"
+    },
+    {
+      "t": 1363.524,
+      "line_id": "N090a",
+      "note": "Default only"
+    },
+    {
+      "t": 1367.004,
+      "line_id": "N090a",
+      "note": "Ignores downgrades"
+    },
+    {
+      "t": 1374.064,
+      "line_id": "N091",
+      "note": "Altman's Z-Score (1968)"
+    },
+    {
+      "t": 1379.744,
+      "line_id": "N091a",
+      "note": "5 ratios · companies only"
+    },
+    {
+      "t": 1389.224,
+      "line_id": "N091a",
+      "note": "95% 1-yr · 72% 2-yr"
+    },
+    {
+      "t": 1399.644,
+      "line_id": "N092",
+      "note": "Trap: high Z-score = high risk"
+    },
+    {
+      "t": 1407.124,
+      "line_id": "N093",
+      "note": "Higher Z = healthier, lower risk"
+    },
+    {
+      "t": 1414.704,
+      "line_id": "N094",
+      "note": "> 2.99 = Safe Zone"
+    },
+    {
+      "t": 1418.524,
+      "line_id": "N094",
+      "note": "1.81 – 2.99 = Grey Zone"
+    },
+    {
+      "t": 1421.564,
+      "line_id": "N094",
+      "note": "< 1.81 = Distress Zone"
+    },
+    {
+      "t": 1431.444,
+      "line_id": "N094a",
+      "note": "Higher always means safer"
+    },
+    {
+      "t": 1438.125,
+      "line_id": "N095",
+      "note": "1.2 X1 (WC/TA) + 1.4 X2 (RE/TA)"
+    },
+    {
+      "t": 1447.345,
+      "line_id": "N095a",
+      "note": "3.3 X3 (EBIT/TA) — HEAVIEST"
+    },
+    {
+      "t": 1459.585,
+      "line_id": "N096",
+      "note": "0.6 X4 (MVE/TL) + 1.0 X5 (Sales/TA)"
+    },
+    {
+      "t": 1470.485,
+      "line_id": "N097",
+      "note": "Z' private (book eq) · Z'' non-mfg drops X5"
+    },
+    {
+      "t": 1491.08,
+      "line_id": "N099",
+      "note": "X1=0.15 · X2=0.20 · X3=0.10"
+    },
+    {
+      "t": 1498.865,
+      "line_id": "N099a",
+      "note": "X4=1.20, X5=1.10"
+    },
+    {
+      "t": 1514.657,
+      "line_id": "N100",
+      "note": "0.18 + 0.28 + 0.33"
+    },
+    {
+      "t": 1529.275,
+      "line_id": "N100a",
+      "note": "0.72 + 1.10"
+    },
+    {
+      "t": 1538.681,
+      "line_id": "N101",
+      "note": "Total Z = 2.61"
+    },
+    {
+      "t": 1540.205,
+      "line_id": "N101",
+      "note": "Which zone?"
+    },
+    {
+      "t": 1547.825,
+      "line_id": "N102",
+      "note": "Grey Zone (1.81–2.99)"
+    },
+    {
+      "t": 1557.985,
+      "line_id": "N103",
+      "note": "Don't enter 15 instead of 0.15"
+    },
+    {
+      "t": 1568.825,
+      "line_id": "N103",
+      "note": "Always enter decimals"
+    },
+    {
+      "t": 1575.545,
+      "line_id": "N104",
+      "note": "Transition matrix?"
+    },
+    {
+      "t": 1584.315,
+      "line_id": "N105",
+      "note": "CreditMetrics"
+    },
+    {
+      "t": 1585.645,
+      "line_id": "N105",
+      "note": "Model Check 2"
+    },
+    {
+      "t": 1587.805,
+      "line_id": "N105",
+      "note": "Heaviest weight?"
+    },
+    {
+      "t": 1595.017,
+      "line_id": "N106",
+      "note": "X3: EBIT / Total Assets (3.3)"
+    },
+    {
+      "t": 1598.915,
+      "line_id": "N106",
+      "note": "Model Check 3"
+    },
+    {
+      "t": 1601.945,
+      "line_id": "N106",
+      "note": "Z = 1.60 zone?"
+    },
+    {
+      "t": 1608.745,
+      "line_id": "N107",
+      "note": "Distress Zone (< 1.81)"
+    },
+    {
+      "t": 1615.625,
+      "line_id": "N108",
+      "note": "CreditMetrics: migration"
+    },
+    {
+      "t": 1620.005,
+      "line_id": "N108",
+      "note": "KMV: call option -> DD"
+    },
+    {
+      "t": 1625.005,
+      "line_id": "N108",
+      "note": "Altman: >2.99 Safe, <1.81 Distress"
+    },
+    {
+      "t": 1642.105,
+      "line_id": "N108a",
+      "note": "EAD ₹80 cr · PD 4% · Rec 75%"
+    },
+    {
+      "t": 1649.245,
+      "line_id": "N108a",
+      "note": "Find EL in lakh"
+    },
+    {
+      "t": 1662.365,
+      "line_id": "N108b",
+      "note": "80 × 4% × 25% = ₹80 lakh"
+    },
+    {
+      "t": 1666.885,
+      "line_id": "N108b",
+      "note": "LGD = 25%"
+    },
+    {
+      "t": 1675.205,
+      "line_id": "N108c",
+      "note": "Exam Q2"
+    },
+    {
+      "t": 1677.405,
+      "line_id": "N108c",
+      "note": "Stmt 1: JP Morgan CreditMetrics"
+    },
+    {
+      "t": 1681.285,
+      "line_id": "N108c",
+      "note": "Stmt 2: Ignores downgrades"
+    },
+    {
+      "t": 1685.925,
+      "line_id": "N108c",
+      "note": "Stmt 3: KMV call option"
+    },
+    {
+      "t": 1690.505,
+      "line_id": "N108c",
+      "note": "Which ones are right?"
+    },
+    {
+      "t": 1704.125,
+      "line_id": "N108d",
+      "note": "Statements 1 and 3 only"
+    },
+    {
+      "t": 1707.205,
+      "line_id": "N108d",
+      "note": "MTM transition matrix"
+    },
+    {
+      "t": 1713.485,
+      "line_id": "N108e",
+      "note": "Exam Q3"
+    },
+    {
+      "t": 1719.365,
+      "line_id": "N108e",
+      "note": "Opt: Direct loans"
+    },
+    {
+      "t": 1720.885,
+      "line_id": "N108e",
+      "note": "Opt: Crystallised BGs"
+    },
+    {
+      "t": 1722.225,
+      "line_id": "N108e",
+      "note": "Opt: Treasury default"
+    },
+    {
+      "t": 1726.685,
+      "line_id": "N108e",
+      "note": "Opt: Rate-hike bond drop"
+    },
+    {
+      "t": 1736.685,
+      "line_id": "N108f",
+      "note": "Rate-hike drop = Market risk"
+    },
+    {
+      "t": 1743.685,
+      "line_id": "N108g",
+      "note": "How many ratios & retail?"
+    },
+    {
+      "t": 1753.265,
+      "line_id": "N108h",
+      "note": "5 ratios · No (companies only)"
+    },
+    {
+      "t": 1764.305,
+      "line_id": "N108i",
+      "note": "₹30 cr drawn + ₹20 cr undrawn @ 50% CCF"
+    },
+    {
+      "t": 1774.465,
+      "line_id": "N108i",
+      "note": "Expected loss in lakh?"
+    },
+    {
+      "t": 1790.685,
+      "line_id": "N108j",
+      "note": "40 × 3% × 50% = ₹60 lakh"
+    },
+    {
+      "t": 1795.445,
+      "line_id": "N108j",
+      "note": "EAD = 30 + 10 = ₹40 cr"
+    },
+    {
+      "t": 1803.085,
+      "line_id": "N108k",
+      "note": "Exam Q6"
+    },
+    {
+      "t": 1806.185,
+      "line_id": "N108k",
+      "note": "Opt 1: Higher Z = safer"
+    },
+    {
+      "t": 1808.825,
+      "line_id": "N108k",
+      "note": "Opt 2: EBIT/TA = 3.3"
+    },
+    {
+      "t": 1812.445,
+      "line_id": "N108k",
+      "note": "Opt 3: Capital covers EL"
+    },
+    {
+      "t": 1814.845,
+      "line_id": "N108k",
+      "note": "Opt 4: Pricing covers EL"
+    },
+    {
+      "t": 1831.365,
+      "line_id": "N108l",
+      "note": "Capital covers EL is FALSE"
+    },
+    {
+      "t": 1841.365,
+      "line_id": "N109",
+      "note": "CCF changes PD, LGD, or EAD?"
+    },
+    {
+      "t": 1843.745,
+      "line_id": "N109",
+      "note": "Opt: PD"
+    },
+    {
+      "t": 1844.685,
+      "line_id": "N109",
+      "note": "Opt: LGD"
+    },
+    {
+      "t": 1845.645,
+      "line_id": "N109",
+      "note": "Opt: EAD"
+    },
+    {
+      "t": 1850.605,
+      "line_id": "N110",
+      "note": "Answer: EAD"
+    },
+    {
+      "t": 1860.925,
+      "line_id": "N112",
+      "note": "Who governs credit risk?"
+    },
+    {
+      "t": 1869.805,
+      "line_id": "N113",
+      "note": "Box 1: Governance"
+    },
+    {
+      "t": 1880.365,
+      "line_id": "N113",
+      "note": "Box 2: Rating vs Scoring"
+    },
+    {
+      "t": 1888.345,
+      "line_id": "N113a",
+      "note": "Box 3: Expected Loss"
+    },
+    {
+      "t": 1893.305,
+      "line_id": "N113a",
+      "note": "Box 4: Models"
+    },
+    {
+      "t": 1902.585,
+      "line_id": "N114",
+      "note": "Four pieces, one picture"
+    },
+    {
+      "t": 1916.005,
+      "line_id": "N115",
+      "note": "Find Z-Score & Zone"
+    },
+    {
+      "t": 1919.825,
+      "line_id": "N115",
+      "note": "X1=0.05 · X2=0.10"
+    },
+    {
+      "t": 1924.765,
+      "line_id": "N115",
+      "note": "X3=0.05 · X4=0.50"
+    },
+    {
+      "t": 1928.311,
+      "line_id": "N115",
+      "note": "X5=0.90"
+    },
+    {
+      "t": 1940.485,
+      "line_id": "N116",
+      "note": "Early warning signals"
+    },
+    {
+      "t": 1948.305,
+      "line_id": "N117",
+      "note": "Leave Z-score sum on desk"
+    },
+    {
+      "t": 1951.105,
+      "line_id": "N117",
+      "note": "Next class: open loan files"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+window.B10_CHAPTERS = window.B10_CHAPTERS || {};
+window.B10_CHAPTERS[2] = [
+  {
+    "t0": 473.62,
+    "kind": "question",
+    "heading": "Quick Check · Risk Appetite",
+    "question": "Who approves credit risk appetite?",
+    "questionAt": 481.28,
+    "options": [
+      {
+        "t": 482.38,
+        "text": "Board of Directors",
+        "correct": true,
+        "revealTone": "gold"
+      },
+      {
+        "t": 483.18,
+        "text": "CRMC",
+        "correct": false
+      }
+    ],
+    "revealAt": 488.38,
+    "answer": "Board approves · CRMC implements",
+    "answer2": "Next: 5 pre-sanction tools",
+    "answer2At": 496.96,
+    "hold": {
+      "start": 483.94,
+      "end": 487.94,
+      "dur": 4.0
+    }
+  },
+  {
+    "t0": 498.18,
+    "kind": "list",
+    "heading": "Five Pre-Sanction Identification Tools",
+    "items": [
+      {
+        "t": 501.22,
+        "text": "1. Independent appraisal   ·   2. Rigorous KYC",
+        "tone": "teal"
+      },
+      {
+        "t": 504.0,
+        "text": "3. Audited financials   ·   4. Bureau CIR",
+        "tone": "gold"
+      },
+      {
+        "t": 511.04,
+        "text": "5. Industry & concentration checks",
+        "tone": "gold"
+      }
+    ],
+    "foot": {
+      "t": 514.36,
+      "text": "Appraisal = bank's own (never outsourced)",
+      "text2": "700/750 cut-offs = internal, not RBI floors",
+      "text2At": 525.52,
+      "tone": "coral"
+    }
+  },
+  {
+    "t0": 532.76,
+    "kind": "cards",
+    "heading": "Credit-Risk Rating Framework (CRF)",
+    "cards": [
+      {
+        "t": 540.46,
+        "label": "Purpose",
+        "body": "Selection · Pricing · Monitoring",
+        "tone": "teal"
+      },
+      {
+        "t": 554.84,
+        "label": "Internal Scale",
+        "body": "1–9 (distinct from AAA)",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "t0": 562.14,
+    "kind": "question",
+    "heading": "Scope Check · Who Gets Rated?",
+    "question": "Rate only large corporates, or all exposures?",
+    "questionAt": 564.78,
+    "revealAt": 572.18,
+    "answer": "All credit exposures",
+    "answer2": "Assigning vs approval must be segregated",
+    "answer2At": 584.2,
+    "hold": {
+      "start": 567.88,
+      "end": 571.88,
+      "dur": 4.0
+    }
+  },
+  {
+    "t0": 586.1,
+    "kind": "cards",
+    "heading": "Corporate Rating · Four Families",
+    "cards": [
+      {
+        "t": 590.82,
+        "label": "1 · Financial",
+        "body": "D/E · DSCR ratios",
+        "tone": "gold"
+      },
+      {
+        "t": 591.6,
+        "label": "2 · Business",
+        "body": "Market position",
+        "tone": "teal"
+      },
+      {
+        "t": 592.92,
+        "label": "3 · Industry",
+        "body": "Sector cyclicality",
+        "tone": "teal"
+      },
+      {
+        "t": 606.12,
+        "label": "4 · Management",
+        "body": "Integrity · Succession",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "t0": 610.66,
+    "kind": "question",
+    "heading": "Credit Rating vs Credit Scoring",
+    "question": "Which is standalone for retail & small business?",
+    "questionAt": 614.44,
+    "options": [
+      {
+        "t": 611.5,
+        "text": "Credit rating",
+        "correct": false
+      },
+      {
+        "t": 612.64,
+        "text": "Credit scoring",
+        "correct": true,
+        "revealTone": "gold"
+      }
+    ],
+    "revealAt": 622.56,
+    "answer": "Credit scoring (statistical scorecards)",
+    "answer2": "Corporates mix ratios + qualitative judgement",
+    "answer2At": 628.28,
+    "hold": {
+      "start": 618.13,
+      "end": 622.13,
+      "dur": 4.0
+    }
+  },
+  {
+    "t0": 635.18,
+    "kind": "cards",
+    "heading": "Segment Models, Migration & 3 Routes",
+    "cards": [
+      {
+        "t": 636.28,
+        "label": "Segment Models",
+        "body": "Real estate · NBFC · Project",
+        "tone": "teal"
+      },
+      {
+        "t": 644.66,
+        "label": "Migration",
+        "body": "Upgrades & downgrades",
+        "tone": "gold"
+      },
+      {
+        "t": 652.88,
+        "label": "3 Routes",
+        "body": "Internal · External · IRB",
+        "tone": "gold"
+      }
+    ]
+  },
+  {
+    "t0": 666.44,
+    "kind": "question",
+    "heading": "Rating Check 1 · Corporate Families",
+    "question": "Name the four corporate rating families.",
+    "questionAt": 671.52,
+    "revealAt": 679.04,
+    "answer": "Financial · Business · Industry · Mgmt",
+    "hold": {
+      "start": 673.89,
+      "end": 678.89,
+      "dur": 5.0
+    }
+  },
+  {
+    "t0": 683.28,
+    "kind": "question",
+    "heading": "Rating Check 2 · Grade Movement",
+    "question": "Tracking borrowers moving Grade 2 -> Grade 5?",
+    "questionAt": 686.7,
+    "revealAt": 694.0,
+    "answer": "Rating migration",
+    "hold": {
+      "start": 689.47,
+      "end": 693.47,
+      "dur": 4.0
+    }
+  },
+  {
+    "t0": 695.06,
+    "kind": "question",
+    "heading": "Rating Check 3 · RM Approval",
+    "question": "Can the sourcing RM approve the final rating?",
+    "questionAt": 696.2,
+    "revealAt": 705.64,
+    "answer": "No — assigning & approving segregated",
+    "hold": {
+      "start": 701.45,
+      "end": 705.45,
+      "dur": 4.0
+    }
+  },
+  {
+    "t0": 710.76,
+    "kind": "cards",
+    "heading": "Rating & Scoring Recap",
+    "cards": [
+      {
+        "t": 713.0,
+        "label": "CRF",
+        "body": "All exposures · Segregated",
+        "tone": "teal"
+      },
+      {
+        "t": 720.52,
+        "label": "Corporate",
+        "body": "Fin · Bus · Ind · Mgmt",
+        "tone": "gold"
+      },
+      {
+        "t": 727.08,
+        "label": "Retail & Track",
+        "body": "Credit scoring standalone",
+        "body2": "Scoring · Track migration",
+        "body2At": 729.46,
+        "tone": "gold"
+      }
+    ]
+  }
+];
