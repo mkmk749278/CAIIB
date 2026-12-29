@@ -252,6 +252,7 @@ jobs:
           # the Playwright image has no pip: take the packages from apt (curl and unzip are needed by drive.sh)
           apt-get update -qq && apt-get install -y -qq ffmpeg unzip curl python3-numpy python3-pil python3-websockets
           bash video/stage/_shared/ensure_fonts.sh "${{ needs.plan.outputs.bundle_dir }}"
+          (cd video/stage/_shared && npm install --no-audit --no-fund)  # playwright for tools/stage/fit.js
       - uses: actions/download-artifact@v4.1.8
         with:
           pattern: seg_*

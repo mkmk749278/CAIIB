@@ -4,7 +4,7 @@ Looks at each file in Drive <SUBJECT>/*/voice, and in the folders Priyanka and K
 The uploaded file is never moved, renamed or deleted. A take with old or cut words is not filed, only reported. A new take in the class's own folder, or in a person's upload folder, replaces the earlier copy (kept in voice/_earlier for the upload folders); a second take from another
 class's folder is only reported (28 Dec: B04b's b2 was B04's part 2 read again).
 What was already looked at is kept in Drive <SUBJECT>/_shared/takes_seen.json, so each file is heard once. Run tools/voice/studio/build.py first."""
-import json, subprocess, sys, pathlib, tempfile
+import datetime, json, subprocess, sys, pathlib, tempfile, time
 S = sys.argv[1]; dry = '--dry' in sys.argv; T = S.upper(); D = 'tools/drive/drive.sh'
 def rc(*a, **k): return subprocess.run([D, 'rclone', *a], capture_output=True, text=True, **k)
 r = rc('lsjson', '-R', '--files-only', '--drive-skip-gdocs', f'gd:{T}', '--include', '/*/voice/*'); r.check_returncode()
@@ -13,7 +13,8 @@ for who in ('Priyanka', 'Kishore'):  # a person's own upload folder beside the s
     q = rc('lsjson', '--files-only', '--drive-skip-gdocs', f'gd:{who}')
     files += [{**x, 'Path': f"{who}/{x['Name']}"} for x in json.loads(q.stdout or '[]')] if q.returncode == 0 else []
 seen = json.loads(rc('cat', f'gd:{T}/_shared/takes_seen.json').stdout or '{}')
-new = sorted((x for x in files if not x['Name'].startswith('part_') and x['ID'] not in seen and x['ModTime'] >= '2026-12-28'), key=lambda x: x['ModTime'])
+new = sorted((x for x in files if not x['Name'].startswith('part_') and x['ID'] not in seen and x['ModTime'] >= '2026-12-28' and x['Size'] > 0
+              and time.time() - datetime.datetime.fromisoformat(x['ModTime'].replace('Z', '+00:00')).timestamp() > 90), key=lambda x: x['ModTime'])  # younger than 90 s = maybe still uploading
 if not new: sys.exit('No new recordings.')
 d = pathlib.Path(tempfile.mkdtemp())
 def save(): (d / 's.json').write_text(json.dumps(seen, indent=0)); rc('copyto', str(d / 's.json'), f'gd:{T}/_shared/takes_seen.json').check_returncode()
@@ -21,7 +22,10 @@ ps = [subprocess.Popen([D, 'rclone', 'backend', 'copyid', 'gd:', x['ID'], str(d 
 [p.wait() for p in ps]
 import take_id
 for x in new:
-    f = d / x['ID']; k, a, z, text = take_id.which(S, str(f)); c, n = k.split(' part '); ok = min(a, z) >= .5; when = x['ModTime'][:16]
+    f = d / x['ID']
+    try: k, a, z, text = take_id.which(S, str(f))
+    except (subprocess.CalledProcessError, ValueError): print(f"{x['Path']}  ->  not readable yet (still uploading?); next run again", flush=True); continue
+    c, n = k.split(' part '); ok = min(a, z) >= .5; when = x['ModTime'][:16]
     print(f"{x['Path']}  ->  {k}" + ('' if ok else f'   NOT FILED, old or cut words (start {a:.0%}, end {z:.0%}): {text}'), flush=True)
     if dry: continue
     here = x['Path'].split('/')[0]

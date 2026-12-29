@@ -416,6 +416,21 @@ wake_pool() {
   echo "$list" > "$WORK/pool_seen"
 }
 
+# A recording in Drive CAIIB/Priyanka or Kishore starts the voice job on GitHub (tools/voice/auto.py): sort, clean, start the video. What it wants
+# to tell a person (a part to read again, a video started) stands in worker/voice_note.txt and is shown here once (29 Dec 2026).
+wake_voices() {
+  local now p list note; now=$(date +%s)
+  [ $((now - ${VOICE_LAST:-0})) -ge "${VOICE_SEC:-300}" ] || return 0
+  VOICE_LAST=$now
+  list=$(for p in Priyanka Kishore; do rclone lsf --files-only --format tsp --min-age 90s "creator,root_folder_id=1Yw1b2rwppOtup_eCRE5fLP0zLM9qAIXe:$p" </dev/null 2>/dev/null; done | sort)
+  if [ -n "$list" ] && [ "$list" != "$(cat "$WORK/voices_seen" 2>/dev/null)" ]; then
+    if gh workflow run voice-auto.yml -R "$GH_OWNER/CAIIB" --ref main >/dev/null 2>&1; then echo "$list" > "$WORK/voices_seen"; say "New recording: voice job started on GitHub"
+    else say "could not start the voice job; trying again in 5 minutes"; fi
+  fi
+  note=$(rclone cat "${QUEUE}worker/voice_note.txt" </dev/null 2>/dev/null)
+  if [ -n "$note" ] && [ "$note" != "$(cat "$WORK/voice_note" 2>/dev/null)" ]; then echo "$note" > "$WORK/voice_note"; notify_phone "Recordings" "$note" voices; fi
+}
+
 # The quick lane looks after the heavy one. On 2026-12-22 it froze between two jobs, still "running", and downloads waited 16 hours.
 # The heavy lane touches beat_heavy every round and keeps busy_heavy while a job runs. Dead, or no beat for 20 minutes (4 hours inside a job): start it again.
 # 9>&- : the new lane must not inherit this lane's lock.
@@ -563,7 +578,7 @@ case "${1:-start}" in
     while true; do
       touch "$WORK/beat_$LANE"
       # a job stranded in running/ while Drive was away goes back to the queue (heavy lane only: the quick lane may have workflows in work beside it)
-      if check_drive; then [ "$LANE" = heavy ] && [ -n "$LOST" ] && { LOST=""; recover; }; [ "$LANE" = quick ] && sync_routes; round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; post_status; }; sleep "$every"; else LOST=1; sleep "$DOWN_SEC"; fi
+      if check_drive; then [ "$LANE" = heavy ] && [ -n "$LOST" ] && { LOST=""; recover; }; [ "$LANE" = quick ] && sync_routes; round; [ "$LANE" = quick ] && { revive_heavy; wake_pool; wake_voices; post_status; }; sleep "$every"; else LOST=1; sleep "$DOWN_SEC"; fi
     done ;;
   status) report; echo; echo "More detail: studio log" ;;
   log)
