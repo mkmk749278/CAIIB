@@ -25,7 +25,9 @@ def tidy():
         to = f"{T}/{c}/voice/_uploads/part_{n}_{seen[x['ID']][1].replace(':', '')}_{x['Name']}"
         print(f"tidy: {x['Path']}  ->  {to}", flush=True)
         if not dry and rc('moveto', f"gd:{x['Path']}", f'gd:{to}').returncode: print(f"   not moved, next run again: {x['Path']}")
-    with ThreadPoolExecutor(6) as ex: list(ex.map(one, files))
+    by = {}  # one class at a time each: two moves at once make two folders of one name in Drive
+    for x in files: by.setdefault(seen.get(x['ID'], ['?'])[0].split(' part ')[0].split()[-1], []).append(x)
+    with ThreadPoolExecutor(6) as ex: list(ex.map(lambda L: [one(x) for x in L], by.values()))
 if not new: tidy(); sys.exit('No new recordings.')
 d = pathlib.Path(tempfile.mkdtemp())
 def save(): (d / 's.json').write_text(json.dumps(seen, indent=0)); rc('copyto', str(d / 's.json'), f'gd:{T}/_shared/takes_seen.json').check_returncode()
