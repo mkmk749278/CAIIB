@@ -1,0 +1,527 @@
+{
+  "lesson": "C07b",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "April",
+      "desc": "April 1 hook: shift falling bonds to HTM?"
+    },
+    {
+      "t": 19.84,
+      "line_id": "N002",
+      "word": "Hold",
+      "desc": "Recap: 5% broker cap on ₹4,000 cr"
+    },
+    {
+      "t": 36.06,
+      "line_id": "N004",
+      "word": "Two",
+      "desc": "Answer: ₹200 crore"
+    },
+    {
+      "t": 39.68,
+      "line_id": "N005",
+      "word": "Brokers",
+      "desc": "Roadmap: buckets, P&L hit, trading capital"
+    },
+    {
+      "t": 58.48,
+      "line_id": "N011",
+      "word": "That",
+      "desc": "Portfolio includes bonds, shares, MFs"
+    },
+    {
+      "t": 67.48,
+      "line_id": "N012",
+      "word": "Where",
+      "desc": "Bucket decides valuation frequency & P&L hit"
+    },
+    {
+      "t": 76.26,
+      "line_id": "N013",
+      "word": "These",
+      "desc": "RBI Investment Portfolio Directions 2025"
+    },
+    {
+      "t": 85.54,
+      "line_id": "N014",
+      "word": "The",
+      "desc": "Held only in demat or RBI SGL"
+    },
+    {
+      "t": 95.3,
+      "line_id": "N015",
+      "word": "And",
+      "desc": "Bucket decided & recorded on Day 1"
+    },
+    {
+      "t": 103.8,
+      "line_id": "N017",
+      "word": "Bucket",
+      "desc": "Bucket 1: HTM — hold till maturity"
+    },
+    {
+      "t": 118.66,
+      "line_id": "N019",
+      "word": "Bucket",
+      "desc": "Bucket 2: AFS — collect interest or sell"
+    },
+    {
+      "t": 127.82,
+      "line_id": "N020",
+      "word": "Bucket",
+      "desc": "Bucket 3: FVTPL"
+    },
+    {
+      "t": 147.08,
+      "line_id": "N023",
+      "word": "And",
+      "desc": "HFT drawer inside FVTPL"
+    },
+    {
+      "t": 160.22,
+      "line_id": "N024",
+      "word": "The",
+      "desc": "SPPI cash-flow test required for HTM/AFS"
+    },
+    {
+      "t": 186.62,
+      "line_id": "N027",
+      "word": "An",
+      "desc": "Bond passes; share fails -> FVTPL"
+    },
+    {
+      "t": 202.08,
+      "line_id": "N029",
+      "word": "Your",
+      "desc": "Convertible bond in HTM?"
+    },
+    {
+      "t": 212.74,
+      "line_id": "N030",
+      "word": "No",
+      "desc": "No -> fails SPPI -> FVTPL"
+    },
+    {
+      "t": 219.64,
+      "line_id": "N030a",
+      "word": "One",
+      "desc": "Subsidiaries/JVs/associates outside 3 buckets"
+    },
+    {
+      "t": 233.42,
+      "line_id": "N032",
+      "word": "Held",
+      "desc": "HTM stays at cost, no MTM"
+    },
+    {
+      "t": 252.14,
+      "line_id": "N035",
+      "word": "In",
+      "desc": "HTM sales capped at 5% without RBI approval"
+    },
+    {
+      "t": 258.3,
+      "line_id": "N036",
+      "word": "That",
+      "desc": "5% measured on opening carrying value"
+    },
+    {
+      "t": 271.5,
+      "line_id": "N039",
+      "word": "Put",
+      "desc": "Sum (5s hold): 5% of ₹12,000 cr"
+    },
+    {
+      "t": 285.165,
+      "line_id": "N040",
+      "word": "Six",
+      "desc": "Answer: ₹600 crore"
+    },
+    {
+      "t": 289.212,
+      "line_id": "N041",
+      "word": "Notice",
+      "desc": "No cap on HTM holdings (25% cap ended Apr 2024)"
+    },
+    {
+      "t": 304.72,
+      "line_id": "N043",
+      "word": "A",
+      "desc": "Excluded sales don't count inside 5%"
+    },
+    {
+      "t": 324.08,
+      "line_id": "N044a",
+      "word": "But",
+      "desc": "Sale to raise cash counts in 5%"
+    },
+    {
+      "t": 327.76,
+      "line_id": "N044b",
+      "word": "Seven",
+      "desc": "7 excluded sales in 2 groups (4 official + 3 stress)"
+    },
+    {
+      "t": 342.3,
+      "line_id": "N044b",
+      "word": "Three",
+      "desc": "3 issuer/stress excluded sales"
+    },
+    {
+      "t": 354.96,
+      "line_id": "N044c",
+      "word": "And",
+      "desc": "HTM repo is not a sale"
+    },
+    {
+      "t": 360.84,
+      "line_id": "N045",
+      "word": "Even",
+      "desc": "HTM gain: P&L -> tax -> Statutory -> Capital Reserve"
+    },
+    {
+      "t": 383.9,
+      "line_id": "N049",
+      "word": "What",
+      "desc": "Locked in Capital Reserve (no dividend)"
+    },
+    {
+      "t": 396.82,
+      "line_id": "N051",
+      "word": "Next",
+      "desc": "AFS valued quarterly -> AFS Reserve"
+    },
+    {
+      "t": 409.02,
+      "line_id": "N053",
+      "word": "So",
+      "desc": "Quarter fall leaves profit untouched"
+    },
+    {
+      "t": 415.38,
+      "line_id": "N054",
+      "word": "When",
+      "desc": "On sale, AFS bond gain moves to P&L"
+    },
+    {
+      "t": 422.52,
+      "line_id": "N055",
+      "word": "One",
+      "desc": "SPPI exception: irrevocable AFS option for non-trading shares"
+    },
+    {
+      "t": 437.94,
+      "line_id": "N058",
+      "word": "When",
+      "desc": "AFS share sale -> Capital Reserve, never P&L"
+    },
+    {
+      "t": 453.82,
+      "line_id": "N059a",
+      "word": "One",
+      "desc": "AFS Reserve in CET1; no dividend from unrealised gains"
+    },
+    {
+      "t": 464.08,
+      "line_id": "N060",
+      "word": "Then",
+      "desc": "FVTPL: quarterly MTM straight to P&L"
+    },
+    {
+      "t": 472.06,
+      "line_id": "N061",
+      "word": "Last",
+      "desc": "HFT: daily MTM straight to P&L"
+    },
+    {
+      "t": 487.4,
+      "line_id": "N064",
+      "word": "Quick",
+      "desc": "Check (5s hold): ₹1 cr fall in AFS vs HFT"
+    },
+    {
+      "t": 499.86,
+      "line_id": "N065",
+      "word": "The",
+      "desc": "AFS -> reserve; HFT -> P&L"
+    },
+    {
+      "t": 507.3,
+      "line_id": "N066",
+      "word": "Now",
+      "desc": "April hook settled: NO"
+    },
+    {
+      "t": 529.47,
+      "line_id": "N071",
+      "word": "Reclassification",
+      "desc": "Needs Board + RBI prior approval"
+    },
+    {
+      "t": 539.33,
+      "line_id": "N071a",
+      "word": "And",
+      "desc": "Prospective from next reporting period"
+    },
+    {
+      "t": 549.93,
+      "line_id": "N072",
+      "word": "Now",
+      "desc": "If trading loss > profit, what absorbs it?"
+    },
+    {
+      "t": 564.05,
+      "line_id": "N074",
+      "word": "The",
+      "desc": "Bank's own capital"
+    },
+    {
+      "t": 569.77,
+      "line_id": "N075",
+      "word": "So",
+      "desc": "Trading book = HFT drawer alone"
+    },
+    {
+      "t": 589.93,
+      "line_id": "N078",
+      "word": "The",
+      "desc": "Market risk capital charge"
+    },
+    {
+      "t": 596.45,
+      "line_id": "N079",
+      "word": "So",
+      "desc": "HTM cost, AFS reserve, FVTPL/HFT P&L"
+    },
+    {
+      "t": 608.041,
+      "line_id": "N080",
+      "word": "Before",
+      "desc": "5 exam rule cards as on 31 Dec 2026"
+    },
+    {
+      "t": 621.801,
+      "line_id": "N082",
+      "word": "Card",
+      "desc": "Card 1: InvITs & REITs sit in FVTPL"
+    },
+    {
+      "t": 634.781,
+      "line_id": "N083",
+      "word": "Since",
+      "desc": "22 Sep 2026: exchange price or NAV"
+    },
+    {
+      "t": 646.101,
+      "line_id": "N084",
+      "word": "If",
+      "desc": "No NAV / barely traded -> ₹1 per unit"
+    },
+    {
+      "t": 655.581,
+      "line_id": "N085",
+      "word": "Card",
+      "desc": "Card 2: Forex & gold capital covers whole bank"
+    },
+    {
+      "t": 672.281,
+      "line_id": "N087",
+      "word": "Card",
+      "desc": "Card 3: Specific + General market risk"
+    },
+    {
+      "t": 685.741,
+      "line_id": "N089",
+      "word": "For",
+      "desc": "India uses Standardised Duration Method"
+    },
+    {
+      "t": 703.461,
+      "line_id": "N090a",
+      "word": "One",
+      "desc": "5% vertical disallowance inside one band"
+    },
+    {
+      "t": 725.961,
+      "line_id": "N091",
+      "word": "RBI",
+      "desc": "Apr 2027 Directions: post cut-off, same method"
+    },
+    {
+      "t": 737.021,
+      "line_id": "N093",
+      "word": "Card",
+      "desc": "Card 4: IFR ended for commercial banks & LABs on 18 May 2026"
+    },
+    {
+      "t": 768.961,
+      "line_id": "N097",
+      "word": "Smaller",
+      "desc": "SFBs, PBs, Co-ops, RRBs still keep IFR"
+    },
+    {
+      "t": 782.981,
+      "line_id": "N099",
+      "word": "Quick",
+      "desc": "IFR check (5s hold): RRB vs private bank"
+    },
+    {
+      "t": 795.301,
+      "line_id": "N100",
+      "word": "The",
+      "desc": "RRB yes, private commercial bank no"
+    },
+    {
+      "t": 800.741,
+      "line_id": "N100q",
+      "word": "One",
+      "desc": "Card 5: NPI (>90 days overdue)"
+    },
+    {
+      "t": 830.541,
+      "line_id": "N100s",
+      "word": "As",
+      "desc": "Cross-contagion; preference shares exception"
+    },
+    {
+      "t": 843.241,
+      "line_id": "N100t",
+      "word": "And",
+      "desc": "NPI loss cannot be set off against another gain"
+    },
+    {
+      "t": 849.541,
+      "line_id": "N100u",
+      "word": "One",
+      "desc": "Unlisted non-SLR capped at 10% of 31 Mar non-SLR"
+    },
+    {
+      "t": 864.261,
+      "line_id": "N100a",
+      "word": "Now",
+      "desc": "Case Step 1: Opening HTM ₹15,000 cr"
+    },
+    {
+      "t": 893.961,
+      "line_id": "N100c",
+      "word": "Step",
+      "desc": "Hold (14s): remaining HTM headroom?"
+    },
+    {
+      "t": 916.166,
+      "line_id": "N100d",
+      "word": "Two",
+      "desc": "750 - 520 = ₹230 crore"
+    },
+    {
+      "t": 937.441,
+      "line_id": "N100e",
+      "word": "Step",
+      "desc": "Case Step 2 (12s hold): quarter-end P&L hit"
+    },
+    {
+      "t": 963.301,
+      "line_id": "N100f",
+      "word": "Nineteen",
+      "desc": "₹19 crore (7 + 12)"
+    },
+    {
+      "t": 971.201,
+      "line_id": "N100g",
+      "word": "Step",
+      "desc": "Case Step 3 (8s hold): forex capital at 9%"
+    },
+    {
+      "t": 993.381,
+      "line_id": "N100h",
+      "word": "Eighteen",
+      "desc": "₹18 crore (200 * 9%)"
+    },
+    {
+      "t": 1000.321,
+      "line_id": "N100i",
+      "word": "Four",
+      "desc": "Q1 (9s hold): 3 statements"
+    },
+    {
+      "t": 1034.381,
+      "line_id": "N100j",
+      "word": "Two",
+      "desc": "Answer: 2 and 3"
+    },
+    {
+      "t": 1038.121,
+      "line_id": "N100k",
+      "word": "Question",
+      "desc": "Q2 (6s hold): which counts in 5% HTM?"
+    },
+    {
+      "t": 1058.961,
+      "line_id": "N100l",
+      "word": "The",
+      "desc": "Answer: sale for cash"
+    },
+    {
+      "t": 1064.981,
+      "line_id": "N100m",
+      "word": "Question",
+      "desc": "Q3 (6s hold): 2 AFS statements"
+    },
+    {
+      "t": 1085.541,
+      "line_id": "N100n",
+      "word": "Only",
+      "desc": "Answer: Only 2"
+    },
+    {
+      "t": 1089.701,
+      "line_id": "N100o",
+      "word": "Question",
+      "desc": "Q4 (6s hold): 50,000 unlisted REIT units, no NAV"
+    },
+    {
+      "t": 1108.881,
+      "line_id": "N100p",
+      "word": "Fifty",
+      "desc": "Answer: ₹50,000 (₹1/unit)"
+    },
+    {
+      "t": 1112.021,
+      "line_id": "N101",
+      "word": "Without",
+      "desc": "Recall (5s hold): 3 buckets & trading book"
+    },
+    {
+      "t": 1123.441,
+      "line_id": "N103",
+      "word": "Here",
+      "desc": "Mind map: HTM at cost"
+    },
+    {
+      "t": 1127.881,
+      "line_id": "N104",
+      "word": "Keep",
+      "desc": "AFS reserve & FVTPL P&L"
+    },
+    {
+      "t": 1143.501,
+      "line_id": "N106",
+      "word": "And",
+      "desc": "Trading book = HFT alone"
+    },
+    {
+      "t": 1148.741,
+      "line_id": "N107",
+      "word": "One",
+      "desc": "Practice sum: ₹8,000 cr HTM, ₹300 cr sold"
+    },
+    {
+      "t": 1168.041,
+      "line_id": "N110",
+      "word": "The",
+      "desc": "OfficerOS End Card: See you in the next class"
+    }
+  ]
+}
