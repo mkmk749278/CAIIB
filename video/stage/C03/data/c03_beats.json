@@ -1,0 +1,971 @@
+{
+  "lesson": "C03",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "A",
+      "what": "91-day T-Bill @ ₹98.75 (₹1.25 discount)"
+    },
+    {
+      "t": 15.18,
+      "band": 3,
+      "line_id": "N002",
+      "word": "face",
+      "what": "Two divisors: ÷ 100 vs ÷ 98.75"
+    },
+    {
+      "t": 27.84,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Hold",
+      "what": "Recall: SDF ₹1,57,534 vs MSF ₹1,71,233"
+    },
+    {
+      "t": 50.14,
+      "band": 3,
+      "line_id": "N005",
+      "word": "thirteen",
+      "what": "₹13,699 daily gap"
+    },
+    {
+      "t": 58.94,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Treasury",
+      "what": "Exam frequency: T-Bills & CMBs"
+    },
+    {
+      "t": 69.46,
+      "band": 3,
+      "line_id": "N007",
+      "word": "read",
+      "what": "Roadmap: auctions & pricing 4 bills"
+    },
+    {
+      "t": 76.54,
+      "band": 3,
+      "line_id": "N012",
+      "word": "The",
+      "what": "Bills first, then 98.75 debate"
+    },
+    {
+      "t": 81.44,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Every",
+      "what": "Issued at discount, redeemed at par"
+    },
+    {
+      "t": 95.3,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Central",
+      "what": "Central Govt only — no State T-Bills"
+    },
+    {
+      "t": 99.08,
+      "band": 3,
+      "line_id": "N015",
+      "word": "RBI's",
+      "what": "IDMD: Sec 20 & 21 RBI Act, GS Act 2006"
+    },
+    {
+      "t": 109.0,
+      "band": 3,
+      "line_id": "N016",
+      "word": "March",
+      "what": "Mar 2025 consolidated General Notification"
+    },
+    {
+      "t": 117.98,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Which",
+      "what": "Question: 3 weekly T-Bill tenors?"
+    },
+    {
+      "t": 127.0,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Ninety-one-day",
+      "what": "91d, 182d, 364d — Wed on e-Kuber, T+1"
+    },
+    {
+      "t": 142.94,
+      "band": 3,
+      "line_id": "N018a",
+      "word": "calendar",
+      "what": "Quarterly calendar in last week of prior quarter"
+    },
+    {
+      "t": 146.0,
+      "band": 3,
+      "line_id": "N019",
+      "word": "What",
+      "what": "Question: 14-day Intermediate T-Bills?"
+    },
+    {
+      "t": 151.72,
+      "band": 3,
+      "line_id": "N019a",
+      "word": "They",
+      "what": "Non-marketable: States & UTs only"
+    },
+    {
+      "t": 158.42,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Older",
+      "what": "Old ₹25,000 minimum is outdated"
+    },
+    {
+      "t": 167.42,
+      "band": 3,
+      "line_id": "N021",
+      "word": "ten",
+      "what": "Today: ₹10,000 min & multiples"
+    },
+    {
+      "t": 172.64,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Next",
+      "what": "CMBs: Aug 2009 announced, May 2010 issued"
+    },
+    {
+      "t": 186.78,
+      "band": 3,
+      "line_id": "N023",
+      "word": "under",
+      "what": "Non-standard maturity under 91 days"
+    },
+    {
+      "t": 190.02,
+      "band": 3,
+      "line_id": "N023a",
+      "word": "Ten",
+      "what": "₹10,000 min & multiples"
+    },
+    {
+      "t": 195.56,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Like",
+      "what": "CMBs: T+1, Repo, SLR (Sec 24 BR Act)"
+    },
+    {
+      "t": 208.88,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "Watch",
+      "what": "Exam trap: SLR yes, NEVER CRR"
+    },
+    {
+      "t": 224.94,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Exam",
+      "what": "Question: Non-competitive retail bid in CMB?"
+    },
+    {
+      "t": 235.5,
+      "band": 3,
+      "line_id": "N026",
+      "word": "No",
+      "what": "No non-competitive window for CMBs"
+    },
+    {
+      "t": 243.54,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Quick",
+      "what": "Bills Check 1: 3 weekly T-Bill tenors?"
+    },
+    {
+      "t": 253.2,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Ninety-one",
+      "what": "Answer: 91, 182 & 364 days"
+    },
+    {
+      "t": 260.0,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Second",
+      "what": "Bills Check 2: Minimum T-Bill bid?"
+    },
+    {
+      "t": 267.88,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Ten",
+      "what": "Answer: ₹10,000"
+    },
+    {
+      "t": 270.76,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Third",
+      "what": "Bills Check 3: CMBs eligible for SLR?"
+    },
+    {
+      "t": 278.6,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Yes",
+      "what": "Answer: Yes, Sec 24 BR Act"
+    },
+    {
+      "t": 282.56,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Put",
+      "what": "Side-by-side: T-Bills vs CMBs"
+    },
+    {
+      "t": 296.36,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Now",
+      "what": "Bridge: CMBs non-competitive window?"
+    },
+    {
+      "t": 308.72,
+      "band": 3,
+      "line_id": "N033",
+      "word": "No",
+      "what": "Competitive only — opening e-Kuber lanes"
+    },
+    {
+      "t": 315.18,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Competitive",
+      "what": "Competitive lane: banks, PDs, exact price/yield"
+    },
+    {
+      "t": 326.06,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Non-competitive",
+      "what": "Non-competitive: retail without SGL, amount only"
+    },
+    {
+      "t": 338.56,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Retail",
+      "what": "Retail Direct mobile app + UPI"
+    },
+    {
+      "t": 342.28,
+      "band": 3,
+      "line_id": "N037",
+      "word": "What",
+      "what": "Question: Retail non-competitive share?"
+    },
+    {
+      "t": 352.88,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Up",
+      "what": "Up to 5% within notified; ₹2 cr single bid"
+    },
+    {
+      "t": 360.18,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Two",
+      "what": "States, PFs, Foreign CBs: outside notified, no cap"
+    },
+    {
+      "t": 372.16,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "And",
+      "what": "SDLs: Tuesday auction, 10% retail, 1% single cap"
+    },
+    {
+      "t": 387.02,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "So",
+      "what": "Question: 10% retail — Centre or State?"
+    },
+    {
+      "t": 396.92,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "Of",
+      "what": "State (10%); Centre keeps 5%"
+    },
+    {
+      "t": 399.72,
+      "band": 3,
+      "line_id": "N040",
+      "word": "And",
+      "what": "RRBs & Co-ops: non-comp in G-Secs only"
+    },
+    {
+      "t": 407.737,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Does",
+      "what": "Question: Pay cut-off price?"
+    },
+    {
+      "t": 414.82,
+      "band": 3,
+      "line_id": "N042",
+      "word": "No",
+      "what": "Allotted at weighted average price/yield"
+    },
+    {
+      "t": 423.22,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Now",
+      "what": "Pair 1: Yield-based vs Price-based"
+    },
+    {
+      "t": 430.3,
+      "band": 3,
+      "line_id": "N044",
+      "word": "A",
+      "what": "Yield-based: brand-new dated G-Sec"
+    },
+    {
+      "t": 437.4,
+      "band": 3,
+      "line_id": "N045",
+      "word": "price-based",
+      "what": "Price-based: re-issued G-Sec & all T-Bills"
+    },
+    {
+      "t": 447.84,
+      "band": 3,
+      "line_id": "N045",
+      "word": "spread-based",
+      "what": "Spread-based: new FRBs"
+    },
+    {
+      "t": 452.46,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Second",
+      "what": "Uniform: everyone pays cut-off"
+    },
+    {
+      "t": 460.3,
+      "band": 3,
+      "line_id": "N047",
+      "word": "In",
+      "what": "Multiple: each pays own bid"
+    },
+    {
+      "t": 468.82,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Older",
+      "what": "Old Jul 2021 Uniform split superseded"
+    },
+    {
+      "t": 475.62,
+      "band": 3,
+      "line_id": "N049",
+      "word": "April",
+      "what": "1 Apr 2024: ALL GoI borrowing = Multiple Price"
+    },
+    {
+      "t": 489.12,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Quick",
+      "what": "Auction sum: cut-off 98.40, ₹10 cr each"
+    },
+    {
+      "t": 495.02,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Bank",
+      "what": "Bank A bids 98.50 vs Bank B 98.40"
+    },
+    {
+      "t": 510.24,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Bank",
+      "what": "Multiple Price: ₹9.85 cr vs ₹9.84 cr (₹1L gap)"
+    },
+    {
+      "t": 518.58,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Under",
+      "what": "Uniform: both ₹9.84 cr"
+    },
+    {
+      "t": 527.52,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Primary",
+      "what": "Primary T+1 RBI vs Secondary CCIL DvP-III"
+    },
+    {
+      "t": 544.52,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Quick",
+      "what": "Auction Check 1: Non-comp price?"
+    },
+    {
+      "t": 553.78,
+      "band": 3,
+      "line_id": "N056",
+      "word": "The",
+      "what": "Answer: Weighted average"
+    },
+    {
+      "t": 558.54,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Second",
+      "what": "Auction Check 2: Re-issued G-Sec basis?"
+    },
+    {
+      "t": 568.0,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Price-based",
+      "what": "Answer: Price-based"
+    },
+    {
+      "t": 571.38,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Third",
+      "what": "Auction Check 3: 10-yr G-Sec method?"
+    },
+    {
+      "t": 579.24,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Multiple",
+      "what": "Answer: Multiple Price"
+    },
+    {
+      "t": 586.92,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Every",
+      "what": "Recap: Multiple Price + 5% retail at weighted avg"
+    },
+    {
+      "t": 595.44,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Now",
+      "what": "Bridge: T-Bills yield or price based?"
+    },
+    {
+      "t": 605.7,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Price-based",
+      "what": "Price-based, Multiple Price"
+    },
+    {
+      "t": 613.26,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Indian",
+      "what": "Day count: Actual/365 always"
+    },
+    {
+      "t": 622.7,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Discount",
+      "what": "Rear-ended: divide by purchase price P"
+    },
+    {
+      "t": 631.9,
+      "band": 3,
+      "line_id": "N064",
+      "word": "So",
+      "what": "Colleague 2 right — ÷ 100 understates yield"
+    },
+    {
+      "t": 640.2,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Sum",
+      "what": "Calc 1: 100 - 98.75 = 1.25"
+    },
+    {
+      "t": 647.9,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Divide",
+      "what": "÷ 98.75 = 0.012658"
+    },
+    {
+      "t": 653.02,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Times",
+      "what": "× 365 ÷ 91 × 100 = 5.0772%"
+    },
+    {
+      "t": 660.572,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Watch",
+      "what": "Traps: ÷ 100 (5.0137%) & 360d (5.0077%)"
+    },
+    {
+      "t": 674.012,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "Since",
+      "what": "Typed-answer sums since June 2023"
+    },
+    {
+      "t": 685.332,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Now",
+      "what": "Price formula: 100 ÷ (1 + Y×D÷36,500)"
+    },
+    {
+      "t": 696.192,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Sum",
+      "what": "Sum 2: 182-day T-Bill @ 6.50%"
+    },
+    {
+      "t": 709.642,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Key",
+      "what": "Calc 2: 6.5 × 182 ÷ 36500 + 1 = 1.032411"
+    },
+    {
+      "t": 722.592,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Now",
+      "what": "100 ÷ 1.032411 = ₹96.8607"
+    },
+    {
+      "t": 730.292,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Subtracting",
+      "what": "Trap: ₹96.7589 front-ended is wrong"
+    },
+    {
+      "t": 738.192,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Sum",
+      "what": "Sum 3: 42-day CMB @ ₹99.30 (12s hold)"
+    },
+    {
+      "t": 760.292,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Check",
+      "what": "Calc 3: 0.7 ÷ 99.3 × 365 ÷ 42 × 100"
+    },
+    {
+      "t": 770.427,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Six",
+      "what": "Answer: 6.1262% (trap: 6.0833%)"
+    },
+    {
+      "t": 780.291,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Two",
+      "what": "Check: Price rises -> yield rises or falls?"
+    },
+    {
+      "t": 791.772,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Yield",
+      "what": "Yield falls"
+    },
+    {
+      "t": 795.992,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Second",
+      "what": "Check: Leap year denominator?"
+    },
+    {
+      "t": 804.577,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Three",
+      "what": "Always 365"
+    },
+    {
+      "t": 810.232,
+      "band": 3,
+      "line_id": "N080",
+      "word": "For",
+      "what": "Recap: Price ↑ Yield ↓, ÷ P, 365 days"
+    },
+    {
+      "t": 819.212,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Last",
+      "what": "Bridge: Day-count basis for CP & CD?"
+    },
+    {
+      "t": 831.472,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Actual",
+      "what": "Actual/365; FIMMDA 2026 same formula, 4 decimals"
+    },
+    {
+      "t": 847.372,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Before",
+      "what": "Four 2024–2026 CP & CD traps"
+    },
+    {
+      "t": 854.232,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Both",
+      "what": "Demat only, ₹5 lakh multiples"
+    },
+    {
+      "t": 867.192,
+      "band": 3,
+      "line_id": "N084s",
+      "word": "And",
+      "what": "CD is negotiable unlike FD"
+    },
+    {
+      "t": 880.872,
+      "band": 3,
+      "line_id": "N085",
+      "word": "CP",
+      "what": "CP: 7d–1yr, SCB IPA, A3 min"
+    },
+    {
+      "t": 898.572,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Two",
+      "what": "2024 CP: no dual rating >₹1,000 cr; 7-day buyback"
+    },
+    {
+      "t": 910.052,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Commercial",
+      "what": "Bank/RRB/SFB CDs: 7d–1yr, 7d buyback"
+    },
+    {
+      "t": 919.252,
+      "band": 3,
+      "line_id": "N087a",
+      "word": "And",
+      "what": "No bank may lend against a CD"
+    },
+    {
+      "t": 924.312,
+      "band": 3,
+      "line_id": "N088",
+      "word": "All",
+      "what": "AIFIs: 1–3 yrs, NO buyback (Nov 2025)"
+    },
+    {
+      "t": 938.927,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Sum",
+      "what": "Sum 4: 90-day CP ₹50L @ 7.30%"
+    },
+    {
+      "t": 948.312,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Key",
+      "what": "Calc 4: 7.3 × 90 ÷ 36500 + 1 = 1.018"
+    },
+    {
+      "t": 960.192,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Divide",
+      "what": "100 ÷ 1.018 = ₹98.2318"
+    },
+    {
+      "t": 969.252,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Multiply",
+      "what": "50L × 0.982318 = ₹49,11,590"
+    },
+    {
+      "t": 978.572,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Same",
+      "what": "Check: CP buyback minimum days?"
+    },
+    {
+      "t": 989.812,
+      "band": 3,
+      "line_id": "N094",
+      "word": "After",
+      "what": "7 days (not 30)"
+    },
+    {
+      "t": 994.212,
+      "band": 3,
+      "line_id": "N094",
+      "word": "And",
+      "what": "Check: Can an AIFI buy back its CD?"
+    },
+    {
+      "t": 1002.252,
+      "band": 3,
+      "line_id": "N095",
+      "word": "No",
+      "what": "No — barred for AIFIs"
+    },
+    {
+      "t": 1008.772,
+      "band": 3,
+      "line_id": "N096",
+      "word": "One",
+      "what": "One formula for 4 bills; 7-day buyback floor"
+    },
+    {
+      "t": 1020.052,
+      "band": 3,
+      "line_id": "N096a",
+      "word": "Now",
+      "what": "Desk Case: Quote A (182d T-Bill) vs Quote B (60d CP)"
+    },
+    {
+      "t": 1035.732,
+      "band": 3,
+      "line_id": "N096a",
+      "word": "Quote",
+      "what": "Quote B: 60-day CP A3, ₹25L @ ₹98.90"
+    },
+    {
+      "t": 1043.412,
+      "band": 3,
+      "line_id": "N096b",
+      "word": "Step",
+      "what": "Case Step 1: T-Bill price & yield (12s hold)"
+    },
+    {
+      "t": 1062.852,
+      "band": 3,
+      "line_id": "N096c",
+      "word": "Twenty-four",
+      "what": "Calc 5: P = 96.88, Yield = 6.4587% (6.46%)"
+    },
+    {
+      "t": 1085.912,
+      "band": 3,
+      "line_id": "N096d",
+      "word": "Step",
+      "what": "Case Step 2: 60-day CP yield & cash (12s hold)"
+    },
+    {
+      "t": 1103.832,
+      "band": 3,
+      "line_id": "N096e",
+      "word": "One",
+      "what": "Calc 6: Yield 6.77% (+31 bps), Cash ₹24,72,500"
+    },
+    {
+      "t": 1132.572,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Quick",
+      "what": "Mixed Check 1: No non-comp window?"
+    },
+    {
+      "t": 1142.132,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Cash",
+      "what": "Answer: CMBs"
+    },
+    {
+      "t": 1143.092,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Second",
+      "what": "Mixed Check 2: GoI auction method?"
+    },
+    {
+      "t": 1151.472,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Multiple",
+      "what": "Answer: Multiple Price"
+    },
+    {
+      "t": 1155.092,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Third",
+      "what": "Mixed Check 3: Loan against a CD?"
+    },
+    {
+      "t": 1162.332,
+      "band": 3,
+      "line_id": "N099n",
+      "word": "No",
+      "what": "Answer: Prohibited unless RBI permits"
+    },
+    {
+      "t": 1166.992,
+      "band": 3,
+      "line_id": "N099a",
+      "word": "Now",
+      "what": "Exam Round Q1: 3 statements on T-Bills"
+    },
+    {
+      "t": 1194.572,
+      "band": 3,
+      "line_id": "N099c",
+      "word": "One",
+      "what": "Answer: 1 and 3"
+    },
+    {
+      "t": 1199.572,
+      "band": 3,
+      "line_id": "N099d",
+      "word": "Question",
+      "what": "Exam Q2: 91d T-Bill @ ₹98.35 (12s hold)"
+    },
+    {
+      "t": 1223.352,
+      "band": 3,
+      "line_id": "N099e",
+      "word": "Six",
+      "what": "Calc 7: 6.7292% -> 6.73%"
+    },
+    {
+      "t": 1236.672,
+      "band": 3,
+      "line_id": "N099f",
+      "word": "Question",
+      "what": "Exam Q3: False statement on CMBs"
+    },
+    {
+      "t": 1260.117,
+      "band": 3,
+      "line_id": "N099g",
+      "word": "Option",
+      "what": "Answer: Option C (never CRR)"
+    },
+    {
+      "t": 1266.812,
+      "band": 3,
+      "line_id": "N099h",
+      "word": "Question",
+      "what": "Exam Q4: Weighted avg retail bid (12s hold)"
+    },
+    {
+      "t": 1303.532,
+      "band": 3,
+      "line_id": "N099i",
+      "word": "Ninety-six",
+      "what": "Calc 8: Weighted avg 96.76, Cash ₹4,83,800"
+    },
+    {
+      "t": 1321.892,
+      "band": 3,
+      "line_id": "N099j",
+      "word": "Question",
+      "what": "Exam Q5: 73-day CD ₹20L @ 7% (12s hold)"
+    },
+    {
+      "t": 1347.872,
+      "band": 3,
+      "line_id": "N099k",
+      "word": "Ninety-eight",
+      "what": "Calc 9: ₹98.6193 & ₹19,72,386"
+    },
+    {
+      "t": 1365.412,
+      "band": 3,
+      "line_id": "N099l",
+      "word": "Question",
+      "what": "Exam Q6: 56-day CMB @ ₹99.10 (12s hold)"
+    },
+    {
+      "t": 1388.612,
+      "band": 3,
+      "line_id": "N099m",
+      "word": "Five",
+      "what": "Calc 10: 5.9193% -> 5.92%"
+    },
+    {
+      "t": 1400.792,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Back",
+      "what": "Closing callback: ÷ 98.75 on 365-day year"
+    },
+    {
+      "t": 1415.032,
+      "band": 3,
+      "line_id": "N101",
+      "word": "To",
+      "what": "Full class mind map: auctions + 4 bills"
+    },
+    {
+      "t": 1431.672,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Dated",
+      "what": "Link ahead to dated bonds & YTM"
+    },
+    {
+      "t": 1440.592,
+      "band": 3,
+      "line_id": "N104",
+      "word": "One",
+      "what": "Practice sum: 146-day CD ₹10L @ 7.50%"
+    },
+    {
+      "t": 1452.652,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Next",
+      "what": "Next class: CRR & SLR, 90% daily floor"
+    },
+    {
+      "t": 1462.052,
+      "band": 3,
+      "line_id": "N106",
+      "word": "Work",
+      "what": "Safe end card: See you in the next class"
+    }
+  ]
+}

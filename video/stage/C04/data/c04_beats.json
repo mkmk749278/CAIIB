@@ -1,0 +1,857 @@
+{
+  "lesson": "C04",
+  "beats": [
+    {
+      "t": 0.92,
+      "line_id": "N001",
+      "word": "Thirtieth",
+      "desc": "Opening whiteboard: 4 liability items"
+    },
+    {
+      "t": 14.06,
+      "line_id": "N002",
+      "word": "Before",
+      "desc": "Question: Which items stay out of reserves?"
+    },
+    {
+      "t": 28.36,
+      "line_id": "N003",
+      "word": "Hold",
+      "desc": "Last class practice sum: 146d CD @ 7.50%"
+    },
+    {
+      "t": 46.04,
+      "line_id": "N004",
+      "word": "Seven",
+      "desc": "Calc 1: 0.03 -> 1.03"
+    },
+    {
+      "t": 56.199,
+      "line_id": "N004a",
+      "word": "One",
+      "desc": "Calc 1 result: ₹97.0874 & ₹9,70,874"
+    },
+    {
+      "t": 68.34,
+      "line_id": "N005",
+      "word": "One",
+      "desc": "Recall: Policy corridor floor?"
+    },
+    {
+      "t": 78.92,
+      "line_id": "N006",
+      "word": "The",
+      "desc": "Answer: SDF, 25 bps below repo"
+    },
+    {
+      "t": 84.46,
+      "line_id": "N007",
+      "word": "CRR",
+      "desc": "Exam weight: CRR & SLR linked cases"
+    },
+    {
+      "t": 90.16,
+      "line_id": "N008",
+      "word": "By",
+      "desc": "3 skills: NDTL, shortfalls, monetary policy"
+    },
+    {
+      "t": 99.26,
+      "line_id": "N011",
+      "word": "Think",
+      "desc": "Deposit pool: RBI takes 2 parts before lending"
+    },
+    {
+      "t": 105.12,
+      "line_id": "N012",
+      "word": "First",
+      "desc": "NDTL base under Sec 42 RBI Act"
+    },
+    {
+      "t": 118.62,
+      "line_id": "N014",
+      "word": "Demand",
+      "desc": "Demand liabilities: payable on demand"
+    },
+    {
+      "t": 129.18,
+      "line_id": "N015",
+      "word": "Time",
+      "desc": "Time liabilities: payable later"
+    },
+    {
+      "t": 137.46,
+      "line_id": "N016",
+      "word": "Savings",
+      "desc": "Question: 2 dates for savings split?"
+    },
+    {
+      "t": 148.66,
+      "line_id": "N017",
+      "word": "Thirty-first",
+      "desc": "Answer: 31 Mar & 30 Sep"
+    },
+    {
+      "t": 157.2,
+      "line_id": "N018",
+      "word": "We",
+      "desc": "ODTL included in NDTL"
+    },
+    {
+      "t": 168.8,
+      "line_id": "N019",
+      "word": "Foreign",
+      "desc": "Foreign borrowings: no netting"
+    },
+    {
+      "t": 175.66,
+      "line_id": "N020",
+      "word": "Watch",
+      "desc": "Net inter-bank stops at zero"
+    },
+    {
+      "t": 185.42,
+      "line_id": "N021",
+      "word": "Scheduled",
+      "desc": "Domestic net IB: CRR exempt"
+    },
+    {
+      "t": 195.94,
+      "line_id": "N021a",
+      "word": "For",
+      "desc": "Positive net IB still sits inside SLR"
+    },
+    {
+      "t": 204.12,
+      "line_id": "N021b",
+      "word": "December",
+      "desc": "Dec 2026: raw liability lists"
+    },
+    {
+      "t": 214.42,
+      "line_id": "N022",
+      "word": "Back",
+      "desc": "13 items excluded from CRR & SLR"
+    },
+    {
+      "t": 222.22,
+      "line_id": "N023",
+      "word": "Group",
+      "desc": "Group 1: Own funds & RBI/DFI refinance"
+    },
+    {
+      "t": 240.28,
+      "line_id": "N023a",
+      "word": "On",
+      "desc": "Refinance sits under Borrowings, out of NDTL"
+    },
+    {
+      "t": 249.22,
+      "line_id": "N023b",
+      "word": "Exclusion",
+      "desc": "Exclusion lists tested across 4 cycles"
+    },
+    {
+      "t": 258.44,
+      "line_id": "N024",
+      "word": "Group",
+      "desc": "Group 2: Tax provision & third-party claims"
+    },
+    {
+      "t": 274.72,
+      "line_id": "N025",
+      "word": "Group",
+      "desc": "Group 3: Subsidies, BAF, rediscounted bills, MTM"
+    },
+    {
+      "t": 298.9,
+      "line_id": "N026",
+      "word": "Some",
+      "desc": "ACU/OBU CRR-exempt; IBU & G-Sec repo both exempt"
+    },
+    {
+      "t": 321.78,
+      "line_id": "N027",
+      "word": "Watch",
+      "desc": "Trap: corporate-bond repo is NOT exempt"
+    },
+    {
+      "t": 329.3,
+      "line_id": "N028",
+      "word": "Are",
+      "desc": "Question: Are 7-yr infra bonds still exempt?"
+    },
+    {
+      "t": 339.64,
+      "line_id": "N029",
+      "word": "Yes",
+      "desc": "Yes: deduct lower of Eligible Credit or LT Bonds"
+    },
+    {
+      "t": 348.06,
+      "line_id": "N030",
+      "word": "Also",
+      "desc": "NRE/FCNR(B) temporary exemption ended 31 Aug 2026"
+    },
+    {
+      "t": 361.22,
+      "line_id": "N031",
+      "word": "Quick",
+      "desc": "Check 1: Is NABARD refinance in NDTL?"
+    },
+    {
+      "t": 371.2,
+      "line_id": "N032",
+      "word": "No",
+      "desc": "Answer: No, excluded from CRR & SLR"
+    },
+    {
+      "t": 380.08,
+      "line_id": "N033",
+      "word": "Second",
+      "desc": "Check 2: Subtract excess inter-bank assets?"
+    },
+    {
+      "t": 393.62,
+      "line_id": "N034",
+      "word": "No",
+      "desc": "Answer: No, stops at zero"
+    },
+    {
+      "t": 399.26,
+      "line_id": "N035",
+      "word": "Third",
+      "desc": "Check 3: ₹2,500 cr bonds vs ₹2,000 cr loans"
+    },
+    {
+      "t": 417.78,
+      "line_id": "N036",
+      "word": "Two",
+      "desc": "Answer: ₹2,000 cr (lower)"
+    },
+    {
+      "t": 423.84,
+      "line_id": "N037",
+      "word": "So",
+      "desc": "NDTL recap: strip exclusions, net IB >= 0"
+    },
+    {
+      "t": 436.32,
+      "line_id": "N038",
+      "word": "Now",
+      "desc": "Bridge check: corporate-bond repo exempt?"
+    },
+    {
+      "t": 448.88,
+      "line_id": "N039",
+      "word": "No",
+      "desc": "Answer: No, G-Sec repo only"
+    },
+    {
+      "t": 455.74,
+      "line_id": "N040",
+      "word": "Legal",
+      "desc": "CRR Sec 42(1) RBI Act; SLR Sec 24 BR Act"
+    },
+    {
+      "t": 465.68,
+      "line_id": "N041",
+      "word": "In",
+      "desc": "Jun 2006: no CRR floor/cap, 0% interest"
+    },
+    {
+      "t": 477.48,
+      "line_id": "N042",
+      "word": "In",
+      "desc": "Jan 2007: SLR 25% floor removed, 40% cap kept"
+    },
+    {
+      "t": 485.42,
+      "line_id": "N043",
+      "word": "Today",
+      "desc": "Current CRR is 3% of NDTL"
+    },
+    {
+      "t": 494.82,
+      "line_id": "N044",
+      "word": "Older",
+      "desc": "Old 4% CRR & alternate Fridays outdated"
+    },
+    {
+      "t": 503.62,
+      "line_id": "N045",
+      "word": "From",
+      "desc": "Fortnights: 1–15 and 16–month-end"
+    },
+    {
+      "t": 514.3,
+      "line_id": "N046",
+      "word": "Reserves",
+      "desc": "16–31 Dec rests on 30 Nov NDTL"
+    },
+    {
+      "t": 522.64,
+      "line_id": "N046a",
+      "word": "In",
+      "desc": "Multi-fortnight trace: 1 step back"
+    },
+    {
+      "t": 535.22,
+      "line_id": "N046b",
+      "word": "One",
+      "desc": "Old '2nd preceding Friday' vs new wording"
+    },
+    {
+      "t": 553.58,
+      "line_id": "N047",
+      "word": "Now",
+      "desc": "Daily floor: 99% Oct '26 -> 90% from 1 Dec '26"
+    },
+    {
+      "t": 566.64,
+      "line_id": "N047a",
+      "word": "So",
+      "desc": "90% daily floor; 100% fortnight average"
+    },
+    {
+      "t": 574.22,
+      "line_id": "N047b",
+      "word": "In",
+      "desc": "Exam rule: answer 90% today"
+    },
+    {
+      "t": 586.5,
+      "line_id": "N048",
+      "word": "Let",
+      "desc": "Calc 2: ₹40,000 cr × 3% = ₹1,200 cr"
+    },
+    {
+      "t": 595.24,
+      "line_id": "N049",
+      "word": "Required",
+      "desc": "90% daily floor = ₹1,080 cr"
+    },
+    {
+      "t": 605.6,
+      "line_id": "N050",
+      "word": "On",
+      "desc": "Day 1 balance ₹1,040 cr -> ₹40 cr short"
+    },
+    {
+      "t": 616.24,
+      "line_id": "N050a",
+      "word": "Watch",
+      "desc": "Ignore repo bait; stem figures win"
+    },
+    {
+      "t": 642.92,
+      "line_id": "N051",
+      "word": "Day",
+      "desc": "Day 1 penal rate: Bank Rate + 3% = 9.25%"
+    },
+    {
+      "t": 652.16,
+      "line_id": "N052",
+      "word": "Key",
+      "desc": "Calc 3: Day 1 penalty = ₹1,01,369.86"
+    },
+    {
+      "t": 667.527,
+      "line_id": "N053",
+      "word": "Your",
+      "desc": "Your turn (15s hold): Day 2 penalty"
+    },
+    {
+      "t": 689.687,
+      "line_id": "N054",
+      "word": "On",
+      "desc": "Calc 4: Day 2 jumps to 11.25% -> ₹1,23,287.67"
+    },
+    {
+      "t": 706.367,
+      "line_id": "N054a",
+      "word": "The",
+      "desc": "Tested Jun '23, Jun '26, Dec '26"
+    },
+    {
+      "t": 716.647,
+      "line_id": "N055",
+      "word": "Common",
+      "desc": "Common mistakes: old 5.75% BR or missing +5%"
+    },
+    {
+      "t": 724.527,
+      "line_id": "N056",
+      "word": "If",
+      "desc": "Sec 42(3A): officer fines & deposit ban"
+    },
+    {
+      "t": 734.607,
+      "line_id": "N057",
+      "word": "Second",
+      "desc": "SLR is 18% of NDTL daily"
+    },
+    {
+      "t": 742.267,
+      "line_id": "N058",
+      "word": "SLR",
+      "desc": "3 SLR classes: cash, gold, unencumbered securities"
+    },
+    {
+      "t": 752.067,
+      "line_id": "N059",
+      "word": "Watch",
+      "desc": "Traps: branch cash/SDF = SLR; mandatory CRR excluded"
+    },
+    {
+      "t": 764.867,
+      "line_id": "N059a",
+      "word": "Keep",
+      "desc": "CRR for monetary control; SLR for liquidity"
+    },
+    {
+      "t": 775.607,
+      "line_id": "N060",
+      "word": "Eligible",
+      "desc": "SLR: G-Secs, T-Bills/CMBs, SDLs; no DFI bonds"
+    },
+    {
+      "t": 788.627,
+      "line_id": "N061",
+      "word": "Securities",
+      "desc": "Encumbered excluded; MSF 2% carve-out counts"
+    },
+    {
+      "t": 799.747,
+      "line_id": "N062",
+      "word": "From",
+      "desc": "Form A on CIMS within 5 days (single e-return)"
+    },
+    {
+      "t": 813.687,
+      "line_id": "N063",
+      "word": "Monthly",
+      "desc": "Form VIII before 20th; same SLR penalties"
+    },
+    {
+      "t": 823.567,
+      "line_id": "N064",
+      "word": "Quick",
+      "desc": "Check 1: Branch vault cash for CRR?"
+    },
+    {
+      "t": 834.427,
+      "line_id": "N065",
+      "word": "No",
+      "desc": "Answer: No, CRR is RBI balance only"
+    },
+    {
+      "t": 841.907,
+      "line_id": "N066",
+      "word": "Second",
+      "desc": "Check 2: Form A due date?"
+    },
+    {
+      "t": 851.367,
+      "line_id": "N067",
+      "word": "Within",
+      "desc": "Answer: Within 5 days on CIMS"
+    },
+    {
+      "t": 856.087,
+      "line_id": "N068",
+      "word": "Third",
+      "desc": "Check 3: SDF for CRR or SLR?"
+    },
+    {
+      "t": 865.517,
+      "line_id": "N069",
+      "word": "SLR",
+      "desc": "Answer: SLR only (Form VIII)"
+    },
+    {
+      "t": 874.307,
+      "line_id": "N070",
+      "word": "CRR",
+      "desc": "Recap: 3% CRR, 90% floor, 18% SLR, 9.25%->11.25%"
+    },
+    {
+      "t": 885.347,
+      "line_id": "N071",
+      "word": "Now",
+      "desc": "Bridge check: SLR statutory ceiling?"
+    },
+    {
+      "t": 897.558,
+      "line_id": "N072",
+      "word": "Forty",
+      "desc": "Answer: 40% ceiling, 25% floor gone"
+    },
+    {
+      "t": 909.407,
+      "line_id": "N073",
+      "word": "Under",
+      "desc": "Sec 45ZA: 4% ± 2% CPI target"
+    },
+    {
+      "t": 916.867,
+      "line_id": "N074",
+      "word": "On",
+      "desc": "Retained through 31 Mar 2031"
+    },
+    {
+      "t": 924.727,
+      "line_id": "N075",
+      "word": "If",
+      "desc": "3 consecutive quarters outside band -> report"
+    },
+    {
+      "t": 934.207,
+      "line_id": "N076",
+      "word": "Under",
+      "desc": "MPC: 6 members, quorum 4, Governor casting vote"
+    },
+    {
+      "t": 950.007,
+      "line_id": "N077",
+      "word": "Minutes",
+      "desc": "Minutes published on Day 14 (Sec 45ZL)"
+    },
+    {
+      "t": 954.407,
+      "line_id": "N077a",
+      "word": "On",
+      "desc": "4 Dec 2026: Repo raised +50 bps to 6.00%"
+    },
+    {
+      "t": 966.187,
+      "line_id": "N078",
+      "word": "That",
+      "desc": "SDF 5.75%, MSF & Bank Rate 6.25%"
+    },
+    {
+      "t": 975.787,
+      "line_id": "N079",
+      "word": "Reserve",
+      "desc": "M0 reserve money & M3 broad money"
+    },
+    {
+      "t": 988.187,
+      "line_id": "N079a",
+      "word": "M-one",
+      "desc": "M1 narrow, M2 +PO; least liquid M1 or M3?"
+    },
+    {
+      "t": 1007.642,
+      "line_id": "N079b",
+      "word": "M-three",
+      "desc": "Answer: M3 is least liquid"
+    },
+    {
+      "t": 1011.507,
+      "line_id": "N080",
+      "word": "The",
+      "desc": "Money multiplier = M3 / M0"
+    },
+    {
+      "t": 1020.907,
+      "line_id": "N081",
+      "word": "Cutting",
+      "desc": "100 bps CRR cut injects ₹2L cr"
+    },
+    {
+      "t": 1031.767,
+      "line_id": "N081a",
+      "word": "The",
+      "desc": "CRR hike cuts liquidity & profit"
+    },
+    {
+      "t": 1041.367,
+      "line_id": "N081b",
+      "word": "Cutting",
+      "desc": "SLR cut boosts credit supply & income"
+    },
+    {
+      "t": 1051.227,
+      "line_id": "N082",
+      "word": "Quick",
+      "desc": "Check 1: Multiplier for M0=50, M3=275?"
+    },
+    {
+      "t": 1067.447,
+      "line_id": "N083",
+      "word": "Five",
+      "desc": "Answer: 5.50"
+    },
+    {
+      "t": 1072.227,
+      "line_id": "N083",
+      "word": "Second",
+      "desc": "Check 2: Who breaks a 3-3 MPC tie?"
+    },
+    {
+      "t": 1081.167,
+      "line_id": "N084",
+      "word": "The",
+      "desc": "Answer: RBI Governor casting vote"
+    },
+    {
+      "t": 1091.187,
+      "line_id": "N085",
+      "word": "Before",
+      "desc": "Bridge check: Bank Rate & Day 1 penal rate?"
+    },
+    {
+      "t": 1100.867,
+      "line_id": "N086",
+      "word": "Bank",
+      "desc": "Answer: 6.25% & 9.25%"
+    },
+    {
+      "t": 1110.307,
+      "line_id": "N087",
+      "word": "Part",
+      "desc": "Case 1 Pt 1: Gross liabilities ₹42,000 cr"
+    },
+    {
+      "t": 1122.747,
+      "line_id": "N088",
+      "word": "Its",
+      "desc": "Strip capital, NABARD, tax, DICGC; net IB = 0"
+    },
+    {
+      "t": 1134.307,
+      "line_id": "N089",
+      "word": "Inside",
+      "desc": "Deduct ₹2,000 cr -> Adjusted NDTL ₹40,000 cr"
+    },
+    {
+      "t": 1148.467,
+      "line_id": "N090",
+      "word": "Part",
+      "desc": "Case 1 Pt 2: CRR ₹1,200 cr, 90% floor ₹1,080 cr"
+    },
+    {
+      "t": 1159.927,
+      "line_id": "N091",
+      "word": "Part",
+      "desc": "Case 1 Pt 3: SLR asset list (5s hold)"
+    },
+    {
+      "t": 1191.867,
+      "line_id": "N092",
+      "word": "Drop",
+      "desc": "Drop 400 & 300 -> Eligible ₹7,400 cr (+₹200 cr)"
+    },
+    {
+      "t": 1204.827,
+      "line_id": "N093",
+      "word": "Part",
+      "desc": "Case 1 Pt 4: SLR surplus cost (5s hold)"
+    },
+    {
+      "t": 1221.467,
+      "line_id": "N094",
+      "word": "Key",
+      "desc": "Calc 5: 3% × ₹200 cr = ₹6 cr/yr"
+    },
+    {
+      "t": 1230.587,
+      "line_id": "N095",
+      "word": "Part",
+      "desc": "Case 1 Pt 5: Day 5 ₹30 cr short (5s hold)"
+    },
+    {
+      "t": 1246.527,
+      "line_id": "N096",
+      "word": "Key",
+      "desc": "Calc 6: ₹76,027.40 penal interest"
+    },
+    {
+      "t": 1258.287,
+      "line_id": "N096a",
+      "word": "Now",
+      "desc": "Case 2: 1–15 Jan 2027, 3 ledgers"
+    },
+    {
+      "t": 1275.707,
+      "line_id": "N096b",
+      "word": "Step",
+      "desc": "Step 1: Which ledger supplies NDTL?"
+    },
+    {
+      "t": 1284.481,
+      "line_id": "N096c",
+      "word": "Fifteenth",
+      "desc": "Answer: 15 Dec 2026"
+    },
+    {
+      "t": 1290.007,
+      "line_id": "N096d",
+      "word": "Step",
+      "desc": "Case 2 Step 2: Strip to NDTL (10s hold)"
+    },
+    {
+      "t": 1328.702,
+      "line_id": "N096e",
+      "word": "Key",
+      "desc": "Calc 7: Adjusted NDTL = ₹55,000 cr"
+    },
+    {
+      "t": 1346.807,
+      "line_id": "N096f",
+      "word": "Step",
+      "desc": "Case 2 Step 3: CRR, floor & SLR (12s hold)"
+    },
+    {
+      "t": 1375.154,
+      "line_id": "N096g",
+      "word": "Ignore",
+      "desc": "Calc 8: ₹1,650 cr, ₹1,485 cr, ₹9,900 cr"
+    },
+    {
+      "t": 1395.514,
+      "line_id": "N096h",
+      "word": "Step",
+      "desc": "Case 2 Step 4: 5-day balance check (10s hold)"
+    },
+    {
+      "t": 1430.714,
+      "line_id": "N096i",
+      "word": "Days",
+      "desc": "Answer: Day 3 (−₹25 cr) & Day 4 (−₹50 cr)"
+    },
+    {
+      "t": 1444.254,
+      "line_id": "N096j",
+      "word": "Step",
+      "desc": "Case 2 Step 5: Day 3 penalty (12s hold)"
+    },
+    {
+      "t": 1464.314,
+      "line_id": "N096k",
+      "word": "Key",
+      "desc": "Calc 9: Day 3 penalty = ₹63,356.16"
+    },
+    {
+      "t": 1474.734,
+      "line_id": "N096l",
+      "word": "Step",
+      "desc": "Case 2 Step 6: Day 4 & total (12s hold)"
+    },
+    {
+      "t": 1496.934,
+      "line_id": "N096m",
+      "word": "Now",
+      "desc": "Calc 10: ₹1,54,109.59; total ₹2,17,465.75"
+    },
+    {
+      "t": 1522.254,
+      "line_id": "N098a",
+      "word": "Now",
+      "desc": "Exam Q1: 3 statements on NDTL"
+    },
+    {
+      "t": 1554.634,
+      "line_id": "N098c",
+      "word": "One",
+      "desc": "Answer: 1 and 2 (IBU exempt from both)"
+    },
+    {
+      "t": 1560.634,
+      "line_id": "N098d",
+      "word": "Question",
+      "desc": "Exam Q2: Pick false statement (6s hold)"
+    },
+    {
+      "t": 1590.914,
+      "line_id": "N098e",
+      "word": "Option",
+      "desc": "Answer: Option C"
+    },
+    {
+      "t": 1595.854,
+      "line_id": "N098f",
+      "word": "Question",
+      "desc": "Exam Q3: ₹80,000 cr NDTL shortfall (12s hold)"
+    },
+    {
+      "t": 1625.874,
+      "line_id": "N098g",
+      "word": "Sixty",
+      "desc": "Calc 11: ₹60 cr shortfall"
+    },
+    {
+      "t": 1641.614,
+      "line_id": "N098h",
+      "word": "Question",
+      "desc": "Exam Q4: Stem Bank Rate 6.75% (6s hold)"
+    },
+    {
+      "t": 1657.194,
+      "line_id": "N098i",
+      "word": "Nine",
+      "desc": "Answer: 9.75% & 11.75%"
+    },
+    {
+      "t": 1665.894,
+      "line_id": "N098j",
+      "word": "Question",
+      "desc": "Exam Q5: NDTL date for 16–31 Jan 2027?"
+    },
+    {
+      "t": 1678.391,
+      "line_id": "N098k",
+      "word": "Thirty-first",
+      "desc": "Answer: 31 Dec 2026"
+    },
+    {
+      "t": 1683.614,
+      "line_id": "N098l",
+      "word": "Question",
+      "desc": "Exam Q6: CRR +50 bps impact?"
+    },
+    {
+      "t": 1695.554,
+      "line_id": "N098m",
+      "word": "Both",
+      "desc": "Answer: Both liquidity & profit fall"
+    },
+    {
+      "t": 1700.774,
+      "line_id": "N099",
+      "word": "Back",
+      "desc": "Callback to opening whiteboard (5s hold)"
+    },
+    {
+      "t": 1715.599,
+      "line_id": "N100",
+      "word": "Out",
+      "desc": "Full class mind map: NDTL, CRR, SLR, MPC"
+    },
+    {
+      "t": 1740.294,
+      "line_id": "N103",
+      "word": "Liquidity",
+      "desc": "Bridge to payment & settlement plumbing"
+    },
+    {
+      "t": 1746.274,
+      "line_id": "N104",
+      "word": "One",
+      "desc": "Practice sum: ₹50,000 cr NDTL"
+    },
+    {
+      "t": 1756.374,
+      "line_id": "N105",
+      "word": "Carry",
+      "desc": "Next class teaser: ₹300 cr bond at 4:55 PM"
+    },
+    {
+      "t": 1767.674,
+      "line_id": "N106",
+      "word": "That",
+      "desc": "Safe end card: See you in the next class"
+    }
+  ]
+}
