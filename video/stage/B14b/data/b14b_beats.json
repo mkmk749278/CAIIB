@@ -1,0 +1,1465 @@
+{
+  "duration": 1694.516,
+  "beats": [
+    {
+      "t": 0.5,
+      "kind": "cards",
+      "label": "Liquidity Risk · Part 2 (NSFR)"
+    },
+    {
+      "t": 6.2,
+      "kind": "card",
+      "label": "1-Year Squeeze"
+    },
+    {
+      "t": 9.5,
+      "kind": "foot",
+      "label": "Module B · Rule cut-off: 31 Dec 2026"
+    },
+    {
+      "t": 12.8,
+      "kind": "question",
+      "label": "Opening Question"
+    },
+    {
+      "t": 14.5,
+      "kind": "subPrompt",
+      "label": "30-day test vs 1-year funding"
+    },
+    {
+      "t": 19.29,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 23.6,
+      "kind": "cards",
+      "label": "Why Basel III Added NSFR"
+    },
+    {
+      "t": 27.5,
+      "kind": "card",
+      "label": "NSFR"
+    },
+    {
+      "t": 35.2,
+      "kind": "question",
+      "label": "Homework Check · Last Class"
+    },
+    {
+      "t": 38.0,
+      "kind": "subPrompt",
+      "label": "Digital retail · Non-fin · L2 caps"
+    },
+    {
+      "t": 43.41,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 51.62,
+      "kind": "cards",
+      "label": "Last Class · Apr 2026 Run-Offs & Caps"
+    },
+    {
+      "t": 56.3,
+      "kind": "card",
+      "label": "40%"
+    },
+    {
+      "t": 58.8,
+      "kind": "card",
+      "label": "40% / 15%"
+    },
+    {
+      "t": 63.86,
+      "kind": "cards",
+      "label": "Tonight Finishes Module B"
+    },
+    {
+      "t": 68.2,
+      "kind": "card",
+      "label": "5 Tools"
+    },
+    {
+      "t": 71.5,
+      "kind": "card",
+      "label": "7 BLR Returns"
+    },
+    {
+      "t": 76.2,
+      "kind": "cards",
+      "label": "NSFR Formula"
+    },
+    {
+      "t": 81.5,
+      "kind": "card",
+      "label": "RSF"
+    },
+    {
+      "t": 86.2,
+      "kind": "card",
+      "label": "≥ 100%"
+    },
+    {
+      "t": 89.82,
+      "kind": "cards",
+      "label": "Goal & Denominator Trap"
+    },
+    {
+      "t": 99.5,
+      "kind": "card",
+      "label": "Unlike CRR/SLR"
+    },
+    {
+      "t": 104.5,
+      "kind": "foot",
+      "label": "Always ASF ÷ RSF × 100"
+    },
+    {
+      "t": 109.92,
+      "kind": "cards",
+      "label": "Exam Weight · Past Papers"
+    },
+    {
+      "t": 116.5,
+      "kind": "card",
+      "label": "Direct Sums"
+    },
+    {
+      "t": 123.28,
+      "kind": "cards",
+      "label": "Watch Two Common Traps"
+    },
+    {
+      "t": 128.0,
+      "kind": "card",
+      "label": "2 Decimal Places"
+    },
+    {
+      "t": 132.0,
+      "kind": "foot",
+      "label": "Never swap RSF for NDTL"
+    },
+    {
+      "t": 137.24,
+      "kind": "cards",
+      "label": "India Effective Date"
+    },
+    {
+      "t": 144.5,
+      "kind": "card",
+      "label": "2018 Target"
+    },
+    {
+      "t": 151.76,
+      "kind": "cards",
+      "label": "NSFR Applicability"
+    },
+    {
+      "t": 158.0,
+      "kind": "card",
+      "label": "PB · RRB · LAB"
+    },
+    {
+      "t": 165.58,
+      "kind": "cards",
+      "label": "Numerator · Available Stable Funding"
+    },
+    {
+      "t": 170.5,
+      "kind": "card",
+      "label": "1 Year"
+    },
+    {
+      "t": 175.14,
+      "kind": "cards",
+      "label": "ASF 100% Tier (Top Stability)"
+    },
+    {
+      "t": 181.5,
+      "kind": "card",
+      "label": "Liab ≥ 1 Year"
+    },
+    {
+      "t": 188.04,
+      "kind": "cards",
+      "label": "ASF 95% & 90% · Retail & SBC"
+    },
+    {
+      "t": 194.2,
+      "kind": "card",
+      "label": "Less Stable"
+    },
+    {
+      "t": 200.06,
+      "kind": "list",
+      "label": "ASF 50% Slab (< 1 Year Funding)"
+    },
+    {
+      "t": 204.8,
+      "kind": "item",
+      "label": "Operational: clearing, custody, cash mgm"
+    },
+    {
+      "t": 209.5,
+      "kind": "item",
+      "label": "Sovereign / PSE funding < 1 yr"
+    },
+    {
+      "t": 213.8,
+      "kind": "item",
+      "label": "Other wholesale: 6m to < 1 yr"
+    },
+    {
+      "t": 218.14,
+      "kind": "cards",
+      "label": "ASF 0% Tier (Unstable)"
+    },
+    {
+      "t": 225.2,
+      "kind": "card",
+      "label": "Net Deriv Liab"
+    },
+    {
+      "t": 230.0,
+      "kind": "foot",
+      "label": "Swaps / forwards payable net"
+    },
+    {
+      "t": 234.9,
+      "kind": "question",
+      "label": "Quick Check · ASF Maturity"
+    },
+    {
+      "t": 239.8,
+      "kind": "subPrompt",
+      "label": "Check the 6-month boundary"
+    },
+    {
+      "t": 242.64,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 246.84,
+      "kind": "cards",
+      "label": "Answer · 9-Month Bank Deposit"
+    },
+    {
+      "t": 252.16,
+      "kind": "cards",
+      "label": "RBI Rule · Institutional Borrowings"
+    },
+    {
+      "t": 258.5,
+      "kind": "card",
+      "label": "50% ASF"
+    },
+    {
+      "t": 263.5,
+      "kind": "card",
+      "label": "100% ASF"
+    },
+    {
+      "t": 268.2,
+      "kind": "list",
+      "label": "Carve-Out: 5 National Dev Banks (50% < 1 Yr)"
+    },
+    {
+      "t": 273.5,
+      "kind": "item",
+      "label": "50% ASF for ANY maturity < 1 yr"
+    },
+    {
+      "t": 278.0,
+      "kind": "item",
+      "label": "Even below 6 months!"
+    },
+    {
+      "t": 282.44,
+      "kind": "cards",
+      "label": "Exam Pattern · Dec 2024"
+    },
+    {
+      "t": 289.14,
+      "kind": "card",
+      "label": "Bank vs NABARD"
+    },
+    {
+      "t": 299.56,
+      "kind": "question",
+      "label": "Quick Check · Inter-Bank"
+    },
+    {
+      "t": 303.0,
+      "kind": "subPrompt",
+      "label": "Regular bank < 6 months"
+    },
+    {
+      "t": 307.03,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 311.19,
+      "kind": "cards",
+      "label": "Answer · 4-Month Inter-Bank"
+    },
+    {
+      "t": 317.86,
+      "kind": "cards",
+      "label": "Ch 1 Recap · One Thing to Remember"
+    },
+    {
+      "t": 323.5,
+      "kind": "card",
+      "label": "100/95/90/50/0"
+    },
+    {
+      "t": 331.94,
+      "kind": "question",
+      "label": "Recall · India Effective Date"
+    },
+    {
+      "t": 337.6,
+      "kind": "subPrompt",
+      "label": "Deferred due to COVID-19"
+    },
+    {
+      "t": 342.55,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 346.73,
+      "kind": "cards",
+      "label": "Answer · Effective Date"
+    },
+    {
+      "t": 348.66,
+      "kind": "cards",
+      "label": "Denominator · Required Stable Funding"
+    },
+    {
+      "t": 358.38,
+      "kind": "card",
+      "label": "Liquidity + Term"
+    },
+    {
+      "t": 371.8,
+      "kind": "foot",
+      "label": "Trap: Never reg. capital alone!"
+    },
+    {
+      "t": 382.12,
+      "kind": "cards",
+      "label": "RSF Liquid Half · 0% & 5%"
+    },
+    {
+      "t": 395.5,
+      "kind": "card",
+      "label": "Level 1 Bonds"
+    },
+    {
+      "t": 403.04,
+      "kind": "cards",
+      "label": "RSF Liquid Half · 10% & 15%"
+    },
+    {
+      "t": 410.0,
+      "kind": "card",
+      "label": "Level 2A + FI"
+    },
+    {
+      "t": 416.48,
+      "kind": "question",
+      "label": "Quick Check · CRR in NSFR"
+    },
+    {
+      "t": 420.0,
+      "kind": "subPrompt",
+      "label": "Compare with LCR rule"
+    },
+    {
+      "t": 424.86,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 429.32,
+      "kind": "cards",
+      "label": "Answer · Mandatory CRR"
+    },
+    {
+      "t": 430.6,
+      "kind": "foot",
+      "label": "NSFR includes mandatory CRR"
+    },
+    {
+      "t": 438.0,
+      "kind": "card",
+      "label": "Excess Only"
+    },
+    {
+      "t": 440.16,
+      "kind": "cards",
+      "label": "RSF Lending Half · 50% & 65%"
+    },
+    {
+      "t": 450.5,
+      "kind": "card",
+      "label": "Home Loans ≥ 1y"
+    },
+    {
+      "t": 459.88,
+      "kind": "cards",
+      "label": "RSF 85% Slab (Illiquid Performing)"
+    },
+    {
+      "t": 468.5,
+      "kind": "card",
+      "label": "Gold & CCP"
+    },
+    {
+      "t": 476.9,
+      "kind": "cards",
+      "label": "RSF 100% Slab (Most Illiquid)"
+    },
+    {
+      "t": 485.32,
+      "kind": "card",
+      "label": "FI Loans ≥ 1 Yr"
+    },
+    {
+      "t": 503.84,
+      "kind": "foot",
+      "label": "Tested in June 2025 paper"
+    },
+    {
+      "t": 511.36,
+      "kind": "cards",
+      "label": "Sharp Contrast · 1-Yr+ Loans"
+    },
+    {
+      "t": 518.5,
+      "kind": "card",
+      "label": "85% RSF"
+    },
+    {
+      "t": 524.86,
+      "kind": "cards",
+      "label": "Off-Balance-Sheet RSF"
+    },
+    {
+      "t": 533.0,
+      "kind": "card",
+      "label": "Trade LCs / BGs"
+    },
+    {
+      "t": 538.9,
+      "kind": "cards",
+      "label": "Surprise · Cancelable Credit Line"
+    },
+    {
+      "t": 544.9,
+      "kind": "card",
+      "label": "5% RSF"
+    },
+    {
+      "t": 547.46,
+      "kind": "cards",
+      "label": "Two More 100% Surprises"
+    },
+    {
+      "t": 551.3,
+      "kind": "foot",
+      "label": "Even if labeled standard"
+    },
+    {
+      "t": 559.1,
+      "kind": "card",
+      "label": "100% RSF"
+    },
+    {
+      "t": 564.64,
+      "kind": "cards",
+      "label": "Shorter Pledge Duration Rule"
+    },
+    {
+      "t": 569.5,
+      "kind": "card",
+      "label": "At Least 50%"
+    },
+    {
+      "t": 574.24,
+      "kind": "cards",
+      "label": "Worked Sum · Liabilities (ASF)"
+    },
+    {
+      "t": 586.0,
+      "kind": "card",
+      "label": "150 + 0"
+    },
+    {
+      "t": 596.98,
+      "kind": "foot",
+      "label": "Total ASF = ₹825 crore"
+    },
+    {
+      "t": 607.48,
+      "kind": "cards",
+      "label": "Worked Sum · Assets (RSF)"
+    },
+    {
+      "t": 619.24,
+      "kind": "card",
+      "label": "200 + 10"
+    },
+    {
+      "t": 626.53,
+      "kind": "cards",
+      "label": "Worked Sum · Final NSFR"
+    },
+    {
+      "t": 637.3,
+      "kind": "card",
+      "label": "135.25%"
+    },
+    {
+      "t": 648.32,
+      "kind": "question",
+      "label": "Quick Check · Off-Balance-Sheet"
+    },
+    {
+      "t": 652.0,
+      "kind": "subPrompt",
+      "label": "Credit line vs trade guarantee"
+    },
+    {
+      "t": 655.995,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 660.27,
+      "kind": "cards",
+      "label": "Answer · OBS 5% RSF"
+    },
+    {
+      "t": 665.36,
+      "kind": "question",
+      "label": "Quick Check · Home Loans"
+    },
+    {
+      "t": 670.0,
+      "kind": "subPrompt",
+      "label": "Qualifying residential loans"
+    },
+    {
+      "t": 674.765,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 679.01,
+      "kind": "cards",
+      "label": "Answer · Low-RW Mortgages"
+    },
+    {
+      "t": 681.25,
+      "kind": "list",
+      "label": "RSF Ladder Recap"
+    },
+    {
+      "t": 686.2,
+      "kind": "item",
+      "label": "65% Low-RW mortgages · 85% Corp & gold"
+    },
+    {
+      "t": 691.5,
+      "kind": "item",
+      "label": "100% NPAs & ≥ 1 yr FI loans"
+    },
+    {
+      "t": 695.8,
+      "kind": "item",
+      "label": "OBS: 5% Credit lines · 3% Trade LCs"
+    },
+    {
+      "t": 700.01,
+      "kind": "cards",
+      "label": "Coastal Bank Case · Step-by-Step"
+    },
+    {
+      "t": 705.2,
+      "kind": "card",
+      "label": "Compute RSF"
+    },
+    {
+      "t": 710.53,
+      "kind": "list",
+      "label": "Coastal Bank · Liabilities"
+    },
+    {
+      "t": 715.5,
+      "kind": "item",
+      "label": "₹1,200 cr Less-stable retail → 90%"
+    },
+    {
+      "t": 720.8,
+      "kind": "item",
+      "label": "₹300 cr 9-mo SIDBI refinance → 50%"
+    },
+    {
+      "t": 725.5,
+      "kind": "item",
+      "label": "₹250 cr 3-mo inter-bank → 0%"
+    },
+    {
+      "t": 730.96,
+      "kind": "question",
+      "label": "Coastal Bank · Step 1"
+    },
+    {
+      "t": 732.0,
+      "kind": "subPrompt",
+      "label": "450 + 1,200×0.9 + 300×0.5 + 0"
+    },
+    {
+      "t": 735.315,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 751.32,
+      "kind": "list",
+      "label": "Coastal Bank · ASF Solution"
+    },
+    {
+      "t": 758.0,
+      "kind": "item",
+      "label": "Less-stable retail: 1,200 × 90% = ₹1,080"
+    },
+    {
+      "t": 766.0,
+      "kind": "item",
+      "label": "SIDBI 9-mo: 300 × 50% = ₹150 cr"
+    },
+    {
+      "t": 773.0,
+      "kind": "item",
+      "label": "3-mo IB: 0 → TOTAL ASF = ₹1,680 cr"
+    },
+    {
+      "t": 781.1,
+      "kind": "cards",
+      "label": "Coastal Bank · Assets (Chunk 1)"
+    },
+    {
+      "t": 787.5,
+      "kind": "card",
+      "label": "₹400 cr L1"
+    },
+    {
+      "t": 794.0,
+      "kind": "card",
+      "label": "₹1,000 cr Corp"
+    },
+    {
+      "t": 798.5,
+      "kind": "question",
+      "label": "Coastal Bank · Note Chunk 1"
+    },
+    {
+      "t": 800.0,
+      "kind": "subPrompt",
+      "label": "0 + 20 + 850 = ₹870 cr so far"
+    },
+    {
+      "t": 802.695,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 807.91,
+      "kind": "cards",
+      "label": "Coastal Bank · Assets (Chunk 2)"
+    },
+    {
+      "t": 813.5,
+      "kind": "card",
+      "label": "₹300 cr LC"
+    },
+    {
+      "t": 818.0,
+      "kind": "question",
+      "label": "Coastal Bank · Step 2"
+    },
+    {
+      "t": 819.5,
+      "kind": "subPrompt",
+      "label": "Add Chunk 1 + NBFC + Trade LC"
+    },
+    {
+      "t": 822.18,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 840.18,
+      "kind": "list",
+      "label": "Coastal Bank · RSF Solution"
+    },
+    {
+      "t": 848.5,
+      "kind": "item",
+      "label": "Corp loan: 1,000 × 85% = ₹850 cr"
+    },
+    {
+      "t": 856.5,
+      "kind": "item",
+      "label": "NBFC 18-mo: 500 × 100% = ₹500 cr"
+    },
+    {
+      "t": 864.3,
+      "kind": "item",
+      "label": "Trade LC: 300 × 3% = ₹9 cr → ₹1,379 cr"
+    },
+    {
+      "t": 872.72,
+      "kind": "question",
+      "label": "Coastal Bank · Step 3"
+    },
+    {
+      "t": 883.0,
+      "kind": "subPrompt",
+      "label": "Round to 2 decimal places"
+    },
+    {
+      "t": 887.235,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 899.41,
+      "kind": "cards",
+      "label": "Coastal Bank · Base Result"
+    },
+    {
+      "t": 902.5,
+      "kind": "card",
+      "label": "COMPLIANT"
+    },
+    {
+      "t": 905.25,
+      "kind": "cards",
+      "label": "Coastal Bank · Stress Twist"
+    },
+    {
+      "t": 910.0,
+      "kind": "card",
+      "label": "+₹400 cr 3-mo IB"
+    },
+    {
+      "t": 914.0,
+      "kind": "question",
+      "label": "Coastal Bank · Step 4"
+    },
+    {
+      "t": 917.0,
+      "kind": "subPrompt",
+      "label": "Find lost ASF first"
+    },
+    {
+      "t": 919.505,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 935.82,
+      "kind": "list",
+      "label": "Coastal Bank · Stress Solution"
+    },
+    {
+      "t": 944.0,
+      "kind": "item",
+      "label": "New ASF: 1,680 − 360 = ₹1,320 cr"
+    },
+    {
+      "t": 951.0,
+      "kind": "item",
+      "label": "NSFR: 1,320 ÷ 1,379 = 95.72%"
+    },
+    {
+      "t": 957.0,
+      "kind": "item",
+      "label": "BREACH · Shortfall = ₹59 cr"
+    },
+    {
+      "t": 963.63,
+      "kind": "cards",
+      "label": "RBI Early-Warning Toolkit"
+    },
+    {
+      "t": 970.62,
+      "kind": "card",
+      "label": "7 BLR Filings"
+    },
+    {
+      "t": 978.53,
+      "kind": "list",
+      "label": "5 RBI Liquidity Monitoring Tools"
+    },
+    {
+      "t": 985.5,
+      "kind": "item",
+      "label": "2. Funding Concentration > 1% (BLR-2)"
+    },
+    {
+      "t": 993.1,
+      "kind": "item",
+      "label": "3. Unencumbered Assets (BLR-3)"
+    },
+    {
+      "t": 999.5,
+      "kind": "item",
+      "label": "4. Significant Currency ≥ 5% (BLR-4)"
+    },
+    {
+      "t": 1005.96,
+      "kind": "item",
+      "label": "5. Market Signals / Spreads (BLR-5)"
+    },
+    {
+      "t": 1013.22,
+      "kind": "cards",
+      "label": "BLR Monthly Returns (15 Days)"
+    },
+    {
+      "t": 1025.0,
+      "kind": "card",
+      "label": "LCR · Conc · FX"
+    },
+    {
+      "t": 1036.76,
+      "kind": "cards",
+      "label": "BLR Quarterly Returns (21 Days)"
+    },
+    {
+      "t": 1041.8,
+      "kind": "card",
+      "label": "NSFR Return"
+    },
+    {
+      "t": 1047.47,
+      "kind": "cards",
+      "label": "Public Disclosure Rules"
+    },
+    {
+      "t": 1053.5,
+      "kind": "card",
+      "label": "With Results"
+    },
+    {
+      "t": 1059.67,
+      "kind": "cards",
+      "label": "Easy Exam Shortcut"
+    },
+    {
+      "t": 1065.0,
+      "kind": "card",
+      "label": "All Others (15d)"
+    },
+    {
+      "t": 1070.49,
+      "kind": "question",
+      "label": "Quick Check · BLR-4"
+    },
+    {
+      "t": 1073.5,
+      "kind": "subPrompt",
+      "label": "BLR-4 currency LCR"
+    },
+    {
+      "t": 1076.948,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1081.22,
+      "kind": "cards",
+      "label": "Answer · BLR-4 Threshold"
+    },
+    {
+      "t": 1084.52,
+      "kind": "question",
+      "label": "Trap Check · SLS vs BLR-4"
+    },
+    {
+      "t": 1089.0,
+      "kind": "subPrompt",
+      "label": "Compare both % rules"
+    },
+    {
+      "t": 1094.085,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1098.36,
+      "kind": "cards",
+      "label": "Answer · 10% vs 5% Pair"
+    },
+    {
+      "t": 1103.2,
+      "kind": "card",
+      "label": "5%"
+    },
+    {
+      "t": 1107.8,
+      "kind": "question",
+      "label": "Quick Check · Quarterly Pair"
+    },
+    {
+      "t": 1110.2,
+      "kind": "subPrompt",
+      "label": "Pick 2 numbers (1–7)"
+    },
+    {
+      "t": 1113.605,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1117.93,
+      "kind": "cards",
+      "label": "Answer · Quarterly BLR Pair"
+    },
+    {
+      "t": 1123.52,
+      "kind": "cards",
+      "label": "BLR Summary Card"
+    },
+    {
+      "t": 1130.6,
+      "kind": "card",
+      "label": "1% / 5%"
+    },
+    {
+      "t": 1136.99,
+      "kind": "question",
+      "label": "Inside the Returns"
+    },
+    {
+      "t": 1144.2,
+      "kind": "subPrompt",
+      "label": "Monthly · 15 days"
+    },
+    {
+      "t": 1147.465,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1151.8,
+      "kind": "cards",
+      "label": "Answer · Intraday Liquidity"
+    },
+    {
+      "t": 1155.6,
+      "kind": "cards",
+      "label": "Inside BLR-2 & BLR-3"
+    },
+    {
+      "t": 1166.38,
+      "kind": "card",
+      "label": "Haircut Value"
+    },
+    {
+      "t": 1177.02,
+      "kind": "cards",
+      "label": "Inside BLR-5 & BLR-6"
+    },
+    {
+      "t": 1187.21,
+      "kind": "card",
+      "label": "RTGS & CCIL"
+    },
+    {
+      "t": 1205.47,
+      "kind": "cards",
+      "label": "How LCR & NSFR Lock Together"
+    },
+    {
+      "t": 1213.5,
+      "kind": "card",
+      "label": "1-Year Match"
+    },
+    {
+      "t": 1221.47,
+      "kind": "cards",
+      "label": "Foreign Banks & Operational Dep."
+    },
+    {
+      "t": 1228.0,
+      "kind": "card",
+      "label": "50% ASF"
+    },
+    {
+      "t": 1234.89,
+      "kind": "cards",
+      "label": "RBI Submission Portal"
+    },
+    {
+      "t": 1241.5,
+      "kind": "card",
+      "label": "15d / 21d"
+    },
+    {
+      "t": 1248.17,
+      "kind": "question",
+      "label": "Rapid Check 1 of 3"
+    },
+    {
+      "t": 1252.0,
+      "kind": "subPrompt",
+      "label": "Off-balance-sheet trade LC"
+    },
+    {
+      "t": 1256.065,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1260.43,
+      "kind": "cards",
+      "label": "Answer 1"
+    },
+    {
+      "t": 1261.36,
+      "kind": "question",
+      "label": "Rapid Check 2 of 3"
+    },
+    {
+      "t": 1263.5,
+      "kind": "subPrompt",
+      "label": "Single source %"
+    },
+    {
+      "t": 1266.385,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1270.62,
+      "kind": "cards",
+      "label": "Answer 2"
+    },
+    {
+      "t": 1277.13,
+      "kind": "question",
+      "label": "Rapid Check 3 of 3"
+    },
+    {
+      "t": 1280.8,
+      "kind": "subPrompt",
+      "label": "Mandatory + excess?"
+    },
+    {
+      "t": 1284.555,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1288.56,
+      "kind": "cards",
+      "label": "Answer 3"
+    },
+    {
+      "t": 1293.47,
+      "kind": "cards",
+      "label": "Two Pairs the Exam Mixes"
+    },
+    {
+      "t": 1302.5,
+      "kind": "card",
+      "label": "10% vs 5%"
+    },
+    {
+      "t": 1309.7,
+      "kind": "foot",
+      "label": "Exam mixes both"
+    },
+    {
+      "t": 1312.45,
+      "kind": "list",
+      "label": "Exam Q1 of 7 · 3 Statements on NSFR"
+    },
+    {
+      "t": 1317.8,
+      "kind": "item",
+      "label": "1. Measures stable funding over 1 year"
+    },
+    {
+      "t": 1322.1,
+      "kind": "item",
+      "label": "2. India effective date: 1 April 2021"
+    },
+    {
+      "t": 1327.0,
+      "kind": "item",
+      "label": "3. Minimum requirement is 100%"
+    },
+    {
+      "t": 1332.9,
+      "kind": "question",
+      "label": "Exam Q1 of 7 · Pick Correct"
+    },
+    {
+      "t": 1337.0,
+      "kind": "subPrompt",
+      "label": "1, 2, or 3?"
+    },
+    {
+      "t": 1338.836,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1349.05,
+      "kind": "cards",
+      "label": "Answer Q1 · 1 and 3 Only"
+    },
+    {
+      "t": 1353.0,
+      "kind": "card",
+      "label": "1 Oct 2021"
+    },
+    {
+      "t": 1357.77,
+      "kind": "question",
+      "label": "Exam Q2 of 7 · NHB Refinance"
+    },
+    {
+      "t": 1365.5,
+      "kind": "subPrompt",
+      "label": "National development bank"
+    },
+    {
+      "t": 1369.606,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1379.91,
+      "kind": "cards",
+      "label": "Answer Q2 · NHB 7-Month"
+    },
+    {
+      "t": 1384.5,
+      "kind": "card",
+      "label": "₹120 cr"
+    },
+    {
+      "t": 1390.45,
+      "kind": "list",
+      "label": "Exam Q3 of 7 · Which Is NOT 100% RSF?"
+    },
+    {
+      "t": 1394.5,
+      "kind": "item",
+      "label": "B. Bank premises (fixed asset)"
+    },
+    {
+      "t": 1398.0,
+      "kind": "item",
+      "label": "C. 15-mo loan to another bank"
+    },
+    {
+      "t": 1401.2,
+      "kind": "item",
+      "label": "D. 2-yr corp loan (100% RW)"
+    },
+    {
+      "t": 1403.5,
+      "kind": "question",
+      "label": "Exam Q3 of 7 · Spot Exception"
+    },
+    {
+      "t": 1404.0,
+      "kind": "subPrompt",
+      "label": "A, B, C, or D?"
+    },
+    {
+      "t": 1406.396,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1416.57,
+      "kind": "cards",
+      "label": "Answer Q3 · 2-Yr Corp Loan"
+    },
+    {
+      "t": 1422.5,
+      "kind": "card",
+      "label": "NPA · Fixed · FI"
+    },
+    {
+      "t": 1429.91,
+      "kind": "question",
+      "label": "Exam Q4 of 7 · Numerical"
+    },
+    {
+      "t": 1440.6,
+      "kind": "subPrompt",
+      "label": "2 decimal places"
+    },
+    {
+      "t": 1444.486,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1454.68,
+      "kind": "cards",
+      "label": "Answer Q4 · Compliant"
+    },
+    {
+      "t": 1461.0,
+      "kind": "card",
+      "label": "COMPLIANT"
+    },
+    {
+      "t": 1467.51,
+      "kind": "question",
+      "label": "Exam Q5 of 7 · Gold & Retail"
+    },
+    {
+      "t": 1472.5,
+      "kind": "subPrompt",
+      "label": "Check both asset weights"
+    },
+    {
+      "t": 1477.566,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1483.79,
+      "kind": "cards",
+      "label": "Answer Q5 · Both 85%"
+    },
+    {
+      "t": 1485.35,
+      "kind": "cards",
+      "label": "Exam Q6 of 7 · Mini Case"
+    },
+    {
+      "t": 1491.0,
+      "kind": "card",
+      "label": "₹700 cr"
+    },
+    {
+      "t": 1495.8,
+      "kind": "question",
+      "label": "Exam Q6 of 7 · Compute NSFR"
+    },
+    {
+      "t": 1499.2,
+      "kind": "subPrompt",
+      "label": "ASF = 600×0.95 + 140×0.50"
+    },
+    {
+      "t": 1501.736,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1518.03,
+      "kind": "list",
+      "label": "Answer Q6 · 91.43% (Non-Compliant)"
+    },
+    {
+      "t": 1524.5,
+      "kind": "item",
+      "label": "10m corp: 140 × 50% = ₹70 cr"
+    },
+    {
+      "t": 1530.0,
+      "kind": "item",
+      "label": "Total ASF = ₹640 cr ÷ ₹700 cr"
+    },
+    {
+      "t": 1534.5,
+      "kind": "item",
+      "label": "NSFR = 91.43% (NON-COMPLIANT)"
+    },
+    {
+      "t": 1539.85,
+      "kind": "list",
+      "label": "Exam Q7 of 7 · Spot the False Option"
+    },
+    {
+      "t": 1545.5,
+      "kind": "item",
+      "label": "B. BLR-6 (Intraday) is monthly"
+    },
+    {
+      "t": 1550.5,
+      "kind": "item",
+      "label": "C. BLR-3 (Assets) is monthly"
+    },
+    {
+      "t": 1554.0,
+      "kind": "question",
+      "label": "Exam Q7 of 7 · False Statement"
+    },
+    {
+      "t": 1557.6,
+      "kind": "subPrompt",
+      "label": "Quarterly pair = ?"
+    },
+    {
+      "t": 1559.176,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1567.41,
+      "kind": "cards",
+      "label": "Answer Q7 · Option C False"
+    },
+    {
+      "t": 1571.0,
+      "kind": "card",
+      "label": "BLR-3 & 7"
+    },
+    {
+      "t": 1574.67,
+      "kind": "question",
+      "label": "Final Map · Part 1 (ASF)"
+    },
+    {
+      "t": 1578.0,
+      "kind": "subPrompt",
+      "label": "Recall before reveal"
+    },
+    {
+      "t": 1582.566,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1590.77,
+      "kind": "cards",
+      "label": "Map Part 1 · ASF Complete"
+    },
+    {
+      "t": 1597.5,
+      "kind": "card",
+      "label": "100/95/90/50/0"
+    },
+    {
+      "t": 1603.0,
+      "kind": "question",
+      "label": "Final Map · Part 2 (RSF)"
+    },
+    {
+      "t": 1604.0,
+      "kind": "subPrompt",
+      "label": "Cash → L1 → Mortg → NPA"
+    },
+    {
+      "t": 1606.906,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1612.09,
+      "kind": "list",
+      "label": "Map Part 2 · RSF Ladder"
+    },
+    {
+      "t": 1618.0,
+      "kind": "item",
+      "label": "65% Low-RW mortgages · 85% Corp & gold"
+    },
+    {
+      "t": 1623.5,
+      "kind": "item",
+      "label": "100% NPAs & ≥ 1 yr FI loans"
+    },
+    {
+      "t": 1628.0,
+      "kind": "item",
+      "label": "OBS: 5% Credit lines · 3% Trade LCs"
+    },
+    {
+      "t": 1630.0,
+      "kind": "question",
+      "label": "Final Map · Part 3 (Returns & Pairs)"
+    },
+    {
+      "t": 1631.0,
+      "kind": "subPrompt",
+      "label": "Cycles + CRR + FX"
+    },
+    {
+      "t": 1633.616,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1638.87,
+      "kind": "cards",
+      "label": "Map Part 3 · Returns & Pairs"
+    },
+    {
+      "t": 1647.0,
+      "kind": "card",
+      "label": "CRR · FX %"
+    },
+    {
+      "t": 1656.83,
+      "kind": "cards",
+      "label": "Recall Pause · Final Lock-In"
+    },
+    {
+      "t": 1658.01,
+      "kind": "cards",
+      "label": "Module B Complete · All Branches"
+    },
+    {
+      "t": 1666.0,
+      "kind": "card",
+      "label": "Liquidity Risk"
+    },
+    {
+      "t": 1674.33,
+      "kind": "safeEnd",
+      "label": "Homework"
+    },
+    {
+      "t": 1677.5,
+      "kind": "safeEnd",
+      "label": "Shortcut"
+    },
+    {
+      "t": 1681.53,
+      "kind": "safeEnd",
+      "label": ""
+    },
+    {
+      "t": 1685.8,
+      "kind": "safeEnd",
+      "label": "brand"
+    },
+    {
+      "t": 1687.5,
+      "kind": "safeEnd",
+      "label": "See you in the next class"
+    }
+  ]
+}
