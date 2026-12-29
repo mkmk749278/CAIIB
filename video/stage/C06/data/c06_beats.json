@@ -1,0 +1,749 @@
+{
+  "lesson": "C06",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "Two",
+      "desc": "Two 3-yr bonds yielding 8%"
+    },
+    {
+      "t": 11.16,
+      "line_id": "N001",
+      "word": "Bond",
+      "desc": "Bond B: zero-coupon bond"
+    },
+    {
+      "t": 14.02,
+      "line_id": "N002",
+      "word": "Suddenly",
+      "desc": "Yields jump +1% — which drops more?"
+    },
+    {
+      "t": 30.2,
+      "line_id": "N003",
+      "word": "Keep",
+      "desc": "Recap: 7.2% G-Sec dirty price"
+    },
+    {
+      "t": 48.89,
+      "line_id": "N003a",
+      "word": "Accrued",
+      "desc": "Accrued ₹1.80 -> Dirty price ₹103"
+    },
+    {
+      "t": 58.5,
+      "line_id": "N004",
+      "word": "And",
+      "desc": "Recap: G-Sec outright settlement day?"
+    },
+    {
+      "t": 70.18,
+      "line_id": "N005",
+      "word": "T",
+      "desc": "Answer: T+1 through CCIL"
+    },
+    {
+      "t": 74.2,
+      "line_id": "N006",
+      "word": "Duration",
+      "desc": "Duration/BPV appears in almost every paper"
+    },
+    {
+      "t": 81.08,
+      "line_id": "N007",
+      "word": "Tonight",
+      "desc": "Three lenses: years, percent, rupees"
+    },
+    {
+      "t": 88.4,
+      "line_id": "N012",
+      "word": "Picture",
+      "desc": "Wooden plank balanced on pivot = Macaulay duration"
+    },
+    {
+      "t": 97.86,
+      "line_id": "N013",
+      "word": "Macaulay",
+      "desc": "PV-weighted average time in years"
+    },
+    {
+      "t": 105.22,
+      "line_id": "N015",
+      "word": "Many",
+      "desc": "Duration is not maturity"
+    },
+    {
+      "t": 112.6,
+      "line_id": "N016",
+      "word": "Bond",
+      "desc": "Zero-coupon Bond B has D = 3 years"
+    },
+    {
+      "t": 121.42,
+      "line_id": "N017",
+      "word": "Duration",
+      "desc": "D <= Maturity; equal only for zero-coupon"
+    },
+    {
+      "t": 128.74,
+      "line_id": "N018",
+      "word": "If",
+      "desc": "Higher coupon -> longer or shorter duration?"
+    },
+    {
+      "t": 138.6,
+      "line_id": "N019",
+      "word": "Shorter",
+      "desc": "Shorter: early coupons pull pivot closer"
+    },
+    {
+      "t": 145.14,
+      "line_id": "N019a",
+      "word": "Two",
+      "desc": "Maturity up -> D up; Yield up -> D down"
+    },
+    {
+      "t": 154.82,
+      "line_id": "N020",
+      "word": "Now",
+      "desc": "Bond A exact duration table (8% / 8%)"
+    },
+    {
+      "t": 163.82,
+      "line_id": "N022",
+      "word": "Year",
+      "desc": "Year 1: PV 7.41, weighted 7.41"
+    },
+    {
+      "t": 173.8,
+      "line_id": "N023",
+      "word": "Year",
+      "desc": "Year 2: PV 6.86, weighted 13.72"
+    },
+    {
+      "t": 183.34,
+      "line_id": "N024",
+      "word": "Year",
+      "desc": "Year 3: PV 85.73, weighted 257.20"
+    },
+    {
+      "t": 196.56,
+      "line_id": "N026",
+      "word": "The",
+      "desc": "Weighted sum 278.33 / 100"
+    },
+    {
+      "t": 212.38,
+      "line_id": "N027",
+      "word": "Macaulay",
+      "desc": "Bond A Macaulay duration = 2.78 years"
+    },
+    {
+      "t": 219.4,
+      "line_id": "N027a",
+      "word": "Indian",
+      "desc": "Half-yearly G-secs: halve coupon & yield"
+    },
+    {
+      "t": 230.5,
+      "line_id": "N027b",
+      "word": "Discount",
+      "desc": "Divide half-year duration by 2 for years"
+    },
+    {
+      "t": 238.82,
+      "line_id": "N027c",
+      "word": "That",
+      "desc": "5-mark sum in Jun '23 and Dec '25"
+    },
+    {
+      "t": 248.58,
+      "line_id": "N029",
+      "word": "Two",
+      "desc": "Check 1: 5-yr zero-coupon STRIP duration?"
+    },
+    {
+      "t": 262.44,
+      "line_id": "N030",
+      "word": "Five",
+      "desc": "Answer: 5 years"
+    },
+    {
+      "t": 267.68,
+      "line_id": "N030a",
+      "word": "Second",
+      "desc": "Check 2: 6% vs 9% coupon — longer duration?"
+    },
+    {
+      "t": 278.54,
+      "line_id": "N031",
+      "word": "The",
+      "desc": "Answer: 6% bond"
+    },
+    {
+      "t": 284.94,
+      "line_id": "N032",
+      "word": "So",
+      "desc": "Macaulay duration <= maturity"
+    },
+    {
+      "t": 291.86,
+      "line_id": "N033",
+      "word": "Years",
+      "desc": "Bridge: Bond A's Macaulay duration?"
+    },
+    {
+      "t": 303.0,
+      "line_id": "N034",
+      "word": "Two",
+      "desc": "2.78 yrs — don't multiply straight by yield change"
+    },
+    {
+      "t": 309.6,
+      "line_id": "N035",
+      "word": "Not",
+      "desc": "MD = Macaulay Duration / (1 + periodic yield)"
+    },
+    {
+      "t": 317.58,
+      "line_id": "N036",
+      "word": "Modified",
+      "desc": "Approx % price change per 100 bps"
+    },
+    {
+      "t": 324.62,
+      "line_id": "N037",
+      "word": "Because",
+      "desc": "% ΔPrice = -MD × Δy"
+    },
+    {
+      "t": 333.04,
+      "line_id": "N038",
+      "word": "Bond",
+      "desc": "Bond A MD = 2.7833 / 1.08 = 2.58"
+    },
+    {
+      "t": 341.42,
+      "line_id": "N039",
+      "word": "If",
+      "desc": "Bond A drops to ₹97.42"
+    },
+    {
+      "t": 348.58,
+      "line_id": "N040",
+      "word": "For",
+      "desc": "Bond B MD = 3 / 1.08 = 2.78"
+    },
+    {
+      "t": 355.64,
+      "line_id": "N041",
+      "word": "That",
+      "desc": "Zero-coupon Bond B falls more"
+    },
+    {
+      "t": 366.7,
+      "line_id": "N041a",
+      "word": "Watch",
+      "desc": "Only YTM enters MD; coupon is bait"
+    },
+    {
+      "t": 376.82,
+      "line_id": "N042",
+      "word": "Now",
+      "desc": "Half-yearly G-secs: divide yield by 2"
+    },
+    {
+      "t": 384.74,
+      "line_id": "N043",
+      "word": "Work",
+      "desc": "Guided sum: MacD 4.2, YTM 7% semi-annual"
+    },
+    {
+      "t": 391.94,
+      "line_id": "N044",
+      "word": "Half",
+      "desc": "Denominator = 1.035"
+    },
+    {
+      "t": 410.96,
+      "line_id": "N046",
+      "word": "Four",
+      "desc": "MD = 4.06 (trap: 3.93)"
+    },
+    {
+      "t": 419.22,
+      "line_id": "N047",
+      "word": "If",
+      "desc": "+40 bps -> -1.62% fall"
+    },
+    {
+      "t": 427.78,
+      "line_id": "N048",
+      "word": "One",
+      "desc": "Price-yield line curves = convexity"
+    },
+    {
+      "t": 434.72,
+      "line_id": "N049",
+      "word": "Duration",
+      "desc": "Large hikes: smaller fall than MD predicts"
+    },
+    {
+      "t": 443.02,
+      "line_id": "N049a",
+      "word": "And",
+      "desc": "Large cuts: bigger gain; parallel shift assumption"
+    },
+    {
+      "t": 457.78,
+      "line_id": "N049b",
+      "word": "If",
+      "desc": "Convexity adjustment: MD 4.5, C 30, +1% yield"
+    },
+    {
+      "t": 469.99,
+      "line_id": "N049b",
+      "word": "half",
+      "desc": "0.5 * 30 * 0.01 * 0.01 = +0.15%"
+    },
+    {
+      "t": 482.6,
+      "line_id": "N049c",
+      "word": "The",
+      "desc": "Convexity always added"
+    },
+    {
+      "t": 490.04,
+      "line_id": "N049d",
+      "word": "And",
+      "desc": "Effective duration for callable bonds"
+    },
+    {
+      "t": 505.64,
+      "line_id": "N049e",
+      "word": "The",
+      "desc": "P0=100, P-=102.1, P+=98.1, dy=0.5%"
+    },
+    {
+      "t": 530.96,
+      "line_id": "N049f",
+      "word": "Four",
+      "desc": "Effective duration = 4"
+    },
+    {
+      "t": 534.59,
+      "line_id": "N050",
+      "word": "Two",
+      "desc": "Check 1: MD 5, yield falls 50 bps"
+    },
+    {
+      "t": 549.493,
+      "line_id": "N051",
+      "word": "Price",
+      "desc": "Answer: rises +2.5%"
+    },
+    {
+      "t": 556.62,
+      "line_id": "N052",
+      "word": "Second",
+      "desc": "Check 2: 8% semi-annual MD denominator?"
+    },
+    {
+      "t": 567.94,
+      "line_id": "N053",
+      "word": "One",
+      "desc": "Answer: 1.04"
+    },
+    {
+      "t": 572.3,
+      "line_id": "N053a",
+      "word": "Whatever",
+      "desc": "Always match frequency first"
+    },
+    {
+      "t": 580.3,
+      "line_id": "N053b",
+      "word": "This",
+      "desc": "Par-bond shortcut saves minutes"
+    },
+    {
+      "t": 594.8,
+      "line_id": "N053c",
+      "word": "Take",
+      "desc": "1 / 1.04^10 = 0.6756"
+    },
+    {
+      "t": 608.22,
+      "line_id": "N053d",
+      "word": "Take",
+      "desc": "(1 - 0.6756) / 0.04 = 8.11 half-years"
+    },
+    {
+      "t": 622.88,
+      "line_id": "N053e",
+      "word": "Four",
+      "desc": "4.06 years = Modified Duration directly"
+    },
+    {
+      "t": 631.16,
+      "line_id": "N053f",
+      "word": "Use",
+      "desc": "Only when Coupon = Yield (at par)"
+    },
+    {
+      "t": 636.999,
+      "line_id": "N054",
+      "word": "Now",
+      "desc": "Bridge: MD measures move of how many bps?"
+    },
+    {
+      "t": 650.099,
+      "line_id": "N055",
+      "word": "One",
+      "desc": "100 bps (1%)"
+    },
+    {
+      "t": 658.079,
+      "line_id": "N056",
+      "word": "So",
+      "desc": "BPV / PV01 = rupee change per 1 bp"
+    },
+    {
+      "t": 669.059,
+      "line_id": "N057",
+      "word": "Because",
+      "desc": "BPV = MV * MD * 0.0001"
+    },
+    {
+      "t": 679.999,
+      "line_id": "N058",
+      "word": "Handy",
+      "desc": "Per ₹1 cr MV: BPV = ₹1,000 × MD"
+    },
+    {
+      "t": 688.359,
+      "line_id": "N058a",
+      "word": "For",
+      "desc": "Always use market price, never face value"
+    },
+    {
+      "t": 698.019,
+      "line_id": "N059",
+      "word": "Your",
+      "desc": "Your turn (15s hold): ₹1 cr, MD 4.5, +25 bps"
+    },
+    {
+      "t": 724.819,
+      "line_id": "N060",
+      "word": "One",
+      "desc": "BPV = ₹4,500 / bp"
+    },
+    {
+      "t": 734.679,
+      "line_id": "N061",
+      "word": "Multiply",
+      "desc": "Loss = ₹1,12,500"
+    },
+    {
+      "t": 739.759,
+      "line_id": "N061a",
+      "word": "Papers",
+      "desc": "Reverse BPV: ₹25,000 loss on +0.25%"
+    },
+    {
+      "t": 756.759,
+      "line_id": "N061b",
+      "word": "Zero",
+      "desc": "25,000 / 25 bps = ₹1,000 / bp"
+    },
+    {
+      "t": 766.739,
+      "line_id": "N062",
+      "word": "Watch",
+      "desc": "Trap: 0.001 makes answer 10x too large"
+    },
+    {
+      "t": 775.679,
+      "line_id": "N063a",
+      "word": "Older",
+      "desc": "Old rule: 0.25% of net worth PV01 cap"
+    },
+    {
+      "t": 784.759,
+      "line_id": "N064",
+      "word": "RBI",
+      "desc": "Deleted 19 Oct 2026 -> Board limits"
+    },
+    {
+      "t": 794.459,
+      "line_id": "N066",
+      "word": "Quick",
+      "desc": "BPV check 1: ₹20k vs ₹40k desk"
+    },
+    {
+      "t": 812.679,
+      "line_id": "N066a",
+      "word": "Now",
+      "desc": "Check 2: 0.25% PV01 cap still apply?"
+    },
+    {
+      "t": 824.099,
+      "line_id": "N067",
+      "word": "No",
+      "desc": "No, deleted 19 Oct 2026"
+    },
+    {
+      "t": 828.819,
+      "line_id": "N068",
+      "word": "Now",
+      "desc": "Warm-up: ₹1 cr bond, MD 6 -> BPV?"
+    },
+    {
+      "t": 841.899,
+      "line_id": "N069",
+      "word": "Six",
+      "desc": "Answer: ₹6,000"
+    },
+    {
+      "t": 847.539,
+      "line_id": "N070",
+      "word": "Portfolio",
+      "desc": "Portfolio MD = MV-weighted average"
+    },
+    {
+      "t": 855.279,
+      "line_id": "N071",
+      "word": "And",
+      "desc": "Portfolio BPV = sum of bond BPVs"
+    },
+    {
+      "t": 862.419,
+      "line_id": "N072",
+      "word": "Walk",
+      "desc": "10-crore desk: X 5cr (2.4)"
+    },
+    {
+      "t": 871.199,
+      "line_id": "N073",
+      "word": "Bond",
+      "desc": "Y 3cr (5.0), Z 2cr (8.0); weights 0.5, 0.3, 0.2"
+    },
+    {
+      "t": 885.419,
+      "line_id": "N075",
+      "word": "Step",
+      "desc": "Step 2 (12s hold): compute portfolio MD"
+    },
+    {
+      "t": 903.984,
+      "line_id": "N076",
+      "word": "Four",
+      "desc": "1.2 + 1.5 + 1.6 = 4.3"
+    },
+    {
+      "t": 919.159,
+      "line_id": "N077",
+      "word": "Step",
+      "desc": "Step 3 (10s hold): portfolio BPV"
+    },
+    {
+      "t": 937.344,
+      "line_id": "N078",
+      "word": "Forty-three",
+      "desc": "₹43,000/bp = 12k + 15k + 16k"
+    },
+    {
+      "t": 948.799,
+      "line_id": "N079",
+      "word": "Step",
+      "desc": "Step 4 (5s hold): +30 bps loss"
+    },
+    {
+      "t": 960.159,
+      "line_id": "N080",
+      "word": "Twelve",
+      "desc": "₹12,90,000 loss"
+    },
+    {
+      "t": 964.519,
+      "line_id": "N081",
+      "word": "Step",
+      "desc": "Step 5 (8s hold): swap Z for 91-day T-Bill"
+    },
+    {
+      "t": 983.499,
+      "line_id": "N082",
+      "word": "Two",
+      "desc": "New portfolio MD = 2.75"
+    },
+    {
+      "t": 995.896,
+      "line_id": "N082a",
+      "word": "One",
+      "desc": "Immunisation: match duration to holding period"
+    },
+    {
+      "t": 1008.659,
+      "line_id": "N083",
+      "word": "That",
+      "desc": "RBI market-risk capital uses same MD logic"
+    },
+    {
+      "t": 1020.279,
+      "line_id": "N083a",
+      "word": "Now",
+      "desc": "Half-yearly case: ₹5 cr, 2-yr 8% @ 6% YTM"
+    },
+    {
+      "t": 1031.159,
+      "line_id": "N083b",
+      "word": "Step",
+      "desc": "Step 1 (15s hold): discount 4 half-yr CFs @ 3%"
+    },
+    {
+      "t": 1061.159,
+      "line_id": "N083c",
+      "word": "Three",
+      "desc": "Price = 3.88+3.77+3.66+92.40 = ₹103.72"
+    },
+    {
+      "t": 1072.779,
+      "line_id": "N083d",
+      "word": "Step",
+      "desc": "Step 2 (15s hold): weighted PVs / price / 2"
+    },
+    {
+      "t": 1099.699,
+      "line_id": "N083e",
+      "word": "The",
+      "desc": "392 / 103.72 = 3.78 half-yrs = 1.89 yrs"
+    },
+    {
+      "t": 1117.439,
+      "line_id": "N083f",
+      "word": "Step",
+      "desc": "Step 3 (4s hold): divisor for 1.89?"
+    },
+    {
+      "t": 1126.219,
+      "line_id": "N083g",
+      "word": "One",
+      "desc": "1.03 -> MD 1.83 (trap 1.78)"
+    },
+    {
+      "t": 1137.619,
+      "line_id": "N083h",
+      "word": "Step",
+      "desc": "Step 4 (12s hold): BPV & 40-bp loss on MV"
+    },
+    {
+      "t": 1162.219,
+      "line_id": "N083i",
+      "word": "Five",
+      "desc": "MV ₹5.19cr -> BPV ₹9,500 -> Loss ₹3.80L"
+    },
+    {
+      "t": 1181.699,
+      "line_id": "N083j",
+      "word": "Six",
+      "desc": "Q1 (8s hold): ₹36,000 drop on +0.20%"
+    },
+    {
+      "t": 1202.459,
+      "line_id": "N083k",
+      "word": "One",
+      "desc": "Answer: ₹1,800 / bp"
+    },
+    {
+      "t": 1209.999,
+      "line_id": "N083l",
+      "word": "Question",
+      "desc": "Q2 (8s hold): 9% cpn, 10% YTM, MacD 4.4"
+    },
+    {
+      "t": 1230.579,
+      "line_id": "N083m",
+      "word": "Four",
+      "desc": "Answer: 4.00"
+    },
+    {
+      "t": 1236.999,
+      "line_id": "N083n",
+      "word": "Question",
+      "desc": "Q3 (6s hold): 3 statements on duration"
+    },
+    {
+      "t": 1258.439,
+      "line_id": "N083o",
+      "word": "Only",
+      "desc": "Answer: Only Statement 1"
+    },
+    {
+      "t": 1266.139,
+      "line_id": "N083p",
+      "word": "Question",
+      "desc": "Q4 (10s hold): FV ₹1000, MP ₹950, MD 4"
+    },
+    {
+      "t": 1288.119,
+      "line_id": "N083q",
+      "word": "Thirty-eight",
+      "desc": "Answer: ₹0.38 (38 paise)"
+    },
+    {
+      "t": 1294.979,
+      "line_id": "N083r",
+      "word": "Question",
+      "desc": "Q5 (12s hold): MacD 5.20, 8% semi-annual, -25 bps"
+    },
+    {
+      "t": 1320.979,
+      "line_id": "N083s",
+      "word": "A",
+      "desc": "Answer: +1.25% rise"
+    },
+    {
+      "t": 1329.919,
+      "line_id": "N083t",
+      "word": "Question",
+      "desc": "Q6 (10s hold): ₹6cr MD 3 + ₹4cr MD 5.5"
+    },
+    {
+      "t": 1350.964,
+      "line_id": "N083u",
+      "word": "Four",
+      "desc": "Answer: 4.00 (trap: 4.25)"
+    },
+    {
+      "t": 1362.219,
+      "line_id": "N087",
+      "word": "Macaulay",
+      "desc": "Class Mind Map: all 4 risk tools"
+    },
+    {
+      "t": 1374.499,
+      "line_id": "N087a",
+      "word": "Value",
+      "desc": "VaR in Risk module; Duration Gap in Module D"
+    },
+    {
+      "t": 1380.439,
+      "line_id": "N088",
+      "word": "One",
+      "desc": "Practice sum: ₹10 cr, MD 4.5, +10 bps"
+    },
+    {
+      "t": 1390.519,
+      "line_id": "N089",
+      "word": "And",
+      "desc": "Teaser: ₹2 cr down by noon"
+    },
+    {
+      "t": 1400.479,
+      "line_id": "N090",
+      "word": "Years",
+      "desc": "OfficerOS End Card: See you in the next class"
+    }
+  ]
+}
