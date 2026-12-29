@@ -156,6 +156,14 @@ def main():
                 t.append('READ AGAIN ' + rc('cat', f'gd:BFM/{c}/stage/voice_hold.txt') + ': some lines are missing or have old words')
             else: work.append(c); t.append('all parts cleaned; the video is being started')
         say.append([c, '; '.join(t)])
+    # other subjects (29 Dec 2026): their takes are only filed for now; cleaning and video start when BFM's machines are free
+    others = {}
+    for v in seen.values():
+        m = re.fullmatch(r'(OLD |SECOND )?(\w+:\w+) part (\d+)', v[0])
+        if m: others.setdefault(m[2], {}).setdefault('old' if m[1] == 'OLD ' else 'ok', set()).add(int(m[3]))
+    for c, k in sorted(others.items()):
+        ok, old = k.get('ok', set()), k.get('old', set()) - k.get('ok', set())
+        say.append([c.replace(':', ' '), '; '.join(x for x in ('recorded and filed: part ' + ', '.join(map(str, sorted(ok))) if ok else '', 'READ AGAIN part ' + ', '.join(map(str, sorted(old))) if old else '') if x)])
     print('\n'.join(': '.join(x) for x in say), flush=True)
     if dry: return
     errs = []
