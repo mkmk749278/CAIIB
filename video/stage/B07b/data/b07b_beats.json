@@ -1,0 +1,2392 @@
+{
+  "lesson": "B07b",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "A",
+      "what": "Operational-Risk Capital & Full CRAR"
+    },
+    {
+      "t": 7.0,
+      "band": 3,
+      "line_id": "N001",
+      "word": "for",
+      "what": "Systems"
+    },
+    {
+      "t": 12.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "price",
+      "what": "Module B · Pillar 1 completes today"
+    },
+    {
+      "t": 17.3,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Warm-Up · 3-Year GI Average"
+    },
+    {
+      "t": 21.3,
+      "band": 3,
+      "line_id": "N002",
+      "word": "three",
+      "what": "Calculate before the beep"
+    },
+    {
+      "t": 26.4,
+      "band": 3,
+      "line_id": "N002",
+      "word": "is",
+      "what": "300 + 360 + 420 = 1,080"
+    },
+    {
+      "t": 27.81,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Add",
+      "what": "Avg of ₹300, ₹360, ₹420 cr?"
+    },
+    {
+      "t": 32.06,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Add",
+      "what": "Warm-Up Answer"
+    },
+    {
+      "t": 37.06,
+      "band": 3,
+      "line_id": "N003",
+      "word": "crore.",
+      "what": "1,080 ÷ 3 = ₹360 cr"
+    },
+    {
+      "t": 41.56,
+      "band": 3,
+      "line_id": "N003",
+      "word": "we",
+      "what": "Used in Chapter 2"
+    },
+    {
+      "t": 44.98,
+      "band": 3,
+      "line_id": "N004",
+      "word": "We",
+      "what": "3 Pillar One Risk Buckets"
+    },
+    {
+      "t": 49.48,
+      "band": 3,
+      "line_id": "N004",
+      "word": "market",
+      "what": "Market"
+    },
+    {
+      "t": 53.98,
+      "band": 3,
+      "line_id": "N004",
+      "word": "operational",
+      "what": "Operational"
+    },
+    {
+      "t": 57.48,
+      "band": 3,
+      "line_id": "N004",
+      "word": "to",
+      "what": "Completes full CRAR"
+    },
+    {
+      "t": 60.36,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Start",
+      "what": "RBI Operational Risk Definition"
+    },
+    {
+      "t": 60.86,
+      "band": 3,
+      "line_id": "N005",
+      "word": "with",
+      "what": "Failed internal processes"
+    },
+    {
+      "t": 64.86,
+      "band": 3,
+      "line_id": "N005",
+      "word": "the",
+      "what": "People (errors or fraud)"
+    },
+    {
+      "t": 67.86,
+      "band": 3,
+      "line_id": "N005",
+      "word": "internal",
+      "what": "Systems & IT outages"
+    },
+    {
+      "t": 70.36,
+      "band": 3,
+      "line_id": "N005",
+      "word": "systems,",
+      "what": "External events"
+    },
+    {
+      "t": 73.62,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Think",
+      "what": "Everyday Examples"
+    },
+    {
+      "t": 77.62,
+      "band": 3,
+      "line_id": "N006",
+      "word": "or",
+      "what": "Fire / Flood"
+    },
+    {
+      "t": 82.12,
+      "band": 3,
+      "line_id": "N006",
+      "word": "None",
+      "what": "Wrong Payment"
+    },
+    {
+      "t": 82.7,
+      "band": 3,
+      "line_id": "N006",
+      "word": "of",
+      "what": "No market price or loan"
+    },
+    {
+      "t": 88.1,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Notice",
+      "what": "Boundary Check"
+    },
+    {
+      "t": 92.1,
+      "band": 3,
+      "line_id": "N007",
+      "word": "operational",
+      "what": "1 inside · 2 outside"
+    },
+    {
+      "t": 98.1,
+      "band": 3,
+      "line_id": "N007",
+      "word": "sit",
+      "what": "Think: legal vs reputation"
+    },
+    {
+      "t": 100.2,
+      "band": 3,
+      "line_id": "N007",
+      "word": "losing",
+      "what": "Reputation vs legal risk"
+    },
+    {
+      "t": 105.92,
+      "band": 3,
+      "line_id": "N007",
+      "word": "No.",
+      "what": "Does Op Risk cover reputational?"
+    },
+    {
+      "t": 110.22,
+      "band": 3,
+      "line_id": "N008",
+      "word": "No.",
+      "what": "Sharp Boundary"
+    },
+    {
+      "t": 114.22,
+      "band": 3,
+      "line_id": "N008",
+      "word": "risk,",
+      "what": "Strategic"
+    },
+    {
+      "t": 117.72,
+      "band": 3,
+      "line_id": "N008",
+      "word": "an",
+      "what": "Legal Risk"
+    },
+    {
+      "t": 119.82,
+      "band": 3,
+      "line_id": "N008a",
+      "word": "Before",
+      "what": "Basel Core Lens"
+    },
+    {
+      "t": 120.32,
+      "band": 3,
+      "line_id": "N008a",
+      "word": "you",
+      "what": "1. Size & complexity"
+    },
+    {
+      "t": 124.82,
+      "band": 3,
+      "line_id": "N008a",
+      "word": "at?",
+      "what": "2. Risk profile & controls"
+    },
+    {
+      "t": 129.32,
+      "band": 3,
+      "line_id": "N008a",
+      "word": "risk",
+      "what": "3. Capital vs actual scale"
+    },
+    {
+      "t": 133.84,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Sizing",
+      "what": "Why Gross Income?"
+    },
+    {
+      "t": 141.84,
+      "band": 3,
+      "line_id": "N009",
+      "word": "bigger",
+      "what": "Basel's practical yardstick"
+    },
+    {
+      "t": 148.0,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Gross",
+      "what": "Gross Income Formula"
+    },
+    {
+      "t": 155.5,
+      "band": 3,
+      "line_id": "N010",
+      "word": "decide",
+      "what": "Gross = before deducting costs"
+    },
+    {
+      "t": 161.92,
+      "band": 3,
+      "line_id": "N011",
+      "word": "That",
+      "what": "From Net Profit (RBI Formula)"
+    },
+    {
+      "t": 169.92,
+      "band": 3,
+      "line_id": "N011",
+      "word": "and",
+      "what": "Add back provisions & Sch 16"
+    },
+    {
+      "t": 176.06,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Group",
+      "what": "6 One-Off Exclusions (2 × 3)"
+    },
+    {
+      "t": 176.56,
+      "band": 3,
+      "line_id": "N012",
+      "word": "those",
+      "what": "1. Property sale profit"
+    },
+    {
+      "t": 180.56,
+      "band": 3,
+      "line_id": "N012",
+      "word": "gains",
+      "what": "2. HTM / banking-book bond gain"
+    },
+    {
+      "t": 184.56,
+      "band": 3,
+      "line_id": "N012",
+      "word": "building,",
+      "what": "3. Prior-year prov. reversal"
+    },
+    {
+      "t": 189.06,
+      "band": 3,
+      "line_id": "N012",
+      "word": "bonds,",
+      "what": "4. Insurance claim / payout"
+    },
+    {
+      "t": 193.06,
+      "band": 3,
+      "line_id": "N012",
+      "word": "windfalls:",
+      "what": "5–6. Legal & extraordinary items"
+    },
+    {
+      "t": 200.4,
+      "band": 3,
+      "line_id": "N013",
+      "word": "We",
+      "what": "Why Exclude One-Offs?"
+    },
+    {
+      "t": 203.9,
+      "band": 3,
+      "line_id": "N013",
+      "word": "day,",
+      "what": "Core Ops"
+    },
+    {
+      "t": 207.94,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Try",
+      "what": "Calculator Drill · Add-Backs"
+    },
+    {
+      "t": 212.94,
+      "band": 3,
+      "line_id": "N014",
+      "word": "contingencies",
+      "what": "Step 1: add back costs"
+    },
+    {
+      "t": 218.87,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Now",
+      "what": "NP 120 + Prov 90 + Opex 250 = ?"
+    },
+    {
+      "t": 227.02,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "Now",
+      "what": "Calculator Drill · Exclusions"
+    },
+    {
+      "t": 232.52,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "building,",
+      "what": "Final Gross Income = ?"
+    },
+    {
+      "t": 240.87,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "Check",
+      "what": "Less: Bldg 15 · HTM 20 · Ins 25"
+    },
+    {
+      "t": 256.08,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Check",
+      "what": "Gross Income Solution"
+    },
+    {
+      "t": 261.58,
+      "band": 3,
+      "line_id": "N015",
+      "word": "plus",
+      "what": "Add-back subtotal = ₹460 cr"
+    },
+    {
+      "t": 267.58,
+      "band": 3,
+      "line_id": "N015",
+      "word": "twenty-five",
+      "what": "Exclusions = ₹60 cr"
+    },
+    {
+      "t": 273.54,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Notice",
+      "what": "Bond Sale Profit Trap"
+    },
+    {
+      "t": 280.04,
+      "band": 3,
+      "line_id": "N016",
+      "word": "profit",
+      "what": "INCLUDE"
+    },
+    {
+      "t": 283.2,
+      "band": 3,
+      "line_id": "N016",
+      "word": "items",
+      "what": "Banking-book gains excluded"
+    },
+    {
+      "t": 287.78,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "Do",
+      "what": "Exam Phrase Check"
+    },
+    {
+      "t": 291.3,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "of",
+      "what": "Add provisions back to NP"
+    },
+    {
+      "t": 297.78,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "option",
+      "what": "Keep In Opex"
+    },
+    {
+      "t": 309.5,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Quick",
+      "what": "Quick Check 1 · Fines"
+    },
+    {
+      "t": 312.0,
+      "band": 3,
+      "line_id": "N017",
+      "word": "by",
+      "what": "Inside or outside?"
+    },
+    {
+      "t": 315.2,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Inside,",
+      "what": "Regulatory fine: inside Op Risk?"
+    },
+    {
+      "t": 319.44,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Inside,",
+      "what": "Quick Check 2 · Provisions"
+    },
+    {
+      "t": 321.94,
+      "band": 3,
+      "line_id": "N018",
+      "word": "risk.",
+      "what": "Fines = legal risk (IN)"
+    },
+    {
+      "t": 322.9,
+      "band": 3,
+      "line_id": "N018",
+      "word": "made",
+      "what": "Before provisions = add back"
+    },
+    {
+      "t": 326.82,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Added",
+      "what": "Provisions: add back or deduct?"
+    },
+    {
+      "t": 330.98,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Added",
+      "what": "Chapter 1 Recap"
+    },
+    {
+      "t": 331.48,
+      "band": 3,
+      "line_id": "N019",
+      "word": "because",
+      "what": "Op Risk: +Legal, −Strat/Rep"
+    },
+    {
+      "t": 336.98,
+      "band": 3,
+      "line_id": "N019",
+      "word": "processes,",
+      "what": "Provisions: added back to NP"
+    },
+    {
+      "t": 342.48,
+      "band": 3,
+      "line_id": "N019",
+      "word": "are",
+      "what": "Strip all 6 one-off exclusions"
+    },
+    {
+      "t": 348.63,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Now",
+      "what": "Hold"
+    },
+    {
+      "t": 349.73,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Now",
+      "what": "Chapter 2 · BIA Capital Charge"
+    },
+    {
+      "t": 354.73,
+      "band": 3,
+      "line_id": "N020",
+      "word": "commercial",
+      "what": "Basic Indicator Approach (BIA)"
+    },
+    {
+      "t": 362.51,
+      "band": 3,
+      "line_id": "N020",
+      "word": "The",
+      "what": "India's active Op Risk method?"
+    },
+    {
+      "t": 365.7,
+      "band": 3,
+      "line_id": "N022",
+      "word": "The",
+      "what": "BIA Formula"
+    },
+    {
+      "t": 371.2,
+      "band": 3,
+      "line_id": "N022",
+      "word": "previous",
+      "what": "3 prior completed years"
+    },
+    {
+      "t": 376.52,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Bring",
+      "what": "Apply BIA to ₹360 cr Avg GI"
+    },
+    {
+      "t": 381.02,
+      "band": 3,
+      "line_id": "N023",
+      "word": "is",
+      "what": "Use 0.15 on calculator"
+    },
+    {
+      "t": 386.02,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Three",
+      "what": "₹360 cr × 15% = ? (then × 12.5)"
+    },
+    {
+      "t": 396.22,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Three",
+      "what": "BIA Charge → Operational RWA"
+    },
+    {
+      "t": 402.22,
+      "band": 3,
+      "line_id": "N024",
+      "word": "capital",
+      "what": "Capital charge = ₹54 cr"
+    },
+    {
+      "t": 407.72,
+      "band": 3,
+      "line_id": "N024",
+      "word": "and",
+      "what": "Op RWA = ₹675 cr"
+    },
+    {
+      "t": 413.14,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "Why",
+      "what": "Why Multiply by 12.5?"
+    },
+    {
+      "t": 418.64,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "India",
+      "what": "RBI prescribes ×12.5"
+    },
+    {
+      "t": 419.5,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "asks",
+      "what": "RBI fixes factor at 12.5"
+    },
+    {
+      "t": 424.52,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Now",
+      "what": "Loss Year Trap"
+    },
+    {
+      "t": 429.52,
+      "band": 3,
+      "line_id": "N025",
+      "word": "four",
+      "what": "Drop −₹50 or keep it?"
+    },
+    {
+      "t": 434.4,
+      "band": 3,
+      "line_id": "N025",
+      "word": "happens",
+      "what": "Drop negative year?"
+    },
+    {
+      "t": 435.86,
+      "band": 3,
+      "line_id": "N025",
+      "word": "It",
+      "what": "GI: ₹400, −₹50, ₹500 · Divide by?"
+    },
+    {
+      "t": 440.02,
+      "band": 3,
+      "line_id": "N026",
+      "word": "It",
+      "what": "BIA Negative-Year Rule"
+    },
+    {
+      "t": 445.02,
+      "band": 3,
+      "line_id": "N026",
+      "word": "only",
+      "what": "DROP"
+    },
+    {
+      "t": 450.98,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Work",
+      "what": "Loss Year Calculation"
+    },
+    {
+      "t": 457.48,
+      "band": 3,
+      "line_id": "N027",
+      "word": "crore.",
+      "what": "n = 2 positive years only"
+    },
+    {
+      "t": 462.98,
+      "band": 3,
+      "line_id": "N027",
+      "word": "positive",
+      "what": "Charge = ₹67.5 cr"
+    },
+    {
+      "t": 467.42,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Two",
+      "what": "Two Classic Wrong Options"
+    },
+    {
+      "t": 473.92,
+      "band": 3,
+      "line_id": "N028",
+      "word": "crore,",
+      "what": "₹42.5 cr"
+    },
+    {
+      "t": 478.5,
+      "band": 3,
+      "line_id": "N028",
+      "word": "wrongly",
+      "what": "Wrong: keeps loss year"
+    },
+    {
+      "t": 481.74,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Sometimes",
+      "what": "Reverse Formula Check (Jun 2026)"
+    },
+    {
+      "t": 486.74,
+      "band": 3,
+      "line_id": "N029",
+      "word": "if",
+      "what": "45 ÷ 300 = ?"
+    },
+    {
+      "t": 493.41,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Forty-five",
+      "what": "GI ₹300 cr · Charge ₹45 cr → α = ?"
+    },
+    {
+      "t": 498.68,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Forty-five",
+      "what": "Alpha Verified"
+    },
+    {
+      "t": 507.32,
+      "band": 3,
+      "line_id": "N031",
+      "word": "One",
+      "what": "Edge Check · Zero GI Year"
+    },
+    {
+      "t": 510.32,
+      "band": 3,
+      "line_id": "N031",
+      "word": "in",
+      "what": "Zero counts or drops?"
+    },
+    {
+      "t": 514.87,
+      "band": 3,
+      "line_id": "N031",
+      "word": "No,",
+      "what": "GI = ₹0 in 1 year: keep or drop?"
+    },
+    {
+      "t": 519.05,
+      "band": 3,
+      "line_id": "N032",
+      "word": "No,",
+      "what": "Multiplier Recall"
+    },
+    {
+      "t": 522.05,
+      "band": 3,
+      "line_id": "N032",
+      "word": "And",
+      "what": "Same factor as market risk"
+    },
+    {
+      "t": 523.1,
+      "band": 3,
+      "line_id": "N032",
+      "word": "turns",
+      "what": "Charge × ? = Op RWA"
+    },
+    {
+      "t": 526.78,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Twelve",
+      "what": "Op Risk charge → RWA factor?"
+    },
+    {
+      "t": 531.1,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Twelve",
+      "what": "Chapter 2 Recap · BIA"
+    },
+    {
+      "t": 531.6,
+      "band": 3,
+      "line_id": "N033",
+      "word": "five,",
+      "what": "α = 15% of positive 3-yr GI"
+    },
+    {
+      "t": 536.6,
+      "band": 3,
+      "line_id": "N033",
+      "word": "percent",
+      "what": "Drop GI ≤ 0 from BOTH sides"
+    },
+    {
+      "t": 541.6,
+      "band": 3,
+      "line_id": "N033",
+      "word": "from",
+      "what": "Charge × 12.5 = Op RWA"
+    },
+    {
+      "t": 547.44,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Now",
+      "what": "Hold"
+    },
+    {
+      "t": 548.78,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Now",
+      "what": "Chapter 3 · TSA, AMA & 2027 SA"
+    },
+    {
+      "t": 553.78,
+      "band": 3,
+      "line_id": "N034",
+      "word": "in",
+      "what": "TSA and AMA (not live in India)"
+    },
+    {
+      "t": 559.0,
+      "band": 3,
+      "line_id": "N034",
+      "word": "first",
+      "what": "TSA: 8 business lines"
+    },
+    {
+      "t": 562.48,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Under",
+      "what": "Other 2 Basel II Op Risk methods?"
+    },
+    {
+      "t": 565.73,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Under",
+      "what": "TSA · The Standardised Approach"
+    },
+    {
+      "t": 572.73,
+      "band": 3,
+      "line_id": "N036",
+      "word": "and",
+      "what": "Replaces flat 15% alpha"
+    },
+    {
+      "t": 580.6,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Memorise",
+      "what": "TSA 3-2-3 Beta Pattern (18%)"
+    },
+    {
+      "t": 581.1,
+      "band": 3,
+      "line_id": "N037",
+      "word": "the",
+      "what": "3 lines at 18% (highest)"
+    },
+    {
+      "t": 587.1,
+      "band": 3,
+      "line_id": "N037",
+      "word": "at",
+      "what": "Corporate Finance · 18%"
+    },
+    {
+      "t": 591.1,
+      "band": 3,
+      "line_id": "N037",
+      "word": "percent",
+      "what": "Trading & Sales · 18%"
+    },
+    {
+      "t": 594.1,
+      "band": 3,
+      "line_id": "N037",
+      "word": "and",
+      "what": "Payment & Settlement · 18%"
+    },
+    {
+      "t": 599.36,
+      "band": 3,
+      "line_id": "N038",
+      "word": "The",
+      "what": "Middle Pair · 15% Beta"
+    },
+    {
+      "t": 601.36,
+      "band": 3,
+      "line_id": "N038",
+      "word": "are",
+      "what": "Agency"
+    },
+    {
+      "t": 604.72,
+      "band": 3,
+      "line_id": "N039",
+      "word": "And",
+      "what": "Retail & Fund Trio · 12% Beta"
+    },
+    {
+      "t": 605.22,
+      "band": 3,
+      "line_id": "N039",
+      "word": "at",
+      "what": "Retail Banking · 12%"
+    },
+    {
+      "t": 607.72,
+      "band": 3,
+      "line_id": "N039",
+      "word": "asset",
+      "what": "Asset Management · 12%"
+    },
+    {
+      "t": 610.22,
+      "band": 3,
+      "line_id": "N039",
+      "word": "built",
+      "what": "Retail Brokerage · 12%"
+    },
+    {
+      "t": 612.78,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Keep",
+      "what": "Key Mapping Clues"
+    },
+    {
+      "t": 621.28,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "public",
+      "what": "Lending"
+    },
+    {
+      "t": 623.6,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "covers",
+      "what": "Project finance = 15%"
+    },
+    {
+      "t": 630.64,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "And",
+      "what": "Agency Services Clue · 15%"
+    },
+    {
+      "t": 635.64,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "securities",
+      "what": "Paying Agent"
+    },
+    {
+      "t": 641.48,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "If",
+      "what": "Unmappable Activity Rule"
+    },
+    {
+      "t": 652.13,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Try",
+      "what": "TSA Calculator Drill"
+    },
+    {
+      "t": 657.63,
+      "band": 3,
+      "line_id": "N040",
+      "word": "crore,",
+      "what": "Compute total TSA charge"
+    },
+    {
+      "t": 665.58,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Retail",
+      "what": "Ret 500@12 · Com 400@15 · TS 100@18"
+    },
+    {
+      "t": 678.03,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Retail",
+      "what": "TSA Charge Breakdown"
+    },
+    {
+      "t": 685.5,
+      "band": 3,
+      "line_id": "N041",
+      "word": "four",
+      "what": "Commercial: 400 × 15% = 60"
+    },
+    {
+      "t": 693.0,
+      "band": 3,
+      "line_id": "N041",
+      "word": "zero",
+      "what": "Trading: 100 × 18% = 18"
+    },
+    {
+      "t": 696.2,
+      "band": 3,
+      "line_id": "N041",
+      "word": "them:",
+      "what": "Total = ₹138 cr (avg 3 yrs)"
+    },
+    {
+      "t": 702.79,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Spot",
+      "what": "BIA vs TSA · Negative Year Rule"
+    },
+    {
+      "t": 703.29,
+      "band": 3,
+      "line_id": "N042",
+      "word": "sharp",
+      "what": "−line offsets +line in year"
+    },
+    {
+      "t": 705.8,
+      "band": 3,
+      "line_id": "N042",
+      "word": "a",
+      "what": "Inside year: offsets allowed"
+    },
+    {
+      "t": 713.29,
+      "band": 3,
+      "line_id": "N042",
+      "word": "sum",
+      "what": "Negative year total → 0"
+    },
+    {
+      "t": 723.79,
+      "band": 3,
+      "line_id": "N042",
+      "word": "minus",
+      "what": "TSA divisor stays 3"
+    },
+    {
+      "t": 731.79,
+      "band": 3,
+      "line_id": "N042",
+      "word": "one",
+      "what": "BIA drops ≤0 both sides"
+    },
+    {
+      "t": 738.53,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Quick",
+      "what": "Exam Check (Dec 2025)"
+    },
+    {
+      "t": 742.53,
+      "band": 3,
+      "line_id": "N043",
+      "word": "many",
+      "what": "18% minus 15% = ?"
+    },
+    {
+      "t": 748.04,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Eighteen",
+      "what": "Highest beta − middle beta = ?"
+    },
+    {
+      "t": 753.41,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Eighteen",
+      "what": "Beta Spread Answer"
+    },
+    {
+      "t": 757.65,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Basel",
+      "what": "AMA · Advanced Measurement"
+    },
+    {
+      "t": 763.15,
+      "band": 3,
+      "line_id": "N045",
+      "word": "its",
+      "what": "Not Live"
+    },
+    {
+      "t": 769.15,
+      "band": 3,
+      "line_id": "N045a",
+      "word": "Two",
+      "what": "AMA Headline Numbers"
+    },
+    {
+      "t": 777.65,
+      "band": 3,
+      "line_id": "N045a",
+      "word": "and",
+      "what": "20% Cap"
+    },
+    {
+      "t": 782.5,
+      "band": 3,
+      "line_id": "N045a",
+      "word": "later",
+      "what": "Full AMA in Op Risk class"
+    },
+    {
+      "t": 787.17,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "What",
+      "what": "AMA · 4 Data Inputs"
+    },
+    {
+      "t": 787.67,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "into",
+      "what": "1. Internal loss data"
+    },
+    {
+      "t": 792.67,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "other",
+      "what": "2. External loss data"
+    },
+    {
+      "t": 797.17,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "its",
+      "what": "3. Scenario analysis"
+    },
+    {
+      "t": 801.67,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "how",
+      "what": "4. BEICF controls"
+    },
+    {
+      "t": 807.57,
+      "band": 3,
+      "line_id": "N045d",
+      "word": "And",
+      "what": "AMA Loss Cut-Off & Scope"
+    },
+    {
+      "t": 816.07,
+      "band": 3,
+      "line_id": "N045d",
+      "word": "rupees.",
+      "what": "Covered fully in Op Risk class"
+    },
+    {
+      "t": 817.2,
+      "band": 3,
+      "line_id": "N045d",
+      "word": "figure",
+      "what": "Asked in Dec 2026 exam"
+    },
+    {
+      "t": 820.7,
+      "band": 3,
+      "line_id": "N045d",
+      "word": "the",
+      "what": "1 Apr 2027: ₹1 lakh cut-off"
+    },
+    {
+      "t": 824.85,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "Back",
+      "what": "Odd One Out"
+    },
+    {
+      "t": 831.35,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "credit-risk",
+      "what": "F-IRB"
+    },
+    {
+      "t": 834.9,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "it",
+      "what": "F-IRB is Credit Risk"
+    },
+    {
+      "t": 839.51,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Now",
+      "what": "Coming 1 Apr 2027 · Basel III SA"
+    },
+    {
+      "t": 850.01,
+      "band": 3,
+      "line_id": "N046",
+      "word": "approach,",
+      "what": "No parallel run"
+    },
+    {
+      "t": 852.4,
+      "band": 3,
+      "line_id": "N046",
+      "word": "applies",
+      "what": "Commercial banks (no RRBs)"
+    },
+    {
+      "t": 861.21,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Instead",
+      "what": "Business Indicator (BI)"
+    },
+    {
+      "t": 870.21,
+      "band": 3,
+      "line_id": "N047",
+      "word": "services",
+      "what": "Interest · Services · Financial"
+    },
+    {
+      "t": 874.6,
+      "band": 3,
+      "line_id": "N047",
+      "word": "indicator",
+      "what": "Climbs 3 marginal slabs"
+    },
+    {
+      "t": 879.05,
+      "band": 3,
+      "line_id": "N048",
+      "word": "The",
+      "what": "RBI Rupee Slabs (1 Apr 2027)"
+    },
+    {
+      "t": 879.55,
+      "band": 3,
+      "line_id": "N048",
+      "word": "marginal",
+      "what": "≤ ₹8,000 cr → 12%"
+    },
+    {
+      "t": 884.55,
+      "band": 3,
+      "line_id": "N048",
+      "word": "the",
+      "what": "₹8,000 – ₹2,40,000 cr → 15%"
+    },
+    {
+      "t": 889.55,
+      "band": 3,
+      "line_id": "N048",
+      "word": "and",
+      "what": "> ₹2,40,000 cr → 18%"
+    },
+    {
+      "t": 894.53,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Test",
+      "what": "Marginal Slab Drill"
+    },
+    {
+      "t": 898.03,
+      "band": 3,
+      "line_id": "N049",
+      "word": "business",
+      "what": "8,000@12% + 2,000@15%"
+    },
+    {
+      "t": 901.1,
+      "band": 3,
+      "line_id": "N049",
+      "word": "is",
+      "what": "BIC = 8,000@12% + 2,000@15%"
+    },
+    {
+      "t": 903.18,
+      "band": 3,
+      "line_id": "N049",
+      "word": "The",
+      "what": "BI = ₹10,000 cr → Find BIC"
+    },
+    {
+      "t": 913.49,
+      "band": 3,
+      "line_id": "N050",
+      "word": "The",
+      "what": "BIC Solution"
+    },
+    {
+      "t": 921.99,
+      "band": 3,
+      "line_id": "N050",
+      "word": "pays",
+      "what": "Marginal staircase (like tax)"
+    },
+    {
+      "t": 927.3,
+      "band": 3,
+      "line_id": "N050",
+      "word": "one",
+      "what": "Total BIC = ₹1,260 cr"
+    },
+    {
+      "t": 930.69,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Next,",
+      "what": "Internal Loss Multiplier (ILM)"
+    },
+    {
+      "t": 939.19,
+      "band": 3,
+      "line_id": "N051",
+      "word": "the",
+      "what": "Higher losses → ILM > 1"
+    },
+    {
+      "t": 946.85,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "Smaller",
+      "what": "When ILM = 1"
+    },
+    {
+      "t": 954.35,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "business",
+      "what": "ILM = 1"
+    },
+    {
+      "t": 957.0,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "like",
+      "what": "Op RWA = ORC × 12.5"
+    },
+    {
+      "t": 962.95,
+      "band": 3,
+      "line_id": "N052",
+      "word": "For",
+      "what": "Exam Rule Cutoff"
+    },
+    {
+      "t": 970.45,
+      "band": 3,
+      "line_id": "N052",
+      "word": "active",
+      "what": "2027 SA is future footnote only"
+    },
+    {
+      "t": 977.43,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Quick",
+      "what": "Contrast Check 1 · TSA"
+    },
+    {
+      "t": 979.93,
+      "band": 3,
+      "line_id": "N053",
+      "word": "TSA,",
+      "what": "Lowest of 3-2-3 pattern"
+    },
+    {
+      "t": 983.28,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Twelve",
+      "what": "TSA beta for Retail Banking?"
+    },
+    {
+      "t": 987.61,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Twelve",
+      "what": "Contrast Check 2 · 2027 SA"
+    },
+    {
+      "t": 990.61,
+      "band": 3,
+      "line_id": "N054",
+      "word": "approach,",
+      "what": "Retail TSA = 12%"
+    },
+    {
+      "t": 994.61,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Twelve",
+      "what": "Slab rate on first ₹8,000 cr?"
+    },
+    {
+      "t": 1002.61,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Twelve",
+      "what": "Chapter 3 Recap"
+    },
+    {
+      "t": 1003.11,
+      "band": 3,
+      "line_id": "N055",
+      "word": "percent",
+      "what": "TSA: 8 lines · 18 / 15 / 12%"
+    },
+    {
+      "t": 1009.61,
+      "band": 3,
+      "line_id": "N055",
+      "word": "fifteen,",
+      "what": "AMA: 99.9% / 1-yr · 4 inputs"
+    },
+    {
+      "t": 1016.11,
+      "band": 3,
+      "line_id": "N055",
+      "word": "from",
+      "what": "2027 SA: BIC × ILM (≤₹8k=12%)"
+    },
+    {
+      "t": 1022.9,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Now",
+      "what": "Hold"
+    },
+    {
+      "t": 1024.23,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "Chapter 4 · Total RWA & Full CRAR"
+    },
+    {
+      "t": 1027.73,
+      "band": 3,
+      "line_id": "N056",
+      "word": "total",
+      "what": "Credit + Market + Operational"
+    },
+    {
+      "t": 1031.7,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Total",
+      "what": "Combine all 3 Pillar One risks"
+    },
+    {
+      "t": 1035.07,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Total",
+      "what": "Total RWA Formula"
+    },
+    {
+      "t": 1040.57,
+      "band": 3,
+      "line_id": "N057",
+      "word": "point",
+      "what": "Divisor for every capital ratio"
+    },
+    {
+      "t": 1045.57,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Watch",
+      "what": "Unit Conversion Trap"
+    },
+    {
+      "t": 1053.07,
+      "band": 3,
+      "line_id": "N058",
+      "word": "and",
+      "what": "Charge × 12.5"
+    },
+    {
+      "t": 1057.1,
+      "band": 3,
+      "line_id": "N058",
+      "word": "only",
+      "what": "Scale only Mkt & Op × 12.5"
+    },
+    {
+      "t": 1062.09,
+      "band": 3,
+      "line_id": "N058a",
+      "word": "So",
+      "what": "Read the Label Carefully"
+    },
+    {
+      "t": 1070.71,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Try",
+      "what": "Quick Build Drill"
+    },
+    {
+      "t": 1076.71,
+      "band": 3,
+      "line_id": "N059",
+      "word": "already",
+      "what": "Mkt & Op are charges"
+    },
+    {
+      "t": 1082.7,
+      "band": 3,
+      "line_id": "N059",
+      "word": "the",
+      "what": "Sum charges, then × 12.5"
+    },
+    {
+      "t": 1084.49,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Add",
+      "what": "Credit 5,000 · Mkt 20 · Op 40"
+    },
+    {
+      "t": 1094.81,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Add",
+      "what": "Quick Build Solution"
+    },
+    {
+      "t": 1100.81,
+      "band": 3,
+      "line_id": "N060",
+      "word": "point",
+      "what": "Sum charges first: 20+40 = 60"
+    },
+    {
+      "t": 1106.31,
+      "band": 3,
+      "line_id": "N060",
+      "word": "crore,",
+      "what": "5,000 + 750 = ₹5,750 cr"
+    },
+    {
+      "t": 1111.29,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Adding",
+      "what": "Calculator Shortcut"
+    },
+    {
+      "t": 1118.59,
+      "band": 3,
+      "line_id": "N062",
+      "word": "That",
+      "what": "Exam Signal · Dec 2025"
+    },
+    {
+      "t": 1123.09,
+      "band": 3,
+      "line_id": "N062",
+      "word": "sum",
+      "what": "Cr + 12.5(M+O)"
+    },
+    {
+      "t": 1128.35,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Now",
+      "what": "Minimum Ratios (ex-CCB)"
+    },
+    {
+      "t": 1132.85,
+      "band": 3,
+      "line_id": "N063",
+      "word": "common",
+      "what": "7.0%"
+    },
+    {
+      "t": 1137.35,
+      "band": 3,
+      "line_id": "N063",
+      "word": "One",
+      "what": "9.0%"
+    },
+    {
+      "t": 1141.85,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Add",
+      "what": "With 2.5% CCB (Full Marks)"
+    },
+    {
+      "t": 1145.85,
+      "band": 3,
+      "line_id": "N064",
+      "word": "in",
+      "what": "9.5%"
+    },
+    {
+      "t": 1149.35,
+      "band": 3,
+      "line_id": "N064",
+      "word": "percent,",
+      "what": "11.5%"
+    },
+    {
+      "t": 1153.07,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Quick",
+      "what": "Buffer Quality Check"
+    },
+    {
+      "t": 1155.57,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Tier",
+      "what": "Yes or No?"
+    },
+    {
+      "t": 1159.07,
+      "band": 3,
+      "line_id": "N065",
+      "word": "No,",
+      "what": "Can Tier 2 fill a CCB shortfall?"
+    },
+    {
+      "t": 1163.37,
+      "band": 3,
+      "line_id": "N066",
+      "word": "No,",
+      "what": "Shortfall Rule"
+    },
+    {
+      "t": 1166.5,
+      "band": 3,
+      "line_id": "N066",
+      "word": "whenever",
+      "what": "Gap ₹ = Missing % × RWA"
+    },
+    {
+      "t": 1173.89,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Credit",
+      "what": "Full Ratio Checklist"
+    },
+    {
+      "t": 1174.39,
+      "band": 3,
+      "line_id": "N067",
+      "word": "as",
+      "what": "1. Credit is already RWA"
+    },
+    {
+      "t": 1178.89,
+      "band": 3,
+      "line_id": "N067",
+      "word": "by",
+      "what": "2. Multiply Mkt + Op × 12.5"
+    },
+    {
+      "t": 1183.39,
+      "band": 3,
+      "line_id": "N067",
+      "word": "and",
+      "what": "3. Check CET1, Tier 1, CRAR"
+    },
+    {
+      "t": 1188.19,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Now",
+      "what": "Hold"
+    },
+    {
+      "t": 1189.43,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Now",
+      "what": "Year-End Bank · Given Data"
+    },
+    {
+      "t": 1198.43,
+      "band": 3,
+      "line_id": "N068",
+      "word": "already",
+      "what": "₹40 cr"
+    },
+    {
+      "t": 1207.43,
+      "band": 3,
+      "line_id": "N068",
+      "word": "hundred",
+      "what": "₹60 cr"
+    },
+    {
+      "t": 1215.2,
+      "band": 3,
+      "line_id": "N068",
+      "word": "solve",
+      "what": "Solve in 3 clean steps"
+    },
+    {
+      "t": 1217.0,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Step",
+      "what": "Hold"
+    },
+    {
+      "t": 1218.27,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Step",
+      "what": "Step 1 · Total RWA"
+    },
+    {
+      "t": 1222.77,
+      "band": 3,
+      "line_id": "N069",
+      "word": "seven",
+      "what": "Find Total RWA first"
+    },
+    {
+      "t": 1228.05,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Forty",
+      "what": "8,750 + 12.5 × (40 + 60) = ?"
+    },
+    {
+      "t": 1238.05,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Forty",
+      "what": "Step 1 Solution · Total RWA"
+    },
+    {
+      "t": 1244.55,
+      "band": 3,
+      "line_id": "N070",
+      "word": "thousand",
+      "what": "40 + 60 = ₹100 cr charges"
+    },
+    {
+      "t": 1250.05,
+      "band": 3,
+      "line_id": "N070",
+      "word": "and",
+      "what": "Total RWA = ₹10,000 cr"
+    },
+    {
+      "t": 1254.33,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Step",
+      "what": "Step 2 · Capital Ratios"
+    },
+    {
+      "t": 1259.83,
+      "band": 3,
+      "line_id": "N071",
+      "word": "of",
+      "what": "Divide each by ₹10,000 cr"
+    },
+    {
+      "t": 1268.09,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Common",
+      "what": "CET1 750 · AT1 150 · Tier 2 200"
+    },
+    {
+      "t": 1280.43,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Common",
+      "what": "Step 2 Solution · All 3 Ratios"
+    },
+    {
+      "t": 1286.43,
+      "band": 3,
+      "line_id": "N072",
+      "word": "seven",
+      "what": "9.00%"
+    },
+    {
+      "t": 1292.43,
+      "band": 3,
+      "line_id": "N072",
+      "word": "is",
+      "what": "11.00%"
+    },
+    {
+      "t": 1298.49,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Step",
+      "what": "Step 3 · Pass or Shortfall?"
+    },
+    {
+      "t": 1302.99,
+      "band": 3,
+      "line_id": "N073",
+      "word": "conservation",
+      "what": "Check both layers"
+    },
+    {
+      "t": 1304.7,
+      "band": 3,
+      "line_id": "N073",
+      "word": "it",
+      "what": "Gap in ₹ crore?"
+    },
+    {
+      "t": 1308.41,
+      "band": 3,
+      "line_id": "N073",
+      "word": "It",
+      "what": "Clears mins? Clears CCB? Gap ₹?"
+    },
+    {
+      "t": 1318.69,
+      "band": 3,
+      "line_id": "N074",
+      "word": "It",
+      "what": "Step 3 Verdict · Year-End Bank"
+    },
+    {
+      "t": 1319.19,
+      "band": 3,
+      "line_id": "N074",
+      "word": "all",
+      "what": "Mins (5.5 / 7 / 9%): ALL PASS"
+    },
+    {
+      "t": 1329.19,
+      "band": 3,
+      "line_id": "N074",
+      "word": "single",
+      "what": "CCB (8 / 9.5 / 11.5%): 0.5% SHORT"
+    },
+    {
+      "t": 1335.2,
+      "band": 3,
+      "line_id": "N074",
+      "word": "a",
+      "what": "0.5% × 10,000 = ₹50 cr"
+    },
+    {
+      "t": 1339.69,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Here",
+      "what": "Gap: 0.5% × 10,000 = ₹50 cr"
+    },
+    {
+      "t": 1347.69,
+      "band": 3,
+      "line_id": "N074",
+      "word": "than",
+      "what": "Fill with ₹50 cr CET1"
+    },
+    {
+      "t": 1354.39,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Don't",
+      "what": "Key Lesson"
+    },
+    {
+      "t": 1358.1,
+      "band": 3,
+      "line_id": "N075",
+      "word": "check",
+      "what": "Always check 11.5% CCB"
+    },
+    {
+      "t": 1361.1,
+      "band": 3,
+      "line_id": "N075",
+      "word": "a",
+      "what": "Fill CCB gap with CET1"
+    },
+    {
+      "t": 1364.99,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Now",
+      "what": "Exam Round · Q1 of 10"
+    },
+    {
+      "t": 1370.0,
+      "band": 3,
+      "line_id": "N076",
+      "word": "a",
+      "what": "Track your score /10"
+    },
+    {
+      "t": 1372.49,
+      "band": 3,
+      "line_id": "N076",
+      "word": "gross",
+      "what": "Drop zero year → n = ?"
+    },
+    {
+      "t": 1378.4,
+      "band": 3,
+      "line_id": "N076",
+      "word": "is",
+      "what": "BIA charge = ?"
+    },
+    {
+      "t": 1380.48,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Thirty-seven",
+      "what": "GI: 200, 0, 300 · Find BIA charge"
+    },
+    {
+      "t": 1390.73,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Thirty-seven",
+      "what": "Q1 Answer · Q2 of 10"
+    },
+    {
+      "t": 1399.73,
+      "band": 3,
+      "line_id": "N077",
+      "word": "then",
+      "what": "Q2: Single year GI ₹240 cr"
+    },
+    {
+      "t": 1401.3,
+      "band": 3,
+      "line_id": "N077",
+      "word": "question",
+      "what": "Q2: Commercial 240 × 15%"
+    },
+    {
+      "t": 1408.8,
+      "band": 3,
+      "line_id": "N077",
+      "word": "is",
+      "what": "Single-year charge = ?"
+    },
+    {
+      "t": 1410.18,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Thirty-six",
+      "what": "Q1: ₹37.5 cr | Q2: 240 × 15% = ?"
+    },
+    {
+      "t": 1418.43,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Thirty-six",
+      "what": "Q2 Answer · Q3 of 10"
+    },
+    {
+      "t": 1425.43,
+      "band": 3,
+      "line_id": "N078",
+      "word": "a",
+      "what": "Which TSA line?"
+    },
+    {
+      "t": 1429.0,
+      "band": 3,
+      "line_id": "N078",
+      "word": "TSA",
+      "what": "18%, 15%, or 12%?"
+    },
+    {
+      "t": 1432.8,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Commercial",
+      "what": "Q2: ₹36 cr | Q3: Project finance β?"
+    },
+    {
+      "t": 1439.09,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Commercial",
+      "what": "Q3 Answer · Q4 of 10"
+    },
+    {
+      "t": 1443.59,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Next,",
+      "what": "3 + 2 + 3 = ?"
+    },
+    {
+      "t": 1448.45,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Eight",
+      "what": "Q3: 15% | Q4: How many TSA lines?"
+    },
+    {
+      "t": 1453.69,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Eight",
+      "what": "Q4 Answer · Q5 of 10"
+    },
+    {
+      "t": 1457.19,
+      "band": 3,
+      "line_id": "N080",
+      "word": "AMA,",
+      "what": "1-yr horizon level"
+    },
+    {
+      "t": 1461.41,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Ninety-nine",
+      "what": "Q4: 8 lines | Q5: AMA confidence?"
+    },
+    {
+      "t": 1466.57,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Ninety-nine",
+      "what": "Q5 Answer · Q6 of 10"
+    },
+    {
+      "t": 1472.07,
+      "band": 3,
+      "line_id": "N081",
+      "word": "bank",
+      "what": "Include or exclude?"
+    },
+    {
+      "t": 1476.3,
+      "band": 3,
+      "line_id": "N081",
+      "word": "stay",
+      "what": "One-off payout in GI?"
+    },
+    {
+      "t": 1477.74,
+      "band": 3,
+      "line_id": "N081",
+      "word": "No,",
+      "what": "Q5: 99.9% | Q6: Ins. claim in GI?"
+    },
+    {
+      "t": 1482.95,
+      "band": 3,
+      "line_id": "N082",
+      "word": "No,",
+      "what": "Q6 Answer · Q7 of 10"
+    },
+    {
+      "t": 1489.45,
+      "band": 3,
+      "line_id": "N082",
+      "word": "one",
+      "what": "Floor & divisor?"
+    },
+    {
+      "t": 1494.5,
+      "band": 3,
+      "line_id": "N082",
+      "word": "does",
+      "what": "0 or dropped?"
+    },
+    {
+      "t": 1496.85,
+      "band": 3,
+      "line_id": "N082",
+      "word": "It",
+      "what": "Q6: No | Q7: TSA neg year total?"
+    },
+    {
+      "t": 1503.07,
+      "band": 3,
+      "line_id": "N083",
+      "word": "It",
+      "what": "Q7 Answer · Q8 of 10"
+    },
+    {
+      "t": 1508.07,
+      "band": 3,
+      "line_id": "N083",
+      "word": "eight:",
+      "what": "New Basel III name?"
+    },
+    {
+      "t": 1513.94,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Basel",
+      "what": "Q7: 0, ÷3 | Q8: 1 Apr 2027 method?"
+    },
+    {
+      "t": 1520.19,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Basel",
+      "what": "Q8 Answer · Q9 of 10"
+    },
+    {
+      "t": 1527.69,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Basel",
+      "what": "Not an Op Risk method"
+    },
+    {
+      "t": 1530.4,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Indicator,",
+      "what": "BIA · TSA · F-IRB · AMA"
+    },
+    {
+      "t": 1535.96,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Foundation",
+      "what": "Q8: Basel III SA | Q9: Odd one out?"
+    },
+    {
+      "t": 1542.21,
+      "band": 3,
+      "line_id": "N084a",
+      "word": "Foundation",
+      "what": "Q9 Answer · Q10 of 10"
+    },
+    {
+      "t": 1550.21,
+      "band": 3,
+      "line_id": "N084a",
+      "word": "corporate",
+      "what": "Find TSA line & charge"
+    },
+    {
+      "t": 1554.5,
+      "band": 3,
+      "line_id": "N084a",
+      "word": "business",
+      "what": "Line, beta & ₹ charge?"
+    },
+    {
+      "t": 1559.52,
+      "band": 3,
+      "line_id": "N084a",
+      "word": "Agency",
+      "what": "Q9: F-IRB | Q10: Escrow ₹160 cr"
+    },
+    {
+      "t": 1571.75,
+      "band": 3,
+      "line_id": "N084b",
+      "word": "Agency",
+      "what": "Q10 Answer & Score Check"
+    },
+    {
+      "t": 1576.1,
+      "band": 3,
+      "line_id": "N084b",
+      "word": "your",
+      "what": "Review any missed angle"
+    },
+    {
+      "t": 1582.67,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Close",
+      "what": "Close-Your-Notes Recall 1"
+    },
+    {
+      "t": 1585.67,
+      "band": 3,
+      "line_id": "N085",
+      "word": "operational",
+      "what": "Say it aloud first"
+    },
+    {
+      "t": 1588.73,
+      "band": 3,
+      "line_id": "N085",
+      "word": "People,",
+      "what": "Define Op Risk & Gross Income"
+    },
+    {
+      "t": 1592.87,
+      "band": 3,
+      "line_id": "N086",
+      "word": "People,",
+      "what": "Recall 1 Confirmed · Recall 2"
+    },
+    {
+      "t": 1600.37,
+      "band": 3,
+      "line_id": "N086",
+      "word": "out;",
+      "what": "Processes · people · systems"
+    },
+    {
+      "t": 1607.57,
+      "band": 3,
+      "line_id": "N086",
+      "word": "The",
+      "what": "State BIA formula & loss-yr rule"
+    },
+    {
+      "t": 1611.81,
+      "band": 3,
+      "line_id": "N087",
+      "word": "The",
+      "what": "Recall 2 Confirmed · Recall 3"
+    },
+    {
+      "t": 1617.81,
+      "band": 3,
+      "line_id": "N087",
+      "word": "zero",
+      "what": "15% · drop ≤0 from BOTH"
+    },
+    {
+      "t": 1624.36,
+      "band": 3,
+      "line_id": "N087",
+      "word": "TSA",
+      "what": "TSA betas & AMA confidence?"
+    },
+    {
+      "t": 1628.59,
+      "band": 3,
+      "line_id": "N088",
+      "word": "TSA",
+      "what": "Recall 3 Confirmed · Recall 4"
+    },
+    {
+      "t": 1637.59,
+      "band": 3,
+      "line_id": "N088",
+      "word": "from",
+      "what": "TSA 18/15/12 · AMA 99.9%"
+    },
+    {
+      "t": 1644.6,
+      "band": 3,
+      "line_id": "N088",
+      "word": "three",
+      "what": "3 buckets → 1 ratio"
+    },
+    {
+      "t": 1645.84,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Credit",
+      "what": "Full CRAR formula & ratio marks?"
+    },
+    {
+      "t": 1650.13,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Credit",
+      "what": "Complete Class Mind Map"
+    },
+    {
+      "t": 1650.63,
+      "band": 3,
+      "line_id": "N089",
+      "word": "RWA",
+      "what": "Credit: already RWA"
+    },
+    {
+      "t": 1654.63,
+      "band": 3,
+      "line_id": "N089",
+      "word": "charges",
+      "what": "Mkt & Op: Charge × 12.5"
+    },
+    {
+      "t": 1658.63,
+      "band": 3,
+      "line_id": "N089",
+      "word": "and",
+      "what": "Mins: 5.5 / 7.0 / 9.0%"
+    },
+    {
+      "t": 1661.63,
+      "band": 3,
+      "line_id": "N089",
+      "word": "a",
+      "what": "With CCB: 8.0 / 9.5 / 11.5%"
+    },
+    {
+      "t": 1663.87,
+      "band": 3,
+      "line_id": "N090",
+      "word": "So",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 1673.23,
+      "band": 3,
+      "line_id": "N091",
+      "word": "One",
+      "what": "Homework Sum"
+    },
+    {
+      "t": 1676.1,
+      "band": 3,
+      "line_id": "N091",
+      "word": "year-end",
+      "what": "Total cap ₹1,100 / RWA ₹10k"
+    },
+    {
+      "t": 1683.73,
+      "band": 3,
+      "line_id": "N091",
+      "word": "year",
+      "what": "CCB Gap"
+    },
+    {
+      "t": 1694.27,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Next",
+      "what": "Next Class Preview"
+    },
+    {
+      "t": 1704.91,
+      "band": 3,
+      "line_id": "N093",
+      "word": "All",
+      "what": "All 3 Risks · One Ratio"
+    },
+    {
+      "t": 1710.7,
+      "band": 3,
+      "line_id": "N093",
+      "word": "it",
+      "what": "OfficerOS"
+    }
+  ]
+}
