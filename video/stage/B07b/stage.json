@@ -1,0 +1,16 @@
+{
+  "id": "B07b",
+  "paper": "BFM",
+  "module": "B",
+  "title": "Operational-Risk Capital & Full CRAR",
+  "look": "room",
+  "audio": "BFM/B07b/stage/master.wav",
+  "script": "course/bfm/B/B07b/script_class.md",
+  "duration": 1716.575,
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "entry": "b07b_full.html",
+  "words": "data/b07b_words.json",
+  "beats": "data/b07b_beats.json"
+}

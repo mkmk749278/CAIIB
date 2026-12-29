@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>BFM B07b · Value at Risk (VaR), Back-Testing &amp; Stress Testing</title>
+  <style>
+    @font-face { font-family: "DM Sans"; src: url("fonts/DMSans.ttf") format("truetype"); font-weight: 100 1000; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1280px; height: 720px; overflow: hidden; background: #0F0D0B; }
+    svg#stage { display: block; width: 1280px; height: 720px; background: #0F0D0B; }
+  </style>
+</head>
+<body>
+  <svg id="stage" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+  <script src="room/tokens.js"></script>
+  <script src="room/calculator.js"></script>
+  <script src="room/countdown.js"></script>
+  <script src="room/caption.js"></script>
+  <script src="room/props.js"></script>
+  <script src="shared.js"></script>
+  <script src="data/b07b_captions.js"></script>
+  <script src="chapters/ch1.js"></script>
+  <script src="chapters/ch2.js"></script>
+  <script src="chapters/ch3.js"></script>
+  <script src="chapters/ch4.js"></script>
+  <script src="chapters/ch5.js"></script>
+  <script src="chapters/ch6.js"></script>
+  <script>
+    (function () {
+      const svg = document.getElementById('stage');
+      const scenes = []
+        .concat(window.B07b_CHAPTERS[1] || [])
+        .concat(window.B07b_CHAPTERS[2] || [])
+        .concat(window.B07b_CHAPTERS[3] || [])
+        .concat(window.B07b_CHAPTERS[4] || [])
+        .concat(window.B07b_CHAPTERS[5] || [])
+        .concat(window.B07b_CHAPTERS[6] || [])
+        .sort((a, b) => a.t0 - b.t0);
+
+      window.STAGE_DURATION = 2000.875;
+      window.STAGE_FPS = 30;
+      window.__SCENES__ = scenes;
+
+      function activeScene(t) {
+        let cur = scenes[0];
+        for (let i = 0; i < scenes.length; i++) {
+          if (t >= scenes[i].t0) cur = scenes[i];
+          else break;
+        }
+        return cur;
+      }
+
+      function renderAt(t) {
+        const sc = activeScene(t);
+        svg.innerHTML = window.B07bShared.renderScene(t, sc);
+      }
+
+      window.renderAt = renderAt;
+      window.setTime = renderAt;
+      renderAt(0.5);
+    })();
+  </script>
+</body>
+</html>
