@@ -1097,6 +1097,13 @@ full DRM $99 a month. DRM only if copying becomes a real loss: nothing stops a s
 
 **Order.** Preview with ten questions (done 2026-12-22) → full 100-question paper across all four modules, independently reviewed (done 2026-12-22) →
 web address and hosting (owner's go) → login, only once there is something to save across devices.
+
+**The app is a real Android app (owner, 29 Dec 2026: "not web app, also properly Android app, fully optimised, buttery smooth, next gen").** The main product is a native app (Kotlin, Jetpack Compose), not the web page in a wrapper: a
+wrapper stutters on cheap phones and cannot keep videos offline safely. The web app stays as the design model and as the page people try before installing. Content (classes, questions, cards) comes from the same data files, so nothing is
+written twice. "Smooth" is measured, not felt: start time, missed frames while scrolling and app size are tested on every build against a cheap phone's budget. Built and signed on GitHub runners; the signing key never in git.
+Order: 1. free BFM app (Today, Classes, Tests, Revise) as a test file on the owner's phone; 2. owner judges look and smoothness; 3. login and saved progress; 4. paid subjects with offline video; 5. Play Store.
+Check before step 5: Google's testing rule for newer personal Play accounts, and its rule on selling digital courses in an app.
+
 - **Whole-subject student review (28 Dec 2026, owner: "how does a student feel after the full subject… satisfaction, can he solve every previous question, mind maps, AI feel, script feel, live lecture, trust, in every aspect"; "start with BFM, all modules; if module A must change we update it for the app and later YouTube"):**
   every earlier review heard one class alone and passed lines that stand in nearly every class ("let us check three things from memory": 106 of 107 RBWM classes; "five from the paper": 92 of 147 PPB). `tools/research/student_review.py <subject>` cuts a subject into `STUDENT_<SUBJECT>_<module>_<part>` jobs
   (spoken words, pauses, map cues); one Gemini hears a whole module in order. Then: Claude mends (repeated lines first, each class in its own words), changed classes are heard again, and the other Gemini sits the past questions as an exam (`EXAM_…`), answering only from what was said. Order: BFM C, A (Gemini 1), B, D (Gemini 2); then RBWM, PPB, the rest.
