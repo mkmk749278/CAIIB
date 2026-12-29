@@ -1,0 +1,435 @@
+{
+  "lesson": "DR",
+  "beats": [
+    {
+      "t": 0.5,
+      "kind": "cards",
+      "note": "31 March · South Bank Closing"
+    },
+    {
+      "t": 31.54,
+      "kind": "cards",
+      "note": "Ten Tables · Your Turn"
+    },
+    {
+      "t": 40.06,
+      "kind": "question",
+      "note": "Table 1 · Form A vs Form B"
+    },
+    {
+      "t": 55.4,
+      "kind": "cards",
+      "note": "Forms A & B · Schedules"
+    },
+    {
+      "t": 63.36,
+      "kind": "cards",
+      "note": "Guarantee & Matured FD"
+    },
+    {
+      "t": 88.8,
+      "kind": "question",
+      "note": "Table 1 · Ind AS Status"
+    },
+    {
+      "t": 99.24,
+      "kind": "cards",
+      "note": "Ind AS · Deferred"
+    },
+    {
+      "t": 105.94,
+      "kind": "question",
+      "note": "Table 2 · ALCO"
+    },
+    {
+      "t": 125.2,
+      "kind": "cards",
+      "note": "Board vs ALCO"
+    },
+    {
+      "t": 134.14,
+      "kind": "question",
+      "note": "Transfer Pricing (FTP)"
+    },
+    {
+      "t": 157.14,
+      "kind": "cards",
+      "note": "Risk Split via FTP"
+    },
+    {
+      "t": 162.8,
+      "kind": "question",
+      "note": "Table 3 · Gold Loan"
+    },
+    {
+      "t": 181.82,
+      "kind": "cards",
+      "note": "Gold Loan · Safe Collaterals"
+    },
+    {
+      "t": 195.8,
+      "kind": "question",
+      "note": "Central Govt Guarantee"
+    },
+    {
+      "t": 207.54,
+      "kind": "cards",
+      "note": "Govt Guarantee Rules"
+    },
+    {
+      "t": 224.84,
+      "kind": "question",
+      "note": "Partial Overdue Payment"
+    },
+    {
+      "t": 237.88,
+      "kind": "cards",
+      "note": "Upgrade Rule"
+    },
+    {
+      "t": 245.06,
+      "kind": "question",
+      "note": "Table 4 · 0.25% Standard"
+    },
+    {
+      "t": 266.58,
+      "kind": "cards",
+      "note": "Standard Asset Rates"
+    },
+    {
+      "t": 275.26,
+      "kind": "question",
+      "note": "Sum · ₹100L Loan (18m)"
+    },
+    {
+      "t": 300.28,
+      "kind": "cards",
+      "note": "NPA Bucket · D1"
+    },
+    {
+      "t": 308.74,
+      "kind": "question",
+      "note": "D1 Provision Sum"
+    },
+    {
+      "t": 338.86,
+      "kind": "cards",
+      "note": "Answer · ₹55 Lakh"
+    },
+    {
+      "t": 346.3,
+      "kind": "cards",
+      "note": "Erosion Rule (<50%)"
+    },
+    {
+      "t": 355.02,
+      "kind": "question",
+      "note": "Table 5 · 70% PCR"
+    },
+    {
+      "t": 372.16,
+      "kind": "cards",
+      "note": "No 70% RBI Floor"
+    },
+    {
+      "t": 380.68,
+      "kind": "question",
+      "note": "IBC Max Timeline"
+    },
+    {
+      "t": 395.61,
+      "kind": "cards",
+      "note": "IBC Ceiling"
+    },
+    {
+      "t": 399.22,
+      "kind": "question",
+      "note": "Deduction Order"
+    },
+    {
+      "t": 417.56,
+      "kind": "list",
+      "note": "Exact Deduction Order"
+    },
+    {
+      "t": 423.08,
+      "kind": "question",
+      "note": "Table 6 · Gap −₹1,000 cr"
+    },
+    {
+      "t": 450.58,
+      "kind": "question",
+      "note": "Annual ΔNII Impact"
+    },
+    {
+      "t": 472.9,
+      "kind": "cards",
+      "note": "Answer · −₹15 cr"
+    },
+    {
+      "t": 478.16,
+      "kind": "question",
+      "note": "Same-Day Repricing"
+    },
+    {
+      "t": 500.52,
+      "kind": "cards",
+      "note": "Basis vs Yield Curve"
+    },
+    {
+      "t": 507.6,
+      "kind": "cards",
+      "note": "Embedded Option Risk"
+    },
+    {
+      "t": 522.18,
+      "kind": "cards",
+      "note": "Duration Gap Inputs"
+    },
+    {
+      "t": 537.7,
+      "kind": "question",
+      "note": "Duration Gap Sum"
+    },
+    {
+      "t": 571.84,
+      "kind": "cards",
+      "note": "Answer · DG = 1.80y"
+    },
+    {
+      "t": 580.68,
+      "kind": "question",
+      "note": "ΔMVE · +2% Shock"
+    },
+    {
+      "t": 603.08,
+      "kind": "cards",
+      "note": "Answer · −₹180 cr"
+    },
+    {
+      "t": 610.76,
+      "kind": "question",
+      "note": "EBLR Reset Ceiling"
+    },
+    {
+      "t": 630.04,
+      "kind": "cards",
+      "note": "EBLR vs MCLR Reset"
+    },
+    {
+      "t": 639.24,
+      "kind": "list",
+      "note": "Four Benchmarks in Order"
+    },
+    {
+      "t": 649.88,
+      "kind": "question",
+      "note": "Table 8 · Interest Rate Swap"
+    },
+    {
+      "t": 670.1,
+      "kind": "cards",
+      "note": "Swap Answer · Receive Fixed"
+    },
+    {
+      "t": 675.28,
+      "kind": "cards",
+      "note": "IRRBB Outlier Threshold"
+    },
+    {
+      "t": 697.1,
+      "kind": "question",
+      "note": "Table 9 · SFB PSL"
+    },
+    {
+      "t": 722.6,
+      "kind": "cards",
+      "note": "SFB PSL Target"
+    },
+    {
+      "t": 723.44,
+      "kind": "question",
+      "note": "Payments Bank Scope"
+    },
+    {
+      "t": 739.86,
+      "kind": "cards",
+      "note": "Payments Bank & Capital"
+    },
+    {
+      "t": 750.26,
+      "kind": "question",
+      "note": "School Loan PSL Cap"
+    },
+    {
+      "t": 766.005,
+      "kind": "cards",
+      "note": "Answer · Yes (₹8 cr Cap)"
+    },
+    {
+      "t": 769.22,
+      "kind": "list",
+      "note": "Table 10 · Three Metrics"
+    },
+    {
+      "t": 783.98,
+      "kind": "question",
+      "note": "RAROC Sum · ₹100 cr Loan"
+    },
+    {
+      "t": 834.86,
+      "kind": "cards",
+      "note": "Step 1 · Expected Loss"
+    },
+    {
+      "t": 841.552,
+      "kind": "cards",
+      "note": "Step 2 · RAROC = 20%"
+    },
+    {
+      "t": 848.18,
+      "kind": "question",
+      "note": "Hurdle Rate · 15%"
+    },
+    {
+      "t": 856.76,
+      "kind": "cards",
+      "note": "Approved · Venkat Signs"
+    },
+    {
+      "t": 872.76,
+      "kind": "question",
+      "note": "Profit vs Negative EVA"
+    },
+    {
+      "t": 882.02,
+      "kind": "cards",
+      "note": "Answer · Yes"
+    },
+    {
+      "t": 886.055,
+      "kind": "cards",
+      "note": "Rapid Fire · 10 Questions"
+    },
+    {
+      "t": 896.855,
+      "kind": "question",
+      "note": "Q1 · Copies to RBI"
+    },
+    {
+      "t": 908.955,
+      "kind": "cards",
+      "note": "A1 · 3 Copies, 3 Months"
+    },
+    {
+      "t": 913.855,
+      "kind": "question",
+      "note": "Q2 · Non-Banking Asset"
+    },
+    {
+      "t": 924.915,
+      "kind": "cards",
+      "note": "A2 · 7 Years"
+    },
+    {
+      "t": 926.395,
+      "kind": "question",
+      "note": "Q3 · Bills for Collection"
+    },
+    {
+      "t": 938.455,
+      "kind": "cards",
+      "note": "A3 · No Schedule"
+    },
+    {
+      "t": 941.975,
+      "kind": "question",
+      "note": "Q4 · Sub-Standard Ab Initio"
+    },
+    {
+      "t": 954.315,
+      "kind": "cards",
+      "note": "A4 · 25%"
+    },
+    {
+      "t": 955.417,
+      "kind": "question",
+      "note": "Q5 · Repeat Wilful Director"
+    },
+    {
+      "t": 972.335,
+      "kind": "cards",
+      "note": "A5 · 5% Provision"
+    },
+    {
+      "t": 975.315,
+      "kind": "question",
+      "note": "Q6 · Restructured Upgrade"
+    },
+    {
+      "t": 993.855,
+      "kind": "cards",
+      "note": "A6 · 10% Good · 20% Free"
+    },
+    {
+      "t": 998.175,
+      "kind": "question",
+      "note": "Q7 · IDRCL PSB Cap"
+    },
+    {
+      "t": 1009.055,
+      "kind": "cards",
+      "note": "A7 · Max 49%"
+    },
+    {
+      "t": 1010.955,
+      "kind": "question",
+      "note": "Q8 · RAROC vs RORAC"
+    },
+    {
+      "t": 1023.515,
+      "kind": "cards",
+      "note": "A8 · RAROC"
+    },
+    {
+      "t": 1026.995,
+      "kind": "question",
+      "note": "Q9 · NII vs MVE Run-Off"
+    },
+    {
+      "t": 1043.235,
+      "kind": "cards",
+      "note": "A9 · Income (NII) Test"
+    },
+    {
+      "t": 1048.755,
+      "kind": "question",
+      "note": "Q10 · Fraud Provision"
+    },
+    {
+      "t": 1059.915,
+      "kind": "cards",
+      "note": "A10 · No (Immediate)"
+    },
+    {
+      "t": 1063.035,
+      "kind": "question",
+      "note": "One Minute · 10 Branches"
+    },
+    {
+      "t": 1099.815,
+      "kind": "list",
+      "note": "Ten Branches · Module D"
+    },
+    {
+      "t": 1113.25,
+      "kind": "cards",
+      "note": "Midnight · BFM Complete"
+    },
+    {
+      "t": 1125.335,
+      "kind": "cards",
+      "note": "See You in the Next Class"
+    }
+  ]
+}
