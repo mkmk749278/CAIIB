@@ -1,0 +1,1720 @@
+{
+  "lesson": "C09",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Picture",
+      "what": "Mr. Iqbal · South Bank Client"
+    },
+    {
+      "t": 4.134,
+      "band": 3,
+      "line_id": "N001",
+      "word": "hundred",
+      "what": "Holding 100 Shares"
+    },
+    {
+      "t": 9.38,
+      "band": 3,
+      "line_id": "N001",
+      "word": "flat",
+      "what": "1-Month Goal Extra Income"
+    },
+    {
+      "t": 13.56,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Should",
+      "what": "Opening Puzzle · Mr. Iqbal"
+    },
+    {
+      "t": 20.42,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Keep",
+      "what": "Hold That Choice · Quick Recall"
+    },
+    {
+      "t": 23.78,
+      "band": 3,
+      "line_id": "N003",
+      "word": "quick",
+      "what": "Last Class 6×9 FRA Recall"
+    },
+    {
+      "t": 26.3,
+      "band": 3,
+      "line_id": "N003",
+      "word": "ten-crore",
+      "what": "Recall · Last Class (FRA)"
+    },
+    {
+      "t": 39.96,
+      "band": 3,
+      "line_id": "N004",
+      "word": "The",
+      "what": "Buyer pays seller (rates fell)"
+    },
+    {
+      "t": 46.3,
+      "band": 3,
+      "line_id": "N004",
+      "word": "ninety-nine",
+      "what": "Cheque = ₹99,369.22"
+    },
+    {
+      "t": 50.56,
+      "band": 3,
+      "line_id": "N005",
+      "word": "And",
+      "what": "Recall · Futures Contract"
+    },
+    {
+      "t": 60.02,
+      "band": 3,
+      "line_id": "N006",
+      "word": "An",
+      "what": "Obligation — both sides bound"
+    },
+    {
+      "t": 63.58,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Tonight's",
+      "what": "Options give one side a right"
+    },
+    {
+      "t": 66.36,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Calls,",
+      "what": "Today's Class · Options"
+    },
+    {
+      "t": 77.76,
+      "band": 3,
+      "line_id": "N008",
+      "word": "calls",
+      "what": "1 · Basics Calls, puts & European"
+    },
+    {
+      "t": 79.3,
+      "band": 3,
+      "line_id": "N008",
+      "word": "split",
+      "what": "2 · Pricing Moneyness & premium"
+    },
+    {
+      "t": 80.92,
+      "band": 3,
+      "line_id": "N008",
+      "word": "separate",
+      "what": "3 · Practice Payoff vs profit · Hedges"
+    },
+    {
+      "t": 85.86,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Start",
+      "what": "Option vs Forward / Future"
+    },
+    {
+      "t": 90.0,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Forwards",
+      "what": "Forward / Future Both Bound"
+    },
+    {
+      "t": 93.4,
+      "band": 3,
+      "line_id": "N014",
+      "word": "option",
+      "what": "Option Buyer Right Only"
+    },
+    {
+      "t": 97.48,
+      "band": 3,
+      "line_id": "N015",
+      "word": "seller,",
+      "what": "Seller (Writer) Obligation"
+    },
+    {
+      "t": 106.96,
+      "band": 3,
+      "line_id": "N016",
+      "word": "premium",
+      "what": "Pays upfront premium"
+    },
+    {
+      "t": 108.58,
+      "band": 3,
+      "line_id": "N017",
+      "word": "A",
+      "what": "Two Option Types"
+    },
+    {
+      "t": 114.04,
+      "band": 3,
+      "line_id": "N018",
+      "word": "A",
+      "what": "Put Option Right to SELL"
+    },
+    {
+      "t": 118.56,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Quick",
+      "what": "Quick Check · Direction"
+    },
+    {
+      "t": 129.18,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Buy",
+      "what": "Buy a Call — buy low at strike"
+    },
+    {
+      "t": 134.4,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Remember",
+      "what": "Option Payoff Asymmetry"
+    },
+    {
+      "t": 136.58,
+      "band": 3,
+      "line_id": "N021",
+      "word": "buyer",
+      "what": "Buyer (Long) Loss ≤ Prem"
+    },
+    {
+      "t": 139.64,
+      "band": 3,
+      "line_id": "N021",
+      "word": "seller",
+      "what": "Seller (Short) Gain ≤ Prem"
+    },
+    {
+      "t": 143.04,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Now",
+      "what": "Exercise Style · Not Geography"
+    },
+    {
+      "t": 146.1,
+      "band": 3,
+      "line_id": "N023",
+      "word": "European",
+      "what": "Myth Location?"
+    },
+    {
+      "t": 151.22,
+      "band": 3,
+      "line_id": "N024",
+      "word": "nothing",
+      "what": "Not geography!"
+    },
+    {
+      "t": 152.64,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Style",
+      "what": "European Expiry Only"
+    },
+    {
+      "t": 156.7,
+      "band": 3,
+      "line_id": "N025",
+      "word": "European",
+      "what": "Expiry day only"
+    },
+    {
+      "t": 160.7,
+      "band": 3,
+      "line_id": "N025",
+      "word": "American",
+      "what": "American Any Day"
+    },
+    {
+      "t": 163.92,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Which",
+      "what": "India's Exercise Style"
+    },
+    {
+      "t": 172.985,
+      "band": 3,
+      "line_id": "N028",
+      "word": "European.",
+      "what": "European style"
+    },
+    {
+      "t": 173.56,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Exchange",
+      "what": "Exchange FX, equity & RBI vanilla OTC"
+    },
+    {
+      "t": 184.46,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Seven",
+      "what": "India Exchange Currency Options"
+    },
+    {
+      "t": 187.304,
+      "band": 3,
+      "line_id": "N029",
+      "word": "thousand",
+      "what": "Lot Size 1,000"
+    },
+    {
+      "t": 192.62,
+      "band": 3,
+      "line_id": "N029",
+      "word": "premium",
+      "what": "Settlement In Rupees"
+    },
+    {
+      "t": 195.28,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Quick",
+      "what": "Check 1 · Option Basics"
+    },
+    {
+      "t": 205.68,
+      "band": 3,
+      "line_id": "N031",
+      "word": "The",
+      "what": "Option Seller (Writer)"
+    },
+    {
+      "t": 210.76,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Second:",
+      "what": "Check 2 · Option Basics"
+    },
+    {
+      "t": 220.52,
+      "band": 3,
+      "line_id": "N033",
+      "word": "No,",
+      "what": "No — European style (expiry only)"
+    },
+    {
+      "t": 227.0,
+      "band": 3,
+      "line_id": "N034",
+      "word": "So",
+      "what": "Chapter 1 · Key Takeaway"
+    },
+    {
+      "t": 227.36,
+      "band": 3,
+      "line_id": "N034",
+      "word": "buyer",
+      "what": "Buyer Right"
+    },
+    {
+      "t": 229.84,
+      "band": 3,
+      "line_id": "N034",
+      "word": "seller",
+      "what": "Seller Obligation"
+    },
+    {
+      "t": 231.9,
+      "band": 3,
+      "line_id": "N034",
+      "word": "India's",
+      "what": "India European"
+    },
+    {
+      "t": 234.62,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Now",
+      "what": "Recall · Seller's Ceiling"
+    },
+    {
+      "t": 245.08,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Only",
+      "what": "Upfront premium only"
+    },
+    {
+      "t": 247.92,
+      "band": 3,
+      "line_id": "N036",
+      "word": "compare",
+      "what": "Next: Spot vs Strike = Moneyness"
+    },
+    {
+      "t": 252.88,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Start",
+      "what": "Call Moneyness"
+    },
+    {
+      "t": 262.92,
+      "band": 3,
+      "line_id": "N038",
+      "word": "When",
+      "what": "Spot > Strike → ITM"
+    },
+    {
+      "t": 268.96,
+      "band": 3,
+      "line_id": "N038",
+      "word": "equal",
+      "what": "S = K → ATM  ·  S < K → OTM"
+    },
+    {
+      "t": 272.6,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Watch",
+      "what": "Put Moneyness · The Mirror Rule"
+    },
+    {
+      "t": 295.02,
+      "band": 3,
+      "line_id": "N041a",
+      "word": "Moneyness",
+      "what": "Two Classic Moneyness Traps"
+    },
+    {
+      "t": 302.72,
+      "band": 3,
+      "line_id": "N041b",
+      "word": "papers",
+      "what": "Trap 1 · Premium Distractor"
+    },
+    {
+      "t": 310.52,
+      "band": 3,
+      "line_id": "N041b",
+      "word": "distractor;",
+      "what": "Compare Spot vs Strike only"
+    },
+    {
+      "t": 315.48,
+      "band": 3,
+      "line_id": "N041c",
+      "word": "apart",
+      "what": "Trap 2 · ITM ≠ BE K + Prem"
+    },
+    {
+      "t": 317.22,
+      "band": 3,
+      "line_id": "N041c",
+      "word": "call",
+      "what": "ITM: S > K · BE: K + P"
+    },
+    {
+      "t": 324.62,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Now",
+      "what": "Option Premium = Two Blocks"
+    },
+    {
+      "t": 328.38,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Intrinsic",
+      "what": "Intrinsic Value (IV) ≥ ₹0"
+    },
+    {
+      "t": 329.74,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Time",
+      "what": "Time Value (TV) P − IV"
+    },
+    {
+      "t": 331.0,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Intrinsic",
+      "what": "Call: S−K · Put: K−S"
+    },
+    {
+      "t": 342.8,
+      "band": 3,
+      "line_id": "N045",
+      "word": "zero",
+      "what": "ATM & OTM → IV = 0"
+    },
+    {
+      "t": 347.3,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Time",
+      "what": "All ATM/OTM prem = TV"
+    },
+    {
+      "t": 353.72,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Quick",
+      "what": "Quick Sum 1 · Premium Split"
+    },
+    {
+      "t": 361.68,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Five",
+      "what": "IV = 525 − 510 = ₹15"
+    },
+    {
+      "t": 367.44,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Twenty-two",
+      "what": "TV = 22 − 15 = ₹7"
+    },
+    {
+      "t": 370.98,
+      "band": 3,
+      "line_id": "N048a",
+      "word": "Intrinsic",
+      "what": "Reverse Strike & Time Decay"
+    },
+    {
+      "t": 378.16,
+      "band": 3,
+      "line_id": "N048a",
+      "word": "Recent",
+      "what": "ITM Call K = S − IV"
+    },
+    {
+      "t": 382.38,
+      "band": 3,
+      "line_id": "N048b",
+      "word": "call",
+      "what": "Spot − IV"
+    },
+    {
+      "t": 387.2,
+      "band": 3,
+      "line_id": "N048b",
+      "word": "put",
+      "what": "ITM Put K = S + IV"
+    },
+    {
+      "t": 391.2,
+      "band": 3,
+      "line_id": "N049",
+      "word": "As",
+      "what": "Time Value 0 at Expiry"
+    },
+    {
+      "t": 397.08,
+      "band": 3,
+      "line_id": "N049",
+      "word": "highest",
+      "what": "Peak at ATM"
+    },
+    {
+      "t": 400.06,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Five",
+      "what": "5 Drivers of Option Premium"
+    },
+    {
+      "t": 402.48,
+      "band": 3,
+      "line_id": "N050",
+      "word": "spot,",
+      "what": "Spot ↑ Spot price"
+    },
+    {
+      "t": 403.06,
+      "band": 3,
+      "line_id": "N050",
+      "word": "strike,",
+      "what": "Strike ↑ Strike price"
+    },
+    {
+      "t": 404.0,
+      "band": 3,
+      "line_id": "N050",
+      "word": "time",
+      "what": "Time & Vol ↑ Vol lifts BOTH"
+    },
+    {
+      "t": 407.94,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Higher",
+      "what": "Rate ↑ Wider swings = higher prem"
+    },
+    {
+      "t": 416.04,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "The",
+      "what": "Driver directions:"
+    },
+    {
+      "t": 419.44,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "spot",
+      "what": "Call ↑ · Put ↓"
+    },
+    {
+      "t": 425.98,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "strike",
+      "what": "Call ↓ · Put ↑"
+    },
+    {
+      "t": 427.94,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "More",
+      "what": "Time lifts BOTH"
+    },
+    {
+      "t": 431.08,
+      "band": 3,
+      "line_id": "N051a",
+      "word": "interest",
+      "what": "Rate ↑: Call ↑ · Put ↓"
+    },
+    {
+      "t": 435.02,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Watch",
+      "what": "Trap · Forward vs Option"
+    },
+    {
+      "t": 446.1,
+      "band": 3,
+      "line_id": "N053",
+      "word": "No.",
+      "what": "No — not like a forward"
+    },
+    {
+      "t": 447.12,
+      "band": 3,
+      "line_id": "N053",
+      "word": "forward",
+      "what": "Prices strike, time & volatility"
+    },
+    {
+      "t": 456.0,
+      "band": 3,
+      "line_id": "N053a",
+      "word": "Old",
+      "what": "The Five Option Greeks"
+    },
+    {
+      "t": 459.78,
+      "band": 3,
+      "line_id": "N053a",
+      "word": "names",
+      "what": "Delta (Δ) 1 input moves → prem?"
+    },
+    {
+      "t": 465.6,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Delta:",
+      "what": "Per ₹1 spot move"
+    },
+    {
+      "t": 468.68,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Gamma:",
+      "what": "Gamma (Γ) Speed of Delta"
+    },
+    {
+      "t": 472.18,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Theta:",
+      "what": "Theta (Θ) 1-day time decay"
+    },
+    {
+      "t": 477.52,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Vega:",
+      "what": "Vega · Rho Vega = volatility"
+    },
+    {
+      "t": 479.86,
+      "band": 3,
+      "line_id": "N053b",
+      "word": "Rho:",
+      "what": "Vega = vol · Rho = rate"
+    },
+    {
+      "t": 482.1,
+      "band": 3,
+      "line_id": "N053c",
+      "word": "A",
+      "what": "Delta Check"
+    },
+    {
+      "t": 505.78,
+      "band": 3,
+      "line_id": "N053d",
+      "word": "Three",
+      "what": "₹3.00  (0.6 × ₹5)"
+    },
+    {
+      "t": 506.62,
+      "band": 3,
+      "line_id": "N053e",
+      "word": "There",
+      "what": "Put-Call Parity (Same K & Expiry)"
+    },
+    {
+      "t": 515.12,
+      "band": 3,
+      "line_id": "N053e",
+      "word": "parity.",
+      "what": "Left Side C + PV(K)"
+    },
+    {
+      "t": 518.74,
+      "band": 3,
+      "line_id": "N053e",
+      "word": "equals",
+      "what": "Right Side P + S"
+    },
+    {
+      "t": 521.26,
+      "band": 3,
+      "line_id": "N053f",
+      "word": "Try",
+      "what": "Worked Check · Put-Call Parity"
+    },
+    {
+      "t": 522.3,
+      "band": 3,
+      "line_id": "N053f",
+      "word": "call",
+      "what": "Call = ₹7"
+    },
+    {
+      "t": 524.24,
+      "band": 3,
+      "line_id": "N053f",
+      "word": "strike",
+      "what": "C = ₹7 · K = ₹105 (1 yr, 5%)"
+    },
+    {
+      "t": 529.44,
+      "band": 3,
+      "line_id": "N053f",
+      "word": "share",
+      "what": "C = ₹7 · K = ₹105 (5%) · S = ₹102 → Put?"
+    },
+    {
+      "t": 547.28,
+      "band": 3,
+      "line_id": "N053g",
+      "word": "First",
+      "what": "PV(K) = 105 ÷ 1.05 = ₹100"
+    },
+    {
+      "t": 553.739,
+      "band": 3,
+      "line_id": "N053g",
+      "word": "Seven",
+      "what": "C + PV(K) = 7 + 100 = ₹107"
+    },
+    {
+      "t": 557.0,
+      "band": 3,
+      "line_id": "N053g",
+      "word": "Take",
+      "what": "Put = 107 − 102 = ₹5"
+    },
+    {
+      "t": 560.74,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Quick",
+      "what": "Check 1 · Moneyness"
+    },
+    {
+      "t": 573.48,
+      "band": 3,
+      "line_id": "N055",
+      "word": "In-the-Money,",
+      "what": "ITM — S < K, IV = ₹20"
+    },
+    {
+      "t": 579.66,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Second:",
+      "what": "Check 2 · Intrinsic Value"
+    },
+    {
+      "t": 589.9,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Zero,",
+      "what": "₹0 — IV never below zero"
+    },
+    {
+      "t": 596.22,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Puts",
+      "what": "Chapter 2 · Key Takeaway"
+    },
+    {
+      "t": 597.78,
+      "band": 3,
+      "line_id": "N060",
+      "word": "intrinsic",
+      "what": "Intrinsic Floor = ₹0"
+    },
+    {
+      "t": 600.52,
+      "band": 3,
+      "line_id": "N060",
+      "word": "volatility",
+      "what": "Volatility ↑ Lifts Both"
+    },
+    {
+      "t": 603.78,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Before",
+      "what": "Recall · Expiry Day"
+    },
+    {
+      "t": 613.7,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Zero.",
+      "what": "Zero"
+    },
+    {
+      "t": 614.74,
+      "band": 3,
+      "line_id": "N062",
+      "word": "expiry",
+      "what": "Expiry payoff = intrinsic value"
+    },
+    {
+      "t": 618.72,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Now",
+      "what": "Gross Payoff vs Net Profit"
+    },
+    {
+      "t": 624.7,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Payoff",
+      "what": "Gross Payoff Ignores P"
+    },
+    {
+      "t": 627.32,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Buyer",
+      "what": "Buyer Net Payoff − P"
+    },
+    {
+      "t": 630.62,
+      "band": 3,
+      "line_id": "N064",
+      "word": "seller",
+      "what": "Seller Net P − Payoff"
+    },
+    {
+      "t": 633.62,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Picture",
+      "what": "Four Option Payoff Shapes"
+    },
+    {
+      "t": 646.12,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Long",
+      "what": "Long Call BE = K+P · Unlimited gain"
+    },
+    {
+      "t": 652.62,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Long",
+      "what": "Long Put BE = K−P · Max gain K−P"
+    },
+    {
+      "t": 661.36,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Short",
+      "what": "Short Call Gain ≤ P"
+    },
+    {
+      "t": 669.86,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "A",
+      "what": "Gain ≤ P · UNLIMITED loss"
+    },
+    {
+      "t": 672.46,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "put's",
+      "what": "Short Put Gain ≤ P · Max loss K−P"
+    },
+    {
+      "t": 676.6,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "Read",
+      "what": "Put Best Case & Forward vs Option"
+    },
+    {
+      "t": 680.8,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "seller's",
+      "what": "Buyer max = K − P"
+    },
+    {
+      "t": 688.56,
+      "band": 3,
+      "line_id": "N068c",
+      "word": "Sell",
+      "what": "Forward @ 77 −₹2 / $"
+    },
+    {
+      "t": 694.68,
+      "band": 3,
+      "line_id": "N068c",
+      "word": "Buy",
+      "what": "Put @ 77 Lapses"
+    },
+    {
+      "t": 700.849,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Sum",
+      "what": "Sum 2 · Importer USD-INR Call"
+    },
+    {
+      "t": 709.569,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Strike",
+      "what": "Contract Strike ₹84"
+    },
+    {
+      "t": 719.409,
+      "band": 3,
+      "line_id": "N071",
+      "word": "eighty-five",
+      "what": "FBIL Rate ₹85.20"
+    },
+    {
+      "t": 721.149,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Unit",
+      "what": "Sum 2 · Importer USD-INR Call"
+    },
+    {
+      "t": 727.469,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Net",
+      "what": "Net / $ = 1.20 − 0.60 = ₹0.60"
+    },
+    {
+      "t": 734.209,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Multiply",
+      "what": "0.60 × 10,000 = ₹6,000"
+    },
+    {
+      "t": 741.569,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Commonest",
+      "what": "Net = ₹6,000 (Trap: ₹12,000 gross)"
+    },
+    {
+      "t": 748.389,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "That's",
+      "what": "FX Hedges & Total Premium Trap"
+    },
+    {
+      "t": 753.089,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "exporter",
+      "what": "Exporter: USD Put"
+    },
+    {
+      "t": 756.609,
+      "band": 3,
+      "line_id": "N076b",
+      "word": "One",
+      "what": "Total Premium Trap Deduct Once"
+    },
+    {
+      "t": 768.769,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Sum",
+      "what": "Sum 3 · Long Put Net Profit"
+    },
+    {
+      "t": 779.629,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Pause",
+      "what": "Put · 100 sh · K=500 · P=18 · S=465 → Net?"
+    },
+    {
+      "t": 793.849,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Five",
+      "what": "Payoff = 500 − 465 = ₹35 / sh"
+    },
+    {
+      "t": 797.669,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Minus",
+      "what": "Net = (35 − 18) × 100 = ₹1,700"
+    },
+    {
+      "t": 803.969,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Your",
+      "what": "Sum 4 · Long Call Net Profit"
+    },
+    {
+      "t": 813.269,
+      "band": 3,
+      "line_id": "N079",
+      "word": "What",
+      "what": "Call · 100 sh · K=520 · P=14 · S=505 → Net?"
+    },
+    {
+      "t": 823.569,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Spot",
+      "what": "S (505) < K (520) → Call lapses!"
+    },
+    {
+      "t": 828.089,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Payoff",
+      "what": "Payoff = 0 · Net Loss = −₹1,400"
+    },
+    {
+      "t": 833.049,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Quick",
+      "what": "Check 1 · Payoffs"
+    },
+    {
+      "t": 843.649,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Eighty-six,",
+      "what": "₹86  (Strike − Premium)"
+    },
+    {
+      "t": 847.829,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Second:",
+      "what": "Check 2 · Unlimited Loss"
+    },
+    {
+      "t": 856.809,
+      "band": 3,
+      "line_id": "N085",
+      "word": "A",
+      "what": "Naked Short Call — no ceiling"
+    },
+    {
+      "t": 861.009,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Net",
+      "what": "Always deduct premium for net"
+    },
+    {
+      "t": 866.809,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Last",
+      "what": "Recall · OTM Expiry"
+    },
+    {
+      "t": 876.789,
+      "band": 3,
+      "line_id": "N088",
+      "word": "The",
+      "what": "The Seller keeps premium"
+    },
+    {
+      "t": 878.389,
+      "band": 3,
+      "line_id": "N088",
+      "word": "why",
+      "what": "Why pay premium vs free forward?"
+    },
+    {
+      "t": 882.789,
+      "band": 3,
+      "line_id": "N089",
+      "word": "A",
+      "what": "Forward locks · Option keeps upside"
+    },
+    {
+      "t": 889.629,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Two",
+      "what": "Two Core Hedging Strategies"
+    },
+    {
+      "t": 892.929,
+      "band": 3,
+      "line_id": "N090",
+      "word": "protective",
+      "what": "Protective Put Asset + Put"
+    },
+    {
+      "t": 896.349,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Like",
+      "what": "Caps loss · Keeps upside"
+    },
+    {
+      "t": 903.889,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Second,",
+      "what": "Covered Call Asset − Call"
+    },
+    {
+      "t": 909.709,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Iqbal",
+      "what": "Back to Mr. Iqbal"
+    },
+    {
+      "t": 911.429,
+      "band": 3,
+      "line_id": "N093",
+      "word": "If",
+      "what": "Mr. Iqbal: SELL A CALL!"
+    },
+    {
+      "t": 918.469,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Sum",
+      "what": "Sum 5 · Covered Call (Scenario A)"
+    },
+    {
+      "t": 928.409,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Scenario",
+      "what": "Jump → ₹540 +₹4,000"
+    },
+    {
+      "t": 931.909,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Stock",
+      "what": "Stock +₹40 / share"
+    },
+    {
+      "t": 935.029,
+      "band": 3,
+      "line_id": "N096",
+      "word": "On",
+      "what": "Short Call −₹500"
+    },
+    {
+      "t": 942.329,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Combined",
+      "what": "Sum 5 · Net Profit & Scenario B"
+    },
+    {
+      "t": 947.929,
+      "band": 3,
+      "line_id": "N097",
+      "word": "upside",
+      "what": "Cap = K − Cost + P"
+    },
+    {
+      "t": 952.129,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Scenario",
+      "what": "Scenario B ₹490"
+    },
+    {
+      "t": 955.489,
+      "band": 3,
+      "line_id": "N098",
+      "word": "stock",
+      "what": "−₹1,000 · +₹1,500"
+    },
+    {
+      "t": 961.369,
+      "band": 3,
+      "line_id": "N098a",
+      "word": "Net",
+      "what": "Net Profit +₹500"
+    },
+    {
+      "t": 967.749,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Now",
+      "what": "RBI · Vanilla vs Structured"
+    },
+    {
+      "t": 973.309,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Plain-vanilla",
+      "what": "Generic Euro call/put · IR cap/floor"
+    },
+    {
+      "t": 983.909,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Retail",
+      "what": "Retail: BUY-ONLY"
+    },
+    {
+      "t": 986.689,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "With",
+      "what": "IR Exception Interest-rate exception"
+    },
+    {
+      "t": 989.549,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "retail",
+      "what": "Buy cap + sell floor"
+    },
+    {
+      "t": 994.609,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "collar.",
+      "what": "Collar"
+    },
+    {
+      "t": 996.649,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "reverse",
+      "what": "Reverse Collar"
+    },
+    {
+      "t": 1002.089,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Anything",
+      "what": "Structured Options · Non-Retail"
+    },
+    {
+      "t": 1007.069,
+      "band": 3,
+      "line_id": "N101",
+      "word": "digital",
+      "what": "Digital Fixed"
+    },
+    {
+      "t": 1012.309,
+      "band": 3,
+      "line_id": "N101",
+      "word": "non-retail",
+      "what": "Non-Retail Only"
+    },
+    {
+      "t": 1017.029,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Leveraged",
+      "what": "Barred & Embedded Options"
+    },
+    {
+      "t": 1024.629,
+      "band": 3,
+      "line_id": "N102",
+      "word": "bonds",
+      "what": "Embedded Callable / Putable"
+    },
+    {
+      "t": 1033.749,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Quick",
+      "what": "Check 1 · Strategies"
+    },
+    {
+      "t": 1044.089,
+      "band": 3,
+      "line_id": "N104",
+      "word": "It",
+      "what": "Caps upside at strike"
+    },
+    {
+      "t": 1049.569,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Second:",
+      "what": "Check 2 · RBI Retail Rule"
+    },
+    {
+      "t": 1058.529,
+      "band": 3,
+      "line_id": "N106",
+      "word": "No.",
+      "what": "No"
+    },
+    {
+      "t": 1059.369,
+      "band": 3,
+      "line_id": "N106",
+      "word": "Writing",
+      "what": "Covered writing = non-retail"
+    },
+    {
+      "t": 1062.929,
+      "band": 3,
+      "line_id": "N106",
+      "word": "dollars,",
+      "what": "Retail USD = buy-only"
+    },
+    {
+      "t": 1066.629,
+      "band": 3,
+      "line_id": "N107",
+      "word": "Mixed",
+      "what": "Mixed Check · USD-INR Put"
+    },
+    {
+      "t": 1087.689,
+      "band": 3,
+      "line_id": "N109",
+      "word": "In-the-Money,",
+      "what": "ITM · Net ₹0 (1−1)"
+    },
+    {
+      "t": 1094.069,
+      "band": 3,
+      "line_id": "N109",
+      "word": "no",
+      "what": "No early exercise (European)"
+    },
+    {
+      "t": 1097.609,
+      "band": 3,
+      "line_id": "N109a",
+      "word": "Now",
+      "what": "Exam Case · South Bank Clients"
+    },
+    {
+      "t": 1101.849,
+      "band": 3,
+      "line_id": "N109a",
+      "word": "South",
+      "what": "Client A · Importer £20,000 Call"
+    },
+    {
+      "t": 1113.049,
+      "band": 3,
+      "line_id": "N109b",
+      "word": "Client",
+      "what": "Client B · Exporter $15,000 Put"
+    },
+    {
+      "t": 1126.442,
+      "band": 3,
+      "line_id": "N109b",
+      "word": "hundred",
+      "what": "Expiry FBIL = ₹110.60"
+    },
+    {
+      "t": 1128.889,
+      "band": 3,
+      "line_id": "N109b",
+      "word": "eighty-five",
+      "what": "Expiry FBIL = ₹85.20"
+    },
+    {
+      "t": 1130.749,
+      "band": 3,
+      "line_id": "N109c",
+      "word": "Step",
+      "what": "Case Step 1 · Client A Call"
+    },
+    {
+      "t": 1140.649,
+      "band": 3,
+      "line_id": "N109d",
+      "word": "In",
+      "what": "ITM (110.60 > 108.50)"
+    },
+    {
+      "t": 1143.389,
+      "band": 3,
+      "line_id": "N109d",
+      "word": "Breakeven",
+      "what": "BE = 108.50 + 1.25 = ₹109.75"
+    },
+    {
+      "t": 1149.749,
+      "band": 3,
+      "line_id": "N109e",
+      "word": "Step",
+      "what": "Case Step 2 · Client A Net Profit"
+    },
+    {
+      "t": 1165.269,
+      "band": 3,
+      "line_id": "N109f",
+      "word": "One",
+      "what": "Payoff = 110.60 − 108.50 = ₹2.10"
+    },
+    {
+      "t": 1169.969,
+      "band": 3,
+      "line_id": "N109f",
+      "word": "less",
+      "what": "Net / £ = 2.10 − 1.25 = ₹0.85"
+    },
+    {
+      "t": 1175.369,
+      "band": 3,
+      "line_id": "N109f",
+      "word": "seventeen",
+      "what": "0.85 × 20,000 = ₹17,000"
+    },
+    {
+      "t": 1177.249,
+      "band": 3,
+      "line_id": "N109f",
+      "word": "writer",
+      "what": "Buyer +₹17,000 · Writer −₹17,000"
+    },
+    {
+      "t": 1179.349,
+      "band": 3,
+      "line_id": "N109g",
+      "word": "Step",
+      "what": "Case Step 3 · Client B Net Profit"
+    },
+    {
+      "t": 1190.769,
+      "band": 3,
+      "line_id": "N109g",
+      "word": "What",
+      "what": "$15k Put · K=86.40 · S=85.20 · P=₹12k → ?"
+    },
+    {
+      "t": 1205.009,
+      "band": 3,
+      "line_id": "N109h",
+      "word": "Eighty-six",
+      "what": "Gross = (86.40 − 85.20) × 15k = ₹18,000"
+    },
+    {
+      "t": 1212.369,
+      "band": 3,
+      "line_id": "N109h",
+      "word": "Take",
+      "what": "Net = 18,000 − 12,000 = ₹6,000"
+    },
+    {
+      "t": 1216.549,
+      "band": 3,
+      "line_id": "N109i",
+      "word": "Step",
+      "what": "Case Step 4 · If USD = ₹87.10"
+    },
+    {
+      "t": 1227.409,
+      "band": 3,
+      "line_id": "N109j",
+      "word": "Only",
+      "what": "Only ₹12,000 premium — lapses"
+    },
+    {
+      "t": 1231.729,
+      "band": 3,
+      "line_id": "N109j",
+      "word": "forward",
+      "what": "Forward loses ₹0.70 / $"
+    },
+    {
+      "t": 1236.789,
+      "band": 3,
+      "line_id": "N109k",
+      "word": "Five",
+      "what": "Exam Q1 · 3 Statements"
+    },
+    {
+      "t": 1263.714,
+      "band": 3,
+      "line_id": "N109l",
+      "word": "One",
+      "what": "1 and 2 are correct"
+    },
+    {
+      "t": 1265.129,
+      "band": 3,
+      "line_id": "N109l",
+      "word": "buyer",
+      "what": "Buyer max loss = ₹50 premium"
+    },
+    {
+      "t": 1268.289,
+      "band": 3,
+      "line_id": "N109m",
+      "word": "Question",
+      "what": "Exam Q2 · Reverse Strike"
+    },
+    {
+      "t": 1276.249,
+      "band": 3,
+      "line_id": "N109m",
+      "word": "What",
+      "what": "What is the Strike (K)?"
+    },
+    {
+      "t": 1286.989,
+      "band": 3,
+      "line_id": "N109n",
+      "word": "Ninety",
+      "what": "K = 92.40 − 1.65 = ₹90.75"
+    },
+    {
+      "t": 1291.449,
+      "band": 3,
+      "line_id": "N109o",
+      "word": "Question",
+      "what": "Exam Q3 · False Statement"
+    },
+    {
+      "t": 1316.329,
+      "band": 3,
+      "line_id": "N109p",
+      "word": "The",
+      "what": "Statement 3 is FALSE"
+    },
+    {
+      "t": 1317.409,
+      "band": 3,
+      "line_id": "N109p",
+      "word": "Moneyness",
+      "what": "Only Spot vs Strike decides"
+    },
+    {
+      "t": 1321.249,
+      "band": 3,
+      "line_id": "N109q",
+      "word": "Question",
+      "what": "Exam Q4 · Put Max Profit"
+    },
+    {
+      "t": 1336.119,
+      "band": 3,
+      "line_id": "N109r",
+      "word": "The",
+      "what": "Buyer max = ₹378 (at S=0)"
+    },
+    {
+      "t": 1340.589,
+      "band": 3,
+      "line_id": "N109r",
+      "word": "seller,",
+      "what": "Seller max = ₹22 (premium)"
+    },
+    {
+      "t": 1343.349,
+      "band": 3,
+      "line_id": "N109s",
+      "word": "Question",
+      "what": "Exam Q5 · Total Premium"
+    },
+    {
+      "t": 1353.069,
+      "band": 3,
+      "line_id": "N109s",
+      "word": "Expiry",
+      "what": "Call · 200 sh · K=310 · P=₹2,600 · S=332"
+    },
+    {
+      "t": 1355.929,
+      "band": 3,
+      "line_id": "N109s",
+      "word": "Pause",
+      "what": "200 sh Call · K=310 · P=₹2.6k · S=332 → ?"
+    },
+    {
+      "t": 1372.249,
+      "band": 3,
+      "line_id": "N109t",
+      "word": "One",
+      "what": "Gross = (332 − 310) × 200 = ₹4,400"
+    },
+    {
+      "t": 1377.969,
+      "band": 3,
+      "line_id": "N109t",
+      "word": "less",
+      "what": "Net = 4,400 − 2,600 = ₹1,800"
+    },
+    {
+      "t": 1380.109,
+      "band": 3,
+      "line_id": "N110",
+      "word": "We",
+      "what": "Full Class · Four Steps"
+    },
+    {
+      "t": 1388.769,
+      "band": 3,
+      "line_id": "N110a",
+      "word": "One:",
+      "what": "1 · Basics Calls, Puts, Euro"
+    },
+    {
+      "t": 1391.629,
+      "band": 3,
+      "line_id": "N110a",
+      "word": "Two:",
+      "what": "2 · Pricing Moneyness & Prem"
+    },
+    {
+      "t": 1394.389,
+      "band": 3,
+      "line_id": "N110a",
+      "word": "Three:",
+      "what": "3 · Payoffs Payoff vs Net"
+    },
+    {
+      "t": 1396.669,
+      "band": 3,
+      "line_id": "N110a",
+      "word": "Four:",
+      "what": "4 · Hedges Strategies & RBI"
+    },
+    {
+      "t": 1401.729,
+      "band": 3,
+      "line_id": "N111",
+      "word": "Calls",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 1404.209,
+      "band": 3,
+      "line_id": "N111",
+      "word": "payoffs,",
+      "what": "Payoffs Deduct P"
+    },
+    {
+      "t": 1406.049,
+      "band": 3,
+      "line_id": "N111",
+      "word": "vanilla",
+      "what": "RBI Rule Vanilla"
+    },
+    {
+      "t": 1408.609,
+      "band": 3,
+      "line_id": "N111",
+      "word": "whole",
+      "what": "Whole exam page"
+    },
+    {
+      "t": 1410.789,
+      "band": 3,
+      "line_id": "N112",
+      "word": "One",
+      "what": "Practice Sum · Homework"
+    },
+    {
+      "t": 1413.229,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Iqbal",
+      "what": "Mr. Iqbal's Protective Put 100 Shares"
+    },
+    {
+      "t": 1420.849,
+      "band": 3,
+      "line_id": "N112a",
+      "word": "Work",
+      "what": "If S = ₹450 → Net result?"
+    },
+    {
+      "t": 1441.109,
+      "band": 3,
+      "line_id": "N114",
+      "word": "Do",
+      "what": "Before Next Class"
+    },
+    {
+      "t": 1443.149,
+      "band": 3,
+      "line_id": "N114",
+      "word": "Iqbal",
+      "what": "Scene"
+    }
+  ]
+}
