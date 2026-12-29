@@ -1,0 +1,1713 @@
+{
+  "lesson": "B13b",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "It",
+      "what": "+ USD"
+    },
+    {
+      "t": 8.72,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Mumbai",
+      "what": "− INR"
+    },
+    {
+      "t": 10.38,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Can",
+      "what": "Dubai USD vs Mumbai INR"
+    },
+    {
+      "t": 11.88,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Dubai",
+      "what": "Yes — same bank"
+    },
+    {
+      "t": 14.74,
+      "band": 3,
+      "line_id": "N002",
+      "word": "liquidity",
+      "what": "No — separate tanks"
+    },
+    {
+      "t": 20.62,
+      "band": 3,
+      "line_id": "N003",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 21.56,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Each",
+      "what": "No Netting"
+    },
+    {
+      "t": 29.72,
+      "band": 3,
+      "line_id": "N003",
+      "word": "freeze",
+      "what": "FX Freezes"
+    },
+    {
+      "t": 31.5,
+      "band": 3,
+      "line_id": "N004",
+      "word": "First,",
+      "what": "Homework · Stress Horizons"
+    },
+    {
+      "t": 32.94,
+      "band": 3,
+      "line_id": "N004",
+      "word": "How",
+      "what": "Min horizon: bank-specific vs market / combined?"
+    },
+    {
+      "t": 45.72,
+      "band": 3,
+      "line_id": "N004a",
+      "word": "At",
+      "what": "Bank-specific: ≥ 5 business days"
+    },
+    {
+      "t": 50.74,
+      "band": 3,
+      "line_id": "N004a",
+      "word": "month",
+      "what": "Market / Combined: ≥ 1 calendar month"
+    },
+    {
+      "t": 54.26,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Today",
+      "what": "Today's Five RBI Blocks"
+    },
+    {
+      "t": 57.64,
+      "band": 3,
+      "line_id": "N005",
+      "word": "seven",
+      "what": "1. Seven Ratios"
+    },
+    {
+      "t": 59.26,
+      "band": 3,
+      "line_id": "N005",
+      "word": "inter-bank",
+      "what": "2. Inter-Bank Cap"
+    },
+    {
+      "t": 60.56,
+      "band": 3,
+      "line_id": "N005",
+      "word": "maturity",
+      "what": "3. SLS Ladder"
+    },
+    {
+      "t": 62.48,
+      "band": 3,
+      "line_id": "N005",
+      "word": "overseas",
+      "what": "4. Overseas FX"
+    },
+    {
+      "t": 64.78,
+      "band": 3,
+      "line_id": "N005",
+      "word": "five",
+      "what": "5. Five Returns"
+    },
+    {
+      "t": 66.36,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Keep",
+      "what": "Direction Trap to Avoid"
+    },
+    {
+      "t": 70.5,
+      "band": 3,
+      "line_id": "N008",
+      "word": "high",
+      "what": "High = Liquid?"
+    },
+    {
+      "t": 73.78,
+      "band": 3,
+      "line_id": "N008",
+      "word": "less",
+      "what": "Less Liquid"
+    },
+    {
+      "t": 80.2,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Start",
+      "what": "Snapshots"
+    },
+    {
+      "t": 87.24,
+      "band": 3,
+      "line_id": "N009",
+      "word": "comparing",
+      "what": "Funds vs Book"
+    },
+    {
+      "t": 90.68,
+      "band": 3,
+      "line_id": "N010",
+      "word": "First,",
+      "what": "Two Key Definitions First"
+    },
+    {
+      "t": 93.12,
+      "band": 3,
+      "line_id": "N010",
+      "word": "volatile",
+      "what": "Hot Money"
+    },
+    {
+      "t": 101.04,
+      "band": 3,
+      "line_id": "N010",
+      "word": "temporary",
+      "what": "Quick Cash"
+    },
+    {
+      "t": 110.16,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "Ratio",
+      "what": "Ratio 1 · Volatile Dependence"
+    },
+    {
+      "t": 113.64,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "volatile",
+      "what": "(VL−TA)÷(EA−TA)"
+    },
+    {
+      "t": 120.64,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "Lower",
+      "what": "Lower = Safer"
+    },
+    {
+      "t": 127.1,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Ratio",
+      "what": "Core ÷ Total"
+    },
+    {
+      "t": 134.84,
+      "band": 3,
+      "line_id": "N011",
+      "word": "higher",
+      "what": "Higher = Safer"
+    },
+    {
+      "t": 138.44,
+      "band": 3,
+      "line_id": "N011a",
+      "word": "RBI's",
+      "what": "The 50% Reference Benchmark"
+    },
+    {
+      "t": 144.36,
+      "band": 3,
+      "line_id": "N011a",
+      "word": "fifty",
+      "what": "50%"
+    },
+    {
+      "t": 147.54,
+      "band": 3,
+      "line_id": "N011a",
+      "word": "Today's",
+      "what": "Board Limit"
+    },
+    {
+      "t": 158.68,
+      "band": 3,
+      "line_id": "N011b",
+      "word": "Put",
+      "what": "Core Deposit Benchmark · Example"
+    },
+    {
+      "t": 160.92,
+      "band": 3,
+      "line_id": "N011b",
+      "word": "six",
+      "what": "60% ✓"
+    },
+    {
+      "t": 170.94,
+      "band": 3,
+      "line_id": "N011b",
+      "word": "four",
+      "what": "42% !"
+    },
+    {
+      "t": 178.02,
+      "band": 3,
+      "line_id": "N011c",
+      "word": "That",
+      "what": "Dec 2024"
+    },
+    {
+      "t": 184.7,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Ratio",
+      "what": "Illiquid Book"
+    },
+    {
+      "t": 195.0,
+      "band": 3,
+      "line_id": "N012",
+      "word": "fixed",
+      "what": "Lower = Safer"
+    },
+    {
+      "t": 199.66,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Ratio",
+      "what": "Illiq ÷ Core"
+    },
+    {
+      "t": 206.56,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Again,",
+      "what": "Lower = Safer"
+    },
+    {
+      "t": 209.06,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Ratios",
+      "what": "Ratios 5 & 6 · Liquid Cushion"
+    },
+    {
+      "t": 213.86,
+      "band": 3,
+      "line_id": "N014",
+      "word": "total",
+      "what": "Temp ÷ Assets"
+    },
+    {
+      "t": 216.84,
+      "band": 3,
+      "line_id": "N014",
+      "word": "volatile",
+      "what": "Temp ÷ Vol"
+    },
+    {
+      "t": 218.66,
+      "band": 3,
+      "line_id": "N014",
+      "word": "both,",
+      "what": "Both: higher = safer"
+    },
+    {
+      "t": 221.22,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Watch",
+      "what": "Ratio 6 · The 1.0 Red Line"
+    },
+    {
+      "t": 226.78,
+      "band": 3,
+      "line_id": "N015",
+      "word": "below",
+      "what": "Red Flag"
+    },
+    {
+      "t": 236.84,
+      "band": 3,
+      "line_id": "N015a",
+      "word": "Exam",
+      "what": "Direction Flip"
+    },
+    {
+      "t": 247.04,
+      "band": 3,
+      "line_id": "N016",
+      "word": "There",
+      "what": "Cash vs NIM"
+    },
+    {
+      "t": 258.48,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Ratio",
+      "what": "Vol ÷ Assets"
+    },
+    {
+      "t": 264.36,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Let",
+      "what": "₹1,000 cr"
+    },
+    {
+      "t": 275.48,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Core",
+      "what": "60% ✓"
+    },
+    {
+      "t": 281.44,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Temporary",
+      "what": "0.80 ✗"
+    },
+    {
+      "t": 292.44,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Alongside",
+      "what": "Domestic Inter-Bank Cap"
+    },
+    {
+      "t": 299.0,
+      "band": 3,
+      "line_id": "N020",
+      "word": "two",
+      "what": "200% NW"
+    },
+    {
+      "t": 312.96,
+      "band": 3,
+      "line_id": "N021",
+      "word": "three",
+      "what": "300% NW"
+    },
+    {
+      "t": 314.98,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Two",
+      "what": "Excluded From IBL Ceiling"
+    },
+    {
+      "t": 320.92,
+      "band": 3,
+      "line_id": "N022",
+      "word": "TREPS,",
+      "what": "TREPS"
+    },
+    {
+      "t": 326.9,
+      "band": 3,
+      "line_id": "N022",
+      "word": "NABARD",
+      "what": "NABARD/SIDBI"
+    },
+    {
+      "t": 328.18,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Quick",
+      "what": "Quick Check · Core Deposits"
+    },
+    {
+      "t": 333.4,
+      "band": 3,
+      "line_id": "N023",
+      "word": "higher",
+      "what": "Higher is safer"
+    },
+    {
+      "t": 334.26,
+      "band": 3,
+      "line_id": "N023",
+      "word": "lower?",
+      "what": "Lower is safer"
+    },
+    {
+      "t": 339.115,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Higher",
+      "what": "Higher is safer"
+    },
+    {
+      "t": 342.64,
+      "band": 3,
+      "line_id": "N024",
+      "word": "remember",
+      "what": "Sticky Base"
+    },
+    {
+      "t": 348.36,
+      "band": 3,
+      "line_id": "N025a",
+      "word": "One",
+      "what": "Quick Check · Cover = 0.75"
+    },
+    {
+      "t": 356.68,
+      "band": 3,
+      "line_id": "N025a",
+      "word": "strong",
+      "what": "Strong cover"
+    },
+    {
+      "t": 357.56,
+      "band": 3,
+      "line_id": "N025a",
+      "word": "strained?",
+      "what": "Strained (< 1.0)"
+    },
+    {
+      "t": 362.74,
+      "band": 3,
+      "line_id": "N025b",
+      "word": "Strained,",
+      "what": "Strained"
+    },
+    {
+      "t": 370.82,
+      "band": 3,
+      "line_id": "N025c",
+      "word": "Core",
+      "what": "Direction"
+    },
+    {
+      "t": 375.2,
+      "band": 3,
+      "line_id": "N025c",
+      "word": "Cover",
+      "what": "Red Line"
+    },
+    {
+      "t": 376.92,
+      "band": 3,
+      "line_id": "N025c",
+      "word": "Inter-bank",
+      "what": "IBL Cap"
+    },
+    {
+      "t": 384.18,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Before",
+      "what": "Recall · Two IBL Exclusions"
+    },
+    {
+      "t": 397.33,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Collateralised",
+      "what": "Collateralised TREPS + NABARD / SIDBI refinance"
+    },
+    {
+      "t": 402.28,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Next",
+      "what": "Rupee Ladder"
+    },
+    {
+      "t": 411.6,
+      "band": 3,
+      "line_id": "N028a",
+      "word": "Picture",
+      "what": "In − Out"
+    },
+    {
+      "t": 422.14,
+      "band": 3,
+      "line_id": "N028a",
+      "word": "computes",
+      "what": "Cumulative"
+    },
+    {
+      "t": 430.14,
+      "band": 3,
+      "line_id": "N028b",
+      "word": "That",
+      "what": "Spot Crunch"
+    },
+    {
+      "t": 441.02,
+      "band": 3,
+      "line_id": "N028c",
+      "word": "For",
+      "what": "−₹50 cr"
+    },
+    {
+      "t": 452.62,
+      "band": 3,
+      "line_id": "N028d",
+      "word": "Maturity",
+      "what": "Jun & Dec 2026"
+    },
+    {
+      "t": 461.56,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Two",
+      "what": "Two Ladder Slotting Rules"
+    },
+    {
+      "t": 468.44,
+      "band": 3,
+      "line_id": "N029",
+      "word": "behavioural",
+      "what": "CASA Study"
+    },
+    {
+      "t": 473.92,
+      "band": 3,
+      "line_id": "N029",
+      "word": "haircuts,",
+      "what": "After Haircut"
+    },
+    {
+      "t": 480.12,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "An",
+      "what": "Old Reference Splits · CASA"
+    },
+    {
+      "t": 485.04,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "Savings",
+      "what": "10% / 90%"
+    },
+    {
+      "t": 489.26,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "Current",
+      "what": "15% / 85%"
+    },
+    {
+      "t": 497.42,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "fourteen",
+      "what": "≤14d / 1–3y"
+    },
+    {
+      "t": 502.0,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "Today",
+      "what": "Own Study"
+    },
+    {
+      "t": 505.88,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "old",
+      "what": "Use If Given"
+    },
+    {
+      "t": 510.12,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Across",
+      "what": "Four Cumulative Mismatch Caps"
+    },
+    {
+      "t": 522.6,
+      "band": 3,
+      "line_id": "N031",
+      "word": "five:",
+      "what": "Next Day"
+    },
+    {
+      "t": 525.26,
+      "band": 3,
+      "line_id": "N031",
+      "word": "ten",
+      "what": "2–7 Days"
+    },
+    {
+      "t": 527.88,
+      "band": 3,
+      "line_id": "N032",
+      "word": "fifteen",
+      "what": "8–14 Days"
+    },
+    {
+      "t": 530.7,
+      "band": 3,
+      "line_id": "N032",
+      "word": "twenty",
+      "what": "15–30 Days"
+    },
+    {
+      "t": 533.28,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "After",
+      "what": "Beyond 30 Days · 7 More Buckets"
+    },
+    {
+      "t": 539.44,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "thirty-one",
+      "what": "31d → 1y"
+    },
+    {
+      "t": 547.26,
+      "band": 3,
+      "line_id": "N032e",
+      "word": "Then",
+      "what": "1y → 5y+"
+    },
+    {
+      "t": 555.72,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "The",
+      "what": "RBI Caps"
+    },
+    {
+      "t": 561.54,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "beyond",
+      "what": "Board Caps"
+    },
+    {
+      "t": 567.72,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "These",
+      "what": "July 2024+"
+    },
+    {
+      "t": 576.08,
+      "band": 3,
+      "line_id": "N032d",
+      "word": "Watch",
+      "what": "Cum ÷ Out"
+    },
+    {
+      "t": 589.92,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Run",
+      "what": "Out ₹2,000 cr"
+    },
+    {
+      "t": 599.76,
+      "band": 3,
+      "line_id": "N034",
+      "word": "The",
+      "what": "−₹340 cr"
+    },
+    {
+      "t": 607.56,
+      "band": 3,
+      "line_id": "N034",
+      "word": "seventeen",
+      "what": "17% ✗"
+    },
+    {
+      "t": 612.732,
+      "band": 3,
+      "line_id": "N035",
+      "word": "For",
+      "what": "Overseas Structural Norms"
+    },
+    {
+      "t": 620.612,
+      "band": 3,
+      "line_id": "N035",
+      "word": "ten",
+      "what": "≤ 10 Years"
+    },
+    {
+      "t": 625.632,
+      "band": 3,
+      "line_id": "N035",
+      "word": "seventy",
+      "what": "≥ 70%"
+    },
+    {
+      "t": 637.132,
+      "band": 3,
+      "line_id": "N036",
+      "word": "eighty",
+      "what": "≥ 80%"
+    },
+    {
+      "t": 640.892,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Check",
+      "what": "Check · 15% Limit Scope"
+    },
+    {
+      "t": 640.892,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Check",
+      "what": "Days 8–14 alone"
+    },
+    {
+      "t": 647.452,
+      "band": 3,
+      "line_id": "N037",
+      "word": "cumulatively",
+      "what": "Cumulatively from Day 1"
+    },
+    {
+      "t": 654.712,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Cumulatively",
+      "what": "Cumulatively from Day 1"
+    },
+    {
+      "t": 657.232,
+      "band": 3,
+      "line_id": "N038",
+      "word": "tolerance",
+      "what": "Cum ÷ Cum"
+    },
+    {
+      "t": 666.612,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Try",
+      "what": "Try It · 7-Day Cumulative Check"
+    },
+    {
+      "t": 671.412,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Next",
+      "what": "D1: Out 300, Gap −12 · D2–7: Out 900, Gap −84"
+    },
+    {
+      "t": 684.672,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "within",
+      "what": "Is 7-day cumulative mismatch within 10%?"
+    },
+    {
+      "t": 698.532,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "Yes,",
+      "what": "Yes — inside the 10% cap"
+    },
+    {
+      "t": 701.372,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "Add",
+      "what": "Cum Gap"
+    },
+    {
+      "t": 704.692,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "ninety-six",
+      "what": "Ratio"
+    },
+    {
+      "t": 706.232,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "Add",
+      "what": "Cum Outflows"
+    },
+    {
+      "t": 718.032,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "Always",
+      "what": "Rule"
+    },
+    {
+      "t": 724.152,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "Say",
+      "what": "5·10·15·20%"
+    },
+    {
+      "t": 731.652,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "Overseas:",
+      "what": "10y · 70 · 80%"
+    },
+    {
+      "t": 737.552,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Now",
+      "what": "Quick Check · Long-Term Floor"
+    },
+    {
+      "t": 741.972,
+      "band": 3,
+      "line_id": "N040",
+      "word": "One",
+      "what": "Min share of long-term assets covered by LT funds?"
+    },
+    {
+      "t": 752.512,
+      "band": 3,
+      "line_id": "N041",
+      "word": "At",
+      "what": "At least 70%"
+    },
+    {
+      "t": 754.452,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Across",
+      "what": "≥ 10% FX"
+    },
+    {
+      "t": 764.732,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Inter-currency",
+      "what": "Forbidden"
+    },
+    {
+      "t": 773.752,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Banks",
+      "what": "Host Barriers"
+    },
+    {
+      "t": 781.372,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Indian",
+      "what": "Stricter Wins"
+    },
+    {
+      "t": 789.852,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Notice",
+      "what": "Branches vs Subsidiaries"
+    },
+    {
+      "t": 792.972,
+      "band": 3,
+      "line_id": "N046",
+      "word": "branches",
+      "what": "Crisis Only"
+    },
+    {
+      "t": 797.792,
+      "band": 3,
+      "line_id": "N046",
+      "word": "overseas",
+      "what": "Self-Reliant"
+    },
+    {
+      "t": 800.812,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Foreign",
+      "what": "Self-Reliant"
+    },
+    {
+      "t": 807.252,
+      "band": 3,
+      "line_id": "N047",
+      "word": "parent",
+      "what": "Parent Lags"
+    },
+    {
+      "t": 811.312,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Back",
+      "what": "Callback · Dubai USD vs INR"
+    },
+    {
+      "t": 814.812,
+      "band": 3,
+      "line_id": "N048",
+      "word": "dollar",
+      "what": "Yes — net them"
+    },
+    {
+      "t": 817.192,
+      "band": 3,
+      "line_id": "N048",
+      "word": "surplus?",
+      "what": "No — disallowed"
+    },
+    {
+      "t": 822.132,
+      "band": 3,
+      "line_id": "N049",
+      "word": "No.",
+      "what": "No — disallowed"
+    },
+    {
+      "t": 828.212,
+      "band": 3,
+      "line_id": "N050",
+      "word": "So",
+      "what": "10% Tank"
+    },
+    {
+      "t": 834.652,
+      "band": 3,
+      "line_id": "N050",
+      "word": "stricter",
+      "what": "Law"
+    },
+    {
+      "t": 837.792,
+      "band": 3,
+      "line_id": "N050",
+      "word": "subsidiaries",
+      "what": "Self-Reliant"
+    },
+    {
+      "t": 842.032,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Now",
+      "what": "Filing & Audit"
+    },
+    {
+      "t": 848.912,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Now,",
+      "what": "5 SLS Parts"
+    },
+    {
+      "t": 855.632,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Parts",
+      "what": "Five SLS Returns Calendar"
+    },
+    {
+      "t": 856.532,
+      "band": 3,
+      "line_id": "N054",
+      "word": "one",
+      "what": "A1 & A2 (India)"
+    },
+    {
+      "t": 862.195,
+      "band": 3,
+      "line_id": "N054",
+      "word": "three",
+      "what": "A3 (Combined)"
+    },
+    {
+      "t": 870.952,
+      "band": 3,
+      "line_id": "N055",
+      "word": "B",
+      "what": "Part B (Overseas)"
+    },
+    {
+      "t": 872.192,
+      "band": 3,
+      "line_id": "N055",
+      "word": "branch",
+      "what": "Part C (Consol.)"
+    },
+    {
+      "t": 881.432,
+      "band": 3,
+      "line_id": "N055a",
+      "word": "The",
+      "what": "Dec 2023"
+    },
+    {
+      "t": 890.772,
+      "band": 3,
+      "line_id": "N055b",
+      "word": "Examiners",
+      "what": "B = Monthly"
+    },
+    {
+      "t": 900.772,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Alongside",
+      "what": "Checks MIS"
+    },
+    {
+      "t": 908.432,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Seven",
+      "what": "7 · 15 · 21d"
+    },
+    {
+      "t": 915.112,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Every",
+      "what": "ALCO & Board"
+    },
+    {
+      "t": 928.252,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Meanwhile,",
+      "what": "Data & Breach"
+    },
+    {
+      "t": 937.272,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Keep",
+      "what": "+2% Points"
+    },
+    {
+      "t": 946.732,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Before",
+      "what": "1. Direction"
+    },
+    {
+      "t": 960.212,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Second,",
+      "what": "2. Cum & B"
+    },
+    {
+      "t": 971.452,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Third,",
+      "what": "3. FX Tank"
+    },
+    {
+      "t": 980.672,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Fourth,",
+      "what": "4. Haircuts"
+    },
+    {
+      "t": 987.792,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Fifth,",
+      "what": "5. Core CASA"
+    },
+    {
+      "t": 997.892,
+      "band": 3,
+      "line_id": "N066",
+      "word": "And",
+      "what": "6. Pooling"
+    },
+    {
+      "t": 1005.892,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "Let",
+      "what": "Rapid Check 1 · 8–14d Cap"
+    },
+    {
+      "t": 1009.392,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "First:",
+      "what": "Cumulative negative mismatch cap for 8–14 days?"
+    },
+    {
+      "t": 1018.592,
+      "band": 3,
+      "line_id": "N066b",
+      "word": "Fifteen",
+      "what": "15% of cumulative outflows"
+    },
+    {
+      "t": 1021.592,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "Second:",
+      "what": "Rapid Check 2 · Foreign Branch"
+    },
+    {
+      "t": 1024.492,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "solely",
+      "what": "Yes — parent covers"
+    },
+    {
+      "t": 1027.352,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "self-reliance?",
+      "what": "No — self-reliant"
+    },
+    {
+      "t": 1032.432,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 1033.432,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "Foreign",
+      "what": "Self-Reliant"
+    },
+    {
+      "t": 1040.512,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "Third:",
+      "what": "Rapid Check 3 · Part A1"
+    },
+    {
+      "t": 1049.052,
+      "band": 3,
+      "line_id": "N066f",
+      "word": "Within",
+      "what": "Within 7 days (15th & month-end)"
+    },
+    {
+      "t": 1053.072,
+      "band": 3,
+      "line_id": "N066g",
+      "word": "Indian",
+      "what": "7 Days"
+    },
+    {
+      "t": 1057.832,
+      "band": 3,
+      "line_id": "N066g",
+      "word": "Overseas",
+      "what": "15 Days"
+    },
+    {
+      "t": 1061.652,
+      "band": 3,
+      "line_id": "N066g",
+      "word": "Consolidated",
+      "what": "21 Days"
+    },
+    {
+      "t": 1065.132,
+      "band": 3,
+      "line_id": "N034a",
+      "word": "Now",
+      "what": "3 Buckets"
+    },
+    {
+      "t": 1073.232,
+      "band": 3,
+      "line_id": "N034b",
+      "word": "We",
+      "what": "D1 → D7 → D14"
+    },
+    {
+      "t": 1081.892,
+      "band": 3,
+      "line_id": "N034c",
+      "word": "Step",
+      "what": "Step 1 · Day 1 Mismatch"
+    },
+    {
+      "t": 1088.432,
+      "band": 3,
+      "line_id": "N034c",
+      "word": "Subtract",
+      "what": "Compute 480 − 500 on your calculator."
+    },
+    {
+      "t": 1099.032,
+      "band": 3,
+      "line_id": "N034d",
+      "word": "That",
+      "what": "−₹20 crore"
+    },
+    {
+      "t": 1103.852,
+      "band": 3,
+      "line_id": "N034e",
+      "word": "Step",
+      "what": "Step 2 · Day 1 Cap (5%)"
+    },
+    {
+      "t": 1111.772,
+      "band": 3,
+      "line_id": "N034e",
+      "word": "What",
+      "what": "What % do you get — inside the 5% cap?"
+    },
+    {
+      "t": 1125.832,
+      "band": 3,
+      "line_id": "N034f",
+      "word": "Four",
+      "what": "4% — within 5% cap ✓"
+    },
+    {
+      "t": 1130.252,
+      "band": 3,
+      "line_id": "N034g",
+      "word": "Step",
+      "what": "Step 3 · Roll Into Days 2–7"
+    },
+    {
+      "t": 1141.912,
+      "band": 3,
+      "line_id": "N034g",
+      "word": "Add",
+      "what": "Add gaps (20+160) & outflows (500+1,000)."
+    },
+    {
+      "t": 1154.592,
+      "band": 3,
+      "line_id": "N034h",
+      "word": "Cumulative",
+      "what": "Cum gap −₹180 cr · Outflows ₹1,500 cr"
+    },
+    {
+      "t": 1163.072,
+      "band": 3,
+      "line_id": "N034i",
+      "word": "Step",
+      "what": "Step 4 · Test 2–7d Cap (10%)"
+    },
+    {
+      "t": 1171.752,
+      "band": 3,
+      "line_id": "N034i",
+      "word": "Does",
+      "what": "Does it breach the 10% limit?"
+    },
+    {
+      "t": 1185.952,
+      "band": 3,
+      "line_id": "N034j",
+      "word": "Yes:",
+      "what": "Yes: 12% — breaches 10% by 2% pts"
+    },
+    {
+      "t": 1193.892,
+      "band": 3,
+      "line_id": "N034k",
+      "word": "Step",
+      "what": "Step 5 · Roll Into Days 8–14"
+    },
+    {
+      "t": 1206.592,
+      "band": 3,
+      "line_id": "N034k",
+      "word": "Add",
+      "what": "Add to cum: gap 180+150 · out 1,500+900"
+    },
+    {
+      "t": 1221.192,
+      "band": 3,
+      "line_id": "N034m",
+      "word": "The",
+      "what": "Gap −₹330 cr · Outflows ₹2,400 cr"
+    },
+    {
+      "t": 1226.732,
+      "band": 3,
+      "line_id": "N034m",
+      "word": "Now",
+      "what": "Step 6 · Test 8–14d Cap (15%)"
+    },
+    {
+      "t": 1234.852,
+      "band": 3,
+      "line_id": "N034m",
+      "word": "fourteen-day",
+      "what": "Is the 14-day mismatch within 15%?"
+    },
+    {
+      "t": 1251.712,
+      "band": 3,
+      "line_id": "N034l",
+      "word": "Yes:",
+      "what": "Yes: 13.75% — inside 15% cap ✓"
+    },
+    {
+      "t": 1257.272,
+      "band": 3,
+      "line_id": "N034l",
+      "word": "Notice",
+      "what": "16.67%"
+    },
+    {
+      "t": 1264.332,
+      "band": 3,
+      "line_id": "N034l",
+      "word": "RBI",
+      "what": "13.75% ✓"
+    },
+    {
+      "t": 1267.232,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Now",
+      "what": "Exam Round · Q1 of 7"
+    },
+    {
+      "t": 1273.272,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Question",
+      "what": "Total Assets ₹800 cr · Core Deposits ₹360 cr"
+    },
+    {
+      "t": 1280.432,
+      "band": 3,
+      "line_id": "N068",
+      "word": "What",
+      "what": "Ratio & vs 50% reference benchmark?"
+    },
+    {
+      "t": 1297.377,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Forty-five",
+      "what": "45% — below 50% benchmark"
+    },
+    {
+      "t": 1303.994,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Question",
+      "what": "Exam Round · Q2 of 7"
+    },
+    {
+      "t": 1314.114,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Compute",
+      "what": "Compute ratio: strong or strained?"
+    },
+    {
+      "t": 1329.354,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Zero",
+      "what": "0.90 — strained (< 1.0)"
+    },
+    {
+      "t": 1339.634,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Question",
+      "what": "Exam Round · Q3 of 7"
+    },
+    {
+      "t": 1349.094,
+      "band": 3,
+      "line_id": "N072a",
+      "word": "Part",
+      "what": "Part C — consolidated bank"
+    },
+    {
+      "t": 1352.474,
+      "band": 3,
+      "line_id": "N072b",
+      "word": "Question",
+      "what": "Exam Round · Q4 of 7 (Statements)"
+    },
+    {
+      "t": 1354.994,
+      "band": 3,
+      "line_id": "N072b",
+      "word": "one:",
+      "what": "1"
+    },
+    {
+      "t": 1362.574,
+      "band": 3,
+      "line_id": "N072b",
+      "word": "two:",
+      "what": "2"
+    },
+    {
+      "t": 1368.354,
+      "band": 3,
+      "line_id": "N072b",
+      "word": "three:",
+      "what": "3"
+    },
+    {
+      "t": 1374.194,
+      "band": 3,
+      "line_id": "N072b",
+      "word": "Which",
+      "what": "Exam Round · Q4 of 7"
+    },
+    {
+      "t": 1387.954,
+      "band": 3,
+      "line_id": "N072c",
+      "word": "One",
+      "what": "1 and 2 only"
+    },
+    {
+      "t": 1389.514,
+      "band": 3,
+      "line_id": "N072c",
+      "word": "Statement",
+      "what": "3 is false — no currency netting"
+    },
+    {
+      "t": 1395.074,
+      "band": 3,
+      "line_id": "N072d",
+      "word": "Question",
+      "what": "Exam Round · Q5 of 7"
+    },
+    {
+      "t": 1399.294,
+      "band": 3,
+      "line_id": "N072d",
+      "word": "Day",
+      "what": "D1: Out 400, Gap −16 · D2–7: Out 600, Gap −94"
+    },
+    {
+      "t": 1410.534,
+      "band": 3,
+      "line_id": "N072d",
+      "word": "What",
+      "what": "7-day cum mismatch % — breaches 10%?"
+    },
+    {
+      "t": 1433.514,
+      "band": 3,
+      "line_id": "N072e",
+      "word": "Eleven",
+      "what": "11% — breaches 10% by 1% pt"
+    },
+    {
+      "t": 1438.694,
+      "band": 3,
+      "line_id": "N072e",
+      "word": "Cumulative",
+      "what": "−₹110 cr"
+    },
+    {
+      "t": 1443.654,
+      "band": 3,
+      "line_id": "N072e",
+      "word": "divided",
+      "what": "₹1,000 cr"
+    },
+    {
+      "t": 1449.134,
+      "band": 3,
+      "line_id": "N072f",
+      "word": "Question",
+      "what": "IBL Cap Check"
+    },
+    {
+      "t": 1451.634,
+      "band": 3,
+      "line_id": "N072f",
+      "word": "bank",
+      "what": "Exam Round · Q6 of 7"
+    },
+    {
+      "t": 1456.814,
+      "band": 3,
+      "line_id": "N072f",
+      "word": "borrowed",
+      "what": "Domestic IBL ₹1,200 cr + TREPS ₹200 cr"
+    },
+    {
+      "t": 1464.654,
+      "band": 3,
+      "line_id": "N072f",
+      "word": "within",
+      "what": "Within RBI's inter-bank liability cap?"
+    },
+    {
+      "t": 1482.614,
+      "band": 3,
+      "line_id": "N072g",
+      "word": "Yes.",
+      "what": "Yes — ₹1,200 cr ≤ ₹1,500 cr cap"
+    },
+    {
+      "t": 1491.834,
+      "band": 3,
+      "line_id": "N072g",
+      "word": "Collateralised",
+      "what": "₹1,500 cr"
+    },
+    {
+      "t": 1494.434,
+      "band": 3,
+      "line_id": "N072g",
+      "word": "leaving",
+      "what": "₹1,200 cr ✓"
+    },
+    {
+      "t": 1498.454,
+      "band": 3,
+      "line_id": "N072h",
+      "word": "Question",
+      "what": "Exam Round · Q7 of 7"
+    },
+    {
+      "t": 1519.054,
+      "band": 3,
+      "line_id": "N072i",
+      "word": "Twenty",
+      "what": "20% · Next: 31 days to 2 months"
+    },
+    {
+      "t": 1525.214,
+      "band": 3,
+      "line_id": "N072j",
+      "word": "Now",
+      "what": "Recall · Box 1 of 4"
+    },
+    {
+      "t": 1527.574,
+      "band": 3,
+      "line_id": "N072j",
+      "word": "stock",
+      "what": "Stock ratios direction, and IBL cap?"
+    },
+    {
+      "t": 1541.324,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Core",
+      "what": "Core & Temp ↑ · Vol & Illiq ↓ · < 1.0 red"
+    },
+    {
+      "t": 1547.974,
+      "band": 3,
+      "line_id": "N073",
+      "word": "inter-bank",
+      "what": "IBL cap: 200% NW (300% at ≥ 11.25% CRAR)"
+    },
+    {
+      "t": 1555.594,
+      "band": 3,
+      "line_id": "N073",
+      "word": "ladder's",
+      "what": "Recall · Box 2 of 4"
+    },
+    {
+      "t": 1562.034,
+      "band": 3,
+      "line_id": "N073a",
+      "word": "Five,",
+      "what": "5·10·15·20% · Overseas: 10y · 70% · 80%"
+    },
+    {
+      "t": 1572.334,
+      "band": 3,
+      "line_id": "N073a",
+      "word": "last",
+      "what": "Recall · Boxes 3 & 4"
+    },
+    {
+      "t": 1580.274,
+      "band": 3,
+      "line_id": "N073b",
+      "word": "A",
+      "what": "10% tank · No netting · Self-reliant"
+    },
+    {
+      "t": 1589.134,
+      "band": 3,
+      "line_id": "N073b",
+      "word": "Returns:",
+      "what": "200 / 300%"
+    },
+    {
+      "t": 1592.294,
+      "band": 3,
+      "line_id": "N073b",
+      "word": "fortnightly",
+      "what": "5·10·15·20%"
+    },
+    {
+      "t": 1594.634,
+      "band": 3,
+      "line_id": "N073b",
+      "word": "Part",
+      "what": "7 · 15 · 21d"
+    },
+    {
+      "t": 1601.829,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Next",
+      "what": "Next Class · 30-Day LCR Test"
+    },
+    {
+      "t": 1610.154,
+      "band": 3,
+      "line_id": "N075",
+      "word": "On",
+      "what": "Blank Sheet · Next Time"
+    },
+    {
+      "t": 1617.934,
+      "band": 3,
+      "line_id": "N076",
+      "word": "These",
+      "what": "Four Tanks · One Clear Sheet"
+    },
+    {
+      "t": 1620.974,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Put",
+      "what": "See you in the next class"
+    },
+    {
+      "t": 1622.914,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Next",
+      "what": "See you in the next class"
+    }
+  ]
+}
