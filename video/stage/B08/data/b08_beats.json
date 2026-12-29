@@ -1,0 +1,1958 @@
+{
+  "lesson": "B08",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "In",
+      "what": "Exam Case · Full Capital Sheet"
+    },
+    {
+      "t": 5.12,
+      "band": 3,
+      "line_id": "N001",
+      "word": "dozen",
+      "what": "5 Linked Qs"
+    },
+    {
+      "t": 12.4,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Take",
+      "what": "Pen + Calc"
+    },
+    {
+      "t": 14.38,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Tonight",
+      "what": "Get Ready"
+    },
+    {
+      "t": 17.82,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Warm-Up · Loan Growth Shock"
+    },
+    {
+      "t": 28.58,
+      "band": 3,
+      "line_id": "N002",
+      "word": "If",
+      "what": "RWA grows +25% (capital flat) → New CRAR?"
+    },
+    {
+      "t": 48.0,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Ten",
+      "what": "8.8% (below 9% minimum)"
+    },
+    {
+      "t": 53.66,
+      "band": 3,
+      "line_id": "N003",
+      "word": "divided",
+      "what": "1,100 ÷ 12,500 = 8.8% (< 9%)"
+    },
+    {
+      "t": 61.28,
+      "band": 3,
+      "line_id": "N004",
+      "word": "In",
+      "what": "9% × 12,500 = ₹1,125 cr → ₹25 cr short"
+    },
+    {
+      "t": 70.06,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Notice",
+      "what": "Zero Loss · Still Short"
+    },
+    {
+      "t": 77.66,
+      "band": 3,
+      "line_id": "N005",
+      "word": "We",
+      "what": "Godavari Bank"
+    },
+    {
+      "t": 86.2,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Tonight",
+      "what": "4 Tools Meet"
+    },
+    {
+      "t": 91.56,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Picture",
+      "what": "Before Touching a Key"
+    },
+    {
+      "t": 94.68,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Before",
+      "what": "What 4 checks before touching a key?"
+    },
+    {
+      "t": 104.04,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Sort",
+      "what": "1. Layers · 2. RWA/Charge · 3. Bar · 4. Ask"
+    },
+    {
+      "t": 106.74,
+      "band": 3,
+      "line_id": "N007",
+      "word": "First,",
+      "what": "Four Checks Before You Calculate"
+    },
+    {
+      "t": 110.84,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Second,",
+      "what": "2 · Risk"
+    },
+    {
+      "t": 117.44,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Third,",
+      "what": "3 · Bar"
+    },
+    {
+      "t": 124.06,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Fourth,",
+      "what": "4 · Ask"
+    },
+    {
+      "t": 126.96,
+      "band": 3,
+      "line_id": "N008",
+      "word": "That",
+      "what": "Check #2 · Saves the Most Marks"
+    },
+    {
+      "t": 136.64,
+      "band": 3,
+      "line_id": "N008",
+      "word": "stands.",
+      "what": "Enter As-Is"
+    },
+    {
+      "t": 140.72,
+      "band": 3,
+      "line_id": "N008",
+      "word": "twelve",
+      "what": "× 12.5 First"
+    },
+    {
+      "t": 142.56,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Same",
+      "what": "Labelled Charge"
+    },
+    {
+      "t": 147.62,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Read",
+      "what": "Godavari Bank · Total RWA"
+    },
+    {
+      "t": 160.52,
+      "band": 3,
+      "line_id": "N009",
+      "word": "What",
+      "what": "What is Godavari's Total RWA?"
+    },
+    {
+      "t": 173.16,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Add",
+      "what": "₹12,500 crore"
+    },
+    {
+      "t": 175.16,
+      "band": 3,
+      "line_id": "N010",
+      "word": "eighty",
+      "what": "Godavari Bank · Total RWA"
+    },
+    {
+      "t": 178.48,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Multiply",
+      "what": "200 × 12.5 = ₹2,500 cr RWA"
+    },
+    {
+      "t": 184.8,
+      "band": 3,
+      "line_id": "N010",
+      "word": "ten",
+      "what": "10,000 + 2,500 = ₹12,500 cr"
+    },
+    {
+      "t": 189.3,
+      "band": 3,
+      "line_id": "N010",
+      "word": "June",
+      "what": "Exam Pattern · June 2026"
+    },
+    {
+      "t": 200.08,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "Whenever",
+      "what": "15% × Avg GI"
+    },
+    {
+      "t": 213.02,
+      "band": 3,
+      "line_id": "N011",
+      "word": "If",
+      "what": "Old Key Trap · ÷ 9% vs × 12.5"
+    },
+    {
+      "t": 222.64,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Today's",
+      "what": "strike myth"
+    },
+    {
+      "t": 229.28,
+      "band": 3,
+      "line_id": "N011",
+      "word": "And",
+      "what": "Never multiply ready RWA"
+    },
+    {
+      "t": 236.4,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Now",
+      "what": "Equity Side · Spot Non-Capital"
+    },
+    {
+      "t": 242.6,
+      "band": 3,
+      "line_id": "N012",
+      "word": "premium",
+      "what": "Share Premium"
+    },
+    {
+      "t": 244.5,
+      "band": 3,
+      "line_id": "N012",
+      "word": "statutory",
+      "what": "Statutory Reserves"
+    },
+    {
+      "t": 250.34,
+      "band": 3,
+      "line_id": "N012",
+      "word": "goodwill",
+      "what": "Goodwill"
+    },
+    {
+      "t": 252.62,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Which",
+      "what": "Which item is NOT capital?"
+    },
+    {
+      "t": 260.18,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Goodwill.",
+      "what": "Goodwill — deducted from CET1"
+    },
+    {
+      "t": 260.84,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Goodwill",
+      "what": "Also deduct losses & intangibles"
+    },
+    {
+      "t": 271.8,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Further",
+      "what": "Four More Lines on Sheet"
+    },
+    {
+      "t": 277.5,
+      "band": 3,
+      "line_id": "N014",
+      "word": "perpetual",
+      "what": "PNCPS"
+    },
+    {
+      "t": 280.64,
+      "band": 3,
+      "line_id": "N014",
+      "word": "general",
+      "what": "Gen Prov"
+    },
+    {
+      "t": 283.4,
+      "band": 3,
+      "line_id": "N014",
+      "word": "bond",
+      "what": "T2 Bond"
+    },
+    {
+      "t": 285.72,
+      "band": 3,
+      "line_id": "N014",
+      "word": "specific",
+      "what": "Spec Prov"
+    },
+    {
+      "t": 288.38,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Finally,",
+      "what": "Checks #3 & #4 · Bar & Ask"
+    },
+    {
+      "t": 299.78,
+      "band": 3,
+      "line_id": "N017",
+      "word": "So",
+      "what": "4 Checks"
+    },
+    {
+      "t": 310.32,
+      "band": 3,
+      "line_id": "N017",
+      "word": "And",
+      "what": "Golden Routine"
+    },
+    {
+      "t": 314.76,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Now",
+      "what": "Godavari Bank · 5 Exam Questions"
+    },
+    {
+      "t": 327.0,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Question",
+      "what": "Q1 · Common Equity Tier 1 (CET1)"
+    },
+    {
+      "t": 332.08,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Take",
+      "what": "300 + 250 + 280 + 245 − 50 goodwill = ?"
+    },
+    {
+      "t": 344.68,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Pause",
+      "what": "Pause to compute CET1"
+    },
+    {
+      "t": 361.26,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Add",
+      "what": "₹1,025 crore CET1"
+    },
+    {
+      "t": 363.58,
+      "band": 3,
+      "line_id": "N020",
+      "word": "three",
+      "what": "Q1 · CET1 Worked"
+    },
+    {
+      "t": 374.32,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Subtract",
+      "what": "1,075 − 50 goodwill = ₹1,025 cr"
+    },
+    {
+      "t": 380.8,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Question",
+      "what": "Q2 · AT1 & Total Tier 1"
+    },
+    {
+      "t": 384.62,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Those",
+      "what": "PNCPS ₹250 cr = classic AT1"
+    },
+    {
+      "t": 393.22,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Adding",
+      "what": "CET1 ₹1,025 + AT1 ₹250 → Total Tier 1?"
+    },
+    {
+      "t": 404.959,
+      "band": 3,
+      "line_id": "N022",
+      "word": "One",
+      "what": "₹1,275 crore Tier 1"
+    },
+    {
+      "t": 413.74,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Question",
+      "what": "Q3 · Tier 2 Capital (Trap Zone)"
+    },
+    {
+      "t": 419.12,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Three",
+      "what": "Gen prov ₹150 · T2 bond ₹250 (3.5y) · Spec ₹90"
+    },
+    {
+      "t": 432.46,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Which",
+      "what": "Which items count, and for how much?"
+    },
+    {
+      "t": 445.3,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Start",
+      "what": "Spec = ₹0 · Gen = ₹125 · Bond = ₹150"
+    },
+    {
+      "t": 445.84,
+      "band": 3,
+      "line_id": "N024",
+      "word": "specific",
+      "what": "Q3 · Sorting Tier 2 Items"
+    },
+    {
+      "t": 455.28,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Zero",
+      "what": "Spec Prov ₹90"
+    },
+    {
+      "t": 457.36,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Next,",
+      "what": "Gen Prov ₹150"
+    },
+    {
+      "t": 465.76,
+      "band": 3,
+      "line_id": "N025",
+      "word": "One",
+      "what": "Capped Gen"
+    },
+    {
+      "t": 478.41,
+      "band": 3,
+      "line_id": "N025a",
+      "word": "The",
+      "what": "General Provisions & Loss Reserves"
+    },
+    {
+      "t": 482.75,
+      "band": 3,
+      "line_id": "N025a",
+      "word": "It",
+      "what": "4 Provisions"
+    },
+    {
+      "t": 493.37,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Third,",
+      "what": "Q3 · Tier 2 Bond Discount"
+    },
+    {
+      "t": 497.61,
+      "band": 3,
+      "line_id": "N026",
+      "word": "In",
+      "what": "Last 5 yrs: 20%/yr off → 40% off, 60% counts"
+    },
+    {
+      "t": 507.87,
+      "band": 3,
+      "line_id": "N026",
+      "word": "What",
+      "what": "What is 60% of ₹250 crore?"
+    },
+    {
+      "t": 517.005,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Two",
+      "what": "₹150 cr → Total Tier 2 = ₹275 cr"
+    },
+    {
+      "t": 521.17,
+      "band": 3,
+      "line_id": "N027",
+      "word": "and",
+      "what": "Q3 · Total Tier 2 Capital"
+    },
+    {
+      "t": 528.49,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Two",
+      "what": "125 + 150 = ₹275 cr Tier 2"
+    },
+    {
+      "t": 532.09,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Watch",
+      "what": "Wording Trap · Discount vs Counts"
+    },
+    {
+      "t": 536.99,
+      "band": 3,
+      "line_id": "N028",
+      "word": "With",
+      "what": "strike myth"
+    },
+    {
+      "t": 546.53,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Question",
+      "what": "Q4 · Compute All Three Ratios"
+    },
+    {
+      "t": 553.59,
+      "band": 3,
+      "line_id": "N029",
+      "word": "using",
+      "what": "CET1 1,025 · T1 1,275 · T2 275"
+    },
+    {
+      "t": 563.19,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Feel",
+      "what": "Pause & run all 3 divisions"
+    },
+    {
+      "t": 584.47,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Check",
+      "what": "CET1 8.2% · T1 10.2% · Total 12.4%"
+    },
+    {
+      "t": 586.27,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Common",
+      "what": "Q4 · Godavari's Three Ratios"
+    },
+    {
+      "t": 593.31,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Tier",
+      "what": "Tier 1: 1,275 ÷ 12,500 = 10.2%"
+    },
+    {
+      "t": 600.23,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Total",
+      "what": "Total: 1,550 ÷ 12,500 = 12.4%"
+    },
+    {
+      "t": 612.99,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Lay",
+      "what": "Check Against Buffer Bars"
+    },
+    {
+      "t": 617.903,
+      "band": 3,
+      "line_id": "N031",
+      "word": "ten",
+      "what": "10.2% ✓"
+    },
+    {
+      "t": 620.69,
+      "band": 3,
+      "line_id": "N031",
+      "word": "a",
+      "what": "12.4% ✓"
+    },
+    {
+      "t": 623.59,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Every",
+      "what": "Total (Bar 11.5%)"
+    },
+    {
+      "t": 625.73,
+      "band": 3,
+      "line_id": "N031a",
+      "word": "Notice",
+      "what": "Exam Twist · Working Backwards"
+    },
+    {
+      "t": 636.69,
+      "band": 3,
+      "line_id": "N031a",
+      "word": "Common",
+      "what": "Formulas"
+    },
+    {
+      "t": 644.69,
+      "band": 3,
+      "line_id": "N031a",
+      "word": "If",
+      "what": "Decoy Alert"
+    },
+    {
+      "t": 651.51,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Look",
+      "what": "Inside the 9% Minimum Slots"
+    },
+    {
+      "t": 654.63,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Inside",
+      "what": "Yes — stays in"
+    },
+    {
+      "t": 664.95,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Godavari",
+      "what": "Godavari: 2% AT1 & 2.2% T2 — extra counts?"
+    },
+    {
+      "t": 672.99,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Does",
+      "what": "No — capped out"
+    },
+    {
+      "t": 682.33,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Yes,",
+      "what": "Yes — once min T1 met"
+    },
+    {
+      "t": 692.47,
+      "band": 3,
+      "line_id": "N033",
+      "word": "What",
+      "what": "What Extra Tier 2 Cannot Do"
+    },
+    {
+      "t": 700.137,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Remember",
+      "what": "2.7% ≥ 2.5%"
+    },
+    {
+      "t": 707.877,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Godavari's",
+      "what": "CCB Leftover"
+    },
+    {
+      "t": 721.557,
+      "band": 3,
+      "line_id": "N035",
+      "word": "If",
+      "what": "Zero AT1 · Broken Buffer"
+    },
+    {
+      "t": 734.077,
+      "band": 3,
+      "line_id": "N035",
+      "word": "same",
+      "what": "If AT1 = 0%"
+    },
+    {
+      "t": 738.337,
+      "band": 3,
+      "line_id": "N036",
+      "word": "That",
+      "what": "1.5% × RWA"
+    },
+    {
+      "t": 744.257,
+      "band": 3,
+      "line_id": "N036",
+      "word": "asking",
+      "what": "Dec 2023 Exam"
+    },
+    {
+      "t": 752.297,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Question",
+      "what": "Q5 · 2026 RBI Dividend Directions"
+    },
+    {
+      "t": 759.437,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Godavari's",
+      "what": "PAT ₹200 cr · Net NPA ₹120 cr"
+    },
+    {
+      "t": 768.097,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Start",
+      "what": "What is Adjusted PAT?"
+    },
+    {
+      "t": 778.557,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Adjusted",
+      "what": "Adjusted PAT = PAT − ½ Net NPA"
+    },
+    {
+      "t": 783.417,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Half",
+      "what": "200 − 60 = ₹140 crore"
+    },
+    {
+      "t": 791.517,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Now",
+      "what": "Q5 · Maximum Equity Dividend"
+    },
+    {
+      "t": 794.817,
+      "band": 3,
+      "line_id": "N039",
+      "word": "twenty-six",
+      "what": "Up to 20% of Adjusted PAT"
+    },
+    {
+      "t": 808.357,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Godavari's",
+      "what": "CET1 8.2% · non-D-SIB (z = 0)"
+    },
+    {
+      "t": 817.857,
+      "band": 3,
+      "line_id": "N039",
+      "word": "What",
+      "what": "What is 20% of ₹140 crore?"
+    },
+    {
+      "t": 831.049,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Twenty-eight",
+      "what": "₹28 crore"
+    },
+    {
+      "t": 832.617,
+      "band": 3,
+      "line_id": "N040",
+      "word": "The",
+      "what": "Ceiling 75% PAT = ₹150 cr → Max ₹28 cr"
+    },
+    {
+      "t": 844.237,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Keep",
+      "what": "Keep the Two Payout Tables Apart"
+    },
+    {
+      "t": 852.752,
+      "band": 3,
+      "line_id": "N041",
+      "word": "twenty-six",
+      "what": "> 8% + z"
+    },
+    {
+      "t": 858.157,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Quick",
+      "what": "Sanity Check · Layer Rule"
+    },
+    {
+      "t": 861.517,
+      "band": 3,
+      "line_id": "N042",
+      "word": "extra",
+      "what": "Yes — boosts CRAR"
+    },
+    {
+      "t": 864.477,
+      "band": 3,
+      "line_id": "N042",
+      "word": "short",
+      "what": "No — 7% T1 fails"
+    },
+    {
+      "t": 870.017,
+      "band": 3,
+      "line_id": "N043",
+      "word": "No,",
+      "what": "No — 7% T1 needs CET1 + AT1"
+    },
+    {
+      "t": 876.277,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Look",
+      "what": "Clean Layers Recap"
+    },
+    {
+      "t": 878.157,
+      "band": 3,
+      "line_id": "N043",
+      "word": "goodwill",
+      "what": "CET1"
+    },
+    {
+      "t": 880.977,
+      "band": 3,
+      "line_id": "N043",
+      "word": "specific",
+      "what": "Tier 2 Out"
+    },
+    {
+      "t": 883.597,
+      "band": 3,
+      "line_id": "N043",
+      "word": "general",
+      "what": "Gen Cap"
+    },
+    {
+      "t": 888.897,
+      "band": 3,
+      "line_id": "N043",
+      "word": "bonds",
+      "what": "T2 Bonds"
+    },
+    {
+      "t": 892.677,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Now",
+      "what": "Examiner's Twist · Hold Capital Fixed"
+    },
+    {
+      "t": 899.557,
+      "band": 3,
+      "line_id": "N044",
+      "word": "and",
+      "what": "₹1,025 cr"
+    },
+    {
+      "t": 902.357,
+      "band": 3,
+      "line_id": "N044",
+      "word": "and",
+      "what": "₹1,275 cr"
+    },
+    {
+      "t": 903.937,
+      "band": 3,
+      "line_id": "N044",
+      "word": "fifty",
+      "what": "₹1,550 cr"
+    },
+    {
+      "t": 913.297,
+      "band": 3,
+      "line_id": "N046",
+      "word": "First",
+      "what": "Push 1 · +20% RWA Growth"
+    },
+    {
+      "t": 922.457,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Pause",
+      "what": "Pause: New RWA & all 3 new ratios?"
+    },
+    {
+      "t": 943.577,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Twelve",
+      "what": "₹15,000 cr · 6.83% / 8.50% / 10.33%"
+    },
+    {
+      "t": 948.137,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Divide",
+      "what": "Push 1 · Minimums Met, CCB Broken"
+    },
+    {
+      "t": 959.257,
+      "band": 3,
+      "line_id": "N048",
+      "word": "All",
+      "what": "CCB Breached"
+    },
+    {
+      "t": 977.197,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Work",
+      "what": "Push 1 · Rupee Shortfalls (₹15,000 cr)"
+    },
+    {
+      "t": 988.917,
+      "band": 3,
+      "line_id": "N049",
+      "word": "subtracting",
+      "what": "Subtract what Godavari holds"
+    },
+    {
+      "t": 991.797,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Pause",
+      "what": "Pause & run all 3 rupee gaps"
+    },
+    {
+      "t": 1009.437,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Start",
+      "what": "CET1 ₹175 · T1 ₹150 · Total ₹175 cr"
+    },
+    {
+      "t": 1011.217,
+      "band": 3,
+      "line_id": "N050",
+      "word": "eight",
+      "what": "Push 1 · Three Rupee Gaps"
+    },
+    {
+      "t": 1021.137,
+      "band": 3,
+      "line_id": "N050",
+      "word": "nine",
+      "what": "Tier 1: 1,425 − 1,275 = ₹150 cr"
+    },
+    {
+      "t": 1029.737,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "And",
+      "what": "Total: 1,725 − 1,550 = ₹175 cr"
+    },
+    {
+      "t": 1041.097,
+      "band": 3,
+      "line_id": "N051",
+      "word": "When",
+      "what": "Largest Gap Governs · Raise CET1"
+    },
+    {
+      "t": 1049.737,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Raising",
+      "what": "All 3 Ratios"
+    },
+    {
+      "t": 1060.657,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Until",
+      "what": "CCB Quarter · 6.83% CET1"
+    },
+    {
+      "t": 1069.077,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Each",
+      "what": "3rd Quarter"
+    },
+    {
+      "t": 1086.777,
+      "band": 3,
+      "line_id": "N053",
+      "word": "In",
+      "what": "Inside 3rd Conservation Quarter"
+    },
+    {
+      "t": 1096.277,
+      "band": 3,
+      "line_id": "N053",
+      "word": "equity",
+      "what": "₹0 Allowed"
+    },
+    {
+      "t": 1104.417,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Quick",
+      "what": "Trap Check · Can AT1 Fix CCB?"
+    },
+    {
+      "t": 1107.977,
+      "band": 3,
+      "line_id": "N054",
+      "word": "fresh",
+      "what": "Yes — lifts T1"
+    },
+    {
+      "t": 1109.917,
+      "band": 3,
+      "line_id": "N054",
+      "word": "fix",
+      "what": "No — CET1 only"
+    },
+    {
+      "t": 1115.777,
+      "band": 3,
+      "line_id": "N055",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 1116.717,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Tier",
+      "what": "T1 hits 9.5%, CET1 stays 6.83%"
+    },
+    {
+      "t": 1124.417,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Only",
+      "what": "Only CET1 fixes a buffer breach"
+    },
+    {
+      "t": 1127.677,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Second",
+      "what": "Push 2 · +1% Pillar 2 Add-On"
+    },
+    {
+      "t": 1138.077,
+      "band": 3,
+      "line_id": "N056",
+      "word": "one",
+      "what": "Yes — > 11.5%"
+    },
+    {
+      "t": 1144.257,
+      "band": 3,
+      "line_id": "N056",
+      "word": "enough?",
+      "what": "No — bar 12.5%"
+    },
+    {
+      "t": 1150.997,
+      "band": 3,
+      "line_id": "N057",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 1156.297,
+      "band": 3,
+      "line_id": "N057",
+      "word": "leaving",
+      "what": "Push 2 · Pillar 2 Shortfall"
+    },
+    {
+      "t": 1160.057,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Zero",
+      "what": "₹12.5 cr"
+    },
+    {
+      "t": 1165.437,
+      "band": 3,
+      "line_id": "N058",
+      "word": "That",
+      "what": "Pillar 2 · Bank-Specific Bar"
+    },
+    {
+      "t": 1175.137,
+      "band": 3,
+      "line_id": "N058a",
+      "word": "Under",
+      "what": "Pre-Breach"
+    },
+    {
+      "t": 1187.217,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Third",
+      "what": "Push 3 · D-SIB Bucket 2"
+    },
+    {
+      "t": 1192.037,
+      "band": 3,
+      "line_id": "N059",
+      "word": "How",
+      "what": "How much extra capital, and which layer?"
+    },
+    {
+      "t": 1200.277,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Zero",
+      "what": "+0.4% CET1 → Bar rises to 8.4%"
+    },
+    {
+      "t": 1208.897,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Godavari",
+      "what": "Push 3 · D-SIB Shortfall"
+    },
+    {
+      "t": 1215.137,
+      "band": 3,
+      "line_id": "N061",
+      "word": "What",
+      "what": "What is the shortfall in rupees?"
+    },
+    {
+      "t": 1223.297,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Zero",
+      "what": "0.2% × 12,500 = ₹25 crore CET1"
+    },
+    {
+      "t": 1229.017,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Notice",
+      "what": "D-SIB Impact on Dividend"
+    },
+    {
+      "t": 1246.372,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Zero",
+      "what": "₹0 dividend allowed"
+    },
+    {
+      "t": 1248.217,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Exact",
+      "what": "Same bank & profit — tap closed"
+    },
+    {
+      "t": 1255.197,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Recall",
+      "what": "India's Three D-SIBs (CET1)"
+    },
+    {
+      "t": 1258.657,
+      "band": 3,
+      "line_id": "N065",
+      "word": "State",
+      "what": "+0.8%"
+    },
+    {
+      "t": 1261.537,
+      "band": 3,
+      "line_id": "N065",
+      "word": "HDFC",
+      "what": "+0.4%"
+    },
+    {
+      "t": 1264.757,
+      "band": 3,
+      "line_id": "N065",
+      "word": "ICICI",
+      "what": "+0.2%"
+    },
+    {
+      "t": 1267.217,
+      "band": 3,
+      "line_id": "N066",
+      "word": "December",
+      "what": "Exam Pairing · Dec 2026"
+    },
+    {
+      "t": 1273.037,
+      "band": 3,
+      "line_id": "N066",
+      "word": "RWA",
+      "what": "RWA + Ratios"
+    },
+    {
+      "t": 1278.897,
+      "band": 3,
+      "line_id": "N067",
+      "word": "One",
+      "what": "Audit Check · Colleague's Sheet"
+    },
+    {
+      "t": 1280.777,
+      "band": 3,
+      "line_id": "N067",
+      "word": "colleague's",
+      "what": "RWA 12,222 · Tier 2 490 · Tier 3 Nil"
+    },
+    {
+      "t": 1293.257,
+      "band": 3,
+      "line_id": "N067",
+      "word": "What",
+      "what": "What 3 slips did your colleague make?"
+    },
+    {
+      "t": 1307.662,
+      "band": 3,
+      "line_id": "N068",
+      "word": "First,",
+      "what": "1. ÷9% not ×12.5 · 2. Uncapped T2 · 3. No T3"
+    },
+    {
+      "t": 1317.997,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Second,",
+      "what": "Three Audit Slips Fixed"
+    },
+    {
+      "t": 1322.197,
+      "band": 3,
+      "line_id": "N068",
+      "word": "face",
+      "what": "Tier 2 ₹490"
+    },
+    {
+      "t": 1325.397,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Third,",
+      "what": "Tier 3 Nil"
+    },
+    {
+      "t": 1330.837,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Step",
+      "what": "Compare All Three Pushes"
+    },
+    {
+      "t": 1353.597,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Growth",
+      "what": "Growth: ₹175 cr CET1 (vs ₹12.5 & ₹25 cr)"
+    },
+    {
+      "t": 1363.737,
+      "band": 3,
+      "line_id": "N070",
+      "word": "When",
+      "what": "Three-Push Scorecard"
+    },
+    {
+      "t": 1368.197,
+      "band": 3,
+      "line_id": "N070",
+      "word": "price",
+      "what": "₹25 cr"
+    },
+    {
+      "t": 1373.057,
+      "band": 3,
+      "line_id": "N070",
+      "word": "buffer",
+      "what": "₹12.5 cr"
+    },
+    {
+      "t": 1376.474,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Now",
+      "what": "The Second Capital Ruler"
+    },
+    {
+      "t": 1387.434,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Godavari's",
+      "what": "Godavari Bank · Leverage Ratio"
+    },
+    {
+      "t": 1397.754,
+      "band": 3,
+      "line_id": "N072",
+      "word": "What",
+      "what": "What is Godavari's Leverage Ratio?"
+    },
+    {
+      "t": 1407.714,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Tier",
+      "what": "3.75% (1,275 ÷ 34,000)"
+    },
+    {
+      "t": 1416.074,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Watch",
+      "what": "Leverage Floor by Bank Type"
+    },
+    {
+      "t": 1426.594,
+      "band": 3,
+      "line_id": "N074",
+      "word": "four",
+      "what": "4.0% ✗"
+    },
+    {
+      "t": 1431.654,
+      "band": 3,
+      "line_id": "N074a",
+      "word": "Read",
+      "what": "D-SIB Floor"
+    },
+    {
+      "t": 1439.794,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Now",
+      "what": "Reverse Leverage · Max Exposure"
+    },
+    {
+      "t": 1442.454,
+      "band": 3,
+      "line_id": "N075",
+      "word": "As",
+      "what": "D-SIB (4% floor) · Tier 1 ₹1,275 cr → Max exposure?"
+    },
+    {
+      "t": 1460.419,
+      "band": 3,
+      "line_id": "N076",
+      "word": "One",
+      "what": "₹31,875 crore (1,275 ÷ 0.04)"
+    },
+    {
+      "t": 1468.274,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Godavari",
+      "what": "₹34,000 cr is > ₹2,000 cr over limit"
+    },
+    {
+      "t": 1475.054,
+      "band": 3,
+      "line_id": "N077",
+      "word": "And",
+      "what": "Reverse Leverage · Tier 1 Shortfall"
+    },
+    {
+      "t": 1486.474,
+      "band": 3,
+      "line_id": "N077",
+      "word": "eighty-five",
+      "what": "1,360 − 1,275 = ₹85 cr short"
+    },
+    {
+      "t": 1488.594,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Keep",
+      "what": "Two Leverage Traps · Both Rulers"
+    },
+    {
+      "t": 1500.654,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Dividing",
+      "what": "Formula Traps"
+    },
+    {
+      "t": 1508.054,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Banks",
+      "what": "No Weights"
+    },
+    {
+      "t": 1519.654,
+      "band": 3,
+      "line_id": "N079",
+      "word": "twelve",
+      "what": "Why Two Rulers"
+    },
+    {
+      "t": 1524.994,
+      "band": 3,
+      "line_id": "N080",
+      "word": "There",
+      "what": "CRAR's Second Blind Spot · Pillar 1"
+    },
+    {
+      "t": 1536.094,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Credit",
+      "what": "Credit · Market · Operational Risk"
+    },
+    {
+      "t": 1542.674,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Everything",
+      "what": "Pillar 2 · Risks Outside Pillar 1"
+    },
+    {
+      "t": 1550.054,
+      "band": 3,
+      "line_id": "N082",
+      "word": "interest",
+      "what": "IRRBB"
+    },
+    {
+      "t": 1552.634,
+      "band": 3,
+      "line_id": "N082",
+      "word": "concentration",
+      "what": "Concentration"
+    },
+    {
+      "t": 1555.414,
+      "band": 3,
+      "line_id": "N082",
+      "word": "settlement",
+      "what": "Settlement"
+    },
+    {
+      "t": 1559.754,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Settlement",
+      "what": "Exam Distractor · Settlement Risk"
+    },
+    {
+      "t": 1570.554,
+      "band": 3,
+      "line_id": "N083",
+      "word": "still",
+      "what": "strike myth"
+    },
+    {
+      "t": 1577.274,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Test",
+      "what": "Exam Drill 1 · NOT in Pillar 1"
+    },
+    {
+      "t": 1580.114,
+      "band": 3,
+      "line_id": "N084",
+      "word": "strategic,",
+      "what": "Strategic & Settlement"
+    },
+    {
+      "t": 1582.734,
+      "band": 3,
+      "line_id": "N084",
+      "word": "market",
+      "what": "Operational & Market"
+    },
+    {
+      "t": 1584.174,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Which",
+      "what": "Which 2 are NOT captured by Pillar 1?"
+    },
+    {
+      "t": 1592.794,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Strategic",
+      "what": "Strategic & Settlement (Pillar 2)"
+    },
+    {
+      "t": 1599.474,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Now",
+      "what": "Exam Drill 2 · Well Captured in P1"
+    },
+    {
+      "t": 1603.014,
+      "band": 3,
+      "line_id": "N086",
+      "word": "credit,",
+      "what": "Credit & Operational"
+    },
+    {
+      "t": 1604.794,
+      "band": 3,
+      "line_id": "N086",
+      "word": "systemic",
+      "what": "Settlement & Systemic"
+    },
+    {
+      "t": 1613.934,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Credit",
+      "what": "Credit & Operational"
+    },
+    {
+      "t": 1616.594,
+      "band": 3,
+      "line_id": "N087",
+      "word": "December",
+      "what": "Dec 2025 asked both ways"
+    },
+    {
+      "t": 1622.554,
+      "band": 3,
+      "line_id": "N087a",
+      "word": "Read",
+      "what": "Read Polarity Twice"
+    },
+    {
+      "t": 1632.194,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Final",
+      "what": "Final Check Before Exam Round"
+    },
+    {
+      "t": 1643.234,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Tier",
+      "what": "Tier 1 ÷ Unweighted Exposure"
+    },
+    {
+      "t": 1646.534,
+      "band": 3,
+      "line_id": "N089",
+      "word": "That",
+      "what": "4% D-SIB · 3.5% others"
+    },
+    {
+      "t": 1649.794,
+      "band": 3,
+      "line_id": "N089",
+      "word": "and",
+      "what": "Pillar 1 vs Pillar 2"
+    },
+    {
+      "t": 1656.474,
+      "band": 3,
+      "line_id": "N089",
+      "word": "settlement",
+      "what": "All Others"
+    },
+    {
+      "t": 1660.254,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Now",
+      "what": "Exam Round · Q1 of 8 (CCB)"
+    },
+    {
+      "t": 1667.454,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Question",
+      "what": "Q1: CET1 ₹520 cr · RWA ₹8,000 cr"
+    },
+    {
+      "t": 1673.594,
+      "band": 3,
+      "line_id": "N090",
+      "word": "What",
+      "what": "Ratio & % of earnings to conserve?"
+    },
+    {
+      "t": 1688.094,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Six",
+      "what": "6.5% (2nd Qtr) → Conserve 80%"
+    },
+    {
+      "t": 1699.154,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Next,",
+      "what": "Exam Round · Q2 of 8 (T2 Bond)"
+    },
+    {
+      "t": 1706.474,
+      "band": 3,
+      "line_id": "N091",
+      "word": "How",
+      "what": "How many crore count in Tier 2?"
+    },
+    {
+      "t": 1715.793,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Forty",
+      "what": "₹40 crore (80% off · 20% counts)"
+    },
+    {
+      "t": 1722.094,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Next,",
+      "what": "Exam Round · Q3 of 8 (Gen Prov)"
+    },
+    {
+      "t": 1729.014,
+      "band": 3,
+      "line_id": "N092",
+      "word": "How",
+      "what": "How much enters Tier 2?"
+    },
+    {
+      "t": 1739.262,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Two",
+      "what": "₹200 crore (1.25% × 16,000)"
+    },
+    {
+      "t": 1745.454,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Next,",
+      "what": "Exam Round · Q4 of 8 (Mixed RWA)"
+    },
+    {
+      "t": 1756.474,
+      "band": 3,
+      "line_id": "N093",
+      "word": "What",
+      "what": "What is Total RWA?"
+    },
+    {
+      "t": 1768.334,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Eleven",
+      "what": "₹11,750 cr (9,000 + 1,500 ready RWA)"
+    },
+    {
+      "t": 1776.794,
+      "band": 3,
+      "line_id": "N094",
+      "word": "while",
+      "what": "Only ₹100 cr charge × 12.5 = ₹1,250 cr"
+    },
+    {
+      "t": 1783.914,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Next,",
+      "what": "Exam Round · Q5 of 8 (Leverage)"
+    },
+    {
+      "t": 1787.994,
+      "band": 3,
+      "line_id": "N094",
+      "word": "seven",
+      "what": "Yes — 3.5%"
+    },
+    {
+      "t": 1792.014,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Does",
+      "what": "No — needs 4%"
+    },
+    {
+      "t": 1801.784,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Yes,",
+      "what": "Yes — right on 3.5% line"
+    },
+    {
+      "t": 1805.254,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Next,",
+      "what": "Exam Round · Q6 of 8 (D-SIB Div)"
+    },
+    {
+      "t": 1812.054,
+      "band": 3,
+      "line_id": "N095",
+      "word": "What",
+      "what": "Max dividend % of Adjusted PAT?"
+    },
+    {
+      "t": 1824.074,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Up",
+      "what": "Up to 20% (Band >8.2%–10.2%)"
+    },
+    {
+      "t": 1836.974,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Next,",
+      "what": "Exam Round · Q7 of 8 (Reverse)"
+    },
+    {
+      "t": 1842.894,
+      "band": 3,
+      "line_id": "N096",
+      "word": "and",
+      "what": "Ignore Total Assets decoy"
+    },
+    {
+      "t": 1852.574,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Find",
+      "what": "Find CET1 and Total RWA"
+    },
+    {
+      "t": 1870.534,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Common",
+      "what": "CET1 = 1,350 − 270 = ₹1,080 cr"
+    },
+    {
+      "t": 1878.054,
+      "band": 3,
+      "line_id": "N097",
+      "word": "total",
+      "what": "RWA = 1,350 ÷ 0.09 = ₹15,000 cr"
+    },
+    {
+      "t": 1886.874,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Last",
+      "what": "Exam Round · Q8 of 8 (Max RWA)"
+    },
+    {
+      "t": 1892.894,
+      "band": 3,
+      "line_id": "N097",
+      "word": "What",
+      "what": "Maximum RWA the bank can carry?"
+    },
+    {
+      "t": 1908.474,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Ten",
+      "what": "₹10,000 crore (1,150 ÷ 0.115)"
+    },
+    {
+      "t": 1914.574,
+      "band": 3,
+      "line_id": "N098",
+      "word": "question",
+      "what": "Exam Round Complete"
+    },
+    {
+      "t": 1920.874,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Without",
+      "what": "Recall 1 · Before Calculating"
+    },
+    {
+      "t": 1930.054,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Every",
+      "what": "Layers · RWA/Charge (×12.5) · Bar · Ask"
+    },
+    {
+      "t": 1940.814,
+      "band": 3,
+      "line_id": "N100",
+      "word": "What",
+      "what": "Recall 2 · Clean Layers"
+    },
+    {
+      "t": 1946.594,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Goodwill",
+      "what": "−Goodwill · Spec=0 · Gen≤1.25% · T2 −20%/yr"
+    },
+    {
+      "t": 1960.134,
+      "band": 3,
+      "line_id": "N101",
+      "word": "When",
+      "what": "Recall 3 · Under Stress"
+    },
+    {
+      "t": 1965.694,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Price",
+      "what": "Rupee gaps · Largest governs · Buffer = CET1"
+    },
+    {
+      "t": 1974.094,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Pillar",
+      "what": "Pillar 2 / D-SIB raises bar · z shifts dividends"
+    },
+    {
+      "t": 1980.314,
+      "band": 3,
+      "line_id": "N102",
+      "word": "second",
+      "what": "Recall 4 · Second Ruler & Blind Spots"
+    },
+    {
+      "t": 1986.254,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Leverage",
+      "what": "Leverage: T1 ÷ Exp (4% D-SIB · 3.5% other)"
+    },
+    {
+      "t": 1994.834,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Pillar",
+      "what": "Pillar 1: Credit, Market, Op only"
+    },
+    {
+      "t": 2001.374,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Do",
+      "what": "Class Mind Map · Full Capital Page"
+    },
+    {
+      "t": 2007.674,
+      "band": 3,
+      "line_id": "N104",
+      "word": "shortfalls",
+      "what": "Largest in ₹"
+    },
+    {
+      "t": 2009.114,
+      "band": 3,
+      "line_id": "N104",
+      "word": "leverage",
+      "what": "Lev + Bands"
+    },
+    {
+      "t": 2011.914,
+      "band": 3,
+      "line_id": "N105",
+      "word": "One",
+      "what": "One Number for the Way Home"
+    },
+    {
+      "t": 2014.054,
+      "band": 3,
+      "line_id": "N105",
+      "word": "bank",
+      "what": "₹500 cr"
+    },
+    {
+      "t": 2019.574,
+      "band": 3,
+      "line_id": "N105",
+      "word": "If",
+      "what": "How Many ₹ cr?"
+    },
+    {
+      "t": 2028.214,
+      "band": 3,
+      "line_id": "N106",
+      "word": "Next",
+      "what": "Next Class · Inside the Dealing Room"
+    },
+    {
+      "t": 2039.814,
+      "band": 3,
+      "line_id": "N107",
+      "word": "That",
+      "what": "One Capital Page · Five Answers"
+    },
+    {
+      "t": 2045.234,
+      "band": 3,
+      "line_id": "N107",
+      "word": "Tomorrow's",
+      "what": "Scene"
+    }
+  ]
+}
