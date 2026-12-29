@@ -423,7 +423,7 @@ wake_voices() {
   [ $((now - ${VOICE_LAST:-0})) -ge "${VOICE_SEC:-300}" ] || return 0
   VOICE_LAST=$now
   list=$(for p in Priyanka Kishore; do rclone lsf --files-only --format tsp --min-age 90s "creator,root_folder_id=1Yw1b2rwppOtup_eCRE5fLP0zLM9qAIXe:$p" </dev/null 2>/dev/null; done | sort)
-  if [ -n "$list" ] && [ "$list" != "$(cat "$WORK/voices_seen" 2>/dev/null)" ]; then
+  if [ -n "$(comm -13 <(sort "$WORK/voices_seen" 2>/dev/null) <(echo "$list" | sort))" ] && [ -n "$list" ]; then  # only a file that was not there before; tidying up starts nothing
     if gh workflow run voice-auto.yml -R "$GH_OWNER/CAIIB" --ref main >/dev/null 2>&1; then echo "$list" > "$WORK/voices_seen"; say "New recording: voice job started on GitHub"
     else say "could not start the voice job; trying again in 5 minutes"; fi
   fi
