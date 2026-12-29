@@ -1,0 +1,1370 @@
+{
+  "lesson": "B12",
+  "beats": [
+    {
+      "t": 2.36,
+      "band": 3,
+      "line_id": "N001",
+      "word": "pass",
+      "what": "Last Class"
+    },
+    {
+      "t": 4.22,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Tonight",
+      "what": "Operational Risk"
+    },
+    {
+      "t": 11.78,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Warm-Up · Four Credit Derivatives"
+    },
+    {
+      "t": 15.14,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Which",
+      "what": "Which 2 are unfunded — and which adds market risk?"
+    },
+    {
+      "t": 25.0,
+      "band": 3,
+      "line_id": "N003",
+      "word": "CDS",
+      "what": "CDS & TRS are unfunded"
+    },
+    {
+      "t": 27.78,
+      "band": 3,
+      "line_id": "N003",
+      "word": "CDS",
+      "what": "CDS = credit only · TRS = credit + market"
+    },
+    {
+      "t": 33.7,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Credit",
+      "what": "Warm-Up · CLN & CSO"
+    },
+    {
+      "t": 39.96,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Spread",
+      "what": "Spread Widens"
+    },
+    {
+      "t": 43.48,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Operational",
+      "what": "Exam Weight · Operational Risk"
+    },
+    {
+      "t": 48.14,
+      "band": 3,
+      "line_id": "N004",
+      "word": "seven",
+      "what": "7 · 8 · β"
+    },
+    {
+      "t": 52.28,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Picture",
+      "what": "Monday Morning at Head Office"
+    },
+    {
+      "t": 58.08,
+      "band": 3,
+      "line_id": "N005",
+      "word": "six-hour",
+      "what": "6-Hr ATM Outage"
+    },
+    {
+      "t": 61.7,
+      "band": 3,
+      "line_id": "N005",
+      "word": "floods.",
+      "what": "Flood"
+    },
+    {
+      "t": 65.98,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Many",
+      "what": "Operational Risk · Basel Definition"
+    },
+    {
+      "t": 72.28,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Both",
+      "what": "strike myth"
+    },
+    {
+      "t": 83.46,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Remember",
+      "what": "Scope Boundary · Inside vs Outside"
+    },
+    {
+      "t": 88.58,
+      "band": 3,
+      "line_id": "N008",
+      "word": "whereas",
+      "what": "Strategic & Rep ✗"
+    },
+    {
+      "t": 93.08,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Transaction",
+      "what": "INSIDE Op Risk"
+    },
+    {
+      "t": 98.0,
+      "band": 3,
+      "line_id": "N009a",
+      "word": "Technology",
+      "what": "INSIDE Op Risk"
+    },
+    {
+      "t": 108.42,
+      "band": 3,
+      "line_id": "N009c",
+      "word": "Keep",
+      "what": "EXCLUDED"
+    },
+    {
+      "t": 116.98,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Banks",
+      "what": "Classification 1 · Four Root Causes"
+    },
+    {
+      "t": 124.06,
+      "band": 3,
+      "line_id": "N010",
+      "word": "systems,",
+      "what": "Systems & External"
+    },
+    {
+      "t": 128.36,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Second,",
+      "what": "Classification 2 · Six Financial Effects"
+    },
+    {
+      "t": 131.56,
+      "band": 3,
+      "line_id": "N011",
+      "word": "first",
+      "what": "Direct Hits (1–3)"
+    },
+    {
+      "t": 139.34,
+      "band": 3,
+      "line_id": "N011a",
+      "word": "The",
+      "what": "Client Refund (4)"
+    },
+    {
+      "t": 146.66,
+      "band": 3,
+      "line_id": "N011a",
+      "word": "loss",
+      "what": "Recovery & Value (5–6)"
+    },
+    {
+      "t": 151.9,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Next,",
+      "what": "Seven Basel Loss-Event Types"
+    },
+    {
+      "t": 156.62,
+      "band": 3,
+      "line_id": "N012",
+      "word": "first",
+      "what": "People (1–3)"
+    },
+    {
+      "t": 164.48,
+      "band": 3,
+      "line_id": "N013",
+      "word": "The",
+      "what": "Clients (4–5)"
+    },
+    {
+      "t": 172.54,
+      "band": 3,
+      "line_id": "N013",
+      "word": "disruption",
+      "what": "Ops (6–7)"
+    },
+    {
+      "t": 177.78,
+      "band": 3,
+      "line_id": "N013a",
+      "word": "Under",
+      "what": "Event Type 7 · Execution Errors"
+    },
+    {
+      "t": 188.56,
+      "band": 3,
+      "line_id": "N013b",
+      "word": "Because",
+      "what": "Branch Slip"
+    },
+    {
+      "t": 197.5,
+      "band": 3,
+      "line_id": "N013c",
+      "word": "June",
+      "what": "Buy vs Sell"
+    },
+    {
+      "t": 204.9,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Now",
+      "what": "Eight Business Lines · 3-2-3 Beta Pattern"
+    },
+    {
+      "t": 214.86,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Three",
+      "what": "3 Lines · 18%"
+    },
+    {
+      "t": 221.42,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Two",
+      "what": "15%"
+    },
+    {
+      "t": 227.94,
+      "band": 3,
+      "line_id": "N016e",
+      "word": "And",
+      "what": "12%"
+    },
+    {
+      "t": 234.96,
+      "band": 3,
+      "line_id": "N016s",
+      "word": "Past",
+      "what": "Match Activity to Business Line"
+    },
+    {
+      "t": 238.6,
+      "band": 3,
+      "line_id": "N016s",
+      "word": "Home",
+      "what": "Retail (12%)"
+    },
+    {
+      "t": 243.52,
+      "band": 3,
+      "line_id": "N016s",
+      "word": "Project",
+      "what": "Comm Banking (15%)"
+    },
+    {
+      "t": 249.14,
+      "band": 3,
+      "line_id": "N016s",
+      "word": "Factoring",
+      "what": "Comm Banking (15%)"
+    },
+    {
+      "t": 252.64,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "Know",
+      "what": "Key Sub-Activities · 18% & 15%"
+    },
+    {
+      "t": 259.56,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "Trading",
+      "what": "Market Making"
+    },
+    {
+      "t": 266.58,
+      "band": 3,
+      "line_id": "N016b",
+      "word": "Agency",
+      "what": "Escrow · Trust"
+    },
+    {
+      "t": 276.08,
+      "band": 3,
+      "line_id": "N016c",
+      "word": "Questions",
+      "what": "Exam Style · Beta Gaps & Frequency"
+    },
+    {
+      "t": 282.78,
+      "band": 3,
+      "line_id": "N016c",
+      "word": "Payment",
+      "what": "No-Option Gap"
+    },
+    {
+      "t": 290.16,
+      "band": 3,
+      "line_id": "N016d",
+      "word": "Business-line",
+      "what": "Dec 23 · Jun/Dec 25"
+    },
+    {
+      "t": 302.634,
+      "band": 3,
+      "line_id": "N017",
+      "word": "One",
+      "what": "Frequent Slip · Project Finance"
+    },
+    {
+      "t": 306.76,
+      "band": 3,
+      "line_id": "N017",
+      "word": "commercial",
+      "what": "strike myth"
+    },
+    {
+      "t": 311.76,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Map",
+      "what": "Branch Case · Extra Zero on Corporate Wire"
+    },
+    {
+      "t": 320.3,
+      "band": 3,
+      "line_id": "N019",
+      "word": "The",
+      "what": "Cause/Effect"
+    },
+    {
+      "t": 327.0,
+      "band": 3,
+      "line_id": "N019",
+      "word": "event",
+      "what": "Event/Line"
+    },
+    {
+      "t": 333.94,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Check",
+      "what": "Quick Check 1 · Legal Risk"
+    },
+    {
+      "t": 338.68,
+      "band": 3,
+      "line_id": "N020",
+      "word": "inside",
+      "what": "Inside"
+    },
+    {
+      "t": 340.56,
+      "band": 3,
+      "line_id": "N020",
+      "word": "outside",
+      "what": "Outside"
+    },
+    {
+      "t": 346.675,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Inside,",
+      "what": "Inside (Strategic & Rep stay out)"
+    },
+    {
+      "t": 350.44,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Second,",
+      "what": "Quick Check 2 · Project Finance"
+    },
+    {
+      "t": 359.18,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Commercial",
+      "what": "Commercial Banking · 15% beta"
+    },
+    {
+      "t": 361.02,
+      "band": 3,
+      "line_id": "N022",
+      "word": "So",
+      "what": "Chapter 1 Recap · Classification"
+    },
+    {
+      "t": 368.48,
+      "band": 3,
+      "line_id": "N022",
+      "word": "four",
+      "what": "4 · 6 · 7"
+    },
+    {
+      "t": 373.0,
+      "band": 3,
+      "line_id": "N022",
+      "word": "eight",
+      "what": "18 / 15 / 12%"
+    },
+    {
+      "t": 378.22,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Now",
+      "what": "Next · Governance & Ownership"
+    },
+    {
+      "t": 390.48,
+      "band": 3,
+      "line_id": "N025",
+      "word": "In",
+      "what": "Sound Management Principles"
+    },
+    {
+      "t": 398.16,
+      "band": 3,
+      "line_id": "N026",
+      "word": "RBI's",
+      "what": "17 Principles"
+    },
+    {
+      "t": 408.48,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Those",
+      "what": "RBI's Three Resilience Pillars"
+    },
+    {
+      "t": 412.02,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Build",
+      "what": "Resilience"
+    },
+    {
+      "t": 413.28,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Learn",
+      "what": "Learn & Adapt"
+    },
+    {
+      "t": 415.2,
+      "band": 3,
+      "line_id": "N027a",
+      "word": "RBI's",
+      "what": "RBI Guidance Note · Wide Applicability"
+    },
+    {
+      "t": 426.1,
+      "band": 3,
+      "line_id": "N027e",
+      "word": "Beyond",
+      "what": "Other Regulated Entities"
+    },
+    {
+      "t": 436.74,
+      "band": 3,
+      "line_id": "N027b",
+      "word": "Under",
+      "what": "Operational Disruptions · Except Trap"
+    },
+    {
+      "t": 449.26,
+      "band": 3,
+      "line_id": "N027c",
+      "word": "Note",
+      "what": "strike myth"
+    },
+    {
+      "t": 460.32,
+      "band": 3,
+      "line_id": "N027d",
+      "word": "Scope",
+      "what": "Tested in Dec 2024 exam"
+    },
+    {
+      "t": 467.54,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Inside",
+      "what": "Top-Level Governance"
+    },
+    {
+      "t": 474.1,
+      "band": 3,
+      "line_id": "N029",
+      "word": "At",
+      "what": "ORMC"
+    },
+    {
+      "t": 483.4,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Line",
+      "what": "Three Lines of Defence"
+    },
+    {
+      "t": 490.84,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Line",
+      "what": "2nd · ORMD"
+    },
+    {
+      "t": 502.72,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Line",
+      "what": "3rd · Audit"
+    },
+    {
+      "t": 505.26,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Many",
+      "what": "3rd · Audit"
+    },
+    {
+      "t": 515.1,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Two",
+      "what": "Governance Check 1 · Principles"
+    },
+    {
+      "t": 516.96,
+      "band": 3,
+      "line_id": "N033",
+      "word": "First,",
+      "what": "How many principles in RBI's Guidance Note?"
+    },
+    {
+      "t": 528.38,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Seventeen",
+      "what": "17 principles across 3 pillars (Basel: 12)"
+    },
+    {
+      "t": 535.04,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Second,",
+      "what": "Governance Check 2 · ORMD"
+    },
+    {
+      "t": 543.225,
+      "band": 3,
+      "line_id": "N035",
+      "word": "The",
+      "what": "2nd Line of Defence"
+    },
+    {
+      "t": 545.26,
+      "band": 3,
+      "line_id": "N035",
+      "word": "So",
+      "what": "Chapter 2 Recap · Governance"
+    },
+    {
+      "t": 552.0,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Business",
+      "what": "BU · ORMD"
+    },
+    {
+      "t": 557.04,
+      "band": 3,
+      "line_id": "N035",
+      "word": "audit",
+      "what": "Audit"
+    },
+    {
+      "t": 560.4,
+      "band": 3,
+      "line_id": "N036",
+      "word": "With",
+      "what": "Five Practical Operational Risk Tools"
+    },
+    {
+      "t": 572.32,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Tool",
+      "what": "Tools 1 & 2 · Mapping & RCSA"
+    },
+    {
+      "t": 581.09,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Tool",
+      "what": "2 · RCSA & Scorecards"
+    },
+    {
+      "t": 591.99,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Books",
+      "what": "RCSA Residual Risk Formula"
+    },
+    {
+      "t": 595.05,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Multiply",
+      "what": "Formula"
+    },
+    {
+      "t": 597.41,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "Then",
+      "what": "Formula"
+    },
+    {
+      "t": 601.47,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "square",
+      "what": "Formula"
+    },
+    {
+      "t": 606.33,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "A",
+      "what": "RCSA Numerical · Teller Fraud"
+    },
+    {
+      "t": 613.19,
+      "band": 3,
+      "line_id": "N039b",
+      "word": "What",
+      "what": "What is the residual risk level?"
+    },
+    {
+      "t": 626.57,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "Five",
+      "what": "√(5 × 8 × 0.75) = √30 ≈ 5.48"
+    },
+    {
+      "t": 628.257,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "Seventy-five",
+      "what": "step"
+    },
+    {
+      "t": 631.39,
+      "band": 3,
+      "line_id": "N039c",
+      "word": "square",
+      "what": "√30 ≈ 5.48 (residual risk)"
+    },
+    {
+      "t": 634.55,
+      "band": 3,
+      "line_id": "N039d",
+      "word": "The",
+      "what": "Slip: multiplying by control %"
+    },
+    {
+      "t": 638.09,
+      "band": 3,
+      "line_id": "N039d",
+      "word": "stronger",
+      "what": "step"
+    },
+    {
+      "t": 642.27,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Tool",
+      "what": "Tool 3 · Loss Data & Matrix"
+    },
+    {
+      "t": 650.436,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Banks",
+      "what": "Freq × Severity"
+    },
+    {
+      "t": 659.916,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Tool",
+      "what": "Tool 4 · KRIs vs RCSA"
+    },
+    {
+      "t": 672.216,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Keep",
+      "what": "Self-Check"
+    },
+    {
+      "t": 685.556,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Think",
+      "what": "RCSA (Periodic)"
+    },
+    {
+      "t": 688.816,
+      "band": 3,
+      "line_id": "N044",
+      "word": "KRIs",
+      "what": "KRIs (Live)"
+    },
+    {
+      "t": 692.276,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Tool",
+      "what": "Tool 5 · Scenario Analysis"
+    },
+    {
+      "t": 702.456,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Check",
+      "what": "Tools Check 1 · Live Dials"
+    },
+    {
+      "t": 708.976,
+      "band": 3,
+      "line_id": "N046",
+      "word": "RCSA,",
+      "what": "RCSA"
+    },
+    {
+      "t": 710.136,
+      "band": 3,
+      "line_id": "N046",
+      "word": "KRIs?",
+      "what": "KRIs"
+    },
+    {
+      "t": 715.816,
+      "band": 3,
+      "line_id": "N047",
+      "word": "KRIs.",
+      "what": "KRIs — live early-warning dials"
+    },
+    {
+      "t": 716.856,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Second,",
+      "what": "Tools Check 2 · Scenario Analysis"
+    },
+    {
+      "t": 726.161,
+      "band": 3,
+      "line_id": "N048",
+      "word": "To",
+      "what": "Capture rare, severe tail events not yet in history"
+    },
+    {
+      "t": 731.416,
+      "band": 3,
+      "line_id": "N048",
+      "word": "So",
+      "what": "Chapter 3 Recap · Five Tools in Order"
+    },
+    {
+      "t": 737.216,
+      "band": 3,
+      "line_id": "N048",
+      "word": "frequency-versus-severity",
+      "what": "3–4 · Data & Dials"
+    },
+    {
+      "t": 742.956,
+      "band": 3,
+      "line_id": "N048",
+      "word": "scenario",
+      "what": "5 · Tail Shocks"
+    },
+    {
+      "t": 745.776,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Now",
+      "what": "Bridge Check · Loss Database"
+    },
+    {
+      "t": 749.436,
+      "band": 3,
+      "line_id": "N049",
+      "word": "First,",
+      "what": "Which 2 dimensions classify every loss?"
+    },
+    {
+      "t": 760.576,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Frequency",
+      "what": "Frequency & Severity"
+    },
+    {
+      "t": 762.416,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Now",
+      "what": "Now: capital traps & operational resilience"
+    },
+    {
+      "t": 771.576,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Under",
+      "what": "India In-Force · Basic Indicator Approach"
+    },
+    {
+      "t": 782.876,
+      "band": 3,
+      "line_id": "N051",
+      "word": "dropping",
+      "what": "Drop Both"
+    },
+    {
+      "t": 787.256,
+      "band": 3,
+      "line_id": "N052",
+      "word": "For",
+      "what": "Basel III Standardised Approach · India"
+    },
+    {
+      "t": 796.836,
+      "band": 3,
+      "line_id": "N053",
+      "word": "It",
+      "what": "12 / 15 / 18%"
+    },
+    {
+      "t": 808.776,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Internal",
+      "what": "ILM (10-Yr)"
+    },
+    {
+      "t": 815.796,
+      "band": 3,
+      "line_id": "N054",
+      "word": "For",
+      "what": "Older Basel Background · TSA & AMA"
+    },
+    {
+      "t": 822.996,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Advanced",
+      "what": "ILD · ELD"
+    },
+    {
+      "t": 834.556,
+      "band": 3,
+      "line_id": "N054a",
+      "word": "Remember",
+      "what": "TSA (8 Betas)"
+    },
+    {
+      "t": 845.516,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Do",
+      "what": "Insurance Rule · AMA vs Indian BIA"
+    },
+    {
+      "t": 859.176,
+      "band": 3,
+      "line_id": "N056",
+      "word": "In",
+      "what": "Never substitutes controls"
+    },
+    {
+      "t": 868.636,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Finally,",
+      "what": "Operational Resilience & BCP"
+    },
+    {
+      "t": 880.776,
+      "band": 3,
+      "line_id": "N057a",
+      "word": "If",
+      "what": "Untested BCP"
+    },
+    {
+      "t": 893.256,
+      "band": 3,
+      "line_id": "N057b",
+      "word": "Never",
+      "what": "Exam Trap"
+    },
+    {
+      "t": 902.676,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Two",
+      "what": "Two BCP Continuity Metrics"
+    },
+    {
+      "t": 914.176,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Point",
+      "what": "Max Data Loss"
+    },
+    {
+      "t": 921.576,
+      "band": 3,
+      "line_id": "N058c",
+      "word": "Check",
+      "what": "Resilience Check 1 · Insurance Cap"
+    },
+    {
+      "t": 924.296,
+      "band": 3,
+      "line_id": "N058c",
+      "word": "First,",
+      "what": "Insurance recognition cap under Basel AMA?"
+    },
+    {
+      "t": 934.996,
+      "band": 3,
+      "line_id": "N058d",
+      "word": "Twenty",
+      "what": "20% (Basel AMA only — not Indian BIA)"
+    },
+    {
+      "t": 942.316,
+      "band": 3,
+      "line_id": "N058e",
+      "word": "Second,",
+      "what": "Resilience Check 2 · RTO"
+    },
+    {
+      "t": 948.096,
+      "band": 3,
+      "line_id": "N058e",
+      "word": "downtime,",
+      "what": "Max Downtime"
+    },
+    {
+      "t": 950.456,
+      "band": 3,
+      "line_id": "N058e",
+      "word": "data",
+      "what": "Max Data Loss"
+    },
+    {
+      "t": 955.996,
+      "band": 3,
+      "line_id": "N058f",
+      "word": "Maximum",
+      "what": "Max acceptable downtime"
+    },
+    {
+      "t": 960.176,
+      "band": 3,
+      "line_id": "N058i",
+      "word": "Third,",
+      "what": "Resilience Check 3 · RPO"
+    },
+    {
+      "t": 970.136,
+      "band": 3,
+      "line_id": "N058j",
+      "word": "The",
+      "what": "Max acceptable age of data loss"
+    },
+    {
+      "t": 974.756,
+      "band": 3,
+      "line_id": "N058j",
+      "word": "So",
+      "what": "Chapter 4 Recap · Capital & Resilience"
+    },
+    {
+      "t": 985.456,
+      "band": 3,
+      "line_id": "N058j",
+      "word": "Insurance",
+      "what": "Complements"
+    },
+    {
+      "t": 989.576,
+      "band": 3,
+      "line_id": "N058j",
+      "word": "resilience",
+      "what": "RTO & RPO"
+    },
+    {
+      "t": 995.756,
+      "band": 3,
+      "line_id": "N060a",
+      "word": "Now",
+      "what": "Godavari Bank · Two-Step BIA Case"
+    },
+    {
+      "t": 1009.736,
+      "band": 3,
+      "line_id": "N060b",
+      "word": "negative",
+      "what": "−₹30 cr"
+    },
+    {
+      "t": 1012.156,
+      "band": 3,
+      "line_id": "N060b",
+      "word": "three",
+      "what": "₹300 cr"
+    },
+    {
+      "t": 1013.976,
+      "band": 3,
+      "line_id": "N060e",
+      "word": "Step",
+      "what": "Godavari Bank · Step 1 (BIA Charge)"
+    },
+    {
+      "t": 1019.096,
+      "band": 3,
+      "line_id": "N060e",
+      "word": "remembering",
+      "what": "Find the BIA operational risk capital charge (drop Y2)"
+    },
+    {
+      "t": 1035.701,
+      "band": 3,
+      "line_id": "N060f",
+      "word": "Two",
+      "what": "₹40.5 crore"
+    },
+    {
+      "t": 1040.096,
+      "band": 3,
+      "line_id": "N060f",
+      "word": "divided",
+      "what": "540 ÷ 2 = ₹270 cr avg +GI"
+    },
+    {
+      "t": 1045.576,
+      "band": 3,
+      "line_id": "N060f",
+      "word": "fifteen",
+      "what": "270 × 15% = ₹40.5 cr charge"
+    },
+    {
+      "t": 1048.576,
+      "band": 3,
+      "line_id": "N060g",
+      "word": "Step",
+      "what": "Godavari Bank · Step 2 (Op Risk RWA)"
+    },
+    {
+      "t": 1072.032,
+      "band": 3,
+      "line_id": "N060h",
+      "word": "Forty",
+      "what": "₹506.25 crore"
+    },
+    {
+      "t": 1077.816,
+      "band": 3,
+      "line_id": "N060h",
+      "word": "That",
+      "what": "12.5 = 100 ÷ 8% Basel floor (never 100 ÷ 9)"
+    },
+    {
+      "t": 1085.086,
+      "band": 3,
+      "line_id": "N061",
+      "word": "One",
+      "what": "Quick Event Check · Core Banking Crash"
+    },
+    {
+      "t": 1091.796,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Which",
+      "what": "Which Basel event type is that?"
+    },
+    {
+      "t": 1097.836,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Business",
+      "what": "Business Disruption & System Failures"
+    },
+    {
+      "t": 1104.636,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "Let",
+      "what": "Exam Round · Q1 of 6 (Forex Slip)"
+    },
+    {
+      "t": 1107.716,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "Question",
+      "what": "Q1: Dealer told to sell €2.5L enters Buy"
+    },
+    {
+      "t": 1115.656,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "Name",
+      "what": "Name error type & Basel event category"
+    },
+    {
+      "t": 1124.701,
+      "band": 3,
+      "line_id": "N064b",
+      "word": "Execution",
+      "what": "Execution Error · Exec, Delivery & Process Mgmt"
+    },
+    {
+      "t": 1133.776,
+      "band": 3,
+      "line_id": "N064c",
+      "word": "Question",
+      "what": "Exam Round · Q2 of 6 (Which Are Right?)"
+    },
+    {
+      "t": 1136.416,
+      "band": 3,
+      "line_id": "N064c",
+      "word": "One:",
+      "what": "1"
+    },
+    {
+      "t": 1140.856,
+      "band": 3,
+      "line_id": "N064c",
+      "word": "Two:",
+      "what": "2"
+    },
+    {
+      "t": 1145.356,
+      "band": 3,
+      "line_id": "N064c",
+      "word": "Three:",
+      "what": "3"
+    },
+    {
+      "t": 1150.336,
+      "band": 3,
+      "line_id": "N064c",
+      "word": "Which",
+      "what": "3"
+    },
+    {
+      "t": 1164.036,
+      "band": 3,
+      "line_id": "N064d",
+      "word": "Statements",
+      "what": "Q2 Answer · Statements 1 & 3"
+    },
+    {
+      "t": 1171.656,
+      "band": 3,
+      "line_id": "N064e",
+      "word": "Question",
+      "what": "Exam Round · Q3 of 6 (3 Lines)"
+    },
+    {
+      "t": 1182.736,
+      "band": 3,
+      "line_id": "N064f",
+      "word": "The",
+      "what": "1st Line — Business Unit Management"
+    },
+    {
+      "t": 1184.976,
+      "band": 3,
+      "line_id": "N064f",
+      "word": "while",
+      "what": "2nd: ORMD · 3rd: Internal Audit"
+    },
+    {
+      "t": 1190.456,
+      "band": 3,
+      "line_id": "N064g",
+      "word": "Question",
+      "what": "Exam Round · Q4 of 6 (Beta Gap)"
+    },
+    {
+      "t": 1210.156,
+      "band": 3,
+      "line_id": "N064h",
+      "word": "Six",
+      "what": "6 percentage points (18% − 12%)"
+    },
+    {
+      "t": 1218.076,
+      "band": 3,
+      "line_id": "N064i",
+      "word": "Question",
+      "what": "Exam Round · Q5 of 6 (Sub-Activities)"
+    },
+    {
+      "t": 1225.516,
+      "band": 3,
+      "line_id": "N064i",
+      "word": "Name",
+      "what": "Name both business lines and their betas"
+    },
+    {
+      "t": 1236.336,
+      "band": 3,
+      "line_id": "N064j",
+      "word": "Agency",
+      "what": "Agency Services (15%) & Corp Finance (18%)"
+    },
+    {
+      "t": 1242.936,
+      "band": 3,
+      "line_id": "N064m",
+      "word": "Question",
+      "what": "Exam Round · Q6 of 6 (1 Apr 2027)"
+    },
+    {
+      "t": 1256.076,
+      "band": 3,
+      "line_id": "N064n",
+      "word": "The",
+      "what": "Basel III Standardised Approach (BI + ILM)"
+    },
+    {
+      "t": 1260.816,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Say",
+      "what": "Mind Map · Box 1 (Scope & Taxonomy)"
+    },
+    {
+      "t": 1266.696,
+      "band": 3,
+      "line_id": "N065",
+      "word": "First",
+      "what": "Box 1: What sits inside Op Risk & what stays out?"
+    },
+    {
+      "t": 1277.416,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Legal",
+      "what": "Legal ✓ · Strategic & Rep ✗"
+    },
+    {
+      "t": 1283.216,
+      "band": 3,
+      "line_id": "N066",
+      "word": "four",
+      "what": "4 causes · 6 effects · 7 events · 8 lines (18/15/12%)"
+    },
+    {
+      "t": 1291.576,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Next",
+      "what": "Mind Map · Boxes 2 & 3 (Guards & Tools)"
+    },
+    {
+      "t": 1300.256,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Twelve",
+      "what": "12 Basel · 17 RBI (3 pillars) · 3 Lines"
+    },
+    {
+      "t": 1307.816,
+      "band": 3,
+      "line_id": "N067",
+      "word": "tools",
+      "what": "Map · RCSA · Loss DB · KRIs · Scenarios"
+    },
+    {
+      "t": 1315.016,
+      "band": 3,
+      "line_id": "N067",
+      "word": "last",
+      "what": "Mind Map · Box 4 (Capital & Recovery)"
+    },
+    {
+      "t": 1322.636,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Fifteen",
+      "what": "15% BIA now → Basel III SA (1 Apr 2027)"
+    },
+    {
+      "t": 1329.636,
+      "band": 3,
+      "line_id": "N068",
+      "word": "controls",
+      "what": "Controls + insurance · Tested BCP (RTO & RPO)"
+    },
+    {
+      "t": 1335.956,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Try",
+      "what": "On the Bus · Memory Drill"
+    },
+    {
+      "t": 1343.136,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Next",
+      "what": "Next Class · Liquidity Risk"
+    },
+    {
+      "t": 1352.056,
+      "band": 3,
+      "line_id": "N071",
+      "word": "A",
+      "what": "Operational Risk · Mapped & Measured"
+    },
+    {
+      "t": 1360.076,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Step",
+      "what": "Scene"
+    }
+  ]
+}

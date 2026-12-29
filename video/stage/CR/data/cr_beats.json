@@ -1,0 +1,1762 @@
+{
+  "lesson": "CR",
+  "beats": [
+    {
+      "t": 0.0,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Meera's",
+      "what": "Module C · Treasury Revision"
+    },
+    {
+      "t": 0.72,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Meera's",
+      "what": "10 Branches"
+    },
+    {
+      "t": 4.05,
+      "band": 3,
+      "line_id": "N001",
+      "word": "photo",
+      "what": "Desk cleared · plant + note"
+    },
+    {
+      "t": 10.55,
+      "band": 3,
+      "line_id": "N001",
+      "word": "me",
+      "what": "Water me on Mondays"
+    },
+    {
+      "t": 12.52,
+      "band": 3,
+      "line_id": "N002",
+      "word": "It",
+      "what": "9 AM → 5 PM"
+    },
+    {
+      "t": 14.29,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Tomorrow",
+      "what": "Meera moves to Mumbai"
+    },
+    {
+      "t": 16.69,
+      "band": 3,
+      "line_id": "N002",
+      "word": "the",
+      "what": "New dealer arrives"
+    },
+    {
+      "t": 19.23,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Nisha,",
+      "what": "Nisha · 27 · from branch"
+    },
+    {
+      "t": 24.34,
+      "band": 3,
+      "line_id": "N003",
+      "word": "I",
+      "what": "Beat the answer before each pause ends"
+    },
+    {
+      "t": 27.95,
+      "band": 3,
+      "line_id": "N003",
+      "word": "When",
+      "what": "Know all before close"
+    },
+    {
+      "t": 32.79,
+      "band": 3,
+      "line_id": "N003",
+      "word": "you",
+      "what": "Beat Nisha to the chair"
+    },
+    {
+      "t": 36.22,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Nine",
+      "what": "9:00 · Dealing Room Offices"
+    },
+    {
+      "t": 37.65,
+      "band": 3,
+      "line_id": "N004",
+      "word": "dealer,",
+      "what": "Front Office deals only"
+    },
+    {
+      "t": 42.23,
+      "band": 3,
+      "line_id": "N004",
+      "word": "else",
+      "what": "Others confirm & settle"
+    },
+    {
+      "t": 51.64,
+      "band": 3,
+      "line_id": "N005",
+      "word": "The",
+      "what": "Back Office"
+    },
+    {
+      "t": 54.04,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Front",
+      "what": "Three Treasury Offices"
+    },
+    {
+      "t": 57.36,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Mid-Office.",
+      "what": "Limits & MTM"
+    },
+    {
+      "t": 62.4,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Nisha",
+      "what": "Mid-Office Independence"
+    },
+    {
+      "t": 72.02,
+      "band": 3,
+      "line_id": "N007",
+      "word": "No.",
+      "what": "No — cannot watch own boss"
+    },
+    {
+      "t": 72.81,
+      "band": 3,
+      "line_id": "N007",
+      "word": "he",
+      "what": "Cannot watch own boss"
+    },
+    {
+      "t": 75.06,
+      "band": 3,
+      "line_id": "N008",
+      "word": "And",
+      "what": "Integrated Treasury"
+    },
+    {
+      "t": 78.16,
+      "band": 3,
+      "line_id": "N008",
+      "word": "dollars",
+      "what": "Call First"
+    },
+    {
+      "t": 80.61,
+      "band": 3,
+      "line_id": "N008",
+      "word": "it",
+      "what": "Same bank, same money"
+    },
+    {
+      "t": 82.77,
+      "band": 3,
+      "line_id": "N008",
+      "word": "dollar",
+      "what": "Branch calls dealing room"
+    },
+    {
+      "t": 86.75,
+      "band": 3,
+      "line_id": "N008",
+      "word": "have",
+      "what": "Check dollars & cost"
+    },
+    {
+      "t": 89.42,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Half",
+      "what": "9:30 · Money Market Tenors"
+    },
+    {
+      "t": 90.61,
+      "band": 3,
+      "line_id": "N009",
+      "word": "need",
+      "what": "Overnight = 1 day"
+    },
+    {
+      "t": 93.69,
+      "band": 3,
+      "line_id": "N009",
+      "word": "what",
+      "what": "What about 10 days?"
+    },
+    {
+      "t": 103.14,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Overnight",
+      "what": "Call (1d) · Notice (2–14d)"
+    },
+    {
+      "t": 105.31,
+      "band": 3,
+      "line_id": "N010",
+      "word": "two",
+      "what": "2 to 14 days = Notice"
+    },
+    {
+      "t": 108.26,
+      "band": 3,
+      "line_id": "N010",
+      "word": "fifteen",
+      "what": "Three Money-Market Tenors"
+    },
+    {
+      "t": 111.16,
+      "band": 3,
+      "line_id": "N011",
+      "word": "And",
+      "what": "Corporates in Money Market"
+    },
+    {
+      "t": 119.66,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Only",
+      "what": "Lend only — Term Money"
+    },
+    {
+      "t": 122.91,
+      "band": 3,
+      "line_id": "N012",
+      "word": "can",
+      "what": "Never borrow in Call"
+    },
+    {
+      "t": 125.9,
+      "band": 3,
+      "line_id": "N012",
+      "word": "thirtieth",
+      "what": "Never borrow · 30 Nov 2026 rule"
+    },
+    {
+      "t": 128.74,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Nisha",
+      "what": "Call Borrowing Limit · Rule Change"
+    },
+    {
+      "t": 131.05,
+      "band": 3,
+      "line_id": "N013",
+      "word": "says,",
+      "what": "Old book: 100% of capital"
+    },
+    {
+      "t": 136.64,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Put",
+      "what": "Strike old myth"
+    },
+    {
+      "t": 138.47,
+      "band": 3,
+      "line_id": "N013",
+      "word": "a",
+      "what": "Board sets the limit now"
+    },
+    {
+      "t": 140.62,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Board",
+      "what": "Bank's own Board sets limit"
+    },
+    {
+      "t": 142.68,
+      "band": 3,
+      "line_id": "N014",
+      "word": "The",
+      "what": "LAF Interest Rate Corridor"
+    },
+    {
+      "t": 145.26,
+      "band": 3,
+      "line_id": "N014",
+      "word": "repo",
+      "what": "Policy Repo · 6.00%"
+    },
+    {
+      "t": 147.87,
+      "band": 3,
+      "line_id": "N014",
+      "word": "cent.",
+      "what": "Floor below · Ceiling above"
+    },
+    {
+      "t": 151.14,
+      "band": 3,
+      "line_id": "N014",
+      "word": "What",
+      "what": "Name the floor & ceiling + rates"
+    },
+    {
+      "t": 166.76,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Standing",
+      "what": "Floor · SDF 5.75%"
+    },
+    {
+      "t": 176.94,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Marginal",
+      "what": "Ceiling · MSF 6.25%"
+    },
+    {
+      "t": 180.397,
+      "band": 3,
+      "line_id": "N015",
+      "word": "two",
+      "what": "Symmetric ±25 bps"
+    },
+    {
+      "t": 181.63,
+      "band": 3,
+      "line_id": "N015",
+      "word": "cent.",
+      "what": "MSF: up to 2% of NDTL"
+    },
+    {
+      "t": 188.88,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Half",
+      "what": "10:30 · T-Bill Auction"
+    },
+    {
+      "t": 191.95,
+      "band": 3,
+      "line_id": "N016",
+      "word": "banks",
+      "what": "3 banks · 3 winning prices"
+    },
+    {
+      "t": 194.71,
+      "band": 3,
+      "line_id": "N016",
+      "word": "each",
+      "what": "Own price or uniform?"
+    },
+    {
+      "t": 204.38,
+      "band": 3,
+      "line_id": "N017",
+      "word": "His",
+      "what": "Own price · Multiple Price"
+    },
+    {
+      "t": 205.31,
+      "band": 3,
+      "line_id": "N017",
+      "word": "is",
+      "what": "Multiple Price auction"
+    },
+    {
+      "t": 211.62,
+      "band": 3,
+      "line_id": "N017",
+      "word": "April",
+      "what": "All Central G-Secs & T-Bills (Apr 2024)"
+    },
+    {
+      "t": 213.62,
+      "band": 3,
+      "line_id": "N018",
+      "word": "A",
+      "what": "91-Day T-Bill Annual Yield"
+    },
+    {
+      "t": 216.05,
+      "band": 3,
+      "line_id": "N018",
+      "word": "buy",
+      "what": "Buy at discount · get ₹100"
+    },
+    {
+      "t": 220.34,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Ninety-one",
+      "what": "91 days · Price ₹98.50"
+    },
+    {
+      "t": 224.5,
+      "band": 3,
+      "line_id": "N018",
+      "word": "What",
+      "what": "Annual yield (%) = ?"
+    },
+    {
+      "t": 262.54,
+      "band": 3,
+      "line_id": "N019",
+      "word": "We",
+      "what": "Gain = ₹1.50 · Divide by ₹98.50 (not 100)"
+    },
+    {
+      "t": 264.77,
+      "band": 3,
+      "line_id": "N019",
+      "word": "by",
+      "what": "Which denominator?"
+    },
+    {
+      "t": 268.49,
+      "band": 3,
+      "line_id": "N019",
+      "word": "ninety-eight",
+      "what": "Divide by ₹98.50 paid"
+    },
+    {
+      "t": 272.18,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Then",
+      "what": "1.50 ÷ 98.50 × 365 ÷ 91 = 6.11%"
+    },
+    {
+      "t": 278.74,
+      "band": 3,
+      "line_id": "N020",
+      "word": "cent.",
+      "what": "CP & CD Buyback"
+    },
+    {
+      "t": 283.95,
+      "band": 3,
+      "line_id": "N021",
+      "word": "And",
+      "what": "Buyback after how many days?"
+    },
+    {
+      "t": 292.68,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Seven.",
+      "what": "7 days (Old book: 30)"
+    },
+    {
+      "t": 295.449,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Eleven",
+      "what": "11:00 · CRR Requirement"
+    },
+    {
+      "t": 298.55,
+      "band": 3,
+      "line_id": "N023",
+      "word": "we",
+      "what": "Are we safe with RBI?"
+    },
+    {
+      "t": 300.59,
+      "band": 3,
+      "line_id": "N023",
+      "word": "means",
+      "what": "Check CRR compliance"
+    },
+    {
+      "t": 302.35,
+      "band": 3,
+      "line_id": "N023",
+      "word": "much",
+      "what": "CRR rate & daily floor?"
+    },
+    {
+      "t": 313.16,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Three",
+      "what": "3% NDTL · 90% daily floor"
+    },
+    {
+      "t": 317.45,
+      "band": 3,
+      "line_id": "N024",
+      "word": "on",
+      "what": "Daily minimum = 90%"
+    },
+    {
+      "t": 321.4,
+      "band": 3,
+      "line_id": "N024",
+      "word": "October",
+      "what": "99% Oct–Nov · Back to 90% (1 Dec)"
+    },
+    {
+      "t": 327.64,
+      "band": 3,
+      "line_id": "N025",
+      "word": "A",
+      "what": "CRR Daily Shortfall Sum"
+    },
+    {
+      "t": 328.75,
+      "band": 3,
+      "line_id": "N025",
+      "word": "NDTL",
+      "what": "NDTL = ₹70,000 crore"
+    },
+    {
+      "t": 331.63,
+      "band": 3,
+      "line_id": "N025",
+      "word": "morning",
+      "what": "Today's balance: ₹1,817 cr"
+    },
+    {
+      "t": 336.4,
+      "band": 3,
+      "line_id": "N025",
+      "word": "How",
+      "what": "Daily CRR shortfall = ?"
+    },
+    {
+      "t": 366.2,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Three",
+      "what": "3% = ₹2,100 cr → 90% daily = ₹1,890 cr"
+    },
+    {
+      "t": 368.94,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Ninety",
+      "what": "90% of ₹2,100 = ₹1,890 cr"
+    },
+    {
+      "t": 371.86,
+      "band": 3,
+      "line_id": "N026",
+      "word": "shortfall",
+      "what": "Shortfall = 1,890 − 1,817 = ₹73 cr"
+    },
+    {
+      "t": 374.34,
+      "band": 3,
+      "line_id": "N027",
+      "word": "RBI",
+      "what": "CRR Penalty · 1 Day"
+    },
+    {
+      "t": 376.69,
+      "band": 3,
+      "line_id": "N027",
+      "word": "is",
+      "what": "Bank Rate + 3% = 9.25%"
+    },
+    {
+      "t": 381.12,
+      "band": 3,
+      "line_id": "N027",
+      "word": "What",
+      "what": "1-day penalty (365-day year) = ?"
+    },
+    {
+      "t": 383.73,
+      "band": 3,
+      "line_id": "N027",
+      "word": "a",
+      "what": "365-day year convention"
+    },
+    {
+      "t": 416.88,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Seventy-three",
+      "what": "₹73 cr × 9.25% ÷ 365 = ₹1.85 lakh"
+    },
+    {
+      "t": 422.75,
+      "band": 3,
+      "line_id": "N028",
+      "word": "That",
+      "what": "Penalty ≈ ₹1.85 lakh"
+    },
+    {
+      "t": 426.96,
+      "band": 3,
+      "line_id": "N028",
+      "word": "tomorrow,",
+      "what": "Day 2: Bank Rate + 5% · Never Repo"
+    },
+    {
+      "t": 429.55,
+      "band": 3,
+      "line_id": "N028",
+      "word": "cent.",
+      "what": "Use Bank Rate, not Repo"
+    },
+    {
+      "t": 433.06,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Nisha",
+      "what": "Branch Cash · CRR vs SLR"
+    },
+    {
+      "t": 446.675,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Not",
+      "what": "No for CRR · Yes for SLR (18%)"
+    },
+    {
+      "t": 450.36,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Noon.",
+      "what": "12:00 · Bond Sale Risk"
+    },
+    {
+      "t": 451.03,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Meera",
+      "what": "Bond sold in one click"
+    },
+    {
+      "t": 457.01,
+      "band": 3,
+      "line_id": "N031",
+      "word": "if",
+      "what": "What if buyer won't pay?"
+    },
+    {
+      "t": 459.08,
+      "band": 3,
+      "line_id": "N032",
+      "word": "They",
+      "what": "CCIL Guaranteed Settlement"
+    },
+    {
+      "t": 460.29,
+      "band": 3,
+      "line_id": "N032",
+      "word": "CCIL",
+      "what": "CCIL stands in between"
+    },
+    {
+      "t": 462.57,
+      "band": 3,
+      "line_id": "N032",
+      "word": "gives",
+      "what": "DvP · T+1 simultaneous"
+    },
+    {
+      "t": 474.435,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Delivery",
+      "what": "Delivery versus Payment (DvP)"
+    },
+    {
+      "t": 476.38,
+      "band": 3,
+      "line_id": "N034",
+      "word": "That",
+      "what": "Inter-Bank Rupee Transfers"
+    },
+    {
+      "t": 477.57,
+      "band": 3,
+      "line_id": "N034",
+      "word": "And",
+      "what": "Sending rupees to a bank?"
+    },
+    {
+      "t": 481.15,
+      "band": 3,
+      "line_id": "N034",
+      "word": "of",
+      "what": "Taxi (RTGS) vs Bus (NEFT)"
+    },
+    {
+      "t": 483.06,
+      "band": 3,
+      "line_id": "N034",
+      "word": "taxi",
+      "what": "Instant · ≥ ₹2L"
+    },
+    {
+      "t": 488.4,
+      "band": 3,
+      "line_id": "N034",
+      "word": "bus",
+      "what": "30-Min Batch"
+    },
+    {
+      "t": 492.42,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Which",
+      "what": "RTGS vs NEFT"
+    },
+    {
+      "t": 500.42,
+      "band": 3,
+      "line_id": "N035",
+      "word": "RTGS",
+      "what": "RTGS = Taxi · NEFT = Bus (24×7)"
+    },
+    {
+      "t": 504.77,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Both",
+      "what": "Both run 24 × 7"
+    },
+    {
+      "t": 506.88,
+      "band": 3,
+      "line_id": "N036",
+      "word": "And",
+      "what": "SWIFT · Cross-Border"
+    },
+    {
+      "t": 509.71,
+      "band": 3,
+      "line_id": "N036",
+      "word": "is",
+      "what": "SWIFT = message only"
+    },
+    {
+      "t": 510.99,
+      "band": 3,
+      "line_id": "N036",
+      "word": "It",
+      "what": "Never moves the money"
+    },
+    {
+      "t": 514.26,
+      "band": 3,
+      "line_id": "N037",
+      "word": "One",
+      "what": "1:00 · Bond Price vs Yield"
+    },
+    {
+      "t": 516.71,
+      "band": 3,
+      "line_id": "N037",
+      "word": "bond",
+      "what": "Coupon 7% vs Yield 6%"
+    },
+    {
+      "t": 520.77,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Is",
+      "what": "Price above or below 100?"
+    },
+    {
+      "t": 529.7,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Above.",
+      "what": "Above 100 · Yield ↓ Price ↑"
+    },
+    {
+      "t": 530.65,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Everybody",
+      "what": "High demand lifts price"
+    },
+    {
+      "t": 532.95,
+      "band": 3,
+      "line_id": "N038",
+      "word": "down,",
+      "what": "Yield down -> Price up"
+    },
+    {
+      "t": 535.76,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Some",
+      "what": "Callable vs Putable Bonds"
+    },
+    {
+      "t": 537.83,
+      "band": 3,
+      "line_id": "N039",
+      "word": "the",
+      "what": "Issuer exits = Callable"
+    },
+    {
+      "t": 541.53,
+      "band": 3,
+      "line_id": "N039",
+      "word": "the",
+      "what": "Investor exits = Putable"
+    },
+    {
+      "t": 544.99,
+      "band": 3,
+      "line_id": "N039",
+      "word": "would",
+      "what": "When does issuer call?"
+    },
+    {
+      "t": 552.78,
+      "band": 3,
+      "line_id": "N040",
+      "word": "When",
+      "what": "When rates fall (borrow cheaper)"
+    },
+    {
+      "t": 554.69,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Then",
+      "what": "Refinance cheaper elsewhere"
+    },
+    {
+      "t": 557.28,
+      "band": 3,
+      "line_id": "N041",
+      "word": "And",
+      "what": "Bond STRIPS"
+    },
+    {
+      "t": 564.61,
+      "band": 3,
+      "line_id": "N041",
+      "word": "if",
+      "what": "Reassembling the pieces?"
+    },
+    {
+      "t": 571.72,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Reconstitution.",
+      "what": "Reconstitution"
+    },
+    {
+      "t": 573.04,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Two",
+      "what": "2:00 · Duration & BPV Setup"
+    },
+    {
+      "t": 574.27,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Meera's",
+      "what": "Meera's warning"
+    },
+    {
+      "t": 576.35,
+      "band": 3,
+      "line_id": "N043",
+      "word": "one",
+      "what": "Rate risk hurts fast"
+    },
+    {
+      "t": 578.75,
+      "band": 3,
+      "line_id": "N043",
+      "word": "rates",
+      "what": "Small rate rise = how much?"
+    },
+    {
+      "t": 582.02,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Government",
+      "what": "₹2 Crore"
+    },
+    {
+      "t": 584.56,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Macaulay",
+      "what": "D = 4.68 yrs"
+    },
+    {
+      "t": 590.98,
+      "band": 3,
+      "line_id": "N044",
+      "word": "First,",
+      "what": "Step 1 · Modified Duration"
+    },
+    {
+      "t": 593.14,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Be",
+      "what": "Modified Duration = ?"
+    },
+    {
+      "t": 617.6,
+      "band": 3,
+      "line_id": "N045",
+      "word": "So",
+      "what": "Semi-annual yield = 8% ÷ 2 = 4%"
+    },
+    {
+      "t": 619.92,
+      "band": 3,
+      "line_id": "N045",
+      "word": "four",
+      "what": "Mod D = 4.68 ÷ 1.04 = 4.50"
+    },
+    {
+      "t": 625.22,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Now",
+      "what": "Step 2 · Basis Point Value (BPV)"
+    },
+    {
+      "t": 628.58,
+      "band": 3,
+      "line_id": "N046",
+      "word": "cent.",
+      "what": "1-bp cost (BPV) = ?"
+    },
+    {
+      "t": 650.66,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Two",
+      "what": "₹2 cr × 4.50 × 0.0001 = ₹9,000 (BPV)"
+    },
+    {
+      "t": 655.45,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Nine",
+      "what": "₹9,000 per 1 bps"
+    },
+    {
+      "t": 657.53,
+      "band": 3,
+      "line_id": "N047",
+      "word": "is",
+      "what": "Basis Point Value (BPV)"
+    },
+    {
+      "t": 661.76,
+      "band": 3,
+      "line_id": "N047",
+      "word": "twenty",
+      "what": "20 bps jump → ₹1.80 lakh loss"
+    },
+    {
+      "t": 665.94,
+      "band": 3,
+      "line_id": "N048",
+      "word": "A",
+      "what": "Zero-Coupon Bond Duration"
+    },
+    {
+      "t": 667.19,
+      "band": 3,
+      "line_id": "N048",
+      "word": "bond",
+      "what": "5-year Zero-Coupon Bond"
+    },
+    {
+      "t": 670.65,
+      "band": 3,
+      "line_id": "N048",
+      "word": "is",
+      "what": "Macaulay Duration = ?"
+    },
+    {
+      "t": 677.4,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Five",
+      "what": "Exactly 5 years (all cash at end)"
+    },
+    {
+      "t": 679.33,
+      "band": 3,
+      "line_id": "N049",
+      "word": "the",
+      "what": "Single cash flow at maturity"
+    },
+    {
+      "t": 681.5,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Half",
+      "what": "2:30 · Investment Buckets"
+    },
+    {
+      "t": 682.81,
+      "band": 3,
+      "line_id": "N050",
+      "word": "buy",
+      "what": "Classify on day one"
+    },
+    {
+      "t": 687.79,
+      "band": 3,
+      "line_id": "N050",
+      "word": "keep",
+      "what": "Keep, or also sell?"
+    },
+    {
+      "t": 702.54,
+      "band": 3,
+      "line_id": "N051",
+      "word": "HTM,",
+      "what": "HTM · AFS · FVTPL (+ HFT drawer)"
+    },
+    {
+      "t": 706.13,
+      "band": 3,
+      "line_id": "N051",
+      "word": "inside",
+      "what": "HFT drawer inside FVTPL"
+    },
+    {
+      "t": 710.46,
+      "band": 3,
+      "line_id": "N052",
+      "word": "When",
+      "what": "Where Price Moves Show Up"
+    },
+    {
+      "t": 713.04,
+      "band": 3,
+      "line_id": "N052",
+      "word": "HTM",
+      "what": "Nowhere"
+    },
+    {
+      "t": 714.84,
+      "band": 3,
+      "line_id": "N052",
+      "word": "AFS",
+      "what": "Reserve"
+    },
+    {
+      "t": 717.1,
+      "band": 3,
+      "line_id": "N052",
+      "word": "FVTPL,",
+      "what": "Profit & Loss"
+    },
+    {
+      "t": 720.16,
+      "band": 3,
+      "line_id": "N053",
+      "word": "May",
+      "what": "Reclassifying Buckets"
+    },
+    {
+      "t": 727.86,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Almost",
+      "what": "Almost never · Board + RBI approval"
+    },
+    {
+      "t": 729.29,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Board",
+      "what": "Needs Board + RBI approval"
+    },
+    {
+      "t": 735.02,
+      "band": 3,
+      "line_id": "N054",
+      "word": "five",
+      "what": "HTM sale cap: 5% per year"
+    },
+    {
+      "t": 738.14,
+      "band": 3,
+      "line_id": "N055",
+      "word": "So",
+      "what": "Portfolio Stop-Loss Limit"
+    },
+    {
+      "t": 740.05,
+      "band": 3,
+      "line_id": "N055",
+      "word": "all",
+      "what": "Whole bond portfolio"
+    },
+    {
+      "t": 747.7,
+      "band": 3,
+      "line_id": "N055",
+      "word": "After",
+      "what": "Stop-loss triggers at how many bps?"
+    },
+    {
+      "t": 765.56,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Two",
+      "what": "200 lakh ÷ 5 lakh = 40 bps"
+    },
+    {
+      "t": 768.98,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Three",
+      "what": "3:00 · Forward vs Future"
+    },
+    {
+      "t": 770.11,
+      "band": 3,
+      "line_id": "N057",
+      "word": "customer",
+      "what": "Exact date: 19 March"
+    },
+    {
+      "t": 781.64,
+      "band": 3,
+      "line_id": "N058",
+      "word": "A",
+      "what": "Forward — tailored OTC"
+    },
+    {
+      "t": 782.81,
+      "band": 3,
+      "line_id": "N058",
+      "word": "make",
+      "what": "Custom-made like a shirt"
+    },
+    {
+      "t": 785.32,
+      "band": 3,
+      "line_id": "N058",
+      "word": "future",
+      "what": "Future = fixed size · daily MTM"
+    },
+    {
+      "t": 790.62,
+      "band": 3,
+      "line_id": "N059",
+      "word": "And",
+      "what": "Interest Rate Swap Hedge"
+    },
+    {
+      "t": 792.29,
+      "band": 3,
+      "line_id": "N059",
+      "word": "have",
+      "what": "Fixed bonds · fear rate rise"
+    },
+    {
+      "t": 796.59,
+      "band": 3,
+      "line_id": "N059",
+      "word": "In",
+      "what": "Pay fixed or receive fixed?"
+    },
+    {
+      "t": 807.12,
+      "band": 3,
+      "line_id": "N060",
+      "word": "We",
+      "what": "Pay Fixed · Receive Floating"
+    },
+    {
+      "t": 810.05,
+      "band": 3,
+      "line_id": "N060",
+      "word": "rates",
+      "what": "Swap gains offset bond loss"
+    },
+    {
+      "t": 814.0,
+      "band": 3,
+      "line_id": "N061",
+      "word": "The",
+      "what": "Forward Rate Agreement (FRA)"
+    },
+    {
+      "t": 817.29,
+      "band": 3,
+      "line_id": "N061",
+      "word": "feared",
+      "what": "Bought FRA vs rate rise"
+    },
+    {
+      "t": 821.76,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Twenty-five",
+      "what": "₹25 cr · 91d"
+    },
+    {
+      "t": 825.84,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Now",
+      "what": "FRA Direction"
+    },
+    {
+      "t": 837.72,
+      "band": 3,
+      "line_id": "N062",
+      "word": "The",
+      "what": "Seller pays Buyer (us)"
+    },
+    {
+      "t": 842.7,
+      "band": 3,
+      "line_id": "N062",
+      "word": "First",
+      "what": "FRA Step 1 · Plain Difference"
+    },
+    {
+      "t": 844.6,
+      "band": 3,
+      "line_id": "N062",
+      "word": "One",
+      "what": "Plain difference (₹) = ?"
+    },
+    {
+      "t": 873.04,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Twenty-five",
+      "what": "₹25 lakh × 91 ÷ 365 ≈ ₹6.23 lakh"
+    },
+    {
+      "t": 877.97,
+      "band": 3,
+      "line_id": "N063",
+      "word": "six",
+      "what": "Plain diff ≈ ₹6.23 lakh"
+    },
+    {
+      "t": 880.62,
+      "band": 3,
+      "line_id": "N063",
+      "word": "But",
+      "what": "FRA Step 2 · Discounting"
+    },
+    {
+      "t": 892.32,
+      "band": 3,
+      "line_id": "N064",
+      "word": "By",
+      "what": "Market rate: 7.3%"
+    },
+    {
+      "t": 894.98,
+      "band": 3,
+      "line_id": "N064",
+      "word": "cent.",
+      "what": "FRA Final Settlement"
+    },
+    {
+      "t": 899.72,
+      "band": 3,
+      "line_id": "N064",
+      "word": "divide",
+      "what": "₹6.23 lakh ÷ 1.0182 ≈ ₹6.12 lakh"
+    },
+    {
+      "t": 904.812,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Four",
+      "what": "4:00 · Option Basics"
+    },
+    {
+      "t": 907.78,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Nisha's",
+      "what": "Options · final chapter"
+    },
+    {
+      "t": 910.3,
+      "band": 3,
+      "line_id": "N065",
+      "word": "option",
+      "what": "Option = right, not duty"
+    },
+    {
+      "t": 912.84,
+      "band": 3,
+      "line_id": "N065",
+      "word": "buyer",
+      "what": "Buyer may · Seller must"
+    },
+    {
+      "t": 915.64,
+      "band": 3,
+      "line_id": "N065",
+      "word": "much",
+      "what": "Buyer's max loss = ?"
+    },
+    {
+      "t": 923.072,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Only",
+      "what": "Only the premium paid"
+    },
+    {
+      "t": 925.872,
+      "band": 3,
+      "line_id": "N067",
+      "word": "An",
+      "what": "Intrinsic vs Time Value"
+    },
+    {
+      "t": 931.06,
+      "band": 3,
+      "line_id": "N067",
+      "word": "option",
+      "what": "Premium = ₹3"
+    },
+    {
+      "t": 933.272,
+      "band": 3,
+      "line_id": "N067",
+      "word": "How",
+      "what": "Intrinsic value & Time value = ?"
+    },
+    {
+      "t": 949.432,
+      "band": 3,
+      "line_id": "N068",
+      "word": "If",
+      "what": "Intrinsic value = 88 − 86 = ₹2"
+    },
+    {
+      "t": 952.38,
+      "band": 3,
+      "line_id": "N068",
+      "word": "is",
+      "what": "Intrinsic value = ₹2"
+    },
+    {
+      "t": 954.452,
+      "band": 3,
+      "line_id": "N068",
+      "word": "third",
+      "what": "Time value = 3 − 2 = ₹1"
+    },
+    {
+      "t": 956.832,
+      "band": 3,
+      "line_id": "N069",
+      "word": "And",
+      "what": "FX Forward · Oct 2026 Rule"
+    },
+    {
+      "t": 958.02,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Mister",
+      "what": "Mr. Thomas calls"
+    },
+    {
+      "t": 960.7,
+      "band": 3,
+      "line_id": "N069",
+      "word": "November",
+      "what": "Wants to rebook cancelled fwd"
+    },
+    {
+      "t": 973.292,
+      "band": 3,
+      "line_id": "N070",
+      "word": "No,",
+      "what": "No rebooking · Running contract may roll over"
+    },
+    {
+      "t": 974.16,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Since",
+      "what": "Oct 2026: no rebooking"
+    },
+    {
+      "t": 978.92,
+      "band": 3,
+      "line_id": "N070",
+      "word": "But",
+      "what": "Running contract: rollover OK"
+    },
+    {
+      "t": 982.372,
+      "band": 3,
+      "line_id": "N071",
+      "word": "He",
+      "what": "FX Hedge · No-Document Limit"
+    },
+    {
+      "t": 985.9,
+      "band": 3,
+      "line_id": "N071",
+      "word": "I",
+      "what": "Papers for every small deal?"
+    },
+    {
+      "t": 988.7,
+      "band": 3,
+      "line_id": "N071",
+      "word": "How",
+      "what": "Limit without documents?"
+    },
+    {
+      "t": 996.312,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Up",
+      "what": "Up to USD 5 million (Old: $100M)"
+    },
+    {
+      "t": 998.46,
+      "band": 3,
+      "line_id": "N072",
+      "word": "old",
+      "what": "Old book: $100M (outdated)"
+    },
+    {
+      "t": 1001.272,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Meera",
+      "what": "4:30 · Rapid-Fire Sign-Off"
+    },
+    {
+      "t": 1003.4,
+      "band": 3,
+      "line_id": "N073",
+      "word": "only",
+      "what": "Meera listens & smiles"
+    },
+    {
+      "t": 1005.78,
+      "band": 3,
+      "line_id": "N074",
+      "word": "market",
+      "what": "30 mins to market close"
+    },
+    {
+      "t": 1008.16,
+      "band": 3,
+      "line_id": "N074",
+      "word": "brings",
+      "what": "Farhan's final checklist"
+    },
+    {
+      "t": 1010.42,
+      "band": 3,
+      "line_id": "N074",
+      "word": "you",
+      "what": "10 rapid-fire checks"
+    },
+    {
+      "t": 1013.832,
+      "band": 3,
+      "line_id": "N075",
+      "word": "One.",
+      "what": "Rapid Fire 1 / 10"
+    },
+    {
+      "t": 1014.66,
+      "band": 3,
+      "line_id": "N075",
+      "word": "how",
+      "what": "Notice Money tenure?"
+    },
+    {
+      "t": 1021.832,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Two",
+      "what": "2 to 14 days"
+    },
+    {
+      "t": 1023.107,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Two.",
+      "what": "Rapid Fire 2 / 10"
+    },
+    {
+      "t": 1024.12,
+      "band": 3,
+      "line_id": "N077",
+      "word": "a",
+      "what": "Lend against own CD?"
+    },
+    {
+      "t": 1032.052,
+      "band": 3,
+      "line_id": "N078",
+      "word": "No,",
+      "what": "No — only if RBI allows"
+    },
+    {
+      "t": 1034.812,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Three.",
+      "what": "Rapid Fire 3 / 10"
+    },
+    {
+      "t": 1035.76,
+      "band": 3,
+      "line_id": "N079",
+      "word": "CRR,",
+      "what": "Which day's NDTL for CRR?"
+    },
+    {
+      "t": 1045.012,
+      "band": 3,
+      "line_id": "N080",
+      "word": "The",
+      "what": "Last day of 2nd preceding fortnight"
+    },
+    {
+      "t": 1048.025,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Four.",
+      "what": "Rapid Fire 4 / 10"
+    },
+    {
+      "t": 1049.18,
+      "band": 3,
+      "line_id": "N081",
+      "word": "built",
+      "what": "Who built INFINET?"
+    },
+    {
+      "t": 1057.412,
+      "band": 3,
+      "line_id": "N082",
+      "word": "The",
+      "what": "IDRBT, Hyderabad"
+    },
+    {
+      "t": 1059.692,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Five.",
+      "what": "Rapid Fire 5 / 10"
+    },
+    {
+      "t": 1069.852,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Never.",
+      "what": "Never — only interest difference"
+    },
+    {
+      "t": 1072.472,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Six.",
+      "what": "Rapid Fire 6 / 10"
+    },
+    {
+      "t": 1073.28,
+      "band": 3,
+      "line_id": "N085",
+      "word": "A",
+      "what": "European option rule"
+    },
+    {
+      "t": 1074.82,
+      "band": 3,
+      "line_id": "N085",
+      "word": "which",
+      "what": "Exercise on which day?"
+    },
+    {
+      "t": 1080.372,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Only",
+      "what": "Only on the last day (expiry)"
+    },
+    {
+      "t": 1081.536,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Seven.",
+      "what": "Rapid Fire 7 / 10"
+    },
+    {
+      "t": 1082.66,
+      "band": 3,
+      "line_id": "N087",
+      "word": "A",
+      "what": "IFR still required?"
+    },
+    {
+      "t": 1092.292,
+      "band": 3,
+      "line_id": "N088",
+      "word": "No.",
+      "what": "No (ended May 2026) · SFBs keep it"
+    },
+    {
+      "t": 1093.12,
+      "band": 3,
+      "line_id": "N088",
+      "word": "ended",
+      "what": "Ended May 2026"
+    },
+    {
+      "t": 1097.292,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Eight.",
+      "what": "Rapid Fire 8 / 10"
+    },
+    {
+      "t": 1098.2,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Master",
+      "what": "Master vs Confirmation?"
+    },
+    {
+      "t": 1108.612,
+      "band": 3,
+      "line_id": "N090",
+      "word": "The",
+      "what": "Confirmation (for that deal)"
+    },
+    {
+      "t": 1110.872,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Nine.",
+      "what": "Rapid Fire 9 / 10"
+    },
+    {
+      "t": 1111.8,
+      "band": 3,
+      "line_id": "N091",
+      "word": "much",
+      "what": "One broker yearly cap?"
+    },
+    {
+      "t": 1119.772,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Five",
+      "what": "5% of annual business"
+    },
+    {
+      "t": 1120.412,
+      "band": 3,
+      "line_id": "N092",
+      "word": "cent.",
+      "what": "Rapid Fire 10 / 10"
+    },
+    {
+      "t": 1121.72,
+      "band": 3,
+      "line_id": "N093",
+      "word": "RBI",
+      "what": "RBI as market-maker?"
+    },
+    {
+      "t": 1129.282,
+      "band": 3,
+      "line_id": "N094",
+      "word": "No.",
+      "what": "No — a referee does not play"
+    },
+    {
+      "t": 1130.1,
+      "band": 3,
+      "line_id": "N094",
+      "word": "A",
+      "what": "Referee never plays"
+    },
+    {
+      "t": 1131.672,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Five",
+      "what": "5:00 · Class Mind Map"
+    },
+    {
+      "t": 1134.24,
+      "band": 3,
+      "line_id": "N095",
+      "word": "you,",
+      "what": "Your turn before Nisha"
+    },
+    {
+      "t": 1136.16,
+      "band": 3,
+      "line_id": "N095",
+      "word": "branches,",
+      "what": "10 branches · full day"
+    },
+    {
+      "t": 1171.292,
+      "band": 3,
+      "line_id": "N096",
+      "word": "The",
+      "what": "Module C · 10 Branches"
+    },
+    {
+      "t": 1174.512,
+      "band": 3,
+      "line_id": "N096",
+      "word": "CRR",
+      "what": "CRR/SLR · Settlements"
+    },
+    {
+      "t": 1177.832,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Bonds.",
+      "what": "Pricing · BPV · Buckets"
+    },
+    {
+      "t": 1184.152,
+      "band": 3,
+      "line_id": "N097",
+      "word": "If",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 1193.792,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Nisha",
+      "what": "OfficerOS"
+    }
+  ]
+}
