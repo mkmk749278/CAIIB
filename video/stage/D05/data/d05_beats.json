@@ -1,0 +1,2227 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "South Bank vs Coastal Bank"
+  },
+  {
+    "t": 4.01,
+    "kind": "foot",
+    "label": "RBI has just raised"
+  },
+  {
+    "t": 9.26,
+    "kind": "card",
+    "label": "Opposite NII"
+  },
+  {
+    "t": 19.1,
+    "kind": "question",
+    "label": "Opening Puzzle · Rate Hike"
+  },
+  {
+    "t": 20.9,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 22.82,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 27.1,
+    "kind": "cards",
+    "label": "Today's Goal · Repricing Gap"
+  },
+  {
+    "t": 30.82,
+    "kind": "cards",
+    "label": "Warm-Up · Last Class NARCL"
+  },
+  {
+    "t": 35.84,
+    "kind": "card",
+    "label": "15% / 85% Split"
+  },
+  {
+    "t": 43.76,
+    "kind": "question",
+    "label": "Warm-Up Check · NARCL Cash"
+  },
+  {
+    "t": 45.04,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 45.34,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 53.92,
+    "kind": "cards",
+    "label": "NARCL Cash Component"
+  },
+  {
+    "t": 55.81,
+    "kind": "foot",
+    "label": "Key in six hundred,"
+  },
+  {
+    "t": 60.54,
+    "kind": "cards",
+    "label": "NARCL Security Receipts"
+  },
+  {
+    "t": 63.94,
+    "kind": "card",
+    "label": "On Recovery"
+  },
+  {
+    "t": 70.16,
+    "kind": "cards",
+    "label": "Today's Roadmap · 3 Questions"
+  },
+  {
+    "t": 73.82,
+    "kind": "card",
+    "label": "NII & NIM Math"
+  },
+  {
+    "t": 76.97,
+    "kind": "foot",
+    "label": "Three questions, in that"
+  },
+  {
+    "t": 79.14,
+    "kind": "cards",
+    "label": "Branch Question · Higher Rates"
+  },
+  {
+    "t": 84.98,
+    "kind": "cards",
+    "label": "Mr. Venkat's Key Insight"
+  },
+  {
+    "t": 86.83,
+    "kind": "foot",
+    "label": "It depends on which"
+  },
+  {
+    "t": 92.5,
+    "kind": "cards",
+    "label": "History · Rate Deregulation"
+  },
+  {
+    "t": 96.6,
+    "kind": "card",
+    "label": "Rates Freed"
+  },
+  {
+    "t": 97.95,
+    "kind": "foot",
+    "label": "Then they were freed,"
+  },
+  {
+    "t": 101.26,
+    "kind": "cards",
+    "label": "Last Rate Deregulated"
+  },
+  {
+    "t": 105.34,
+    "kind": "cards",
+    "label": "Interest Rate Risk (IRR)"
+  },
+  {
+    "t": 111.24,
+    "kind": "card",
+    "label": "NII & Net Worth"
+  },
+  {
+    "t": 115.36,
+    "kind": "cards",
+    "label": "Net Interest Income (NII)"
+  },
+  {
+    "t": 120.2,
+    "kind": "card",
+    "label": "Deposits & Debt"
+  },
+  {
+    "t": 124.92,
+    "kind": "cards",
+    "label": "Bank Net Worth (Equity)"
+  },
+  {
+    "t": 131.1,
+    "kind": "cards",
+    "label": "What Does Repricing Mean?"
+  },
+  {
+    "t": 135.16,
+    "kind": "card",
+    "label": "Maturity / Reset"
+  },
+  {
+    "t": 140.04,
+    "kind": "cards",
+    "label": "Trading Book vs Banking Book"
+  },
+  {
+    "t": 143.82,
+    "kind": "card",
+    "label": "Held to Maturity"
+  },
+  {
+    "t": 145.31,
+    "kind": "foot",
+    "label": "The banking book holds"
+  },
+  {
+    "t": 149.48,
+    "kind": "cards",
+    "label": "Sources of Interest Rate Risk"
+  },
+  {
+    "t": 152.44,
+    "kind": "card",
+    "label": "+1 Extra Risk"
+  },
+  {
+    "t": 154.69,
+    "kind": "foot",
+    "label": "Each one has a"
+  },
+  {
+    "t": 156.64,
+    "kind": "cards",
+    "label": "Source 1 · Gap (Mismatch) Risk"
+  },
+  {
+    "t": 161.04,
+    "kind": "card",
+    "label": "Mismatch Risk"
+  },
+  {
+    "t": 164.92,
+    "kind": "cards",
+    "label": "Gap Risk · Branch Example"
+  },
+  {
+    "t": 169.28,
+    "kind": "card",
+    "label": "1-Yr Deposits"
+  },
+  {
+    "t": 173.48,
+    "kind": "cards",
+    "label": "Source 2 · Basis Risk"
+  },
+  {
+    "t": 177.6,
+    "kind": "card",
+    "label": "Spread Shifts"
+  },
+  {
+    "t": 182.36,
+    "kind": "cards",
+    "label": "Basis Risk · T-Bill vs Repo"
+  },
+  {
+    "t": 187.0,
+    "kind": "card",
+    "label": "RBI Repo Rate"
+  },
+  {
+    "t": 193.22,
+    "kind": "cards",
+    "label": "Basis Risk · Margin Squeeze"
+  },
+  {
+    "t": 199.36,
+    "kind": "cards",
+    "label": "Exam Alert · Basis Risk"
+  },
+  {
+    "t": 205.22,
+    "kind": "cards",
+    "label": "Basis Risk · Exact Exam Wording"
+  },
+  {
+    "t": 208.9,
+    "kind": "card",
+    "label": "Diff. Magnitudes"
+  },
+  {
+    "t": 214.24,
+    "kind": "cards",
+    "label": "Basis Risk · Two-Way Impact"
+  },
+  {
+    "t": 217.14,
+    "kind": "card",
+    "label": "NII Expands"
+  },
+  {
+    "t": 221.44,
+    "kind": "cards",
+    "label": "Source 3 · Embedded Option Risk"
+  },
+  {
+    "t": 225.04,
+    "kind": "card",
+    "label": "Rate Swings"
+  },
+  {
+    "t": 227.12,
+    "kind": "cards",
+    "label": "Embedded Options · Both Sides"
+  },
+  {
+    "t": 229.92,
+    "kind": "card",
+    "label": "FD Premature Exit"
+  },
+  {
+    "t": 233.28,
+    "kind": "cards",
+    "label": "Embedded Options · One-Way Cost"
+  },
+  {
+    "t": 239.14,
+    "kind": "cards",
+    "label": "Source 4 · Yield Curve Risk"
+  },
+  {
+    "t": 242.56,
+    "kind": "card",
+    "label": "Slope Changes"
+  },
+  {
+    "t": 246.74,
+    "kind": "cards",
+    "label": "Yield Curve · Twist Impact"
+  },
+  {
+    "t": 250.3,
+    "kind": "card",
+    "label": "Borrow Short"
+  },
+  {
+    "t": 251.87,
+    "kind": "foot",
+    "label": "A bank borrowing short"
+  },
+  {
+    "t": 255.58,
+    "kind": "cards",
+    "label": "Source 5 · Price Risk"
+  },
+  {
+    "t": 259.32,
+    "kind": "card",
+    "label": "Yield ↑ → Price ↓"
+  },
+  {
+    "t": 264.08,
+    "kind": "cards",
+    "label": "Price Risk · Early Sale Loss"
+  },
+  {
+    "t": 268.96,
+    "kind": "cards",
+    "label": "Source 6 · Reinvestment Risk"
+  },
+  {
+    "t": 271.59,
+    "kind": "foot",
+    "label": "Key point"
+  },
+  {
+    "t": 275.08,
+    "kind": "cards",
+    "label": "Reinvestment Risk · Lower Rates"
+  },
+  {
+    "t": 281.26,
+    "kind": "cards",
+    "label": "Exam Trap · Gap vs Reinvestment"
+  },
+  {
+    "t": 284.18,
+    "kind": "card",
+    "label": "Renewal vs Cash"
+  },
+  {
+    "t": 288.24,
+    "kind": "cards",
+    "label": "Why That Paper Is Gap Risk"
+  },
+  {
+    "t": 290.9,
+    "kind": "card",
+    "label": "Funding Resets"
+  },
+  {
+    "t": 295.28,
+    "kind": "cards",
+    "label": "Reinvestment Risk · Clear Test"
+  },
+  {
+    "t": 299.86,
+    "kind": "cards",
+    "label": "Source 7 · Net Interest Position"
+  },
+  {
+    "t": 303.88,
+    "kind": "card",
+    "label": "NII Drops"
+  },
+  {
+    "t": 310.04,
+    "kind": "cards",
+    "label": "Desk Drill · Name the Risk"
+  },
+  {
+    "t": 312.69,
+    "kind": "foot",
+    "label": "Name the risk in"
+  },
+  {
+    "t": 314.68,
+    "kind": "question",
+    "label": "Desk Drill 1 · Early Prepayment"
+  },
+  {
+    "t": 317.18,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 319.85,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 323.14,
+    "kind": "cards",
+    "label": "Answer · Embedded Option Risk"
+  },
+  {
+    "t": 328.26,
+    "kind": "question",
+    "label": "Desk Drill 2 · Same Tenor Benchmarks"
+  },
+  {
+    "t": 330.76,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 335.23,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 338.56,
+    "kind": "cards",
+    "label": "Answer · Basis Risk"
+  },
+  {
+    "t": 343.86,
+    "kind": "cards",
+    "label": "Basis Risk vs Yield Curve Risk"
+  },
+  {
+    "t": 347.86,
+    "kind": "card",
+    "label": "Diff. Periods"
+  },
+  {
+    "t": 352.88,
+    "kind": "cards",
+    "label": "Past Paper · 364-Day vs 182-Day"
+  },
+  {
+    "t": 360.78,
+    "kind": "cards",
+    "label": "RBI Rule · Different Maturities"
+  },
+  {
+    "t": 366.64,
+    "kind": "cards",
+    "label": "Exam Rule · When to Pick Basis"
+  },
+  {
+    "t": 372.82,
+    "kind": "question",
+    "label": "Quick Bridge · Bond Sold Early"
+  },
+  {
+    "t": 375.32,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 378.47,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 381.68,
+    "kind": "cards",
+    "label": "Answer · Price Risk"
+  },
+  {
+    "t": 382.95,
+    "kind": "foot",
+    "label": "Bond prices move opposite"
+  },
+  {
+    "t": 385.7,
+    "kind": "cards",
+    "label": "Measuring IRR · Traditional Gap"
+  },
+  {
+    "t": 388.76,
+    "kind": "card",
+    "label": "Measure Mismatch"
+  },
+  {
+    "t": 393.22,
+    "kind": "cards",
+    "label": "What Is Rate-Sensitive?"
+  },
+  {
+    "t": 396.8,
+    "kind": "card",
+    "label": "Part Repayment"
+  },
+  {
+    "t": 400.8,
+    "kind": "cards",
+    "label": "More Rate-Sensitive Triggers"
+  },
+  {
+    "t": 404.68,
+    "kind": "card",
+    "label": "Admin / Early"
+  },
+  {
+    "t": 408.68,
+    "kind": "cards",
+    "label": "Slotting Rule · Earlier Date Wins"
+  },
+  {
+    "t": 414.86,
+    "kind": "cards",
+    "label": "RBI Interest Rate Sensitivity (IRS)"
+  },
+  {
+    "t": 422.66,
+    "kind": "card",
+    "label": "Non-Sensitive"
+  },
+  {
+    "t": 431.06,
+    "kind": "cards",
+    "label": "Acronym Trap · IRS on ALM Sheets"
+  },
+  {
+    "t": 435.86,
+    "kind": "card",
+    "label": "Not Derivatives"
+  },
+  {
+    "t": 439.16,
+    "kind": "cards",
+    "label": "Non-Sensitive Column · Exclusions"
+  },
+  {
+    "t": 444.22,
+    "kind": "card",
+    "label": "Current Deposits"
+  },
+  {
+    "t": 445.83,
+    "kind": "foot",
+    "label": "All of them sit"
+  },
+  {
+    "t": 448.12,
+    "kind": "cards",
+    "label": "Behavioural Study · Savings"
+  },
+  {
+    "t": 451.88,
+    "kind": "card",
+    "label": "Past Behaviour"
+  },
+  {
+    "t": 455.82,
+    "kind": "cards",
+    "label": "Behavioural Study · Home Loans"
+  },
+  {
+    "t": 458.98,
+    "kind": "card",
+    "label": "Behaviour Study"
+  },
+  {
+    "t": 459.61,
+    "kind": "foot",
+    "label": "The study decides which"
+  },
+  {
+    "t": 463.54,
+    "kind": "cards",
+    "label": "Core Formula · Repricing Gap"
+  },
+  {
+    "t": 468.28,
+    "kind": "card",
+    "label": "Gap = RSA − RSL"
+  },
+  {
+    "t": 473.66,
+    "kind": "cards",
+    "label": "Worked Sum 1 · South Bank (1 Yr)"
+  },
+  {
+    "t": 478.06,
+    "kind": "card",
+    "label": "South Bank"
+  },
+  {
+    "t": 482.72,
+    "kind": "cards",
+    "label": "Sum 1 · Rate-Sensitive Assets"
+  },
+  {
+    "t": 487.14,
+    "kind": "card",
+    "label": "₹500 cr Lent"
+  },
+  {
+    "t": 487.61,
+    "kind": "foot",
+    "label": "Six-month Treasury Bills, eleven"
+  },
+  {
+    "t": 492.1,
+    "kind": "cards",
+    "label": "Quick Definitions · Loans & Call"
+  },
+  {
+    "t": 496.62,
+    "kind": "card",
+    "label": "1-Day Inter-Bank"
+  },
+  {
+    "t": 500.04,
+    "kind": "cards",
+    "label": "Sum 1 · Exclude Non-Sensitive Assets"
+  },
+  {
+    "t": 504.53,
+    "kind": "foot",
+    "label": "Leave both out."
+  },
+  {
+    "t": 506.08,
+    "kind": "cards",
+    "label": "Sum 1 · Total RSA Calculation"
+  },
+  {
+    "t": 509.18,
+    "kind": "card",
+    "label": "₹5,800 crore"
+  },
+  {
+    "t": 513.66,
+    "kind": "cards",
+    "label": "Sum 1 · Rate-Sensitive Liabilities"
+  },
+  {
+    "t": 519.04,
+    "kind": "card",
+    "label": "₹700 cr"
+  },
+  {
+    "t": 523.58,
+    "kind": "cards",
+    "label": "Sum 1 · Savings Deposit Share"
+  },
+  {
+    "t": 528.62,
+    "kind": "cards",
+    "label": "Sum 1 · Exclude Non-Sensitive Liab"
+  },
+  {
+    "t": 534.18,
+    "kind": "cards",
+    "label": "Sum 1 · Total RSL Calculation"
+  },
+  {
+    "t": 537.5,
+    "kind": "card",
+    "label": "₹5,200 crore"
+  },
+  {
+    "t": 543.24,
+    "kind": "cards",
+    "label": "Sum 1 · South Bank Repricing Gap"
+  },
+  {
+    "t": 545.74,
+    "kind": "card",
+    "label": "+₹600 crore"
+  },
+  {
+    "t": 547.77,
+    "kind": "foot",
+    "label": "More assets reprice than"
+  },
+  {
+    "t": 551.2,
+    "kind": "cards",
+    "label": "Exam Frequency · RSA & RSL Sums"
+  },
+  {
+    "t": 556.9,
+    "kind": "cards",
+    "label": "Shortcut Format · Total Balance Sheet"
+  },
+  {
+    "t": 560.14,
+    "kind": "card",
+    "label": "Non-Sensitive"
+  },
+  {
+    "t": 563.6,
+    "kind": "cards",
+    "label": "Shortcut Example · Find RSA"
+  },
+  {
+    "t": 568.49,
+    "kind": "card",
+    "label": "₹11,100 crore"
+  },
+  {
+    "t": 573.26,
+    "kind": "cards",
+    "label": "Shortcut Example · Find RSL & Gap"
+  },
+  {
+    "t": 578.71,
+    "kind": "card",
+    "label": "+₹600 crore"
+  },
+  {
+    "t": 581.27,
+    "kind": "foot",
+    "label": "The gap is plus"
+  },
+  {
+    "t": 583.7,
+    "kind": "cards",
+    "label": "Exact Term · Repricing / IRS Gap"
+  },
+  {
+    "t": 589.26,
+    "kind": "card",
+    "label": "Exact Label"
+  },
+  {
+    "t": 591.04,
+    "kind": "cards",
+    "label": "Do Not Confuse · Liquidity Gap"
+  },
+  {
+    "t": 596.38,
+    "kind": "cards",
+    "label": "Classic Mistake · Current Deposits"
+  },
+  {
+    "t": 600.94,
+    "kind": "card",
+    "label": "Gap Looks Zero"
+  },
+  {
+    "t": 605.3,
+    "kind": "question",
+    "label": "Check · Is Positive Gap Always Safe?"
+  },
+  {
+    "t": 607.8,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 609.95,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 613.24,
+    "kind": "cards",
+    "label": "Positive Gap · Both Rate Directions"
+  },
+  {
+    "t": 617.84,
+    "kind": "card",
+    "label": "NII Loses"
+  },
+  {
+    "t": 619.59,
+    "kind": "foot",
+    "label": "When rates fall, the"
+  },
+  {
+    "t": 623.16,
+    "kind": "cards",
+    "label": "Negative Gap · Four-Box Matrix"
+  },
+  {
+    "t": 626.2,
+    "kind": "card",
+    "label": "NII Rises"
+  },
+  {
+    "t": 630.21,
+    "kind": "foot",
+    "label": "Two signs, four boxes."
+  },
+  {
+    "t": 632.22,
+    "kind": "cards",
+    "label": "Exam Labels · Sensitivity Types"
+  },
+  {
+    "t": 636.12,
+    "kind": "card",
+    "label": "Liab-Sensitive"
+  },
+  {
+    "t": 640.92,
+    "kind": "cards",
+    "label": "Liability-Sensitive Explained"
+  },
+  {
+    "t": 643.78,
+    "kind": "cards",
+    "label": "Gap Ratio · RSA ÷ RSL"
+  },
+  {
+    "t": 646.9,
+    "kind": "card",
+    "label": "800 ÷ 1,000"
+  },
+  {
+    "t": 652.86,
+    "kind": "question",
+    "label": "Quick Check · Gap Ratio"
+  },
+  {
+    "t": 654.66,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 656.196,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 662.29,
+    "kind": "cards",
+    "label": "Answer · 0.80 (Liability-Sensitive)"
+  },
+  {
+    "t": 664.13,
+    "kind": "card",
+    "label": "Liab-Sensitive"
+  },
+  {
+    "t": 667.91,
+    "kind": "cards",
+    "label": "Gap Ratio Rule · Above vs Below 1"
+  },
+  {
+    "t": 670.89,
+    "kind": "card",
+    "label": "Asset-Sensitive"
+  },
+  {
+    "t": 673.63,
+    "kind": "cards",
+    "label": "Opening Puzzle Solved"
+  },
+  {
+    "t": 676.95,
+    "kind": "card",
+    "label": "Negative Gap"
+  },
+  {
+    "t": 681.25,
+    "kind": "cards",
+    "label": "Common Exam Picture · Short Bucket"
+  },
+  {
+    "t": 685.13,
+    "kind": "card",
+    "label": "Overnight Reset"
+  },
+  {
+    "t": 690.37,
+    "kind": "cards",
+    "label": "Short Bucket · Negative Gap"
+  },
+  {
+    "t": 696.67,
+    "kind": "cards",
+    "label": "Negative Gap · Rate Rise Impact"
+  },
+  {
+    "t": 703.47,
+    "kind": "cards",
+    "label": "Negative Gap · Rate Cut Impact"
+  },
+  {
+    "t": 710.23,
+    "kind": "question",
+    "label": "Bucket Check · 5-Year Floating Loan"
+  },
+  {
+    "t": 712.73,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 715.296,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 718.57,
+    "kind": "cards",
+    "label": "Answer · Over 3 to 6 Months"
+  },
+  {
+    "t": 720.2,
+    "kind": "foot",
+    "label": "The next reset comes"
+  },
+  {
+    "t": 724.85,
+    "kind": "cards",
+    "label": "If Reset Were 2 Months Away"
+  },
+  {
+    "t": 727.75,
+    "kind": "card",
+    "label": "Next Reset Date"
+  },
+  {
+    "t": 730.02,
+    "kind": "foot",
+    "label": "Always count to the"
+  },
+  {
+    "t": 732.41,
+    "kind": "question",
+    "label": "Quick Check · RSL > RSA"
+  },
+  {
+    "t": 734.91,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 737.306,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 740.59,
+    "kind": "cards",
+    "label": "Answer · Liability-Sensitive"
+  },
+  {
+    "t": 744.51,
+    "kind": "card",
+    "label": "↑ Falls · ↓ Rises"
+  },
+  {
+    "t": 747.49,
+    "kind": "cards",
+    "label": "Chapter Recap · Repricing Gap"
+  },
+  {
+    "t": 751.23,
+    "kind": "card",
+    "label": "Helps Only on ↑"
+  },
+  {
+    "t": 755.99,
+    "kind": "question",
+    "label": "Quick Check · Negative Gap + Cut"
+  },
+  {
+    "t": 758.49,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 759.74,
+    "kind": "foot",
+    "label": "Does NII rise or"
+  },
+  {
+    "t": 761.516,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 764.73,
+    "kind": "cards",
+    "label": "Answer · NII Rises"
+  },
+  {
+    "t": 766.06,
+    "kind": "foot",
+    "label": "More deposits than loans"
+  },
+  {
+    "t": 769.33,
+    "kind": "cards",
+    "label": "Turning Gap Into Rupees"
+  },
+  {
+    "t": 771.58,
+    "kind": "foot",
+    "label": "The change in NII"
+  },
+  {
+    "t": 775.39,
+    "kind": "cards",
+    "label": "Basis Points & South Bank Data"
+  },
+  {
+    "t": 778.79,
+    "kind": "card",
+    "label": "Gap +₹600 cr"
+  },
+  {
+    "t": 783.43,
+    "kind": "cards",
+    "label": "Convert Basis Points First"
+  },
+  {
+    "t": 787.48,
+    "kind": "foot",
+    "label": "Never key in seventy-five."
+  },
+  {
+    "t": 789.43,
+    "kind": "question",
+    "label": "Calculator Drill · South Bank ΔNII"
+  },
+  {
+    "t": 791.93,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 794.126,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 802.37,
+    "kind": "cards",
+    "label": "Answer · +₹4.50 Crore"
+  },
+  {
+    "t": 806.41,
+    "kind": "card",
+    "label": "+₹4.50 crore"
+  },
+  {
+    "t": 809.71,
+    "kind": "cards",
+    "label": "Your Turn · Coastal Bank"
+  },
+  {
+    "t": 813.36,
+    "kind": "card",
+    "label": "Rates +50 bps"
+  },
+  {
+    "t": 818.51,
+    "kind": "question",
+    "label": "Practice Sum · Coastal Bank"
+  },
+  {
+    "t": 821.296,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 836.51,
+    "kind": "cards",
+    "label": "Answer · Gap −₹800 cr, ΔNII −₹4 cr"
+  },
+  {
+    "t": 838.8,
+    "kind": "foot",
+    "label": "Fifty basis points is"
+  },
+  {
+    "t": 843.09,
+    "kind": "cards",
+    "label": "Sign Rule · Minus × Plus = Minus"
+  },
+  {
+    "t": 848.4,
+    "kind": "cards",
+    "label": "Two Costly Exam Slips"
+  },
+  {
+    "t": 854.51,
+    "kind": "cards",
+    "label": "Sign Rule · Minus × Minus = Plus"
+  },
+  {
+    "t": 857.33,
+    "kind": "card",
+    "label": "NII Rises (+)"
+  },
+  {
+    "t": 859.32,
+    "kind": "foot",
+    "label": "Two minuses make a"
+  },
+  {
+    "t": 861.57,
+    "kind": "cards",
+    "label": "Part-Year Rate Change Rule"
+  },
+  {
+    "t": 863.97,
+    "kind": "card",
+    "label": "× Time Fraction"
+  },
+  {
+    "t": 869.17,
+    "kind": "cards",
+    "label": "Time Fraction · Days or Months"
+  },
+  {
+    "t": 873.53,
+    "kind": "cards",
+    "label": "Part-Year Example · Given"
+  },
+  {
+    "t": 879.41,
+    "kind": "cards",
+    "label": "Part-Year Calculation"
+  },
+  {
+    "t": 887.65,
+    "kind": "card",
+    "label": "≈ +₹1.99 crore"
+  },
+  {
+    "t": 890.25,
+    "kind": "cards",
+    "label": "Percentage Change in NII"
+  },
+  {
+    "t": 893.31,
+    "kind": "card",
+    "label": "% Change in NII"
+  },
+  {
+    "t": 897.53,
+    "kind": "cards",
+    "label": "Net Interest Margin (NIM)"
+  },
+  {
+    "t": 901.83,
+    "kind": "card",
+    "label": "NIM (%)"
+  },
+  {
+    "t": 905.11,
+    "kind": "cards",
+    "label": "Average Total Assets Formula"
+  },
+  {
+    "t": 911.23,
+    "kind": "cards",
+    "label": "RBI Standard NIM Formula"
+  },
+  {
+    "t": 915.45,
+    "kind": "card",
+    "label": "Use Total Assets"
+  },
+  {
+    "t": 917.58,
+    "kind": "foot",
+    "label": "That is the formula"
+  },
+  {
+    "t": 919.77,
+    "kind": "cards",
+    "label": "Alternative Base · Earning Assets"
+  },
+  {
+    "t": 924.75,
+    "kind": "card",
+    "label": "Higher NIM %"
+  },
+  {
+    "t": 926.94,
+    "kind": "foot",
+    "label": "A smaller base gives"
+  },
+  {
+    "t": 929.51,
+    "kind": "cards",
+    "label": "Exam Rule · Which NIM Base?"
+  },
+  {
+    "t": 935.61,
+    "kind": "cards",
+    "label": "NPA Income Reversal Rule"
+  },
+  {
+    "t": 940.87,
+    "kind": "card",
+    "label": "Reverse Income"
+  },
+  {
+    "t": 946.01,
+    "kind": "cards",
+    "label": "Accrual vs Cash Basis"
+  },
+  {
+    "t": 950.99,
+    "kind": "card",
+    "label": "Cash Basis Only"
+  },
+  {
+    "t": 956.69,
+    "kind": "cards",
+    "label": "Effect of Reversal on NII & NIM"
+  },
+  {
+    "t": 960.09,
+    "kind": "card",
+    "label": "NII & NIM Fall"
+  },
+  {
+    "t": 964.75,
+    "kind": "cards",
+    "label": "Worked Sum 3 · South Bank Year"
+  },
+  {
+    "t": 970.48,
+    "kind": "card",
+    "label": "₹2,500 cr @ 7.2%"
+  },
+  {
+    "t": 975.59,
+    "kind": "cards",
+    "label": "Sum 3 · Gross Interest Earned"
+  },
+  {
+    "t": 978.89,
+    "kind": "card",
+    "label": "2,500 × 7.2%"
+  },
+  {
+    "t": 983.57,
+    "kind": "cards",
+    "label": "Sum 3 · Total Interest Earned"
+  },
+  {
+    "t": 985.16,
+    "kind": "foot",
+    "label": "Together, that is seven"
+  },
+  {
+    "t": 987.73,
+    "kind": "cards",
+    "label": "Sum 3 · Asset Bases"
+  },
+  {
+    "t": 992.21,
+    "kind": "card",
+    "label": "₹8,500 crore"
+  },
+  {
+    "t": 997.62,
+    "kind": "cards",
+    "label": "Sum 3 · NPA Interest Reversal"
+  },
+  {
+    "t": 1001.81,
+    "kind": "card",
+    "label": "₹720 crore"
+  },
+  {
+    "t": 1007.13,
+    "kind": "cards",
+    "label": "Sum 3 · Interest Paid"
+  },
+  {
+    "t": 1011.5,
+    "kind": "card",
+    "label": "1,000 × 6.5%"
+  },
+  {
+    "t": 1012.92,
+    "kind": "foot",
+    "label": "Borrowings, one thousand crore"
+  },
+  {
+    "t": 1017.31,
+    "kind": "cards",
+    "label": "Sum 3 · Net Interest Income"
+  },
+  {
+    "t": 1021.14,
+    "kind": "card",
+    "label": "₹250 crore"
+  },
+  {
+    "t": 1025.53,
+    "kind": "cards",
+    "label": "Sum 3 · South Bank NIM"
+  },
+  {
+    "t": 1032.01,
+    "kind": "cards",
+    "label": "Sum 3 · Two Wrong Answers"
+  },
+  {
+    "t": 1035.21,
+    "kind": "card",
+    "label": "2.94% (Wrong)"
+  },
+  {
+    "t": 1040.01,
+    "kind": "cards",
+    "label": "Exam Trend · 5-Mark No-Option Cases"
+  },
+  {
+    "t": 1043.39,
+    "kind": "card",
+    "label": "No Options"
+  },
+  {
+    "t": 1047.33,
+    "kind": "cards",
+    "label": "Unit Discipline · Crore vs Lakh"
+  },
+  {
+    "t": 1051.79,
+    "kind": "card",
+    "label": "Compute Cleanly"
+  },
+  {
+    "t": 1055.65,
+    "kind": "question",
+    "label": "Quick Check · Positive Gap + Cut"
+  },
+  {
+    "t": 1058.15,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1060.66,
+    "kind": "foot",
+    "label": "What is the change"
+  },
+  {
+    "t": 1062.236,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1070.57,
+    "kind": "cards",
+    "label": "Answer · −₹2.50 Crore"
+  },
+  {
+    "t": 1074.73,
+    "kind": "card",
+    "label": "−₹2 cr 50 lakh"
+  },
+  {
+    "t": 1079.33,
+    "kind": "question",
+    "label": "Asset Classification · Govt Guarantee"
+  },
+  {
+    "t": 1081.83,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1086.42,
+    "kind": "foot",
+    "label": "May the bank keep"
+  },
+  {
+    "t": 1088.226,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1091.49,
+    "kind": "cards",
+    "label": "Answer · No Accrual Allowed"
+  },
+  {
+    "t": 1095.13,
+    "kind": "card",
+    "label": "Cash Basis Only"
+  },
+  {
+    "t": 1099.35,
+    "kind": "question",
+    "label": "Quick Check · Which Base Gives Higher NIM?"
+  },
+  {
+    "t": 1101.85,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1103.756,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1107.01,
+    "kind": "cards",
+    "label": "Answer · Earning Assets"
+  },
+  {
+    "t": 1111.19,
+    "kind": "card",
+    "label": "Total Assets"
+  },
+  {
+    "t": 1112.76,
+    "kind": "foot",
+    "label": "And use average total"
+  },
+  {
+    "t": 1117.57,
+    "kind": "cards",
+    "label": "Limitations of Gap Analysis"
+  },
+  {
+    "t": 1123.61,
+    "kind": "cards",
+    "label": "Limitation 1 · Intra-Bucket Timing"
+  },
+  {
+    "t": 1124.4,
+    "kind": "foot",
+    "label": "Everything in a bucket"
+  },
+  {
+    "t": 1130.09,
+    "kind": "cards",
+    "label": "Limitation 2 · Blind to Basis Risk"
+  },
+  {
+    "t": 1130.86,
+    "kind": "foot",
+    "label": "It assumes asset and"
+  },
+  {
+    "t": 1136.65,
+    "kind": "cards",
+    "label": "Basis Risk Blind Spot · Setup"
+  },
+  {
+    "t": 1141.15,
+    "kind": "card",
+    "label": "−₹100 crore"
+  },
+  {
+    "t": 1143.6,
+    "kind": "foot",
+    "label": "The gap is minus"
+  },
+  {
+    "t": 1145.77,
+    "kind": "question",
+    "label": "What Does Gap Predict?"
+  },
+  {
+    "t": 1147.3,
+    "kind": "foot",
+    "label": "What does the gap"
+  },
+  {
+    "t": 1149.586,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1152.79,
+    "kind": "cards",
+    "label": "Gap Prediction · +₹1 Crore"
+  },
+  {
+    "t": 1157.87,
+    "kind": "cards",
+    "label": "Reality · Unequal Rate Cuts"
+  },
+  {
+    "t": 1163.83,
+    "kind": "cards",
+    "label": "Actual Outcome · NII Falls ₹2 cr"
+  },
+  {
+    "t": 1167.23,
+    "kind": "card",
+    "label": "−₹2 cr (Fell!)"
+  },
+  {
+    "t": 1168.96,
+    "kind": "foot",
+    "label": "NII falls two crore"
+  },
+  {
+    "t": 1172.07,
+    "kind": "cards",
+    "label": "Why Gap Missed It"
+  },
+  {
+    "t": 1174.5,
+    "kind": "foot",
+    "label": "That is basis risk,"
+  },
+  {
+    "t": 1178.21,
+    "kind": "cards",
+    "label": "Limitation 3 · Customer Options"
+  },
+  {
+    "t": 1178.98,
+    "kind": "foot",
+    "label": "It ignores customer options:"
+  },
+  {
+    "t": 1184.11,
+    "kind": "cards",
+    "label": "Limitation 4 · Yield Curve Twists"
+  },
+  {
+    "t": 1187.11,
+    "kind": "card",
+    "label": "Curve Twists"
+  },
+  {
+    "t": 1191.11,
+    "kind": "cards",
+    "label": "Limitations 5 & 6 · Net Worth & Fees"
+  },
+  {
+    "t": 1194.67,
+    "kind": "card",
+    "label": "Ignores Fees"
+  },
+  {
+    "t": 1198.97,
+    "kind": "cards",
+    "label": "RBI's Two-View IRR Framework"
+  },
+  {
+    "t": 1203.97,
+    "kind": "cards",
+    "label": "View 1 · Earnings Perspective"
+  },
+  {
+    "t": 1210.81,
+    "kind": "cards",
+    "label": "Earnings at Risk (EaR)"
+  },
+  {
+    "t": 1213.93,
+    "kind": "card",
+    "label": "Board Limit"
+  },
+  {
+    "t": 1217.91,
+    "kind": "cards",
+    "label": "View 2 · Economic Value (MVE)"
+  },
+  {
+    "t": 1222.57,
+    "kind": "card",
+    "label": "Today's Value"
+  },
+  {
+    "t": 1226.77,
+    "kind": "cards",
+    "label": "Tool for MVE · Duration Gap (DGA)"
+  },
+  {
+    "t": 1231.48,
+    "kind": "foot",
+    "label": "We build that next"
+  },
+  {
+    "t": 1233.33,
+    "kind": "cards",
+    "label": "RBI Outlier Test · +200 bps Shock"
+  },
+  {
+    "t": 1238.01,
+    "kind": "card",
+    "label": "+200 bps (+2%)"
+  },
+  {
+    "t": 1240.85,
+    "kind": "cards",
+    "label": "RBI Outlier Threshold · >20% Drop"
+  },
+  {
+    "t": 1244.15,
+    "kind": "card",
+    "label": "Outlier Bank"
+  },
+  {
+    "t": 1248.89,
+    "kind": "cards",
+    "label": "What Is an Outlier Bank?"
+  },
+  {
+    "t": 1253.69,
+    "kind": "cards",
+    "label": "Newer Framework · IRRBB"
+  },
+  {
+    "t": 1259.13,
+    "kind": "card",
+    "label": "Issued · No Date"
+  },
+  {
+    "t": 1261.46,
+    "kind": "foot",
+    "label": "It is issued, with"
+  },
+  {
+    "t": 1264.27,
+    "kind": "cards",
+    "label": "Exam Trap · IRRBB Start Date"
+  },
+  {
+    "t": 1267.78,
+    "kind": "foot",
+    "label": "It still has no"
+  },
+  {
+    "t": 1269.61,
+    "kind": "cards",
+    "label": "Three Tools · Three Questions"
+  },
+  {
+    "t": 1273.27,
+    "kind": "card",
+    "label": "Models Both"
+  },
+  {
+    "t": 1278.91,
+    "kind": "cards",
+    "label": "Static vs Dynamic Simulation"
+  },
+  {
+    "t": 1283.97,
+    "kind": "card",
+    "label": "Future Paths"
+  },
+  {
+    "t": 1289.63,
+    "kind": "question",
+    "label": "Quick Check · What Does Gap Catch?"
+  },
+  {
+    "t": 1292.13,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1294.326,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1297.71,
+    "kind": "cards",
+    "label": "Answer · Neither"
+  },
+  {
+    "t": 1302.11,
+    "kind": "card",
+    "label": "Simulation"
+  },
+  {
+    "t": 1304.66,
+    "kind": "foot",
+    "label": "Simulation can model them."
+  },
+  {
+    "t": 1306.39,
+    "kind": "question",
+    "label": "Mixed Case · Two Risks Together"
+  },
+  {
+    "t": 1308.89,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1314.1,
+    "kind": "foot",
+    "label": "Which two risks hit?"
+  },
+  {
+    "t": 1315.671,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1320.13,
+    "kind": "cards",
+    "label": "Answer · Gap Risk + Basis Risk"
+  },
+  {
+    "t": 1324.71,
+    "kind": "card",
+    "label": "Dep Jumped More"
+  },
+  {
+    "t": 1329.93,
+    "kind": "cards",
+    "label": "Full Case Study · Coastal Bank"
+  },
+  {
+    "t": 1336.87,
+    "kind": "cards",
+    "label": "Coastal Bank · Balance Sheet Data"
+  },
+  {
+    "t": 1341.67,
+    "kind": "card",
+    "label": "Assets ₹2,200 cr"
+  },
+  {
+    "t": 1347.93,
+    "kind": "question",
+    "label": "Case Step 1 · RSA, RSL & Gap"
+  },
+  {
+    "t": 1350.43,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1351.971,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1360.23,
+    "kind": "cards",
+    "label": "Step 1 · RSA Calculation"
+  },
+  {
+    "t": 1363.01,
+    "kind": "card",
+    "label": "₹12,800 crore"
+  },
+  {
+    "t": 1366.43,
+    "kind": "cards",
+    "label": "Step 1 · RSL Calculation"
+  },
+  {
+    "t": 1368.59,
+    "kind": "card",
+    "label": "₹13,400 crore"
+  },
+  {
+    "t": 1372.05,
+    "kind": "cards",
+    "label": "Step 1 · Repricing Gap"
+  },
+  {
+    "t": 1374.23,
+    "kind": "question",
+    "label": "Case Step 2 · Change in NII"
+  },
+  {
+    "t": 1376.73,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1379.26,
+    "kind": "foot",
+    "label": "What is the change"
+  },
+  {
+    "t": 1381.081,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1389.53,
+    "kind": "cards",
+    "label": "Step 2 · Basis Points Conversion"
+  },
+  {
+    "t": 1392.73,
+    "kind": "card",
+    "label": "600 × 0.50%"
+  },
+  {
+    "t": 1395.85,
+    "kind": "cards",
+    "label": "Step 2 · Direction of NII"
+  },
+  {
+    "t": 1398.89,
+    "kind": "card",
+    "label": "NII Rises ₹3 cr"
+  },
+  {
+    "t": 1401.77,
+    "kind": "cards",
+    "label": "Case Step 3 · NII & % Change Data"
+  },
+  {
+    "t": 1407.63,
+    "kind": "card",
+    "label": "₹780 crore"
+  },
+  {
+    "t": 1410.8,
+    "kind": "foot",
+    "label": "Interest paid, seven hundred"
+  },
+  {
+    "t": 1415.09,
+    "kind": "question",
+    "label": "Case Step 3 · Compute NII & % ΔNII"
+  },
+  {
+    "t": 1416.89,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1418.271,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1428.54,
+    "kind": "cards",
+    "label": "Step 3 · Net Interest Earned"
+  },
+  {
+    "t": 1430.9,
+    "kind": "card",
+    "label": "₹1,080 crore"
+  },
+  {
+    "t": 1433.41,
+    "kind": "cards",
+    "label": "Step 3 · Net Interest Income"
+  },
+  {
+    "t": 1435.03,
+    "kind": "card",
+    "label": "₹300 crore"
+  },
+  {
+    "t": 1436.96,
+    "kind": "cards",
+    "label": "Step 3 · Percentage Change in NII"
+  },
+  {
+    "t": 1439.77,
+    "kind": "card",
+    "label": "+1.00%"
+  },
+  {
+    "t": 1441.15,
+    "kind": "cards",
+    "label": "Case Step 4 · NIM on Earning Assets"
+  },
+  {
+    "t": 1447.69,
+    "kind": "card",
+    "label": "Open ₹11,500 cr"
+  },
+  {
+    "t": 1452.05,
+    "kind": "question",
+    "label": "Case Step 4 · Compute NIM"
+  },
+  {
+    "t": 1453.85,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1454.9,
+    "kind": "foot",
+    "label": "Key point"
+  },
+  {
+    "t": 1457.881,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1468.15,
+    "kind": "cards",
+    "label": "Step 4 · Average & NIM Math"
+  },
+  {
+    "t": 1474.8,
+    "kind": "card",
+    "label": "300 ÷ 12,000"
+  },
+  {
+    "t": 1478.55,
+    "kind": "cards",
+    "label": "Step 4 · Final NIM Result"
+  },
+  {
+    "t": 1480.65,
+    "kind": "cards",
+    "label": "Case Recap · Two Traps Avoided"
+  },
+  {
+    "t": 1484.99,
+    "kind": "card",
+    "label": "Earning Base"
+  },
+  {
+    "t": 1490.89,
+    "kind": "cards",
+    "label": "Exam Drill · 7 Questions"
+  },
+  {
+    "t": 1494.89,
+    "kind": "cards",
+    "label": "Exam Q1 · Basis Risk Statements"
+  },
+  {
+    "t": 1498.08,
+    "kind": "foot",
+    "label": "Statement one: it covers"
+  },
+  {
+    "t": 1503.55,
+    "kind": "card",
+    "label": "Diff. Maturities"
+  },
+  {
+    "t": 1506.94,
+    "kind": "foot",
+    "label": "Statement three: basis risk"
+  },
+  {
+    "t": 1513.19,
+    "kind": "question",
+    "label": "Exam Q1 · Which Statements Are True?"
+  },
+  {
+    "t": 1513.81,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1514.111,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1520.41,
+    "kind": "cards",
+    "label": "Answer Q1 · Statements 1 & 2"
+  },
+  {
+    "t": 1521.66,
+    "kind": "foot",
+    "label": "Different maturities point to"
+  },
+  {
+    "t": 1526.63,
+    "kind": "question",
+    "label": "Exam Q2 · Non-Rate-Sensitive Item"
+  },
+  {
+    "t": 1529.13,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1539.401,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1544.73,
+    "kind": "cards",
+    "label": "Answer Q2 · Current Deposit"
+  },
+  {
+    "t": 1546.38,
+    "kind": "foot",
+    "label": "It pays no interest,"
+  },
+  {
+    "t": 1549.97,
+    "kind": "cards",
+    "label": "Exam Q3 · No-Options Numerical"
+  },
+  {
+    "t": 1556.77,
+    "kind": "card",
+    "label": "+75 bps (1 yr)"
+  },
+  {
+    "t": 1561.73,
+    "kind": "question",
+    "label": "Exam Q3 · Compute ΔNII"
+  },
+  {
+    "t": 1563.53,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1563.831,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1574.21,
+    "kind": "cards",
+    "label": "Answer Q3 · −₹11.25 Crore"
+  },
+  {
+    "t": 1579.35,
+    "kind": "card",
+    "label": "−₹11 cr 25 lakh"
+  },
+  {
+    "t": 1583.61,
+    "kind": "cards",
+    "label": "Exam Q4 · No-Options NIM"
+  },
+  {
+    "t": 1592.71,
+    "kind": "card",
+    "label": "Open ₹8,200 cr"
+  },
+  {
+    "t": 1598.91,
+    "kind": "question",
+    "label": "Exam Q4 · Compute NIM"
+  },
+  {
+    "t": 1600.71,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1602.011,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1612.41,
+    "kind": "cards",
+    "label": "Answer Q4 · 3.00% NIM"
+  },
+  {
+    "t": 1616.97,
+    "kind": "card",
+    "label": "3.00%"
+  },
+  {
+    "t": 1621.44,
+    "kind": "question",
+    "label": "Exam Q5 · Premature FD Closure"
+  },
+  {
+    "t": 1623.94,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1627.22,
+    "kind": "foot",
+    "label": "Which source of rate"
+  },
+  {
+    "t": 1628.721,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1633.99,
+    "kind": "cards",
+    "label": "Answer Q5 · Embedded Option Risk"
+  },
+  {
+    "t": 1640.63,
+    "kind": "cards",
+    "label": "Exam Q6 · What Gap Actually Measures"
+  },
+  {
+    "t": 1645.35,
+    "kind": "card",
+    "label": "Between Buckets"
+  },
+  {
+    "t": 1651.07,
+    "kind": "question",
+    "label": "Exam Q6 · Choose the One Measured"
+  },
+  {
+    "t": 1652.14,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 1652.441,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1658.67,
+    "kind": "cards",
+    "label": "Answer Q6 · Mismatches Between Buckets"
+  },
+  {
+    "t": 1660.8,
+    "kind": "foot",
+    "label": "That is what a"
+  },
+  {
+    "t": 1664.89,
+    "kind": "question",
+    "label": "Exam Q7 · % Change in NII"
+  },
+  {
+    "t": 1667.39,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1673.26,
+    "kind": "foot",
+    "label": "What is the change"
+  },
+  {
+    "t": 1675.811,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1684.02,
+    "kind": "cards",
+    "label": "Answer Q7 · +2.00%"
+  },
+  {
+    "t": 1687.61,
+    "kind": "card",
+    "label": "+2.00%"
+  },
+  {
+    "t": 1691.39,
+    "kind": "question",
+    "label": "Memory Recall · 5 Pillars Today"
+  },
+  {
+    "t": 1693.89,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1696.705,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1701.7,
+    "kind": "cards",
+    "label": "Recall Answer · 5 Pillars"
+  },
+  {
+    "t": 1705.15,
+    "kind": "card",
+    "label": "NIM + Reversal"
+  },
+  {
+    "t": 1710.01,
+    "kind": "cards",
+    "label": "Homework Sum · Before Next Class"
+  },
+  {
+    "t": 1712.01,
+    "kind": "card",
+    "label": "Rates Fall 1%"
+  },
+  {
+    "t": 1718.57,
+    "kind": "cards",
+    "label": "Homework Prompt"
+  },
+  {
+    "t": 1721.02,
+    "kind": "safeEnd",
+    "label": "OfficerOS"
+  },
+  {
+    "t": 1721.75,
+    "kind": "body2",
+    "label": "See you in the next class"
+  },
+  {
+    "t": 1729.65,
+    "kind": "title2",
+    "label": "Next: Rate Moves & Net Worth"
+  },
+  {
+    "t": 1733.25,
+    "kind": "safeEnd",
+    "label": "OfficerOS"
+  },
+  {
+    "t": 1735.0,
+    "kind": "body2",
+    "label": "See you in the next class!"
+  }
+]
