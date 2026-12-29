@@ -1,0 +1,26 @@
+{
+  "bundle": "video/stage/CR",
+  "lesson_id": "CR",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 316,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1208,
+        "beats_checked": 251,
+        "sentences_checked": 221
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}

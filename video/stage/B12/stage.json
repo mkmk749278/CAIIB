@@ -1,0 +1,9 @@
+{
+  "id": "B12",
+  "look": "room",
+  "audio": "BFM/B12/stage/master.wav",
+  "script": "course/bfm/B/B12/script_class.md",
+  "entry": "b12_full.html",
+  "duration": 1368.874,
+  "fps": 30
+}

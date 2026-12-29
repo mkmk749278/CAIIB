@@ -18,6 +18,7 @@ as the renderer uses it, then:
 cd kit
 python3 tools/stage/checks/run_checks.py --bundle video/stage/<ID> --skip-cut --out preflight.json
 ```
+Then `python3 tools/stage/checks/screen_numbers.py <ID>`: it lists every figure on the board that the voice does not say there; correct each wrong one.
 Fix every failure and run again until it prints PASS. Copy `preflight.json` into `video/stage/<ID>/` so it travels
 in the zip, then zip and upload.
 

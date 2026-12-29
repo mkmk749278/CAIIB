@@ -3,7 +3,7 @@
 Independent DOM, visual-integrity, calculator, and screen-measured pixel-sync checker.
 Runs against any CAIIB stage bundle in headless Chrome/Chromium via CDP.
 """
-import asyncio, base64, glob, io, json, os, re, shutil, subprocess, sys, time, urllib.request
+import asyncio, base64, glob, io, json, os, re, shutil, socket, subprocess, sys, tempfile, time, urllib.request
 import numpy as np
 from PIL import Image
 import websockets
@@ -351,9 +351,10 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
         return False
 
     browser_bin = find_browser()
-    port = 9477
+    with socket.socket() as sk:  # a free port of its own: checks run side by side must never share one browser
+        sk.bind(('127.0.0.1', 0)); port = sk.getsockname()[1]
     chrome = subprocess.Popen([
-        browser_bin, '--headless=new', '--no-sandbox', '--disable-gpu',
+        browser_bin, '--headless=new', '--no-sandbox', '--disable-gpu', f'--user-data-dir={tempfile.mkdtemp()}',
         '--disable-dev-shm-usage', f'--remote-debugging-port={port}',
         '--window-size=1280,720', '--hide-scrollbars', 'about:blank'
     ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
