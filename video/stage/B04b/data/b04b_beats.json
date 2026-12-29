@@ -1,0 +1,2203 @@
+{
+  "lesson": "B04b",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Suppose",
+      "what": "Beyond Pillar One"
+    },
+    {
+      "t": 1.54,
+      "band": 3,
+      "line_id": "N001",
+      "word": "meets",
+      "what": "Pillar One"
+    },
+    {
+      "t": 4.7,
+      "band": 3,
+      "line_id": "N001",
+      "word": "half",
+      "what": "Loan Book"
+    },
+    {
+      "t": 7.98,
+      "band": 3,
+      "line_id": "N001",
+      "word": "interest",
+      "what": "Rate Jump"
+    },
+    {
+      "t": 12.25,
+      "band": 4,
+      "line_id": "N001",
+      "word": "Neither",
+      "what": "No Pillar 1 capital charge"
+    },
+    {
+      "t": 15.9,
+      "band": 3,
+      "line_id": "N002",
+      "word": "That",
+      "what": "Quick Recall · Pillar One"
+    },
+    {
+      "t": 23.17,
+      "band": 3,
+      "line_id": "N002",
+      "word": "three",
+      "what": "Name all 3 risks"
+    },
+    {
+      "t": 27.42,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Credit",
+      "what": "Pillar One's Three Risks"
+    },
+    {
+      "t": 30.79,
+      "band": 4,
+      "line_id": "N003",
+      "word": "Now",
+      "what": "Think beyond Credit, Market, Op"
+    },
+    {
+      "t": 36.74,
+      "band": 3,
+      "line_id": "N003",
+      "word": "think",
+      "what": "Name 1 uncovered risk"
+    },
+    {
+      "t": 41.04,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Good",
+      "what": "Risks Pillar One Misses"
+    },
+    {
+      "t": 45.64,
+      "band": 3,
+      "line_id": "N004",
+      "word": "concentration",
+      "what": "Concentration risk (one borrower / sector)"
+    },
+    {
+      "t": 52.16,
+      "band": 3,
+      "line_id": "N004",
+      "word": "banking",
+      "what": "IRRBB (banking book rate risk)"
+    },
+    {
+      "t": 53.98,
+      "band": 3,
+      "line_id": "N004",
+      "word": "cash;",
+      "what": "Liquidity risk (short of cash)"
+    },
+    {
+      "t": 55.16,
+      "band": 3,
+      "line_id": "N004",
+      "word": "strategic",
+      "what": "Strategic risk (poor decision)"
+    },
+    {
+      "t": 58.2,
+      "band": 3,
+      "line_id": "N004",
+      "word": "reputation.",
+      "what": "Reputational risk"
+    },
+    {
+      "t": 59.57,
+      "band": 4,
+      "line_id": "N004",
+      "word": "Every",
+      "what": "All real · zero Pillar 1 charge"
+    },
+    {
+      "t": 63.68,
+      "band": 3,
+      "line_id": "N005",
+      "word": "That",
+      "what": "Today's Picture"
+    },
+    {
+      "t": 73.18,
+      "band": 3,
+      "line_id": "N005",
+      "word": "checking",
+      "what": "Mirror 1"
+    },
+    {
+      "t": 74.7,
+      "band": 3,
+      "line_id": "N005",
+      "word": "regulator",
+      "what": "Mirror 2"
+    },
+    {
+      "t": 78.38,
+      "band": 3,
+      "line_id": "N005",
+      "word": "window",
+      "what": "Shop Window"
+    },
+    {
+      "t": 81.11,
+      "band": 4,
+      "line_id": "N005",
+      "word": "Today",
+      "what": "Today: Pillar 2 + Pillar 3"
+    },
+    {
+      "t": 83.14,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Start",
+      "what": "Pillar Two · Core Purpose"
+    },
+    {
+      "t": 85.8,
+      "band": 3,
+      "line_id": "N006",
+      "word": "minimum,",
+      "what": "Pillar One"
+    },
+    {
+      "t": 93.3,
+      "band": 3,
+      "line_id": "N006",
+      "word": "all",
+      "what": "Pillar Two"
+    },
+    {
+      "t": 96.4,
+      "band": 3,
+      "line_id": "N006",
+      "word": "manage",
+      "what": "Second Goal"
+    },
+    {
+      "t": 98.2,
+      "band": 3,
+      "line_id": "N007",
+      "word": "In",
+      "what": "RBI's Name for Pillar Two"
+    },
+    {
+      "t": 98.46,
+      "band": 3,
+      "line_id": "N007",
+      "word": "India,",
+      "what": "Done By"
+    },
+    {
+      "t": 101.1,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Supervisory",
+      "what": "Acronym"
+    },
+    {
+      "t": 106.15,
+      "band": 4,
+      "line_id": "N007",
+      "word": "Hold",
+      "what": "SREP returns in Chapter 3"
+    },
+    {
+      "t": 110.44,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Pillar",
+      "what": "Gaps Pillar Two Closes"
+    },
+    {
+      "t": 114.68,
+      "band": 3,
+      "line_id": "N008",
+      "word": "partly,",
+      "what": "Partly counted: credit concentration"
+    },
+    {
+      "t": 118.5,
+      "band": 3,
+      "line_id": "N008",
+      "word": "not",
+      "what": "Not counted: IRRBB, strategic risk"
+    },
+    {
+      "t": 124.34,
+      "band": 3,
+      "line_id": "N008",
+      "word": "outside",
+      "what": "Outside forces: business cycle"
+    },
+    {
+      "t": 131.5,
+      "band": 3,
+      "line_id": "N008a",
+      "word": "models",
+      "what": "Ongoing check: Pillar 1 internal models"
+    },
+    {
+      "t": 138.3,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Watch",
+      "what": "Common Exam Trap"
+    },
+    {
+      "t": 139.7,
+      "band": 3,
+      "line_id": "N009",
+      "word": "slip:",
+      "what": "myth"
+    },
+    {
+      "t": 146.61,
+      "band": 4,
+      "line_id": "N009",
+      "word": "That",
+      "what": "Pillar 2 = All material risks"
+    },
+    {
+      "t": 150.4,
+      "band": 3,
+      "line_id": "N009",
+      "word": "material",
+      "what": "truth"
+    },
+    {
+      "t": 155.56,
+      "band": 3,
+      "line_id": "N010",
+      "word": "And",
+      "what": "Beyond Extra Capital"
+    },
+    {
+      "t": 159.4,
+      "band": 3,
+      "line_id": "N010",
+      "word": "only",
+      "what": "More capital is not the only answer"
+    },
+    {
+      "t": 164.0,
+      "band": 3,
+      "line_id": "N010",
+      "word": "limits,",
+      "what": "Tighten risk limits"
+    },
+    {
+      "t": 165.04,
+      "band": 3,
+      "line_id": "N010",
+      "word": "provisions,",
+      "what": "Raise provisions"
+    },
+    {
+      "t": 166.64,
+      "band": 3,
+      "line_id": "N010",
+      "word": "controls.",
+      "what": "Fix controls & broken processes"
+    },
+    {
+      "t": 168.29,
+      "band": 4,
+      "line_id": "N010",
+      "word": "Capital",
+      "what": "Capital cannot fix broken controls"
+    },
+    {
+      "t": 171.52,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Basel",
+      "what": "Basel's Four Principles"
+    },
+    {
+      "t": 175.33,
+      "band": 4,
+      "line_id": "N011",
+      "word": "of",
+      "what": "Principle 1: who checks first?"
+    },
+    {
+      "t": 180.83,
+      "band": 3,
+      "line_id": "N011",
+      "word": "who",
+      "what": "The bank itself or RBI?"
+    },
+    {
+      "t": 184.98,
+      "band": 3,
+      "line_id": "N012",
+      "word": "The",
+      "what": "The Four Supervisory Principles"
+    },
+    {
+      "t": 187.14,
+      "band": 3,
+      "line_id": "N012",
+      "word": "one:",
+      "what": "P1 · Bank judges capital vs. risk profile"
+    },
+    {
+      "t": 196.64,
+      "band": 3,
+      "line_id": "N013",
+      "word": "two:",
+      "what": "P2 · Supervisor reviews & acts if weak"
+    },
+    {
+      "t": 203.78,
+      "band": 3,
+      "line_id": "N013",
+      "word": "three:",
+      "what": "P3 · Operate above minimum ratios"
+    },
+    {
+      "t": 211.56,
+      "band": 3,
+      "line_id": "N014",
+      "word": "four:",
+      "what": "P4 · Intervene early before breach"
+    },
+    {
+      "t": 219.7,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Here",
+      "what": "RBI's Clean Split · Exam Favorite"
+    },
+    {
+      "t": 224.12,
+      "band": 3,
+      "line_id": "N015",
+      "word": "One",
+      "what": "Bank's Job"
+    },
+    {
+      "t": 228.04,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Two",
+      "what": "Supervisor's Job"
+    },
+    {
+      "t": 231.52,
+      "band": 3,
+      "line_id": "N016",
+      "word": "June",
+      "what": "Asked Before"
+    },
+    {
+      "t": 237.41,
+      "band": 4,
+      "line_id": "N016",
+      "word": "In",
+      "what": "Dec '23: four"
+    },
+    {
+      "t": 241.84,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Under",
+      "what": "Principle 3 · Why Stay Above Minimum?"
+    },
+    {
+      "t": 245.82,
+      "band": 3,
+      "line_id": "N017",
+      "word": "move",
+      "what": "Ratios move as business moves"
+    },
+    {
+      "t": 249.58,
+      "band": 3,
+      "line_id": "N017",
+      "word": "costly,",
+      "what": "Fresh capital in a hurry is costly"
+    },
+    {
+      "t": 252.14,
+      "band": 3,
+      "line_id": "N017",
+      "word": "serious.",
+      "what": "Dropping below line is serious"
+    },
+    {
+      "t": 252.69,
+      "band": 4,
+      "line_id": "N017",
+      "word": "A",
+      "what": "Cushion = practical sense"
+    },
+    {
+      "t": 256.18,
+      "band": 3,
+      "line_id": "N018",
+      "word": "And",
+      "what": "Principle 4 · Early Intervention Tools"
+    },
+    {
+      "t": 259.46,
+      "band": 3,
+      "line_id": "N018",
+      "word": "watch",
+      "what": "Closer supervisory monitoring"
+    },
+    {
+      "t": 262.32,
+      "band": 3,
+      "line_id": "N018",
+      "word": "dividends,",
+      "what": "Restrict dividend payouts"
+    },
+    {
+      "t": 264.06,
+      "band": 3,
+      "line_id": "N018",
+      "word": "restoration",
+      "what": "Demand capital restoration plan"
+    },
+    {
+      "t": 265.76,
+      "band": 3,
+      "line_id": "N018",
+      "word": "fresh",
+      "what": "Require fresh capital right away"
+    },
+    {
+      "t": 267.74,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Pause",
+      "what": "Quick Check · Principles"
+    },
+    {
+      "t": 272.58,
+      "band": 3,
+      "line_id": "N019",
+      "word": "two",
+      "what": "Pick two: P1, P2, P3, P4"
+    },
+    {
+      "t": 281.38,
+      "band": 3,
+      "line_id": "N021",
+      "word": "So",
+      "what": "Pillar Two Recap"
+    },
+    {
+      "t": 282.22,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Two",
+      "what": "Supervisor"
+    },
+    {
+      "t": 285.06,
+      "band": 3,
+      "line_id": "N021",
+      "word": "material",
+      "what": "Scope"
+    },
+    {
+      "t": 286.94,
+      "band": 3,
+      "line_id": "N021",
+      "word": "One's",
+      "what": "Bank"
+    },
+    {
+      "t": 294.8,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Principle",
+      "what": "Mirror 1 · Principle One"
+    },
+    {
+      "t": 299.97,
+      "band": 4,
+      "line_id": "N022",
+      "word": "What",
+      "what": "Pause: name the 5-letter process"
+    },
+    {
+      "t": 301.62,
+      "band": 3,
+      "line_id": "N022",
+      "word": "called?",
+      "what": "5-letter acronym"
+    },
+    {
+      "t": 305.92,
+      "band": 3,
+      "line_id": "N023",
+      "word": "The",
+      "what": "ICAAP · Full Form"
+    },
+    {
+      "t": 315.62,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Internal,",
+      "what": "I — Internal"
+    },
+    {
+      "t": 316.08,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Capital,",
+      "what": "C — Capital"
+    },
+    {
+      "t": 317.06,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Adequacy,",
+      "what": "A — Adequacy"
+    },
+    {
+      "t": 318.32,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Assessment,",
+      "what": "A — Assessment"
+    },
+    {
+      "t": 319.24,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Process.",
+      "what": "P — Process"
+    },
+    {
+      "t": 320.73,
+      "band": 4,
+      "line_id": "N024",
+      "word": "Under",
+      "what": "On top of Pillar 1 capital"
+    },
+    {
+      "t": 329.46,
+      "band": 3,
+      "line_id": "N025",
+      "word": "ICAAP",
+      "what": "ICAAP · Focus & Two Levels"
+    },
+    {
+      "t": 336.11,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Mostly",
+      "what": "Focus"
+    },
+    {
+      "t": 345.38,
+      "band": 3,
+      "line_id": "N026",
+      "word": "solo,",
+      "what": "Level 1"
+    },
+    {
+      "t": 348.0,
+      "band": 3,
+      "line_id": "N026",
+      "word": "consolidated,",
+      "what": "Level 2"
+    },
+    {
+      "t": 351.22,
+      "band": 4,
+      "line_id": "N026",
+      "word": "foreign",
+      "what": "Foreign branches: India business too"
+    },
+    {
+      "t": 356.52,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Now",
+      "what": "ICAAP Ownership"
+    },
+    {
+      "t": 362.46,
+      "band": 3,
+      "line_id": "N027",
+      "word": "department",
+      "what": "Risk department"
+    },
+    {
+      "t": 363.62,
+      "band": 3,
+      "line_id": "N027",
+      "word": "higher?",
+      "what": "Someone higher"
+    },
+    {
+      "t": 368.58,
+      "band": 3,
+      "line_id": "N028",
+      "word": "The",
+      "what": "Who Owns & Runs ICAAP?"
+    },
+    {
+      "t": 368.68,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Board",
+      "what": "Domestic"
+    },
+    {
+      "t": 377.02,
+      "band": 3,
+      "line_id": "N028",
+      "word": "chief",
+      "what": "Foreign"
+    },
+    {
+      "t": 380.85,
+      "band": 4,
+      "line_id": "N028",
+      "word": "The",
+      "what": "Yearly review"
+    },
+    {
+      "t": 386.5,
+      "band": 3,
+      "line_id": "N028",
+      "word": "its",
+      "what": "Independent"
+    },
+    {
+      "t": 397.55,
+      "band": 4,
+      "line_id": "N029",
+      "word": "The",
+      "what": "Includes off-BS"
+    },
+    {
+      "t": 397.55,
+      "band": 3,
+      "line_id": "N029",
+      "word": "The",
+      "what": "ICAAP Scope"
+    },
+    {
+      "t": 407.44,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Every",
+      "what": "Major ICAAP Risks (15 Illustrative)"
+    },
+    {
+      "t": 418.36,
+      "band": 3,
+      "line_id": "N030",
+      "word": "interest",
+      "what": "IRRBB · Concentration · Liquidity"
+    },
+    {
+      "t": 423.3,
+      "band": 3,
+      "line_id": "N030",
+      "word": "settlement",
+      "what": "Settlement · Reputational · Strategic"
+    },
+    {
+      "t": 428.26,
+      "band": 3,
+      "line_id": "N030",
+      "word": "model",
+      "what": "Model risk (formula error)"
+    },
+    {
+      "t": 432.94,
+      "band": 3,
+      "line_id": "N030",
+      "word": "cyber",
+      "what": "Cyber & Outsourcing risk (newer)"
+    },
+    {
+      "t": 435.62,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "So",
+      "what": "5 Features of a Sound ICAAP"
+    },
+    {
+      "t": 439.37,
+      "band": 4,
+      "line_id": "N030a",
+      "word": "Basel",
+      "what": "5 Basel checkpoints"
+    },
+    {
+      "t": 441.4,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "Board",
+      "what": "1. Board oversight"
+    },
+    {
+      "t": 443.22,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "Capital",
+      "what": "2. Sound capital assessment"
+    },
+    {
+      "t": 445.2,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "Every",
+      "what": "3. Comprehensive risk count"
+    },
+    {
+      "t": 449.38,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "reported.",
+      "what": "4. Monitoring & reporting"
+    },
+    {
+      "t": 451.0,
+      "band": 3,
+      "line_id": "N030a",
+      "word": "inside",
+      "what": "5. Internal control review"
+    },
+    {
+      "t": 454.06,
+      "band": 3,
+      "line_id": "N031",
+      "word": "RBI",
+      "what": "India-Specific ICAAP Risk"
+    },
+    {
+      "t": 458.12,
+      "band": 3,
+      "line_id": "N031",
+      "word": "currency-induced",
+      "what": "RBI Named"
+    },
+    {
+      "t": 461.86,
+      "band": 3,
+      "line_id": "N031",
+      "word": "unhedged",
+      "what": "Trigger"
+    },
+    {
+      "t": 467.76,
+      "band": 3,
+      "line_id": "N031",
+      "word": "loss,",
+      "what": "Outcome"
+    },
+    {
+      "t": 471.58,
+      "band": 3,
+      "line_id": "N032",
+      "word": "A",
+      "what": "Proportionality & Forward Look"
+    },
+    {
+      "t": 475.84,
+      "band": 3,
+      "line_id": "N032",
+      "word": "proportionality,",
+      "what": "Rule"
+    },
+    {
+      "t": 484.0,
+      "band": 3,
+      "line_id": "N032",
+      "word": "over",
+      "what": "Direction"
+    },
+    {
+      "t": 491.5,
+      "band": 3,
+      "line_id": "N033",
+      "word": "rather",
+      "what": "Required"
+    },
+    {
+      "t": 499.74,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Stress-testing",
+      "what": "Stress-Test Groups (₹1 bn = ₹100 cr)"
+    },
+    {
+      "t": 507.9,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Group",
+      "what": "Group A"
+    },
+    {
+      "t": 516.26,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Group",
+      "what": "Group B"
+    },
+    {
+      "t": 523.04,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Group",
+      "what": "Group C"
+    },
+    {
+      "t": 531.94,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Reverse",
+      "what": "Reverse Stress Test (Group A)"
+    },
+    {
+      "t": 534.12,
+      "band": 3,
+      "line_id": "N035",
+      "word": "result,",
+      "what": "Start Here"
+    },
+    {
+      "t": 538.48,
+      "band": 3,
+      "line_id": "N035",
+      "word": "happen",
+      "what": "Work Back"
+    },
+    {
+      "t": 540.19,
+      "band": 4,
+      "line_id": "N035",
+      "word": "The",
+      "what": "Regularly for Group A banks"
+    },
+    {
+      "t": 543.0,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Then",
+      "what": "Annual ICAAP Submission"
+    },
+    {
+      "t": 544.5,
+      "band": 3,
+      "line_id": "N036",
+      "word": "itself.",
+      "what": "Sent To"
+    },
+    {
+      "t": 553.5,
+      "band": 3,
+      "line_id": "N036",
+      "word": "the",
+      "what": "Deadline"
+    },
+    {
+      "t": 557.5,
+      "band": 3,
+      "line_id": "N036",
+      "word": "ahead:",
+      "what": "Horizon"
+    },
+    {
+      "t": 563.56,
+      "band": 3,
+      "line_id": "N037",
+      "word": "It",
+      "what": "ICAAP Document · Not Just a File"
+    },
+    {
+      "t": 566.5,
+      "band": 3,
+      "line_id": "N037",
+      "word": "summary",
+      "what": "Purpose"
+    },
+    {
+      "t": 574.5,
+      "band": 3,
+      "line_id": "N037",
+      "word": "allocation,",
+      "what": "Structure"
+    },
+    {
+      "t": 581.5,
+      "band": 3,
+      "line_id": "N037c",
+      "word": "order.",
+      "what": "8 Sections & Use Test"
+    },
+    {
+      "t": 582.14,
+      "band": 3,
+      "line_id": "N037c",
+      "word": "summary,",
+      "what": "1–2. Summary & Bank background"
+    },
+    {
+      "t": 585.32,
+      "band": 3,
+      "line_id": "N037c",
+      "word": "stands",
+      "what": "3–4. Position & capital target"
+    },
+    {
+      "t": 588.3,
+      "band": 3,
+      "line_id": "N037c",
+      "word": "wrong,",
+      "what": "5–6. Risks & stress testing"
+    },
+    {
+      "t": 595.0,
+      "band": 3,
+      "line_id": "N037c",
+      "word": "tested",
+      "what": "7–8. Review & Use Test"
+    },
+    {
+      "t": 600.06,
+      "band": 3,
+      "line_id": "N037d",
+      "word": "use",
+      "what": "Use Test: drives loans & pricing"
+    },
+    {
+      "t": 607.32,
+      "band": 3,
+      "line_id": "N037a",
+      "word": "Check.",
+      "what": "Quick Check · ICAAP"
+    },
+    {
+      "t": 608.23,
+      "band": 4,
+      "line_id": "N037a",
+      "word": "Who",
+      "what": "Pause: owner + 2 levels?"
+    },
+    {
+      "t": 614.57,
+      "band": 3,
+      "line_id": "N037a",
+      "word": "levels",
+      "what": "Owner + 2 levels"
+    },
+    {
+      "t": 618.85,
+      "band": 4,
+      "line_id": "N037b",
+      "word": "The",
+      "what": "Board · Solo & Consolidated"
+    },
+    {
+      "t": 623.82,
+      "band": 3,
+      "line_id": "N040",
+      "word": "So",
+      "what": "ICAAP Recap"
+    },
+    {
+      "t": 627.96,
+      "band": 3,
+      "line_id": "N040",
+      "word": "solo",
+      "what": "Levels"
+    },
+    {
+      "t": 630.66,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Board,",
+      "what": "Owner"
+    },
+    {
+      "t": 633.2,
+      "band": 3,
+      "line_id": "N040",
+      "word": "June.",
+      "what": "RBI Due"
+    },
+    {
+      "t": 634.734,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Now",
+      "what": "Mirror 2 · Regulator's Check"
+    },
+    {
+      "t": 640.174,
+      "band": 3,
+      "line_id": "N041",
+      "word": "India?",
+      "what": "4-letter acronym"
+    },
+    {
+      "t": 644.474,
+      "band": 3,
+      "line_id": "N042",
+      "word": "SREP,",
+      "what": "Two Mirrors · Exam Favorite Pair"
+    },
+    {
+      "t": 652.014,
+      "band": 3,
+      "line_id": "N042",
+      "word": "ICAAP,",
+      "what": "Done by Bank"
+    },
+    {
+      "t": 658.42,
+      "band": 4,
+      "line_id": "N043",
+      "word": "Keep",
+      "what": "Exam pair: Bank vs. RBI"
+    },
+    {
+      "t": 666.4,
+      "band": 4,
+      "line_id": "N043",
+      "word": "Any",
+      "what": "Trap: bank never runs SREP"
+    },
+    {
+      "t": 670.614,
+      "band": 3,
+      "line_id": "N044",
+      "word": "RBI",
+      "what": "SREP · What RBI Actually Checks"
+    },
+    {
+      "t": 679.86,
+      "band": 4,
+      "line_id": "N045",
+      "word": "During",
+      "what": "SREP checks fit & adequacy"
+    },
+    {
+      "t": 681.5,
+      "band": 3,
+      "line_id": "N045",
+      "word": "RBI",
+      "what": "truth"
+    },
+    {
+      "t": 690.8,
+      "band": 3,
+      "line_id": "N045",
+      "word": "force",
+      "what": "SREP Outcome"
+    },
+    {
+      "t": 696.794,
+      "band": 3,
+      "line_id": "N046",
+      "word": "If",
+      "what": "If RBI Is Not Satisfied"
+    },
+    {
+      "t": 700.174,
+      "band": 3,
+      "line_id": "N046",
+      "word": "above",
+      "what": "Higher ratio (Pillar 2 add-on)"
+    },
+    {
+      "t": 706.614,
+      "band": 3,
+      "line_id": "N046",
+      "word": "buffers",
+      "what": "Above capital buffers"
+    },
+    {
+      "t": 710.534,
+      "band": 3,
+      "line_id": "N047",
+      "word": "dialogue",
+      "what": "Talk with top management"
+    },
+    {
+      "t": 714.154,
+      "band": 3,
+      "line_id": "N047",
+      "word": "experts",
+      "what": "External expert review"
+    },
+    {
+      "t": 716.834,
+      "band": 3,
+      "line_id": "N047a",
+      "word": "Check.",
+      "what": "Quick Check · SREP"
+    },
+    {
+      "t": 717.74,
+      "band": 4,
+      "line_id": "N047a",
+      "word": "Who",
+      "what": "Pause: who + higher ratio?"
+    },
+    {
+      "t": 723.734,
+      "band": 3,
+      "line_id": "N047a",
+      "word": "minimum",
+      "what": "Who + Yes / No?"
+    },
+    {
+      "t": 728.02,
+      "band": 4,
+      "line_id": "N047b",
+      "word": "RBI",
+      "what": "RBI · Yes, Pillar 2 add-on"
+    },
+    {
+      "t": 732.134,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Hold",
+      "what": "Both Mirrors Side by Side"
+    },
+    {
+      "t": 734.714,
+      "band": 3,
+      "line_id": "N050",
+      "word": "ICAAP",
+      "what": "Bank"
+    },
+    {
+      "t": 737.214,
+      "band": 3,
+      "line_id": "N050",
+      "word": "SREP",
+      "what": "RBI"
+    },
+    {
+      "t": 742.294,
+      "band": 3,
+      "line_id": "N050",
+      "word": "add-on",
+      "what": "Power"
+    },
+    {
+      "t": 745.254,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Now",
+      "what": "The Shop Window · Pillar Three"
+    },
+    {
+      "t": 749.244,
+      "band": 3,
+      "line_id": "N051",
+      "word": "built",
+      "what": "One core idea"
+    },
+    {
+      "t": 753.484,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Disclosure.",
+      "what": "Pillar Three · Market Discipline"
+    },
+    {
+      "t": 754.62,
+      "band": 4,
+      "line_id": "N052",
+      "word": "The",
+      "what": "Core idea: Market Discipline"
+    },
+    {
+      "t": 762.574,
+      "band": 3,
+      "line_id": "N052",
+      "word": "reward",
+      "what": "Result"
+    },
+    {
+      "t": 765.8,
+      "band": 4,
+      "line_id": "N052",
+      "word": "So",
+      "what": "Market rewards careful banks"
+    },
+    {
+      "t": 767.914,
+      "band": 3,
+      "line_id": "N053",
+      "word": "complements",
+      "what": "Role"
+    },
+    {
+      "t": 771.4,
+      "band": 4,
+      "line_id": "N053",
+      "word": "And",
+      "what": "Not marketing or capital raising"
+    },
+    {
+      "t": 774.8,
+      "band": 4,
+      "line_id": "N053",
+      "word": "It's",
+      "what": "Standard fixed formats"
+    },
+    {
+      "t": 777.614,
+      "band": 3,
+      "line_id": "N054",
+      "word": "What",
+      "what": "Materiality & Governance"
+    },
+    {
+      "t": 781.034,
+      "band": 3,
+      "line_id": "N054",
+      "word": "user",
+      "what": "Materiality: user test (no ₹ threshold)"
+    },
+    {
+      "t": 789.454,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Board",
+      "what": "Board approves formal disclosure policy"
+    },
+    {
+      "t": 794.254,
+      "band": 3,
+      "line_id": "N055",
+      "word": "consistent",
+      "what": "Consistent with audited accounts"
+    },
+    {
+      "t": 796.954,
+      "band": 3,
+      "line_id": "N055",
+      "word": "not",
+      "what": "External audit NOT required (unless RBI says)"
+    },
+    {
+      "t": 802.49,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "Disclosure Frequency (1/2)"
+    },
+    {
+      "t": 803.5,
+      "band": 3,
+      "line_id": "N056",
+      "word": "rule",
+      "what": "Quarterly: DF-2, DF-3, DF-4"
+    },
+    {
+      "t": 821.5,
+      "band": 3,
+      "line_id": "N056",
+      "word": "and",
+      "what": "Half-yearly: Qualitative + others"
+    },
+    {
+      "t": 824.0,
+      "band": 3,
+      "line_id": "N056b",
+      "word": "Four",
+      "what": "DF-10 (Equities): Half-yearly"
+    },
+    {
+      "t": 833.2,
+      "band": 3,
+      "line_id": "N056b",
+      "word": "not",
+      "what": "DF-11 to 16: Composition & pay"
+    },
+    {
+      "t": 848.2,
+      "band": 3,
+      "line_id": "N056c",
+      "word": "DF",
+      "what": "Leverage Ratio · DF-17 & DF-18"
+    },
+    {
+      "t": 853.4,
+      "band": 3,
+      "line_id": "N056c",
+      "word": "quarter",
+      "what": "3 Key Figures"
+    },
+    {
+      "t": 862.0,
+      "band": 4,
+      "line_id": "N057",
+      "word": "frequency,",
+      "what": "Asked in Dec 2026 exam"
+    },
+    {
+      "t": 867.954,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Banks",
+      "what": "Publication & Archive Rules"
+    },
+    {
+      "t": 875.574,
+      "band": 3,
+      "line_id": "N058",
+      "word": "home",
+      "what": "Website"
+    },
+    {
+      "t": 877.114,
+      "band": 3,
+      "line_id": "N058",
+      "word": "three",
+      "what": "Archive"
+    },
+    {
+      "t": 878.98,
+      "band": 4,
+      "line_id": "N058",
+      "word": "Unlisted",
+      "what": "Unlisted banks must disclose"
+    },
+    {
+      "t": 884.254,
+      "band": 3,
+      "line_id": "N059",
+      "word": "consolidated",
+      "what": "Level"
+    },
+    {
+      "t": 889.86,
+      "band": 4,
+      "line_id": "N060",
+      "word": "If",
+      "what": "Penalty for non-disclosure"
+    },
+    {
+      "t": 896.614,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Basel",
+      "what": "5 Guiding Principles (Dec '23)"
+    },
+    {
+      "t": 900.654,
+      "band": 3,
+      "line_id": "N061",
+      "word": "clear,",
+      "what": "1. Clear   ·   2. Comprehensive"
+    },
+    {
+      "t": 902.254,
+      "band": 3,
+      "line_id": "N061",
+      "word": "meaningful",
+      "what": "3. Meaningful to users"
+    },
+    {
+      "t": 903.894,
+      "band": 3,
+      "line_id": "N061",
+      "word": "consistent",
+      "what": "4. Consistent over time"
+    },
+    {
+      "t": 905.374,
+      "band": 3,
+      "line_id": "N061",
+      "word": "comparable",
+      "what": "5. Comparable across banks"
+    },
+    {
+      "t": 907.36,
+      "band": 4,
+      "line_id": "N061",
+      "word": "The",
+      "what": "Count (5) asked in Dec '23"
+    },
+    {
+      "t": 915.114,
+      "band": 3,
+      "line_id": "N062",
+      "word": "proprietary",
+      "what": "Exception: proprietary (say what & why)"
+    },
+    {
+      "t": 925.934,
+      "band": 3,
+      "line_id": "N062a",
+      "word": "Check.",
+      "what": "Quick Check · Pillar Three"
+    },
+    {
+      "t": 927.0,
+      "band": 4,
+      "line_id": "N062a",
+      "word": "Which",
+      "what": "Pause: tables + principle count?"
+    },
+    {
+      "t": 932.234,
+      "band": 3,
+      "line_id": "N062a",
+      "word": "principles",
+      "what": "3 tables + count"
+    },
+    {
+      "t": 936.47,
+      "band": 4,
+      "line_id": "N062b",
+      "word": "DF",
+      "what": "DF-2, DF-3, DF-4 quarterly"
+    },
+    {
+      "t": 942.46,
+      "band": 4,
+      "line_id": "N062b",
+      "word": "And",
+      "what": "5 guiding principles"
+    },
+    {
+      "t": 944.514,
+      "band": 3,
+      "line_id": "N065",
+      "word": "That",
+      "what": "Pillar Three Recap"
+    },
+    {
+      "t": 949.674,
+      "band": 3,
+      "line_id": "N065",
+      "word": "half-yearly,",
+      "what": "General"
+    },
+    {
+      "t": 953.214,
+      "band": 3,
+      "line_id": "N065",
+      "word": "quarter,",
+      "what": "Quarterly"
+    },
+    {
+      "t": 954.114,
+      "band": 3,
+      "line_id": "N065",
+      "word": "five",
+      "what": "Principles"
+    },
+    {
+      "t": 957.154,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Before",
+      "what": "Worked Case · Bank Figures"
+    },
+    {
+      "t": 964.634,
+      "band": 3,
+      "line_id": "N066",
+      "word": "risk-weighted",
+      "what": "RWA"
+    },
+    {
+      "t": 968.754,
+      "band": 3,
+      "line_id": "N066",
+      "word": "capital",
+      "what": "Total Capital"
+    },
+    {
+      "t": 973.184,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Step",
+      "what": "Step 1 · Stress-Test Group"
+    },
+    {
+      "t": 977.724,
+      "band": 3,
+      "line_id": "N067",
+      "word": "billion",
+      "what": "RWA ₹1,80,000 cr · ₹1 bn = ₹100 cr"
+    },
+    {
+      "t": 980.674,
+      "band": 3,
+      "line_id": "N067",
+      "word": "convert.",
+      "what": "Convert to ₹ bn → Group A / B / C?"
+    },
+    {
+      "t": 989.034,
+      "band": 3,
+      "line_id": "N068",
+      "word": "divided",
+      "what": "1,80,000 ÷ 100 = ₹1,800 billion"
+    },
+    {
+      "t": 997.974,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Group",
+      "what": "500–2,000 bn → Group B"
+    },
+    {
+      "t": 1001.254,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "millions.",
+      "what": "1 cr = 10 mn → 18,00,000 mn (+1 zero)"
+    },
+    {
+      "t": 1002.32,
+      "band": 4,
+      "line_id": "N068a",
+      "word": "One",
+      "what": "1 crore = 10 million"
+    },
+    {
+      "t": 1004.68,
+      "band": 4,
+      "line_id": "N068a",
+      "word": "So",
+      "what": "1.8L cr = 18 lakh million"
+    },
+    {
+      "t": 1009.2,
+      "band": 4,
+      "line_id": "N068a",
+      "word": "One",
+      "what": "Add 1 zero, never drop 1"
+    },
+    {
+      "t": 1012.394,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Step",
+      "what": "Step 2 · Capital Ratio & Headroom"
+    },
+    {
+      "t": 1016.594,
+      "band": 3,
+      "line_id": "N069",
+      "word": "eleven",
+      "what": "Capital ₹22,500 cr · RWA ₹1,80,000 cr · Min 11.5%"
+    },
+    {
+      "t": 1024.074,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Pause",
+      "what": "CAR = ?  ·  Headroom above 11.5% = ?"
+    },
+    {
+      "t": 1036.614,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Twenty-two",
+      "what": "22,500 ÷ 1,80,000 = 12.5%"
+    },
+    {
+      "t": 1037.097,
+      "band": 3,
+      "line_id": "N070",
+      "word": "thousand",
+      "what": "1% × ₹1,80,000 cr = ₹1,800 cr"
+    },
+    {
+      "t": 1046.054,
+      "band": 3,
+      "line_id": "N070",
+      "word": "percentage",
+      "what": "Headroom = 12.5% − 11.5% = 1.0%"
+    },
+    {
+      "t": 1054.214,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Step",
+      "what": "Step 3 · RBI Pillar 2 Add-on"
+    },
+    {
+      "t": 1062.234,
+      "band": 3,
+      "line_id": "N071",
+      "word": "SREP,",
+      "what": "Headroom = 1.0% · RBI SREP add-on = +1.0%"
+    },
+    {
+      "t": 1067.394,
+      "band": 3,
+      "line_id": "N071",
+      "word": "How",
+      "what": "Headroom left now = ?"
+    },
+    {
+      "t": 1074.634,
+      "band": 3,
+      "line_id": "N072",
+      "word": "None.",
+      "what": "1.0% − 1.0% = 0% (None left)"
+    },
+    {
+      "t": 1075.32,
+      "band": 4,
+      "line_id": "N072",
+      "word": "The",
+      "what": "Add-on uses full 1% headroom"
+    },
+    {
+      "t": 1084.274,
+      "band": 3,
+      "line_id": "N072",
+      "word": "fresh",
+      "what": "Need fresh capital or lower risk"
+    },
+    {
+      "t": 1086.84,
+      "band": 4,
+      "line_id": "N072",
+      "word": "Notice",
+      "what": "Bank flags · RBI sets add-on"
+    },
+    {
+      "t": 1094.514,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Watch",
+      "what": "Two Slips in That Case"
+    },
+    {
+      "t": 1097.512,
+      "band": 3,
+      "line_id": "N073",
+      "word": "thousand",
+      "what": "myth"
+    },
+    {
+      "t": 1101.834,
+      "band": 3,
+      "line_id": "N073",
+      "word": "crediting",
+      "what": "truth"
+    },
+    {
+      "t": 1106.054,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Now",
+      "what": "Practice Q1 of 12"
+    },
+    {
+      "t": 1110.8,
+      "band": 4,
+      "line_id": "N074",
+      "word": "Question",
+      "what": "Q1: say full form of ICAAP"
+    },
+    {
+      "t": 1114.404,
+      "band": 3,
+      "line_id": "N074",
+      "word": "ICAAP?",
+      "what": "Say all 5 words"
+    },
+    {
+      "t": 1118.674,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Internal",
+      "what": "Practice Q2 of 12"
+    },
+    {
+      "t": 1122.58,
+      "band": 4,
+      "line_id": "N075",
+      "word": "Question",
+      "what": "Q2: how many Basel principles?"
+    },
+    {
+      "t": 1127.784,
+      "band": 3,
+      "line_id": "N075",
+      "word": "principles",
+      "what": "Q1: Internal Capital Adequacy Assessment Process"
+    },
+    {
+      "t": 1132.074,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Four.",
+      "what": "Practice Q3 of 12 · True Statements"
+    },
+    {
+      "t": 1133.24,
+      "band": 4,
+      "line_id": "N076",
+      "word": "Question",
+      "what": "Q3: mark the 2 true lines"
+    },
+    {
+      "t": 1135.814,
+      "band": 3,
+      "line_id": "N076",
+      "word": "First:",
+      "what": "1. P2 = 3 risks only"
+    },
+    {
+      "t": 1141.014,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Second:",
+      "what": "2. P3 allows > minimum"
+    },
+    {
+      "t": 1146.234,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Third:",
+      "what": "3. Controls also answer P2"
+    },
+    {
+      "t": 1160.694,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Second",
+      "what": "Practice Q4 of 12 · Pillar 3"
+    },
+    {
+      "t": 1174.744,
+      "band": 3,
+      "line_id": "N077",
+      "word": "material",
+      "what": "Q3 Answer: 2 & 3 only"
+    },
+    {
+      "t": 1165.52,
+      "band": 4,
+      "line_id": "N077",
+      "word": "Question",
+      "what": "Q4: Pillar 3 website rules"
+    },
+    {
+      "t": 1173.02,
+      "band": 4,
+      "line_id": "N077",
+      "word": "Which",
+      "what": "Spot both broken rules"
+    },
+    {
+      "t": 1180.954,
+      "band": 3,
+      "line_id": "N078",
+      "word": "The",
+      "what": "Practice Q5 of 12 · ICAAP Risks"
+    },
+    {
+      "t": 1188.014,
+      "band": 3,
+      "line_id": "N078",
+      "word": "the",
+      "what": "Q4: Home link + 3-year archive"
+    },
+    {
+      "t": 1188.06,
+      "band": 4,
+      "line_id": "N078",
+      "word": "the",
+      "what": "Q5: any 4 ICAAP risks"
+    },
+    {
+      "t": 1200.714,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Any",
+      "what": "Practice Q6 of 12 · Deadline"
+    },
+    {
+      "t": 1218.214,
+      "band": 3,
+      "line_id": "N079",
+      "word": "concentration,",
+      "what": "Q5: IRRBB, liquidity, cyber, etc."
+    },
+    {
+      "t": 1212.78,
+      "band": 4,
+      "line_id": "N079",
+      "word": "Question",
+      "what": "Q6: annual RBI deadline"
+    },
+    {
+      "t": 1222.534,
+      "band": 3,
+      "line_id": "N080",
+      "word": "By",
+      "what": "Practice Q7 of 12 · True Statements"
+    },
+    {
+      "t": 1229.614,
+      "band": 3,
+      "line_id": "N080",
+      "word": "First:",
+      "what": "1. External audit"
+    },
+    {
+      "t": 1234.174,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Second:",
+      "what": "2. Unlisted too"
+    },
+    {
+      "t": 1239.694,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Third:",
+      "what": "3. Top group"
+    },
+    {
+      "t": 1243.6,
+      "band": 4,
+      "line_id": "N080",
+      "word": "Which",
+      "what": "Pick 2"
+    },
+    {
+      "t": 1253.414,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Second",
+      "what": "Practice Q8 of 12 · Group A"
+    },
+    {
+      "t": 1258.44,
+      "band": 4,
+      "line_id": "N081",
+      "word": "Question",
+      "what": "Q8: Group A stress test"
+    },
+    {
+      "t": 1266.494,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Group",
+      "what": "Q7 Answer: 2 & 3 only"
+    },
+    {
+      "t": 1271.734,
+      "band": 3,
+      "line_id": "N082",
+      "word": "The",
+      "what": "Practice Q9 of 12 · Not a Principle"
+    },
+    {
+      "t": 1284.0,
+      "band": 3,
+      "line_id": "N082",
+      "word": "out",
+      "what": "A. Self-assess"
+    },
+    {
+      "t": 1277.73,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Question",
+      "what": "B. Above min"
+    },
+    {
+      "t": 1277.94,
+      "band": 4,
+      "line_id": "N082",
+      "word": "Question",
+      "what": "Odd one out"
+    },
+    {
+      "t": 1292.0,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Basel",
+      "what": "C. Act early"
+    },
+    {
+      "t": 1283.73,
+      "band": 3,
+      "line_id": "N082",
+      "word": "A,",
+      "what": "D. Match P1"
+    },
+    {
+      "t": 1309.274,
+      "band": 3,
+      "line_id": "N082a",
+      "word": "D.",
+      "what": "Practice Q10 of 12 · ICAAP Features"
+    },
+    {
+      "t": 1310.1,
+      "band": 4,
+      "line_id": "N082a",
+      "word": "The",
+      "what": "Never forced to match Pillar 1"
+    },
+    {
+      "t": 1314.58,
+      "band": 4,
+      "line_id": "N082a",
+      "word": "Question",
+      "what": "Q10: pick the odd one out"
+    },
+    {
+      "t": 1321.674,
+      "band": 3,
+      "line_id": "N082a",
+      "word": "oversight,",
+      "what": "Board oversight"
+    },
+    {
+      "t": 1324.554,
+      "band": 3,
+      "line_id": "N082a",
+      "word": "complex",
+      "what": "Complex math model"
+    },
+    {
+      "t": 1334.334,
+      "band": 3,
+      "line_id": "N082b",
+      "word": "The",
+      "what": "Practice Q11 of 12 · Tier 2 Bond"
+    },
+    {
+      "t": 1336.04,
+      "band": 4,
+      "line_id": "N082b",
+      "word": "A",
+      "what": "Proportionality — size matters"
+    },
+    {
+      "t": 1349.714,
+      "band": 3,
+      "line_id": "N082b",
+      "word": "serious",
+      "what": "Q10: Complex math model"
+    },
+    {
+      "t": 1339.98,
+      "band": 4,
+      "line_id": "N082b",
+      "word": "Question",
+      "what": "Q11: Tier 2 bond issued Aug"
+    },
+    {
+      "t": 1346.72,
+      "band": 4,
+      "line_id": "N082b",
+      "word": "Which",
+      "what": "Which DF table + timing?"
+    },
+    {
+      "t": 1355.954,
+      "band": 3,
+      "line_id": "N082c",
+      "word": "DF",
+      "what": "Practice Q12 of 12 · Type the Sum"
+    },
+    {
+      "t": 1358.98,
+      "band": 4,
+      "line_id": "N082c",
+      "word": "Last,",
+      "what": "Q12: work out on notepad"
+    },
+    {
+      "t": 1364.414,
+      "band": 3,
+      "line_id": "N082c",
+      "word": "sixty",
+      "what": "RWA ₹60,000 cr · Cap ₹7,800 cr · +2% over 11.5%"
+    },
+    {
+      "t": 1368.74,
+      "band": 4,
+      "line_id": "N082c",
+      "word": "After",
+      "what": "Target: 11.5% + 2.0% = 13.5%"
+    },
+    {
+      "t": 1376.014,
+      "band": 3,
+      "line_id": "N082c",
+      "word": "ratio",
+      "what": "Ratio = ?  ·  Extra capital needed = ?"
+    },
+    {
+      "t": 1408.034,
+      "band": 3,
+      "line_id": "N082d",
+      "word": "thirteen",
+      "what": "7,800 ÷ 60,000 = 13.0%"
+    },
+    {
+      "t": 1411.954,
+      "band": 3,
+      "line_id": "N082d",
+      "word": "half",
+      "what": "Line 13.5% → shortfall 0.5%"
+    },
+    {
+      "t": 1415.654,
+      "band": 3,
+      "line_id": "N082d",
+      "word": "three",
+      "what": "0.5% × ₹60,000 cr = ₹300 cr"
+    },
+    {
+      "t": 1417.22,
+      "band": 4,
+      "line_id": "N082d",
+      "word": "If",
+      "what": "9+ right = exam ready"
+    },
+    {
+      "t": 1424.601,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Let's",
+      "what": "Memory Rebuild · 1 of 3"
+    },
+    {
+      "t": 1428.67,
+      "band": 4,
+      "line_id": "N083",
+      "word": "Say",
+      "what": "Say each line aloud first"
+    },
+    {
+      "t": 1431.51,
+      "band": 4,
+      "line_id": "N083",
+      "word": "Pillar",
+      "what": "Why P2 + whose job?"
+    },
+    {
+      "t": 1435.761,
+      "band": 3,
+      "line_id": "N083",
+      "word": "principle?",
+      "what": "Say it before I do"
+    },
+    {
+      "t": 1440.121,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Pillar",
+      "what": "Memory Rebuild · 2 of 3"
+    },
+    {
+      "t": 1449.23,
+      "band": 4,
+      "line_id": "N084",
+      "word": "The",
+      "what": "Bank mirror vs. RBI mirror?"
+    },
+    {
+      "t": 1451.681,
+      "band": 3,
+      "line_id": "N084",
+      "word": "mirror,",
+      "what": "P1 & P3 = Bank · P2 & P4 = RBI"
+    },
+    {
+      "t": 1455.906,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Through",
+      "what": "Memory Rebuild · 3 of 3"
+    },
+    {
+      "t": 1473.891,
+      "band": 3,
+      "line_id": "N085",
+      "word": "window?",
+      "what": "ICAAP (June) · SREP (Add-on)"
+    },
+    {
+      "t": 1478.161,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Pillar",
+      "what": "Class Mind Map · Pillars Two & Three"
+    },
+    {
+      "t": 1491.141,
+      "band": 3,
+      "line_id": "N088",
+      "word": "You",
+      "what": "One Picture to Remember"
+    },
+    {
+      "t": 1494.321,
+      "band": 3,
+      "line_id": "N088",
+      "word": "ICAAP",
+      "what": "Bank"
+    },
+    {
+      "t": 1495.721,
+      "band": 3,
+      "line_id": "N088",
+      "word": "SREP",
+      "what": "RBI"
+    },
+    {
+      "t": 1498.961,
+      "band": 3,
+      "line_id": "N088",
+      "word": "disclose",
+      "what": "Window"
+    },
+    {
+      "t": 1502.71,
+      "band": 4,
+      "line_id": "N089",
+      "word": "One",
+      "what": "Check key point"
+    },
+    {
+      "t": 1515.0,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Three",
+      "what": "Next Class Preview"
+    },
+    {
+      "t": 1524.58,
+      "band": 3,
+      "line_id": "N091",
+      "word": "That's",
+      "what": "Scene"
+    }
+  ]
+}
