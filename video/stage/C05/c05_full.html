@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>CAIIB BFM C05 — Bond Valuation, Yields &amp; Dirty Price</title>
+<style>
+  @font-face {
+    font-family: "DM Sans";
+    src: url("fonts/DMSans.ttf") format("truetype");
+    font-weight: 100 1000;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: #0F0D0B;
+    color: #FAF5EB;
+    font-family: "DM Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+  }
+  #stage {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    background: #0F0D0B;
+  }
+  svg#scene {
+    position: absolute;
+    inset: 0;
+    width: 1280px;
+    height: 720px;
+    display: block;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script src="room/tokens.js"></script>
+<script src="room/countdown.js"></script>
+<script src="chapters/scenes_data.js"></script>
+<script src="chapters/scenes.js"></script>
+<script>
+(function () {
+  const svg = document.getElementById('scene');
+  window.renderAt = function (t) {
+    const sec = Math.max(0, Number(t) || 0);
+    svg.innerHTML = window.C05RenderScene(sec);
+  };
+  window.renderAt(0);
+})();
+</script>
+</body>
+</html>
