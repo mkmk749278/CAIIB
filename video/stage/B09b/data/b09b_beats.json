@@ -1,0 +1,1825 @@
+{
+  "lesson": "B09b",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Last",
+      "what": "Value at Risk (VaR)"
+    },
+    {
+      "t": 10.0,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Value",
+      "what": "VaR"
+    },
+    {
+      "t": 13.1,
+      "band": 3,
+      "line_id": "N001",
+      "word": "You",
+      "what": "Calculator ready"
+    },
+    {
+      "t": 15.36,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Last Class · 10-Day VaR"
+    },
+    {
+      "t": 25.93,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Multiply",
+      "what": "Last Class · 10-Day VaR"
+    },
+    {
+      "t": 34.3,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Multiply",
+      "what": "√10 = 3.1623"
+    },
+    {
+      "t": 41.2,
+      "band": 3,
+      "line_id": "N003",
+      "word": "point",
+      "what": "2 × 3.1623 = ₹6.32 crore"
+    },
+    {
+      "t": 46.8,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Never",
+      "what": "NOT 2 × 10 = ₹20 cr!"
+    },
+    {
+      "t": 47.4,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Never",
+      "what": "Never × 10 — use √10"
+    },
+    {
+      "t": 53.62,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Theory",
+      "what": "Tonight's Plan"
+    },
+    {
+      "t": 59.5,
+      "band": 3,
+      "line_id": "N004",
+      "word": "four",
+      "what": "4 VaR Sums"
+    },
+    {
+      "t": 66.7,
+      "band": 3,
+      "line_id": "N006",
+      "word": "One",
+      "what": "Warm-Up · Scaling Days"
+    },
+    {
+      "t": 74.98,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Three,",
+      "what": "Warm-Up · Scaling Days"
+    },
+    {
+      "t": 86.6,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Step",
+      "what": "Kiran's Bond Book"
+    },
+    {
+      "t": 94.7,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Lata,",
+      "what": "99 of 100"
+    },
+    {
+      "t": 103.38,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Pause",
+      "what": "Is VaR the Worst Possible?"
+    },
+    {
+      "t": 111.98,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Actual",
+      "what": "Is VaR the Worst Possible?"
+    },
+    {
+      "t": 126.64,
+      "band": 3,
+      "line_id": "N014",
+      "word": "In",
+      "what": "What VaR Estimates"
+    },
+    {
+      "t": 137.4,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Under",
+      "what": "95% – 99%"
+    },
+    {
+      "t": 147.2,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Remember",
+      "what": "2025 Note repealed old 2002 Note"
+    },
+    {
+      "t": 152.0,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Now",
+      "what": "Reading 99% 1-Day VaR = ₹2 cr"
+    },
+    {
+      "t": 157.92,
+      "band": 3,
+      "line_id": "N017",
+      "word": "On",
+      "what": "≤ ₹2 cr"
+    },
+    {
+      "t": 162.5,
+      "band": 3,
+      "line_id": "N017",
+      "word": "On",
+      "what": "> ₹2 cr"
+    },
+    {
+      "t": 163.2,
+      "band": 3,
+      "line_id": "N017",
+      "word": "On",
+      "what": "1 day in 100 can cross"
+    },
+    {
+      "t": 167.36,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Notice",
+      "what": "Depth?"
+    },
+    {
+      "t": 179.32,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Every",
+      "what": "Three VaR Parameters"
+    },
+    {
+      "t": 184.0,
+      "band": 3,
+      "line_id": "N019",
+      "word": "the",
+      "what": "2. Confidence level (%)"
+    },
+    {
+      "t": 187.5,
+      "band": 3,
+      "line_id": "N019",
+      "word": "window.",
+      "what": "3. Historical observation window"
+    },
+    {
+      "t": 189.5,
+      "band": 3,
+      "line_id": "N019",
+      "word": "confidence",
+      "what": "Higher confidence or days → Higher VaR"
+    },
+    {
+      "t": 195.04,
+      "band": 3,
+      "line_id": "N019a",
+      "word": "Under",
+      "what": "Basel 1996 Standard"
+    },
+    {
+      "t": 201.5,
+      "band": 3,
+      "line_id": "N019a",
+      "word": "percent",
+      "what": "10 Days"
+    },
+    {
+      "t": 206.0,
+      "band": 3,
+      "line_id": "N019a",
+      "word": "and",
+      "what": "250 Days"
+    },
+    {
+      "t": 215.5,
+      "band": 3,
+      "line_id": "N019b",
+      "word": "while",
+      "what": "Two Key Horizons"
+    },
+    {
+      "t": 228.36,
+      "band": 3,
+      "line_id": "N019c",
+      "word": "That",
+      "what": "Tested in Dec 2025 exam"
+    },
+    {
+      "t": 235.28,
+      "band": 3,
+      "line_id": "N019d",
+      "word": "Keep",
+      "what": "1 Day"
+    },
+    {
+      "t": 249.32,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Under",
+      "what": "RBI 2025 Governance"
+    },
+    {
+      "t": 258.5,
+      "band": 3,
+      "line_id": "N020",
+      "word": "every",
+      "what": "2. Independent market rates"
+    },
+    {
+      "t": 264.5,
+      "band": 3,
+      "line_id": "N021",
+      "word": "VaR",
+      "what": "3. Documented, validated, annual review"
+    },
+    {
+      "t": 271.5,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Management",
+      "what": "ALCO Oversight"
+    },
+    {
+      "t": 278.62,
+      "band": 3,
+      "line_id": "N021a",
+      "word": "Remember",
+      "what": "Middle Office Duties"
+    },
+    {
+      "t": 290.78,
+      "band": 3,
+      "line_id": "N021d",
+      "word": "In",
+      "what": "NOT Dealing"
+    },
+    {
+      "t": 300.04,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Now",
+      "what": "India Trap · Regulatory Capital"
+    },
+    {
+      "t": 309.69,
+      "band": 3,
+      "line_id": "N022",
+      "word": "No.",
+      "what": "India Trap · Regulatory Capital"
+    },
+    {
+      "t": 322.7,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Even",
+      "what": "2026–27 Market Risk Directions"
+    },
+    {
+      "t": 331.0,
+      "band": 3,
+      "line_id": "N024",
+      "word": "adopt",
+      "what": "VaR's Internal Role"
+    },
+    {
+      "t": 338.08,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Banks",
+      "what": "Comparable ₹"
+    },
+    {
+      "t": 347.88,
+      "band": 3,
+      "line_id": "N026",
+      "word": "There",
+      "what": "Three VaR Methods"
+    },
+    {
+      "t": 351.5,
+      "band": 3,
+      "line_id": "N026",
+      "word": "give",
+      "what": "Var-Covar"
+    },
+    {
+      "t": 354.5,
+      "band": 3,
+      "line_id": "N026",
+      "word": "variance-covariance,",
+      "what": "Historical"
+    },
+    {
+      "t": 356.5,
+      "band": 3,
+      "line_id": "N026",
+      "word": "simulation,",
+      "what": "Monte Carlo"
+    },
+    {
+      "t": 359.58,
+      "band": 3,
+      "line_id": "N027",
+      "word": "First,",
+      "what": "1. Variance-Covariance"
+    },
+    {
+      "t": 365.1,
+      "band": 3,
+      "line_id": "N027",
+      "word": "It",
+      "what": "Volatilities & correlations"
+    },
+    {
+      "t": 371.8,
+      "band": 3,
+      "line_id": "N028",
+      "word": "It",
+      "what": "Linear Trades"
+    },
+    {
+      "t": 380.0,
+      "band": 3,
+      "line_id": "N028",
+      "word": "payoffs,",
+      "what": "Fat Tails"
+    },
+    {
+      "t": 392.78,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Second,",
+      "what": "2. Historical Simulation"
+    },
+    {
+      "t": 396.5,
+      "band": 3,
+      "line_id": "N029",
+      "word": "It",
+      "what": "Replay last 250 days"
+    },
+    {
+      "t": 409.98,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Because",
+      "what": "Options OK"
+    },
+    {
+      "t": 417.5,
+      "band": 3,
+      "line_id": "N030",
+      "word": "history",
+      "what": "Window"
+    },
+    {
+      "t": 423.1,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Simple",
+      "what": "Equal weight per day"
+    },
+    {
+      "t": 427.48,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Hybrid",
+      "what": "Weighted History · RiskMetrics"
+    },
+    {
+      "t": 438.0,
+      "band": 3,
+      "line_id": "N031",
+      "word": "older",
+      "what": "0.94"
+    },
+    {
+      "t": 445.12,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Third,",
+      "what": "3. Monte Carlo Simulation"
+    },
+    {
+      "t": 447.4,
+      "band": 3,
+      "line_id": "N032",
+      "word": "You",
+      "what": "Random future price paths"
+    },
+    {
+      "t": 460.76,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Monte",
+      "what": "Options OK"
+    },
+    {
+      "t": 469.0,
+      "band": 3,
+      "line_id": "N033",
+      "word": "risk",
+      "what": "Monte Carlo · Exam Note"
+    },
+    {
+      "t": 473.0,
+      "band": 3,
+      "line_id": "N033a",
+      "word": "twenty",
+      "what": "July 2024 exam question"
+    },
+    {
+      "t": 478.3,
+      "band": 3,
+      "line_id": "N033b",
+      "word": "Watch",
+      "what": "Exam Naming Trap"
+    },
+    {
+      "t": 492.28,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Quick",
+      "what": "Check 1 · 99% VaR"
+    },
+    {
+      "t": 501.01,
+      "band": 3,
+      "line_id": "N034",
+      "word": "No,",
+      "what": "Check 1 · 99% VaR"
+    },
+    {
+      "t": 512.24,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Two:",
+      "what": "Check 2 · Replay Past Days"
+    },
+    {
+      "t": 519.43,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Historical",
+      "what": "Check 2 · Replay Past Days"
+    },
+    {
+      "t": 528.54,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Three:",
+      "what": "Check 3 · 1 Apr 2027 Rule"
+    },
+    {
+      "t": 538.9,
+      "band": 3,
+      "line_id": "N038",
+      "word": "No,",
+      "what": "Check 3 · 1 Apr 2027 Rule"
+    },
+    {
+      "t": 550.0,
+      "band": 3,
+      "line_id": "N040",
+      "word": "VaR",
+      "what": "Concept Recap"
+    },
+    {
+      "t": 556.5,
+      "band": 3,
+      "line_id": "N040",
+      "word": "uses",
+      "what": "VC · HS · MC"
+    },
+    {
+      "t": 564.0,
+      "band": 3,
+      "line_id": "N040",
+      "word": "paths.",
+      "what": "Internal"
+    },
+    {
+      "t": 564.6,
+      "band": 3,
+      "line_id": "N040",
+      "word": "And",
+      "what": "India keeps VaR internal"
+    },
+    {
+      "t": 568.52,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Now",
+      "what": "Bridge to Calculator Sums"
+    },
+    {
+      "t": 570.9,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Quick",
+      "what": "Which uses closed formula?"
+    },
+    {
+      "t": 577.51,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Variance-covariance,",
+      "what": "Bridge to Calculator Sums"
+    },
+    {
+      "t": 589.34,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Here",
+      "what": "Single-Position VaR Formula"
+    },
+    {
+      "t": 600.0,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Two",
+      "what": "One-Tailed Z-Scores"
+    },
+    {
+      "t": 608.82,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Ninety-nine",
+      "what": "z = 2.33"
+    },
+    {
+      "t": 620.14,
+      "band": 3,
+      "line_id": "N045a",
+      "word": "Memorise",
+      "what": "Printed Z-Score Rule"
+    },
+    {
+      "t": 634.8,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "For",
+      "what": "Printed Z-Score Example"
+    },
+    {
+      "t": 639.0,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "one",
+      "what": "1σ = ₹60,000 × 2% = ₹1,200"
+    },
+    {
+      "t": 644.0,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "zed-score",
+      "what": "VaR = ₹1,200 × 2 = ₹2,400"
+    },
+    {
+      "t": 649.0,
+      "band": 3,
+      "line_id": "N045b",
+      "word": "overriding",
+      "what": "Using 1.65 → ₹1,980 (WRONG!)"
+    },
+    {
+      "t": 654.75,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "Watch",
+      "what": "Two Unit Traps"
+    },
+    {
+      "t": 657.2,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "If",
+      "what": "Qty × Price = Position"
+    },
+    {
+      "t": 664.0,
+      "band": 3,
+      "line_id": "N045c",
+      "word": "crore",
+      "what": "₹1 cr = 100 L"
+    },
+    {
+      "t": 675.81,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Sum",
+      "what": "Sum 1 · ₹100 cr Bond Book"
+    },
+    {
+      "t": 694.08,
+      "band": 3,
+      "line_id": "N047",
+      "word": "On",
+      "what": "Sum 1 · ₹100 cr Bond Book"
+    },
+    {
+      "t": 706.37,
+      "band": 3,
+      "line_id": "N048",
+      "word": "On",
+      "what": "100 × 0.8% × 2.33 = ₹1.864 cr"
+    },
+    {
+      "t": 715.21,
+      "band": 3,
+      "line_id": "N049",
+      "word": "You",
+      "what": "Rounded: ₹1.86 crore"
+    },
+    {
+      "t": 722.63,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Watch",
+      "what": "No % key → ₹186 cr (WRONG!)"
+    },
+    {
+      "t": 731.85,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "Sometimes",
+      "what": "Bond Price + Paise Move"
+    },
+    {
+      "t": 741.0,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "say",
+      "what": "₹0.30"
+    },
+    {
+      "t": 743.5,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "divide",
+      "what": "Divide paise by 100 first"
+    },
+    {
+      "t": 749.5,
+      "band": 3,
+      "line_id": "N050b",
+      "word": "percentage",
+      "what": "Step 1 · VaR in Rupees"
+    },
+    {
+      "t": 763.0,
+      "band": 3,
+      "line_id": "N050b",
+      "word": "At",
+      "what": "Step 2 · Worst Bond Price"
+    },
+    {
+      "t": 776.5,
+      "band": 3,
+      "line_id": "N050c",
+      "word": "confidence",
+      "what": "Paise Conversion Trap"
+    },
+    {
+      "t": 782.0,
+      "band": 3,
+      "line_id": "N050c",
+      "word": "point",
+      "what": "No ÷ 100"
+    },
+    {
+      "t": 791.35,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Sum",
+      "what": "Sum 2 · 10-Day VaR"
+    },
+    {
+      "t": 802.0,
+      "band": 3,
+      "line_id": "N052",
+      "word": "by",
+      "what": "Scaling Trap"
+    },
+    {
+      "t": 813.0,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Press",
+      "what": "Sum 2 · Your Turn"
+    },
+    {
+      "t": 820.28,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Five",
+      "what": "Sum 2 · Your Turn"
+    },
+    {
+      "t": 828.59,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Five",
+      "what": "√10 × 1.864 = ₹5.89 crore"
+    },
+    {
+      "t": 833.85,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Remember",
+      "what": "Trap: × 10 = ₹18.64 cr (WRONG)"
+    },
+    {
+      "t": 836.0,
+      "band": 3,
+      "line_id": "N056",
+      "word": "scaling:",
+      "what": "Assumes IID daily returns"
+    },
+    {
+      "t": 841.13,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Sum",
+      "what": "Sum 3 · Shift Confidence"
+    },
+    {
+      "t": 844.1,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Suppose",
+      "what": "95% VaR = ₹3.30 cr"
+    },
+    {
+      "t": 859.3,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Stop",
+      "what": "Pause & press keys"
+    },
+    {
+      "t": 862.51,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Scale",
+      "what": "Sum 3 · Shift Confidence"
+    },
+    {
+      "t": 874.79,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Scale",
+      "what": "3.30 ÷ 1.65 × 2.33 = ₹4.66 cr"
+    },
+    {
+      "t": 884.0,
+      "band": 3,
+      "line_id": "N060",
+      "word": "That",
+      "what": "Answer: ₹4.66 crore"
+    },
+    {
+      "t": 887.05,
+      "band": 3,
+      "line_id": "N061",
+      "word": "If",
+      "what": "NOT 99 ÷ 95 (₹3.44 cr)!"
+    },
+    {
+      "t": 892.4,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Never",
+      "what": "Always use z-ratio"
+    },
+    {
+      "t": 898.37,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Two",
+      "what": "Scaling Check 1 · Days"
+    },
+    {
+      "t": 900.1,
+      "band": 3,
+      "line_id": "N062",
+      "word": "One:",
+      "what": "1 day → 4 days = ?"
+    },
+    {
+      "t": 906.75,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Two,",
+      "what": "Scaling Check 1 · Days"
+    },
+    {
+      "t": 913.43,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Two:",
+      "what": "Scaling Check 2 · Confidence"
+    },
+    {
+      "t": 920.63,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Smaller,",
+      "what": "Scaling Check 2 · Confidence"
+    },
+    {
+      "t": 930.07,
+      "band": 3,
+      "line_id": "N066",
+      "word": "So",
+      "what": "Scaling Summary"
+    },
+    {
+      "t": 938.5,
+      "band": 3,
+      "line_id": "N066",
+      "word": "use",
+      "what": "√t & z-ratio"
+    },
+    {
+      "t": 947.01,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "Now",
+      "what": "June 2026 Case · Exam Chain"
+    },
+    {
+      "t": 958.0,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "mean",
+      "what": "Godavari Bank · Given Data"
+    },
+    {
+      "t": 963.69,
+      "band": 3,
+      "line_id": "N066b",
+      "word": "Godavari",
+      "what": "+4,−2,+2,0,+1%"
+    },
+    {
+      "t": 971.5,
+      "band": 3,
+      "line_id": "N066b",
+      "word": "days,",
+      "what": "Find Value & Mean First"
+    },
+    {
+      "t": 979.25,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "Step",
+      "what": "Step 1 · Value & Mean"
+    },
+    {
+      "t": 985.33,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "Four",
+      "what": "Step 1 · Value & Mean"
+    },
+    {
+      "t": 997.54,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "Four",
+      "what": "Value = 4,000 × 1,000 = ₹40 lakh"
+    },
+    {
+      "t": 1004.0,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "two",
+      "what": "Mean = (4−2+2+0+1) ÷ 5 = 1%"
+    },
+    {
+      "t": 1010.01,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "Step",
+      "what": "Step 2 · Population Variance"
+    },
+    {
+      "t": 1018.59,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "subtract",
+      "what": "Subtract 1% mean, square & ÷ 5"
+    },
+    {
+      "t": 1025.78,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "The",
+      "what": "Step 2 · Population Variance"
+    },
+    {
+      "t": 1045.93,
+      "band": 3,
+      "line_id": "N066f",
+      "word": "The",
+      "what": "Dev: +3, −3, +1, −1, 0"
+    },
+    {
+      "t": 1051.5,
+      "band": 3,
+      "line_id": "N066f",
+      "word": "and",
+      "what": "Squares: 9+9+1+1+0 = 20"
+    },
+    {
+      "t": 1057.0,
+      "band": 3,
+      "line_id": "N066f",
+      "word": "they",
+      "what": "Variance = 20 ÷ 5 = 4"
+    },
+    {
+      "t": 1061.89,
+      "band": 3,
+      "line_id": "N066g",
+      "word": "Step",
+      "what": "Step 3 · Daily Volatility"
+    },
+    {
+      "t": 1068.42,
+      "band": 3,
+      "line_id": "N066g",
+      "word": "Square",
+      "what": "Step 3 · Daily Volatility"
+    },
+    {
+      "t": 1075.87,
+      "band": 3,
+      "line_id": "N066i",
+      "word": "Step",
+      "what": "Step 4 · 1-Day VaR"
+    },
+    {
+      "t": 1087.56,
+      "band": 3,
+      "line_id": "N066i",
+      "word": "Two",
+      "what": "Step 4 · 1-Day VaR"
+    },
+    {
+      "t": 1097.56,
+      "band": 3,
+      "line_id": "N066j",
+      "word": "Two",
+      "what": "2% of ₹40 L = ₹80,000"
+    },
+    {
+      "t": 1102.5,
+      "band": 3,
+      "line_id": "N066j",
+      "word": "point",
+      "what": "80,000 × 2.33 = ₹1,86,400"
+    },
+    {
+      "t": 1108.53,
+      "band": 3,
+      "line_id": "N066k",
+      "word": "Step",
+      "what": "Step 5 · 25-Day VaR"
+    },
+    {
+      "t": 1118.28,
+      "band": 3,
+      "line_id": "N066k",
+      "word": "Square",
+      "what": "Step 5 · 25-Day VaR"
+    },
+    {
+      "t": 1128.47,
+      "band": 3,
+      "line_id": "N066l",
+      "word": "Square",
+      "what": "√25 = 5 × ₹1,86,400 = ₹9,32,000"
+    },
+    {
+      "t": 1134.5,
+      "band": 3,
+      "line_id": "N066l",
+      "word": "thirty-two",
+      "what": "Answer: ₹9.32 lakh"
+    },
+    {
+      "t": 1138.43,
+      "band": 3,
+      "line_id": "N066m",
+      "word": "Notice",
+      "what": "Check crore vs lakh carefully!"
+    },
+    {
+      "t": 1146.41,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Before",
+      "what": "Time Scaling Quick Check"
+    },
+    {
+      "t": 1156.32,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Four,",
+      "what": "Time Scaling Quick Check"
+    },
+    {
+      "t": 1165.0,
+      "band": 3,
+      "line_id": "N068",
+      "word": "books",
+      "what": "Combining Two Books"
+    },
+    {
+      "t": 1171.7,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Most",
+      "what": "4 + 3 = 7 only if ρ = +1"
+    },
+    {
+      "t": 1180.35,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Simple",
+      "what": "Diversifies"
+    },
+    {
+      "t": 1187.4,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Whenever",
+      "what": "ρ < +1 cuts total risk"
+    },
+    {
+      "t": 1192.53,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Here",
+      "what": "2-Asset Portfolio VaR"
+    },
+    {
+      "t": 1204.17,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Try",
+      "what": "Example · ρ = +0.50"
+    },
+    {
+      "t": 1211.4,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Work",
+      "what": "Work 3 pieces inside √"
+    },
+    {
+      "t": 1216.63,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Check",
+      "what": "Example · ρ = +0.50"
+    },
+    {
+      "t": 1234.79,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Check",
+      "what": "4² + 3² = 16 + 9 = 25"
+    },
+    {
+      "t": 1239.55,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Now",
+      "what": "2 × 0.5 × 4 × 3 = 12"
+    },
+    {
+      "t": 1245.71,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Add",
+      "what": "√(25 + 12) = √37"
+    },
+    {
+      "t": 1255.11,
+      "band": 3,
+      "line_id": "N076",
+      "word": "You",
+      "what": "₹6.08 cr (saved ₹0.92 cr)"
+    },
+    {
+      "t": 1258.1,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Compared",
+      "what": "Saved ₹0.92 crore"
+    },
+    {
+      "t": 1264.13,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Keep",
+      "what": "Two Boundary Shortcuts"
+    },
+    {
+      "t": 1266.6,
+      "band": 3,
+      "line_id": "N077",
+      "word": "When",
+      "what": "ρ = 0 → √(16+9) = 5 cr"
+    },
+    {
+      "t": 1273.39,
+      "band": 3,
+      "line_id": "N078",
+      "word": "When",
+      "what": "|4 − 3|"
+    },
+    {
+      "t": 1284.63,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Two",
+      "what": "Check 1 · ρ = +1"
+    },
+    {
+      "t": 1286.7,
+      "band": 3,
+      "line_id": "N079",
+      "word": "One:",
+      "what": "When ρ = +1, benefit = ?"
+    },
+    {
+      "t": 1292.25,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Zero,",
+      "what": "Check 1 · ρ = +1"
+    },
+    {
+      "t": 1302.71,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Two:",
+      "what": "Check 2 · Negative ρ"
+    },
+    {
+      "t": 1310.23,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Below,",
+      "what": "Check 2 · Negative ρ"
+    },
+    {
+      "t": 1320.63,
+      "band": 3,
+      "line_id": "N083",
+      "word": "For",
+      "what": "Portfolio VaR Recap"
+    },
+    {
+      "t": 1329.4,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Only",
+      "what": "Only ρ = +1 adds straight"
+    },
+    {
+      "t": 1335.98,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Now",
+      "what": "Checking VaR's Truth"
+    },
+    {
+      "t": 1343.35,
+      "band": 3,
+      "line_id": "N084",
+      "word": "How",
+      "what": "Checking VaR's Truth"
+    },
+    {
+      "t": 1346.7,
+      "band": 3,
+      "line_id": "N085",
+      "word": "How",
+      "what": "Compare VaR vs real loss"
+    },
+    {
+      "t": 1367.9,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Every",
+      "what": "Back-Testing Rules"
+    },
+    {
+      "t": 1373.6,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Back-testing",
+      "what": "Always 1-day VaR"
+    },
+    {
+      "t": 1382.74,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Under",
+      "what": "Clean & Dirty"
+    },
+    {
+      "t": 1393.5,
+      "band": 3,
+      "line_id": "N088",
+      "word": "trades,",
+      "what": "Back-Testing Window"
+    },
+    {
+      "t": 1401.0,
+      "band": 3,
+      "line_id": "N088",
+      "word": "higher",
+      "what": "Higher exception count governs"
+    },
+    {
+      "t": 1403.8,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Formal",
+      "what": "Window & Frequency"
+    },
+    {
+      "t": 1408.0,
+      "band": 3,
+      "line_id": "N089",
+      "word": "or",
+      "what": "2.5 / yr"
+    },
+    {
+      "t": 1416.36,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Basel's",
+      "what": "Basel Traffic-Light Zones"
+    },
+    {
+      "t": 1421.5,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Green",
+      "what": "Green: 0–4 → plus 0"
+    },
+    {
+      "t": 1427.66,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Yellow,",
+      "what": "+0.40 to +0.85"
+    },
+    {
+      "t": 1437.5,
+      "band": 3,
+      "line_id": "N091",
+      "word": "zero",
+      "what": "Yellow Zone Add-On Table"
+    },
+    {
+      "t": 1448.16,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Red",
+      "what": "Red Zone (10+ Exceptions)"
+    },
+    {
+      "t": 1453.0,
+      "band": 3,
+      "line_id": "N092",
+      "word": "from",
+      "what": "Full Review"
+    },
+    {
+      "t": 1459.43,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Basel",
+      "what": "4 Causes of Exceptions"
+    },
+    {
+      "t": 1465.0,
+      "band": 3,
+      "line_id": "N093",
+      "word": "poor",
+      "what": "2. Poor model precision"
+    },
+    {
+      "t": 1467.5,
+      "band": 3,
+      "line_id": "N093",
+      "word": "bad",
+      "what": "3. Bad luck / regime shift"
+    },
+    {
+      "t": 1470.0,
+      "band": 3,
+      "line_id": "N093",
+      "word": "shift;",
+      "what": "4. Intraday trading losses"
+    },
+    {
+      "t": 1472.81,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Globally,",
+      "what": "FRTB · Expected Shortfall"
+    },
+    {
+      "t": 1482.0,
+      "band": 3,
+      "line_id": "N094",
+      "word": "replaced",
+      "what": "97.5% ES"
+    },
+    {
+      "t": 1489.0,
+      "band": 3,
+      "line_id": "N094",
+      "word": "beyond",
+      "what": "Normal curve: ~same capital as 99% VaR"
+    },
+    {
+      "t": 1490.7,
+      "band": 3,
+      "line_id": "N094",
+      "word": "The",
+      "what": "Normal: ~same as 99% VaR"
+    },
+    {
+      "t": 1497.73,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Even",
+      "what": "Why Stress Testing?"
+    },
+    {
+      "t": 1504.6,
+      "band": 3,
+      "line_id": "N095",
+      "word": "That",
+      "what": "Stress test alongside VaR"
+    },
+    {
+      "t": 1509.29,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Stress",
+      "what": "Forward-Looking"
+    },
+    {
+      "t": 1520.35,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Three",
+      "what": "3 Stress Testing Techniques"
+    },
+    {
+      "t": 1526.0,
+      "band": 3,
+      "line_id": "N097",
+      "word": "scenario",
+      "what": "2. Scenario — shock several factors together"
+    },
+    {
+      "t": 1532.0,
+      "band": 3,
+      "line_id": "N097",
+      "word": "and",
+      "what": "3. Reverse — start at failure, work back"
+    },
+    {
+      "t": 1540.27,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Keep",
+      "what": "Two RBI Frequencies (2025)"
+    },
+    {
+      "t": 1549.5,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Directions",
+      "what": "Half-Yearly"
+    },
+    {
+      "t": 1561.31,
+      "band": 3,
+      "line_id": "N099",
+      "word": "A",
+      "what": "Effective Stress Testing"
+    },
+    {
+      "t": 1574.45,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Its",
+      "what": "Main Stress-Test Limits"
+    },
+    {
+      "t": 1582.5,
+      "band": 3,
+      "line_id": "N100",
+      "word": "a",
+      "what": "Heavy IT"
+    },
+    {
+      "t": 1592.73,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Two",
+      "what": "Check 1 · 7 Exceptions"
+    },
+    {
+      "t": 1596.1,
+      "band": 3,
+      "line_id": "N101",
+      "word": "One:",
+      "what": "7 exceptions = which zone?"
+    },
+    {
+      "t": 1604.3,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Yellow",
+      "what": "Check 1 · 7 Exceptions"
+    },
+    {
+      "t": 1612.22,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Two:",
+      "what": "Check 2 · Why Stress Test?"
+    },
+    {
+      "t": 1616.0,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Because",
+      "what": "Check 2 · Why Stress Test?"
+    },
+    {
+      "t": 1627.81,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Keep",
+      "what": "Testing Recap"
+    },
+    {
+      "t": 1636.0,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Yellow",
+      "what": "Extreme Tails"
+    },
+    {
+      "t": 1644.61,
+      "band": 3,
+      "line_id": "N105a",
+      "word": "Now",
+      "what": "Practice Q1 · Given"
+    },
+    {
+      "t": 1653.5,
+      "band": 3,
+      "line_id": "N105a",
+      "word": "daily",
+      "what": "Practice Q1 · 16-Day VaR"
+    },
+    {
+      "t": 1660.8,
+      "band": 3,
+      "line_id": "N105a",
+      "word": "Pause",
+      "what": "Find 16-day VaR (₹)"
+    },
+    {
+      "t": 1664.53,
+      "band": 3,
+      "line_id": "N105a",
+      "word": "One",
+      "what": "Practice Q1 · 16-Day VaR"
+    },
+    {
+      "t": 1682.71,
+      "band": 3,
+      "line_id": "N105b",
+      "word": "One",
+      "what": "Value = ₹8 lakh · 1.5% = ₹12,000"
+    },
+    {
+      "t": 1689.5,
+      "band": 3,
+      "line_id": "N105b",
+      "word": "is",
+      "what": "1d = ₹12,000 × 2.33 = ₹27,960"
+    },
+    {
+      "t": 1694.5,
+      "band": 3,
+      "line_id": "N105b",
+      "word": "sixty;",
+      "what": "16d = ₹27,960 × 4 = ₹1,11,840"
+    },
+    {
+      "t": 1701.25,
+      "band": 3,
+      "line_id": "N105c",
+      "word": "Question",
+      "what": "Practice Q2 · Printed z = 2"
+    },
+    {
+      "t": 1712.7,
+      "band": 3,
+      "line_id": "N105c",
+      "word": "What",
+      "what": "State in ₹ lakh"
+    },
+    {
+      "t": 1716.15,
+      "band": 3,
+      "line_id": "N105c",
+      "word": "One",
+      "what": "Practice Q2 · Printed z = 2"
+    },
+    {
+      "t": 1731.32,
+      "band": 3,
+      "line_id": "N105d",
+      "word": "One",
+      "what": "20 × 1% × 2 = ₹0.40 cr"
+    },
+    {
+      "t": 1740.0,
+      "band": 3,
+      "line_id": "N105d",
+      "word": "is",
+      "what": "× √9 (3) = ₹1.20 cr = ₹120 lakh"
+    },
+    {
+      "t": 1749.11,
+      "band": 3,
+      "line_id": "N105e",
+      "word": "Question",
+      "what": "Practice Q3 · Paise Move"
+    },
+    {
+      "t": 1764.19,
+      "band": 3,
+      "line_id": "N105e",
+      "word": "Zero",
+      "what": "Practice Q3 · Paise Move"
+    },
+    {
+      "t": 1774.42,
+      "band": 3,
+      "line_id": "N105f",
+      "word": "Zero",
+      "what": "40p = ₹0.40 (₹102.50 cancels!)"
+    },
+    {
+      "t": 1781.0,
+      "band": 3,
+      "line_id": "N105f",
+      "word": "and",
+      "what": "₹0.40 × 1.65 = ₹0.66 (66p)"
+    },
+    {
+      "t": 1787.69,
+      "band": 3,
+      "line_id": "N105g",
+      "word": "Question",
+      "what": "Practice Q4 · 3 Exceptions"
+    },
+    {
+      "t": 1794.6,
+      "band": 3,
+      "line_id": "N105g",
+      "word": "Which",
+      "what": "Zone & multiplier?"
+    },
+    {
+      "t": 1797.75,
+      "band": 3,
+      "line_id": "N105g",
+      "word": "Green",
+      "what": "Practice Q4 · 3 Exceptions"
+    },
+    {
+      "t": 1805.1,
+      "band": 3,
+      "line_id": "N105h",
+      "word": "Three",
+      "what": "3 ∈ 0–4 → Green"
+    },
+    {
+      "t": 1811.51,
+      "band": 3,
+      "line_id": "N105i",
+      "word": "Question",
+      "what": "Practice Q5 · True or False"
+    },
+    {
+      "t": 1825.0,
+      "band": 3,
+      "line_id": "N105i",
+      "word": "Two:",
+      "what": "Check statement 2"
+    },
+    {
+      "t": 1832.6,
+      "band": 3,
+      "line_id": "N105i",
+      "word": "Which",
+      "what": "Which are TRUE?"
+    },
+    {
+      "t": 1834.06,
+      "band": 3,
+      "line_id": "N105i",
+      "word": "Only",
+      "what": "Practice Q5 · True or False"
+    },
+    {
+      "t": 1855.79,
+      "band": 3,
+      "line_id": "N105k",
+      "word": "Question",
+      "what": "Practice Q6 · Random Paths"
+    },
+    {
+      "t": 1870.0,
+      "band": 3,
+      "line_id": "N105k",
+      "word": "Monte",
+      "what": "Practice Q6 · Random Paths"
+    },
+    {
+      "t": 1883.39,
+      "band": 3,
+      "line_id": "N105m",
+      "word": "Question",
+      "what": "Practice Q7 · ρ = −1"
+    },
+    {
+      "t": 1891.7,
+      "band": 3,
+      "line_id": "N105m",
+      "word": "Find",
+      "what": "Combined VaR (₹ cr)?"
+    },
+    {
+      "t": 1894.64,
+      "band": 3,
+      "line_id": "N105m",
+      "word": "Two",
+      "what": "Practice Q7 · ρ = −1"
+    },
+    {
+      "t": 1902.81,
+      "band": 3,
+      "line_id": "N105n",
+      "word": "Two",
+      "what": "Opposite move: |8 − 6| = ₹2 crore"
+    },
+    {
+      "t": 1903.2,
+      "band": 3,
+      "line_id": "N105n",
+      "word": "At",
+      "what": "8 − 6 = ₹2 crore"
+    },
+    {
+      "t": 1912.07,
+      "band": 3,
+      "line_id": "N105o",
+      "word": "That",
+      "what": "Before We Fill the Map"
+    },
+    {
+      "t": 1916.5,
+      "band": 3,
+      "line_id": "N105o",
+      "word": "Which",
+      "what": "Name 4 ideas first"
+    },
+    {
+      "t": 1918.4,
+      "band": 3,
+      "line_id": "N105o",
+      "word": "Name",
+      "what": "Before I fill the map"
+    },
+    {
+      "t": 1920.68,
+      "band": 3,
+      "line_id": "N105o",
+      "word": "VaR",
+      "what": "Before We Fill the Map"
+    },
+    {
+      "t": 1926.87,
+      "band": 3,
+      "line_id": "N110",
+      "word": "VaR",
+      "what": "Class Mind Map"
+    },
+    {
+      "t": 1944.2,
+      "band": 3,
+      "line_id": "N110",
+      "word": "Two",
+      "what": "ρ < +1 saves risk"
+    },
+    {
+      "t": 1958.05,
+      "band": 3,
+      "line_id": "N111",
+      "word": "Hold",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 1963.5,
+      "band": 3,
+      "line_id": "N111",
+      "word": "and",
+      "what": "Back + Stress"
+    },
+    {
+      "t": 1968.83,
+      "band": 3,
+      "line_id": "N112",
+      "word": "And",
+      "what": "Practice Sum · Next Class"
+    },
+    {
+      "t": 1976.4,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Work",
+      "what": "1-day & 4-day VaR"
+    },
+    {
+      "t": 1980.45,
+      "band": 3,
+      "line_id": "N113",
+      "word": "Next",
+      "what": "safeEnd"
+    },
+    {
+      "t": 1989.23,
+      "band": 3,
+      "line_id": "N114",
+      "word": "VaR",
+      "what": "safeEnd"
+    }
+  ]
+}
