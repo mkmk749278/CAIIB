@@ -1,0 +1,26 @@
+{
+  "bundle": "video/stage/C08",
+  "lesson_id": "C08",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 511,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1699,
+        "beats_checked": 350,
+        "sentences_checked": 299
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
