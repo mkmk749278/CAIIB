@@ -1,0 +1,55 @@
+{
+ "title": "CAIIB BFM Module C, Class 5: Treasury Bills, CMBs and Auctions, with Yield and Price Sums",
+ "intro": "Buy a 91-day Treasury Bill at ₹98.75. Do you divide the gain by 100, or by 98.75? One of them loses the mark.\n\nInside this class:\n• T-Bills and Cash Management Bills: tenors, minimum bid, SLR but never CRR\n• The auction board: competitive and non-competitive bids, 5% for the Centre, 10% for a State\n• Uniform Price and Multiple Price, with the change of April 2024\n• Yield from price and price from yield, key by key on a basic calculator\n• CP and CD rules that changed between 2024 and 2026\n• A two-quote treasury case and six exam-style questions, four of them with no options",
+ "chapters": [
+  [
+   "Warm-up",
+   "The 98.75 debate"
+  ],
+  [
+   "Chapter 1",
+   "T-Bills and CMBs"
+  ],
+  [
+   "Chapter 2",
+   "How the auction works"
+  ],
+  [
+   "Chapter 3",
+   "Yield and price sums"
+  ],
+  [
+   "Chapter 4",
+   "CP and CD: sums, traps and a case"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The quotes and banks in the sums are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or FIMMDA.\n\nNext in the Module C playlist: CRR, SLR and monetary policy.\n\n#CAIIB #BFM #TreasuryBills",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module C",
+  "treasury bills",
+  "T-Bill yield calculation",
+  "cash management bills",
+  "multiple price auction",
+  "non competitive bidding",
+  "commercial paper",
+  "certificate of deposit",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "C",
+ "pinned": "A 91-day T-Bill is bought at ₹98.60. What is its yearly yield, to two decimals? Tell me your divisor as well as your answer.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "Divide by 100\nor by 98.75?",
+  "hand": "one of them loses the mark",
+  "art": "91 d",
+  "artsub": "Treasury Bill",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 5"
+  ]
+ }
+}

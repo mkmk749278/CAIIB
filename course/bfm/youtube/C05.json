@@ -1,0 +1,56 @@
+{
+ "title": "CAIIB BFM Module C, Class 8: Bond Price, YTM, Current Yield and Dirty Price Sums",
+ "intro": "RBI raises the repo rate and a bond dealer's screen turns red, though every bond still pays the same coupon. Why?\n\nInside this class:\n• Seven kinds of bonds, STRIPS, and what counts for SLR\n• Bond price on a basic calculator, yearly and half-yearly\n• Current yield, YTM by the short formula, and YTM between two given prices\n• Clean price, accrued interest and dirty price on 30/360\n• Broken-period interest: where the bank must charge it\n• The yield curve and the risks even a G-sec carries\n• One linked trade in four steps, then six exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Why the screen turned red"
+  ],
+  [
+   "Chapter 1",
+   "The bond family and SLR"
+  ],
+  [
+   "Chapter 2",
+   "Bond price sums"
+  ],
+  [
+   "Chapter 3",
+   "Yields, clean and dirty price"
+  ],
+  [
+   "Chapter 4",
+   "Yield curve, risks and a full trade"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. South Bank, its dealer and the trades are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or FBIL.\n\nNext in the Module C playlist: duration, modified duration and BPV.\n\n#CAIIB #BFM #BondPricing",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module C",
+  "bond price calculation",
+  "yield to maturity",
+  "YTM approximation",
+  "current yield",
+  "dirty price clean price",
+  "accrued interest 30/360",
+  "STRIPS",
+  "G-sec",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "C",
+ "pinned": "A bond pays 7.5% on ₹100 and trades at ₹94. What is its current yield to two decimals? And will its YTM be higher or lower than that?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "Rates go up.\nBonds go down.",
+  "hand": "work out by how much",
+  "art": "YTM",
+  "artsub": "on a basic calculator",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 8"
+  ]
+ }
+}

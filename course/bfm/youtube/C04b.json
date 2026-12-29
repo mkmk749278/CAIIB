@@ -1,0 +1,56 @@
+{
+ "title": "CAIIB BFM Module C, Class 7: RTGS, NEFT, SFMS, NDS-OM, CCIL and the PSS Act",
+ "intro": "At 4:55 PM a bank pays ₹300 crore for a government bond. Which pipe settles it, and on which day does the cash move?\n\nInside this class:\n• RTGS and NEFT: limits, batches, timings and what a late return costs\n• INFINET, SFMS and SWIFT: who built what, and who runs it today\n• NDS-OM, CCIL and the three DvP models, with a net settlement sum\n• Where bonds sit: SGL account or demat\n• The Payment and Settlement Systems Act, section by section\n• The Payments Regulatory Board that replaced BPSS on 9 May 2025\n• A two-trade case and six exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "4:55 PM, ₹300 crore"
+  ],
+  [
+   "Chapter 1",
+   "RTGS and NEFT"
+  ],
+  [
+   "Chapter 2",
+   "INFINET, SFMS and SWIFT"
+  ],
+  [
+   "Chapter 3",
+   "NDS-OM, CCIL and DvP"
+  ],
+  [
+   "Chapter 4",
+   "The PSS Act and the new board"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The trades in the story are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or CCIL.\n\nNext in the Module C playlist: bonds, their prices and their yields.\n\n#CAIIB #BFM #RTGS",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module C",
+  "RTGS and NEFT",
+  "SFMS",
+  "INFINET",
+  "NDS-OM",
+  "CCIL",
+  "delivery versus payment",
+  "PSS Act 2007",
+  "Payments Regulatory Board",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "C",
+ "pinned": "A bank buys ₹200 crore of a bond at ₹99 and sells ₹120 crore of the same bond at ₹100 on the same day. Under DvP III, how much cash moves?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "₹300 crore paid\nat 4:55 PM.",
+  "hand": "which pipe settles it?",
+  "art": "T+1",
+  "artsub": "or is it today?",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 7"
+  ]
+ }
+}
