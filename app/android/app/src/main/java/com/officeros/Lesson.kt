@@ -1,0 +1,152 @@
+package com.officeros
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Context
+import android.content.pm.ActivityInfo
+import android.graphics.Color as SysColor
+import android.view.View
+import android.view.ViewGroup
+import android.webkit.*
+import android.widget.FrameLayout
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.*
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.*
+import androidx.compose.ui.viewinterop.AndroidView
+import androidx.core.view.*
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
+
+/** YouTube's own player, so every watch counts there. Nothing is asked of YouTube before Play is pressed. It tells the app where it is; that is how the app keeps the student's place. */
+@SuppressLint("SetJavaScriptEnabled")
+class Tube(ctx: Context, video: String, at: Int, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) {
+    private val site = "https://${ctx.packageName}"
+    val web = WebView(ctx).apply {
+        layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+        setBackgroundColor(SysColor.BLACK); isVerticalScrollBarEnabled = false; isHorizontalScrollBarEnabled = false; overScrollMode = View.OVER_SCROLL_NEVER
+        settings.apply { javaScriptEnabled = true; domStorageEnabled = true; mediaPlaybackRequiresUserGesture = false; allowFileAccess = false; allowContentAccess = false }
+        addJavascriptInterface(object {
+            @JavascriptInterface fun time(s: Double) { post { onTime(s.toInt()) } }
+            @JavascriptInterface fun state(s: Int) { post { keepScreenOn = s == 1 || s == 3; onState(s) } }
+            @JavascriptInterface fun error(@Suppress("UNUSED_PARAMETER") s: Int) { post { failed() } }
+        }, "App")
+        webViewClient = object : WebViewClient() {
+            override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean { if (r.isForMainFrame && r.hasGesture() && r.url.scheme == "https") ctx.open(r.url.toString()); return r.isForMainFrame }
+            override fun onReceivedError(v: WebView, r: WebResourceRequest, e: WebResourceError) { if (r.url.toString().endsWith("iframe_api")) failed() }
+            override fun onRenderProcessGone(v: WebView, d: RenderProcessGoneDetail): Boolean { failed(); return true }
+        }
+        webChromeClient = object : WebChromeClient() {
+            override fun onShowCustomView(v: View, cb: CustomViewCallback) { leave = cb; full(v) }
+            override fun onHideCustomView() { leave = null; full(null) }
+        }
+        loadDataWithBaseURL(site, page(video, at), "text/html", "utf-8", null)
+    }
+    private var leave: WebChromeClient.CustomViewCallback? = null
+    fun leaveFull() { leave?.onCustomViewHidden() }
+    fun seek(at: Int) = web.evaluateJavascript("y&&y.seekTo&&(y.seekTo($at,true),y.playVideo())", null)
+    fun pause() = web.evaluateJavascript("y&&y.pauseVideo&&y.pauseVideo()", null)
+    fun end() { leaveFull(); (web.parent as? ViewGroup)?.removeView(web); web.destroy() }
+    private fun page(v: String, at: Int) = """<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin">
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe,#p{width:100%;height:100%;border:0;display:block}</style><div id="p"></div><script>var y;
+function onYouTubeIframeAPIReady(){y=new YT.Player('p',{width:'100%',height:'100%',videoId:'$v',playerVars:{autoplay:1,playsinline:1,rel:0,start:$at,origin:'$site',widget_referrer:'$site'},
+events:{onReady:function(e){e.target.playVideo()},onStateChange:function(e){App.state(e.data)},onError:function(e){App.error(e.data)}}});
+setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.getCurrentTime())},1000)}</script><script src="https://www.youtube.com/iframe_api"></script>"""
+}
+
+private tailrec fun Context.activity(): Activity? = when (this) { is Activity -> this; is android.content.ContextWrapper -> baseContext.activity(); else -> null }
+
+@Composable fun LessonScreen(st: Store, nav: Nav, to: Screen.Lesson) {
+    val k = st.c.klass[to.id]
+    if (k == null || !k.out()) { LaunchedEffect(Unit) { nav.back() }; return }
+    val ctx = LocalContext.current; val seen = st.seen(k.id); val from = rememberSaveable { if (to.at >= 0) to.at else if (seen.done) 0 else seen.at }
+    var tube by remember { mutableStateOf<Tube?>(null) }; var bad by remember { mutableStateOf(false) }; var big by remember { mutableStateOf<View?>(null) }
+    var now by rememberSaveable { mutableIntStateOf(from) }; var more by rememberSaveable { mutableStateOf(false) }
+    val saved = remember { intArrayOf(from) }
+    fun keep() { if (now > 0 && now != saved[0]) { saved[0] = now; st.at(k.id, now) } }
+    fun play(at: Int) {
+        now = at; st.did(); tube?.let { it.seek(at); return }; bad = false
+        tube = Tube(ctx, k.v!!, at, { t -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }, { s -> if (s == 2 || s == 0) keep(); if (s == 0 && !st.seen(k.id).done) st.done(k.id, true) }, { bad = true; tube?.end(); tube = null }, { v -> big = v })
+    }
+    LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
+    DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }
+    Full(big) { tube?.leaveFull() }
+
+    val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
+    Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
+        Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
+        // the player stays in view while the chapters scroll under it
+        BoxWithConstraints(Modifier.fillMaxWidth(), Alignment.Center) {
+            Box(Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp).background(Color.Black)) {
+                val t = tube
+                if (t != null) AndroidView({ t.web }, Modifier.fillMaxSize())
+                else Column(Modifier.fillMaxSize().slate().padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
+                    Text(if (bad) "The video could not start here" else k.h, style = T.note.copy(fontSize = if (bad) 30.sp else 38.sp), textAlign = TextAlign.Center)
+                    Row(Modifier.tap(Pill, Amber) { if (bad) ctx.open("https://youtu.be/${k.v}?t=$now") else play(from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                        Icon(Ic.play, null, Modifier.size(26.dp), Ink); Text(if (bad) "Open it on YouTube" else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ink))
+                    }
+                }
+            }
+        }
+        LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 16.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
+            item {
+                Text(k.t, Modifier.semantics { heading() }, style = T.ask.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold))
+                val cards = st.c.deck[k.id].orEmpty().size
+                Row(Modifier.padding(top = 16.dp), Arrangement.spacedBy(10.dp)) {
+                    val tint by animateColorAsState(if (seen.done) Sage else Ivory, label = "done")
+                    Row(Modifier.weight(1f).tap(edge = if (seen.done) Sage else Line, role = Role.Checkbox, chosen = seen.done) { st.done(k.id, !seen.done) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.tick, null, Modifier.size(22.dp), tint); Text(if (seen.done) "Finished" else "Mark finished", style = T.bodyM.copy(color = tint)) }
+                    if (cards > 0) Row(Modifier.weight(1f).tap(edge = Line) { tube?.pause(); nav.go(Screen.Cards(k.id)) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.cards, null, Modifier.size(22.dp), Ivory); Text(plural(cards, "card"), style = T.bodyM) }
+                }
+                if (seen.done && cards > 0) Text("The cards of this class are now in Revise.", Modifier.padding(top = 10.dp), style = T.small.copy(color = Sage))
+                Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
+            }
+            itemsIndexed(k.ch, { i, _ -> i }) { i, c ->
+                Column {
+                    Row(Modifier.fillMaxWidth().tap(R12) { play(c.at) }.padding(2.dp, 13.dp), Arrangement.spacedBy(14.dp)) {
+                        Text(mmss(c.at), Modifier.width(52.dp), style = T.body.copy(color = if (i == here) Amber else Soft, fontFeatureSettings = "tnum")); Text(c.t, style = if (i == here) T.bodyB.copy(color = Amber) else T.body)
+                    }
+                    Rule()
+                }
+            }
+            item {
+                Row(Modifier.fillMaxWidth().padding(top = 10.dp).tap(R12) { more = !more }.padding(2.dp, 14.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) { Text("What this class covers", style = T.row); Icon(if (more) Ic.tick else Ic.go, null, Modifier.size(20.dp), Soft) }
+                if (more) Column(Modifier.padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) { k.pts.forEach { Row { Text("•", Modifier.width(20.dp), style = T.body.copy(color = Amber)); Text(it) } } }
+                val open = st.c.classes.filter { it.out() }; val nx = open.getOrNull(open.indexOf(k) + 1)
+                if (nx != null) Column(Modifier.fillMaxWidth().padding(top = 12.dp).tap(fill = Slate) { nav.swap(Screen.Lesson(nx.id)) }.padding(18.dp, 16.dp)) { Text("Next class", style = T.small); Text(nx.t, style = T.bodyM) }
+                Quiet("Watch or comment on YouTube", Modifier.padding(top = 10.dp)) { tube?.pause(); ctx.open("https://youtu.be/${k.v}?t=$now") }
+            }
+        }
+    }
+}
+
+/** The whole screen for the video, lying down; back or YouTube's own button returns. */
+@Composable private fun Full(v: View?, leave: () -> Unit) {
+    val act = LocalContext.current.activity()
+    BackHandler(v != null, leave)
+    DisposableEffect(v) {
+        if (v == null || act == null) return@DisposableEffect onDispose { }
+        val root = act.window.decorView as FrameLayout; val bars = WindowCompat.getInsetsController(act.window, root); val was = act.requestedOrientation
+        root.addView(v, FrameLayout.LayoutParams(-1, -1)); v.setBackgroundColor(SysColor.BLACK)
+        bars.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE; bars.hide(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        onDispose { root.removeView(v); bars.show(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = was }
+    }
+}
+
+/** From a question to the second of the class that teaches it. */
+@Composable fun Watch(st: Store, nav: Nav, q: Question) {
+    val k = st.c.klass[q.c] ?: return; if (!k.out() || q.at == null) return
+    Row(Modifier.padding(top = 14.dp).fillMaxWidth().tap(fill = Lift) { nav.go(Screen.Lesson(k.id, q.at)) }.padding(14.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Icon(Ic.play, null, Modifier.size(24.dp), Amber); Column { Text("Watch this moment", style = T.bodyB); Text("${k.t}, from ${mmss(q.at)}", style = T.tiny) }
+    }
+}

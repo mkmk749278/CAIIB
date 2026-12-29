@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Walks through the installed app on an emulator: pictures, a video that really plays, start time and dropped frames. Used by .github/workflows/android-check.yml.
+
+  python3 tools/check/android_walk.py <apk> <out folder>"""
+import json, pathlib, re, subprocess, sys, time
+APK, OUT = sys.argv[1], pathlib.Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True); P = 'in.officeros.app.preview'; R = {}
+def adb(*a, raw=False):
+    r = subprocess.run(['adb', *a], capture_output=True, timeout=120); return r.stdout if raw else r.stdout.decode(errors='replace')
+def sh(c): return adb('shell', c)
+def shot(n): (OUT / f'{n}.png').write_bytes(adb('exec-out', 'screencap', '-p', raw=True))
+def nodes():
+    for _ in range(6):
+        sh('uiautomator dump /sdcard/u.xml'); x = adb('exec-out', 'cat', '/sdcard/u.xml')
+        if '<node' in x: return [(m[1] or m[2], [int(v) for v in m[3:7]]) for m in (re.search(r'text="([^"]*)".*?content-desc="([^"]*)".*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', n) for n in x.split('<node ')[1:]) if m for m in [[m[0], *m.groups()]]]
+        time.sleep(1)
+    return []
+def tap(t, wait=1.2):
+    for k in range(5):
+        for n, (a, b, c, d) in nodes():
+            if n == t: sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+        if k: sh(f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
+    shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
+def alive(where):
+    if not sh(f'pidof {P}').strip(): (OUT / 'crash.txt').write_text(adb('logcat', '-d', '-b', 'crash')); raise SystemExit(f'the app died at: {where}')
+def frames(name, act):
+    sh(f'dumpsys gfxinfo {P} reset'); act(); g = sh(f'dumpsys gfxinfo {P}'); f = lambda p: (re.search(p, g) or [0, '?'])[1]
+    R[name] = {'frames': f(r'Total frames rendered: (\d+)'), 'janky': f(r'Janky frames: (\d+ \([\d.]+%\))'), **{f'p{q}': f(rf'{q}th percentile: (\d+)ms') for q in (50, 90, 95, 99)}}
+def flings(n, x1, y1, x2, y2):
+    for _ in range(n): sh(f'input swipe {x1} {y1} {x2} {y2} 120'); time.sleep(.7)
+
+print(adb('install', '-r', '-g', APK)); W, H = [int(v) for v in re.findall(r'(\d+)x(\d+)', sh('wm size'))[-1]]
+sh('settings put global hidden_api_policy 1'); t = []
+for _ in range(7): sh(f'am force-stop {P}'); time.sleep(1.5); t.append(int((re.search(r'TotalTime: (\d+)', sh(f'am start -W -n {P}/com.officeros.MainActivity')) or [0, 0])[1])); time.sleep(1.5)
+R['cold start ms'] = t; alive('start'); shot('01_today')
+tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(5, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
+tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video')
+sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
+tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')
+tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe the questions', lambda: [flings(6, W * 9 // 10, H // 2, W // 10, H // 2), flings(6, W // 10, H // 2, W * 9 // 10, H // 2)])
+tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
+sh(f'am force-stop {P}'); time.sleep(1); sh(f'am start -W -n {P}/com.officeros.MainActivity'); time.sleep(2); shot('11_after_restart'); alive('restart')
+R['texts after restart'] = [n for n, _ in nodes() if n][:14]; m = sh(f'dumpsys meminfo {P}'); R['memory MB'] = (re.search(r'TOTAL PSS:\s+(\d+)', m) or [0, '0'])[1]
+(OUT / 'webview.txt').write_text('\n'.join(l for l in adb('logcat', '-d').split('\n') if re.search(r'chromium|officeros|AndroidRuntime', l))[-20000:])
+(OUT / 'result.json').write_text(json.dumps(R, indent=1, ensure_ascii=False)); print(json.dumps(R, indent=1, ensure_ascii=False))
