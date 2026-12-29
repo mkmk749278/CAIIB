@@ -39,6 +39,19 @@ def room_extras(bundle):
             t = float(m[1])
             what = {'WIDE': 'text wider than its box', 'OVER': 'two texts on top of each other', 'PAGE': 'text leaves the page', 'FONT': 'wrong font'}[m[2]]
             out.append({'check': 'fit', 'time': t, 'ts': stamp(t), 'detail': f'{what}: {m[3]}'})
+    unseen = os.path.join(os.path.dirname(fit), 'unseen.js')
+    if os.path.exists(unseen):  # two or more texts of one board that never come on screen (C08b, 29 Dec 2026)
+        r = subprocess.run(['node', unseen, os.path.basename(os.path.normpath(bundle))], cwd=root, capture_output=True, text=True, timeout=600,
+                           env={**os.environ, 'NODE_PATH': os.environ.get('NODE_PATH') or os.path.join(root, 'video/stage/_shared/node_modules')})
+        if r.returncode or 'never on screen' not in r.stdout:
+            print('unseen.js did not run here: ' + (r.stderr or r.stdout)[-200:], file=sys.stderr)
+        lost = {}
+        for m in re.finditer(r'^([\d.]+) UNSEEN (.*?)  \(\S+ (N\w+)\)$', r.stdout, re.M):
+            lost.setdefault((float(m[1]), m[3]), []).append(m[2])
+        for (t, lid), texts in lost.items():
+            if len(texts) > 1:
+                out.append({'check': 'never_shown', 'time': t, 'ts': stamp(t), 'detail':
+                            f'{lid}: these texts of the board never come on screen, show each one on its spoken word: ' + ' | '.join(texts)})
     for f in sorted(glob.glob(os.path.join(bundle, 'chapters', '*.js'))):
         src = open(f, encoding='utf-8').read()
         starts = [float(x) for x in re.findall(r'"t0": *([\d.]+)', src)]
