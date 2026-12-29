@@ -1,0 +1,26 @@
+{
+  "bundle": "video/stage/D04",
+  "lesson_id": "D04",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 534,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1609,
+        "beats_checked": 232,
+        "sentences_checked": 273
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
