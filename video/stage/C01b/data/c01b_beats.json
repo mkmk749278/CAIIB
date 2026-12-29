@@ -1,0 +1,785 @@
+{
+  "lesson": "C01b",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "Three",
+      "desc": "Opening hook: dealing manager signs confirmation"
+    },
+    {
+      "t": 15.28,
+      "line_id": "N002",
+      "word": "Pause",
+      "desc": "Time saver or RBI control breach?"
+    },
+    {
+      "t": 26.28,
+      "line_id": "N003",
+      "word": "That",
+      "desc": "Major red flag + arbitrage recap"
+    },
+    {
+      "t": 38.039,
+      "line_id": "N003a",
+      "word": "Seven",
+      "desc": "Net arbitrage gain = ₹48,000"
+    },
+    {
+      "t": 52.44,
+      "line_id": "N004",
+      "word": "One",
+      "desc": "FEDAI recall: statutory or SRO?"
+    },
+    {
+      "t": 67.26,
+      "line_id": "N005",
+      "word": "A",
+      "desc": "Self-regulatory association, est. 1958"
+    },
+    {
+      "t": 73.3,
+      "line_id": "N006",
+      "word": "Treasury",
+      "desc": "Exam focus: org, segregation, 2026 limits"
+    },
+    {
+      "t": 81.6,
+      "line_id": "N007",
+      "word": "Four",
+      "desc": "4 parts: org, 3 offices, limits, risks"
+    },
+    {
+      "t": 90.84,
+      "line_id": "N010",
+      "word": "It",
+      "desc": "Hard wall between trading and confirming"
+    },
+    {
+      "t": 98.72,
+      "line_id": "N011",
+      "word": "Start",
+      "desc": "AS-17: Treasury is 1 of 4 primary segments"
+    },
+    {
+      "t": 108.68,
+      "line_id": "N012",
+      "word": "It",
+      "desc": "Entire investment portfolio + money market + forex"
+    },
+    {
+      "t": 116.4,
+      "line_id": "N013",
+      "word": "Banks",
+      "desc": "HO dept vs specialised branch"
+    },
+    {
+      "t": 127.36,
+      "line_id": "N014",
+      "word": "A",
+      "desc": "Specialised branch runs own GL & P&L"
+    },
+    {
+      "t": 135.88,
+      "line_id": "N015",
+      "word": "A",
+      "desc": "Usually AD branch, direct settlement"
+    },
+    {
+      "t": 150.82,
+      "line_id": "N017",
+      "word": "Either",
+      "desc": "Board approves Investment & risk policy"
+    },
+    {
+      "t": 157.98,
+      "line_id": "N018",
+      "word": "Those",
+      "desc": "Support units + SWIFT, RTGS, NEFT, CCIL"
+    },
+    {
+      "t": 172.18,
+      "line_id": "N019",
+      "word": "Test",
+      "desc": "Check 1: AS-17 portfolio"
+    },
+    {
+      "t": 186.88,
+      "line_id": "N020",
+      "word": "The",
+      "desc": "Entire investment portfolio"
+    },
+    {
+      "t": 192.92,
+      "line_id": "N020a",
+      "word": "And",
+      "desc": "Check 2: own GL & direct settlement"
+    },
+    {
+      "t": 203.56,
+      "line_id": "N021",
+      "word": "The",
+      "desc": "Specialised treasury branch"
+    },
+    {
+      "t": 217.08,
+      "line_id": "N023",
+      "word": "Now",
+      "desc": "Who approves Investment Policy?"
+    },
+    {
+      "t": 229.66,
+      "line_id": "N024",
+      "word": "The",
+      "desc": "Board of Directors; functional segregation"
+    },
+    {
+      "t": 238.66,
+      "line_id": "N025",
+      "word": "RBI's",
+      "desc": "4-way separation: trade, settle, control, accounting"
+    },
+    {
+      "t": 247.88,
+      "line_id": "N026",
+      "word": "In",
+      "desc": "3 distinct offices: Front, Mid, Back"
+    },
+    {
+      "t": 265.82,
+      "line_id": "N028",
+      "word": "Front",
+      "desc": "Front Office executes trades & bids"
+    },
+    {
+      "t": 278.76,
+      "line_id": "N028c",
+      "word": "In",
+      "desc": "Chief Dealer heads Front Office"
+    },
+    {
+      "t": 284.32,
+      "line_id": "N028b",
+      "word": "Dealing-room",
+      "desc": "Tested Dec 2025 & Jun 2026"
+    },
+    {
+      "t": 292.98,
+      "line_id": "N029",
+      "word": "Deals",
+      "desc": "Serially numbered slips; dealers never touch accounting"
+    },
+    {
+      "t": 301.64,
+      "line_id": "N030",
+      "word": "Mid",
+      "desc": "Mid Office: limits, stop-loss, MTM"
+    },
+    {
+      "t": 313.56,
+      "line_id": "N030b",
+      "word": "Mid",
+      "desc": "MIS reports to management & ALCO"
+    },
+    {
+      "t": 324.24,
+      "line_id": "N030a",
+      "word": "Notice",
+      "desc": "Stop-loss limits → Mid Office"
+    },
+    {
+      "t": 341.72,
+      "line_id": "N031",
+      "word": "Now",
+      "desc": "Should Mid Office report to Head of Treasury?"
+    },
+    {
+      "t": 351.4,
+      "line_id": "N032",
+      "word": "Never",
+      "desc": "Never! Reports outside Head of Treasury"
+    },
+    {
+      "t": 360.68,
+      "line_id": "N033",
+      "word": "Under",
+      "desc": "CRO reports to MD/CEO or Board Risk Committee"
+    },
+    {
+      "t": 378.74,
+      "line_id": "N035",
+      "word": "Back",
+      "desc": "Back Office: confirmation, settlement, registers"
+    },
+    {
+      "t": 389.54,
+      "line_id": "N035a",
+      "word": "Back",
+      "desc": "Reconciles Nostro & PDO accounts"
+    },
+    {
+      "t": 402.06,
+      "line_id": "N036",
+      "word": "Remember",
+      "desc": "Back confirms; Mid/Back values; never dealer"
+    },
+    {
+      "t": 410.78,
+      "line_id": "N036a",
+      "word": "The",
+      "desc": "Tested Jun 2023 & Dec 2025"
+    },
+    {
+      "t": 420.64,
+      "line_id": "N036b",
+      "word": "Recent",
+      "desc": "Watch for swapped duties in statements"
+    },
+    {
+      "t": 434.86,
+      "line_id": "N037",
+      "word": "Look",
+      "desc": "Hook settled: manager signing broke wall"
+    },
+    {
+      "t": 445.7,
+      "line_id": "N038",
+      "word": "RBI",
+      "desc": "Exception: CCIL auto-matched deals"
+    },
+    {
+      "t": 466.78,
+      "line_id": "N040",
+      "word": "Good",
+      "desc": "Dealer qualities: judgment, limits, integrity"
+    },
+    {
+      "t": 475.38,
+      "line_id": "N040a",
+      "word": "Every",
+      "desc": "Written undertakings: FEDAI & FIMMDA Codes"
+    },
+    {
+      "t": 486.12,
+      "line_id": "N041",
+      "word": "Put",
+      "desc": "Drill Q1: who confirms trades?"
+    },
+    {
+      "t": 497.32,
+      "line_id": "N042",
+      "word": "Back",
+      "desc": "Back Office"
+    },
+    {
+      "t": 504.135,
+      "line_id": "N042a",
+      "word": "Second",
+      "desc": "Drill Q2: Mid/CRO never report to?"
+    },
+    {
+      "t": 513.0,
+      "line_id": "N043",
+      "word": "The",
+      "desc": "Head of Treasury"
+    },
+    {
+      "t": 519.29,
+      "line_id": "N043a",
+      "word": "Third",
+      "desc": "Drill Q3: stop-loss & MTM"
+    },
+    {
+      "t": 528.16,
+      "line_id": "N044",
+      "word": "Mid",
+      "desc": "Mid Office"
+    },
+    {
+      "t": 550.16,
+      "line_id": "N046",
+      "word": "Now",
+      "desc": "Why fixed pay for control staff?"
+    },
+    {
+      "t": 563.86,
+      "line_id": "N047",
+      "word": "So",
+      "desc": "Protects independence from trading profits"
+    },
+    {
+      "t": 573.08,
+      "line_id": "N048",
+      "word": "Separate",
+      "desc": "Funds Position vs Currency Position"
+    },
+    {
+      "t": 592.18,
+      "line_id": "N050",
+      "word": "Purchases",
+      "desc": "Overbought/Long, Oversold/Short, Square"
+    },
+    {
+      "t": 601.44,
+      "line_id": "N051",
+      "word": "Let",
+      "desc": "Worked sum: Open +4.50M USD"
+    },
+    {
+      "t": 621.94,
+      "line_id": "N053",
+      "word": "Add",
+      "desc": "Net closing = +3.00M USD"
+    },
+    {
+      "t": 645.732,
+      "line_id": "N055",
+      "word": "Your",
+      "desc": "Your turn (12s hold): EUR net position"
+    },
+    {
+      "t": 674.892,
+      "line_id": "N056",
+      "word": "Buys",
+      "desc": "Closing = -2.50M EUR (Oversold)"
+    },
+    {
+      "t": 690.952,
+      "line_id": "N057",
+      "word": "Now",
+      "desc": "Shorthand sum: Capital ₹2,000 cr"
+    },
+    {
+      "t": 710.312,
+      "line_id": "N059",
+      "word": "Two",
+      "desc": "Hold (15s): Shorthand NOP & Max NOOPL"
+    },
+    {
+      "t": 734.832,
+      "line_id": "N060",
+      "word": "Add",
+      "desc": "Longs 250, Shorts 300 -> Higher 300"
+    },
+    {
+      "t": 749.492,
+      "line_id": "N061",
+      "word": "Take",
+      "desc": "NOOPL cap = 25% = ₹500 cr"
+    },
+    {
+      "t": 767.392,
+      "line_id": "N062",
+      "word": "Keep",
+      "desc": "Board fixes limits; reports NOOPL & AGL via CIMS"
+    },
+    {
+      "t": 785.792,
+      "line_id": "N063",
+      "word": "Dealers",
+      "desc": "6 dealer limits"
+    },
+    {
+      "t": 798.212,
+      "line_id": "N064",
+      "word": "Daylight",
+      "desc": "Daylight vs overnight: which is larger?"
+    },
+    {
+      "t": 813.552,
+      "line_id": "N064a",
+      "word": "Daylight",
+      "desc": "Daylight is larger"
+    },
+    {
+      "t": 836.692,
+      "line_id": "N065",
+      "word": "Now",
+      "desc": "27 Mar 2026: Onshore NOP INR cap = $100M"
+    },
+    {
+      "t": 853.072,
+      "line_id": "N065a",
+      "word": "And",
+      "desc": "Jun 2026: RBI special swaps excluded"
+    },
+    {
+      "t": 866.112,
+      "line_id": "N067",
+      "word": "And",
+      "desc": "Capital charge = 9% of NOP"
+    },
+    {
+      "t": 883.672,
+      "line_id": "N068",
+      "word": "Next",
+      "desc": "AGL max = 6x total capital (or PV01/VaR)"
+    },
+    {
+      "t": 906.792,
+      "line_id": "N069",
+      "word": "Head",
+      "desc": "Daily Forms FTD & GPB via CIMS"
+    },
+    {
+      "t": 918.272,
+      "line_id": "N070",
+      "word": "Securities",
+      "desc": "5% single-broker cap; PDs exempt"
+    },
+    {
+      "t": 928.292,
+      "line_id": "N071",
+      "word": "On",
+      "desc": "4 hygiene controls + 2-week mandatory leave"
+    },
+    {
+      "t": 948.472,
+      "line_id": "N072",
+      "word": "On",
+      "desc": "Rate-scan, monthly FEDAI & concurrent audit"
+    },
+    {
+      "t": 960.112,
+      "line_id": "N073",
+      "word": "And",
+      "desc": "Nostro: >2 yr debit 100% prov; >3 yr credit Blocked"
+    },
+    {
+      "t": 973.072,
+      "line_id": "N074",
+      "word": "Check",
+      "desc": "Limit check Q1: NOP INR cap"
+    },
+    {
+      "t": 985.312,
+      "line_id": "N075",
+      "word": "One",
+      "desc": "$100 million"
+    },
+    {
+      "t": 991.352,
+      "line_id": "N075a",
+      "word": "Second",
+      "desc": "Limit check Q2: NOOPL authority & ceiling"
+    },
+    {
+      "t": 1001.112,
+      "line_id": "N076",
+      "word": "The",
+      "desc": "Board fixes, max 25% of total capital"
+    },
+    {
+      "t": 1008.892,
+      "line_id": "N076a",
+      "word": "Third",
+      "desc": "Limit check Q3: Nostro debit timeline"
+    },
+    {
+      "t": 1018.292,
+      "line_id": "N077",
+      "word": "Over",
+      "desc": ">2 years full provision; >3 years credit Blocked"
+    },
+    {
+      "t": 1042.072,
+      "line_id": "N077a",
+      "word": "Now",
+      "desc": "Case setup: Kaveri Bank ₹1,600 cr capital"
+    },
+    {
+      "t": 1063.352,
+      "line_id": "N077b",
+      "word": "The",
+      "desc": "USD deals + EUR/GBP shorts + ₹12L breach"
+    },
+    {
+      "t": 1098.792,
+      "line_id": "N077d",
+      "word": "Step",
+      "desc": "Case Step 1 (12s hold): USD position"
+    },
+    {
+      "t": 1117.192,
+      "line_id": "N077e",
+      "word": "Six",
+      "desc": "+4M USD = ₹34 crore"
+    },
+    {
+      "t": 1134.312,
+      "line_id": "N077f",
+      "word": "Step",
+      "desc": "Case Step 2 (15s hold): NOP, cap, 9% charge"
+    },
+    {
+      "t": 1159.452,
+      "line_id": "N077g",
+      "word": "Longs",
+      "desc": "Longs 34, Shorts 49 -> NOP ₹49 cr"
+    },
+    {
+      "t": 1173.112,
+      "line_id": "N077m",
+      "word": "Take",
+      "desc": "Cap ₹400 cr; 9% charge = ₹4.41 cr"
+    },
+    {
+      "t": 1193.152,
+      "line_id": "N077h",
+      "word": "Step",
+      "desc": "Case Step 3 (5s hold): stop-loss breach"
+    },
+    {
+      "t": 1204.062,
+      "line_id": "N077i",
+      "word": "The",
+      "desc": "Mid Office escalates; Mohan cannot waive"
+    },
+    {
+      "t": 1213.792,
+      "line_id": "N077j",
+      "word": "Step",
+      "desc": "Case Step 4 (4s hold): can Mohan sign?"
+    },
+    {
+      "t": 1223.732,
+      "line_id": "N077k",
+      "word": "No",
+      "desc": "No — Back Office only (except CCIL)"
+    },
+    {
+      "t": 1234.052,
+      "line_id": "N078",
+      "word": "Final",
+      "desc": "AGL recall: max multiple of capital?"
+    },
+    {
+      "t": 1249.912,
+      "line_id": "N079",
+      "word": "Six",
+      "desc": "6 times total capital"
+    },
+    {
+      "t": 1255.112,
+      "line_id": "N080",
+      "word": "Exchange",
+      "desc": "Exchange risk & gap risk"
+    },
+    {
+      "t": 1264.612,
+      "line_id": "N081",
+      "word": "Credit",
+      "desc": "Pre-settlement (replacement) vs Settlement (principal)"
+    },
+    {
+      "t": 1279.912,
+      "line_id": "N082",
+      "word": "That",
+      "desc": "Herstatt risk: how to eliminate?"
+    },
+    {
+      "t": 1297.747,
+      "line_id": "N083",
+      "word": "Through",
+      "desc": "PvP (CLS Bank); in India CCIL"
+    },
+    {
+      "t": 1311.352,
+      "line_id": "N084",
+      "word": "Liquidity",
+      "desc": "Liquidity & operational risk (STP)"
+    },
+    {
+      "t": 1336.398,
+      "line_id": "N085a",
+      "word": "Keep",
+      "desc": "ISDA (deriv), IFEMA (FX), ICOM (options)"
+    },
+    {
+      "t": 1353.958,
+      "line_id": "N086",
+      "word": "Finish",
+      "desc": "Country, sovereign & systemic risk"
+    },
+    {
+      "t": 1360.738,
+      "line_id": "N087",
+      "word": "One",
+      "desc": "2025 ETP Directions + LRS margin ban"
+    },
+    {
+      "t": 1388.218,
+      "line_id": "N089",
+      "word": "RBI",
+      "desc": "Alert List myth (3s hold)"
+    },
+    {
+      "t": 1401.838,
+      "line_id": "N090",
+      "word": "Wrong",
+      "desc": "Alert List is non-exhaustive"
+    },
+    {
+      "t": 1413.478,
+      "line_id": "N091",
+      "word": "Check",
+      "desc": "Risk check Q1: Herstatt elimination"
+    },
+    {
+      "t": 1424.258,
+      "line_id": "N092",
+      "word": "Payment-versus-Payment",
+      "desc": "PvP settlement"
+    },
+    {
+      "t": 1432.358,
+      "line_id": "N092a",
+      "word": "Second",
+      "desc": "Risk check Q2: master agreements"
+    },
+    {
+      "t": 1442.158,
+      "line_id": "N093",
+      "word": "ISDA",
+      "desc": "ISDA, IFEMA, ICOM"
+    },
+    {
+      "t": 1448.278,
+      "line_id": "N093a",
+      "word": "Third",
+      "desc": "Risk check Q3: LRS FX margin?"
+    },
+    {
+      "t": 1457.818,
+      "line_id": "N094",
+      "word": "No",
+      "desc": "Prohibited under FEMA"
+    },
+    {
+      "t": 1489.158,
+      "line_id": "N096",
+      "word": "Two",
+      "desc": "Mixed check 1 (10s hold): 5% of ₹1,000 cr"
+    },
+    {
+      "t": 1513.338,
+      "line_id": "N097",
+      "word": "Fifty",
+      "desc": "₹50 crore (excludes direct deals)"
+    },
+    {
+      "t": 1523.618,
+      "line_id": "N097a",
+      "word": "Second",
+      "desc": "Mixed check 2 (4s hold): skipped leave"
+    },
+    {
+      "t": 1534.618,
+      "line_id": "N098",
+      "word": "The",
+      "desc": "Mandatory 2-week continuous annual leave"
+    },
+    {
+      "t": 1553.018,
+      "line_id": "N098b",
+      "word": "Question",
+      "desc": "Exam Q1 (5s hold): 3 office statements"
+    },
+    {
+      "t": 1577.698,
+      "line_id": "N098c",
+      "word": "All",
+      "desc": "All three correct"
+    },
+    {
+      "t": 1586.798,
+      "line_id": "N098d",
+      "word": "Question",
+      "desc": "Exam Q2 (4s hold): Front Office head"
+    },
+    {
+      "t": 1596.278,
+      "line_id": "N098e",
+      "word": "The",
+      "desc": "Chief Dealer"
+    },
+    {
+      "t": 1601.438,
+      "line_id": "N098f",
+      "word": "Question",
+      "desc": "Exam Q3 (5s hold): NOT Mid Office"
+    },
+    {
+      "t": 1624.738,
+      "line_id": "N098g",
+      "word": "Option",
+      "desc": "Option C — Back Office confirms deals"
+    },
+    {
+      "t": 1632.458,
+      "line_id": "N098h",
+      "word": "Question",
+      "desc": "Exam Q4 (15s hold): shorthand numerical"
+    },
+    {
+      "t": 1669.308,
+      "line_id": "N098i",
+      "word": "One",
+      "desc": "NOP ₹175 cr; Max limit ₹300 cr"
+    },
+    {
+      "t": 1684.958,
+      "line_id": "N098j",
+      "word": "Question",
+      "desc": "Exam Q5 (6s hold): NOT true"
+    },
+    {
+      "t": 1712.598,
+      "line_id": "N098k",
+      "word": "Option",
+      "desc": "Option D — settlement risk is full principal"
+    },
+    {
+      "t": 1720.358,
+      "line_id": "N099",
+      "word": "Four",
+      "desc": "Active recall (6s hold): 4 parts"
+    },
+    {
+      "t": 1730.598,
+      "line_id": "N100",
+      "word": "Organisation",
+      "desc": "Mind map: Org, 3 Offices, Limits, Risks"
+    },
+    {
+      "t": 1757.898,
+      "line_id": "N100c",
+      "word": "Remember",
+      "desc": "NOOPL 25%, AGL 6x, NOP $100M, Nostro 2yr"
+    },
+    {
+      "t": 1775.958,
+      "line_id": "N100d",
+      "word": "Finally",
+      "desc": "PvP, ISDA/IFEMA, Alert List"
+    },
+    {
+      "t": 1787.518,
+      "line_id": "N101",
+      "word": "Before",
+      "desc": "Practice sum: USD, EUR, GBP open position"
+    },
+    {
+      "t": 1812.018,
+      "line_id": "N102",
+      "word": "And",
+      "desc": "Carry thought: 4 PM overnight rupee instruments"
+    },
+    {
+      "t": 1825.618,
+      "line_id": "N103",
+      "word": "So",
+      "desc": "OfficerOS End Card: See you in the next class"
+    }
+  ]
+}
