@@ -1,0 +1,1748 @@
+{
+  "lesson": "B09",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Last",
+      "what": "Scene: Godavari Bank · Tonight"
+    },
+    {
+      "t": 3.56,
+      "band": 3,
+      "line_id": "N001",
+      "word": "capital",
+      "what": "Godavari Bank · Tonight: Last Class"
+    },
+    {
+      "t": 6.58,
+      "band": 3,
+      "line_id": "N001",
+      "word": "dealing",
+      "what": "Godavari Bank · Tonight: Tonight"
+    },
+    {
+      "t": 11.16,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Scene: Carry-Home Check · Value at Risk"
+    },
+    {
+      "t": 14.64,
+      "band": 3,
+      "line_id": "N002",
+      "word": "bond",
+      "what": "Carry-Home Check · Value at Risk: given"
+    },
+    {
+      "t": 23.88,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Roughly",
+      "what": "Carry-Home Check · Value at Risk: prompt"
+    },
+    {
+      "t": 36.94,
+      "band": 3,
+      "line_id": "N003",
+      "word": "One",
+      "what": "Carry-Home Check · Value at Risk: 1 SD = 1% × ₹500 cr = ₹5 cr"
+    },
+    {
+      "t": 43.82,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Multiply",
+      "what": "Carry-Home Check · Value at Risk: 2.33 × ₹5 cr = ₹11.65 cr"
+    },
+    {
+      "t": 52.58,
+      "band": 3,
+      "line_id": "N004",
+      "word": "worst",
+      "what": "Carry-Home Check · Value at Risk: Worst 1% days (1 in 100)"
+    },
+    {
+      "t": 60.5,
+      "band": 3,
+      "line_id": "N004",
+      "word": "crore.",
+      "what": "Value at Risk (VaR)"
+    },
+    {
+      "t": 69.06,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Tonight's",
+      "what": "Scene: Guardrails · Kiran's ₹500 cr Book"
+    },
+    {
+      "t": 78.52,
+      "band": 3,
+      "line_id": "N005",
+      "word": "decides",
+      "what": "Guardrails · Kiran's ₹500 cr Book: Limits"
+    },
+    {
+      "t": 80.54,
+      "band": 3,
+      "line_id": "N005",
+      "word": "watches",
+      "what": "Guardrails · Kiran's ₹500 cr Book: Oversight"
+    },
+    {
+      "t": 81.88,
+      "band": 3,
+      "line_id": "N005",
+      "word": "stops",
+      "what": "Guardrails · Kiran's ₹500 cr Book: Control"
+    },
+    {
+      "t": 83.42,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Wait",
+      "what": "Scene: Defining Market Risk"
+    },
+    {
+      "t": 86.4,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Before",
+      "what": "Defining Market Risk (questionAt)"
+    },
+    {
+      "t": 96.32,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Interest",
+      "what": "Defining Market Risk (revealAt)"
+    },
+    {
+      "t": 99.16,
+      "band": 3,
+      "line_id": "N007",
+      "word": "RBI's",
+      "what": "Defining Market Risk (answer2At)"
+    },
+    {
+      "t": 111.04,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Basel",
+      "what": "Defining Market Risk (answer3At)"
+    },
+    {
+      "t": 118.86,
+      "band": 3,
+      "line_id": "N007a",
+      "word": "Basel",
+      "what": "Scene: Scope & Price Volatility"
+    },
+    {
+      "t": 119.82,
+      "band": 3,
+      "line_id": "N007a",
+      "word": "positions",
+      "what": "Scope & Price Volatility: Basel Scope"
+    },
+    {
+      "t": 131.76,
+      "band": 3,
+      "line_id": "N008",
+      "word": "swings",
+      "what": "Scope & Price Volatility: RBI Emphasis"
+    },
+    {
+      "t": 135.82,
+      "band": 3,
+      "line_id": "N008",
+      "word": "volatility",
+      "what": "Scope & Price Volatility: RBI Emphasis (sub2At)"
+    },
+    {
+      "t": 143.98,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Since",
+      "what": "Scene: Exam Alternate Name"
+    },
+    {
+      "t": 158.0,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Price",
+      "what": "Exam Alternate Name (revealAt)"
+    },
+    {
+      "t": 159.36,
+      "band": 3,
+      "line_id": "N010",
+      "word": "RBI's",
+      "what": "Exam Alternate Name (answer2At)"
+    },
+    {
+      "t": 165.32,
+      "band": 3,
+      "line_id": "N010",
+      "word": "CAIIB",
+      "what": "Exam Alternate Name (answer3At)"
+    },
+    {
+      "t": 178.12,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "price",
+      "what": "Exam Alternate Name (answer4At)"
+    },
+    {
+      "t": 181.88,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Market",
+      "what": "Scene: Where Market Risk Lives"
+    },
+    {
+      "t": 184.06,
+      "band": 3,
+      "line_id": "N011",
+      "word": "trading",
+      "what": "Where Market Risk Lives: Trading Book (HFT)"
+    },
+    {
+      "t": 191.5,
+      "band": 3,
+      "line_id": "N011",
+      "word": "trading-book",
+      "what": "Trading Book · HFT Only"
+    },
+    {
+      "t": 209.28,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Now",
+      "what": "Scene: Downgrade in Trading Book"
+    },
+    {
+      "t": 214.58,
+      "band": 3,
+      "line_id": "N012",
+      "word": "downgrades",
+      "what": "Downgrade in Trading Book: Yes — price falls"
+    },
+    {
+      "t": 218.9,
+      "band": 3,
+      "line_id": "N012",
+      "word": "rates",
+      "what": "Downgrade in Trading Book: No — rates flat"
+    },
+    {
+      "t": 221.3,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Does",
+      "what": "Downgrade in Trading Book: subPrompt"
+    },
+    {
+      "t": 227.18,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Yes.",
+      "what": "Downgrade in Trading Book (revealAt)"
+    },
+    {
+      "t": 228.34,
+      "band": 3,
+      "line_id": "N013",
+      "word": "lower",
+      "what": "Downgrade in Trading Book (answer2At)"
+    },
+    {
+      "t": 238.5,
+      "band": 3,
+      "line_id": "N013",
+      "word": "trading",
+      "what": "Rating Downgrade Effect"
+    },
+    {
+      "t": 247.4,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Trading-book",
+      "what": "Set minimum rating policy"
+    },
+    {
+      "t": 251.58,
+      "band": 3,
+      "line_id": "N014",
+      "word": "One",
+      "what": "Scene: Derivative Credit Risk"
+    },
+    {
+      "t": 254.28,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Kiran",
+      "what": "Derivative Credit Risk (questionAt)"
+    },
+    {
+      "t": 264.92,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Godavari,",
+      "what": "Derivative Credit Risk: Godavari Bank"
+    },
+    {
+      "t": 265.96,
+      "band": 3,
+      "line_id": "N014",
+      "word": "other",
+      "what": "Derivative Credit Risk: Other bank"
+    },
+    {
+      "t": 272.08,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Godavari.",
+      "what": "Derivative Credit Risk (revealAt)"
+    },
+    {
+      "t": 274.02,
+      "band": 3,
+      "line_id": "N015",
+      "word": "fails",
+      "what": "Derivative Credit Risk (answer2At)"
+    },
+    {
+      "t": 280.0,
+      "band": 3,
+      "line_id": "N015",
+      "word": "current",
+      "what": "Derivative Credit Exposure"
+    },
+    {
+      "t": 291.26,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Watch",
+      "what": "Scene: Old Textbook Slip · Derivatives"
+    },
+    {
+      "t": 292.1,
+      "band": 3,
+      "line_id": "N016",
+      "word": "old",
+      "what": "Old Textbook Slip · Derivatives: myth"
+    },
+    {
+      "t": 299.3,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Positive",
+      "what": "Old Textbook Slip · Derivatives: myth strike"
+    },
+    {
+      "t": 308.28,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "positive",
+      "what": "Old Textbook Slip · Derivatives: truth update"
+    },
+    {
+      "t": 311.34,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Check",
+      "what": "Scene: Quick Check · 4 Basel Factors"
+    },
+    {
+      "t": 320.32,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Interest",
+      "what": "Quick Check · 4 Basel Factors (revealAt)"
+    },
+    {
+      "t": 325.58,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Two",
+      "what": "Quick Check · 4 Basel Factors (answer2At)"
+    },
+    {
+      "t": 337.22,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Now",
+      "what": "Scene: RBI Market Risk Guidance Note"
+    },
+    {
+      "t": 351.46,
+      "band": 3,
+      "line_id": "N020",
+      "word": "twenty-eight",
+      "what": "RBI Market Risk Guidance Note: truth"
+    },
+    {
+      "t": 360.06,
+      "band": 3,
+      "line_id": "N020",
+      "word": "repealed",
+      "what": "RBI Market Risk Guidance Note: myth strike"
+    },
+    {
+      "t": 367.6,
+      "band": 3,
+      "line_id": "N020",
+      "word": "flag",
+      "what": "RBI Market Risk Guidance Note: truth update"
+    },
+    {
+      "t": 369.98,
+      "band": 3,
+      "line_id": "N021",
+      "word": "The",
+      "what": "Scene: 4-Tier Market Risk Governance"
+    },
+    {
+      "t": 374.72,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Board,",
+      "what": "4-Tier Market Risk Governance: 1. Board"
+    },
+    {
+      "t": 375.68,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Risk",
+      "what": "4-Tier Market Risk Governance: 2. RMC"
+    },
+    {
+      "t": 377.4,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Asset",
+      "what": "4-Tier Market Risk Governance: 3. ALCO"
+    },
+    {
+      "t": 381.32,
+      "band": 3,
+      "line_id": "N021",
+      "word": "market",
+      "what": "4-Tier Market Risk Governance: 4. Market Risk Group"
+    },
+    {
+      "t": 384.08,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Which",
+      "what": "4-Tier Market Risk Governance: foot"
+    },
+    {
+      "t": 391.9,
+      "band": 3,
+      "line_id": "N022",
+      "word": "The",
+      "what": "4-Tier Market Risk Governance: foot update"
+    },
+    {
+      "t": 399.0,
+      "band": 3,
+      "line_id": "N022",
+      "word": "liquidity,",
+      "what": "Board · Overall Limits"
+    },
+    {
+      "t": 407.06,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Right",
+      "what": "Scene: Who Owns Each Tier?"
+    },
+    {
+      "t": 409.06,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Risk",
+      "what": "Who Owns Each Tier?: RMC"
+    },
+    {
+      "t": 416.5,
+      "band": 3,
+      "line_id": "N023",
+      "word": "and",
+      "what": "RMC · Board Sub-Committee"
+    },
+    {
+      "t": 430.0,
+      "band": 3,
+      "line_id": "N023",
+      "word": "It",
+      "what": "Sets reporting & metrics"
+    },
+    {
+      "t": 438.9,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Third",
+      "what": "ALCO: operational layer"
+    },
+    {
+      "t": 445.8,
+      "band": 3,
+      "line_id": "N024",
+      "word": "It",
+      "what": "Enforces bank-wide limits"
+    },
+    {
+      "t": 458.3,
+      "band": 3,
+      "line_id": "N025",
+      "word": "The",
+      "what": "4th tier = Market Risk Group"
+    },
+    {
+      "t": 465.0,
+      "band": 3,
+      "line_id": "N025",
+      "word": "exam",
+      "what": "Middle Office & Exam Trap"
+    },
+    {
+      "t": 476.78,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Now",
+      "what": "Scene: Three Treasury Rooms"
+    },
+    {
+      "t": 481.86,
+      "band": 3,
+      "line_id": "N026",
+      "word": "front",
+      "what": "Three Treasury Rooms: Kiran (Front)"
+    },
+    {
+      "t": 485.26,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Suppose",
+      "what": "Three Treasury Rooms (questionAt)"
+    },
+    {
+      "t": 490.6,
+      "band": 3,
+      "line_id": "N026",
+      "word": "written",
+      "what": "Three Treasury Rooms: Back Office"
+    },
+    {
+      "t": 497.68,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Never",
+      "what": "Three Treasury Rooms (revealAt)"
+    },
+    {
+      "t": 499.44,
+      "band": 3,
+      "line_id": "N027",
+      "word": "issues",
+      "what": "Three Treasury Rooms (answer2At)"
+    },
+    {
+      "t": 505.58,
+      "band": 3,
+      "line_id": "N027",
+      "word": "hide",
+      "what": "Three Treasury Rooms (answer3At)"
+    },
+    {
+      "t": 506.5,
+      "band": 3,
+      "line_id": "N027",
+      "word": "deal.",
+      "what": "Back Office · Confirmations"
+    },
+    {
+      "t": 517.76,
+      "band": 3,
+      "line_id": "N028",
+      "word": "The",
+      "what": "Scene: Back Office · Primary Controls"
+    },
+    {
+      "t": 522.4,
+      "band": 3,
+      "line_id": "N028",
+      "word": "nostro",
+      "what": "Back Office · Primary Controls: Reconcile Nostro & Vostro"
+    },
+    {
+      "t": 533.78,
+      "band": 3,
+      "line_id": "N028",
+      "word": "sourcing",
+      "what": "Back Office · Primary Controls: Independent market rates (VaR)"
+    },
+    {
+      "t": 539.88,
+      "band": 3,
+      "line_id": "N028a",
+      "word": "limit",
+      "what": "Back Office · Primary Controls: Independent limit check"
+    },
+    {
+      "t": 548.32,
+      "band": 3,
+      "line_id": "N028a",
+      "word": "dual",
+      "what": "Back Office · Primary Controls: Payments: Dual Control"
+    },
+    {
+      "t": 551.7,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Dealers",
+      "what": "Scene: Front Office · Dealing Discipline"
+    },
+    {
+      "t": 558.54,
+      "band": 3,
+      "line_id": "N029",
+      "word": "FEDAI,",
+      "what": "Front Office · Dealing Discipline: Codes"
+    },
+    {
+      "t": 566.5,
+      "band": 3,
+      "line_id": "N029",
+      "word": "and",
+      "what": "Dealing Codes & Limits"
+    },
+    {
+      "t": 571.4,
+      "band": 3,
+      "line_id": "N029c",
+      "word": "The",
+      "what": "Dealing-room manual rules"
+    },
+    {
+      "t": 593.5,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "principal,",
+      "what": "Broker Control Rules"
+    },
+    {
+      "t": 600.8,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "And",
+      "what": "Prop desk exposure limits"
+    },
+    {
+      "t": 611.08,
+      "band": 3,
+      "line_id": "N030",
+      "word": "One",
+      "what": "Scene: Mandatory Leave & Rotation"
+    },
+    {
+      "t": 620.06,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Why",
+      "what": "Mandatory Leave & Rotation: subPrompt"
+    },
+    {
+      "t": 627.92,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Because",
+      "what": "Mandatory Leave & Rotation (revealAt)"
+    },
+    {
+      "t": 634.3,
+      "band": 3,
+      "line_id": "N031",
+      "word": "someone",
+      "what": "Mandatory Leave & Rotation (answer2At)"
+    },
+    {
+      "t": 644.02,
+      "band": 3,
+      "line_id": "N031",
+      "word": "fourteen",
+      "what": "Mandatory Leave & Rotation (answer3At)"
+    },
+    {
+      "t": 655.966,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Between",
+      "what": "Scene: Middle Office · Independent Watch"
+    },
+    {
+      "t": 662.5,
+      "band": 3,
+      "line_id": "N032",
+      "word": "market",
+      "what": "Middle Office · Core Duties"
+    },
+    {
+      "t": 668.0,
+      "band": 3,
+      "line_id": "N032",
+      "word": "To",
+      "what": "Reports to Treasury or ALCO?"
+    },
+    {
+      "t": 676.9,
+      "band": 3,
+      "line_id": "N033",
+      "word": "To",
+      "what": "Independent of Treasury!"
+    },
+    {
+      "t": 686.5,
+      "band": 3,
+      "line_id": "N033",
+      "word": "the",
+      "what": "Middle Office Reporting"
+    },
+    {
+      "t": 699.506,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Every",
+      "what": "Scene: Product Approval · MRPP vs PTM"
+    },
+    {
+      "t": 709.126,
+      "band": 3,
+      "line_id": "N035",
+      "word": "What",
+      "what": "Product Approval · MRPP vs PTM (questionAt)"
+    },
+    {
+      "t": 719.186,
+      "band": 3,
+      "line_id": "N036",
+      "word": "It",
+      "what": "Product Approval · MRPP vs PTM (revealAt)"
+    },
+    {
+      "t": 730.806,
+      "band": 3,
+      "line_id": "N036a",
+      "word": "December",
+      "what": "Product Approval · MRPP vs PTM (answer2At)"
+    },
+    {
+      "t": 738.5,
+      "band": 3,
+      "line_id": "N036a",
+      "word": "simulations,",
+      "what": "Dec 2026 Exam · Middle Office"
+    },
+    {
+      "t": 749.126,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Quick",
+      "what": "Scene: Quick Check · Segregation"
+    },
+    {
+      "t": 760.306,
+      "band": 3,
+      "line_id": "N038",
+      "word": "So",
+      "what": "Quick Check · Segregation (revealAt)"
+    },
+    {
+      "t": 768.626,
+      "band": 3,
+      "line_id": "N040",
+      "word": "From",
+      "what": "Scene: Three-Room Treasury Floor"
+    },
+    {
+      "t": 782.361,
+      "band": 3,
+      "line_id": "N041",
+      "word": "The",
+      "what": "Three-Room Treasury Floor: foot update"
+    },
+    {
+      "t": 784.966,
+      "band": 3,
+      "line_id": "N041",
+      "word": "middle",
+      "what": "Three-Room Treasury Floor: Middle (highlightAt)"
+    },
+    {
+      "t": 790.586,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Board",
+      "what": "Front: Limits"
+    },
+    {
+      "t": 796.5,
+      "band": 3,
+      "line_id": "N041",
+      "word": "strategy.",
+      "what": "Chain of Command"
+    },
+    {
+      "t": 806.706,
+      "band": 3,
+      "line_id": "N041",
+      "word": "dual",
+      "what": "Back: 2-control"
+    },
+    {
+      "t": 813.206,
+      "band": 3,
+      "line_id": "N041a",
+      "word": "Now",
+      "what": "Scene: Core Desk Limits"
+    },
+    {
+      "t": 815.006,
+      "band": 3,
+      "line_id": "N041a",
+      "word": "What",
+      "what": "Core Desk Limits: foot"
+    },
+    {
+      "t": 825.026,
+      "band": 3,
+      "line_id": "N042",
+      "word": "sensitivity",
+      "what": "Core Desk Limits: 1. Sensitivity"
+    },
+    {
+      "t": 833.566,
+      "band": 3,
+      "line_id": "N042",
+      "word": "VaR",
+      "what": "Core Desk Limits: 2. VaR Limit"
+    },
+    {
+      "t": 838.106,
+      "band": 3,
+      "line_id": "N042",
+      "word": "stop-loss",
+      "what": "Core Desk Limits: 3. Stop-Loss"
+    },
+    {
+      "t": 843.666,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Extra",
+      "what": "Core Desk Limits: foot update"
+    },
+    {
+      "t": 847.666,
+      "band": 3,
+      "line_id": "N043",
+      "word": "RBI's",
+      "what": "Scene: Mandatory Limits & Approvals"
+    },
+    {
+      "t": 852.826,
+      "band": 3,
+      "line_id": "N043",
+      "word": "mandatory",
+      "what": "Mandatory Limits & Approvals: Daily PVBP & VaR mandatory (MTM)"
+    },
+    {
+      "t": 860.906,
+      "band": 3,
+      "line_id": "N043",
+      "word": "approves",
+      "what": "Mandatory Limits & Approvals (heading2At)"
+    },
+    {
+      "t": 862.246,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Board,",
+      "what": "Mandatory Limits & Approvals: Board: overall limits"
+    },
+    {
+      "t": 865.286,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Committee,",
+      "what": "Mandatory Limits & Approvals: Board: overall limits (text2At)"
+    },
+    {
+      "t": 867.986,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Top",
+      "what": "Mandatory Limits & Approvals: Top Mgmt: desk stop-losses"
+    },
+    {
+      "t": 874.906,
+      "band": 3,
+      "line_id": "N044",
+      "word": "annually",
+      "what": "Mandatory Limits & Approvals: Top Mgmt: desk stop-losses (text2At)"
+    },
+    {
+      "t": 888.366,
+      "band": 3,
+      "line_id": "N045",
+      "word": "top",
+      "what": "Mandatory Limits & Approvals: Top Mgmt: 1 bank-wide VaR"
+    },
+    {
+      "t": 897.5,
+      "band": 3,
+      "line_id": "N045",
+      "word": "forex,",
+      "what": "Bank-Wide VaR Limit"
+    },
+    {
+      "t": 908.306,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Picture",
+      "what": "Scene: Stop-Loss Breach"
+    },
+    {
+      "t": 911.746,
+      "band": 3,
+      "line_id": "N046",
+      "word": "ninety",
+      "what": "Stop-Loss Breach: subPrompt"
+    },
+    {
+      "t": 916.326,
+      "band": 3,
+      "line_id": "N046",
+      "word": "climbing,",
+      "what": "Stop-Loss Breach: subPrompt update"
+    },
+    {
+      "t": 929.586,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Lata's",
+      "what": "Stop-Loss Breach (revealAt)"
+    },
+    {
+      "t": 938.686,
+      "band": 3,
+      "line_id": "N047",
+      "word": "position",
+      "what": "Stop-Loss Breach (answer2At)"
+    },
+    {
+      "t": 945.846,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Next,",
+      "what": "Scene: Model Governance"
+    },
+    {
+      "t": 951.726,
+      "band": 3,
+      "line_id": "N048",
+      "word": "validate",
+      "what": "Model Governance: subPrompt"
+    },
+    {
+      "t": 957.426,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Never",
+      "what": "Model Governance (revealAt)"
+    },
+    {
+      "t": 960.206,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Committee",
+      "what": "Model Governance (answer2At)"
+    },
+    {
+      "t": 973.326,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Prices",
+      "what": "Scene: Rates, Stress Tests & Back-Testing"
+    },
+    {
+      "t": 982.186,
+      "band": 3,
+      "line_id": "N050",
+      "word": "stress",
+      "what": "Rates, Stress Tests & Back-Testing: Stress Tests"
+    },
+    {
+      "t": 994.666,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "reasonability",
+      "what": "Rates, Stress Tests & Back-Testing: Price Check (sub2At)"
+    },
+    {
+      "t": 1001.626,
+      "band": 3,
+      "line_id": "N051",
+      "word": "back-tested",
+      "what": "Rates, Stress Tests & Back-Testing: VaR + Stress"
+    },
+    {
+      "t": 1013.006,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Now",
+      "what": "Scene: Daily Risk Reports · 5 Qualities"
+    },
+    {
+      "t": 1019.966,
+      "band": 3,
+      "line_id": "N052",
+      "word": "What",
+      "what": "Daily Risk Reports · 5 Qualities: foot"
+    },
+    {
+      "t": 1029.326,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Timely,",
+      "what": "Daily Risk Reports · 5 Qualities: 1. Timely"
+    },
+    {
+      "t": 1030.606,
+      "band": 3,
+      "line_id": "N053",
+      "word": "accurate,",
+      "what": "Daily Risk Reports · 5 Qualities: 2. Accurate"
+    },
+    {
+      "t": 1033.266,
+      "band": 3,
+      "line_id": "N053",
+      "word": "concentrations,",
+      "what": "Daily Risk Reports · 5 Qualities: 3. Concentrations"
+    },
+    {
+      "t": 1035.326,
+      "band": 3,
+      "line_id": "N053",
+      "word": "commentary,",
+      "what": "Daily Risk Reports · 5 Qualities: 4. Commentary"
+    },
+    {
+      "t": 1036.506,
+      "band": 3,
+      "line_id": "N053",
+      "word": "concise.",
+      "what": "Daily Risk Reports · 5 Qualities: 5. Concise"
+    },
+    {
+      "t": 1037.926,
+      "band": 3,
+      "line_id": "N053",
+      "word": "flawless",
+      "what": "Daily Risk Reports · 5 Qualities: foot update"
+    },
+    {
+      "t": 1042.946,
+      "band": 3,
+      "line_id": "N053",
+      "word": "trap:",
+      "what": "Daily Risk Reports · 5 Qualities: 2025: Unranked"
+    },
+    {
+      "t": 1053.166,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Quick",
+      "what": "Scene: Quick Check · Model Validation"
+    },
+    {
+      "t": 1061.406,
+      "band": 3,
+      "line_id": "N054",
+      "word": "tested",
+      "what": "Quick Check · Model Validation: Yes — coder knows it"
+    },
+    {
+      "t": 1063.286,
+      "band": 3,
+      "line_id": "N054",
+      "word": "enough?",
+      "what": "Quick Check · Model Validation: No — must be independent"
+    },
+    {
+      "t": 1068.166,
+      "band": 3,
+      "line_id": "N055",
+      "word": "No,",
+      "what": "Quick Check · Model Validation (revealAt)"
+    },
+    {
+      "t": 1078.0,
+      "band": 3,
+      "line_id": "N055",
+      "word": "sensitivity",
+      "what": "Core Desk Controls"
+    },
+    {
+      "t": 1087.4,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Stress",
+      "what": "Quarterly stress tests"
+    },
+    {
+      "t": 1098.946,
+      "band": 3,
+      "line_id": "N056",
+      "word": "That",
+      "what": "Scene: Two Liquidity Risks"
+    },
+    {
+      "t": 1104.046,
+      "band": 3,
+      "line_id": "N056",
+      "word": "invisible",
+      "what": "Two Liquidity Risks: foot"
+    },
+    {
+      "t": 1110.666,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Imagine",
+      "what": "Two Liquidity Risks: Cannot Exit"
+    },
+    {
+      "t": 1115.906,
+      "band": 3,
+      "line_id": "N057",
+      "word": "screen",
+      "what": "Two Liquidity Risks: Cannot Exit (sub2At)"
+    },
+    {
+      "t": 1122.186,
+      "band": 3,
+      "line_id": "N057",
+      "word": "called?",
+      "what": "Two Liquidity Risks: foot update"
+    },
+    {
+      "t": 1127.086,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Market",
+      "what": "Two Liquidity Risks: Cannot Exit (big2At)"
+    },
+    {
+      "t": 1131.526,
+      "band": 3,
+      "line_id": "N058",
+      "word": "offset",
+      "what": "Two Liquidity Risks (heading2At)"
+    },
+    {
+      "t": 1139.726,
+      "band": 3,
+      "line_id": "N059",
+      "word": "funding",
+      "what": "Two Liquidity Risks: No Cash"
+    },
+    {
+      "t": 1147.5,
+      "band": 3,
+      "line_id": "N059",
+      "word": "hurting",
+      "what": "Funding Liquidity Risk"
+    },
+    {
+      "t": 1157.286,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Market",
+      "what": "Scene: Market Liquidity · Two Shapes"
+    },
+    {
+      "t": 1161.466,
+      "band": 3,
+      "line_id": "N060",
+      "word": "odd,",
+      "what": "Market Liquidity · Two Shapes: Asset-Specific"
+    },
+    {
+      "t": 1170.306,
+      "band": 3,
+      "line_id": "N060",
+      "word": "entire",
+      "what": "Market Liquidity · Two Shapes: Market-Wide"
+    },
+    {
+      "t": 1179.546,
+      "band": 3,
+      "line_id": "N061",
+      "word": "thinly",
+      "what": "Market Liquidity · Two Shapes: Defence"
+    },
+    {
+      "t": 1187.986,
+      "band": 3,
+      "line_id": "N061",
+      "word": "VaR",
+      "what": "Market Liquidity · Two Shapes: foot"
+    },
+    {
+      "t": 1196.0,
+      "band": 3,
+      "line_id": "N062",
+      "word": "large",
+      "what": "Limiting Trading-Liquidity Risk"
+    },
+    {
+      "t": 1205.006,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Test",
+      "what": "Scene: Exam Scenario · Sort by Cause"
+    },
+    {
+      "t": 1210.126,
+      "band": 3,
+      "line_id": "N063",
+      "word": "drop",
+      "what": "Exam Scenario · Sort by Cause: Market Risk"
+    },
+    {
+      "t": 1213.386,
+      "band": 3,
+      "line_id": "N063",
+      "word": "prices",
+      "what": "Exam Scenario · Sort by Cause: Credit / Liquidity"
+    },
+    {
+      "t": 1220.306,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Market",
+      "what": "Exam Scenario · Sort by Cause (revealAt)"
+    },
+    {
+      "t": 1222.886,
+      "band": 3,
+      "line_id": "N064",
+      "word": "June",
+      "what": "Exam Scenario · Sort by Cause (answer2At)"
+    },
+    {
+      "t": 1229.426,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "sort",
+      "what": "Exam Scenario · Sort by Cause (answer3At)"
+    },
+    {
+      "t": 1230.0,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "strictly",
+      "what": "Jun 2026 Case · Sort by Cause"
+    },
+    {
+      "t": 1242.166,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Now",
+      "what": "Scene: Mitigating Market Risk"
+    },
+    {
+      "t": 1245.626,
+      "band": 3,
+      "line_id": "N065",
+      "word": "factor",
+      "what": "Mitigating Market Risk: Rates"
+    },
+    {
+      "t": 1247.826,
+      "band": 3,
+      "line_id": "N065",
+      "word": "rates",
+      "what": "Mitigating Market Risk: Rates (body2At)"
+    },
+    {
+      "t": 1257.106,
+      "band": 3,
+      "line_id": "N065",
+      "word": "currency",
+      "what": "Mitigating Market Risk: FX"
+    },
+    {
+      "t": 1263.546,
+      "band": 3,
+      "line_id": "N065",
+      "word": "mechanics",
+      "what": "Mitigating Market Risk: FX (body2At)"
+    },
+    {
+      "t": 1273.606,
+      "band": 3,
+      "line_id": "N065a",
+      "word": "negatively",
+      "what": "Mitigating Market Risk: Broad"
+    },
+    {
+      "t": 1287.266,
+      "band": 3,
+      "line_id": "N066",
+      "word": "cost.",
+      "what": "Mitigating Market Risk: Costs"
+    },
+    {
+      "t": 1294.586,
+      "band": 3,
+      "line_id": "N066",
+      "word": "over-the-counter",
+      "what": "Mitigating Market Risk: Costs (body2At)"
+    },
+    {
+      "t": 1302.686,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Quick",
+      "what": "Scene: Quick Check · Liquidity Shapes"
+    },
+    {
+      "t": 1307.406,
+      "band": 3,
+      "line_id": "N067",
+      "word": "old",
+      "what": "Quick Check · Liquidity Shapes: Asset-Specific"
+    },
+    {
+      "t": 1310.866,
+      "band": 3,
+      "line_id": "N067",
+      "word": "entire",
+      "what": "Quick Check · Liquidity Shapes: Market-Wide"
+    },
+    {
+      "t": 1320.886,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Market-wide",
+      "what": "Quick Check · Liquidity Shapes (revealAt)"
+    },
+    {
+      "t": 1326.546,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Market",
+      "what": "Quick Check · Liquidity Shapes (answer2At)"
+    },
+    {
+      "t": 1329.5,
+      "band": 3,
+      "line_id": "N068",
+      "word": "funding",
+      "what": "Market vs Funding Liquidity"
+    },
+    {
+      "t": 1339.903,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Now",
+      "what": "Scene: Godavari Bank · Risk Report"
+    },
+    {
+      "t": 1346.963,
+      "band": 3,
+      "line_id": "N069",
+      "word": "read",
+      "what": "Godavari Bank · Risk Report (questionAt)"
+    },
+    {
+      "t": 1353.283,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Line",
+      "what": "Godavari Bank · Risk Report (heading2At)"
+    },
+    {
+      "t": 1354.463,
+      "band": 3,
+      "line_id": "N070",
+      "word": "forex",
+      "what": "Godavari Bank · Risk Report: subPrompt"
+    },
+    {
+      "t": 1363.603,
+      "band": 3,
+      "line_id": "N070",
+      "word": "wrong",
+      "what": "Godavari Bank · Risk Report: subPrompt update"
+    },
+    {
+      "t": 1369.923,
+      "band": 3,
+      "line_id": "N071",
+      "word": "The",
+      "what": "Godavari Bank · Risk Report (revealAt)"
+    },
+    {
+      "t": 1377.503,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Line",
+      "what": "Scene: Godavari Case · Line 2 (Oil)"
+    },
+    {
+      "t": 1386.043,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Which",
+      "what": "Godavari Case · Line 2 (Oil): subPrompt"
+    },
+    {
+      "t": 1392.983,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Market",
+      "what": "Godavari Case · Line 2 (Oil) (revealAt)"
+    },
+    {
+      "t": 1397.883,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Costlier",
+      "what": "Godavari Case · Line 2 (Oil) (answer2At)"
+    },
+    {
+      "t": 1406.543,
+      "band": 3,
+      "line_id": "N074",
+      "word": "How",
+      "what": "Scene: Godavari Case · Response"
+    },
+    {
+      "t": 1415.583,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Shorten",
+      "what": "Godavari Case · Response (revealAt)"
+    },
+    {
+      "t": 1428.923,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Line",
+      "what": "Scene: Godavari Case · Line 3"
+    },
+    {
+      "t": 1443.583,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Yes,",
+      "what": "Godavari Case · Line 3 (revealAt)"
+    },
+    {
+      "t": 1454.103,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Line",
+      "what": "Scene: Godavari Case · Line 4"
+    },
+    {
+      "t": 1462.783,
+      "band": 3,
+      "line_id": "N078",
+      "word": "worry",
+      "what": "Godavari Case · Line 4: subPrompt"
+    },
+    {
+      "t": 1467.903,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Asset-specific",
+      "what": "Godavari Case · Line 4 (revealAt)"
+    },
+    {
+      "t": 1481.383,
+      "band": 3,
+      "line_id": "N080",
+      "word": "June",
+      "what": "Godavari Case · Line 4 (answer2At)"
+    },
+    {
+      "t": 1483.127,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Eight",
+      "what": "Scene: Exam Round · Q1 of 8"
+    },
+    {
+      "t": 1489.023,
+      "band": 3,
+      "line_id": "N081",
+      "word": "sets",
+      "what": "Exam Round · Q1 of 8 (questionAt)"
+    },
+    {
+      "t": 1500.003,
+      "band": 3,
+      "line_id": "N082",
+      "word": "The",
+      "what": "Exam Round · Q1 of 8 (revealAt)"
+    },
+    {
+      "t": 1501.343,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q2 of 8"
+    },
+    {
+      "t": 1512.663,
+      "band": 3,
+      "line_id": "N083",
+      "word": "The",
+      "what": "Exam Round · Q2 of 8 (revealAt)"
+    },
+    {
+      "t": 1514.703,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q3 of 8"
+    },
+    {
+      "t": 1525.963,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Two,",
+      "what": "Exam Round · Q3 of 8 (revealAt)"
+    },
+    {
+      "t": 1528.863,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q4 of 8"
+    },
+    {
+      "t": 1539.963,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Top",
+      "what": "Exam Round · Q4 of 8 (revealAt)"
+    },
+    {
+      "t": 1540.583,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q5 of 8"
+    },
+    {
+      "t": 1553.658,
+      "band": 3,
+      "line_id": "N086",
+      "word": "The",
+      "what": "Exam Round · Q5 of 8 (revealAt)"
+    },
+    {
+      "t": 1556.983,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q6 of 8"
+    },
+    {
+      "t": 1569.283,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Funding",
+      "what": "Exam Round · Q6 of 8 (revealAt)"
+    },
+    {
+      "t": 1574.383,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q7 of 8"
+    },
+    {
+      "t": 1583.923,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Quarterly,",
+      "what": "Exam Round · Q7 of 8 (revealAt)"
+    },
+    {
+      "t": 1588.043,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Question",
+      "what": "Scene: Exam Round · Q8 of 8"
+    },
+    {
+      "t": 1598.743,
+      "band": 3,
+      "line_id": "N089",
+      "word": "FEDAI",
+      "what": "Exam Round · Q8 of 8 (revealAt)"
+    },
+    {
+      "t": 1604.443,
+      "band": 3,
+      "line_id": "N089",
+      "word": "revisit",
+      "what": "Exam Round · Q8 of 8 (answer2At)"
+    },
+    {
+      "t": 1615.943,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Four",
+      "what": "Scene: Full Class · Market Risk Map"
+    },
+    {
+      "t": 1620.403,
+      "band": 3,
+      "line_id": "N090",
+      "word": "First",
+      "what": "Full Class · Market Risk Map: Factors"
+    },
+    {
+      "t": 1632.098,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Rates,",
+      "what": "Full Class · Market Risk Map: Factors (body2At)"
+    },
+    {
+      "t": 1636.023,
+      "band": 3,
+      "line_id": "N091",
+      "word": "downgrades",
+      "what": "Full Class · Market Risk Map: Factors (body3At)"
+    },
+    {
+      "t": 1643.183,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Second",
+      "what": "Full Class · Market Risk Map: 3 Rooms"
+    },
+    {
+      "t": 1651.523,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Board,",
+      "what": "Full Class · Market Risk Map: 3 Rooms (body2At)"
+    },
+    {
+      "t": 1664.823,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Third:",
+      "what": "Full Class · Market Risk Map: Controls"
+    },
+    {
+      "t": 1672.103,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Daily",
+      "what": "Full Class · Market Risk Map: Controls (body2At)"
+    },
+    {
+      "t": 1674.5,
+      "band": 3,
+      "line_id": "N093",
+      "word": "stop-losses,",
+      "what": "Recap · Desk Controls"
+    },
+    {
+      "t": 1686.2,
+      "band": 3,
+      "line_id": "N093",
+      "word": "And",
+      "what": "Two kinds of liquidity risk"
+    },
+    {
+      "t": 1696.5,
+      "band": 3,
+      "line_id": "N094",
+      "word": "while",
+      "what": "Recap · Two Liquidity Risks"
+    },
+    {
+      "t": 1707.0,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Walk",
+      "what": "Walk the floor once more"
+    },
+    {
+      "t": 1709.6,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Now",
+      "what": "Every role & limit clear"
+    },
+    {
+      "t": 1720.603,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Until",
+      "what": "Scene: Until Next Class"
+    },
+    {
+      "t": 1722.943,
+      "band": 3,
+      "line_id": "N096",
+      "word": "trading",
+      "what": "Until Next Class (title2At)"
+    },
+    {
+      "t": 1726.823,
+      "band": 3,
+      "line_id": "N096",
+      "word": "square-root-of-time",
+      "what": "Until Next Class (body2At)"
+    },
+    {
+      "t": 1731.823,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Next",
+      "what": "Scene: Next Class · VaR Engine"
+    },
+    {
+      "t": 1742.683,
+      "band": 3,
+      "line_id": "N098",
+      "word": "So",
+      "what": "Scene: OfficerOS"
+    },
+    {
+      "t": 1748.263,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Next",
+      "what": "OfficerOS (sub2At)"
+    }
+  ]
+}
