@@ -1,0 +1,26 @@
+{
+  "bundle": "stage_work/kit/video/stage/B04b",
+  "lesson_id": "B04b",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 407,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1536,
+        "beats_checked": 0,
+        "sentences_checked": 212
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
