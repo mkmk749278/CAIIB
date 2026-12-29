@@ -1,0 +1,1115 @@
+{
+  "lesson": "D06",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "note": "South Bank treasury floor"
+    },
+    {
+      "t": 8.5,
+      "line_id": "N001",
+      "note": "RBI MPC raised repo +50 bps -> 6%"
+    },
+    {
+      "t": 13.72,
+      "line_id": "N001",
+      "note": "Two urgent questions"
+    },
+    {
+      "t": 21.12,
+      "line_id": "N002",
+      "note": "RSA ₹3,200 cr · RSL ₹4,000 cr · Δr = -1%"
+    },
+    {
+      "t": 29.72,
+      "line_id": "N002",
+      "note": "What is the repricing gap?"
+    },
+    {
+      "t": 42.4,
+      "line_id": "N003",
+      "note": "Gap = -₹800 cr"
+    },
+    {
+      "t": 46.96,
+      "line_id": "N003",
+      "note": "More liabilities reprice"
+    },
+    {
+      "t": 50.82,
+      "line_id": "N004",
+      "note": "ΔNII = Gap × Δr"
+    },
+    {
+      "t": 56.3,
+      "line_id": "N004",
+      "note": "(-800) × (-1%) = +₹8 cr"
+    },
+    {
+      "t": 58.18,
+      "line_id": "N004",
+      "note": "Negative gap gains when rates fall"
+    },
+    {
+      "t": 66.42,
+      "line_id": "N005",
+      "note": "Price direction & which falls more?"
+    },
+    {
+      "t": 73.76,
+      "line_id": "N006",
+      "note": "Price falls; longer duration falls more"
+    },
+    {
+      "t": 78.22,
+      "line_id": "N006",
+      "note": "Whole bank sits on see-saw"
+    },
+    {
+      "t": 88.52,
+      "line_id": "N007",
+      "note": "Q1: Impact on net worth"
+    },
+    {
+      "t": 96.54,
+      "line_id": "N008",
+      "note": "Q2: When do loan rates rise?"
+    },
+    {
+      "t": 101.1,
+      "line_id": "N010",
+      "note": "Opt 1: Repo-linked home loan"
+    },
+    {
+      "t": 103.28,
+      "line_id": "N010",
+      "note": "Opt 2: 1-yr MCLR term loan"
+    },
+    {
+      "t": 111.64,
+      "line_id": "N010",
+      "note": "Whose rate moves first?"
+    },
+    {
+      "t": 117.58,
+      "line_id": "N011",
+      "note": "Solved in Chapter 4"
+    },
+    {
+      "t": 128.6,
+      "line_id": "N012",
+      "note": "Repricing gap = Earnings / NII view"
+    },
+    {
+      "t": 130.74,
+      "line_id": "N013",
+      "note": "Economic value view"
+    },
+    {
+      "t": 138.06,
+      "line_id": "N013",
+      "note": "Duration Gap Analysis"
+    },
+    {
+      "t": 141.86,
+      "line_id": "N014",
+      "note": "Both repricing & duration gap"
+    },
+    {
+      "t": 149.72,
+      "line_id": "N014a",
+      "note": ">= 5% currency separate run"
+    },
+    {
+      "t": 155.88,
+      "line_id": "N015",
+      "note": "MVE sensitivity method?"
+    },
+    {
+      "t": 162.22,
+      "line_id": "N015",
+      "note": "Duration gap analysis"
+    },
+    {
+      "t": 165.44,
+      "line_id": "N016",
+      "note": "Exam swaps NII vs MVE"
+    },
+    {
+      "t": 167.04,
+      "line_id": "N016",
+      "note": "NII = Repricing; MVE = Duration"
+    },
+    {
+      "t": 176.98,
+      "line_id": "N017",
+      "note": "% value change per 1% rate move"
+    },
+    {
+      "t": 186.38,
+      "line_id": "N018",
+      "note": "MD 4 loses ~4%"
+    },
+    {
+      "t": 194.7,
+      "line_id": "N019",
+      "note": "MD = Macaulay / (1 + y)"
+    },
+    {
+      "t": 209.0,
+      "line_id": "N020",
+      "note": "Assets: MDA"
+    },
+    {
+      "t": 215.22,
+      "line_id": "N021",
+      "note": "Liabilities: MDL"
+    },
+    {
+      "t": 220.62,
+      "line_id": "N021",
+      "note": "Off-BS items join their side"
+    },
+    {
+      "t": 229.46,
+      "line_id": "N022",
+      "note": "Simply MDA - MDL?"
+    },
+    {
+      "t": 235.5,
+      "line_id": "N023",
+      "note": "Not quite"
+    },
+    {
+      "t": 237.8,
+      "line_id": "N023",
+      "note": "Liabilities smaller than assets"
+    },
+    {
+      "t": 243.46,
+      "line_id": "N023",
+      "note": "Weighted by RSL / RSA"
+    },
+    {
+      "t": 243.46,
+      "line_id": "N023",
+      "note": "Weight MDL by RSL / RSA"
+    },
+    {
+      "t": 247.12,
+      "line_id": "N024",
+      "note": "DG = MDA - (RSL/RSA) × MDL"
+    },
+    {
+      "t": 256.24,
+      "line_id": "N024",
+      "note": "RBI calls it MDG"
+    },
+    {
+      "t": 259.6,
+      "line_id": "N025",
+      "note": "RSA ₹10,000 (3.20y) · RSL ₹9,000 (1.50y)"
+    },
+    {
+      "t": 269.36,
+      "line_id": "N026",
+      "note": "9,000/10,000 = 0.90"
+    },
+    {
+      "t": 273.42,
+      "line_id": "N026",
+      "note": "× 1.50 = 1.35"
+    },
+    {
+      "t": 280.242,
+      "line_id": "N027",
+      "note": "3.20 - 1.35 = 1.85 yrs"
+    },
+    {
+      "t": 282.5,
+      "line_id": "N027",
+      "note": "South Bank's DG"
+    },
+    {
+      "t": 284.74,
+      "line_id": "N028",
+      "note": "Skip weight -> 1.70"
+    },
+    {
+      "t": 287.98,
+      "line_id": "N028",
+      "note": "Distractor option"
+    },
+    {
+      "t": 292.86,
+      "line_id": "N029",
+      "note": "Weight = Total Liab / Total Assets"
+    },
+    {
+      "t": 296.5,
+      "line_id": "N029",
+      "note": "TL / TA same method"
+    },
+    {
+      "t": 301.66,
+      "line_id": "N030",
+      "note": "TA ₹1,500 · TL ₹1,350"
+    },
+    {
+      "t": 310.58,
+      "line_id": "N031",
+      "note": "1350/1500 = 0.90"
+    },
+    {
+      "t": 313.06,
+      "line_id": "N031",
+      "note": "× 1.5 = 1.35"
+    },
+    {
+      "t": 318.937,
+      "line_id": "N031",
+      "note": "DG = 2.0 - 1.35 = 0.65 yrs"
+    },
+    {
+      "t": 324.5,
+      "line_id": "N032",
+      "note": "June 2026 key used TL / TA"
+    },
+    {
+      "t": 337.24,
+      "line_id": "N033",
+      "note": "RSA ₹8,000 (2.80y) · RSL ₹7,200 (1.20y)"
+    },
+    {
+      "t": 346.6,
+      "line_id": "N033",
+      "note": "What is the duration gap?"
+    },
+    {
+      "t": 362.94,
+      "line_id": "N034",
+      "note": "DG = 1.72 years"
+    },
+    {
+      "t": 366.96,
+      "line_id": "N034",
+      "note": "7,200/8,000 = 0.90 × 1.20 = 1.08"
+    },
+    {
+      "t": 380.88,
+      "line_id": "N035",
+      "note": "Net worth rises or falls?"
+    },
+    {
+      "t": 387.6,
+      "line_id": "N036",
+      "note": "It falls"
+    },
+    {
+      "t": 388.92,
+      "line_id": "N036",
+      "note": "Long assets lose more"
+    },
+    {
+      "t": 396.8,
+      "line_id": "N037",
+      "note": "ΔEquity = -DG × RSA × Δr"
+    },
+    {
+      "t": 404.86,
+      "line_id": "N038",
+      "note": "Equity = net worth"
+    },
+    {
+      "t": 407.52,
+      "line_id": "N038",
+      "note": "Rate change as %"
+    },
+    {
+      "t": 413.64,
+      "line_id": "N039",
+      "note": "Try +200 bps shock"
+    },
+    {
+      "t": 417.062,
+      "line_id": "N039",
+      "note": "1.85 × 10,000 × 2% = 370"
+    },
+    {
+      "t": 422.7,
+      "line_id": "N040",
+      "note": "-₹370 cr"
+    },
+    {
+      "t": 430.1,
+      "line_id": "N040",
+      "note": "370 / 1,000 = -37% of net worth"
+    },
+    {
+      "t": 436.52,
+      "line_id": "N041",
+      "note": "MDOE = DG × Leverage (RSA / Equity)"
+    },
+    {
+      "t": 446.98,
+      "line_id": "N042",
+      "note": "Leverage = 10; MDOE = 18.5"
+    },
+    {
+      "t": 453.04,
+      "line_id": "N042",
+      "note": "18.5 × 2% = -37%"
+    },
+    {
+      "t": 456.18,
+      "line_id": "N043",
+      "note": "% = -MDOE × Δr"
+    },
+    {
+      "t": 460.52,
+      "line_id": "N043",
+      "note": "₹ = % × NW"
+    },
+    {
+      "t": 465.22,
+      "line_id": "N044",
+      "note": "MDE = DG × Leverage"
+    },
+    {
+      "t": 469.66,
+      "line_id": "N044",
+      "note": "Leverage = TA / Equity"
+    },
+    {
+      "t": 476.74,
+      "line_id": "N045",
+      "note": "MDE 9.45, +150 bps"
+    },
+    {
+      "t": 484.24,
+      "line_id": "N045",
+      "note": "9.45 × 1.5% = 14.18% down"
+    },
+    {
+      "t": 495.12,
+      "line_id": "N046",
+      "note": "150 bps = 1.5%, never 15%"
+    },
+    {
+      "t": 496.78,
+      "line_id": "N046",
+      "note": "Rate fall lifts NW"
+    },
+    {
+      "t": 507.42,
+      "line_id": "N047",
+      "note": "Full chain = 5-mark case"
+    },
+    {
+      "t": 512.06,
+      "line_id": "N048",
+      "note": "Hit this year's P&L?"
+    },
+    {
+      "t": 516.74,
+      "line_id": "N049",
+      "note": "No"
+    },
+    {
+      "t": 519.0,
+      "line_id": "N049",
+      "note": "Held at cost, not MTM"
+    },
+    {
+      "t": 525.4,
+      "line_id": "N049",
+      "note": "Economic value, not accounting loss"
+    },
+    {
+      "t": 535.1,
+      "line_id": "N050",
+      "note": "Outlier: > 20% NW at 200 bps"
+    },
+    {
+      "t": 538.22,
+      "line_id": "N051",
+      "note": "Book values allowed"
+    },
+    {
+      "t": 545.14,
+      "line_id": "N051",
+      "note": "Bucket midpoint proxy"
+    },
+    {
+      "t": 550.68,
+      "line_id": "N052",
+      "note": "Small parallel moves only"
+    },
+    {
+      "t": 554.62,
+      "line_id": "N052",
+      "note": "Misses big shocks & prepays"
+    },
+    {
+      "t": 562.68,
+      "line_id": "N053",
+      "note": "Rates fall -> net worth?"
+    },
+    {
+      "t": 568.48,
+      "line_id": "N054",
+      "note": "It rises"
+    },
+    {
+      "t": 569.96,
+      "line_id": "N054",
+      "note": "Assets climb more"
+    },
+    {
+      "t": 577.9,
+      "line_id": "N055",
+      "note": "Reference rate sets speed"
+    },
+    {
+      "t": 584.28,
+      "line_id": "N056",
+      "note": "Benchmark + spread"
+    },
+    {
+      "t": 587.7,
+      "line_id": "N056",
+      "note": "No loan priced below benchmark"
+    },
+    {
+      "t": 591.3,
+      "line_id": "N057",
+      "note": "BPLR: up to Jun 2010"
+    },
+    {
+      "t": 597.2,
+      "line_id": "N057",
+      "note": "Only old loans left"
+    },
+    {
+      "t": 599.44,
+      "line_id": "N058",
+      "note": "Base Rate: Jul 2010 - Mar 2016"
+    },
+    {
+      "t": 606.66,
+      "line_id": "N058",
+      "note": "Quarterly review"
+    },
+    {
+      "t": 607.86,
+      "line_id": "N059",
+      "note": "MCLR: from Apr 2016"
+    },
+    {
+      "t": 615.46,
+      "line_id": "N060",
+      "note": "EBLR: from Oct 2019"
+    },
+    {
+      "t": 627.36,
+      "line_id": "N061",
+      "note": "Which benchmark priced it?"
+    },
+    {
+      "t": 632.9,
+      "line_id": "N061a",
+      "note": "Base Rate"
+    },
+    {
+      "t": 641.76,
+      "line_id": "N062",
+      "note": "1. Marginal cost of funds"
+    },
+    {
+      "t": 652.9,
+      "line_id": "N063",
+      "note": "92% debt + 8% RoNW"
+    },
+    {
+      "t": 658.6,
+      "line_id": "N064",
+      "note": "8% = 5.5% CET1 + 2.5% CCB"
+    },
+    {
+      "t": 666.18,
+      "line_id": "N065",
+      "note": "2. Negative carry on CRR"
+    },
+    {
+      "t": 680.801,
+      "line_id": "N066",
+      "note": "3. Op costs"
+    },
+    {
+      "t": 684.921,
+      "line_id": "N066",
+      "note": "4. Tenor premium"
+    },
+    {
+      "t": 692.941,
+      "line_id": "N067",
+      "note": "Monthly, 5 tenors"
+    },
+    {
+      "t": 700.261,
+      "line_id": "N068",
+      "note": "Spread >= 0"
+    },
+    {
+      "t": 705.961,
+      "line_id": "N069",
+      "note": "Rises only on downgrade"
+    },
+    {
+      "t": 713.061,
+      "line_id": "N069",
+      "note": "Market moves no reason"
+    },
+    {
+      "t": 715.141,
+      "line_id": "N070",
+      "note": "Reset <= 1 yr"
+    },
+    {
+      "t": 720.801,
+      "line_id": "N070",
+      "note": "Holds until next reset"
+    },
+    {
+      "t": 724.241,
+      "line_id": "N071",
+      "note": "Wraps up MCLR"
+    },
+    {
+      "t": 731.681,
+      "line_id": "N071",
+      "note": "Led to EBLR"
+    },
+    {
+      "t": 735.741,
+      "line_id": "N072",
+      "note": "Retail & MSE Oct 2019; Medium Apr 2020"
+    },
+    {
+      "t": 748.721,
+      "line_id": "N073",
+      "note": "4 benchmarks: Repo, 3m/6m T-Bill, FBIL"
+    },
+    {
+      "t": 757.861,
+      "line_id": "N074",
+      "note": "1 benchmark/cat; reset >= once in 3m"
+    },
+    {
+      "t": 764.001,
+      "line_id": "N074",
+      "note": "Not daily, not yearly"
+    },
+    {
+      "t": 765.841,
+      "line_id": "N075",
+      "note": "Credit risk on big change"
+    },
+    {
+      "t": 771.061,
+      "line_id": "N075",
+      "note": "Other parts every 3 yrs"
+    },
+    {
+      "t": 777.101,
+      "line_id": "N076",
+      "note": "Oct 2025: early cut allowed"
+    },
+    {
+      "t": 784.341,
+      "line_id": "N077",
+      "note": "Exempt: own deposits, staff, fixed > 3y"
+    },
+    {
+      "t": 793.181,
+      "line_id": "N078",
+      "note": "Borrower picks higher EMI, tenor, both, prepay"
+    },
+    {
+      "t": 799.942,
+      "line_id": "N078a",
+      "note": "Fixed-rate switch optional from Oct 2025"
+    },
+    {
+      "t": 804.861,
+      "line_id": "N079",
+      "note": "Old borrowers may switch to EBLR"
+    },
+    {
+      "t": 813.581,
+      "line_id": "N079a",
+      "note": "Aug 2026 RBI proposal"
+    },
+    {
+      "t": 816.761,
+      "line_id": "N079a",
+      "note": "Draft only; current rules stand"
+    },
+    {
+      "t": 821.741,
+      "line_id": "N080",
+      "note": "Repo + 2.65% spread, quarterly reset"
+    },
+    {
+      "t": 831.041,
+      "line_id": "N081",
+      "note": "Was 5.50 + 2.65 = 8.15%"
+    },
+    {
+      "t": 833.681,
+      "line_id": "N081",
+      "note": "Now 6.00 + 2.65 = 8.65% within 3m"
+    },
+    {
+      "t": 843.841,
+      "line_id": "N082",
+      "note": "Borrowings 6.20% · RoNW 12% · CRR 3%"
+    },
+    {
+      "t": 852.421,
+      "line_id": "N083",
+      "note": "6.2 × 92% = 5.704%"
+    },
+    {
+      "t": 854.767,
+      "line_id": "N083",
+      "note": "12 × 8% = 0.96"
+    },
+    {
+      "t": 859.341,
+      "line_id": "N083",
+      "note": "MCF = 6.664%"
+    },
+    {
+      "t": 872.646,
+      "line_id": "N084",
+      "note": "CRR neg carry = 0.21%"
+    },
+    {
+      "t": 873.761,
+      "line_id": "N085",
+      "note": "Add 0.55 Op + 0.30 Tenor"
+    },
+    {
+      "t": 881.001,
+      "line_id": "N085",
+      "note": "1-yr MCLR = 7.72%"
+    },
+    {
+      "t": 890.275,
+      "line_id": "N086",
+      "note": "Nellore Mills: 7.72 + 1.28 = 9% till Apr"
+    },
+    {
+      "t": 895.521,
+      "line_id": "N087",
+      "note": "Stays at 9% until April"
+    },
+    {
+      "t": 902.241,
+      "line_id": "N088",
+      "note": "Repo-linked moves within 3 months"
+    },
+    {
+      "t": 909.701,
+      "line_id": "N089",
+      "note": "No middle figures given"
+    },
+    {
+      "t": 914.681,
+      "line_id": "N089a",
+      "note": "TA ₹2,500 · TL ₹2,250"
+    },
+    {
+      "t": 920.501,
+      "line_id": "N089a",
+      "note": "MDA 3.40y · MDL 1.60y · +150 bps"
+    },
+    {
+      "t": 928.321,
+      "line_id": "N089b",
+      "note": "Find equity & liability weight"
+    },
+    {
+      "t": 929.561,
+      "line_id": "N089b",
+      "note": "Equity & Weight = ?"
+    },
+    {
+      "t": 940.021,
+      "line_id": "N089c",
+      "note": "Equity = ₹250 cr"
+    },
+    {
+      "t": 946.617,
+      "line_id": "N089c",
+      "note": "Weight = 0.90"
+    },
+    {
+      "t": 946.961,
+      "line_id": "N089d",
+      "note": "Find Duration Gap"
+    },
+    {
+      "t": 950.261,
+      "line_id": "N089d",
+      "note": "DG = ?"
+    },
+    {
+      "t": 961.694,
+      "line_id": "N089e",
+      "note": "0.90 × 1.60 = 1.44"
+    },
+    {
+      "t": 966.249,
+      "line_id": "N089e",
+      "note": "DG = 1.96 yrs"
+    },
+    {
+      "t": 969.921,
+      "line_id": "N089e",
+      "note": "1.80 = skipped weight"
+    },
+    {
+      "t": 971.041,
+      "line_id": "N089f",
+      "note": "Find Leverage & MDE"
+    },
+    {
+      "t": 972.921,
+      "line_id": "N089f",
+      "note": "Leverage & MDE = ?"
+    },
+    {
+      "t": 982.241,
+      "line_id": "N089g",
+      "note": "Leverage = 10"
+    },
+    {
+      "t": 985.801,
+      "line_id": "N089g",
+      "note": "MDE = 19.6"
+    },
+    {
+      "t": 987.741,
+      "line_id": "N089h",
+      "note": "Find % change in equity"
+    },
+    {
+      "t": 990.241,
+      "line_id": "N089h",
+      "note": "% change in equity = ?"
+    },
+    {
+      "t": 998.654,
+      "line_id": "N089i",
+      "note": "19.6 × 1.5 = 29.4%"
+    },
+    {
+      "t": 1003.381,
+      "line_id": "N089i",
+      "note": "-29.4% fall"
+    },
+    {
+      "t": 1005.901,
+      "line_id": "N089j",
+      "note": "Find ₹ fall & cross-check"
+    },
+    {
+      "t": 1010.821,
+      "line_id": "N089j",
+      "note": "₹ fall in equity = ?"
+    },
+    {
+      "t": 1022.721,
+      "line_id": "N089k",
+      "note": "-₹73.5 cr"
+    },
+    {
+      "t": 1025.101,
+      "line_id": "N089k",
+      "note": "Check: 1.96 × 2,500 × 1.5% = 73.5"
+    },
+    {
+      "t": 1039.301,
+      "line_id": "N089l",
+      "note": "19.6 × 2% = 39.2% > 20% outlier"
+    },
+    {
+      "t": 1046.041,
+      "line_id": "N089l",
+      "note": "Economic drop, not booked loss"
+    },
+    {
+      "t": 1046.661,
+      "line_id": "N090",
+      "note": "7 exam questions next"
+    },
+    {
+      "t": 1058.581,
+      "line_id": "N091",
+      "note": "1: Economic value"
+    },
+    {
+      "t": 1061.141,
+      "line_id": "N091",
+      "note": "2: Weights MDL"
+    },
+    {
+      "t": 1064.341,
+      "line_id": "N091",
+      "note": "3: Big shocks/prepays"
+    },
+    {
+      "t": 1068.801,
+      "line_id": "N091",
+      "note": "4: +Gap: NW falls"
+    },
+    {
+      "t": 1073.101,
+      "line_id": "N091",
+      "note": "Which one is NOT true?"
+    },
+    {
+      "t": 1081.261,
+      "line_id": "N092",
+      "note": "Statement 3"
+    },
+    {
+      "t": 1082.621,
+      "line_id": "N092",
+      "note": "Small parallel moves only"
+    },
+    {
+      "t": 1091.601,
+      "line_id": "N093",
+      "note": "TA ₹4,000 · TL ₹3,600 · 2.50y / 1.20y"
+    },
+    {
+      "t": 1101.461,
+      "line_id": "N093",
+      "note": "Duration gap = ?"
+    },
+    {
+      "t": 1115.894,
+      "line_id": "N094",
+      "note": "DG = 1.42 yrs"
+    },
+    {
+      "t": 1120.45,
+      "line_id": "N094",
+      "note": "0.90 × 1.20 = 1.08 -> 2.50 - 1.08"
+    },
+    {
+      "t": 1129.661,
+      "line_id": "N095",
+      "note": "MDE 8.40 · +125 bps"
+    },
+    {
+      "t": 1134.801,
+      "line_id": "N095",
+      "note": "% fall in equity = ?"
+    },
+    {
+      "t": 1147.481,
+      "line_id": "N096",
+      "note": "10.5% fall"
+    },
+    {
+      "t": 1151.777,
+      "line_id": "N096",
+      "note": "8.40 × 1.25% = 10.5%"
+    },
+    {
+      "t": 1159.741,
+      "line_id": "N097",
+      "note": "TA ₹1,600 · TL ₹1,400 · DG 1.50"
+    },
+    {
+      "t": 1166.381,
+      "line_id": "N097",
+      "note": "Rates fall 100 bps"
+    },
+    {
+      "t": 1168.761,
+      "line_id": "N097",
+      "note": "Rupee change in equity = ?"
+    },
+    {
+      "t": 1183.101,
+      "line_id": "N098",
+      "note": "+₹24 cr"
+    },
+    {
+      "t": 1186.341,
+      "line_id": "N098",
+      "note": "Eq 200 · Lev 8 · MDE 12 -> +12%"
+    },
+    {
+      "t": 1196.501,
+      "line_id": "N099",
+      "note": "1: MCLR has 4 parts incl. CRR"
+    },
+    {
+      "t": 1201.961,
+      "line_id": "N099",
+      "note": "2: EBLR resets <= 3 months"
+    },
+    {
+      "t": 1207.261,
+      "line_id": "N099",
+      "note": "3: Never cut EBLR spread early"
+    },
+    {
+      "t": 1211.201,
+      "line_id": "N099",
+      "note": "Which are correct?"
+    },
+    {
+      "t": 1218.781,
+      "line_id": "N100",
+      "note": "1 and 2 are correct"
+    },
+    {
+      "t": 1226.581,
+      "line_id": "N101",
+      "note": "Must use external benchmark?"
+    },
+    {
+      "t": 1229.881,
+      "line_id": "N101",
+      "note": "Opt 1: 5-yr fixed loan"
+    },
+    {
+      "t": 1233.501,
+      "line_id": "N101",
+      "note": "Opt 2: Loan against deposit"
+    },
+    {
+      "t": 1235.861,
+      "line_id": "N101",
+      "note": "Opt 3: Floating medium enterprise"
+    },
+    {
+      "t": 1238.121,
+      "line_id": "N101",
+      "note": "Opt 4: Staff loan"
+    },
+    {
+      "t": 1245.221,
+      "line_id": "N102",
+      "note": "Floating medium enterprise (Apr 2020)"
+    },
+    {
+      "t": 1250.641,
+      "line_id": "N102",
+      "note": "Other three exempt"
+    },
+    {
+      "t": 1252.581,
+      "line_id": "N103",
+      "note": "NOT mandatory MCLR tenor?"
+    },
+    {
+      "t": 1256.581,
+      "line_id": "N103",
+      "note": "Opt 1: Overnight"
+    },
+    {
+      "t": 1257.301,
+      "line_id": "N103",
+      "note": "Opt 2: 3 months"
+    },
+    {
+      "t": 1258.221,
+      "line_id": "N103",
+      "note": "Opt 3: 1 year"
+    },
+    {
+      "t": 1259.241,
+      "line_id": "N103",
+      "note": "Opt 4: 3 years"
+    },
+    {
+      "t": 1265.661,
+      "line_id": "N104",
+      "note": "3 years"
+    },
+    {
+      "t": 1267.181,
+      "line_id": "N104",
+      "note": "5 required tenors"
+    },
+    {
+      "t": 1277.941,
+      "line_id": "N105",
+      "note": "Recall the 4 boxes"
+    },
+    {
+      "t": 1284.061,
+      "line_id": "N106",
+      "note": "Box 1: Duration Gap"
+    },
+    {
+      "t": 1287.381,
+      "line_id": "N106",
+      "note": "Box 2: Equity Change"
+    },
+    {
+      "t": 1289.361,
+      "line_id": "N106",
+      "note": "Box 3: MCLR"
+    },
+    {
+      "t": 1293.201,
+      "line_id": "N106",
+      "note": "Box 4: EBLR"
+    },
+    {
+      "t": 1295.721,
+      "line_id": "N106",
+      "note": "All 4 boxes"
+    },
+    {
+      "t": 1300.621,
+      "line_id": "N107",
+      "note": "RSA ₹5,000 (3y) · RSL ₹4,000 (1y)"
+    },
+    {
+      "t": 1308.861,
+      "line_id": "N107",
+      "note": "Find DG & ΔEquity at +1%"
+    },
+    {
+      "t": 1318.081,
+      "line_id": "N108",
+      "note": "Reshape or hedge?"
+    },
+    {
+      "t": 1327.481,
+      "line_id": "N109",
+      "note": "Two price tags"
+    },
+    {
+      "t": 1332.341,
+      "line_id": "N109",
+      "note": "OfficerOS end card"
+    },
+    {
+      "t": 1333.861,
+      "line_id": "N109",
+      "note": "See you in the next class"
+    }
+  ]
+}
