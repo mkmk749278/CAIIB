@@ -1,0 +1,240 @@
+{
+  "beats": [
+    {
+      "t": 0.2,
+      "line_id": "S01_hook",
+      "what": "RBI Raises Repo Rate"
+    },
+    {
+      "t": 25.95,
+      "line_id": "S02_hw_years",
+      "what": "Four Launch Years"
+    },
+    {
+      "t": 53.85,
+      "line_id": "S03_slr_recall",
+      "what": "SLR Share of NDTL Today?"
+    },
+    {
+      "t": 81.95,
+      "line_id": "S04_roadmap",
+      "what": "Tonight's Bond Class"
+    },
+    {
+      "t": 105.15,
+      "line_id": "S05_bond_basics",
+      "what": "What Is a Bond?"
+    },
+    {
+      "t": 122.41,
+      "line_id": "S06_centre_state",
+      "what": "Central vs State"
+    },
+    {
+      "t": 165.15,
+      "line_id": "S07_auctions_holiday",
+      "what": "e-Kuber & Holidays"
+    },
+    {
+      "t": 202.55,
+      "line_id": "S08_var_group1",
+      "what": "Core Bond Structures"
+    },
+    {
+      "t": 239.05,
+      "line_id": "S09_strips_deep",
+      "what": "Cutting & Reassembling G-Secs"
+    },
+    {
+      "t": 295.05,
+      "line_id": "S10_var_group2",
+      "what": "Special-Feature Bonds"
+    },
+    {
+      "t": 318.35,
+      "line_id": "S11_slr_demat",
+      "what": "SLR vs Non-SLR"
+    },
+    {
+      "t": 349.45,
+      "line_id": "S12_rbi_buckets",
+      "what": "Investment Categories"
+    },
+    {
+      "t": 378.35,
+      "line_id": "S13_q_ch1",
+      "what": "Bonds & SLR Rapid Check"
+    },
+    {
+      "t": 438.85,
+      "line_id": "S14_ch2_bridge",
+      "what": "Quick Bridge",
+      "hold_end": 449.18,
+      "answer": "HTM \u00b7 AFS \u00b7 FVTPL"
+    },
+    {
+      "t": 454.95,
+      "line_id": "S15_seesaw",
+      "what": "Present Value & The See-Saw"
+    },
+    {
+      "t": 510.45,
+      "line_id": "S16_sum1_annual",
+      "what": "3-Yr Bond \u00b7 FV \u20b91,000 \u00b7 8% \u00b7 YTM 9%"
+    },
+    {
+      "t": 553.45,
+      "line_id": "S17_sum2_semi",
+      "what": "2-Yr G-Sec \u00b7 \u20b9100 \u00b7 7% \u00b7 YTM 8%"
+    },
+    {
+      "t": 604.25,
+      "line_id": "S18_your_turn",
+      "what": "1-Yr \u00b7 FV \u20b9100 \u00b7 8% Semi-Annual \u00b7 YTM 10%"
+    },
+    {
+      "t": 647.85,
+      "line_id": "S19_q_ch2",
+      "what": "Price & Yield Check"
+    },
+    {
+      "t": 684.75,
+      "line_id": "S20_ch3_bridge",
+      "what": "Quick Bridge",
+      "hold_end": 697.144,
+      "answer": "YTM < Coupon (Lower)"
+    },
+    {
+      "t": 704.75,
+      "line_id": "S21_three_yields",
+      "what": "Coupon vs Current vs YTM"
+    },
+    {
+      "t": 737.25,
+      "line_id": "S22_ytm_annual",
+      "what": "4-Yr \u00b7 FV \u20b91,000 \u00b7 C \u20b984 \u00b7 Price \u20b9960"
+    },
+    {
+      "t": 768.11,
+      "line_id": "S23_ytm_semi",
+      "what": "3-Yr G-Sec \u00b7 \u20b9100 \u00b7 8% Half-Yearly \u00b7 P \u20b996"
+    },
+    {
+      "t": 826.65,
+      "line_id": "S24_interp",
+      "what": "Target \u20b996 \u00b7 Between 8% and 9%"
+    },
+    {
+      "t": 869.83,
+      "line_id": "S25_clean_dirty",
+      "what": "Clean Price + Accrued = Dirty Price"
+    },
+    {
+      "t": 905.25,
+      "line_id": "S26_dirty_sum",
+      "what": "\u20b95 Cr \u00b7 7.2% G-Sec \u00b7 Clean 101.40 \u00b7 70 Days"
+    },
+    {
+      "t": 952.75,
+      "line_id": "S27_spread_fbil",
+      "what": "Credit Spread, Floor & FBIL"
+    },
+    {
+      "t": 980.67,
+      "line_id": "S28_q_ch3",
+      "what": "Clean & Dirty Price Check"
+    },
+    {
+      "t": 1028.25,
+      "line_id": "S29_ch4_bridge",
+      "what": "Quick Bridge",
+      "hold_end": 1040.924,
+      "answer": "Credit Spread (Extra)"
+    },
+    {
+      "t": 1046.25,
+      "line_id": "S30_curves",
+      "what": "Three Shapes & Zero-Coupon Curve"
+    },
+    {
+      "t": 1077.65,
+      "line_id": "S31_risks",
+      "what": "G-Sec Risks vs Extra Risks"
+    },
+    {
+      "t": 1097.85,
+      "line_id": "S32_q_ch4",
+      "what": "Yield Curve & Risks Check"
+    },
+    {
+      "t": 1134.67,
+      "line_id": "S33_linked_12",
+      "what": "\u20b910 Cr \u00b7 8.10% G-Sec \u00b7 2 Yr \u00b7 Clean 98 \u00b7 40d"
+    },
+    {
+      "t": 1219.35,
+      "line_id": "S34_linked_34",
+      "what": "\u20b910 Cr \u00b7 8.10% G-Sec \u00b7 Clean 98 \u00b7 40 Days"
+    },
+    {
+      "t": 1270.85,
+      "line_id": "S35_pp_q1",
+      "what": "Which Is NOT Approved SLR?"
+    },
+    {
+      "t": 1299.25,
+      "line_id": "S36_pp_q2",
+      "what": "Current Yield (2 Decimals)",
+      "hold_end": 1326.654,
+      "answer": "6.67%"
+    },
+    {
+      "t": 1333.15,
+      "line_id": "S37_pp_q3",
+      "what": "Rates Fall Sharply",
+      "hold_end": 1346.934,
+      "answer": "BOTH RISE"
+    },
+    {
+      "t": 1354.05,
+      "line_id": "S38_pp_q4",
+      "what": "State G-Sec Auctions",
+      "hold_end": 1364.904,
+      "answer": "10% (SGS Cap)"
+    },
+    {
+      "t": 1369.85,
+      "line_id": "S39_pp_q5",
+      "what": "G-Sec Reconstitution",
+      "hold_end": 1377.714,
+      "answer": "Reassemble STRIPS"
+    },
+    {
+      "t": 1383.23,
+      "line_id": "S40_pp_q6",
+      "what": "Dirty Price per \u20b9100",
+      "hold_end": 1406.438,
+      "answer": "\u20b9104.00"
+    },
+    {
+      "t": 1415.65,
+      "line_id": "S41_meera_close",
+      "what": "Meera's Rate-Hike Afternoon"
+    },
+    {
+      "t": 1436.45,
+      "line_id": "S42_mindmap",
+      "what": "Bonds Map"
+    },
+    {
+      "t": 1453.65,
+      "line_id": "S43_remember_hw",
+      "what": "Dirty Price Practice Sum"
+    },
+    {
+      "t": 1468.25,
+      "line_id": "S44_end_safe",
+      "what": "S44_end_safe"
+    }
+  ]
+}
