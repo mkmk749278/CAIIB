@@ -1,0 +1,1161 @@
+{
+  "lesson": "C01",
+  "beats": [
+    {
+      "t": 0.6,
+      "note": "Call Market"
+    },
+    {
+      "t": 5.8,
+      "note": "Within Minutes"
+    },
+    {
+      "t": 11.94,
+      "note": "Three Separate Rooms -> One Desk"
+    },
+    {
+      "t": 18.5,
+      "note": "Why did banks knock down those walls?"
+    },
+    {
+      "t": 26.58,
+      "note": "Shock in one market spills into the other two"
+    },
+    {
+      "t": 31.0,
+      "note": "Warm-Up 1 \u00b7 HQLA Control"
+    },
+    {
+      "t": 31.5,
+      "note": "Which bank function controls High-Quality Liquid Assets?"
+    },
+    {
+      "t": 47.02,
+      "note": "Treasury\u2019s liquidity function (sell fast in stress)"
+    },
+    {
+      "t": 52.8,
+      "note": "Warm-Up 2 \u00b7 Forward Premium Driver"
+    },
+    {
+      "t": 63.5,
+      "note": "Interest-rate differential (not volatility)"
+    },
+    {
+      "t": 68.5,
+      "note": "Key for our 2 worked arbitrage sums today"
+    },
+    {
+      "t": 73.78,
+      "note": "Today\u2019s Roadmap \u00b7 Integrated Treasury"
+    },
+    {
+      "t": 79.0,
+      "note": "Globalisation \u00b7 Forex"
+    },
+    {
+      "t": 85.6,
+      "note": "Real Driver"
+    },
+    {
+      "t": 92.8,
+      "note": "Money + FX + Bonds = 1 unit"
+    },
+    {
+      "t": 102.74,
+      "note": "Four Treasury Markets"
+    },
+    {
+      "t": 103.0,
+      "note": "3 Core Markets"
+    },
+    {
+      "t": 108.0,
+      "note": "SLR + corporate bonds"
+    },
+    {
+      "t": 117.5,
+      "note": "4th Market"
+    },
+    {
+      "t": 129.5,
+      "note": "Forex Value Dates & Real-Time Spillover"
+    },
+    {
+      "t": 135.5,
+      "note": "Standard"
+    },
+    {
+      "t": 144.0,
+      "note": "Spillover links all 4 markets"
+    },
+    {
+      "t": 152.5,
+      "note": "7 Drivers \u00b7 4 Gains \u00b7 1 Exam Trap"
+    },
+    {
+      "t": 165.0,
+      "note": "4 Gains"
+    },
+    {
+      "t": 180.5,
+      "note": "Trap"
+    },
+    {
+      "t": 183.5,
+      "note": "Not an advantage"
+    },
+    {
+      "t": 196.3,
+      "note": "Tested Dec 2023"
+    },
+    {
+      "t": 203.04,
+      "note": "Does Treasury Only Park Spare Cash?"
+    },
+    {
+      "t": 208.5,
+      "note": "Does an integrated treasury stop there?"
+    },
+    {
+      "t": 209.5,
+      "note": "Yes"
+    },
+    {
+      "t": 210.5,
+      "note": "No \u2014 5 functions"
+    },
+    {
+      "t": 215.82,
+      "note": "Not at all \u2014 5 active functions"
+    },
+    {
+      "t": 217.0,
+      "note": "5 active functions across balance sheet"
+    },
+    {
+      "t": 224.08,
+      "note": "Function 1 \u00b7 Statutory Reserves (CRR & SLR)"
+    },
+    {
+      "t": 237.3,
+      "note": "Watch daily CRR dates"
+    },
+    {
+      "t": 240.2,
+      "note": "Oct 26: 99% daily min"
+    },
+    {
+      "t": 248.1,
+      "note": "Dec 26: 90% daily min"
+    },
+    {
+      "t": 252.9,
+      "note": "Today: 90% daily min"
+    },
+    {
+      "t": 256.0,
+      "note": "SLR"
+    },
+    {
+      "t": 268.7,
+      "note": "RBI Regulatory Returns on CIMS"
+    },
+    {
+      "t": 269.0,
+      "note": "Form A"
+    },
+    {
+      "t": 278.0,
+      "note": "2 returns to know"
+    },
+    {
+      "t": 281.3,
+      "note": "Form A: fortnightly CRR"
+    },
+    {
+      "t": 285.9,
+      "note": "Form VIII"
+    },
+    {
+      "t": 289.6,
+      "note": "Online CIMS \u00b7 2 digital signs"
+    },
+    {
+      "t": 296.0,
+      "note": "1 return only (Dec 25+)"
+    },
+    {
+      "t": 300.1,
+      "note": "Single Form A since Dec 25"
+    },
+    {
+      "t": 303.44,
+      "note": "Functions 2 & 3 \u00b7 ALM & Merchant Clearance"
+    },
+    {
+      "t": 319.5,
+      "note": "Fn 3 clears FC loans before branch sanction"
+    },
+    {
+      "t": 330.5,
+      "note": "Why must treasury clear a foreign-currency loan first?"
+    },
+    {
+      "t": 338.56,
+      "note": "Verify availability AND cost of FC funds"
+    },
+    {
+      "t": 346.18,
+      "note": "Functions 4 & 5 \u00b7 Buckets & Risk Hedging"
+    },
+    {
+      "t": 365.5,
+      "note": "+ FVTPL / HFT"
+    },
+    {
+      "t": 375.7,
+      "note": "Fn 5"
+    },
+    {
+      "t": 384.1,
+      "note": "Trap"
+    },
+    {
+      "t": 394.3,
+      "note": "Dec 23 & 25"
+    },
+    {
+      "t": 405.1,
+      "note": "Case study trap"
+    },
+    {
+      "t": 414.36,
+      "note": "Three Roles vs Three Books"
+    },
+    {
+      "t": 421.6,
+      "note": "Liquidity \u00b7 Prop \u00b7 Risk"
+    },
+    {
+      "t": 426.9,
+      "note": "3 Books"
+    },
+    {
+      "t": 440.9,
+      "note": "Reserves \u00b7 Clients \u00b7 Own bets"
+    },
+    {
+      "t": 451.46,
+      "note": "Check 1 \u00b7 Which Book Holds Exporter Hedge?"
+    },
+    {
+      "t": 453.5,
+      "note": "ALM Book"
+    },
+    {
+      "t": 454.5,
+      "note": "Merchant Book"
+    },
+    {
+      "t": 455.5,
+      "note": "Trading Book"
+    },
+    {
+      "t": 461.48,
+      "note": "Merchant Book (client deal)"
+    },
+    {
+      "t": 468.0,
+      "note": "Trading = own positions only"
+    },
+    {
+      "t": 474.26,
+      "note": "Check 2 \u00b7 Daily Minimum CRR Today"
+    },
+    {
+      "t": 476.0,
+      "note": "99%"
+    },
+    {
+      "t": 477.0,
+      "note": "90%"
+    },
+    {
+      "t": 483.4,
+      "note": "90% of required CRR today"
+    },
+    {
+      "t": 486.3,
+      "note": "99% ran mid-Oct to Nov 2026 only"
+    },
+    {
+      "t": 494.4,
+      "note": "Treasury connects branches to markets"
+    },
+    {
+      "t": 497.82,
+      "note": "Profit Side \u00b7 Quick Recall"
+    },
+    {
+      "t": 498.1,
+      "note": "Quick recall before the profit side:"
+    },
+    {
+      "t": 500.1,
+      "note": "Branch FC loan: what 2 things must treasury confirm?"
+    },
+    {
+      "t": 513.05,
+      "note": "Availability & cost of FC funds"
+    },
+    {
+      "t": 517.3,
+      "note": "Next: Cost centre -> Profit centre"
+    },
+    {
+      "t": 521.28,
+      "note": "From Cost Centre to Profit Centre"
+    },
+    {
+      "t": 528.9,
+      "note": "4 profit drivers"
+    },
+    {
+      "t": 536.7,
+      "note": "4 Drivers"
+    },
+    {
+      "t": 543.8,
+      "note": "High leverage"
+    },
+    {
+      "t": 547.8,
+      "note": "Low cost \u00b7 lean"
+    },
+    {
+      "t": 551.9,
+      "note": "Huge volume"
+    },
+    {
+      "t": 555.5,
+      "note": "Caution"
+    },
+    {
+      "t": 558.4,
+      "note": "Not high-lev ROE"
+    },
+    {
+      "t": 568.4,
+      "note": "Spread \u00b7 MM \u00b7 Arb"
+    },
+    {
+      "t": 577.94,
+      "note": "Income Trap 1 \u00b7 Strategic Subsidiary Stakes"
+    },
+    {
+      "t": 578.2,
+      "note": "Subsidiary stakes held for HFT profit?"
+    },
+    {
+      "t": 583.0,
+      "note": "Yes"
+    },
+    {
+      "t": 584.0,
+      "note": "No \u2014 at cost"
+    },
+    {
+      "t": 591.38,
+      "note": "No \u2014 held at cost (RBI 2025)"
+    },
+    {
+      "t": 592.7,
+      "note": "Subsidiaries & JVs sit at cost"
+    },
+    {
+      "t": 603.02,
+      "note": "Income Trap 2 \u00b7 Equity Short-Selling"
+    },
+    {
+      "t": 603.3,
+      "note": "Can a bank\u2019s equity desk short-sell listed shares?"
+    },
+    {
+      "t": 608.0,
+      "note": "Yes"
+    },
+    {
+      "t": 609.0,
+      "note": "No \u2014 barred"
+    },
+    {
+      "t": 615.24,
+      "note": "No \u2014 equity short-selling is barred"
+    },
+    {
+      "t": 616.6,
+      "note": "Only permitted derivatives & Central G-Secs"
+    },
+    {
+      "t": 625.14,
+      "note": "RBI Update (May 2026) & Arbitrage Intro"
+    },
+    {
+      "t": 625.4,
+      "note": "18 May 2026"
+    },
+    {
+      "t": 640.5,
+      "note": "Covered Arb"
+    },
+    {
+      "t": 653.07,
+      "note": "Worked Sum 1 \u00b7 Kaveri Bank ($1M, 6m)"
+    },
+    {
+      "t": 655.5,
+      "note": "Borrow $1M \u00b7 6m @ 4% p.a. \u00b7 Spot \u20b984"
+    },
+    {
+      "t": 663.6,
+      "note": "Invest INR @ 7% p.a. \u00b7 6m Fwd \u20b984.80"
+    },
+    {
+      "t": 675.2,
+      "note": "Spot: $1M \u00d7 \u20b984 = \u20b98.40 crore"
+    },
+    {
+      "t": 681.9,
+      "note": "1. USD repay (2%): $1M \u00d7 1.02"
+    },
+    {
+      "t": 689.0,
+      "note": "1. USD repay = $1,020,000"
+    },
+    {
+      "t": 696.4,
+      "note": "2. INR mat (3.5%): \u20b98.40cr \u00d7 1.035"
+    },
+    {
+      "t": 703.1,
+      "note": "2. INR mat = \u20b98.694 crore"
+    },
+    {
+      "t": 710.4,
+      "note": "3. Buy USD @ 84.80: \u20b98.694cr / 84.80 = $1,025,235"
+    },
+    {
+      "t": 725.4,
+      "note": "4. Profit: $5,235 (\u20b94.44 lakh) \u2713"
+    },
+    {
+      "t": 736.0,
+      "note": "Tip: Always halve annual rates for 6m!"
+    },
+    {
+      "t": 745.51,
+      "note": "Interest-Rate Parity (IRP) Forward Rate"
+    },
+    {
+      "t": 756.0,
+      "note": "84 \u00d7 1.035 / 1.02 = \u20b985.2353 / $"
+    },
+    {
+      "t": 769.9,
+      "note": "At \u20b985.2353: \u20b98.694cr / 85.2353 = $1,020,000 (0 profit)"
+    },
+    {
+      "t": 780.8,
+      "note": "Free arbitrage vanishes in convertible currencies"
+    },
+    {
+      "t": 785.23,
+      "note": "Your Turn \u00b7 6-Month Arbitrage Sum ($5L)"
+    },
+    {
+      "t": 798.0,
+      "note": "Pause & calculate both legs"
+    },
+    {
+      "t": 801.8,
+      "note": "What is the net rupee profit?"
+    },
+    {
+      "t": 818.6,
+      "note": "INR leg: $5L \u00d7 \u20b985 = \u20b94.25cr (4% for 6m)"
+    },
+    {
+      "t": 820.4,
+      "note": "INR leg (4%): \u20b94.25cr \u00d7 1.04 = \u20b94.42 crore"
+    },
+    {
+      "t": 832.6,
+      "note": "USD leg (2.5%): $5,12,500 \u00d7 \u20b986 = \u20b94.4075 cr"
+    },
+    {
+      "t": 845.0,
+      "note": "Net Profit = \u20b94.42cr \u2212 \u20b94.4075cr = \u20b91.25 lakh \u2713"
+    },
+    {
+      "t": 851.21,
+      "note": "Short-Tenor Formula (365-Day Basis)"
+    },
+    {
+      "t": 851.5,
+      "note": "Annualised Prem"
+    },
+    {
+      "t": 865.1,
+      "note": "+ Foreign rate \u2212 Domestic rate"
+    },
+    {
+      "t": 878.3,
+      "note": "2 Exam Traps"
+    },
+    {
+      "t": 880.1,
+      "note": "360 days shifts by bps"
+    },
+    {
+      "t": 886.0,
+      "note": "Typed numericals (Jun 2023+)"
+    },
+    {
+      "t": 895.19,
+      "note": "July 2024 Case \u00b7 Step 1 (Bid / Offer)"
+    },
+    {
+      "t": 895.5,
+      "note": "July 2024 Past-Exam Case Study:"
+    },
+    {
+      "t": 900.9,
+      "note": "Kaveri Bank Mumbai: \u20b910cr spare for 14 days"
+    },
+    {
+      "t": 906.0,
+      "note": "Lend INR @ 6.00% or place USD @ 4.20%?"
+    },
+    {
+      "t": 917.5,
+      "note": "Spot 83.48/83.50 \u00b7 14d Fwd 83.62/83.65"
+    },
+    {
+      "t": 931.9,
+      "note": "Buy USD spot, sell fwd: rates & rupee premium?"
+    },
+    {
+      "t": 949.17,
+      "note": "Pay offer 83.50 \u00b7 Get bid 83.62 -> +\u20b90.12"
+    },
+    {
+      "t": 952.0,
+      "note": "Quoting bank buys low, sells high"
+    },
+    {
+      "t": 959.7,
+      "note": "Spot 83.50 \u00b7 Fwd 83.62 -> Premium = \u20b90.12"
+    },
+    {
+      "t": 970.85,
+      "note": "July 2024 Case \u00b7 Steps 2 & 3 (365-Day Gain)"
+    },
+    {
+      "t": 974.0,
+      "note": "Step 2: Annualised premium % (365-day, 2 dec)"
+    },
+    {
+      "t": 992.5,
+      "note": "Step 2: (0.12/83.50) \u00d7 (365/14) \u00d7 100 = 3.7468%"
+    },
+    {
+      "t": 1004.8,
+      "note": "Step 2: Rounds to 3.75% p.a."
+    },
+    {
+      "t": 1008.3,
+      "note": "Step 3: Add 4.20% foreign, compare vs 6.00% INR"
+    },
+    {
+      "t": 1019.0,
+      "note": "July 2024 Case \u00b7 Step 3 Answer"
+    },
+    {
+      "t": 1027.5,
+      "note": "3.7468% + 4.20% = 7.9468% (7.95%)"
+    },
+    {
+      "t": 1037.5,
+      "note": "7.9468% \u2212 6.00% = +1.95% p.a. \u2713"
+    },
+    {
+      "t": 1044.0,
+      "note": "Trap: 360-day year gives 1.90% (wrong!)"
+    },
+    {
+      "t": 1050.79,
+      "note": "July 2024 Case \u00b7 Step 4 (Book & Type)"
+    },
+    {
+      "t": 1062.35,
+      "note": "Trading Book \u00b7 Arbitrage"
+    },
+    {
+      "t": 1069.0,
+      "note": "Arbitrage: both legs locked on day 1"
+    },
+    {
+      "t": 1075.1,
+      "note": "Speculation = unhedged open position"
+    },
+    {
+      "t": 1085.5,
+      "note": "What got those sums right?"
+    },
+    {
+      "t": 1087.8,
+      "note": "Match tenor \u00b7 365 days \u00b7 lock legs"
+    },
+    {
+      "t": 1096.5,
+      "note": "RBI NOOPL cap = 25% of total capital"
+    },
+    {
+      "t": 1108.43,
+      "note": "Motive Check 1 \u00b7 Overnight Dollar Bet"
+    },
+    {
+      "t": 1113.0,
+      "note": "Arbitrage"
+    },
+    {
+      "t": 1114.2,
+      "note": "Speculation"
+    },
+    {
+      "t": 1120.63,
+      "note": "Speculation (unhedged directional bet)"
+    },
+    {
+      "t": 1126.19,
+      "note": "Motive Check 2 \u00b7 Short-Selling Rule"
+    },
+    {
+      "t": 1128.5,
+      "note": "Central G-Sec only"
+    },
+    {
+      "t": 1130.0,
+      "note": "Both"
+    },
+    {
+      "t": 1136.29,
+      "note": "Central G-Sec only (no equity)"
+    },
+    {
+      "t": 1143.7,
+      "note": "Earn via volume & arbitrage"
+    },
+    {
+      "t": 1148.1,
+      "note": "No equity shorts or sub trading"
+    },
+    {
+      "t": 1152.13,
+      "note": "Globalisation \u00b7 Why Parity Vanishes"
+    },
+    {
+      "t": 1152.4,
+      "note": "Step outside India now:"
+    },
+    {
+      "t": 1154.1,
+      "note": "Why does covered arbitrage vanish between convertible curren"
+    },
+    {
+      "t": 1165.45,
+      "note": "Forward swap points adjust to interest differential"
+    },
+    {
+      "t": 1174.91,
+      "note": "Globalisation \u00b7 Four Cross-Border Flows"
+    },
+    {
+      "t": 1181.9,
+      "note": "July 2024 Exam"
+    },
+    {
+      "t": 1194.31,
+      "note": "Globalisation != Deregulation"
+    },
+    {
+      "t": 1194.6,
+      "note": "Does globalisation mean RBI deregulated every market?"
+    },
+    {
+      "t": 1198.0,
+      "note": "Yes"
+    },
+    {
+      "t": 1199.0,
+      "note": "No \u2014 active rules"
+    },
+    {
+      "t": 1205.85,
+      "note": "No \u2014 active regulation continues"
+    },
+    {
+      "t": 1209.2,
+      "note": "RBI, SEBI, IRDAI & FEMA regulate"
+    },
+    {
+      "t": 1224.7,
+      "note": "Helps: minimum intervention"
+    },
+    {
+      "t": 1234.1,
+      "note": "Fewer barriers, never zero rules"
+    },
+    {
+      "t": 1237.1,
+      "note": "Both tested in July 2024 exam"
+    },
+    {
+      "t": 1247.99,
+      "note": "Capital Account vs Current Account (FEMA)"
+    },
+    {
+      "t": 1258.5,
+      "note": "Capital = partial only (FEMA)"
+    },
+    {
+      "t": 1268.5,
+      "note": "Capital Routes"
+    },
+    {
+      "t": 1272.2,
+      "note": "FDI \u00b7 FPI \u00b7 ECB routes"
+    },
+    {
+      "t": 1281.8,
+      "note": "Changes cross-border assets"
+    },
+    {
+      "t": 1292.17,
+      "note": "FEMA Trap \u00b7 Royalty & Tech Fees"
+    },
+    {
+      "t": 1299.5,
+      "note": "Capital Account"
+    },
+    {
+      "t": 1300.8,
+      "note": "Current Account"
+    },
+    {
+      "t": 1301.4,
+      "note": "Capital account or current account?"
+    },
+    {
+      "t": 1306.83,
+      "note": "Current Account"
+    },
+    {
+      "t": 1308.4,
+      "note": "Royalties & tech fees = Current A/C"
+    },
+    {
+      "t": 1320.41,
+      "note": "3 Shifts in Indian Treasuries"
+    },
+    {
+      "t": 1325.4,
+      "note": "Yields & INR move"
+    },
+    {
+      "t": 1332.3,
+      "note": "2. Infra"
+    },
+    {
+      "t": 1344.3,
+      "note": "3. Products"
+    },
+    {
+      "t": 1361.51,
+      "note": "Overseas Foreign-Currency Borrowing Cap"
+    },
+    {
+      "t": 1376.0,
+      "note": "50% = old cap -> trigger"
+    },
+    {
+      "t": 1380.4,
+      "note": "50% = extra rules start"
+    },
+    {
+      "t": 1386.3,
+      "note": "Above 50%"
+    },
+    {
+      "t": 1399.0,
+      "note": "Exempt: Export credit & sub-debt"
+    },
+    {
+      "t": 1408.6,
+      "note": "Exam: 100% cap \u00b7 >50% extra rules \u00b7 Royalty = current"
+    },
+    {
+      "t": 1424.79,
+      "note": "Cross-Border Check 1 \u00b7 ECB & Merger"
+    },
+    {
+      "t": 1432.5,
+      "note": "Capital Account"
+    },
+    {
+      "t": 1434.0,
+      "note": "Current Account"
+    },
+    {
+      "t": 1440.39,
+      "note": "Capital Account (changes assets/liabilities)"
+    },
+    {
+      "t": 1450.63,
+      "note": "Cross-Border Check 2 \u00b7 Export Credit Cap"
+    },
+    {
+      "t": 1450.9,
+      "note": "Does export credit count in 100% cap?"
+    },
+    {
+      "t": 1455.0,
+      "note": "Yes"
+    },
+    {
+      "t": 1456.2,
+      "note": "No \u2014 exempt"
+    },
+    {
+      "t": 1462.39,
+      "note": "No \u2014 export credit is exempt"
+    },
+    {
+      "t": 1464.1,
+      "note": "HO Tier 2 sub-debt also exempt"
+    },
+    {
+      "t": 1473.0,
+      "note": "Active rules, never deregulation"
+    },
+    {
+      "t": 1481.85,
+      "note": "Forex Market \u00b7 Quick Recall (>50% Tier 1)"
+    },
+    {
+      "t": 1482.1,
+      "note": "One number to carry across:"
+    },
+    {
+      "t": 1486.0,
+      "note": "What minimum CRAR is needed past 50% of Tier 1?"
+    },
+    {
+      "t": 1499.77,
+      "note": "12% CRAR + Board policy + 3-yr min maturity"
+    },
+    {
+      "t": 1504.83,
+      "note": "Forex Market \u00b7 6 Features & Hours"
+    },
+    {
+      "t": 1516.6,
+      "note": "Narrow spread = deep liquidity"
+    },
+    {
+      "t": 1520.4,
+      "note": "Onshore INR"
+    },
+    {
+      "t": 1523.0,
+      "note": "Deal beyond hours within limits"
+    },
+    {
+      "t": 1531.23,
+      "note": "Nostro Account \u00b7 Idle Dollars Overnight"
+    },
+    {
+      "t": 1531.5,
+      "note": "Do idle USD in NY Nostro earn interest?"
+    },
+    {
+      "t": 1540.5,
+      "note": "Yes"
+    },
+    {
+      "t": 1541.5,
+      "note": "Usually not"
+    },
+    {
+      "t": 1547.83,
+      "note": "No \u2014 Nostro is a current a/c"
+    },
+    {
+      "t": 1549.4,
+      "note": "Sweep overnight (<1 yr, AA\u2212)"
+    },
+    {
+      "t": 1557.7,
+      "note": "Sweep into AA\u2212 / Aa3 paper"
+    },
+    {
+      "t": 1576.3,
+      "note": "Unused FCNR(B): match maturity"
+    },
+    {
+      "t": 1586.57,
+      "note": "Rating Floor \u00b7 Overseas Money-Market Paper"
+    },
+    {
+      "t": 1599.57,
+      "note": "AA\u2212 (S&P/Fitch) or Aa3 (Moody\u2019s) \u00b7 < 1 yr maturity"
+    },
+    {
+      "t": 1607.7,
+      "note": "Virtual, 24-hr, liquid \u00b7 Sweep idle Nostro"
+    },
+    {
+      "t": 1622.45,
+      "note": "Past-Exam Round \u00b7 Q1 of 6 (NOT a Function)"
+    },
+    {
+      "t": 1633.5,
+      "note": "NOT a treasury function?"
+    },
+    {
+      "t": 1640.0,
+      "note": "A CRR \u00b7 B ALM \u00b7 D Hedge"
+    },
+    {
+      "t": 1646.0,
+      "note": "C: Cash-in-transit"
+    },
+    {
+      "t": 1661.35,
+      "note": "Option C \u2014 Cash-in-transit"
+    },
+    {
+      "t": 1663.6,
+      "note": "Branch admin, not treasury"
+    },
+    {
+      "t": 1668.41,
+      "note": "Past-Exam Round \u00b7 Q2 of 6 (NOT an Advantage)"
+    },
+    {
+      "t": 1678.0,
+      "note": "C: High-lev ROE"
+    },
+    {
+      "t": 1684.0,
+      "note": "A ALM \u00b7 B Feed \u00b7 D Control"
+    },
+    {
+      "t": 1688.2,
+      "note": "Which option is it?"
+    },
+    {
+      "t": 1695.13,
+      "note": "Option C \u2014 High-lev ROE"
+    },
+    {
+      "t": 1696.9,
+      "note": "Never for chasing ROE"
+    },
+    {
+      "t": 1704.15,
+      "note": "Past-Exam Round \u00b7 Q3 of 6 (Globalisation)"
+    },
+    {
+      "t": 1704.4,
+      "note": "Three statements on globalisation:"
+    },
+    {
+      "t": 1707.1,
+      "note": "1: Eases 4 flows (invest, wealth, capital, tech)"
+    },
+    {
+      "t": 1714.2,
+      "note": "2: Min intervention \u00b7 3: RBI/FEMA stop regulating"
+    },
+    {
+      "t": 1722.0,
+      "note": "Which statements are correct?"
+    },
+    {
+      "t": 1730.43,
+      "note": "1 and 2 only"
+    },
+    {
+      "t": 1732.8,
+      "note": "Partial convertibility under active RBI & FEMA"
+    },
+    {
+      "t": 1738.25,
+      "note": "Past-Exam Round \u00b7 Q4 of 6 (Typed Numerical)"
+    },
+    {
+      "t": 1758.0,
+      "note": "Find yearly arbitrage gain %"
+    },
+    {
+      "t": 1760.4,
+      "note": "Yearly arbitrage gain % (365-day, 2 dec)?"
+    },
+    {
+      "t": 1780.0,
+      "note": "Answer: 2.06% \u2713"
+    },
+    {
+      "t": 1784.0,
+      "note": "Prem = (0.07/80) \u00d7 (365/7) \u00d7 100 = 4.5625%"
+    },
+    {
+      "t": 1793.0,
+      "note": "4.5625% + 1.50% \u2212 4.00% = 2.0625% -> 2.06%"
+    },
+    {
+      "t": 1800.71,
+      "note": "Past-Exam Round \u00b7 Q5 of 6 (Mini-Case)"
+    },
+    {
+      "t": 1801.0,
+      "note": "Question 5 \u2014 mini-case:"
+    },
+    {
+      "t": 1803.2,
+      "note": "Mon buy USD settle Wed \u00b7 ECB \u00b7 SLR G-Secs"
+    },
+    {
+      "t": 1814.1,
+      "note": "Name the value date & the other 2 markets."
+    },
+    {
+      "t": 1826.03,
+      "note": "Spot (Forex Market)"
+    },
+    {
+      "t": 1827.9,
+      "note": "ECB -> Global Market"
+    },
+    {
+      "t": 1830.9,
+      "note": "SLR G-Secs -> Securities Market"
+    },
+    {
+      "t": 1834.97,
+      "note": "Past-Exam Round \u00b7 Q6 of 6 (Typed Numerical)"
+    },
+    {
+      "t": 1837.0,
+      "note": "Unimpaired Tier 1 capital = \u20b9800 crore"
+    },
+    {
+      "t": 1841.6,
+      "note": "Max non-export FC borrowing before extra rules?"
+    },
+    {
+      "t": 1857.22,
+      "note": "\u20b9400 crore"
+    },
+    {
+      "t": 1859.5,
+      "note": "50% triggers Board, 12% CRAR, 3-yr (cap \u20b9800 cr)"
+    },
+    {
+      "t": 1868.95,
+      "note": "Final Mixed Check \u00b7 Royalty vs Equity Short"
+    },
+    {
+      "t": 1869.2,
+      "note": "Bank remits royalty abroad AND short-sells a listed stock."
+    },
+    {
+      "t": 1876.5,
+      "note": "Which one breaks RBI rules?"
+    },
+    {
+      "t": 1877.0,
+      "note": "Royalty"
+    },
+    {
+      "t": 1877.6,
+      "note": "Short sale"
+    },
+    {
+      "t": 1882.87,
+      "note": "The short sale"
+    },
+    {
+      "t": 1884.8,
+      "note": "Royalty = Current A/C \u00b7 Shorts = G-Sec only"
+    },
+    {
+      "t": 1893.81,
+      "note": "Class Mind Map \u00b7 All 5 Parts"
+    },
+    {
+      "t": 1896.4,
+      "note": "Say each one out loud before we close!"
+    },
+    {
+      "t": 1904.55,
+      "note": "1 Integration \u00b7 2 Functions \u00b7 3 Profit \u00b7 4 Global \u00b7 5 FX"
+    },
+    {
+      "t": 1912.4,
+      "note": "3 roles & 3 books \u00b7 No cash-in-transit"
+    },
+    {
+      "t": 1918.9,
+      "note": "Match tenor \u00b7 365-day \u00b7 No equity shorts"
+    },
+    {
+      "t": 1928.1,
+      "note": "Min intervention != dereg \u00b7 >50% Tier 1 rules"
+    },
+    {
+      "t": 1937.4,
+      "note": "Sweep idle Nostro -> AA\u2212 / Aa3 (<1 yr)"
+    },
+    {
+      "t": 1946.37,
+      "note": "Homework Sum \u00b7 Try Before Next Class"
+    },
+    {
+      "t": 1953.5,
+      "note": "Find"
+    },
+    {
+      "t": 1962.25,
+      "note": "Next Class \u00b7 Dealing Controls"
+    },
+    {
+      "t": 1968.0,
+      "note": "What if a dealer\u2019s own manager confirms his trade?"
+    },
+    {
+      "t": 1972.3,
+      "note": "Same desk checking its own deal?"
+    },
+    {
+      "t": 1978.47,
+      "note": "Scene"
+    },
+    {
+      "t": 1981.0,
+      "note": "sub2At"
+    }
+  ]
+}
