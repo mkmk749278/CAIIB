@@ -120,4 +120,5 @@ private fun Modifier.selectableGroup2() = semantics { selectableGroup() }
 @Composable fun Page(state: LazyListState, bottom: Dp = 92.dp, content: LazyListScope.() -> Unit) = Box(Modifier.fillMaxSize().background(Ground), Alignment.TopCenter) {
     val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     LazyColumn(Modifier.fillMaxHeight().widthIn(max = 640.dp), state, PaddingValues(bottom = under + bottom), content = content)
+    Spacer(Modifier.align(Alignment.TopCenter).fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(Ground))  // what scrolls never runs under the clock
 }

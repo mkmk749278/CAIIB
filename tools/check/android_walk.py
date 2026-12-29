@@ -15,10 +15,10 @@ def nodes():
         time.sleep(1)
     return []
 def tap(t, wait=1.2):
-    for k in range(5):
+    for k in range(9):
         for n, (a, b, c, d) in nodes():
             if n == t: sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
-        if k: sh(f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
+        if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
     if not sh(f'pidof {P}').strip(): (OUT / 'crash.txt').write_text(adb('logcat', '-d', '-b', 'crash')); raise SystemExit(f'the app died at: {where}')
@@ -32,13 +32,14 @@ print(adb('install', '-r', '-g', APK)); W, H = [int(v) for v in re.findall(r'(\d
 sh('settings put global hidden_api_policy 1'); t = []
 for _ in range(7): sh(f'am force-stop {P}'); time.sleep(1.5); t.append(int((re.search(r'TotalTime: (\d+)', sh(f'am start -W -n {P}/com.officeros.MainActivity')) or [0, 0])[1])); time.sleep(1.5)
 R['cold start ms'] = t; alive('start'); shot('01_today')
-tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(5, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
-tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video')
+tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(7, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
+tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video'); R['player'] = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l][:12]
+R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
 sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
 tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')
 tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe the questions', lambda: [flings(6, W * 9 // 10, H // 2, W // 10, H // 2), flings(6, W // 10, H // 2, W * 9 // 10, H // 2)])
 tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
 sh(f'am force-stop {P}'); time.sleep(1); sh(f'am start -W -n {P}/com.officeros.MainActivity'); time.sleep(2); shot('11_after_restart'); alive('restart')
-R['texts after restart'] = [n for n, _ in nodes() if n][:14]; m = sh(f'dumpsys meminfo {P}'); R['memory MB'] = (re.search(r'TOTAL PSS:\s+(\d+)', m) or [0, '0'])[1]
-(OUT / 'webview.txt').write_text('\n'.join(l for l in adb('logcat', '-d').split('\n') if re.search(r'chromium|officeros|AndroidRuntime', l))[-20000:])
+R['texts after restart'] = [n for n, _ in nodes() if n][:14]; m = sh(f'dumpsys meminfo {P}'); R['memory MB'] = (re.search(r'TOTAL(?: PSS:)?\s+(\d+)', m) or [0, '0'])[1]
+(OUT / 'webview.txt').write_text('\n'.join(l for l in adb('logcat', '-d').split('\n') if re.search(r'chromium|cr_|WebView|YouTube| officeros|AndroidRuntime', l))[-40000:])
 (OUT / 'result.json').write_text(json.dumps(R, indent=1, ensure_ascii=False)); print(json.dumps(R, indent=1, ensure_ascii=False))
