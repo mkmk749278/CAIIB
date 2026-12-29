@@ -1,0 +1,26 @@
+{
+  "bundle": "stage_work/DR_r1",
+  "lesson_id": "DR",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 270,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1139,
+        "beats_checked": 86,
+        "sentences_checked": 221
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
