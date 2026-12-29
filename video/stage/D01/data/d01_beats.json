@@ -1,0 +1,2135 @@
+{
+  "duration": 1722.487,
+  "beats": [
+    {
+      "t": 0.5,
+      "kind": "question",
+      "label": "Bank Balance Sheet · Opening"
+    },
+    {
+      "t": 10.5,
+      "kind": "subPrompt",
+      "label": "Big FD at the counter · Two questions"
+    },
+    {
+      "t": 20.71,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 25.14,
+      "kind": "cards",
+      "label": "Warm-Up · FERR Reserve"
+    },
+    {
+      "t": 25.14,
+      "kind": "card",
+      "label": "$1.5M @ ₹87"
+    },
+    {
+      "t": 33.5,
+      "kind": "card",
+      "label": "Reserve = ?"
+    },
+    {
+      "t": 37.5,
+      "kind": "question",
+      "label": "Warm-Up · Compute FERR"
+    },
+    {
+      "t": 39.8,
+      "kind": "subPrompt",
+      "label": "Pause to key it in"
+    },
+    {
+      "t": 42.57,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 50.98,
+      "kind": "cards",
+      "label": "Answer · FERR Reserve"
+    },
+    {
+      "t": 50.98,
+      "kind": "card",
+      "label": "₹2.61 cr"
+    },
+    {
+      "t": 56.5,
+      "kind": "card",
+      "label": "Only MSE Out"
+    },
+    {
+      "t": 62.9,
+      "kind": "question",
+      "label": "Check · Treasury Module"
+    },
+    {
+      "t": 65.5,
+      "kind": "subPrompt",
+      "label": "% of NDTL"
+    },
+    {
+      "t": 69.37,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 73.74,
+      "kind": "cards",
+      "label": "Answer · SLR Today"
+    },
+    {
+      "t": 73.74,
+      "kind": "card",
+      "label": "18% of NDTL"
+    },
+    {
+      "t": 81.06,
+      "kind": "card",
+      "label": "Cash·Gold·G-Sec"
+    },
+    {
+      "t": 86.7,
+      "kind": "foot",
+      "label": "Links to Schedule 8"
+    },
+    {
+      "t": 89.24,
+      "kind": "cards",
+      "label": "Today's Goal & Common Myth"
+    },
+    {
+      "t": 89.24,
+      "kind": "card",
+      "label": "Gets a Schedule"
+    },
+    {
+      "t": 93.92,
+      "kind": "card",
+      "label": "FD = Asset?"
+    },
+    {
+      "t": 97.7,
+      "kind": "foot",
+      "label": "Wait — deposits are liabilities!"
+    },
+    {
+      "t": 102.56,
+      "kind": "cards",
+      "label": "Refinance & Full Names"
+    },
+    {
+      "t": 102.56,
+      "kind": "card",
+      "label": "Not a Deposit"
+    },
+    {
+      "t": 113.14,
+      "kind": "card",
+      "label": "NABARD · EXIM"
+    },
+    {
+      "t": 120.58,
+      "kind": "foot",
+      "label": "First: the legal frame"
+    },
+    {
+      "t": 123.3,
+      "kind": "cards",
+      "label": "Section 29 · BR Act 1949"
+    },
+    {
+      "t": 123.3,
+      "kind": "card",
+      "label": "All Banks"
+    },
+    {
+      "t": 132.52,
+      "kind": "card",
+      "label": "India vs Global"
+    },
+    {
+      "t": 139.38,
+      "kind": "cards",
+      "label": "Third Schedule Forms"
+    },
+    {
+      "t": 139.38,
+      "kind": "card",
+      "label": "31 March"
+    },
+    {
+      "t": 145.72,
+      "kind": "card",
+      "label": "Form A & B"
+    },
+    {
+      "t": 153.56,
+      "kind": "foot",
+      "label": "No current / non-current split"
+    },
+    {
+      "t": 160.62,
+      "kind": "question",
+      "label": "Statutory Power"
+    },
+    {
+      "t": 162.0,
+      "kind": "subPrompt",
+      "label": "Official notice required"
+    },
+    {
+      "t": 164.31,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 168.56,
+      "kind": "cards",
+      "label": "Answer · Amending Third Schedule"
+    },
+    {
+      "t": 168.56,
+      "kind": "card",
+      "label": "Central Govt"
+    },
+    {
+      "t": 172.0,
+      "kind": "card",
+      "label": "≥ 3 Months"
+    },
+    {
+      "t": 176.28,
+      "kind": "question",
+      "label": "Signing Authority"
+    },
+    {
+      "t": 177.8,
+      "kind": "subPrompt",
+      "label": "Indian & foreign banks"
+    },
+    {
+      "t": 180.26,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 184.52,
+      "kind": "cards",
+      "label": "Answer · Signing Form A & B"
+    },
+    {
+      "t": 184.52,
+      "kind": "card",
+      "label": "CEO + 3 Dir."
+    },
+    {
+      "t": 193.48,
+      "kind": "card",
+      "label": "India Agent"
+    },
+    {
+      "t": 198.92,
+      "kind": "cards",
+      "label": "Audit & Filing (Sec 30 & 31)"
+    },
+    {
+      "t": 198.92,
+      "kind": "card",
+      "label": "Prior RBI OK"
+    },
+    {
+      "t": 206.84,
+      "kind": "card",
+      "label": "3 Copies · 3 Mo"
+    },
+    {
+      "t": 215.06,
+      "kind": "foot",
+      "label": "Ind AS still deferred for banks"
+    },
+    {
+      "t": 224.52,
+      "kind": "cards",
+      "label": "Schedule Map · Form A (BS)"
+    },
+    {
+      "t": 230.46,
+      "kind": "card",
+      "label": "Sources"
+    },
+    {
+      "t": 235.5,
+      "kind": "card",
+      "label": "Uses"
+    },
+    {
+      "t": 240.78,
+      "kind": "foot",
+      "label": "Exam: match-the-following cases"
+    },
+    {
+      "t": 250.78,
+      "kind": "cards",
+      "label": "Below Total · Sch 12"
+    },
+    {
+      "t": 250.78,
+      "kind": "card",
+      "label": "Contingent Liab"
+    },
+    {
+      "t": 257.64,
+      "kind": "card",
+      "label": "If Event Hits"
+    },
+    {
+      "t": 266.1,
+      "kind": "cards",
+      "label": "Below Sch 12 · Unnumbered"
+    },
+    {
+      "t": 266.1,
+      "kind": "card",
+      "label": "Bills for Coll."
+    },
+    {
+      "t": 270.6,
+      "kind": "card",
+      "label": "Not Bank Money"
+    },
+    {
+      "t": 273.68,
+      "kind": "cards",
+      "label": "Form B · Profit & Loss"
+    },
+    {
+      "t": 273.68,
+      "kind": "card",
+      "label": "Income"
+    },
+    {
+      "t": 277.5,
+      "kind": "card",
+      "label": "Expenses"
+    },
+    {
+      "t": 281.38,
+      "kind": "cards",
+      "label": "Attached Notes & Policies"
+    },
+    {
+      "t": 281.38,
+      "kind": "card",
+      "label": "Accounting"
+    },
+    {
+      "t": 288.2,
+      "kind": "card",
+      "label": "Sch 17 & 18"
+    },
+    {
+      "t": 291.44,
+      "kind": "question",
+      "label": "Check 1 · Below Total"
+    },
+    {
+      "t": 295.0,
+      "kind": "subPrompt",
+      "label": "Schedule number check"
+    },
+    {
+      "t": 299.08,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 303.32,
+      "kind": "cards",
+      "label": "Answer 1"
+    },
+    {
+      "t": 303.32,
+      "kind": "card",
+      "label": "Schedule 12"
+    },
+    {
+      "t": 306.5,
+      "kind": "card",
+      "label": "No Number"
+    },
+    {
+      "t": 309.92,
+      "kind": "question",
+      "label": "Check 2 · Section 31"
+    },
+    {
+      "t": 313.5,
+      "kind": "subPrompt",
+      "label": "Filing deadline"
+    },
+    {
+      "t": 317.61,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 321.86,
+      "kind": "cards",
+      "label": "Answer 2 · Section 31"
+    },
+    {
+      "t": 321.86,
+      "kind": "card",
+      "label": "3 Months"
+    },
+    {
+      "t": 325.0,
+      "kind": "card",
+      "label": "+3 Months"
+    },
+    {
+      "t": 328.68,
+      "kind": "cards",
+      "label": "Layout Recap"
+    },
+    {
+      "t": 328.68,
+      "kind": "card",
+      "label": "12 / 4 Sch"
+    },
+    {
+      "t": 338.9,
+      "kind": "question",
+      "label": "Current vs Non-Current?"
+    },
+    {
+      "t": 341.2,
+      "kind": "subPrompt",
+      "label": "Compare with companies"
+    },
+    {
+      "t": 345.04,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 349.19,
+      "kind": "cards",
+      "label": "Answer · No Split in Form A"
+    },
+    {
+      "t": 349.19,
+      "kind": "card",
+      "label": "No Split"
+    },
+    {
+      "t": 360.0,
+      "kind": "card",
+      "label": "Current Ratio"
+    },
+    {
+      "t": 368.3,
+      "kind": "cards",
+      "label": "Exam Case & Bank Liquidity"
+    },
+    {
+      "t": 368.3,
+      "kind": "card",
+      "label": "Plug Figures"
+    },
+    {
+      "t": 375.0,
+      "kind": "card",
+      "label": "CRR · SLR · LCR"
+    },
+    {
+      "t": 386.3,
+      "kind": "cards",
+      "label": "Quick Assets Rule"
+    },
+    {
+      "t": 386.3,
+      "kind": "card",
+      "label": "CA − Stock"
+    },
+    {
+      "t": 393.5,
+      "kind": "cards",
+      "label": "Trader Example · Current Ratio"
+    },
+    {
+      "t": 393.5,
+      "kind": "card",
+      "label": "CA ₹600"
+    },
+    {
+      "t": 400.8,
+      "kind": "card",
+      "label": "CL ₹300"
+    },
+    {
+      "t": 402.9,
+      "kind": "foot",
+      "label": "Current Ratio = 2.0"
+    },
+    {
+      "t": 404.8,
+      "kind": "cards",
+      "label": "Trader Example · Liquid Ratio"
+    },
+    {
+      "t": 404.8,
+      "kind": "card",
+      "label": "420 ÷ 300"
+    },
+    {
+      "t": 409.0,
+      "kind": "card",
+      "label": "1.4 Times"
+    },
+    {
+      "t": 413.18,
+      "kind": "cards",
+      "label": "Two Shelves · Always Balance"
+    },
+    {
+      "t": 413.18,
+      "kind": "card",
+      "label": "Sources (1–5)"
+    },
+    {
+      "t": 418.0,
+      "kind": "card",
+      "label": "Uses (6–11)"
+    },
+    {
+      "t": 422.52,
+      "kind": "cards",
+      "label": "Sch 1 · Capital"
+    },
+    {
+      "t": 422.52,
+      "kind": "card",
+      "label": "Owners' Money"
+    },
+    {
+      "t": 431.54,
+      "kind": "card",
+      "label": "Loss Buffer"
+    },
+    {
+      "t": 438.84,
+      "kind": "cards",
+      "label": "Sch 2 · Reserves & Surplus"
+    },
+    {
+      "t": 438.84,
+      "kind": "card",
+      "label": "Law Requires"
+    },
+    {
+      "t": 444.4,
+      "kind": "foot",
+      "label": "Statutory Reserve = law share"
+    },
+    {
+      "t": 448.02,
+      "kind": "card",
+      "label": "Not Dividend"
+    },
+    {
+      "t": 457.18,
+      "kind": "cards",
+      "label": "Two Reserve Rules"
+    },
+    {
+      "t": 457.18,
+      "kind": "card",
+      "label": "25% (RBI)"
+    },
+    {
+      "t": 459.6,
+      "kind": "foot",
+      "label": "20% Sec 17 → 25% RBI"
+    },
+    {
+      "t": 465.82,
+      "kind": "card",
+      "label": "18 May 2026"
+    },
+    {
+      "t": 474.52,
+      "kind": "cards",
+      "label": "Net Worth / Owned Funds"
+    },
+    {
+      "t": 474.52,
+      "kind": "card",
+      "label": "Cap + Free Res"
+    },
+    {
+      "t": 483.0,
+      "kind": "card",
+      "label": "Loss & Intang."
+    },
+    {
+      "t": 488.74,
+      "kind": "cards",
+      "label": "Net Worth Exclusions"
+    },
+    {
+      "t": 488.74,
+      "kind": "card",
+      "label": "Reval Reserve"
+    },
+    {
+      "t": 491.8,
+      "kind": "foot",
+      "label": "Sch 4, 5 & below excluded"
+    },
+    {
+      "t": 496.2,
+      "kind": "card",
+      "label": "5-Mark Case"
+    },
+    {
+      "t": 501.36,
+      "kind": "cards",
+      "label": "Sch 3 · Deposits"
+    },
+    {
+      "t": 501.36,
+      "kind": "card",
+      "label": "D · SB · Term"
+    },
+    {
+      "t": 508.64,
+      "kind": "card",
+      "label": "Liability!"
+    },
+    {
+      "t": 512.6,
+      "kind": "foot",
+      "label": "Bank owes you — liability!"
+    },
+    {
+      "t": 516.92,
+      "kind": "cards",
+      "label": "Demand Deposits Risk"
+    },
+    {
+      "t": 516.92,
+      "kind": "card",
+      "label": "Any Day"
+    },
+    {
+      "t": 522.46,
+      "kind": "cards",
+      "label": "Sch 4 · Borrowings"
+    },
+    {
+      "t": 522.46,
+      "kind": "card",
+      "label": "RBI · Banks"
+    },
+    {
+      "t": 528.0,
+      "kind": "card",
+      "label": "Tier 2 Bonds"
+    },
+    {
+      "t": 532.76,
+      "kind": "cards",
+      "label": "Sch 5 · Other Liabilities"
+    },
+    {
+      "t": 532.76,
+      "kind": "card",
+      "label": "Drafts / POs"
+    },
+    {
+      "t": 537.6,
+      "kind": "card",
+      "label": "Inter-Office Cr"
+    },
+    {
+      "t": 542.6,
+      "kind": "foot",
+      "label": "Money in transit between branches"
+    },
+    {
+      "t": 546.8,
+      "kind": "cards",
+      "label": "Sch 5 · Provisions & Tax"
+    },
+    {
+      "t": 546.8,
+      "kind": "card",
+      "label": "Not Yet Due"
+    },
+    {
+      "t": 552.4,
+      "kind": "card",
+      "label": "Good Loans"
+    },
+    {
+      "t": 557.4,
+      "kind": "foot",
+      "label": "Prov. for tax sits here"
+    },
+    {
+      "t": 559.61,
+      "kind": "cards",
+      "label": "Shift to Right Shelf · Uses"
+    },
+    {
+      "t": 561.92,
+      "kind": "card",
+      "label": "Cash & RBI"
+    },
+    {
+      "t": 565.6,
+      "kind": "card",
+      "label": "3% CRR"
+    },
+    {
+      "t": 572.0,
+      "kind": "foot",
+      "label": "Excess CRR = ready buffer"
+    },
+    {
+      "t": 579.6,
+      "kind": "cards",
+      "label": "Sch 7 · Banks & Call Money"
+    },
+    {
+      "t": 579.6,
+      "kind": "card",
+      "label": "Up to 14 Days"
+    },
+    {
+      "t": 588.54,
+      "kind": "card",
+      "label": "Moves to Sch 9"
+    },
+    {
+      "t": 592.9,
+      "kind": "foot",
+      "label": "Rev repo > 14d → Sch 9"
+    },
+    {
+      "t": 600.72,
+      "kind": "cards",
+      "label": "Money Market Tenors"
+    },
+    {
+      "t": 600.72,
+      "kind": "card",
+      "label": "Overnight"
+    },
+    {
+      "t": 604.2,
+      "kind": "card",
+      "label": "2–14d · 15d–1yr"
+    },
+    {
+      "t": 609.98,
+      "kind": "cards",
+      "label": "Sch 8 · Investments"
+    },
+    {
+      "t": 609.98,
+      "kind": "card",
+      "label": "G-Sec · Bonds"
+    },
+    {
+      "t": 619.66,
+      "kind": "card",
+      "label": "18% SLR"
+    },
+    {
+      "t": 631.08,
+      "kind": "cards",
+      "label": "Sch 9 · Advances (Net of NPA Prov.)"
+    },
+    {
+      "t": 631.08,
+      "kind": "card",
+      "label": "Net of NPA"
+    },
+    {
+      "t": 640.92,
+      "kind": "card",
+      "label": "Fixed · Other"
+    },
+    {
+      "t": 644.4,
+      "kind": "foot",
+      "label": "Sch 11: advance tax, NBA"
+    },
+    {
+      "t": 652.1,
+      "kind": "cards",
+      "label": "Non-Banking Assets (Sec 9)"
+    },
+    {
+      "t": 652.1,
+      "kind": "card",
+      "label": "Sell in 7 Yrs"
+    },
+    {
+      "t": 658.62,
+      "kind": "cards",
+      "label": "Sch 12 · Dotted Shelf"
+    },
+    {
+      "t": 658.62,
+      "kind": "card",
+      "label": "BG · LC · Fwd"
+    },
+    {
+      "t": 668.42,
+      "kind": "cards",
+      "label": "DEA Fund (10-Yr Unclaimed)"
+    },
+    {
+      "t": 668.42,
+      "kind": "card",
+      "label": "DEA Fund"
+    },
+    {
+      "t": 672.2,
+      "kind": "card",
+      "label": "Still Required"
+    },
+    {
+      "t": 677.9,
+      "kind": "foot",
+      "label": "Off-BS items still need capital"
+    },
+    {
+      "t": 685.06,
+      "kind": "question",
+      "label": "Check 1 · Yield"
+    },
+    {
+      "t": 688.8,
+      "kind": "subPrompt",
+      "label": "Sch 6 vs Sch 9"
+    },
+    {
+      "t": 692.614,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 696.96,
+      "kind": "cards",
+      "label": "Answer 1"
+    },
+    {
+      "t": 696.96,
+      "kind": "card",
+      "label": "Sch 6 (CRR)"
+    },
+    {
+      "t": 701.5,
+      "kind": "card",
+      "label": "Sch 9 Advances"
+    },
+    {
+      "t": 706.86,
+      "kind": "question",
+      "label": "Check 2 · Money Market"
+    },
+    {
+      "t": 708.5,
+      "kind": "subPrompt",
+      "label": "Maturity period"
+    },
+    {
+      "t": 711.024,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 715.26,
+      "kind": "cards",
+      "label": "Answer 2 · Tenors"
+    },
+    {
+      "t": 715.26,
+      "kind": "card",
+      "label": "1d / 2–14d"
+    },
+    {
+      "t": 719.2,
+      "kind": "card",
+      "label": "15d to 1 Yr"
+    },
+    {
+      "t": 723.28,
+      "kind": "cards",
+      "label": "Form A Recap & Growth Limits"
+    },
+    {
+      "t": 723.28,
+      "kind": "card",
+      "label": "1–5 | 6–11"
+    },
+    {
+      "t": 731.28,
+      "kind": "card",
+      "label": "3 Basel Norms"
+    },
+    {
+      "t": 740.6,
+      "kind": "foot",
+      "label": "Met in Module B"
+    },
+    {
+      "t": 743.8,
+      "kind": "list",
+      "label": "South Bank · Left Shelf (₹ cr)"
+    },
+    {
+      "t": 743.8,
+      "kind": "item",
+      "label": "Cap 500 + Res 1,500 + Dep 40,000"
+    },
+    {
+      "t": 752.64,
+      "kind": "item",
+      "label": "Bor 3,000 + Other Liab 1,000"
+    },
+    {
+      "t": 757.5,
+      "kind": "item",
+      "label": "Guarantees outstanding: 9,000"
+    },
+    {
+      "t": 760.5,
+      "kind": "question",
+      "label": "South Bank · Balance-Sheet Total"
+    },
+    {
+      "t": 761.8,
+      "kind": "subPrompt",
+      "label": "Do guarantees enter?"
+    },
+    {
+      "t": 764.674,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 775.06,
+      "kind": "cards",
+      "label": "Answer · Left Shelf Total"
+    },
+    {
+      "t": 775.06,
+      "kind": "card",
+      "label": "₹46,000 cr"
+    },
+    {
+      "t": 776.7,
+      "kind": "foot",
+      "label": "BG ₹9,000 cr stays below"
+    },
+    {
+      "t": 781.76,
+      "kind": "question",
+      "label": "South Bank · Check Right Shelf"
+    },
+    {
+      "t": 789.0,
+      "kind": "subPrompt",
+      "label": "Add all 6 shelves"
+    },
+    {
+      "t": 794.124,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 802.29,
+      "kind": "cards",
+      "label": "Answer · Right Shelf Balances"
+    },
+    {
+      "t": 802.29,
+      "kind": "card",
+      "label": "₹46,000 cr"
+    },
+    {
+      "t": 808.44,
+      "kind": "question",
+      "label": "Reserves Check"
+    },
+    {
+      "t": 811.5,
+      "kind": "subPrompt",
+      "label": "RBI direction vs Sec 17"
+    },
+    {
+      "t": 815.164,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 819.4,
+      "kind": "cards",
+      "label": "Answer · Statutory Reserve"
+    },
+    {
+      "t": 819.4,
+      "kind": "card",
+      "label": "≥ 25%"
+    },
+    {
+      "t": 825.26,
+      "kind": "question",
+      "label": "Trap 1 of 6 · Overdue FD"
+    },
+    {
+      "t": 830.0,
+      "kind": "subPrompt",
+      "label": "Not Other Liabilities!"
+    },
+    {
+      "t": 834.024,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 837.26,
+      "kind": "cards",
+      "label": "Answer · Trap 1"
+    },
+    {
+      "t": 837.26,
+      "kind": "card",
+      "label": "Not Sch 5"
+    },
+    {
+      "t": 842.04,
+      "kind": "card",
+      "label": "Sch 3 Demand"
+    },
+    {
+      "t": 851.38,
+      "kind": "question",
+      "label": "Trap 2 of 6 · Accrued Interest"
+    },
+    {
+      "t": 856.5,
+      "kind": "subPrompt",
+      "label": "Paid vs accrued"
+    },
+    {
+      "t": 857.724,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 861.96,
+      "kind": "cards",
+      "label": "Answer · Trap 2 (Mirror Pair)"
+    },
+    {
+      "t": 861.96,
+      "kind": "card",
+      "label": "Sch 5 Liab"
+    },
+    {
+      "t": 862.6,
+      "kind": "foot",
+      "label": "Excluded from Deposits"
+    },
+    {
+      "t": 870.08,
+      "kind": "card",
+      "label": "Sch 11 Asset"
+    },
+    {
+      "t": 879.88,
+      "kind": "question",
+      "label": "Trap 3 of 6 · Refinance & Repo"
+    },
+    {
+      "t": 882.0,
+      "kind": "subPrompt",
+      "label": "Loans stay full in Sch 9"
+    },
+    {
+      "t": 885.284,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 889.57,
+      "kind": "cards",
+      "label": "Answer · Trap 3"
+    },
+    {
+      "t": 889.57,
+      "kind": "card",
+      "label": "Sch 4 Borrow"
+    },
+    {
+      "t": 894.5,
+      "kind": "card",
+      "label": "Full in Sch 9"
+    },
+    {
+      "t": 898.68,
+      "kind": "question",
+      "label": "Trap 4 of 6 · Bills, I/O & Std Prov"
+    },
+    {
+      "t": 902.5,
+      "kind": "subPrompt",
+      "label": "Never netted from Sch 9"
+    },
+    {
+      "t": 906.384,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 909.6,
+      "kind": "cards",
+      "label": "Answer · Trap 4"
+    },
+    {
+      "t": 909.6,
+      "kind": "card",
+      "label": "Sch 5 Liab"
+    },
+    {
+      "t": 917.52,
+      "kind": "card",
+      "label": "Cr=5 · Dr=11"
+    },
+    {
+      "t": 922.9,
+      "kind": "cards",
+      "label": "Inter-Office Netting"
+    },
+    {
+      "t": 922.9,
+      "kind": "card",
+      "label": "Sch 5 Liab"
+    },
+    {
+      "t": 927.2,
+      "kind": "card",
+      "label": "Sch 11 Asset"
+    },
+    {
+      "t": 931.88,
+      "kind": "cards",
+      "label": "Future Rule · Not in Force"
+    },
+    {
+      "t": 931.88,
+      "kind": "card",
+      "label": "1 Apr 2027"
+    },
+    {
+      "t": 936.7,
+      "kind": "card",
+      "label": "Std Asset Prov"
+    },
+    {
+      "t": 945.46,
+      "kind": "cards",
+      "label": "Exam Cut-Off Rule"
+    },
+    {
+      "t": 945.46,
+      "kind": "card",
+      "label": "Healthy / Stress"
+    },
+    {
+      "t": 949.6,
+      "kind": "card",
+      "label": "Today's Name"
+    },
+    {
+      "t": 958.34,
+      "kind": "question",
+      "label": "Trap 5 of 6 · Corporate Debentures"
+    },
+    {
+      "t": 961.8,
+      "kind": "subPrompt",
+      "label": "Think instrument type"
+    },
+    {
+      "t": 965.144,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 968.48,
+      "kind": "cards",
+      "label": "Answer · Trap 5"
+    },
+    {
+      "t": 968.48,
+      "kind": "card",
+      "label": "Sch 8 Invest."
+    },
+    {
+      "t": 969.8,
+      "kind": "foot",
+      "label": "Never Sch 9 Advances"
+    },
+    {
+      "t": 975.82,
+      "kind": "cards",
+      "label": "Trap 6 · Security Types (Sch 9)"
+    },
+    {
+      "t": 975.82,
+      "kind": "card",
+      "label": "Tangible · Guar"
+    },
+    {
+      "t": 985.02,
+      "kind": "question",
+      "label": "Trap 6 of 6 · Licences Pledged"
+    },
+    {
+      "t": 988.2,
+      "kind": "subPrompt",
+      "label": "Can you touch a licence?"
+    },
+    {
+      "t": 991.284,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 995.56,
+      "kind": "cards",
+      "label": "Answer · Trap 6 & Staff Loans"
+    },
+    {
+      "t": 995.56,
+      "kind": "card",
+      "label": "Unsecured"
+    },
+    {
+      "t": 1004.12,
+      "kind": "card",
+      "label": "Int=9 · No=11"
+    },
+    {
+      "t": 1012.44,
+      "kind": "cards",
+      "label": "Credit Card Dues"
+    },
+    {
+      "t": 1012.44,
+      "kind": "card",
+      "label": "Sch 9 Advances"
+    },
+    {
+      "t": 1022.7,
+      "kind": "foot",
+      "label": "Asked in June 2023"
+    },
+    {
+      "t": 1027.44,
+      "kind": "question",
+      "label": "Quick Pair 1"
+    },
+    {
+      "t": 1031.0,
+      "kind": "subPrompt",
+      "label": "Recall Trap 1 & Trap 3"
+    },
+    {
+      "t": 1034.484,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1039.7,
+      "kind": "cards",
+      "label": "Answer · Quick Pair 1"
+    },
+    {
+      "t": 1039.7,
+      "kind": "card",
+      "label": "Sch 3 Demand"
+    },
+    {
+      "t": 1043.0,
+      "kind": "card",
+      "label": "Sch 4 Borrow"
+    },
+    {
+      "t": 1046.66,
+      "kind": "question",
+      "label": "Quick Pair 2"
+    },
+    {
+      "t": 1049.2,
+      "kind": "subPrompt",
+      "label": "Recall Trap 4 & Trap 5"
+    },
+    {
+      "t": 1052.114,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1057.3,
+      "kind": "cards",
+      "label": "Answer · Quick Pair 2"
+    },
+    {
+      "t": 1057.3,
+      "kind": "card",
+      "label": "Sch 8 Invest."
+    },
+    {
+      "t": 1061.0,
+      "kind": "card",
+      "label": "Sch 11 Asset"
+    },
+    {
+      "t": 1065.64,
+      "kind": "foot",
+      "label": "Ask what it legally is"
+    },
+    {
+      "t": 1070.5,
+      "kind": "question",
+      "label": "Form A Recap · Std Asset Prov"
+    },
+    {
+      "t": 1073.5,
+      "kind": "subPrompt",
+      "label": "Never netted vs Sch 9"
+    },
+    {
+      "t": 1076.444,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1080.62,
+      "kind": "cards",
+      "label": "Answer · Std Asset Prov"
+    },
+    {
+      "t": 1080.62,
+      "kind": "card",
+      "label": "Sch 5 Liab"
+    },
+    {
+      "t": 1086.9,
+      "kind": "cards",
+      "label": "What Is a Provision?"
+    },
+    {
+      "t": 1086.9,
+      "kind": "card",
+      "label": "Loss Buffer"
+    },
+    {
+      "t": 1090.4,
+      "kind": "card",
+      "label": "Expected Loss"
+    },
+    {
+      "t": 1094.96,
+      "kind": "cards",
+      "label": "Where Each Provision Sits"
+    },
+    {
+      "t": 1094.96,
+      "kind": "card",
+      "label": "Inside Sch 9"
+    },
+    {
+      "t": 1102.16,
+      "kind": "card",
+      "label": "Prov & Cont."
+    },
+    {
+      "t": 1109.44,
+      "kind": "cards",
+      "label": "Form B · Profit & Loss (Sch 13–14)"
+    },
+    {
+      "t": 1109.44,
+      "kind": "card",
+      "label": "Interest Earned"
+    },
+    {
+      "t": 1117.5,
+      "kind": "foot",
+      "label": "Loans, inv., RBI/IB interest"
+    },
+    {
+      "t": 1126.24,
+      "kind": "card",
+      "label": "Other Income"
+    },
+    {
+      "t": 1135.56,
+      "kind": "cards",
+      "label": "Bond Income · Sch 13 vs 14"
+    },
+    {
+      "t": 1135.56,
+      "kind": "card",
+      "label": "Sch 13"
+    },
+    {
+      "t": 1139.82,
+      "kind": "card",
+      "label": "Sch 14"
+    },
+    {
+      "t": 1143.78,
+      "kind": "cards",
+      "label": "Escrow Fee · Sch 14"
+    },
+    {
+      "t": 1143.78,
+      "kind": "card",
+      "label": "Fee Income"
+    },
+    {
+      "t": 1147.1,
+      "kind": "card",
+      "label": "Holds Money"
+    },
+    {
+      "t": 1157.36,
+      "kind": "cards",
+      "label": "Sch 15 · Interest Expended"
+    },
+    {
+      "t": 1157.36,
+      "kind": "card",
+      "label": "Dep & Bor."
+    },
+    {
+      "t": 1162.5,
+      "kind": "card",
+      "label": "Bond Seller"
+    },
+    {
+      "t": 1168.08,
+      "kind": "cards",
+      "label": "Sch 16 · Operating Expenses"
+    },
+    {
+      "t": 1168.08,
+      "kind": "card",
+      "label": "Staff · Rent"
+    },
+    {
+      "t": 1179.22,
+      "kind": "card",
+      "label": "No Provisions!"
+    },
+    {
+      "t": 1188.6,
+      "kind": "foot",
+      "label": "NPA, NPI & tax → own line"
+    },
+    {
+      "t": 1200.0,
+      "kind": "cards",
+      "label": "Order Before Net Profit"
+    },
+    {
+      "t": 1200.0,
+      "kind": "card",
+      "label": "Provisions Line"
+    },
+    {
+      "t": 1204.0,
+      "kind": "card",
+      "label": "Reserve Transfer"
+    },
+    {
+      "t": 1207.54,
+      "kind": "question",
+      "label": "Form B Quick 1 · DICGC"
+    },
+    {
+      "t": 1212.5,
+      "kind": "subPrompt",
+      "label": "Say the schedule aloud"
+    },
+    {
+      "t": 1217.664,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1221.86,
+      "kind": "cards",
+      "label": "Answer 1 · DICGC"
+    },
+    {
+      "t": 1221.86,
+      "kind": "card",
+      "label": "Sch 16 Ins."
+    },
+    {
+      "t": 1230.2,
+      "kind": "question",
+      "label": "Form B Quick 2 · Depreciation"
+    },
+    {
+      "t": 1233.8,
+      "kind": "subPrompt",
+      "label": "Operating expense head"
+    },
+    {
+      "t": 1237.314,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1241.6,
+      "kind": "cards",
+      "label": "Answer 2 · Depreciation"
+    },
+    {
+      "t": 1241.6,
+      "kind": "card",
+      "label": "Sch 16 Op Exp"
+    },
+    {
+      "t": 1246.42,
+      "kind": "question",
+      "label": "Form B Quick 3 · Inv. Profit"
+    },
+    {
+      "t": 1249.8,
+      "kind": "subPrompt",
+      "label": "Income vs provision"
+    },
+    {
+      "t": 1253.174,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1257.46,
+      "kind": "cards",
+      "label": "Answer 3 · Investment Profit"
+    },
+    {
+      "t": 1257.46,
+      "kind": "card",
+      "label": "Sch 14 Other"
+    },
+    {
+      "t": 1264.94,
+      "kind": "question",
+      "label": "Form B Quick 4 · Printing"
+    },
+    {
+      "t": 1267.5,
+      "kind": "subPrompt",
+      "label": "Same schedule, 2 heads"
+    },
+    {
+      "t": 1270.374,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1274.62,
+      "kind": "cards",
+      "label": "Answer 4 · Two Sch 16 Heads"
+    },
+    {
+      "t": 1274.62,
+      "kind": "card",
+      "label": "Advertisement"
+    },
+    {
+      "t": 1278.5,
+      "kind": "card",
+      "label": "Print & Stat."
+    },
+    {
+      "t": 1282.72,
+      "kind": "question",
+      "label": "Form B Quick 5 · Taxes"
+    },
+    {
+      "t": 1285.8,
+      "kind": "subPrompt",
+      "label": "Sch 16 vs Provisions"
+    },
+    {
+      "t": 1288.924,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1293.24,
+      "kind": "cards",
+      "label": "Answer 5 · Tax Split"
+    },
+    {
+      "t": 1293.24,
+      "kind": "card",
+      "label": "Sch 16 Rent/Tax"
+    },
+    {
+      "t": 1297.2,
+      "kind": "card",
+      "label": "Provisions Line"
+    },
+    {
+      "t": 1301.38,
+      "kind": "foot",
+      "label": "Never put Provisions inside Sch 16"
+    },
+    {
+      "t": 1310.12,
+      "kind": "cards",
+      "label": "ROA · Joins Form A & Form B"
+    },
+    {
+      "t": 1310.12,
+      "kind": "card",
+      "label": "NP ÷ Assets × 100"
+    },
+    {
+      "t": 1320.7,
+      "kind": "cards",
+      "label": "ROA Denominator Rule"
+    },
+    {
+      "t": 1320.7,
+      "kind": "card",
+      "label": "Book Value"
+    },
+    {
+      "t": 1325.2,
+      "kind": "card",
+      "label": "No Sch 12!"
+    },
+    {
+      "t": 1332.2,
+      "kind": "foot",
+      "label": "Asked twice in July 2024"
+    },
+    {
+      "t": 1338.18,
+      "kind": "cards",
+      "label": "Borrower Accounts · Interest Coverage"
+    },
+    {
+      "t": 1338.18,
+      "kind": "card",
+      "label": "EBIT ÷ Interest"
+    },
+    {
+      "t": 1345.0,
+      "kind": "card",
+      "label": "60 ÷ 30 = ?"
+    },
+    {
+      "t": 1347.2,
+      "kind": "foot",
+      "label": "EBIT ÷ Interest"
+    },
+    {
+      "t": 1351.0,
+      "kind": "question",
+      "label": "Interest Coverage Check"
+    },
+    {
+      "t": 1352.8,
+      "kind": "subPrompt",
+      "label": "60 ÷ 30"
+    },
+    {
+      "t": 1355.634,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1361.84,
+      "kind": "cards",
+      "label": "Answer · Interest Coverage"
+    },
+    {
+      "t": 1361.84,
+      "kind": "card",
+      "label": "2.0 Times"
+    },
+    {
+      "t": 1363.2,
+      "kind": "card",
+      "label": "< 1.5 Times"
+    },
+    {
+      "t": 1365.9,
+      "kind": "foot",
+      "label": "<1: profit can't pay int"
+    },
+    {
+      "t": 1369.14,
+      "kind": "cards",
+      "label": "Going Concern & ERP"
+    },
+    {
+      "t": 1369.14,
+      "kind": "card",
+      "label": "Going Concern"
+    },
+    {
+      "t": 1375.7,
+      "kind": "card",
+      "label": "1 Software"
+    },
+    {
+      "t": 1386.83,
+      "kind": "question",
+      "label": "Mixed Check Across Lesson"
+    },
+    {
+      "t": 1391.5,
+      "kind": "subPrompt",
+      "label": "3 schedules in order"
+    },
+    {
+      "t": 1396.248,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1402.61,
+      "kind": "cards",
+      "label": "Answer · Mixed Check"
+    },
+    {
+      "t": 1402.61,
+      "kind": "card",
+      "label": "Sch 3 Demand"
+    },
+    {
+      "t": 1406.5,
+      "kind": "card",
+      "label": "Sch 8 Invest."
+    },
+    {
+      "t": 1410.0,
+      "kind": "card",
+      "label": "Sch 16 Ins."
+    },
+    {
+      "t": 1413.75,
+      "kind": "cards",
+      "label": "Coastal Bank · Capital & Reserves"
+    },
+    {
+      "t": 1413.75,
+      "kind": "card",
+      "label": "Coastal Bank"
+    },
+    {
+      "t": 1418.0,
+      "kind": "foot",
+      "label": "All figures in ₹ crore"
+    },
+    {
+      "t": 1420.6,
+      "kind": "card",
+      "label": "800 · 1,800"
+    },
+    {
+      "t": 1428.19,
+      "kind": "cards",
+      "label": "Coastal Bank · Liab & Off-BS"
+    },
+    {
+      "t": 1428.19,
+      "kind": "card",
+      "label": "42k · 4k · 1k"
+    },
+    {
+      "t": 1439.67,
+      "kind": "cards",
+      "label": "Off-BS & Intangibles"
+    },
+    {
+      "t": 1439.67,
+      "kind": "card",
+      "label": "BG 6,500"
+    },
+    {
+      "t": 1442.65,
+      "kind": "card",
+      "label": "Intang. 100"
+    },
+    {
+      "t": 1446.31,
+      "kind": "question",
+      "label": "Coastal Bank · Step 1"
+    },
+    {
+      "t": 1447.8,
+      "kind": "subPrompt",
+      "label": "Watch guarantees & std prov"
+    },
+    {
+      "t": 1449.758,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1464.03,
+      "kind": "cards",
+      "label": "Answer Step 1 · BS Total"
+    },
+    {
+      "t": 1464.03,
+      "kind": "card",
+      "label": "₹50,000 cr"
+    },
+    {
+      "t": 1465.4,
+      "kind": "foot",
+      "label": "800+1800+400+42k+4k+1k"
+    },
+    {
+      "t": 1473.0,
+      "kind": "card",
+      "label": "BG & Dup Prov"
+    },
+    {
+      "t": 1480.23,
+      "kind": "question",
+      "label": "Coastal Bank · Step 2"
+    },
+    {
+      "t": 1481.4,
+      "kind": "subPrompt",
+      "label": "Exclude reval & intangibles"
+    },
+    {
+      "t": 1483.018,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1491.25,
+      "kind": "cards",
+      "label": "Answer Step 2 · Net Worth"
+    },
+    {
+      "t": 1491.25,
+      "kind": "card",
+      "label": "₹2,500 cr"
+    },
+    {
+      "t": 1496.5,
+      "kind": "card",
+      "label": "Reval ₹400 cr"
+    },
+    {
+      "t": 1499.89,
+      "kind": "list",
+      "label": "Coastal Bank · Step 3 (Known Assets)"
+    },
+    {
+      "t": 1499.89,
+      "kind": "item",
+      "label": "Cash & RBI 2,500 · Banks 1,500"
+    },
+    {
+      "t": 1505.5,
+      "kind": "item",
+      "label": "Investments 13,000 · Fixed 1,000"
+    },
+    {
+      "t": 1510.0,
+      "kind": "item",
+      "label": "Other Assets 2,000 (sum = 20,000)"
+    },
+    {
+      "t": 1512.8,
+      "kind": "question",
+      "label": "Coastal Bank · Find Advances"
+    },
+    {
+      "t": 1514.2,
+      "kind": "subPrompt",
+      "label": "Subtract known 5 shelves"
+    },
+    {
+      "t": 1516.938,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1531.25,
+      "kind": "cards",
+      "label": "Answer Step 3 · Advances"
+    },
+    {
+      "t": 1531.25,
+      "kind": "card",
+      "label": "₹30,000 cr"
+    },
+    {
+      "t": 1539.75,
+      "kind": "question",
+      "label": "Exam Q1 of 5 · Ratio & Norms"
+    },
+    {
+      "t": 1546.0,
+      "kind": "subPrompt",
+      "label": "Book value of assets"
+    },
+    {
+      "t": 1552.718,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1557.99,
+      "kind": "cards",
+      "label": "Answer Q1"
+    },
+    {
+      "t": 1557.99,
+      "kind": "card",
+      "label": "ROA"
+    },
+    {
+      "t": 1559.8,
+      "kind": "card",
+      "label": "Cap · Liq · Lev"
+    },
+    {
+      "t": 1562.09,
+      "kind": "question",
+      "label": "Exam Q2 of 5 · Match 2 Items"
+    },
+    {
+      "t": 1566.5,
+      "kind": "subPrompt",
+      "label": "Sch 9 or Sch 12?"
+    },
+    {
+      "t": 1570.038,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1575.33,
+      "kind": "cards",
+      "label": "Answer Q2"
+    },
+    {
+      "t": 1575.33,
+      "kind": "card",
+      "label": "Sch 9 Unsec."
+    },
+    {
+      "t": 1579.0,
+      "kind": "card",
+      "label": "Sch 12 Off-BS"
+    },
+    {
+      "t": 1583.15,
+      "kind": "list",
+      "label": "Exam Q3 of 5 · Spot False"
+    },
+    {
+      "t": 1583.15,
+      "kind": "item",
+      "label": "1. No current split"
+    },
+    {
+      "t": 1587.8,
+      "kind": "item",
+      "label": "2. Sch 12 below total"
+    },
+    {
+      "t": 1591.2,
+      "kind": "item",
+      "label": "3. Sch 12 added in"
+    },
+    {
+      "t": 1594.0,
+      "kind": "question",
+      "label": "Exam Q3 of 5 · Pick False"
+    },
+    {
+      "t": 1594.8,
+      "kind": "subPrompt",
+      "label": "1, 2, or 3?"
+    },
+    {
+      "t": 1596.478,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1602.79,
+      "kind": "cards",
+      "label": "Answer Q3 · Stmt 3 False"
+    },
+    {
+      "t": 1602.79,
+      "kind": "card",
+      "label": "Statement 3"
+    },
+    {
+      "t": 1604.2,
+      "kind": "foot",
+      "label": "Sch 12 never added to total"
+    },
+    {
+      "t": 1607.29,
+      "kind": "question",
+      "label": "Exam Q4 of 5 · ROA Numerical"
+    },
+    {
+      "t": 1617.5,
+      "kind": "subPrompt",
+      "label": "Guarantees excluded"
+    },
+    {
+      "t": 1618.948,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1631.33,
+      "kind": "cards",
+      "label": "Answer Q4 · ROA"
+    },
+    {
+      "t": 1631.33,
+      "kind": "card",
+      "label": "1.25%"
+    },
+    {
+      "t": 1636.8,
+      "kind": "card",
+      "label": "No BG ₹4,000 cr"
+    },
+    {
+      "t": 1640.01,
+      "kind": "question",
+      "label": "Exam Q5 of 5 · Godavari Bank NW"
+    },
+    {
+      "t": 1652.2,
+      "kind": "subPrompt",
+      "label": "Reval stays out"
+    },
+    {
+      "t": 1653.498,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1661.77,
+      "kind": "cards",
+      "label": "Answer Q5 · Net Worth"
+    },
+    {
+      "t": 1661.77,
+      "kind": "card",
+      "label": "₹1,800 cr"
+    },
+    {
+      "t": 1666.5,
+      "kind": "card",
+      "label": "Reval ₹300 cr"
+    },
+    {
+      "t": 1670.13,
+      "kind": "question",
+      "label": "3 Big Things Today"
+    },
+    {
+      "t": 1671.5,
+      "kind": "subPrompt",
+      "label": "Forms · Sch 1–12 · P&L"
+    },
+    {
+      "t": 1673.228,
+      "kind": "hold",
+      "label": "hold"
+    },
+    {
+      "t": 1678.55,
+      "kind": "cards",
+      "label": "3 Big Takeaways"
+    },
+    {
+      "t": 1678.55,
+      "kind": "card",
+      "label": "A & B (Sec 29)"
+    },
+    {
+      "t": 1682.5,
+      "kind": "card",
+      "label": "Sch 1–12 · P&L"
+    },
+    {
+      "t": 1688.33,
+      "kind": "cards",
+      "label": "Homework · Sketch Both Shelves"
+    },
+    {
+      "t": 1688.33,
+      "kind": "card",
+      "label": "NABARD · Std · Tax"
+    },
+    {
+      "t": 1694.5,
+      "kind": "card",
+      "label": "ALM Question"
+    },
+    {
+      "t": 1699.61,
+      "kind": "safeEnd",
+      "label": "Next Question"
+    },
+    {
+      "t": 1708.81,
+      "kind": "safeEnd",
+      "label": ""
+    },
+    {
+      "t": 1714.5,
+      "kind": "safeEnd",
+      "label": "brand"
+    },
+    {
+      "t": 1716.0,
+      "kind": "safeEnd",
+      "label": "See you in the next class"
+    }
+  ]
+}

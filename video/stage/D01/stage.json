@@ -1,0 +1,16 @@
+{
+  "id": "D01",
+  "paper": "BFM",
+  "module": "D",
+  "title": "Balance Sheet & Profit and Loss Account (Form A & Form B)",
+  "look": "room",
+  "audio": "BFM/D01/stage/master.wav",
+  "script": "course/bfm/D/D01/script_class.md",
+  "duration": 1722.487,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "d01_full.html",
+  "words": "data/d01_words.json",
+  "beats": "data/d01_beats.json"
+}
