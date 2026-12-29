@@ -80,3 +80,7 @@ About 115 classes. **How a class must differ from CAIIB:** one question kind, so
 
 ## From the captions (123 files read by title, two analyses read, 28 Dec 2026; leads only)
 Prelims papers of 2026 (rural banks), as teachers report the kinds: puzzles (floors, circle, days, numbers, ranking), blood relations, directions, letter series, inequalities, syllogism, coding, one word game; maths: two or three sets of data (bar, table, story), missing number, simplification, word problems. Maths was called long and full of calculation. Teachers advise: look at all puzzles first and choose, do not start with the first one. Most classes on offer are in Hindi; few in simple English.
+
+## All captions in (29 Dec 2026): 598 files of 546 videos, 27 topic jobs with Gemini
+23 videos that read out a paper are left out. The rest are sorted by title into topics; up to 10 varied videos a topic (20 for the clerk papers) stand as plain text in Drive `BANKJOBS/_packs/`. Jobs `BANKJOBS_TOPIC_<E1…, M1…, R1…, P1, P2, D1, S1, S2, S4, S5, W1, I1>` ask: question kinds, what to know first, methods, where students slip, what the videos do badly, how many classes, one new question of our own per kind. Again: `drive.sh rclone copy gd:BANKJOBS/_downloads/captions .cache/bj/cap`, `tools/research/bankjobs_text.py`, `tools/research/bankjobs_packs.py [--push]`.
+Next, when the answers are in: settle the class list (replaces the draft map above), check every rule and sum ourselves, then the owner sees the plan and one pilot video.
