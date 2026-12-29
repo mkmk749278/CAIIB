@@ -41,7 +41,9 @@ const textNow=(c,n)=>{const t=texts[c.sub.id+'-'+c.mod.id];return t&&t.got&&t.go
 let toastT;
 function toast(msg,undo,ms){const t=$('#toast'),b=t.querySelector('button');t.querySelector('span').textContent=msg;b.hidden=!undo;b.onclick=()=>{t.hidden=true;undo()};t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,ms||(undo?6000:2600))}
 const fail=e=>toast(e&&e.code==='invalid_argument'?'Not saved: this account may only look. '+CAT.people[0].name+' can add it as Editor in the Share menu.':'Not saved ('+(e&&e.code||'no connection')+'). Tap again.',null,6000);
-const queue=(path,f)=>chain[path]=(chain[path]||Promise.resolve()).then(()=>f(dbase.doc(path)));
+/* A failed save must not block the next tap, and a short outage is tried again by itself: after 1, 2, 4, 8 and 15 s (Priyanka, 29 Dec 2026: "Not saved (unavailable)", then every tap failed). */
+const tryAgain=(f,k=0)=>f().catch(e=>{const w=[1,2,4,8,15][k];if(!w||['invalid_argument','permission_denied','not_found'].includes(e&&e.code))throw e;return new Promise(r=>setTimeout(r,w*1000)).then(()=>tryAgain(f,k+1))});
+const queue=(path,f)=>chain[path]=(chain[path]||Promise.resolve()).catch(()=>{}).then(()=>tryAgain(async()=>f(dbase.doc(path))));
 /* Only the fields that changed are written, so two people never overwrite each other. A part that is taken back becomes null. */
 function save(c,ch){
   const o=T(c), nu={...o,...ch,p:{...o.p,...ch.p},by:{...o.by,...ch.by}}, fresh=!ticks[c.key]; ticks[c.key]=nu;
@@ -105,7 +107,7 @@ function classPage(c){
   return `<h1 tabindex="-1">${esc(c.name)}</h1>`+
     (c.n.length>1?`<div class="parts" role="group" aria-label="Parts">${c.n.map((_,i)=>`<button data-p="${i+1}" class="${has(c,i+1)?'on':''}" aria-current="${i+1===n}" aria-label="Part ${i+1}${has(c,i+1)?', recorded':''}">${i+1}${has(c,i+1)?TICK:''}</button>`).join('')}</div>`:'<div style="height:22px"></div>')+
     `<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
-     <p class="quiet path">Save in Drive as<br>${esc([...c.sub.drive.split('/'),c.id,'voice','part_'+n+'.mp3'].join(' › '))}</p>
+     <p class="quiet path">Put the recording in the Drive folder Priyanka.<br>Any file name; it is sorted by itself.</p>
      <div class="links"><button class="link" id="show" aria-expanded="${showText}">${showText?'Hide the text':'Show the text'}</button><a class="link" href="https://elevenlabs.io/app" target="_blank" rel="noopener">Open ElevenLabs</a>${c.yt?`<a class="link" href="https://youtu.be/${esc(c.yt)}" target="_blank" rel="noopener">Watch the video</a>`:''}</div></section>`+
     (showText?`<p id="script">${tx?esc(tx):'Loading…'}</p>`:'')+
     `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+
