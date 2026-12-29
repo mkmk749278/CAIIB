@@ -273,6 +273,7 @@ changed, re-run the checks, watch again.
 - **A pause shows the figures, never the way.** In a sum's pause the board holds every figure of the question and `= ?`: no percentage the learner must recall, no formula, no first step ("Disc ₹1.20"), and an option never carries its reason ("No — lend only"). Words such as "Pause to press keys" never replace the figures (C02 r2). Options A to D that the voice reads stand on the board.
 - **Options of an open question all look the same until the answer.** The row that appeared last must not stay gold or teal during the pause: in C07 r1 it was the right answer three times.
 - Run `tools/stage/fit.js <ID>` before zipping: it lists wrong fonts, dead calculators, text wider than its box and texts on top of each other.
+- Run `tools/stage/unseen.js <ID>` too: it lists texts of a board that never come on screen. When one sentence names several things, give each its own time (`opt_ts`, `step_ts`, `card_ts`) from the word timings; the final check fails a board with two or more lost texts.
 - **No text on a moving or growing shape.** The overlap check compares text with text only. In S00 r6 the rising
   capital bar ran up through the word CAPITAL. Look for this yourself in the frames where anything grows or moves.
 
