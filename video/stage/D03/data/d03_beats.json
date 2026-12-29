@@ -1,0 +1,1907 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "Guntur · Krishna Hardware"
+  },
+  {
+    "t": 8.0,
+    "kind": "card",
+    "label": "Security"
+  },
+  {
+    "t": 12.2,
+    "kind": "question",
+    "label": "Day-One Provision"
+  },
+  {
+    "t": 13.27,
+    "kind": "foot",
+    "label": "How much must South"
+  },
+  {
+    "t": 16.11,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 19.42,
+    "kind": "cards",
+    "label": "Today's Goal"
+  },
+  {
+    "t": 26.6,
+    "kind": "cards",
+    "label": "Last Class · Due Date"
+  },
+  {
+    "t": 32.5,
+    "kind": "question",
+    "label": "Last Class · Date Check"
+  },
+  {
+    "t": 39.72,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 48.12,
+    "kind": "cards",
+    "label": "Answer · Exact NPA Dates"
+  },
+  {
+    "t": 50.29,
+    "kind": "foot",
+    "label": "Thirtieth July, SMA two. Twe"
+  },
+  {
+    "t": 52.5,
+    "kind": "card",
+    "label": "NPA"
+  },
+  {
+    "t": 55.71,
+    "kind": "foot",
+    "label": "Thirty, sixty, and ninety da"
+  },
+  {
+    "t": 59.5,
+    "kind": "cards",
+    "label": "Provision vs Reserve"
+  },
+  {
+    "t": 64.53,
+    "kind": "foot",
+    "label": "It is charged to profit"
+  },
+  {
+    "t": 67.82,
+    "kind": "card",
+    "label": "Reserve"
+  },
+  {
+    "t": 73.35,
+    "kind": "foot",
+    "label": "Provisions cover expected lo"
+  },
+  {
+    "t": 75.5,
+    "kind": "cards",
+    "label": "Today's Roadmap"
+  },
+  {
+    "t": 79.8,
+    "kind": "card",
+    "label": "Final Tool"
+  },
+  {
+    "t": 84.12,
+    "kind": "cards",
+    "label": "Ongole Granites Case"
+  },
+  {
+    "t": 87.73,
+    "kind": "foot",
+    "label": "Prakash's next file: Ongole "
+  },
+  {
+    "t": 92.67,
+    "kind": "foot",
+    "label": "The term loan is one"
+  },
+  {
+    "t": 93.0,
+    "kind": "cards",
+    "label": "Ongole Granites · Collateral"
+  },
+  {
+    "t": 97.2,
+    "kind": "card",
+    "label": "Factory Land"
+  },
+  {
+    "t": 98.01,
+    "kind": "foot",
+    "label": "Every instalment came on"
+  },
+  {
+    "t": 101.23,
+    "kind": "foot",
+    "label": "Then Sahana runs a"
+  },
+  {
+    "t": 108.3,
+    "kind": "question",
+    "label": "Ongole · Standard Rate?"
+  },
+  {
+    "t": 113.0,
+    "kind": "foot",
+    "label": "Write your pick down"
+  },
+  {
+    "t": 115.85,
+    "kind": "foot",
+    "label": "Write yours down; we settle"
+  },
+  {
+    "t": 117.72,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 120.98,
+    "kind": "cards",
+    "label": "General Provision on Standard"
+  },
+  {
+    "t": 125.49,
+    "kind": "foot",
+    "label": "Even a healthy loan needs"
+  },
+  {
+    "t": 131.7,
+    "kind": "card",
+    "label": "Base"
+  },
+  {
+    "t": 138.08,
+    "kind": "cards",
+    "label": "Standard Rates · 0.25%"
+  },
+  {
+    "t": 145.64,
+    "kind": "question",
+    "label": "Trap · Medium Enterprise"
+  },
+  {
+    "t": 151.955,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 154.96,
+    "kind": "cards",
+    "label": "Answer · Standard 0.40%"
+  },
+  {
+    "t": 157.33,
+    "kind": "foot",
+    "label": "cent. Only Small and Micro"
+  },
+  {
+    "t": 162.5,
+    "kind": "card",
+    "label": "Personal"
+  },
+  {
+    "t": 168.98,
+    "kind": "foot",
+    "label": "Minimums only; more if stressed"
+  },
+  {
+    "t": 173.88,
+    "kind": "cards",
+    "label": "CRE & Teaser Home Loans"
+  },
+  {
+    "t": 181.94,
+    "kind": "card",
+    "label": "CRE-RH"
+  },
+  {
+    "t": 189.08,
+    "kind": "foot",
+    "label": "Teaser home loan = 2.00%"
+  },
+  {
+    "t": 192.0,
+    "kind": "cards",
+    "label": "Teaser-Rate Home Loans"
+  },
+  {
+    "t": 194.83,
+    "kind": "foot",
+    "label": "It carries two per"
+  },
+  {
+    "t": 197.0,
+    "kind": "card",
+    "label": "Std Prov"
+  },
+  {
+    "t": 202.72,
+    "kind": "cards",
+    "label": "Project Loans (Post-Oct 2025)"
+  },
+  {
+    "t": 210.21,
+    "kind": "foot",
+    "label": "While the project is being"
+  },
+  {
+    "t": 210.5,
+    "kind": "cards",
+    "label": "Project Loans · Build Phase"
+  },
+  {
+    "t": 213.8,
+    "kind": "card",
+    "label": "All Others"
+  },
+  {
+    "t": 225.5,
+    "kind": "cards",
+    "label": "Project Loans · Operational"
+  },
+  {
+    "t": 232.0,
+    "kind": "card",
+    "label": "Calamity"
+  },
+  {
+    "t": 238.28,
+    "kind": "cards",
+    "label": "Where Standard Prov Sits"
+  },
+  {
+    "t": 244.37,
+    "kind": "foot",
+    "label": "They never reduce the net"
+  },
+  {
+    "t": 249.1,
+    "kind": "card",
+    "label": "Capital"
+  },
+  {
+    "t": 258.06,
+    "kind": "cards",
+    "label": "UFCE · Unhedged FX"
+  },
+  {
+    "t": 261.61,
+    "kind": "foot",
+    "label": "Some companies borrow in dol"
+  },
+  {
+    "t": 265.09,
+    "kind": "foot",
+    "label": "If the rupee falls, the"
+  },
+  {
+    "t": 266.5,
+    "kind": "card",
+    "label": "Exposure"
+  },
+  {
+    "t": 269.23,
+    "kind": "foot",
+    "label": "The part not protected, UFCE"
+  },
+  {
+    "t": 274.0,
+    "kind": "cards",
+    "label": "FX Mismatch Impact"
+  },
+  {
+    "t": 275.05,
+    "kind": "foot",
+    "label": "Protected means covered by"
+  },
+  {
+    "t": 282.4,
+    "kind": "cards",
+    "label": "UFCE · FEDAI & EBID"
+  },
+  {
+    "t": 292.0,
+    "kind": "cards",
+    "label": "FEDAI Volatility × UFCE"
+  },
+  {
+    "t": 296.5,
+    "kind": "card",
+    "label": "Possible Loss"
+  },
+  {
+    "t": 300.55,
+    "kind": "foot",
+    "label": "E-B-I-D itself is profit"
+  },
+  {
+    "t": 308.0,
+    "kind": "cards",
+    "label": "EBID & Basis Points"
+  },
+  {
+    "t": 312.0,
+    "kind": "card",
+    "label": "1 bps"
+  },
+  {
+    "t": 315.46,
+    "kind": "list",
+    "label": "EBID Add-On Table (bps)"
+  },
+  {
+    "t": 320.17,
+    "kind": "foot",
+    "label": "Up to fifteen per cent"
+  },
+  {
+    "t": 325.0,
+    "kind": "item",
+    "label": "30–50%: +40 · 50–75%: +60 bps"
+  },
+  {
+    "t": 326.51,
+    "kind": "foot",
+    "label": "Above thirty up to fifty"
+  },
+  {
+    "t": 329.25,
+    "kind": "foot",
+    "label": "And above fifty up to"
+  },
+  {
+    "t": 332.98,
+    "kind": "item",
+    "label": ">75%: +80 bps & +25 pp risk wt"
+  },
+  {
+    "t": 339.92,
+    "kind": "foot",
+    "label": "Risk wt: 50% becomes 75%"
+  },
+  {
+    "t": 342.5,
+    "kind": "item",
+    "label": "Risk weight: 50% → 75% (+25 pp)"
+  },
+  {
+    "t": 346.82,
+    "kind": "foot",
+    "label": "Frequent 5-mark exam case"
+  },
+  {
+    "t": 351.28,
+    "kind": "cards",
+    "label": "UFCE Slips & Small Units"
+  },
+  {
+    "t": 353.55,
+    "kind": "foot",
+    "label": "Twenty basis points is zero"
+  },
+  {
+    "t": 358.25,
+    "kind": "foot",
+    "label": "cent. And the add-on is"
+  },
+  {
+    "t": 359.0,
+    "kind": "cards",
+    "label": "UFCE · Charge Base"
+  },
+  {
+    "t": 364.63,
+    "kind": "foot",
+    "label": "Smaller entities, owing banks"
+  },
+  {
+    "t": 372.5,
+    "kind": "cards",
+    "label": "Exemptions · Healthy Only"
+  },
+  {
+    "t": 376.5,
+    "kind": "card",
+    "label": "Excluded"
+  },
+  {
+    "t": 380.54,
+    "kind": "cards",
+    "label": "Bapatla Forgings · Data"
+  },
+  {
+    "t": 393.04,
+    "kind": "card",
+    "label": "EBID Parts"
+  },
+  {
+    "t": 405.0,
+    "kind": "question",
+    "label": "Bapatla · Step 1"
+  },
+  {
+    "t": 408.77,
+    "kind": "foot",
+    "label": "Pause if you want to"
+  },
+  {
+    "t": 413.04,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 421.23,
+    "kind": "cards",
+    "label": "Step 1 Answer · ₹2 cr"
+  },
+  {
+    "t": 422.13,
+    "kind": "foot",
+    "label": "Key in zero point eight"
+  },
+  {
+    "t": 432.66,
+    "kind": "question",
+    "label": "Bapatla · Step 2"
+  },
+  {
+    "t": 437.02,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 445.22,
+    "kind": "cards",
+    "label": "Step 2 Answer · 60%"
+  },
+  {
+    "t": 450.5,
+    "kind": "card",
+    "label": "Share"
+  },
+  {
+    "t": 455.48,
+    "kind": "question",
+    "label": "Bapatla · Step 3"
+  },
+  {
+    "t": 461.79,
+    "kind": "foot",
+    "label": "What is the total provision"
+  },
+  {
+    "t": 464.19,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 472.46,
+    "kind": "cards",
+    "label": "Step 3 Answer · ₹40 lakh"
+  },
+  {
+    "t": 473.75,
+    "kind": "foot",
+    "label": "The normal rate, forty times"
+  },
+  {
+    "t": 479.0,
+    "kind": "card",
+    "label": "Add-On 0.60%"
+  },
+  {
+    "t": 483.37,
+    "kind": "foot",
+    "label": "Sixteen plus twenty-four. Be"
+  },
+  {
+    "t": 485.14,
+    "kind": "question",
+    "label": "Check 1 of 3"
+  },
+  {
+    "t": 488.93,
+    "kind": "foot",
+    "label": "First: a Medium Enterprise t"
+  },
+  {
+    "t": 491.88,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 495.16,
+    "kind": "question",
+    "label": "Check 2 of 3"
+  },
+  {
+    "t": 499.14,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 502.34,
+    "kind": "question",
+    "label": "Check 3 of 3"
+  },
+  {
+    "t": 509.03,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 514.25,
+    "kind": "cards",
+    "label": "Answers · Healthy Files"
+  },
+  {
+    "t": 517.03,
+    "kind": "foot",
+    "label": "Builder's flats, zero point "
+  },
+  {
+    "t": 519.0,
+    "kind": "card",
+    "label": ">75% EBID"
+  },
+  {
+    "t": 519.83,
+    "kind": "foot",
+    "label": "Above seventy-five per cent,"
+  },
+  {
+    "t": 524.38,
+    "kind": "foot",
+    "label": "Sector rate + EBID add-on"
+  },
+  {
+    "t": 526.5,
+    "kind": "cards",
+    "label": "Standard Loan Summary"
+  },
+  {
+    "t": 533.28,
+    "kind": "question",
+    "label": "Bridge Check"
+  },
+  {
+    "t": 537.33,
+    "kind": "foot",
+    "label": "A family's plain home loan"
+  },
+  {
+    "t": 540.26,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 543.54,
+    "kind": "cards",
+    "label": "Answer · Home & Paddy"
+  },
+  {
+    "t": 547.59,
+    "kind": "foot",
+    "label": "cent. A paddy loan is"
+  },
+  {
+    "t": 551.03,
+    "kind": "foot",
+    "label": "Once the crop-season rule ma"
+  },
+  {
+    "t": 555.78,
+    "kind": "cards",
+    "label": "NPA Core Definitions"
+  },
+  {
+    "t": 562.83,
+    "kind": "foot",
+    "label": "Security means something rea"
+  },
+  {
+    "t": 565.0,
+    "kind": "cards",
+    "label": "What Counts as Security"
+  },
+  {
+    "t": 570.0,
+    "kind": "card",
+    "label": "Not Security"
+  },
+  {
+    "t": 573.85,
+    "kind": "foot",
+    "label": "Realisable value means what"
+  },
+  {
+    "t": 581.5,
+    "kind": "cards",
+    "label": "Unsecured Exposure Test"
+  },
+  {
+    "t": 588.5,
+    "kind": "cards",
+    "label": "Sub-Standard (≤12 mo NPA)"
+  },
+  {
+    "t": 592.91,
+    "kind": "foot",
+    "label": "It takes fifteen per cent"
+  },
+  {
+    "t": 597.55,
+    "kind": "foot",
+    "label": "ECGC cover is ignored too"
+  },
+  {
+    "t": 598.5,
+    "kind": "cards",
+    "label": "Sub-Standard Rules"
+  },
+  {
+    "t": 604.5,
+    "kind": "card",
+    "label": "ECGC Cover"
+  },
+  {
+    "t": 607.71,
+    "kind": "foot",
+    "label": "From doubtful onwards, it"
+  },
+  {
+    "t": 611.87,
+    "kind": "foot",
+    "label": "Nineteen lakh, sub-standard, stock"
+  },
+  {
+    "t": 615.59,
+    "kind": "foot",
+    "label": "Key in nineteen, times,"
+  },
+  {
+    "t": 620.44,
+    "kind": "cards",
+    "label": "Unsecured Sub-Standard"
+  },
+  {
+    "t": 626.46,
+    "kind": "card",
+    "label": "Cards"
+  },
+  {
+    "t": 632.76,
+    "kind": "cards",
+    "label": "Two 10% Tests Compared"
+  },
+  {
+    "t": 636.33,
+    "kind": "foot",
+    "label": "This one checks security at"
+  },
+  {
+    "t": 641.52,
+    "kind": "card",
+    "label": "Now <10%"
+  },
+  {
+    "t": 644.71,
+    "kind": "foot",
+    "label": "If erosion leaves it below"
+  },
+  {
+    "t": 650.11,
+    "kind": "foot",
+    "label": "Fifty lakh loan, four lakh"
+  },
+  {
+    "t": 651.0,
+    "kind": "cards",
+    "label": "Security Erosion Example"
+  },
+  {
+    "t": 655.5,
+    "kind": "card",
+    "label": "Now <10%"
+  },
+  {
+    "t": 660.3,
+    "kind": "cards",
+    "label": "Infra Escrow Exception"
+  },
+  {
+    "t": 666.69,
+    "kind": "foot",
+    "label": "Condition: their cash flows "
+  },
+  {
+    "t": 667.5,
+    "kind": "cards",
+    "label": "Escrow Condition"
+  },
+  {
+    "t": 673.94,
+    "kind": "cards",
+    "label": "Doubtful Rule · Split in Two!"
+  },
+  {
+    "t": 676.19,
+    "kind": "foot",
+    "label": "It is tempting to take"
+  },
+  {
+    "t": 681.57,
+    "kind": "foot",
+    "label": "Split every doubtful loan in"
+  },
+  {
+    "t": 682.5,
+    "kind": "cards",
+    "label": "Doubtful · Unsecured Part"
+  },
+  {
+    "t": 683.89,
+    "kind": "foot",
+    "label": "The part not covered"
+  },
+  {
+    "t": 688.47,
+    "kind": "foot",
+    "label": "Doubtful means twelve months"
+  },
+  {
+    "t": 698.0,
+    "kind": "cards",
+    "label": "Secured Part · Doubtful Slabs"
+  },
+  {
+    "t": 699.17,
+    "kind": "foot",
+    "label": "D-two, one to three"
+  },
+  {
+    "t": 704.0,
+    "kind": "card",
+    "label": "D2 (1–3 yr)"
+  },
+  {
+    "t": 709.5,
+    "kind": "card",
+    "label": "D3 (>3 yr)"
+  },
+  {
+    "t": 714.94,
+    "kind": "cards",
+    "label": "Tenali Paper Mills · D2"
+  },
+  {
+    "t": 717.21,
+    "kind": "foot",
+    "label": "Tenali Paper Mills owes eigh"
+  },
+  {
+    "t": 723.79,
+    "kind": "foot",
+    "label": "Step one, the unsecured part"
+  },
+  {
+    "t": 724.0,
+    "kind": "cards",
+    "label": "Step 1 · Unsecured Part"
+  },
+  {
+    "t": 726.13,
+    "kind": "foot",
+    "label": "Key in eighty, minus,"
+  },
+  {
+    "t": 731.91,
+    "kind": "foot",
+    "label": "Step two: two years"
+  },
+  {
+    "t": 735.51,
+    "kind": "foot",
+    "label": "Key in fifty, times,"
+  },
+  {
+    "t": 739.0,
+    "kind": "cards",
+    "label": "Step 2 · Secured & Total"
+  },
+  {
+    "t": 743.0,
+    "kind": "card",
+    "label": "Total Prov"
+  },
+  {
+    "t": 746.9,
+    "kind": "cards",
+    "label": "Age Trap · NPA Clock"
+  },
+  {
+    "t": 748.89,
+    "kind": "foot",
+    "label": "An NPA spends its"
+  },
+  {
+    "t": 752.55,
+    "kind": "foot",
+    "label": "Only then does the"
+  },
+  {
+    "t": 755.0,
+    "kind": "card",
+    "label": "NPA 31 Mar '25"
+  },
+  {
+    "t": 761.0,
+    "kind": "question",
+    "label": "Age Trap · ₹1.2 cr / ₹80L Sec"
+  },
+  {
+    "t": 762.83,
+    "kind": "foot",
+    "label": "What is the provision"
+  },
+  {
+    "t": 766.167,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 781.46,
+    "kind": "cards",
+    "label": "Answer · D1 (Not D2!)"
+  },
+  {
+    "t": 790.78,
+    "kind": "card",
+    "label": "Total"
+  },
+  {
+    "t": 795.12,
+    "kind": "foot",
+    "label": "Twenty-one months as NPA tem"
+  },
+  {
+    "t": 800.0,
+    "kind": "cards",
+    "label": "Why Not D2?"
+  },
+  {
+    "t": 800.81,
+    "kind": "foot",
+    "label": "Some recent provisioning questions"
+  },
+  {
+    "t": 809.3,
+    "kind": "cards",
+    "label": "Loss Assets"
+  },
+  {
+    "t": 817.3,
+    "kind": "question",
+    "label": "Mangalagiri Tools"
+  },
+  {
+    "t": 823.707,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 831.85,
+    "kind": "cards",
+    "label": "Answer · ₹24 lakh"
+  },
+  {
+    "t": 834.85,
+    "kind": "foot",
+    "label": "One more step: interest susp"
+  },
+  {
+    "t": 842.76,
+    "kind": "question",
+    "label": "Check 1 of 3"
+  },
+  {
+    "t": 845.67,
+    "kind": "foot",
+    "label": "First: an unsecured road loa"
+  },
+  {
+    "t": 850.537,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 853.78,
+    "kind": "question",
+    "label": "Check 2 of 3"
+  },
+  {
+    "t": 858.907,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 867.08,
+    "kind": "question",
+    "label": "Check 3 of 3"
+  },
+  {
+    "t": 871.587,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 874.76,
+    "kind": "cards",
+    "label": "Answers · Bad Loans"
+  },
+  {
+    "t": 875.83,
+    "kind": "foot",
+    "label": "cent. Thirty lakh: twenty un"
+  },
+  {
+    "t": 880.6,
+    "kind": "card",
+    "label": "Band 3"
+  },
+  {
+    "t": 885.13,
+    "kind": "foot",
+    "label": "So sub-standard ignores secu"
+  },
+  {
+    "t": 892.74,
+    "kind": "question",
+    "label": "Fraud Intro Check"
+  },
+  {
+    "t": 895.91,
+    "kind": "foot",
+    "label": "First, from the ladder: what"
+  },
+  {
+    "t": 899.747,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 903.18,
+    "kind": "cards",
+    "label": "Fraud Provisioning"
+  },
+  {
+    "t": 907.65,
+    "kind": "foot",
+    "label": "When a fraud is found"
+  },
+  {
+    "t": 912.47,
+    "kind": "foot",
+    "label": "Only financial collateral, l"
+  },
+  {
+    "t": 916.1,
+    "kind": "card",
+    "label": "4-Qtr Spread"
+  },
+  {
+    "t": 919.87,
+    "kind": "foot",
+    "label": "If that crosses thirty-first"
+  },
+  {
+    "t": 924.5,
+    "kind": "cards",
+    "label": "Year-End Debit Rule"
+  },
+  {
+    "t": 925.05,
+    "kind": "foot",
+    "label": "Never the statutory reserve"
+  },
+  {
+    "t": 929.55,
+    "kind": "foot",
+    "label": "Next year it is"
+  },
+  {
+    "t": 933.04,
+    "kind": "cards",
+    "label": "Wilful Defaulter Rule"
+  },
+  {
+    "t": 935.19,
+    "kind": "foot",
+    "label": "A wilful defaulter is a"
+  },
+  {
+    "t": 939.81,
+    "kind": "foot",
+    "label": "Or who diverts the loan"
+  },
+  {
+    "t": 944.0,
+    "kind": "cards",
+    "label": "Wilful Defaulter Triggers"
+  },
+  {
+    "t": 947.11,
+    "kind": "foot",
+    "label": "A plain business loss"
+  },
+  {
+    "t": 950.0,
+    "kind": "card",
+    "label": "Equity"
+  },
+  {
+    "t": 955.47,
+    "kind": "foot",
+    "label": "The rule: a company"
+  },
+  {
+    "t": 964.0,
+    "kind": "cards",
+    "label": "Repeat Director Rule"
+  },
+  {
+    "t": 968.5,
+    "kind": "card",
+    "label": "Exception"
+  },
+  {
+    "t": 972.42,
+    "kind": "cards",
+    "label": "Accelerated Prov · Sub-Std"
+  },
+  {
+    "t": 976.95,
+    "kind": "foot",
+    "label": "That is accelerated provisio"
+  },
+  {
+    "t": 978.95,
+    "kind": "foot",
+    "label": "The accelerated table counts"
+  },
+  {
+    "t": 982.0,
+    "kind": "cards",
+    "label": "Accelerated Clock"
+  },
+  {
+    "t": 984.49,
+    "kind": "foot",
+    "label": "Same clock, seen from"
+  },
+  {
+    "t": 986.75,
+    "kind": "foot",
+    "label": "The sub-standard years change"
+  },
+  {
+    "t": 990.0,
+    "kind": "card",
+    "label": "Sub-Std"
+  },
+  {
+    "t": 996.35,
+    "kind": "foot",
+    "label": "A loan unsecured from"
+  },
+  {
+    "t": 1002.05,
+    "kind": "foot",
+    "label": "Even an unsecured infrastructure"
+  },
+  {
+    "t": 1008.0,
+    "kind": "cards",
+    "label": "Accelerated · D1 & D2+"
+  },
+  {
+    "t": 1013.5,
+    "kind": "card",
+    "label": "D2+ Both"
+  },
+  {
+    "t": 1019.43,
+    "kind": "foot",
+    "label": "Old questions also name non-"
+  },
+  {
+    "t": 1023.19,
+    "kind": "foot",
+    "label": "RBI cancelled that category "
+  },
+  {
+    "t": 1024.0,
+    "kind": "cards",
+    "label": "Non-Cooperative Category"
+  },
+  {
+    "t": 1026.29,
+    "kind": "foot",
+    "label": "So today think only"
+  },
+  {
+    "t": 1029.77,
+    "kind": "foot",
+    "label": "This repeat-wilful-defaulter table has"
+  },
+  {
+    "t": 1035.0,
+    "kind": "cards",
+    "label": "Accelerated Jump Summary"
+  },
+  {
+    "t": 1042.0,
+    "kind": "card",
+    "label": "D2 & Beyond"
+  },
+  {
+    "t": 1045.17,
+    "kind": "foot",
+    "label": "Older books tie this"
+  },
+  {
+    "t": 1053.5,
+    "kind": "cards",
+    "label": "Compare Normal vs Accel."
+  },
+  {
+    "t": 1060.5,
+    "kind": "card",
+    "label": "Normal D3"
+  },
+  {
+    "t": 1062.57,
+    "kind": "foot",
+    "label": "Key point"
+  },
+  {
+    "t": 1067.36,
+    "kind": "question",
+    "label": "Ongole · D1 Accelerated"
+  },
+  {
+    "t": 1069.03,
+    "kind": "foot",
+    "label": "Suppose Ongole slips to doub"
+  },
+  {
+    "t": 1074.65,
+    "kind": "foot",
+    "label": "Work out its accelerated pro"
+  },
+  {
+    "t": 1076.397,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1091.68,
+    "kind": "cards",
+    "label": "Answer · ₹64 lakh"
+  },
+  {
+    "t": 1094.83,
+    "kind": "foot",
+    "label": "Secured: sixty, times, forty"
+  },
+  {
+    "t": 1099.56,
+    "kind": "card",
+    "label": "Extra"
+  },
+  {
+    "t": 1104.12,
+    "kind": "cards",
+    "label": "Large Borrower ≥ ₹1,500 cr"
+  },
+  {
+    "t": 1110.65,
+    "kind": "foot",
+    "label": "After a default, lenders get"
+  },
+  {
+    "t": 1113.5,
+    "kind": "cards",
+    "label": "Resolution Plan Timeline"
+  },
+  {
+    "t": 1114.49,
+    "kind": "foot",
+    "label": "Their rescue plan is"
+  },
+  {
+    "t": 1118.5,
+    "kind": "card",
+    "label": "Rescue Plan"
+  },
+  {
+    "t": 1123.83,
+    "kind": "foot",
+    "label": "If it is still"
+  },
+  {
+    "t": 1134.6,
+    "kind": "cards",
+    "label": "Expected Credit Loss (ECL)"
+  },
+  {
+    "t": 1141.67,
+    "kind": "foot",
+    "label": "Your May or June paper"
+  },
+  {
+    "t": 1142.5,
+    "kind": "cards",
+    "label": "Exam Cut-Off Rule"
+  },
+  {
+    "t": 1149.99,
+    "kind": "foot",
+    "label": "One change worth knowing:"
+  },
+  {
+    "t": 1157.66,
+    "kind": "question",
+    "label": "Check 1 of 2"
+  },
+  {
+    "t": 1158.63,
+    "kind": "foot",
+    "label": "First: Ongole's standard loa"
+  },
+  {
+    "t": 1163.327,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1166.62,
+    "kind": "question",
+    "label": "Check 2 of 2"
+  },
+  {
+    "t": 1170.057,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1173.32,
+    "kind": "cards",
+    "label": "Answers · Key Jumps"
+  },
+  {
+    "t": 1178.21,
+    "kind": "foot",
+    "label": "With repeat wilful defaulter"
+  },
+  {
+    "t": 1180.5,
+    "kind": "cards",
+    "label": "Two Jumps to Memorise"
+  },
+  {
+    "t": 1187.04,
+    "kind": "question",
+    "label": "Reserve Check"
+  },
+  {
+    "t": 1189.29,
+    "kind": "foot",
+    "label": "First: which reserve may nev"
+  },
+  {
+    "t": 1194.037,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1197.3,
+    "kind": "cards",
+    "label": "Answer · Sec 17(2)"
+  },
+  {
+    "t": 1200.89,
+    "kind": "foot",
+    "label": "Only other reserves may. PCR"
+  },
+  {
+    "t": 1202.4,
+    "kind": "cards",
+    "label": "PCR Formula & Floor"
+  },
+  {
+    "t": 1209.05,
+    "kind": "foot",
+    "label": "It is NPA provisions divided"
+  },
+  {
+    "t": 1211.0,
+    "kind": "cards",
+    "label": "PCR Meaning"
+  },
+  {
+    "t": 1215.43,
+    "kind": "foot",
+    "label": "Gross means before deducting"
+  },
+  {
+    "t": 1218.13,
+    "kind": "foot",
+    "label": "Some exam options still"
+  },
+  {
+    "t": 1222.61,
+    "kind": "foot",
+    "label": "RBI sets no minimum"
+  },
+  {
+    "t": 1227.5,
+    "kind": "cards",
+    "label": "No 70% RBI Floor Today"
+  },
+  {
+    "t": 1230.09,
+    "kind": "foot",
+    "label": "PCR, and above all"
+  },
+  {
+    "t": 1236.0,
+    "kind": "card",
+    "label": "Today"
+  },
+  {
+    "t": 1247.0,
+    "kind": "cards",
+    "label": "Numerator Watchlist"
+  },
+  {
+    "t": 1252.5,
+    "kind": "card",
+    "label": "Out of PCR"
+  },
+  {
+    "t": 1258.32,
+    "kind": "cards",
+    "label": "Floating Provisions"
+  },
+  {
+    "t": 1265.0,
+    "kind": "cards",
+    "label": "Using Floating Provisions"
+  },
+  {
+    "t": 1265.97,
+    "kind": "foot",
+    "label": "Key point"
+  },
+  {
+    "t": 1271.47,
+    "kind": "foot",
+    "label": "Until used, they reduce"
+  },
+  {
+    "t": 1278.72,
+    "kind": "cards",
+    "label": "PCR Worked Example"
+  },
+  {
+    "t": 1281.17,
+    "kind": "foot",
+    "label": "Gross NPAs four hundred cror"
+  },
+  {
+    "t": 1286.5,
+    "kind": "cards",
+    "label": "Given Numbers"
+  },
+  {
+    "t": 1290.0,
+    "kind": "card",
+    "label": "Ignore"
+  },
+  {
+    "t": 1293.19,
+    "kind": "foot",
+    "label": "Key in two sixty,"
+  },
+  {
+    "t": 1297.47,
+    "kind": "foot",
+    "label": "Divide by four hundred,"
+  },
+  {
+    "t": 1302.0,
+    "kind": "cards",
+    "label": "Net NPA Calculation"
+  },
+  {
+    "t": 1309.0,
+    "kind": "card",
+    "label": "Net NPA"
+  },
+  {
+    "t": 1310.23,
+    "kind": "foot",
+    "label": "Standard provisions enter neither"
+  },
+  {
+    "t": 1317.28,
+    "kind": "question",
+    "label": "Check 1 of 3"
+  },
+  {
+    "t": 1320.47,
+    "kind": "foot",
+    "label": "First: a CRE loan, standard"
+  },
+  {
+    "t": 1323.537,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1326.78,
+    "kind": "question",
+    "label": "Check 2 of 3"
+  },
+  {
+    "t": 1330.287,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1333.64,
+    "kind": "question",
+    "label": "Check 3 of 3"
+  },
+  {
+    "t": 1337.147,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1341.42,
+    "kind": "cards",
+    "label": "Answers · PCR Recap"
+  },
+  {
+    "t": 1342.47,
+    "kind": "foot",
+    "label": "cent. Fifteen per cent. And"
+  },
+  {
+    "t": 1343.91,
+    "kind": "foot",
+    "label": "cent. And no, never written"
+  },
+  {
+    "t": 1346.63,
+    "kind": "foot",
+    "label": "For PCR, keep it simple"
+  },
+  {
+    "t": 1349.0,
+    "kind": "cards",
+    "label": "PCR Recap"
+  },
+  {
+    "t": 1355.87,
+    "kind": "list",
+    "label": "Case · Guntur Branch (₹ lakh)"
+  },
+  {
+    "t": 1355.87,
+    "kind": "list",
+    "label": "Case · Guntur Branch (₹ lakh)"
+  },
+  {
+    "t": 1359.96,
+    "kind": "foot",
+    "label": "South Bank's Guntur branch, "
+  },
+  {
+    "t": 1359.96,
+    "kind": "foot",
+    "label": "South Bank's Guntur branch, "
+  },
+  {
+    "t": 1365.9,
+    "kind": "foot",
+    "label": "Account one: a standard Medi"
+  },
+  {
+    "t": 1365.9,
+    "kind": "foot",
+    "label": "Account one: a standard Medi"
+  },
+  {
+    "t": 1368.0,
+    "kind": "item",
+    "label": "2: Unsec Wilful (8m) ₹20L"
+  },
+  {
+    "t": 1368.0,
+    "kind": "item",
+    "label": "2: Unsec Wilful (8m) ₹20L"
+  },
+  {
+    "t": 1370.42,
+    "kind": "foot",
+    "label": "Account two: an unsecured lo"
+  },
+  {
+    "t": 1370.42,
+    "kind": "foot",
+    "label": "Account two: an unsecured lo"
+  },
+  {
+    "t": 1379.65,
+    "kind": "item",
+    "label": "3: ₹90L NPA Mar '24 (sec ₹50L) · 4: Loss"
+  },
+  {
+    "t": 1379.65,
+    "kind": "item",
+    "label": "3: ₹90L NPA Mar '24 (sec ₹50L) · 4: Loss"
+  },
+  {
+    "t": 1387.5,
+    "kind": "item",
+    "label": "4: Loss ₹10L (salvage ₹1L)"
+  },
+  {
+    "t": 1387.5,
+    "kind": "item",
+    "label": "4: Loss ₹10L (salvage ₹1L)"
+  },
+  {
+    "t": 1389.16,
+    "kind": "foot",
+    "label": "Account four: a loss asset"
+  },
+  {
+    "t": 1389.16,
+    "kind": "foot",
+    "label": "Account four: a loss asset"
+  },
+  {
+    "t": 1394.15,
+    "kind": "question",
+    "label": "Step 1 · Account 1"
+  },
+  {
+    "t": 1397.15,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1402.35,
+    "kind": "cards",
+    "label": "Step 1 · ₹0.20 lakh"
+  },
+  {
+    "t": 1411.27,
+    "kind": "question",
+    "label": "Step 2 · Account 2"
+  },
+  {
+    "t": 1414.263,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1420.5,
+    "kind": "cards",
+    "label": "Step 2 · ₹8 lakh"
+  },
+  {
+    "t": 1421.9,
+    "kind": "foot",
+    "label": "Unsecured, sub-standard, pas"
+  },
+  {
+    "t": 1428.53,
+    "kind": "question",
+    "label": "Step 3 · Account 3"
+  },
+  {
+    "t": 1433.04,
+    "kind": "foot",
+    "label": "Stop the video here if"
+  },
+  {
+    "t": 1435.743,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1450.07,
+    "kind": "cards",
+    "label": "Step 3 · D2, ₹60 lakh"
+  },
+  {
+    "t": 1451.08,
+    "kind": "foot",
+    "label": "Sub-standard ended on thirty"
+  },
+  {
+    "t": 1457.0,
+    "kind": "cards",
+    "label": "Account 3 Result"
+  },
+  {
+    "t": 1462.91,
+    "kind": "question",
+    "label": "Step 4 · Account 4"
+  },
+  {
+    "t": 1466.593,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1470.81,
+    "kind": "cards",
+    "label": "Step 4 · ₹10 lakh"
+  },
+  {
+    "t": 1472.74,
+    "kind": "foot",
+    "label": "A loss asset ignores salvage"
+  },
+  {
+    "t": 1475.3,
+    "kind": "cards",
+    "label": "Step 5 · 3 NPA Accounts"
+  },
+  {
+    "t": 1480.0,
+    "kind": "card",
+    "label": "Provisions"
+  },
+  {
+    "t": 1485.0,
+    "kind": "question",
+    "label": "Step 5 · Portfolio Totals"
+  },
+  {
+    "t": 1491.573,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1505.79,
+    "kind": "cards",
+    "label": "Step 5 · All Four"
+  },
+  {
+    "t": 1511.46,
+    "kind": "foot",
+    "label": "Provisions: eight plus sixty"
+  },
+  {
+    "t": 1517.5,
+    "kind": "card",
+    "label": "NNPA · PCR"
+  },
+  {
+    "t": 1518.36,
+    "kind": "foot",
+    "label": "PCR: seventy-eight divided b"
+  },
+  {
+    "t": 1524.56,
+    "kind": "foot",
+    "label": "cent. Account one's standard"
+  },
+  {
+    "t": 1528.0,
+    "kind": "cards",
+    "label": "Exam Q1 · Statements 1–2"
+  },
+  {
+    "t": 1531.58,
+    "kind": "foot",
+    "label": "First, three statements."
+  },
+  {
+    "t": 1536.0,
+    "kind": "card",
+    "label": "Stmt 2"
+  },
+  {
+    "t": 1543.0,
+    "kind": "question",
+    "label": "Exam Q1 of 5 · Statements"
+  },
+  {
+    "t": 1543.94,
+    "kind": "foot",
+    "label": "Statement three: a CRE"
+  },
+  {
+    "t": 1549.413,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1557.73,
+    "kind": "cards",
+    "label": "Answer Q1 · 1 & 2"
+  },
+  {
+    "t": 1559.48,
+    "kind": "foot",
+    "label": "CRE residential housing carr"
+  },
+  {
+    "t": 1565.57,
+    "kind": "question",
+    "label": "Exam Q2 of 5 · Odd One Out"
+  },
+  {
+    "t": 1577.103,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1582.47,
+    "kind": "cards",
+    "label": "Answer Q2"
+  },
+  {
+    "t": 1584.82,
+    "kind": "foot",
+    "label": "They never enter PCR. Third"
+  },
+  {
+    "t": 1586.6,
+    "kind": "cards",
+    "label": "Exam Q3 · Given"
+  },
+  {
+    "t": 1593.0,
+    "kind": "question",
+    "label": "Exam Q3 of 5 · No Options"
+  },
+  {
+    "t": 1596.58,
+    "kind": "foot",
+    "label": "Pause if you want"
+  },
+  {
+    "t": 1599.643,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1611.87,
+    "kind": "cards",
+    "label": "Answer Q3 · ₹18 lakh"
+  },
+  {
+    "t": 1619.19,
+    "kind": "question",
+    "label": "Exam Q4 of 5 · Escrow + Wilful"
+  },
+  {
+    "t": 1629.573,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1634.73,
+    "kind": "cards",
+    "label": "Answer Q4 · 25%"
+  },
+  {
+    "t": 1639.8,
+    "kind": "cards",
+    "label": "Exam Q5 · Given"
+  },
+  {
+    "t": 1646.5,
+    "kind": "question",
+    "label": "Exam Q5 of 5 · Large Borrower"
+  },
+  {
+    "t": 1648.46,
+    "kind": "foot",
+    "label": "No plan is in"
+  },
+  {
+    "t": 1653.34,
+    "kind": "foot",
+    "label": "What is the extra"
+  },
+  {
+    "t": 1654.763,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1669.11,
+    "kind": "cards",
+    "label": "Answer Q5 · ₹175 cr"
+  },
+  {
+    "t": 1671.09,
+    "kind": "foot",
+    "label": "Twenty per cent after the"
+  },
+  {
+    "t": 1677.11,
+    "kind": "question",
+    "label": "4 New Boxes · Asset Quality"
+  },
+  {
+    "t": 1681.313,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1686.44,
+    "kind": "cards",
+    "label": "Mind Map · 4 Boxes"
+  },
+  {
+    "t": 1693.01,
+    "kind": "card",
+    "label": "Homework"
+  },
+  {
+    "t": 1702.12,
+    "kind": "foot",
+    "label": "Work out the total provision"
+  },
+  {
+    "t": 1705.11,
+    "kind": "cards",
+    "label": "Class Complete"
+  },
+  {
+    "t": 1713.2,
+    "kind": "safeEnd",
+    "label": "OfficerOS"
+  },
+  {
+    "t": 1715.2,
+    "kind": "body2",
+    "label": "Security & guarantee: which first?"
+  },
+  {
+    "t": 1722.4,
+    "kind": "title2",
+    "label": "Every loan carries its price tag"
+  },
+  {
+    "t": 1726.9,
+    "kind": "safeEnd",
+    "label": "Next: Full Guarantee Case"
+  }
+]
