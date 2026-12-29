@@ -221,4 +221,19 @@ const CARDS = [
   ['B02', 'The three lines of defence: who stands on each?', 'The business owns the risk. The risk function and compliance challenge. Audit assures the Board.'],
   ['B02', 'COSO 2004 and COSO 2017: the counts?', '2004: four objectives, eight components. 2017: five components, twenty principles.'],
   ['B02', 'Only the exchange rate moves in a test. Then many things move in one story. Names?', 'Sensitivity test. Scenario test.'],
+
+  ['B03', 'Mean and variance: one line each?', 'Mean: the sum divided by n. Variance: the average of the squared deviations, in squared units.'],
+  ['B03', 'Variance is 9 per cent squared. What is the SD?', '3 per cent: the square root brings you back to real units.'],
+  ['B03', 'Two portfolios differ in both mean and SD. How do you choose?', 'SD ÷ mean, the coefficient of variation. Pick the lower one.'],
+  ['B03', 'The bell curve: within one, two and three SDs of the mean?', 'About 68, 95 and 99.7 per cent.'],
+  ['B03', 'Daily volatility is 0.8%. What is it over 16 days?', '3.2%: 0.8 × √16. Take the root of the days, never the days.'],
+  ['B03', 'Returns come with probabilities. Do you still divide by n?', 'No. Multiply each squared deviation by its probability and add. The probabilities already sum to one.'],
+
+  ['B04', 'A new Basel standard comes out today. Does it bind an Indian bank tomorrow?', 'No. It binds only after RBI writes it into its own directions.'],
+  ['B04', 'Basel One: which risk, and what minimum?', 'Credit risk only. 8% of risk-weighted assets, Tier One at least 4%.'],
+  ['B04', 'Basel One: Tier One is ₹6 crore and Tier Two is ₹8 crore. How much capital counts?', '₹12 crore. Tier Two cannot exceed Tier One.'],
+  ['B04', 'The 1996 market-risk charge: higher of which two numbers?', 'Yesterday’s VaR, or the 60-day average × a factor of at least 3. Then × 12.5 for risk-weighted assets.'],
+  ['B04', 'The three pillars of Basel Two, in order?', 'Minimum capital. Supervisory review. Disclosure.'],
+  ['B04', 'Foundation IRB: which input does the bank estimate itself?', 'Only PD. Under Advanced IRB: PD, LGD and EAD, and it works out M too.'],
+  ['B04', 'From which date did Basel Three apply in India?', '1 April 2013, phased in.'],
 ];

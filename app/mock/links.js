@@ -119,6 +119,11 @@ const LINKS = {
   "v": "C1YwGZ8nwnI",
   "on": "2026-12-27T13:30:00Z",
   "t": "Class 2: Risk Appetite"
+ },
+ "B03": {
+  "v": "DCGtgzPS73o",
+  "on": "2026-12-29T04:30:00Z",
+  "t": "Class 3: Mean"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382, "cv": 707, "volscale": 1674};
