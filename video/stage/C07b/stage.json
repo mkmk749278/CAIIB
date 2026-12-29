@@ -1,0 +1,9 @@
+{
+  "id": "C07b",
+  "look": "room",
+  "audio": "BFM/C07b/stage/master.wav",
+  "script": "course/bfm/C/C07b/script_class.md",
+  "entry": "c07b_full.html",
+  "duration": 1178.105,
+  "fps": 30
+}
