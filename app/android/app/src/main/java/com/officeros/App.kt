@@ -1,0 +1,123 @@
+package com.officeros
+
+import android.app.Application
+import android.content.Intent
+import android.graphics.Color as SysColor
+import android.net.Uri
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.*
+import androidx.compose.animation.core.*
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.*
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.*
+import androidx.compose.runtime.snapshots.SnapshotStateList
+import androidx.compose.ui.*
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.*
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.lifecycle.lifecycleScope
+import androidx.navigation3.runtime.*
+import androidx.navigation3.ui.NavDisplay
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Deferred
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.Serializable
+
+/** Starts reading the classes and the student's progress before the first screen is even made. */
+class App : Application() {
+    lateinit var store: Deferred<Store>
+    override fun onCreate() { super.onCreate(); store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Store.open(this@App, Source.load(this@App)) } }
+}
+
+class MainActivity : ComponentActivity() {
+    private var store by mutableStateOf<Store?>(null)
+    override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen().setKeepOnScreenCondition { store == null }
+        enableEdgeToEdge(SystemBarStyle.dark(SysColor.TRANSPARENT), SystemBarStyle.dark(SysColor.TRANSPARENT))
+        super.onCreate(savedInstanceState)
+        lifecycleScope.launch { val s = (application as App).store.await(); store = s; withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.c = it } }
+        setContent { Look { store?.let { OfficerOS(it) } } }
+    }
+}
+
+fun android.content.Context.open(url: String) { runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } }
+
+@Serializable sealed interface Screen {
+    @Serializable data object Today : Screen
+    @Serializable data object Classes : Screen
+    @Serializable data object Tests : Screen
+    @Serializable data object Revise : Screen
+    @Serializable data class Lesson(val id: String, val at: Int = -1) : Screen
+    @Serializable data class Test(val p: String) : Screen
+    @Serializable data class Result(val p: String) : Screen
+    @Serializable data class Cards(val of: String = "") : Screen
+}
+
+/** The way through the app. A tab always sits directly on Today, so the back gesture leads home and then out. */
+@Stable class Nav(val stack: SnapshotStateList<Screen>) {
+    fun go(s: Screen) { if (stack.last() != s) stack.add(s) }
+    fun swap(s: Screen) { stack[stack.lastIndex] = s }
+    fun back() { if (stack.size > 1) stack.removeAt(stack.lastIndex) }
+    fun tab(s: Screen) { stack.add(s); val keep = if (s == Screen.Today) listOf(s) else listOf(Screen.Today, s); while (stack.size > keep.size) stack.removeAt(0); keep.forEachIndexed { i, k -> if (stack[i] != k) stack[i] = k } }
+}
+private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Screen.Classes, "Classes", { Ic.video }), Triple(Screen.Tests, "Tests", { Ic.test }), Triple(Screen.Revise, "Revise", { Ic.cards }))
+
+@Composable fun OfficerOS(store: Store, first: List<Screen> = listOf(Screen.Today)) {
+    val nav = remember2(first)
+    val top = nav.stack.last(); val tabbed = TABS.any { it.first == top }
+    val lists = TABS.map { rememberLazyListState() }
+    val move = spring<IntOffset>(dampingRatio = 1f, stiffness = 420f); val fade = tween<Float>(160)
+    Box(Modifier.fillMaxSize().background(Ground)) {
+        NavDisplay(nav.stack, Modifier.fillMaxSize(), onBack = nav::back,
+            transitionSpec = { if (tabbed) fadeIn(fade) togetherWith fadeOut(fade) else (slideInHorizontally(move) { it / 4 } + fadeIn(fade)) togetherWith (slideOutHorizontally(move) { -it / 12 } + fadeOut(fade)) },
+            popTransitionSpec = { (slideInHorizontally(move) { -it / 12 } + fadeIn(fade)) togetherWith (slideOutHorizontally(move) { it / 4 } + fadeOut(fade)) },
+            predictivePopTransitionSpec = { (scaleIn(tween(300), .96f) + fadeIn(tween(300))) togetherWith (slideOutHorizontally(tween(300)) { it / 3 } + scaleOut(tween(300), .9f) + fadeOut(tween(300))) },
+            entryProvider = entryProvider {
+                entry<Screen.Today> { TodayScreen(store, nav, lists[0]) }
+                entry<Screen.Classes> { ClassesScreen(store, nav, lists[1]) }
+                entry<Screen.Tests> { TestsScreen(store, nav, lists[2]) }
+                entry<Screen.Revise> { ReviseScreen(store, nav, lists[3]) }
+                entry<Screen.Lesson> { LessonScreen(store, nav, it) }
+                entry<Screen.Test> { TestScreen(store, nav, it.p) }
+                entry<Screen.Result> { ResultScreen(store, nav, it.p) }
+                entry<Screen.Cards> { CardsScreen(store, nav, it.of) }
+            })
+        AnimatedVisibility(tabbed, Modifier.align(Alignment.BottomCenter), slideInVertically(move) { it }, slideOutVertically(move) { it }) { TabBar(top, nav) }
+    }
+}
+private val wire = listSaver<Nav, String>(save = { n -> n.stack.map { JSON.encodeToString(Screen.serializer(), it) } }, restore = { l -> Nav(l.map { JSON.decodeFromString(Screen.serializer(), it) }.toMutableStateList()) })
+@Composable private fun remember2(first: List<Screen>) = rememberSaveable(saver = wire) { Nav(first.toMutableStateList()) }
+
+@Composable private fun TabBar(top: Screen, nav: Nav) = Column(Modifier.fillMaxWidth().background(Ground)) {
+    Rule()
+    Row(Modifier.fillMaxWidth().navigationBarsPadding().height(64.dp).padding(horizontal = 8.dp).selectableGroup2(), Arrangement.Center, Alignment.CenterVertically) {
+        TABS.forEach { (s, name, icon) ->
+            val on = s == top; val k = animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = .55f, stiffness = 500f), label = "tab")
+            Column(Modifier.weight(1f).widthIn(max = 150.dp).fillMaxHeight().tap(R14, role = Role.Tab, chosen = on) { if (!on) nav.tab(s) }, Arrangement.Center, Alignment.CenterHorizontally) {
+                Icon(icon(), null, Modifier.size(25.dp).graphicsLayer { translationY = -2.dp.toPx() * k.value; scaleX = 1f + .08f * k.value; scaleY = scaleX }, if (on) Amber else Soft)
+                Text(name, style = T.tiny.copy(color = if (on) Amber else Soft, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal))
+            }
+        }
+    }
+}
+private fun Modifier.selectableGroup2() = semantics { selectableGroup() }
+
+/** A tab page: one smooth list, never wider than a page on a tablet, with room below for the tab bar. */
+@Composable fun Page(state: LazyListState, bottom: Dp = 92.dp, content: LazyListScope.() -> Unit) = Box(Modifier.fillMaxSize().background(Ground), Alignment.TopCenter) {
+    val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    LazyColumn(Modifier.fillMaxHeight().widthIn(max = 640.dp), state, PaddingValues(bottom = under + bottom), content = content)
+}
