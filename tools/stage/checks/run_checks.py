@@ -21,6 +21,37 @@ from check_stage_dom_and_sync import run_dom_and_sync_checks
 from check_cut import run_cut_checks
 
 
+def room_extras(bundle):
+    import glob, re, subprocess
+    stamp = lambda t: f'{int(t // 60)}:{t % 60:04.1f}'
+    out = []
+    fit = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fit.js')
+    root = os.path.abspath(os.path.join(bundle, '..', '..', '..'))
+    if os.path.exists(fit):
+        r = subprocess.run(['node', fit, os.path.basename(os.path.normpath(bundle))], cwd=root, capture_output=True, text=True, timeout=900,
+                           env={**os.environ, 'NODE_PATH': os.environ.get('NODE_PATH') or os.path.join(root, 'video/stage/_shared/node_modules')})
+        if r.returncode or 'beats' not in r.stdout:
+            print('fit.js did not run here: ' + (r.stderr or r.stdout)[-200:], file=sys.stderr)
+        for m in re.finditer(r'^([\d.]+) (WIDE|OVER|PAGE|FONT) (.*)$', r.stdout, re.M):
+            by = re.search(r' by (\d+)$', m[3])
+            if m[2] == 'WIDE' and by and int(by[1]) < 8:  # still inside the box, only near its edge
+                continue
+            t = float(m[1])
+            what = {'WIDE': 'text wider than its box', 'OVER': 'two texts on top of each other', 'PAGE': 'text leaves the page', 'FONT': 'wrong font'}[m[2]]
+            out.append({'check': 'fit', 'time': t, 'ts': stamp(t), 'detail': f'{what}: {m[3]}'})
+    for f in sorted(glob.glob(os.path.join(bundle, 'chapters', '*.js'))):
+        src = open(f, encoding='utf-8').read()
+        starts = [float(x) for x in re.findall(r'"t0": *([\d.]+)', src)]
+        for block in re.finditer(r'"presses": *\[(.*?)\]', src, re.S):
+            keys = re.findall(r'"t": *([\d.]+),\s*"k": *"([^"]+)"', block[1])
+            eq = [float(t) for t, k in keys if k == '=']
+            after = [t for t in starts if keys and t > float(keys[0][0])]
+            if eq and after and min(after) - eq[-1] < 0.7:
+                out.append({'check': 'result_gone_at_once', 'time': eq[-1], 'ts': stamp(eq[-1]), 'detail':
+                            f'the last "=" comes {min(after) - eq[-1]:.2f} s before the next board: press the keys earlier, the result must stand for at least 1 s'})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description='Run all CAIIB stage checks')
     ap.add_argument('--bundle', required=True, help='Path to lesson bundle (e.g. video/stage/S00)')
@@ -72,6 +103,12 @@ def main():
         'failures': len(dom_res['failures']),
     }
     report['failures'].extend(dom_res['failures'])
+
+    # 2b. What Claude mended by hand in Module C (29 Dec 2026): text wider than its box or on other text (fit.js), a calculator gone before its result is read
+    if stage_meta.get('look') == 'room':
+        extra = room_extras(args.bundle)
+        report['summary']['fit_and_results'] = {'passed': not extra, 'failures': len(extra)}
+        report['failures'].extend(extra)
 
     # 3. Cut-level checks (freeze, 3-window enhanced audio correlation, noise floor, duration, fps)
     if not args.skip_cut and args.cut and args.audio:

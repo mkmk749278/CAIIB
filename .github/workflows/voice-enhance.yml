@@ -2,6 +2,7 @@
 # session is idle, and Kaggle queues for hours). A part is about 10 minutes of voice and takes 1 to 3 hours on 4 cores.
 # Only parts whose cleaned take is not in Drive yet are done. The voice never becomes an artifact: Drive only.
 name: voice-enhance
+run-name: voice-enhance ${{ inputs.takes }}
 on:
   workflow_dispatch:
     inputs:
