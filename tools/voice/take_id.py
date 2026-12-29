@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """take_id.py bfm <file> … : which class and part is this recording? (28 Dec 2026: takes come in as b1, b2 …, once with another class's words.)
 Hears 14 s at the start and 14 s before the end of each take and finds the part of the subject whose words fit, so a wrong, old or cut take is seen before any enhancing.
+"all" instead of bfm looks through every subject; another subject's class is then called ABM:A01 part 1.
 Run `tools/voice/studio/build.py` first. OLD WORDS? = the start or the end does not fit today's text."""
 import json, re, subprocess, sys, glob
 import numpy as np
@@ -12,11 +13,11 @@ _m = None; _p = {}
 def texts(s):
     if s not in _p:
         P = _p[s] = {}
-        for f in glob.glob(f'.cache/voice_studio/text/{s}-*.json'):
-            d = json.load(open(f)); d = d.get('classes', d)
+        for f in glob.glob(f'.cache/voice_studio/text/{"*" if s == "all" else s}-*.json'):
+            d = json.load(open(f)); d = d.get('classes', d); sub = re.search(r'/(\w+)-\w+\.json$', f)[1]; pre = '' if s != 'all' or sub == 'bfm' else sub.upper() + ':'
             for c, parts in d.items():
                 for i, t in enumerate(parts, 1):
-                    w = W(t if isinstance(t, str) else str(t)); P[f'{c} part {i}'] = (w[:70], w[-70:])
+                    w = W(t if isinstance(t, str) else str(t)); P[f'{pre}{c} part {i}'] = (w[:70], w[-70:])
     return _p[s]
 def hear(f, a):
     global _m; _m = _m or WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=4)
