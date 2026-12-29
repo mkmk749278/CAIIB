@@ -23,10 +23,11 @@ jobs:
       - name: Walk through the app
         env: { API: "${{ matrix.api }}" }
         run: |
+          mkdir -p out "$HOME/.android/avd"; export ANDROID_AVD_HOME=$HOME/.android/avd ANDROID_SDK_ROOT=$ANDROID_HOME; ls -l /dev/kvm
           export PATH=$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH
-          echo no | avdmanager create avd -n p -k "system-images;android-$API;google_apis;x86_64" -d pixel_5 > /dev/null
-          emulator -avd p -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 3072 -cores 3 > emu.log 2>&1 &
-          timeout 400 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'; sleep 15; adb shell input keyevent 82
+          echo no | avdmanager create avd -n p -k "system-images;android-$API;google_apis;x86_64" -d pixel_5; emulator -list-avds; emulator -accel-check || true
+          emulator -avd p -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 3072 -cores 3 > out/emu.log 2>&1 & E=$!
+          for i in $(seq 120); do kill -0 $E || { tail -40 out/emu.log; exit 1; }; [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done; tail -5 out/emu.log; sleep 12; adb shell input keyevent 82
           python3 tools/check/android_walk.py app/android/app/build/outputs/apk/preview/app-preview.apk out
       - uses: actions/upload-artifact@v4
         if: always()
