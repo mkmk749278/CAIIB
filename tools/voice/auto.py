@@ -126,6 +126,8 @@ def main():
     live = [x for x in runs if x['status'] != 'completed']; blind = any(':' not in x['display_title'] for x in live)
     failed = lambda t: sum(x['conclusion'] == 'failure' and t in x['display_title'].split() for x in runs)
     say, work = [], []; CL = classes()
+    # 20 GitHub machines in all, and a video render wants 18: on 29 Dec 2026 seventeen cleanings kept three videos waiting for 50 minutes
+    room = 10 - sum(int(i) not in drv.get(c, {}).get('voice_enhanced', {}) for x in live for c, i in re.findall(r'(\w+):(\d+)', x['display_title']))
     for c, (folder, n) in sorted(CL.items()):
         d = drv.get(c, {}); raw, enh, st = d.get('voice', {}), d.get('voice_enhanced', {}), d.get('stage', {}); parts = range(1, n + 1)
         if c in begun: continue
@@ -137,7 +139,7 @@ def main():
         need = [i for i in parts if i in raw and (i not in enh or i in stale)]
         busy = [i for i in need if blind or any(f'{c}:{i}' in x['display_title'].split() for x in live)]
         dead = [i for i in need if i not in busy and failed(f'{c}:{i}') >= 2]
-        go = [i for i in need if i not in busy and i not in dead]
+        go = [i for i in need if i not in busy and i not in dead]; wait = go[max(room, 0):]; go = go[:max(room, 0)]; room -= len(go)
         if go and not dry:
             for i in stale:
                 if i in go: rc('moveto', f'gd:BFM/{c}/voice_enhanced/part_{i}.wav', f'gd:BFM/{c}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
@@ -147,6 +149,7 @@ def main():
         if old: t.append(f'READ AGAIN {P(old)}: the recording had old or wrong words; take the text from the voice studio')
         if miss: t.append(f'still to record: {P(miss)}')
         if busy or go: t.append(f'cleaning {P(sorted(busy + go))}')
+        if wait: t.append(f'recorded, waits for cleaning: {P(wait)}')
         if dead: t.append(f'cleaning failed twice for {P(dead)}: Claude looks at it')
         if not t:
             if 'voice_hold.txt' in st and st['voice_hold.txt'] > max(enh[i] for i in parts):
