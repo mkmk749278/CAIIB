@@ -1,0 +1,1185 @@
+{
+  "lesson_id": "D02",
+  "beats": [
+    {
+      "t": 0.0,
+      "kind": "cards",
+      "label": "Year-End Review · Three Unpaid Files"
+    },
+    {
+      "t": 1.3,
+      "kind": "card",
+      "label": "3 Unpaid"
+    },
+    {
+      "t": 9.9,
+      "kind": "card",
+      "label": "7 Months"
+    },
+    {
+      "t": 14.0,
+      "kind": "card",
+      "label": "101 Days"
+    },
+    {
+      "t": 18.7,
+      "kind": "question",
+      "label": "Year-End Review · File 3 & Count"
+    },
+    {
+      "t": 26.77,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 32.3,
+      "kind": "reveal",
+      "label": "Hold your count — settled in Chapter 3"
+    },
+    {
+      "t": 38.5,
+      "kind": "calcSum",
+      "label": "Warm-Up · Transfer Pricing Slices"
+    },
+    {
+      "t": 53.82,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 62.2,
+      "kind": "step",
+      "label": "Deposit: 7.0 − 6.0 = 1.0%"
+    },
+    {
+      "t": 66.0,
+      "kind": "step",
+      "label": "Lending: 9.8 − 7.5 = 2.3%"
+    },
+    {
+      "t": 70.6,
+      "kind": "step",
+      "label": "Treasury: 7.5 − 7.0 = 0.5% (Total = 3.8%)"
+    },
+    {
+      "t": 79.4,
+      "kind": "cards",
+      "label": "Today’s Goal · Exact Dates & Shelves"
+    },
+    {
+      "t": 79.6,
+      "kind": "card",
+      "label": "If Paid"
+    },
+    {
+      "t": 83.9,
+      "kind": "card",
+      "label": "SMA -> NPA"
+    },
+    {
+      "t": 94.2,
+      "kind": "card",
+      "label": "Shelf & Stop"
+    },
+    {
+      "t": 102.2,
+      "kind": "question",
+      "label": "Warm-Up Check · 60 Days Overdue"
+    },
+    {
+      "t": 110.82,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 114.1,
+      "kind": "reveal",
+      "label": "No — NPA only after > 90 days overdue"
+    },
+    {
+      "t": 123.2,
+      "kind": "cards",
+      "label": "Objective Rules · Narasimham Committee (1991)"
+    },
+    {
+      "t": 123.4,
+      "kind": "card",
+      "label": "Record Only"
+    },
+    {
+      "t": 134.3,
+      "kind": "card",
+      "label": "8 Grades"
+    },
+    {
+      "t": 140.1,
+      "kind": "cards",
+      "label": "NPA Definition & Overdue Clock"
+    },
+    {
+      "t": 140.3,
+      "kind": "card",
+      "label": "No Income"
+    },
+    {
+      "t": 149.5,
+      "kind": "card",
+      "label": "₹1 · 1 Day"
+    },
+    {
+      "t": 159.1,
+      "kind": "card",
+      "label": "> 90 Days"
+    },
+    {
+      "t": 167.2,
+      "kind": "cards",
+      "label": "Project Loan Moratorium (Dec 2024 Exam)"
+    },
+    {
+      "t": 167.4,
+      "kind": "card",
+      "label": "Moratorium"
+    },
+    {
+      "t": 173.5,
+      "kind": "card",
+      "label": "After End"
+    },
+    {
+      "t": 182.2,
+      "kind": "trap",
+      "label": "Old-Book Trap · No Quarter Test"
+    },
+    {
+      "t": 196.7,
+      "kind": "cards",
+      "label": "Record of Recovery & Borrower-Wise Rule"
+    },
+    {
+      "t": 196.9,
+      "kind": "card",
+      "label": "Paid Cash"
+    },
+    {
+      "t": 210.1,
+      "kind": "card",
+      "label": "All Loans"
+    },
+    {
+      "t": 219.7,
+      "kind": "cards",
+      "label": "Narrow Stand-Alone Exceptions"
+    },
+    {
+      "t": 219.9,
+      "kind": "card",
+      "label": "LC · PACS · CG"
+    },
+    {
+      "t": 230.6,
+      "kind": "card",
+      "label": "Issuing Bank"
+    },
+    {
+      "t": 239.0,
+      "kind": "card",
+      "label": "Turns NPA"
+    },
+    {
+      "t": 248.0,
+      "kind": "cards",
+      "label": "Margin-Backed Exemptions vs Traps"
+    },
+    {
+      "t": 248.2,
+      "kind": "card",
+      "label": "TD · NSC · KVP"
+    },
+    {
+      "t": 262.8,
+      "kind": "card",
+      "label": "Gold & G-Sec"
+    },
+    {
+      "t": 269.5,
+      "kind": "cards",
+      "label": "Guarantees & Consortium Lending"
+    },
+    {
+      "t": 269.7,
+      "kind": "card",
+      "label": "Until Refused"
+    },
+    {
+      "t": 279.1,
+      "kind": "card",
+      "label": "Own Receipt"
+    },
+    {
+      "t": 293.5,
+      "kind": "cards",
+      "label": "Income Recognition · Accrual vs Cash"
+    },
+    {
+      "t": 293.7,
+      "kind": "card",
+      "label": "Accrual"
+    },
+    {
+      "t": 299.5,
+      "kind": "card",
+      "label": "Cash Only"
+    },
+    {
+      "t": 303.2,
+      "kind": "card",
+      "label": "Cash > 90d"
+    },
+    {
+      "t": 312.5,
+      "kind": "cards",
+      "label": "Reversal & Memorandum Account"
+    },
+    {
+      "t": 312.7,
+      "kind": "card",
+      "label": "Reverse All"
+    },
+    {
+      "t": 320.1,
+      "kind": "card",
+      "label": "Memo A/c"
+    },
+    {
+      "t": 334.5,
+      "kind": "card",
+      "label": "Moratorium"
+    },
+    {
+      "t": 343.2,
+      "kind": "cards",
+      "label": "Evergreening & SNFA (Oct 2026 Rule)"
+    },
+    {
+      "t": 343.4,
+      "kind": "card",
+      "label": "Evergreen"
+    },
+    {
+      "t": 352.4,
+      "kind": "card",
+      "label": "SNFA"
+    },
+    {
+      "t": 365.8,
+      "kind": "card",
+      "label": "No Old Int"
+    },
+    {
+      "t": 374.9,
+      "kind": "cards",
+      "label": "SNFA Cash Realisation"
+    },
+    {
+      "t": 375.1,
+      "kind": "card",
+      "label": "Other Income"
+    },
+    {
+      "t": 379.43,
+      "kind": "hold",
+      "label": "hold 2.0s"
+    },
+    {
+      "t": 381.7,
+      "kind": "question",
+      "label": "Quick Check 1 · Borrower-Wise Rule"
+    },
+    {
+      "t": 391.32,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 394.6,
+      "kind": "reveal",
+      "label": "Both NPA — borrower-wise rule"
+    },
+    {
+      "t": 400.5,
+      "kind": "question",
+      "label": "Quick Check 2 · Gold Loan Margin"
+    },
+    {
+      "t": 408.09,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 411.3,
+      "kind": "reveal",
+      "label": "No — gold NOT exempt"
+    },
+    {
+      "t": 417.9,
+      "kind": "cards",
+      "label": "Derivatives & Chapter 1 Recap"
+    },
+    {
+      "t": 418.1,
+      "kind": "card",
+      "label": "90d Overdue"
+    },
+    {
+      "t": 431.7,
+      "kind": "card",
+      "label": "Cash & Whole"
+    },
+    {
+      "t": 440.0,
+      "kind": "question",
+      "label": "Recall · Unpaid NPA Interest"
+    },
+    {
+      "t": 447.33,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 450.5,
+      "kind": "reveal",
+      "label": "Memorandum account (outside income & advances)"
+    },
+    {
+      "t": 454.4,
+      "kind": "cards",
+      "label": "Early Warning · SMA Buckets (Term Loans)"
+    },
+    {
+      "t": 454.6,
+      "kind": "card",
+      "label": "1 – 30 Days"
+    },
+    {
+      "t": 467.0,
+      "kind": "card",
+      "label": "31 – 60 Days"
+    },
+    {
+      "t": 470.5,
+      "kind": "card",
+      "label": "61 – 90 Days"
+    },
+    {
+      "t": 478.3,
+      "kind": "cards",
+      "label": "Exam Alert · Exact First Day of Each Bucket"
+    },
+    {
+      "t": 478.5,
+      "kind": "card",
+      "label": "1 · 31 · 61"
+    },
+    {
+      "t": 485.4,
+      "kind": "question",
+      "label": "Cash Credit & Overdraft · SMA-0?"
+    },
+    {
+      "t": 492.55,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 495.7,
+      "kind": "reveal",
+      "label": "No — SMA-1 starts at > 30 days above Limit/DP"
+    },
+    {
+      "t": 502.9,
+      "kind": "cards",
+      "label": "SMA Coverage & Day-End Run"
+    },
+    {
+      "t": 503.1,
+      "kind": "card",
+      "label": "Retail Too"
+    },
+    {
+      "t": 510.0,
+      "kind": "card",
+      "label": "Day-End"
+    },
+    {
+      "t": 515.2,
+      "kind": "calcSum",
+      "label": "RBI Example · Exact 30-Day Counting"
+    },
+    {
+      "t": 526.0,
+      "kind": "step",
+      "label": "30 Apr (30d): SMA-1"
+    },
+    {
+      "t": 534.9,
+      "kind": "step",
+      "label": "30 May (60d): SMA-2"
+    },
+    {
+      "t": 543.9,
+      "kind": "step",
+      "label": "29 Jun (90d): NPA"
+    },
+    {
+      "t": 555.0,
+      "kind": "trap",
+      "label": "Date Trap · Adding 3 Calendar Months"
+    },
+    {
+      "t": 568.1,
+      "kind": "question",
+      "label": "Your Turn · Exact SMA-1 Date"
+    },
+    {
+      "t": 576.7,
+      "kind": "hold",
+      "label": "hold 15.0s"
+    },
+    {
+      "t": 591.9,
+      "kind": "reveal",
+      "label": "30 July (30 exact days from 30 June)"
+    },
+    {
+      "t": 599.1,
+      "kind": "cards",
+      "label": "CRILC · Large Credits Repository"
+    },
+    {
+      "t": 599.3,
+      "kind": "card",
+      "label": "≥ ₹5 Crore"
+    },
+    {
+      "t": 609.9,
+      "kind": "card",
+      "label": "SMA Status"
+    },
+    {
+      "t": 616.7,
+      "kind": "card",
+      "label": "Every Friday"
+    },
+    {
+      "t": 619.3,
+      "kind": "question",
+      "label": "Quick Check · ₹3 Crore SMA-2"
+    },
+    {
+      "t": 626.0,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 629.0,
+      "kind": "reveal",
+      "label": "No — CRILC starts at ₹5 cr"
+    },
+    {
+      "t": 636.4,
+      "kind": "question",
+      "label": "Quick Check · CC 20 Days Above DP"
+    },
+    {
+      "t": 641.36,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 644.7,
+      "kind": "reveal",
+      "label": "None yet — CC skips SMA-0 (SMA-1 > 30d)"
+    },
+    {
+      "t": 651.2,
+      "kind": "cards",
+      "label": "Chapter 2 Recap · SMA & CRILC"
+    },
+    {
+      "t": 651.4,
+      "kind": "card",
+      "label": "Day-End"
+    },
+    {
+      "t": 656.5,
+      "kind": "card",
+      "label": "≥ ₹5 Crore"
+    },
+    {
+      "t": 661.7,
+      "kind": "question",
+      "label": "Recall · Weekly CRILC Default Report"
+    },
+    {
+      "t": 668.971,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 672.1,
+      "kind": "reveal",
+      "label": "Friday (or preceding working day if holiday)"
+    },
+    {
+      "t": 676.4,
+      "kind": "cards",
+      "label": "File 1 · Farm Loans & SLBC Crop Seasons"
+    },
+    {
+      "t": 676.6,
+      "kind": "card",
+      "label": "Unpaid 7m"
+    },
+    {
+      "t": 686.8,
+      "kind": "card",
+      "label": "Crop Season"
+    },
+    {
+      "t": 695.9,
+      "kind": "calcSum",
+      "label": "Short-Duration Crops (≤ 1 Yr · e.g. Paddy)"
+    },
+    {
+      "t": 702.9,
+      "kind": "step",
+      "label": "Loan 1 Jun 2023 -> Due 1 Jun 2024"
+    },
+    {
+      "t": 713.6,
+      "kind": "step",
+      "label": "+ 2 seasons = NPA 1 Jun 2026"
+    },
+    {
+      "t": 722.0,
+      "kind": "step",
+      "label": "Count from DUE date only"
+    },
+    {
+      "t": 726.8,
+      "kind": "cards",
+      "label": "Long-Duration Crops (> 1 Yr · Sugarcane)"
+    },
+    {
+      "t": 727.0,
+      "kind": "card",
+      "label": "1 Season"
+    },
+    {
+      "t": 734.2,
+      "kind": "card",
+      "label": "Standard ✓"
+    },
+    {
+      "t": 741.1,
+      "kind": "card",
+      "label": "18m Post Due"
+    },
+    {
+      "t": 754.8,
+      "kind": "cards",
+      "label": "Who Gets the Crop-Season Calendar?"
+    },
+    {
+      "t": 755.0,
+      "kind": "card",
+      "label": "Farmers · SHG"
+    },
+    {
+      "t": 765.0,
+      "kind": "card",
+      "label": "Normal 90d"
+    },
+    {
+      "t": 768.5,
+      "kind": "cards",
+      "label": "File 2 · Cash Credit: Limit vs Drawing Power"
+    },
+    {
+      "t": 768.7,
+      "kind": "card",
+      "label": "Limit"
+    },
+    {
+      "t": 776.8,
+      "kind": "card",
+      "label": "Drawing Power"
+    },
+    {
+      "t": 785.3,
+      "kind": "list",
+      "label": "Out of Order · Any 1 of 3 Tests = NPA"
+    },
+    {
+      "t": 785.5,
+      "kind": "item",
+      "label": "Test 1: Balance > DP/Limit for 90d"
+    },
+    {
+      "t": 798.1,
+      "kind": "item",
+      "label": "Krishna: ₹19L > ₹18L (101d) -> NPA"
+    },
+    {
+      "t": 812.4,
+      "kind": "item",
+      "label": "Test 2: Zero credits for 90d"
+    },
+    {
+      "t": 818.8,
+      "kind": "item",
+      "label": "Test 3: Credits < 90d interest"
+    },
+    {
+      "t": 825.7,
+      "kind": "trap",
+      "label": "Old-Book Trap · Daily Out-of-Order Check"
+    },
+    {
+      "t": 838.2,
+      "kind": "cards",
+      "label": "Stock Statement & Annual / Ad Hoc Review"
+    },
+    {
+      "t": 838.4,
+      "kind": "card",
+      "label": "> 3m + 90d"
+    },
+    {
+      "t": 854.4,
+      "kind": "card",
+      "label": "Not NPA"
+    },
+    {
+      "t": 863.1,
+      "kind": "card",
+      "label": "180 Days"
+    },
+    {
+      "t": 876.6,
+      "kind": "cards",
+      "label": "File 3 · Credit Card Rule (High-Yield Exam)"
+    },
+    {
+      "t": 876.8,
+      "kind": "card",
+      "label": "> 90 Days"
+    },
+    {
+      "t": 891.6,
+      "kind": "card",
+      "label": "Fee / Bureau"
+    },
+    {
+      "t": 904.9,
+      "kind": "cards",
+      "label": "Mystery Solved · Prakash Was Right: 2 NPAs"
+    },
+    {
+      "t": 905.1,
+      "kind": "card",
+      "label": "CC & Card"
+    },
+    {
+      "t": 910.0,
+      "kind": "card",
+      "label": "Sugarcane"
+    },
+    {
+      "t": 914.331,
+      "kind": "hold",
+      "label": "hold 2.0s"
+    },
+    {
+      "t": 916.5,
+      "kind": "cards",
+      "label": "Upgradation · Climbing Back to Standard"
+    },
+    {
+      "t": 916.7,
+      "kind": "card",
+      "label": "All Arrears"
+    },
+    {
+      "t": 924.5,
+      "kind": "card",
+      "label": "Instant"
+    },
+    {
+      "t": 934.6,
+      "kind": "card",
+      "label": "Separate"
+    },
+    {
+      "t": 940.5,
+      "kind": "question",
+      "label": "Special Check 1 · CC Credits < Interest"
+    },
+    {
+      "t": 948.961,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 952.3,
+      "kind": "reveal",
+      "label": "NPA — fails Out-of-Order Test 3"
+    },
+    {
+      "t": 956.1,
+      "kind": "question",
+      "label": "Special Check 2 · Unreviewed Ad Hoc Limit"
+    },
+    {
+      "t": 963.181,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 966.5,
+      "kind": "reveal",
+      "label": "NPA — 191 days (> 180 days unreviewed)"
+    },
+    {
+      "t": 974.2,
+      "kind": "question",
+      "label": "Special Check 3 · Partial Arrears Paid"
+    },
+    {
+      "t": 982.131,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 985.4,
+      "kind": "reveal",
+      "label": "No — every overdue rupee must clear"
+    },
+    {
+      "t": 990.3,
+      "kind": "cards",
+      "label": "Chapter 3 Recap · Special Cases"
+    },
+    {
+      "t": 990.5,
+      "kind": "card",
+      "label": "Seasons · 3 Tests"
+    },
+    {
+      "t": 998.0,
+      "kind": "card",
+      "label": "100% Arrears"
+    },
+    {
+      "t": 1004.9,
+      "kind": "question",
+      "label": "Recall · Stock Statement Age"
+    },
+    {
+      "t": 1012.791,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 1016.1,
+      "kind": "reveal",
+      "label": "3 months"
+    },
+    {
+      "t": 1017.1,
+      "kind": "cards",
+      "label": "Three NPA Shelves · Ageing Timeline"
+    },
+    {
+      "t": 1017.3,
+      "kind": "card",
+      "label": "Sub-Standard"
+    },
+    {
+      "t": 1027.8,
+      "kind": "card",
+      "label": "Doubtful"
+    },
+    {
+      "t": 1034.0,
+      "kind": "card",
+      "label": "Loss"
+    },
+    {
+      "t": 1038.3,
+      "kind": "question",
+      "label": "Exam Date Check · NPA on 31 Mar 2025"
+    },
+    {
+      "t": 1048.441,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1053.7,
+      "kind": "reveal",
+      "label": "Sub-Standard (9m <= 12m; D1 after 31 Mar 2026)"
+    },
+    {
+      "t": 1063.2,
+      "kind": "cards",
+      "label": "Doubtful D1 & Loss Asset Definition"
+    },
+    {
+      "t": 1063.4,
+      "kind": "card",
+      "label": "Doubtful D1"
+    },
+    {
+      "t": 1068.1,
+      "kind": "card",
+      "label": "Found Loss"
+    },
+    {
+      "t": 1074.5,
+      "kind": "cards",
+      "label": "Security Erosion · Jumping Shelves (NPAs Only)"
+    },
+    {
+      "t": 1074.7,
+      "kind": "card",
+      "label": "NPAs Only"
+    },
+    {
+      "t": 1082.8,
+      "kind": "card",
+      "label": "-> Doubtful"
+    },
+    {
+      "t": 1092.5,
+      "kind": "card",
+      "label": "-> Loss"
+    },
+    {
+      "t": 1098.9,
+      "kind": "calcSum",
+      "label": "Worked Sum · Security Erosion Check"
+    },
+    {
+      "t": 1108.6,
+      "kind": "step",
+      "label": "35 / 80 = 43.75% (< 50% assessed) -> Doubtful"
+    },
+    {
+      "t": 1119.1,
+      "kind": "step",
+      "label": "35 / 100 = 35% (> 10% loan) -> NOT Loss"
+    },
+    {
+      "t": 1123.5,
+      "kind": "trap",
+      "label": "Denominator Trap · Watch the Bottom Number"
+    },
+    {
+      "t": 1131.1,
+      "kind": "calcSum",
+      "label": "Your Turn · Doubtful or Loss?"
+    },
+    {
+      "t": 1140.081,
+      "kind": "hold",
+      "label": "hold 15.0s"
+    },
+    {
+      "t": 1155.3,
+      "kind": "step",
+      "label": "4 / 50 = 0.08 = 8% of loan (< 10%) -> Loss ✓"
+    },
+    {
+      "t": 1163.2,
+      "kind": "cards",
+      "label": "RBI Expected Credit Loss (ECL) Directions"
+    },
+    {
+      "t": 1163.4,
+      "kind": "card",
+      "label": "27 Apr 2026"
+    },
+    {
+      "t": 1176.4,
+      "kind": "card",
+      "label": "S1 · S2 · S3"
+    },
+    {
+      "t": 1187.1,
+      "kind": "question",
+      "label": "Ageing Check 1 · 14 Months Old NPA"
+    },
+    {
+      "t": 1193.611,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 1196.9,
+      "kind": "reveal",
+      "label": "Doubtful D1 (past 12m in Sub-Standard)"
+    },
+    {
+      "t": 1202.2,
+      "kind": "question",
+      "label": "Ageing Check 2 · ECL Effective Date"
+    },
+    {
+      "t": 1206.591,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 1209.8,
+      "kind": "reveal",
+      "label": "1 April 2027 (after 31 Dec 2026 exam cut-off)"
+    },
+    {
+      "t": 1220.9,
+      "kind": "cards",
+      "label": "Chapter 4 Recap · Ageing & ECL"
+    },
+    {
+      "t": 1221.1,
+      "kind": "card",
+      "label": "12m -> D1"
+    },
+    {
+      "t": 1227.5,
+      "kind": "card",
+      "label": "1 Apr 2027"
+    },
+    {
+      "t": 1232.8,
+      "kind": "question",
+      "label": "Mixed Check · Classify All Three"
+    },
+    {
+      "t": 1245.001,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1250.0,
+      "kind": "reveal",
+      "label": "Paddy: Standard · Card: NPA · 7% Sec: Loss"
+    },
+    {
+      "t": 1260.3,
+      "kind": "cards",
+      "label": "Past-Exam Case · Review Date 31 Dec 2026"
+    },
+    {
+      "t": 1260.5,
+      "kind": "card",
+      "label": "No Options"
+    },
+    {
+      "t": 1271.8,
+      "kind": "card",
+      "label": "₹4 cr Term"
+    },
+    {
+      "t": 1281.0,
+      "kind": "question",
+      "label": "Case Account 1 · Exact Dates & CRILC"
+    },
+    {
+      "t": 1290.131,
+      "kind": "hold",
+      "label": "hold 14.0s"
+    },
+    {
+      "t": 1304.4,
+      "kind": "reveal",
+      "label": "SMA-1: 30 Jul · SMA-2: 29 Aug · NPA: 28 Sep"
+    },
+    {
+      "t": 1315.5,
+      "kind": "cards",
+      "label": "Case Account 1 · CRILC Check"
+    },
+    {
+      "t": 1315.7,
+      "kind": "card",
+      "label": "No CRILC"
+    },
+    {
+      "t": 1325.4,
+      "kind": "question",
+      "label": "Case Account 2 · Trader’s Cash Credit"
+    },
+    {
+      "t": 1344.141,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1350.3,
+      "kind": "reveal",
+      "label": "NPA — ₹18k interest shortfall (Out of Order)"
+    },
+    {
+      "t": 1364.9,
+      "kind": "question",
+      "label": "Case Account 3 · Car Loan & LC Bill"
+    },
+    {
+      "t": 1377.941,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1383.2,
+      "kind": "reveal",
+      "label": "Car loan: NPA (borrower-wise) · LC bill: Standard"
+    },
+    {
+      "t": 1392.6,
+      "kind": "question",
+      "label": "Exam Form 1 · Fill in the Blank"
+    },
+    {
+      "t": 1401.591,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1405.6,
+      "kind": "reveal",
+      "label": "61"
+    },
+    {
+      "t": 1406.7,
+      "kind": "list",
+      "label": "Exam Form 2 · Which Statements Are True?"
+    },
+    {
+      "t": 1407.0,
+      "kind": "item",
+      "label": "1. Any reputable bank LC = safe"
+    },
+    {
+      "t": 1414.5,
+      "kind": "item",
+      "label": "2. CG delays NPA, cash-only income"
+    },
+    {
+      "t": 1423.5,
+      "kind": "item",
+      "label": "3. Consortium: member marks NPA"
+    },
+    {
+      "t": 1433.721,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1443.9,
+      "kind": "cards",
+      "label": "Exam Form 2 · Answer: 2 and 3 Only"
+    },
+    {
+      "t": 1444.1,
+      "kind": "card",
+      "label": "2 & 3 True"
+    },
+    {
+      "t": 1450.3,
+      "kind": "question",
+      "label": "Exam Form 3 · Odd One Out (Facility-Wise)"
+    },
+    {
+      "t": 1462.941,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1468.2,
+      "kind": "reveal",
+      "label": "PACS (village society) loan"
+    },
+    {
+      "t": 1475.1,
+      "kind": "question",
+      "label": "Exam Form 4 · Moratorium Capitalised Interest"
+    },
+    {
+      "t": 1487.191,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1493.5,
+      "kind": "reveal",
+      "label": "Due when moratorium ends · NOT reversed on NPA"
+    },
+    {
+      "t": 1499.6,
+      "kind": "question",
+      "label": "Exam Form 5 · Two Quick Checks"
+    },
+    {
+      "t": 1518.531,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1528.8,
+      "kind": "reveal",
+      "label": "No to both — full arrears · no SNFA int"
+    },
+    {
+      "t": 1542.1,
+      "kind": "question",
+      "label": "Year-End Notes · Three Headings"
+    },
+    {
+      "t": 1546.381,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1551.6,
+      "kind": "reveal",
+      "label": "1. Income & SNFA · 2. SMA & CRILC · 3. Shelves & Erosion"
+    },
+    {
+      "t": 1555.0,
+      "kind": "mindMap",
+      "label": "Class Mind Map · IRAC Norms"
+    },
+    {
+      "t": 1565.8,
+      "kind": "cards",
+      "label": "Before Next Class · Homework"
+    },
+    {
+      "t": 1566.0,
+      "kind": "card",
+      "label": "Due 31 May"
+    },
+    {
+      "t": 1581.0,
+      "kind": "safeEnd",
+      "label": "Next Class"
+    },
+    {
+      "t": 1590.4,
+      "kind": "safeEnd",
+      "label": "safeEnd"
+    }
+  ]
+}
