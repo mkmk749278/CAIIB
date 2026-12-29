@@ -1,0 +1,2203 @@
+{
+  "lesson": "B07",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "At",
+      "what": "4:00 PM · Bank Trading Desk"
+    },
+    {
+      "t": 2.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "yields",
+      "what": "Bond Yields +20 bps"
+    },
+    {
+      "t": 5.96,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Government",
+      "what": "GoI Bonds (HFT) Price Drops"
+    },
+    {
+      "t": 15.1,
+      "band": 3,
+      "line_id": "N002",
+      "word": "That",
+      "what": "Opening Puzzle · GoI Bonds"
+    },
+    {
+      "t": 32.37,
+      "band": 3,
+      "line_id": "N003",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 34.4,
+      "band": 3,
+      "line_id": "N003",
+      "word": "default,",
+      "what": "GoI will not default — true"
+    },
+    {
+      "t": 37.2,
+      "band": 3,
+      "line_id": "N003",
+      "word": "interest",
+      "what": "Why GoI Bonds Carry Market Risk"
+    },
+    {
+      "t": 44.58,
+      "band": 3,
+      "line_id": "N003",
+      "word": "price-move",
+      "what": "Market Risk RBI Capital"
+    },
+    {
+      "t": 50.1,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Today",
+      "what": "Today's Goal · Market-Risk RWA"
+    },
+    {
+      "t": 62.34,
+      "band": 3,
+      "line_id": "N004",
+      "word": "add",
+      "what": "Total Add to credit RWA"
+    },
+    {
+      "t": 65.34,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Market",
+      "what": "Market Risk Price-move loss: rates, equity, FX"
+    },
+    {
+      "t": 73.42,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Not",
+      "what": "RBI Investment Buckets"
+    },
+    {
+      "t": 110.96,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Only",
+      "what": "Only HFT"
+    },
+    {
+      "t": 113.12,
+      "band": 3,
+      "line_id": "N007",
+      "word": "April",
+      "what": "Trading book = HFT only (Apr 2024)"
+    },
+    {
+      "t": 118.42,
+      "band": 3,
+      "line_id": "N007",
+      "word": "HTM,",
+      "what": "Trading Book vs Banking Book"
+    },
+    {
+      "t": 123.7,
+      "band": 3,
+      "line_id": "N007",
+      "word": "banking",
+      "what": "Banking Book Credit Risk"
+    },
+    {
+      "t": 129.32,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Now",
+      "what": "What Gets Charged Where?"
+    },
+    {
+      "t": 133.78,
+      "band": 3,
+      "line_id": "N008",
+      "word": "bonds,",
+      "what": "Bonds & Equities Trading Book"
+    },
+    {
+      "t": 138.6,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Foreign",
+      "what": "Forex & Gold Whole Bank"
+    },
+    {
+      "t": 150.88,
+      "band": 3,
+      "line_id": "N009",
+      "word": "So",
+      "what": "3 classes: IR · Equity · FX/Gold"
+    },
+    {
+      "t": 158.88,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Notice",
+      "what": "Daily Compliance · Mark to Market"
+    },
+    {
+      "t": 164.04,
+      "band": 3,
+      "line_id": "N010",
+      "word": "close",
+      "what": "Frequency Every Day"
+    },
+    {
+      "t": 167.08,
+      "band": 3,
+      "line_id": "N010",
+      "word": "marked",
+      "what": "Valuation Daily MTM"
+    },
+    {
+      "t": 170.12,
+      "band": 3,
+      "line_id": "N011",
+      "word": "One",
+      "what": "Edge Case · Matured Bond"
+    },
+    {
+      "t": 182.1,
+      "band": 3,
+      "line_id": "N012",
+      "word": "No.",
+      "what": "No"
+    },
+    {
+      "t": 183.52,
+      "band": 3,
+      "line_id": "N012",
+      "word": "matures,",
+      "what": "No market price left to move"
+    },
+    {
+      "t": 190.64,
+      "band": 3,
+      "line_id": "N012",
+      "word": "credit-risk",
+      "what": "Matured Unpaid Bond"
+    },
+    {
+      "t": 193.14,
+      "band": 3,
+      "line_id": "N012",
+      "word": "ninety",
+      "what": "90 Days Unpaid NPA Weight"
+    },
+    {
+      "t": 198.68,
+      "band": 3,
+      "line_id": "N013",
+      "word": "For",
+      "what": "RBI's Prescribed Method"
+    },
+    {
+      "t": 201.26,
+      "band": 3,
+      "line_id": "N013",
+      "word": "standardised",
+      "what": "RBI Method Standardised Duration Approach"
+    },
+    {
+      "t": 210.46,
+      "band": 3,
+      "line_id": "N013",
+      "word": "December",
+      "what": "Exam Note Exact name tested (Dec 2023)"
+    },
+    {
+      "t": 212.84,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Basel",
+      "what": "Not in India No internal models · No maturity method"
+    },
+    {
+      "t": 219.56,
+      "band": 3,
+      "line_id": "N014",
+      "word": "India,",
+      "what": "Neither used for Pillar 1 in India"
+    },
+    {
+      "t": 223.5,
+      "band": 3,
+      "line_id": "N015",
+      "word": "One",
+      "what": "Outdated Term · Cross Off"
+    },
+    {
+      "t": 226.74,
+      "band": 3,
+      "line_id": "N015",
+      "word": "nineteen",
+      "what": "Tier 3 Capital"
+    },
+    {
+      "t": 234.7,
+      "band": 3,
+      "line_id": "N015",
+      "word": "abolished",
+      "what": "Same Stack"
+    },
+    {
+      "t": 236.16,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Today,",
+      "what": "Met from Tier 1 & Tier 2 stack"
+    },
+    {
+      "t": 241.14,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Quick",
+      "what": "Scope Check 1 · Forex"
+    },
+    {
+      "t": 255.24,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Yes,",
+      "what": "Yes — FX & gold charged bank-wide"
+    },
+    {
+      "t": 260.76,
+      "band": 3,
+      "line_id": "N017",
+      "word": "AFS",
+      "what": "Scope Check 2 · AFS Bond"
+    },
+    {
+      "t": 266.08,
+      "band": 3,
+      "line_id": "N018",
+      "word": "No",
+      "what": "No — AFS sits in banking book"
+    },
+    {
+      "t": 271.62,
+      "band": 3,
+      "line_id": "N018",
+      "word": "bonds",
+      "what": "Bonds/shares: HFT · FX/gold: whole bank"
+    },
+    {
+      "t": 278.32,
+      "band": 3,
+      "line_id": "N018",
+      "word": "every",
+      "what": "Scope Lock-In"
+    },
+    {
+      "t": 282.86,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Now",
+      "what": "Two Charges on Every HFT Bond"
+    },
+    {
+      "t": 290.78,
+      "band": 3,
+      "line_id": "N019",
+      "word": "specific",
+      "what": "1 · Specific Risk Issuer Risk"
+    },
+    {
+      "t": 297.18,
+      "band": 3,
+      "line_id": "N019",
+      "word": "general",
+      "what": "2 · General Risk Rate Shift"
+    },
+    {
+      "t": 303.48,
+      "band": 3,
+      "line_id": "N019",
+      "word": "add",
+      "what": "Calculate both & add together"
+    },
+    {
+      "t": 307.94,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Start",
+      "what": "Specific Risk · Domestic Bonds"
+    },
+    {
+      "t": 315.76,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Central",
+      "what": "Central / State Govt 0%"
+    },
+    {
+      "t": 319.2,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Notice",
+      "what": "State-Gtd & AAA–BBB One 3-step ladder by remaining life"
+    },
+    {
+      "t": 325.32,
+      "band": 3,
+      "line_id": "N022",
+      "word": "State",
+      "what": "≤6m: 0.28% · 6m–2y: 1.13% · >2y: 1.80%"
+    },
+    {
+      "t": 336.92,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Investment-grade",
+      "what": "Same 3 steps for AAA–BBB corps"
+    },
+    {
+      "t": 344.26,
+      "band": 3,
+      "line_id": "N023",
+      "word": "double",
+      "what": "BB & Below 13.5%"
+    },
+    {
+      "t": 347.58,
+      "band": 3,
+      "line_id": "N023",
+      "word": "unrated",
+      "what": "Unrated Corporate 9.0%"
+    },
+    {
+      "t": 350.08,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Now",
+      "what": "Foreign Sovereigns & Security Receipts"
+    },
+    {
+      "t": 354.54,
+      "band": 3,
+      "line_id": "N024",
+      "word": "triple",
+      "what": "Foreign Sov AAA–AA 0%"
+    },
+    {
+      "t": 357.02,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Single",
+      "what": "Foreign Sov A–BBB 0.28% / 1.13% / 1.80% (by life)"
+    },
+    {
+      "t": 363.04,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Double",
+      "what": "Foreign Sov BB–B 9.0% (<B or unrated: 13.5%)"
+    },
+    {
+      "t": 369.98,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Security",
+      "what": "Security Receipts 13.5% (ARC bad-loan paper)"
+    },
+    {
+      "t": 379.14,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Your",
+      "what": "Calculator Drill · Specific Risk"
+    },
+    {
+      "t": 384.76,
+      "band": 3,
+      "line_id": "N025",
+      "word": "fifty",
+      "what": "State-Guaranteed Bond ₹50 cr · 3 yrs"
+    },
+    {
+      "t": 388.98,
+      "band": 3,
+      "line_id": "N025",
+      "word": "What",
+      "what": "What is the specific risk charge?"
+    },
+    {
+      "t": 401.36,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Check",
+      "what": "Worked · Specific Risk Charge"
+    },
+    {
+      "t": 407.14,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Fifty",
+      "what": "50 × 0.018 = ₹0.90 cr (₹90 lakh)"
+    },
+    {
+      "t": 413.72,
+      "band": 3,
+      "line_id": "N027",
+      "word": "A",
+      "what": "Derivatives & Short-Selling"
+    },
+    {
+      "t": 418.52,
+      "band": 3,
+      "line_id": "N027",
+      "word": "swaps,",
+      "what": "0% Specific IRS · FRA · FX fwd · IR fut"
+    },
+    {
+      "t": 427.98,
+      "band": 3,
+      "line_id": "N027",
+      "word": "exception",
+      "what": "Exception Specific-bond future"
+    },
+    {
+      "t": 433.74,
+      "band": 3,
+      "line_id": "N028",
+      "word": "One",
+      "what": "Short Rule Derivatives & G-Secs only"
+    },
+    {
+      "t": 445.24,
+      "band": 3,
+      "line_id": "N028",
+      "word": "almost",
+      "what": "Most shorts come from these two"
+    },
+    {
+      "t": 449.28,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Quick",
+      "what": "Quick Check · Unrated Corporate"
+    },
+    {
+      "t": 459.62,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Nine",
+      "what": "9% for unrated corporate bonds"
+    },
+    {
+      "t": 460.88,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Central",
+      "what": "Quick Check · Central Govt Bond"
+    },
+    {
+      "t": 466.36,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Zero,",
+      "what": "0% — sovereign issuer not in doubt"
+    },
+    {
+      "t": 470.24,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Specific",
+      "what": "Govt 0% · Good 3 steps · Unrated 9% · Weak/SR 13.5%"
+    },
+    {
+      "t": 480.04,
+      "band": 3,
+      "line_id": "N031",
+      "word": "thirteen",
+      "what": "Specific Risk Summary"
+    },
+    {
+      "t": 482.7,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Now",
+      "what": "General Market Risk · Rate Moves"
+    },
+    {
+      "t": 486.96,
+      "band": 3,
+      "line_id": "N032",
+      "word": "general",
+      "what": "Second Question General Market Risk"
+    },
+    {
+      "t": 494.82,
+      "band": 3,
+      "line_id": "N033",
+      "word": "A",
+      "what": "Duration Formula · Sensitivity"
+    },
+    {
+      "t": 498.18,
+      "band": 3,
+      "line_id": "N033",
+      "word": "modified",
+      "what": "Duration % price fall per +1% yield"
+    },
+    {
+      "t": 505.52,
+      "band": 3,
+      "line_id": "N033",
+      "word": "treasury",
+      "what": "Built in treasury; plug in here"
+    },
+    {
+      "t": 510.34,
+      "band": 3,
+      "line_id": "N034",
+      "word": "RBI",
+      "what": "Charge Loss under prescribed yield shock"
+    },
+    {
+      "t": 516.4,
+      "band": 3,
+      "line_id": "N034",
+      "word": "sensitivity",
+      "what": "MD × Δy × Market Value"
+    },
+    {
+      "t": 523.48,
+      "band": 3,
+      "line_id": "N034a",
+      "word": "If",
+      "what": "% Price Put minus sign in front"
+    },
+    {
+      "t": 530.04,
+      "band": 3,
+      "line_id": "N034a",
+      "word": "Yield",
+      "what": "Yield up → Price down"
+    },
+    {
+      "t": 532.26,
+      "band": 3,
+      "line_id": "N035",
+      "word": "The",
+      "what": "Assumed Yield Shock & 15 Bands"
+    },
+    {
+      "t": 536.74,
+      "band": 3,
+      "line_id": "N035",
+      "word": "one",
+      "what": "Short (≤ 1 yr) Δy = 1.00%"
+    },
+    {
+      "t": 543.88,
+      "band": 3,
+      "line_id": "N035",
+      "word": "six",
+      "what": "Long (> 7.3 yrs) Δy = 0.60%"
+    },
+    {
+      "t": 555.04,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Learn",
+      "what": "Learn both ends"
+    },
+    {
+      "t": 561.56,
+      "band": 3,
+      "line_id": "N036",
+      "word": "fifteen",
+      "what": "15 bands in 3 zones"
+    },
+    {
+      "t": 565.82,
+      "band": 3,
+      "line_id": "N036",
+      "word": "covers",
+      "what": "Zone 1: 4 bands"
+    },
+    {
+      "t": 569.46,
+      "band": 3,
+      "line_id": "N036",
+      "word": "covers",
+      "what": "Mid (1–3.6 yrs) 3 Bands"
+    },
+    {
+      "t": 574.64,
+      "band": 3,
+      "line_id": "N036",
+      "word": "covers",
+      "what": "Zone 3: 8 bands"
+    },
+    {
+      "t": 577.98,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Four",
+      "what": "4 + 3 + 8 = 15 bands"
+    },
+    {
+      "t": 582.26,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Put",
+      "what": "Homework Bond · General Risk"
+    },
+    {
+      "t": 584.36,
+      "band": 3,
+      "line_id": "N037",
+      "word": "hundred",
+      "what": "GoI Bond (5 yrs) ₹100 cr · MD = 4"
+    },
+    {
+      "t": 590.298,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Five",
+      "what": "Band 4.3–5.7y · Δy = 0.70%"
+    },
+    {
+      "t": 598.32,
+      "band": 3,
+      "line_id": "N037",
+      "word": "What",
+      "what": "Find general market risk charge"
+    },
+    {
+      "t": 611.46,
+      "band": 3,
+      "line_id": "N038",
+      "word": "One",
+      "what": "Worked · GoI Bond General Risk"
+    },
+    {
+      "t": 616.376,
+      "band": 3,
+      "line_id": "N038",
+      "word": "seven",
+      "what": "400 × 0.007 = ₹2.80 cr"
+    },
+    {
+      "t": 622.34,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Government",
+      "what": "0% credit & 0% specific → still ₹2.8 cr!"
+    },
+    {
+      "t": 631.0,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Every",
+      "what": "Long vs Short in Same Band"
+    },
+    {
+      "t": 656.24,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Not",
+      "what": "Not completely."
+    },
+    {
+      "t": 663.68,
+      "band": 3,
+      "line_id": "N040",
+      "word": "basis",
+      "what": "Basis Risk & Vertical Disallowance"
+    },
+    {
+      "t": 670.46,
+      "band": 3,
+      "line_id": "N040",
+      "word": "five",
+      "what": "Vertical Charge 5% Matched"
+    },
+    {
+      "t": 676.3,
+      "band": 3,
+      "line_id": "N040",
+      "word": "small",
+      "what": "Dec 2024 Exam Small Slice"
+    },
+    {
+      "t": 683.639,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Matched",
+      "what": "Vertical Disallowance · Example"
+    },
+    {
+      "t": 690.459,
+      "band": 3,
+      "line_id": "N041",
+      "word": "four",
+      "what": "Long ₹4 cr · Short ₹3 cr → Matched = 3"
+    },
+    {
+      "t": 696.718,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Five",
+      "what": "3 × 0.05 = ₹0.15 cr vertical"
+    },
+    {
+      "t": 704.259,
+      "band": 3,
+      "line_id": "N041",
+      "word": "leaving",
+      "what": "Leftover = ₹1.0 cr net long"
+    },
+    {
+      "t": 707.899,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Watch",
+      "what": "Classic Trap · Vertical Rate"
+    },
+    {
+      "t": 710.679,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Basel's",
+      "what": "10%"
+    },
+    {
+      "t": 717.479,
+      "band": 3,
+      "line_id": "N042",
+      "word": "duration",
+      "what": "5%"
+    },
+    {
+      "t": 720.199,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Now",
+      "what": "Sideways Offset · Horizontal Risk"
+    },
+    {
+      "t": 726.799,
+      "band": 3,
+      "line_id": "N043",
+      "word": "horizontal",
+      "what": "Horizontal Maturity Gap"
+    },
+    {
+      "t": 732.779,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Keep",
+      "what": "Horizontal Disallowance Rates"
+    },
+    {
+      "t": 736.059,
+      "band": 3,
+      "line_id": "N043",
+      "word": "forty",
+      "what": "Within Zone 1 40%"
+    },
+    {
+      "t": 739.619,
+      "band": 3,
+      "line_id": "N043",
+      "word": "thirty",
+      "what": "Within Zone 2 / 3 30%"
+    },
+    {
+      "t": 740.819,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Across",
+      "what": "Neighbours (1-2 / 2-3) 40%"
+    },
+    {
+      "t": 751.896,
+      "band": 3,
+      "line_id": "N044",
+      "word": "hundred",
+      "what": "Far Ends (Zone 1 vs 3) 100% (zero relief)"
+    },
+    {
+      "t": 757.299,
+      "band": 3,
+      "line_id": "N045",
+      "word": "The",
+      "what": "Fixed 4-Step Offset Sequence"
+    },
+    {
+      "t": 759.319,
+      "band": 3,
+      "line_id": "N045",
+      "word": "first",
+      "what": "1 · Vertical Inside each band (5%)"
+    },
+    {
+      "t": 762.239,
+      "band": 3,
+      "line_id": "N045",
+      "word": "second",
+      "what": "2 · Within-Zone Inside each zone (40% / 30%)"
+    },
+    {
+      "t": 764.459,
+      "band": 3,
+      "line_id": "N045",
+      "word": "third",
+      "what": "3 · Neighbours Z1–Z2 & Z2–Z3 (40%)"
+    },
+    {
+      "t": 766.979,
+      "band": 3,
+      "line_id": "N045",
+      "word": "fourth",
+      "what": "4 · Far + Net Z1–Z3 (100%)"
+    },
+    {
+      "t": 770.699,
+      "band": 3,
+      "line_id": "N045",
+      "word": "unmatched",
+      "what": "Unmatched net charged in full"
+    },
+    {
+      "t": 775.599,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Carry",
+      "what": "Ladder Chain · Step 1 (Neighbours)"
+    },
+    {
+      "t": 780.719,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Suppose",
+      "what": "Zone 1 +1.0 cr"
+    },
+    {
+      "t": 786.269,
+      "band": 3,
+      "line_id": "N046",
+      "word": "six",
+      "what": "Zone 2 −0.6 cr"
+    },
+    {
+      "t": 789.859,
+      "band": 3,
+      "line_id": "N046",
+      "word": "two",
+      "what": "Zone 3 −0.2 cr"
+    },
+    {
+      "t": 792.399,
+      "band": 3,
+      "line_id": "N046",
+      "word": "neighbours",
+      "what": "Z1–Z2 @ 40%"
+    },
+    {
+      "t": 794.119,
+      "band": 3,
+      "line_id": "N046",
+      "word": "What",
+      "what": "Find disallowance"
+    },
+    {
+      "t": 804.199,
+      "band": 3,
+      "line_id": "N047",
+      "word": "The",
+      "what": "Chain · Z1–Z2 Neighbour Match"
+    },
+    {
+      "t": 808.439,
+      "band": 3,
+      "line_id": "N047",
+      "word": "forty",
+      "what": "0.6 × 0.40 = ₹0.24 cr"
+    },
+    {
+      "t": 814.059,
+      "band": 3,
+      "line_id": "N047",
+      "word": "still",
+      "what": "Zone 1 left = +0.4 cr long"
+    },
+    {
+      "t": 818.079,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Hold",
+      "what": "Chain · Far Ends (Zone 1 vs 3)"
+    },
+    {
+      "t": 818.479,
+      "band": 3,
+      "line_id": "N048",
+      "word": "tally",
+      "what": "Tally So Far 0.15 + 0.24"
+    },
+    {
+      "t": 828.519,
+      "band": 3,
+      "line_id": "N048",
+      "word": "both",
+      "what": "Z2 & Z3 both short → no match"
+    },
+    {
+      "t": 832.904,
+      "band": 3,
+      "line_id": "N048",
+      "word": "leftover",
+      "what": "Remaining Z1 +0.4 · Z3 −0.2"
+    },
+    {
+      "t": 841.379,
+      "band": 3,
+      "line_id": "N048",
+      "word": "What",
+      "what": "Find far charge & final net"
+    },
+    {
+      "t": 856.439,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Matched",
+      "what": "Chain · Far Ends & Final Net"
+    },
+    {
+      "t": 863.159,
+      "band": 3,
+      "line_id": "N049",
+      "word": "unmatched,",
+      "what": "Final Net Long 0.2 cr unmatched × 100% = ₹0.20 cr"
+    },
+    {
+      "t": 873.819,
+      "band": 3,
+      "line_id": "N049",
+      "word": "June",
+      "what": "Tested as a case (June 2023)"
+    },
+    {
+      "t": 875.879,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Add",
+      "what": "Add All Four General Risk Pieces"
+    },
+    {
+      "t": 877.859,
+      "band": 3,
+      "line_id": "N050",
+      "word": "vertical",
+      "what": "Vertical + Neighbours 0.15 + 0.24"
+    },
+    {
+      "t": 882.739,
+      "band": 3,
+      "line_id": "N050",
+      "word": "far",
+      "what": "Far Ends + Net 0.20 + 0.20"
+    },
+    {
+      "t": 894.559,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Zero",
+      "what": "Total General Market Risk"
+    },
+    {
+      "t": 900.779,
+      "band": 3,
+      "line_id": "N051",
+      "word": "plain",
+      "what": "Net was 0.20 cr → Full charge ~4× higher!"
+    },
+    {
+      "t": 907.659,
+      "band": 3,
+      "line_id": "N052",
+      "word": "That",
+      "what": "4 GMR Components & Currency Rule"
+    },
+    {
+      "t": 912.339,
+      "band": 3,
+      "line_id": "N052",
+      "word": "net",
+      "what": "1–3 · Ladder Net position · Vertical · Horizontal"
+    },
+    {
+      "t": 918.319,
+      "band": 3,
+      "line_id": "N052",
+      "word": "options",
+      "what": "4 · Options Separate charge when options held"
+    },
+    {
+      "t": 921.319,
+      "band": 3,
+      "line_id": "N052",
+      "word": "currency",
+      "what": "Per Currency Own ladder per currency · No cross-offset"
+    },
+    {
+      "t": 926.959,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Quick",
+      "what": "Quick Practice · Within Zone 3"
+    },
+    {
+      "t": 933.039,
+      "band": 3,
+      "line_id": "N053",
+      "word": "five",
+      "what": "Inside Zone 3 +0.5 cr · −0.3 cr"
+    },
+    {
+      "t": 937.619,
+      "band": 3,
+      "line_id": "N053",
+      "word": "What",
+      "what": "What is the within-zone disallowance?"
+    },
+    {
+      "t": 948.019,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Matched",
+      "what": "Within Zone 3 · Result"
+    },
+    {
+      "t": 953.839,
+      "band": 3,
+      "line_id": "N054",
+      "word": "times",
+      "what": "0.3 × 0.30 = ₹0.09 cr"
+    },
+    {
+      "t": 957.799,
+      "band": 3,
+      "line_id": "N054",
+      "word": "which",
+      "what": "Order Check · Disallowances"
+    },
+    {
+      "t": 966.179,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Vertical,",
+      "what": "Vertical inside each band runs first"
+    },
+    {
+      "t": 972.919,
+      "band": 3,
+      "line_id": "N055",
+      "word": "duration",
+      "what": "Rate-Risk Rule Lock-In"
+    },
+    {
+      "t": 978.079,
+      "band": 3,
+      "line_id": "N055",
+      "word": "five",
+      "what": "Inside 5% · 40/30%"
+    },
+    {
+      "t": 982.119,
+      "band": 3,
+      "line_id": "N055",
+      "word": "forty",
+      "what": "Across 40% · 100%"
+    },
+    {
+      "t": 987.099,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "Next Two Market-Risk Shelves"
+    },
+    {
+      "t": 990.859,
+      "band": 3,
+      "line_id": "N056",
+      "word": "shares",
+      "what": "Shelf 2 Listed Shares"
+    },
+    {
+      "t": 991.559,
+      "band": 3,
+      "line_id": "N056",
+      "word": "foreign",
+      "what": "Shelf 3 Forex & Gold"
+    },
+    {
+      "t": 995.904,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Listed",
+      "what": "Listed Shares (HFT) · Gross Charge"
+    },
+    {
+      "t": 1000.879,
+      "band": 3,
+      "line_id": "N057",
+      "word": "eleven",
+      "what": "Specific Risk 11.25%"
+    },
+    {
+      "t": 1004.599,
+      "band": 3,
+      "line_id": "N057",
+      "word": "nine",
+      "what": "General Risk 9.00%"
+    },
+    {
+      "t": 1009.459,
+      "band": 3,
+      "line_id": "N057",
+      "word": "twenty",
+      "what": "Combined Total 20.25%"
+    },
+    {
+      "t": 1011.359,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Take",
+      "what": "Worked · ₹40 cr Listed Shares (HFT)"
+    },
+    {
+      "t": 1015.319,
+      "band": 3,
+      "line_id": "N058",
+      "word": "eleven",
+      "what": "Specific: 40 × 0.1125 = ₹4.50 cr"
+    },
+    {
+      "t": 1021.799,
+      "band": 3,
+      "line_id": "N058",
+      "word": "nine",
+      "what": "General: 40 × 0.09 = ₹3.60 cr"
+    },
+    {
+      "t": 1026.259,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Together",
+      "what": "Total = ₹8.10 cr (20.25%)"
+    },
+    {
+      "t": 1028.819,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Keep",
+      "what": "Which Shares Carry Market Risk?"
+    },
+    {
+      "t": 1031.119,
+      "band": 3,
+      "line_id": "N059",
+      "word": "listed",
+      "what": "Listed HFT"
+    },
+    {
+      "t": 1034.539,
+      "band": 3,
+      "line_id": "N059",
+      "word": "subsidiaries,",
+      "what": "Subs / Unlisted"
+    },
+    {
+      "t": 1042.279,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Now",
+      "what": "Forex & Gold · Open Position"
+    },
+    {
+      "t": 1044.519,
+      "band": 3,
+      "line_id": "N060",
+      "word": "net",
+      "what": "NOP Bought − Sold at day's end"
+    },
+    {
+      "t": 1054.259,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Board",
+      "what": "Board sets NOOP ceiling"
+    },
+    {
+      "t": 1061.579,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Under",
+      "what": "Forex & Gold · 9% Capital Charge"
+    },
+    {
+      "t": 1070.619,
+      "band": 3,
+      "line_id": "N061",
+      "word": "RBI",
+      "what": "RBI Base Higher Of"
+    },
+    {
+      "t": 1077.379,
+      "band": 3,
+      "line_id": "N061",
+      "word": "actual",
+      "what": "Why Limit? Full Limit"
+    },
+    {
+      "t": 1090.239,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Try",
+      "what": "Quick Figure · Forex Charge"
+    },
+    {
+      "t": 1093.319,
+      "band": 3,
+      "line_id": "N063",
+      "word": "eighty",
+      "what": "Board Limit ₹80 cr"
+    },
+    {
+      "t": 1096.939,
+      "band": 3,
+      "line_id": "N063",
+      "word": "fifty",
+      "what": "Actual Close ₹50 cr"
+    },
+    {
+      "t": 1098.099,
+      "band": 3,
+      "line_id": "N063",
+      "word": "What",
+      "what": "Charge before scaling?"
+    },
+    {
+      "t": 1107.024,
+      "band": 3,
+      "line_id": "N064",
+      "word": "The",
+      "what": "Worked · Forex Charge"
+    },
+    {
+      "t": 1110.779,
+      "band": 3,
+      "line_id": "N064",
+      "word": "nine",
+      "what": "80 × 0.09 = ₹7.20 cr"
+    },
+    {
+      "t": 1115.599,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "If",
+      "what": "Forex Nuances & 2027 Shift"
+    },
+    {
+      "t": 1126.879,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "market-risk",
+      "what": "RWA scales up"
+    },
+    {
+      "t": 1135.319,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "next",
+      "what": "Scaling next"
+    },
+    {
+      "t": 1136.319,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Remember",
+      "what": "Stacked On top of credit"
+    },
+    {
+      "t": 1148.759,
+      "band": 3,
+      "line_id": "N066",
+      "word": "One",
+      "what": "Forex · April 2027 Shift vs Today"
+    },
+    {
+      "t": 1158.019,
+      "band": 3,
+      "line_id": "N066",
+      "word": "shorthand",
+      "what": "Shorthand Max(L, S)"
+    },
+    {
+      "t": 1167.319,
+      "band": 3,
+      "line_id": "N066",
+      "word": "thirty-first",
+      "what": "Dec 2026 Rule Use Higher"
+    },
+    {
+      "t": 1178.839,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Now",
+      "what": "Turning Charges into Market-Risk RWA"
+    },
+    {
+      "t": 1184.339,
+      "band": 3,
+      "line_id": "N067",
+      "word": "First,",
+      "what": "Step 1 Scale Up"
+    },
+    {
+      "t": 1191.779,
+      "band": 3,
+      "line_id": "N067",
+      "word": "multiply",
+      "what": "Step 1 · Scaling Factors (Apr 2024)"
+    },
+    {
+      "t": 1194.719,
+      "band": 3,
+      "line_id": "N067",
+      "word": "equity",
+      "what": "Equity × 2.0"
+    },
+    {
+      "t": 1196.079,
+      "band": 3,
+      "line_id": "N067",
+      "word": "forex",
+      "what": "Forex & Gold × 1.1"
+    },
+    {
+      "t": 1197.999,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Second,",
+      "what": "Step 2 · Capital Charge to RWA"
+    },
+    {
+      "t": 1204.219,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Twelve",
+      "what": "1 ÷ 8% Basel minimum"
+    },
+    {
+      "t": 1214.559,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Watch",
+      "what": "myth"
+    },
+    {
+      "t": 1221.699,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Basel",
+      "what": "× 11.11 — RBI's old Basel I rule"
+    },
+    {
+      "t": 1222.979,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Today's",
+      "what": "Always pick 12.5 if both appear"
+    },
+    {
+      "t": 1230.199,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Run",
+      "what": "Calculator Drill · Scaling to RWA"
+    },
+    {
+      "t": 1233.719,
+      "band": 3,
+      "line_id": "N070",
+      "word": "one",
+      "what": "IR Charge ₹1.0 cr"
+    },
+    {
+      "t": 1235.659,
+      "band": 3,
+      "line_id": "N070",
+      "word": "half",
+      "what": "Equity ₹0.5 cr"
+    },
+    {
+      "t": 1237.779,
+      "band": 3,
+      "line_id": "N070",
+      "word": "two",
+      "what": "Forex ₹2.0 cr"
+    },
+    {
+      "t": 1238.959,
+      "band": 3,
+      "line_id": "N070",
+      "word": "What",
+      "what": "Find Market-Risk RWA"
+    },
+    {
+      "t": 1253.879,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Scale",
+      "what": "Worked · Market-Risk RWA"
+    },
+    {
+      "t": 1264.259,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Add",
+      "what": "Scaled total = 4.4 cr"
+    },
+    {
+      "t": 1270.319,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Multiply",
+      "what": "4.4 × 12.5 = ₹55 cr RWA"
+    },
+    {
+      "t": 1276.499,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Do",
+      "what": "April 2027 Footnote · Market Risk"
+    },
+    {
+      "t": 1288.839,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Market",
+      "what": "Apr 2027 SSA 1.3 · 3.5 · 1.2"
+    },
+    {
+      "t": 1298.759,
+      "band": 3,
+      "line_id": "N072",
+      "word": "aligning",
+      "what": "Specific Risk 0.25%"
+    },
+    {
+      "t": 1307.399,
+      "band": 3,
+      "line_id": "N072a",
+      "word": "At",
+      "what": "April 2027 · CVA & Exam Rule"
+    },
+    {
+      "t": 1317.239,
+      "band": 3,
+      "line_id": "N072a",
+      "word": "moves",
+      "what": "Separate Rule Basic CVA"
+    },
+    {
+      "t": 1326.299,
+      "band": 3,
+      "line_id": "N072a",
+      "word": "sums",
+      "what": "May/Jun 2027 Today's Rule"
+    },
+    {
+      "t": 1332.199,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Quick",
+      "what": "Recap 1 · Listed HFT Shares"
+    },
+    {
+      "t": 1343.039,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Twenty",
+      "what": "20.25% (11.25% specific + 9% general)"
+    },
+    {
+      "t": 1348.599,
+      "band": 3,
+      "line_id": "N074",
+      "word": "forex",
+      "what": "Recap 2 · Forex Base"
+    },
+    {
+      "t": 1354.879,
+      "band": 3,
+      "line_id": "N075",
+      "word": "The",
+      "what": "Higher of Board Limit & Actual Open Position"
+    },
+    {
+      "t": 1358.659,
+      "band": 3,
+      "line_id": "N075",
+      "word": "shares",
+      "what": "Scaling & RWA Lock-In"
+    },
+    {
+      "t": 1361.079,
+      "band": 3,
+      "line_id": "N075",
+      "word": "forex",
+      "what": "Forex 9% Max"
+    },
+    {
+      "t": 1365.479,
+      "band": 3,
+      "line_id": "N075",
+      "word": "scale",
+      "what": "To RWA × 12.5"
+    },
+    {
+      "t": 1371.949,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Now",
+      "what": "Case 1 · Complete Trading Desk"
+    },
+    {
+      "t": 1377.129,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Bonds",
+      "what": "Bonds 0.5 + 2.0 cr"
+    },
+    {
+      "t": 1383.909,
+      "band": 3,
+      "line_id": "N076",
+      "word": "shares",
+      "what": "Listed Shares ₹20 cr"
+    },
+    {
+      "t": 1386.669,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Forex",
+      "what": "Forex 100 vs 60"
+    },
+    {
+      "t": 1393.609,
+      "band": 3,
+      "line_id": "N076",
+      "word": "three",
+      "what": "Solve in 3 steps"
+    },
+    {
+      "t": 1395.929,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Step",
+      "what": "Case 1 · Step 1 (Raw Charges)"
+    },
+    {
+      "t": 1399.629,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Bonds:",
+      "what": "Bonds 0.5 + 2.0"
+    },
+    {
+      "t": 1402.989,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Shares:",
+      "what": "Shares 20 × 20.25%"
+    },
+    {
+      "t": 1406.769,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Forex:",
+      "what": "Forex 100 × 9%"
+    },
+    {
+      "t": 1427.484,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Bonds:",
+      "what": "Case 1 · Step 1 Results"
+    },
+    {
+      "t": 1432.249,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Shares:",
+      "what": "Shares: 20 × 0.2025 = ₹4.05 cr"
+    },
+    {
+      "t": 1439.149,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Forex:",
+      "what": "Forex: 100 × 0.09 = ₹9.00 cr"
+    },
+    {
+      "t": 1446.909,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Step",
+      "what": "Case 1 · Step 2 (Scale & Add)"
+    },
+    {
+      "t": 1449.769,
+      "band": 3,
+      "line_id": "N079",
+      "word": "one",
+      "what": "Bonds 2.50 × 1.2"
+    },
+    {
+      "t": 1450.419,
+      "band": 3,
+      "line_id": "N079",
+      "word": "two,",
+      "what": "Shares 4.05 × 2.0"
+    },
+    {
+      "t": 1451.936,
+      "band": 3,
+      "line_id": "N079",
+      "word": "one,",
+      "what": "Forex 9.00 × 1.1"
+    },
+    {
+      "t": 1465.869,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Bonds:",
+      "what": "Case 1 · Step 2 Results"
+    },
+    {
+      "t": 1470.009,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Shares:",
+      "what": "Shares: 4.05 × 2 = ₹8.10 cr"
+    },
+    {
+      "t": 1473.669,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Forex:",
+      "what": "Forex: 9 × 1.1 = ₹9.90 cr"
+    },
+    {
+      "t": 1478.197,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Three",
+      "what": "3 + 8.1 + 9.9 = ₹21.0 cr"
+    },
+    {
+      "t": 1483.109,
+      "band": 3,
+      "line_id": "N081",
+      "word": "Step",
+      "what": "Case 1 · Step 3 (Convert to RWA)"
+    },
+    {
+      "t": 1484.569,
+      "band": 3,
+      "line_id": "N081",
+      "word": "twenty-one",
+      "what": "Scaled Charge ₹21.0 cr"
+    },
+    {
+      "t": 1496.869,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Twenty-one",
+      "what": "Case 1 · Final Market-Risk RWA"
+    },
+    {
+      "t": 1503.569,
+      "band": 3,
+      "line_id": "N082",
+      "word": "ready",
+      "what": "Add straight to loan RWA"
+    },
+    {
+      "t": 1507.949,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Don't",
+      "what": "Two Easy Slips to Avoid"
+    },
+    {
+      "t": 1511.849,
+      "band": 3,
+      "line_id": "N083",
+      "word": "sixty-crore",
+      "what": "60 cr / Early ×12.5"
+    },
+    {
+      "t": 1513.449,
+      "band": 3,
+      "line_id": "N083",
+      "word": "hundred-crore",
+      "what": "Limit → Scale → ×12.5"
+    },
+    {
+      "t": 1518.809,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "Take",
+      "what": "Case 2 · Ladder Zones (Vert = ₹0.27 cr)"
+    },
+    {
+      "t": 1525.669,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "Vertical",
+      "what": "Zone 1 (40%) +3.5 · −1.5"
+    },
+    {
+      "t": 1529.269,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "Here",
+      "what": "Leftovers in crore"
+    },
+    {
+      "t": 1531.709,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "one:",
+      "what": "Z1: +3.5 long · −1.5 short"
+    },
+    {
+      "t": 1535.409,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "Zone",
+      "what": "Zone 2 (30%) +1.0 · −2.2"
+    },
+    {
+      "t": 1538.629,
+      "band": 3,
+      "line_id": "N083a",
+      "word": "three:",
+      "what": "Zone 3 (30%) +0.5 · −1.0"
+    },
+    {
+      "t": 1541.529,
+      "band": 3,
+      "line_id": "N083b",
+      "word": "Start",
+      "what": "Start inside each zone"
+    },
+    {
+      "t": 1543.389,
+      "band": 3,
+      "line_id": "N083b",
+      "word": "What",
+      "what": "Cost & leftover?"
+    },
+    {
+      "t": 1571.529,
+      "band": 3,
+      "line_id": "N083c",
+      "word": "Zone",
+      "what": "Case 2 · Within-Zone Results"
+    },
+    {
+      "t": 1577.349,
+      "band": 3,
+      "line_id": "N083c",
+      "word": "Zone",
+      "what": "Z2: 1.0×30% = 0.30 (−1.2 left)"
+    },
+    {
+      "t": 1583.389,
+      "band": 3,
+      "line_id": "N083c",
+      "word": "Zone",
+      "what": "Z3: 0.5×30% = 0.15 (−0.5 left)"
+    },
+    {
+      "t": 1589.049,
+      "band": 3,
+      "line_id": "N083c",
+      "word": "Together,",
+      "what": "Within-zone total = ₹1.05 cr"
+    },
+    {
+      "t": 1591.389,
+      "band": 3,
+      "line_id": "N083d",
+      "word": "Now",
+      "what": "Case 2 · Across Zones (Part 2)"
+    },
+    {
+      "t": 1593.349,
+      "band": 3,
+      "line_id": "N083d",
+      "word": "neighbours",
+      "what": "Zone 2 Left −1.2 cr"
+    },
+    {
+      "t": 1594.349,
+      "band": 3,
+      "line_id": "N083d",
+      "word": "far",
+      "what": "Zone 3 Left −0.5 cr"
+    },
+    {
+      "t": 1595.769,
+      "band": 3,
+      "line_id": "N083d",
+      "word": "What",
+      "what": "Cost & final leftover?"
+    },
+    {
+      "t": 1623.549,
+      "band": 3,
+      "line_id": "N083e",
+      "word": "Zone",
+      "what": "Case 2 · Across-Zone Results"
+    },
+    {
+      "t": 1633.949,
+      "band": 3,
+      "line_id": "N083e",
+      "word": "empty.",
+      "what": "Z2 empty · Z1 +0.8 left"
+    },
+    {
+      "t": 1638.029,
+      "band": 3,
+      "line_id": "N083e",
+      "word": "three",
+      "what": "Z1–Z3: 0.5×100% = ₹0.50 cr"
+    },
+    {
+      "t": 1642.779,
+      "band": 3,
+      "line_id": "N083e",
+      "word": "Zero",
+      "what": "Final Net Long = ₹0.30 cr (in full)"
+    },
+    {
+      "t": 1647.249,
+      "band": 3,
+      "line_id": "N083f",
+      "word": "You",
+      "what": "Case 2 · Total GMR → RWA"
+    },
+    {
+      "t": 1649.049,
+      "band": 3,
+      "line_id": "N083f",
+      "word": "Add",
+      "what": "Add → Scale ×1.2 → ×12.5"
+    },
+    {
+      "t": 1674.609,
+      "band": 3,
+      "line_id": "N083g",
+      "word": "The",
+      "what": "Case 2 · Final Ladder RWA"
+    },
+    {
+      "t": 1677.689,
+      "band": 3,
+      "line_id": "N083g",
+      "word": "Scaled",
+      "what": "Scaled: 2.60 × 1.2 = ₹3.12 cr"
+    },
+    {
+      "t": 1680.829,
+      "band": 3,
+      "line_id": "N083g",
+      "word": "Times",
+      "what": "RWA: 3.12 × 12.5 = ₹39.0 cr"
+    },
+    {
+      "t": 1685.309,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Now",
+      "what": "Exam Round · Q1 of 8"
+    },
+    {
+      "t": 1702.809,
+      "band": 3,
+      "line_id": "N085",
+      "word": "The",
+      "what": "Standardised Duration Approach"
+    },
+    {
+      "t": 1706.029,
+      "band": 3,
+      "line_id": "N085",
+      "word": "question",
+      "what": "Exam Round · Q2 of 8"
+    },
+    {
+      "t": 1718.359,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Five",
+      "what": "5% of matched position"
+    },
+    {
+      "t": 1720.129,
+      "band": 3,
+      "line_id": "N086",
+      "word": "question",
+      "what": "Exam Round · Q3 of 8"
+    },
+    {
+      "t": 1732.509,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Zero",
+      "what": "0.60% (all bands > 7.3 years)"
+    },
+    {
+      "t": 1738.089,
+      "band": 3,
+      "line_id": "N087",
+      "word": "question",
+      "what": "Exam Round · Q4 of 8"
+    },
+    {
+      "t": 1750.049,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Fifteen",
+      "what": "15 time bands in 3 zones (4 + 3 + 8)"
+    },
+    {
+      "t": 1753.489,
+      "band": 3,
+      "line_id": "N088",
+      "word": "question",
+      "what": "Exam Round · Q5 of 8"
+    },
+    {
+      "t": 1765.089,
+      "band": 3,
+      "line_id": "N089",
+      "word": "Thirteen",
+      "what": "13.5% on security receipts"
+    },
+    {
+      "t": 1767.749,
+      "band": 3,
+      "line_id": "N089",
+      "word": "question",
+      "what": "Exam Round · Q6 of 8"
+    },
+    {
+      "t": 1783.329,
+      "band": 3,
+      "line_id": "N090",
+      "word": "One",
+      "what": "₹100 cr (8 × 12.5)"
+    },
+    {
+      "t": 1787.709,
+      "band": 3,
+      "line_id": "N090",
+      "word": "question",
+      "what": "Exam Round · Q7 of 8"
+    },
+    {
+      "t": 1806.089,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Six",
+      "what": "₹6.75 cr (75 × 0.09 — actual is higher)"
+    },
+    {
+      "t": 1816.529,
+      "band": 3,
+      "line_id": "N091",
+      "word": "question",
+      "what": "Exam Round · Q8 of 8"
+    },
+    {
+      "t": 1829.629,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Tier",
+      "what": "Tier 3 capital (abolished under Basel III)"
+    },
+    {
+      "t": 1830.969,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Whichever",
+      "what": "Review: scope, ladder sums, or scaling"
+    },
+    {
+      "t": 1836.749,
+      "band": 3,
+      "line_id": "N093",
+      "word": "The",
+      "what": "Active Recall 1 · Scope"
+    },
+    {
+      "t": 1845.909,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Bonds",
+      "what": "Bonds/shares: HFT · FX/gold: whole bank"
+    },
+    {
+      "t": 1851.129,
+      "band": 3,
+      "line_id": "N094",
+      "word": "every",
+      "what": "Every evening · Standardised Duration"
+    },
+    {
+      "t": 1854.349,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Second,",
+      "what": "Active Recall 2 · Issuer Risk"
+    },
+    {
+      "t": 1860.029,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Specific",
+      "what": "Govt 0% · Good 3 steps · Unrated 9% · Weak/SR 13.5%"
+    },
+    {
+      "t": 1870.029,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Third,",
+      "what": "Active Recall 3 · Rate Risk"
+    },
+    {
+      "t": 1876.269,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Duration",
+      "what": "MD × Δy × Value · 15 bands · 3 zones"
+    },
+    {
+      "t": 1881.669,
+      "band": 3,
+      "line_id": "N096",
+      "word": "five",
+      "what": "Active Recall 3 · Disallowances"
+    },
+    {
+      "t": 1885.369,
+      "band": 3,
+      "line_id": "N096",
+      "word": "forty",
+      "what": "Across + Net 40% · 100%"
+    },
+    {
+      "t": 1891.429,
+      "band": 3,
+      "line_id": "N096",
+      "word": "fourth,",
+      "what": "Active Recall 4 · Shares, FX & RWA"
+    },
+    {
+      "t": 1899.209,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Shares",
+      "what": "Shares 20.25% · FX 9% on max(Limit, Actual)"
+    },
+    {
+      "t": 1905.369,
+      "band": 3,
+      "line_id": "N097",
+      "word": "scale",
+      "what": "Active Recall 4 · Scale & RWA"
+    },
+    {
+      "t": 1908.529,
+      "band": 3,
+      "line_id": "N097",
+      "word": "multiply",
+      "what": "To RWA × 12.5"
+    },
+    {
+      "t": 1910.529,
+      "band": 3,
+      "line_id": "N098",
+      "word": "That",
+      "what": "Puzzle Closed · Homework"
+    },
+    {
+      "t": 1920.229,
+      "band": 3,
+      "line_id": "N099",
+      "word": "One",
+      "what": "Homework · Gross Income 300 · 360 · 420"
+    },
+    {
+      "t": 1928.109,
+      "band": 3,
+      "line_id": "N099",
+      "word": "three",
+      "what": "300, 360, 420 cr"
+    },
+    {
+      "t": 1934.049,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Work",
+      "what": "Find the 3-year average"
+    },
+    {
+      "t": 1937.109,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Next",
+      "what": "Next Class · Operational Risk"
+    },
+    {
+      "t": 1949.849,
+      "band": 3,
+      "line_id": "N101",
+      "word": "That",
+      "what": "Keep That 3-Year Average"
+    },
+    {
+      "t": 1955.069,
+      "band": 3,
+      "line_id": "N101",
+      "word": "next",
+      "what": "Scene"
+    }
+  ]
+}
