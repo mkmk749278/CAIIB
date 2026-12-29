@@ -1,0 +1,2273 @@
+{
+  "lesson": "C08",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Three",
+      "what": "Three Price Risks"
+    },
+    {
+      "t": 4.94,
+      "band": 3,
+      "line_id": "N001",
+      "word": "exporter",
+      "what": "Exporter"
+    },
+    {
+      "t": 12.2,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Importer",
+      "what": "Importer"
+    },
+    {
+      "t": 18.36,
+      "band": 3,
+      "line_id": "N001",
+      "word": "holds",
+      "what": "Bond Desk"
+    },
+    {
+      "t": 24.08,
+      "band": 3,
+      "line_id": "N002",
+      "word": "How",
+      "what": "Tonight's Question"
+    },
+    {
+      "t": 27.44,
+      "band": 3,
+      "line_id": "N002",
+      "word": "privately",
+      "what": "Bank (private)"
+    },
+    {
+      "t": 29.66,
+      "band": 3,
+      "line_id": "N002",
+      "word": "exchange,",
+      "what": "Stock exchange"
+    },
+    {
+      "t": 39.02,
+      "band": 3,
+      "line_id": "N003",
+      "word": "First,",
+      "what": "Last Class · HTM Cap"
+    },
+    {
+      "t": 57.62,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "Five",
+      "what": "5% of ₹8,000 cr = ₹400 cr"
+    },
+    {
+      "t": 60.92,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "one",
+      "what": "Room left = ₹400 − ₹300 = ₹100 cr"
+    },
+    {
+      "t": 62.78,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Selling",
+      "what": "Lock Price With a Derivative"
+    },
+    {
+      "t": 70.76,
+      "band": 3,
+      "line_id": "N005",
+      "word": "derivative.",
+      "what": "Tonight's Tool"
+    },
+    {
+      "t": 83.84,
+      "band": 3,
+      "line_id": "N006",
+      "word": "eight",
+      "what": "Exam Weight"
+    },
+    {
+      "t": 86.2,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Imran",
+      "what": "Forwards · Futures · IRFs"
+    },
+    {
+      "t": 95.12,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Picture",
+      "what": "What Is a Derivative?"
+    },
+    {
+      "t": 97.3,
+      "band": 3,
+      "line_id": "N014",
+      "word": "fixed",
+      "what": "Signed Card"
+    },
+    {
+      "t": 100.8,
+      "band": 3,
+      "line_id": "N015",
+      "word": "signed",
+      "what": "Card alone has zero value"
+    },
+    {
+      "t": 104.2,
+      "band": 3,
+      "line_id": "N015",
+      "word": "comes",
+      "what": "Value from food price"
+    },
+    {
+      "t": 104.5,
+      "band": 3,
+      "line_id": "N015",
+      "word": "entirely",
+      "what": "Value comes from underlying"
+    },
+    {
+      "t": 115.88,
+      "band": 3,
+      "line_id": "N016",
+      "word": "underlying.",
+      "what": "Derived From"
+    },
+    {
+      "t": 117.4,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Kaveri",
+      "what": "Kaveri Cottons: USD-INR rate"
+    },
+    {
+      "t": 124.64,
+      "band": 3,
+      "line_id": "N017",
+      "word": "credit",
+      "what": "Plus Shares & Credit"
+    },
+    {
+      "t": 127.1,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Two",
+      "what": "Two Defining Laws"
+    },
+    {
+      "t": 129.5,
+      "band": 3,
+      "line_id": "N018",
+      "word": "RBI",
+      "what": "RBI Act"
+    },
+    {
+      "t": 132.6,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Securities",
+      "what": "SCRA"
+    },
+    {
+      "t": 137.82,
+      "band": 3,
+      "line_id": "N019",
+      "word": "People",
+      "what": "Three Reasons to Trade"
+    },
+    {
+      "t": 141.46,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Hedgers,",
+      "what": "Hedgers"
+    },
+    {
+      "t": 145.12,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Speculators",
+      "what": "Speculators"
+    },
+    {
+      "t": 146.92,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Arbitrageurs",
+      "what": "Arbitrageurs"
+    },
+    {
+      "t": 152.26,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Inside",
+      "what": "Bank Treasury · 3 Uses"
+    },
+    {
+      "t": 157.4,
+      "band": 3,
+      "line_id": "N022",
+      "word": "protecting",
+      "what": "1. Balance Sheet (ALM)"
+    },
+    {
+      "t": 166.76,
+      "band": 3,
+      "line_id": "N023",
+      "word": "serving",
+      "what": "2. Client Hedges"
+    },
+    {
+      "t": 171.84,
+      "band": 3,
+      "line_id": "N023",
+      "word": "trading",
+      "what": "3. Own Trading (Within Limits)"
+    },
+    {
+      "t": 174.78,
+      "band": 3,
+      "line_id": "N024",
+      "word": "All",
+      "what": "All three manage price moves"
+    },
+    {
+      "t": 177.92,
+      "band": 3,
+      "line_id": "N025",
+      "word": "So",
+      "what": "What Risk Do Derivatives Cover?"
+    },
+    {
+      "t": 180.92,
+      "band": 3,
+      "line_id": "N025",
+      "word": "mistypes",
+      "what": "Yes — ops & legal"
+    },
+    {
+      "t": 183.48,
+      "band": 3,
+      "line_id": "N025",
+      "word": "court",
+      "what": "No — market risk only"
+    },
+    {
+      "t": 188.56,
+      "band": 3,
+      "line_id": "N026",
+      "word": "No.",
+      "what": "Market risk only"
+    },
+    {
+      "t": 190.4,
+      "band": 3,
+      "line_id": "N026",
+      "word": "market",
+      "what": "Rates · FX · Market prices"
+    },
+    {
+      "t": 195.68,
+      "band": 3,
+      "line_id": "N027",
+      "word": "A",
+      "what": "Controls = ops · Contracts = legal"
+    },
+    {
+      "t": 202.52,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Now",
+      "what": "Market-Makers vs Users"
+    },
+    {
+      "t": 206.8,
+      "band": 3,
+      "line_id": "N028",
+      "word": "bazaar:",
+      "what": "Market-Makers"
+    },
+    {
+      "t": 212.0,
+      "band": 3,
+      "line_id": "N029",
+      "word": "calls",
+      "what": "RBI calls them market-makers"
+    },
+    {
+      "t": 215.6,
+      "band": 3,
+      "line_id": "N029",
+      "word": "quotes",
+      "what": "No risk needed"
+    },
+    {
+      "t": 223.86,
+      "band": 3,
+      "line_id": "N030",
+      "word": "scheduled",
+      "what": "IR: Scheduled Banks & PDs"
+    },
+    {
+      "t": 229.8,
+      "band": 3,
+      "line_id": "N031",
+      "word": "largest",
+      "what": "IR: Banks, PDs, AIFIs"
+    },
+    {
+      "t": 230.0,
+      "band": 3,
+      "line_id": "N031",
+      "word": "finance",
+      "what": "Plus large NBFCs & 5 AIFIs"
+    },
+    {
+      "t": 236.8,
+      "band": 3,
+      "line_id": "N032",
+      "word": "forex",
+      "what": "FX shop is tighter"
+    },
+    {
+      "t": 242.52,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Authorised",
+      "what": "FX: AD Cat-I Banks"
+    },
+    {
+      "t": 245.8,
+      "band": 3,
+      "line_id": "N033",
+      "word": "a",
+      "what": "Plus FX-approved PDs"
+    },
+    {
+      "t": 250.22,
+      "band": 3,
+      "line_id": "N034",
+      "word": "referee:",
+      "what": "RBI Role"
+    },
+    {
+      "t": 253.8,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Everyone",
+      "what": "Two User Groups"
+    },
+    {
+      "t": 260.0,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Non-retail",
+      "what": "Non-Retail"
+    },
+    {
+      "t": 272.6,
+      "band": 3,
+      "line_id": "N037",
+      "word": "non-retail.",
+      "what": "Retail"
+    },
+    {
+      "t": 274.4,
+      "band": 3,
+      "line_id": "N037",
+      "word": "else,",
+      "what": "Mid-sized firms too"
+    },
+    {
+      "t": 278.8,
+      "band": 3,
+      "line_id": "N038",
+      "word": "A",
+      "what": "May opt down to Retail"
+    },
+    {
+      "t": 282.78,
+      "band": 3,
+      "line_id": "N039",
+      "word": "And",
+      "what": "May opt up if capable"
+    },
+    {
+      "t": 288.14,
+      "band": 3,
+      "line_id": "N040",
+      "word": "That",
+      "what": "Exposure Rule"
+    },
+    {
+      "t": 291.6,
+      "band": 3,
+      "line_id": "N040",
+      "word": "retail",
+      "what": "Retail: hedge real exposure only"
+    },
+    {
+      "t": 297.54,
+      "band": 3,
+      "line_id": "N041",
+      "word": "non-retail",
+      "what": "Non-retail: IR without exposure"
+    },
+    {
+      "t": 303.1,
+      "band": 3,
+      "line_id": "N042",
+      "word": "forex",
+      "what": "Deliverable FX: real exposure for all"
+    },
+    {
+      "t": 310.42,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Quick",
+      "what": "Quick Check · User Group"
+    },
+    {
+      "t": 315.88,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Retail",
+      "what": "Retail"
+    },
+    {
+      "t": 316.56,
+      "band": 3,
+      "line_id": "N043",
+      "word": "non-retail?",
+      "what": "Non-Retail"
+    },
+    {
+      "t": 321.62,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Non-retail.",
+      "what": "Non-Retail — rule says OR"
+    },
+    {
+      "t": 324.56,
+      "band": 3,
+      "line_id": "N044",
+      "word": "turnover",
+      "what": "Turnover ≥ ₹1,000 cr qualifies"
+    },
+    {
+      "t": 326.8,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Cottons,",
+      "what": "Kaveri Cottons = Retail user"
+    },
+    {
+      "t": 332.5,
+      "band": 3,
+      "line_id": "N045",
+      "word": "question",
+      "what": "Next question: where to hedge?"
+    },
+    {
+      "t": 334.2,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Two",
+      "what": "What Counts as OTC?"
+    },
+    {
+      "t": 338.0,
+      "band": 3,
+      "line_id": "N046",
+      "word": "stock",
+      "what": "Future = transparent price"
+    },
+    {
+      "t": 342.5,
+      "band": 3,
+      "line_id": "N047",
+      "word": "the",
+      "what": "Daily cash moves may pinch"
+    },
+    {
+      "t": 348.16,
+      "band": 3,
+      "line_id": "N048",
+      "word": "privately",
+      "what": "Myth"
+    },
+    {
+      "t": 357.36,
+      "band": 3,
+      "line_id": "N049",
+      "word": "online",
+      "what": "Myth 2"
+    },
+    {
+      "t": 359.42,
+      "band": 3,
+      "line_id": "N049",
+      "word": "stays",
+      "what": "Truth"
+    },
+    {
+      "t": 359.62,
+      "band": 3,
+      "line_id": "N049",
+      "word": "stays",
+      "what": "Electronic platform ≠ stock exchange"
+    },
+    {
+      "t": 364.08,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Think",
+      "what": "OTC vs Exchange"
+    },
+    {
+      "t": 365.52,
+      "band": 3,
+      "line_id": "N050",
+      "word": "tailored",
+      "what": "OTC"
+    },
+    {
+      "t": 367.6,
+      "band": 3,
+      "line_id": "N050",
+      "word": "write",
+      "what": "Tailored bank forward"
+    },
+    {
+      "t": 375.0,
+      "band": 3,
+      "line_id": "N051",
+      "word": "catch:",
+      "what": "Counterparty risk"
+    },
+    {
+      "t": 378.2,
+      "band": 3,
+      "line_id": "N051",
+      "word": "one",
+      "what": "One fails → other loses"
+    },
+    {
+      "t": 381.6,
+      "band": 3,
+      "line_id": "N051",
+      "word": "is",
+      "what": "Counterparty risk"
+    },
+    {
+      "t": 384.0,
+      "band": 3,
+      "line_id": "N052",
+      "word": "rate",
+      "what": "Bank spread"
+    },
+    {
+      "t": 384.2,
+      "band": 3,
+      "line_id": "N052",
+      "word": "also",
+      "what": "Bank rate includes spread"
+    },
+    {
+      "t": 394.38,
+      "band": 3,
+      "line_id": "N053",
+      "word": "ready-made",
+      "what": "Exchange"
+    },
+    {
+      "t": 403.2,
+      "band": 3,
+      "line_id": "N054",
+      "word": "of",
+      "what": "CCP in middle"
+    },
+    {
+      "t": 403.5,
+      "band": 3,
+      "line_id": "N054",
+      "word": "every",
+      "what": "CCP stands in middle"
+    },
+    {
+      "t": 409.56,
+      "band": 3,
+      "line_id": "N055",
+      "word": "It",
+      "what": "Buyer to seller · Seller to buyer"
+    },
+    {
+      "t": 417.88,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Exchange",
+      "what": "Cash · Zero default"
+    },
+    {
+      "t": 424.86,
+      "band": 3,
+      "line_id": "N057",
+      "word": "If",
+      "what": "Clearing House Safety"
+    },
+    {
+      "t": 432.72,
+      "band": 3,
+      "line_id": "N058",
+      "word": "First,",
+      "what": "Initial Margin + Extreme Loss Margin"
+    },
+    {
+      "t": 441.6,
+      "band": 3,
+      "line_id": "N059",
+      "word": "every",
+      "what": "Every evening: mark-to-market"
+    },
+    {
+      "t": 449.6,
+      "band": 3,
+      "line_id": "N059",
+      "word": "is",
+      "what": "Daily Mark-to-Market"
+    },
+    {
+      "t": 452.2,
+      "band": 3,
+      "line_id": "N060",
+      "word": "moves",
+      "what": "Cash settles next working day (T+1)"
+    },
+    {
+      "t": 457.9,
+      "band": 3,
+      "line_id": "N061",
+      "word": "second",
+      "what": "Second officer was right"
+    },
+    {
+      "t": 460.0,
+      "band": 3,
+      "line_id": "N061",
+      "word": "forward,",
+      "what": "Forward: end only · Future: daily"
+    },
+    {
+      "t": 462.6,
+      "band": 3,
+      "line_id": "N061",
+      "word": "a",
+      "what": "Future: cash moves daily"
+    },
+    {
+      "t": 466.6,
+      "band": 3,
+      "line_id": "N062",
+      "word": "stops",
+      "what": "Keeps losses small · Margin cash ready"
+    },
+    {
+      "t": 470.2,
+      "band": 3,
+      "line_id": "N062",
+      "word": "price:",
+      "what": "Keep margin cash ready"
+    },
+    {
+      "t": 474.02,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Let's",
+      "what": "Going Short · 50 Lots"
+    },
+    {
+      "t": 481.464,
+      "band": 3,
+      "line_id": "N063",
+      "word": "thousand",
+      "what": "1 USD-INR Lot"
+    },
+    {
+      "t": 483.0,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Kaveri",
+      "what": "$50,000 = 50 lots"
+    },
+    {
+      "t": 486.9,
+      "band": 3,
+      "line_id": "N065",
+      "word": "sells",
+      "what": "Short at ₹84.50"
+    },
+    {
+      "t": 490.6,
+      "band": 3,
+      "line_id": "N065",
+      "word": "a",
+      "what": "Selling a future = Going Short"
+    },
+    {
+      "t": 495.6,
+      "band": 3,
+      "line_id": "N066",
+      "word": "falls",
+      "what": "$ falls → gain"
+    },
+    {
+      "t": 495.8,
+      "band": 3,
+      "line_id": "N066",
+      "word": "below",
+      "what": "Dollar falls → Short gains"
+    },
+    {
+      "t": 499.3,
+      "band": 3,
+      "line_id": "N066",
+      "word": "rises,",
+      "what": "$ rises → loss"
+    },
+    {
+      "t": 499.4,
+      "band": 3,
+      "line_id": "N066",
+      "word": "rises,",
+      "what": "Dollar rises → Short loses"
+    },
+    {
+      "t": 501.52,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Day",
+      "what": "Daily Mark-to-Market · 2 Days"
+    },
+    {
+      "t": 502.54,
+      "band": 3,
+      "line_id": "N067",
+      "word": "eighty-four",
+      "what": "Day 1: ₹84.20 → 30p gain"
+    },
+    {
+      "t": 505.0,
+      "band": 3,
+      "line_id": "N067",
+      "word": "thirty",
+      "what": "Dollar fell 30p → Kaveri gains"
+    },
+    {
+      "t": 508.8,
+      "band": 3,
+      "line_id": "N068",
+      "word": "times",
+      "what": "Day 1: 30p × $50,000 = +₹15,000 (T+1)"
+    },
+    {
+      "t": 516.78,
+      "band": 3,
+      "line_id": "N069",
+      "word": "eighty-four",
+      "what": "Day 2: ₹84.65 vs ₹84.20 (NOT ₹84.50!)"
+    },
+    {
+      "t": 518.6,
+      "band": 3,
+      "line_id": "N070",
+      "word": "is",
+      "what": "Reset baseline to Day 1 close!"
+    },
+    {
+      "t": 526.38,
+      "band": 3,
+      "line_id": "N071",
+      "word": "forty-five",
+      "what": "Day 2: −45p × $50,000 = −₹22,500"
+    },
+    {
+      "t": 532.0,
+      "band": 3,
+      "line_id": "N072",
+      "word": "times",
+      "what": "45p × $50,000 = ₹22,500 debit"
+    },
+    {
+      "t": 537.32,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Over",
+      "what": "Net Futures = −₹7,500"
+    },
+    {
+      "t": 545.5,
+      "band": 3,
+      "line_id": "N074",
+      "word": "hedge",
+      "what": "The hedge did NOT fail"
+    },
+    {
+      "t": 547.4,
+      "band": 3,
+      "line_id": "N074",
+      "word": "at",
+      "what": "Export Bill = +₹7,500 (15p × $50,000)"
+    },
+    {
+      "t": 554.8,
+      "band": 3,
+      "line_id": "N075",
+      "word": "paise",
+      "what": "15p × $50,000 = +₹7,500 export gain"
+    },
+    {
+      "t": 562.1,
+      "band": 3,
+      "line_id": "N076",
+      "word": "loss",
+      "what": "Futures loss & export gain cancel"
+    },
+    {
+      "t": 565.3,
+      "band": 3,
+      "line_id": "N076",
+      "word": "is",
+      "what": "Locked at ₹84.50 — Hedge Works"
+    },
+    {
+      "t": 568.7,
+      "band": 3,
+      "line_id": "N076",
+      "word": "is",
+      "what": "That is what a hedge does"
+    },
+    {
+      "t": 570.7,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Now",
+      "what": "Your Turn · Importer MTM"
+    },
+    {
+      "t": 590.24,
+      "band": 3,
+      "line_id": "N080",
+      "word": "It",
+      "what": "Pays ₹200 (20p × $1,000)"
+    },
+    {
+      "t": 597.92,
+      "band": 3,
+      "line_id": "N081",
+      "word": "OTC",
+      "what": "Exchange = CCP + Daily MTM"
+    },
+    {
+      "t": 602.6,
+      "band": 3,
+      "line_id": "N081",
+      "word": "exchange",
+      "what": "Standard · Cleared · Settled T+1"
+    },
+    {
+      "t": 608.8,
+      "band": 3,
+      "line_id": "N082",
+      "word": "puts",
+      "what": "Next: Forward vs Future side by side"
+    },
+    {
+      "t": 615.642,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Start",
+      "what": "Forward vs Future"
+    },
+    {
+      "t": 617.8,
+      "band": 3,
+      "line_id": "N083",
+      "word": "deal",
+      "what": "Spot settles in 2 working days"
+    },
+    {
+      "t": 620.342,
+      "band": 3,
+      "line_id": "N084",
+      "word": "forward",
+      "what": "Bank Forward"
+    },
+    {
+      "t": 626.3,
+      "band": 3,
+      "line_id": "N085",
+      "word": "are",
+      "what": "Forward: both sides bound on date"
+    },
+    {
+      "t": 632.422,
+      "band": 3,
+      "line_id": "N086",
+      "word": "You",
+      "what": "Swap = 2 deals (near + far)"
+    },
+    {
+      "t": 639.0,
+      "band": 3,
+      "line_id": "N087",
+      "word": "is",
+      "what": "Forward = 1 deal only"
+    },
+    {
+      "t": 641.002,
+      "band": 3,
+      "line_id": "N088",
+      "word": "future",
+      "what": "Exchange Future"
+    },
+    {
+      "t": 644.0,
+      "band": 3,
+      "line_id": "N089",
+      "word": "binds",
+      "what": "Both bound · Linear payoff"
+    },
+    {
+      "t": 650.4,
+      "band": 3,
+      "line_id": "N089",
+      "word": "this",
+      "what": "Symmetric gains/losses = Linear payoff"
+    },
+    {
+      "t": 654.2,
+      "band": 3,
+      "line_id": "N090",
+      "word": "dollars",
+      "what": "Future: no physical dollars"
+    },
+    {
+      "t": 656.3,
+      "band": 3,
+      "line_id": "N090",
+      "word": "ends",
+      "what": "Difference in ₹ only"
+    },
+    {
+      "t": 660.502,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Deccan",
+      "what": "Currency Futures · Specs"
+    },
+    {
+      "t": 667.3,
+      "band": 3,
+      "line_id": "N092",
+      "word": "out",
+      "what": "NSE Currency Futures Sheet"
+    },
+    {
+      "t": 670.942,
+      "band": 3,
+      "line_id": "N092",
+      "word": "twenty-nine",
+      "what": "NSE launch: 29 Aug 2008"
+    },
+    {
+      "t": 676.062,
+      "band": 3,
+      "line_id": "N093",
+      "word": "seven",
+      "what": "7 pairs (4 INR + 3 cross)"
+    },
+    {
+      "t": 684.6,
+      "band": 3,
+      "line_id": "N094",
+      "word": "to",
+      "what": "Up to 12 months tenure"
+    },
+    {
+      "t": 687.8,
+      "band": 3,
+      "line_id": "N095",
+      "word": "thousand",
+      "what": "Lot $1,000"
+    },
+    {
+      "t": 689.7,
+      "band": 3,
+      "line_id": "N095",
+      "word": "price",
+      "what": "Lot $1,000 · Tick 0.25p"
+    },
+    {
+      "t": 693.582,
+      "band": 3,
+      "line_id": "N096",
+      "word": "two",
+      "what": "Expiry: 2 working days prior"
+    },
+    {
+      "t": 697.1,
+      "band": 3,
+      "line_id": "N096",
+      "word": "notes",
+      "what": "NOT last Wednesday!"
+    },
+    {
+      "t": 707.662,
+      "band": 3,
+      "line_id": "N097",
+      "word": "FBIL",
+      "what": "Final price: FBIL rate"
+    },
+    {
+      "t": 709.142,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Daily",
+      "what": "MTM: T+1"
+    },
+    {
+      "t": 712.8,
+      "band": 3,
+      "line_id": "N098",
+      "word": "settlement",
+      "what": "MTM: T+1 · Final: T+2"
+    },
+    {
+      "t": 716.0,
+      "band": 3,
+      "line_id": "N098",
+      "word": "different",
+      "what": "Two clocks: T+1 and T+2"
+    },
+    {
+      "t": 719.642,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Deccan",
+      "what": "Importer · 20 Lots Long"
+    },
+    {
+      "t": 723.8,
+      "band": 3,
+      "line_id": "N099",
+      "word": "a",
+      "what": "Buying a future = Going Long"
+    },
+    {
+      "t": 743.962,
+      "band": 3,
+      "line_id": "N102",
+      "word": "It",
+      "what": "Dollar rose → Buyer receives"
+    },
+    {
+      "t": 745.8,
+      "band": 3,
+      "line_id": "N102",
+      "word": "and",
+      "what": "Dollar rose → Long gains"
+    },
+    {
+      "t": 749.422,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Eighty-five",
+      "what": "₹85.15 − ₹84.40 = ₹0.75 (75p)"
+    },
+    {
+      "t": 754.182,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Twenty",
+      "what": "20 lots = $20,000"
+    },
+    {
+      "t": 758.0,
+      "band": 3,
+      "line_id": "N104",
+      "word": "twenty",
+      "what": "₹0.75 × $20,000 = +₹15,000"
+    },
+    {
+      "t": 761.5,
+      "band": 3,
+      "line_id": "N105",
+      "word": "import",
+      "what": "Import bill costs ₹15,000 more"
+    },
+    {
+      "t": 765.3,
+      "band": 3,
+      "line_id": "N105",
+      "word": "futures",
+      "what": "Futures gain pays for it"
+    },
+    {
+      "t": 767.7,
+      "band": 3,
+      "line_id": "N106",
+      "word": "slip:",
+      "what": "Common slip: × 20 lots"
+    },
+    {
+      "t": 771.8,
+      "band": 3,
+      "line_id": "N106",
+      "word": "fifteen",
+      "what": "Gives ₹15 — 1,000× off!"
+    },
+    {
+      "t": 775.6,
+      "band": 3,
+      "line_id": "N106",
+      "word": "multiply",
+      "what": "Always multiply by DOLLARS"
+    },
+    {
+      "t": 777.642,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "Keep",
+      "what": "Settlement Formulas"
+    },
+    {
+      "t": 779.862,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "buyer",
+      "what": "Long (Buyer)"
+    },
+    {
+      "t": 784.762,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "seller",
+      "what": "Short (Seller)"
+    },
+    {
+      "t": 789.082,
+      "band": 3,
+      "line_id": "N106b",
+      "word": "And",
+      "what": "Final = Futures → Zero P&L"
+    },
+    {
+      "t": 797.0,
+      "band": 3,
+      "line_id": "N106b",
+      "word": "twenty-five",
+      "what": "Dec 2025 exam asked all 3 cases"
+    },
+    {
+      "t": 804.342,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "Those",
+      "what": "Deal-day spot rate given too?"
+    },
+    {
+      "t": 810.0,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "is",
+      "what": "Spot on deal day = DISTRACTOR"
+    },
+    {
+      "t": 812.3,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "only",
+      "what": "Use ONLY Futures vs FBIL Final"
+    },
+    {
+      "t": 815.702,
+      "band": 3,
+      "line_id": "N107",
+      "word": "One",
+      "what": "Basis & Convergence"
+    },
+    {
+      "t": 817.4,
+      "band": 3,
+      "line_id": "N107",
+      "word": "expiry,",
+      "what": "Basis Gap"
+    },
+    {
+      "t": 823.0,
+      "band": 3,
+      "line_id": "N107",
+      "word": "is",
+      "what": "Futures − Spot = Basis"
+    },
+    {
+      "t": 825.022,
+      "band": 3,
+      "line_id": "N108",
+      "word": "expiry",
+      "what": "Converge"
+    },
+    {
+      "t": 830.2,
+      "band": 3,
+      "line_id": "N108",
+      "word": "this",
+      "what": "Gap shrinks to 0 = Convergence"
+    },
+    {
+      "t": 832.4,
+      "band": 3,
+      "line_id": "N109",
+      "word": "firm",
+      "what": "Early exit = basis risk"
+    },
+    {
+      "t": 838.782,
+      "band": 3,
+      "line_id": "N110",
+      "word": "Lots",
+      "what": "Fixed $1,000 lots only"
+    },
+    {
+      "t": 841.9,
+      "band": 3,
+      "line_id": "N110",
+      "word": "odd",
+      "what": "$50,500 bill → 50 or 51 lots"
+    },
+    {
+      "t": 847.5,
+      "band": 3,
+      "line_id": "N111",
+      "word": "is",
+      "what": "Close hedge, rarely exact"
+    },
+    {
+      "t": 855.082,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Both",
+      "what": "The Bond See-Saw"
+    },
+    {
+      "t": 858.2,
+      "band": 3,
+      "line_id": "N112",
+      "word": "hall,",
+      "what": "Meera holds ₹10 cr G-secs"
+    },
+    {
+      "t": 869.8,
+      "band": 3,
+      "line_id": "N114",
+      "word": "jump",
+      "what": "Rate jump hurts bond book"
+    },
+    {
+      "t": 872.242,
+      "band": 3,
+      "line_id": "N115",
+      "word": "On",
+      "what": "Hedge"
+    },
+    {
+      "t": 881.8,
+      "band": 3,
+      "line_id": "N116",
+      "word": "rates",
+      "what": "Hedge 2"
+    },
+    {
+      "t": 889.242,
+      "band": 3,
+      "line_id": "N117",
+      "word": "Three",
+      "what": "IRF · Key Dates & Lot Size"
+    },
+    {
+      "t": 892.922,
+      "band": 3,
+      "line_id": "N117",
+      "word": "June",
+      "what": "June 2003 — First IRF launch"
+    },
+    {
+      "t": 897.362,
+      "band": 3,
+      "line_id": "N118",
+      "word": "January",
+      "what": "Jan 2014 — Cash-settled 10-yr IRF"
+    },
+    {
+      "t": 902.122,
+      "band": 3,
+      "line_id": "N119",
+      "word": "June",
+      "what": "June 2015 — 6-yr & 13-yr IRFs"
+    },
+    {
+      "t": 903.885,
+      "band": 3,
+      "line_id": "N120",
+      "word": "One",
+      "what": "1 IRF Lot = ₹2 lakh (2,000 × ₹100)"
+    },
+    {
+      "t": 910.562,
+      "band": 3,
+      "line_id": "N121",
+      "word": "Now",
+      "what": "Protecting a Bond Book"
+    },
+    {
+      "t": 913.8,
+      "band": 3,
+      "line_id": "N121",
+      "word": "the",
+      "what": "Rates rise → bonds fall. Buy or sell IRFs?"
+    },
+    {
+      "t": 919.482,
+      "band": 3,
+      "line_id": "N122",
+      "word": "buy",
+      "what": "Buy IRFs"
+    },
+    {
+      "t": 921.302,
+      "band": 3,
+      "line_id": "N122",
+      "word": "sell",
+      "what": "Sell IRFs Short"
+    },
+    {
+      "t": 926.782,
+      "band": 3,
+      "line_id": "N123",
+      "word": "Sell",
+      "what": "Sell Short"
+    },
+    {
+      "t": 928.6,
+      "band": 3,
+      "line_id": "N123",
+      "word": "rise,",
+      "what": "Rates up → bond & IRF prices fall"
+    },
+    {
+      "t": 933.0,
+      "band": 3,
+      "line_id": "N124",
+      "word": "something",
+      "what": "Short gains when prices fall"
+    },
+    {
+      "t": 938.402,
+      "band": 3,
+      "line_id": "N124",
+      "word": "Buying",
+      "what": "Buying doubles the loss"
+    },
+    {
+      "t": 940.282,
+      "band": 3,
+      "line_id": "N125",
+      "word": "Count",
+      "what": "IRF Hedge · 500 Lots Short"
+    },
+    {
+      "t": 947.062,
+      "band": 3,
+      "line_id": "N126",
+      "word": "She",
+      "what": "Short 500 lots @ ₹101.50 → ₹100.25 (−₹1.25)"
+    },
+    {
+      "t": 963.21,
+      "band": 3,
+      "line_id": "N128",
+      "word": "One",
+      "what": "Bond Loss: 1.25% of ₹10 cr = −₹12.50 lakh"
+    },
+    {
+      "t": 971.482,
+      "band": 3,
+      "line_id": "N129",
+      "word": "On",
+      "what": "1 lot gain = ₹1.25 × 2,000 = ₹2,500"
+    },
+    {
+      "t": 983.7,
+      "band": 3,
+      "line_id": "N130",
+      "word": "five",
+      "what": "500 lots × ₹2,500 = +₹12.50 lakh"
+    },
+    {
+      "t": 989.822,
+      "band": 3,
+      "line_id": "N130",
+      "word": "cancel.",
+      "what": "Loss & Gain Cancel Exactly"
+    },
+    {
+      "t": 992.967,
+      "band": 3,
+      "line_id": "N130a",
+      "word": "Meera's",
+      "what": "Duration-Weighted IRF Lots"
+    },
+    {
+      "t": 1008.2,
+      "band": 3,
+      "line_id": "N130a",
+      "word": "future",
+      "what": "IRF moves more per rate move"
+    },
+    {
+      "t": 1017.822,
+      "band": 3,
+      "line_id": "N130b",
+      "word": "Fewer,",
+      "what": "Fewer — IRF moves more per rate change"
+    },
+    {
+      "t": 1022.4,
+      "band": 3,
+      "line_id": "N130b",
+      "word": "times",
+      "what": "(Bond Val × MD) ÷ (IRF Val × MD)"
+    },
+    {
+      "t": 1027.142,
+      "band": 3,
+      "line_id": "N130b",
+      "word": "Ten",
+      "what": "(₹10 cr × 4.5) ÷ (₹2L × 7.5) = 300 lots"
+    },
+    {
+      "t": 1033.522,
+      "band": 3,
+      "line_id": "N131",
+      "word": "That",
+      "what": "Bond Forwards (2 May 2025)"
+    },
+    {
+      "t": 1037.4,
+      "band": 3,
+      "line_id": "N132",
+      "word": "government",
+      "what": "Pension fund holds G-secs"
+    },
+    {
+      "t": 1043.2,
+      "band": 3,
+      "line_id": "N133",
+      "word": "not",
+      "what": "Does NOT want exchange"
+    },
+    {
+      "t": 1045.8,
+      "band": 3,
+      "line_id": "N133",
+      "word": "private",
+      "what": "Wants private bank deal"
+    },
+    {
+      "t": 1049.8,
+      "band": 3,
+      "line_id": "N134",
+      "word": "has",
+      "what": "RBI allowed from 2 May 2025"
+    },
+    {
+      "t": 1053.8,
+      "band": 3,
+      "line_id": "N134",
+      "word": "quoting,",
+      "what": "Meera checks 3 rules first"
+    },
+    {
+      "t": 1058.422,
+      "band": 3,
+      "line_id": "N135",
+      "word": "dated",
+      "what": "1. Dated G-sec only (NO T-Bills)"
+    },
+    {
+      "t": 1066.942,
+      "band": 3,
+      "line_id": "N136",
+      "word": "non-retail,",
+      "what": "2. Non-retail client only"
+    },
+    {
+      "t": 1074.182,
+      "band": 3,
+      "line_id": "N137",
+      "word": "hedge,",
+      "what": "3. Sell forward = hedge held bonds"
+    },
+    {
+      "t": 1077.6,
+      "band": 3,
+      "line_id": "N137",
+      "word": "holds",
+      "what": "3. Fund holds G-secs → Approved"
+    },
+    {
+      "t": 1080.062,
+      "band": 3,
+      "line_id": "N138",
+      "word": "Bond",
+      "what": "Bond Forward Rules"
+    },
+    {
+      "t": 1081.762,
+      "band": 3,
+      "line_id": "N138",
+      "word": "commercial",
+      "what": "May Quote"
+    },
+    {
+      "t": 1091.242,
+      "band": 3,
+      "line_id": "N139",
+      "word": "On",
+      "what": "Settlement"
+    },
+    {
+      "t": 1100.0,
+      "band": 3,
+      "line_id": "N140",
+      "word": "deal",
+      "what": "Or cash-settled"
+    },
+    {
+      "t": 1102.6,
+      "band": 3,
+      "line_id": "N141",
+      "word": "And",
+      "what": "Counts for SLR & Repo"
+    },
+    {
+      "t": 1112.622,
+      "band": 3,
+      "line_id": "N142",
+      "word": "So",
+      "what": "Rates rise → Sell IRFs short"
+    },
+    {
+      "t": 1116.2,
+      "band": 3,
+      "line_id": "N142",
+      "word": "to",
+      "what": "Remember: Sell Short for bonds"
+    },
+    {
+      "t": 1122.5,
+      "band": 3,
+      "line_id": "N143",
+      "word": "Imran's",
+      "what": "Next: 4 real RBI rules"
+    },
+    {
+      "t": 1129.862,
+      "band": 3,
+      "line_id": "N144",
+      "word": "Farhan",
+      "what": "RBI Rule 1 · FX Hedge Limits"
+    },
+    {
+      "t": 1133.2,
+      "band": 3,
+      "line_id": "N144",
+      "word": "four",
+      "what": "4 client questions"
+    },
+    {
+      "t": 1140.2,
+      "band": 3,
+      "line_id": "N145",
+      "word": "follows",
+      "what": "Exam follows active rules"
+    },
+    {
+      "t": 1146.6,
+      "band": 3,
+      "line_id": "N146",
+      "word": "asks",
+      "what": "Show invoice upfront?"
+    },
+    {
+      "t": 1155.702,
+      "band": 3,
+      "line_id": "N147",
+      "word": "five",
+      "what": "No-Doc Cap"
+    },
+    {
+      "t": 1162.1,
+      "band": 3,
+      "line_id": "N148",
+      "word": "million",
+      "what": "Banks + Exch each"
+    },
+    {
+      "t": 1170.7,
+      "band": 3,
+      "line_id": "N149",
+      "word": "say",
+      "what": "Old $100M cap removed"
+    },
+    {
+      "t": 1172.8,
+      "band": 3,
+      "line_id": "N149",
+      "word": "limit",
+      "what": "$100M cap gone"
+    },
+    {
+      "t": 1174.462,
+      "band": 3,
+      "line_id": "N150",
+      "word": "Also,",
+      "what": "Cancelled"
+    },
+    {
+      "t": 1180.0,
+      "band": 3,
+      "line_id": "N150",
+      "word": "Otherwise",
+      "what": "No repeat speculation"
+    },
+    {
+      "t": 1184.5,
+      "band": 3,
+      "line_id": "N151",
+      "word": "may",
+      "what": "Rollover only"
+    },
+    {
+      "t": 1191.9,
+      "band": 3,
+      "line_id": "N152",
+      "word": "may",
+      "what": "Net OTC / Exch"
+    },
+    {
+      "t": 1192.0,
+      "band": 3,
+      "line_id": "N152",
+      "word": "may",
+      "what": "Desk netting allowed"
+    },
+    {
+      "t": 1201.402,
+      "band": 3,
+      "line_id": "N153",
+      "word": "Rule",
+      "what": "RBI Rule 2 · Exchange Member"
+    },
+    {
+      "t": 1203.3,
+      "band": 3,
+      "line_id": "N153",
+      "word": "asks",
+      "what": "Can South Bank join exchange?"
+    },
+    {
+      "t": 1208.6,
+      "band": 3,
+      "line_id": "N154",
+      "word": "bank",
+      "what": "AD Cat-I needs 4 tests:"
+    },
+    {
+      "t": 1212.862,
+      "band": 3,
+      "line_id": "N154",
+      "word": "five",
+      "what": "1. Net worth ≥ ₹500 cr"
+    },
+    {
+      "t": 1214.822,
+      "band": 3,
+      "line_id": "N155",
+      "word": "Two:",
+      "what": "2. Net NPA ≤ 3%"
+    },
+    {
+      "t": 1221.862,
+      "band": 3,
+      "line_id": "N156",
+      "word": "Three:",
+      "what": "3. Profit: last 3 years"
+    },
+    {
+      "t": 1225.742,
+      "band": 3,
+      "line_id": "N157",
+      "word": "Four:",
+      "what": "4. Min Capital + CCB"
+    },
+    {
+      "t": 1234.682,
+      "band": 3,
+      "line_id": "N158",
+      "word": "Older",
+      "what": "Old 10% CAR rule updated"
+    },
+    {
+      "t": 1241.156,
+      "band": 3,
+      "line_id": "N159",
+      "word": "Miss",
+      "what": "Miss any one → Client only"
+    },
+    {
+      "t": 1245.656,
+      "band": 3,
+      "line_id": "N160",
+      "word": "Rule",
+      "what": "RBI Rule 3 · FPIs in IRFs"
+    },
+    {
+      "t": 1247.5,
+      "band": 3,
+      "line_id": "N160",
+      "word": "whether",
+      "what": "Foreign funds in IRFs?"
+    },
+    {
+      "t": 1254.0,
+      "band": 3,
+      "line_id": "N161",
+      "word": "Investors,",
+      "what": "FPIs = Foreign funds"
+    },
+    {
+      "t": 1267.036,
+      "band": 3,
+      "line_id": "N162",
+      "word": "five",
+      "what": "Net Long Cap"
+    },
+    {
+      "t": 1268.796,
+      "band": 3,
+      "line_id": "N163",
+      "word": "And",
+      "what": "Short Limit"
+    },
+    {
+      "t": 1275.076,
+      "band": 3,
+      "line_id": "N163h",
+      "word": "Rule",
+      "what": "RBI Rule 4 · Derivative NPA"
+    },
+    {
+      "t": 1278.9,
+      "band": 3,
+      "line_id": "N163h",
+      "word": "forward",
+      "what": "Client misses forward due. When is it NPA?"
+    },
+    {
+      "t": 1282.916,
+      "band": 3,
+      "line_id": "N163h",
+      "word": "how",
+      "what": "60 days"
+    },
+    {
+      "t": 1284.696,
+      "band": 3,
+      "line_id": "N163h",
+      "word": "bad",
+      "what": "90 days"
+    },
+    {
+      "t": 1290.916,
+      "band": 3,
+      "line_id": "N163i",
+      "word": "Ninety",
+      "what": "90 days from due date"
+    },
+    {
+      "t": 1294.8,
+      "band": 3,
+      "line_id": "N163i",
+      "word": "is",
+      "what": "60 days not enough · 90 = NPA"
+    },
+    {
+      "t": 1299.016,
+      "band": 3,
+      "line_id": "N163j",
+      "word": "And",
+      "what": "Borrower-wise: loans turn NPA too"
+    },
+    {
+      "t": 1307.2,
+      "band": 3,
+      "line_id": "N163j",
+      "word": "looks",
+      "what": "Bank classifies borrower, not 1 deal"
+    },
+    {
+      "t": 1310.736,
+      "band": 3,
+      "line_id": "N163a",
+      "word": "Before",
+      "what": "Guided Case · Step 1"
+    },
+    {
+      "t": 1324.2,
+      "band": 3,
+      "line_id": "N163a",
+      "word": "month-end",
+      "what": "Sells month-end futures @ ₹86.10"
+    },
+    {
+      "t": 1336.061,
+      "band": 3,
+      "line_id": "N163c",
+      "word": "Seventy-five",
+      "what": "75 lots ($1,000 each)"
+    },
+    {
+      "t": 1339.7,
+      "band": 3,
+      "line_id": "N163c",
+      "word": "fears",
+      "what": "75 lots · Exporter sells to hedge $ drop"
+    },
+    {
+      "t": 1344.856,
+      "band": 3,
+      "line_id": "N163d",
+      "word": "Step",
+      "what": "Guided Case · Step 2"
+    },
+    {
+      "t": 1369.896,
+      "band": 3,
+      "line_id": "N163e",
+      "word": "It",
+      "what": "Receives: (₹86.10 − ₹85.62) = 48p"
+    },
+    {
+      "t": 1376.336,
+      "band": 3,
+      "line_id": "N163e",
+      "word": "seventy-five",
+      "what": "₹0.48 × $75,000 = +₹36,000"
+    },
+    {
+      "t": 1380.996,
+      "band": 3,
+      "line_id": "N163e",
+      "word": "spot",
+      "what": "Spot ₹85.40 plays NO part"
+    },
+    {
+      "t": 1383.476,
+      "band": 3,
+      "line_id": "N163f",
+      "word": "Step",
+      "what": "Guided Case · Step 3"
+    },
+    {
+      "t": 1388.416,
+      "band": 3,
+      "line_id": "N163f",
+      "word": "hedge",
+      "what": "Yes — ₹36,000 offsets drop"
+    },
+    {
+      "t": 1388.656,
+      "band": 3,
+      "line_id": "N163f",
+      "word": "still",
+      "what": "No — exporter lost money"
+    },
+    {
+      "t": 1393.696,
+      "band": 3,
+      "line_id": "N163g",
+      "word": "Yes.",
+      "what": "Yes — net stays near ₹86.10"
+    },
+    {
+      "t": 1402.196,
+      "band": 3,
+      "line_id": "N164",
+      "word": "Now",
+      "what": "Mid-Office Audit · 3 Requests"
+    },
+    {
+      "t": 1405.5,
+      "band": 3,
+      "line_id": "N164",
+      "word": "are",
+      "what": "Check 3 requests"
+    },
+    {
+      "t": 1406.976,
+      "band": 3,
+      "line_id": "N165",
+      "word": "One:",
+      "what": "1. Rebook FX hedge"
+    },
+    {
+      "t": 1412.376,
+      "band": 3,
+      "line_id": "N166",
+      "word": "Two:",
+      "what": "2. Loss 2 yrs ago"
+    },
+    {
+      "t": 1418.316,
+      "band": 3,
+      "line_id": "N167",
+      "word": "Three:",
+      "what": "3. Buy IRFs (rates up)"
+    },
+    {
+      "t": 1424.8,
+      "band": 3,
+      "line_id": "N167",
+      "word": "of",
+      "what": "How many must be stopped?"
+    },
+    {
+      "t": 1432.056,
+      "band": 3,
+      "line_id": "N168",
+      "word": "All",
+      "what": "ALL 3 stopped"
+    },
+    {
+      "t": 1433.2,
+      "band": 3,
+      "line_id": "N168",
+      "word": "a",
+      "what": "No rebooking"
+    },
+    {
+      "t": 1439.596,
+      "band": 3,
+      "line_id": "N169",
+      "word": "And",
+      "what": "3-yr profit · Sell short"
+    },
+    {
+      "t": 1445.216,
+      "band": 3,
+      "line_id": "N169a",
+      "word": "Five",
+      "what": "Exam Q1 · Importer Futures"
+    },
+    {
+      "t": 1477.876,
+      "band": 3,
+      "line_id": "N169b",
+      "word": "A",
+      "what": "₹85.90 − ₹86.25 = −₹0.35 (−35p)"
+    },
+    {
+      "t": 1484.136,
+      "band": 3,
+      "line_id": "N169b",
+      "word": "thirty-five",
+      "what": "−₹0.35 × $30,000 = Loss ₹10,500"
+    },
+    {
+      "t": 1487.716,
+      "band": 3,
+      "line_id": "N169b",
+      "word": "spot",
+      "what": "Spot ₹85.80 = Distractor"
+    },
+    {
+      "t": 1490.076,
+      "band": 3,
+      "line_id": "N169c",
+      "word": "Question",
+      "what": "Exam Q2 · Which Are Correct?"
+    },
+    {
+      "t": 1491.696,
+      "band": 3,
+      "line_id": "N169c",
+      "word": "One:",
+      "what": "1. Interbank platform = OTC"
+    },
+    {
+      "t": 1498.596,
+      "band": 3,
+      "line_id": "N169c",
+      "word": "Two:",
+      "what": "2. MTM T+1 · Final T+2"
+    },
+    {
+      "t": 1504.068,
+      "band": 3,
+      "line_id": "N169c",
+      "word": "Three:",
+      "what": "3. Expiry = last Wednesday"
+    },
+    {
+      "t": 1519.256,
+      "band": 3,
+      "line_id": "N169d",
+      "word": "One",
+      "what": "1 and 2 are correct"
+    },
+    {
+      "t": 1521.0,
+      "band": 3,
+      "line_id": "N169d",
+      "word": "trading",
+      "what": "Expiry = 2 working days prior"
+    },
+    {
+      "t": 1524.696,
+      "band": 3,
+      "line_id": "N169e",
+      "word": "Question",
+      "what": "Exam Q3 · IRF Gain"
+    },
+    {
+      "t": 1539.2,
+      "band": 3,
+      "line_id": "N169e",
+      "word": "it",
+      "what": "Pause & calculate"
+    },
+    {
+      "t": 1554.956,
+      "band": 3,
+      "line_id": "N169f",
+      "word": "Two",
+      "what": "₹4 cr ÷ ₹2 lakh = 200 lots"
+    },
+    {
+      "t": 1559.916,
+      "band": 3,
+      "line_id": "N169f",
+      "word": "lots.",
+      "what": "₹0.50 × 2,000 × 200 = ₹2 lakh"
+    },
+    {
+      "t": 1564.896,
+      "band": 3,
+      "line_id": "N169g",
+      "word": "Question",
+      "what": "Exam Q4 · Bond Forward"
+    },
+    {
+      "t": 1566.056,
+      "band": 3,
+      "line_id": "N169g",
+      "word": "a",
+      "what": "RRB can't quote"
+    },
+    {
+      "t": 1570.096,
+      "band": 3,
+      "line_id": "N169g",
+      "word": "Treasury",
+      "what": "No T-Bills"
+    },
+    {
+      "t": 1571.476,
+      "band": 3,
+      "line_id": "N169g",
+      "word": "retail",
+      "what": "Non-retail only"
+    },
+    {
+      "t": 1573.1,
+      "band": 3,
+      "line_id": "N169g",
+      "word": "rules",
+      "what": "How many rules broken?"
+    },
+    {
+      "t": 1581.536,
+      "band": 3,
+      "line_id": "N169h",
+      "word": "Three.",
+      "what": "ALL 3 rules broken"
+    },
+    {
+      "t": 1582.6,
+      "band": 3,
+      "line_id": "N169h",
+      "word": "rural",
+      "what": "No RRB · Dated G-sec · Non-retail"
+    },
+    {
+      "t": 1590.256,
+      "band": 3,
+      "line_id": "N169i",
+      "word": "Question",
+      "what": "Exam Q5 · Spot the False"
+    },
+    {
+      "t": 1593.852,
+      "band": 3,
+      "line_id": "N169i",
+      "word": "One:",
+      "what": "1. Retail: no exposure"
+    },
+    {
+      "t": 1599.276,
+      "band": 3,
+      "line_id": "N169i",
+      "word": "Two:",
+      "what": "2. Non-retail: no exposure"
+    },
+    {
+      "t": 1602.176,
+      "band": 3,
+      "line_id": "N169i",
+      "word": "Three:",
+      "what": "3. Maker: no exposure"
+    },
+    {
+      "t": 1616.516,
+      "band": 3,
+      "line_id": "N169j",
+      "word": "The",
+      "what": "1 is FALSE — Retail hedges only"
+    },
+    {
+      "t": 1620.536,
+      "band": 3,
+      "line_id": "N170",
+      "word": "Could",
+      "what": "Explain to a Colleague"
+    },
+    {
+      "t": 1623.4,
+      "band": 3,
+      "line_id": "N170",
+      "word": "protect,",
+      "what": "Risk covered · Exchange safety · Bond hedge"
+    },
+    {
+      "t": 1635.256,
+      "band": 3,
+      "line_id": "N172",
+      "word": "Here",
+      "what": "Class Mind Map"
+    },
+    {
+      "t": 1637.8,
+      "band": 3,
+      "line_id": "N172",
+      "word": "protect",
+      "what": "Market Risk"
+    },
+    {
+      "t": 1643.496,
+      "band": 3,
+      "line_id": "N173",
+      "word": "OTC",
+      "what": "OTC vs Exch"
+    },
+    {
+      "t": 1649.796,
+      "band": 3,
+      "line_id": "N173",
+      "word": "daily",
+      "what": "Two Clocks"
+    },
+    {
+      "t": 1651.816,
+      "band": 3,
+      "line_id": "N173",
+      "word": "final",
+      "what": "Bond Hedge"
+    },
+    {
+      "t": 1655.016,
+      "band": 3,
+      "line_id": "N174",
+      "word": "And",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 1658.056,
+      "band": 3,
+      "line_id": "N174",
+      "word": "selling",
+      "what": "Hedge"
+    },
+    {
+      "t": 1660.276,
+      "band": 3,
+      "line_id": "N175",
+      "word": "One",
+      "what": "Practice Sum · Next Class"
+    },
+    {
+      "t": 1668.0,
+      "band": 3,
+      "line_id": "N176",
+      "word": "next",
+      "what": "₹84.80 → ₹84.95"
+    },
+    {
+      "t": 1672.1,
+      "band": 3,
+      "line_id": "N176",
+      "word": "whether",
+      "what": "Credit or debit? How many ₹?"
+    },
+    {
+      "t": 1677.516,
+      "band": 3,
+      "line_id": "N177",
+      "word": "Today",
+      "what": "Next Class"
+    },
+    {
+      "t": 1681.5,
+      "band": 3,
+      "line_id": "N177",
+      "word": "class,",
+      "what": "Locking Rates Over-the-Counter"
+    },
+    {
+      "t": 1686.876,
+      "band": 3,
+      "line_id": "N178",
+      "word": "That",
+      "what": "Scene"
+    }
+  ]
+}
