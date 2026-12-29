@@ -1,0 +1,56 @@
+{
+ "title": "CAIIB BFM Module C, Class 9: Duration, Modified Duration, Convexity and BPV with Sums",
+ "intro": "Two bonds, both three years, both yielding 8%. Rates jump by 1%. One of them falls more. Which one, and by how much?\n\nInside this class:\n• Macaulay duration as a balance point, then as a full table\n• Modified duration, and the half-yearly slip that gives 3.93 where 4.06 is right\n• Convexity and effective duration in one sum each\n• A short way for a bond at par, without the long table\n• BPV, also called PV01: rupees lost for one basis point\n• A ₹10 crore bond desk solved in five steps\n• A complete half-yearly case, then six exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Two bonds, one rate jump"
+  ],
+  [
+   "Chapter 1",
+   "Macaulay duration"
+  ],
+  [
+   "Chapter 2",
+   "Modified duration and convexity"
+  ],
+  [
+   "Chapter 3",
+   "BPV in rupees"
+  ],
+  [
+   "Chapter 4",
+   "Portfolio case and exam round"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. South Bank and its bond desk are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nNext in the Module C playlist: stop-loss, dealing limits and VaR.\n\n#CAIIB #BFM #Duration",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module C",
+  "Macaulay duration",
+  "modified duration",
+  "basis point value",
+  "PV01",
+  "convexity",
+  "effective duration",
+  "portfolio duration",
+  "bond duration sum",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "C",
+ "pinned": "A half-yearly bond has a Macaulay duration of 3.09 years and yields 6%. What is its modified duration? Tell me the number you divided by.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "Same maturity.\nSame yield.",
+  "hand": "so why does one fall more?",
+  "art": "+1%",
+  "artsub": "and rates jump",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 9"
+  ]
+ }
+}
