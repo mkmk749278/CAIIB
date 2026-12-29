@@ -142,7 +142,7 @@
         <rect x="16" y="18" width="${W - 32}" height="74" rx="10" fill="${lcdBg}" stroke="${lcdBorder}" stroke-width="2.5"/>
         <text x="${W - 28}" y="68" text-anchor="end"
           data-calc-display="true" data-typed="${st.typed}"
-          font-family="${TYPE.mono}" font-size="${Math.min(TYPE.calcDisplay, (W - 49) / (0.6 * String(st.display).length)).toFixed(1)}" font-weight="800"
+          font-family="${TYPE.mono}" font-size="${Math.min(TYPE.calcDisplay, (W - 56) / (0.6 * String(st.display).length)).toFixed(1)}" font-weight="800"
           fill="${lcdInk}" style="font-variant-numeric:tabular-nums">${st.display}</text>
         ${keysSvg}
       </g>
