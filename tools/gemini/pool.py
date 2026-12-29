@@ -75,12 +75,24 @@ def requests_in(files, box=(), done=()):
     return out
 
 
+def quick(root, days):
+    """The same list as ls(root, '-R', '--include', '/*/*', '--max-age') in two calls. 29 Dec 2026: with 3,264 job folders the
+    walk took minutes a round, and 27 new jobs lay unseen."""
+    since = dt.datetime.fromtimestamp(time.time() - days * 86400, dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
+    with cf.ThreadPoolExecutor(2) as ex:
+        dirs = ex.submit(rc, 'lsjson', '--dirs-only', '--no-mimetype', f'gd:{root}')
+        found = ex.submit(rc, 'backend', 'query', 'gd:', f"modifiedTime > '{since}' and trashed = false and (name contains 'to_gemini' or name contains 'from_gemini' or name contains 'working')")
+    name = {d['ID']: d['Path'] for d in json.loads(dirs.result() or '[]')}
+    return [dict(Path=f"{name[p]}/{f['name']}", Name=f['name'], ID=f['id'], t=dt.datetime.fromisoformat(f['modifiedTime'].replace('Z', '+00:00')).timestamp())
+            for f in json.loads(found.result() or '[]') or [] for p in f.get('parents') or [] if p in name]
+
+
 def scan(days=2):
     age = ('--max-age', f'{days}d', '--fast-list'); jobs = {}; now = time.time()
     with cf.ThreadPoolExecutor(8) as ex:  # side by side: one after another took a minute
         box = ex.submit(ls, 'CAIIB/_gemini/stage_outbox', '-R', *age)
         done = ex.submit(ls, 'CAIIB/_gemini/stage_reports', '-R', '--include', '*/DONE.md')
-        trees = [(p, ex.submit(ls, p['root'], '-R', '--include', p['glob'], *age)) for p in CFG['projects']]
+        trees = [(p, ex.submit(quick, p['root'], days) if p['repo'] == 'CAIIB' else ex.submit(ls, p['root'], '-R', '--include', p['glob'], *age)) for p in CFG['projects']]
     box = [(f['Path'].rpartition('/')[2], f['t']) for f in box.result()]
     done = {f['Path'].split('/')[0] for f in done.result()}
     for p, tree in trees:
