@@ -1,0 +1,1180 @@
+{
+  "lesson_id": "D04",
+  "beats": [
+    {
+      "t": 0.0,
+      "kind": "cards",
+      "label": "Year-End Provisioning \u00b7 Opening Case"
+    },
+    {
+      "t": 0.2,
+      "kind": "card",
+      "label": "\u20b9120L"
+    },
+    {
+      "t": 11.0,
+      "kind": "card",
+      "label": "\u20b990L \u2192 \u20b950L"
+    },
+    {
+      "t": 16.2,
+      "kind": "question",
+      "label": "Opening Question \u00b7 How to Provide?"
+    },
+    {
+      "t": 17.5,
+      "kind": "option",
+      "label": "Flat 40% of \u20b9120L"
+    },
+    {
+      "t": 20.0,
+      "kind": "option",
+      "label": "Split Sec & Unsec"
+    },
+    {
+      "t": 27.1,
+      "kind": "reveal",
+      "label": "Hold your pick \u2014 we prove it in Chapter 1"
+    },
+    {
+      "t": 29.8,
+      "kind": "calcSum",
+      "label": "Warm-up \u00b7 Standard CRE + UFCE"
+    },
+    {
+      "t": 55.2,
+      "kind": "step",
+      "label": "CRE Standard: 1.00% = \u20b950L"
+    },
+    {
+      "t": 62.0,
+      "kind": "step",
+      "label": "UFCE (40% EBID): +40 bps = \u20b920L"
+    },
+    {
+      "t": 73.6,
+      "kind": "step",
+      "label": "50 cr \u00d7 1.40% = \u20b90.70 cr (\u20b970L)"
+    },
+    {
+      "t": 82.0,
+      "kind": "question",
+      "label": "Warm-up \u00b7 Security vs Guarantee"
+    },
+    {
+      "t": 84.5,
+      "kind": "option",
+      "label": "Security first"
+    },
+    {
+      "t": 86.2,
+      "kind": "option",
+      "label": "Guarantee first"
+    },
+    {
+      "t": 92.2,
+      "kind": "reveal",
+      "label": "Security first \u2014 guarantee covers only the gap"
+    },
+    {
+      "t": 99.7,
+      "kind": "cards",
+      "label": "Today's Class \u00b7 Three Parts"
+    },
+    {
+      "t": 99.9,
+      "kind": "card",
+      "label": "3-Loan Case"
+    },
+    {
+      "t": 102.5,
+      "kind": "card",
+      "label": "Guarantees"
+    },
+    {
+      "t": 105.0,
+      "kind": "card",
+      "label": "3 Roads Out"
+    },
+    {
+      "t": 108.7,
+      "kind": "cards",
+      "label": "Security Value \u00b7 Two Different Numbers"
+    },
+    {
+      "t": 108.9,
+      "kind": "card",
+      "label": "On Paper"
+    },
+    {
+      "t": 115.0,
+      "kind": "card",
+      "label": "Sale Today"
+    },
+    {
+      "t": 120.6,
+      "kind": "list",
+      "label": "Before You Touch the Calculator"
+    },
+    {
+      "t": 130.0,
+      "kind": "cards",
+      "label": "Exam Rules Cut-Off \u00b7 31 Dec 2026"
+    },
+    {
+      "t": 130.2,
+      "kind": "card",
+      "label": "RBI 2025"
+    },
+    {
+      "t": 142.0,
+      "kind": "card",
+      "label": "ECL 2027"
+    },
+    {
+      "t": 156.7,
+      "kind": "question",
+      "label": "Quick Check \u00b7 Which Security Value?"
+    },
+    {
+      "t": 159.0,
+      "kind": "option",
+      "label": "\u20b990L (Book)"
+    },
+    {
+      "t": 160.8,
+      "kind": "option",
+      "label": "\u20b950L (Realisable)"
+    },
+    {
+      "t": 167.4,
+      "kind": "reveal",
+      "label": "\u20b950L realisable value \u2014 realistic recovery"
+    },
+    {
+      "t": 177.2,
+      "kind": "cards",
+      "label": "Three Unpaid Files \u00b7 Year-End List"
+    },
+    {
+      "t": 177.4,
+      "kind": "card",
+      "label": "\u20b980L"
+    },
+    {
+      "t": 188.9,
+      "kind": "card",
+      "label": "\u20b9120L"
+    },
+    {
+      "t": 197.9,
+      "kind": "card",
+      "label": "\u20b940L"
+    },
+    {
+      "t": 208.7,
+      "kind": "question",
+      "label": "Step 1 \u00b7 Classify All Three"
+    },
+    {
+      "t": 218.5,
+      "kind": "reveal",
+      "label": "A: Sub-Std (Sec) \u00b7 B: D2 \u00b7 C: Loss"
+    },
+    {
+      "t": 221.0,
+      "kind": "cards",
+      "label": "Why Each Class? \u00b7 Loans A & B"
+    },
+    {
+      "t": 221.2,
+      "kind": "card",
+      "label": "\u2264 12m"
+    },
+    {
+      "t": 232.3,
+      "kind": "card",
+      "label": "1\u20133y D"
+    },
+    {
+      "t": 241.5,
+      "kind": "cards",
+      "label": "Watch the Clock \u00b7 & Loan C"
+    },
+    {
+      "t": 241.7,
+      "kind": "card",
+      "label": "From D-Day"
+    },
+    {
+      "t": 249.2,
+      "kind": "card",
+      "label": "100%"
+    },
+    {
+      "t": 255.0,
+      "kind": "calcSum",
+      "label": "Step 2 \u00b7 Loan A (Sub-Standard)"
+    },
+    {
+      "t": 257.5,
+      "kind": "step",
+      "label": "15% of whole balance (not net)"
+    },
+    {
+      "t": 263.8,
+      "kind": "step",
+      "label": "80 \u00d7 15% = \u20b912L provision"
+    },
+    {
+      "t": 268.1,
+      "kind": "trap",
+      "label": "Step 3 \u00b7 Loan B (D2) \u00b7 Avoid the Trap"
+    },
+    {
+      "t": 286.0,
+      "kind": "calcSum",
+      "label": "Loan B \u00b7 Exact D2 Provision"
+    },
+    {
+      "t": 286.8,
+      "kind": "step",
+      "label": "Unsec: 120 \u2212 50 = \u20b970L @ 100%"
+    },
+    {
+      "t": 293.5,
+      "kind": "step",
+      "label": "Sec: \u20b950L \u00d7 40% = \u20b920L"
+    },
+    {
+      "t": 301.6,
+      "kind": "step",
+      "label": "Total: 70 + 20 = \u20b990L"
+    },
+    {
+      "t": 308.2,
+      "kind": "calcSum",
+      "label": "Quick Check \u00b7 D1 Split"
+    },
+    {
+      "t": 322.7,
+      "kind": "step",
+      "label": "Unsec: 90 \u2212 50 = \u20b940L @ 100%"
+    },
+    {
+      "t": 326.5,
+      "kind": "step",
+      "label": "Sec: 50 \u00d7 25% = \u20b912.5L"
+    },
+    {
+      "t": 329.5,
+      "kind": "step",
+      "label": "Total: \u20b952.5L (not \u20b922.5L)"
+    },
+    {
+      "t": 337.2,
+      "kind": "step",
+      "label": "Tip: Date given \u2192 find age first"
+    },
+    {
+      "t": 344.2,
+      "kind": "question",
+      "label": "Step 4 \u00b7 Loan C (Loss Asset)"
+    },
+    {
+      "t": 346.2,
+      "kind": "option",
+      "label": "40%"
+    },
+    {
+      "t": 347.5,
+      "kind": "option",
+      "label": "100%"
+    },
+    {
+      "t": 352.6,
+      "kind": "reveal",
+      "label": "100% \u2014 full \u20b940L provided if not written off"
+    },
+    {
+      "t": 360.1,
+      "kind": "cards",
+      "label": "Step 5 \u00b7 Gross NPA, Net NPA & PCR"
+    },
+    {
+      "t": 360.3,
+      "kind": "card",
+      "label": "\u20b9142L"
+    },
+    {
+      "t": 366.4,
+      "kind": "card",
+      "label": "240 / 98L"
+    },
+    {
+      "t": 377.4,
+      "kind": "card",
+      "label": "59.17%"
+    },
+    {
+      "t": 387.1,
+      "kind": "trap",
+      "label": "PCR Boundary \u00b7 Standard Provisions"
+    },
+    {
+      "t": 408.0,
+      "kind": "calcSum",
+      "label": "Net NPA % \u00b7 Watch the Denominator"
+    },
+    {
+      "t": 441.2,
+      "kind": "step",
+      "label": "Net Adv = 8,000 \u2212 142 = \u20b97,858L"
+    },
+    {
+      "t": 444.0,
+      "kind": "step",
+      "label": "98 \u00f7 7,858 \u00d7 100 = 1.25%"
+    },
+    {
+      "t": 448.1,
+      "kind": "question",
+      "label": "Quick Check 1 \u00b7 Four Years Doubtful"
+    },
+    {
+      "t": 451.8,
+      "kind": "option",
+      "label": "40% (D2)"
+    },
+    {
+      "t": 453.5,
+      "kind": "option",
+      "label": "100% (D3)"
+    },
+    {
+      "t": 460.8,
+      "kind": "reveal",
+      "label": "100% \u2014 over 3 years in Doubtful is D3"
+    },
+    {
+      "t": 467.5,
+      "kind": "question",
+      "label": "Quick Check 2 \u00b7 70% PCR Minimum?"
+    },
+    {
+      "t": 469.0,
+      "kind": "option",
+      "label": "Yes, 70% floor"
+    },
+    {
+      "t": 470.0,
+      "kind": "option",
+      "label": "No floor today"
+    },
+    {
+      "t": 475.7,
+      "kind": "reveal",
+      "label": "No \u2014 70% was a one-time Sept 2010 target"
+    },
+    {
+      "t": 484.5,
+      "kind": "list",
+      "label": "Three Habits to Carry Forward"
+    },
+    {
+      "t": 496.1,
+      "kind": "question",
+      "label": "ECGC Cover \u00b7 Sub-Standard Export Loan"
+    },
+    {
+      "t": 506.0,
+      "kind": "option",
+      "label": "Yes, cuts now"
+    },
+    {
+      "t": 509.5,
+      "kind": "option",
+      "label": "No, Doubtful only"
+    },
+    {
+      "t": 516.3,
+      "kind": "reveal",
+      "label": "No \u2014 ECGC counts in Doubtful only"
+    },
+    {
+      "t": 527.2,
+      "kind": "cards",
+      "label": "ECGC vs CGTMSE \u00b7 Know the Difference"
+    },
+    {
+      "t": 527.4,
+      "kind": "card",
+      "label": "Doubtful"
+    },
+    {
+      "t": 534.0,
+      "kind": "card",
+      "label": "Any NPA"
+    },
+    {
+      "t": 560.2,
+      "kind": "cards",
+      "label": "Harder File \u00b7 MSME D2 with Suspense"
+    },
+    {
+      "t": 560.4,
+      "kind": "card",
+      "label": "\u20b960L"
+    },
+    {
+      "t": 577.8,
+      "kind": "card",
+      "label": "Not Income"
+    },
+    {
+      "t": 586.4,
+      "kind": "card",
+      "label": "\u20b920L Book"
+    },
+    {
+      "t": 595.1,
+      "kind": "trap",
+      "label": "Suspense Trap \u00b7 Never Count as Provision"
+    },
+    {
+      "t": 610.6,
+      "kind": "calcSum",
+      "label": "Step-by-Step \u00b7 Suspense \u2192 Security \u2192 Cover"
+    },
+    {
+      "t": 611.2,
+      "kind": "step",
+      "label": "20 \u2212 5 \u2212 1 = \u20b914L"
+    },
+    {
+      "t": 618.5,
+      "kind": "step",
+      "label": "No RBI haircut %"
+    },
+    {
+      "t": 627.7,
+      "kind": "step",
+      "label": "56 \u2212 14 = \u20b942L"
+    },
+    {
+      "t": 642.0,
+      "kind": "step",
+      "label": "75% = \u20b931.5L"
+    },
+    {
+      "t": 648.6,
+      "kind": "calcSum",
+      "label": "Final Provision \u00b7 Uncovered + Secured"
+    },
+    {
+      "t": 649.0,
+      "kind": "step",
+      "label": "Uncovered: 42 \u2212 31.5 = \u20b910.5L"
+    },
+    {
+      "t": 656.4,
+      "kind": "step",
+      "label": "Secured D2: 14 \u00d7 40% = \u20b95.6L"
+    },
+    {
+      "t": 663.6,
+      "kind": "step",
+      "label": "Total: 10.5 + 5.6 = \u20b916.1L"
+    },
+    {
+      "t": 668.3,
+      "kind": "calcSum",
+      "label": "Erosion Twist \u00b7 Security Drops to \u20b94L"
+    },
+    {
+      "t": 674.9,
+      "kind": "step",
+      "label": "4L < 6L (10%) \u2192 Security ignored"
+    },
+    {
+      "t": 695.9,
+      "kind": "step",
+      "label": "All \u20b956L unsec \u00b7 75% CGTMSE = \u20b942L"
+    },
+    {
+      "t": 701.5,
+      "kind": "step",
+      "label": "Uncovered \u20b914L @ 100% = \u20b914L"
+    },
+    {
+      "t": 706.6,
+      "kind": "step",
+      "label": "ECGC = \u20b90 on Loss (Doubtful only!)"
+    },
+    {
+      "t": 715.4,
+      "kind": "trap",
+      "label": "Exam Warning \u00b7 Ignore LGD Today"
+    },
+    {
+      "t": 731.8,
+      "kind": "calcSum",
+      "label": "Your Turn \u00b7 Export Loan D1 + ECGC"
+    },
+    {
+      "t": 759.3,
+      "kind": "step",
+      "label": "50 \u2212 2 = \u20b948L \u00b7 48 \u2212 18 = \u20b930L"
+    },
+    {
+      "t": 764.5,
+      "kind": "step",
+      "label": "50% ECGC = \u20b915L \u2192 \u20b915L @ 100%"
+    },
+    {
+      "t": 769.2,
+      "kind": "step",
+      "label": "Sec D1: 18 \u00d7 25% = \u20b94.5L"
+    },
+    {
+      "t": 773.8,
+      "kind": "step",
+      "label": "Total = \u20b919.5L (Suspense first!)"
+    },
+    {
+      "t": 789.0,
+      "kind": "question",
+      "label": "Upgradation \u00b7 Plain NPA"
+    },
+    {
+      "t": 791.2,
+      "kind": "option",
+      "label": "Yes, Standard"
+    },
+    {
+      "t": 792.4,
+      "kind": "option",
+      "label": "No, still NPA"
+    },
+    {
+      "t": 797.3,
+      "kind": "reveal",
+      "label": "No \u2014 every overdue rupee across ALL facilities"
+    },
+    {
+      "t": 806.2,
+      "kind": "cards",
+      "label": "Road 1 \u00b7 Restructuring & Downgrade"
+    },
+    {
+      "t": 806.4,
+      "kind": "card",
+      "label": "New Terms"
+    },
+    {
+      "t": 815.1,
+      "kind": "card",
+      "label": "Sub-Std"
+    },
+    {
+      "t": 824.3,
+      "kind": "cards",
+      "label": "Monitoring Period \u00b7 The Watch"
+    },
+    {
+      "t": 824.5,
+      "kind": "card",
+      "label": "Watch"
+    },
+    {
+      "t": 829.3,
+      "kind": "card",
+      "label": "10% + 1 Yr"
+    },
+    {
+      "t": 838.6,
+      "kind": "cards",
+      "label": "Large Loans \u00b7 Rating Gate"
+    },
+    {
+      "t": 838.8,
+      "kind": "card",
+      "label": "BBB\u2212+"
+    },
+    {
+      "t": 845.6,
+      "kind": "card",
+      "label": "2 CRAs"
+    },
+    {
+      "t": 853.2,
+      "kind": "cards",
+      "label": "MSME, CC/OD & Specified Period"
+    },
+    {
+      "t": 853.4,
+      "kind": "card",
+      "label": "1 Yr Clean"
+    },
+    {
+      "t": 861.2,
+      "kind": "card",
+      "label": "\u2264 30d"
+    },
+    {
+      "t": 874.4,
+      "kind": "card",
+      "label": "20% Paid"
+    },
+    {
+      "t": 881.5,
+      "kind": "cards",
+      "label": "Default During Either Watch"
+    },
+    {
+      "t": 881.7,
+      "kind": "card",
+      "label": "Fresh Plan"
+    },
+    {
+      "t": 884.8,
+      "kind": "card",
+      "label": "+15%"
+    },
+    {
+      "t": 891.5,
+      "kind": "cards",
+      "label": "Two Numbers \u00b7 Different Jobs"
+    },
+    {
+      "t": 891.7,
+      "kind": "card",
+      "label": "New Default"
+    },
+    {
+      "t": 901.0,
+      "kind": "card",
+      "label": "Lift vs End"
+    },
+    {
+      "t": 910.5,
+      "kind": "question",
+      "label": "Quick Check \u00b7 Restructured Upgrade"
+    },
+    {
+      "t": 913.2,
+      "kind": "option",
+      "label": "Yes, > 10% paid"
+    },
+    {
+      "t": 914.8,
+      "kind": "option",
+      "label": "No, wait 1 year"
+    },
+    {
+      "t": 921.2,
+      "kind": "reveal",
+      "label": "Not yet \u2014 needs 4 more clean months (1 yr min)"
+    },
+    {
+      "t": 928.3,
+      "kind": "cards",
+      "label": "Road 2 \u00b7 IBC 2016"
+    },
+    {
+      "t": 928.5,
+      "kind": "card",
+      "label": "Insolvency"
+    },
+    {
+      "t": 933.0,
+      "kind": "card",
+      "label": "NCLT"
+    },
+    {
+      "t": 937.7,
+      "kind": "cards",
+      "label": "Who Can Start CIRP at NCLT?"
+    },
+    {
+      "t": 937.9,
+      "kind": "card",
+      "label": "Fin Cred"
+    },
+    {
+      "t": 949.0,
+      "kind": "card",
+      "label": "Op Cred"
+    },
+    {
+      "t": 953.0,
+      "kind": "card",
+      "label": "Corp Debtor"
+    },
+    {
+      "t": 962.0,
+      "kind": "cards",
+      "label": "Admission & Sec 14 Moratorium"
+    },
+    {
+      "t": 962.2,
+      "kind": "card",
+      "label": "14 Days"
+    },
+    {
+      "t": 965.4,
+      "kind": "card",
+      "label": "Freeze"
+    },
+    {
+      "t": 970.8,
+      "kind": "card",
+      "label": "No Suits"
+    },
+    {
+      "t": 976.5,
+      "kind": "cards",
+      "label": "SARFAESI 2002 vs CIRP Control"
+    },
+    {
+      "t": 976.7,
+      "kind": "card",
+      "label": "No Court"
+    },
+    {
+      "t": 989.8,
+      "kind": "card",
+      "label": "60d Notice"
+    },
+    {
+      "t": 996.2,
+      "kind": "card",
+      "label": "IP + CoC"
+    },
+    {
+      "t": 1006.4,
+      "kind": "cards",
+      "label": "IBC Section 12 \u00b7 Hard Time Cap"
+    },
+    {
+      "t": 1006.6,
+      "kind": "card",
+      "label": "180 Days"
+    },
+    {
+      "t": 1020.0,
+      "kind": "card",
+      "label": "330 Days"
+    },
+    {
+      "t": 1028.5,
+      "kind": "card",
+      "label": "26 May '26"
+    },
+    {
+      "t": 1040.5,
+      "kind": "cards",
+      "label": "Road 3 \u00b7 Sell to an ARC"
+    },
+    {
+      "t": 1040.7,
+      "kind": "card",
+      "label": "Buys NPAs"
+    },
+    {
+      "t": 1049.6,
+      "kind": "card",
+      "label": "> \u20b9500 cr"
+    },
+    {
+      "t": 1061.0,
+      "kind": "cards",
+      "label": "NARCL, IDRCL & 15/85 Payout"
+    },
+    {
+      "t": 1061.2,
+      "kind": "card",
+      "label": "51% PSB"
+    },
+    {
+      "t": 1065.0,
+      "kind": "card",
+      "label": "\u2264 49% PSB"
+    },
+    {
+      "t": 1077.7,
+      "kind": "card",
+      "label": "15% + 85%"
+    },
+    {
+      "t": 1091.0,
+      "kind": "cards",
+      "label": "GoI Guarantee & RBI ARC Rules"
+    },
+    {
+      "t": 1091.2,
+      "kind": "card",
+      "label": "\u20b930,600 cr"
+    },
+    {
+      "t": 1105.4,
+      "kind": "card",
+      "label": "\u20b9300 cr NOF"
+    },
+    {
+      "t": 1116.4,
+      "kind": "card",
+      "label": "Only NARCL"
+    },
+    {
+      "t": 1124.9,
+      "kind": "question",
+      "label": "Quick Check 1 \u00b7 IBC Filing & Cap"
+    },
+    {
+      "t": 1128.5,
+      "kind": "option",
+      "label": "Sec 9 \u00b7 270d"
+    },
+    {
+      "t": 1130.5,
+      "kind": "option",
+      "label": "Sec 7 \u00b7 330d"
+    },
+    {
+      "t": 1137.1,
+      "kind": "reveal",
+      "label": "Section 7 (Financial Creditor) \u00b7 330 days max"
+    },
+    {
+      "t": 1142.8,
+      "kind": "question",
+      "label": "Quick Check 2 \u00b7 NARCL & RBI Rules"
+    },
+    {
+      "t": 1144.6,
+      "kind": "option",
+      "label": "Yes, exempt"
+    },
+    {
+      "t": 1145.8,
+      "kind": "option",
+      "label": "No, RBI-regulated"
+    },
+    {
+      "t": 1151.3,
+      "kind": "reveal",
+      "label": "No \u2014 RBI-regulated; only GoI cover differs"
+    },
+    {
+      "t": 1159.0,
+      "kind": "cards",
+      "label": "Three Roads After an NPA"
+    },
+    {
+      "t": 1159.2,
+      "kind": "card",
+      "label": "Restructure"
+    },
+    {
+      "t": 1162.8,
+      "kind": "card",
+      "label": "IBC Sec 7"
+    },
+    {
+      "t": 1166.0,
+      "kind": "card",
+      "label": "Sell to ARC"
+    },
+    {
+      "t": 1168.8,
+      "kind": "question",
+      "label": "Mixed Check \u00b7 Order & Upgrade"
+    },
+    {
+      "t": 1173.0,
+      "kind": "option",
+      "label": "Sec\u2192Susp \u00b7 Yes"
+    },
+    {
+      "t": 1175.8,
+      "kind": "option",
+      "label": "Susp\u2192Sec\u2192Cov \u00b7 No"
+    },
+    {
+      "t": 1183.1,
+      "kind": "reveal",
+      "label": "Suspense \u2192 Security \u2192 Cover \u00b7 No 1-EMI upgrade"
+    },
+    {
+      "t": 1193.1,
+      "kind": "cards",
+      "label": "Full Branch Case \u00b7 31 March 2026"
+    },
+    {
+      "t": 1193.3,
+      "kind": "card",
+      "label": "31 Mar 26"
+    },
+    {
+      "t": 1200.15,
+      "kind": "card",
+      "label": "South Bank"
+    },
+    {
+      "t": 1205.3,
+      "kind": "list",
+      "label": "Standard Loans \u00b7 \u20b9 cr & Rates"
+    },
+    {
+      "t": 1219.9,
+      "kind": "calcSum",
+      "label": "Step 1 \u00b7 Total Standard Provision"
+    },
+    {
+      "t": 1246.2,
+      "kind": "step",
+      "label": "Farm 0.50 + Micro 0.25 = \u20b90.75 cr"
+    },
+    {
+      "t": 1257.5,
+      "kind": "step",
+      "label": "Medium: 50 \u00d7 0.40% = \u20b90.20 cr"
+    },
+    {
+      "t": 1263.5,
+      "kind": "step",
+      "label": "CRE-RH 0.30 + CRE 0.60 = \u20b90.90 cr"
+    },
+    {
+      "t": 1269.0,
+      "kind": "step",
+      "label": "Total Standard = \u20b91.85 cr"
+    },
+    {
+      "t": 1273.4,
+      "kind": "cards",
+      "label": "Step 2 \u00b7 Classify 3 NPAs by Date"
+    },
+    {
+      "t": 1273.6,
+      "kind": "card",
+      "label": "30 Sep '25"
+    },
+    {
+      "t": 1283.5,
+      "kind": "card",
+      "label": "31 Mar '23"
+    },
+    {
+      "t": 1291.5,
+      "kind": "card",
+      "label": "31 Mar '21"
+    },
+    {
+      "t": 1312.6,
+      "kind": "cards",
+      "label": "Step 2 Answer \u00b7 NPA Classes"
+    },
+    {
+      "t": 1312.8,
+      "kind": "card",
+      "label": "SS Unsec"
+    },
+    {
+      "t": 1318.5,
+      "kind": "card",
+      "label": "D2"
+    },
+    {
+      "t": 1325.0,
+      "kind": "card",
+      "label": "D3"
+    },
+    {
+      "t": 1328.6,
+      "kind": "calcSum",
+      "label": "Step 3 \u00b7 NPA Provision Total"
+    },
+    {
+      "t": 1349.3,
+      "kind": "step",
+      "label": "L1 (SS Unsec): 20 \u00d7 25% = \u20b95 cr"
+    },
+    {
+      "t": 1354.5,
+      "kind": "step",
+      "label": "L2 (D2): 25 + (15 \u00d7 40%) = \u20b931 cr"
+    },
+    {
+      "t": 1360.5,
+      "kind": "step",
+      "label": "L3 (D3): 100% = \u20b910 cr \u2192 \u20b946 cr"
+    },
+    {
+      "t": 1364.5,
+      "kind": "calcSum",
+      "label": "Step 4 \u00b7 Gross NPA, Net NPA & PCR"
+    },
+    {
+      "t": 1385.7,
+      "kind": "step",
+      "label": "Gross \u20b970 cr \u00b7 Net = \u20b924 cr"
+    },
+    {
+      "t": 1390.5,
+      "kind": "step",
+      "label": "Std \u20b91.85 cr stays OUT!"
+    },
+    {
+      "t": 1395.0,
+      "kind": "step",
+      "label": "PCR: 46 \u00f7 70 \u00d7 100 = 65.71%"
+    },
+    {
+      "t": 1401.7,
+      "kind": "calcSum",
+      "label": "Exam Form 1 \u00b7 Export Loan D1 + ECGC"
+    },
+    {
+      "t": 1433.0,
+      "kind": "step",
+      "label": "90 \u2212 6 = \u20b984L \u00b7 84 \u2212 34 = \u20b950L"
+    },
+    {
+      "t": 1438.5,
+      "kind": "step",
+      "label": "60% ECGC = \u20b930L \u2192 \u20b920L @ 100%"
+    },
+    {
+      "t": 1442.5,
+      "kind": "step",
+      "label": "Sec: 34 \u00d7 25% = 8.5L \u2192 \u20b928.5L"
+    },
+    {
+      "t": 1446.9,
+      "kind": "calcSum",
+      "label": "Exam Form 2 \u00b7 MSME Erosion + CGTMSE"
+    },
+    {
+      "t": 1474.4,
+      "kind": "step",
+      "label": "3L < 10% (4L) \u2192 Loss (sec ignored)"
+    },
+    {
+      "t": 1480.0,
+      "kind": "step",
+      "label": "40 \u2212 4 = \u20b936L \u00b7 75% cover = \u20b927L"
+    },
+    {
+      "t": 1483.5,
+      "kind": "step",
+      "label": "Uncovered \u20b99L @ 100% = \u20b99L"
+    },
+    {
+      "t": 1487.0,
+      "kind": "question",
+      "label": "Exam Form 3 \u00b7 Date to Asset Class"
+    },
+    {
+      "t": 1491.5,
+      "kind": "option",
+      "label": "D1"
+    },
+    {
+      "t": 1493.0,
+      "kind": "option",
+      "label": "D2"
+    },
+    {
+      "t": 1494.2,
+      "kind": "option",
+      "label": "D3"
+    },
+    {
+      "t": 1501.9,
+      "kind": "reveal",
+      "label": "D2 \u2014 1 yr SS (Dec '23) + 2 yrs 3m Doubtful"
+    },
+    {
+      "t": 1507.5,
+      "kind": "calcSum",
+      "label": "Exam Form 4 \u00b7 PCR Formula Trap"
+    },
+    {
+      "t": 1524.1,
+      "kind": "step",
+      "label": "PCR = 150 \u00f7 250 = 60%"
+    },
+    {
+      "t": 1526.8,
+      "kind": "step",
+      "label": "Standard \u20b920 cr stays OUT!"
+    },
+    {
+      "t": 1529.7,
+      "kind": "question",
+      "label": "Exam Form 5 \u00b7 Restructured Rating"
+    },
+    {
+      "t": 1536.0,
+      "kind": "option",
+      "label": "Yes, 12% + 14m"
+    },
+    {
+      "t": 1539.5,
+      "kind": "option",
+      "label": "No, BB+ < BBB\u2212"
+    },
+    {
+      "t": 1548.2,
+      "kind": "reveal",
+      "label": "No \u2014 \u2265 \u20b9100 cr needs BBB\u2212 or better"
+    },
+    {
+      "t": 1556.3,
+      "kind": "question",
+      "label": "Recall \u00b7 Say It Aloud"
+    },
+    {
+      "t": 1566.5,
+      "kind": "reveal",
+      "label": "3 Classes \u00b7 Split \u00b7 Susp\u2192Sec\u2192Cover \u00b7 3 Roads"
+    },
+    {
+      "t": 1569.5,
+      "kind": "mindMap",
+      "label": "Class Mind Map \u00b7 Provisions & Resolution"
+    },
+    {
+      "t": 1575.2,
+      "kind": "cards",
+      "label": "Before Next Class \u00b7 Practice Sum"
+    },
+    {
+      "t": 1575.4,
+      "kind": "card",
+      "label": "\u20b9600 cr"
+    },
+    {
+      "t": 1586.8,
+      "kind": "safeEnd",
+      "label": "Next Class Puzzle"
+    },
+    {
+      "t": 1596.7,
+      "kind": "safeEnd",
+      "label": "Bad Loans Complete"
+    },
+    {
+      "t": 1602.7,
+      "kind": "safeEnd",
+      "label": "Next Class"
+    },
+    {
+      "t": 1604.6,
+      "kind": "safeEnd",
+      "label": "End"
+    }
+  ]
+}

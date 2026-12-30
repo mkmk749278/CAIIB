@@ -1,0 +1,1120 @@
+{
+  "lesson_id": "B14",
+  "beats": [
+    {
+      "t": 0.0,
+      "kind": "cards",
+      "label": "Friday Night · 30-Day Liquidity Shock"
+    },
+    {
+      "t": 0.8,
+      "kind": "card",
+      "label": "Markets Freeze"
+    },
+    {
+      "t": 2.5,
+      "kind": "card",
+      "label": "30-Day Run"
+    },
+    {
+      "t": 10.76,
+      "kind": "question",
+      "label": "The 30-Day Survival Buffer"
+    },
+    {
+      "t": 19.76,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 24.52,
+      "kind": "reveal",
+      "label": "LCR = HQLA ÷ 30-Day Net Cash Outflows ≥ 100%"
+    },
+    {
+      "t": 37.88,
+      "kind": "question",
+      "label": "Last Class · Mismatch Caps & SLS Filing"
+    },
+    {
+      "t": 49.58,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 58.14,
+      "kind": "reveal",
+      "label": "Caps: 5%, 10%, 15%, 20%"
+    },
+    {
+      "t": 72.08,
+      "kind": "cards",
+      "label": "Today’s Roadmap · Basel III LCR"
+    },
+    {
+      "t": 72.4,
+      "kind": "card",
+      "label": "HQLA Tiers"
+    },
+    {
+      "t": 76.5,
+      "kind": "card",
+      "label": "FALLCR"
+    },
+    {
+      "t": 79.5,
+      "kind": "card",
+      "label": "Run-Offs"
+    },
+    {
+      "t": 84.32,
+      "kind": "trap",
+      "label": "Core Trap · LCR Denominator"
+    },
+    {
+      "t": 111.5,
+      "kind": "cards",
+      "label": "Exam Pattern · No-Options LCR Sums"
+    },
+    {
+      "t": 111.8,
+      "kind": "card",
+      "label": "No Options"
+    },
+    {
+      "t": 117.5,
+      "kind": "card",
+      "label": "Net + 75%"
+    },
+    {
+      "t": 124.12,
+      "kind": "cards",
+      "label": "30-Day Stress · 7 Simultaneous Shocks"
+    },
+    {
+      "t": 124.42,
+      "kind": "card",
+      "label": "Cash Stops"
+    },
+    {
+      "t": 145.68,
+      "kind": "card",
+      "label": "3-Notch Cut"
+    },
+    {
+      "t": 154.6,
+      "kind": "card",
+      "label": "Credit Lines"
+    },
+    {
+      "t": 162.56,
+      "kind": "cards",
+      "label": "July 2024 Exam · Multi-Statement Shock"
+    },
+    {
+      "t": 162.86,
+      "kind": "card",
+      "label": "All 7 Shocks"
+    },
+    {
+      "t": 167.84,
+      "kind": "card",
+      "label": "All at Once"
+    },
+    {
+      "t": 171.1,
+      "kind": "question",
+      "label": "Stress Scenario · Exam Check"
+    },
+    {
+      "t": 176.34,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 180.94,
+      "kind": "reveal",
+      "label": "Up to 3 notches"
+    },
+    {
+      "t": 182.14,
+      "kind": "list",
+      "label": "Numerator · What Qualifies as HQLA?"
+    },
+    {
+      "t": 182.44,
+      "kind": "item",
+      "label": "Not every bond qualifies"
+    },
+    {
+      "t": 191.94,
+      "kind": "item",
+      "label": "Unencumbered — no lien or repo"
+    },
+    {
+      "t": 201.96,
+      "kind": "item",
+      "label": "Low risk, easy valuation, low volatility"
+    },
+    {
+      "t": 207.5,
+      "kind": "item",
+      "label": "Active market & RBI-eligible"
+    },
+    {
+      "t": 212.4,
+      "kind": "question",
+      "label": "Quick Mental Test · Minimum HQLA"
+    },
+    {
+      "t": 222.89,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 227.42,
+      "kind": "reveal",
+      "label": "₹550 crore (550 ÷ 550 = 100%)"
+    },
+    {
+      "t": 234.9,
+      "kind": "calcSum",
+      "label": "Target LCR & Shortfall Math"
+    },
+    {
+      "t": 248.8,
+      "kind": "step",
+      "label": "₹600 cr × 1.15 = ₹690 cr HQLA"
+    },
+    {
+      "t": 262.52,
+      "kind": "step",
+      "label": "Shortfall = Net Outflows − HQLA"
+    },
+    {
+      "t": 276.4,
+      "kind": "step",
+      "label": "₹570 ÷ ₹600 = 95% (₹30 cr / 5 pp short)"
+    },
+    {
+      "t": 288.6,
+      "kind": "question",
+      "label": "Check Your Instinct · Repo-Pledged Bond"
+    },
+    {
+      "t": 295.2,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 299.7,
+      "kind": "reveal",
+      "label": "No — encumbered"
+    },
+    {
+      "t": 306.52,
+      "kind": "question",
+      "label": "Inflow-Cap Test · 75% Ceiling"
+    },
+    {
+      "t": 317.98,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 326.52,
+      "kind": "reveal",
+      "label": "₹250 crore"
+    },
+    {
+      "t": 349.0,
+      "kind": "question",
+      "label": "HQLA Qualifying Features"
+    },
+    {
+      "t": 358.5,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 364.02,
+      "kind": "reveal",
+      "label": "Unencumbered · Low risk · Active liquid market"
+    },
+    {
+      "t": 372.3,
+      "kind": "cards",
+      "label": "Three HQLA Jars · Level 1 Purity"
+    },
+    {
+      "t": 372.6,
+      "kind": "card",
+      "label": "Level 1"
+    },
+    {
+      "t": 375.0,
+      "kind": "card",
+      "label": "Level 2A"
+    },
+    {
+      "t": 376.5,
+      "kind": "card",
+      "label": "Level 2B"
+    },
+    {
+      "t": 384.5,
+      "kind": "list",
+      "label": "Level 1 HQLA · Four Pure Assets"
+    },
+    {
+      "t": 384.8,
+      "kind": "item",
+      "label": "Cash in hand + Excess CRR above statutory min"
+    },
+    {
+      "t": 389.0,
+      "kind": "item",
+      "label": "RBI SDF overnight + Excess SLR"
+    },
+    {
+      "t": 394.84,
+      "kind": "trap",
+      "label": "Level 1 · CRR Trap"
+    },
+    {
+      "t": 405.74,
+      "kind": "cards",
+      "label": "Level 1 · 18% NDTL SLR Carve-Out"
+    },
+    {
+      "t": 406.04,
+      "kind": "card",
+      "label": "NDTL"
+    },
+    {
+      "t": 418.5,
+      "kind": "card",
+      "label": "2% MSF"
+    },
+    {
+      "t": 429.02,
+      "kind": "card",
+      "label": "16% FALLCR"
+    },
+    {
+      "t": 442.1,
+      "kind": "trap",
+      "label": "FALLCR Identity & Exam Traps"
+    },
+    {
+      "t": 472.5,
+      "kind": "cards",
+      "label": "FALLCR · Watch Exam Distractors"
+    },
+    {
+      "t": 472.8,
+      "kind": "card",
+      "label": "Inside SLR"
+    },
+    {
+      "t": 477.5,
+      "kind": "card",
+      "label": "16% vs 2%"
+    },
+    {
+      "t": 483.3,
+      "kind": "cards",
+      "label": "1 Apr 2026 · Level 1 G-Sec Haircuts"
+    },
+    {
+      "t": 483.6,
+      "kind": "card",
+      "label": "L1 G-Secs"
+    },
+    {
+      "t": 492.0,
+      "kind": "card",
+      "label": "Safety Cut"
+    },
+    {
+      "t": 500.5,
+      "kind": "list",
+      "label": "Haircuts · Level 2A & Level 2B"
+    },
+    {
+      "t": 500.7,
+      "kind": "item",
+      "label": "Level 2A (AA−+ corp, 20% RW): 15% cut"
+    },
+    {
+      "t": 512.0,
+      "kind": "item",
+      "label": "Level 2B (A+ to BBB−, equity): 50% cut"
+    },
+    {
+      "t": 523.2,
+      "kind": "item",
+      "label": "Exam regulars: Dec 2023 & June 2026"
+    },
+    {
+      "t": 532.74,
+      "kind": "cards",
+      "label": "Haircut Quick-Reference"
+    },
+    {
+      "t": 533.04,
+      "kind": "card",
+      "label": "0%"
+    },
+    {
+      "t": 539.5,
+      "kind": "card",
+      "label": "15%"
+    },
+    {
+      "t": 543.0,
+      "kind": "card",
+      "label": "50%"
+    },
+    {
+      "t": 554.0,
+      "kind": "cards",
+      "label": "1 Apr 2026 · Level 1 G-Sec Update"
+    },
+    {
+      "t": 554.3,
+      "kind": "card",
+      "label": "LAF / MSF Cut"
+    },
+    {
+      "t": 563.42,
+      "kind": "trap",
+      "label": "Two Level 2 Portfolio Caps"
+    },
+    {
+      "t": 588.12,
+      "kind": "calcSum",
+      "label": "Worked Cap Sum · 40% Total L2 Cap"
+    },
+    {
+      "t": 602.06,
+      "kind": "step",
+      "label": "Max L2 = (40/60) × L1 = (2/3) × L1"
+    },
+    {
+      "t": 623.3,
+      "kind": "step",
+      "label": "Actual L2 = ₹350 + ₹100 = ₹450 cr"
+    },
+    {
+      "t": 628.9,
+      "kind": "step",
+      "label": "Drop ₹50 cr -> HQLA = ₹1,000 crore"
+    },
+    {
+      "t": 636.06,
+      "kind": "question",
+      "label": "Your Turn · 15% Level 2B Cap"
+    },
+    {
+      "t": 664.9,
+      "kind": "hold",
+      "label": "hold 12.0s"
+    },
+    {
+      "t": 677.2,
+      "kind": "reveal",
+      "label": "Max L2B = 1,700 × 15 ÷ 85 = ₹300 cr (drop ₹100 cr)"
+    },
+    {
+      "t": 710.68,
+      "kind": "question",
+      "label": "Quick Check 1 · SLR Carve-Out"
+    },
+    {
+      "t": 720.39,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 724.69,
+      "kind": "reveal",
+      "label": "18% of NDTL (2% MSF + 16% FALLCR)"
+    },
+    {
+      "t": 731.0,
+      "kind": "question",
+      "label": "Quick Check 2 · FALLCR Identity"
+    },
+    {
+      "t": 738.37,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 742.92,
+      "kind": "reveal",
+      "label": "No — 16% SLR carve-out inside Level 1 HQLA"
+    },
+    {
+      "t": 749.76,
+      "kind": "question",
+      "label": "Quick Check 3 · CRR Rule"
+    },
+    {
+      "t": 760.29,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 768.88,
+      "kind": "reveal",
+      "label": "Only ₹200 crore (excess CRR)"
+    },
+    {
+      "t": 788.54,
+      "kind": "question",
+      "label": "Denominator Warm-Up · Level 2A Haircut"
+    },
+    {
+      "t": 798.83,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 803.76,
+      "kind": "reveal",
+      "label": "15%"
+    },
+    {
+      "t": 813.28,
+      "kind": "cards",
+      "label": "1 Apr 2026 · IMB Digital Retail Buffer (+2.5%)"
+    },
+    {
+      "t": 813.58,
+      "kind": "card",
+      "label": "+2.5%"
+    },
+    {
+      "t": 834.48,
+      "kind": "card",
+      "label": "7.5%"
+    },
+    {
+      "t": 844.5,
+      "kind": "card",
+      "label": "12.5%"
+    },
+    {
+      "t": 858.4,
+      "kind": "cards",
+      "label": "1 Apr 2026 · Non-Financial Wholesale Cut"
+    },
+    {
+      "t": 858.7,
+      "kind": "card",
+      "label": "40%"
+    },
+    {
+      "t": 868.5,
+      "kind": "card",
+      "label": "Trusts & LLPs"
+    },
+    {
+      "t": 878.3,
+      "kind": "cards",
+      "label": "30-Day Inflows · 75% Cap Rule"
+    },
+    {
+      "t": 878.5,
+      "kind": "card",
+      "label": "75% Max"
+    },
+    {
+      "t": 887.0,
+      "kind": "card",
+      "label": "≥ 25%"
+    },
+    {
+      "t": 895.94,
+      "kind": "calcSum",
+      "label": "Worked Sum · 1 Apr 2026 Net Outflows"
+    },
+    {
+      "t": 912.9,
+      "kind": "step",
+      "label": "₹1,000 × 7.5% = ₹75 crore"
+    },
+    {
+      "t": 920.0,
+      "kind": "step",
+      "label": "+ ₹800 × 12.5% = ₹100 -> Gross ₹175 cr"
+    },
+    {
+      "t": 927.32,
+      "kind": "step",
+      "label": "75% cap = ₹131.25 cr (> ₹120 cr)"
+    },
+    {
+      "t": 936.9,
+      "kind": "step",
+      "label": "Net Outflows = ₹175 − ₹120 = ₹55 cr"
+    },
+    {
+      "t": 946.04,
+      "kind": "cards",
+      "label": "Branch Reality · Why +2.5%?"
+    },
+    {
+      "t": 946.34,
+      "kind": "card",
+      "label": "Seconds"
+    },
+    {
+      "t": 950.5,
+      "kind": "card",
+      "label": "+2.5% Buffer"
+    },
+    {
+      "t": 956.86,
+      "kind": "question",
+      "label": "Quick Check · IMB Less Stable Rate"
+    },
+    {
+      "t": 964.9,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 969.42,
+      "kind": "reveal",
+      "label": "12.5%"
+    },
+    {
+      "t": 970.68,
+      "kind": "question",
+      "label": "Quick Check · Non-SBC Corporate Trust"
+    },
+    {
+      "t": 980.7,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 986.0,
+      "kind": "reveal",
+      "label": "40% (₹40 crore) — down from 100%"
+    },
+    {
+      "t": 990.78,
+      "kind": "cards",
+      "label": "Operational Deposits & Denominator Recap"
+    },
+    {
+      "t": 991.08,
+      "kind": "card",
+      "label": "25% / 5%"
+    },
+    {
+      "t": 1004.48,
+      "kind": "card",
+      "label": "7.5 · 12.5 · 40"
+    },
+    {
+      "t": 1020.44,
+      "kind": "question",
+      "label": "Stress Breach · Dipping Below 100%"
+    },
+    {
+      "t": 1033.78,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1038.32,
+      "kind": "reveal",
+      "label": "Yes"
+    },
+    {
+      "t": 1051.5,
+      "kind": "cards",
+      "label": "Stress Breach · Reporting & Disclosure"
+    },
+    {
+      "t": 1051.8,
+      "kind": "card",
+      "label": "RBI DoS"
+    },
+    {
+      "t": 1056.0,
+      "kind": "card",
+      "label": "Disclose LCR"
+    },
+    {
+      "t": 1060.68,
+      "kind": "list",
+      "label": "Three Classic Exam Traps"
+    },
+    {
+      "t": 1060.98,
+      "kind": "item",
+      "label": "Only excess CRR counts — never mandatory CRR"
+    },
+    {
+      "t": 1072.0,
+      "kind": "item",
+      "label": "FALLCR = SLR carve-out, not standalone loan"
+    },
+    {
+      "t": 1080.12,
+      "kind": "item",
+      "label": "Use 1 Apr 2026 rates: 7.5%, 12.5%, 40%"
+    },
+    {
+      "t": 1091.26,
+      "kind": "cards",
+      "label": "Drawing FALLCR · Pricing & Conditions"
+    },
+    {
+      "t": 1091.56,
+      "kind": "card",
+      "label": "Repo + 200 bps"
+    },
+    {
+      "t": 1102.22,
+      "kind": "card",
+      "label": "Last Resort"
+    },
+    {
+      "t": 1111.7,
+      "kind": "card",
+      "label": "MSF Haircuts"
+    },
+    {
+      "t": 1120.32,
+      "kind": "list",
+      "label": "Key Thresholds & Scope"
+    },
+    {
+      "t": 1120.62,
+      "kind": "item",
+      "label": "SBC ≤ ₹7.5 cr; larger -> 40%"
+    },
+    {
+      "t": 1132.34,
+      "kind": "item",
+      "label": "Pledged non-callable FD -> callable"
+    },
+    {
+      "t": 1142.66,
+      "kind": "item",
+      "label": "AA−+ -> L2A · A+ to BBB− -> L2B"
+    },
+    {
+      "t": 1156.34,
+      "kind": "item",
+      "label": "Excl. PB/RRB/LAB: ≥100% daily"
+    },
+    {
+      "t": 1168.84,
+      "kind": "trap",
+      "label": "Significant Foreign-Currency LCR"
+    },
+    {
+      "t": 1199.16,
+      "kind": "list",
+      "label": "Operational Control & Excluded Inflows"
+    },
+    {
+      "t": 1199.46,
+      "kind": "item",
+      "label": "Dedicated liquidity control — zero transfer barriers"
+    },
+    {
+      "t": 1208.0,
+      "kind": "item",
+      "label": "Periodically monetise sample (repo or sale)"
+    },
+    {
+      "t": 1216.76,
+      "kind": "item",
+      "label": "Never count contingent lines or RBI facilities"
+    },
+    {
+      "t": 1224.6,
+      "kind": "question",
+      "label": "Quick Check 1 · Foreign Currency Trigger"
+    },
+    {
+      "t": 1236.39,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1241.04,
+      "kind": "reveal",
+      "label": "5% of total liabilities"
+    },
+    {
+      "t": 1243.64,
+      "kind": "question",
+      "label": "Quick Check 2 · Stress Breach Reporting"
+    },
+    {
+      "t": 1250.89,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1255.44,
+      "kind": "reveal",
+      "label": "RBI Department of Supervision + restoration plan"
+    },
+    {
+      "t": 1259.18,
+      "kind": "question",
+      "label": "Quick Check 3 · Pledged Non-Callable FD"
+    },
+    {
+      "t": 1268.9,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1273.42,
+      "kind": "reveal",
+      "label": "Treated as callable for LCR"
+    },
+    {
+      "t": 1293.68,
+      "kind": "question",
+      "label": "Full Balance-Sheet Case · South Bank"
+    },
+    {
+      "t": 1302.13,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1310.78,
+      "kind": "reveal",
+      "label": "Step 1 · Level 1: Cash ₹1,000 + Ex-CRR ₹600 + Ex-SLR ₹2,400"
+    },
+    {
+      "t": 1318.5,
+      "kind": "calcSum",
+      "label": "South Bank · Step 1 · Level 1 HQLA"
+    },
+    {
+      "t": 1323.5,
+      "kind": "step",
+      "label": "Drop Mandatory CRR ₹2,500 cr"
+    },
+    {
+      "t": 1328.2,
+      "kind": "step",
+      "label": "Level 1 HQLA = ₹4,000 crore"
+    },
+    {
+      "t": 1336.88,
+      "kind": "question",
+      "label": "South Bank · Step 1B · Add Level 2 HQLA"
+    },
+    {
+      "t": 1355.2,
+      "kind": "hold",
+      "label": "hold 14.0s"
+    },
+    {
+      "t": 1369.5,
+      "kind": "reveal",
+      "label": "Total Eligible HQLA = ₹6,000 crore"
+    },
+    {
+      "t": 1402.76,
+      "kind": "question",
+      "label": "South Bank · Step 2A · Retail Outflows"
+    },
+    {
+      "t": 1420.04,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1428.32,
+      "kind": "question",
+      "label": "South Bank · Step 2B · Total Gross Outflows"
+    },
+    {
+      "t": 1428.62,
+      "kind": "reveal",
+      "label": "Next: add wholesale outflows"
+    },
+    {
+      "t": 1442.92,
+      "kind": "hold",
+      "label": "hold 18.0s"
+    },
+    {
+      "t": 1461.52,
+      "kind": "reveal",
+      "label": "₹25,000 crore gross outflows"
+    },
+    {
+      "t": 1470.5,
+      "kind": "calcSum",
+      "label": "South Bank · Gross Outflows Total"
+    },
+    {
+      "t": 1470.7,
+      "kind": "step",
+      "label": "₹3,000 + ₹5,000 + ₹4,000 = ₹12,000 cr"
+    },
+    {
+      "t": 1476.5,
+      "kind": "step",
+      "label": "+ ₹13,000 cr wholesale = ₹25,000 cr"
+    },
+    {
+      "t": 1482.4,
+      "kind": "calcSum",
+      "label": "South Bank · Step 2C · 75% Inflow Cap"
+    },
+    {
+      "t": 1492.0,
+      "kind": "step",
+      "label": "75% cap = 25,000 × 0.75 = ₹18,750 cr"
+    },
+    {
+      "t": 1502.5,
+      "kind": "step",
+      "label": "₹19,500 cr > cap -> cap at ₹18,750 cr"
+    },
+    {
+      "t": 1508.4,
+      "kind": "step",
+      "label": "Net Outflows = 25,000 − 18,750 = ₹6,250 cr"
+    },
+    {
+      "t": 1517.16,
+      "kind": "question",
+      "label": "South Bank · Step 3 · LCR & Shortfall"
+    },
+    {
+      "t": 1531.06,
+      "kind": "hold",
+      "label": "hold 12.0s"
+    },
+    {
+      "t": 1543.36,
+      "kind": "reveal",
+      "label": "LCR = 6,000 ÷ 6,250 × 100 = 96%"
+    },
+    {
+      "t": 1562.1,
+      "kind": "question",
+      "label": "Past-Exam Round · Q1 (No Options)"
+    },
+    {
+      "t": 1580.8,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1591.4,
+      "kind": "reveal",
+      "label": "120% (900 ÷ 750 × 100) — Passes 100% floor"
+    },
+    {
+      "t": 1601.66,
+      "kind": "question",
+      "label": "Past-Exam Round · Q2 (Statements)"
+    },
+    {
+      "t": 1620.53,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1631.14,
+      "kind": "reveal",
+      "label": "1 and 2 only"
+    },
+    {
+      "t": 1637.6,
+      "kind": "question",
+      "label": "Past-Exam Round · Q3 (False Statement)"
+    },
+    {
+      "t": 1663.08,
+      "kind": "hold",
+      "label": "hold 14.0s"
+    },
+    {
+      "t": 1677.38,
+      "kind": "reveal",
+      "label": "C (Repo + 200 bps)"
+    },
+    {
+      "t": 1686.62,
+      "kind": "question",
+      "label": "Past-Exam Round · Q4 (No Options)"
+    },
+    {
+      "t": 1695.91,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1701.5,
+      "kind": "reveal",
+      "label": "₹7.5 crore"
+    },
+    {
+      "t": 1703.44,
+      "kind": "question",
+      "label": "Past-Exam Round · Q5 (Small Case)"
+    },
+    {
+      "t": 1725.86,
+      "kind": "hold",
+      "label": "hold 18.0s"
+    },
+    {
+      "t": 1744.38,
+      "kind": "reveal",
+      "label": "110.5% LCR"
+    },
+    {
+      "t": 1773.88,
+      "kind": "cards",
+      "label": "Past-Exam Round · Q6 (Apr 2026 Run-Offs)"
+    },
+    {
+      "t": 1774.1,
+      "kind": "card",
+      "label": "₹500 cr"
+    },
+    {
+      "t": 1778.0,
+      "kind": "card",
+      "label": "₹300 cr"
+    },
+    {
+      "t": 1782.0,
+      "kind": "question",
+      "label": "Past-Exam Round · Q6 (Apr 2026 Run-Offs)"
+    },
+    {
+      "t": 1790.59,
+      "kind": "hold",
+      "label": "hold 16.0s"
+    },
+    {
+      "t": 1807.02,
+      "kind": "reveal",
+      "label": "₹182.5 crore"
+    },
+    {
+      "t": 1815.5,
+      "kind": "calcSum",
+      "label": "Q6 · Step-by-Step Total"
+    },
+    {
+      "t": 1815.7,
+      "kind": "step",
+      "label": "₹500 × 12.5% = ₹62.5 crore"
+    },
+    {
+      "t": 1819.5,
+      "kind": "step",
+      "label": "+ ₹300 × 40% (₹120 cr) = ₹182.5 cr"
+    },
+    {
+      "t": 1824.9,
+      "kind": "question",
+      "label": "Past-Exam Round · Q7 (FX LCR)"
+    },
+    {
+      "t": 1838.53,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1849.2,
+      "kind": "reveal",
+      "label": "Yes — 5.5% ≥ 5% threshold"
+    },
+    {
+      "t": 1859.94,
+      "kind": "question",
+      "label": "Memory Recall · Formula & Cap"
+    },
+    {
+      "t": 1867.24,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1875.76,
+      "kind": "reveal",
+      "label": "30 days · 100% floor · Unencumbered HQLA · 75% cap"
+    },
+    {
+      "t": 1885.3,
+      "kind": "question",
+      "label": "Memory Recall · Tiers & Apr 2026 Run-Offs"
+    },
+    {
+      "t": 1887.04,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1892.52,
+      "kind": "reveal",
+      "label": "Ex-CRR + 18% SLR · Cuts 0/15/50 · Caps 40%/15%"
+    },
+    {
+      "t": 1913.3,
+      "kind": "question",
+      "label": "Memory Recall · Breach & FX Rules"
+    },
+    {
+      "t": 1914.68,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1919.34,
+      "kind": "reveal",
+      "label": "Spend HQLA in stress -> report RBI DoS + restoration plan"
+    },
+    {
+      "t": 1934.32,
+      "kind": "cards",
+      "label": "Next Class · Finishing Module B Liquidity"
+    },
+    {
+      "t": 1934.62,
+      "kind": "card",
+      "label": "NSFR (1-Yr)"
+    },
+    {
+      "t": 1940.0,
+      "kind": "card",
+      "label": "Write 1 Table"
+    },
+    {
+      "t": 1944.38,
+      "kind": "safeEnd",
+      "label": "Before Next Class"
+    },
+    {
+      "t": 1960.4,
+      "kind": "safeEnd",
+      "label": "safeEnd"
+    }
+  ]
+}

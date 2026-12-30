@@ -292,3 +292,10 @@ output and the viewer log. The owner approves; only then render the 1080p master
 - No copying of any coaching provider's slides, art or wording.
 - Fonts and any pictures used must be licensed for commercial use (Caveat and DM Sans: SIL OFL).
 - No media in git; secrets never in files or logs.
+
+## Every word on the board is a whole thought (30 Dec 2026)
+D02 and D04 reached the final gate with cards cut out of the middle of a sentence to make a "beat": "First how old can stock?", "Which date SMA?", "What is the total", "The basics you". A student reads nonsense. So:
+- `question2`, `text2`, `sub2` and the like are written, never clipped from the transcript: a full short question ("How old can a stock statement be?"), a finished step ("8% of the loan, under 10%: Loss"), or a clear label. If you have nothing true to add, leave the card as it is.
+- An option never carries its reason before the answer is given ("No", not "No (< ₹5 cr)").
+- The centre of the closing map is this class's own name (`sc.center`), never one left over from another class, and each branch shows its small note.
+Before READY run `node tools/stage/pauses.js <ID> out.txt` and read every BOARD line as a student who hears nothing.

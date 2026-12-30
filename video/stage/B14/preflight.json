@@ -1,0 +1,26 @@
+{
+  "bundle": "video/stage/B14",
+  "lesson_id": "B14",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 683,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1965,
+        "beats_checked": 220,
+        "sentences_checked": 207
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
