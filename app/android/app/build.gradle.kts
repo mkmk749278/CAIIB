@@ -28,7 +28,7 @@ android {
         versionName = "0.1.$number"
         keys("in.officeros.app")
         manifestPlaceholders["plain"] = "${System.getenv("OOS_GATE")?.startsWith("http:") == true}"  // only the emulator check, against its own machine
-        buildConfigField("String", "GATE", "\"${System.getenv("OOS_GATE") ?: "https://v.officeros.in"}\"")
+        buildConfigField("String", "GATE", "\"${System.getenv("OOS_GATE") ?: "https://officeros-gate.officeros.workers.dev"}\"")
         buildConfigField("String", "CONTENT", "\"${System.getenv("OOS_CONTENT") ?: "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/app/android/app/src/main/assets/content.json"}\"")
     }
     signingConfigs {
