@@ -57,7 +57,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             val s = store; val prefs by remember(s) { derivedStateOf { s?.s?.prefs ?: Prefs() } }; val night = isSystemInDarkTheme(); val dark = SHADES[prefs.theme]?.dark ?: night
             LaunchedEffect(dark) { bars(dark) }
-            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a) }
+            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a, remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }) }
         }
     }
     override fun onStart() { super.onStart(); me?.sync(); beat = lifecycleScope.launch { while (true) { delay(120_000); me?.sync() } } }
@@ -78,6 +78,7 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data class Result(val p: String) : Screen
     @Serializable data object You : Screen
     @Serializable data object SignIn : Screen
+    @Serializable data object Welcome : Screen
     @Serializable data class Cards(val of: String = "") : Screen
 }
 
@@ -101,7 +102,7 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
             popTransitionSpec = { (slideInHorizontally(move) { -it / 12 } + fadeIn(fade)) togetherWith (slideOutHorizontally(move) { it / 4 } + fadeOut(fade)) },
             predictivePopTransitionSpec = { (scaleIn(tween(300), .96f) + fadeIn(tween(300))) togetherWith (slideOutHorizontally(tween(300)) { it / 3 } + scaleOut(tween(300), .9f) + fadeOut(tween(300))) },
             entryProvider = entryProvider {
-                entry<Screen.Today> { TodayScreen(store, nav, lists[0]) }
+                entry<Screen.Today> { TodayScreen(store, me, nav, lists[0]) }
                 entry<Screen.Classes> { ClassesScreen(store, nav, lists[1]) }
                 entry<Screen.Tests> { TestsScreen(store, nav, lists[2]) }
                 entry<Screen.Revise> { ReviseScreen(store, nav, lists[3]) }
@@ -109,7 +110,8 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
                 entry<Screen.You> { YouScreen(store, me, nav) }
-                entry<Screen.SignIn> { SignInScreen(me, nav) }
+                entry<Screen.SignIn> { SignInScreen(store, me, nav) }
+                entry<Screen.Welcome> { WelcomeScreen(store, me, nav) }
                 entry<Screen.Cards> { CardsScreen(store, nav, it.of) }
             })
         AnimatedVisibility(tabbed, Modifier.align(Alignment.BottomCenter), slideInVertically(move) { it }, slideOutVertically(move) { it }) { TabBar(top, nav) }

@@ -24,14 +24,13 @@ import java.time.*
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 import kotlin.math.abs
-import kotlin.math.ceil
 
 private val India = DateTimeFormatter.ofPattern("d MMM, h:mm a", Locale.ENGLISH).withZone(ZoneId.of("Asia/Kolkata"))
 private fun opens(k: Clazz) = India.format(Instant.ofEpochMilli(k.opens))
 private val R8 = androidx.compose.foundation.shape.RoundedCornerShape(8.dp)
 val Side = Modifier.padding(horizontal = 18.dp)
 
-@Composable fun TodayScreen(st: Store, nav: Nav, list: LazyListState) {
+@Composable fun TodayScreen(st: Store, me: Account, nav: Nav, list: LazyListState) {
     val s = st.s; val going = remember(s, st.c) { st.going() }; val k = going ?: st.next()
     val total = st.c.classes.size; val done = remember(s, st.c) { st.c.classes.count { st.seen(it.id).done } }; val due = remember(s, st.c) { st.due().size }; val wait = st.waiting()
     var pick by rememberSaveable { mutableStateOf(false) }
@@ -53,6 +52,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 }
             }
         }
+        if (me.ready && me.phone == null && st.askToKeep()) item { KeepCard(st, nav) }
         item {
             Column(Side.padding(top = 14.dp)) {
                 RowLine(if (due > 0) "${plural(due, "card")} to revise" else "Revision cards", if (due > 0) "About ${mins(maxOf(60, minOf(due, Store.SESSION) * 20))}" else if (st.pool().isNotEmpty()) "Nothing due today" else "They start when you finish a class") { nav.tab(Screen.Revise) }
@@ -60,7 +60,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 else RowLine("Mock test", "Full paper, one module, or quick ten") { nav.tab(Screen.Tests) }
                 val left = s.exam?.let { (it - today()).toInt() }
                 RowLine(if (left == null || left < 0) "Set your exam date" else if (left == 0) "Your exam is today" else "${plural(left, "day")} to your exam",
-                    if (left == null || left < 0) "See how many classes a week you need" else if (left == 0) "Answer every question. There is no negative marking." else if (total == done) "Every class finished. Revise and take tests." else "${plural(total - done, "class")} left, about ${ceil((total - done) / maxOf(1f, left / 7f)).toInt()} a week") { pick = true }
+                    if (left == null || left < 0) "See how many classes a week you need" else if (left == 0) "Answer every question. There is no negative marking." else if (total == done) "Every class finished. Revise and take tests." else "${plural(total - done, "class")} left, about ${pace(total - done, left)} a week") { pick = true }
             }
         }
         item {

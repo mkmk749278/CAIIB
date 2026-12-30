@@ -28,8 +28,8 @@ import kotlin.math.abs
     val module: String = "A", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null,
     val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
 
-/** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight. */
-@Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "")
+/** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight; no, noTill: how often "Not now" was said to signing in, and the day we may ask again. */
+@Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "", val no: Int = 0, val noTill: Long = 0)
 
 /** A card to revise: one written for a class, or a test question answered wrong. */
 @Immutable data class Card(val id: String, val c: String, val q: String, val a: String, val x: Question? = null)
