@@ -58,6 +58,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
             Column(Side.padding(top = 14.dp)) {
                 RowLine(if (due > 0) "${plural(due, "card")} to revise" else "Revision cards", if (due > 0) "About ${mins(maxOf(60, minOf(due, Store.SESSION) * 20))}" else if (st.pool().isNotEmpty()) "Nothing due today" else "They start when you finish a class") { nav.tab(Screen.Revise) }
                 if (wait != null) { val r = st.run(wait)!!; RowLine("Your test is waiting", "${title(wait)} · ${r.answered} of ${r.ids.size} answered · ${mmss(r.left)} left") { nav.go(Screen.Test(wait)) } }
+                else if (s.seen.isEmpty() && s.runs.isEmpty() && s.lasts.isEmpty()) RowLine("Studied this before?", "Ten quick questions show where you stand") { st.start("ten"); nav.go(Screen.Test("ten")) }
                 else RowLine("Mock test", "Full paper, one module, or quick ten") { nav.tab(Screen.Tests) }
                 val left = s.exam?.let { (it - today()).toInt() }
                 RowLine(if (left == null || left < 0) "Set your exam date" else if (left == 0) "Your exam is today" else "${plural(left, "day")} to your exam",

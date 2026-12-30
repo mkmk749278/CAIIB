@@ -35,7 +35,7 @@ print(adb('install', '-r', '-g', APK)); W, H = [int(v) for v in re.findall(r'(\d
 sh('settings put global hidden_api_policy 1'); t = []
 for _ in range(7): sh(f'am force-stop {P}'); time.sleep(1.5); t.append(int((re.search(r'TotalTime: (\d+)', sh(f'am start -W -n {P}/com.officeros.MainActivity')) or [0, 0])[1])); time.sleep(1.5)
 R['cold start ms'] = t; alive('start'); shot('00_welcome')
-tap('Start learning'); shot('00_exam'); tap('I do not know yet'); shot('00_begin'); tap('From the first class', 2); alive('welcome'); shot('01_today')
+tap('Start learning', 2); alive('welcome'); shot('01_today')
 tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(7, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
 tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video'); R['player'] = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l][:12]
 sh('input keyevent BACK'); time.sleep(1.5); adb('logcat', '-c')

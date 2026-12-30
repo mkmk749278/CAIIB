@@ -85,11 +85,10 @@ class ScreensTest {
         door.cloud = JSON.encodeToString(Saved.serializer(), Saved(seen = mapOf("B01" to Seen(9, true, 1)), t = 1)); door.stamp++; st.done("A02", true); me.tick(300_000); ui.waitForIdle(); Assert.assertTrue("Another phone's work is joined, not written over", "B01" in door.cloud!! && "A02" in door.cloud!! && st.seen("B01").done)
         val back = Store(CONTENT, Saved()); val two = Account(back, door); ui.runOnIdle { two.sync(true) }; Assert.assertTrue("2000" in door.cloud!!)
     }
-    /** A new student: three taps to the first class, and no word about signing in until there is something to keep. */
+    /** A new student who skips: one tap to Today, and no more about signing in until there is something to keep. */
     @Test fun newStudent() {
-        val st = Store(CONTENT, Saved()); val me = Account(st, Fake()); ui.setContent { Look(st.s.prefs) { OfficerOS(st, me, listOf(Screen.Welcome)) } }
-        shot("80_welcome"); tap("Start learning"); shot("81_exam"); tap("I do not know yet"); shot("82_begin"); Assert.assertEquals("Not begun until the last tap", 0L, st.s.t)
-        ui.onNodeWithContentDescription("Back").performClick(); tap("I do not know yet"); tap("From the first class"); shot("83_today"); Assert.assertTrue(st.s.t > 0); ui.onNodeWithText("Keep your progress safe").assertDoesNotExist()
+        val st = Store(CONTENT, Saved()); val me = Account(st, Fake(asksGoogle = true)); ui.setContent { Look(st.s.prefs) { OfficerOS(st, me, listOf(Screen.Welcome)) } }
+        shot("80_welcome"); Assert.assertEquals("Not begun until a tap", 0L, st.s.t); tap("Skip for now"); shot("83_today"); ui.onNodeWithText("Start with this class").assertExists(); Assert.assertTrue(st.s.t > 0); ui.onNodeWithText("Keep your progress safe").assertDoesNotExist()
         st.done("A00", true); shot("84_keep"); tap("Not now"); ui.onNodeWithText("Keep your progress safe").assertDoesNotExist()
         Assert.assertFalse(st.askToKeep(today() + 13)); Assert.assertTrue(st.askToKeep(today() + 14)); st.notNow(); st.notNow(); Assert.assertFalse(st.askToKeep(today() + 999))
     }
@@ -98,12 +97,20 @@ class ScreensTest {
         val st = Store(CONTENT, Saved()); st.start("ten"); val q = st.questions(st.run("ten")!!); q.forEachIndexed { i, x -> st.answer("ten", i) { it.copy(v = if (i < 6) (if (x.typed) x.show else "${x.a}") else if (x.typed) "1" else "${(x.a + 1) % 4}", sure = true) } }; st.finish("ten")
         ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Today, Screen.Tests, Screen.Result("ten"))) } }; shot("93_watch_next"); ui.onNode(hasText("Watch next:", substring = true) and hasClickAction()).performClick(); shot("94_that_class")
     }
-    @Test fun newStudentWithTen() { val st = Store(CONTENT, Saved(exam = today() + 150)); ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Welcome)) } }; tap("Start learning"); tap("Choose the date"); shot("85_date"); tap("Save the date"); shot("86_pace"); tap("With ten quick questions"); shot("87_ten"); Assert.assertNotNull(st.run("ten")) }
+    @Test fun newStudentWithTen() { val st = Store(CONTENT, Saved(exam = today() + 150)); ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Welcome)) } }; tap("Start learning"); shot("86_pace"); tap("Studied this before?"); shot("87_ten"); Assert.assertNotNull(st.run("ten")) }
     @Test fun oldStudentNewPhone() {
         val far = Saved(seen = mapOf("A01" to Seen(235, false, 5)), prefs = Prefs(theme = "ocean"), t = 5); val st = Store(CONTENT, Saved()); val me = Account(st, Fake(JSON.encodeToString(Saved.serializer(), far))); ui.setContent { Look(st.s.prefs) { OfficerOS(st, me, listOf(Screen.Welcome)) } }
         tap("I already have an account"); ui.onNodeWithContentDescription("98765 43210").performTextInput("9876543210"); tap("Send the code"); ui.onNodeWithContentDescription("Six digits").performTextInput("123456"); shot("88_name"); ui.onNodeWithContentDescription("Your name").performTextInput("Asha"); tap("Done"); shot("89_carry_on")
         Assert.assertEquals(235, st.seen("A01").at); Assert.assertEquals("ocean", st.s.prefs.theme); Assert.assertEquals("Asha", st.s.prefs.name); ui.onNodeWithText("Carry on from here").assertExists()
     }
+    /** Google on the first page: a closed window says nothing, a failure says why, and a sign-in lands on Today with the old progress. */
+    @Test fun googleOnTheWelcome() {
+        val far = Saved(seen = mapOf("A01" to Seen(235, false, 5)), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far), true); val st = Store(CONTENT, Saved()); val me = Account(st, door); ui.setContent { Look { OfficerOS(st, me, listOf(Screen.Welcome)) } }
+        door.says = "No Google account was found on this phone."; tap("Continue with Google"); shot("81_welcome_failed"); ui.onNodeWithText(door.says).assertExists(); Assert.assertEquals(0L, st.s.t); door.says = ""
+        tap("Sign in with mobile number"); ui.onNodeWithText("Your mobile number").assertExists(); ui.onNodeWithContentDescription("Back").performClick()
+        tap("Continue with Google"); shot("82_welcome_in"); Assert.assertEquals("Asha", st.s.prefs.name); Assert.assertEquals(235, st.seen("A01").at); ui.onNodeWithText("Carry on from here").assertExists()
+    }
+    @Test @Config(qualifiers = "w393dp-h873dp-night-xxhdpi") fun welcomeAtNight() { val st = Store(CONTENT, Saved()); ui.setContent { Look { OfficerOS(st, Account(st, Fake(asksGoogle = true)), listOf(Screen.Welcome)) } }; shot("79_welcome_night"); tap("Skip for now"); shot("79b_today_night") }
     /** Google is the main way in, the phone code the second. */
     @Test fun googleFirst() {
         val far = Saved(seen = mapOf("A01" to Seen(235, false, 5)), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far), true); val st = Store(CONTENT, Saved(seen = mapOf("A05" to Seen(700, false, 9)), t = 9)); val me = Account(st, door)
@@ -120,7 +127,7 @@ class ScreensTest {
         ui.onNode(hasScrollToNodeAction()).performScrollToIndex(3); shot("97_add_google"); door.says = "That Google account already has its own OfficerOS account."; tap("Add Google sign-in"); ui.onNodeWithText(door.says).assertExists(); Assert.assertEquals("+919876543210", me.who)
         door.says = ""; tap("Add Google sign-in"); ui.onNodeWithText("Add Google sign-in").assertDoesNotExist(); Assert.assertEquals("asha@example.com", me.who); Assert.assertEquals("Ravi", st.s.prefs.name); Assert.assertEquals(500, st.seen("A00").at)
     }
-    @Test @Config(qualifiers = "w320dp-h568dp-night-xhdpi", fontScale = 1.3f) fun googleOnASmallPhoneAtNight() { val st = Store(CONTENT, Saved()); ui.setContent { Look { OfficerOS(st, Account(st, Fake(asksGoogle = true)), listOf(Screen.Today, Screen.SignIn)) } }; shot("98_small_google") }
-    @Test @Config(qualifiers = "w320dp-h568dp-xhdpi", fontScale = 1.3f) fun welcomeOnASmallPhone() { val st = Store(CONTENT, Saved()); ui.setContent { Look { OfficerOS(st, Account(st, Fake()), listOf(Screen.Welcome)) } }; shot("90_small_welcome"); tap("Start learning"); shot("91_small_exam") }
+    @Test @Config(qualifiers = "w320dp-h568dp-night-xhdpi", fontScale = 1.3f) fun googleOnASmallPhoneAtNight() { val st = Store(CONTENT, Saved()); ui.setContent { Look { OfficerOS(st, Account(st, Fake(asksGoogle = true)), listOf(Screen.Today, Screen.SignIn())) } }; shot("98_small_google") }
+    @Test @Config(qualifiers = "w320dp-h568dp-xhdpi", fontScale = 1.3f) fun welcomeOnASmallPhone() { val st = Store(CONTENT, Saved()); ui.setContent { Look { OfficerOS(st, Account(st, Fake(asksGoogle = true)), listOf(Screen.Welcome)) } }; shot("90_small_welcome") }
     @Test fun themes() { val st = open(Saved(seen = mapOf("A05" to Seen(700, false, 1)), prefs = Prefs(theme = "sand", name = "Asha"))); for (t in SHADES.keys) { st.edit { it.copy(prefs = it.prefs.copy(theme = t)) }; shot("70_$t") } }
 }
