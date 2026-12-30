@@ -1,0 +1,1013 @@
+{
+  "lesson": "BR",
+  "beats": [
+    {
+      "t": 0.5,
+      "note": "6:00 AM"
+    },
+    {
+      "t": 3.7,
+      "note": "Phone is ringing"
+    },
+    {
+      "t": 7.9,
+      "note": "By Tonight"
+    },
+    {
+      "t": 13.7,
+      "note": "Homework Check \u00b7 7 RBI Liquidity Returns"
+    },
+    {
+      "t": 21.0,
+      "note": "Which TWO are filed quarterly?"
+    },
+    {
+      "t": 22.25,
+      "note": "Only 2 go once in 3 months"
+    },
+    {
+      "t": 33.24,
+      "note": "Returns #3 & #7 \u00b7 21 days"
+    },
+    {
+      "t": 35.6,
+      "note": "#3 Unencumbered assets \u00b7 #7 NSFR"
+    },
+    {
+      "t": 41.8,
+      "note": "Quarterly deadline: 21 days"
+    },
+    {
+      "t": 43.64,
+      "note": "Liquidity Return Deadlines"
+    },
+    {
+      "t": 46.8,
+      "note": "2 Quarterly (#3 & #7)"
+    },
+    {
+      "t": 47.7,
+      "note": "Now pick up that ringing phone"
+    },
+    {
+      "t": 49.62,
+      "note": "6:00 AM \u00b7 Sudden Large Loan Default"
+    },
+    {
+      "t": 51.35,
+      "note": "Godavari Steels has not paid"
+    },
+    {
+      "t": 58.0,
+      "note": "What absorbs the blow: provisions or capital?"
+    },
+    {
+      "t": 69.24,
+      "note": "Capital absorbs unexpected loss"
+    },
+    {
+      "t": 70.75,
+      "note": "Expected bad loans are known every year"
+    },
+    {
+      "t": 74.1,
+      "note": "Expected vs Unexpected Loss"
+    },
+    {
+      "t": 79.3,
+      "note": "Unexpected Loss"
+    },
+    {
+      "t": 82.8,
+      "note": "Unexpected loss = hold capital"
+    },
+    {
+      "t": 84.98,
+      "note": "Oversight \u00b7 Inside & Outside"
+    },
+    {
+      "t": 86.8,
+      "note": "Chief Risk Officer"
+    },
+    {
+      "t": 88.75,
+      "note": "No sales target \u00b7 Trusted"
+    },
+    {
+      "t": 95.8,
+      "note": "RBI Supervision"
+    },
+    {
+      "t": 99.7,
+      "note": "Today: forward-looking"
+    },
+    {
+      "t": 102.7,
+      "note": "Risk-Based Supervision"
+    },
+    {
+      "t": 105.2,
+      "note": "Statistics \u00b7 Variance to Standard Deviation"
+    },
+    {
+      "t": 109.4,
+      "note": "Daily loss variance = 9 (\u20b9 cr\u00b2)"
+    },
+    {
+      "t": 114.05,
+      "note": "What is the standard deviation?"
+    },
+    {
+      "t": 122.74,
+      "note": "\u221a9 = \u20b93 crore"
+    },
+    {
+      "t": 123.95,
+      "note": "Variance is in squares \u2014 take square root"
+    },
+    {
+      "t": 130.48,
+      "note": "Bell Curve \u00b7 One-Tail Z Values"
+    },
+    {
+      "t": 133.7,
+      "note": "95% Confidence"
+    },
+    {
+      "t": 136.3,
+      "note": "99% Confidence"
+    },
+    {
+      "t": 138.9,
+      "note": "Both count only the bad tail"
+    },
+    {
+      "t": 141.62,
+      "note": "7:00 AM \u00b7 Origin of Basel Rules"
+    },
+    {
+      "t": 143.0,
+      "note": "Who invented all these rules?"
+    },
+    {
+      "t": 148.0,
+      "note": "1974 Crisis"
+    },
+    {
+      "t": 157.3,
+      "note": "Result"
+    },
+    {
+      "t": 159.64,
+      "note": "Basel Three Pillars"
+    },
+    {
+      "t": 161.6,
+      "note": "Pillar 1: Capital \u00b7 Pillar 3: Market Openness"
+    },
+    {
+      "t": 166.0,
+      "note": "What is Pillar 2?"
+    },
+    {
+      "t": 174.38,
+      "note": "Supervisory Review (ICAAP + SREP)"
+    },
+    {
+      "t": 175.65,
+      "note": "Two mirrors inside Pillar 2"
+    },
+    {
+      "t": 177.4,
+      "note": "Pillar 2 Mirrors & Tier 3 Abolished"
+    },
+    {
+      "t": 181.0,
+      "note": "SREP"
+    },
+    {
+      "t": 186.65,
+      "note": "One old thing to forget"
+    },
+    {
+      "t": 188.3,
+      "note": "Tier 3 Capital"
+    },
+    {
+      "t": 192.5,
+      "note": "Abolished by Basel III"
+    },
+    {
+      "t": 193.86,
+      "note": "8:00 AM \u00b7 Capital & Dividend Rule"
+    },
+    {
+      "t": 210.86,
+      "note": "No \u2014 cannot pay full dividend"
+    },
+    {
+      "t": 211.7,
+      "note": "9% min + 2.5% CCB = 11.5% total"
+    },
+    {
+      "t": 215.0,
+      "note": "Empty buffer -> profit stays in bank"
+    },
+    {
+      "t": 218.5,
+      "note": "India vs Global Basel III Minimums"
+    },
+    {
+      "t": 221.22,
+      "note": "Global Basel"
+    },
+    {
+      "t": 226.35,
+      "note": "India is 1% stricter than global Basel"
+    },
+    {
+      "t": 228.52,
+      "note": "Capital Stack \u00b7 Tier 1 vs Tier 2"
+    },
+    {
+      "t": 230.1,
+      "note": "Tier 1 (Alive)"
+    },
+    {
+      "t": 233.5,
+      "note": "Common Equity \u2265 5.5%"
+    },
+    {
+      "t": 239.1,
+      "note": "Tier 2 (Dead)"
+    },
+    {
+      "t": 242.24,
+      "note": "Tier 2 Updates \u00b7 Revaluation & IFR"
+    },
+    {
+      "t": 246.05,
+      "note": "Yes \u2014 less than half"
+    },
+    {
+      "t": 248.25,
+      "note": "55% cut off \u00b7 45% counts"
+    },
+    {
+      "t": 251.8,
+      "note": "One name gone in 2026"
+    },
+    {
+      "t": 253.9,
+      "note": "IFR (May 2026)"
+    },
+    {
+      "t": 258.2,
+      "note": "Old answer if Tier 2"
+    },
+    {
+      "t": 262.28,
+      "note": "8:30 AM \u00b7 Corporate Rating Downgrade"
+    },
+    {
+      "t": 266.35,
+      "note": "Yesterday: Single A -> 50% RW"
+    },
+    {
+      "t": 272.0,
+      "note": "What is the new risk weight?"
+    },
+    {
+      "t": 282.29,
+      "note": "150% risk weight"
+    },
+    {
+      "t": 283.65,
+      "note": "3x capital for the same loan"
+    },
+    {
+      "t": 286.8,
+      "note": "Unrated Corporate Borrowers"
+    },
+    {
+      "t": 291.8,
+      "note": "Dodge a rating?"
+    },
+    {
+      "t": 294.6,
+      "note": "Exposure > \u20b9200 cr"
+    },
+    {
+      "t": 302.04,
+      "note": "Key Risk-Weight Rules to Remember"
+    },
+    {
+      "t": 306.95,
+      "note": "Rolled back by RBI"
+    },
+    {
+      "t": 308.6,
+      "note": "Personal Loans"
+    },
+    {
+      "t": 313.2,
+      "note": "Next: 2 similar terms"
+    },
+    {
+      "t": 315.3,
+      "note": "State Govt vs Guar"
+    },
+    {
+      "t": 321.17,
+      "note": "9:00 AM \u00b7 Full Bank CRAR Inputs"
+    },
+    {
+      "t": 322.6,
+      "note": "9:00 AM \u00b7 MD Asks"
+    },
+    {
+      "t": 324.95,
+      "note": "Enough capital?"
+    },
+    {
+      "t": 326.75,
+      "note": "Capital vs all risks"
+    },
+    {
+      "t": 333.05,
+      "note": "Start with loans"
+    },
+    {
+      "t": 335.0,
+      "note": "Credit RWA"
+    },
+    {
+      "t": 338.7,
+      "note": "Mkt + Op Charge"
+    },
+    {
+      "t": 345.12,
+      "note": "Charge to Risk-Weighted Assets"
+    },
+    {
+      "t": 347.55,
+      "note": "Which factor turns capital charge into RWA?"
+    },
+    {
+      "t": 356.28,
+      "note": "Multiply by 12.5"
+    },
+    {
+      "t": 357.75,
+      "note": "Old notes divide by 9% instead"
+    },
+    {
+      "t": 360.8,
+      "note": "RBI text says 12.5"
+    },
+    {
+      "t": 363.12,
+      "note": "Worked Sum 1 \u00b7 Bank CRAR"
+    },
+    {
+      "t": 366.0,
+      "note": "Find CRAR % (Pause & calculate)"
+    },
+    {
+      "t": 398.12,
+      "note": "Mkt + Op Charge = 64 + 96 = \u20b9160 cr"
+    },
+    {
+      "t": 401.3,
+      "note": "Mkt + Op RWA = 160 \u00d7 12.5 = \u20b92,000 cr"
+    },
+    {
+      "t": 404.2,
+      "note": "Total RWA = 8,000 + 2,000 = \u20b910,000 cr"
+    },
+    {
+      "t": 406.5,
+      "note": "CRAR = 1,200 / 10,000 = 12% \u2713"
+    },
+    {
+      "t": 410.65,
+      "note": "12% \u2265 11.5% \u2014 she breathes out \u2713"
+    },
+    {
+      "t": 414.12,
+      "note": "Operational Risk \u00b7 Basic Indicator Approach"
+    },
+    {
+      "t": 416.4,
+      "note": "Take 3-year average gross income \u00d7 15%"
+    },
+    {
+      "t": 421.4,
+      "note": "What if one year has negative gross income?"
+    },
+    {
+      "t": 429.88,
+      "note": "Drop that year from total AND divisor"
+    },
+    {
+      "t": 435.5,
+      "note": "New method (SMA): issued, effective Apr 2027"
+    },
+    {
+      "t": 439.2,
+      "note": "Exam rule: issued & coming (Apr 2027)"
+    },
+    {
+      "t": 442.24,
+      "note": "10:00 AM \u00b7 Dealing Room Market Shock"
+    },
+    {
+      "t": 445.7,
+      "note": "All screens are red"
+    },
+    {
+      "t": 451.0,
+      "note": "Middle Office"
+    },
+    {
+      "t": 453.25,
+      "note": "Trader: \u201cCan\u2019t get worse\u201d"
+    },
+    {
+      "t": 455.25,
+      "note": "Lata: \u201cLet us see\u201d"
+    },
+    {
+      "t": 458.66,
+      "note": "Worked Sum 2 \u00b7 1-Day VaR (99%)"
+    },
+    {
+      "t": 462.1,
+      "note": "Bonds \u20b950 cr \u00b7 Vol 1% \u00b7 Z (99%) = 2.33"
+    },
+    {
+      "t": 466.6,
+      "note": "Find 1-day VaR at 99% confidence"
+    },
+    {
+      "t": 490.86,
+      "note": "1% of \u20b950 cr = \u20b90.50 cr (1-day SD)"
+    },
+    {
+      "t": 493.8,
+      "note": "1-day VaR = 0.50 \u00d7 2.33 = \u20b91.165 cr"
+    },
+    {
+      "t": 497.74,
+      "note": "Worked Sum 2b \u00b7 9-Day VaR Scaling"
+    },
+    {
+      "t": 498.5,
+      "note": "Find 9-day VaR (square-root rule)"
+    },
+    {
+      "t": 512.0,
+      "note": "Square-root of time rule"
+    },
+    {
+      "t": 513.7,
+      "note": "Scale by \u221a9 = 3 (three times)"
+    },
+    {
+      "t": 516.9,
+      "note": "9-day VaR = 1.165 \u00d7 3 = \u20b93.495 cr"
+    },
+    {
+      "t": 519.18,
+      "note": "VaR Backtesting \u00b7 250-Day Traffic Lights"
+    },
+    {
+      "t": 522.6,
+      "note": "Backtest: count exceptions over 250 days"
+    },
+    {
+      "t": 527.5,
+      "note": "Green Zone"
+    },
+    {
+      "t": 529.6,
+      "note": "Yellow Zone"
+    },
+    {
+      "t": 531.5,
+      "note": "Red Zone"
+    },
+    {
+      "t": 535.82,
+      "note": "Counterparty Credit Risk \u00b7 Swap MTM"
+    },
+    {
+      "t": 538.6,
+      "note": "Today\u2019s swap MTM = +\u20b92 crore to us"
+    },
+    {
+      "t": 542.0,
+      "note": "Who loses the \u20b92 crore?"
+    },
+    {
+      "t": 550.0,
+      "note": "We lose"
+    },
+    {
+      "t": 551.0,
+      "note": "They owed us the +\u20b92 crore"
+    },
+    {
+      "t": 552.75,
+      "note": "Beware: old textbook reverses this"
+    },
+    {
+      "t": 557.04,
+      "note": "11:00 AM \u00b7 Large Exposure Framework (LEF)"
+    },
+    {
+      "t": 559.65,
+      "note": "Director: why so much to 1 borrower?"
+    },
+    {
+      "t": 565.5,
+      "note": "And percentage of which capital base?"
+    },
+    {
+      "t": 578.4,
+      "note": "20% Single \u00b7 25% Group"
+    },
+    {
+      "t": 581.7,
+      "note": "Always % of Tier 1 capital"
+    },
+    {
+      "t": 583.5,
+      "note": "Old 15% / 40% of total capital is over"
+    },
+    {
+      "t": 588.58,
+      "note": "Worked Sum 3 \u00b7 Expected Loss (EL)"
+    },
+    {
+      "t": 591.65,
+      "note": "Customer owes \u20b940 crore"
+    },
+    {
+      "t": 594.3,
+      "note": "Loan \u20b940 cr \u00b7 PD 3% \u00b7 Recovery 60%"
+    },
+    {
+      "t": 600.35,
+      "note": "Find Expected Loss = PD \u00d7 LGD \u00d7 EAD"
+    },
+    {
+      "t": 627.18,
+      "note": "Trap: 60% is Recovery, not LGD"
+    },
+    {
+      "t": 628.85,
+      "note": "LGD = 100% \u2212 60% = 40%"
+    },
+    {
+      "t": 631.82,
+      "note": "3% of \u20b940 cr = \u20b91.20 cr"
+    },
+    {
+      "t": 635.6,
+      "note": "40% of \u20b91.20 cr = \u20b90.48 cr"
+    },
+    {
+      "t": 638.6,
+      "note": "Expected Loss = \u20b948 lakh \u2713"
+    },
+    {
+      "t": 640.55,
+      "note": "Securitisation \u00b7 Minimum Retention (MRR)"
+    },
+    {
+      "t": 643.5,
+      "note": "Pool loans & sell \u2014 keep skin in game"
+    },
+    {
+      "t": 647.5,
+      "note": "Must keep a piece (skin in game)"
+    },
+    {
+      "t": 652.4,
+      "note": "MRR for loans up to 24 months?"
+    },
+    {
+      "t": 662.25,
+      "note": "5% for loans up to 24 months"
+    },
+    {
+      "t": 663.05,
+      "note": "10% for longer loans (> 24 months)"
+    },
+    {
+      "t": 665.65,
+      "note": "Home loans (RMBS): always 5%"
+    },
+    {
+      "t": 669.89,
+      "note": "Credit Derivatives \u00b7 CDS vs TRS"
+    },
+    {
+      "t": 674.1,
+      "note": "CDS"
+    },
+    {
+      "t": 678.9,
+      "note": "TRS (2026)"
+    },
+    {
+      "t": 688.29,
+      "note": "12:00 PM \u00b7 Operational Risk"
+    },
+    {
+      "t": 691.1,
+      "note": "No card \u00b7 No transfer \u00b7 No ATM"
+    },
+    {
+      "t": 694.6,
+      "note": "Pipe burst over server room"
+    },
+    {
+      "t": 697.2,
+      "note": "Risk Type"
+    },
+    {
+      "t": 699.7,
+      "note": "1:00 PM \u00b7 Customer Calls with Lawyer"
+    },
+    {
+      "t": 714.49,
+      "note": "Inside operational risk"
+    },
+    {
+      "t": 716.15,
+      "note": "Legal risk belongs inside"
+    },
+    {
+      "t": 718.3,
+      "note": "Outside: Strategic & Reputational"
+    },
+    {
+      "t": 723.01,
+      "note": "Business Continuity \u00b7 RTO vs RPO"
+    },
+    {
+      "t": 726.4,
+      "note": "Back within 4 hours"
+    },
+    {
+      "t": 728.15,
+      "note": "Back in 4 hrs \u00b7 Lose \u2264 15 min data"
+    },
+    {
+      "t": 732.3,
+      "note": "Which is RTO and which is RPO?"
+    },
+    {
+      "t": 743.57,
+      "note": "4 hours = RTO (Recovery Time)"
+    },
+    {
+      "t": 747.4,
+      "note": "15 min = RPO (Recovery Point)"
+    },
+    {
+      "t": 750.93,
+      "note": "3:00 PM \u00b7 Queue Outside the Branch"
+    },
+    {
+      "t": 752.35,
+      "note": "Queue down to the tea stall"
+    },
+    {
+      "t": 758.7,
+      "note": "Town Rumour"
+    },
+    {
+      "t": 763.43,
+      "note": "3:00 PM \u00b7 Solvent vs Liquid"
+    },
+    {
+      "t": 774.53,
+      "note": "Yes \u2014 it can still fail"
+    },
+    {
+      "t": 776.0,
+      "note": "Solvent = own more than we owe"
+    },
+    {
+      "t": 779.6,
+      "note": "Liquid = have the cash today"
+    },
+    {
+      "t": 781.65,
+      "note": "Queue outside wants cash today"
+    },
+    {
+      "t": 785.09,
+      "note": "Basel III Liquidity Ratios \u00b7 Both \u2265 100%"
+    },
+    {
+      "t": 786.9,
+      "note": "LCR (30 Days)"
+    },
+    {
+      "t": 791.0,
+      "note": "NSFR (1 Year)"
+    },
+    {
+      "t": 798.03,
+      "note": "LCR & NSFR Formulas (\u00d7 100%)"
+    },
+    {
+      "t": 800.9,
+      "note": "LCR Formula"
+    },
+    {
+      "t": 807.1,
+      "note": "NSFR Formula"
+    },
+    {
+      "t": 814.63,
+      "note": "Worked Sum 4 \u00b7 Liquidity Coverage Ratio"
+    },
+    {
+      "t": 817.75,
+      "note": "HQLA = \u20b9360 crore"
+    },
+    {
+      "t": 821.5,
+      "note": "HQLA \u20b9360 \u00b7 Out \u20b91,200 \u00b7 In \u20b91,000 cr"
+    },
+    {
+      "t": 827.8,
+      "note": "Find LCR % \u2014 watch the inflow cap!"
+    },
+    {
+      "t": 864.47,
+      "note": "Trap: inflows are capped!"
+    },
+    {
+      "t": 866.9,
+      "note": "Cap = 75% \u00d7 1,200 = \u20b9900 cr"
+    },
+    {
+      "t": 874.04,
+      "note": "Net Outflows = 1,200 \u2212 900 = \u20b9300 cr"
+    },
+    {
+      "t": 878.4,
+      "note": "LCR = 360 / 300 = 120% \u2713"
+    },
+    {
+      "t": 882.8,
+      "note": "120% \u2265 100% \u2014 cash will last \u2713"
+    },
+    {
+      "t": 884.67,
+      "note": "LCR Updates \u00b7 April 2026 & RBI Cash"
+    },
+    {
+      "t": 888.15,
+      "note": "Instant mobile exit"
+    },
+    {
+      "t": 892.2,
+      "note": "Digital"
+    },
+    {
+      "t": 898.69,
+      "note": "RBI Cash"
+    },
+    {
+      "t": 900.95,
+      "note": "LCR: excess CRR"
+    },
+    {
+      "t": 906.05,
+      "note": "NSFR: all cash"
+    },
+    {
+      "t": 908.75,
+      "note": "6:00 PM \u00b7 Managing Director\u2019s 10 Questions"
+    },
+    {
+      "t": 910.35,
+      "note": "Street empty \u00b7 Bank stands"
+    },
+    {
+      "t": 914.1,
+      "note": "MD brings tea to desk"
+    },
+    {
+      "t": 916.9,
+      "note": "Rapid Fire"
+    },
+    {
+      "t": 921.63,
+      "note": "Board Q1 of 10 \u00b7 Tier 2 Haircut"
+    },
+    {
+      "t": 922.4,
+      "note": "Tier 2 bond: 2.5 years left."
+    },
+    {
+      "t": 925.4,
+      "note": "How much may we still count?"
+    },
+    {
+      "t": 936.61,
+      "note": "40% counts"
+    },
+    {
+      "t": 937.35,
+      "note": "60% is already discounted"
+    },
+    {
+      "t": 940.17,
+      "note": "Board Q2 of 10 \u00b7 Currency Mismatch"
+    },
+    {
+      "t": 941.1,
+      "note": "Loan in INR \u00b7 Security in USD."
+    },
+    {
+      "t": 944.35,
+      "note": "Extra currency mismatch haircut?"
+    },
+    {
+      "t": 953.13,
+      "note": "+8% currency mismatch haircut"
+    },
+    {
+      "t": 955.53,
+      "note": "Board Q3 of 10 \u00b7 FX Risk Capital"
+    },
+    {
+      "t": 967.99,
+      "note": "Whole bank"
+    },
+    {
+      "t": 969.63,
+      "note": "Board Q4 of 10 \u00b7 Market Risk Alias"
+    },
+    {
+      "t": 970.6,
+      "note": "RBI\u2019s two-word second name for market risk?"
+    },
+    {
+      "t": 980.39,
+      "note": "Price risk"
+    },
+    {
+      "t": 981.41,
+      "note": "Board Q5 of 10 \u00b7 Foundation IRB"
+    },
+    {
+      "t": 982.4,
+      "note": "Which ONE parameter does the bank estimate?"
+    },
+    {
+      "t": 996.09,
+      "note": "Probability of Default (PD)"
+    },
+    {
+      "t": 998.6,
+      "note": "All other inputs: RBI supervisor"
+    },
+    {
+      "t": 1000.89,
+      "note": "Board Q6 of 10 \u00b7 Liquidity Risk Type"
+    },
+    {
+      "t": 1002.15,
+      "note": "Guarantee called today \u2014 pay at once. Which risk?"
+    },
+    {
+      "t": 1017.35,
+      "note": "Call risk"
+    },
+    {
+      "t": 1018.63,
+      "note": "Board Q7 of 10 \u00b7 Drawing Power"
+    },
+    {
+      "t": 1019.6,
+      "note": "Max age of a stock statement for drawing power?"
+    },
+    {
+      "t": 1028.89,
+      "note": "3 months maximum"
+    },
+    {
+      "t": 1030.73,
+      "note": "Board Q8 of 10 \u00b7 AFS Bonds"
+    },
+    {
+      "t": 1042.57,
+      "note": "No"
+    },
+    {
+      "t": 1043.9,
+      "note": "Only HFT is in Trading Book"
+    },
+    {
+      "t": 1046.95,
+      "note": "AFS is in Banking Book"
+    },
+    {
+      "t": 1049.61,
+      "note": "Board Q9 of 10 \u00b7 30-Day Mismatch Caps"
+    },
+    {
+      "t": 1050.15,
+      "note": "Four RBI caps for 30-day cumulative mismatch."
+    },
+    {
+      "t": 1055.2,
+      "note": "RBI sets 4 limits for 30-day mismatch"
+    },
+    {
+      "t": 1059.1,
+      "note": "First cap is 5%. What are the other three?"
+    },
+    {
+      "t": 1069.17,
+      "note": "5% \u00b7 10% \u00b7 15% \u00b7 20%"
+    },
+    {
+      "t": 1071.89,
+      "note": "Board Q10 of 10 \u00b7 VaR Tail Limit"
+    },
+    {
+      "t": 1082.83,
+      "note": "No"
+    },
+    {
+      "t": 1083.8,
+      "note": "VaR only sets a threshold line"
+    },
+    {
+      "t": 1086.95,
+      "note": "Does not show tail depth behind it"
+    },
+    {
+      "t": 1091.8,
+      "note": "Expected Shortfall = avg loss beyond VaR"
+    },
+    {
+      "t": 1096.95,
+      "note": "Class Mind Map \u00b7 All 10 Topics"
+    },
+    {
+      "t": 1098.6,
+      "note": "10 events happened at Godavari Bank"
+    },
+    {
+      "t": 1103.6,
+      "note": "Say all 10 Module B topics in order."
+    },
+    {
+      "t": 1135.57,
+      "note": "1\u20135: Risks \u00b7 Stats \u00b7 Basel \u00b7 Cap \u00b7 RW"
+    },
+    {
+      "t": 1142.85,
+      "note": "6: Full Bank CRAR"
+    },
+    {
+      "t": 1144.75,
+      "note": "7: Market risk & VaR"
+    },
+    {
+      "t": 1147.4,
+      "note": "8\u201310: Credit \u00b7 Op Risk \u00b7 Liquidity"
+    },
+    {
+      "t": 1150.25,
+      "note": "Module B Complete"
+    },
+    {
+      "t": 1152.35,
+      "note": "Watch only that class again"
+    },
+    {
+      "t": 1154.7,
+      "note": "Module B is in the bag"
+    },
+    {
+      "t": 1158.0,
+      "note": "Next Module \u00b7 Treasury"
+    },
+    {
+      "t": 1166.0,
+      "note": "Scene"
+    }
+  ]
+}

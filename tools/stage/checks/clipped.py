@@ -1,0 +1,34 @@
+#!/usr/bin/env python3
+"""clipped.py <ID> …: words on the board that were cut out of a spoken sentence and stop in its middle ("What is the gap, and does"), and machine-made "Key Point · …" cards
+(30 Dec 2026: D02, D04, D01b, D03, D07b and DR passed every other check with 60 to 135 such cards each). run_checks.py fails a class with more than LIMIT of them:
+a good class has 0 to 6, mostly short names that only look cut."""
+import re, sys, glob
+LIMIT = 12
+norm = lambda s: re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9%₹ ]', ' ', s.lower())).strip()
+END = set('a an the and or but if is are was were does do did when which who why of to in at by for from with as that this its his her their it not than then so can could must may will into under about per be has have had al'.split())
+SKIP = ('id', 'line', 'type', 'kind', 'icon', 'color', 'tone', 'mode', 'line_id')
+def scan(bundle, script):
+    say = ' '.join(l.split('·', 1)[-1] for l in open(script, encoding='utf8') if re.match(r'^[A-Z]\d+\w* ·', l))
+    raw = say.split(); words = [norm(w) for w in raw]; join = ' ' + ' '.join(w for w in words if w) + ' '
+    ends = {i for i, w in enumerate(raw) if re.search(r'[.?!,;:]["’”]?$', w)}; out = []
+    for p in sorted(glob.glob(f'{bundle}/chapters/*.js') + glob.glob(f'{bundle}/shared.js')):
+        for k, l in enumerate(open(p, encoding='utf8'), 1):
+            for m in re.finditer(r'"?(\w+)"?:\s*"((?:[^"\\]|\\.)+)"', l):
+                if m[1] in SKIP: continue
+                t = m[2]; q = norm(t).split()
+                if len(q) < 3 and not t.startswith('Key Point ·'): continue
+                why = ''
+                if t.startswith('Key Point ·'): why = 'KEYPOINT'
+                elif q[-1] in END and not re.search(r'[?!:)]\s*$', t): why = 'ENDS'
+                elif len(q) > 3 and not t.rstrip().endswith('?') and ' ' + ' '.join(q) + ' ' in join:
+                    at = next((i for i in range(len(words) - len(q) + 1) if words[i:i + len(q)] == q), None)
+                    if at is not None and at + len(q) - 1 not in ends: why = 'CUT'
+                if why: out.append(f'{why} {p.split("/")[-1]}:{k} {m[1]}: {t}')
+    return out
+if __name__ == '__main__':
+    for ID in sys.argv[1:]:
+        f = [p for p in glob.glob('course/bfm/*/*/script_class.md') + glob.glob('course/bfm/00_start/script_class.md') if re.search(rf'^# {ID}\b', open(p, encoding='utf8').read(400), re.M)]
+        if not f: print(f'== {ID}: no script found'); continue
+        r = scan(f'video/stage/{ID}', f[0])
+        for x in r: print(ID, x)
+        print(f'== {ID}: {len(r)} to read')

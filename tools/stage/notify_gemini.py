@@ -43,11 +43,11 @@ def main():
     st, rnd, nxt = a.stage, int(a.round), int(a.round) + 1
     report_md = Path(a.report_md).read_text(encoding='utf-8')
     if passed:
-        todo = (f'The checks **PASS** on round {rnd}. Now watch the cut as the blind viewer (fresh chat, cut only, '
-                f'`tools/gemini/prompts/viewer_blind.md`; the cut link is in the report below). If it scores 8+ with no '
-                f'open point, upload `{st}_r{rnd}_READY.md` (viewer scores and log, what changed each round) to '
-                f'`CAIIB/_gemini/stage_outbox/` and queue notify_claude (below). Otherwise fix what the viewer found and '
-                f'send `{st}_r{nxt}.zip`.')
+        # 30 Dec 2026: a scheduled Drive run cannot open a fresh chat, so 17 finished videos waited for a blind viewer that never came
+        todo = (f'The checks **PASS** on round {rnd}. Look through the look sheet and your own boards once as a student: every card a whole '
+                f'thought, no answer before its pause, the map named after this class. Nothing wrong: upload `{st}_r{rnd}_READY.md` (what '
+                f'you looked at, what changed each round) to `CAIIB/_gemini/stage_outbox/` in this same run and queue notify_claude (below). '
+                f'No separate blind-viewer chat is needed; Claude does the final gate. Something wrong: fix it and send `{st}_r{nxt}.zip`.')
     else:
         todo = (f'Round {rnd} **FAILS** {len(rep.get("failures", []))} check(s), listed below. Fix every one in '
                 f'`video/stage/{st}/`, zip the whole folder as `{st}_r{nxt}.zip` and upload it to '

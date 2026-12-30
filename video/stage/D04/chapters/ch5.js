@@ -452,9 +452,9 @@ window.D04_CHAPTERS[5] = [
     "revealAt": 1548.2,
     "answer": "No \u2014 \u2265 \u20b9100 cr needs BBB\u2212 or better",
     "answerTone": "coral",
-    "answer2": "From one hundred crore the",
+    "answer2": "From ₹100 cr: investment grade only",
     "answer2At": 1549.37,
-    "answer3": "Double B plus is below that",
+    "answer3": "BB+ is below BBB−: not allowed",
     "answer3At": 1554.27
   }
 ];

@@ -123,6 +123,14 @@ def main():
         report['summary']['fit_and_results'] = {'passed': not extra, 'failures': len(extra)}
         report['failures'].extend(extra)
 
+    # 2c. Cards cut out of a spoken sentence (30 Dec 2026: six classes passed everything else with 60 to 135 of them each)
+    if stage_meta.get('look') == 'room' and script_path and os.path.exists(script_path):
+        import clipped
+        bad = clipped.scan(args.bundle, script_path); ok = len(bad) <= clipped.LIMIT
+        report['summary']['whole_thoughts'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
+        if not ok:
+            report['failures'] += [{'check': 'whole_thoughts', 'time': 0, 'ts': '-', 'detail': f'Card cut out of a spoken sentence: {x}. Write a short whole thought instead (rule, figure or example of that moment); a "Key Point · …" heading is never one.'} for x in bad]
+
     # 3. Cut-level checks (freeze, 3-window enhanced audio correlation, noise floor, duration, fps)
     if not args.skip_cut and args.cut and args.audio:
         holds = []

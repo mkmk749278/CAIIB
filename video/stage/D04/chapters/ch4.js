@@ -27,7 +27,7 @@ window.D04_CHAPTERS[4] = [
     "revealAt": 797.3,
     "answer": "No \u2014 every overdue rupee across ALL facilities",
     "answerTone": "coral",
-    "answer2": "A plain NPA goes back to",
+    "answer2": "Plain NPA: Standard only when all dues are paid",
     "answer2At": 798.59
   },
   {
@@ -208,9 +208,9 @@ window.D04_CHAPTERS[4] = [
     "revealAt": 921.2,
     "answer": "Not yet \u2014 needs 4 more clean months (1 yr min)",
     "answerTone": "coral",
-    "answer2": "Ten per cent is done but",
+    "answer2": "10% repaid ✓ · One year not over ✗",
     "answer2At": 922.61,
-    "answer3": "Four more clean months first",
+    "answer3": "Wait 4 more clean months",
     "answer3At": 926.65
   },
   {
@@ -480,7 +480,7 @@ window.D04_CHAPTERS[4] = [
     "revealAt": 1137.1,
     "answer": "Section 7 (Financial Creditor) \u00b7 330 days max",
     "answerTone": "teal",
-    "answer2": "And three hundred thirty",
+    "answer2": "330 days include court time",
     "answer2At": 1140.01
   },
   {
@@ -568,7 +568,7 @@ window.D04_CHAPTERS[4] = [
     "revealAt": 1183.1,
     "answer": "Suspense \u2192 Security \u2192 Cover \u00b7 No 1-EMI upgrade",
     "answerTone": "gold",
-    "answer2": "And no a plain NPA needs",
+    "answer2": "Plain NPA: all dues paid · Restructured: its watch",
     "answer2At": 1186.61
   }
 ];

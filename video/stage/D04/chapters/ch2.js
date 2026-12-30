@@ -169,7 +169,7 @@ window.D04_CHAPTERS[2] = [
       "label": "Classic Trap",
       "body": "Flat 40% \u00d7 \u20b9120L = \u20b948L",
       "tone": "coral",
-      "body2": "Our opening guess was forty",
+      "body2": "40% × ₹120L = ₹48L is wrong",
       "body2At": 270.35,
       "strikeAt": 275.07
     },
@@ -313,7 +313,7 @@ window.D04_CHAPTERS[2] = [
     "revealAt": 352.6,
     "answer": "100% \u2014 full \u20b940L provided if not written off",
     "answerTone": "coral",
-    "answer2": "A loss asset should be",
+    "answer2": "Loss asset: write off, or provide 100%",
     "answer2At": 354.13
   },
   {
@@ -364,7 +364,7 @@ window.D04_CHAPTERS[2] = [
       "label": "Never Include",
       "body": "Keep OUT of Net NPA & OUT of PCR",
       "tone": "coral",
-      "body2": "They are never taken off",
+      "body2": "Never in the Net NPA or PCR sum",
       "body2At": 395.11
     }
   },
@@ -436,7 +436,7 @@ window.D04_CHAPTERS[2] = [
     "revealAt": 460.8,
     "answer": "100% \u2014 over 3 years in Doubtful is D3",
     "answerTone": "coral",
-    "answer2": "Beyond three years in",
+    "answer2": "Doubtful over 3 years = D3 = 100%",
     "answer2At": 462.67
   },
   {
@@ -466,7 +466,7 @@ window.D04_CHAPTERS[2] = [
     "revealAt": 475.7,
     "answer": "No \u2014 70% was a one-time Sept 2010 target",
     "answerTone": "teal",
-    "answer2": "There is no minimum now each",
+    "answer2": "No minimum now: each bank decides",
     "answer2At": 476.83
   },
   {

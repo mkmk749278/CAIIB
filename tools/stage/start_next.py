@@ -106,8 +106,8 @@ by the skill `caiib-class-visual-direction`. Read it fresh first: Drive
 1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`,{' `"look": "room"`,' if room else ''} `"audio": "BFM/{nxt}/stage/master.wav"`, the script path).
 2. Run the preflight kit (`CAIIB/_gemini/stage_kit/`, README_PREFLIGHT.md) until PASS; put preflight.json in the bundle.
 3. Zip as `{nxt}_r1.zip` into `CAIIB/_gemini/stage_outbox/`. The bridge renders it and the report wakes you.
-4. At PASS, watch the cut through its public link as the blind viewer; at 8+ with no open point upload
-   `{nxt}_r<N>_READY.md`. Claude then does the final gate and the master; the next lesson starts by itself.
+4. At PASS, look through the look sheet and your boards once as a student and upload `{nxt}_r<N>_READY.md` in the
+   same run (no separate blind-viewer chat). Claude then does the final gate and the master; the next lesson starts by itself.
 """ + next_job(f'STAGE_{nxt}')
     with tempfile.TemporaryDirectory() as t:
         p = Path(t) / 'to_gemini.md'
