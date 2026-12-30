@@ -10,7 +10,8 @@
  "playlists": {
   "CAIIB BFM · Start here": "PLFtTdCqQimi4",
   "CAIIB BFM · Module A · International Banking": "PLKqB1q5dAIBs",
-  "CAIIB BFM · Module B · Risk Management": "PLWAaqStrOu08"
+  "CAIIB BFM · Module B · Risk Management": "PLWAaqStrOu08",
+  "CAIIB BFM · Module C · Treasury Management": "PLaDCvKJHCLMw"
  },
  "videos": {
   "S00": {
@@ -278,7 +279,7 @@
    "publishAt": "2026-12-29T04:30:00Z",
    "uploadedAt": "2026-12-29T07:12:09.846352+05:30",
    "pinned": "Tonight's two sums: the standard deviation of 8, 10 and 12, and the annual volatility when it is 0.5% a day over 250 trading days. Write your answers here.",
-   "comment": null
+   "comment": "Ugyn1Fgj7bWvI-n3Vq14AaABAg"
   },
   "B04": {
    "videoId": "LEsanBQZBxU",
@@ -286,6 +287,46 @@
    "publishAt": "2026-12-29T07:30:00Z",
    "uploadedAt": "2026-12-29T07:12:20.914626+05:30",
    "pinned": "Under Pillar Two a bank assesses its own capital. So who checks the bank's check? Write your answer before the next class.",
+   "comment": "UgwLXhWx-l9CPWCkfcR4AaABAg"
+  },
+  "C01": {
+   "videoId": "XA7_NNOrnUs",
+   "title": "CAIIB BFM Module C, Class 1: Integrated Treasury, Arbitrage Sums and the Forex Market",
+   "publishAt": "2026-12-30T04:30:00Z",
+   "uploadedAt": "2026-12-30T07:58:52.760743+05:30",
+   "pinned": "Borrow $2,00,000 at 4% a year for six months. Spot is ₹84, the rupee deposit pays 7% a year, and the six-month forward is ₹85. What is left in dollars after you repay? Show your last step.",
+   "comment": null
+  },
+  "C01b": {
+   "videoId": "YvQBNcFaadY",
+   "title": "CAIIB BFM Module C, Class 2: Front, Mid and Back Office, Open Position Limits and Forex Risks",
+   "publishAt": "2026-12-30T07:30:00Z",
+   "uploadedAt": "2026-12-30T07:59:26.165717+05:30",
+   "pinned": "A bank is long ₹95 crore and ₹45 crore, and short ₹110 crore and ₹65 crore. What is its net open position by the shorthand method? Say which side you picked and why.",
+   "comment": null
+  },
+  "C02": {
+   "videoId": "LG7JvFgOycs",
+   "title": "CAIIB BFM Module C, Class 3: Call Money, Repo, TREPS, CP, CD and Bill Rediscounting with Sums",
+   "publishAt": "2026-12-30T10:30:00Z",
+   "uploadedAt": "2026-12-30T07:59:38.742566+05:30",
+   "pinned": "A 60-day CP is issued at ₹98.80. What is its yearly yield? Tell me which price you divided by, because that is where marks are lost.",
+   "comment": null
+  },
+  "C02b": {
+   "videoId": "bqvvqqj1obg",
+   "title": "CAIIB BFM Module C, Class 4: LAF Corridor, SDF, MSF, VRR Auctions, SOFR and MIBOR with Sums",
+   "publishAt": "2026-12-30T13:30:00Z",
+   "uploadedAt": "2026-12-30T07:59:49.890326+05:30",
+   "pinned": "Repo is 6%. In a ₹50,000 crore VRR auction, one bank bids 6.08% and another bids exactly 6%. What happens to each bid? Tell me the reason too.",
+   "comment": null
+  },
+  "C03": {
+   "videoId": "_d2fJqTKv4U",
+   "title": "CAIIB BFM Module C, Class 5: Treasury Bills, CMBs and Auctions, with Yield and Price Sums",
+   "publishAt": "2026-12-30T16:00:00Z",
+   "uploadedAt": "2026-12-30T08:00:00.072557+05:30",
+   "pinned": "A 91-day T-Bill is bought at ₹98.60. What is its yearly yield, to two decimals? Tell me your divisor as well as your answer.",
    "comment": null
   }
  },
