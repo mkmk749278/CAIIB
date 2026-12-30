@@ -1,0 +1,23 @@
+{
+ "title": "CAIIB BFM Module C, Class 1: Integrated Treasury, Arbitrage Sums and the Forex Market",
+ "intro": "Three dealers used to sit in three separate rooms. Then rupee cash ran short one morning, and the dollar premium and bond yields moved with it. Why did banks pull the walls down?\n\nInside this class:\n• What an integrated treasury is, and the gain that is not a gain\n• Five functions, three roles and three books, kept apart\n• CRR's daily minimum: 99% for six weeks, 90% again from 1 December 2026\n• Covered interest arbitrage worked twice, key by key on a basic calculator\n• A fourteen-day treasury case with a two-way quote\n• Globalisation is not deregulation, and where royalty payments sit\n• How much a bank may borrow abroad, and what changes past 50% of Tier One\n• A six-question past-exam style round, two of them with no options",
+ "chapters": [
+  ["Warm-up", "Three desks, one shock"],
+  ["Chapter 1", "Why the desks were joined"],
+  ["Chapter 2", "How treasury earns, with arbitrage sums"],
+  ["Chapter 3", "Globalisation and capital flows"],
+  ["Chapter 4", "The forex market and past-exam round"]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. Kaveri Bank and its deals are illustrative. For exam study only. An independent channel, not affiliated with IIBF, RBI or FEDAI.\n\nNext in the Module C playlist: who checks the dealers, inside the dealing room.\n\n#CAIIB #BFM #Treasury",
+ "tags": ["CAIIB", "CAIIB BFM", "Bank Financial Management", "CAIIB Module C", "treasury management", "integrated treasury", "covered interest arbitrage", "interest rate parity", "forward premium calculation", "treasury functions", "CRR and SLR", "overseas foreign currency borrowing", "forex market", "CAIIB 2027", "CAIIB in English"],
+ "playlist": "C",
+ "pinned": "Borrow $2,00,000 at 4% a year for six months. Spot is ₹84, the rupee deposit pays 7% a year, and the six-month forward is ₹85. What is left in dollars after you repay? Show your last step.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE C",
+  "big": "Three desks.\nWhy one room?",
+  "hand": "how a treasury really earns",
+  "art": "3 → 1",
+  "artsub": "the integrated treasury",
+  "pills": ["FREE COURSE", "CLASS 1"]
+ }
+}
