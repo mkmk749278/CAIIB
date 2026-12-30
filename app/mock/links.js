@@ -144,6 +144,31 @@ const LINKS = {
   "v": "bqvvqqj1obg",
   "on": "2026-12-30T13:30:00Z",
   "t": "Class 4: LAF Corridor"
+ },
+ "C04": {
+  "v": "njkmbEsdgZ0",
+  "on": "2026-12-31T01:30:00Z",
+  "t": "Class 6: CRR"
+ },
+ "C04b": {
+  "v": "OauRB1HKnHQ",
+  "on": "2026-12-31T04:30:00Z",
+  "t": "Class 7: RTGS"
+ },
+ "C07": {
+  "v": "gH6gHhGG-Lw",
+  "on": "2026-12-31T13:30:00Z",
+  "t": "Class 10: Stop-Loss"
+ },
+ "C05": {
+  "v": "Z5-1DJ82w5g",
+  "on": "2026-12-31T07:30:00Z",
+  "t": "Class 8: Bond Price"
+ },
+ "C06": {
+  "v": "d8GVmNkZMx4",
+  "on": "2026-12-31T10:30:00Z",
+  "t": "Class 9: Duration"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382, "cv": 707, "volscale": 1674, "auction": 423, "backoffice": 1624, "noop": 1669, "cp": 1710, "callcap": 1667, "saron": 1349, "corridor": 138, "noncomp": 1303, "cmb": 1260, "cd": 1347};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382, "cv": 707, "volscale": 1674, "auction": 423, "backoffice": 1624, "noop": 1669, "cp": 1710, "callcap": 1667, "saron": 1349, "corridor": 138, "noncomp": 1303, "cmb": 1260, "cd": 1347, "crr": 1625, "slr": 742, "sgl": 1287, "dvp": 1486, "dirty": 1406, "reinvest": 1347, "md": 1320, "bpv": 1362, "stoploss": 1453};

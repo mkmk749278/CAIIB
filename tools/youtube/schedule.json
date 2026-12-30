@@ -303,7 +303,7 @@
    "publishAt": "2026-12-30T07:30:00Z",
    "uploadedAt": "2026-12-30T07:59:26.165717+05:30",
    "pinned": "A bank is long ₹95 crore and ₹45 crore, and short ₹110 crore and ₹65 crore. What is its net open position by the shorthand method? Say which side you picked and why.",
-   "comment": null
+   "comment": "Ugyf91rC7U-eD3KTIEh4AaABAg"
   },
   "C02": {
    "videoId": "LG7JvFgOycs",
@@ -327,6 +327,46 @@
    "publishAt": "2026-12-30T16:00:00Z",
    "uploadedAt": "2026-12-30T08:00:00.072557+05:30",
    "pinned": "A 91-day T-Bill is bought at ₹98.60. What is its yearly yield, to two decimals? Tell me your divisor as well as your answer.",
+   "comment": null
+  },
+  "C04": {
+   "videoId": "njkmbEsdgZ0",
+   "title": "CAIIB BFM Module C, Class 6: CRR, SLR and NDTL, Penal Interest and Monetary Policy",
+   "publishAt": "2026-12-31T01:30:00Z",
+   "uploadedAt": "2026-12-30T13:33:59.926503+05:30",
+   "pinned": "NDTL is ₹60,000 crore. Give me the CRR, the 90% daily floor and the SLR. Three numbers, no notes.",
+   "comment": null
+  },
+  "C04b": {
+   "videoId": "OauRB1HKnHQ",
+   "title": "CAIIB BFM Module C, Class 7: RTGS, NEFT, SFMS, NDS-OM, CCIL and the PSS Act",
+   "publishAt": "2026-12-31T04:30:00Z",
+   "uploadedAt": "2026-12-30T13:34:57.097700+05:30",
+   "pinned": "A bank buys ₹200 crore of a bond at ₹99 and sells ₹120 crore of the same bond at ₹100 on the same day. Under DvP III, how much cash moves?",
+   "comment": null
+  },
+  "C05": {
+   "videoId": "Z5-1DJ82w5g",
+   "title": "CAIIB BFM Module C, Class 8: Bond Price, YTM, Current Yield and Dirty Price Sums",
+   "publishAt": "2026-12-31T07:30:00Z",
+   "uploadedAt": "2026-12-30T13:35:12.873198+05:30",
+   "pinned": "A bond pays 7.5% on ₹100 and trades at ₹94. What is its current yield to two decimals? And will its YTM be higher or lower than that?",
+   "comment": null
+  },
+  "C06": {
+   "videoId": "d8GVmNkZMx4",
+   "title": "CAIIB BFM Module C, Class 9: Duration, Modified Duration, Convexity and BPV with Sums",
+   "publishAt": "2026-12-31T10:30:00Z",
+   "uploadedAt": "2026-12-30T13:35:25.513888+05:30",
+   "pinned": "A half-yearly bond has a Macaulay duration of 3.09 years and yields 6%. What is its modified duration? Tell me the number you divided by.",
+   "comment": null
+  },
+  "C07": {
+   "videoId": "gH6gHhGG-Lw",
+   "title": "CAIIB BFM Module C, Class 10: Stop-Loss, BPV, VaR, NOOPL, Gap Limits and Settlement Risk",
+   "publishAt": "2026-12-31T13:30:00Z",
+   "uploadedAt": "2026-12-30T13:35:40.914600+05:30",
+   "pinned": "A ₹50 crore bond book has Modified Duration 6 and a stop-loss of ₹75 lakh. How many basis points can yields rise before the desk must cut? Show your BPV first.",
    "comment": null
   }
  },
