@@ -1,0 +1,68 @@
+{
+ "title": "CAIIB BFM Module B, Class 8: Market Risk Capital, Duration Method and Disallowance Sums",
+ "intro": "A Government bond will not default, and its credit risk weight is zero. Then yields jump twenty basis points at four in the afternoon, and the trading desk loses money anyway. How much capital should stand behind that?\n\nWhat you will be able to work out:\n• Which holdings are charged: HFT bonds and shares, but forex and gold across the whole bank\n• Specific risk, set by who issued the bond and how long it has left\n• General market risk: duration × yield change × value, in fifteen bands and three zones\n• Vertical and horizontal disallowance, added up piece by piece\n• Listed shares at 20.25%, and forex on the higher of limit and actual\n• From charge to RWA: the scaling factors first, then × 12.5 (and why old notes say 11.11)\n• A full trading-desk case, a zone-ladder case and eight exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Zero credit risk, still a loss"
+  ],
+  [
+   "Chapter 1",
+   "What gets charged"
+  ],
+  [
+   "Chapter 2",
+   "Specific risk: who issued it?"
+  ],
+  [
+   "Chapter 3",
+   "The duration method"
+  ],
+  [
+   "Chapter 4",
+   "Shares, forex and the RWA step"
+  ],
+  [
+   "A trading-desk case",
+   "Two desks, solved"
+  ],
+  [
+   "Past-exam round",
+   "Eight questions"
+  ],
+  [
+   "The shelf from memory",
+   "The whole desk again"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. RBI's new market-risk Directions start in April 2027 and are named only as coming. All figures on the desk are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nLoans were weighed in Class 7 of the Module B playlist. Operational risk, the third bucket, follows in Class 9.\n\n#CAIIB #BFM #MarketRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "market risk capital charge",
+  "standardised duration approach",
+  "modified duration",
+  "vertical disallowance",
+  "horizontal disallowance",
+  "specific risk",
+  "market risk RWA",
+  "net open position",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "The forex limit is ₹90 crore, but the open position tonight is ₹110 crore. Work out the capital charge, scale it, and turn it into RWA. What do you get?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Zero credit risk.\nWhy hold capital?",
+  "hand": "yields moved at 4 PM",
+  "art": "× 12.5",
+  "artsub": "from charge to RWA",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 8"
+  ]
+ }
+}
