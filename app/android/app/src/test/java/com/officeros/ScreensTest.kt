@@ -42,6 +42,7 @@ class ScreensTest {
         override var phone: String? = null; var stamp = 0; private var n = ""
         override suspend fun send(phone: String, from: android.app.Activity?, again: Boolean): Boolean { n = phone; return false }
         override suspend fun check(code: String) { if (code != "123456") throw Said("That code is not right. Look at the message again."); phone = n }
+        override suspend fun pass() = phone
         override fun out() { phone = null }
         override suspend fun delete() { cloud = null; phone = null }
         override suspend fun load() = cloud?.let { it to "$stamp" }

@@ -27,6 +27,9 @@ android {
         versionCode = number
         versionName = "0.1.$number"
         keys("in.officeros.app")
+        manifestPlaceholders["plain"] = "${System.getenv("OOS_GATE")?.startsWith("http:") == true}"  // only the emulator check, against its own machine
+        buildConfigField("String", "GATE", "\"${System.getenv("OOS_GATE") ?: "https://v.officeros.in"}\"")
+        buildConfigField("String", "CONTENT", "\"${System.getenv("OOS_CONTENT") ?: "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/app/android/app/src/main/assets/content.json"}\"")
     }
     signingConfigs {
         if (key != null) create("own") {
@@ -61,6 +64,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation(platform("com.google.firebase:firebase-bom:35.3.0"))
     implementation("com.google.firebase:firebase-auth")
+    listOf("exoplayer", "exoplayer-hls", "ui").forEach { implementation("androidx.media3:media3-$it:1.11.2") }
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.18.1")

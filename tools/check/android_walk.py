@@ -14,6 +14,7 @@ def nodes():
         if '<node' in x: return [(m[1] or m[2], [int(v) for v in m[3:7]]) for m in (re.search(r'text="([^"]*)".*?content-desc="([^"]*)".*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', n) for n in x.split('<node ')[1:]) if m for m in [[m[0], *m.groups()]]]
         time.sleep(1)
     return []
+OURS = next(c['t'] for c in json.loads((pathlib.Path(__file__).parents[2] / 'app/android/app/src/main/assets/content.json').read_text())['classes'] if c['id'] == 'A03')
 TABS = ('Today', 'Classes', 'Tests', 'Revise')
 def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(9):
@@ -36,6 +37,11 @@ for _ in range(7): sh(f'am force-stop {P}'); time.sleep(1.5); t.append(int((re.s
 R['cold start ms'] = t; alive('start'); shot('01_today')
 tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(7, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
 tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video'); R['player'] = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l][:12]
+sh('input keyevent BACK'); time.sleep(1.5); adb('logcat', '-c')
+tap(OURS, 2); tap('Play the class', 12); shot('15_ours'); time.sleep(100); shot('16_ours_after_renewal'); alive('our own player')
+R['our player'] = L = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l]
+if not any('playing true' in l for l in L): raise SystemExit(f'our own player did not play: {L}')
+if [n for n, _ in nodes() if n in ('Try again', 'Sign in')]: raise SystemExit(f'our own player stopped: {L}')
 R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
 sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
 tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')

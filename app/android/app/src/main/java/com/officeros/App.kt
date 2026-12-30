@@ -100,7 +100,7 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Classes> { ClassesScreen(store, nav, lists[1]) }
                 entry<Screen.Tests> { TestsScreen(store, nav, lists[2]) }
                 entry<Screen.Revise> { ReviseScreen(store, nav, lists[3]) }
-                entry<Screen.Lesson> { LessonScreen(store, nav, it) }
+                entry<Screen.Lesson> { LessonScreen(store, me, nav, it) }
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
                 entry<Screen.You> { YouScreen(store, me, nav) }
@@ -128,8 +128,8 @@ private val wire = listSaver<Nav, String>(save = { n -> n.stack.map { JSON.encod
 private fun Modifier.selectableGroup2() = semantics { selectableGroup() }
 
 /** A tab page: one smooth list, never wider than a page on a tablet, with room below for the tab bar. */
-@Composable fun Page(state: LazyListState, bottom: Dp = 92.dp, content: LazyListScope.() -> Unit) = Box(Modifier.fillMaxSize().background(Ground), Alignment.TopCenter) {
+@Composable fun Page(state: LazyListState, bottom: Dp = 92.dp, top: Boolean = true, content: LazyListScope.() -> Unit) = Box(Modifier.fillMaxSize().background(Ground), Alignment.TopCenter) {
     val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     LazyColumn(Modifier.fillMaxHeight().widthIn(max = 640.dp), state, PaddingValues(bottom = under + bottom), content = content)
-    Spacer(Modifier.align(Alignment.TopCenter).fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(Ground))  // what scrolls never runs under the clock
+    if (top) Spacer(Modifier.align(Alignment.TopCenter).fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(Ground))  // what scrolls never runs under the clock
 }

@@ -13,10 +13,10 @@ import java.time.Instant
 val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNulls = false }
 
 @Immutable @Serializable data class Chapter(val at: Int, val t: String)
-@Immutable @Serializable data class Clazz(val id: String, val m: String, val n: Int, val t: String, val h: String = "", val v: String? = null, val on: String? = null, val len: Int = 0,
+@Immutable @Serializable data class Clazz(val id: String, val m: String, val n: Int, val t: String, val h: String = "", val v: String? = null, val s: String? = null, val on: String? = null, val len: Int = 0,
     val ch: List<Chapter> = emptyList(), val pts: List<String> = emptyList()) {
     val opens: Long by lazy { on?.let { Instant.parse(it).toEpochMilli() } ?: Long.MAX_VALUE }
-    fun out(now: Long = System.currentTimeMillis()) = v != null && opens <= now
+    fun out(now: Long = System.currentTimeMillis()) = (v != null || s != null) && opens <= now
 }
 @Immutable @Serializable data class CardText(val id: String, val c: String, val q: String, val a: String)
 @Immutable @Serializable data class Opt(val t: String, val why: String? = null)
@@ -36,7 +36,7 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 
 /** Classes, questions and cards: the copy inside the app, or a newer one fetched earlier. Kept as a file, so everything but the videos works without internet. */
 object Source {
-    private const val FROM = "https://raw.githubusercontent.com/mkmk749278/CAIIB/main/app/android/app/src/main/assets/content.json"
+    private const val FROM = BuildConfig.CONTENT
     private const val VERSION = 1
     private fun file(c: Context) = File(c.filesDir, "content-${c.packageManager.getPackageInfo(c.packageName, 0).lastUpdateTime}.json")
     private fun read(s: String) = JSON.decodeFromString<Content>(s).takeIf { it.v == VERSION && it.classes.isNotEmpty() && it.questions.size >= 10 && it.ten.all(it.byId::containsKey) }
@@ -49,6 +49,7 @@ object Source {
 
     /** Looks for new classes. Returns the new content, or null when there is nothing new. Sends nothing about the student. */
     fun fresh(c: Context): Content? = runCatching {
+        if (FROM.isEmpty()) return null
         val f = file(c); val tag = File(c.filesDir, "${f.name}.tag")
         if (tag.exists() && System.currentTimeMillis() - tag.lastModified() < 3 * 3600_000L) return null
         val h = URL(FROM).openConnection() as HttpURLConnection
