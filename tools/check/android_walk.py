@@ -14,10 +14,12 @@ def nodes():
         if '<node' in x: return [(m[1] or m[2], [int(v) for v in m[3:7]]) for m in (re.search(r'text="([^"]*)".*?content-desc="([^"]*)".*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', n) for n in x.split('<node ')[1:]) if m for m in [[m[0], *m.groups()]]]
         time.sleep(1)
     return []
-def tap(t, wait=1.2):
+TABS = ('Today', 'Classes', 'Tests', 'Revise')
+def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(9):
-        for n, (a, b, c, d) in nodes():
-            if n == t: sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+        L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
+        for n, (a, b, c, d) in L:
+            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
