@@ -52,7 +52,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 }
             }
         }
-        if (me.ready && me.phone == null && st.askToKeep()) item { KeepCard(st, nav) }
+        if (me.ready && me.who == null && st.askToKeep()) item { KeepCard(st, nav) }
         else if (done > 0 && s.prefs.bell == null && !s.prefs.noBell) item { BellCard(st) }
         item {
             Column(Side.padding(top = 14.dp)) {

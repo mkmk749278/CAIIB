@@ -100,8 +100,8 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
                 if (t != null) AndroidView({ t.view }, Modifier.fillMaxSize())
                 else Column(Modifier.fillMaxSize().background(Panel).padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
                     Text(bad ?: k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
-                    Row(Modifier.tap(Pill, Strong) { if (bad != null && k.s == null) ctx.open("https://youtu.be/${k.v}?t=$now") else if (bad != null && me.phone == null && me.ready) nav.go(Screen.SignIn) else play(if (bad != null && now > 0) now else from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                        Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad != null && k.s == null) "Open it on YouTube" else if (bad != null) (if (me.phone == null && me.ready) "Sign in" else "Try again") else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
+                    Row(Modifier.tap(Pill, Strong) { if (bad != null && k.s == null) ctx.open("https://youtu.be/${k.v}?t=$now") else if (bad != null && me.who == null && me.ready) nav.go(Screen.SignIn) else play(if (bad != null && now > 0) now else from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                        Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad != null && k.s == null) "Open it on YouTube" else if (bad != null) (if (me.who == null && me.ready) "Sign in" else "Try again") else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
                     }
                 }
             }

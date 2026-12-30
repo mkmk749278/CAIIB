@@ -30,19 +30,19 @@ import kotlinx.coroutines.launch
 
 private val PRIVACY = listOf(
     "Without signing in" to "Your answers, progress and name stay on this phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.",
-    "When you sign in" to "We keep your mobile number and your progress, so that they reach your next phone. Google Firebase sends the code and stores them for us. We never see your messages.",
+    "When you sign in" to "With Google, we get your name, email address and profile picture link from Google. With a phone code, we get your mobile number. We keep these and your progress, so that it reaches your next phone. Google Firebase stores them for us and sends the code. We never see your Google password or your messages.",
     "Class videos" to "They play from YouTube, under YouTube’s own terms. Nothing is asked of YouTube until you press play. To find new classes the app asks our own server, and tells it nothing about you.",
-    "What we never do" to "No advertising, no selling of your number, no reading of your contacts, photos or messages.",
-    "Leaving" to "Delete your account on this page at any time. Your number and what we keep are removed at once.")
+    "What we never do" to "No advertising, no selling of your details, no reading of your contacts, photos or messages.",
+    "Leaving" to "Delete your account on this page at any time. Your details and all we keep are removed at once.")
 fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2, '0')} ${if (m < 720) "AM" else "PM"}"
 
 /** The student's account and every setting, on one page. */
 @Composable fun YouScreen(st: Store, me: Account, nav: Nav) {
     val p = st.s.prefs; val ctx = LocalContext.current; val scope = rememberCoroutineScope()
-    var ask by rememberSaveable { mutableStateOf("") }; var said by remember { mutableStateOf("") }
+    var ask by rememberSaveable { mutableStateOf("") }; var off by remember { mutableStateOf(false) }; var said by remember { mutableStateOf("") }
     fun set(f: (Prefs) -> Prefs) = st.edit { it.copy(prefs = f(it.prefs)) }
     fun ring(m: Int?) { set { it.copy(bell = m) }; Bell.set(ctx, m) }
-    val may = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) ask = "bell" else said = "bell" }
+    val may = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) ask = "bell" else off = true }
     Column(Modifier.fillMaxSize().background(Ground)) {
         Head("You", back = nav::back)
         Page(rememberLazyListState(), 28.dp, false) {
@@ -56,9 +56,9 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
             }
             item {
                 Part("Study") {
-                    RowLine(p.bell?.let { "Reminder at ${clock(it)}" } ?: "Daily reminder", if (said == "bell") "Notifications are off for OfficerOS. Tap to open your phone’s setting." else if (p.bell != null) "Quiet on days you have already studied" else "Off") {
-                        if (Bell.allowed(ctx)) ask = "bell" else if (Build.VERSION.SDK_INT >= 33 && said != "bell") may.launch(android.Manifest.permission.POST_NOTIFICATIONS)
-                        else { said = ""; ctx.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, ctx.packageName)) }
+                    RowLine(p.bell?.let { "Reminder at ${clock(it)}" } ?: "Daily reminder", if (off) "Notifications are off for OfficerOS. Tap to open your phone’s setting." else if (p.bell != null) "Quiet on days you have already studied" else "Off") {
+                        if (Bell.allowed(ctx)) ask = "bell" else if (Build.VERSION.SDK_INT >= 33 && !off) may.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+                        else { off = false; ctx.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, ctx.packageName)) }
                     }
                     val left = st.s.exam?.let { it - today() }
                     RowLine(if (left == null || left < 0) "Set your exam date" else "Exam on ${DAY.format(java.time.LocalDate.ofEpochDay(st.s.exam!!))}", if (left == null || left < 0) "See how many classes a week you need" else plural(left.toInt(), "day") + " to go") { ask = "exam" }
@@ -71,7 +71,8 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
                     val done = st.c.classes.count { st.seen(it.id).done }; val tests = st.papers.count { st.run(it)?.done == true }
                     Text("${plural(done, "class")} finished, ${plural(tests, "test")} taken, ${plural(st.pool().size, "card")} in revision.", Modifier.padding(bottom = 4.dp), style = T.small)
                     RowLine("Start again", "Clears classes, tests and cards") { ask = "clear" }
-                    if (me.phone != null) { RowLine("Sign out", "Your progress stays in your account") { ask = "out" }; RowLine("Delete my account", "Removes your number and all we keep") { ask = "delete" } }
+                    if (me.who != null && me.asksGoogle && !me.google) RowLine("Add Google sign-in", said.ifEmpty { "Next time you need no code. Your progress stays." }) { val a = ctx.activity(); if (a != null && !me.busy) { said = ""; scope.launch { try { me.google(a) } catch (e: Said) { said = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { said = "It did not work. Check the internet and try again." } } } }
+                    if (me.who != null) { RowLine("Sign out", "Your progress stays in your account") { ask = "out" }; RowLine("Delete my account", "Removes your details and all we keep") { ask = "delete" } }
                 }
             }
             item {
@@ -87,9 +88,9 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
         "bell" -> BellTime(p.bell, { ask = "" }) { ring(it); ask = "" }
         "name" -> { var n by rememberSaveable { mutableStateOf(p.name) }; Sheet("What should we call you?", { ask = "" }) { Field(n, { n = it.take(24) }, "Your name", KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done), ContentType.PersonFirstName); Main("Save", Modifier.padding(top = 18.dp).imePadding()) { set { it.copy(name = n.trim()) }; ask = "" } } }
         "privacy" -> Sheet("Privacy", { ask = "" }) { Column(Modifier.verticalScroll(rememberScrollState())) { PRIVACY.forEach { (h, t) -> Text(h, Modifier.padding(top = 12.dp), style = T.bodyB); Text(t, style = T.body.copy(color = Soft)) }; Spacer(Modifier.height(16.dp)) } }
-        "clear" -> Sure("Start again from the beginning?", "Every class, test and card goes back to the start${if (me.phone != null) ", in your account too" else ""}. This cannot be undone.", "Clear my progress", { ask = "" }) { st.clear(); me.sync(); ask = ""; null }
+        "clear" -> Sure("Start again from the beginning?", "Every class, test and card goes back to the start${if (me.who != null) ", in your account too" else ""}. This cannot be undone.", "Clear my progress", { ask = "" }) { st.clear(); me.sync(); ask = ""; null }
         "out" -> Sure("Sign out?", "Your progress is saved in your account first, then removed from this phone.", "Sign out", { ask = "" }) { me.out(); ask = ""; null }
-        "delete" -> Sure("Delete your account?", "Your number and the progress we keep are removed for good. What is on this phone stays here.", "Delete my account", { ask = "" }) { me.delete(); ask = ""; null }
+        "delete" -> Sure("Delete your account?", "Your details and the progress we keep are removed for good. What is on this phone stays here.", "Delete my account", { ask = "" }) { me.delete(); ask = ""; null }
     }
 }
 private val DAY = java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", java.util.Locale.ENGLISH)
@@ -97,10 +98,10 @@ private val DAY = java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", ja
 @Composable private fun Who(st: Store, me: Account, nav: Nav, name: () -> Unit) = Hero {
     val n = st.s.prefs.name
     Row(Modifier.fillMaxWidth().tap(R12, label = if (n.isEmpty()) "Add your name" else "$n, change your name", onClick = name), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
-        Face(n, 52.dp); Column(Modifier.weight(1f)) { Text(n.ifEmpty { "Add your name" }, style = T.h1); Text(me.phone?.let(::spaced) ?: "Your progress is on this phone only", style = T.small) }
+        Face(n, 52.dp); Column(Modifier.weight(1f)) { Text(n.ifEmpty { "Add your name" }, style = T.h1); Text(me.who?.let(::spaced) ?: "Your progress is on this phone only", style = T.small) }
     }
-    if (me.phone != null) Text(when (me.kept) { true -> "Your progress is safe in your account."; false -> "Not saved to your account yet. It will try again by itself."; null -> "Saving to your account…" }, Modifier.padding(top = 14.dp), style = T.small)
-    else if (me.ready) { Text("Sign in with your mobile number and your progress comes with you to any phone.", Modifier.padding(top = 14.dp)); Main("Sign in", Modifier.padding(top = 16.dp)) { nav.go(Screen.SignIn) } }
+    if (me.who != null) Text(when (me.kept) { true -> "Your progress is safe in your account."; false -> "Not saved to your account yet. It will try again by itself."; null -> "Saving to your account…" }, Modifier.padding(top = 14.dp), style = T.small)
+    else if (me.ready) { Text("Sign in and your progress comes with you to any phone.", Modifier.padding(top = 14.dp)); Main("Sign in", Modifier.padding(top = 16.dp)) { nav.go(Screen.SignIn) } }
 }
 @Composable fun Face(name: String, size: Dp) = Box(Modifier.size(size).clip(Pill).background(Lift), Alignment.Center) {
     if (name.isEmpty()) Icon(Ic.person, null, Modifier.size(size * .54f), Strong) else Text(name.first().uppercase(), style = T.bodyB.copy(fontSize = T.bodyB.fontSize * (size / 38.dp)))
@@ -148,32 +149,41 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
     }
 }
 
-/** One page: the number, the six digits, and a name if the account has none yet. */
+/** Google first; the phone code is the second way. One page: the number, the six digits, and a name if the account has none yet. */
 @Composable fun SignInScreen(st: Store, me: Account, nav: Nav) {
-    val from = LocalContext.current.let { c -> generateSequence(c) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }; val scope = rememberCoroutineScope()
-    var n by rememberSaveable { mutableStateOf("") }; var code by rememberSaveable { mutableStateOf("") }; var step by rememberSaveable { mutableIntStateOf(1) }; var bad by rememberSaveable { mutableStateOf("") }; var wait by rememberSaveable { mutableIntStateOf(0) }
+    val from = LocalContext.current.activity(); val scope = rememberCoroutineScope()
+    var n by rememberSaveable { mutableStateOf("") }; var code by rememberSaveable { mutableStateOf("") }; val first = if (me.asksGoogle) 0 else 1; var step by rememberSaveable { mutableIntStateOf(first) }; var bad by rememberSaveable { mutableStateOf("") }; var wait by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(step, wait > 0) { while (wait > 0) { delay(1000); wait-- } }
     var name by rememberSaveable { mutableStateOf("") }
-    LaunchedEffect(me.phone) { if (me.phone != null) { if (st.s.prefs.name.isEmpty()) { bad = ""; step = 3 } else nav.back() } }
+    LaunchedEffect(me.who) { if (me.who != null) { if (st.s.prefs.name.isEmpty()) { bad = ""; step = 3 } else nav.back() } }
     fun named() { val t = name.trim(); if (t.isNotEmpty()) { st.edit { it.copy(prefs = it.prefs.copy(name = t)) }; me.sync() }; nav.back() }
     fun act(f: suspend () -> Unit) { if (!me.busy) { bad = ""; scope.launch { try { f() } catch (e: Said) { bad = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { bad = "It did not work this time. Try again in a minute." } } } }
     fun send(again: Boolean = false) = if (!mobile(n)) bad = "Type all ten digits of your mobile number." else act { if (!me.send("+91$n", from, again)) { step = 2; code = ""; wait = 45 } }
     fun check() = if (code.length < 6) bad = "The code has six digits." else act { me.check(code) }
     Column(Modifier.fillMaxSize().background(Ground).imePadding(), horizontalAlignment = Alignment.CenterHorizontally) {
-        Head("", back = { if (step == 2) { step = 1; bad = "" } else nav.back() })
+        Head("", back = { if (step == 2) { step = 1; bad = "" } else if (step == 1 && first == 0) { step = 0; bad = "" } else nav.back() })
         Column(Modifier.weight(1f).widthIn(max = 640.dp).verticalScroll(rememberScrollState()).padding(18.dp, 12.dp)) {
-            Text(when (step) { 1 -> "Your mobile number"; 2 -> "Enter the code"; else -> "What should we call you?" }, Modifier.semantics { heading() }, style = T.title)
-            Text(when (step) { 1 -> "We send one message with a code. No password, no calls, no advertising."; 2 -> "We sent six digits to +91 ${n.take(5)} ${n.drop(5)}."; else -> "You are signed in. Your first name is enough." }, Modifier.padding(top = 8.dp, bottom = 24.dp), style = T.body.copy(color = Soft))
-            if (step == 1) Field(n, { t -> n = tenDigits(t); bad = "" }, "98765 43210", KeyboardOptions(keyboardType = KeyboardType.Phone, imeAction = ImeAction.Done), ContentType.PhoneNumber, before = "+91") { send() }
+            Text(when (step) { 0 -> "Keep your progress safe"; 1 -> "Your mobile number"; 2 -> "Enter the code"; else -> "What should we call you?" }, Modifier.semantics { heading() }, style = T.title)
+            Text(when (step) { 0 -> "Sign in once, and your classes, tests and cards come with you to any phone."; 1 -> "We send one message with a code. No password, no calls, no advertising."; 2 -> "We sent six digits to +91 ${n.take(5)} ${n.drop(5)}."; else -> "You are signed in. Your first name is enough." }, Modifier.padding(top = 8.dp, bottom = 24.dp), style = T.body.copy(color = Soft))
+            if (step == 0) Text("Used your mobile number here before? Use it again this time. Then add Google on the You page, and nothing is lost.", style = T.small)
+            else if (step == 1) Field(n, { t -> n = tenDigits(t); bad = "" }, "98765 43210", KeyboardOptions(keyboardType = KeyboardType.Phone, imeAction = ImeAction.Done), ContentType.PhoneNumber, before = "+91") { send() }
             else if (step == 3) key(3) { Field(name, { name = it.take(24) }, "Your name", KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done), ContentType.PersonFirstName) { named() } }
             else key(2) { Field(code, { t -> code = t.filter(Char::isDigit).take(6); bad = ""; if (code.length == 6) check() }, "Six digits", KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Done), ContentType.SmsOtpCode, wide = true) { check() } }
             if (bad.isNotEmpty()) Text(bad, Modifier.padding(top = 12.dp).liveRegion(), style = T.small.copy(color = Bad))
             if (step == 2) Row(Modifier.padding(top = 10.dp)) { if (wait > 0) Text("You can ask for a new code in $wait seconds.", Modifier.padding(vertical = 13.dp), style = T.small) else Quiet("Send a new code") { send(true) } }
         }
         Column(Modifier.widthIn(max = 640.dp).navigationBarsPadding().padding(14.dp, 10.dp)) {
-            Main(if (me.busy) "One moment" else if (step == 1) "Send the code" else if (step == 2) "Sign in" else "Done") { when (step) { 1 -> send(); 2 -> check(); else -> named() } }
+            if (step == 0) { GoogleButton(if (me.busy) "One moment" else "Continue with Google") { if (from != null) act { me.google(from) } }; Quiet("Use my mobile number", Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp)) { if (!me.busy) { bad = ""; step = 1 } } }
+            else Main(if (me.busy) "One moment" else if (step == 1) "Send the code" else if (step == 2) "Sign in" else "Done") { when (step) { 1 -> send(); 2 -> check(); else -> named() } }
             if (step == 3) Quiet("Skip", Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp)) { nav.back() } else Text("You can use every class and test without signing in.", Modifier.fillMaxWidth().padding(top = 10.dp), style = T.tiny, textAlign = TextAlign.Center)
         }
+    }
+}
+private fun android.content.Context.activity() = generateSequence(this) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull()
+/** Google's own button, in the two colours its rules allow: dark on our light themes, light on our dark ones. */
+@Composable private fun GoogleButton(text: String, onClick: () -> Unit) { val night = SHADES.getValue(shadeName()).dark
+    Row(Modifier.fillMaxWidth().tap(fill = Color(if (night) 0xFFFFFFFF else 0xFF131314), onClick = onClick).heightIn(min = 54.dp).padding(16.dp, 10.dp), Arrangement.spacedBy(12.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
+        Image(androidx.compose.ui.res.painterResource(R.drawable.google), null, Modifier.size(20.dp)); Text(text, style = T.bodyB.copy(color = Color(if (night) 0xFF1F1F1F else 0xFFE3E3E3)))
     }
 }
 /** What was typed or pasted, as the ten digits of an Indian mobile: +91, 0091 or a leading 0 is dropped. */

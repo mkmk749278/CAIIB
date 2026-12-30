@@ -2,9 +2,20 @@ package com.officeros
 
 import android.app.Activity
 import android.content.Context
+import android.content.MutableContextWrapper
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.credentials.ClearCredentialStateRequest
+import androidx.credentials.CredentialManager
+import androidx.credentials.CustomCredential
+import androidx.credentials.GetCredentialRequest
+import androidx.credentials.exceptions.GetCredentialCancellationException
+import androidx.credentials.exceptions.GetCredentialException
+import androidx.credentials.exceptions.GetCredentialProviderConfigurationException
+import androidx.credentials.exceptions.NoCredentialException
+import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
+import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.firebase.FirebaseApp
 import com.google.firebase.FirebaseException
 import com.google.firebase.FirebaseNetworkException
@@ -24,13 +35,20 @@ import kotlin.coroutines.resumeWithException
 
 /** Who opens the door: Firebase in the app, a stand-in in the tests. Every failure comes back as a [Said] with words for the student. */
 interface Door {
-    val phone: String?
+    /** The Google address or the mobile number of the student who is in; null when nobody is. */
+    val who: String?
+    /** Can this build ask Google at all? */
+    val asksGoogle: Boolean
+    /** Is Google one of this account's ways in? */
+    val google: Boolean
+    /** Signs in with Google, or, for someone already in by phone code, adds Google to that same account. Gives back the first name Google knows. */
+    suspend fun google(from: Activity): String?
     /** Sends the code. True: Android read the message itself and the student is already in. */
     suspend fun send(phone: String, from: Activity?, again: Boolean): Boolean
     suspend fun check(code: String)
     /** Proof of who the student is, for the gate to the paid classes. */
     suspend fun pass(): String?
-    fun out()
+    suspend fun out()
     suspend fun delete()
     suspend fun load(): Pair<String, String?>?
     /** Gives back the stamp of what was written. */
@@ -43,7 +61,9 @@ class Moved : Exception()
 /** The student's account. Signing in is never needed to learn; it only carries the progress to another phone. */
 class Account(private val st: Store, private val door: Door?, private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)) {
     val ready get() = door != null
-    var phone by mutableStateOf(door?.phone); private set
+    var who by mutableStateOf(door?.who); private set
+    val asksGoogle get() = door?.asksGoogle == true
+    var google by mutableStateOf(door?.google == true); private set
     var busy by mutableStateOf(false); private set
     private var last by mutableStateOf<Boolean?>(null)   // the last sync: done, failed, or none yet
     private val one = Mutex(); private var sent by mutableStateOf<Saved?>(null); private var stamp: String? = null
@@ -52,8 +72,14 @@ class Account(private val st: Store, private val door: Door?, private val scope:
 
     suspend fun send(n: String, from: Activity?, again: Boolean) = work { val inside = door!!.send(n, from, again); if (inside) entered(); inside }
     suspend fun check(code: String) = work { door!!.check(code); entered() }
+    /** Google, the main way in. Someone who came by phone code and adds Google stays in the same account, with everything in it. */
+    suspend fun google(from: Activity) = work { val new = who == null; val name = door!!.google(from); if (new) entered(name) else { who = door.who; google = door.google } }
     /** The account's progress comes first, then the screen may close. It runs in [scope]: a closing screen stops its own work, and once stopped this download with it. A slow network holds the student for 12 seconds at most; the rest goes on behind. */
-    private suspend fun entered() { scope.launch { val m = launch { runCatching { meet() } }; withTimeoutOrNull(12_000) { m.join() }; phone = door!!.phone }.join() }
+    private suspend fun entered(name: String? = null) { scope.launch {
+        val m = async { runCatching { meet() }.isSuccess }; val met = withTimeoutOrNull(12_000) { m.await() } == true
+        if (met && !name.isNullOrBlank() && st.s.prefs.name.isEmpty()) st.edit { it.copy(prefs = it.prefs.copy(name = name.trim().take(24))) }  // the name in the account goes before Google's
+        google = door!!.google; who = door.who
+    }.join() }
 
     /** Reads what the account holds, joins it with this phone, and writes the result back. [read] false: when nobody else has written, one short call is enough. */
     private suspend fun meet(read: Boolean = true) = one.withLock {
@@ -72,16 +98,16 @@ class Account(private val st: Store, private val door: Door?, private val scope:
     }
     suspend fun pass() = runCatching { door?.pass() }.getOrNull()
     /** [read]: also look whether another phone has written (on opening the app). */
-    fun sync(read: Boolean = false) { if (phone != null && (read || sent != st.s)) scope.launch { runCatching { meet(read) } } }
+    fun sync(read: Boolean = false) { if (who != null && (read || sent != st.s)) scope.launch { runCatching { meet(read) } } }
 
     private var seen: Saved? = null; private var at = 0L
     /** Called every four seconds while the app is open. A change goes out once it has settled; what never settles, a playing class or a running clock, every twenty seconds. Leaving the app is too late: some phones cut its network at once. */
-    fun tick(now: Long = System.currentTimeMillis()) { val s = st.s; if (phone != null && sent != s && (seen == s || now - at >= 20_000)) { at = now; sync() }; seen = s }
+    fun tick(now: Long = System.currentTimeMillis()) { val s = st.s; if (who != null && sent != s && (seen == s || now - at >= 20_000)) { at = now; sync() }; seen = s }
 
     /** Leaves only when the progress is safely in the account; then this phone starts clean. */
-    suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); phone = null; last = null; sent = null; stamp = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }
+    suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); who = null; google = false; last = null; sent = null; stamp = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }
     /** The account and all it holds are gone; what is on this phone stays. */
-    suspend fun delete() = work { one.withLock { door!!.delete() }; phone = null; last = null; sent = null; stamp = null }
+    suspend fun delete() = work { one.withLock { door!!.delete() }; who = null; google = false; last = null; sent = null; stamp = null }
     private suspend fun <R> work(f: suspend () -> R): R { busy = true; try { return f() } finally { busy = false } }
 }
 
@@ -108,10 +134,34 @@ fun failed(code: String?, text: String?): String {
     return "It did not work this time. Try again in a minute." + if (why != null) " ($why)" else ""
 }
 
+/** Google's own window failed. Closing it says nothing; but Google also calls it "closed" when our own set-up is wrong, and then puts a number in brackets. */
+fun googleFailed(closed: Boolean, none: Boolean, old: Boolean, text: String?): String {
+    val n = Regex("""\[(\d{1,6})]""").find(text ?: "")?.groupValues?.get(1)
+    return when {
+        n != null -> "Google sign-in did not work this time. Try again, or use your mobile number. (GOOGLE $n)"
+        closed -> ""
+        none -> "No Google account was found on this phone. Add one in your phone’s settings, or use your mobile number."
+        old -> "Google sign-in does not work on this phone. Use your mobile number."
+        else -> "Google sign-in did not work this time. Try again, or use your mobile number."
+    }
+}
+
 /** Firebase, started only when it is needed, with the keys given at build time (tools/app/android_build.sh). Without keys the app has no sign-in at all. */
-class Fire private constructor(private val auth: FirebaseAuth, private val project: String) : Door {
+class Fire private constructor(private val ctx: Context, private val auth: FirebaseAuth, private val project: String) : Door {
     private var ticket: String? = null; private var number = ""; private var more: PhoneAuthProvider.ForceResendingToken? = null
-    override val phone get() = auth.currentUser?.phoneNumber
+    private val byGoogle get() = auth.currentUser?.providerData?.firstOrNull { it.providerId == GoogleAuthProvider.PROVIDER_ID }
+    override val who get() = auth.currentUser?.let { u -> byGoogle?.email ?: u.phoneNumber?.ifEmpty { null } ?: u.email ?: "Signed in" }
+    override val asksGoogle get() = BuildConfig.FB_WEB.isNotEmpty()
+    override val google get() = byGoogle != null
+
+    override suspend fun google(from: Activity): String? {
+        val got = try { CredentialManager.create(ctx).getCredential(MutableContextWrapper(from), GetCredentialRequest.Builder().addCredentialOption(GetSignInWithGoogleOption.Builder(BuildConfig.FB_WEB).build()).build()).credential }
+            catch (e: GetCredentialException) { android.util.Log.w("officeros", "google: ${e.type} ${e.message}"); throw Said(googleFailed(e is GetCredentialCancellationException, e is NoCredentialException, e is GetCredentialProviderConfigurationException, e.message)) }
+        if (got !is CustomCredential || got.type != GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) throw Said(failed(null, null))
+        val g = GoogleIdTokenCredential.createFrom(got.data); val key = GoogleAuthProvider.getCredential(g.idToken, null); val u = auth.currentUser
+        if (u == null) auth.signInWithCredential(key).ok() else u.linkWithCredential(key).ok()
+        return g.givenName ?: g.displayName?.substringBefore(' ')
+    }
 
     override suspend fun send(phone: String, from: Activity?, again: Boolean): Boolean {
         val key = suspendCancellableCoroutine<PhoneAuthCredential?> { c ->
@@ -128,11 +178,13 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
     override suspend fun check(code: String) = enter(PhoneAuthProvider.getCredential(ticket ?: throw Said("Ask for a new code."), code))
     private suspend fun enter(k: PhoneAuthCredential) { auth.signInWithCredential(k).ok() }
     override suspend fun pass() = auth.currentUser?.getIdToken(false)?.ok()?.token
-    override fun out() = auth.signOut()
+    override suspend fun out() { auth.signOut(); forget() }
+    /** So that the next sign-in asks again which Google account to use. */
+    private suspend fun forget() { withTimeoutOrNull(3_000) { runCatching { CredentialManager.create(ctx).clearCredentialState(ClearCredentialStateRequest()) } } }
     override suspend fun delete() {
         val u = auth.currentUser ?: return
         if (System.currentTimeMillis() - (u.metadata?.lastSignInTimestamp ?: 0) > 4 * 60_000L) throw Said("For your safety, sign out, sign in again, and then delete the account.")
-        call("DELETE", null, ""); u.delete().ok()
+        call("DELETE", null, ""); u.delete().ok(); forget()
     }
 
     override suspend fun load(): Pair<String, String?>? = call("GET", null, "")?.let { val o = JSON.parseToJsonElement(it).jsonObject; (o["fields"]?.jsonObject?.get("state")?.jsonObject?.get("stringValue")?.jsonPrimitive?.content ?: return null) to o["updateTime"]?.jsonPrimitive?.content }
@@ -155,6 +207,7 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
         is FirebaseNetworkException -> "No internet. Check it and try again."
         is FirebaseTooManyRequestsException -> "Too many codes were asked for. Try again after a few hours."
         is FirebaseAuthInvalidCredentialsException -> when (e.errorCode) { "ERROR_INVALID_PHONE_NUMBER" -> "That is not a full mobile number."; "ERROR_INVALID_APP_CREDENTIAL" -> failed(e.errorCode, e.message); else -> "That code is not right. Look at the message again." }
+        is FirebaseAuthUserCollisionException -> "That Google account already has its own OfficerOS account. Choose another one, or sign out here and sign in with it."
         is FirebaseAuthRecentLoginRequiredException -> "For your safety, sign out, sign in again, and then delete the account."
         else -> failed((e as? FirebaseAuthException)?.errorCode, e?.message)
     }) }
@@ -163,7 +216,7 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
         fun open(ctx: Context): Fire? {
             if (BuildConfig.FB_KEY.isEmpty() || BuildConfig.FB_APP.isEmpty()) return null
             val app = FirebaseApp.getApps(ctx).firstOrNull() ?: FirebaseApp.initializeApp(ctx, FirebaseOptions.Builder().setApiKey(BuildConfig.FB_KEY).setApplicationId(BuildConfig.FB_APP).setProjectId(BuildConfig.FB_PROJECT).build())
-            return Fire(FirebaseAuth.getInstance(app).apply { setLanguageCode("en") }, BuildConfig.FB_PROJECT)
+            return Fire(ctx.applicationContext, FirebaseAuth.getInstance(app).apply { setLanguageCode("en") }, BuildConfig.FB_PROJECT)
         }
     }
 }

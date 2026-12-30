@@ -28,7 +28,7 @@ A basic calculator like the one allowed in the exam, with the keys shown step by
 MADE FOR TIRED EYES
 Five calm themes, three text sizes, and no advertising.
 
-You can study without an account. Sign in with your mobile number only if you want your progress to follow you to a new phone.
+You can study without an account. Sign in with Google or your mobile number only if you want your progress to follow you to a new phone.
 
 Rules are taught as at 31 December 2026, for the May/June 2027 exam. New classes are added as they are ready. Classes play from YouTube and need a connection.
 
@@ -46,6 +46,7 @@ OfficerOS is independent. It is not affiliated with, or approved by, the Indian 
 
 ## Data safety
 - Collects data: yes. Encrypted on the way: yes. Can be deleted: yes, https://officeros-gate.officeros.workers.dev/delete
+- Email address (from package 11, Google sign-in): collected, not shared, optional, for app functionality and account management.
 - Phone number: collected, not shared, optional, for app functionality and account management.
 - Name: collected, not shared, optional, for app functionality.
 - User IDs: collected, not shared, optional, for account management.
@@ -55,5 +56,5 @@ OfficerOS is independent. It is not affiliated with, or approved by, the Indian 
 ## Closed test
 - 12 testers opted in for 14 days running, without a break. List 15 to 20: some always drop out. Then Dashboard, Apply for production.
 - After the first upload: Test and release, App integrity, App signing: copy the SHA-256 and SHA-1 of the **app signing key** into Firebase, app `in.officeros.app`. Without them a phone from the store cannot get a code.
-- **Google signs a new app with three keys** (Play help, read 30 Dec 2026): the classical and the post-quantum key shown as "In use" serve Android 17 and newer; Android 16 and below get the classical key listed under "Previous app signing keys". Put the SHA-1 and SHA-256 of all three into Firebase.
+- **Google signs a new app with three keys** (Play help, read 30 Dec 2026): the classical and the post-quantum key shown as "In use" serve Android 17 and newer; Android 16 and below get the classical key listed under "Previous app signing keys". Put the SHA-1 and SHA-256 of all three into Firebase. Google sign-in needs them too: without the SHA-1 of the key on that phone, Google refuses, and the app says "GOOGLE" with a number.
 - Before testers get the link, sign in once with a **real** number, on a phone with Android 16 or below too. The test number sends no SMS and proves nothing: on 30 Dec 2026 it worked in package 10 while real numbers failed, with India allowed and Blaze on. The missing "previous" key is the suspected cause, not yet confirmed. From package 11 the app shows Firebase's short reason in brackets.
