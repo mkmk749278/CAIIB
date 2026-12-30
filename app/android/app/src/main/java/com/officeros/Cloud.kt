@@ -33,7 +33,8 @@ interface Door {
     fun out()
     suspend fun delete()
     suspend fun load(): Pair<String, String?>?
-    suspend fun save(state: String, stamp: String?)
+    /** Gives back the stamp of what was written. */
+    suspend fun save(state: String, stamp: String?): String?
 }
 class Said(message: String) : Exception(message)
 /** Another phone wrote in between: read again. */
@@ -44,35 +45,43 @@ class Account(private val st: Store, private val door: Door?, private val scope:
     val ready get() = door != null
     var phone by mutableStateOf(door?.phone); private set
     var busy by mutableStateOf(false); private set
-    var kept by mutableStateOf<Boolean?>(null); private set   // the last sync: done, failed, or none yet
-    private val one = Mutex(); private var sent: Saved? = null
+    private var last by mutableStateOf<Boolean?>(null)   // the last sync: done, failed, or none yet
+    private val one = Mutex(); private var sent by mutableStateOf<Saved?>(null); private var stamp: String? = null
+    /** True only when everything on this phone, up to this moment, is in the account; null while it is on its way. */
+    val kept get() = if (last == true && sent != st.s) null else last
 
     suspend fun send(n: String, from: Activity?, again: Boolean) = work { val inside = door!!.send(n, from, again); if (inside) entered(); inside }
     suspend fun check(code: String) = work { door!!.check(code); entered() }
     /** The account's progress comes first, then the screen may close. It runs in [scope]: a closing screen stops its own work, and once stopped this download with it. A slow network holds the student for 12 seconds at most; the rest goes on behind. */
     private suspend fun entered() { scope.launch { val m = launch { runCatching { meet() } }; withTimeoutOrNull(12_000) { m.join() }; phone = door!!.phone }.join() }
 
-    /** Reads what the account holds, joins it with this phone, and writes the result back. */
-    private suspend fun meet() = one.withLock {
+    /** Reads what the account holds, joins it with this phone, and writes the result back. [read] false: when nobody else has written, one short call is enough. */
+    private suspend fun meet(read: Boolean = true) = one.withLock {
         val d = door ?: return@withLock
         try {
+            if (!read && stamp != null) { val now = st.s; if (now == sent) return@withLock; try { stamp = d.save(JSON.encodeToString(now), stamp); sent = now; last = true; return@withLock } catch (e: Moved) { } }
             for (k in 0..3) {
                 val old = d.load(); val far = old?.first?.let { JSON.decodeFromString<Saved>(it) }
                 if (far != null) st.edit(false) { join(it, far) }
                 val now = st.s
-                if (far == now) { sent = now; break }
-                try { d.save(JSON.encodeToString(now), old?.second); sent = now; break } catch (e: Moved) { if (k == 3) throw e }
+                if (far == now) { sent = now; stamp = old?.second; break }
+                try { stamp = d.save(JSON.encodeToString(now), old?.second); sent = now; break } catch (e: Moved) { if (k == 3) throw e }
             }
-            kept = true
-        } catch (e: Throwable) { if (e !is CancellationException) kept = false; throw e }
+            last = true
+        } catch (e: Throwable) { if (e !is CancellationException) last = false; throw e }
     }
     suspend fun pass() = runCatching { door?.pass() }.getOrNull()
-    fun sync() { if (phone != null && sent != st.s) scope.launch { runCatching { meet() } } }
+    /** [read]: also look whether another phone has written (on opening the app). */
+    fun sync(read: Boolean = false) { if (phone != null && (read || sent != st.s)) scope.launch { runCatching { meet(read) } } }
+
+    private var seen: Saved? = null; private var at = 0L
+    /** Called every four seconds while the app is open. A change goes out once it has settled; what never settles, a playing class or a running clock, every twenty seconds. Leaving the app is too late: some phones cut its network at once. */
+    fun tick(now: Long = System.currentTimeMillis()) { val s = st.s; if (phone != null && sent != s && (seen == s || now - at >= 20_000)) { at = now; sync() }; seen = s }
 
     /** Leaves only when the progress is safely in the account; then this phone starts clean. */
-    suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); phone = null; kept = null; sent = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }
+    suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); phone = null; last = null; sent = null; stamp = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }
     /** The account and all it holds are gone; what is on this phone stays. */
-    suspend fun delete() = work { one.withLock { door!!.delete() }; phone = null; kept = null; sent = null }
+    suspend fun delete() = work { one.withLock { door!!.delete() }; phone = null; last = null; sent = null; stamp = null }
     private suspend fun <R> work(f: suspend () -> R): R { busy = true; try { return f() } finally { busy = false } }
 }
 
@@ -115,7 +124,7 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
     }
 
     override suspend fun load(): Pair<String, String?>? = call("GET", null, "")?.let { val o = JSON.parseToJsonElement(it).jsonObject; (o["fields"]?.jsonObject?.get("state")?.jsonObject?.get("stringValue")?.jsonPrimitive?.content ?: return null) to o["updateTime"]?.jsonPrimitive?.content }
-    override suspend fun save(state: String, stamp: String?) { call("PATCH", buildJsonObject { putJsonObject("fields") { putJsonObject("state") { put("stringValue", state) } } }.toString(), if (stamp != null) "?currentDocument.updateTime=" + URLEncoder.encode(stamp, "UTF-8") else "?currentDocument.exists=false") }
+    override suspend fun save(state: String, stamp: String?): String? = call("PATCH", buildJsonObject { putJsonObject("fields") { putJsonObject("state") { put("stringValue", state) } } }.toString(), if (stamp != null) "?currentDocument.updateTime=" + URLEncoder.encode(stamp, "UTF-8") else "?currentDocument.exists=false")?.let { JSON.parseToJsonElement(it).jsonObject["updateTime"]?.jsonPrimitive?.content }
 
     /** One small file per student, read and written over plain HTTPS: the whole Firestore library would double the app. */
     private suspend fun call(how: String, body: String?, tail: String): String? {

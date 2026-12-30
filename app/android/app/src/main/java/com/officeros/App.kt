@@ -60,9 +60,9 @@ class MainActivity : ComponentActivity() {
             Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a, remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }) }
         }
     }
-    override fun onStart() { super.onStart(); me?.sync(); beat = lifecycleScope.launch { while (true) { delay(120_000); me?.sync() } } }
-    /** Some phones cut the network the moment an app leaves the screen, so progress is also saved every two minutes while it is open. */
+    override fun onStart() { super.onStart(); me?.sync(true); beat = lifecycleScope.launch { while (true) { delay(4_000); me?.tick() } } }
     private var beat: Job? = null
+    override fun onPause() { super.onPause(); me?.sync() }
     override fun onStop() { super.onStop(); beat?.cancel(); me?.sync() }
 }
 

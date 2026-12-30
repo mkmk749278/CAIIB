@@ -48,7 +48,8 @@ class ScreensTest {
         /** Holds the account's answer back, as a real network does. */
         var wait: kotlinx.coroutines.CompletableDeferred<Unit>? = null
         override suspend fun load(): Pair<String, String?>? { wait?.await(); return cloud?.let { it to "$stamp" } }
-        override suspend fun save(state: String, stamp: String?) { if (cloud != null && stamp != "${this.stamp}") throw Moved(); cloud = state; this.stamp++ }
+        var saves = 0; var down = false
+        override suspend fun save(state: String, stamp: String?): String? { if (down) error("no network"); if (cloud != null && stamp != "${this.stamp}") throw Moved(); cloud = state; saves++; return "${++this.stamp}" }
     }
     @Test fun accountAndSettings() {
         val far = Saved(seen = mapOf("A00" to Seen(0, true, 5)), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far)); val st = Store(CONTENT, Saved(seen = mapOf("A05" to Seen(700, false, 9)), t = 9)); val me = Account(st, door)
@@ -68,6 +69,19 @@ class ScreensTest {
         Assert.assertTrue("Nothing may say the progress is safe before it is here", ui.onAllNodesWithText("Your progress is safe in your account.").fetchSemanticsNodes().isEmpty())
         door.wait!!.complete(Unit); ui.waitForIdle(); shot("69_back")
         Assert.assertEquals("+919876543210", me.phone); Assert.assertEquals(235, st.seen("A01").at); Assert.assertEquals("Asha", st.s.prefs.name); Assert.assertTrue("A01" in door.cloud!!)
+    }
+    /** 30 Dec 2026, the owner again: signed in, studied for a minute, cleared the app at once. Only what was there at sign-in had been saved, and the app said "safe". */
+    @Test fun studyIsSavedWithinSeconds() {
+        val door = Fake(); val st = Store(CONTENT, Saved()); val me = Account(st, door); ui.setContent { Look { OfficerOS(st, me, listOf(Screen.Today, Screen.You)) } }
+        tap("Sign in"); ui.onNodeWithContentDescription("98765 43210").performTextInput("9876543210"); tap("Send the code"); ui.onNodeWithContentDescription("Six digits").performTextInput("123456"); ui.waitForIdle(); ui.onNodeWithContentDescription("Your name").performTextInput("Asha"); tap("Done")
+        fun safe() = ui.onAllNodesWithText("Your progress is safe in your account.").fetchSemanticsNodes().isNotEmpty()
+        Assert.assertTrue(safe()); st.at("A00", 1393); ui.waitForIdle(); Assert.assertFalse("Not safe before it is saved", safe())
+        me.tick(100_000); ui.waitForIdle(); me.tick(104_000); ui.waitForIdle(); Assert.assertTrue(safe()); Assert.assertTrue("1393" in door.cloud!!)
+        val n = door.saves; for (k in 1..15) { st.at("A00", 1393 + 4 * k); me.tick(104_000 + 4_000L * k); ui.waitForIdle() }; Assert.assertEquals("A playing class: every twenty seconds", n + 3, door.saves)
+        door.down = true; st.at("A00", 2000); me.tick(200_000); ui.waitForIdle(); Assert.assertFalse(safe()); ui.onNodeWithText("Not saved to your account yet. It will try again by itself.").assertExists()
+        door.down = false; me.tick(224_000); ui.waitForIdle(); Assert.assertTrue(safe())
+        door.cloud = JSON.encodeToString(Saved.serializer(), Saved(seen = mapOf("B01" to Seen(9, true, 1)), t = 1)); door.stamp++; st.done("A02", true); me.tick(300_000); ui.waitForIdle(); Assert.assertTrue("Another phone's work is joined, not written over", "B01" in door.cloud!! && "A02" in door.cloud!! && st.seen("B01").done)
+        val back = Store(CONTENT, Saved()); val two = Account(back, door); ui.runOnIdle { two.sync(true) }; Assert.assertTrue("2000" in door.cloud!!)
     }
     /** A new student: three taps to the first class, and no word about signing in until there is something to keep. */
     @Test fun newStudent() {
