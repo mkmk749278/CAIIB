@@ -16,107 +16,89 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.*
 import androidx.compose.ui.graphics.vector.*
 import androidx.compose.ui.hapticfeedback.*
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.text.style.*
 import androidx.compose.ui.unit.*
 
-val Ground = Color(0xFF12171C); val Slate = Color(0xFF1B232B); val Lift = Color(0xFF26313B); val Line = Color(0xFF3A4753)
-val Ivory = Color(0xFFF5F0E6); val Soft = Color(0xFFB4BEC8); val Amber = Color(0xFFE8B05C); val Sage = Color(0xFF62C79B); val Coral = Color(0xFFF08A78); val Ink = Color(0xFF1C1509)
 val Sans = FontFamily(Font(R.font.dm_sans_400, FontWeight.Normal), Font(R.font.dm_sans_500, FontWeight.Medium), Font(R.font.dm_sans_700, FontWeight.Bold))
-val Hand = FontFamily(Font(R.font.caveat_700, FontWeight.Bold))
-val R16 = RoundedCornerShape(16.dp); val R14 = RoundedCornerShape(14.dp); val R12 = RoundedCornerShape(12.dp); val Pill = RoundedCornerShape(50)
 
-object T {
-    private fun s(size: Int, line: Float, w: FontWeight = FontWeight.Normal, f: FontFamily = Sans, gap: Float = 0f) =
-        TextStyle(fontFamily = f, fontSize = size.sp, lineHeight = (size * line).sp, fontWeight = w, letterSpacing = gap.em, color = Ivory, lineBreak = LineBreak.Paragraph)
-    val body = s(17, 1.47f); val bodyB = body.copy(fontWeight = FontWeight.Bold); val bodyM = body.copy(fontWeight = FontWeight.Medium)
-    val small = s(15, 1.4f).copy(color = Soft); val tiny = s(14, 1.4f).copy(color = Soft)
-    val row = s(18, 1.32f, FontWeight.Medium); val ask = s(23, 1.33f, FontWeight.Medium, gap = -.005f)
-    val h1 = s(28, 1.14f, FontWeight.Bold, gap = -.015f).copy(lineBreak = LineBreak.Heading); val h2 = s(20, 1.2f, FontWeight.Bold, gap = -.01f)
-    val chalk = s(44, 1f, FontWeight.Bold, Hand).copy(color = Amber, lineBreak = LineBreak.Heading); val note = s(31, 1.1f, FontWeight.Bold, Hand).copy(lineBreak = LineBreak.Heading)
-    val digits = s(18, 1.2f, FontWeight.Bold).copy(fontFeatureSettings = "tnum")
+/** Plain paper by day, plain black by night, as the phone is set. One accent, for progress and the place you are at; green and red only ever mean right and wrong. */
+class Shade(val ground: Color, val panel: Color, val lift: Color, val line: Color, val strong: Color, val soft: Color, val accent: Color, val good: Color, val bad: Color, val sheet: Color) { val type = Type(strong, soft) }
+private val Day = Shade(Color(0xFFFFFFFF), Color(0xFFF5F5F6), Color(0xFFE9E9EC), Color(0xFFE4E4E8), Color(0xFF111113), Color(0xFF65656E), Color(0xFF2F5BE0), Color(0xFF0B7A4B), Color(0xFFC2362B), Color(0xFFFFFFFF))
+private val Night = Shade(Color(0xFF0C0C0D), Color(0xFF18181A), Color(0xFF27272A), Color(0xFF2B2B2F), Color(0xFFF4F4F5), Color(0xFFA2A2AB), Color(0xFF8CA8FF), Color(0xFF55C592), Color(0xFFFF8A7D), Color(0xFF141416))
+private var shade by mutableStateOf(Night)
+val Ground get() = shade.ground; val Panel get() = shade.panel; val Lift get() = shade.lift; val Line get() = shade.line; val Strong get() = shade.strong; val Soft get() = shade.soft
+val Accent get() = shade.accent; val Good get() = shade.good; val Bad get() = shade.bad; val T get() = shade.type
+val R20 = RoundedCornerShape(20.dp); val R16 = RoundedCornerShape(16.dp); val R14 = RoundedCornerShape(14.dp); val R12 = RoundedCornerShape(12.dp); val Pill = RoundedCornerShape(50)
+
+class Type(strong: Color, soft: Color) {
+    private val base = TextStyle(fontFamily = Sans, color = strong, lineBreak = LineBreak.Paragraph)
+    private fun s(size: Int, line: Float, w: FontWeight = FontWeight.Normal, gap: Float = 0f) = base.copy(fontSize = size.sp, lineHeight = (size * line).sp, fontWeight = w, letterSpacing = gap.em)
+    val body = s(16, 1.5f); val bodyB = body.copy(fontWeight = FontWeight.Bold); val bodyM = body.copy(fontWeight = FontWeight.Medium)
+    val small = s(15, 1.42f).copy(color = soft); val tiny = s(14, 1.42f).copy(color = soft)
+    val row = s(17, 1.35f, FontWeight.Medium); val ask = s(21, 1.36f, FontWeight.Medium, -.01f)
+    val title = s(30, 1.14f, FontWeight.Bold, -.025f).copy(lineBreak = LineBreak.Heading); val h1 = s(24, 1.2f, FontWeight.Bold, -.02f).copy(lineBreak = LineBreak.Heading); val h2 = s(18, 1.3f, FontWeight.Bold, -.01f)
+    val point = s(20, 1.35f, FontWeight.Bold, -.012f).copy(lineBreak = LineBreak.Heading)
+    val digits = s(17, 1.2f, FontWeight.Medium).copy(fontFeatureSettings = "tnum")
 }
 
-@Composable fun Look(content: @Composable () -> Unit) = MaterialTheme(
-    colorScheme = darkColorScheme(primary = Amber, onPrimary = Ink, background = Ground, onBackground = Ivory, surface = Slate, onSurface = Ivory, onSurfaceVariant = Soft, surfaceContainerHigh = Slate, surfaceContainerLow = Slate,
-        surfaceContainerHighest = Lift, secondaryContainer = Lift, onSecondaryContainer = Ivory, outline = Line, outlineVariant = Line)
-) { CompositionLocalProvider(LocalTextStyle provides T.body, content = content) }
+@Composable fun Look(night: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+    val s = if (night) Night else Day; if (shade !== s) shade = s
+    val c = if (night) darkColorScheme() else lightColorScheme()
+    MaterialTheme(c.copy(primary = s.strong, onPrimary = s.ground, background = s.ground, onBackground = s.strong, surface = s.sheet, onSurface = s.strong, onSurfaceVariant = s.soft, surfaceContainerHigh = s.sheet, surfaceContainerLow = s.sheet,
+        surfaceContainerHighest = s.lift, secondaryContainer = s.lift, onSecondaryContainer = s.strong, outline = s.line, outlineVariant = s.line)) { CompositionLocalProvider(LocalTextStyle provides T.body, content = content) }
+}
 
 /** Every press in the app: gives way under the finger, a light tick, and a ripple cut to its shape. The scale is read while drawing, so a press never recomposes the screen. */
-@Composable fun Modifier.tap(shape: Shape = R16, fill: Color = Color.Transparent, edge: Color? = null, edgeWidth: Dp = 1.5.dp, enabled: Boolean = true, role: Role = Role.Button, chosen: Boolean? = null, label: String? = null, onClick: () -> Unit): Modifier {
+@Composable fun Modifier.tap(shape: Shape = R16, fill: Color = Color.Transparent, edge: Color? = null, edgeWidth: Dp = 1.dp, enabled: Boolean = true, role: Role = Role.Button, chosen: Boolean? = null, label: String? = null, onClick: () -> Unit): Modifier {
     val src = remember { MutableInteractionSource() }
     val down by src.collectIsPressedAsState()
     val k = animateFloatAsState(if (down) .97f else 1f, spring(dampingRatio = .6f, stiffness = 900f), label = "press")
     val feel = LocalHapticFeedback.current
     val act = { feel.performHapticFeedback(HapticFeedbackType.ContextClick); onClick() }
     val base = graphicsLayer { scaleX = k.value; scaleY = k.value }.clip(shape).background(fill).then(if (edge != null) Modifier.border(edgeWidth, edge, shape) else Modifier)
-    return (if (chosen != null) base.selectable(chosen, src, ripple(color = Ivory), enabled, role, act) else base.clickable(src, ripple(color = Ivory), enabled, role = role, onClick = act))
+    return (if (chosen != null) base.selectable(chosen, src, ripple(color = Strong), enabled, role, act) else base.clickable(src, ripple(color = Strong), enabled, role = role, onClick = act))
         .then(if (label != null) Modifier.semantics { contentDescription = label } else Modifier)
 }
 
-@Composable fun Main(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) = Box(modifier.fillMaxWidth().tap(fill = Amber, onClick = onClick).heightIn(min = 56.dp).padding(16.dp, 10.dp), Alignment.Center) {
-    Text(text, style = T.row.copy(color = Ink, fontWeight = FontWeight.Bold), textAlign = TextAlign.Center)
+@Composable fun Main(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) = Box(modifier.fillMaxWidth().tap(fill = Strong, onClick = onClick).heightIn(min = 54.dp).padding(16.dp, 10.dp), Alignment.Center) {
+    Text(text, style = T.row.copy(color = Ground), textAlign = TextAlign.Center)
 }
 @Composable fun Quiet(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) = Box(modifier.tap(onClick = onClick).heightIn(min = 48.dp).padding(horizontal = 12.dp), Alignment.Center) {
-    Text(text, style = T.small.copy(textDecoration = TextDecoration.Underline), textAlign = TextAlign.Center)
+    Text(text, style = T.small.copy(color = Strong, fontWeight = FontWeight.Medium), textAlign = TextAlign.Center)
 }
-@Composable fun IconBtn(icon: ImageVector, label: String, tint: Color = Ivory, enabled: Boolean = true, chosen: Boolean? = null, onClick: () -> Unit) =
+@Composable fun IconBtn(icon: ImageVector, label: String, tint: Color = Strong, enabled: Boolean = true, chosen: Boolean? = null, onClick: () -> Unit) =
     Box(Modifier.size(48.dp).tap(R14, enabled = enabled, chosen = chosen, label = label, onClick = onClick), Alignment.Center) { Icon(icon, null, Modifier.size(25.dp), if (enabled) tint else Line) }
 
-/** The school slate: faint chalk squares. */
-fun Modifier.slate(fill: Color = Slate) = drawBehind {
-    drawRect(fill); val g = 32.dp.toPx(); val c = Color(0x08FFFFFF); val w = 1.dp.toPx()
-    var x = g; while (x < size.width) { drawLine(c, Offset(x, 0f), Offset(x, size.height), w); x += g }
-    var y = g; while (y < size.height) { drawLine(c, Offset(0f, y), Offset(size.width, y), w); y += g }
-}
-@Composable fun SlateBox(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) = Column(modifier.fillMaxWidth().slate().padding(24.dp, 26.dp, 24.dp, 28.dp), content = content)
+/** The one thing this page is about. */
+@Composable fun Hero(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) = Column(modifier.padding(horizontal = 14.dp).fillMaxWidth().clip(R20).background(Panel).padding(20.dp, 22.dp), content = content)
 
-/** One board line, written by hand from left to right and then underlined. */
-@Composable fun Board(text: String, modifier: Modifier = Modifier) {
-    val p = remember(text) { Animatable(0f) }
-    LaunchedEffect(text) { p.animateTo(1f, tween(1150, 120, LinearEasing)) }
-    Text(text, modifier.padding(vertical = 6.dp).drawWithContent {
-        val write = FastOutSlowInEasing.transform((p.value / .68f).coerceAtMost(1f)); val rule = FastOutSlowInEasing.transform(((p.value - .68f) / .32f).coerceAtLeast(0f))
-        clipRect(left = -20f, right = size.width * write + if (write == 1f) 20f else 0f, top = -20f, bottom = size.height) { this@drawWithContent.drawContent() }
-        if (rule > 0f) clipRect(right = size.width * rule, bottom = size.height + 20f) {
-            val y = size.height - 5.dp.toPx(); val w = size.width
-            drawPath(Path().apply { moveTo(w * .013f, y + 1.dp.toPx()); cubicTo(w * .23f, y - 4.dp.toPx(), w * .63f, y - 3.dp.toPx(), w * .987f, y) }, Amber, style = Stroke(2.6.dp.toPx(), cap = StrokeCap.Round))
-        }
-    }.padding(bottom = 11.dp), style = T.note)
-}
+/** The one line to remember: it stands out by size alone. */
+@Composable fun Point(text: String, modifier: Modifier = Modifier) = Text(text.capital(), modifier.padding(vertical = 8.dp), style = T.point)
+fun String.capital() = replaceFirstChar { it.titlecase() }
 
-/** The teacher's ring around the right answer, drawn in one go. */
-@Composable fun Modifier.ring(on: Boolean, color: Color = Sage): Modifier {
+/** The right answer gets a green edge. */
+@Composable fun Modifier.marked(on: Boolean, color: Color = Good): Modifier {
     if (!on) return this
     val p = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { p.animateTo(1f, tween(620, easing = CubicBezierEasing(.4f, 0f, .2f, 1f))) }
-    return drawWithCache {
-        val sx = (size.width + 14.dp.toPx()) / 300f; val sy = (size.height + 12.dp.toPx()) / 70f; val dx = -7.dp.toPx(); val dy = -6.dp.toPx()
-        fun x(v: Float) = v * sx + dx
-        fun y(v: Float) = v * sy + dy
-        val path = Path().apply { moveTo(x(26f), y(18f)); cubicTo(x(80f), y(2f), x(236f), y(0f), x(280f), y(22f)); cubicTo(x(304f), y(36f), x(288f), y(58f), x(228f), y(64f)); cubicTo(x(150f), y(72f), x(40f), y(70f), x(14f), y(48f)); cubicTo(x(0f), y(34f), x(12f), y(20f), x(52f), y(12f)) }
-        val m = PathMeasure().apply { setPath(path, false) }; val part = Path(); val st = Stroke(2.6.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
-        onDrawWithContent { drawContent(); part.reset(); m.getSegment(0f, m.length * p.value, part, true); drawPath(part, color, style = st) }
-    }
+    LaunchedEffect(Unit) { p.animateTo(1f, tween(260)) }
+    return drawWithContent { drawContent(); val w = 2.dp.toPx(); drawRoundRect(color, Offset(w / 2, w / 2), Size(size.width - w, size.height - w), CornerRadius(15.dp.toPx()), Stroke(w), alpha = p.value) }
 }
 
-@Composable fun Head(title: String, right: String = "", back: (() -> Unit)? = null, logo: Boolean = false, modifier: Modifier = Modifier, end: @Composable RowScope.() -> Unit = {}) =
-    Row(modifier.fillMaxWidth().statusBarsPadding().height(64.dp).padding(start = if (back != null) 6.dp else 18.dp, end = 18.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+@Composable fun Head(title: String, right: String = "", back: (() -> Unit)? = null, tab: Boolean = false, modifier: Modifier = Modifier, end: @Composable RowScope.() -> Unit = {}) =
+    Row(modifier.fillMaxWidth().statusBarsPadding().heightIn(min = if (tab) 76.dp else 60.dp).padding(start = if (back != null) 6.dp else 18.dp, end = 18.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
         if (back != null) IconBtn(Ic.back, "Back", onClick = back)
-        if (logo) Image(painterResource(R.drawable.logo), null, Modifier.size(34.dp), contentScale = ContentScale.Fit)
-        Text(title, Modifier.weight(1f).semantics { heading() }, style = T.row.copy(fontWeight = FontWeight.Bold), maxLines = 1, overflow = TextOverflow.Ellipsis)
+        Text(title, Modifier.weight(1f).semantics { heading() }, style = if (tab) T.title else T.row, maxLines = 1, overflow = TextOverflow.Ellipsis)
         if (right.isNotEmpty()) Text(right, style = T.small)
         end()
     }
 
-@Composable fun Bar(part: Float, modifier: Modifier = Modifier, color: Color = Amber) {
+@Composable fun Bar(part: Float, modifier: Modifier = Modifier, color: Color = Accent) {
     val p = animateFloatAsState(part.coerceIn(0f, 1f), spring(stiffness = 200f), label = "bar")
-    Box(modifier.fillMaxWidth().height(6.dp).drawBehind { val r = CornerRadius(size.height / 2); drawRoundRect(Line, cornerRadius = r); if (p.value > 0f) drawRoundRect(color, size = Size(size.width * p.value, size.height), cornerRadius = r) })
+    Box(modifier.fillMaxWidth().height(4.dp).drawBehind { val r = CornerRadius(size.height / 2); drawRoundRect(Line, cornerRadius = r); if (p.value > 0f) drawRoundRect(color, size = Size(size.width * p.value, size.height), cornerRadius = r) })
 }
 @Composable fun RowLine(title: String, sub: String, onClick: () -> Unit) = Column(Modifier.fillMaxWidth()) {
     Row(Modifier.fillMaxWidth().tap(R12, onClick = onClick).padding(2.dp, 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
@@ -129,21 +111,20 @@ fun Modifier.slate(fill: Color = Slate) = drawBehind {
 
 /** Two or more choices beside each other. */
 @Composable fun Choice(title: String, sub: String, on: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) =
-    Column(modifier.tap(fill = if (on) Lift else Color.Transparent, edge = if (on) Amber else Line, edgeWidth = if (on) 2.5.dp else 1.5.dp, role = Role.RadioButton, chosen = on, onClick = onClick).padding(14.dp, 12.dp)) {
-        Text(title, style = T.bodyB); Text(sub, style = T.tiny)
+    Column(modifier.tap(fill = if (on) Color.Transparent else Panel, edge = if (on) Strong else null, edgeWidth = 2.dp, role = Role.RadioButton, chosen = on, onClick = onClick).padding(14.dp, 12.dp)) {
+        Text(title, style = T.bodyM); Text(sub, style = T.tiny)
     }
-@Composable fun Note(title: String, sub: String, onClick: () -> Unit) = Row(Modifier.fillMaxWidth().tap(fill = Slate, edge = Line, onClick = onClick).height(IntrinsicSize.Min)) {
-    Box(Modifier.width(4.dp).fillMaxHeight().background(Amber))
-    Column(Modifier.padding(14.dp, 12.dp)) { Text(title, style = T.bodyB); Text(sub, style = T.tiny) }
+@Composable fun Note(title: String, sub: String, onClick: () -> Unit) = Row(Modifier.fillMaxWidth().tap(fill = Panel, onClick = onClick).padding(16.dp, 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+    Column(Modifier.weight(1f)) { Text(title, style = T.bodyM); Text(sub, style = T.tiny) }; Icon(Ic.go, null, Modifier.size(20.dp), Soft)
 }
 @OptIn(ExperimentalMaterial3Api::class)
-@Composable fun Sheet(title: String, onClose: () -> Unit, content: @Composable ColumnScope.() -> Unit) = ModalBottomSheet(onClose, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = Slate, scrimColor = Color(0x99000000)) {
+@Composable fun Sheet(title: String, onClose: () -> Unit, content: @Composable ColumnScope.() -> Unit) = ModalBottomSheet(onClose, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = MaterialTheme.colorScheme.surface, scrimColor = Color(0x99000000)) {
     Column(Modifier.fillMaxWidth().padding(horizontal = 18.dp).padding(bottom = 16.dp)) { Text(title, Modifier.padding(bottom = 8.dp).semantics { heading() }, style = T.h2); content() }
 }
 
 object Ic {
     private fun line(name: String, vararg d: String, fill: Boolean = false) = lazy(LazyThreadSafetyMode.NONE) {
-        ImageVector.Builder(name, 24.dp, 24.dp, 24f, 24f).apply { d.forEach { addPath(PathParser().parsePathString(it).toNodes(), fill = if (fill) SolidColor(Color.White) else null, stroke = if (fill) null else SolidColor(Color.White), strokeLineWidth = 1.9f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) } }.build()
+        ImageVector.Builder(name, 24.dp, 24.dp, 24f, 24f).apply { d.forEach { addPath(PathParser().parsePathString(it).toNodes(), fill = if (fill) SolidColor(Color.White) else null, stroke = if (fill) null else SolidColor(Color.White), strokeLineWidth = 1.7f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) } }.build()
     }
     private fun box(x: Float, y: Float, w: Float, h: Float, r: Float) = "M${x + r},${y}h${w - 2 * r}a$r,$r 0 0 1 $r,${r}v${h - 2 * r}a$r,$r 0 0 1 -$r,${r}h-${w - 2 * r}a$r,$r 0 0 1 -$r,-${r}v-${h - 2 * r}a$r,$r 0 0 1 $r,-${r}z"
     val back by line("back", "M15,5l-7,7l7,7"); val go by line("go", "M9,6l6,6l-6,6"); val tick by line("tick", "M5,12.5l4.5,4.5L19,7.5"); val play by line("play", "M8,5.5v13l10.5,-6.5z", fill = true)

@@ -21,6 +21,7 @@ class ScreensTest {
     @Test fun firstDay() { open(); shot("01_today"); tap("Classes"); shot("02_classes"); ui.onNodeWithContentDescription("Module D, Balance sheet").performClick(); shot("03_module_d"); tap("Tests"); shot("04_tests"); tap("Dearer"); shot("05_warm"); tap("Revise"); shot("06_revise") }
     @Test fun aClass() { open(Saved(seen = mapOf("A05" to Seen(700, false, 1))), Screen.Lesson("A05")); shot("10_class"); tap("Mark finished"); shot("11_class_done"); ui.onNode(hasText(plural(CONTENT.deck["A05"]!!.size, "card"))).performClick(); shot("12_card"); tap("Show the answer"); shot("13_card_open")
         ui.onNode(hasText("I knew it") and hasClickAction()).performClick(); shot("14_card_next") }
+    @Test @Config(qualifiers = "w393dp-h851dp-night-xhdpi") fun atNight() { open(Saved(seen = mapOf("A05" to Seen(700, false, 1)), days = listOf(today() - 2, today()))); shot("50_night_today"); tap("Classes"); shot("51_night_classes"); tap("Tests"); shot("52_night_tests"); tap("Dearer"); shot("53_night_warm") }
     @Test fun coach() {
         val st = open(Saved(coach = true)); tap("Tests"); ui.onNode(hasText("Quick ten") and hasClickAction()).performClick(); ui.onRoot().performTouchInput { swipeUp() }; tap("Start the test"); shot("20_question")
         val q = st.questions(st.run("ten")!!); val i = q.indexOfFirst { !it.typed }; if (i > 0) repeat(i) { tap("Skip") }

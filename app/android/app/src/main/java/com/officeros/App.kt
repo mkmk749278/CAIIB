@@ -11,6 +11,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.*
 import androidx.compose.animation.core.*
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
@@ -45,12 +46,13 @@ class App : Application() {
 
 class MainActivity : ComponentActivity() {
     private var store by mutableStateOf<Store?>(null)
+    private fun bars() = SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT).let { enableEdgeToEdge(it, it) }
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen().setKeepOnScreenCondition { store == null }
-        enableEdgeToEdge(SystemBarStyle.dark(SysColor.TRANSPARENT), SystemBarStyle.dark(SysColor.TRANSPARENT))
+        bars()
         super.onCreate(savedInstanceState)
         lifecycleScope.launch { val s = (application as App).store.await(); store = s; withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.c = it } }
-        setContent { Look { store?.let { OfficerOS(it) } } }
+        setContent { val night = isSystemInDarkTheme(); LaunchedEffect(night) { bars() }; Look(night) { store?.let { OfficerOS(it) } } }
     }
 }
 
@@ -106,10 +108,10 @@ private val wire = listSaver<Nav, String>(save = { n -> n.stack.map { JSON.encod
     Rule()
     Row(Modifier.fillMaxWidth().navigationBarsPadding().height(64.dp).padding(horizontal = 8.dp).selectableGroup2(), Arrangement.Center, Alignment.CenterVertically) {
         TABS.forEach { (s, name, icon) ->
-            val on = s == top; val k = animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = .55f, stiffness = 500f), label = "tab")
+            val on = s == top; val k = animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = .8f, stiffness = 500f), label = "tab")
             Column(Modifier.weight(1f).widthIn(max = 150.dp).fillMaxHeight().tap(R14, role = Role.Tab, chosen = on) { if (!on) nav.tab(s) }, Arrangement.Center, Alignment.CenterHorizontally) {
-                Icon(icon(), null, Modifier.size(25.dp).graphicsLayer { translationY = -2.dp.toPx() * k.value; scaleX = 1f + .08f * k.value; scaleY = scaleX }, if (on) Amber else Soft)
-                Text(name, style = T.tiny.copy(color = if (on) Amber else Soft, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal))
+                Icon(icon(), null, Modifier.size(25.dp).graphicsLayer { scaleX = 1f + .06f * k.value; scaleY = scaleX }, if (on) Strong else Soft)
+                Text(name, style = T.tiny.copy(color = if (on) Strong else Soft, fontWeight = if (on) FontWeight.Medium else FontWeight.Normal))
             }
         }
     }
