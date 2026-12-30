@@ -25,18 +25,25 @@ import androidx.compose.ui.unit.*
 
 val Sans = FontFamily(Font(R.font.dm_sans_400, FontWeight.Normal), Font(R.font.dm_sans_500, FontWeight.Medium), Font(R.font.dm_sans_700, FontWeight.Bold))
 
-/** Plain paper by day, plain black by night, as the phone is set. One accent, for progress and the place you are at; green and red only ever mean right and wrong. */
-class Shade(val ground: Color, val panel: Color, val lift: Color, val line: Color, val strong: Color, val soft: Color, val accent: Color, val good: Color, val bad: Color, val sheet: Color) { val type = Type(strong, soft) }
-private val Day = Shade(Color(0xFFFFFFFF), Color(0xFFF5F5F6), Color(0xFFE9E9EC), Color(0xFFE4E4E8), Color(0xFF111113), Color(0xFF65656E), Color(0xFF2F5BE0), Color(0xFF0B7A4B), Color(0xFFC2362B), Color(0xFFFFFFFF))
-private val Night = Shade(Color(0xFF0C0C0D), Color(0xFF18181A), Color(0xFF27272A), Color(0xFF2B2B2F), Color(0xFFF4F4F5), Color(0xFFA2A2AB), Color(0xFF8CA8FF), Color(0xFF55C592), Color(0xFFFF8A7D), Color(0xFF141416))
-private var shade by mutableStateOf(Night)
+/** Five quiet themes. Each has one accent, for progress and the place you are at; green and red only ever mean right and wrong. */
+class Shade(val name: String, val dark: Boolean, ground: Long, panel: Long, lift: Long, line: Long, strong: Long, soft: Long, accent: Long, good: Long, bad: Long, sheet: Long) {
+    val ground = Color(ground); val panel = Color(panel); val lift = Color(lift); val line = Color(line); val strong = Color(strong); val soft = Color(soft); val accent = Color(accent); val good = Color(good); val bad = Color(bad); val sheet = Color(sheet)
+}
+val SHADES = linkedMapOf(
+    "paper" to Shade("Paper", false, 0xFFFFFFFF, 0xFFF5F5F6, 0xFFE9E9EC, 0xFFE4E4E8, 0xFF111113, 0xFF65656E, 0xFF2F5BE0, 0xFF0B7A4B, 0xFFC2362B, 0xFFFFFFFF),
+    "sand" to Shade("Sand", false, 0xFFFAF6EE, 0xFFF1EBDF, 0xFFE5DDCD, 0xFFE0D8C8, 0xFF2A231A, 0xFF6A5F50, 0xFFA34A1F, 0xFF1F6B45, 0xFFB03024, 0xFFFDFAF4),
+    "mist" to Shade("Mist", false, 0xFFF4F8F7, 0xFFE8EFED, 0xFFD9E4E1, 0xFFD5E0DD, 0xFF10231F, 0xFF52655F, 0xFF0B6E69, 0xFF0A7245, 0xFFB5322A, 0xFFF9FCFB),
+    "night" to Shade("Night", true, 0xFF0C0C0D, 0xFF18181A, 0xFF27272A, 0xFF2B2B2F, 0xFFF4F4F5, 0xFFA2A2AB, 0xFF8CA8FF, 0xFF55C592, 0xFFFF8A7D, 0xFF141416),
+    "ocean" to Shade("Ocean", true, 0xFF0B1420, 0xFF14202F, 0xFF21303F, 0xFF253546, 0xFFEAF1F8, 0xFF9DB0C3, 0xFF62C8DC, 0xFF5CCB98, 0xFFFF9184, 0xFF101B29))
+private var shade by mutableStateOf(SHADES.getValue("paper")); private var letters by mutableStateOf(Type(shade.strong, shade.soft, 1f)); private var ticks = true
+fun shadeName() = SHADES.entries.first { it.value === shade }.key
 val Ground get() = shade.ground; val Panel get() = shade.panel; val Lift get() = shade.lift; val Line get() = shade.line; val Strong get() = shade.strong; val Soft get() = shade.soft
-val Accent get() = shade.accent; val Good get() = shade.good; val Bad get() = shade.bad; val T get() = shade.type
+val Accent get() = shade.accent; val Good get() = shade.good; val Bad get() = shade.bad; val T get() = letters
 val R20 = RoundedCornerShape(20.dp); val R16 = RoundedCornerShape(16.dp); val R14 = RoundedCornerShape(14.dp); val R12 = RoundedCornerShape(12.dp); val Pill = RoundedCornerShape(50)
 
-class Type(strong: Color, soft: Color) {
+class Type(strong: Color, soft: Color, val scale: Float) {
     private val base = TextStyle(fontFamily = Sans, color = strong, lineBreak = LineBreak.Paragraph)
-    private fun s(size: Int, line: Float, w: FontWeight = FontWeight.Normal, gap: Float = 0f) = base.copy(fontSize = size.sp, lineHeight = (size * line).sp, fontWeight = w, letterSpacing = gap.em)
+    private fun s(size: Int, line: Float, w: FontWeight = FontWeight.Normal, gap: Float = 0f) = base.copy(fontSize = (size * scale).sp, lineHeight = (size * line * scale).sp, fontWeight = w, letterSpacing = gap.em)
     val body = s(16, 1.5f); val bodyB = body.copy(fontWeight = FontWeight.Bold); val bodyM = body.copy(fontWeight = FontWeight.Medium)
     val small = s(15, 1.42f).copy(color = soft); val tiny = s(14, 1.42f).copy(color = soft)
     val row = s(17, 1.35f, FontWeight.Medium); val ask = s(21, 1.36f, FontWeight.Medium, -.01f)
@@ -45,19 +52,23 @@ class Type(strong: Color, soft: Color) {
     val digits = s(17, 1.2f, FontWeight.Medium).copy(fontFeatureSettings = "tnum")
 }
 
-@Composable fun Look(night: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    val s = if (night) Night else Day; if (shade !== s) shade = s
-    val c = if (night) darkColorScheme() else lightColorScheme()
-    MaterialTheme(c.copy(primary = s.strong, onPrimary = s.ground, background = s.ground, onBackground = s.strong, surface = s.sheet, onSurface = s.strong, onSurfaceVariant = s.soft, surfaceContainerHigh = s.sheet, surfaceContainerLow = s.sheet,
-        surfaceContainerHighest = s.lift, secondaryContainer = s.lift, onSecondaryContainer = s.strong, outline = s.line, outlineVariant = s.line)) { CompositionLocalProvider(LocalTextStyle provides T.body, content = content) }
+@Composable fun Look(p: Prefs = Prefs(), night: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+    val s = SHADES[p.theme] ?: SHADES.getValue(if (night) "night" else "paper"); ticks = p.feel
+    if (shade !== s || letters.scale != p.size) { shade = s; letters = Type(s.strong, s.soft, p.size) }
+    val c = remember(s) { (if (s.dark) darkColorScheme() else lightColorScheme()).copy(primary = s.strong, onPrimary = s.ground, primaryContainer = s.lift, onPrimaryContainer = s.strong, background = s.ground, onBackground = s.strong, surface = s.sheet, onSurface = s.strong, onSurfaceVariant = s.soft,
+        surfaceContainerHigh = s.sheet, surfaceContainerLow = s.sheet, surfaceContainerHighest = s.lift, secondaryContainer = s.lift, onSecondaryContainer = s.strong, tertiaryContainer = s.lift, onTertiaryContainer = s.strong, outline = s.soft, outlineVariant = s.line, error = s.bad) }
+    MaterialTheme(c) { CompositionLocalProvider(LocalTextStyle provides T.body, content = content) }
 }
+/** The light tick under the finger, unless the student turned it off. */
+class Feel(private val h: HapticFeedback) { fun performHapticFeedback(t: HapticFeedbackType) { if (ticks) h.performHapticFeedback(t) } }
+@Composable fun feel(): Feel { val h = LocalHapticFeedback.current; return remember(h) { Feel(h) } }
 
 /** Every press in the app: gives way under the finger, a light tick, and a ripple cut to its shape. The scale is read while drawing, so a press never recomposes the screen. */
 @Composable fun Modifier.tap(shape: Shape = R16, fill: Color = Color.Transparent, edge: Color? = null, edgeWidth: Dp = 1.dp, enabled: Boolean = true, role: Role = Role.Button, chosen: Boolean? = null, label: String? = null, onClick: () -> Unit): Modifier {
     val src = remember { MutableInteractionSource() }
     val down by src.collectIsPressedAsState()
     val k = animateFloatAsState(if (down) .97f else 1f, spring(dampingRatio = .6f, stiffness = 900f), label = "press")
-    val feel = LocalHapticFeedback.current
+    val feel = feel()
     val act = { feel.performHapticFeedback(HapticFeedbackType.ContextClick); onClick() }
     val base = graphicsLayer { scaleX = k.value; scaleY = k.value }.clip(shape).background(fill).then(if (edge != null) Modifier.border(edgeWidth, edge, shape) else Modifier)
     return (if (chosen != null) base.selectable(chosen, src, ripple(color = Strong), enabled, role, act) else base.clickable(src, ripple(color = Strong), enabled, role = role, onClick = act))
@@ -132,6 +143,6 @@ object Ic {
     val flag by line("flag", "M6,21V4h11l-2,4l2,4H6"); val flagOn by line("flagOn", "M5.2,3.2h13.2l-2.4,4.8l2.4,4.8H7v8.2H5.2z", fill = true)
     val grid by line("grid", box(4f, 4f, 6.5f, 6.5f, 1.5f), box(13.5f, 4f, 6.5f, 6.5f, 1.5f), box(4f, 13.5f, 6.5f, 6.5f, 1.5f), box(13.5f, 13.5f, 6.5f, 6.5f, 1.5f))
     val cards by line("cards", box(3.5f, 7.5f, 13f, 13f, 2.5f), "M8,4h10a2.5,2.5 0 0 1 2.5,2.5V16")
-    val home by line("home", "M4,11l8,-7l8,7v8.5a1.5,1.5 0 0 1 -1.5,1.5H15v-6H9v6H5.5A1.5,1.5 0 0 1 4,19.5z")
+    val person by line("person", "M12,11.5a3.8,3.8 0 1 0 0,-7.6a3.8,3.8 0 0 0 0,7.6z", "M4.8,20.2c.7,-3.6 3.6,-5.6 7.2,-5.6s6.5,2 7.2,5.6"); val home by line("home", "M4,11l8,-7l8,7v8.5a1.5,1.5 0 0 1 -1.5,1.5H15v-6H9v6H5.5A1.5,1.5 0 0 1 4,19.5z")
     val video by line("video", box(3f, 5f, 18f, 14f, 3f), "M10.5,9.3v5.4l4.5,-2.7z"); val test by line("test", box(5f, 4f, 14f, 17f, 2.5f), "M9,3.5h6v2.5H9zM8.8,13l2.2,2.2l4.2,-4.4")
 }

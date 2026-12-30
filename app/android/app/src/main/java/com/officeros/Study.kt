@@ -36,7 +36,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
     val total = st.c.classes.size; val done = remember(s, st.c) { st.c.classes.count { st.seen(it.id).done } }; val due = remember(s, st.c) { st.due().size }; val wait = st.waiting()
     var pick by rememberSaveable { mutableStateOf(false) }
     Page(list) {
-        item { Head("OfficerOS", "CAIIB BFM", tab = true) }
+        item { Head("OfficerOS", "CAIIB BFM", tab = true) { Box(Modifier.size(48.dp).tap(Pill, label = "You and settings") { nav.go(Screen.You) }, Alignment.Center) { Face(s.prefs.name, 38.dp) } } }
         item {
             Hero {
                 if (k != null) {
@@ -79,13 +79,13 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 Text("$done of $total classes finished", style = T.tiny)
             }
         }
-        item { Text("Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF. Your answers and progress stay on this phone.", Side.padding(top = 28.dp), style = T.tiny) }
+        item { Text("Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF.", Side.padding(top = 28.dp), style = T.tiny) }
     }
     if (pick) ExamDate(s.exam, { pick = false }) { d -> st.edit { it.copy(exam = d) }; pick = false }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
-@Composable private fun ExamDate(old: Long?, close: () -> Unit, save: (Long) -> Unit) {
+@Composable fun ExamDate(old: Long?, close: () -> Unit, save: (Long) -> Unit) {
     val first = today(); val day = 86_400_000L
     val d = rememberDatePickerState(initialSelectedDateMillis = old?.takeIf { it >= first }?.times(day), initialDisplayedMonthMillis = maxOf(old ?: 0, first) * day,
         selectableDates = object : SelectableDates { override fun isSelectableDate(utcTimeMillis: Long) = utcTimeMillis / day >= first; override fun isSelectableYear(year: Int) = year >= LocalDate.now().year && year <= LocalDate.now().year + 3 })
@@ -171,7 +171,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
 }
 @Composable private fun ColumnScope.CardFace(st: Store, nav: Nav, k: Card, grade: (Boolean) -> Unit) {
     var open by rememberSaveable { mutableStateOf(false) }
-    val x = remember { Animatable(0f) }; val rise = remember { Animatable(0f) }; val scope = rememberCoroutineScope(); val feel = LocalHapticFeedback.current
+    val x = remember { Animatable(0f) }; val rise = remember { Animatable(0f) }; val scope = rememberCoroutineScope(); val feel = feel()
     val wide = LocalWindowInfo.current.containerSize.width.toFloat(); val scroll = rememberScrollState()
     LaunchedEffect(Unit) { rise.animateTo(1f, spring(.8f, 380f)) }
     LaunchedEffect(open) { if (open) scroll.animateScrollTo(scroll.maxValue) }

@@ -9,6 +9,14 @@ plugins {
 val key: String? = System.getenv("OOS_KEY")
 val number = (System.getenv("OOS_BUILD") ?: "1").toInt()
 
+// Firebase's google-services.json also comes from outside (OOS_FIREBASE). Without it the app is built with no sign-in.
+@Suppress("UNCHECKED_CAST") val fire = System.getenv("OOS_FIREBASE")?.let { groovy.json.JsonSlurper().parse(file(it)) as Map<String, Any> }
+@Suppress("UNCHECKED_CAST") fun fire(id: String): List<String> {
+    val c = (fire?.get("client") as? List<Map<String, Any>>)?.firstOrNull { ((it["client_info"] as Map<String, Any>)["android_client_info"] as? Map<String, Any>)?.get("package_name") == id } ?: return listOf("", "", "")
+    return listOf((c["api_key"] as List<Map<String, String>>)[0]["current_key"]!!, (c["client_info"] as Map<String, String>)["mobilesdk_app_id"]!!, (fire!!["project_info"] as Map<String, String>)["project_id"]!!)
+}
+fun com.android.build.api.dsl.VariantDimension.keys(id: String) = fire(id).zip(listOf("FB_KEY", "FB_APP", "FB_PROJECT")).forEach { (v, n) -> buildConfigField("String", n, "\"$v\"") }
+
 android {
     namespace = "com.officeros"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
@@ -18,6 +26,7 @@ android {
         targetSdk = 37
         versionCode = number
         versionName = "0.1.$number"
+        keys("in.officeros.app")
     }
     signingConfigs {
         if (key != null) create("own") {
@@ -32,9 +41,9 @@ android {
             signingConfig = signingConfigs.getByName(if (key != null) "own" else "debug")
         }
         // the file sent to a phone by hand: a separate app, so it never clashes with the one from the Play Store
-        create("preview") { initWith(getByName("release")); applicationIdSuffix = ".preview"; matchingFallbacks += "release" }
+        create("preview") { initWith(getByName("release")); applicationIdSuffix = ".preview"; matchingFallbacks += "release"; keys("in.officeros.app.preview") }
     }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
     androidResources { localeFilters += "en" }
     packaging { resources.excludes += listOf("META-INF/*.version", "META-INF/**/LICENSE*", "kotlin/**", "DebugProbesKt.bin") }
     testOptions { unitTests { isIncludeAndroidResources = true; all { it.jvmArgs("-Xmx2g"); it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2") } } }
@@ -50,6 +59,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
+    implementation(platform("com.google.firebase:firebase-bom:35.3.0"))
+    implementation("com.google.firebase:firebase-auth")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.18.1")

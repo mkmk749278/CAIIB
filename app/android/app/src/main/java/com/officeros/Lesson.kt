@@ -31,7 +31,7 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 
 /** YouTube's own player, so every watch counts there. Nothing is asked of YouTube before Play is pressed. It tells the app where it is; that is how the app keeps the student's place. */
 @SuppressLint("SetJavaScriptEnabled")
-class Tube(ctx: Context, video: String, at: Int, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) {
+class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpeed: (Float) -> Unit, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) {
     private val site = "https://${ctx.packageName}"
     val web = WebView(ctx).apply {
         layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
@@ -39,6 +39,7 @@ class Tube(ctx: Context, video: String, at: Int, private val onTime: (Int) -> Un
         settings.apply { javaScriptEnabled = true; domStorageEnabled = true; mediaPlaybackRequiresUserGesture = false; allowFileAccess = false; allowContentAccess = false }
         addJavascriptInterface(object {
             @JavascriptInterface fun time(s: Double) { post { onTime(s.toInt()) } }
+            @JavascriptInterface fun speed(s: Double) { post { onSpeed(s.toFloat()) } }
             @JavascriptInterface fun state(s: Int) { android.util.Log.i("officeros", "player state $s"); post { keepScreenOn = s == 1 || s == 3; onState(s) } }
             @JavascriptInterface fun error(s: Int) { android.util.Log.w("officeros", "YouTube refused the player: $s"); post { failed() } }
         }, "App")
@@ -51,17 +52,17 @@ class Tube(ctx: Context, video: String, at: Int, private val onTime: (Int) -> Un
             override fun onShowCustomView(v: View, cb: CustomViewCallback) { leave = cb; full(v) }
             override fun onHideCustomView() { leave = null; full(null) }
         }
-        loadDataWithBaseURL(site, page(video, at), "text/html", "utf-8", null)
+        loadDataWithBaseURL(site, page(video, at, speed), "text/html", "utf-8", null)
     }
     private var leave: WebChromeClient.CustomViewCallback? = null
     fun leaveFull() { leave?.onCustomViewHidden() }
     fun seek(at: Int) = web.evaluateJavascript("y&&y.seekTo&&(y.seekTo($at,true),y.playVideo())", null)
     fun pause() = web.evaluateJavascript("y&&y.pauseVideo&&y.pauseVideo()", null)
     fun end() { leaveFull(); (web.parent as? ViewGroup)?.removeView(web); web.destroy() }
-    private fun page(v: String, at: Int) = """<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin">
+    private fun page(v: String, at: Int, speed: Float) = """<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin">
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe,#p{width:100%;height:100%;border:0;display:block}</style><div id="p"></div><script>var y;
 function onYouTubeIframeAPIReady(){y=new YT.Player('p',{width:'100%',height:'100%',videoId:'$v',playerVars:{autoplay:1,playsinline:1,rel:0,start:$at,origin:'$site',widget_referrer:'$site'},
-events:{onReady:function(e){e.target.playVideo()},onStateChange:function(e){App.state(e.data)},onError:function(e){App.error(e.data)}}});
+events:{onReady:function(e){e.target.setPlaybackRate($speed);e.target.playVideo()},onPlaybackRateChange:function(e){App.speed(e.data)},onStateChange:function(e){App.state(e.data)},onError:function(e){App.error(e.data)}}});
 setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.getCurrentTime())},1000)}</script><script src="https://www.youtube.com/iframe_api"></script>"""
 }
 
@@ -77,7 +78,7 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
     fun keep() { if (now > 0 && now != saved[0]) { saved[0] = now; st.at(k.id, now) } }
     fun play(at: Int) {
         now = at; st.did(); tube?.let { it.seek(at); return }; bad = false
-        tube = Tube(ctx, k.v!!, at, { t -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }, { s -> if (s == 2 || s == 0) keep(); if (s == 0 && !st.seen(k.id).done) st.done(k.id, true) }, { bad = true; tube?.end(); tube = null }, { v -> big = v })
+        tube = Tube(ctx, k.v!!, at, st.s.prefs.speed, { v -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }, { t -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }, { s -> if (s == 2 || s == 0) keep(); if (s == 0 && !st.seen(k.id).done) st.done(k.id, true) }, { bad = true; tube?.end(); tube = null }, { v -> big = v })
     }
     LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
     DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }

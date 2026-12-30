@@ -15,7 +15,7 @@ import org.robolectric.annotation.*
 class ScreensTest {
     @get:Rule val ui = createComposeRule()
     private fun shot(n: String) { ui.waitForIdle(); captureScreenRoboImage("build/shots/$n.png") }
-    private fun open(s: Saved = Saved(), vararg at: Screen) = Store(CONTENT, s).also { st -> ui.setContent { Look { OfficerOS(st, listOf(Screen.Today) + at) } } }
+    private fun open(s: Saved = Saved(), vararg at: Screen) = Store(CONTENT, s).also { st -> ui.setContent { Look(st.s.prefs) { OfficerOS(st, first = listOf(Screen.Today) + at) } } }
     private fun tap(t: String) { ui.onNode(hasText(t) and hasAnyAncestor(hasClickAction()) or (hasText(t) and hasClickAction()), useUnmergedTree = false).performClick(); ui.waitForIdle() }
 
     @Test fun firstDay() { open(); shot("01_today"); tap("Classes"); shot("02_classes"); ui.onNodeWithContentDescription("Module D, Balance sheet").performClick(); shot("03_module_d"); tap("Tests"); shot("04_tests"); tap("Dearer"); shot("05_warm"); tap("Revise"); shot("06_revise") }
@@ -33,8 +33,28 @@ class ScreensTest {
     @Test fun result() {
         val st = Store(CONTENT, Saved()); st.start("full"); val q = st.questions(st.run("full")!!)
         q.forEachIndexed { i, x -> st.answer("full", i) { it.copy(v = if (x.typed) (if (i % 3 > 0) x.show else "1") else if (i % 3 > 0) "${x.a}" else "${(x.a + 1) % 4}", sure = if (i % 5 == 0) false else true) } }; st.finish("full"); st.did()
-        ui.setContent { Look { OfficerOS(st, listOf(Screen.Today, Screen.Tests, Screen.Result("full"))) } }; shot("30_result"); ui.onNode(hasScrollToNodeAction()).performScrollToIndex(5); shot("31_result_list")
+        ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Today, Screen.Tests, Screen.Result("full"))) } }; shot("30_result"); ui.onNode(hasScrollToNodeAction()).performScrollToIndex(5); shot("31_result_list")
         ui.onNodeWithContentDescription("Back").performClick(); shot("32_tests_after"); tap("Today"); shot("33_today_after"); tap("Revise"); shot("34_revise_after"); ui.onNodeWithText("Start with 20").performClick(); shot("35_missed_card")
     }
     @Test @Config(qualifiers = "w320dp-h640dp-xhdpi", fontScale = 1.3f) fun smallPhoneLargeLetters() { open(Saved(seen = mapOf("A05" to Seen(700, false, 1)))); shot("40_small_today"); tap("Tests"); shot("41_small_tests"); tap("Classes"); shot("42_small_classes") }
+    /** A stand-in for Firebase: one account, kept in memory. */
+    private class Fake(var cloud: String? = null) : Door {
+        override var phone: String? = null; var stamp = 0; private var n = ""
+        override suspend fun send(phone: String, from: android.app.Activity?, again: Boolean): Boolean { n = phone; return false }
+        override suspend fun check(code: String) { if (code != "123456") throw Said("That code is not right. Look at the message again."); phone = n }
+        override fun out() { phone = null }
+        override suspend fun delete() { cloud = null; phone = null }
+        override suspend fun load() = cloud?.let { it to "$stamp" }
+        override suspend fun save(state: String, stamp: String?) { if (cloud != null && stamp != "${this.stamp}") throw Moved(); cloud = state; this.stamp++ }
+    }
+    @Test fun accountAndSettings() {
+        val far = Saved(seen = mapOf("A00" to Seen(0, true, 5)), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far)); val st = Store(CONTENT, Saved(seen = mapOf("A05" to Seen(700, false, 9)), t = 9)); val me = Account(st, door)
+        ui.setContent { Look(st.s.prefs) { OfficerOS(st, me) } }
+        ui.onNodeWithContentDescription("You and settings").performClick(); shot("60_you"); tap("Sign in"); ui.onNodeWithContentDescription("98765 43210").performTextInput("+91 98765 43210"); shot("61_number"); tap("Send the code"); shot("62_code")
+        ui.onNodeWithContentDescription("Six digits").performTextInput("111111"); ui.waitForIdle(); shot("63_wrong"); ui.onNodeWithContentDescription("Six digits").performTextReplacement("123456"); ui.waitForIdle(); shot("64_signed_in")
+        Assert.assertEquals("+919876543210", me.phone); Assert.assertTrue(st.seen("A00").done); Assert.assertEquals(700, st.seen("A05").at); Assert.assertTrue("A05" in door.cloud!!)
+        for (t in listOf("Sand", "Mist", "Ocean", "Night", "Paper")) { ui.onNodeWithContentDescription(t).performClick(); shot("65_$t") }; Assert.assertEquals("paper", st.s.prefs.theme)
+        ui.onNode(hasScrollToNodeAction()).performScrollToIndex(2); shot("66_study"); ui.onNode(hasScrollToNodeAction()).performScrollToIndex(4); shot("67_end"); tap("Sign out"); shot("68_sure"); ui.onAllNodes(hasText("Sign out") and hasClickAction()).onLast().performClick(); ui.waitForIdle(); Assert.assertNull(me.phone); Assert.assertTrue(st.s.seen.isEmpty()); Assert.assertTrue("A05" in door.cloud!!)
+    }
+    @Test fun themes() { val st = open(Saved(seen = mapOf("A05" to Seen(700, false, 1)), prefs = Prefs(theme = "sand", name = "Asha"))); for (t in SHADES.keys) { st.edit { it.copy(prefs = it.prefs.copy(theme = t)) }; shot("70_$t") } }
 }

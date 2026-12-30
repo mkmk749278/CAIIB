@@ -1,0 +1,143 @@
+package com.officeros
+
+import android.app.Activity
+import android.content.Context
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import com.google.firebase.FirebaseApp
+import com.google.firebase.FirebaseException
+import com.google.firebase.FirebaseNetworkException
+import com.google.firebase.FirebaseOptions
+import com.google.firebase.FirebaseTooManyRequestsException
+import com.google.firebase.auth.*
+import kotlinx.coroutines.*
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.serialization.json.*
+import java.net.HttpURLConnection
+import java.net.URL
+import java.net.URLEncoder
+import java.util.concurrent.TimeUnit
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+
+/** Who opens the door: Firebase in the app, a stand-in in the tests. Every failure comes back as a [Said] with words for the student. */
+interface Door {
+    val phone: String?
+    /** Sends the code. True: Android read the message itself and the student is already in. */
+    suspend fun send(phone: String, from: Activity?, again: Boolean): Boolean
+    suspend fun check(code: String)
+    fun out()
+    suspend fun delete()
+    suspend fun load(): Pair<String, String?>?
+    suspend fun save(state: String, stamp: String?)
+}
+class Said(message: String) : Exception(message)
+/** Another phone wrote in between: read again. */
+class Moved : Exception()
+
+/** The student's account. Signing in is never needed to learn; it only carries the progress to another phone. */
+class Account(private val st: Store, private val door: Door?, private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)) {
+    val ready get() = door != null
+    var phone by mutableStateOf(door?.phone); private set
+    var busy by mutableStateOf(false); private set
+    var kept by mutableStateOf<Boolean?>(null); private set   // the last sync: done, failed, or none yet
+    private val one = Mutex(); private var sent: Saved? = null
+
+    suspend fun send(n: String, from: Activity?, again: Boolean) = work { val inside = door!!.send(n, from, again); if (inside) entered(); inside }
+    suspend fun check(code: String) = work { door!!.check(code); entered() }
+    private suspend fun entered() { phone = door!!.phone; runCatching { meet() }.onFailure { if (it is CancellationException) throw it } }
+
+    /** Reads what the account holds, joins it with this phone, and writes the result back. */
+    private suspend fun meet() = one.withLock {
+        val d = door ?: return@withLock
+        try {
+            for (k in 0..3) {
+                val old = d.load(); val far = old?.first?.let { JSON.decodeFromString<Saved>(it) }
+                if (far != null) st.edit(false) { join(it, far) }
+                val now = st.s
+                if (far == now) { sent = now; break }
+                try { d.save(JSON.encodeToString(now), old?.second); sent = now; break } catch (e: Moved) { if (k == 3) throw e }
+            }
+            kept = true
+        } catch (e: Throwable) { if (e !is CancellationException) kept = false; throw e }
+    }
+    fun sync() { if (phone != null && sent != st.s) scope.launch { runCatching { meet() } } }
+
+    /** Leaves only when the progress is safely in the account; then this phone starts clean. */
+    suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); phone = null; kept = null; sent = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }
+    /** The account and all it holds are gone; what is on this phone stays. */
+    suspend fun delete() = work { one.withLock { door!!.delete() }; phone = null; kept = null; sent = null }
+    private suspend fun <R> work(f: suspend () -> R): R { busy = true; try { return f() } finally { busy = false } }
+}
+
+/** Two phones, one student: nothing learned on either is lost. */
+fun join(a: Saved, b: Saved): Saved {
+    if (a.born != b.born) { val (young, old) = if (a.born > b.born) a to b else b to a; if (old.t <= young.born) return young }  // progress cleared on one phone stays cleared
+    val (new, old) = if (a.t >= b.t) a to b else b to a
+    fun Run.far() = (if (done) 1000 else 0) + answered
+    return new.copy(born = maxOf(a.born, b.born), t = new.t,
+        runs = old.runs + new.runs.mapValues { (p, r) -> old.runs[p]?.takeIf { it.ids == r.ids && it.far() > r.far() } ?: r }, lasts = old.lasts + new.lasts,
+        seen = old.seen + new.seen.mapValues { (k, v) -> old.seen[k]?.takeIf { it.t > v.t } ?: v }, cards = old.cards + new.cards, deck = (old.deck + new.deck).distinct(),
+        days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm)
+}
+
+/** Firebase, started only when it is needed, with the keys given at build time (tools/app/android_build.sh). Without keys the app has no sign-in at all. */
+class Fire private constructor(private val auth: FirebaseAuth, private val project: String) : Door {
+    private var ticket: String? = null; private var number = ""; private var more: PhoneAuthProvider.ForceResendingToken? = null
+    override val phone get() = auth.currentUser?.phoneNumber
+
+    override suspend fun send(phone: String, from: Activity?, again: Boolean): Boolean {
+        val key = suspendCancellableCoroutine<PhoneAuthCredential?> { c ->
+            val o = PhoneAuthOptions.newBuilder(auth).setPhoneNumber(phone).setTimeout(60, TimeUnit.SECONDS).setActivity(from!!).setCallbacks(object : PhoneAuthProvider.OnVerificationStateChangedCallbacks() {
+                override fun onCodeSent(id: String, t: PhoneAuthProvider.ForceResendingToken) { ticket = id; more = t; number = phone; if (c.isActive) c.resume(null) }
+                override fun onVerificationCompleted(k: PhoneAuthCredential) { if (c.isActive) c.resume(k) }
+                override fun onVerificationFailed(e: FirebaseException) { if (c.isActive) c.resumeWithException(words(e)) }
+            })
+            if (again && number == phone) more?.let(o::setForceResendingToken)
+            PhoneAuthProvider.verifyPhoneNumber(o.build())
+        } ?: return false
+        enter(key); return true
+    }
+    override suspend fun check(code: String) = enter(PhoneAuthProvider.getCredential(ticket ?: throw Said("Ask for a new code."), code))
+    private suspend fun enter(k: PhoneAuthCredential) { auth.signInWithCredential(k).ok() }
+    override fun out() = auth.signOut()
+    override suspend fun delete() {
+        val u = auth.currentUser ?: return
+        if (System.currentTimeMillis() - (u.metadata?.lastSignInTimestamp ?: 0) > 4 * 60_000L) throw Said("For your safety, sign out, sign in again, and then delete the account.")
+        call("DELETE", null, ""); u.delete().ok()
+    }
+
+    override suspend fun load(): Pair<String, String?>? = call("GET", null, "")?.let { val o = JSON.parseToJsonElement(it).jsonObject; (o["fields"]?.jsonObject?.get("state")?.jsonObject?.get("stringValue")?.jsonPrimitive?.content ?: return null) to o["updateTime"]?.jsonPrimitive?.content }
+    override suspend fun save(state: String, stamp: String?) { call("PATCH", buildJsonObject { putJsonObject("fields") { putJsonObject("state") { put("stringValue", state) } } }.toString(), if (stamp != null) "?currentDocument.updateTime=" + URLEncoder.encode(stamp, "UTF-8") else "?currentDocument.exists=false") }
+
+    /** One small file per student, read and written over plain HTTPS: the whole Firestore library would double the app. */
+    private suspend fun call(how: String, body: String?, tail: String): String? {
+        val u = auth.currentUser ?: throw Said("Sign in again."); val pass = u.getIdToken(false).ok().token
+        return withContext(Dispatchers.IO) {
+            val h = URL("https://firestore.googleapis.com/v1/projects/$project/databases/(default)/documents/users/${u.uid}$tail").openConnection() as HttpURLConnection
+            try {
+                h.connectTimeout = 10_000; h.readTimeout = 20_000; h.setRequestProperty("Authorization", "Bearer $pass"); h.requestMethod = how
+                if (body != null) { h.doOutput = true; h.setRequestProperty("Content-Type", "application/json"); h.outputStream.use { it.write(body.toByteArray()) } }
+                when (val n = h.responseCode) { in 200..299 -> h.inputStream.bufferedReader().use { it.readText() }; 404 -> if (how == "PATCH") throw Moved() else null; 400, 409, 412 -> if (how == "PATCH") throw Moved() else error("answer $n"); else -> error("answer $n") }
+            } finally { h.disconnect() }
+        }
+    }
+    private suspend fun <R> com.google.android.gms.tasks.Task<R>.ok(): R = suspendCancellableCoroutine { c -> addOnCompleteListener { t -> if (c.isActive) { if (t.isSuccessful) c.resume(t.result) else c.resumeWithException(words(t.exception)) } } }
+    private fun words(e: Exception?): Said { android.util.Log.w("officeros", "sign-in: ${e?.javaClass?.simpleName} ${e?.message}"); return Said(when (e) {
+        is FirebaseNetworkException -> "No internet. Check it and try again."
+        is FirebaseTooManyRequestsException -> "Too many codes were asked for. Try again after a few hours."
+        is FirebaseAuthInvalidCredentialsException -> if (e.errorCode == "ERROR_INVALID_PHONE_NUMBER") "That is not a full mobile number." else "That code is not right. Look at the message again."
+        is FirebaseAuthRecentLoginRequiredException -> "For your safety, sign out, sign in again, and then delete the account."
+        else -> "It did not work this time. Try again in a minute."
+    }) }
+
+    companion object {
+        fun open(ctx: Context): Fire? {
+            if (BuildConfig.FB_KEY.isEmpty() || BuildConfig.FB_APP.isEmpty()) return null
+            val app = FirebaseApp.getApps(ctx).firstOrNull() ?: FirebaseApp.initializeApp(ctx, FirebaseOptions.Builder().setApiKey(BuildConfig.FB_KEY).setApplicationId(BuildConfig.FB_APP).setProjectId(BuildConfig.FB_PROJECT).build())
+            return Fire(FirebaseAuth.getInstance(app).apply { setLanguageCode("en") }, BuildConfig.FB_PROJECT)
+        }
+    }
+}

@@ -25,7 +25,11 @@ import kotlin.math.abs
 @Immutable @Serializable data class Seen(val at: Int = 0, val done: Boolean = false, val t: Long = 0)
 @Immutable @Serializable data class Box(val b: Int, val d: Long)
 @Immutable @Serializable data class Saved(val runs: Map<String, Run> = emptyMap(), val lasts: Map<String, Int> = emptyMap(), val paper: String = "full", val coach: Boolean = false, val warm: Int? = null,
-    val module: String = "A", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null)
+    val module: String = "A", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null,
+    val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
+
+/** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight. */
+@Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "")
 
 /** A card to revise: one written for a class, or a test question answered wrong. */
 @Immutable data class Card(val id: String, val c: String, val q: String, val a: String, val x: Question? = null)
@@ -50,11 +54,12 @@ fun Question.yours(r: Ans) = if (typed) money(r.v!!, unit) else opts[r.v!!.toInt
 fun title(p: String) = when { p == "ten" -> "Quick ten"; p == "fix" -> "Your misses"; p.startsWith("mod") -> "Module ${p.last()}"; else -> "Full paper" }
 fun minutes(n: Int) = (n * 12 + 9) / 10
 
-/** The student's progress and every rule about it. All of it stays on the phone. */
+/** The student's progress and every rule about it. It stays on the phone, and in the account of a student who signs in. */
 class Store(content: Content, start: Saved, private val write: (Saved) -> Unit = {}) {
     var c by mutableStateOf(content)
     var s by mutableStateOf(start); private set
-    fun edit(f: (Saved) -> Saved) { s = f(s); write(s) }
+    fun edit(mine: Boolean = true, f: (Saved) -> Saved) { s = f(s).let { if (mine) it.copy(t = System.currentTimeMillis()) else it }; write(s) }
+    fun clear() = edit { Saved(prefs = it.prefs, born = System.currentTimeMillis()) }
 
     /* tests */
     fun ids(p: String): List<String> = when { p == "fix" -> s.runs["fix"]?.ids.orEmpty(); p == "ten" -> c.ten; p.startsWith("mod") -> c.questions.filter { it.module == p.takeLast(1) }.map { it.id }; else -> c.questions.map { it.id } }
@@ -84,7 +89,7 @@ class Store(content: Content, start: Saved, private val write: (Saved) -> Unit =
     fun seen(id: String) = s.seen[id] ?: Seen()
     fun place(k: Clazz) = seen(k.id).let { if (it.done) 1f else if (k.len == 0) 0f else (it.at / k.len.toFloat()).coerceAtMost(.99f) }
     fun at(id: String, t: Int) = edit { it.copy(seen = it.seen + (id to seen(id).copy(at = t, t = System.currentTimeMillis()))) }
-    fun done(id: String, v: Boolean) { edit { it.copy(seen = it.seen + (id to seen(id).copy(done = v))) }; if (v) did() }
+    fun done(id: String, v: Boolean) { edit { it.copy(seen = it.seen + (id to seen(id).copy(done = v, t = System.currentTimeMillis()))) }; if (v) did() }
     fun going() = c.classes.filter { it.out() && seen(it.id).run { at > 20 && !done } }.maxByOrNull { seen(it.id).t }
     fun next() = c.classes.firstOrNull { it.out() && !seen(it.id).done }
 
