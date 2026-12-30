@@ -1,0 +1,1375 @@
+{
+  "lesson_id": "B10",
+  "beats": [
+    {
+      "t": 0.0,
+      "kind": "cards",
+      "label": "Measuring Credit Risk"
+    },
+    {
+      "t": 0.25,
+      "kind": "card",
+      "label": "Credit Desk"
+    },
+    {
+      "t": 4.1,
+      "kind": "highlight",
+      "label": "Credit Desk"
+    },
+    {
+      "t": 9.02,
+      "kind": "calcSum",
+      "label": "Last Class \u00b7 VaR Check"
+    },
+    {
+      "t": 21.14,
+      "kind": "hold",
+      "label": "hold 12.0s"
+    },
+    {
+      "t": 34.64,
+      "kind": "step",
+      "label": "1-day: 50 \u00d7 1% \u00d7 2.33 = \u20b91.165 cr"
+    },
+    {
+      "t": 40.58,
+      "kind": "step",
+      "label": "4-day: 1.165 \u00d7 \u221a4 = \u20b92.33 cr"
+    },
+    {
+      "t": 47.264,
+      "kind": "question",
+      "label": "Basel Bridge \u00b7 Foundation IRB"
+    },
+    {
+      "t": 57.49,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 61.92,
+      "kind": "reveal",
+      "label": "Regulator (bank estimates PD only)"
+    },
+    {
+      "t": 68.04,
+      "kind": "cards",
+      "label": "Tonight's High-Weight Topics"
+    },
+    {
+      "t": 68.29,
+      "kind": "card",
+      "label": "1 \u00b7 Numbers"
+    },
+    {
+      "t": 70.24,
+      "kind": "highlight",
+      "label": "1 \u00b7 Numbers"
+    },
+    {
+      "t": 72.24,
+      "kind": "card",
+      "label": "2 \u00b7 Score"
+    },
+    {
+      "t": 73.64,
+      "kind": "card",
+      "label": "3 \u00b7 Models"
+    },
+    {
+      "t": 88.52,
+      "kind": "cards",
+      "label": "Two \u20b920 Cr Loans \u00b7 Monday Morning"
+    },
+    {
+      "t": 88.77,
+      "kind": "card",
+      "label": "Hosur Precision"
+    },
+    {
+      "t": 94.36,
+      "kind": "highlight",
+      "label": "Hosur Precision"
+    },
+    {
+      "t": 98.44,
+      "kind": "card",
+      "label": "Krishnapatnam Infra"
+    },
+    {
+      "t": 111.95,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 116.28,
+      "kind": "trap",
+      "label": "What Is Credit Risk?"
+    },
+    {
+      "t": 141.44,
+      "kind": "list",
+      "label": "Five Sources of Credit Risk (RBI)"
+    },
+    {
+      "t": 141.69,
+      "kind": "item",
+      "label": "1. Direct lending   \u00b7   2. Non-fund (BG & LC)"
+    },
+    {
+      "t": 151.46,
+      "kind": "item",
+      "label": "3. Treasury counterparty default"
+    },
+    {
+      "t": 155.46,
+      "kind": "item",
+      "label": "4. Securities settlement failure"
+    },
+    {
+      "t": 158.98,
+      "kind": "item",
+      "label": "5. Cross-border FX transfer curb"
+    },
+    {
+      "t": 163.94,
+      "kind": "cards",
+      "label": "Two Components of Credit Risk"
+    },
+    {
+      "t": 164.19,
+      "kind": "card",
+      "label": "1 \u00b7 Default Risk"
+    },
+    {
+      "t": 167.34,
+      "kind": "highlight",
+      "label": "1 \u00b7 Default Risk"
+    },
+    {
+      "t": 175.46,
+      "kind": "card",
+      "label": "Early Signal"
+    },
+    {
+      "t": 187.4,
+      "kind": "card",
+      "label": "Branch Action"
+    },
+    {
+      "t": 199.8,
+      "kind": "trap",
+      "label": "Exam Trap \u00b7 Repayment Delays (Jun 2026)"
+    },
+    {
+      "t": 232.96,
+      "kind": "cards",
+      "label": "RBI Credit Risk Framework"
+    },
+    {
+      "t": 233.21,
+      "kind": "card",
+      "label": "Mandate"
+    },
+    {
+      "t": 245.52,
+      "kind": "highlight",
+      "label": "Mandate"
+    },
+    {
+      "t": 250.08,
+      "kind": "card",
+      "label": "4 Stages"
+    },
+    {
+      "t": 256.52,
+      "kind": "card",
+      "label": "3 Blocks"
+    },
+    {
+      "t": 263.34,
+      "kind": "cards",
+      "label": "Governance Pyramid \u00b7 Tiers 1 & 2"
+    },
+    {
+      "t": 263.59,
+      "kind": "card",
+      "label": "Tier 1 \u00b7 Board"
+    },
+    {
+      "t": 268.6,
+      "kind": "highlight",
+      "label": "Tier 1 \u00b7 Board"
+    },
+    {
+      "t": 284.68,
+      "kind": "card",
+      "label": "Tier 2 \u00b7 RMCB"
+    },
+    {
+      "t": 307.18,
+      "kind": "cards",
+      "label": "Tier 3 \u00b7 Executive CRMC"
+    },
+    {
+      "t": 307.5,
+      "kind": "card",
+      "label": "Headed By"
+    },
+    {
+      "t": 314.0,
+      "kind": "card",
+      "label": "Members"
+    },
+    {
+      "t": 321.74,
+      "kind": "question",
+      "label": "Tier 3 \u00b7 CRMC Governance Trap"
+    },
+    {
+      "t": 329.98,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 334.38,
+      "kind": "reveal",
+      "label": "CRMC \u2014 never Credit Department"
+    },
+    {
+      "t": 347.58,
+      "kind": "cards",
+      "label": "One-Letter Anchor \u00b7 CRMC vs CRMD"
+    },
+    {
+      "t": 347.83,
+      "kind": "card",
+      "label": "CRMC (Committee)"
+    },
+    {
+      "t": 358.32,
+      "kind": "highlight",
+      "label": "CRMC (Committee)"
+    },
+    {
+      "t": 364.32,
+      "kind": "card",
+      "label": "CRMD (Department)"
+    },
+    {
+      "t": 374.96,
+      "kind": "cards",
+      "label": "CRO Independence (RBI 2025 Rules)"
+    },
+    {
+      "t": 375.21,
+      "kind": "card",
+      "label": "CRO Role"
+    },
+    {
+      "t": 385.58,
+      "kind": "highlight",
+      "label": "CRO Role"
+    },
+    {
+      "t": 391.8,
+      "kind": "card",
+      "label": "Reporting"
+    },
+    {
+      "t": 405.02,
+      "kind": "question",
+      "label": "Governance Check 1 \u00b7 Guarantee"
+    },
+    {
+      "t": 413.22,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 417.44,
+      "kind": "reveal",
+      "label": "Yes \u2014 if crystallised & unpaid"
+    },
+    {
+      "t": 421.92,
+      "kind": "question",
+      "label": "Governance Check 2 \u00b7 Downgrade"
+    },
+    {
+      "t": 429.59,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 433.8,
+      "kind": "reveal",
+      "label": "Downgrade / credit-spread risk"
+    },
+    {
+      "t": 436.28,
+      "kind": "question",
+      "label": "Governance Check 3 \u00b7 Dual Hatting"
+    },
+    {
+      "t": 442.95,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 447.16,
+      "kind": "reveal",
+      "label": "No"
+    },
+    {
+      "t": 451.94,
+      "kind": "cards",
+      "label": "Governance Recap \u00b7 Top to Bottom"
+    },
+    {
+      "t": 452.19,
+      "kind": "card",
+      "label": "1 \u00b7 Board"
+    },
+    {
+      "t": 461.34,
+      "kind": "highlight",
+      "label": "1 \u00b7 Board"
+    },
+    {
+      "t": 463.12,
+      "kind": "card",
+      "label": "2 \u00b7 RMCB"
+    },
+    {
+      "t": 465.12,
+      "kind": "card",
+      "label": "3 \u00b7 CRMC"
+    },
+    {
+      "t": 467.88,
+      "kind": "card",
+      "label": "4 \u00b7 CRMD / CRO"
+    },
+    {
+      "t": 473.62,
+      "kind": "question",
+      "label": "Quick Check \u00b7 Risk Appetite"
+    },
+    {
+      "t": 483.94,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 488.38,
+      "kind": "reveal",
+      "label": "Board approves \u00b7 CRMC implements"
+    },
+    {
+      "t": 498.18,
+      "kind": "list",
+      "label": "Five Pre-Sanction Identification Tools"
+    },
+    {
+      "t": 498.43,
+      "kind": "item",
+      "label": "1. Independent appraisal   \u00b7   2. Rigorous KYC"
+    },
+    {
+      "t": 504.0,
+      "kind": "item",
+      "label": "3. Audited financials   \u00b7   4. Bureau CIR"
+    },
+    {
+      "t": 511.04,
+      "kind": "item",
+      "label": "5. Industry & concentration checks"
+    },
+    {
+      "t": 512.7,
+      "kind": "cards",
+      "label": "Appraisal & Bureau Cut-Offs"
+    },
+    {
+      "t": 513.0,
+      "kind": "card",
+      "label": "Appraisal"
+    },
+    {
+      "t": 522.0,
+      "kind": "card",
+      "label": "Score Cut-Offs"
+    },
+    {
+      "t": 532.76,
+      "kind": "cards",
+      "label": "Credit-Risk Rating Framework (CRF)"
+    },
+    {
+      "t": 533.01,
+      "kind": "card",
+      "label": "Purpose"
+    },
+    {
+      "t": 540.46,
+      "kind": "highlight",
+      "label": "Purpose"
+    },
+    {
+      "t": 549.2,
+      "kind": "card",
+      "label": "Internal Scale"
+    },
+    {
+      "t": 562.14,
+      "kind": "question",
+      "label": "Scope Check \u00b7 Who Gets Rated?"
+    },
+    {
+      "t": 567.88,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 572.18,
+      "kind": "reveal",
+      "label": "All credit exposures"
+    },
+    {
+      "t": 586.1,
+      "kind": "cards",
+      "label": "Corporate Rating \u00b7 Four Families"
+    },
+    {
+      "t": 586.35,
+      "kind": "card",
+      "label": "1 \u00b7 Financial"
+    },
+    {
+      "t": 590.82,
+      "kind": "highlight",
+      "label": "1 \u00b7 Financial"
+    },
+    {
+      "t": 591.6,
+      "kind": "card",
+      "label": "2 \u00b7 Business"
+    },
+    {
+      "t": 592.92,
+      "kind": "card",
+      "label": "3 \u00b7 Industry"
+    },
+    {
+      "t": 606.12,
+      "kind": "card",
+      "label": "4 \u00b7 Management"
+    },
+    {
+      "t": 610.66,
+      "kind": "question",
+      "label": "Credit Rating vs Credit Scoring"
+    },
+    {
+      "t": 618.13,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 622.56,
+      "kind": "reveal",
+      "label": "Credit scoring (statistical scorecards)"
+    },
+    {
+      "t": 635.18,
+      "kind": "cards",
+      "label": "Segment Models, Migration & 3 Routes"
+    },
+    {
+      "t": 635.43,
+      "kind": "card",
+      "label": "Segment Models"
+    },
+    {
+      "t": 644.66,
+      "kind": "card",
+      "label": "Migration"
+    },
+    {
+      "t": 652.88,
+      "kind": "card",
+      "label": "3 Routes"
+    },
+    {
+      "t": 666.44,
+      "kind": "question",
+      "label": "Rating Check 1 \u00b7 Corporate Families"
+    },
+    {
+      "t": 673.89,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 679.04,
+      "kind": "reveal",
+      "label": "Financial \u00b7 Business \u00b7 Industry \u00b7 Mgmt"
+    },
+    {
+      "t": 683.28,
+      "kind": "question",
+      "label": "Rating Check 2 \u00b7 Grade Movement"
+    },
+    {
+      "t": 689.47,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 694.0,
+      "kind": "reveal",
+      "label": "Rating migration"
+    },
+    {
+      "t": 695.06,
+      "kind": "question",
+      "label": "Rating Check 3 \u00b7 RM Approval"
+    },
+    {
+      "t": 701.45,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 705.64,
+      "kind": "reveal",
+      "label": "No \u2014 assigning & approving segregated"
+    },
+    {
+      "t": 710.76,
+      "kind": "cards",
+      "label": "Rating & Scoring Recap"
+    },
+    {
+      "t": 711.01,
+      "kind": "card",
+      "label": "CRF"
+    },
+    {
+      "t": 713.0,
+      "kind": "highlight",
+      "label": "CRF"
+    },
+    {
+      "t": 720.52,
+      "kind": "card",
+      "label": "Corporate"
+    },
+    {
+      "t": 727.08,
+      "kind": "card",
+      "label": "Retail & Track"
+    },
+    {
+      "t": 730.484,
+      "kind": "question",
+      "label": "Warm-Up \u00b7 Sector Models"
+    },
+    {
+      "t": 740.284,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 744.564,
+      "kind": "reveal",
+      "label": "No \u2014 separate segment-wise models"
+    },
+    {
+      "t": 755.404,
+      "kind": "trap",
+      "label": "Single Biggest Exam Trap \u00b7 EL vs UL"
+    },
+    {
+      "t": 788.344,
+      "kind": "cards",
+      "label": "Core Formula \u00b7 EL = PD \u00d7 LGD \u00d7 EAD"
+    },
+    {
+      "t": 788.59,
+      "kind": "card",
+      "label": "PD"
+    },
+    {
+      "t": 794.404,
+      "kind": "highlight",
+      "label": "PD"
+    },
+    {
+      "t": 806.0,
+      "kind": "card",
+      "label": "LGD"
+    },
+    {
+      "t": 811.48,
+      "kind": "cards",
+      "label": "EL Exam Traps \u00b7 Jun 23 & Jun 26"
+    },
+    {
+      "t": 811.8,
+      "kind": "card",
+      "label": "Exam Regular"
+    },
+    {
+      "t": 821.6,
+      "kind": "card",
+      "label": "Slip 1"
+    },
+    {
+      "t": 828.0,
+      "kind": "card",
+      "label": "Slip 2"
+    },
+    {
+      "t": 833.26,
+      "kind": "cards",
+      "label": "EAD \u00b7 Exposure at Default"
+    },
+    {
+      "t": 833.6,
+      "kind": "card",
+      "label": "On-Balance"
+    },
+    {
+      "t": 838.0,
+      "kind": "card",
+      "label": "Off-Balance"
+    },
+    {
+      "t": 843.624,
+      "kind": "calcSum",
+      "label": "Worked Comparison \u00b7 \u20b920 Cr Loans"
+    },
+    {
+      "t": 856.765,
+      "kind": "step",
+      "label": "Hosur: 20 \u00d7 1% \u00d7 40% = \u20b90.08 cr (\u20b98 lakh)"
+    },
+    {
+      "t": 860.004,
+      "kind": "step",
+      "label": "Krishnapatnam: \u20b920 cr \u00b7 5% \u00b7 60%"
+    },
+    {
+      "t": 872.244,
+      "kind": "step",
+      "label": "Krishnapatnam = \u20b90.60 cr (\u20b960 lakh \u00b7 7.5\u00d7)"
+    },
+    {
+      "t": 882.004,
+      "kind": "calcSum",
+      "label": "Recovery-Rate Trap Sum"
+    },
+    {
+      "t": 891.524,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 901.724,
+      "kind": "step",
+      "label": "EL = 50 \u00d7 2% \u00d7 35% = \u20b90.35 cr (\u20b935 lakh)"
+    },
+    {
+      "t": 911.044,
+      "kind": "step",
+      "label": "LGD = 100% \u2212 65% = 35%"
+    },
+    {
+      "t": 921.524,
+      "kind": "calcSum",
+      "label": "Portfolio Expected Loss"
+    },
+    {
+      "t": 934.344,
+      "kind": "step",
+      "label": "0.24 + 0.45 + 0.36 = \u20b91.05 cr"
+    },
+    {
+      "t": 941.4,
+      "kind": "step",
+      "label": "Simple sum for EL \u00b7 Correlation = UL only"
+    },
+    {
+      "t": 951.884,
+      "kind": "cards",
+      "label": "Branch Case \u00b7 Krishna Polymers Ltd"
+    },
+    {
+      "t": 952.2,
+      "kind": "card",
+      "label": "Borrower"
+    },
+    {
+      "t": 959.5,
+      "kind": "card",
+      "label": "Method"
+    },
+    {
+      "t": 964.94,
+      "kind": "cards",
+      "label": "Branch Case \u00b7 Krishna Polymers Ltd"
+    },
+    {
+      "t": 965.3,
+      "kind": "card",
+      "label": "Term Loan"
+    },
+    {
+      "t": 969.224,
+      "kind": "card",
+      "label": "Cash Credit"
+    },
+    {
+      "t": 972.444,
+      "kind": "card",
+      "label": "Guarantee"
+    },
+    {
+      "t": 976.844,
+      "kind": "calcSum",
+      "label": "Case Step 1 \u00b7 Term-Loan EL"
+    },
+    {
+      "t": 990.474,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1000.444,
+      "kind": "step",
+      "label": "40 \u00d7 2% \u00d7 40% = \u20b90.32 cr (\u20b932 lakh)"
+    },
+    {
+      "t": 1002.564,
+      "kind": "calcSum",
+      "label": "Case Step 2 \u00b7 Cash-Credit EAD & EL"
+    },
+    {
+      "t": 1012.154,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1024.664,
+      "kind": "step",
+      "label": "EAD = 15 + (25 \u00d7 20%) = \u20b920 cr"
+    },
+    {
+      "t": 1032.804,
+      "kind": "step",
+      "label": "Now EL: \u20b920 cr \u00d7 2% \u00d7 40% = ?"
+    },
+    {
+      "t": 1033.864,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1041.964,
+      "kind": "step",
+      "label": "CC EL = \u20b90.16 cr (\u20b916 lakh)"
+    },
+    {
+      "t": 1044.004,
+      "kind": "calcSum",
+      "label": "Case Step 3 \u00b7 Guarantee EAD & EL"
+    },
+    {
+      "t": 1051.334,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1057.664,
+      "kind": "step",
+      "label": "EAD = 30 \u00d7 50% = \u20b915 cr"
+    },
+    {
+      "t": 1062.004,
+      "kind": "step",
+      "label": "EL: \u20b915 cr \u00d7 2% \u00d7 50% = ?"
+    },
+    {
+      "t": 1070.084,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1080.124,
+      "kind": "step",
+      "label": "Guarantee EL = \u20b90.15 cr (\u20b915 lakh)"
+    },
+    {
+      "t": 1082.084,
+      "kind": "calcSum",
+      "label": "Case Step 4 \u00b7 Total Expected Loss"
+    },
+    {
+      "t": 1091.104,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1099.324,
+      "kind": "step",
+      "label": "Total EL = \u20b90.63 cr (\u20b963 lakh)"
+    },
+    {
+      "t": 1105.0,
+      "kind": "step",
+      "label": "Compute facility EAD via CCF first"
+    },
+    {
+      "t": 1114.624,
+      "kind": "cards",
+      "label": "Pricing, Borrower Protection & RAROC"
+    },
+    {
+      "t": 1114.87,
+      "kind": "card",
+      "label": "Credit Spread"
+    },
+    {
+      "t": 1120.444,
+      "kind": "highlight",
+      "label": "Credit Spread"
+    },
+    {
+      "t": 1126.0,
+      "kind": "card",
+      "label": "Protection Rule"
+    },
+    {
+      "t": 1142.784,
+      "kind": "card",
+      "label": "RAROC"
+    },
+    {
+      "t": 1155.244,
+      "kind": "cards",
+      "label": "Regulatory Timeline \u00b7 ECL & Basel III"
+    },
+    {
+      "t": 1155.49,
+      "kind": "card",
+      "label": "Issued"
+    },
+    {
+      "t": 1158.624,
+      "kind": "highlight",
+      "label": "Issued"
+    },
+    {
+      "t": 1170.7,
+      "kind": "card",
+      "label": "Effective"
+    },
+    {
+      "t": 1186.764,
+      "kind": "question",
+      "label": "EL Check 1 \u00b7 Unexpected Loss"
+    },
+    {
+      "t": 1194.684,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1199.084,
+      "kind": "reveal",
+      "label": "Bank capital"
+    },
+    {
+      "t": 1200.144,
+      "kind": "calcSum",
+      "label": "EL Check 2 \u00b7 Quick Sum"
+    },
+    {
+      "t": 1208.006,
+      "kind": "hold",
+      "label": "hold 8.0s"
+    },
+    {
+      "t": 1216.006,
+      "kind": "step",
+      "label": "10 \u00d7 3% \u00d7 50% = \u20b90.15 cr = \u20b915 lakh"
+    },
+    {
+      "t": 1218.124,
+      "kind": "question",
+      "label": "EL Check 3 \u00b7 Spread Hike Rule"
+    },
+    {
+      "t": 1224.754,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1228.944,
+      "kind": "reveal",
+      "label": "No \u2014 only if borrower risk worsens"
+    },
+    {
+      "t": 1236.984,
+      "kind": "cards",
+      "label": "Expected Loss Recap"
+    },
+    {
+      "t": 1237.23,
+      "kind": "card",
+      "label": "Formula"
+    },
+    {
+      "t": 1247.044,
+      "kind": "card",
+      "label": "Absorbers"
+    },
+    {
+      "t": 1253.124,
+      "kind": "question",
+      "label": "Warm-Up \u00b7 Recovery to LGD"
+    },
+    {
+      "t": 1263.384,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1267.579,
+      "kind": "reveal",
+      "label": "30% (100% \u2212 70%)"
+    },
+    {
+      "t": 1275.924,
+      "kind": "cards",
+      "label": "1 \u00b7 CreditMetrics (JP Morgan, 1997)"
+    },
+    {
+      "t": 1276.17,
+      "kind": "card",
+      "label": "Origin"
+    },
+    {
+      "t": 1278.864,
+      "kind": "highlight",
+      "label": "Origin"
+    },
+    {
+      "t": 1301.784,
+      "kind": "card",
+      "label": "Engine"
+    },
+    {
+      "t": 1312.8,
+      "kind": "card",
+      "label": "Portfolio"
+    },
+    {
+      "t": 1327.044,
+      "kind": "cards",
+      "label": "2 \u00b7 KMV (Merton 1974) & CreditRisk+"
+    },
+    {
+      "t": 1327.29,
+      "kind": "card",
+      "label": "KMV Core"
+    },
+    {
+      "t": 1330.244,
+      "kind": "highlight",
+      "label": "KMV Core"
+    },
+    {
+      "t": 1341.964,
+      "kind": "card",
+      "label": "KMV Output"
+    },
+    {
+      "t": 1355.4,
+      "kind": "card",
+      "label": "CreditRisk+"
+    },
+    {
+      "t": 1369.304,
+      "kind": "cards",
+      "label": "3 \u00b7 Altman's Z-Score (1968)"
+    },
+    {
+      "t": 1369.6,
+      "kind": "card",
+      "label": "Model"
+    },
+    {
+      "t": 1379.5,
+      "kind": "card",
+      "label": "Scope"
+    },
+    {
+      "t": 1387.5,
+      "kind": "card",
+      "label": "Accuracy"
+    },
+    {
+      "t": 1395.06,
+      "kind": "trap",
+      "label": "Altman's Z-Score \u00b7 Direction Trap"
+    },
+    {
+      "t": 1410.284,
+      "kind": "cards",
+      "label": "Altman's Three Zones"
+    },
+    {
+      "t": 1410.53,
+      "kind": "card",
+      "label": "> 2.99"
+    },
+    {
+      "t": 1414.704,
+      "kind": "highlight",
+      "label": "> 2.99"
+    },
+    {
+      "t": 1418.524,
+      "kind": "card",
+      "label": "1.81 \u2013 2.99"
+    },
+    {
+      "t": 1421.564,
+      "kind": "card",
+      "label": "< 1.81"
+    },
+    {
+      "t": 1432.105,
+      "kind": "list",
+      "label": "Altman Z-Score \u00b7 Five Weights"
+    },
+    {
+      "t": 1432.36,
+      "kind": "item",
+      "label": "1.2 X1 (WC/TA)   +   1.4 X2 (RE/TA)"
+    },
+    {
+      "t": 1447.345,
+      "kind": "item",
+      "label": "3.3 X3 (EBIT / Total Assets)  \u2190 Heaviest"
+    },
+    {
+      "t": 1459.585,
+      "kind": "item",
+      "label": "0.6 X4 (MVE/TL)   +   1.0 X5 (Sales/TA)"
+    },
+    {
+      "t": 1468.7,
+      "kind": "item",
+      "label": "Z' private (book eq) \u00b7 Z'' non-mfg drops X5"
+    },
+    {
+      "t": 1479.425,
+      "kind": "calcSum",
+      "label": "Worked Z-Score \u00b7 Southern Gears Ltd"
+    },
+    {
+      "t": 1508.0,
+      "kind": "step",
+      "label": "1.2(0.15)=0.18 \u00b7 1.4(0.20)=0.28"
+    },
+    {
+      "t": 1525.0,
+      "kind": "step",
+      "label": "0.6(1.20)=0.72 \u00b7 1.0(1.10)=1.10"
+    },
+    {
+      "t": 1535.6,
+      "kind": "step",
+      "label": "Total Z = 2.61"
+    },
+    {
+      "t": 1542.285,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1547.53,
+      "kind": "cards",
+      "label": "Southern Gears \u00b7 Grey Zone & Slip"
+    },
+    {
+      "t": 1547.8,
+      "kind": "card",
+      "label": "Z = 2.61"
+    },
+    {
+      "t": 1556.8,
+      "kind": "card",
+      "label": "Calculator Slip"
+    },
+    {
+      "t": 1570.365,
+      "kind": "question",
+      "label": "Model Check 1 \u00b7 Transition Matrix"
+    },
+    {
+      "t": 1580.045,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1584.315,
+      "kind": "reveal",
+      "label": "CreditMetrics"
+    },
+    {
+      "t": 1585.645,
+      "kind": "question",
+      "label": "Model Check 2 \u00b7 Top Weight"
+    },
+    {
+      "t": 1590.195,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1595.017,
+      "kind": "reveal",
+      "label": "X3 \u00b7 EBIT / Total Assets (3.3)"
+    },
+    {
+      "t": 1598.915,
+      "kind": "question",
+      "label": "Model Check 3 \u00b7 Z = 1.60"
+    },
+    {
+      "t": 1604.405,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1608.745,
+      "kind": "reveal",
+      "label": "Distress Zone (< 1.81)"
+    },
+    {
+      "t": 1613.683,
+      "kind": "cards",
+      "label": "Three Credit Models Recap"
+    },
+    {
+      "t": 1613.93,
+      "kind": "card",
+      "label": "CreditMetrics"
+    },
+    {
+      "t": 1615.625,
+      "kind": "highlight",
+      "label": "CreditMetrics"
+    },
+    {
+      "t": 1620.005,
+      "kind": "card",
+      "label": "KMV"
+    },
+    {
+      "t": 1625.005,
+      "kind": "card",
+      "label": "Altman Z"
+    },
+    {
+      "t": 1634.083,
+      "kind": "calcSum",
+      "label": "Exam Q1 \u00b7 Term-Loan EL (No Options)"
+    },
+    {
+      "t": 1650.185,
+      "kind": "hold",
+      "label": "hold 12.0s"
+    },
+    {
+      "t": 1662.365,
+      "kind": "step",
+      "label": "80 \u00d7 4% \u00d7 25% = \u20b90.80 cr = \u20b980 lakh"
+    },
+    {
+      "t": 1666.885,
+      "kind": "step",
+      "label": "LGD = 100% \u2212 75% = 25%"
+    },
+    {
+      "t": 1675.205,
+      "kind": "question",
+      "label": "Exam Q2 \u00b7 Three Statements"
+    },
+    {
+      "t": 1691.645,
+      "kind": "hold",
+      "label": "hold 12.0s"
+    },
+    {
+      "t": 1704.125,
+      "kind": "reveal",
+      "label": "Statements 1 and 3 only"
+    },
+    {
+      "t": 1713.485,
+      "kind": "question",
+      "label": "Exam Q3 \u00b7 Not a Credit-Risk Source"
+    },
+    {
+      "t": 1727.795,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1736.685,
+      "kind": "reveal",
+      "label": "Rate-hike drop (Market risk)"
+    },
+    {
+      "t": 1741.525,
+      "kind": "question",
+      "label": "Exam Q4 \u00b7 Altman Z-Score Scope"
+    },
+    {
+      "t": 1748.025,
+      "kind": "hold",
+      "label": "hold 5.0s"
+    },
+    {
+      "t": 1753.265,
+      "kind": "reveal",
+      "label": "5 ratios \u00b7 No (companies only)"
+    },
+    {
+      "t": 1760.585,
+      "kind": "calcSum",
+      "label": "Exam Q5 \u00b7 Cash-Credit EL (No Options)"
+    },
+    {
+      "t": 1775.435,
+      "kind": "hold",
+      "label": "hold 15.0s"
+    },
+    {
+      "t": 1790.685,
+      "kind": "step",
+      "label": "40 \u00d7 3% \u00d7 50% = \u20b90.60 cr = \u20b960 lakh"
+    },
+    {
+      "t": 1795.445,
+      "kind": "step",
+      "label": "EAD = 30 + (20 \u00d7 50%) = \u20b940 cr"
+    },
+    {
+      "t": 1803.085,
+      "kind": "question",
+      "label": "Exam Q6 \u00b7 Spot the False Line"
+    },
+    {
+      "t": 1818.935,
+      "kind": "hold",
+      "label": "hold 10.0s"
+    },
+    {
+      "t": 1831.365,
+      "kind": "reveal",
+      "label": "FALSE: Capital covers UL"
+    },
+    {
+      "t": 1838.005,
+      "kind": "question",
+      "label": "Tie-Breaker \u00b7 CCF Impact"
+    },
+    {
+      "t": 1846.435,
+      "kind": "hold",
+      "label": "hold 4.0s"
+    },
+    {
+      "t": 1850.605,
+      "kind": "reveal",
+      "label": "EAD (undrawn -> exposure)"
+    },
+    {
+      "t": 1854.265,
+      "kind": "hold",
+      "label": "hold 3.0s"
+    },
+    {
+      "t": 1857.525,
+      "kind": "mindMap",
+      "label": "Class Mind Map \u00b7 Four Boxes"
+    },
+    {
+      "t": 1857.78,
+      "kind": "branch",
+      "label": "Governance"
+    },
+    {
+      "t": 1863.555,
+      "kind": "hold",
+      "label": "hold 6.0s"
+    },
+    {
+      "t": 1880.365,
+      "kind": "branch",
+      "label": "Rating"
+    },
+    {
+      "t": 1888.345,
+      "kind": "branch",
+      "label": "EL / UL"
+    },
+    {
+      "t": 1893.305,
+      "kind": "branch",
+      "label": "Models"
+    },
+    {
+      "t": 1902.55,
+      "kind": "list",
+      "label": "One Picture \u00b7 Four Pieces"
+    },
+    {
+      "t": 1912.605,
+      "kind": "list",
+      "label": "Homework \u00b7 Altman Z-Score & Zone"
+    },
+    {
+      "t": 1912.86,
+      "kind": "item",
+      "label": "X1 = 0.05   \u00b7   X2 = 0.10"
+    },
+    {
+      "t": 1924.765,
+      "kind": "item",
+      "label": "X3 = 0.05   \u00b7   X4 = 0.50"
+    },
+    {
+      "t": 1928.311,
+      "kind": "item",
+      "label": "X5 = 0.90"
+    },
+    {
+      "t": 1932.385,
+      "kind": "safeEnd",
+      "label": "Next Class \u00b7 Post-Sanction Control"
+    },
+    {
+      "t": 1943.645,
+      "kind": "safeEnd",
+      "label": "safeEnd"
+    }
+  ]
+}

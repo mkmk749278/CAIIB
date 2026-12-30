@@ -1,0 +1,9 @@
+{
+  "id": "D04",
+  "look": "room",
+  "audio": "BFM/D04/stage/master.wav",
+  "script": "course/bfm/D/D04/script_class.md",
+  "entry": "d04_full.html",
+  "duration": 1608.745,
+  "fps": 30
+}
