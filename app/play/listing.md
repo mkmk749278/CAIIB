@@ -1,6 +1,6 @@
 # OfficerOS on the Play Store: what goes into each box (30 Dec 2026)
 
-Pictures: Drive `CAIIB/app/play/` (`tools/app/play_art.js` makes them from the app's own test pictures). Package: `tools/app/android_build.sh play <number>`.
+Pictures: Drive `CAIIB/app/OfficerOS_store_pictures/` (`tools/app/play_art.js` makes them from the app's own test pictures). Package: `tools/app/android_build.sh play <number>`.
 
 ## Create app
 - App name: `OfficerOS: CAIIB BFM Study`
