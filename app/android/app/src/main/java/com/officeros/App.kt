@@ -40,20 +40,25 @@ import kotlinx.serialization.Serializable
 
 /** Starts reading the classes and the student's progress before the first screen is even made. */
 class App : Application() {
-    lateinit var store: Deferred<Store>
-    override fun onCreate() { super.onCreate(); store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Store.open(this@App, Source.load(this@App)) } }
+    lateinit var store: Deferred<Store>; lateinit var me: Deferred<Account>
+    override fun onCreate() { super.onCreate(); store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Store.open(this@App, Source.load(this@App)) }; me = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val s = store.await(); Account(s, runCatching { Fire.open(this@App) }.getOrNull()) } }
 }
 
 class MainActivity : ComponentActivity() {
-    private var store by mutableStateOf<Store?>(null)
-    private fun bars() = SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT).let { enableEdgeToEdge(it, it) }
+    private var store by mutableStateOf<Store?>(null); private var me by mutableStateOf<Account?>(null)
+    private fun bars(dark: Boolean? = null) = (if (dark == null) SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT) else SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT) { dark }).let { enableEdgeToEdge(it, it) }
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen().setKeepOnScreenCondition { store == null }
         bars()
         super.onCreate(savedInstanceState)
-        lifecycleScope.launch { val s = (application as App).store.await(); store = s; withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.c = it } }
-        setContent { val night = isSystemInDarkTheme(); LaunchedEffect(night) { bars() }; Look(night) { store?.let { OfficerOS(it) } } }
+        lifecycleScope.launch { val s = (application as App).store.await(); me = (application as App).me.await(); store = s; me?.sync(); Bell.set(this@MainActivity, s.s.prefs.bell); withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.c = it } }
+        setContent {
+            val s = store; val prefs by remember(s) { derivedStateOf { s?.s?.prefs ?: Prefs() } }; val night = isSystemInDarkTheme(); val dark = SHADES[prefs.theme]?.dark ?: night
+            LaunchedEffect(dark) { bars(dark) }
+            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a) }
+        }
     }
+    override fun onStop() { super.onStop(); me?.sync() }
 }
 
 fun android.content.Context.open(url: String) { runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } }
@@ -66,6 +71,8 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data class Lesson(val id: String, val at: Int = -1) : Screen
     @Serializable data class Test(val p: String) : Screen
     @Serializable data class Result(val p: String) : Screen
+    @Serializable data object You : Screen
+    @Serializable data object SignIn : Screen
     @Serializable data class Cards(val of: String = "") : Screen
 }
 
@@ -78,7 +85,7 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
 }
 private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Screen.Classes, "Classes", { Ic.video }), Triple(Screen.Tests, "Tests", { Ic.test }), Triple(Screen.Revise, "Revise", { Ic.cards }))
 
-@Composable fun OfficerOS(store: Store, first: List<Screen> = listOf(Screen.Today)) {
+@Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today)) {
     val nav = remember2(first)
     val top = nav.stack.last(); val tabbed = TABS.any { it.first == top }
     val lists = TABS.map { rememberLazyListState() }
@@ -96,6 +103,8 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Lesson> { LessonScreen(store, nav, it) }
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
+                entry<Screen.You> { YouScreen(store, me, nav) }
+                entry<Screen.SignIn> { SignInScreen(me, nav) }
                 entry<Screen.Cards> { CardsScreen(store, nav, it.of) }
             })
         AnimatedVisibility(tabbed, Modifier.align(Alignment.BottomCenter), slideInVertically(move) { it }, slideOutVertically(move) { it }) { TabBar(top, nav) }

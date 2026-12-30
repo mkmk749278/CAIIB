@@ -85,7 +85,7 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
 @Composable fun TestScreen(st: Store, nav: Nav, p: String) {
     val r = st.run(p); if (r == null || r.done) { LaunchedEffect(Unit) { nav.swap(if (r == null) Screen.Tests else Screen.Result(p)) }; return }
     val qs = remember(r.ids, st.c) { st.questions(r) }; val n = qs.size
-    val pager = rememberPagerState(r.i.coerceIn(0, n - 1)) { n }; val scope = rememberCoroutineScope(); val feel = LocalHapticFeedback.current; val focus = LocalFocusManager.current
+    val pager = rememberPagerState(r.i.coerceIn(0, n - 1)) { n }; val scope = rememberCoroutineScope(); val feel = feel(); val focus = LocalFocusManager.current
     var left by remember { mutableIntStateOf(r.left) }; var calc by rememberSaveable { mutableStateOf(false) }; var grid by rememberSaveable { mutableStateOf("") }; val machine = remember { Calc() }
     val i = pager.settledPage; val now = pager.currentPage; val me = r.a[now]; val open = r.coach && me.has && !me.shown
     fun finish() { st.run(p) { it.copy(left = left) }; st.finish(p); grid = ""; feel.performHapticFeedback(HapticFeedbackType.Confirm); nav.swap(Screen.Result(p)) }
@@ -176,7 +176,7 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
 }
 @OptIn(ExperimentalLayoutApi::class)
 @Composable private fun Keys(q: Question) {
-    val ks = remember(q.id) { q.keys!!.split(" ") }; var at by remember(q.id) { mutableIntStateOf(-1) }; var lcd by remember(q.id) { mutableStateOf("0") }; var go by remember(q.id) { mutableIntStateOf(0) }; val feel = LocalHapticFeedback.current
+    val ks = remember(q.id) { q.keys!!.split(" ") }; var at by remember(q.id) { mutableIntStateOf(-1) }; var lcd by remember(q.id) { mutableStateOf("0") }; var go by remember(q.id) { mutableIntStateOf(0) }; val feel = feel()
     LaunchedEffect(go) { if (go > 0) { val c = Calc(); at = -1; lcd = "0"; ks.forEachIndexed { i, k -> delay(330); c.press(k); at = i; lcd = Calc.lcd(c.shown); feel.performHapticFeedback(HapticFeedbackType.VirtualKey) } } }
     Column(Modifier.padding(top = 16.dp).fillMaxWidth().clip(R16).background(Panel).padding(16.dp, 6.dp, 16.dp, 14.dp)) {
         Row(Modifier.tap(R12) { go++ }.heightIn(min = 48.dp).padding(end = 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Icon(Ic.play, null, Modifier.size(22.dp), Accent); Text("Show it on the calculator", style = T.bodyB.copy(color = Accent)) }

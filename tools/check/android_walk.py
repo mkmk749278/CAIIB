@@ -41,6 +41,7 @@ sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb(
 tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')
 tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe the questions', lambda: [flings(6, W * 9 // 10, H // 2, W // 10, H // 2), flings(6, W // 10, H // 2, W * 9 // 10, H // 2)])
 tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
+tap('Today'); tap('You and settings'); shot('12_you'); tap('Ocean'); shot('13_ocean'); tap('Privacy'); shot('14_privacy'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('settings')
 sh(f'am force-stop {P}'); time.sleep(1); sh(f'am start -W -n {P}/com.officeros.MainActivity'); time.sleep(2); shot('11_after_restart'); alive('restart')
 R['texts after restart'] = [n for n, _ in nodes() if n][:14]; m = sh(f'dumpsys meminfo {P}'); R['memory MB'] = (re.search(r'TOTAL(?: PSS:)?\s+(\d+)', m) or [0, '0'])[1]
 (OUT / 'webview.txt').write_text('\n'.join(l for l in adb('logcat', '-d').split('\n') if re.search(r'chromium|cr_|WebView|YouTube| officeros|AndroidRuntime', l))[-40000:])

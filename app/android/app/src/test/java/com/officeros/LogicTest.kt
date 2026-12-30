@@ -35,4 +35,18 @@ class LogicTest {
     }
     @Test fun aFinishedClassBringsItsCards() { val st = Store(CONTENT, Saved()); assertEquals("A00", st.next()!!.id); st.at("A00", 700); assertEquals("A00", st.going()!!.id); assertTrue(st.due().isEmpty()); st.done("A00", true); assertEquals(CONTENT.deck["A00"]!!.size, st.due().size); assertEquals("A01", st.next()!!.id); assertEquals(1, st.s.days.size) }
     @Test fun aRunWhoseQuestionIsGoneIsDropped() { val st = Store(CONTENT, Saved(runs = mapOf("ten" to Run(listOf("gone"), false, 60)))); assertNull(st.run("ten")); assertNull(st.waiting()) }
+    @Test fun twoPhonesBecomeOne() {
+        val a = Saved(seen = mapOf("A00" to Seen(0, true, 10), "A01" to Seen(50, false, 11)), deck = listOf("x"), days = listOf(3, 5), exam = 9, t = 20); val b = Saved(seen = mapOf("A01" to Seen(900, false, 30)), deck = listOf("y"), days = listOf(4, 5), prefs = Prefs("sand"), t = 30)
+        val j = join(a, b); assertEquals(j, join(b, a).copy(deck = j.deck)); assertTrue(j.seen.getValue("A00").done); assertEquals(900, j.seen.getValue("A01").at); assertEquals(setOf("x", "y"), j.deck.toSet()); assertEquals(listOf(3L, 4L, 5L), j.days); assertEquals(9L, j.exam); assertEquals("sand", j.prefs.theme)
+        val clean = Saved(born = 40, t = 40); assertEquals(clean, join(clean, j)); assertEquals(clean, join(j, clean))
+        val run = Run(listOf("q1", "q2"), false, 60); assertEquals(1, join(Saved(runs = mapOf("ten" to run.copy(a = listOf(Ans("1"), Ans()))), t = 1), Saved(runs = mapOf("ten" to run), t = 2)).runs.getValue("ten").answered)
+    }
+    @Test fun numbers() { listOf("9876543210", "+91 98765 43210", "09876543210", "0091-9876543210", "919876543210").forEach { assertEquals(it, "9876543210", tenDigits(it)) }; assertTrue(mobile("9876543210")); assertFalse(mobile("1234567890")); assertFalse(mobile("98765")); assertEquals("9:05 PM", clock(1265)); assertEquals("12:00 AM", clock(0)); assertEquals("12:30 PM", clock(750)) }
+    /** Letters must be readable in every theme: 4.5 to 1 against whatever they stand on. */
+    @Test fun everyThemeIsReadable() {
+        fun c(a: androidx.compose.ui.graphics.Color, b: androidx.compose.ui.graphics.Color): Float { val x = a.luminance2(); val y = b.luminance2(); return (maxOf(x, y) + .05f) / (minOf(x, y) + .05f) }
+        SHADES.values.forEach { s -> listOf(s.ground, s.panel, s.sheet).forEach { g -> listOf("strong" to s.strong, "soft" to s.soft, "accent" to s.accent, "good" to s.good, "bad" to s.bad).forEach { (n, k) -> assertTrue("${s.name} $n ${c(k, g)}", c(k, g) >= 4.5f) } }; assertTrue("${s.name} button", c(s.strong, s.ground) >= 7f); assertTrue("${s.name} soft on lift ${c(s.soft, s.lift)}", c(s.soft, s.lift) >= 4.4f) }
+    }
+    private fun androidx.compose.ui.graphics.Color.luminance2(): Float { fun f(v: Float) = if (v <= .04045f) v / 12.92f else Math.pow((v + .055) / 1.055, 2.4).toFloat()
+        return .2126f * f(red) + .7152f * f(green) + .0722f * f(blue) }
 }
