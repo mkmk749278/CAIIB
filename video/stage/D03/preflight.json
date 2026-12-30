@@ -1,0 +1,26 @@
+{
+  "bundle": "stage_work/D03_r4",
+  "lesson_id": "D03",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 483,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1733,
+        "beats_checked": 384,
+        "sentences_checked": 289
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
