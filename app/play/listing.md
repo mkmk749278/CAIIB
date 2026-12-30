@@ -55,3 +55,4 @@ OfficerOS is independent. It is not affiliated with, or approved by, the Indian 
 ## Closed test
 - 12 testers opted in for 14 days running, without a break. List 15 to 20: some always drop out. Then Dashboard, Apply for production.
 - After the first upload: Test and release, App integrity, App signing: copy the SHA-256 and SHA-1 of the **app signing key** into Firebase, app `in.officeros.app`. Without them a phone from the store cannot get a code.
+- Before testers get the link, sign in once with a **real** number (30 Dec 2026: real numbers failed in package 10 while the test number worked; a test number sends no SMS and proves nothing). Look first at Firebase, Authentication, Settings, SMS region policy: a new project allows no country. Then the Blaze plan, then the fingerprints. From package 11 the app shows Firebase's short reason in brackets.

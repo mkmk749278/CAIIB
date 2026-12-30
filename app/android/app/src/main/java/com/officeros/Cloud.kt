@@ -96,6 +96,18 @@ fun join(a: Saved, b: Saved): Saved {
         days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm, prefs = new.prefs.copy(name = new.prefs.name.ifEmpty { old.prefs.name }))
 }
 
+/** The words for a failure on our side, with Firebase's own short reason in brackets, so that a picture of the screen is enough to find it. Never the full text: it may hold keys or a number. */
+fun failed(code: String?, text: String?): String {
+    val t = text ?: ""
+    val why = when {
+        "region enabled" in t -> "REGION NOT ALLOWED"  // Firebase, Authentication, Settings, SMS region policy
+        "BILLING_NOT_ENABLED" in t -> "BILLING NOT ENABLED"
+        !code.isNullOrEmpty() && code != "ERROR_INTERNAL_ERROR" -> code.removePrefix("ERROR_").replace('_', ' ')
+        else -> Regex("""Error code: ?(-?\d{1,6})""").find(t)?.let { "CODE " + it.groupValues[1] } ?: Regex("""\b[A-Z]{3,}(?:_[A-Z]{2,})+\b""").find(t)?.value?.replace('_', ' ')
+    }
+    return "It did not work this time. Try again in a minute." + if (why != null) " ($why)" else ""
+}
+
 /** Firebase, started only when it is needed, with the keys given at build time (tools/app/android_build.sh). Without keys the app has no sign-in at all. */
 class Fire private constructor(private val auth: FirebaseAuth, private val project: String) : Door {
     private var ticket: String? = null; private var number = ""; private var more: PhoneAuthProvider.ForceResendingToken? = null
@@ -142,9 +154,9 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
     private fun words(e: Exception?): Said { android.util.Log.w("officeros", "sign-in: ${e?.javaClass?.simpleName} ${e?.message}"); return Said(when (e) {
         is FirebaseNetworkException -> "No internet. Check it and try again."
         is FirebaseTooManyRequestsException -> "Too many codes were asked for. Try again after a few hours."
-        is FirebaseAuthInvalidCredentialsException -> if (e.errorCode == "ERROR_INVALID_PHONE_NUMBER") "That is not a full mobile number." else "That code is not right. Look at the message again."
+        is FirebaseAuthInvalidCredentialsException -> when (e.errorCode) { "ERROR_INVALID_PHONE_NUMBER" -> "That is not a full mobile number."; "ERROR_INVALID_APP_CREDENTIAL" -> failed(e.errorCode, e.message); else -> "That code is not right. Look at the message again." }
         is FirebaseAuthRecentLoginRequiredException -> "For your safety, sign out, sign in again, and then delete the account."
-        else -> "It did not work this time. Try again in a minute."
+        else -> failed((e as? FirebaseAuthException)?.errorCode, e?.message)
     }) }
 
     companion object {
