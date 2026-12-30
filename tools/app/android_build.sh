@@ -14,6 +14,7 @@ node "$R/tools/check/mock_questions.js"; node "$R/tools/app/android_content.js"
 if [ -n "$PLAY" ]; then
   "$R/tools/drive/drive.sh" rclone copy "gd,root_folder_id=root:OfficerOS_private" "$K" --include 'officeros_upload.*'; [ -s "$K/officeros_upload.jks" ] || { echo "no upload key"; exit 1; }
   python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit('in.officeros.app' not in [c['client_info']['android_client_info']['package_name'] for c in d['client']])" "$K/google-services.json" || { echo "Firebase has no app in.officeros.app yet: sign-in would be missing"; exit 1; }
+  python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(not any(o['client_type']==3 for c in d['client'] if c['client_info']['android_client_info']['package_name']=='in.officeros.app' for o in c['oauth_client']))" "$K/google-services.json" || { echo "google-services.json has no Web client: switch Google on in Firebase (Authentication, Sign-in method), download the file again and put it in Drive _keys/"; exit 1; }
   cd "$R/app/android"; OOS_KEY="$K/officeros_upload.jks" OOS_KEY_PASS="$(cat "$K/officeros_upload.pass")" OOS_BUILD=$N ./gradlew :app:bundleRelease --console=plain -q
   A="$R/.cache/OfficerOS_play_$N.aab"; mkdir -p "$R/.cache"; cp app/build/outputs/bundle/release/app-release.aab "$A"; jarsigner -verify "$A" | grep -m1 verified; ls -l "$A" | awk '{print $5/1048576 " MB"}'
   "$R/tools/drive/drive.sh" rclone copy "$A" gd:app/; exit 0

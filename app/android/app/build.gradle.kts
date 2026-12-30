@@ -12,10 +12,12 @@ val number = (System.getenv("OOS_BUILD") ?: "1").toInt()
 // Firebase's google-services.json also comes from outside (OOS_FIREBASE). Without it the app is built with no sign-in.
 @Suppress("UNCHECKED_CAST") val fire = System.getenv("OOS_FIREBASE")?.let { groovy.json.JsonSlurper().parse(file(it)) as Map<String, Any> }
 @Suppress("UNCHECKED_CAST") fun fire(id: String): List<String> {
-    val c = (fire?.get("client") as? List<Map<String, Any>>)?.firstOrNull { ((it["client_info"] as Map<String, Any>)["android_client_info"] as? Map<String, Any>)?.get("package_name") == id } ?: return listOf("", "", "")
-    return listOf((c["api_key"] as List<Map<String, String>>)[0]["current_key"]!!, (c["client_info"] as Map<String, String>)["mobilesdk_app_id"]!!, (fire!!["project_info"] as Map<String, String>)["project_id"]!!)
+    val c = (fire?.get("client") as? List<Map<String, Any>>)?.firstOrNull { ((it["client_info"] as Map<String, Any>)["android_client_info"] as? Map<String, Any>)?.get("package_name") == id } ?: return listOf("", "", "", "")
+    // the "Web client" stands in the file only once Google is switched on in Firebase; without it the app offers the phone code alone
+    val web = (c["oauth_client"] as? List<Map<String, Any>>)?.firstOrNull { "${it["client_type"]}" == "3" }?.get("client_id")?.toString() ?: ""
+    return listOf((c["api_key"] as List<Map<String, String>>)[0]["current_key"]!!, (c["client_info"] as Map<String, String>)["mobilesdk_app_id"]!!, (fire!!["project_info"] as Map<String, String>)["project_id"]!!, web)
 }
-fun com.android.build.api.dsl.VariantDimension.keys(id: String) = fire(id).zip(listOf("FB_KEY", "FB_APP", "FB_PROJECT")).forEach { (v, n) -> buildConfigField("String", n, "\"$v\"") }
+fun com.android.build.api.dsl.VariantDimension.keys(id: String) = fire(id).zip(listOf("FB_KEY", "FB_APP", "FB_PROJECT", "FB_WEB")).forEach { (v, n) -> buildConfigField("String", n, "\"$v\"") }
 
 android {
     namespace = "com.officeros"
@@ -64,6 +66,9 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation(platform("com.google.firebase:firebase-bom:35.3.0"))
     implementation("com.google.firebase:firebase-auth")
+    implementation("androidx.credentials:credentials:1.6.0")
+    implementation("androidx.credentials:credentials-play-services-auth:1.6.0")
+    implementation("com.google.android.libraries.identity.googleid:googleid:1.2.1")
     listOf("exoplayer", "exoplayer-hls", "ui").forEach { implementation("androidx.media3:media3-$it:1.11.2") }
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")

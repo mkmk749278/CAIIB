@@ -34,6 +34,17 @@ class LogicTest {
         val back = JSON.decodeFromString<Saved>(JSON.encodeToString(st.s)); assertEquals(st.s, back)
     }
     @Test fun aFinishedClassBringsItsCards() { val st = Store(CONTENT, Saved()); assertEquals("A00", st.next()!!.id); st.at("A00", 700); assertEquals("A00", st.going()!!.id); assertTrue(st.due().isEmpty()); st.done("A00", true); assertEquals(CONTENT.deck["A00"]!!.size, st.due().size); assertEquals("A01", st.next()!!.id); assertEquals(1, st.s.days.size) }
+    @Test fun aFailedCodeSaysWhy() {
+        val t = "It did not work this time. Try again in a minute."
+        assertEquals("$t (REGION NOT ALLOWED)", failed("ERROR_OPERATION_NOT_ALLOWED", "SMS unable to be sent until this region enabled by the app developer."))
+        assertEquals("$t (BILLING NOT ENABLED)", failed(null, "An internal error has occurred. [ BILLING_NOT_ENABLED ]"))
+        assertEquals("$t (APP NOT AUTHORIZED)", failed("ERROR_APP_NOT_AUTHORIZED", "This app is not authorized."))
+        assertEquals("$t (CODE 39)", failed(null, "Error code:39")); assertEquals(t, failed(null, null)); assertEquals(t, failed(null, "key AIza_Xy for +910000000000"))
+    }
+    @Test fun googleSaysWhy() {
+        assertEquals("", googleFailed(true, false, false, "activity is cancelled by the user.")); assertTrue("our own fault is never silent", "GOOGLE 16" in googleFailed(true, false, false, "[16] Account reauth failed."))
+        assertTrue("28444" in googleFailed(false, true, false, "[28444] Developer console is not set up correctly.")); assertTrue("No Google account" in googleFailed(false, true, false, "No credentials available"))
+    }
     @Test fun aRunWhoseQuestionIsGoneIsDropped() { val st = Store(CONTENT, Saved(runs = mapOf("ten" to Run(listOf("gone"), false, 60)))); assertNull(st.run("ten")); assertNull(st.waiting()) }
     @Test fun twoPhonesBecomeOne() {
         val a = Saved(seen = mapOf("A00" to Seen(0, true, 10), "A01" to Seen(50, false, 11)), deck = listOf("x"), days = listOf(3, 5), exam = 9, t = 20); val b = Saved(seen = mapOf("A01" to Seen(900, false, 30)), deck = listOf("y"), days = listOf(4, 5), prefs = Prefs("sand"), t = 30)

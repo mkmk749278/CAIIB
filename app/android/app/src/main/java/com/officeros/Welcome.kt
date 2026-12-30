@@ -27,7 +27,7 @@ fun pace(left: Int, days: Int) = ceil(left / maxOf(1f, days / 7f)).toInt()
 @Composable fun WelcomeScreen(st: Store, me: Account, nav: Nav) {
     var step by rememberSaveable { mutableIntStateOf(0) }; var pick by rememberSaveable { mutableStateOf(false) }
     fun home() { st.edit { it }; nav.tab(Screen.Today) }  // the edit marks this phone as begun, so the welcome is never shown again
-    LaunchedEffect(me.phone) { if (me.phone != null && nav.stack.last() == Screen.Welcome) home() }
+    LaunchedEffect(me.who) { if (me.who != null && nav.stack.last() == Screen.Welcome) home() }
     BackHandler(step > 0) { step-- }
     Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
         if (step > 0) Head("", back = { step-- }) else Spacer(Modifier.statusBarsPadding().height(28.dp))
@@ -80,7 +80,7 @@ fun Store.notNow(day: Long = today()) = edit { it.copy(prefs = it.prefs.copy(no 
 @Composable fun KeepCard(st: Store, nav: Nav) {
     val classes = st.c.classes.count { st.seen(it.id).done }; val tests = st.papers.count { st.run(it)?.done == true }
     val what = listOfNotNull(if (classes > 0) plural(classes, "class") else null, if (tests > 0) plural(tests, "test") else null).joinToString(" and ")
-    Offer("Keep your progress safe", "${if (what.isEmpty()) "Your progress is" else "$what finished,"} only on this phone. Sign in with your mobile number, and nothing is lost if you change your phone.", "Sign in", { nav.go(Screen.SignIn) }) { st.notNow() }
+    Offer("Keep your progress safe", "${if (what.isEmpty()) "Your progress is" else "$what finished,"} only on this phone. Sign in, and nothing is lost if you change your phone.", "Sign in", { nav.go(Screen.SignIn) }) { st.notNow() }
 }
 /** Once the first class is done, and no sign-in is being asked for: one offer of a daily reminder. "Not now" is final; the setting stays on the You page. */
 @Composable fun BellCard(st: Store) {
