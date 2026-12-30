@@ -91,39 +91,39 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
             Box(Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp).background(Color.Black)) {
                 val t = tube
                 if (t != null) AndroidView({ t.web }, Modifier.fillMaxSize())
-                else Column(Modifier.fillMaxSize().slate().padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
-                    Text(if (bad) "The video could not start here" else k.h, style = T.note.copy(fontSize = if (bad) 30.sp else 38.sp), textAlign = TextAlign.Center)
-                    Row(Modifier.tap(Pill, Amber) { if (bad) ctx.open("https://youtu.be/${k.v}?t=$now") else play(from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                        Icon(Ic.play, null, Modifier.size(26.dp), Ink); Text(if (bad) "Open it on YouTube" else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ink))
+                else Column(Modifier.fillMaxSize().background(Panel).padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
+                    Text(if (bad) "The video could not start here" else k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
+                    Row(Modifier.tap(Pill, Strong) { if (bad) ctx.open("https://youtu.be/${k.v}?t=$now") else play(from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                        Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad) "Open it on YouTube" else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
                     }
                 }
             }
         }
         LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 16.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
             item {
-                Text(k.t, Modifier.semantics { heading() }, style = T.ask.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold))
+                Text(k.t, Modifier.semantics { heading() }, style = T.h1)
                 val cards = st.c.deck[k.id].orEmpty().size
                 Row(Modifier.padding(top = 16.dp), Arrangement.spacedBy(10.dp)) {
-                    val tint by animateColorAsState(if (seen.done) Sage else Ivory, label = "done")
-                    Row(Modifier.weight(1f).tap(edge = if (seen.done) Sage else Line, role = Role.Checkbox, chosen = seen.done) { st.done(k.id, !seen.done) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.tick, null, Modifier.size(22.dp), tint); Text(if (seen.done) "Finished" else "Mark finished", style = T.bodyM.copy(color = tint)) }
-                    if (cards > 0) Row(Modifier.weight(1f).tap(edge = Line) { tube?.pause(); nav.go(Screen.Cards(k.id)) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.cards, null, Modifier.size(22.dp), Ivory); Text(plural(cards, "card"), style = T.bodyM) }
+                    val tint by animateColorAsState(if (seen.done) Good else Strong, label = "done")
+                    Row(Modifier.weight(1f).tap(fill = Panel, role = Role.Checkbox, chosen = seen.done) { st.done(k.id, !seen.done) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.tick, null, Modifier.size(22.dp), tint); Text(if (seen.done) "Finished" else "Mark finished", style = T.bodyM.copy(color = tint)) }
+                    if (cards > 0) Row(Modifier.weight(1f).tap(fill = Panel) { tube?.pause(); nav.go(Screen.Cards(k.id)) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.cards, null, Modifier.size(22.dp), Strong); Text(plural(cards, "card"), style = T.bodyM) }
                 }
-                if (seen.done && cards > 0) Text("The cards of this class are now in Revise.", Modifier.padding(top = 10.dp), style = T.small.copy(color = Sage))
+                if (seen.done && cards > 0) Text("The cards of this class are now in Revise.", Modifier.padding(top = 10.dp), style = T.small.copy(color = Good))
                 Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
             }
             itemsIndexed(k.ch, { i, _ -> i }) { i, c ->
                 Column {
                     Row(Modifier.fillMaxWidth().tap(R12) { play(c.at) }.padding(2.dp, 13.dp), Arrangement.spacedBy(14.dp)) {
-                        Text(mmss(c.at), Modifier.width(52.dp), style = T.body.copy(color = if (i == here) Amber else Soft, fontFeatureSettings = "tnum")); Text(c.t, style = if (i == here) T.bodyB.copy(color = Amber) else T.body)
+                        Text(mmss(c.at), Modifier.width(52.dp), style = T.body.copy(color = if (i == here) Accent else Soft, fontFeatureSettings = "tnum")); Text(c.t, style = if (i == here) T.bodyM.copy(color = Accent) else T.body)
                     }
                     Rule()
                 }
             }
             item {
                 Row(Modifier.fillMaxWidth().padding(top = 10.dp).tap(R12) { more = !more }.padding(2.dp, 14.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) { Text("What this class covers", style = T.row); Icon(if (more) Ic.tick else Ic.go, null, Modifier.size(20.dp), Soft) }
-                if (more) Column(Modifier.padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) { k.pts.forEach { Row { Text("•", Modifier.width(20.dp), style = T.body.copy(color = Amber)); Text(it) } } }
+                if (more) Column(Modifier.padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) { k.pts.forEach { Row { Text("•", Modifier.width(20.dp), style = T.body.copy(color = Accent)); Text(it) } } }
                 val open = st.c.classes.filter { it.out() }; val nx = open.getOrNull(open.indexOf(k) + 1)
-                if (nx != null) Column(Modifier.fillMaxWidth().padding(top = 12.dp).tap(fill = Slate) { nav.swap(Screen.Lesson(nx.id)) }.padding(18.dp, 16.dp)) { Text("Next class", style = T.small); Text(nx.t, style = T.bodyM) }
+                if (nx != null) Column(Modifier.fillMaxWidth().padding(top = 12.dp).tap(fill = Panel) { nav.swap(Screen.Lesson(nx.id)) }.padding(18.dp, 16.dp)) { Text("Next class", style = T.small); Text(nx.t, style = T.bodyM) }
                 Quiet("Watch or comment on YouTube", Modifier.padding(top = 10.dp)) { tube?.pause(); ctx.open("https://youtu.be/${k.v}?t=$now") }
             }
         }
@@ -146,7 +146,7 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
 /** From a question to the second of the class that teaches it. */
 @Composable fun Watch(st: Store, nav: Nav, q: Question) {
     val k = st.c.klass[q.c] ?: return; if (!k.out() || q.at == null) return
-    Row(Modifier.padding(top = 14.dp).fillMaxWidth().tap(fill = Lift) { nav.go(Screen.Lesson(k.id, q.at)) }.padding(14.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-        Icon(Ic.play, null, Modifier.size(24.dp), Amber); Column { Text("Watch this moment", style = T.bodyB); Text("${k.t}, from ${mmss(q.at)}", style = T.tiny) }
+    Row(Modifier.padding(top = 14.dp).fillMaxWidth().tap(fill = Panel) { nav.go(Screen.Lesson(k.id, q.at)) }.padding(14.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+        Icon(Ic.play, null, Modifier.size(24.dp), Accent); Column { Text("Watch this moment", style = T.bodyB); Text("${k.t}, from ${mmss(q.at)}", style = T.tiny) }
     }
 }
