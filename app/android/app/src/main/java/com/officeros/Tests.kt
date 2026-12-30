@@ -44,7 +44,7 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
                 if (other != null) { val o = st.run(other)!!; Note("Pick up where you left off: ${title(other)}", "${o.answered} of ${o.ids.size} answered · ${mmss(o.left)} left") { nav.go(Screen.Test(other)) } }
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Choice("Full paper", "100 in 2 hours", p == "full", Modifier.weight(1f)) { pick("full") }; Choice("Quick ten", "10 in 12 minutes", p == "ten", Modifier.weight(1f)) { pick("ten") } }
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Choice("One module", "15 to 30 tonight", mod, Modifier.weight(1f)) { if (!mod) pick("mod${weak?.first ?: "A"}") }
+                    Choice("One module", "15 to 30 questions", mod, Modifier.weight(1f)) { if (!mod) pick("mod${weak?.first ?: "A"}") }
                     st.run("fix")?.let { Choice("Your misses", "${it.ids.size} to fix", p == "fix", Modifier.weight(1f)) { pick("fix") } }
                 }
                 AnimatedVisibility(mod) {
@@ -232,6 +232,9 @@ private val GROUPS = listOf(Group("Sure, but wrong", "Fix these first. In the ex
             item {
                 Column(Side.padding(top = 20.dp), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
                     if (weak != null) Note("Tomorrow night: start with Module ${weak.first}", "${st.c.modules[weak.first]} · ${weak.second} of ${weak.third}") { again("mod${weak.first}", st.ids("mod${weak.first}")) }
+                    // a short test ends at the class that closes the biggest gap: most misses first, and among equals the one the student was sure of
+                    val gap = if (p == "full") null else remember(r) { missed.groupBy { qs[it].c }.maxByOrNull { it.value.size }?.let { g -> st.c.classes.firstOrNull { it.id == g.key && it.out() }?.let { it to qs[g.value.first()].topic } } }
+                    if (gap != null) Note("Watch next: ${gap.first.t}", "You missed ${gap.second.replaceFirstChar { if (it.isUpperCase() && gap.second.drop(1).take(1).any(Char::isLowerCase)) it.lowercase() else it.toString() }}. Module ${gap.first.m}, class ${gap.first.n}, ${mins(gap.first.len)}") { nav.go(Screen.Lesson(gap.first.id)) }
                     if (missed.isNotEmpty()) {
                         if (danger > 0 && missed.size > danger) { Main("Fix the ${if (danger == 1) "one" else "$danger"} you were sure of first") { again("fix", sets[0].map { qs[it].id }) }; Quiet("Or practise all ${missed.size} you missed") { again("fix", missed.map { qs[it].id }) } }
                         else Main("Practise the ${if (missed.size == 1) "one" else "${missed.size}"} you missed") { again("fix", missed.map { qs[it].id }) }

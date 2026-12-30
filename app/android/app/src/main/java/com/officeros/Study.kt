@@ -53,6 +53,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
             }
         }
         if (me.ready && me.phone == null && st.askToKeep()) item { KeepCard(st, nav) }
+        else if (done > 0 && s.prefs.bell == null && !s.prefs.noBell) item { BellCard(st) }
         item {
             Column(Side.padding(top = 14.dp)) {
                 RowLine(if (due > 0) "${plural(due, "card")} to revise" else "Revision cards", if (due > 0) "About ${mins(maxOf(60, minOf(due, Store.SESSION) * 20))}" else if (st.pool().isNotEmpty()) "Nothing due today" else "They start when you finish a class") { nav.tab(Screen.Revise) }
