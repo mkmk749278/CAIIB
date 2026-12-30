@@ -1,0 +1,16 @@
+{
+  "id": "B14b",
+  "paper": "BFM",
+  "module": "B",
+  "title": "Liquidity Risk 2: NSFR, Monitoring Tools & BLR Returns",
+  "look": "room",
+  "audio": "BFM/B14b/stage/master.wav",
+  "script": "course/bfm/B/B14b/script_class.md",
+  "duration": 1694.516,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "b14b_full.html",
+  "words": "data/b14b_words.json",
+  "beats": "data/b14b_beats.json"
+}

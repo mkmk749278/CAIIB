@@ -1,0 +1,870 @@
+{
+  "lesson": "D06b",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "note": "South Bank ALCO prep"
+    },
+    {
+      "t": 8.28,
+      "line_id": "N001",
+      "note": "Tomorrow's ALCO meeting"
+    },
+    {
+      "t": 15.38,
+      "line_id": "N001",
+      "note": "Board asks: reshape or hedge?"
+    },
+    {
+      "t": 27.28,
+      "line_id": "N002",
+      "note": "RSA ₹5,000 cr · MDA 3y · RSL ₹4,000 cr · MDL 1y"
+    },
+    {
+      "t": 39.06,
+      "line_id": "N002",
+      "note": "What is the duration gap?"
+    },
+    {
+      "t": 50.8,
+      "line_id": "N003",
+      "note": "DG = 2.2 years"
+    },
+    {
+      "t": 52.54,
+      "line_id": "N003",
+      "note": "4,000 / 5,000 × 1 = 0.8; 3 - 0.8 = 2.2"
+    },
+    {
+      "t": 60.24,
+      "line_id": "N004",
+      "note": "ΔEquity at +1% rate move"
+    },
+    {
+      "t": 65.72,
+      "line_id": "N004",
+      "note": "2.2 × 5,000 × 1% = ₹110 cr"
+    },
+    {
+      "t": 67.74,
+      "line_id": "N004",
+      "note": "Minus sign = ₹110 cr fall"
+    },
+    {
+      "t": 73.08,
+      "line_id": "N005",
+      "note": "DG = 1.85 yrs"
+    },
+    {
+      "t": 77.44,
+      "line_id": "N005",
+      "note": "-37% net worth at +200 bps"
+    },
+    {
+      "t": 82.12,
+      "line_id": "N006",
+      "note": "Reshape or hedge with derivatives?"
+    },
+    {
+      "t": 90.7,
+      "line_id": "N007",
+      "note": "Why not gap = 0?"
+    },
+    {
+      "t": 94.12,
+      "line_id": "N008",
+      "note": "Cannot remove both rate risks at once"
+    },
+    {
+      "t": 98.22,
+      "line_id": "N008",
+      "note": "Long fixed vs overnight trade-off"
+    },
+    {
+      "t": 98.22,
+      "line_id": "N008",
+      "note": "Long fixed bonds: steady NII, value swings"
+    },
+    {
+      "t": 103.98,
+      "line_id": "N009",
+      "note": "Overnight: steady value, earnings jump"
+    },
+    {
+      "t": 109.44,
+      "line_id": "N009",
+      "note": "Choose risk inside Board limits"
+    },
+    {
+      "t": 116.76,
+      "line_id": "N010",
+      "note": "Change periods & mix"
+    },
+    {
+      "t": 122.92,
+      "line_id": "N011",
+      "note": "Shorten/lengthen investments & deposits"
+    },
+    {
+      "t": 128.24,
+      "line_id": "N011",
+      "note": "Change loan reset frequency"
+    },
+    {
+      "t": 133.84,
+      "line_id": "N012",
+      "note": "Which way should each side move?"
+    },
+    {
+      "t": 140.0,
+      "line_id": "N013",
+      "note": "Shorten assets + lengthen liabilities"
+    },
+    {
+      "t": 144.96,
+      "line_id": "N013",
+      "note": "Gap narrows"
+    },
+    {
+      "t": 150.7,
+      "line_id": "N014",
+      "note": "Deposits reprice faster than loans"
+    },
+    {
+      "t": 153.66,
+      "line_id": "N014",
+      "note": "Rates expected to rise"
+    },
+    {
+      "t": 156.88,
+      "line_id": "N015",
+      "note": "Deposit costs climb faster"
+    },
+    {
+      "t": 159.4,
+      "line_id": "N015",
+      "note": "Move both sides the same way"
+    },
+    {
+      "t": 164.74,
+      "line_id": "N016",
+      "note": "Loans turn floating"
+    },
+    {
+      "t": 168.34,
+      "line_id": "N016",
+      "note": "FDs get longer"
+    },
+    {
+      "t": 174.02,
+      "line_id": "N017",
+      "note": "NOT appropriate for lowering liability sensitivity"
+    },
+    {
+      "t": 177.48,
+      "line_id": "N017",
+      "note": "Read NOT twice"
+    },
+    {
+      "t": 180.12,
+      "line_id": "N018",
+      "note": "Longer fixed loans / bonds / short FDs"
+    },
+    {
+      "t": 188.84,
+      "line_id": "N018",
+      "note": "Each widens the gap"
+    },
+    {
+      "t": 190.3,
+      "line_id": "N019",
+      "note": "Opposite bank: asset-sensitive, rates falling"
+    },
+    {
+      "t": 199.34,
+      "line_id": "N020",
+      "note": "Can treasury sell HTM bonds?"
+    },
+    {
+      "t": 206.1,
+      "line_id": "N021",
+      "note": "Only up to 5% of opening value/yr"
+    },
+    {
+      "t": 216.3,
+      "line_id": "N021",
+      "note": "Needs RBI approval"
+    },
+    {
+      "t": 221.56,
+      "line_id": "N022",
+      "note": "Bonds to sell belong in AFS"
+    },
+    {
+      "t": 224.92,
+      "line_id": "N022",
+      "note": "Reclassifying needs Board + RBI"
+    },
+    {
+      "t": 232.08,
+      "line_id": "N023",
+      "note": "Off-balance-sheet hedging"
+    },
+    {
+      "t": 238.1,
+      "line_id": "N024",
+      "note": "RBI Directions from Mar 2026"
+    },
+    {
+      "t": 247.94,
+      "line_id": "N025",
+      "note": "IRS, FRA, IRF"
+    },
+    {
+      "t": 252.94,
+      "line_id": "N025",
+      "note": "Caps & Floors"
+    },
+    {
+      "t": 256.82,
+      "line_id": "N025",
+      "note": "Collars & Swaptions"
+    },
+    {
+      "t": 264.6,
+      "line_id": "N026",
+      "note": "Swap on HTM keeps HTM label"
+    },
+    {
+      "t": 270.9,
+      "line_id": "N026",
+      "note": "Separate deal"
+    },
+    {
+      "t": 276.46,
+      "line_id": "N027",
+      "note": "Liability-sensitive + rates up: Pay Fixed"
+    },
+    {
+      "t": 281.9,
+      "line_id": "N028",
+      "note": "Floating receipts climb with deposit costs"
+    },
+    {
+      "t": 290.82,
+      "line_id": "N029",
+      "note": "Which swap fits?"
+    },
+    {
+      "t": 296.28,
+      "line_id": "N030",
+      "note": "Receive fixed, pay floating"
+    },
+    {
+      "t": 299.34,
+      "line_id": "N030",
+      "note": "Fixed receipts hold up"
+    },
+    {
+      "t": 304.68,
+      "line_id": "N031",
+      "note": "Defensive: gap near zero, steady NII"
+    },
+    {
+      "t": 312.72,
+      "line_id": "N032",
+      "note": "Aggressive: take a rate view"
+    },
+    {
+      "t": 323.06,
+      "line_id": "N033",
+      "note": "+Gap: gains on rise, protect on fall"
+    },
+    {
+      "t": 328.08,
+      "line_id": "N033",
+      "note": "-Gap: gains on fall, defend on rise"
+    },
+    {
+      "t": 334.98,
+      "line_id": "N034",
+      "note": "Old 0.25% NW PV01 cap"
+    },
+    {
+      "t": 346.98,
+      "line_id": "N035",
+      "note": "Deleted 19 Oct 2026"
+    },
+    {
+      "t": 351.28,
+      "line_id": "N035",
+      "note": "5% HTM sale cap stays"
+    },
+    {
+      "t": 353.62,
+      "line_id": "N036",
+      "note": "Examiners plant deleted cap"
+    },
+    {
+      "t": 363.66,
+      "line_id": "N038",
+      "note": "1. Board: strategy, policies, appetite, limits"
+    },
+    {
+      "t": 370.9,
+      "line_id": "N039",
+      "note": "2. Executive RMC: reports to Board"
+    },
+    {
+      "t": 374.42,
+      "line_id": "N039",
+      "note": "Cross-risk view"
+    },
+    {
+      "t": 378.38,
+      "line_id": "N040",
+      "note": "3. ALCO: CEO/ED chair"
+    },
+    {
+      "t": 383.06,
+      "line_id": "N040",
+      "note": "Keeps within limits"
+    },
+    {
+      "t": 388.52,
+      "line_id": "N041",
+      "note": "4. ALM Support Group"
+    },
+    {
+      "t": 397.3,
+      "line_id": "N042",
+      "note": "Board / RMC sets EaR & MVE limits"
+    },
+    {
+      "t": 404.8,
+      "line_id": "N043",
+      "note": "ALCO prior approval for yields, buckets, studies"
+    },
+    {
+      "t": 412.8,
+      "line_id": "N044",
+      "note": "Dealers measure own risk?"
+    },
+    {
+      "t": 420.2,
+      "line_id": "N045",
+      "note": "No — independent risk-control unit"
+    },
+    {
+      "t": 426.54,
+      "line_id": "N045",
+      "note": "Independent unit reports to Board"
+    },
+    {
+      "t": 431.04,
+      "line_id": "N046",
+      "note": "New product review + test phase"
+    },
+    {
+      "t": 435.76,
+      "line_id": "N046",
+      "note": "Major hedge pre-approved with limits"
+    },
+    {
+      "t": 439.84,
+      "line_id": "N047",
+      "note": "Limit breach escalated at once"
+    },
+    {
+      "t": 450.98,
+      "line_id": "N048",
+      "note": "Board pack contents"
+    },
+    {
+      "t": 459.66,
+      "line_id": "N049",
+      "note": "Annual review"
+    },
+    {
+      "t": 460.72,
+      "line_id": "N049",
+      "note": "Independent model check & ACB"
+    },
+    {
+      "t": 466.28,
+      "line_id": "N050",
+      "note": "Exam swaps roles"
+    },
+    {
+      "t": 472.04,
+      "line_id": "N050",
+      "note": "Keep the ladder in order"
+    },
+    {
+      "t": 474.84,
+      "line_id": "N051",
+      "note": "Who approves buckets & studies?"
+    },
+    {
+      "t": 482.78,
+      "line_id": "N052",
+      "note": "ALCO"
+    },
+    {
+      "t": 488.9,
+      "line_id": "N053",
+      "note": "Risk to capital & earnings outside trading book"
+    },
+    {
+      "t": 496.1,
+      "line_id": "N054",
+      "note": "Gap, Basis, Option risk"
+    },
+    {
+      "t": 502.68,
+      "line_id": "N055",
+      "note": "Which rulebook today?"
+    },
+    {
+      "t": 511.08,
+      "line_id": "N056",
+      "note": "Ch. 7, ALM Directions 2025"
+    },
+    {
+      "t": 515.22,
+      "line_id": "N056",
+      "note": "Repricing + Duration gap"
+    },
+    {
+      "t": 519.2,
+      "line_id": "N057",
+      "note": "11 time buckets"
+    },
+    {
+      "t": 525.56,
+      "line_id": "N057",
+      "note": "NMD >= 3 yrs data, Q1 annual review"
+    },
+    {
+      "t": 531.12,
+      "line_id": "N058",
+      "note": "±200 bps shock; outlier > 20% MVE"
+    },
+    {
+      "t": 544.02,
+      "line_id": "N059",
+      "note": "Issued Feb 2023"
+    },
+    {
+      "t": 549.36,
+      "line_id": "N059",
+      "note": "Start date not yet notified"
+    },
+    {
+      "t": 555.68,
+      "line_id": "N060",
+      "note": "Old methods phased out later"
+    },
+    {
+      "t": 559.5,
+      "line_id": "N060",
+      "note": "Quarterly ΔEVE & ΔNII sent"
+    },
+    {
+      "t": 565.52,
+      "line_id": "N061",
+      "note": "19 time buckets"
+    },
+    {
+      "t": 569.48,
+      "line_id": "N061",
+      "note": "ΔEVE: 6 shocks"
+    },
+    {
+      "t": 577.42,
+      "line_id": "N061",
+      "note": "ΔNII runs 2 parallel shocks"
+    },
+    {
+      "t": 584.313,
+      "line_id": "N062",
+      "note": "INR: ±250 ∥, ±300 short, ±200 long"
+    },
+    {
+      "t": 592.5,
+      "line_id": "N063",
+      "note": "ΔEVE: Run-off, no equity"
+    },
+    {
+      "t": 602.24,
+      "line_id": "N064",
+      "note": "ΔNII: Constant, 12m rolling"
+    },
+    {
+      "t": 613.34,
+      "line_id": "N065",
+      "note": "10 yrs data for NMD"
+    },
+    {
+      "t": 615.96,
+      "line_id": "N065",
+      "note": "Non-core goes overnight"
+    },
+    {
+      "t": 623.66,
+      "line_id": "N066",
+      "note": "Retail transactional 90% / 5 yrs"
+    },
+    {
+      "t": 629.18,
+      "line_id": "N066",
+      "note": "Retail non-transactional 70% / 4.5 yrs"
+    },
+    {
+      "t": 632.02,
+      "line_id": "N066",
+      "note": "Wholesale 50% / 4 yrs"
+    },
+    {
+      "t": 639.58,
+      "line_id": "N067",
+      "note": "Outlier > 15% Tier 1"
+    },
+    {
+      "t": 645.02,
+      "line_id": "N068",
+      "note": "Pillar 2 review"
+    },
+    {
+      "t": 649.14,
+      "line_id": "N068",
+      "note": "Pillar 2 actions"
+    },
+    {
+      "t": 654.9,
+      "line_id": "N068",
+      "note": "Pillar 3 yearly disclosures"
+    },
+    {
+      "t": 659.76,
+      "line_id": "N069",
+      "note": "Today: 11 buckets, 200 bps, 20% MVE"
+    },
+    {
+      "t": 660.56,
+      "line_id": "N069",
+      "note": "Coming: 19 buckets, 250 bps, 15% Tier 1"
+    },
+    {
+      "t": 670.08,
+      "line_id": "N070",
+      "note": "Which balance sheet for ΔEVE?"
+    },
+    {
+      "t": 676.705,
+      "line_id": "N071",
+      "note": "Run-off without own equity"
+    },
+    {
+      "t": 679.8,
+      "line_id": "N071",
+      "note": "Constant is for NII"
+    },
+    {
+      "t": 688.287,
+      "line_id": "N072a",
+      "note": "RSA ₹8,000 cr · MDA 3.20 yrs"
+    },
+    {
+      "t": 693.227,
+      "line_id": "N072a",
+      "note": "RSL ₹6,000 cr · MDL 2.00 yrs"
+    },
+    {
+      "t": 697.247,
+      "line_id": "N072a",
+      "note": "Equity ₹1,200 cr · +200 bps"
+    },
+    {
+      "t": 702.567,
+      "line_id": "N072b",
+      "note": "Find the Duration Gap"
+    },
+    {
+      "t": 706.747,
+      "line_id": "N072b",
+      "note": "DG = ?"
+    },
+    {
+      "t": 715.957,
+      "line_id": "N072c",
+      "note": "6,000 / 8,000 = 0.75"
+    },
+    {
+      "t": 719.447,
+      "line_id": "N072c",
+      "note": "0.75 × 2.00 = 1.50"
+    },
+    {
+      "t": 724.637,
+      "line_id": "N072c",
+      "note": "DG = 3.20 - 1.50 = 1.70 yrs"
+    },
+    {
+      "t": 726.647,
+      "line_id": "N072d",
+      "note": "Find ΔEquity & outlier status"
+    },
+    {
+      "t": 730.967,
+      "line_id": "N072d",
+      "note": "Outlier today (> 20%)?"
+    },
+    {
+      "t": 746.059,
+      "line_id": "N072e",
+      "note": "-₹272 cr"
+    },
+    {
+      "t": 749.647,
+      "line_id": "N072e",
+      "note": "22.67% > 20% -> Outlier"
+    },
+    {
+      "t": 756.007,
+      "line_id": "N072f",
+      "note": "Pay-fixed swap cuts DG to 1.20y"
+    },
+    {
+      "t": 760.207,
+      "line_id": "N072f",
+      "note": "New % fall in equity?"
+    },
+    {
+      "t": 775.167,
+      "line_id": "N072g",
+      "note": "-₹192 cr"
+    },
+    {
+      "t": 778.207,
+      "line_id": "N072g",
+      "note": "16% <= 20% -> Inside line"
+    },
+    {
+      "t": 783.627,
+      "line_id": "N072h",
+      "note": "Dividing by assets instead of equity"
+    },
+    {
+      "t": 787.407,
+      "line_id": "N072h",
+      "note": "Keying 200 bps as 20% instead of 2%"
+    },
+    {
+      "t": 789.459,
+      "line_id": "N073",
+      "note": "Six exam questions next"
+    },
+    {
+      "t": 798.427,
+      "line_id": "N074",
+      "note": "Lower liability sensitivity before rates rise"
+    },
+    {
+      "t": 803.807,
+      "line_id": "N074",
+      "note": "Opt 1: Floating loans"
+    },
+    {
+      "t": 805.007,
+      "line_id": "N074",
+      "note": "Opt 2: 5-yr fixed FDs"
+    },
+    {
+      "t": 808.267,
+      "line_id": "N074",
+      "note": "Opt 3: 7-yr fixed loans"
+    },
+    {
+      "t": 810.367,
+      "line_id": "N074",
+      "note": "Opt 4: Shorter AFS"
+    },
+    {
+      "t": 818.027,
+      "line_id": "N075",
+      "note": "7-year fixed loans"
+    },
+    {
+      "t": 819.787,
+      "line_id": "N075",
+      "note": "Widens negative gap"
+    },
+    {
+      "t": 822.527,
+      "line_id": "N076",
+      "note": "Q2: Governance statements"
+    },
+    {
+      "t": 825.127,
+      "line_id": "N076",
+      "note": "1: ALCO approves limits"
+    },
+    {
+      "t": 829.687,
+      "line_id": "N076",
+      "note": "2: Dealers no self-risk"
+    },
+    {
+      "t": 833.087,
+      "line_id": "N076",
+      "note": "3: ACB vets auditor"
+    },
+    {
+      "t": 844.247,
+      "line_id": "N077",
+      "note": "2 and 3 are correct"
+    },
+    {
+      "t": 855.467,
+      "line_id": "N078",
+      "note": "Opened ₹18,000 cr · Closed ₹20,000 cr"
+    },
+    {
+      "t": 859.927,
+      "line_id": "N078",
+      "note": "Max sale without RBI approval?"
+    },
+    {
+      "t": 870.107,
+      "line_id": "N079",
+      "note": "₹900 cr = 5% of opening ₹18,000 cr"
+    },
+    {
+      "t": 873.867,
+      "line_id": "N079",
+      "note": "Closing figure is distractor"
+    },
+    {
+      "t": 879.307,
+      "line_id": "N080",
+      "note": "1: HTM swap keeps HTM"
+    },
+    {
+      "t": 884.127,
+      "line_id": "N080",
+      "note": "2: PV01 cap 0.25% NW"
+    },
+    {
+      "t": 889.587,
+      "line_id": "N080",
+      "note": "3: Portfolio hedges"
+    },
+    {
+      "t": 890.547,
+      "line_id": "N080",
+      "note": "Q4: Which NOT correct today?"
+    },
+    {
+      "t": 898.667,
+      "line_id": "N081",
+      "note": "PV01 cap deleted Oct 2026"
+    },
+    {
+      "t": 904.667,
+      "line_id": "N082",
+      "note": "How many time buckets?"
+    },
+    {
+      "t": 914.787,
+      "line_id": "N083",
+      "note": "11 today; 19 coming"
+    },
+    {
+      "t": 918.327,
+      "line_id": "N084",
+      "note": "Q6: Coming IRRBB statements"
+    },
+    {
+      "t": 923.707,
+      "line_id": "N084",
+      "note": "1: EVE uses run-off BS"
+    },
+    {
+      "t": 927.489,
+      "line_id": "N084",
+      "note": "2: INR parallel 200 bps"
+    },
+    {
+      "t": 930.987,
+      "line_id": "N084",
+      "note": "3: Outlier 15% Tier 1"
+    },
+    {
+      "t": 941.327,
+      "line_id": "N085",
+      "note": "1 and 3"
+    },
+    {
+      "t": 942.907,
+      "line_id": "N085",
+      "note": "Coming shock is 250 bps"
+    },
+    {
+      "t": 950.767,
+      "line_id": "N086",
+      "note": "Say three pillars in order"
+    },
+    {
+      "t": 958.007,
+      "line_id": "N087",
+      "note": "Pillar 1: Strategies"
+    },
+    {
+      "t": 964.407,
+      "line_id": "N087",
+      "note": "Pillar 2: Controls"
+    },
+    {
+      "t": 968.747,
+      "line_id": "N087",
+      "note": "Pillar 3: IRRBB"
+    },
+    {
+      "t": 972.127,
+      "line_id": "N087",
+      "note": "All 3 pillars"
+    },
+    {
+      "t": 978.358,
+      "line_id": "N088",
+      "note": "DG 1.5 · RSA ₹6,000 cr · Equity ₹600 cr"
+    },
+    {
+      "t": 983.127,
+      "line_id": "N088",
+      "note": "At +200 bps: % fall & outlier?"
+    },
+    {
+      "t": 995.807,
+      "line_id": "N089",
+      "note": "Which profit would you plan on?"
+    },
+    {
+      "t": 1002.907,
+      "line_id": "N090",
+      "note": "Reshape, hedge & control"
+    },
+    {
+      "t": 1006.267,
+      "line_id": "N090",
+      "note": "OfficerOS end card"
+    },
+    {
+      "t": 1009.847,
+      "line_id": "N090",
+      "note": "See you in the next class"
+    }
+  ]
+}

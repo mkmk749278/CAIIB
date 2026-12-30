@@ -1,0 +1,9 @@
+{
+  "id": "D06",
+  "look": "room",
+  "audio": "BFM/D06/stage/master.wav",
+  "script": "course/bfm/D/D06/script_class.md",
+  "entry": "d06_full.html",
+  "duration": 1337.679,
+  "fps": 30
+}

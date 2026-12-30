@@ -165,9 +165,9 @@ window.D04_CHAPTERS[1] = [
     "revealAt": 92.2,
     "answer": "Security first \u2014 guarantee covers only the gap",
     "answerTone": "teal",
-    "answer2": "The guarantee covers only",
+    "answer2": "Guarantee: only what security cannot cover",
     "answer2At": 93.71,
-    "answer3": "In chapter three we prove it",
+    "answer3": "Proof with real figures: chapter 3",
     "answer3At": 96.67
   },
   {
@@ -301,7 +301,7 @@ window.D04_CHAPTERS[1] = [
     "answerTone": "teal",
     "question2": "Book ₹90L or realisable ₹50L: which figure goes in?",
     "question2At": 162.79,
-    "answer2": "Book value shows what the",
+    "answer2": "Book value is hope; realisable value is recovery",
     "answer2At": 171.91
   }
 ];

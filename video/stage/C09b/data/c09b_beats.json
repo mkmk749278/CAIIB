@@ -1,0 +1,1342 @@
+{
+  "lesson": "C09b",
+  "beats": [
+    {
+      "t": 5.66,
+      "band": 3,
+      "line_id": "N001",
+      "word": "cancels",
+      "what": "Opening rebooking scenario"
+    },
+    {
+      "t": 12.22,
+      "band": 3,
+      "line_id": "N001",
+      "word": "fresh",
+      "what": "Option: Rebook fresh"
+    },
+    {
+      "t": 15.4,
+      "band": 3,
+      "line_id": "N002",
+      "word": "rebook",
+      "what": "Option: Barred"
+    },
+    {
+      "t": 28.78,
+      "band": 3,
+      "line_id": "N003",
+      "word": "protective",
+      "what": "Protective put recall"
+    },
+    {
+      "t": 31.612,
+      "band": 3,
+      "line_id": "N003",
+      "word": "hundred",
+      "what": "Given figures"
+    },
+    {
+      "t": 39.94,
+      "band": 3,
+      "line_id": "N003",
+      "word": "result",
+      "what": "Prompt: Net result?"
+    },
+    {
+      "t": 45.06,
+      "band": 3,
+      "line_id": "N004",
+      "word": "net",
+      "what": "Shares −₹5,000, Put +₹5,000"
+    },
+    {
+      "t": 52.22,
+      "band": 3,
+      "line_id": "N004",
+      "word": "premium",
+      "what": "Premium −₹1,200 -> Net Loss ₹1,200"
+    },
+    {
+      "t": 60.92,
+      "band": 3,
+      "line_id": "N005",
+      "word": "non-retail",
+      "what": "Question: Non-retail & no-proof"
+    },
+    {
+      "t": 71.28,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Five",
+      "what": "Answer: ₹500 cr NW / ₹1,000 cr TO"
+    },
+    {
+      "t": 77.98,
+      "band": 3,
+      "line_id": "N006",
+      "word": "separate",
+      "what": "Separate exchange limit"
+    },
+    {
+      "t": 85.92,
+      "band": 3,
+      "line_id": "N007",
+      "word": "twenty-seven",
+      "what": "27 of 100 questions"
+    },
+    {
+      "t": 93.0,
+      "band": 3,
+      "line_id": "N008",
+      "word": "rewrote",
+      "what": "Late 2026 RBI rewrites"
+    },
+    {
+      "t": 98.78,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Each",
+      "what": "Clean exam answers"
+    },
+    {
+      "t": 105.66,
+      "band": 3,
+      "line_id": "N016",
+      "word": "forty-five",
+      "what": "Section 45V RBI Act"
+    },
+    {
+      "t": 120.34,
+      "band": 3,
+      "line_id": "N017",
+      "word": "market-makers",
+      "what": "Market-makers"
+    },
+    {
+      "t": 124.8,
+      "band": 3,
+      "line_id": "N017",
+      "word": "user",
+      "what": "Users"
+    },
+    {
+      "t": 129.02,
+      "band": 3,
+      "line_id": "N017a",
+      "word": "scheduled",
+      "what": "SCBs"
+    },
+    {
+      "t": 136.0,
+      "band": 3,
+      "line_id": "N017a",
+      "word": "standalone",
+      "what": "Standalone PDs"
+    },
+    {
+      "t": 137.68,
+      "band": 3,
+      "line_id": "N017a",
+      "word": "upper",
+      "what": "NBFCs & HFCs"
+    },
+    {
+      "t": 145.2,
+      "band": 3,
+      "line_id": "N017a",
+      "word": "five",
+      "what": "5 AIFIs"
+    },
+    {
+      "t": 152.92,
+      "band": 3,
+      "line_id": "N017a",
+      "word": "Regulators",
+      "what": "Regulators never make markets"
+    },
+    {
+      "t": 163.72,
+      "band": 3,
+      "line_id": "N017b",
+      "word": "NABARD",
+      "what": "Exam: NABARD"
+    },
+    {
+      "t": 164.88,
+      "band": 3,
+      "line_id": "N017b",
+      "word": "commercial",
+      "what": "SCB qualifies, regulator never"
+    },
+    {
+      "t": 171.76,
+      "band": 3,
+      "line_id": "N020",
+      "word": "retail",
+      "what": "Option: Yes"
+    },
+    {
+      "t": 172.94,
+      "band": 3,
+      "line_id": "N020",
+      "word": "non-retail",
+      "what": "Option: No"
+    },
+    {
+      "t": 177.56,
+      "band": 3,
+      "line_id": "N023",
+      "word": "non-retail",
+      "what": "Question: Opt down?"
+    },
+    {
+      "t": 184.895,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Yes",
+      "what": "Answer: Yes, freely"
+    },
+    {
+      "t": 196.94,
+      "band": 3,
+      "line_id": "N025",
+      "word": "mid-market",
+      "what": "Mid-market mark"
+    },
+    {
+      "t": 204.06,
+      "band": 3,
+      "line_id": "N026",
+      "word": "covered",
+      "what": "Covered options & structured"
+    },
+    {
+      "t": 211.86,
+      "band": 3,
+      "line_id": "N026",
+      "word": "leveraged",
+      "what": "Leveraged barred"
+    },
+    {
+      "t": 215.9,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Insurers",
+      "what": "Insurers, MFs, Pension, AIFs"
+    },
+    {
+      "t": 225.62,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Credit",
+      "what": "Corporate bond CDS bars"
+    },
+    {
+      "t": 237.56,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Board-approved",
+      "what": "Board policy"
+    },
+    {
+      "t": 239.84,
+      "band": 3,
+      "line_id": "N029",
+      "word": "front",
+      "what": "Front vs Back"
+    },
+    {
+      "t": 244.44,
+      "band": 3,
+      "line_id": "N030",
+      "word": "suitability",
+      "what": "Suitability & Appropriateness"
+    },
+    {
+      "t": 252.02,
+      "band": 3,
+      "line_id": "N031",
+      "word": "suitability",
+      "what": "Question: Every FX forward?"
+    },
+    {
+      "t": 254.8,
+      "band": 3,
+      "line_id": "N031",
+      "word": "every",
+      "what": "Option: Yes"
+    },
+    {
+      "t": 255.64,
+      "band": 3,
+      "line_id": "N031",
+      "word": "forward",
+      "what": "Option: No"
+    },
+    {
+      "t": 260.58,
+      "band": 3,
+      "line_id": "N032",
+      "word": "don't",
+      "what": "Answer: No"
+    },
+    {
+      "t": 261.64,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Plain-vanilla",
+      "what": "13-month exemption"
+    },
+    {
+      "t": 271.5,
+      "band": 3,
+      "line_id": "N033",
+      "word": "document",
+      "what": "Document & escalate"
+    },
+    {
+      "t": 278.8,
+      "band": 3,
+      "line_id": "N035",
+      "word": "four",
+      "what": "Q1: 400 cr NW & 900 cr TO"
+    },
+    {
+      "t": 281.9,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Retail",
+      "what": "Option: Retail"
+    },
+    {
+      "t": 282.68,
+      "band": 3,
+      "line_id": "N035",
+      "word": "non-retail",
+      "what": "Option: Non-Retail"
+    },
+    {
+      "t": 287.8,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Retail",
+      "what": "Answer: Retail"
+    },
+    {
+      "t": 296.44,
+      "band": 3,
+      "line_id": "N037",
+      "word": "six-month",
+      "what": "Q2: 6m vanilla forward"
+    },
+    {
+      "t": 299.78,
+      "band": 3,
+      "line_id": "N037",
+      "word": "suitability",
+      "what": "Option: No"
+    },
+    {
+      "t": 300.66,
+      "band": 3,
+      "line_id": "N037",
+      "word": "mandatory",
+      "what": "Option: Yes"
+    },
+    {
+      "t": 305.6,
+      "band": 3,
+      "line_id": "N038",
+      "word": "No",
+      "what": "Answer: No"
+    },
+    {
+      "t": 306.52,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Plain-vanilla",
+      "what": "13m exempt"
+    },
+    {
+      "t": 310.6,
+      "band": 3,
+      "line_id": "N039",
+      "word": "classify",
+      "what": "Summary Part 1 & 2"
+    },
+    {
+      "t": 324.26,
+      "band": 3,
+      "line_id": "N040",
+      "word": "individual",
+      "what": "Bridge: Individual CDS?"
+    },
+    {
+      "t": 325.36,
+      "band": 3,
+      "line_id": "N040",
+      "word": "credit",
+      "what": "Option: Yes"
+    },
+    {
+      "t": 325.98,
+      "band": 3,
+      "line_id": "N040",
+      "word": "swap",
+      "what": "Option: No"
+    },
+    {
+      "t": 330.66,
+      "band": 3,
+      "line_id": "N041",
+      "word": "No",
+      "what": "Answer: No"
+    },
+    {
+      "t": 331.64,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Market-makers",
+      "what": "No CDS or TRS"
+    },
+    {
+      "t": 343.12,
+      "band": 3,
+      "line_id": "N042",
+      "word": "legal",
+      "what": "Legal risk: ISDA"
+    },
+    {
+      "t": 354.98,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Master",
+      "what": "Layer 1: Master"
+    },
+    {
+      "t": 356.9,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Schedule",
+      "what": "Layer 2: Schedule"
+    },
+    {
+      "t": 358.72,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Confirmation",
+      "what": "Layer 3: Confirmation"
+    },
+    {
+      "t": 361.42,
+      "band": 3,
+      "line_id": "N044",
+      "word": "clash",
+      "what": "Question: Schedule vs Confirmation"
+    },
+    {
+      "t": 368.74,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Section",
+      "what": "Answer: Confirmation wins (s. 1(b))"
+    },
+    {
+      "t": 378.646,
+      "band": 3,
+      "line_id": "N046",
+      "word": "lease",
+      "what": "Lease analogy"
+    },
+    {
+      "t": 390.76,
+      "band": 3,
+      "line_id": "N047",
+      "word": "specific",
+      "what": "Limit: 1 trade only"
+    },
+    {
+      "t": 399.36,
+      "band": 3,
+      "line_id": "N049",
+      "word": "FEDAI",
+      "what": "FEDAI 1958"
+    },
+    {
+      "t": 410.54,
+      "band": 3,
+      "line_id": "N050",
+      "word": "FIMMDA",
+      "what": "FIMMDA 1998"
+    },
+    {
+      "t": 423.56,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "trap",
+      "what": "Trap: FEDAI 1958, FIMMDA 1998"
+    },
+    {
+      "t": 432.76,
+      "band": 3,
+      "line_id": "N051",
+      "word": "conventions",
+      "what": "FIMMDA conventions"
+    },
+    {
+      "t": 437.64,
+      "band": 3,
+      "line_id": "N052",
+      "word": "FBIL",
+      "what": "FBIL Dec 2014"
+    },
+    {
+      "t": 451.52,
+      "band": 3,
+      "line_id": "N053",
+      "word": "RBI",
+      "what": "6 significant benchmarks"
+    },
+    {
+      "t": 465.5,
+      "band": 3,
+      "line_id": "N054",
+      "word": "twenty-ninth",
+      "what": "29 Aug 2008 FX Futures"
+    },
+    {
+      "t": 470.422,
+      "band": 3,
+      "line_id": "N055",
+      "word": "three",
+      "what": "2003 IRF"
+    },
+    {
+      "t": 475.02,
+      "band": 3,
+      "line_id": "N055",
+      "word": "forwards",
+      "what": "Pre-1998 forwards only"
+    },
+    {
+      "t": 479.82,
+      "band": 3,
+      "line_id": "N055a",
+      "word": "ninety-nine",
+      "what": "1999 IRS & 2003 FX Options"
+    },
+    {
+      "t": 484.512,
+      "band": 3,
+      "line_id": "N055a",
+      "word": "seventeen",
+      "what": "2009 IRF & 2017 Rate Options"
+    },
+    {
+      "t": 489.28,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Confirmation",
+      "what": "Q1: Confirmation vs Schedule"
+    },
+    {
+      "t": 491.56,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Schedule",
+      "what": "Option: Schedule"
+    },
+    {
+      "t": 492.92,
+      "band": 3,
+      "line_id": "N057",
+      "word": "governs",
+      "what": "Option: Confirmation"
+    },
+    {
+      "t": 498.52,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Confirmation",
+      "what": "Answer: Confirmation"
+    },
+    {
+      "t": 499.92,
+      "band": 3,
+      "line_id": "N058",
+      "word": "section",
+      "what": "Section 1(b)"
+    },
+    {
+      "t": 505.14,
+      "band": 3,
+      "line_id": "N059",
+      "word": "nineteen",
+      "what": "Q2: 1958 & ref rate"
+    },
+    {
+      "t": 513.44,
+      "band": 3,
+      "line_id": "N060",
+      "word": "FEDAI",
+      "what": "Answer: FEDAI 1958, FBIL ref rate"
+    },
+    {
+      "t": 519.32,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Confirmation",
+      "what": "Summary Part 3 & 4"
+    },
+    {
+      "t": 531.84,
+      "band": 3,
+      "line_id": "N062",
+      "word": "three",
+      "what": "Bridge: 3 bodies"
+    },
+    {
+      "t": 538.5,
+      "band": 3,
+      "line_id": "N063",
+      "word": "FIMMDA",
+      "what": "Answer: FIMMDA, FEDAI, IBA"
+    },
+    {
+      "t": 544.06,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Thomas",
+      "what": "Back to Mr. Thomas"
+    },
+    {
+      "t": 549.02,
+      "band": 3,
+      "line_id": "N064",
+      "word": "rebook",
+      "what": "Myth: Cancel and rebook"
+    },
+    {
+      "t": 553.54,
+      "band": 3,
+      "line_id": "N065",
+      "word": "barred",
+      "what": "Barred 10 Oct 2026"
+    },
+    {
+      "t": 555.44,
+      "band": 3,
+      "line_id": "N065",
+      "word": "rebook",
+      "what": "Truth: Barred"
+    },
+    {
+      "t": 562.78,
+      "band": 3,
+      "line_id": "N066",
+      "word": "no",
+      "what": "Imran says no"
+    },
+    {
+      "t": 564.8,
+      "band": 3,
+      "line_id": "N066",
+      "word": "rolling",
+      "what": "Rollover on maturity allowed"
+    },
+    {
+      "t": 569.98,
+      "band": 3,
+      "line_id": "N067",
+      "word": "five",
+      "what": "$5m no-proof limit"
+    },
+    {
+      "t": 578.78,
+      "band": 3,
+      "line_id": "N071",
+      "word": "NDDCs",
+      "what": "INR NDDCs via IFSC/SPD"
+    },
+    {
+      "t": 596.54,
+      "band": 3,
+      "line_id": "N072",
+      "word": "hedging",
+      "what": "Hedging only"
+    },
+    {
+      "t": 603.02,
+      "band": 3,
+      "line_id": "N073",
+      "word": "related",
+      "what": "Related-party bar"
+    },
+    {
+      "t": 604.5,
+      "band": 3,
+      "line_id": "N074",
+      "word": "exceptions",
+      "what": "Two exceptions"
+    },
+    {
+      "t": 615.1,
+      "band": 3,
+      "line_id": "N075",
+      "word": "twenty-character",
+      "what": "LEI 20 chars"
+    },
+    {
+      "t": 626.16,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "CCIL's",
+      "what": "CCIL-TR 30 min"
+    },
+    {
+      "t": 635.72,
+      "band": 3,
+      "line_id": "N076",
+      "word": "fifty-two",
+      "what": "UTI <= 52 chars"
+    },
+    {
+      "t": 645.06,
+      "band": 3,
+      "line_id": "N077",
+      "word": "deleted",
+      "what": "PV01 cap deleted"
+    },
+    {
+      "t": 657.84,
+      "band": 3,
+      "line_id": "N078",
+      "word": "novation",
+      "what": "Novation MM to MM"
+    },
+    {
+      "t": 667.12,
+      "band": 3,
+      "line_id": "N079",
+      "word": "consent",
+      "what": "Novation 4 conditions"
+    },
+    {
+      "t": 684.829,
+      "band": 3,
+      "line_id": "N081",
+      "word": "twenty",
+      "what": "20% INR notional"
+    },
+    {
+      "t": 697.969,
+      "band": 3,
+      "line_id": "N082",
+      "word": "current-account",
+      "what": "User buys FC import"
+    },
+    {
+      "t": 700.889,
+      "band": 3,
+      "line_id": "N082a",
+      "word": "October's",
+      "what": "Oct $2m test -> gone after 3 Dec"
+    },
+    {
+      "t": 708.029,
+      "band": 3,
+      "line_id": "N082a",
+      "word": "December",
+      "what": "After 3 Dec any size, no MSE"
+    },
+    {
+      "t": 714.509,
+      "band": 3,
+      "line_id": "N082b",
+      "word": "micro",
+      "what": "MSE exempt"
+    },
+    {
+      "t": 719.369,
+      "band": 3,
+      "line_id": "N083",
+      "word": "balance",
+      "what": "Bank own balance sheet"
+    },
+    {
+      "t": 726.149,
+      "band": 3,
+      "line_id": "N084",
+      "word": "interest",
+      "what": "0% interest, not CRR/HQLA"
+    },
+    {
+      "t": 736.729,
+      "band": 3,
+      "line_id": "N084a",
+      "word": "working",
+      "what": "T+1 daily 5 PM"
+    },
+    {
+      "t": 744.389,
+      "band": 3,
+      "line_id": "N084b",
+      "word": "capital",
+      "what": "Outside FERR"
+    },
+    {
+      "t": 752.829,
+      "band": 3,
+      "line_id": "N085",
+      "word": "exporter",
+      "what": "Exporter selling USD outside"
+    },
+    {
+      "t": 763.289,
+      "band": 3,
+      "line_id": "N086",
+      "word": "three",
+      "what": "Given: $3m @ ₹86 mid-Dec"
+    },
+    {
+      "t": 768.409,
+      "band": 3,
+      "line_id": "N087",
+      "word": "buying",
+      "what": "FERR applies check"
+    },
+    {
+      "t": 777.969,
+      "band": 3,
+      "line_id": "N088",
+      "word": "twenty-five",
+      "what": "Notional ₹25.80 cr"
+    },
+    {
+      "t": 782.129,
+      "band": 3,
+      "line_id": "N089",
+      "word": "five",
+      "what": "FERR 20% = ₹5.16 cr"
+    },
+    {
+      "t": 789.769,
+      "band": 3,
+      "line_id": "N090",
+      "word": "two-million-dollar",
+      "what": "Trap: $2m line gone"
+    },
+    {
+      "t": 793.249,
+      "band": 3,
+      "line_id": "N090",
+      "word": "December",
+      "what": "Post-3 Dec every size"
+    },
+    {
+      "t": 799.629,
+      "band": 3,
+      "line_id": "N091",
+      "word": "six",
+      "what": "Check: $6L × ₹86 = ₹5.16 cr"
+    },
+    {
+      "t": 806.769,
+      "band": 3,
+      "line_id": "N092",
+      "word": "four",
+      "what": "Given: $4m @ ₹85.50"
+    },
+    {
+      "t": 812.309,
+      "band": 3,
+      "line_id": "N092",
+      "word": "reserve",
+      "what": "Prompt: FERR = ?"
+    },
+    {
+      "t": 825.319,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Thirty-four",
+      "what": "Notional ₹34.20 cr"
+    },
+    {
+      "t": 828.549,
+      "band": 3,
+      "line_id": "N093",
+      "word": "six",
+      "what": "FERR ₹6.84 cr"
+    },
+    {
+      "t": 846.189,
+      "band": 3,
+      "line_id": "N093b",
+      "word": "Deal",
+      "what": "Deal A: Large Mfr $1.8m"
+    },
+    {
+      "t": 854.349,
+      "band": 3,
+      "line_id": "N093b",
+      "word": "Deal",
+      "what": "Deal B: MSE $2.4m"
+    },
+    {
+      "t": 860.889,
+      "band": 3,
+      "line_id": "N093c",
+      "word": "Deal",
+      "what": "Deal C: Exporter $3.5m"
+    },
+    {
+      "t": 866.549,
+      "band": 3,
+      "line_id": "N093c",
+      "word": "Deal",
+      "what": "Deal D: Bank Hedge $1.2m"
+    },
+    {
+      "t": 873.269,
+      "band": 3,
+      "line_id": "N093d",
+      "word": "Step",
+      "what": "Step 1: Which deals & total $"
+    },
+    {
+      "t": 899.769,
+      "band": 3,
+      "line_id": "N093e",
+      "word": "A",
+      "what": "Deal A FERR"
+    },
+    {
+      "t": 905.409,
+      "band": 3,
+      "line_id": "N093e",
+      "word": "B",
+      "what": "Deal B exempt"
+    },
+    {
+      "t": 908.169,
+      "band": 3,
+      "line_id": "N093e",
+      "word": "C",
+      "what": "Deal C outside"
+    },
+    {
+      "t": 910.409,
+      "band": 3,
+      "line_id": "N093e",
+      "word": "D",
+      "what": "Deal D FERR"
+    },
+    {
+      "t": 914.589,
+      "band": 3,
+      "line_id": "N093e",
+      "word": "capital-account",
+      "what": "Capital-a/c exclusion for users only"
+    },
+    {
+      "t": 919.669,
+      "band": 3,
+      "line_id": "N093f",
+      "word": "Step",
+      "what": "Step 2: Rupee FERR?"
+    },
+    {
+      "t": 935.709,
+      "band": 3,
+      "line_id": "N093g",
+      "word": "twenty-five",
+      "what": "Notional ₹25.95 cr"
+    },
+    {
+      "t": 939.909,
+      "band": 3,
+      "line_id": "N093g",
+      "word": "five",
+      "what": "FERR ₹5.19 cr"
+    },
+    {
+      "t": 948.649,
+      "band": 3,
+      "line_id": "N095",
+      "word": "cap",
+      "what": "Q1: PV01 cap"
+    },
+    {
+      "t": 956.469,
+      "band": 3,
+      "line_id": "N096",
+      "word": "None",
+      "what": "Answer: None"
+    },
+    {
+      "t": 957.509,
+      "band": 3,
+      "line_id": "N096",
+      "word": "deleted",
+      "what": "Deleted 19 Oct 2026"
+    },
+    {
+      "t": 962.369,
+      "band": 3,
+      "line_id": "N097",
+      "word": "group",
+      "what": "Option: Yes"
+    },
+    {
+      "t": 963.169,
+      "band": 3,
+      "line_id": "N097",
+      "word": "novate",
+      "what": "Q2: Group novation"
+    },
+    {
+      "t": 964.049,
+      "band": 3,
+      "line_id": "N097",
+      "word": "directly",
+      "what": "Option: No"
+    },
+    {
+      "t": 969.889,
+      "band": 3,
+      "line_id": "N098",
+      "word": "No",
+      "what": "Answer: No"
+    },
+    {
+      "t": 970.529,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Novation",
+      "what": "MM to MM only"
+    },
+    {
+      "t": 979.129,
+      "band": 3,
+      "line_id": "N099",
+      "word": "rebooking",
+      "what": "1. No rebooking"
+    },
+    {
+      "t": 979.989,
+      "band": 3,
+      "line_id": "N099",
+      "word": "five",
+      "what": "2. $5m no-proof"
+    },
+    {
+      "t": 983.029,
+      "band": 3,
+      "line_id": "N099",
+      "word": "FERR",
+      "what": "3. 20% FERR"
+    },
+    {
+      "t": 988.189,
+      "band": 3,
+      "line_id": "N099",
+      "word": "PV",
+      "what": "4. No PV01 cap"
+    },
+    {
+      "t": 993.629,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "Question",
+      "what": "Exam Q1"
+    },
+    {
+      "t": 994.589,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "RBI",
+      "what": "Opt: RBI"
+    },
+    {
+      "t": 995.809,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "SEBI",
+      "what": "Opt: SEBI"
+    },
+    {
+      "t": 996.549,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "insurance",
+      "what": "Opt: IRDAI"
+    },
+    {
+      "t": 998.189,
+      "band": 3,
+      "line_id": "N106a",
+      "word": "NABARD",
+      "what": "Opt: NABARD"
+    },
+    {
+      "t": 1005.989,
+      "band": 3,
+      "line_id": "N106b",
+      "word": "NABARD",
+      "what": "Answer: NABARD"
+    },
+    {
+      "t": 1006.829,
+      "band": 3,
+      "line_id": "N106b",
+      "word": "Regulators",
+      "what": "Regulators never make markets"
+    },
+    {
+      "t": 1009.349,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "Question",
+      "what": "Exam Q2"
+    },
+    {
+      "t": 1012.129,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "non-retail",
+      "what": "Stmt 1"
+    },
+    {
+      "t": 1016.329,
+      "band": 3,
+      "line_id": "N106c",
+      "word": "nine-month",
+      "what": "Stmt 2"
+    },
+    {
+      "t": 1027.869,
+      "band": 3,
+      "line_id": "N106d",
+      "word": "Only",
+      "what": "Answer: Only 1"
+    },
+    {
+      "t": 1028.869,
+      "band": 3,
+      "line_id": "N106d",
+      "word": "Plain-vanilla",
+      "what": "13m exempt"
+    },
+    {
+      "t": 1034.389,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "Question",
+      "what": "Exam Q3"
+    },
+    {
+      "t": 1039.069,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "exporter",
+      "what": "Opt: Exporter"
+    },
+    {
+      "t": 1041.789,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "interest",
+      "what": "Opt: Loan interest"
+    },
+    {
+      "t": 1043.629,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "micro",
+      "what": "Opt: MSE"
+    },
+    {
+      "t": 1046.489,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "large",
+      "what": "Opt: Large $1m"
+    },
+    {
+      "t": 1051.109,
+      "band": 3,
+      "line_id": "N106e",
+      "word": "Which",
+      "what": "Which one carries FERR?"
+    },
+    {
+      "t": 1059.389,
+      "band": 3,
+      "line_id": "N106f",
+      "word": "large",
+      "what": "Answer: Large firm $1m"
+    },
+    {
+      "t": 1062.369,
+      "band": 3,
+      "line_id": "N106f",
+      "word": "December",
+      "what": "Post-3 Dec any size"
+    },
+    {
+      "t": 1067.029,
+      "band": 3,
+      "line_id": "N106g",
+      "word": "eighteenth",
+      "what": "Given: 18 Dec, $2.2m @ ₹85"
+    },
+    {
+      "t": 1075.329,
+      "band": 3,
+      "line_id": "N106g",
+      "word": "reserve",
+      "what": "Prompt: FERR in crore?"
+    },
+    {
+      "t": 1088.789,
+      "band": 3,
+      "line_id": "N106h",
+      "word": "Three",
+      "what": "FERR ₹3.74 cr"
+    },
+    {
+      "t": 1094.109,
+      "band": 3,
+      "line_id": "N106h",
+      "word": "eighteen",
+      "what": "Notional ₹18.70 cr"
+    },
+    {
+      "t": 1100.549,
+      "band": 3,
+      "line_id": "N106i",
+      "word": "Question",
+      "what": "Exam Q5"
+    },
+    {
+      "t": 1106.209,
+      "band": 3,
+      "line_id": "N106i",
+      "word": "Schedule",
+      "what": "Stmt 1"
+    },
+    {
+      "t": 1110.269,
+      "band": 3,
+      "line_id": "N106i",
+      "word": "FIMMDA",
+      "what": "Stmt 2"
+    },
+    {
+      "t": 1115.069,
+      "band": 3,
+      "line_id": "N106i",
+      "word": "FBIL",
+      "what": "Stmt 3"
+    },
+    {
+      "t": 1125.569,
+      "band": 3,
+      "line_id": "N106j",
+      "word": "Only",
+      "what": "Answer: Only 3"
+    },
+    {
+      "t": 1126.789,
+      "band": 3,
+      "line_id": "N106j",
+      "word": "Confirmation",
+      "what": "Confirmation wins, FEDAI 1958"
+    },
+    {
+      "t": 1136.049,
+      "band": 3,
+      "line_id": "N107",
+      "word": "cover",
+      "what": "Recall prompt"
+    },
+    {
+      "t": 1147.349,
+      "band": 3,
+      "line_id": "N108",
+      "word": "user",
+      "what": "Branch 1: Users & 13m"
+    },
+    {
+      "t": 1149.709,
+      "band": 3,
+      "line_id": "N108",
+      "word": "ISDA",
+      "what": "Branch 2: ISDA & Bodies"
+    },
+    {
+      "t": 1159.009,
+      "band": 3,
+      "line_id": "N109",
+      "word": "rebooking",
+      "what": "Branch 3: 2026 Rules"
+    },
+    {
+      "t": 1161.309,
+      "band": 3,
+      "line_id": "N109",
+      "word": "FERR",
+      "what": "Branch 4: FERR & IDs"
+    },
+    {
+      "t": 1174.029,
+      "band": 3,
+      "line_id": "N110",
+      "word": "thirty-first",
+      "what": "Complete 31 Dec 2026"
+    },
+    {
+      "t": 1184.889,
+      "band": 3,
+      "line_id": "N111",
+      "word": "Work",
+      "what": "Work out FERR"
+    },
+    {
+      "t": 1193.549,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Next",
+      "what": "Next class"
+    },
+    {
+      "t": 1197.089,
+      "band": 3,
+      "line_id": "N112",
+      "word": "whole",
+      "what": "Whole Module C in one sitting"
+    },
+    {
+      "t": 1200.429,
+      "band": 3,
+      "line_id": "N113",
+      "word": "last",
+      "what": "OfficerOS end card"
+    },
+    {
+      "t": 1203.289,
+      "band": 3,
+      "line_id": "N113",
+      "word": "break",
+      "what": "Take a proper break"
+    },
+    {
+      "t": 1206.549,
+      "band": 3,
+      "line_id": "N113",
+      "word": "Module",
+      "what": "See you in the next class"
+    }
+  ]
+}

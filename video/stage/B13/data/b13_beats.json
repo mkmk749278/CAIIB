@@ -1,0 +1,1804 @@
+{
+  "lesson": "B13",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Last",
+      "what": "Liquidity Risk · Part 1"
+    },
+    {
+      "t": 5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "can",
+      "what": "Before Lunch"
+    },
+    {
+      "t": 10.96,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Homework Check · Op Risk"
+    },
+    {
+      "t": 11.96,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Basel",
+      "what": "7 event types from last class"
+    },
+    {
+      "t": 24.74,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Three",
+      "what": "7 Basel Event Types (People & Systems)"
+    },
+    {
+      "t": 27.24,
+      "band": 3,
+      "line_id": "N003",
+      "word": "internal",
+      "what": "2. External fraud (forged cheques)"
+    },
+    {
+      "t": 29.74,
+      "band": 3,
+      "line_id": "N003",
+      "word": "fraud",
+      "what": "3. Employment disputes"
+    },
+    {
+      "t": 33.84,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "Next",
+      "what": "7 Basel Event Types (4–7)"
+    },
+    {
+      "t": 36.64,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "client",
+      "what": "5. Physical damage (branch fire)"
+    },
+    {
+      "t": 39.44,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "fires,",
+      "what": "6. System failure (ATM outage)"
+    },
+    {
+      "t": 42.24,
+      "band": 3,
+      "line_id": "N003a",
+      "word": "outages,",
+      "what": "7. Execution error (dup transfer)"
+    },
+    {
+      "t": 46.7,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Liquidity",
+      "what": "Exam Weight & Tonight's 3 Stops"
+    },
+    {
+      "t": 50.2,
+      "band": 3,
+      "line_id": "N004",
+      "word": "They",
+      "what": "Forms · Tiers · Stress"
+    },
+    {
+      "t": 57.26,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Picture",
+      "what": "Monday Morning Branch Queue"
+    },
+    {
+      "t": 60.76,
+      "band": 3,
+      "line_id": "N005",
+      "word": "sends",
+      "what": "Long Queue"
+    },
+    {
+      "t": 65.02,
+      "band": 3,
+      "line_id": "N006",
+      "word": "The",
+      "what": "Branch Moment"
+    },
+    {
+      "t": 67.9,
+      "band": 3,
+      "line_id": "N006",
+      "word": "What",
+      "what": "What hits before lunch?"
+    },
+    {
+      "t": 74.52,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Running",
+      "what": "Solvency vs Liquidity"
+    },
+    {
+      "t": 79.02,
+      "band": 3,
+      "line_id": "N007",
+      "word": "exceed",
+      "what": "Cash Today"
+    },
+    {
+      "t": 87.68,
+      "band": 3,
+      "line_id": "N008",
+      "word": "So",
+      "what": "Core Rule · Remember"
+    },
+    {
+      "t": 94.12,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Operationally,",
+      "what": "3 Operational Channels"
+    },
+    {
+      "t": 96.12,
+      "band": 3,
+      "line_id": "N009",
+      "word": "strain",
+      "what": "Time Risk"
+    },
+    {
+      "t": 98.12,
+      "band": 3,
+      "line_id": "N009",
+      "word": "distinct",
+      "what": "Call Risk"
+    },
+    {
+      "t": 101.68,
+      "band": 3,
+      "line_id": "N010",
+      "word": "First",
+      "what": "Channel 1 · Funding Risk"
+    },
+    {
+      "t": 105.18,
+      "band": 3,
+      "line_id": "N010",
+      "word": "or",
+      "what": "No Rollover"
+    },
+    {
+      "t": 109.92,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "In",
+      "what": "Other Names for Funding Risk"
+    },
+    {
+      "t": 114.42,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "refinancing",
+      "what": "Refinancing Risk"
+    },
+    {
+      "t": 122.94,
+      "band": 3,
+      "line_id": "N010b",
+      "word": "Funding",
+      "what": "Maturity Mismatch / Gap Risk"
+    },
+    {
+      "t": 131.18,
+      "band": 3,
+      "line_id": "N010c",
+      "word": "For",
+      "what": "Mismatch Example"
+    },
+    {
+      "t": 136.68,
+      "band": 3,
+      "line_id": "N010c",
+      "word": "half",
+      "what": "Funding Risk"
+    },
+    {
+      "t": 144.42,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Second",
+      "what": "Channel 2 · Time Risk"
+    },
+    {
+      "t": 147.92,
+      "band": 3,
+      "line_id": "N011",
+      "word": "late",
+      "what": "Pipe Starves"
+    },
+    {
+      "t": 153,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Third",
+      "what": "Channel 3 · Call Risk"
+    },
+    {
+      "t": 157,
+      "band": 3,
+      "line_id": "N012",
+      "word": "credit",
+      "what": "Lost Deals"
+    },
+    {
+      "t": 162.6,
+      "band": 3,
+      "line_id": "N012a",
+      "word": "Remember",
+      "what": "Call Risk · Exact Exam Phrase"
+    },
+    {
+      "t": 167.1,
+      "band": 3,
+      "line_id": "N012a",
+      "word": "of",
+      "what": "Invoked BGs, LCs & committed credit "
+    },
+    {
+      "t": 172.1,
+      "band": 3,
+      "line_id": "N012a",
+      "word": "credit,",
+      "what": "Missed profitable business opportuni"
+    },
+    {
+      "t": 179.94,
+      "band": 3,
+      "line_id": "N012b",
+      "word": "This",
+      "what": "Exam Frequency · 3-Way Split"
+    },
+    {
+      "t": 191.68,
+      "band": 3,
+      "line_id": "N012c",
+      "word": "Match-the-following",
+      "what": "Match-the-Following Decoy"
+    },
+    {
+      "t": 203.24,
+      "band": 3,
+      "line_id": "N012d",
+      "word": "Keep",
+      "what": "Quick Trigger Summary"
+    },
+    {
+      "t": 207.24,
+      "band": 3,
+      "line_id": "N012d",
+      "word": "gaps",
+      "what": "Delayed asset inflow → Time risk"
+    },
+    {
+      "t": 211.24,
+      "band": 3,
+      "line_id": "N012d",
+      "word": "risk,",
+      "what": "Invoked BG/LC / missed deal → Call r"
+    },
+    {
+      "t": 217.78,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Alongside",
+      "what": "Basel & RBI Split"
+    },
+    {
+      "t": 220.28,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Basel",
+      "what": "Market"
+    },
+    {
+      "t": 222.78,
+      "band": 3,
+      "line_id": "N013",
+      "word": "risk",
+      "what": "Intraday"
+    },
+    {
+      "t": 226.68,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Funding",
+      "what": "Funding Liquidity Risk"
+    },
+    {
+      "t": 235.28,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Market",
+      "what": "Market Liquidity Risk"
+    },
+    {
+      "t": 242.86,
+      "band": 3,
+      "line_id": "N015a",
+      "word": "Picture",
+      "what": "Treasury Example · Bond Freeze"
+    },
+    {
+      "t": 248.36,
+      "band": 3,
+      "line_id": "N015a",
+      "word": "government",
+      "what": "Market Freezes"
+    },
+    {
+      "t": 256.38,
+      "band": 3,
+      "line_id": "N015b",
+      "word": "Because",
+      "what": "Classification"
+    },
+    {
+      "t": 262.86,
+      "band": 3,
+      "line_id": "N015c",
+      "word": "Note",
+      "what": "4 Trading-Book Risks Together"
+    },
+    {
+      "t": 265.06,
+      "band": 3,
+      "line_id": "N015c",
+      "word": "carries",
+      "what": "2. Liquidity risk"
+    },
+    {
+      "t": 267.26,
+      "band": 3,
+      "line_id": "N015c",
+      "word": "market",
+      "what": "3. Credit / default risk"
+    },
+    {
+      "t": 269.46,
+      "band": 3,
+      "line_id": "N015c",
+      "word": "risk,",
+      "what": "4. Operational risk"
+    },
+    {
+      "t": 273.64,
+      "band": 3,
+      "line_id": "N015d",
+      "word": "July",
+      "what": "Exam History · Treasury"
+    },
+    {
+      "t": 278.14,
+      "band": 3,
+      "line_id": "N015d",
+      "word": "market",
+      "what": "4 Book Risks"
+    },
+    {
+      "t": 284.52,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Intraday",
+      "what": "Intraday Liquidity Risk"
+    },
+    {
+      "t": 291.06,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Inside",
+      "what": "Internal Liquidity Drivers"
+    },
+    {
+      "t": 294.06,
+      "band": 3,
+      "line_id": "N017",
+      "word": "wholesale",
+      "what": "Negative maturity gaps (short → long"
+    },
+    {
+      "t": 297.06,
+      "band": 3,
+      "line_id": "N017",
+      "word": "such",
+      "what": "Rapid illiquid loan growth"
+    },
+    {
+      "t": 299.86,
+      "band": 3,
+      "line_id": "N017",
+      "word": "rapid",
+      "what": "Thin liquid buffers"
+    },
+    {
+      "t": 303.62,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Bunched",
+      "what": "More Internal Amplifiers"
+    },
+    {
+      "t": 306.62,
+      "band": 3,
+      "line_id": "N018",
+      "word": "off-balance-sheet",
+      "what": "OBS Lines"
+    },
+    {
+      "t": 311,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Outside",
+      "what": "External Liquidity Drivers"
+    },
+    {
+      "t": 313.5,
+      "band": 3,
+      "line_id": "N019",
+      "word": "rumour-driven",
+      "what": "Market-wide funding freezes"
+    },
+    {
+      "t": 316,
+      "band": 3,
+      "line_id": "N019",
+      "word": "economic",
+      "what": "Economic slowdowns / bulk govt exits"
+    },
+    {
+      "t": 321.48,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Sound",
+      "what": "What Good Management Tracks"
+    },
+    {
+      "t": 324.48,
+      "band": 3,
+      "line_id": "N020",
+      "word": "reliance",
+      "what": "Asset marketability"
+    },
+    {
+      "t": 326.98,
+      "band": 3,
+      "line_id": "N020",
+      "word": "asset",
+      "what": "Off-balance-sheet triggers"
+    },
+    {
+      "t": 330,
+      "band": 3,
+      "line_id": "N021",
+      "word": "It",
+      "what": "3 Benefits of Sound Management"
+    },
+    {
+      "t": 332.2,
+      "band": 3,
+      "line_id": "N021",
+      "word": "lowers",
+      "what": "Lower Rate"
+    },
+    {
+      "t": 334.4,
+      "band": 3,
+      "line_id": "N021",
+      "word": "selling",
+      "what": "No Fire-Sale"
+    },
+    {
+      "t": 337.18,
+      "band": 3,
+      "line_id": "N021a",
+      "word": "In",
+      "what": "Risk-Report Cases · Keep Labels Separate"
+    },
+    {
+      "t": 346.6,
+      "band": 3,
+      "line_id": "N021b",
+      "word": "Cash",
+      "what": "Liquidity vs Interest Rate Risk"
+    },
+    {
+      "t": 351.1,
+      "band": 3,
+      "line_id": "N021b",
+      "word": "is",
+      "what": "Rate shift → IRR"
+    },
+    {
+      "t": 355.6,
+      "band": 3,
+      "line_id": "N021b",
+      "word": "reprice",
+      "what": "Benchmarks → Basis risk"
+    },
+    {
+      "t": 359.6,
+      "band": 3,
+      "line_id": "N021b",
+      "word": "meaning",
+      "what": "Net worth → Duration gap"
+    },
+    {
+      "t": 364.74,
+      "band": 3,
+      "line_id": "N021c",
+      "word": "Meanwhile,",
+      "what": "Other 3 Risk Labels"
+    },
+    {
+      "t": 367.74,
+      "band": 3,
+      "line_id": "N021c",
+      "word": "risk,",
+      "what": "Borrower default → Credit risk"
+    },
+    {
+      "t": 370.74,
+      "band": 3,
+      "line_id": "N021c",
+      "word": "credit",
+      "what": "System failure → Operational risk"
+    },
+    {
+      "t": 375.86,
+      "band": 3,
+      "line_id": "N021d",
+      "word": "So",
+      "what": "Basis Risk Trap · Repo vs Card Rate"
+    },
+    {
+      "t": 387.8,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Quick",
+      "what": "Quick Check 1 · Forms"
+    },
+    {
+      "t": 390.4,
+      "band": 3,
+      "line_id": "N022",
+      "word": "First,",
+      "what": "Corporate misses EMI"
+    },
+    {
+      "t": 395,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Is",
+      "what": "Funding / Time / Call?"
+    },
+    {
+      "t": 402.28,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Time",
+      "what": "Answer · Time Risk"
+    },
+    {
+      "t": 407.22,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "Second,",
+      "what": "Quick Check 2 · Forms"
+    },
+    {
+      "t": 412.4,
+      "band": 3,
+      "line_id": "N024a",
+      "word": "Which",
+      "what": "Which operational form?"
+    },
+    {
+      "t": 419.7,
+      "band": 3,
+      "line_id": "N024b",
+      "word": "Call",
+      "what": "Answer · Call Risk"
+    },
+    {
+      "t": 425.64,
+      "band": 3,
+      "line_id": "N024c",
+      "word": "Solvency",
+      "what": "Chapter 1 Recap · Operational"
+    },
+    {
+      "t": 432.5,
+      "band": 3,
+      "line_id": "N024c",
+      "word": "bring",
+      "what": "Fund · Time · Call"
+    },
+    {
+      "t": 439.5,
+      "band": 3,
+      "line_id": "N024c",
+      "word": "call",
+      "what": "Chapter 1 Recap · Basel Split"
+    },
+    {
+      "t": 440.9,
+      "band": 3,
+      "line_id": "N024c",
+      "word": "Basel",
+      "what": "Intraday"
+    },
+    {
+      "t": 446.06,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Now",
+      "what": "Part 2 · Principles & Governance"
+    },
+    {
+      "t": 451.94,
+      "band": 3,
+      "line_id": "N027",
+      "word": "In",
+      "what": "BCBS Sound Principles · Sept 2008"
+    },
+    {
+      "t": 460.6,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Principles",
+      "what": "Who Do the 17 Principles Guide?"
+    },
+    {
+      "t": 463.1,
+      "band": 3,
+      "line_id": "N028",
+      "word": "principles",
+      "what": "4 Supervisors"
+    },
+    {
+      "t": 466.86,
+      "band": 3,
+      "line_id": "N029",
+      "word": "They",
+      "what": "Key Bank Requirements"
+    },
+    {
+      "t": 470.36,
+      "band": 3,
+      "line_id": "N029",
+      "word": "loan",
+      "what": "Monitor cross-entity liquidity flows"
+    },
+    {
+      "t": 473.36,
+      "band": 3,
+      "line_id": "N029",
+      "word": "and",
+      "what": "Principle 8: Manage intraday liquidi"
+    },
+    {
+      "t": 477.6,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Banks",
+      "what": "Collateral & HQLA Cushion"
+    },
+    {
+      "t": 482.6,
+      "band": 3,
+      "line_id": "N030",
+      "word": "unencumbered",
+      "what": "Free HQLA"
+    },
+    {
+      "t": 490.34,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Under",
+      "what": "RBI ALM Directions · 4 Tiers"
+    },
+    {
+      "t": 492.14,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Management",
+      "what": "2. Risk Management Committee (RMC)"
+    },
+    {
+      "t": 493.94,
+      "band": 3,
+      "line_id": "N031",
+      "word": "four",
+      "what": "3. ALCO"
+    },
+    {
+      "t": 495.54,
+      "band": 3,
+      "line_id": "N031",
+      "word": "responsibility",
+      "what": "4. ALM Support Group"
+    },
+    {
+      "t": 497.88,
+      "band": 3,
+      "line_id": "N032",
+      "word": "The",
+      "what": "Tiers 1 & 2 · Board & RMC"
+    },
+    {
+      "t": 502.38,
+      "band": 3,
+      "line_id": "N032",
+      "word": "horizon;",
+      "what": "Oversees"
+    },
+    {
+      "t": 507.32,
+      "band": 3,
+      "line_id": "N033",
+      "word": "The",
+      "what": "Tier 3 · ALCO"
+    },
+    {
+      "t": 519.4,
+      "band": 3,
+      "line_id": "N033a",
+      "word": "Specifically,",
+      "what": "ALCO Mandate"
+    },
+    {
+      "t": 526.6,
+      "band": 3,
+      "line_id": "N033b",
+      "word": "Both",
+      "what": "Exam History · Board vs ALCO"
+    },
+    {
+      "t": 536.86,
+      "band": 3,
+      "line_id": "N033c",
+      "word": "Statement",
+      "what": "Statement Swap Trap"
+    },
+    {
+      "t": 541.86,
+      "band": 3,
+      "line_id": "N033c",
+      "word": "risk",
+      "what": "Implements"
+    },
+    {
+      "t": 548.16,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Beneath",
+      "what": "Tier 4 · ALM Support Group"
+    },
+    {
+      "t": 555.88,
+      "band": 3,
+      "line_id": "N035",
+      "word": "The",
+      "what": "Mandatory Review Cycles"
+    },
+    {
+      "t": 560.88,
+      "band": 3,
+      "line_id": "N035",
+      "word": "variance",
+      "what": "Every 6 Months"
+    },
+    {
+      "t": 568.88,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Liquidity",
+      "what": "Liquidity Strategy Factors"
+    },
+    {
+      "t": 571.88,
+      "band": 3,
+      "line_id": "N036",
+      "word": "product",
+      "what": "Funding market access"
+    },
+    {
+      "t": 574.88,
+      "band": 3,
+      "line_id": "N036",
+      "word": "home-versus-host",
+      "what": "Home vs host rules (overseas)"
+    },
+    {
+      "t": 579.84,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Risk",
+      "what": "How Risk Tolerance Is Expressed"
+    },
+    {
+      "t": 582.84,
+      "band": 3,
+      "line_id": "N037",
+      "word": "limits,",
+      "what": "Quantitative limits"
+    },
+    {
+      "t": 585.84,
+      "band": 3,
+      "line_id": "N037",
+      "word": "horizon",
+      "what": "Minimum survival horizon (unsecured)"
+    },
+    {
+      "t": 589.52,
+      "band": 3,
+      "line_id": "N038",
+      "word": "That",
+      "what": "Minimum Survival Horizon"
+    },
+    {
+      "t": 598.38,
+      "band": 3,
+      "line_id": "N038a",
+      "word": "In",
+      "what": "Two Anchors · Statement Questions"
+    },
+    {
+      "t": 603.38,
+      "band": 3,
+      "line_id": "N038a",
+      "word": "explicitly",
+      "what": "2. Expressed as minimum survival hor"
+    },
+    {
+      "t": 610.58,
+      "band": 3,
+      "line_id": "N038b",
+      "word": "Questions",
+      "what": "Common Wrong-Word Flip"
+    },
+    {
+      "t": 618.36,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Check",
+      "what": "Quick Check 1 · Governance"
+    },
+    {
+      "t": 620.9,
+      "band": 3,
+      "line_id": "N039",
+      "word": "First,",
+      "what": "Who heads ALCO?"
+    },
+    {
+      "t": 629.3,
+      "band": 3,
+      "line_id": "N040",
+      "word": "The",
+      "what": "Answer · ALCO Head"
+    },
+    {
+      "t": 633.26,
+      "band": 3,
+      "line_id": "N041a",
+      "word": "Second,",
+      "what": "Quick Check 2 · BCBS"
+    },
+    {
+      "t": 634.26,
+      "band": 3,
+      "line_id": "N041a",
+      "word": "of",
+      "what": "P14–P17 count?"
+    },
+    {
+      "t": 644.3,
+      "band": 3,
+      "line_id": "N041b",
+      "word": "Four",
+      "what": "Answer · 4 Principles"
+    },
+    {
+      "t": 648.06,
+      "band": 3,
+      "line_id": "N041c",
+      "word": "Basel",
+      "what": "Chapter 2 Recap"
+    },
+    {
+      "t": 653.8,
+      "band": 3,
+      "line_id": "N041c",
+      "word": "RBI",
+      "what": "4 RBI Tiers"
+    },
+    {
+      "t": 656.56,
+      "band": 3,
+      "line_id": "N041c",
+      "word": "policy",
+      "what": "Annual / 6 Mo"
+    },
+    {
+      "t": 668.775,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Now",
+      "what": "Part 3 · Flow Approach"
+    },
+    {
+      "t": 676.535,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Unlike",
+      "what": "3 Flow Dimensions"
+    },
+    {
+      "t": 678.535,
+      "band": 3,
+      "line_id": "N044",
+      "word": "ratios,",
+      "what": "Market Access"
+    },
+    {
+      "t": 680.535,
+      "band": 3,
+      "line_id": "N044",
+      "word": "future",
+      "what": "Contingency"
+    },
+    {
+      "t": 683.895,
+      "band": 3,
+      "line_id": "N045",
+      "word": "First,",
+      "what": "Maturity Ladder · Flow Approach"
+    },
+    {
+      "t": 688.395,
+      "band": 3,
+      "line_id": "N045",
+      "word": "slotting",
+      "what": "2. Diversified market access"
+    },
+    {
+      "t": 692.895,
+      "band": 3,
+      "line_id": "N045",
+      "word": "second,",
+      "what": "3. Contingency funding plan"
+    },
+    {
+      "t": 699.495,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Items",
+      "what": "Behavioural Slotting"
+    },
+    {
+      "t": 712.195,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Banks",
+      "what": "3 NFR Scenarios"
+    },
+    {
+      "t": 714.695,
+      "band": 3,
+      "line_id": "N047",
+      "word": "scenarios:",
+      "what": "Bank-Specific"
+    },
+    {
+      "t": 717.195,
+      "band": 3,
+      "line_id": "N047",
+      "word": "a",
+      "what": "Market-Wide"
+    },
+    {
+      "t": 720.935,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Picture",
+      "what": "14-Day Ladder · Going-Concern"
+    },
+    {
+      "t": 726.435,
+      "band": 3,
+      "line_id": "N048",
+      "word": "in",
+      "what": "+₹60 cr"
+    },
+    {
+      "t": 732.475,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Now",
+      "what": "14-Day Ladder · Bank-Specific Crisis"
+    },
+    {
+      "t": 738.475,
+      "band": 3,
+      "line_id": "N049",
+      "word": "outflows",
+      "what": "−₹330 cr"
+    },
+    {
+      "t": 746.055,
+      "band": 3,
+      "line_id": "N050",
+      "word": "And",
+      "what": "14-Day Ladder · Market Freeze"
+    },
+    {
+      "t": 751.555,
+      "band": 3,
+      "line_id": "N050",
+      "word": "nine",
+      "what": "−₹280 cr"
+    },
+    {
+      "t": 757.715,
+      "band": 3,
+      "line_id": "N051",
+      "word": "No",
+      "what": "Plan Before Monday Morning"
+    },
+    {
+      "t": 762.815,
+      "band": 3,
+      "line_id": "N052",
+      "word": "To",
+      "what": "Diversify Market Access"
+    },
+    {
+      "t": 771.915,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Over-reliance",
+      "what": "Concentration Risk Warning"
+    },
+    {
+      "t": 780.515,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Check",
+      "what": "Subtle Trap · MAC Clause"
+    },
+    {
+      "t": 785.9,
+      "band": 3,
+      "line_id": "N054",
+      "word": "carrying",
+      "what": "MAC Clause"
+    },
+    {
+      "t": 789,
+      "band": 3,
+      "line_id": "N054",
+      "word": "a",
+      "what": "Subtle Trap · MAC Clause"
+    },
+    {
+      "t": 790,
+      "band": 3,
+      "line_id": "N054",
+      "word": "clause",
+      "what": "Count as guaranteed cash?"
+    },
+    {
+      "t": 799.075,
+      "band": 3,
+      "line_id": "N055",
+      "word": "No,",
+      "what": "Answer · Exclude MAC Lines"
+    },
+    {
+      "t": 806.215,
+      "band": 3,
+      "line_id": "N056",
+      "word": "In",
+      "what": "Flow Approach Summary"
+    },
+    {
+      "t": 815.215,
+      "band": 3,
+      "line_id": "N056",
+      "word": "maturity",
+      "what": "MAC Lines"
+    },
+    {
+      "t": 825.115,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Now",
+      "what": "Part 4 · Stress Tests & CFP"
+    },
+    {
+      "t": 830.255,
+      "band": 3,
+      "line_id": "N059",
+      "word": "RBI",
+      "what": "Extreme-but-Plausible Stress Tests"
+    },
+    {
+      "t": 839.235,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Institution-specific",
+      "what": "Mandatory Minimum Horizons"
+    },
+    {
+      "t": 843.735,
+      "band": 3,
+      "line_id": "N060",
+      "word": "while",
+      "what": "≥ 1 Cal Month"
+    },
+    {
+      "t": 850.915,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Whenever",
+      "what": "Escalation on Vulnerabilities"
+    },
+    {
+      "t": 854.915,
+      "band": 3,
+      "line_id": "N061",
+      "word": "to",
+      "what": "DoS, RBI"
+    },
+    {
+      "t": 860.935,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Behind",
+      "what": "Contingency Funding Plan (CFP)"
+    },
+    {
+      "t": 867.195,
+      "band": 3,
+      "line_id": "N063",
+      "word": "It",
+      "what": "CFP · 5 Required Elements"
+    },
+    {
+      "t": 869.695,
+      "band": 3,
+      "line_id": "N063",
+      "word": "amounts,",
+      "what": "Escalation triggers & lead times"
+    },
+    {
+      "t": 872.195,
+      "band": 3,
+      "line_id": "N063",
+      "word": "asset",
+      "what": "Named crisis team + alternates"
+    },
+    {
+      "t": 874.695,
+      "band": 3,
+      "line_id": "N063",
+      "word": "crisis",
+      "what": "External communication rules"
+    },
+    {
+      "t": 879.195,
+      "band": 3,
+      "line_id": "N064",
+      "word": "The",
+      "what": "CFP Testing & Review"
+    },
+    {
+      "t": 882.195,
+      "band": 3,
+      "line_id": "N064",
+      "word": "for",
+      "what": "Annual Review"
+    },
+    {
+      "t": 886.975,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Keep",
+      "what": "Exam Mix-Up 1 of 3"
+    },
+    {
+      "t": 894.295,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Second,",
+      "what": "Exam Mix-Up 2 of 3"
+    },
+    {
+      "t": 903.855,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Third,",
+      "what": "Exam Mix-Up 3 of 3"
+    },
+    {
+      "t": 913.375,
+      "band": 3,
+      "line_id": "N067e",
+      "word": "Quick",
+      "what": "Quick Check · CFP"
+    },
+    {
+      "t": 914.375,
+      "band": 3,
+      "line_id": "N067e",
+      "word": "on",
+      "what": "Quarterly / Annual?"
+    },
+    {
+      "t": 922.395,
+      "band": 3,
+      "line_id": "N067f",
+      "word": "At",
+      "what": "Answer · At Least Annually"
+    },
+    {
+      "t": 926.175,
+      "band": 3,
+      "line_id": "N067g",
+      "word": "Stress",
+      "what": "Stress & CFP Recap"
+    },
+    {
+      "t": 935.175,
+      "band": 3,
+      "line_id": "N067g",
+      "word": "vulnerabilities",
+      "what": "Test + Annual"
+    },
+    {
+      "t": 945.355,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Notice",
+      "what": "How Every Piece Connects"
+    },
+    {
+      "t": 957.595,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Remember",
+      "what": "Price Liquidity Cost"
+    },
+    {
+      "t": 967.095,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Two",
+      "what": "Quick Sum · 7-Day NFR"
+    },
+    {
+      "t": 970.1,
+      "band": 3,
+      "line_id": "N072",
+      "word": "First,",
+      "what": "In ₹650 · Out ₹910"
+    },
+    {
+      "t": 977.3,
+      "band": 3,
+      "line_id": "N072",
+      "word": "What",
+      "what": "Find deficit"
+    },
+    {
+      "t": 985.415,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Two",
+      "what": "Answer · ₹260 cr Deficit"
+    },
+    {
+      "t": 990.375,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Second,",
+      "what": "Quick Check · Escalation"
+    },
+    {
+      "t": 991.375,
+      "band": 3,
+      "line_id": "N074",
+      "word": "besides",
+      "what": "Which RBI department?"
+    },
+    {
+      "t": 1001.33,
+      "band": 3,
+      "line_id": "N075",
+      "word": "RBI's",
+      "what": "Answer · DoS, RBI"
+    },
+    {
+      "t": 1003.815,
+      "band": 3,
+      "line_id": "N050a",
+      "word": "Now",
+      "what": "4-Step Liquidity Case"
+    },
+    {
+      "t": 1010.095,
+      "band": 3,
+      "line_id": "N050b",
+      "word": "Start",
+      "what": "Case Setup · Branch Mismatch"
+    },
+    {
+      "t": 1017.595,
+      "band": 3,
+      "line_id": "N050b",
+      "word": "two-year",
+      "what": "₹800 lakh"
+    },
+    {
+      "t": 1027.735,
+      "band": 3,
+      "line_id": "N050e",
+      "word": "Step",
+      "what": "Step 1 · Maturity Shortfall"
+    },
+    {
+      "t": 1028.735,
+      "band": 3,
+      "line_id": "N050e",
+      "word": "find",
+      "what": "Repaid & shortfall in ₹L?"
+    },
+    {
+      "t": 1051.455,
+      "band": 3,
+      "line_id": "N050f",
+      "word": "Eight",
+      "what": "Step 1 Answer · ₹520 lakh"
+    },
+    {
+      "t": 1057.455,
+      "band": 3,
+      "line_id": "N050f",
+      "word": "minus",
+      "what": "₹520 lakh"
+    },
+    {
+      "t": 1065.795,
+      "band": 3,
+      "line_id": "N050g",
+      "word": "Step",
+      "what": "Step 2 · Stressed Inflows"
+    },
+    {
+      "t": 1075.1,
+      "band": 3,
+      "line_id": "N050g",
+      "word": "Find",
+      "what": "Find stressed inflows"
+    },
+    {
+      "t": 1087.245,
+      "band": 3,
+      "line_id": "N050h",
+      "word": "Twenty",
+      "what": "Step 2 Answer · Stressed Flows"
+    },
+    {
+      "t": 1096.245,
+      "band": 3,
+      "line_id": "N050h",
+      "word": "outflows",
+      "what": "₹487.5 cr"
+    },
+    {
+      "t": 1106.035,
+      "band": 3,
+      "line_id": "N050i",
+      "word": "Step",
+      "what": "Step 3 · Stressed 14-Day Deficit"
+    },
+    {
+      "t": 1107.035,
+      "band": 3,
+      "line_id": "N050i",
+      "word": "subtract",
+      "what": "Find deficit in ₹ cr"
+    },
+    {
+      "t": 1130.675,
+      "band": 3,
+      "line_id": "N050j",
+      "word": "Four",
+      "what": "Step 3 Answer · ₹151.5 cr"
+    },
+    {
+      "t": 1138.995,
+      "band": 3,
+      "line_id": "N050k",
+      "word": "Step",
+      "what": "Step 4 · Buffer vs MAC Line"
+    },
+    {
+      "t": 1150.4,
+      "band": 3,
+      "line_id": "N050k",
+      "word": "Can",
+      "what": "Can bank cover deficit?"
+    },
+    {
+      "t": 1163.795,
+      "band": 3,
+      "line_id": "N050l",
+      "word": "Yes,",
+      "what": "Step 4 Answer · ₹8.5 cr Cushion"
+    },
+    {
+      "t": 1177.43,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "Seven",
+      "what": "Exam Q1 of 7 · Statements"
+    },
+    {
+      "t": 1181,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "Question",
+      "what": "3 Statements"
+    },
+    {
+      "t": 1184.4,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "One:",
+      "what": "Exam Q1 of 7 · Statements"
+    },
+    {
+      "t": 1188,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "Two:",
+      "what": "2. ALCO executes strategy"
+    },
+    {
+      "t": 1192.4,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "Three:",
+      "what": "3. 6-mo variance check"
+    },
+    {
+      "t": 1197.2,
+      "band": 3,
+      "line_id": "N075a",
+      "word": "Which",
+      "what": "Which statements are right?"
+    },
+    {
+      "t": 1210.74,
+      "band": 3,
+      "line_id": "N075b",
+      "word": "Statements",
+      "what": "Q1 Answer · 2 & 3 Only"
+    },
+    {
+      "t": 1222.055,
+      "band": 3,
+      "line_id": "N075c",
+      "word": "Question",
+      "what": "Exam Q2 of 7 · Funding Risk"
+    },
+    {
+      "t": 1223.055,
+      "band": 3,
+      "line_id": "N075c",
+      "word": "of",
+      "what": "Pick funding risk"
+    },
+    {
+      "t": 1240.095,
+      "band": 3,
+      "line_id": "N075d",
+      "word": "The",
+      "what": "Q2 Answer · Non-Renewal"
+    },
+    {
+      "t": 1249.315,
+      "band": 3,
+      "line_id": "N075e",
+      "word": "Question",
+      "what": "Exam Q3 of 7 · Basel Type"
+    },
+    {
+      "t": 1257.5,
+      "band": 3,
+      "line_id": "N075e",
+      "word": "Which",
+      "what": "Which Basel type?"
+    },
+    {
+      "t": 1264.555,
+      "band": 3,
+      "line_id": "N075f",
+      "word": "Intraday",
+      "what": "Q3 Answer · Intraday"
+    },
+    {
+      "t": 1266.215,
+      "band": 3,
+      "line_id": "N075g",
+      "word": "Question",
+      "what": "Exam Q4 of 7 · Shortfall"
+    },
+    {
+      "t": 1272.6,
+      "band": 3,
+      "line_id": "N075g",
+      "word": "with",
+      "what": "₹600 lakh"
+    },
+    {
+      "t": 1276,
+      "band": 3,
+      "line_id": "N075g",
+      "word": "and",
+      "what": "Exam Q4 of 7 · Shortfall"
+    },
+    {
+      "t": 1280.9,
+      "band": 3,
+      "line_id": "N075g",
+      "word": "What",
+      "what": "Shortfall in ₹ lakh?"
+    },
+    {
+      "t": 1297.165,
+      "band": 3,
+      "line_id": "N075h",
+      "word": "Three",
+      "what": "Q4 Answer · ₹360 lakh"
+    },
+    {
+      "t": 1308.655,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "Question",
+      "what": "Exam Q5 of 7 · 14-Day Ladder"
+    },
+    {
+      "t": 1315.1,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "normal",
+      "what": "₹460 cr"
+    },
+    {
+      "t": 1318.1,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "In",
+      "what": "Exam Q5 · Market Stress"
+    },
+    {
+      "t": 1322.5,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "outflows",
+      "what": "+10%"
+    },
+    {
+      "t": 1326.5,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "deficit",
+      "what": "Exam Q5 of 7 · Stressed Deficit"
+    },
+    {
+      "t": 1327,
+      "band": 3,
+      "line_id": "N075i",
+      "word": "in",
+      "what": "Find deficit in ₹ cr"
+    },
+    {
+      "t": 1346.008,
+      "band": 3,
+      "line_id": "N075j",
+      "word": "Eighty-one",
+      "what": "Q5 Answer · ₹81 cr Deficit"
+    },
+    {
+      "t": 1354.008,
+      "band": 3,
+      "line_id": "N075j",
+      "word": "percent",
+      "what": "₹81 cr"
+    },
+    {
+      "t": 1362.954,
+      "band": 3,
+      "line_id": "N075k",
+      "word": "Question",
+      "what": "Exam Q6 of 7 · Risk Report"
+    },
+    {
+      "t": 1371.3,
+      "band": 3,
+      "line_id": "N075k",
+      "word": "repo-linked",
+      "what": "Exam Q6 of 7 · Risk Report"
+    },
+    {
+      "t": 1376.6,
+      "band": 3,
+      "line_id": "N075k",
+      "word": "Which",
+      "what": "Which 2 risks?"
+    },
+    {
+      "t": 1384.914,
+      "band": 3,
+      "line_id": "N075l",
+      "word": "Funding",
+      "what": "Q6 Answer · Two Risks"
+    },
+    {
+      "t": 1388.914,
+      "band": 3,
+      "line_id": "N075l",
+      "word": "risk,",
+      "what": "Basis Risk"
+    },
+    {
+      "t": 1393.034,
+      "band": 3,
+      "line_id": "N075m",
+      "word": "Question",
+      "what": "Exam Q7 of 7 · Survival Horizon"
+    },
+    {
+      "t": 1398.6,
+      "band": 3,
+      "line_id": "N075m",
+      "word": "What",
+      "what": "What does it measure?"
+    },
+    {
+      "t": 1404.554,
+      "band": 3,
+      "line_id": "N075n",
+      "word": "The",
+      "what": "Q7 Answer · Days Without Unsecured"
+    },
+    {
+      "t": 1410.554,
+      "band": 3,
+      "line_id": "N075o",
+      "word": "Go",
+      "what": "Back to Monday's Queue"
+    },
+    {
+      "t": 1412.8,
+      "band": 3,
+      "line_id": "N075o",
+      "word": "What",
+      "what": "Which liquidity risks?"
+    },
+    {
+      "t": 1421.79,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Funding,",
+      "what": "Mind Map · Forms & Split"
+    },
+    {
+      "t": 1428.3,
+      "band": 3,
+      "line_id": "N076",
+      "word": "And",
+      "what": "Solvency ≠ Liq"
+    },
+    {
+      "t": 1431.2,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Next:",
+      "what": "Next: Governance & Ladder"
+    },
+    {
+      "t": 1440.954,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "Basel's",
+      "what": "Mind Map · Governance & Flow"
+    },
+    {
+      "t": 1447.454,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "maturity",
+      "what": "3 Scenarios"
+    },
+    {
+      "t": 1454.4,
+      "band": 3,
+      "line_id": "N076a",
+      "word": "And",
+      "what": "Stress Horizon?"
+    },
+    {
+      "t": 1460.894,
+      "band": 3,
+      "line_id": "N076b",
+      "word": "Five",
+      "what": "Mind Map · Stress & CFP"
+    },
+    {
+      "t": 1466.394,
+      "band": 3,
+      "line_id": "N076b",
+      "word": "combined",
+      "what": "Test + Annual"
+    },
+    {
+      "t": 1475.69,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Next",
+      "what": "Next Class"
+    },
+    {
+      "t": 1486.01,
+      "band": 3,
+      "line_id": "N078",
+      "word": "For",
+      "what": "Homework"
+    },
+    {
+      "t": 1490.7,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Say",
+      "what": "Tonight"
+    },
+    {
+      "t": 1492.35,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Queues,",
+      "what": "OfficerOS"
+    },
+    {
+      "t": 1498.6,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Next",
+      "what": "See you in the next class"
+    }
+  ]
+}

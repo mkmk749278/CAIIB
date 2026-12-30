@@ -31,7 +31,7 @@ window.D04_CHAPTERS[3] = [
     "question2At": 499.87,
     "question3": "Does ECGC cover cut provision now?",
     "question3At": 511.59,
-    "answer2": "ECGC cover counts only once",
+    "answer2": "ECGC cover: only once Doubtful",
     "answer2At": 523.73
   },
   {
@@ -115,7 +115,7 @@ window.D04_CHAPTERS[3] = [
       "label": "Correct Order",
       "body": "Deduct \u20b94L from balance first \u2192 \u20b956L net",
       "tone": "teal",
-      "body2": "Take it off the balance",
+      "body2": "₹60L − ₹4L = ₹56L",
       "body2At": 606.09
     }
   },
@@ -271,7 +271,7 @@ window.D04_CHAPTERS[3] = [
       "label": "Distractor",
       "body": "LGD (Loss Given Default) in provision sum",
       "tone": "coral",
-      "body2": "LGD loss given default never",
+      "body2": "LGD: not in today's provision sums",
       "body2At": 717.53
     },
     "truth": {
@@ -279,7 +279,7 @@ window.D04_CHAPTERS[3] = [
       "label": "Rule",
       "body": "LGD belongs to ECL (Apr 2027) \u2014 never now",
       "tone": "teal",
-      "body2": "Under the rules your paper",
+      "body2": "Your paper: no LGD in a provision sum",
       "body2At": 727.61
     }
   },

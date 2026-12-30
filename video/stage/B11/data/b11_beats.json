@@ -1,0 +1,1783 @@
+{
+  "lesson": "B11",
+  "beats": [
+    {
+      "t": 1.46,
+      "band": 3,
+      "line_id": "N001",
+      "word": "measured",
+      "what": "Last Class"
+    },
+    {
+      "t": 3.2,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Tonight",
+      "what": "Branch Control"
+    },
+    {
+      "t": 10.16,
+      "band": 3,
+      "line_id": "N002",
+      "word": "First,",
+      "what": "Warm-Up · Altman Z-Score"
+    },
+    {
+      "t": 13.54,
+      "band": 3,
+      "line_id": "N002",
+      "word": "five",
+      "what": "Ratios: 0.05 · 0.10 · 0.05 · 0.50 · 0.90"
+    },
+    {
+      "t": 23.58,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Multiply",
+      "what": "Multiply by weights & sum — total?"
+    },
+    {
+      "t": 26.12,
+      "band": 3,
+      "line_id": "N002",
+      "word": "What",
+      "what": "Weights: 1.2 · 1.4 · 3.3 · 0.6 · 1.0"
+    },
+    {
+      "t": 34.44,
+      "band": 3,
+      "line_id": "N002a",
+      "word": "The",
+      "what": "Z = 1.565"
+    },
+    {
+      "t": 43.64,
+      "band": 3,
+      "line_id": "N002a",
+      "word": "together",
+      "what": "Total Z = 1.565"
+    },
+    {
+      "t": 47.16,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Because",
+      "what": "1.565 < 1.81 → Distress Zone"
+    },
+    {
+      "t": 54.78,
+      "band": 3,
+      "line_id": "N005",
+      "word": "One",
+      "what": "Warm-Up · Bank Capital"
+    },
+    {
+      "t": 58.32,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Expected",
+      "what": "Expected Loss"
+    },
+    {
+      "t": 59.76,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Unexpected",
+      "what": "Unexpected Loss"
+    },
+    {
+      "t": 65.52,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Unexpected",
+      "what": "Unexpected Loss (EL = pricing & provisions)"
+    },
+    {
+      "t": 70.92,
+      "band": 3,
+      "line_id": "N007",
+      "word": "Tonight's",
+      "what": "Tonight's Four Exam Pillars"
+    },
+    {
+      "t": 81.08,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Tonight",
+      "what": "File → Audit"
+    },
+    {
+      "t": 91.4,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Picture",
+      "what": "Case File · ₹40 cr Loan (6 Months In)"
+    },
+    {
+      "t": 98.22,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Three",
+      "what": "3 Warning Lights"
+    },
+    {
+      "t": 108.02,
+      "band": 3,
+      "line_id": "N012",
+      "word": "The",
+      "what": "Branch Decision · Before 90 Days"
+    },
+    {
+      "t": 112.1,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Should",
+      "what": "Wait for 90-day NPA tag, or intervene early?"
+    },
+    {
+      "t": 112.66,
+      "band": 3,
+      "line_id": "N012",
+      "word": "wait",
+      "what": "Wait for 90d NPA"
+    },
+    {
+      "t": 115.82,
+      "band": 3,
+      "line_id": "N012",
+      "word": "intervene",
+      "what": "Intervene Early"
+    },
+    {
+      "t": 122.22,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Hold",
+      "what": "Hold file — first lock pre-sanction controls"
+    },
+    {
+      "t": 129.08,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Credit",
+      "what": "Layer 1 · Pre-Sanction Controls"
+    },
+    {
+      "t": 134.76,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Under",
+      "what": "2025 + 2002"
+    },
+    {
+      "t": 147.5,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Rule",
+      "what": "Appraisal · Infra · Bureaus & LEI"
+    },
+    {
+      "t": 160.06,
+      "band": 3,
+      "line_id": "N016",
+      "word": "For",
+      "what": "Infra Projects"
+    },
+    {
+      "t": 172.22,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Loan",
+      "what": "CIR & LEI"
+    },
+    {
+      "t": 184.14,
+      "band": 3,
+      "line_id": "N018",
+      "word": "At",
+      "what": "Quick Check · 20-Digit LEI Threshold"
+    },
+    {
+      "t": 192.2,
+      "band": 3,
+      "line_id": "N018",
+      "word": "one",
+      "what": "₹1 crore"
+    },
+    {
+      "t": 193.28,
+      "band": 3,
+      "line_id": "N018",
+      "word": "five",
+      "what": "₹5 crore+"
+    },
+    {
+      "t": 198.227,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Five",
+      "what": "₹5 crore & above"
+    },
+    {
+      "t": 199.74,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Without",
+      "what": "No LEI → No sanction, renewal, or hike"
+    },
+    {
+      "t": 208.02,
+      "band": 3,
+      "line_id": "N020",
+      "word": "The",
+      "what": "Loan Policy & Approval Grid"
+    },
+    {
+      "t": 219.46,
+      "band": 3,
+      "line_id": "N021",
+      "word": "A",
+      "what": "Deviations"
+    },
+    {
+      "t": 227.72,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Above",
+      "what": "Approval Grid"
+    },
+    {
+      "t": 238.42,
+      "band": 3,
+      "line_id": "N022",
+      "word": "escalating",
+      "what": "Approval Grid"
+    },
+    {
+      "t": 242.18,
+      "band": 3,
+      "line_id": "N023",
+      "word": "That",
+      "what": "CRMD on the Approval Grid"
+    },
+    {
+      "t": 252.24,
+      "band": 3,
+      "line_id": "N024",
+      "word": "A",
+      "what": "Majority"
+    },
+    {
+      "t": 260.68,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Watch",
+      "what": "Internal Rating Review Cycle"
+    },
+    {
+      "t": 268.68,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Under",
+      "what": "strike myth"
+    },
+    {
+      "t": 280.88,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Remember",
+      "what": "Assign & approve segregated · RAROC"
+    },
+    {
+      "t": 292.94,
+      "band": 3,
+      "line_id": "N027a",
+      "word": "Risk-based",
+      "what": "Risk-Based Pricing & Exam Decoy"
+    },
+    {
+      "t": 304.86,
+      "band": 3,
+      "line_id": "N027b",
+      "word": "If",
+      "what": "Spread"
+    },
+    {
+      "t": 316.24,
+      "band": 3,
+      "line_id": "N027d",
+      "word": "A",
+      "what": "Decoy"
+    },
+    {
+      "t": 326.84,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Test",
+      "what": "Pre-Sanction Check 1 · Appraisal"
+    },
+    {
+      "t": 329.84,
+      "band": 3,
+      "line_id": "N028",
+      "word": "One:",
+      "what": "1. Rely on borrower's outside consultant?"
+    },
+    {
+      "t": 339.24,
+      "band": 3,
+      "line_id": "N029",
+      "word": "No,",
+      "what": "No — appraisal must be independent"
+    },
+    {
+      "t": 341.6,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Two:",
+      "what": "Pre-Sanction Check 2 · LEI"
+    },
+    {
+      "t": 352.86,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Five",
+      "what": "₹5 crore & above"
+    },
+    {
+      "t": 354.8,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Three:",
+      "what": "Pre-Sanction Check 3 · CRMD"
+    },
+    {
+      "t": 365.02,
+      "band": 3,
+      "line_id": "N031",
+      "word": "No,",
+      "what": "No — zero volume & zero profit targets"
+    },
+    {
+      "t": 370.68,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Before",
+      "what": "Layer 1 Recap · Pre-Sanction"
+    },
+    {
+      "t": 379.64,
+      "band": 3,
+      "line_id": "N032",
+      "word": "target-free",
+      "what": "CRMD · Qtr/HY"
+    },
+    {
+      "t": 387.94,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Now",
+      "what": "Layer 2 · Post-Sanction Check"
+    },
+    {
+      "t": 391.84,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Quick",
+      "what": "Renew a ₹6 cr corporate limit without LEI?"
+    },
+    {
+      "t": 401.42,
+      "band": 3,
+      "line_id": "N034",
+      "word": "No,",
+      "what": "No — LEI mandatory from ₹5 cr+"
+    },
+    {
+      "t": 404.94,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Now",
+      "what": "Back to our ₹40 cr textile file"
+    },
+    {
+      "t": 408.12,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Waiting",
+      "what": "Active Monitoring & Working Capital"
+    },
+    {
+      "t": 420.64,
+      "band": 3,
+      "line_id": "N035",
+      "word": "quarterly",
+      "what": "Monitor"
+    },
+    {
+      "t": 423.78,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Start",
+      "what": "Stock"
+    },
+    {
+      "t": 431.64,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Any",
+      "what": "Stock"
+    },
+    {
+      "t": 438.56,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Regular",
+      "what": "Review"
+    },
+    {
+      "t": 449.12,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Check",
+      "what": "Current Account & Working Capital Rules"
+    },
+    {
+      "t": 462.88,
+      "band": 3,
+      "line_id": "N039",
+      "word": "collection",
+      "what": "CA Rule (≥ ₹10 cr)"
+    },
+    {
+      "t": 466.68,
+      "band": 3,
+      "line_id": "N039a",
+      "word": "And",
+      "what": "≥ 60% WCL"
+    },
+    {
+      "t": 477.08,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Next",
+      "what": "EWS & Red Flagged Accounts (RFA)"
+    },
+    {
+      "t": 485.28,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Board's",
+      "what": "EWS"
+    },
+    {
+      "t": 491.76,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Every",
+      "what": "TAT"
+    },
+    {
+      "t": 498.3,
+      "band": 3,
+      "line_id": "N042",
+      "word": "If",
+      "what": "RFA"
+    },
+    {
+      "t": 505.34,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Any",
+      "what": "RFA"
+    },
+    {
+      "t": 509.06,
+      "band": 3,
+      "line_id": "N043",
+      "word": "However,",
+      "what": "CRILC RFA Timelines (≥ ₹3 cr)"
+    },
+    {
+      "t": 516.78,
+      "band": 3,
+      "line_id": "N043",
+      "word": "CRILC,",
+      "what": "Report on CRILC"
+    },
+    {
+      "t": 523.94,
+      "band": 3,
+      "line_id": "N043",
+      "word": "ordinarily",
+      "what": "180 Days"
+    },
+    {
+      "t": 529.92,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Alongside",
+      "what": "SMA Buckets · Term Loans"
+    },
+    {
+      "t": 540.3,
+      "band": 3,
+      "line_id": "N045",
+      "word": "For",
+      "what": "SMA-0"
+    },
+    {
+      "t": 546.38,
+      "band": 3,
+      "line_id": "N045",
+      "word": "SMA-one",
+      "what": "31–60 Days"
+    },
+    {
+      "t": 550.1,
+      "band": 3,
+      "line_id": "N045",
+      "word": "SMA-two",
+      "what": "61–90 Days"
+    },
+    {
+      "t": 553.6,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Watch",
+      "what": "Revolving-Credit Trap · CC / OD"
+    },
+    {
+      "t": 558.56,
+      "band": 3,
+      "line_id": "N046",
+      "word": "cash",
+      "what": "Yes — SMA-0"
+    },
+    {
+      "t": 560.82,
+      "band": 3,
+      "line_id": "N046",
+      "word": "SMA-zero",
+      "what": "No SMA-0"
+    },
+    {
+      "t": 566.46,
+      "band": 3,
+      "line_id": "N047",
+      "word": "No.",
+      "what": "No — skips SMA-0 completely"
+    },
+    {
+      "t": 567.64,
+      "band": 3,
+      "line_id": "N047",
+      "word": "Cash",
+      "what": "CC / OD Buckets · Starts at SMA-1"
+    },
+    {
+      "t": 572.36,
+      "band": 3,
+      "line_id": "N047",
+      "word": "SMA-one",
+      "what": "31–60 Days"
+    },
+    {
+      "t": 579.98,
+      "band": 3,
+      "line_id": "N047",
+      "word": "SMA-two",
+      "what": "61–90 Days"
+    },
+    {
+      "t": 583.18,
+      "band": 3,
+      "line_id": "N048",
+      "word": "For",
+      "what": "CRILC Reporting & ICA Resolution"
+    },
+    {
+      "t": 593.26,
+      "band": 3,
+      "line_id": "N048c",
+      "word": "Once",
+      "what": "30d Review + ICA"
+    },
+    {
+      "t": 601.92,
+      "band": 3,
+      "line_id": "N048c",
+      "word": "seventy-five",
+      "what": "30d Review + ICA"
+    },
+    {
+      "t": 607.729,
+      "band": 3,
+      "line_id": "N048c",
+      "word": "thousand",
+      "what": "≥ ₹1,500 cr RP"
+    },
+    {
+      "t": 614.76,
+      "band": 3,
+      "line_id": "N048a",
+      "word": "Keep",
+      "what": "Three Rupee Thresholds · Keep Separate"
+    },
+    {
+      "t": 623.66,
+      "band": 3,
+      "line_id": "N048a",
+      "word": "five",
+      "what": "LEI · SMA"
+    },
+    {
+      "t": 624.98,
+      "band": 3,
+      "line_id": "N048a",
+      "word": "written",
+      "what": "CA · 10%"
+    },
+    {
+      "t": 636.34,
+      "band": 3,
+      "line_id": "N048b",
+      "word": "And",
+      "what": "Key Lock-In & ECL Timeline"
+    },
+    {
+      "t": 643.44,
+      "band": 3,
+      "line_id": "N049",
+      "word": "One",
+      "what": "1 Apr 2027"
+    },
+    {
+      "t": 657.2,
+      "band": 3,
+      "line_id": "N049",
+      "word": "December",
+      "what": "ECL Directions"
+    },
+    {
+      "t": 660.0,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Picture",
+      "what": "Desk Check 1 · Stock Statement"
+    },
+    {
+      "t": 663.54,
+      "band": 3,
+      "line_id": "N050",
+      "word": "First,",
+      "what": "1. Max age of stock statement for DP?"
+    },
+    {
+      "t": 667.46,
+      "band": 3,
+      "line_id": "N050",
+      "word": "What",
+      "what": "Borrower brought a 4-month-old statement"
+    },
+    {
+      "t": 674.18,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Three",
+      "what": "3 months max"
+    },
+    {
+      "t": 675.38,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Second,",
+      "what": "Desk Check 2 · ₹4 cr RFA"
+    },
+    {
+      "t": 679.96,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Within",
+      "what": "Within how many days must it go on CRILC?"
+    },
+    {
+      "t": 687.09,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Seven",
+      "what": "7 days (exposure ≥ ₹3 cr)"
+    },
+    {
+      "t": 687.96,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Third,",
+      "what": "Desk Check 3 · CC Over DP (20 Days)"
+    },
+    {
+      "t": 693.62,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Which",
+      "what": "Which SMA bucket is it in?"
+    },
+    {
+      "t": 699.69,
+      "band": 3,
+      "line_id": "N053",
+      "word": "None,",
+      "what": "None — CC has no SMA-0 (SMA-1 > 30d)"
+    },
+    {
+      "t": 707.16,
+      "band": 3,
+      "line_id": "N054",
+      "word": "After",
+      "what": "Layer 2 Recap · Post-Sanction"
+    },
+    {
+      "t": 715.02,
+      "band": 3,
+      "line_id": "N054",
+      "word": "RFAs",
+      "what": "₹3 cr · ₹5 cr"
+    },
+    {
+      "t": 723.4,
+      "band": 3,
+      "line_id": "N054",
+      "word": "revolving",
+      "what": "No SMA-0"
+    },
+    {
+      "t": 726.459,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Now",
+      "what": "Layer 3 · Portfolio Check"
+    },
+    {
+      "t": 727.679,
+      "band": 3,
+      "line_id": "N055",
+      "word": "one",
+      "what": "Monthly CRILC SMA starts at ₹3 cr or ₹5 cr?"
+    },
+    {
+      "t": 736.259,
+      "band": 3,
+      "line_id": "N055",
+      "word": "three",
+      "what": "₹3 crore"
+    },
+    {
+      "t": 737.439,
+      "band": 3,
+      "line_id": "N055",
+      "word": "five",
+      "what": "₹5 crore"
+    },
+    {
+      "t": 742.359,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Five",
+      "what": "₹5 crore (₹3 cr is RFA)"
+    },
+    {
+      "t": 746.919,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "Now look at the whole loan book"
+    },
+    {
+      "t": 749.239,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Counting",
+      "what": "Portfolio Migration & Sector Ceilings"
+    },
+    {
+      "t": 755.979,
+      "band": 3,
+      "line_id": "N058",
+      "word": "CRMD",
+      "what": "Migration"
+    },
+    {
+      "t": 767.659,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Next",
+      "what": "Caps"
+    },
+    {
+      "t": 778.159,
+      "band": 3,
+      "line_id": "N059a",
+      "word": "Banks",
+      "what": "REIT/CME"
+    },
+    {
+      "t": 789.339,
+      "band": 3,
+      "line_id": "N059a",
+      "word": "direct",
+      "what": "REIT/CME"
+    },
+    {
+      "t": 791.899,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Under",
+      "what": "Large Exposures Framework (LEF)"
+    },
+    {
+      "t": 804.279,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Any",
+      "what": "10% of Tier 1 = Large Exposure"
+    },
+    {
+      "t": 809.999,
+      "band": 3,
+      "line_id": "N061",
+      "word": "What",
+      "what": "What is the normal single-counterparty ceiling?"
+    },
+    {
+      "t": 817.024,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Twenty",
+      "what": "20% of Tier 1 (Board: +5% → 25%)"
+    },
+    {
+      "t": 825.739,
+      "band": 3,
+      "line_id": "N063",
+      "word": "For",
+      "what": "Connected Group · 25% of Tier 1"
+    },
+    {
+      "t": 838.819,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Ignore",
+      "what": "Old Norms vs Current LEF"
+    },
+    {
+      "t": 850.099,
+      "band": 3,
+      "line_id": "N064a",
+      "word": "Examiners",
+      "what": "strike myth"
+    },
+    {
+      "t": 862.599,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Try",
+      "what": "Mental Check · Tier 1 = ₹8,000 cr"
+    },
+    {
+      "t": 867.559,
+      "band": 3,
+      "line_id": "N065",
+      "word": "What",
+      "what": "Normal 20% single-borrower limit?"
+    },
+    {
+      "t": 876.939,
+      "band": 3,
+      "line_id": "N066",
+      "word": "One",
+      "what": "₹1,600 cr (25% Board cap = ₹2,000 cr)"
+    },
+    {
+      "t": 884.339,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "Does",
+      "what": "LEF Exemptions · Outside the Ceiling"
+    },
+    {
+      "t": 886.559,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "Think",
+      "what": "Sovereign"
+    },
+    {
+      "t": 890.319,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "If",
+      "what": "Sovereign"
+    },
+    {
+      "t": 895.219,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "So",
+      "what": "Sovereign"
+    },
+    {
+      "t": 901.679,
+      "band": 3,
+      "line_id": "N066a",
+      "word": "So",
+      "what": "Guarantee"
+    },
+    {
+      "t": 905.379,
+      "band": 3,
+      "line_id": "N066b",
+      "word": "Money",
+      "what": "Other"
+    },
+    {
+      "t": 916.459,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "And",
+      "what": "NBFCs · Inside the Ceiling"
+    },
+    {
+      "t": 919.539,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "inside,",
+      "what": "Single NBFC"
+    },
+    {
+      "t": 925.579,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "gold",
+      "what": "7.5% Cap Funds"
+    },
+    {
+      "t": 930.419,
+      "band": 3,
+      "line_id": "N066c",
+      "word": "separate,",
+      "what": "Gold Loan NBFC"
+    },
+    {
+      "t": 934.519,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "Check",
+      "what": "Exemption Check · GoI Guarantee"
+    },
+    {
+      "t": 935.839,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "One",
+      "what": "Company borrows with full GoI guarantee — inside LEF?"
+    },
+    {
+      "t": 939.759,
+      "band": 3,
+      "line_id": "N066d",
+      "word": "Does",
+      "what": "Does it eat into the LEF limit?"
+    },
+    {
+      "t": 947.739,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "Outside.",
+      "what": "Outside — bank looks at GoI, not company"
+    },
+    {
+      "t": 949.119,
+      "band": 3,
+      "line_id": "N066e",
+      "word": "Principal",
+      "what": "Both principal & interest guaranteed"
+    },
+    {
+      "t": 956.219,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Now",
+      "what": "Correlation · Stress Test · Credit VaR"
+    },
+    {
+      "t": 966.319,
+      "band": 3,
+      "line_id": "N068",
+      "word": "On",
+      "what": "Hidden Link"
+    },
+    {
+      "t": 976.459,
+      "band": 3,
+      "line_id": "N068",
+      "word": "shared",
+      "what": "Hidden Link"
+    },
+    {
+      "t": 979.299,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Banks",
+      "what": "Credit VaR"
+    },
+    {
+      "t": 985.419,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Credit",
+      "what": "Tail Measure"
+    },
+    {
+      "t": 996.879,
+      "band": 3,
+      "line_id": "N070",
+      "word": "Rather",
+      "what": "Active Credit Portfolio Management"
+    },
+    {
+      "t": 1010.619,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Three",
+      "what": "3 Drivers"
+    },
+    {
+      "t": 1023.199,
+      "band": 3,
+      "line_id": "N072",
+      "word": "The",
+      "what": "3 Tools"
+    },
+    {
+      "t": 1034.019,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Before",
+      "what": "LEF Check 1 · Capital Base"
+    },
+    {
+      "t": 1037.859,
+      "band": 3,
+      "line_id": "N073",
+      "word": "First,",
+      "what": "Are LEF ceilings on Tier 1 or Total Capital?"
+    },
+    {
+      "t": 1041.059,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Tier",
+      "what": "Tier 1 Capital"
+    },
+    {
+      "t": 1042.299,
+      "band": 3,
+      "line_id": "N073",
+      "word": "total",
+      "what": "Total Capital"
+    },
+    {
+      "t": 1047.599,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Tier",
+      "what": "Tier 1 Capital"
+    },
+    {
+      "t": 1049.059,
+      "band": 3,
+      "line_id": "N074",
+      "word": "And",
+      "what": "LEF Check 2 · Group Ceiling"
+    },
+    {
+      "t": 1056.559,
+      "band": 3,
+      "line_id": "N075",
+      "word": "Twenty-five",
+      "what": "25% of Tier 1 Capital"
+    },
+    {
+      "t": 1059.319,
+      "band": 3,
+      "line_id": "N075",
+      "word": "One",
+      "what": "Portfolio Check · Correlation"
+    },
+    {
+      "t": 1070.799,
+      "band": 3,
+      "line_id": "N076",
+      "word": "No,",
+      "what": "No — shared macro drivers pull both down"
+    },
+    {
+      "t": 1076.939,
+      "band": 3,
+      "line_id": "N077",
+      "word": "For",
+      "what": "Layer 3 Recap · Portfolio Control"
+    },
+    {
+      "t": 1083.199,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Cap",
+      "what": "20% / 25%"
+    },
+    {
+      "t": 1094.019,
+      "band": 3,
+      "line_id": "N077a",
+      "word": "Now",
+      "what": "LEF Case · Bank Capital & Borrowers"
+    },
+    {
+      "t": 1100.339,
+      "band": 3,
+      "line_id": "N077a",
+      "word": "Take",
+      "what": "Capital Sheet"
+    },
+    {
+      "t": 1112.639,
+      "band": 3,
+      "line_id": "N077b",
+      "word": "The",
+      "what": "Borrowers"
+    },
+    {
+      "t": 1115.839,
+      "band": 3,
+      "line_id": "N077b",
+      "word": "Power",
+      "what": "Borrowers"
+    },
+    {
+      "t": 1124.959,
+      "band": 3,
+      "line_id": "N077c",
+      "word": "Step",
+      "what": "LEF Case · Step 1 (Tier 1 Base)"
+    },
+    {
+      "t": 1130.379,
+      "band": 3,
+      "line_id": "N077c",
+      "word": "paid-up",
+      "what": "Equity ₹4,200 · Reserves ₹2,800 · T2 ₹2,500 cr → Tier 1?"
+    },
+    {
+      "t": 1147.198,
+      "band": 3,
+      "line_id": "N077d",
+      "word": "Four",
+      "what": "₹7,000 crore (ignore ₹2,500 cr Tier 2)"
+    },
+    {
+      "t": 1157.439,
+      "band": 3,
+      "line_id": "N077e",
+      "word": "Step",
+      "what": "LEF Case · Step 2 (Alpha Steel)"
+    },
+    {
+      "t": 1167.999,
+      "band": 3,
+      "line_id": "N077e",
+      "word": "Find",
+      "what": "Compare total vs 20% normal limit on ₹7,000 cr T1"
+    },
+    {
+      "t": 1190.459,
+      "band": 3,
+      "line_id": "N077f",
+      "word": "Alpha",
+      "what": "₹1,550 cr vs ₹1,400 cr (+₹150 cr over normal)"
+    },
+    {
+      "t": 1197.873,
+      "band": 3,
+      "line_id": "N077f",
+      "word": "Twenty",
+      "what": "20% × 7,000 = ₹1,400 cr (+₹150 cr over)"
+    },
+    {
+      "t": 1209.779,
+      "band": 3,
+      "line_id": "N077f",
+      "word": "staying",
+      "what": "Needs Board OK · Inside 25% (₹1,750 cr)"
+    },
+    {
+      "t": 1215.639,
+      "band": 3,
+      "line_id": "N077g",
+      "word": "Step",
+      "what": "LEF Case · Step 3 (Connected Group)"
+    },
+    {
+      "t": 1222.219,
+      "band": 3,
+      "line_id": "N077g",
+      "word": "Beta",
+      "what": "Beta Power loan = ₹300 cr"
+    },
+    {
+      "t": 1225.119,
+      "band": 3,
+      "line_id": "N077g",
+      "word": "Add",
+      "what": "Add ₹300 cr to ₹1,550 cr — breach over ₹1,750 cr?"
+    },
+    {
+      "t": 1244.634,
+      "band": 3,
+      "line_id": "N077h",
+      "word": "One",
+      "what": "₹1,850 cr → ₹100 cr breach (26.43% of T1)"
+    },
+    {
+      "t": 1256.359,
+      "band": 3,
+      "line_id": "N077h",
+      "word": "calculator,",
+      "what": "1,850 ÷ 7,000 = 26.43% of Tier 1"
+    },
+    {
+      "t": 1264.779,
+      "band": 3,
+      "line_id": "N077i",
+      "word": "Step",
+      "what": "LEF Case · Step 4 (10% Threshold)"
+    },
+    {
+      "t": 1286.179,
+      "band": 3,
+      "line_id": "N077j",
+      "word": "Ten",
+      "what": "Threshold = ₹700 cr → Beta is NOT standalone LE"
+    },
+    {
+      "t": 1289.599,
+      "band": 3,
+      "line_id": "N077j",
+      "word": "Beta",
+      "what": "Yet group breaches cap by ₹100 cr"
+    },
+    {
+      "t": 1302.159,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Now",
+      "what": "Layer 4 · Independent Credit Audit"
+    },
+    {
+      "t": 1310.039,
+      "band": 3,
+      "line_id": "N078",
+      "word": "First,",
+      "what": "Above what % of Tier 1 is a Large Exposure?"
+    },
+    {
+      "t": 1321.079,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Ten",
+      "what": "10% of Tier 1 Capital"
+    },
+    {
+      "t": 1323.339,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Now",
+      "what": "Meet Loan Review Mechanism (LRM)"
+    },
+    {
+      "t": 1326.759,
+      "band": 3,
+      "line_id": "N080",
+      "word": "It",
+      "what": "Loan Review Mechanism (LRM / Credit Audit)"
+    },
+    {
+      "t": 1336.059,
+      "band": 3,
+      "line_id": "N081",
+      "word": "LRM",
+      "what": "5 Goals"
+    },
+    {
+      "t": 1347.019,
+      "band": 3,
+      "line_id": "N081",
+      "word": "compliance",
+      "what": "5 Goals"
+    },
+    {
+      "t": 1352.159,
+      "band": 3,
+      "line_id": "N081a",
+      "word": "Past",
+      "what": "5 Goals"
+    },
+    {
+      "t": 1357.239,
+      "band": 3,
+      "line_id": "N081b",
+      "word": "When",
+      "what": "Exam"
+    },
+    {
+      "t": 1368.099,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Do",
+      "what": "LRM Independence & Board Reporting"
+    },
+    {
+      "t": 1378.419,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Loan",
+      "what": "strike myth"
+    },
+    {
+      "t": 1391.727,
+      "band": 3,
+      "line_id": "N084",
+      "word": "They",
+      "what": "Annual Board policy · Post-sanction scope"
+    },
+    {
+      "t": 1397.687,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Their",
+      "what": "Docs · Covenants · Rating accuracy"
+    },
+    {
+      "t": 1407.887,
+      "band": 3,
+      "line_id": "N086",
+      "word": "In",
+      "what": "LRM Coverage & Review Frequency"
+    },
+    {
+      "t": 1415.887,
+      "band": 3,
+      "line_id": "N087",
+      "word": "That",
+      "what": "Annual Cover"
+    },
+    {
+      "t": 1427.487,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Fresh",
+      "what": "3 / 6 / 12m"
+    },
+    {
+      "t": 1438.467,
+      "band": 3,
+      "line_id": "N089",
+      "word": "In",
+      "what": "Risk Cycle"
+    },
+    {
+      "t": 1448.187,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Note",
+      "what": "Branch Only"
+    },
+    {
+      "t": 1459.727,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Check",
+      "what": "LRM Check 1 · Reporting Line"
+    },
+    {
+      "t": 1462.847,
+      "band": 3,
+      "line_id": "N091",
+      "word": "To",
+      "what": "To whom do Loan Review Officers report directly?"
+    },
+    {
+      "t": 1471.027,
+      "band": 3,
+      "line_id": "N092",
+      "word": "Directly",
+      "what": "Directly to Board / Board Committee"
+    },
+    {
+      "t": 1474.047,
+      "band": 3,
+      "line_id": "N092",
+      "word": "What",
+      "what": "LRM Check 2 · Portfolio Share"
+    },
+    {
+      "t": 1483.047,
+      "band": 3,
+      "line_id": "N093",
+      "word": "At",
+      "what": "At least 30–40%"
+    },
+    {
+      "t": 1485.527,
+      "band": 3,
+      "line_id": "N093",
+      "word": "And",
+      "what": "LRM Check 3 · High-Risk Cycle"
+    },
+    {
+      "t": 1494.767,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Every",
+      "what": "Every 3 months"
+    },
+    {
+      "t": 1496.427,
+      "band": 3,
+      "line_id": "N095",
+      "word": "That",
+      "what": "Layer 4 Recap · LRM"
+    },
+    {
+      "t": 1505.987,
+      "band": 3,
+      "line_id": "N095",
+      "word": "thirty",
+      "what": "30–40% / yr"
+    },
+    {
+      "t": 1516.547,
+      "band": 3,
+      "line_id": "N095a",
+      "word": "Now",
+      "what": "Seven Mixed Exam Questions"
+    },
+    {
+      "t": 1522.307,
+      "band": 3,
+      "line_id": "N095b",
+      "word": "Question",
+      "what": "Exam Round · Q1 of 7 (₹2 cr EWS)"
+    },
+    {
+      "t": 1528.807,
+      "band": 3,
+      "line_id": "N095b",
+      "word": "Can",
+      "what": "Can bank red-flag it? Must it report on CRILC?"
+    },
+    {
+      "t": 1539.707,
+      "band": 3,
+      "line_id": "N095c",
+      "word": "Yes,",
+      "what": "Yes RFA (any size) · No CRILC (starts at ₹3 cr)"
+    },
+    {
+      "t": 1551.167,
+      "band": 3,
+      "line_id": "N095d",
+      "word": "Question",
+      "what": "Exam Round · Q2 of 7 (Which Are Right?)"
+    },
+    {
+      "t": 1553.347,
+      "band": 3,
+      "line_id": "N095d",
+      "word": "One:",
+      "what": "1"
+    },
+    {
+      "t": 1560.107,
+      "band": 3,
+      "line_id": "N095d",
+      "word": "Two:",
+      "what": "2"
+    },
+    {
+      "t": 1565.247,
+      "band": 3,
+      "line_id": "N095d",
+      "word": "Three:",
+      "what": "3"
+    },
+    {
+      "t": 1570.907,
+      "band": 3,
+      "line_id": "N095d",
+      "word": "Which",
+      "what": "3"
+    },
+    {
+      "t": 1584.527,
+      "band": 3,
+      "line_id": "N095e",
+      "word": "Statements",
+      "what": "Q2 Answer · Statements 1 & 3"
+    },
+    {
+      "t": 1597.487,
+      "band": 3,
+      "line_id": "N095f",
+      "word": "Question",
+      "what": "Exam Round · Q3 of 7 (LEF Limit)"
+    },
+    {
+      "t": 1606.767,
+      "band": 3,
+      "line_id": "N095f",
+      "word": "What",
+      "what": "Normal single-counterparty LEF limit (₹ cr)?"
+    },
+    {
+      "t": 1621.144,
+      "band": 3,
+      "line_id": "N095g",
+      "word": "One",
+      "what": "₹1,300 crore (20% × ₹6,500 cr T1)"
+    },
+    {
+      "t": 1629.567,
+      "band": 3,
+      "line_id": "N095h",
+      "word": "Question",
+      "what": "Exam Round · Q4 of 7 (Term Loan)"
+    },
+    {
+      "t": 1633.907,
+      "band": 3,
+      "line_id": "N095h",
+      "word": "Which",
+      "what": "Which SMA bucket?"
+    },
+    {
+      "t": 1640.327,
+      "band": 3,
+      "line_id": "N095i",
+      "word": "SMA-one,",
+      "what": "SMA-1 (31–60 days)"
+    },
+    {
+      "t": 1643.807,
+      "band": 3,
+      "line_id": "N095j",
+      "word": "Question",
+      "what": "Exam Round · Q5 of 7 (LRM)"
+    },
+    {
+      "t": 1658.127,
+      "band": 3,
+      "line_id": "N095k",
+      "word": "Early",
+      "what": "Early weakness detection · ≥ 30–40% yearly"
+    },
+    {
+      "t": 1665.887,
+      "band": 3,
+      "line_id": "N095l",
+      "word": "Question",
+      "what": "Exam Round · Q6 of 7 (LRM Sample)"
+    },
+    {
+      "t": 1677.487,
+      "band": 3,
+      "line_id": "N095l",
+      "word": "Under",
+      "what": "Min small-loan sample under 5–10% rule?"
+    },
+    {
+      "t": 1693.907,
+      "band": 3,
+      "line_id": "N095m",
+      "word": "One",
+      "what": "₹150 crore (5% × ₹3,000 cr)"
+    },
+    {
+      "t": 1703.347,
+      "band": 3,
+      "line_id": "N095n",
+      "word": "Question",
+      "what": "Exam Round · Q7 of 7 (Spot the False One)"
+    },
+    {
+      "t": 1707.047,
+      "band": 3,
+      "line_id": "N095n",
+      "word": "One:",
+      "what": "1"
+    },
+    {
+      "t": 1708.667,
+      "band": 3,
+      "line_id": "N095n",
+      "word": "three",
+      "what": "3"
+    },
+    {
+      "t": 1712.807,
+      "band": 3,
+      "line_id": "N095n",
+      "word": "Two:",
+      "what": "2"
+    },
+    {
+      "t": 1722.447,
+      "band": 3,
+      "line_id": "N095n",
+      "word": "Which",
+      "what": "3"
+    },
+    {
+      "t": 1737.087,
+      "band": 3,
+      "line_id": "N095o",
+      "word": "Statement",
+      "what": "Q7 Answer · Statement 2 Is False"
+    },
+    {
+      "t": 1747.187,
+      "band": 3,
+      "line_id": "N096",
+      "word": "One",
+      "what": "Tie-Breaker · Cash Credit (45 Days)"
+    },
+    {
+      "t": 1754.987,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Which",
+      "what": "Which SMA bucket is it in?"
+    },
+    {
+      "t": 1760.707,
+      "band": 3,
+      "line_id": "N097",
+      "word": "SMA-one,",
+      "what": "SMA-1 (skips SMA-0; > 30d)"
+    },
+    {
+      "t": 1770.427,
+      "band": 3,
+      "line_id": "N099",
+      "word": "The",
+      "what": "Class Mind Map · Four Layers"
+    },
+    {
+      "t": 1774.027,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Which",
+      "what": "Which part comes first, and what is in it?"
+    },
+    {
+      "t": 1782.687,
+      "band": 3,
+      "line_id": "N100",
+      "word": "At",
+      "what": "1. Sanction: Indep · LEI ₹5 cr · CRMD · Delinked"
+    },
+    {
+      "t": 1793.867,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "After",
+      "what": "Full Credit Risk Control Map"
+    },
+    {
+      "t": 1806.287,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "CRILC,",
+      "what": "2 · Post-Sanction"
+    },
+    {
+      "t": 1808.747,
+      "band": 3,
+      "line_id": "N100a",
+      "word": "cash",
+      "what": "2 · Post-Sanction"
+    },
+    {
+      "t": 1811.207,
+      "band": 3,
+      "line_id": "N100b",
+      "word": "Across",
+      "what": "20% / 25% T1"
+    },
+    {
+      "t": 1822.427,
+      "band": 3,
+      "line_id": "N100c",
+      "word": "And",
+      "what": "30–40% / yr"
+    },
+    {
+      "t": 1831.607,
+      "band": 3,
+      "line_id": "N101",
+      "word": "You",
+      "what": "What You Now Own"
+    },
+    {
+      "t": 1842.807,
+      "band": 3,
+      "line_id": "N102",
+      "word": "One",
+      "what": "Open Question Until Next Class"
+    },
+    {
+      "t": 1846.067,
+      "band": 3,
+      "line_id": "N102",
+      "word": "bank",
+      "what": "Tier 1 = ₹10,000 cr"
+    },
+    {
+      "t": 1853.107,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Is",
+      "what": "Tier 1 = ₹10,000 cr"
+    },
+    {
+      "t": 1856.887,
+      "band": 3,
+      "line_id": "N103",
+      "word": "Next",
+      "what": "Next Class · Passing Credit Risk On"
+    },
+    {
+      "t": 1867.827,
+      "band": 3,
+      "line_id": "N104",
+      "word": "That",
+      "what": "Credit Risk Control · Branch to Portfolio"
+    },
+    {
+      "t": 1873.007,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Close",
+      "what": "Scene"
+    }
+  ]
+}

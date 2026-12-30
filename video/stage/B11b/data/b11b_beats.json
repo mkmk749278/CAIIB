@@ -1,0 +1,1085 @@
+{
+  "lesson": "B11b",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "note": "Last class: inside branch"
+    },
+    {
+      "t": 3.86,
+      "line_id": "N001",
+      "note": "Tonight: pass risk on"
+    },
+    {
+      "t": 12.9,
+      "line_id": "N002",
+      "note": "Tier 1 ₹10,000 cr · Loan ₹2,100 cr"
+    },
+    {
+      "t": 19.24,
+      "line_id": "N002",
+      "note": "Is it allowed?"
+    },
+    {
+      "t": 29.14,
+      "line_id": "N003",
+      "note": "2,100 / 10,000 = 21%"
+    },
+    {
+      "t": 34.32,
+      "line_id": "N003",
+      "note": "Crosses 20% -> Board up to 25%"
+    },
+    {
+      "t": 38.24,
+      "line_id": "N004",
+      "note": "Securitisation calculations"
+    },
+    {
+      "t": 40.54,
+      "line_id": "N004",
+      "note": "Credit derivative rules"
+    },
+    {
+      "t": 48.1,
+      "line_id": "N005",
+      "note": "Bank holds housing loans"
+    },
+    {
+      "t": 51.4,
+      "line_id": "N005",
+      "note": "Mutual fund hunts steady returns"
+    },
+    {
+      "t": 55.1,
+      "line_id": "N006",
+      "note": "Can bank walk away clean?"
+    },
+    {
+      "t": 68.56,
+      "line_id": "N007",
+      "note": "Myth: collateral/guarantee = zero risk"
+    },
+    {
+      "t": 76.06,
+      "line_id": "N008",
+      "note": "Reality: cuts risk, never zero"
+    },
+    {
+      "t": 81.5,
+      "line_id": "N009",
+      "note": "CRM two levels"
+    },
+    {
+      "t": 89.78,
+      "line_id": "N009",
+      "note": "On-balance-sheet netting"
+    },
+    {
+      "t": 93.42,
+      "line_id": "N010",
+      "note": "Guarantee 4 traits"
+    },
+    {
+      "t": 104.46,
+      "line_id": "N010a",
+      "note": "Haircuts + 8% FX mismatch"
+    },
+    {
+      "t": 111.22,
+      "line_id": "N010f",
+      "note": "Dec 23 & Jul 24"
+    },
+    {
+      "t": 119.44,
+      "line_id": "N010g",
+      "note": "Reduce collateral, not loan"
+    },
+    {
+      "t": 135.32,
+      "line_id": "N011",
+      "note": "Direct loan transfers"
+    },
+    {
+      "t": 136.86,
+      "line_id": "N011",
+      "note": "Securitisation"
+    },
+    {
+      "t": 138.44,
+      "line_id": "N011",
+      "note": "Credit derivatives"
+    },
+    {
+      "t": 150.02,
+      "line_id": "N013",
+      "note": "1. Legal risk"
+    },
+    {
+      "t": 154.26,
+      "line_id": "N013",
+      "note": "2. Operational risk"
+    },
+    {
+      "t": 160.12,
+      "line_id": "N014",
+      "note": "3. Liquidity risk"
+    },
+    {
+      "t": 165.88,
+      "line_id": "N014",
+      "note": "4. Market risk"
+    },
+    {
+      "t": 174.36,
+      "line_id": "N015",
+      "note": "Two levels of CRM?"
+    },
+    {
+      "t": 181.14,
+      "line_id": "N016",
+      "note": "Transaction & portfolio"
+    },
+    {
+      "t": 183.82,
+      "line_id": "N016",
+      "note": "Quick Check 2"
+    },
+    {
+      "t": 184.72,
+      "line_id": "N016",
+      "note": "Pledged bonds fall 40%"
+    },
+    {
+      "t": 189.62,
+      "line_id": "N016",
+      "note": "Which residual risk?"
+    },
+    {
+      "t": 195.86,
+      "line_id": "N017",
+      "note": "Market (+ Liquidity) risk"
+    },
+    {
+      "t": 202.68,
+      "line_id": "N018",
+      "note": "Two levels"
+    },
+    {
+      "t": 206.92,
+      "line_id": "N018",
+      "note": "Four Pillar 2 risks"
+    },
+    {
+      "t": 216.26,
+      "line_id": "N019",
+      "note": "Shift to securitisation"
+    },
+    {
+      "t": 225.0,
+      "line_id": "N021",
+      "note": "Originating bank sells pool"
+    },
+    {
+      "t": 229.52,
+      "line_id": "N021",
+      "note": "Bankruptcy-remote SPE"
+    },
+    {
+      "t": 236.42,
+      "line_id": "N022",
+      "note": "2+ tranches -> ABS/MBS"
+    },
+    {
+      "t": 247.28,
+      "line_id": "N022s",
+      "note": "Collateralised Mortgage Obligation"
+    },
+    {
+      "t": 254.48,
+      "line_id": "N022s",
+      "note": "Tranches stand in principal queue"
+    },
+    {
+      "t": 260.78,
+      "line_id": "N022s",
+      "note": "Last tranche waits longest"
+    },
+    {
+      "t": 266.3,
+      "line_id": "N023",
+      "note": "Re-securitisation & synthetic"
+    },
+    {
+      "t": 272.28,
+      "line_id": "N023",
+      "note": "Revolving lines & restructured"
+    },
+    {
+      "t": 279.64,
+      "line_id": "N024",
+      "note": "Residual maturity < 365 days"
+    },
+    {
+      "t": 286.02,
+      "line_id": "N024a",
+      "note": "Bullet P+I barred; bullet P = 10% MRR"
+    },
+    {
+      "t": 312.7,
+      "line_id": "N026",
+      "note": "≤ 24m: 5% MRR"
+    },
+    {
+      "t": 318.7,
+      "line_id": "N027",
+      "note": "> 24m or Bullet P: 10%"
+    },
+    {
+      "t": 330.4,
+      "line_id": "N028",
+      "note": "RMBS: 5% always"
+    },
+    {
+      "t": 345.32,
+      "line_id": "N028a",
+      "note": "Same slabs for NBFCs"
+    },
+    {
+      "t": 352.7,
+      "line_id": "N028b",
+      "note": "All 3 slabs tested repeatedly"
+    },
+    {
+      "t": 369.02,
+      "line_id": "N028c",
+      "note": "Typed figure · NBFC RMBS = 5%"
+    },
+    {
+      "t": 383.26,
+      "line_id": "N029",
+      "note": "20% originator cap; no IO strip"
+    },
+    {
+      "t": 402.0,
+      "line_id": "N030",
+      "note": "Liquidity > 90 days -> NPA 100%"
+    },
+    {
+      "t": 411.88,
+      "line_id": "N031",
+      "note": "MHP before sale or assignment"
+    },
+    {
+      "t": 422.22,
+      "line_id": "N032",
+      "note": "> 2 years: 6 months"
+    },
+    {
+      "t": 426.3,
+      "line_id": "N032",
+      "note": "Counted from CERSAI registration"
+    },
+    {
+      "t": 435.72,
+      "line_id": "N033",
+      "note": "₹400 cr · 36-month auto loans"
+    },
+    {
+      "t": 439.7,
+      "line_id": "N033",
+      "note": "Minimum MRR?"
+    },
+    {
+      "t": 450.98,
+      "line_id": "N034",
+      "note": "36m > 24m -> 10%"
+    },
+    {
+      "t": 454.42,
+      "line_id": "N034",
+      "note": "400 × 10% = ₹40 cr"
+    },
+    {
+      "t": 458.28,
+      "line_id": "N035",
+      "note": "₹600 cr · 20-year housing RMBS"
+    },
+    {
+      "t": 463.18,
+      "line_id": "N035",
+      "note": "Minimum MRR now?"
+    },
+    {
+      "t": 475.28,
+      "line_id": "N036",
+      "note": "RMBS 5% exception"
+    },
+    {
+      "t": 479.3,
+      "line_id": "N036",
+      "note": "600 × 5% = ₹30 cr"
+    },
+    {
+      "t": 483.6,
+      "line_id": "N037",
+      "note": "₹30 cr < ₹40 cr"
+    },
+    {
+      "t": 491.0,
+      "line_id": "N037a",
+      "note": "Grab a pen: 3-step case"
+    },
+    {
+      "t": 501.989,
+      "line_id": "N037b",
+      "note": "₹1,500 cr across 4 pools"
+    },
+    {
+      "t": 505.66,
+      "line_id": "N037b",
+      "note": "Pool A: ₹450 cr 30m bullet-P"
+    },
+    {
+      "t": 511.24,
+      "line_id": "N037b",
+      "note": "Pool B: ₹520 cr 15y RMBS"
+    },
+    {
+      "t": 516.98,
+      "line_id": "N037l",
+      "note": "Pool C: ₹330 cr 18m CV"
+    },
+    {
+      "t": 522.38,
+      "line_id": "N037l",
+      "note": "Pool D: ₹200 cr credit cards"
+    },
+    {
+      "t": 527.98,
+      "line_id": "N037c",
+      "note": "Filter barred pool & sum eligible"
+    },
+    {
+      "t": 538.62,
+      "line_id": "N037c",
+      "note": "Eligible book value?"
+    },
+    {
+      "t": 552.28,
+      "line_id": "N037d",
+      "note": "Drop Pool D (revolving)"
+    },
+    {
+      "t": 562.616,
+      "line_id": "N037d",
+      "note": "450 + 520 + 330 = ₹1,300 cr"
+    },
+    {
+      "t": 567.04,
+      "line_id": "N037e",
+      "note": "Pick MRR % for A, B, C"
+    },
+    {
+      "t": 576.84,
+      "line_id": "N037e",
+      "note": "Compute MRR for A, B, C"
+    },
+    {
+      "t": 592.98,
+      "line_id": "N037f",
+      "note": "A: 10% = 45"
+    },
+    {
+      "t": 602.5,
+      "line_id": "N037g",
+      "note": "B: 5% = 26"
+    },
+    {
+      "t": 611.34,
+      "line_id": "N037h",
+      "note": "C: 5% = 16.5"
+    },
+    {
+      "t": 617.22,
+      "line_id": "N037i",
+      "note": "Total MRR = ₹87.5 cr"
+    },
+    {
+      "t": 622.56,
+      "line_id": "N037j",
+      "note": "20% of ₹1,300 cr minus ₹87.5 cr"
+    },
+    {
+      "t": 631.94,
+      "line_id": "N037j",
+      "note": "How much headroom remains?"
+    },
+    {
+      "t": 652.18,
+      "line_id": "N037k",
+      "note": "Max cap = ₹260 cr"
+    },
+    {
+      "t": 656.16,
+      "line_id": "N037k",
+      "note": "260 - 87.5 = ₹172.5 cr"
+    },
+    {
+      "t": 662.96,
+      "line_id": "N037k",
+      "note": "Missing Pool D breaks every step"
+    },
+    {
+      "t": 673.22,
+      "line_id": "N038",
+      "note": "₹200 cr 18m tractor loans"
+    },
+    {
+      "t": 676.84,
+      "line_id": "N038",
+      "note": "What is the MRR?"
+    },
+    {
+      "t": 683.92,
+      "line_id": "N039",
+      "note": "₹10 cr (5%)"
+    },
+    {
+      "t": 688.86,
+      "line_id": "N039",
+      "note": "MHP check"
+    },
+    {
+      "t": 690.46,
+      "line_id": "N039",
+      "note": "MHP for 3-year loan?"
+    },
+    {
+      "t": 698.58,
+      "line_id": "N040",
+      "note": "6 months"
+    },
+    {
+      "t": 699.68,
+      "line_id": "N040",
+      "note": "Securitisation recap"
+    },
+    {
+      "t": 703.14,
+      "line_id": "N040",
+      "note": "MRR 5% / 10%"
+    },
+    {
+      "t": 713.92,
+      "line_id": "N040",
+      "note": "20% cap"
+    },
+    {
+      "t": 715.56,
+      "line_id": "N040",
+      "note": "MHP 3m / 6m"
+    },
+    {
+      "t": 725.977,
+      "line_id": "N041",
+      "note": "Drawn beyond 90 days?"
+    },
+    {
+      "t": 732.937,
+      "line_id": "N042",
+      "note": "NPA + 100% provision"
+    },
+    {
+      "t": 739.597,
+      "line_id": "N042",
+      "note": "Open credit derivatives"
+    },
+    {
+      "t": 744.157,
+      "line_id": "N043",
+      "note": "CDS fee in bps"
+    },
+    {
+      "t": 751.117,
+      "line_id": "N044",
+      "note": "Settlement on credit event"
+    },
+    {
+      "t": 772.877,
+      "line_id": "N045",
+      "note": "Credit risk only; bond stays"
+    },
+    {
+      "t": 780.617,
+      "line_id": "N046",
+      "note": "Payer passes coupons & gains"
+    },
+    {
+      "t": 785.917,
+      "line_id": "N047",
+      "note": "Receiver pays benchmark + absorbs drops"
+    },
+    {
+      "t": 793.277,
+      "line_id": "N047a",
+      "note": "Dec 2023 CDS vs TRS"
+    },
+    {
+      "t": 805.317,
+      "line_id": "N047b",
+      "note": "CDS shifts credit risk, keeps loan"
+    },
+    {
+      "t": 818.877,
+      "line_id": "N048",
+      "note": "Bond with built-in CDS"
+    },
+    {
+      "t": 828.917,
+      "line_id": "N049",
+      "note": "Double risk: reference + issuer"
+    },
+    {
+      "t": 836.697,
+      "line_id": "N050",
+      "note": "Know CLN for exam"
+    },
+    {
+      "t": 840.597,
+      "line_id": "N050",
+      "note": "Fourth: Credit Spread Option"
+    },
+    {
+      "t": 844.263,
+      "line_id": "N050a",
+      "note": "Tested Jun 2019 & Dec 2026"
+    },
+    {
+      "t": 853.137,
+      "line_id": "N050b",
+      "note": "Unfunded CDS: bps, reference only"
+    },
+    {
+      "t": 860.637,
+      "line_id": "N050b",
+      "note": "Funded CLN: upfront cash, double risk"
+    },
+    {
+      "t": 871.257,
+      "line_id": "N051",
+      "note": "Pays when spread widens past strike"
+    },
+    {
+      "t": 874.377,
+      "line_id": "N051",
+      "note": "Even without default"
+    },
+    {
+      "t": 882.197,
+      "line_id": "N052",
+      "note": "Insurance: insurable interest, non-tradable"
+    },
+    {
+      "t": 885.557,
+      "line_id": "N053",
+      "note": "BG & LC back specific borrower"
+    },
+    {
+      "t": 892.937,
+      "line_id": "N053",
+      "note": "Derivatives: standardised, novation"
+    },
+    {
+      "t": 906.997,
+      "line_id": "N054",
+      "note": "Both credit and market risk?"
+    },
+    {
+      "t": 909.937,
+      "line_id": "N054",
+      "note": "Opt: CDS"
+    },
+    {
+      "t": 911.077,
+      "line_id": "N054",
+      "note": "Opt: TRS"
+    },
+    {
+      "t": 916.077,
+      "line_id": "N055",
+      "note": "Answer: TRS"
+    },
+    {
+      "t": 917.517,
+      "line_id": "N055",
+      "note": "Check 2: CLN extra risk"
+    },
+    {
+      "t": 918.697,
+      "line_id": "N055",
+      "note": "CLN investor more risk?"
+    },
+    {
+      "t": 930.477,
+      "line_id": "N056",
+      "note": "Issuer default + reference default"
+    },
+    {
+      "t": 935.057,
+      "line_id": "N056",
+      "note": "Four instruments recap"
+    },
+    {
+      "t": 937.217,
+      "line_id": "N056",
+      "note": "CDS: credit only"
+    },
+    {
+      "t": 941.977,
+      "line_id": "N056",
+      "note": "TRS: credit + market"
+    },
+    {
+      "t": 946.657,
+      "line_id": "N056",
+      "note": "CLN: issuer risk upfront"
+    },
+    {
+      "t": 950.397,
+      "line_id": "N056",
+      "note": "CSO: spread widening"
+    },
+    {
+      "t": 959.637,
+      "line_id": "N057",
+      "note": "Who absorbs price fall?"
+    },
+    {
+      "t": 966.937,
+      "line_id": "N058",
+      "note": "Total-return receiver"
+    },
+    {
+      "t": 969.477,
+      "line_id": "N058",
+      "note": "Open RBI 2026 rules"
+    },
+    {
+      "t": 977.217,
+      "line_id": "N059",
+      "note": "Earlier: single-name CDS only"
+    },
+    {
+      "t": 982.497,
+      "line_id": "N059",
+      "note": "2026: CDS + TRS + exchange"
+    },
+    {
+      "t": 990.677,
+      "line_id": "N060",
+      "note": "Permitted MMs"
+    },
+    {
+      "t": 1003.437,
+      "line_id": "N061",
+      "note": "Barred: SFB, PB, LAB, RRB"
+    },
+    {
+      "t": 1013.257,
+      "line_id": "N062",
+      "note": "Institutional non-retail"
+    },
+    {
+      "t": 1026.217,
+      "line_id": "N063",
+      "note": "₹500 cr NW or ₹1,000 cr turnover"
+    },
+    {
+      "t": 1034.997,
+      "line_id": "N064",
+      "note": "Everyone else = retail"
+    },
+    {
+      "t": 1037.937,
+      "line_id": "N064a",
+      "note": "Can individual buy CDS?"
+    },
+    {
+      "t": 1040.097,
+      "line_id": "N064a",
+      "note": "Opt: Yes"
+    },
+    {
+      "t": 1041.477,
+      "line_id": "N064a",
+      "note": "Opt: No"
+    },
+    {
+      "t": 1046.377,
+      "line_id": "N064b",
+      "note": "No — individuals barred"
+    },
+    {
+      "t": 1048.017,
+      "line_id": "N064b",
+      "note": "Barred from both CDS & TRS"
+    },
+    {
+      "t": 1053.117,
+      "line_id": "N065",
+      "note": "Retail: hedge owned asset only"
+    },
+    {
+      "t": 1058.917,
+      "line_id": "N065",
+      "note": "Non-retail: any purpose"
+    },
+    {
+      "t": 1068.797,
+      "line_id": "N066",
+      "note": "FPI sell cap 5%"
+    },
+    {
+      "t": 1077.677,
+      "line_id": "N067",
+      "note": "Eligible: MMI, rated ₹ bonds, infra SPV, call/put"
+    },
+    {
+      "t": 1090.897,
+      "line_id": "N068",
+      "note": "Barred: ABS, MBS, structured, convertibles"
+    },
+    {
+      "t": 1112.877,
+      "line_id": "N068c",
+      "note": "Report to CCIL within 30 minutes"
+    },
+    {
+      "t": 1120.797,
+      "line_id": "N068a",
+      "note": "SFB/PB/Convertibles slipped in"
+    },
+    {
+      "t": 1135.897,
+      "line_id": "N068b",
+      "note": "Callable/Puttable OK; Convertible/ABS/MBS barred"
+    },
+    {
+      "t": 1148.677,
+      "line_id": "N069",
+      "note": "30 minutes"
+    },
+    {
+      "t": 1153.777,
+      "line_id": "N069",
+      "note": "Before dealer finishes tea"
+    },
+    {
+      "t": 1157.817,
+      "line_id": "N070",
+      "note": "Individuals barred"
+    },
+    {
+      "t": 1159.537,
+      "line_id": "N070",
+      "note": "SFB/PB/LAB/RRB barred"
+    },
+    {
+      "t": 1166.657,
+      "line_id": "N070",
+      "note": "ABS & convertibles barred"
+    },
+    {
+      "t": 1172.597,
+      "line_id": "N070",
+      "note": "CCIL 30 minutes"
+    },
+    {
+      "t": 1178.877,
+      "line_id": "N071",
+      "note": "20-year housing RMBS"
+    },
+    {
+      "t": 1189.037,
+      "line_id": "N072",
+      "note": "RMBS always 5%"
+    },
+    {
+      "t": 1191.537,
+      "line_id": "N073",
+      "note": "SFBs are scheduled banks"
+    },
+    {
+      "t": 1201.637,
+      "line_id": "N073",
+      "note": "SFB, PB, LAB, RRB excluded"
+    },
+    {
+      "t": 1206.937,
+      "line_id": "N074",
+      "note": "₹300 cr · 30-month SME loans"
+    },
+    {
+      "t": 1210.917,
+      "line_id": "N074",
+      "note": "What is the MRR?"
+    },
+    {
+      "t": 1221.417,
+      "line_id": "N075",
+      "note": "30m > 24m -> 10%"
+    },
+    {
+      "t": 1222.537,
+      "line_id": "N075",
+      "note": "₹300 cr × 10% = ₹30 cr"
+    },
+    {
+      "t": 1233.457,
+      "line_id": "N077a",
+      "note": "NBFC · ₹740 cr · 25-yr RMBS"
+    },
+    {
+      "t": 1240.937,
+      "line_id": "N077a",
+      "note": "Exact minimum MRR?"
+    },
+    {
+      "t": 1251.342,
+      "line_id": "N077b",
+      "note": "740 × 5% = ₹37 cr"
+    },
+    {
+      "t": 1254.717,
+      "line_id": "N077b",
+      "note": "RMBS 5% for NBFCs too"
+    },
+    {
+      "t": 1266.537,
+      "line_id": "N077c",
+      "note": "₹280 cr 36m bullet + ₹360 cr 15m 2W"
+    },
+    {
+      "t": 1279.217,
+      "line_id": "N077c",
+      "note": "Total minimum MRR?"
+    },
+    {
+      "t": 1297.56,
+      "line_id": "N077d",
+      "note": "Total = ₹46 cr"
+    },
+    {
+      "t": 1301.777,
+      "line_id": "N077d",
+      "note": "Bullet-P 10% = ₹28 cr"
+    },
+    {
+      "t": 1305.897,
+      "line_id": "N077d",
+      "note": "15m 5% = ₹18 cr"
+    },
+    {
+      "t": 1309.377,
+      "line_id": "N077e",
+      "note": "Exam Q3"
+    },
+    {
+      "t": 1312.057,
+      "line_id": "N077e",
+      "note": "Stmt 1: CDS keeps bond"
+    },
+    {
+      "t": 1317.497,
+      "line_id": "N077e",
+      "note": "Stmt 2: TRS moves credit + market"
+    },
+    {
+      "t": 1322.577,
+      "line_id": "N077e",
+      "note": "Stmt 3: CDS passes coupons"
+    },
+    {
+      "t": 1327.377,
+      "line_id": "N077e",
+      "note": "Which statements are right?"
+    },
+    {
+      "t": 1341.417,
+      "line_id": "N077f",
+      "note": "Statements 1 and 2 only"
+    },
+    {
+      "t": 1353.537,
+      "line_id": "N077g",
+      "note": "Exam Q4"
+    },
+    {
+      "t": 1359.657,
+      "line_id": "N077g",
+      "note": "Opt: Retail resident co"
+    },
+    {
+      "t": 1361.417,
+      "line_id": "N077g",
+      "note": "Opt: Insurer"
+    },
+    {
+      "t": 1362.437,
+      "line_id": "N077g",
+      "note": "Opt: Mutual fund"
+    },
+    {
+      "t": 1363.777,
+      "line_id": "N077g",
+      "note": "Opt: Standalone PD"
+    },
+    {
+      "t": 1371.697,
+      "line_id": "N077h",
+      "note": "Answer: Retail resident company"
+    },
+    {
+      "t": 1379.657,
+      "line_id": "N077i",
+      "note": "Exam Q5"
+    },
+    {
+      "t": 1382.077,
+      "line_id": "N077i",
+      "note": "Opt: Credit Spread Option"
+    },
+    {
+      "t": 1388.397,
+      "line_id": "N077i",
+      "note": "Opt: CDS"
+    },
+    {
+      "t": 1394.977,
+      "line_id": "N077j",
+      "note": "Answer: Credit Spread Option"
+    },
+    {
+      "t": 1402.177,
+      "line_id": "N077k",
+      "note": "Exam Q6"
+    },
+    {
+      "t": 1407.677,
+      "line_id": "N077k",
+      "note": "Opt: Yes"
+    },
+    {
+      "t": 1410.517,
+      "line_id": "N077k",
+      "note": "Opt: No"
+    },
+    {
+      "t": 1415.175,
+      "line_id": "N077l",
+      "note": "Yes — > ₹500 cr NW = non-retail"
+    },
+    {
+      "t": 1424.575,
+      "line_id": "N077m",
+      "note": "Exam Q7"
+    },
+    {
+      "t": 1428.399,
+      "line_id": "N077m",
+      "note": "Stmt 1: Re-securitisation barred"
+    },
+    {
+      "t": 1432.055,
+      "line_id": "N077m",
+      "note": "Stmt 2: Cash-credit securitised"
+    },
+    {
+      "t": 1435.895,
+      "line_id": "N077m",
+      "note": "Stmt 3: RMBS 5% MRR"
+    },
+    {
+      "t": 1452.295,
+      "line_id": "N077n",
+      "note": "Statement 2 is false"
+    },
+    {
+      "t": 1469.655,
+      "line_id": "N078",
+      "note": "What does each leave?"
+    },
+    {
+      "t": 1479.555,
+      "line_id": "N079",
+      "note": "Box 1: Mitigation"
+    },
+    {
+      "t": 1488.135,
+      "line_id": "N079a",
+      "note": "Box 2: Securitisation"
+    },
+    {
+      "t": 1511.095,
+      "line_id": "N080",
+      "note": "Box 3: Four Instruments"
+    },
+    {
+      "t": 1522.955,
+      "line_id": "N080",
+      "note": "Last box: who may deal?"
+    },
+    {
+      "t": 1530.055,
+      "line_id": "N080a",
+      "note": "Box 4: India 2026 Rules"
+    },
+    {
+      "t": 1545.175,
+      "line_id": "N080a",
+      "note": "Complete mind map"
+    },
+    {
+      "t": 1550.935,
+      "line_id": "N081",
+      "note": "Row 1: CDS"
+    },
+    {
+      "t": 1551.715,
+      "line_id": "N081",
+      "note": "Row 2: TRS"
+    },
+    {
+      "t": 1552.735,
+      "line_id": "N081",
+      "note": "Row 3: CLN"
+    },
+    {
+      "t": 1553.555,
+      "line_id": "N081",
+      "note": "Row 4: CSO"
+    },
+    {
+      "t": 1555.155,
+      "line_id": "N081",
+      "note": "Note risk transferred & funded?"
+    },
+    {
+      "t": 1568.575,
+      "line_id": "N082",
+      "note": "7 Basel loss-event types"
+    },
+    {
+      "t": 1576.135,
+      "line_id": "N083",
+      "note": "Let four instruments settle"
+    },
+    {
+      "t": 1578.515,
+      "line_id": "N083",
+      "note": "Next class starts with forged cheque"
+    }
+  ]
+}
