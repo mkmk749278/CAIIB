@@ -31,7 +31,7 @@ import kotlinx.coroutines.launch
 private val PRIVACY = listOf(
     "Without signing in" to "Your answers, progress and name stay on this phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.",
     "When you sign in" to "We keep your mobile number and your progress, so that they reach your next phone. Google Firebase sends the code and stores them for us. We never see your messages.",
-    "Class videos" to "They play from YouTube, under YouTube’s own terms. Nothing is asked of YouTube until you press play.",
+    "Class videos" to "They play from YouTube, under YouTube’s own terms. Nothing is asked of YouTube until you press play. To find new classes the app asks our own server, and tells it nothing about you.",
     "What we never do" to "No advertising, no selling of your number, no reading of your contacts, photos or messages.",
     "Leaving" to "Delete your account on this page at any time. Your number and what we keep are removed at once.")
 fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2, '0')} ${if (m < 720) "AM" else "PM"}"
@@ -132,7 +132,7 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
     Quiet("Keep it as it is", Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp), close)
 }
 @OptIn(ExperimentalMaterial3Api::class)
-@Composable private fun BellTime(old: Int?, close: () -> Unit, save: (Int?) -> Unit) = Sheet("When do you study?", close) {
+@Composable fun BellTime(old: Int?, close: () -> Unit, save: (Int?) -> Unit) = Sheet("When do you study?", close) {
     val t = rememberTimePickerState((old ?: 1260) / 60, (old ?: 1260) % 60, false)
     TimeInput(t, Modifier.align(Alignment.CenterHorizontally).padding(top = 8.dp)); Main("Remind me at ${clock(t.hour * 60 + t.minute)}") { save(t.hour * 60 + t.minute) }
     if (old != null) Quiet("Turn the reminder off", Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp)) { save(null) }

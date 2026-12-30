@@ -17,3 +17,6 @@ assert.equal((await go(path.replace('A01', 'A02'))).status, 403, 'a link opens i
 assert.equal((await go(path.replace('master.m3u8', '../A02/master.m3u8'))).status, 403); assert.equal((await go('/abm/A01/master.m3u8')).status, 404); assert.equal((await go(path, {}, 'POST')).status, 405);
 const real = Date.now; Date.now = () => real() + 7 * 3600e3; assert.equal((await go(path)).status, 403, 'over after six hours'); Date.now = real;
 console.log('the gate holds');
+assert.equal((await go('/privacy')).status, 404, 'no page without an address to write to');
+for (const p of ['/privacy', '/delete']) { const r = await gate.fetch(new Request('https://v.test' + p), { ...env, CONTACT: 'a@b.test' }), t = await r.text(); assert.equal(r.status, 200); assert.ok(t.includes('mailto:a@b.test') && !t.includes('CONTACT') && t.includes('OfficerOS')); }
+console.log('the pages stand');

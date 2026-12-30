@@ -91,6 +91,11 @@ class ScreensTest {
         st.done("A00", true); shot("84_keep"); tap("Not now"); ui.onNodeWithText("Keep your progress safe").assertDoesNotExist()
         Assert.assertFalse(st.askToKeep(today() + 13)); Assert.assertTrue(st.askToKeep(today() + 14)); st.notNow(); st.notNow(); Assert.assertFalse(st.askToKeep(today() + 999))
     }
+    @Test fun offersAfterAClass() { open(Saved(seen = mapOf("A00" to Seen(0, true, 1)), t = 1)); shot("92_bell"); tap("Not now"); ui.onNodeWithText("Study at the same time every day?").assertDoesNotExist() }
+    @Test fun tenLeadsToAClass() {
+        val st = Store(CONTENT, Saved()); st.start("ten"); val q = st.questions(st.run("ten")!!); q.forEachIndexed { i, x -> st.answer("ten", i) { it.copy(v = if (i < 6) (if (x.typed) x.show else "${x.a}") else if (x.typed) "1" else "${(x.a + 1) % 4}", sure = true) } }; st.finish("ten")
+        ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Today, Screen.Tests, Screen.Result("ten"))) } }; shot("93_watch_next"); ui.onNode(hasText("Watch next:", substring = true) and hasClickAction()).performClick(); shot("94_that_class")
+    }
     @Test fun newStudentWithTen() { val st = Store(CONTENT, Saved(exam = today() + 150)); ui.setContent { Look { OfficerOS(st, first = listOf(Screen.Welcome)) } }; tap("Start learning"); tap("Choose the date"); shot("85_date"); tap("Save the date"); shot("86_pace"); tap("With ten quick questions"); shot("87_ten"); Assert.assertNotNull(st.run("ten")) }
     @Test fun oldStudentNewPhone() {
         val far = Saved(seen = mapOf("A01" to Seen(235, false, 5)), prefs = Prefs(theme = "ocean"), t = 5); val st = Store(CONTENT, Saved()); val me = Account(st, Fake(JSON.encodeToString(Saved.serializer(), far))); ui.setContent { Look(st.s.prefs) { OfficerOS(st, me, listOf(Screen.Welcome)) } }

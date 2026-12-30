@@ -1,6 +1,9 @@
 package com.officeros
 
+import android.os.Build
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.*
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.*
@@ -11,6 +14,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.*
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.*
@@ -76,9 +80,16 @@ fun Store.notNow(day: Long = today()) = edit { it.copy(prefs = it.prefs.copy(no 
 @Composable fun KeepCard(st: Store, nav: Nav) {
     val classes = st.c.classes.count { st.seen(it.id).done }; val tests = st.papers.count { st.run(it)?.done == true }
     val what = listOfNotNull(if (classes > 0) plural(classes, "class") else null, if (tests > 0) plural(tests, "test") else null).joinToString(" and ")
-    Column(Modifier.padding(14.dp, 14.dp, 14.dp, 0.dp).fillMaxWidth().border(1.dp, Line, R20).padding(20.dp, 18.dp)) {
-        Text("Keep your progress safe", Modifier.semantics { heading() }, style = T.row)
-        Text("${if (what.isEmpty()) "Your progress is" else "$what finished,"} only on this phone. Sign in with your mobile number, and nothing is lost if you change your phone.", Modifier.padding(top = 6.dp), style = T.small)
-        Row(Modifier.padding(top = 8.dp), Arrangement.spacedBy(4.dp)) { Quiet("Sign in", Modifier.offset(x = (-12).dp)) { nav.go(Screen.SignIn) }; Quiet("Not now") { st.notNow() } }
-    }
+    Offer("Keep your progress safe", "${if (what.isEmpty()) "Your progress is" else "$what finished,"} only on this phone. Sign in with your mobile number, and nothing is lost if you change your phone.", "Sign in", { nav.go(Screen.SignIn) }) { st.notNow() }
+}
+/** Once the first class is done, and no sign-in is being asked for: one offer of a daily reminder. "Not now" is final; the setting stays on the You page. */
+@Composable fun BellCard(st: Store) {
+    val ctx = LocalContext.current; var pick by rememberSaveable { mutableStateOf(false) }
+    val may = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) pick = true else st.edit { it.copy(prefs = it.prefs.copy(noBell = true)) } }
+    Offer("Study at the same time every day?", "One quiet reminder, at the time you choose, and none on a day you have already studied.", "Choose the time", { if (Build.VERSION.SDK_INT >= 33 && !Bell.allowed(ctx)) may.launch(android.Manifest.permission.POST_NOTIFICATIONS) else pick = true }) { st.edit { it.copy(prefs = it.prefs.copy(noBell = true)) } }
+    if (pick) BellTime(null, { pick = false }) { m -> st.edit { it.copy(prefs = it.prefs.copy(bell = m)) }; Bell.set(ctx, m) }
+}
+@Composable private fun Offer(title: String, text: String, yes: String, go: () -> Unit, no: () -> Unit) = Column(Modifier.padding(14.dp, 14.dp, 14.dp, 0.dp).fillMaxWidth().border(1.dp, Line, R20).padding(20.dp, 18.dp)) {
+    Text(title, Modifier.semantics { heading() }, style = T.row); Text(text, Modifier.padding(top = 6.dp), style = T.small)
+    Row(Modifier.padding(top = 8.dp), Arrangement.spacedBy(4.dp)) { Quiet(yes, Modifier.offset(x = (-12).dp), go); Quiet("Not now", onClick = no) }
 }
