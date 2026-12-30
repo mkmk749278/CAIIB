@@ -1,0 +1,1667 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "South Bank · Bengaluru Branch"
+  },
+  {
+    "t": 7.25,
+    "kind": "card",
+    "label": "Fixed Loans"
+  },
+  {
+    "t": 12.56,
+    "kind": "card",
+    "label": "Fixed FDs"
+  },
+  {
+    "t": 16.56,
+    "kind": "question",
+    "label": "South Bank · Opening"
+  },
+  {
+    "t": 19.66,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 24.0,
+    "kind": "question",
+    "label": "Last Class Check"
+  },
+  {
+    "t": 28.1,
+    "kind": "subPrompt",
+    "label": "Recall Form A Schedules"
+  },
+  {
+    "t": 33.12,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 37.41,
+    "kind": "cards",
+    "label": "Recap · Schedule Placement"
+  },
+  {
+    "t": 41.2,
+    "kind": "card",
+    "label": "Std & Tax Prov"
+  },
+  {
+    "t": 46.94,
+    "kind": "foot",
+    "label": "Yearly charge → P&L Prov & Contingencies"
+  },
+  {
+    "t": 53.58,
+    "kind": "cards",
+    "label": "Today's Class · ALM"
+  },
+  {
+    "t": 59.89,
+    "kind": "cards",
+    "label": "Key Point · Today job gets"
+  },
+  {
+    "t": 62.45,
+    "kind": "cards",
+    "label": "Key Point · Questions on ALC"
+  },
+  {
+    "t": 72.3,
+    "kind": "list",
+    "label": "Three Questions Today"
+  },
+  {
+    "t": 74.8,
+    "kind": "item",
+    "label": "2. Which six policies govern them?"
+  },
+  {
+    "t": 77.4,
+    "kind": "item",
+    "label": "3. How is a margin split three ways?"
+  },
+  {
+    "t": 79.81,
+    "kind": "cards",
+    "label": "Key Point · Those our question"
+  },
+  {
+    "t": 81.52,
+    "kind": "cards",
+    "label": "ALM Refresher · NII"
+  },
+  {
+    "t": 86.4,
+    "kind": "card",
+    "label": "Spread"
+  },
+  {
+    "t": 87.29,
+    "kind": "cards",
+    "label": "Key Point · Interest earned mi"
+  },
+  {
+    "t": 92.34,
+    "kind": "cards",
+    "label": "What ALM Actually Covers"
+  },
+  {
+    "t": 99.88,
+    "kind": "card",
+    "label": "Reality"
+  },
+  {
+    "t": 101.55,
+    "kind": "cards",
+    "label": "Key Point · ALM covers cash"
+  },
+  {
+    "t": 115.44,
+    "kind": "cards",
+    "label": "Three Pillars of ALM"
+  },
+  {
+    "t": 121.0,
+    "kind": "card",
+    "label": "Pillar 2"
+  },
+  {
+    "t": 125.0,
+    "kind": "card",
+    "label": "Pillar 3"
+  },
+  {
+    "t": 130.34,
+    "kind": "list",
+    "label": "Why ALM Matters More Today"
+  },
+  {
+    "t": 134.0,
+    "kind": "item",
+    "label": "Bigger swings & tighter rules"
+  },
+  {
+    "t": 140.58,
+    "kind": "item",
+    "label": "Customer options: prepay / break FD"
+  },
+  {
+    "t": 150.12,
+    "kind": "cards",
+    "label": "Three Goals & NIM"
+  },
+  {
+    "t": 157.94,
+    "kind": "card",
+    "label": "Ratio"
+  },
+  {
+    "t": 164.94,
+    "kind": "cards",
+    "label": "Two Linked Strands"
+  },
+  {
+    "t": 171.51,
+    "kind": "cards",
+    "label": "Key Point · Price matching pro"
+  },
+  {
+    "t": 174.15,
+    "kind": "cards",
+    "label": "Key Point · Liquidity matching"
+  },
+  {
+    "t": 180.8,
+    "kind": "cards",
+    "label": "Two Forms of Liquidity Risk"
+  },
+  {
+    "t": 189.2,
+    "kind": "card",
+    "label": "Market"
+  },
+  {
+    "t": 197.48,
+    "kind": "cards",
+    "label": "Link: Liquidity → Rate Risk"
+  },
+  {
+    "t": 202.0,
+    "kind": "card",
+    "label": "Result"
+  },
+  {
+    "t": 207.32,
+    "kind": "cards",
+    "label": "Economic Equity Ratio (EER)"
+  },
+  {
+    "t": 215.18,
+    "kind": "card",
+    "label": "Net Worth"
+  },
+  {
+    "t": 227.1,
+    "kind": "foot",
+    "label": "Lower EER = thinner cushion"
+  },
+  {
+    "t": 234.78,
+    "kind": "cards",
+    "label": "Rate-Sensitivity Gap"
+  },
+  {
+    "t": 236.73,
+    "kind": "cards",
+    "label": "Key Point · any time bucket"
+  },
+  {
+    "t": 245.27,
+    "kind": "cards",
+    "label": "Key Point · Rate sensitive m"
+  },
+  {
+    "t": 250.65,
+    "kind": "cards",
+    "label": "Key Point · A positive gap g"
+  },
+  {
+    "t": 256.34,
+    "kind": "question",
+    "label": "IRS Bucket Check"
+  },
+  {
+    "t": 259.5,
+    "kind": "subPrompt",
+    "label": "Time left vs rate reset"
+  },
+  {
+    "t": 262.65,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 266.9,
+    "kind": "cards",
+    "label": "Answer · IRS & Residual Maturity"
+  },
+  {
+    "t": 271.99,
+    "kind": "cards",
+    "label": "Key Point · Items sit by"
+  },
+  {
+    "t": 276.69,
+    "kind": "cards",
+    "label": "Key Point · Two bucket table"
+  },
+  {
+    "t": 278.35,
+    "kind": "cards",
+    "label": "Key Point · rate sensitivity s"
+  },
+  {
+    "t": 286.84,
+    "kind": "list",
+    "label": "Structural Liquidity Caps (Neg. Mismatch"
+  },
+  {
+    "t": 297.2,
+    "kind": "item",
+    "label": "2–7 days: 10% · 8–14 days: 15%"
+  },
+  {
+    "t": 302.5,
+    "kind": "item",
+    "label": "15–30 days: max 20% cap"
+  },
+  {
+    "t": 311.54,
+    "kind": "item",
+    "label": "28d = Rates · 4 caps = Liquidity"
+  },
+  {
+    "t": 317.48,
+    "kind": "question",
+    "label": "Quick Check 1 of 3"
+  },
+  {
+    "t": 322.0,
+    "kind": "subPrompt",
+    "label": "Check scope"
+  },
+  {
+    "t": 325.87,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 330.12,
+    "kind": "cards",
+    "label": "Answer 1"
+  },
+  {
+    "t": 334.6,
+    "kind": "question",
+    "label": "Quick Check 2 of 3"
+  },
+  {
+    "t": 336.5,
+    "kind": "subPrompt",
+    "label": "RSA > RSL"
+  },
+  {
+    "t": 339.76,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 344.06,
+    "kind": "cards",
+    "label": "Answer 2"
+  },
+  {
+    "t": 347.2,
+    "kind": "question",
+    "label": "Quick Check 3 of 3"
+  },
+  {
+    "t": 349.0,
+    "kind": "subPrompt",
+    "label": "Fixed = no reset"
+  },
+  {
+    "t": 352.21,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 356.46,
+    "kind": "cards",
+    "label": "Answer 3 & Ch 1 Bridge"
+  },
+  {
+    "t": 362.68,
+    "kind": "card",
+    "label": "Core Idea"
+  },
+  {
+    "t": 371.24,
+    "kind": "question",
+    "label": "Bridge Check"
+  },
+  {
+    "t": 374.5,
+    "kind": "subPrompt",
+    "label": "Liquidity → ?"
+  },
+  {
+    "t": 375.93,
+    "kind": "foot",
+    "label": "What does its liquidity risk"
+  },
+  {
+    "t": 375.93,
+    "kind": "foot",
+    "label": "What does its liquidity"
+  },
+  {
+    "t": 378.58,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 382.94,
+    "kind": "cards",
+    "label": "Answer · Bridge"
+  },
+  {
+    "t": 388.04,
+    "kind": "cards",
+    "label": "Divya's Squeeze · Head Office"
+  },
+  {
+    "t": 394.19,
+    "kind": "cards",
+    "label": "Key Point · Watching rate shif"
+  },
+  {
+    "t": 397.95,
+    "kind": "cards",
+    "label": "Key Point · RBI's asset liab"
+  },
+  {
+    "t": 403.38,
+    "kind": "list",
+    "label": "4 Layers of ALM Governance"
+  },
+  {
+    "t": 413.04,
+    "kind": "item",
+    "label": "2. Exec RMC: CEO + Credit/Mkt/Op heads"
+  },
+  {
+    "t": 424.0,
+    "kind": "foot",
+    "label": "Not the Board's Module B RMC!"
+  },
+  {
+    "t": 426.73,
+    "kind": "cards",
+    "label": "Key Point · Don't mix up"
+  },
+  {
+    "t": 431.37,
+    "kind": "cards",
+    "label": "Key Point · Third is ALCO, h"
+  },
+  {
+    "t": 438.82,
+    "kind": "cards",
+    "label": "Layers 3 & 4 · ALCO Members"
+  },
+  {
+    "t": 446.5,
+    "kind": "card",
+    "label": "Layer 4"
+  },
+  {
+    "t": 452.94,
+    "kind": "foot",
+    "label": "Mid-Office feeds in"
+  },
+  {
+    "t": 457.74,
+    "kind": "cards",
+    "label": "Board vs ALCO · Exam Swap"
+  },
+  {
+    "t": 463.2,
+    "kind": "card",
+    "label": "ALCO"
+  },
+  {
+    "t": 472.08,
+    "kind": "card",
+    "label": "Scope"
+  },
+  {
+    "t": 483.24,
+    "kind": "cards",
+    "label": "ALCO Exam Watchlist"
+  },
+  {
+    "t": 488.5,
+    "kind": "card",
+    "label": "Trap"
+  },
+  {
+    "t": 499.0,
+    "kind": "cards",
+    "label": "Bulk Deposit Rule · 1 Oct 2026"
+  },
+  {
+    "t": 507.54,
+    "kind": "card",
+    "label": "Bulk ≥ ₹3 cr"
+  },
+  {
+    "t": 511.39,
+    "kind": "cards",
+    "label": "Key Point · Its rate must"
+  },
+  {
+    "t": 515.79,
+    "kind": "cards",
+    "label": "Key Point · And the rate is"
+  },
+  {
+    "t": 521.52,
+    "kind": "cards",
+    "label": "Liquidity-Linked Pricing"
+  },
+  {
+    "t": 530.0,
+    "kind": "card",
+    "label": "Result"
+  },
+  {
+    "t": 532.83,
+    "kind": "cards",
+    "label": "Key Point · So pricing reflect"
+  },
+  {
+    "t": 535.72,
+    "kind": "cards",
+    "label": "Mr. Venkat · Treasury Role"
+  },
+  {
+    "t": 537.11,
+    "kind": "cards",
+    "label": "Key Point · Venkat South Bank'"
+  },
+  {
+    "t": 539.67,
+    "kind": "cards",
+    "label": "Key Point · ALCO decides strat"
+  },
+  {
+    "t": 546.23,
+    "kind": "cards",
+    "label": "Treasury's Role & HQLA"
+  },
+  {
+    "t": 553.66,
+    "kind": "card",
+    "label": "Execution"
+  },
+  {
+    "t": 559.86,
+    "kind": "card",
+    "label": "Hedging"
+  },
+  {
+    "t": 568.26,
+    "kind": "question",
+    "label": "Treasury Check"
+  },
+  {
+    "t": 571.4,
+    "kind": "subPrompt",
+    "label": "Think: term premium"
+  },
+  {
+    "t": 572.83,
+    "kind": "foot",
+    "label": "Venkat remove every maturity"
+  },
+  {
+    "t": 572.83,
+    "kind": "foot",
+    "label": "Venkat remove every"
+  },
+  {
+    "t": 575.03,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 579.44,
+    "kind": "cards",
+    "label": "Answer · Balance, Not Zero"
+  },
+  {
+    "t": 580.61,
+    "kind": "cards",
+    "label": "Key Point · Earning long loans"
+  },
+  {
+    "t": 588.45,
+    "kind": "cards",
+    "label": "Key Point · And if you lock"
+  },
+  {
+    "t": 594.79,
+    "kind": "cards",
+    "label": "Key Point · So bank chooses"
+  },
+  {
+    "t": 597.14,
+    "kind": "list",
+    "label": "Rupee Derivative Hedging Tools"
+  },
+  {
+    "t": 607.0,
+    "kind": "item",
+    "label": "FRA: OTC, one future period"
+  },
+  {
+    "t": 611.8,
+    "kind": "item",
+    "label": "IRF: exchange-traded, standard size"
+  },
+  {
+    "t": 617.48,
+    "kind": "cards",
+    "label": "FX Mismatches & Hedge Limit"
+  },
+  {
+    "t": 629.5,
+    "kind": "card",
+    "label": "Cap Rule"
+  },
+  {
+    "t": 635.46,
+    "kind": "foot",
+    "label": "IRS: swap vs ladder"
+  },
+  {
+    "t": 644.94,
+    "kind": "question",
+    "label": "Quick Check 1 of 3"
+  },
+  {
+    "t": 647.0,
+    "kind": "subPrompt",
+    "label": "CEO / CMD / ED"
+  },
+  {
+    "t": 648.19,
+    "kind": "foot",
+    "label": "One: who heads ALCO?"
+  },
+  {
+    "t": 648.19,
+    "kind": "foot",
+    "label": "One: who heads ALCO?"
+  },
+  {
+    "t": 649.83,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 654.1,
+    "kind": "cards",
+    "label": "Answer 1"
+  },
+  {
+    "t": 658.4,
+    "kind": "question",
+    "label": "Quick Check 2 of 3"
+  },
+  {
+    "t": 660.5,
+    "kind": "subPrompt",
+    "label": "With grace period"
+  },
+  {
+    "t": 663.79,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 667.98,
+    "kind": "cards",
+    "label": "Answer 2"
+  },
+  {
+    "t": 671.5,
+    "kind": "question",
+    "label": "Quick Check 3 of 3"
+  },
+  {
+    "t": 673.2,
+    "kind": "subPrompt",
+    "label": "Uniformity rule"
+  },
+  {
+    "t": 676.23,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 680.46,
+    "kind": "cards",
+    "label": "Answer 3 · Three Jobs Clear"
+  },
+  {
+    "t": 681.93,
+    "kind": "cards",
+    "label": "Key Point · Rates uniform acro"
+  },
+  {
+    "t": 686.45,
+    "kind": "cards",
+    "label": "Key Point · Three different "
+  },
+  {
+    "t": 696.69,
+    "kind": "question",
+    "label": "Bridge Check"
+  },
+  {
+    "t": 699.5,
+    "kind": "subPrompt",
+    "label": "FX balance sheet"
+  },
+  {
+    "t": 703.137,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 707.47,
+    "kind": "cards",
+    "label": "Answer · Currency Swap"
+  },
+  {
+    "t": 709.46,
+    "kind": "cards",
+    "label": "Key Point · Now Treasury doesn"
+  },
+  {
+    "t": 716.23,
+    "kind": "list",
+    "label": "Six Written Policies (Integrated Risk)"
+  },
+  {
+    "t": 723.5,
+    "kind": "item",
+    "label": "4. Derivatives · 5. FX & Treasury · 6. F"
+  },
+  {
+    "t": 729.11,
+    "kind": "cards",
+    "label": "Policies 1 & 2"
+  },
+  {
+    "t": 730.28,
+    "kind": "cards",
+    "label": "Key Point · ALM policy sets"
+  },
+  {
+    "t": 739.2,
+    "kind": "cards",
+    "label": "Key Point · The liquidity po"
+  },
+  {
+    "t": 749.47,
+    "kind": "cards",
+    "label": "Policy 3 · Investment Policy"
+  },
+  {
+    "t": 755.5,
+    "kind": "card",
+    "label": "Review"
+  },
+  {
+    "t": 760.11,
+    "kind": "cards",
+    "label": "Policy 4 · Derivative Policy"
+  },
+  {
+    "t": 766.5,
+    "kind": "card",
+    "label": "Final OK"
+  },
+  {
+    "t": 770.11,
+    "kind": "cards",
+    "label": "Policy 5 · FX & Treasury Policy"
+  },
+  {
+    "t": 775.5,
+    "kind": "card",
+    "label": "Control"
+  },
+  {
+    "t": 779.65,
+    "kind": "cards",
+    "label": "NOT ALCO's Policies!"
+  },
+  {
+    "t": 780.58,
+    "kind": "cards",
+    "label": "Key Point · Credit risk operat"
+  },
+  {
+    "t": 787.48,
+    "kind": "cards",
+    "label": "Key Point · They are not ALC"
+  },
+  {
+    "t": 789.58,
+    "kind": "cards",
+    "label": "Key Point · ALCO looks after"
+  },
+  {
+    "t": 792.19,
+    "kind": "cards",
+    "label": "Policy 6 · Transfer Pricing"
+  },
+  {
+    "t": 796.5,
+    "kind": "card",
+    "label": "Purpose"
+  },
+  {
+    "t": 802.43,
+    "kind": "question",
+    "label": "Policy Review Check"
+  },
+  {
+    "t": 804.0,
+    "kind": "subPrompt",
+    "label": "Liquidity & ALM"
+  },
+  {
+    "t": 806.837,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 811.01,
+    "kind": "cards",
+    "label": "Answer · Annual Review"
+  },
+  {
+    "t": 817.67,
+    "kind": "cards",
+    "label": "Two Market Codes"
+  },
+  {
+    "t": 827.29,
+    "kind": "card",
+    "label": "FEDAI"
+  },
+  {
+    "t": 833.39,
+    "kind": "question",
+    "label": "Quick Check 1 of 2"
+  },
+  {
+    "t": 836.5,
+    "kind": "subPrompt",
+    "label": "Review cycle"
+  },
+  {
+    "t": 840.237,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 844.47,
+    "kind": "cards",
+    "label": "Answer 1"
+  },
+  {
+    "t": 847.2,
+    "kind": "question",
+    "label": "Quick Check 2 of 2"
+  },
+  {
+    "t": 849.0,
+    "kind": "subPrompt",
+    "label": "FIMMDA vs FEDAI"
+  },
+  {
+    "t": 851.857,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 856.06,
+    "kind": "cards",
+    "label": "Answer 2 & Summary"
+  },
+  {
+    "t": 858.58,
+    "kind": "cards",
+    "label": "Key Point · FEDAI's code cover"
+  },
+  {
+    "t": 864.26,
+    "kind": "cards",
+    "label": "Key Point · So six written p"
+  },
+  {
+    "t": 872.45,
+    "kind": "question",
+    "label": "Bridge Check"
+  },
+  {
+    "t": 879.0,
+    "kind": "subPrompt",
+    "label": "Two sign-offs done"
+  },
+  {
+    "t": 883.977,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 888.23,
+    "kind": "cards",
+    "label": "Answer · Board Approves"
+  },
+  {
+    "t": 890.46,
+    "kind": "cards",
+    "label": "Key Point · Now how does"
+  },
+  {
+    "t": 897.81,
+    "kind": "cards",
+    "label": "Funds Transfer Pricing (FTP)"
+  },
+  {
+    "t": 902.34,
+    "kind": "cards",
+    "label": "Key Point · Treasury paper buy"
+  },
+  {
+    "t": 909.36,
+    "kind": "cards",
+    "label": "Key Point · Ownership sits a"
+  },
+  {
+    "t": 917.9,
+    "kind": "cards",
+    "label": "Key Point · In exam options "
+  },
+  {
+    "t": 922.1,
+    "kind": "cards",
+    "label": "Key Point · yes transfer prici"
+  },
+  {
+    "t": 925.07,
+    "kind": "list",
+    "label": "Three Parts of a Transfer Rate"
+  },
+  {
+    "t": 929.5,
+    "kind": "item",
+    "label": "2. Liquidity & hedging costs"
+  },
+  {
+    "t": 933.73,
+    "kind": "item",
+    "label": "3. Reserve cost: CRR & SLR drag"
+  },
+  {
+    "t": 943.83,
+    "kind": "question",
+    "label": "FTP Risk-Split Trap"
+  },
+  {
+    "t": 947.0,
+    "kind": "subPrompt",
+    "label": "Credit · Rate · Liq"
+  },
+  {
+    "t": 950.917,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 955.23,
+    "kind": "cards",
+    "label": "Answer · Risk Allocation"
+  },
+  {
+    "t": 958.2,
+    "kind": "card",
+    "label": "Treasury Takes"
+  },
+  {
+    "t": 961.59,
+    "kind": "cards",
+    "label": "How FTP Protects Divya"
+  },
+  {
+    "t": 963.8,
+    "kind": "cards",
+    "label": "Key Point · Each deposit loan"
+  },
+  {
+    "t": 970.74,
+    "kind": "cards",
+    "label": "Key Point · The rate fall la"
+  },
+  {
+    "t": 974.94,
+    "kind": "cards",
+    "label": "Key Point · loan repaid early"
+  },
+  {
+    "t": 978.53,
+    "kind": "cards",
+    "label": "3-Way Split · ₹10 cr Book"
+  },
+  {
+    "t": 984.12,
+    "kind": "cards",
+    "label": "Key Point · Divya's deposit un"
+  },
+  {
+    "t": 989.06,
+    "kind": "cards",
+    "label": "Key Point · Treasury's three-y"
+  },
+  {
+    "t": 992.86,
+    "kind": "cards",
+    "label": "Key Point · Press seven poin"
+  },
+  {
+    "t": 997.02,
+    "kind": "cards",
+    "label": "Key Point · Zero point eight"
+  },
+  {
+    "t": 1001.91,
+    "kind": "cards",
+    "label": "Lending & Treasury Slices"
+  },
+  {
+    "t": 1006.86,
+    "kind": "cards",
+    "label": "Key Point · Treasury's five-ye"
+  },
+  {
+    "t": 1010.34,
+    "kind": "cards",
+    "label": "Key Point · Press ten point"
+  },
+  {
+    "t": 1014.3,
+    "kind": "cards",
+    "label": "Key Point · One point nine z"
+  },
+  {
+    "t": 1018.24,
+    "kind": "cards",
+    "label": "Key Point · What stays with "
+  },
+  {
+    "t": 1024.06,
+    "kind": "cards",
+    "label": "Key Point · Press eight point"
+  },
+  {
+    "t": 1027.84,
+    "kind": "cards",
+    "label": "Key Point · Zero point six"
+  },
+  {
+    "t": 1031.91,
+    "kind": "cards",
+    "label": "Check Both Ways · 3.30%"
+  },
+  {
+    "t": 1033.54,
+    "kind": "cards",
+    "label": "Key Point · Add three slices"
+  },
+  {
+    "t": 1039.22,
+    "kind": "cards",
+    "label": "Key Point · equals three point"
+  },
+  {
+    "t": 1043.76,
+    "kind": "cards",
+    "label": "Key Point · Direct check: lo"
+  },
+  {
+    "t": 1053.86,
+    "kind": "cards",
+    "label": "Key Point · A slice can even"
+  },
+  {
+    "t": 1061.31,
+    "kind": "cards",
+    "label": "Your Turn · Given Rates"
+  },
+  {
+    "t": 1068.03,
+    "kind": "card",
+    "label": "3-Year Side"
+  },
+  {
+    "t": 1074.33,
+    "kind": "question",
+    "label": "Your Turn · 3-Way Split"
+  },
+  {
+    "t": 1076.11,
+    "kind": "subPrompt",
+    "label": "Give the keys a go yourself"
+  },
+  {
+    "t": 1078.647,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1090.83,
+    "kind": "cards",
+    "label": "Answer · Your Turn Slices"
+  },
+  {
+    "t": 1092.68,
+    "kind": "cards",
+    "label": "Key Point · Deposit unit zero"
+  },
+  {
+    "t": 1095.32,
+    "kind": "cards",
+    "label": "Key Point · Lending unit one"
+  },
+  {
+    "t": 1098.0,
+    "kind": "cards",
+    "label": "Key Point · Treasury: zero p"
+  },
+  {
+    "t": 1100.46,
+    "kind": "cards",
+    "label": "Key Point · Total spread: th"
+  },
+  {
+    "t": 1102.9,
+    "kind": "cards",
+    "label": "Key Point · cent. Watch the "
+  },
+  {
+    "t": 1112.31,
+    "kind": "question",
+    "label": "Divya's Case · Risks"
+  },
+  {
+    "t": 1117.0,
+    "kind": "subPrompt",
+    "label": "Count all three"
+  },
+  {
+    "t": 1120.34,
+    "kind": "foot",
+    "label": "Which risks hit together?"
+  },
+  {
+    "t": 1120.34,
+    "kind": "foot",
+    "label": "Which risks hit together?"
+  },
+  {
+    "t": 1121.557,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1126.79,
+    "kind": "list",
+    "label": "Three Risks Hit Together"
+  },
+  {
+    "t": 1128.26,
+    "kind": "cards",
+    "label": "Key Point · First loan money"
+  },
+  {
+    "t": 1136.96,
+    "kind": "cards",
+    "label": "Key Point · Second, Treasury"
+  },
+  {
+    "t": 1141.02,
+    "kind": "cards",
+    "label": "Key Point · Third, old costl"
+  },
+  {
+    "t": 1148.22,
+    "kind": "cards",
+    "label": "Key Point · When rates rise "
+  },
+  {
+    "t": 1153.72,
+    "kind": "cards",
+    "label": "Key Point · refinancing risk t"
+  },
+  {
+    "t": 1155.57,
+    "kind": "cards",
+    "label": "FTP Two Takeaways"
+  },
+  {
+    "t": 1160.2,
+    "kind": "card",
+    "label": "Risks"
+  },
+  {
+    "t": 1165.33,
+    "kind": "question",
+    "label": "Quick Check 1 of 2"
+  },
+  {
+    "t": 1169.0,
+    "kind": "subPrompt",
+    "label": "Board vs ALCO"
+  },
+  {
+    "t": 1172.787,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1178.91,
+    "kind": "cards",
+    "label": "Answer 1"
+  },
+  {
+    "t": 1181.8,
+    "kind": "card",
+    "label": "ALCO"
+  },
+  {
+    "t": 1185.73,
+    "kind": "question",
+    "label": "Quick Check 2 of 2"
+  },
+  {
+    "t": 1189.0,
+    "kind": "subPrompt",
+    "label": "3–6m vs Non-sens"
+  },
+  {
+    "t": 1192.517,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1195.79,
+    "kind": "cards",
+    "label": "Answer 2"
+  },
+  {
+    "t": 1198.77,
+    "kind": "cards",
+    "label": "Case · South Bank ALCO Pack"
+  },
+  {
+    "t": 1210.0,
+    "kind": "card",
+    "label": "Assets"
+  },
+  {
+    "t": 1215.5,
+    "kind": "cards",
+    "label": "Case · Buckets & ₹50 cr Book"
+  },
+  {
+    "t": 1222.5,
+    "kind": "card",
+    "label": "8–14d Liq"
+  },
+  {
+    "t": 1231.31,
+    "kind": "cards",
+    "label": "Case · Fresh ₹50 cr Book"
+  },
+  {
+    "t": 1241.11,
+    "kind": "card",
+    "label": "4-Yr Loan"
+  },
+  {
+    "t": 1247.97,
+    "kind": "question",
+    "label": "Case · Step 1: EER"
+  },
+  {
+    "t": 1250.2,
+    "kind": "subPrompt",
+    "label": "Exclude Reval Reserve"
+  },
+  {
+    "t": 1252.987,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1261.23,
+    "kind": "cards",
+    "label": "Step 1 Answer · 8%"
+  },
+  {
+    "t": 1268.2,
+    "kind": "card",
+    "label": "EER"
+  },
+  {
+    "t": 1274.59,
+    "kind": "question",
+    "label": "Case · Step 2: 1–28d Gap"
+  },
+  {
+    "t": 1277.8,
+    "kind": "subPrompt",
+    "label": "RSA − RSL"
+  },
+  {
+    "t": 1281.227,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1287.61,
+    "kind": "cards",
+    "label": "Step 2 Answer · −₹600 cr"
+  },
+  {
+    "t": 1293.0,
+    "kind": "card",
+    "label": "Rates Rise"
+  },
+  {
+    "t": 1298.95,
+    "kind": "question",
+    "label": "Case · Step 3: 8–14d Mismatch"
+  },
+  {
+    "t": 1306.58,
+    "kind": "foot",
+    "label": "Try it on the calculator"
+  },
+  {
+    "t": 1306.58,
+    "kind": "subPrompt",
+    "label": "Try it on the calculator; "
+  },
+  {
+    "t": 1309.617,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1323.77,
+    "kind": "cards",
+    "label": "Step 3 Answer · Breach!"
+  },
+  {
+    "t": 1331.0,
+    "kind": "card",
+    "label": "Action"
+  },
+  {
+    "t": 1335.81,
+    "kind": "question",
+    "label": "Case · Step 4: ₹50 cr Split"
+  },
+  {
+    "t": 1348.22,
+    "kind": "foot",
+    "label": "Pause the video to work"
+  },
+  {
+    "t": 1348.22,
+    "kind": "subPrompt",
+    "label": "Pause the video to work al"
+  },
+  {
+    "t": 1355.177,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1369.43,
+    "kind": "cards",
+    "label": "Step 4 Answer · 3 Slices"
+  },
+  {
+    "t": 1377.5,
+    "kind": "card",
+    "label": "Lending"
+  },
+  {
+    "t": 1386.0,
+    "kind": "cards",
+    "label": "Step 4 · Treasury & Check"
+  },
+  {
+    "t": 1392.0,
+    "kind": "card",
+    "label": "Both Match"
+  },
+  {
+    "t": 1403.4,
+    "kind": "question",
+    "label": "Exam Q1 of 7 · Statements"
+  },
+  {
+    "t": 1407.93,
+    "kind": "foot",
+    "label": "One, three statements. State"
+  },
+  {
+    "t": 1409.87,
+    "kind": "foot",
+    "label": "Statement one: the Board app"
+  },
+  {
+    "t": 1415.23,
+    "kind": "foot",
+    "label": "Statement two: ALCO"
+  },
+  {
+    "t": 1415.23,
+    "kind": "subPrompt",
+    "label": "Statement two: ALCO decide"
+  },
+  {
+    "t": 1420.05,
+    "kind": "foot",
+    "label": "Statement three: ALCO approv"
+  },
+  {
+    "t": 1425.669,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1431.94,
+    "kind": "cards",
+    "label": "Answer Q1 · 1 & 2 Only"
+  },
+  {
+    "t": 1440.28,
+    "kind": "question",
+    "label": "Exam Q2 of 7 · Odd One Out"
+  },
+  {
+    "t": 1445.0,
+    "kind": "subPrompt",
+    "label": "Pick the outlier"
+  },
+  {
+    "t": 1449.689,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1454.0,
+    "kind": "cards",
+    "label": "Answer Q2"
+  },
+  {
+    "t": 1455.97,
+    "kind": "cards",
+    "label": "Key Point · three pillars info"
+  },
+  {
+    "t": 1460.16,
+    "kind": "question",
+    "label": "Exam Q3 of 7 · 2–7d Cap"
+  },
+  {
+    "t": 1466.0,
+    "kind": "subPrompt",
+    "label": "Cap = 10%"
+  },
+  {
+    "t": 1466.91,
+    "kind": "foot",
+    "label": "What is"
+  },
+  {
+    "t": 1466.91,
+    "kind": "foot",
+    "label": "What is"
+  },
+  {
+    "t": 1471.569,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1477.75,
+    "kind": "cards",
+    "label": "Answer Q3"
+  },
+  {
+    "t": 1479.44,
+    "kind": "question",
+    "label": "Exam Q4 of 7 · 3–6m Gap"
+  },
+  {
+    "t": 1481.85,
+    "kind": "foot",
+    "label": "In the three-to-six-month bu"
+  },
+  {
+    "t": 1488.93,
+    "kind": "foot",
+    "label": "What is the gap, and"
+  },
+  {
+    "t": 1488.93,
+    "kind": "subPrompt",
+    "label": "What is the gap, and does"
+  },
+  {
+    "t": 1493.369,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1501.62,
+    "kind": "cards",
+    "label": "Answer Q4"
+  },
+  {
+    "t": 1505.95,
+    "kind": "cards",
+    "label": "Key Point · positive gap more"
+  },
+  {
+    "t": 1511.02,
+    "kind": "question",
+    "label": "Exam Q5 of 7 · Branch Moment"
+  },
+  {
+    "t": 1517.0,
+    "kind": "subPrompt",
+    "label": "Oct 2026 bulk rule"
+  },
+  {
+    "t": 1522.239,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1526.52,
+    "kind": "cards",
+    "label": "Answer Q5"
+  },
+  {
+    "t": 1527.47,
+    "kind": "cards",
+    "label": "Key Point · Five crore bulk"
+  },
+  {
+    "t": 1537.3,
+    "kind": "question",
+    "label": "Exam Q6 of 7 · Statements"
+  },
+  {
+    "t": 1539.61,
+    "kind": "foot",
+    "label": "One: Treasury removes every "
+  },
+  {
+    "t": 1542.95,
+    "kind": "foot",
+    "label": "Two: Treasury may use an"
+  },
+  {
+    "t": 1550.17,
+    "kind": "foot",
+    "label": "Three: a foreign-currency"
+  },
+  {
+    "t": 1550.17,
+    "kind": "subPrompt",
+    "label": "Three: a foreign-currency "
+  },
+  {
+    "t": 1554.679,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1560.94,
+    "kind": "cards",
+    "label": "Answer Q6 · Only 2"
+  },
+  {
+    "t": 1562.53,
+    "kind": "cards",
+    "label": "Key Point · Treasury hedges on"
+  },
+  {
+    "t": 1568.72,
+    "kind": "question",
+    "label": "Exam Q7 of 7 · Loan Slice"
+  },
+  {
+    "t": 1574.0,
+    "kind": "subPrompt",
+    "label": "9.50 − 7.80"
+  },
+  {
+    "t": 1575.15,
+    "kind": "foot",
+    "label": "What is the lending unit's"
+  },
+  {
+    "t": 1575.15,
+    "kind": "foot",
+    "label": "What is the lending unit's"
+  },
+  {
+    "t": 1579.429,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1585.72,
+    "kind": "cards",
+    "label": "Answer Q7"
+  },
+  {
+    "t": 1590.33,
+    "kind": "cards",
+    "label": "Key Point · Rate liquidity ris"
+  },
+  {
+    "t": 1592.66,
+    "kind": "question",
+    "label": "5-Part Mind Map Check"
+  },
+  {
+    "t": 1594.5,
+    "kind": "subPrompt",
+    "label": "5 parts"
+  },
+  {
+    "t": 1597.149,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1602.34,
+    "kind": "list",
+    "label": "Class Mind Map · 5 Parts"
+  },
+  {
+    "t": 1606.2,
+    "kind": "item",
+    "label": "4. Six Policies (+2 Codes) · 5. FTP"
+  },
+  {
+    "t": 1613.5,
+    "kind": "item",
+    "label": "Board · ALCO · Treasury separated"
+  },
+  {
+    "t": 1620.66,
+    "kind": "cards",
+    "label": "Practice Split · Bring Next Class"
+  },
+  {
+    "t": 1626.92,
+    "kind": "card",
+    "label": "FTP Rates"
+  },
+  {
+    "t": 1634.9,
+    "kind": "safeEnd",
+    "label": "OfficerOS"
+  },
+  {
+    "t": 1646.22,
+    "kind": "body2",
+    "label": "Draw the 3 FTP slices again"
+  },
+  {
+    "t": 1648.9,
+    "kind": "title2",
+    "label": "Next: SMA & NPA from day 1"
+  }
+]
