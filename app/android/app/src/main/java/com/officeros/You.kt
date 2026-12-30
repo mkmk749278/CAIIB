@@ -45,7 +45,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
     val may = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> if (ok) ask = "bell" else said = "bell" }
     Column(Modifier.fillMaxSize().background(Ground)) {
         Head("You", back = nav::back)
-        Page(rememberLazyListState(), 28.dp) {
+        Page(rememberLazyListState(), 28.dp, false) {
             item { Who(st, me, nav) { ask = "name" } }
             item {
                 Part("Look") {

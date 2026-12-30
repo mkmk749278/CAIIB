@@ -31,7 +31,8 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 
 /** YouTube's own player, so every watch counts there. Nothing is asked of YouTube before Play is pressed. It tells the app where it is; that is how the app keeps the student's place. */
 @SuppressLint("SetJavaScriptEnabled")
-class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpeed: (Float) -> Unit, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) {
+class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpeed: (Float) -> Unit, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) : Player2 {
+    override val view: View get() = web
     private val site = "https://${ctx.packageName}"
     val web = WebView(ctx).apply {
         layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
@@ -55,10 +56,10 @@ class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpe
         loadDataWithBaseURL(site, page(video, at, speed), "text/html", "utf-8", null)
     }
     private var leave: WebChromeClient.CustomViewCallback? = null
-    fun leaveFull() { leave?.onCustomViewHidden() }
-    fun seek(at: Int) = web.evaluateJavascript("y&&y.seekTo&&(y.seekTo($at,true),y.playVideo())", null)
-    fun pause() = web.evaluateJavascript("y&&y.pauseVideo&&y.pauseVideo()", null)
-    fun end() { leaveFull(); (web.parent as? ViewGroup)?.removeView(web); web.destroy() }
+    override fun leaveFull() { leave?.onCustomViewHidden() }
+    override fun seek(at: Int) = web.evaluateJavascript("y&&y.seekTo&&(y.seekTo($at,true),y.playVideo())", null)
+    override fun pause() = web.evaluateJavascript("y&&y.pauseVideo&&y.pauseVideo()", null)
+    override fun end() { leaveFull(); (web.parent as? ViewGroup)?.removeView(web); web.destroy() }
     private fun page(v: String, at: Int, speed: Float) = """<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin">
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe,#p{width:100%;height:100%;border:0;display:block}</style><div id="p"></div><script>var y;
 function onYouTubeIframeAPIReady(){y=new YT.Player('p',{width:'100%',height:'100%',videoId:'$v',playerVars:{autoplay:1,playsinline:1,rel:0,start:$at,origin:'$site',widget_referrer:'$site'},
@@ -68,21 +69,26 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
 
 private tailrec fun Context.activity(): Activity? = when (this) { is Activity -> this; is android.content.ContextWrapper -> baseContext.activity(); else -> null }
 
-@Composable fun LessonScreen(st: Store, nav: Nav, to: Screen.Lesson) {
+@Composable fun LessonScreen(st: Store, me: Account, nav: Nav, to: Screen.Lesson) {
     val k = st.c.klass[to.id]
     if (k == null || !k.out()) { LaunchedEffect(Unit) { nav.back() }; return }
     val ctx = LocalContext.current; val seen = st.seen(k.id); val from = rememberSaveable { if (to.at >= 0) to.at else if (seen.done) 0 else seen.at }
-    var tube by remember { mutableStateOf<Tube?>(null) }; var bad by remember { mutableStateOf(false) }; var big by remember { mutableStateOf<View?>(null) }
+    var tube by remember { mutableStateOf<Player2?>(null) }; var bad by remember { mutableStateOf<String?>(null) }; var big by remember { mutableStateOf<View?>(null) }
     var now by rememberSaveable { mutableIntStateOf(from) }; var more by rememberSaveable { mutableStateOf(false) }
     val saved = remember { intArrayOf(from) }
     fun keep() { if (now > 0 && now != saved[0]) { saved[0] = now; st.at(k.id, now) } }
     fun play(at: Int) {
-        now = at; st.did(); tube?.let { it.seek(at); return }; bad = false
-        tube = Tube(ctx, k.v!!, at, st.s.prefs.speed, { v -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }, { t -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }, { s -> if (s == 2 || s == 0) keep(); if (s == 0 && !st.seen(k.id).done) st.done(k.id, true) }, { bad = true; tube?.end(); tube = null }, { v -> big = v })
+        now = at; st.did(); tube?.let { it.seek(at); return }; bad = null
+        val speed = st.s.prefs.speed; val onSpeed = { v: Float -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
+        val onTime = { t: Int -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }
+        val onEnd = { keep(); if (!st.seen(k.id).done) st.done(k.id, true) }; val fail = { w: String -> bad = w; tube?.end(); tube = null }
+        k.s?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail) { v -> big = v }; return }
+        tube = Tube(ctx, k.v!!, at, speed, onSpeed, onTime, { s -> if (s == 2) keep(); if (s == 0) onEnd() }, { fail("The video could not start here") }, { v -> big = v })
     }
     LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
     DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }
     Full(big) { tube?.leaveFull() }
+    val w = ctx.activity()?.window; if (k.s != null && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
 
     val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
     Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -91,11 +97,11 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
         BoxWithConstraints(Modifier.fillMaxWidth(), Alignment.Center) {
             Box(Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp).background(Color.Black)) {
                 val t = tube
-                if (t != null) AndroidView({ t.web }, Modifier.fillMaxSize())
+                if (t != null) AndroidView({ t.view }, Modifier.fillMaxSize())
                 else Column(Modifier.fillMaxSize().background(Panel).padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
-                    Text(if (bad) "The video could not start here" else k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
-                    Row(Modifier.tap(Pill, Strong) { if (bad) ctx.open("https://youtu.be/${k.v}?t=$now") else play(from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                        Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad) "Open it on YouTube" else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
+                    Text(bad ?: k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
+                    Row(Modifier.tap(Pill, Strong) { if (bad != null && k.s == null) ctx.open("https://youtu.be/${k.v}?t=$now") else if (bad != null && me.phone == null && me.ready) nav.go(Screen.SignIn) else play(if (bad != null && now > 0) now else from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                        Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad != null && k.s == null) "Open it on YouTube" else if (bad != null) (if (me.phone == null && me.ready) "Sign in" else "Try again") else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
                     }
                 }
             }
@@ -125,7 +131,7 @@ private tailrec fun Context.activity(): Activity? = when (this) { is Activity ->
                 if (more) Column(Modifier.padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) { k.pts.forEach { Row { Text("•", Modifier.width(20.dp), style = T.body.copy(color = Accent)); Text(it) } } }
                 val open = st.c.classes.filter { it.out() }; val nx = open.getOrNull(open.indexOf(k) + 1)
                 if (nx != null) Column(Modifier.fillMaxWidth().padding(top = 12.dp).tap(fill = Panel) { nav.swap(Screen.Lesson(nx.id)) }.padding(18.dp, 16.dp)) { Text("Next class", style = T.small); Text(nx.t, style = T.bodyM) }
-                Quiet("Watch or comment on YouTube", Modifier.padding(top = 10.dp)) { tube?.pause(); ctx.open("https://youtu.be/${k.v}?t=$now") }
+                if (k.v != null) Quiet("Watch or comment on YouTube", Modifier.padding(top = 10.dp)) { tube?.pause(); ctx.open("https://youtu.be/${k.v}?t=$now") }
             }
         }
     }

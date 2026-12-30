@@ -224,7 +224,7 @@ private val GROUPS = listOf(Group("Sure, but wrong", "Fix these first. In the ex
     fun again(p: String, ids: List<String>) { st.start(p, ids); nav.swap(Screen.Test(p)) }
     Column(Modifier.fillMaxSize().background(Ground)) {
         Head("Your result", title(p), back = nav::back)
-        Page(rememberLazyListState(), 28.dp) {
+        Page(rememberLazyListState(), 28.dp, false) {
             item { Score(score, n, sets.map { it.size }, if (score == n) "Every one right." else if (danger > 0) "You were sure of ${if (danger == 1) "one answer that was" else "$danger answers that were"} wrong. Start there." else if (score * 2 >= n) "Past the halfway line. Now close the gaps." else "Below the halfway line today. The list below is your plan.", "${mmss(minutes(n) * 60 - r.left)} used of ${minutes(n)}:00") }
             if (mods.isNotEmpty()) item {
                 Column(Side.padding(top = 24.dp), Arrangement.spacedBy(12.dp)) { Text("By module", style = T.h2); mods.forEach { (m, got, of) -> val low = m == weak?.first; Column { Row { Text("$m  ${st.c.modules[m]}", Modifier.weight(1f), style = T.bodyM); Text("$got of $of", style = T.small.copy(color = if (low) Strong else Soft)) }; Bar(if (of == 0) 0f else got / of.toFloat(), Modifier.padding(top = 6.dp), if (low) Strong else Accent) } } }

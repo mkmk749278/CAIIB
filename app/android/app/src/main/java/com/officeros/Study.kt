@@ -48,7 +48,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                     if (going != null) Bar(st.place(k), Modifier.padding(top = 12.dp))
                     Main(if (going != null) "Continue at ${mmss(at)}" else "Watch it now", Modifier.padding(top = 20.dp)) { nav.go(Screen.Lesson(k.id, at)) }
                 } else {
-                    val soon = st.c.classes.filter { it.v != null && !it.out() }.minByOrNull { it.opens }
+                    val soon = st.c.classes.filter { (it.v != null || it.s != null) && !it.out() }.minByOrNull { it.opens }
                     Text("You are up to date", style = T.title); Text(if (soon != null) "The next class opens ${opens(soon)}." else "New classes are on the way.", Modifier.padding(top = 10.dp))
                 }
             }
@@ -116,7 +116,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                     }
                     Column(Modifier.weight(1f)) {
                         Text(k.t, style = T.bodyM.copy(color = if (o) Strong else Soft))
-                        Text(if (o) (if (p > 0 && p < 1) "${mins(k.len - st.seen(k.id).at)} left of ${mins(k.len)}" else mins(k.len)) else if (k.v != null) "Opens ${opens(k)}" else "Being made", Modifier.padding(top = 2.dp), style = T.tiny)
+                        Text(if (o) (if (p > 0 && p < 1) "${mins(k.len - st.seen(k.id).at)} left of ${mins(k.len)}" else mins(k.len)) else if (k.v != null || k.s != null) "Opens ${opens(k)}" else "Being made", Modifier.padding(top = 2.dp), style = T.tiny)
                         if (p > 0 && p < 1) Bar(p, Modifier.padding(top = 10.dp))
                     }
                 }

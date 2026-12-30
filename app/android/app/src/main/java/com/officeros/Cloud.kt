@@ -28,6 +28,8 @@ interface Door {
     /** Sends the code. True: Android read the message itself and the student is already in. */
     suspend fun send(phone: String, from: Activity?, again: Boolean): Boolean
     suspend fun check(code: String)
+    /** Proof of who the student is, for the gate to the paid classes. */
+    suspend fun pass(): String?
     fun out()
     suspend fun delete()
     suspend fun load(): Pair<String, String?>?
@@ -63,6 +65,7 @@ class Account(private val st: Store, private val door: Door?, private val scope:
             kept = true
         } catch (e: Throwable) { if (e !is CancellationException) kept = false; throw e }
     }
+    suspend fun pass() = runCatching { door?.pass() }.getOrNull()
     fun sync() { if (phone != null && sent != st.s) scope.launch { runCatching { meet() } } }
 
     /** Leaves only when the progress is safely in the account; then this phone starts clean. */
@@ -102,6 +105,7 @@ class Fire private constructor(private val auth: FirebaseAuth, private val proje
     }
     override suspend fun check(code: String) = enter(PhoneAuthProvider.getCredential(ticket ?: throw Said("Ask for a new code."), code))
     private suspend fun enter(k: PhoneAuthCredential) { auth.signInWithCredential(k).ok() }
+    override suspend fun pass() = auth.currentUser?.getIdToken(false)?.ok()?.token
     override fun out() = auth.signOut()
     override suspend fun delete() {
         val u = auth.currentUser ?: return
