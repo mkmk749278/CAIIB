@@ -148,28 +148,31 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
     }
 }
 
-/** Two steps, one page: the number, then the six digits. */
-@Composable fun SignInScreen(me: Account, nav: Nav) {
+/** One page: the number, the six digits, and a name if the account has none yet. */
+@Composable fun SignInScreen(st: Store, me: Account, nav: Nav) {
     val from = LocalContext.current.let { c -> generateSequence(c) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull() }; val scope = rememberCoroutineScope()
     var n by rememberSaveable { mutableStateOf("") }; var code by rememberSaveable { mutableStateOf("") }; var step by rememberSaveable { mutableIntStateOf(1) }; var bad by rememberSaveable { mutableStateOf("") }; var wait by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(step, wait > 0) { while (wait > 0) { delay(1000); wait-- } }
-    LaunchedEffect(me.phone) { if (me.phone != null) nav.back() }
+    var name by rememberSaveable { mutableStateOf("") }
+    LaunchedEffect(me.phone) { if (me.phone != null) { if (st.s.prefs.name.isEmpty()) { bad = ""; step = 3 } else nav.back() } }
+    fun named() { val t = name.trim(); if (t.isNotEmpty()) { st.edit { it.copy(prefs = it.prefs.copy(name = t)) }; me.sync() }; nav.back() }
     fun act(f: suspend () -> Unit) { if (!me.busy) { bad = ""; scope.launch { try { f() } catch (e: Said) { bad = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { bad = "It did not work this time. Try again in a minute." } } } }
     fun send(again: Boolean = false) = if (!mobile(n)) bad = "Type all ten digits of your mobile number." else act { if (!me.send("+91$n", from, again)) { step = 2; code = ""; wait = 45 } }
     fun check() = if (code.length < 6) bad = "The code has six digits." else act { me.check(code) }
     Column(Modifier.fillMaxSize().background(Ground).imePadding(), horizontalAlignment = Alignment.CenterHorizontally) {
         Head("", back = { if (step == 2) { step = 1; bad = "" } else nav.back() })
         Column(Modifier.weight(1f).widthIn(max = 640.dp).verticalScroll(rememberScrollState()).padding(18.dp, 12.dp)) {
-            Text(if (step == 1) "Your mobile number" else "Enter the code", Modifier.semantics { heading() }, style = T.title)
-            Text(if (step == 1) "We send one message with a code. No password, no calls, no advertising." else "We sent six digits to +91 ${n.take(5)} ${n.drop(5)}.", Modifier.padding(top = 8.dp, bottom = 24.dp), style = T.body.copy(color = Soft))
+            Text(when (step) { 1 -> "Your mobile number"; 2 -> "Enter the code"; else -> "What should we call you?" }, Modifier.semantics { heading() }, style = T.title)
+            Text(when (step) { 1 -> "We send one message with a code. No password, no calls, no advertising."; 2 -> "We sent six digits to +91 ${n.take(5)} ${n.drop(5)}."; else -> "You are signed in. Your first name is enough." }, Modifier.padding(top = 8.dp, bottom = 24.dp), style = T.body.copy(color = Soft))
             if (step == 1) Field(n, { t -> n = tenDigits(t); bad = "" }, "98765 43210", KeyboardOptions(keyboardType = KeyboardType.Phone, imeAction = ImeAction.Done), ContentType.PhoneNumber, before = "+91") { send() }
+            else if (step == 3) key(3) { Field(name, { name = it.take(24) }, "Your name", KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done), ContentType.PersonFirstName) { named() } }
             else key(2) { Field(code, { t -> code = t.filter(Char::isDigit).take(6); bad = ""; if (code.length == 6) check() }, "Six digits", KeyboardOptions(keyboardType = KeyboardType.NumberPassword, imeAction = ImeAction.Done), ContentType.SmsOtpCode, wide = true) { check() } }
             if (bad.isNotEmpty()) Text(bad, Modifier.padding(top = 12.dp).liveRegion(), style = T.small.copy(color = Bad))
             if (step == 2) Row(Modifier.padding(top = 10.dp)) { if (wait > 0) Text("You can ask for a new code in $wait seconds.", Modifier.padding(vertical = 13.dp), style = T.small) else Quiet("Send a new code") { send(true) } }
         }
         Column(Modifier.widthIn(max = 640.dp).navigationBarsPadding().padding(14.dp, 10.dp)) {
-            Main(if (me.busy) "One moment" else if (step == 1) "Send the code" else "Sign in") { if (step == 1) send() else check() }
-            Text("You can use every class and test without signing in.", Modifier.fillMaxWidth().padding(top = 10.dp), style = T.tiny, textAlign = TextAlign.Center)
+            Main(if (me.busy) "One moment" else if (step == 1) "Send the code" else if (step == 2) "Sign in" else "Done") { when (step) { 1 -> send(); 2 -> check(); else -> named() } }
+            if (step == 3) Quiet("Skip", Modifier.align(Alignment.CenterHorizontally).padding(top = 4.dp)) { nav.back() } else Text("You can use every class and test without signing in.", Modifier.fillMaxWidth().padding(top = 10.dp), style = T.tiny, textAlign = TextAlign.Center)
         }
     }
 }
