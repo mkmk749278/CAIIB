@@ -45,7 +45,9 @@ class ScreensTest {
         override suspend fun pass() = phone
         override fun out() { phone = null }
         override suspend fun delete() { cloud = null; phone = null }
-        override suspend fun load() = cloud?.let { it to "$stamp" }
+        /** Holds the account's answer back, as a real network does. */
+        var wait: kotlinx.coroutines.CompletableDeferred<Unit>? = null
+        override suspend fun load(): Pair<String, String?>? { wait?.await(); return cloud?.let { it to "$stamp" } }
         override suspend fun save(state: String, stamp: String?) { if (cloud != null && stamp != "${this.stamp}") throw Moved(); cloud = state; this.stamp++ }
     }
     @Test fun accountAndSettings() {
@@ -56,6 +58,16 @@ class ScreensTest {
         Assert.assertEquals("+919876543210", me.phone); Assert.assertTrue(st.seen("A00").done); Assert.assertEquals(700, st.seen("A05").at); Assert.assertTrue("A05" in door.cloud!!)
         for (t in listOf("Sand", "Mist", "Ocean", "Night", "Paper")) { ui.onNodeWithContentDescription(t).performClick(); shot("65_$t") }; Assert.assertEquals("paper", st.s.prefs.theme)
         ui.onNode(hasScrollToNodeAction()).performScrollToIndex(2); shot("66_study"); ui.onNode(hasScrollToNodeAction()).performScrollToIndex(4); shot("67_end"); tap("Sign out"); shot("68_sure"); ui.onAllNodes(hasText("Sign out") and hasClickAction()).onLast().performClick(); ui.waitForIdle(); Assert.assertNull(me.phone); Assert.assertTrue(st.s.seen.isEmpty()); Assert.assertTrue("A05" in door.cloud!!)
+    }
+    /** 30 Dec 2026, on the owner's phone: the sign-in screen closed at once and stopped its own download, so a cleared phone came back empty. */
+    @Test fun progressComesBackOnACleanPhone() {
+        val far = Saved(seen = mapOf("A01" to Seen(235, false, 5)), prefs = Prefs(name = "Asha"), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far)); door.wait = kotlinx.coroutines.CompletableDeferred()
+        val st = Store(CONTENT, Saved()); st.edit { it.copy(prefs = it.prefs.copy(theme = "ocean")) }; val me = Account(st, door)
+        ui.setContent { Look(st.s.prefs) { OfficerOS(st, me) } }
+        ui.onNodeWithContentDescription("You and settings").performClick(); tap("Sign in"); ui.onNodeWithContentDescription("98765 43210").performTextInput("9876543210"); tap("Send the code"); ui.onNodeWithContentDescription("Six digits").performTextInput("123456"); ui.waitForIdle()
+        Assert.assertTrue("Nothing may say the progress is safe before it is here", ui.onAllNodesWithText("Your progress is safe in your account.").fetchSemanticsNodes().isEmpty())
+        door.wait!!.complete(Unit); ui.waitForIdle(); shot("69_back")
+        Assert.assertEquals("+919876543210", me.phone); Assert.assertEquals(235, st.seen("A01").at); Assert.assertEquals("Asha", st.s.prefs.name); Assert.assertTrue("A01" in door.cloud!!)
     }
     @Test fun themes() { val st = open(Saved(seen = mapOf("A05" to Seen(700, false, 1)), prefs = Prefs(theme = "sand", name = "Asha"))); for (t in SHADES.keys) { st.edit { it.copy(prefs = it.prefs.copy(theme = t)) }; shot("70_$t") } }
 }

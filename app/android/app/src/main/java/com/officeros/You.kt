@@ -99,7 +99,7 @@ private val DAY = java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", ja
     Row(Modifier.fillMaxWidth().tap(R12, label = if (n.isEmpty()) "Add your name" else "$n, change your name", onClick = name), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
         Face(n, 52.dp); Column(Modifier.weight(1f)) { Text(n.ifEmpty { "Add your name" }, style = T.h1); Text(me.phone?.let(::spaced) ?: "Your progress is on this phone only", style = T.small) }
     }
-    if (me.phone != null) Text(if (me.kept == false) "Not saved to your account yet. It will try again by itself." else "Your progress is safe in your account.", Modifier.padding(top = 14.dp), style = T.small)
+    if (me.phone != null) Text(when (me.kept) { true -> "Your progress is safe in your account."; false -> "Not saved to your account yet. It will try again by itself."; null -> "Reading your account…" }, Modifier.padding(top = 14.dp), style = T.small)
     else if (me.ready) { Text("Sign in with your mobile number and your progress comes with you to any phone.", Modifier.padding(top = 14.dp)); Main("Sign in", Modifier.padding(top = 16.dp)) { nav.go(Screen.SignIn) } }
 }
 @Composable fun Face(name: String, size: Dp) = Box(Modifier.size(size).clip(Pill).background(Lift), Alignment.Center) {

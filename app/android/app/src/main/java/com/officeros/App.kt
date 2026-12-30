@@ -33,7 +33,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
@@ -58,7 +60,10 @@ class MainActivity : ComponentActivity() {
             Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a) }
         }
     }
-    override fun onStop() { super.onStop(); me?.sync() }
+    override fun onStart() { super.onStart(); me?.sync(); beat = lifecycleScope.launch { while (true) { delay(120_000); me?.sync() } } }
+    /** Some phones cut the network the moment an app leaves the screen, so progress is also saved every two minutes while it is open. */
+    private var beat: Job? = null
+    override fun onStop() { super.onStop(); beat?.cancel(); me?.sync() }
 }
 
 fun android.content.Context.open(url: String) { runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) } }

@@ -49,7 +49,8 @@ class Account(private val st: Store, private val door: Door?, private val scope:
 
     suspend fun send(n: String, from: Activity?, again: Boolean) = work { val inside = door!!.send(n, from, again); if (inside) entered(); inside }
     suspend fun check(code: String) = work { door!!.check(code); entered() }
-    private suspend fun entered() { phone = door!!.phone; runCatching { meet() }.onFailure { if (it is CancellationException) throw it } }
+    /** The account's progress comes first, then the screen may close. It runs in [scope]: a closing screen stops its own work, and once stopped this download with it. A slow network holds the student for 12 seconds at most; the rest goes on behind. */
+    private suspend fun entered() { scope.launch { val m = launch { runCatching { meet() } }; withTimeoutOrNull(12_000) { m.join() }; phone = door!!.phone }.join() }
 
     /** Reads what the account holds, joins it with this phone, and writes the result back. */
     private suspend fun meet() = one.withLock {
@@ -83,7 +84,7 @@ fun join(a: Saved, b: Saved): Saved {
     return new.copy(born = maxOf(a.born, b.born), t = new.t,
         runs = old.runs + new.runs.mapValues { (p, r) -> old.runs[p]?.takeIf { it.ids == r.ids && it.far() > r.far() } ?: r }, lasts = old.lasts + new.lasts,
         seen = old.seen + new.seen.mapValues { (k, v) -> old.seen[k]?.takeIf { it.t > v.t } ?: v }, cards = old.cards + new.cards, deck = (old.deck + new.deck).distinct(),
-        days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm)
+        days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm, prefs = new.prefs.copy(name = new.prefs.name.ifEmpty { old.prefs.name }))
 }
 
 /** Firebase, started only when it is needed, with the keys given at build time (tools/app/android_build.sh). Without keys the app has no sign-in at all. */
