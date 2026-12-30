@@ -1,0 +1,16 @@
+{
+  "id": "D01b",
+  "paper": "BFM",
+  "module": "D",
+  "title": "ALM, ALCO, Policies & Funds Transfer Pricing",
+  "look": "room",
+  "audio": "BFM/D01b/stage/master.wav",
+  "script": "course/bfm/D/D01b/script_class.md",
+  "duration": 1655.213,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "d01b_full.html",
+  "words": "data/d01b_words.json",
+  "beats": "data/d01b_beats.json"
+}
