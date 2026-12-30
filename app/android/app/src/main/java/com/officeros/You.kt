@@ -101,7 +101,7 @@ private val DAY = java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", ja
         Face(n, 52.dp); Column(Modifier.weight(1f)) { Text(n.ifEmpty { "Add your name" }, style = T.h1); Text(me.who?.let(::spaced) ?: "Your progress is on this phone only", style = T.small) }
     }
     if (me.who != null) Text(when (me.kept) { true -> "Your progress is safe in your account."; false -> "Not saved to your account yet. It will try again by itself."; null -> "Saving to your account…" }, Modifier.padding(top = 14.dp), style = T.small)
-    else if (me.ready) { Text("Sign in and your progress comes with you to any phone.", Modifier.padding(top = 14.dp)); Main("Sign in", Modifier.padding(top = 16.dp)) { nav.go(Screen.SignIn) } }
+    else if (me.ready) { Text("Sign in and your progress comes with you to any phone.", Modifier.padding(top = 14.dp)); Main("Sign in", Modifier.padding(top = 16.dp)) { nav.go(Screen.SignIn()) } }
 }
 @Composable fun Face(name: String, size: Dp) = Box(Modifier.size(size).clip(Pill).background(Lift), Alignment.Center) {
     if (name.isEmpty()) Icon(Ic.person, null, Modifier.size(size * .54f), Strong) else Text(name.first().uppercase(), style = T.bodyB.copy(fontSize = T.bodyB.fontSize * (size / 38.dp)))
@@ -150,9 +150,9 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
 }
 
 /** Google first; the phone code is the second way. One page: the number, the six digits, and a name if the account has none yet. */
-@Composable fun SignInScreen(st: Store, me: Account, nav: Nav) {
+@Composable fun SignInScreen(st: Store, me: Account, nav: Nav, phone: Boolean = false) {
     val from = LocalContext.current.activity(); val scope = rememberCoroutineScope()
-    var n by rememberSaveable { mutableStateOf("") }; var code by rememberSaveable { mutableStateOf("") }; val first = if (me.asksGoogle) 0 else 1; var step by rememberSaveable { mutableIntStateOf(first) }; var bad by rememberSaveable { mutableStateOf("") }; var wait by rememberSaveable { mutableIntStateOf(0) }
+    var n by rememberSaveable { mutableStateOf("") }; var code by rememberSaveable { mutableStateOf("") }; val first = if (me.asksGoogle && !phone) 0 else 1; var step by rememberSaveable { mutableIntStateOf(first) }; var bad by rememberSaveable { mutableStateOf("") }; var wait by rememberSaveable { mutableIntStateOf(0) }
     LaunchedEffect(step, wait > 0) { while (wait > 0) { delay(1000); wait-- } }
     var name by rememberSaveable { mutableStateOf("") }
     LaunchedEffect(me.who) { if (me.who != null) { if (st.s.prefs.name.isEmpty()) { bad = ""; step = 3 } else nav.back() } }
@@ -179,9 +179,9 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
         }
     }
 }
-private fun android.content.Context.activity() = generateSequence(this) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull()
+fun android.content.Context.activity() = generateSequence(this) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull()
 /** Google's own button, in the two colours its rules allow: dark on our light themes, light on our dark ones. */
-@Composable private fun GoogleButton(text: String, onClick: () -> Unit) { val night = SHADES.getValue(shadeName()).dark
+@Composable fun GoogleButton(text: String, onClick: () -> Unit) { val night = SHADES.getValue(shadeName()).dark
     Row(Modifier.fillMaxWidth().tap(fill = Color(if (night) 0xFFFFFFFF else 0xFF131314), onClick = onClick).heightIn(min = 54.dp).padding(16.dp, 10.dp), Arrangement.spacedBy(12.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) {
         Image(androidx.compose.ui.res.painterResource(R.drawable.google), null, Modifier.size(20.dp)); Text(text, style = T.bodyB.copy(color = Color(if (night) 0xFF1F1F1F else 0xFFE3E3E3)))
     }

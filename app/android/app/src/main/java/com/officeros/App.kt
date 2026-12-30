@@ -77,7 +77,7 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data class Test(val p: String) : Screen
     @Serializable data class Result(val p: String) : Screen
     @Serializable data object You : Screen
-    @Serializable data object SignIn : Screen
+    @Serializable data class SignIn(val phone: Boolean = false) : Screen  // phone: straight to the mobile number
     @Serializable data object Welcome : Screen
     @Serializable data class Cards(val of: String = "") : Screen
 }
@@ -110,7 +110,7 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
                 entry<Screen.You> { YouScreen(store, me, nav) }
-                entry<Screen.SignIn> { SignInScreen(store, me, nav) }
+                entry<Screen.SignIn> { SignInScreen(store, me, nav, it.phone) }
                 entry<Screen.Welcome> { WelcomeScreen(store, me, nav) }
                 entry<Screen.Cards> { CardsScreen(store, nav, it.of) }
             })
