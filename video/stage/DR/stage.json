@@ -1,0 +1,9 @@
+{
+  "id": "DR",
+  "look": "room",
+  "audio": "BFM/DR/stage/master.wav",
+  "script": "course/bfm/D/DR/script_class.md",
+  "entry": "dr_full.html",
+  "duration": 1138.894,
+  "fps": 30
+}
