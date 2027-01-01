@@ -1,0 +1,15 @@
+{
+  "id": "ABM_A10",
+  "look": "room",
+  "title": "Random Variables, Expectation and Standard Deviation",
+  "audio": "ABM/A10/stage/master.wav",
+  "script": "course/abm/A/A10/script_class.md",
+  "entry": "abm_a10_full.html",
+  "words": "data/abm_a10_words.json",
+  "captions": "data/abm_a10_captions.js",
+  "beats": "data/abm_a10_beats.json",
+  "duration": 1829.004,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
