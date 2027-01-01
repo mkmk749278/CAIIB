@@ -11,7 +11,13 @@ window.ABM_A10_CHAPTERS[5] = [
     "steps": [
       {
         "t": 1101.95,
-        "text": "Cost formula: Y = 200 + 500 X"
+        "label": "Cost formula",
+        "val": "Y = 200 + 500 X",
+        "text": "₹500 per ATM outage",
+        "text2At": 1110.5,
+        "text2": "+ ₹200 fixed monitoring fee",
+        "text3At": 1118.5,
+        "text3": "Cost: Y = 200 + 500X"
       },
       {
         "t": 1123.89,
@@ -98,16 +104,28 @@ window.ABM_A10_CHAPTERS[5] = [
     ],
     "subBeats": [
       {
-        "t": 1106.02,
-        "text": "Fixed fee ₹200 + ₹500 per ATM outage"
+        "t": 1102.5,
+        "text": "₹500 emergency van per outage"
       },
       {
-        "t": 1119.18,
-        "text": "Daily cost formula: Y = 200 + 500X"
+        "t": 1110.5,
+        "text": "+ ₹200 fixed daily fee"
       },
       {
-        "t": 1130.1,
-        "text": "Linear rule updates mean directly"
+        "t": 1118.5,
+        "text": "Total cost: Y = 200 + 500X"
+      },
+      {
+        "t": 1129.5,
+        "text": "Linear rule updates mean fast"
+      },
+      {
+        "t": 1142,
+        "text": "500 × 1.75 = ₹875"
+      },
+      {
+        "t": 1148.5,
+        "text": "875 + 200 = ₹1,075/day"
       }
     ]
   },
@@ -119,18 +137,18 @@ window.ABM_A10_CHAPTERS[5] = [
       {
         "t": 1158.45,
         "accent": "coral",
-        "tag": "ADDED (a)",
+        "tag": "CONSTANT (a)",
         "tone": "coral",
-        "label": "ADDED (a)",
-        "body": "Drops out"
+        "label": "CONSTANT (a)",
+        "body": "Vanishes · No spread effect"
       },
       {
         "t": 1175.81,
         "accent": "gold",
-        "tag": "STD DEVIATION",
+        "tag": "SD",
         "tone": "gold",
-        "label": "STD DEVIATION",
-        "body": "|b| · SD(X)"
+        "label": "SD",
+        "body": "|b| · SD(X) · Scales by |b|"
       },
       {
         "t": 1189.97,
@@ -138,21 +156,21 @@ window.ABM_A10_CHAPTERS[5] = [
         "tag": "VARIANCE",
         "tone": "teal",
         "label": "VARIANCE",
-        "body": "b² · Var(X)"
+        "body": "b² · Var(X) · Scales by b²"
       }
     ],
     "subBeats": [
       {
         "t": 1161.14,
-        "text": "Fixed ₹200 shifts every day equally — zero spread change"
+        "text": "Fixed ₹200 shifts every day equally"
       },
       {
         "t": 1170.12,
-        "text": "Gap between busy and quiet days stays unchanged"
+        "text": "Fixed fee never changes spread"
       },
       {
         "t": 1183,
-        "text": "Constant a vanishes · SD × |b| · Var × b²"
+        "text": "Drop a · SD × |b| · Var × b²"
       },
       {
         "t": 1193.21,
@@ -160,7 +178,7 @@ window.ABM_A10_CHAPTERS[5] = [
       },
       {
         "t": 1195.28,
-        "text": "Textbooks write aX + b or a + bX — watch the role"
+        "text": "Textbooks write aX + b or"
       },
       {
         "t": 1200.48,
@@ -172,7 +190,7 @@ window.ABM_A10_CHAPTERS[5] = [
       },
       {
         "t": 1205.04,
-        "text": "Multiplier stays: scales SD by |b|, Var by b²"
+        "text": "Multiplier stays: scales SD by |b|,"
       }
     ],
     "beats": [
@@ -246,13 +264,13 @@ window.ABM_A10_CHAPTERS[5] = [
     "options": [
       {
         "k": "A",
-        "text": "14",
+        "text": "14  (4 × 3 + 2)",
         "t": 1258.67,
         "correct": false
       },
       {
         "k": "B",
-        "text": "48",
+        "text": "48  (4² × 3)",
         "t": 1264.73,
         "correct": true
       }
@@ -274,15 +292,15 @@ window.ABM_A10_CHAPTERS[5] = [
     "subBeats": [
       {
         "t": 1281.42,
-        "text": "Square multiplier 4: 4² = 16 (drop +2)"
+        "text": "Square 4: 4² = 16 (drop +2)"
       },
       {
-        "t": 1286.14,
-        "text": "Var(4X + 2) = 16 × 3 = 48"
+        "t": 1286.5,
+        "text": "Var(4X+2) = 16 × 3 = 48"
       },
       {
-        "t": 1289.66,
-        "text": "Trap: 4×3 + 2 = 14 forgets to square 4"
+        "t": 1294.5,
+        "text": "Test fee changes in one step"
       }
     ],
     "revealAt": 1278.31,
@@ -474,15 +492,15 @@ window.ABM_A10_CHAPTERS[5] = [
     "subBeats": [
       {
         "t": 1488,
-        "text": "E(X²) = 0²(0.20) + 1²(0.50) + 2²(0.30)"
+        "text": "E(X²) = 0 + 1²(0.5) + 2²(0.3)"
       },
       {
         "t": 1497,
-        "text": "E(X²) = 0 + 0.50 + 1.20 = 1.70"
+        "text": "E(X²) = 0.50 + 1.20 = 1.70"
       },
       {
         "t": 1505,
-        "text": "Square mean: 1.1 × 1.1 = 1.21"
+        "text": "μ² = 1.1 × 1.1 = 1.21"
       },
       {
         "t": 1512.8,
@@ -494,7 +512,7 @@ window.ABM_A10_CHAPTERS[5] = [
       },
       {
         "t": 1526.68,
-        "text": "Trap: 0.60 forgets to square mean 1.1"
+        "text": "Trap: 0.60 forgets μ²"
       }
     ],
     "revealAt": 1486.266,

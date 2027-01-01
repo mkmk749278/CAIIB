@@ -326,7 +326,8 @@
       const op = fade(t, truth.t, 0.22);
       const cfg = Object.assign({ tone: 'gold', highlight: true }, truth);
       if (truth.body2 && truth.body2At && t >= truth.body2At) cfg.body = truth.body2;
-      svg += renderCard(150, 360, 980, 210, cfg, op);
+      const hasSubT = Boolean(sc.subBeats && sc.subBeats.length);
+      svg += renderCard(150, hasSubT ? 292 : 360, 980, hasSubT ? 148 : 210, cfg, op);
     }
     if (sc.foot && t >= sc.foot.t) {
       const op = fade(t, sc.foot.t, 0.20);
@@ -385,7 +386,7 @@
     const leftW = hasCalc ? 670 : 1000;
 
     const hasSub = Boolean(sc.subBeats && sc.subBeats.length);
-    let yCur = hasSub ? 124 : 122;
+    let yCur = hasSub ? 112 : 122;
     if (sc.given && t >= sc.given.t) {
       const op = fade(t, sc.given.t, 0.20);
       let gText = sc.given.text;
@@ -396,7 +397,7 @@
         <rect x="${leftX}" y="${yCur}" width="${leftW}" height="${hasSub ? 64 : 82}" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
         <text x="${leftX + leftW / 2}" y="${yCur + (hasSub ? 43 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
       </g>`;
-      yCur += (hasSub ? 76 : 102);
+      yCur += (hasSub ? 74 : 102);
     }
 
     if (sc.prompt && t >= sc.prompt.t && (!sc.prompt.until || t < sc.prompt.until)) {
@@ -769,7 +770,7 @@
     if (!active) return '';
     const op = fade(t, active.t, 0.20);
     const isAlt = (idx % 2) === 1;
-    const fill = isAlt ? '#292014' : '#132624';
+    const fill = isAlt ? '#4A371C' : '#0F2120';
     const border = isAlt ? P.gold : P.teal;
     const txtColor = isAlt ? '#FFF7E8' : '#E8FFF9';
     const hasCalc = Boolean(sc.kind === 'calcSum' && sc.calc && t >= sc.calc.t);
@@ -800,7 +801,54 @@
            `<rect x="100" y="98" width="${barW}" height="12" rx="6" fill="${P.gold}" opacity="0.90"/>`;
   }
 
-  function renderScene(t, sc) {
+  function normalizeScene(raw) {
+    if (!raw || raw._norm) return raw;
+    const sc = Object.assign({ _norm: true }, raw);
+    if (Array.isArray(sc.cards)) {
+      sc.cards = sc.cards.map(c => {
+        const nc = Object.assign({}, c);
+        if (!nc.label && nc.tag) nc.label = nc.tag;
+        if (!nc.tone && nc.accent) nc.tone = nc.accent;
+        return nc;
+      });
+    }
+    if (typeof sc.given === 'string') {
+      sc.given = { t: sc.t0 || 0, text: sc.given };
+    }
+    if (Array.isArray(sc.steps)) {
+      sc.steps = sc.steps.map(s => {
+        const ns = Object.assign({}, s);
+        if (!ns.text) {
+          if (ns.label && ns.val) {
+            const combined = ns.label + ': ' + ns.val;
+            ns.text = combined.length <= 38 ? combined : ns.val;
+          } else {
+            ns.text = ns.val || ns.label || '';
+          }
+        }
+        return ns;
+      });
+    }
+    if (sc.kind === 'trap' && !sc.myth && sc.wrongTitle) {
+      sc.myth = {
+        t: sc.t0 || 0,
+        label: sc.wrongTitle,
+        body: [sc.wrongBig, sc.wrongSub].filter(Boolean).join(' · '),
+        strikeAt: sc.tRight || ((sc.t0 || 0) + 12),
+      };
+    }
+    if (sc.kind === 'trap' && !sc.truth && sc.rightTitle) {
+      sc.truth = {
+        t: sc.tRight || ((sc.t0 || 0) + 12),
+        label: sc.rightTitle,
+        body: [sc.rightBig, sc.rightSub].filter(Boolean).join(' · '),
+      };
+    }
+    return sc;
+  }
+
+  function renderScene(t, rawSc) {
+    const sc = normalizeScene(rawSc);
     let body = `<rect x="0" y="0" width="1280" height="720" fill="${P.bg}"/>`;
     if (T && typeof T.defsSvg === 'function') {
       body = T.defsSvg() + body;

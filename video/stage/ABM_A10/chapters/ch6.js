@@ -4,7 +4,7 @@ window.ABM_A10_CHAPTERS[6] = [
     "t0": 1612.326,
     "kind": "question",
     "heading": "Rapid-Fire 1 · Definition",
-    "question": "List of all possible outcomes with their probabilities is called?",
+    "question": "All outcomes with probabilities is called?",
     "options": [
       {
         "k": "A",
@@ -31,19 +31,19 @@ window.ABM_A10_CHAPTERS[6] = [
       1629.736
     ],
     "revealAt": 1629.686,
-    "answer": "A probability distribution",
-    "answer2": "Each value with its probability",
+    "answer": "Probability distribution",
+    "answer2": "Pairs X with P(x)",
     "answer2At": 1630.74
   },
   {
     "t0": 1631.786,
     "kind": "question",
     "heading": "Rapid-Fire 2 · NOT Continuous",
-    "question": "Which is NOT a continuous random variable?",
+    "question": "Which is NOT continuous?",
     "options": [
       {
         "k": "A",
-        "text": "Interest rate or waiting time",
+        "text": "Interest rate / wait time",
         "t": 1636.666,
         "correct": false
       },
@@ -65,15 +65,15 @@ window.ABM_A10_CHAPTERS[6] = [
       1648.456
     ],
     "revealAt": 1648.406,
-    "answer": "Heads: counted, so discrete",
-    "answer2": "Countable whole numbers: 0, 1, 2, or 3",
+    "answer": "Heads in 3 flips",
+    "answer2": "Discrete: 0, 1, 2, 3",
     "answer2At": 1652.39
   },
   {
     "t0": 1656.366,
     "kind": "question",
     "heading": "Rapid-Fire 3 · Normal Bell Curve",
-    "question": "Is the Normal distribution discrete or continuous?",
+    "question": "Normal distribution: discrete or continuous?",
     "options": [
       {
         "k": "A",
@@ -99,9 +99,15 @@ window.ABM_A10_CHAPTERS[6] = [
       1656.96,
       1668.856
     ],
+    "subBeats": [
+      {
+        "t": 1656.96,
+        "text": "Bell curve = continuous"
+      }
+    ],
     "revealAt": 1668.806,
     "answer": "Continuous",
-    "answer2": "Smooth curve over intervals",
+    "answer2": "Smooth bell curve",
     "answer2At": 1670.07
   },
   {
@@ -170,7 +176,7 @@ window.ABM_A10_CHAPTERS[6] = [
     ],
     "subBeats": [
       {
-        "t": 1717.09,
+        "t": 1706.42,
         "text": "Single EMI trial: Var = p × q = 0.90 × 0.10"
       }
     ],
@@ -218,12 +224,26 @@ window.ABM_A10_CHAPTERS[6] = [
     "kind": "question",
     "heading": "Closing Recall · Four Steps in Order",
     "question": "New product with 3 outcomes: what are the 4 steps in order?",
-    "options": [],
+    "options": [
+      {
+        "k": "A",
+        "text": "1) Check ∑P=1  2) E(X)",
+        "t": 1747.106,
+        "correct": true
+      },
+      {
+        "k": "B",
+        "text": "3) Var & SD    4) a + bX",
+        "t": 1752.666,
+        "correct": false
+      }
+    ],
     "hold": {
       "start": 1753.526,
       "end": 1765.526,
       "dur": 12
     },
+    "correct": "A",
     "beats": [
       1747.156,
       1750.52

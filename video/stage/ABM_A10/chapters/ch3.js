@@ -12,15 +12,15 @@ window.ABM_A10_CHAPTERS[3] = [
     "subBeats": [
       {
         "t": 521,
-        "text": "Farooq's shortcut: (10 + 4 − 6) ÷ 3 = ₹2.67 L"
+        "text": "Shortcut: (10 + 4 − 6) ÷ 3 = ₹2.67 L"
       },
       {
         "t": 529.89,
-        "text": "Trap: simple average treats all 3 scenarios equally (33%)"
+        "text": "Trap: equal 33% weights"
       },
       {
         "t": 537.5,
-        "text": "Reality: Normal = 50% · Downturn = 20%"
+        "text": "Actual: 30% · 50% · 20%"
       }
     ],
     "myth": {
@@ -44,18 +44,18 @@ window.ABM_A10_CHAPTERS[3] = [
         "accent": "gold",
         "tag": "FORMULA",
         "big": "∑ x · P(x)",
-        "sub": "Outcome × its probability",
+        "sub": "x × P(x)",
         "tone": "gold",
         "label": "FORMULA"
       },
       {
         "t": 565.96,
         "accent": "teal",
-        "tag": "BASIC CALCULATOR",
+        "tag": "CALCULATOR",
         "big": "Row by Row",
-        "sub": "Jot each product, then add",
+        "sub": "Jot & add",
         "tone": "teal",
-        "label": "BASIC CALCULATOR"
+        "label": "CALCULATOR"
       }
     ],
     "subBeats": [
@@ -65,7 +65,7 @@ window.ABM_A10_CHAPTERS[3] = [
       },
       {
         "t": 558.71,
-        "text": "Multiply each outcome by its chance, then add"
+        "text": "Multiply each x by P(x), then add"
       }
     ],
     "beats": [
@@ -254,11 +254,11 @@ window.ABM_A10_CHAPTERS[3] = [
     "subBeats": [
       {
         "t": 584.91,
-        "text": "Jot down: +3.0"
+        "text": "Jot down plus three point zero."
       },
       {
         "t": 594.99,
-        "text": "Jot down: +2.0"
+        "text": "Jot down plus two point zero."
       },
       {
         "t": 620.95,
