@@ -1,0 +1,170 @@
+{
+ "id": "A02",
+ "title": "Nostro, Vostro, SWIFT and payment systems",
+ "line": "Name every account, trace SWIFT and payment pipes, apply speed rules.",
+ "video": "4SeRCALxWsU",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Records move, dollars stay", "arms": [ [ "The accounts", [ "Nostro: ours with them", "Vostro: yours with us", "Loro: theirs; Mirror: our copy" ] ], [ "SWIFT & messages", [ "Sends the letter, never cash", "MT103 / pacs.008: customer pay", "MT700: issue LC; MT707: amend" ] ], [ "Payment pipes", [ "Gross: one by one, real time", "Net: offset first, less money", "Fedwire, CHIPS, CHAPS, T2, RTGS, NEFT" ] ], [ "Speed & rupees", [ "TT beats bill rate", "Inform at once, reconcile hourly", "SRVA for rupee trade; ACU has 9" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Dollars never fly abroad",
+   "at": 65,
+   "b": [
+    { "p": "When a customer wires 18,000 dollars abroad, no notes fly out. Your bank opens an account with a foreign correspondent bank; your bank is the respondent."
+    },
+    { "sides": [ [ "Needs an account", "Money moves", "Paying, receiving, investing spare dollars, and reimbursing a bank under your letter of credit (LC)." ], [ "Needs SWIFT only", "Messages only", "Advising an LC to an exporter needs only a secure message link, not an account." ] ]
+    },
+    { "key": "Only the record moves. The dollars stay in New York."
+    }
+   ]
+  },
+  {
+   "t": "One account, three names",
+   "at": 155,
+   "b": [
+    { "p": "Nostro and Vostro are one account, seen from two sides. Your bank also keeps its own copy, the mirror account, to check against the foreign statement."
+    },
+    { "head": [ "Name", "Meaning", "Who speaks" ], "row": [ [ "Nostro", "Ours", "Your bank, on its account abroad" ], [ "Vostro", "Yours", "Foreign bank, on your account with it" ], [ "Loro", "Theirs", "Two banks on a third bank’s account" ] ]
+    },
+    { "key": "Ask two things: whose account, whose mouth."
+    }
+   ]
+  },
+  {
+   "t": "Rules before opening a Nostro",
+   "at": 300,
+   "b": [
+    { "p": "A bank needs a Board-approved policy first. Under FATF (Financial Action Task Force) Recommendation 13, it checks the other bank’s business, supervision, and anti-money-laundering controls."
+    },
+    { "steps": [ [ "First approval", "Senior management approves the relationship first." ], [ "Second approval", "The Board, or its committee, approves it afterwards." ] ]
+    },
+    { "trap": "“A bank can deal with a shell bank if the Board approves.” No. Never, not with any approval. A shell bank has no real physical presence and no supervised group."
+    }
+   ]
+  },
+  {
+   "t": "SWIFT sends messages, not cash",
+   "at": 423,
+   "b": [
+    { "p": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) is a member-owned cooperative set up in Belgium in 1973, headquartered in La Hulpe, Belgium."
+    },
+    { "key": "SWIFT sends the letter, never the cash. Money moves when the Nostro is debited."
+    },
+    { "trap": "“SWIFT is headquartered in Basel, Switzerland.” No. That confuses SWIFT with the Bank for International Settlements. SWIFT is in Belgium."
+    }
+   ]
+  },
+  {
+   "t": "SWIFT codes and ISO 20022",
+   "at": 478,
+   "b": [
+    { "p": "Coexistence with ISO 20022 ended in November 2025 for cross-border payments, though MT (Message Type) codes still appear."
+    },
+    { "head": [ "Old MT", "ISO 20022", "Used for" ], "row": [ [ "MT103", "pacs.008", "Customer payment" ], [ "MT202", "pacs.009", "Bank-to-bank payment" ], [ "MT700", "Trade", "Issuing a letter of credit" ], [ "MT707", "Trade", "Amending a letter of credit" ] ]
+    },
+    { "trap": "“MT700 also amends an LC.” No. MT700 issues it; MT707 amends it."
+    }
+   ]
+  },
+  {
+   "t": "Global payment systems",
+   "at": 579,
+   "b": [
+    { "p": "Gross settles each payment in full at once (needs more money). Net offsets payments first (needs less money). T2 replaced TARGET2 (and older German RTGSplus) in March 2023."
+    },
+    { "head": [ "System", "Run by", "Type" ], "row": [ [ "Fedwire (USD)", "Federal Reserve", "Gross" ], [ "CHIPS (USD)", "The Clearing House (private)", "Net" ], [ "CHAPS (GBP)", "Bank of England", "Gross" ], [ "T2 (EUR)", "Eurosystem", "Gross" ] ]
+    },
+    { "trap": "“CHIPS belongs to the Federal Reserve.” No. Fed runs Fedwire; CHIPS is private and net."
+    }
+   ]
+  },
+  {
+   "t": "India’s payment pipes & RTGS",
+   "at": 716,
+   "b": [
+    { "p": "RBI runs RTGS (Real Time Gross Settlement, 24×7 since Dec 2020, minimum ₹2 lakh, no max) and NEFT (National Electronic Funds Transfer, half-hourly batches, 24×7, no minimum). SFMS (Structured Financial Messaging System) carries their messages."
+    },
+    { "p": "IDRBT (Institute for Development and Research in Banking Technology, Hyderabad) built RTGS (live March 2004), SFMS, and INFINET (Indian Financial Network). RBI owns and runs RTGS."
+    },
+    { "key": "RTGS credit: 30 minutes. Return: 1 hour. Late: auto-pay repo rate + 2%."
+    }
+   ]
+  },
+  {
+   "t": "Why TT beats the bill rate",
+   "at": 872,
+   "b": [
+    { "sides": [ [ "TT", "Money moves today", "Dollars land in Nostro today; bank pays rupees today. Tighter margin." ], [ "Bill bought", "Bank pays first", "Rupees go out today; dollars arrive weeks later. Wider margin plus separate interest." ] ]
+    },
+    { "p": "RBI October 2026 inward rules: inform customer at once (next business day if after hours), reconcile mirror vs Nostro at least hourly, and try to credit same day (next day if after hours)."
+    },
+    { "key": "FEDAI outer limit for collection export bills: credit within 2 working days of Nostro credit, else pay lowest export-credit rate plus exchange loss."
+    }
+   ]
+  },
+  {
+   "t": "SRVA, Vostro rules and ACU",
+   "at": 1231,
+   "b": [
+    { "p": "A Special Rupee Vostro Account (SRVA) settles India trade in rupees, cutting exchange risk. No RBI approval needed; kept separate from ordinary Vostro. Extra current account allowed for traders."
+    },
+    { "p": "Ordinary Vostro and Nostro need no RBI approval, except Pakistani bank branches outside Pakistan and Exchange Houses."
+    },
+    { "p": "ACU (Asian Clearing Union, 1974, Tehran) has 9 members: Bangladesh, Bhutan, India, Iran, Maldives, Myanmar, Nepal, Pakistan, Sri Lanka."
+    },
+    { "trap": "“Convert an old rupee Vostro into an SRVA.” No. Open a new, separate SRVA."
+    }
+   ]
+  },
+  {
+   "t": "Full case: inward USD & RTGS",
+   "at": 984,
+   "b": [
+    { "p": "40,000 dollars hit New York Nostro in market hours. Spot: 84.2000 / 84.2400. TT buy 0.10%, bill buy 0.20% (distractor). RTGS delayed 3 days; repo 6%."
+    },
+    { "calc": { "t": "TT buying rate (off bid)", "keys": [ "84.2000", "×", "0.999", "=" ], "a": "84.1158" }
+    },
+    { "calc": { "t": "Rupees to Mr. Rao", "keys": [ "40000", "×", "84.1158", "=" ], "a": "₹33,64,632" }
+    },
+    { "calc": { "t": "RTGS delay pay (6% + 2% = 8%)", "keys": [ "3364632", "×", "0.08", "×", "3", "÷", "365", "=" ], "a": "₹2,212.36", "note": "Paid automatically without asking." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1428,
+   "b": [
+    { "p": "Answer all six on paper first. Check the next page after."
+    },
+    { "ask": [ "Bank X in Delhi holds a yen account with Bank Y in Tokyo. Bank Y writes about it. What does Bank Y call it?", "A customer wants to send ₹1 lakh by RTGS. Can he?", "Who developed RTGS, and who owns and runs it?", "An inward payment message arrives at 8 PM, after hours. When must the bank inform the customer?", "Which country is NOT an ACU member: Iran, Myanmar, Maldives, or Thailand?", "Spot 85.00 / 85.04, TT buying margin 0.10%. What is the TT buying rate to 4 decimals?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1428,
+   "b": [
+    { "ask": [ "Vostro. Bank Y speaks about Bank X’s account held with Bank Y: yours.", "No. RTGS starts at ₹2 lakh. Use NEFT, which has no minimum.", "IDRBT built it in Hyderabad; RBI owns and runs it.", "Start of the next business day. After-hours messages are informed when the next day opens.", "Thailand. Iran, Myanmar, and Maldives are among the 9 ACU members.", "84.9150. Start from bid (85.00) and take off 0.10%: 85.00 × 0.999 = 84.9150." ]
+    },
+    { "p": "Missed one? Re-read just that page."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1620,
+   "b": [
+    { "p": "Cover the right column with your hand. Say each answer aloud."
+    },
+    { "gaps": [ [ "Ours, yours, theirs?", "Nostro, Vostro, Loro" ], [ "Our copy of Nostro?", "Mirror account" ], [ "Shell bank with Board okay?", "Never allowed" ], [ "SWIFT HQ and role?", "La Hulpe, Belgium; messages only" ], [ "LC issue vs amend?", "MT700 vs MT707" ], [ "Private net USD pipe?", "CHIPS (Fedwire is Fed gross)" ], [ "Euro gross pipe today?", "T2 (Eurosystem, since Mar 2023)" ], [ "RTGS credit, return, penalty?", "30 min, 1 hr, repo + 2%" ], [ "Nostro reconciliation rule?", "At least once every hour" ] ]
+    }
+   ]
+  }
+ ]
+}

@@ -117,6 +117,8 @@ for j in J.values(): j['repo'] = 'CAIIB'
 pool.decide(J, s, T + 40); ok('jobs of the open chat go to the Gemini that has one, beside its others', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
 ok('never questions in public', [chat_lane.may(pool.CFG, dict(repo='CAIIB', slug=x)) for x in ('QUIZ_ABM_A01', 'SOLVE_ABM_A01', 'HRM_RECALLS_2', 'VOICE_ABM_A07', 'STAGE_ABM_A01', 'NOTES_BFM_A05')], [False] * 5 + [True])
 ok('no address in public', chat_lane.request('x' * 300 + ' a.b@example.com'), None); ok('steps about Drive are cut', 'Studio-Queue' in chat_lane.request('x' * 300 + '\n## When you are done\nStudio-Queue'), False)
+s['chat_last'] = {'1': T + 79 * MIN}; pool.decide(J, s, T + 80 * MIN); ok('nothing is taken from a chat that works', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
+s['held']['n0']['g'] = s['held']['n1']['g'] = '2'; s['tried'] = {'n0': ['1']}; pool.decide(J, s, T + 81 * MIN); ok('a working chat gets what others have not begun', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
 text = 'y' * 300; J = {'a': dict(job(T, slug='NOTES_A1'), repo='CAIIB', name='to_gemini_r2.md', folder='F')}; kept = {}; s = dict(held={'a': dict(g='2')})
 chat_lane.api = lambda p, *a: [dict(name=chat_lane.key(J['a']) + '.md', sha='1')] if p.startswith('contents') else dict(content=chat_lane.base64.b64encode(text.encode()).decode())
 ok('an answer on GitHub is carried to its request once', (chat_lane.collect(pool.CFG, s, J, kept.__setitem__), chat_lane.collect(pool.CFG, s, J, kept.__setitem__), kept, s['held']['a']['g']), ([chat_lane.key(J['a']) + '.md'], [], {'F/from_gemini_r2.md': text}, '1'))

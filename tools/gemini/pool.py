@@ -187,10 +187,13 @@ def decide(jobs, st, now):
             h.pop('told', None); h.update(asked=j['asked'], given=now, tried=[]); acts.append(('give', k, h['g']))
     started = lambda k: jobs[k]['working'] >= held[k]['given'] - 60
     on = lambda g: [k for k in held if held[k]['g'] == g]
+    chat = lambda g, j: bool(CFG['geminis'].get(g, {}).get('chat')) and chat_lane.may(CFG, j)  # a job it can also do in an open chat (1 Jan 2027)
+    talks = lambda g: now - st.get('chat_last', {}).get(g, 0) < 45 * 60  # its chat is open and working: an answer came from there lately
     before = lambda o, k: (not jobs[o]['stage'], held[o]['given'], o) < (not jobs[k]['stage'], held[k]['given'], k)  # two jobs given in one round: one is first (24 Dec 2026: each waited for the other, for ever)
     for k in sorted(held, key=lambda k: held[k]['given']):
         h, j = held[k], jobs[k]; g = h['g']; late = None
         limit = (M['start_stage'] if j['stage'] else M['start']) * 60  # longer than the hourly look: a wake-up mail does not always arrive (25 Dec 2026)
+        if talks(g) and chat(g, j): continue  # one after another, a long job takes 15 minutes: nothing is taken from a chat that works (1 Jan 2027: its page ran empty)
         if j['slug'].startswith('POOL_HELLO_G'): continue  # it waits until the owner has set that Gemini up
         if started(k):
             if now - j['working'] > (M['work_stage'] if j['stage'] else M['work']) * 60: late = 'stopped midway'
@@ -217,7 +220,6 @@ def decide(jobs, st, now):
     cold = lambda g: bool(G[g].get('free_at')) and now - G[g]['free_at'] > CFG.get('cold_hours', 4) * 3600
     left_out = lambda g, j: bool(CFG['geminis'].get(g, {}).get('skip')) and bool(re.match(CFG['geminis'][g]['skip'], j['slug']))  # jobs this Gemini gets through GitHub instead (owner, 28 Dec 2026)
     cap = lambda g: 1 if cold(g) else CFG.get('hold', 2)
-    chat = lambda g, j: bool(CFG['geminis'].get(g, {}).get('chat')) and chat_lane.may(CFG, j)  # a job it can also do in an open chat (1 Jan 2027)
     full = lambda g, j: (len(on(g)) if cold(g) else sum(chat(g, jobs[x]) == chat(g, j) for x in on(g))) >= cap(g)  # such jobs have six places of their own
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
@@ -229,6 +231,13 @@ def decide(jobs, st, now):
         g = held[k]['g']
         if not started(k) and any(before(o, k) for o in on(g)) and any(ready(x) and not on(x) for x in G if x != g and x not in heard_by(k, jobs, st)):
             held.pop(k)
+    # a working chat never runs dry: it gets what others hold and have not begun, also a job it had lost before
+    for g in G:
+        if not talks(g) or not G[g].get('signed_in'): continue
+        mine = sum(chat(g, jobs[x]) for x in on(g)); cand = [k for k, j in jobs.items() if chat(g, j) and not j['answered'] > j['asked'] and g not in heard_by(k, jobs, st)
+            and (k not in held or held[k]['g'] != g and not started(k) and not talks(held[k]['g']))]
+        for k in sorted(cand, key=lambda k: (k in held, jobs[k]['asked']))[:max(0, 4 - mine)]:
+            held[k] = dict(g=g, asked=jobs[k]['asked'], given=now); G[g]['last_given'] = now; acts.append(('give', k, g))
     # oldest first, but a project that has no job with any Gemini goes ahead of one that has (2026-12-22: five ABM
     # orders at once kept a film job waiting); checked again after every job given
     todo = [k for k, j in jobs.items() if k not in held and not j['answered'] > j['asked']]

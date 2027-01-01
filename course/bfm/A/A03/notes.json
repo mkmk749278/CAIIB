@@ -1,0 +1,162 @@
+{
+ "id": "A03",
+ "title": "Forex rate sums on a basic calculator",
+ "line": "Build all four rates, handle paise and yen, pick the right rate.",
+ "video": "VMhKDqeK_AI",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Fast, exact 4-decimal rates", "arms": [ [ "The five rungs", [ "Buying comes down from bid", "Selling climbs up from ask", "Bill selling sits on TT selling" ] ], [ "Percent vs paise", [ "Percent: multiply by 1 ± rate", "Paise: divide by 100, + or −", "Round to show, keep full to build" ] ], [ "Special rules", [ "Outward cheaper, inward richer", "Yen: divide by 100 first", "Booked forward beats card rate" ] ], [ "Eight branch deals", [ "Inward / FCNR payout: TT buying", "Import bill / cheque bought: Bill", "Returned export bill: TT selling" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "The ladder and multipliers",
+   "at": 41,
+   "b": [
+    { "rungs": [ [ "Bill selling", "Ask + TT + Bill", "Two steps on full TT selling" ], [ "TT selling", "Ask + margin", "Climbs up from ask" ], [ "Market", "Bid / Ask", "Spot interbank quote" ], [ "TT buying", "Bid − margin", "Comes down from bid" ], [ "Bill buying", "Bid − bigger margin", "Straight off bid, not TT buying" ] ], "mid": 2
+    },
+    { "key": "To add a percent, multiply by 1 + it. To take off, multiply by 1 − it."
+    }
+   ]
+  },
+  {
+   "t": "Percent vs flat paise",
+   "at": 102,
+   "b": [
+    { "sides": [ [ "Margin in percent", "Multiply", "Less 0.15% = × 0.9985. Plus 0.12% = × 1.0012." ], [ "Margin in flat paise", "Plus or minus", "Divide paise by 100 (25p = 0.25), then − bid or + ask." ] ]
+    },
+    { "calc": { "t": "USD 80.0025 / 80.0075, 25 paise margin", "keys": [ "80.0025", "−", "0.25", "=" ], "a": "79.7525", "note": "TT buying. TT selling: 80.0075 + 0.25 = 80.2575." }
+    },
+    { "trap": "“Write 30 paise as 0.0030 or multiply it.” No. 30 paise is 0.30 rupees; add or subtract it directly."
+    }
+   ]
+  },
+  {
+   "t": "Four rates from one quote",
+   "at": 197,
+   "b": [
+    { "p": "Quote: 85.60 / 85.62. Margins: TT buy 0.08%, bill buy 0.15%, TT sell 0.12%, bill sell +0.15%."
+    },
+    { "calc": { "t": "TT buying (off bid)", "keys": [ "85.60", "×", "0.9992", "=" ], "a": "85.5315" }
+    },
+    { "calc": { "t": "Bill buying (off bid)", "keys": [ "85.60", "×", "0.9985", "=" ], "a": "85.4716" }
+    },
+    { "calc": { "t": "TT selling (off ask)", "keys": [ "85.62", "×", "1.0012", "=" ], "a": "85.722744", "note": "Show 85.7227; keep full figure on screen." }
+    },
+    { "calc": { "t": "Bill selling (off full TT selling)", "keys": [ "85.722744", "×", "1.0015", "=" ], "a": "85.8513" }
+    }
+   ]
+  },
+  {
+   "t": "Rounding and two-step trap",
+   "at": 277,
+   "b": [
+    { "p": "If the 5th decimal is 5 or more, round up. For rupees, multiply by the 4-decimal rounded rate. Under FEDAI Rule 5.8, each bank decides whether to round final rupees or settle in actual paise."
+    },
+    { "p": "For forwards, put premium or discount on spot first, then apply margin. A booked forward contract overrides the card rate."
+    },
+    { "key": "Round to show, keep full to build."
+    },
+    { "trap": "“Add 0.12% + 0.15% = 0.27% in one step.” No. Two-step compounding changes the 4th decimal (e.g., 114.8595 vs 114.8593)."
+    }
+   ]
+  },
+  {
+   "t": "Comparing two bank quotes",
+   "at": 592,
+   "b": [
+    { "sides": [ [ "Outward remittance", "Lower rupee rate", "Bank sells at TT selling (ask). Customer wants fewer rupees paid per dollar." ], [ "Inward remittance", "Higher rupee rate", "Bank buys at TT buying (bid). Customer wants more rupees received per dollar." ] ]
+    },
+    { "key": "Outward wants cheaper, inward wants richer."
+    },
+    { "trap": "“Pick the lower rate for an inward remittance.” No. That pays fewer rupees; inward wants the higher bid."
+    }
+   ]
+  },
+  {
+   "t": "Eight everyday branch deals",
+   "at": 643,
+   "b": [
+    { "head": [ "Branch deal", "Rate applied" ], "row": [ [ "Inward remittance / maturing FCNR(B) to INR", "TT buying" ], [ "Outward remittance / NRE INR into FCNR(B)", "TT selling" ], [ "Export bill or foreign cheque bought today", "Bill buying" ], [ "Foreign cheque sent for collection (after credit)", "TT buying" ], [ "Import bill retired without forward cover", "Bill selling" ], [ "Traveller buys foreign currency notes", "Notes selling rate (widest)" ], [ "Export bill bought earlier, returned unpaid", "TT selling (+ charges & interest)" ] ]
+    },
+    { "p": "FCNR(B) is a foreign-currency NRI deposit; NRE is an NRI rupee account."
+    }
+   ]
+  },
+  {
+   "t": "Watch the Japanese yen",
+   "at": 921,
+   "b": [
+    { "p": "Japanese yen is quoted per 100 yen, not per 1 yen. Build the 4-decimal rate per 100 yen, then divide the yen amount by 100 before multiplying."
+    },
+    { "calc": { "t": "Send 5,00,000 yen; ask 57.45, TT sell 0.15%", "keys": [ "57.45", "×", "1.0015", "=" ], "a": "57.5362", "note": "Rate per 100 yen." }
+    },
+    { "calc": { "t": "Rupees (5,00,000 ÷ 100 = 5,000)", "keys": [ "5000", "×", "57.5362", "=" ], "a": "₹2,87,681" }
+    },
+    { "trap": "Forgetting to divide by 100 gives a crore-sized rupee figure. Always check that rupees look sensible."
+    }
+   ]
+  },
+  {
+   "t": "Full case: branch desk (1)",
+   "at": 981,
+   "b": [
+    { "p": "Spot USD: 84.4000 / 84.4400. RBI repo 6% (distractor, ignore). Margins: TT buy 0.10%, TT sell 0.10%, bill sell +0.15% on TT sell."
+    },
+    { "calc": { "t": "Q1: Inward 15,000 dollars (TT buy)", "keys": [ "84.4000", "×", "0.999", "=" ], "a": "84.3156" }
+    },
+    { "calc": { "t": "Rupees credited", "keys": [ "15000", "×", "84.3156", "=" ], "a": "₹12,64,734" }
+    },
+    { "calc": { "t": "Q2: Outward 12,000 dollars (TT sell)", "keys": [ "84.4400", "×", "1.001", "=" ], "a": "84.5244", "note": "Full: 84.52444. 12,000 × 84.5244 = ₹10,14,292.80." }
+    }
+   ]
+  },
+  {
+   "t": "Full case: branch desk (2)",
+   "at": 1135,
+   "b": [
+    { "p": "Same desk: full TT selling is 84.52444, rounded TT selling is 84.5244."
+    },
+    { "calc": { "t": "Q3: Sight import bill 10,000 dollars", "keys": [ "84.52444", "×", "1.0015", "=" ], "a": "84.6512", "note": "10,000 × 84.6512 = ₹8,46,512." }
+    },
+    { "calc": { "t": "Q4: Unpaid export bill 8,000 dollars", "keys": [ "8000", "×", "84.5244", "=" ], "a": "₹6,76,195.20", "note": "Flips to TT selling, before interest & charges." }
+    },
+    { "trap": "“Recover an unpaid export bill at bill buying.” No. Undoing a purchase flips to TT selling."
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1252,
+   "b": [
+    { "p": "Press each sum on a basic calculator before checking the next page."
+    },
+    { "ask": [ "Spot USD 79.5025 / 79.5075, TT selling margin 30 paise. Find TT selling to 4 decimals.", "Inward remittance of 25,000 dollars at TT buying rate 83.1200. How many rupees?", "Which is NOT settled at TT buying: inward remittance, maturing FCNR(B) to INR, cheque sent for collection, or foreign cheque bought today?", "Customer sends 10,000 dollars abroad. Bank A quotes 85.40 / 85.48; Bank B quotes 85.38 / 85.52. Which bank is better, and at what rate?", "Spot GBP 110.20 / 110.25. TT selling 0.10%, bill selling +0.15% on TT selling. Find bill selling to 4 decimals.", "Spot USD 85.40 / 85.42, TT buying 0.08%. Maturing FCNR(B) of 30,000 dollars paid in rupees. How many rupees?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1252,
+   "b": [
+    { "ask": [ "79.8075. Flat paise: 79.5075 + 0.30 = 79.8075.", "₹20,78,000. 25,000 × 83.1200.", "Foreign cheque bought today. Bank pays first and collects later, so bill buying applies.", "Bank A at 85.48. Outward wants cheaper: lower ask rate costs fewer rupees.", "110.5258. 110.25 × 1.001 = 110.36025, then × 1.0015 = 110.52579, rounded to 110.5258.", "₹25,59,951. 85.40 × 0.9992 = 85.3317, then × 30,000." ]
+    },
+    { "p": "Wrong 4th decimal? Check if you kept the full TT selling figure."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1486,
+   "b": [
+    { "p": "Cover the right column with your hand. Say each rule before looking."
+    },
+    { "gaps": [ [ "Buying starts from?", "The bid (subtract margin)" ], [ "Selling starts from?", "The ask (add margin)" ], [ "Bill selling is built on?", "Full unrounded TT selling" ], [ "Percent vs flat paise?", "Percent: multiply. Paise: + or −" ], [ "Outward vs inward quote?", "Outward cheaper, inward richer" ], [ "Returned export bill rate?", "TT selling (undo flips)" ], [ "Cheque bought vs collection?", "Bought: bill buying. Collection: TT buying" ], [ "Japanese yen rule?", "Build per 100 yen; divide yen by 100" ] ]
+    }
+   ]
+  }
+ ]
+}
