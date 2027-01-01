@@ -1,0 +1,227 @@
+[
+  {
+    "t0": 0.0,
+    "kind": "cards",
+    "heading": "Geometric & Harmonic Mean"
+  },
+  {
+    "t0": 24.52,
+    "kind": "calcSum",
+    "heading": "Previous Class Check \u00b7 Corrected Mean"
+  },
+  {
+    "t0": 48.24,
+    "kind": "cards",
+    "heading": "Three Averages in One Line"
+  },
+  {
+    "t0": 63.22,
+    "kind": "trap",
+    "heading": "Why Arithmetic Mean Fails on Growth"
+  },
+  {
+    "t0": 135.54,
+    "kind": "calcSum",
+    "heading": "Geometric Mean (GM) \u00b7 Brochure Proof"
+  },
+  {
+    "t0": 193.9,
+    "kind": "cards",
+    "heading": "Basic Calculator Root Shortcut"
+  },
+  {
+    "t0": 213.24,
+    "kind": "calcSum",
+    "heading": "4-Year NRI Deposit CAGR \u00b7 Steps 1 & 2"
+  },
+  {
+    "t0": 270.02,
+    "kind": "calcSum",
+    "heading": "4-Year NRI Deposit CAGR \u00b7 Steps 3 & 4"
+  },
+  {
+    "t0": 326.56,
+    "kind": "cards",
+    "heading": "Two Traps & Memory Line"
+  },
+  {
+    "t0": 367.38,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 2-Year Bond Desk CAGR"
+  },
+  {
+    "t0": 420.395,
+    "kind": "cards",
+    "heading": "Any nth Root on a Basic Calculator"
+  },
+  {
+    "t0": 469.28,
+    "kind": "calcSum",
+    "heading": "Warm-Up: Cube Root of 27 (n = 3)"
+  },
+  {
+    "t0": 556.48,
+    "kind": "calcSum",
+    "heading": "3-Year Housing Loan CAGR \u00b7 12-Press"
+  },
+  {
+    "t0": 612.94,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 12-Press Cube Root"
+  },
+  {
+    "t0": 665.812,
+    "kind": "cards",
+    "heading": "Grouped Geometric Mean"
+  },
+  {
+    "t0": 724.092,
+    "kind": "calcSum",
+    "heading": "Worked Grouped GM \u00b7 N = 6"
+  },
+  {
+    "t0": 808.272,
+    "kind": "cards",
+    "heading": "Two Grouped-GM Variations"
+  },
+  {
+    "t0": 829.912,
+    "kind": "cards",
+    "heading": "Where Geometric Mean Stops"
+  },
+  {
+    "t0": 884.552,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Grouped Geometric Mean"
+  },
+  {
+    "t0": 946.712,
+    "kind": "list",
+    "heading": "SIP Rupee-Cost Averaging \u00b7 \u20b910,000 / Month"
+  },
+  {
+    "t0": 1044.692,
+    "kind": "calcSum",
+    "heading": "Harmonic Mean Formula \u00b7 HM = n \u00f7 \u03a3(1/x)"
+  },
+  {
+    "t0": 1112.352,
+    "kind": "cards",
+    "heading": "Harmonic vs Arithmetic \u00b7 What Is Fixed?"
+  },
+  {
+    "t0": 1186.532,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Cash Van Round Trip"
+  },
+  {
+    "t0": 1258.232,
+    "kind": "calcSum",
+    "heading": "Trap: Unequal Distances (Weighted HM)"
+  },
+  {
+    "t0": 1299.512,
+    "kind": "calcSum",
+    "heading": "Grouped Harmonic Mean \u00b7 HM = N \u00f7 \u03a3(f/x)"
+  },
+  {
+    "t0": 1367.044,
+    "kind": "cards",
+    "heading": "HM Limits & Memory Line"
+  },
+  {
+    "t0": 1402.084,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Grouped Harmonic Mean"
+  },
+  {
+    "t0": 1461.744,
+    "kind": "calcSum",
+    "heading": "Repairing Wrong HM & Scale vs Origin"
+  },
+  {
+    "t0": 1526.144,
+    "kind": "question",
+    "heading": "The Three-Mean Ladder \u00b7 AM \u2265 GM \u2265 HM"
+  },
+  {
+    "t0": 1609.984,
+    "kind": "calcSum",
+    "heading": "Two-Number Identity \u00b7 GM\u00b2 = AM \u00d7 HM"
+  },
+  {
+    "t0": 1673.844,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 AM = 32, HM = 18"
+  },
+  {
+    "t0": 1760.204,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Reverse Direction"
+  },
+  {
+    "t0": 1823.004,
+    "kind": "question",
+    "heading": "Dehradun Case \u00b7 Q1 of 5"
+  },
+  {
+    "t0": 1885.144,
+    "kind": "question",
+    "heading": "Dehradun Case \u00b7 Q2 of 5"
+  },
+  {
+    "t0": 1972.104,
+    "kind": "question",
+    "heading": "Dehradun Case \u00b7 Q3 of 5"
+  },
+  {
+    "t0": 2023.438,
+    "kind": "question",
+    "heading": "Dehradun Case \u00b7 Q4 of 5"
+  },
+  {
+    "t0": 2089.198,
+    "kind": "question",
+    "heading": "Dehradun Case \u00b7 Q5 of 5"
+  },
+  {
+    "t0": 2131.036,
+    "kind": "question",
+    "heading": "Rapid Round \u00b7 Q1 of 5"
+  },
+  {
+    "t0": 2166.238,
+    "kind": "question",
+    "heading": "Rapid Round \u00b7 Q2 of 5"
+  },
+  {
+    "t0": 2202.138,
+    "kind": "question",
+    "heading": "Rapid Round \u00b7 Q3 of 5"
+  },
+  {
+    "t0": 2246.858,
+    "kind": "question",
+    "heading": "Rapid Round \u00b7 Q4 of 5"
+  },
+  {
+    "t0": 2278.398,
+    "kind": "question",
+    "heading": "Rapid Round \u00b7 Q5 of 5"
+  },
+  {
+    "t0": 2320.911,
+    "kind": "mindMap",
+    "heading": "Class Mind Map \u00b7 Four Tools"
+  },
+  {
+    "t0": 2355.258,
+    "kind": "safeEnd",
+    "heading": "Homework \u00b7 Cash Van Speed"
+  },
+  {
+    "t0": 2389.638,
+    "kind": "safeEnd",
+    "heading": "End"
+  }
+]

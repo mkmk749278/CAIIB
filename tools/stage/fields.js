@@ -47,6 +47,8 @@ if(!t3.includes("sc.kind === 'calcSum' ? 584")&&t3.includes('y="452" width="1104
 put("const my = y + h / 2;\n      strikeSvg","const my = y + h / 2 + (cfg.label && cfg.body && !cfg.big ? 24 : 0);\n      strikeSvg");
 // what comes after the strike is the reason, not the mistake: no line through it
 put("Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);","Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);");
+// a reading bar that steps on every sentence hides a board that stands still from the checks, and touches the first box (ABM A04: 70 sentences)
+put("body += renderBeatPulse(t, sc);","body += ''; // no reading bar");
 if(t3!==s)fs.writeFileSync(p,t3);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');
 // a page that asks for font files the builder does not have is drawn in another font (ABM A10, 2 Jan 2027): one DM Sans, all weights
