@@ -1810,12 +1810,17 @@
     "label": "Class Map · Spread & Consistency"
   },
   {
-    "t": 2096.7,
+    "t": 2094.1,
+    "kind": "branch",
+    "label": "1–2. SD (Grouped)"
+  },
+  {
+    "t": 2096.5,
     "kind": "foot",
     "label": "Grouped: weight by f"
   },
   {
-    "t": 2096.7,
+    "t": 2100.0,
     "kind": "branch",
     "label": "3. Scale"
   },
@@ -1825,7 +1830,7 @@
     "label": "4–5. SE"
   },
   {
-    "t": 2110.8,
+    "t": 2108.5,
     "kind": "branch",
     "label": "6. CV"
   },

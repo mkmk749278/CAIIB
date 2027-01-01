@@ -107,58 +107,42 @@ window.ABM_A07_CHAPTERS[7] = [
     "kind": "mindMap",
     "heading": "Class Map · Spread & Consistency",
     "hubTitle": "SD · CV",
-    "doneAt": 2111.8,
+    "doneAt": 2110,
     "branches": [
       {
-        "t": 2086.2,
-        "label": "1. SD",
-        "body": "One value at a time",
+        "t": 2085.48,
+        "label": "1. Ungrouped SD",
+        "body": "÷N (pop), ÷(n−1)",
         "tone": "gold",
-        "stages": [
-          {
-            "t": 2089.2,
-            "body": "Population ÷ N"
-          },
-          {
-            "t": 2091.3,
-            "body": "÷N; sample ÷(n−1)"
-          }
-        ]
+        "label2At": 2094.1,
+        "label2": "1–2. SD (Grouped)",
+        "body2At": 2094.1,
+        "body2": "÷N, ÷(n−1), f·d²",
+        "tone2At": 2094.1,
+        "tone2": "teal"
       },
       {
-        "t": 2100.8,
+        "t": 2100,
         "label": "3. Scale",
-        "body": "Shift: same SD",
-        "tone": "teal",
-        "stages": [
-          {
-            "t": 2102.3,
-            "body": "+b same; × |k|"
-          }
-        ]
+        "body": "+b same, ×|k|",
+        "tone": "teal"
       },
       {
-        "t": 2103.9,
-        "label": "4–5. Combined, SE",
-        "body": "Within + between",
-        "tone": "gold",
-        "stages": [
-          {
-            "t": 2107.6,
-            "body": "Within + between; SD ÷ √n"
-          }
-        ]
+        "t": 2103.6,
+        "label": "4–5. SE",
+        "body": "Within+between; SD÷√n",
+        "tone": "gold"
       },
       {
-        "t": 2110.8,
+        "t": 2108.5,
         "label": "6. CV",
-        "body": "SD ÷ x̄ × 100",
+        "body": "SD÷x̄×100; lower wins",
         "tone": "teal"
       }
     ],
     "foots": [
       {
-        "t": 2096.7,
+        "t": 2096.5,
         "text": "Grouped: weight by f",
         "tone": "gold"
       }

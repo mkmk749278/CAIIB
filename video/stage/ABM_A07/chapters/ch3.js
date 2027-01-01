@@ -101,7 +101,7 @@ window.ABM_A07_CHAPTERS[3] = [
         "t": 957.94,
         "label": "Triple Targets",
         "big": "Y = 3X",
-        "sub": "Every gap grows ×3",
+        "sub": "Every gap stretches ×3",
         "tone": "teal"
       },
       {
@@ -130,7 +130,7 @@ window.ABM_A07_CHAPTERS[3] = [
         "t": 982.46,
         "label": "Squared Gaps",
         "big": "3² = 9",
-        "sub": "Variance × k²",
+        "sub": "Variance scales by k²",
         "tone": "gold",
         "highlight": true
       },
@@ -138,7 +138,7 @@ window.ABM_A07_CHAPTERS[3] = [
         "t": 992.0,
         "label": "Formula",
         "big": "a² · Var(X)",
-        "sub": "for Y = aX + b",
+        "sub": "Var(aX+b) = a²·Var(X)",
         "tone": "teal"
       },
       {

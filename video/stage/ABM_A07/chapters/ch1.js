@@ -695,7 +695,7 @@ window.ABM_A07_CHAPTERS[1] = [
         "t": 412.5,
         "label": "Outlier Day",
         "big": "45 Alerts",
-        "sub": "Machine or cash fault",
+        "sub": "Hardware or cash fault",
         "tone": "coral",
         "highlight": true
       }
