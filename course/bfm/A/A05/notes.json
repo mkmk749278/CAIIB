@@ -104,7 +104,7 @@
    "t": "Option period: bank’s best",
    "at": 692,
    "b": [
-    { "p": "Window is **at most one month**. First and last dates are stated. Customer picks the delivery day (except non-deliverable derivatives)."
+    { "p": "Window is **at most one month**. First and last dates are stated (second month runs from end of month 1 to end of month 2; third month from end of month 2 to end of month 3). Customer picks the delivery day (except non-deliverable derivatives)."
     },
     { "head": [ "Bank side and rate", "Date bank picks", "Why" ], "row": [ [ "Sells at premium", "Last date", "Highest rupee rate" ], [ "Buys at premium", "First date", "Lowest rupee rate" ], [ "Buys at discount", "Last date", "Biggest cut, lowest rate" ], [ "Sells at discount", "First date", "Smaller cut, higher rate" ] ]
     },
@@ -136,7 +136,7 @@
     },
     { "p": "Premium buy: round **down** to completed months. Discount buy: round **up**. Fixed due date: no transit added."
     },
-    { "p": "Quarter-paisa rounding: 68.4871 → **68.4875**."
+    { "p": "Quarter-paisa (0.0025) rounding moves the fourth decimal to the nearest multiple of 25: 68.4871 → **68.4875**."
     }
    ]
   },
@@ -144,7 +144,7 @@
    "t": "Full case: Tiruppur firm",
    "at": 1128,
    "b": [
-    { "p": "Spot 84.0000 / 84.0400. 6m rates: INR 6%, USD 2%. Points: 2m 0.32 / 0.36, 3m 0.48 / 0.52. Bill buy 0.15%, TT sell 0.10%."
+    { "p": "Spot 84.0000 / 84.0400. 6m annual rates: INR 6% p.a., USD 2% p.a. Points: 2m 0.32 / 0.36, 3m 0.48 / 0.52. Bill buy 0.15%, TT sell 0.10%."
     },
     { "steps": [ [ "6m parity", "84.00 × 1.03 ÷ 1.01 = 85.6634 (prem ₹1.6634)" ], [ "Wait (60d sight, no LC)", "60 + 25 = 85 days → 2m bid (premium)" ], [ "30,000 dollar bill", "84.32 × 0.9985 = 84.1935 → **₹25,25,805**" ], [ "10,000 dollar 3m sell", "84.56 × 1.001 = 84.6446 → **₹8,46,446**" ] ]
     },

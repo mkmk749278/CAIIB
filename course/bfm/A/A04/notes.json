@@ -30,7 +30,7 @@
    "b": [
     { "sides": [ [ "Cross rate", "The final rate", "Exchange rate between two currencies found through a third, usually the dollar." ], [ "Chain rule", "The method", "Arithmetic method used to derive that cross rate when no direct quote exists." ] ]
     },
-    { "p": "Around 1:30 PM daily, Financial Benchmarks India Limited (FBIL) publishes USD, EUR, GBP, and JPY reference rates. FBIL quotes yen per 100 to two decimals; merchant cross rates use four decimals."
+    { "p": "Around 1:30 PM every working day, Financial Benchmarks India Limited (FBIL) publishes USD/INR, EUR/INR, GBP/INR, and JPY/INR reference rates. FBIL quotes yen per 100 to two decimals; merchant cross rates use four decimals."
     }
    ]
   },
@@ -52,7 +52,7 @@
    "t": "Which pairs always multiply",
    "at": 350,
    "b": [
-    { "p": "By market convention, four major currencies quote the dollar on the right, so they always multiply with USD/INR. The same rules also apply to forward quotes."
+    { "p": "By market convention, four major currencies quote the dollar on the right, so they always multiply with USD/INR. The same rules also apply to forward quotes. A cross rate’s spread in percent is about the two spreads added, so a cross costs slightly more."
     },
     { "head": [ "Currency", "Market pair", "Action with USD/INR" ], "row": [ [ "Euro (EUR)", "EUR/USD", "Multiply like with like" ], [ "Pound (GBP)", "GBP/USD", "Multiply like with like" ], [ "Australian dollar (AUD)", "AUD/USD", "Multiply like with like" ], [ "New Zealand dollar (NZD)", "NZD/USD", "Multiply like with like" ] ]
     },
@@ -66,7 +66,7 @@
    "b": [
     { "key": "Same side divides, small over big for bid."
     },
-    { "p": "USD/INR (85.60 / 85.62) and USD/JPY (149.50 / 149.60) both put USD on the left. Divide and cross sides, then × 100 for yen."
+    { "p": "USD/INR (85.60 / 85.62) and USD/JPY (149.50 / 149.60) both put USD on the left. Divide and cross sides, then × 100 for yen. Same side works on the right too (for example, EUR/USD and GBP/USD divide and cross sides for EUR/GBP)."
     },
     { "calc": { "t": "JPY/INR bid (per 100)", "keys": [ "85.6", "÷", "149.6", "×", "100", "=" ], "a": "57.2193" }
     },

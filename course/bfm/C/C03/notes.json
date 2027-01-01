@@ -54,7 +54,7 @@
    "t": "Yield from price: Actual/365",
    "at": 595,
    "b": [
-    { "p": "Always use **Actual / 365** (even in leap years) and **rear-ended** yield: divide discount by **purchase price P**, never 100. Price up -> yield down."
+    { "p": "Always use **Actual / 365** (even in leap years) and **rear-ended** yield: divide discount by **purchase price P**, never 100. Price up → yield down."
     },
     { "calc": { "t": "91-day T-Bill at ₹98.75 (discount ₹1.25)", "keys": [ "1.25", "÷", "98.75", "×", "365", "÷", "91", "×", "100", "=" ], "a": "5.0772%" }
     },
@@ -86,7 +86,7 @@
     },
     { "head": [ "Instrument", "Current RBI rules" ], "row": [ [ "Both CP & CD", "Demat only, multiples of **₹5 lakh** (old ₹1 lakh CD minimum ended 2021)" ], [ "Commercial Paper (CP)", "**7d to 1y**, SCB as IPA, min rating **A3**; dual rating > ₹1,000 cr ended; buyback after **7 days** (not 30)" ], [ "Bank CDs (SCB/RRB/SFB)", "Negotiable (unlike FD); **7d to 1y**; buyback after **7 days**; **no bank loans against CDs**" ], [ "AIFI CDs (Nov 2025)", "**1 to 3 years**; AIFIs **cannot buy back** their own CDs" ] ]
     },
-    { "p": "Worked CP: 90-day ₹50 lakh at 7.30% -> divisor 1.018 -> price ₹98.2318 -> proceeds **₹49,11,590**."
+    { "p": "Worked CP: 90-day ₹50 lakh at 7.30% → divisor 1.018 → price ₹98.2318 → proceeds **₹49,11,590**."
     }
    ]
   },

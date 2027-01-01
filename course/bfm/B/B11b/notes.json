@@ -39,7 +39,7 @@
    "t": "MRR, MHP and exposure limits",
    "at": 298,
    "b": [
-    { "head": [ "Rule", "RBI limit" ], "row": [ [ "MRR: original maturity ≤ 24 months", "5% of book value" ], [ "MRR: > 24 months or bullet principal", "10% of book value" ], [ "MRR: RMBS (housing-loan pools)", "5% regardless of maturity (banks & NBFCs)" ], [ "Total originator exposure cap", "20% of deal exposures (interest-only strip excluded)" ], [ "Liquidity facility drawn > 90 days", "Turns NPA with 100% provision" ], [ "Minimum Holding Period (MHP)", "3 months (≤ 2 yr tenor) or 6 months (> 2 yr), from CERSAI registration" ] ]
+    { "head": [ "Rule", "RBI limit" ], "row": [ [ "MRR: original maturity ≤ 24 months", "5% of book value" ], [ "MRR: > 24 months or bullet principal", "10% of book value" ], [ "MRR: RMBS (housing-loan pools)", "5% regardless of maturity (banks & NBFCs)" ], [ "Total originator exposure cap", "20% of deal exposures (interest-only strip never counts toward MRR)" ], [ "Liquidity facility drawn > 90 days", "Turns NPA with 100% provision" ], [ "Minimum Holding Period (MHP)", "3 months (≤ 2 yr tenor) or 6 months (> 2 yr), from CERSAI registration" ] ]
     },
     { "trap": "“20-year RMBS or an NBFC originator needs 10% MRR.” No. RMBS is always **5%**, for banks and NBFCs alike."
     }
@@ -51,7 +51,7 @@
    "b": [
     { "p": "Check original maturity and the RMBS exception before multiplying:"
     },
-    { "calc": { "t": "₹400 cr of 36-month auto loans (> 24m -> 10%)", "keys": [ "400", "×", "10", "%", "=" ], "a": "₹40 crore" }
+    { "calc": { "t": "₹400 cr of 36-month auto loans (> 24m → 10%)", "keys": [ "400", "×", "10", "%", "=" ], "a": "₹40 crore" }
     },
     { "calc": { "t": "₹600 cr of 20-year housing loans as RMBS (5%)", "keys": [ "600", "×", "5", "%", "=" ], "a": "₹30 crore", "note": "Housing gets the 5% break even at 20 years." }
     }
@@ -129,7 +129,7 @@
    "b": [
     { "p": "Cover the right side with your hand. Say each answer, then look."
     },
-    { "gaps": [ [ "Four Pillar 2 residual risks of CRM?", "Legal, operational, liquidity, market risk" ], [ "Currency-mismatch collateral haircut?", "Extra 8%, deducted from collateral value" ], [ "MRR slabs (≤24m, >24m, RMBS)?", "5%, 10% (also bullet principal), 5% for RMBS" ], [ "MHP for ≤2 yr and >2 yr loans?", "3 months and 6 months from CERSAI registration" ], [ "Originator total exposure cap?", "20% of deal exposures (interest-only strip excluded)" ], [ "CDS vs TRS risk transfer?", "CDS: credit only; TRS: credit plus market risk" ], [ "Why is CLN double risk?", "Funded upfront: reference entity plus note issuer risk" ], [ "Non-retail corporate thresholds (2026)?", "₹500 crore net worth or ₹1,000 crore turnover" ], [ "OTC trade reporting window?", "Within 30 minutes to CCIL trade repository" ] ]
+    { "gaps": [ [ "Four Pillar 2 residual risks of CRM?", "Legal, operational, liquidity, market risk" ], [ "Currency-mismatch collateral haircut?", "Extra 8%, deducted from collateral value" ], [ "MRR slabs (≤24m, >24m, RMBS)?", "5%, 10% (also bullet principal), 5% for RMBS" ], [ "MHP for ≤2 yr and >2 yr loans?", "3 months and 6 months from CERSAI registration" ], [ "Originator total exposure cap?", "20% of deal exposures (interest-only strip never counts toward MRR)" ], [ "CDS vs TRS risk transfer?", "CDS: credit only; TRS: credit plus market risk" ], [ "Why is CLN double risk?", "Funded upfront: reference entity plus note issuer risk" ], [ "Non-retail corporate thresholds (2026)?", "₹500 crore net worth or ₹1,000 crore turnover" ], [ "OTC trade reporting window?", "Within 30 minutes to CCIL trade repository" ] ]
     }
    ]
   }

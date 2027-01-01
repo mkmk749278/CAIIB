@@ -1,0 +1,188 @@
+{
+ "id": "B02",
+ "title": "Risk appetite, CRO, COSO, stress tests, PCA",
+ "line": "Set risk limits, map committees, apply COSO, run stress tests and PCA.",
+ "video": "C1YwGZ8nwnI",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Bank risk framework", "arms": [ [ "Process and dial", [ "Identify, control, mitigate, report", "Avoid, reduce, share, accept", "Capacity, appetite, tolerance" ] ], [ "Committees and CRO", [ "Board approves; RMCB non-exec", "RMC, CRMC, MRMC, ORMC, ALCO", "Independent CRO; no 2027 vote" ] ], [ "Lines and COSO", [ "Business, risk/compliance, audit", "COSO 2004: 4 obj, 8 parts", "COSO 2017: 5 parts, 20 principles" ] ], [ "Tests and PCA", [ "Sensitivity: 1; scenario: many", "RBS: failure chance and impact", "PCA: capital, net NPA, leverage" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "The chain and four responses",
+   "at": 128,
+   "b": [
+    { "p": "Risk management follows one chain: identify, measure and assess, monitor and control, mitigate, and report to the Board. Mitigate means reduce harm. Measurement also drives risk-based loan pricing."
+    },
+    { "head": [ "Response", "Action" ], "row": [ [ "Avoid", "Refuse business you do not understand" ], [ "Reduce", "Take collateral, lower limits, add controls" ], [ "Share (transfer)", "Use insurance or a stronger guarantee" ], [ "Accept (retention)", "Self-bear small expected losses via provisions" ] ]
+    },
+    { "p": "Credit’s 2002 building blocks are policy and strategy, organisation, and operations and systems."
+    }
+   ]
+  },
+  {
+   "t": "Capacity, appetite, tolerance",
+   "at": 293,
+   "b": [
+    { "rungs": [ [ "Risk capacity", "Red line", "Most risk before breaching capital or liquidity rules" ], [ "Risk appetite", "Target", "Total level and types of risk the Board chooses" ], [ "Risk tolerance", "Wiggle room", "Allowed drift from appetite before alarms ring" ] ]
+    },
+    { "key": "Appetite sits inside capacity and splits into risk limits in a risk appetite statement."
+    },
+    { "trap": "“The risk department sets risk appetite.” No. The Board sets appetite and approves material changes."
+    }
+   ]
+  },
+  {
+   "t": "The Board and its RMCB",
+   "at": 458,
+   "b": [
+    { "p": "The Board of Directors approves the risk policy; senior management carries it out. Below sits RMCB (Risk Management Committee of the Board), covering public and private banks."
+    },
+    { "head": [ "RMCB rule", "Requirement" ], "row": [ [ "Members", "Majority non-executive directors" ], [ "Meetings", "At least once a quarter; quorum of three" ], [ "Attendance", "Half independent directors; one knows risk" ], [ "Chair", "Independent director; chairs no other committee" ] ]
+    },
+    { "trap": "“The CEO or CRO approves the risk policy.” No. Only the Board approves it."
+    }
+   ]
+  },
+  {
+   "t": "Executive committees and ALCO",
+   "at": 573,
+   "b": [
+    { "p": "RMC (Risk Management Committee) is executives led by the CEO with heads of CRMC (credit), MRMC (market), and ORMC (operational), beside ALCO (Asset Liability Committee)."
+    },
+    { "head": [ "Body", "Role" ], "row": [ [ "CRMC", "Chair, CEO or ED; credit policy, sanction powers, big limits" ], [ "ALCO", "CEO, CMD or ED; deposit-loan mix, funding; ALM group supports" ], [ "Treasury", "Front deals, independent middle tracks risk, back settles" ] ]
+    },
+    { "trap": "“RMC and RMCB are the same.” No. RMC is executives; RMCB is mostly non-executive directors."
+    }
+   ]
+  },
+  {
+   "t": "The CRO stays independent",
+   "at": 779,
+   "b": [
+    { "p": "The CRO (Chief Risk Officer) gets no business targets and no dual hatting (not CEO, CFO, COO, or audit head). Early removal needs Board approval and RBI notice."
+    },
+    { "sides": [ [ "To 31 Mar 2027", "Current rule", "Reports to MD/CEO (solo quarterly RMCB meet) or RMCB. Loan panel: voter or adviser." ], [ "From 1 Apr 2027", "New RBI rule", "Reports to Board/RMCB (MD admin only). Adviser only, no vote. At least 3-year tenure." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Three lines of defence",
+   "at": 971,
+   "b": [
+    { "rungs": [ [ "First line", "Business", "Branches, loan desk, treasury own and manage risk" ], [ "Second line", "Risk and compliance", "CRO sets methods and challenges first-line numbers" ], [ "Third line", "Internal audit", "Independent Board assurance; includes concurrent audit" ] ]
+    },
+    { "key": "Business owns risk, risk challenges, audit assures. One unit cannot hold two lines."
+    },
+    { "trap": "“The risk department owns loan risk.” No. Business owns risk; risk is the second line."
+    }
+   ]
+  },
+  {
+   "t": "Integrated risk and ERM",
+   "at": 1210,
+   "b": [
+    { "p": "Risks spill across units, so banks use ERM (Enterprise Risk Management). RMC devises the integrated policy; centralising reveals total exposure."
+    },
+    { "rungs": [ [ "Strategy and policy", "Board and RMC", "Sets direction" ], [ "Organisation", "Committees and CRO", "Independent roles" ], [ "Process", "The chain", "Identify, measure, monitor, control" ], [ "Systems", "Data and reports", "Single bank-wide view" ] ]
+    },
+    { "p": "Hurdles: unifying data, resisting business pressure on limits, building risk culture."
+    }
+   ]
+  },
+  {
+   "t": "COSO 2004 vs COSO 2017",
+   "at": 1299,
+   "b": [
+    { "p": "COSO (Committee of Sponsoring Organizations of the Treadway Commission) is a private body, not Basel. ERM runs all year."
+    },
+    { "sides": [ [ "COSO 2004", "4 objectives, 8 parts", "Objectives: strategic, operations, reporting, compliance. Parts: environment, goals, events, assessment, response, controls, info/comm, monitoring." ], [ "COSO 2017", "5 parts, 20 rules", "Governance/culture; strategy/goals; performance; review/revision; info, comm, reporting." ] ]
+    },
+    { "trap": "“Reporting is a COSO 2004 component.” No. Reporting is an objective; info and comm is the component."
+    }
+   ]
+  },
+  {
+   "t": "Sensitivity vs scenario tests",
+   "at": 1580,
+   "b": [
+    { "p": "Measures: sensitivity (small one-factor move), volatility (swing), downside potential (VaR). Stress tests check unlikely, plausible shocks."
+    },
+    { "sides": [ [ "One lever", "Sensitivity test", "Moves one big variable, like a 2% yield jump or rupee fall." ], [ "Many levers", "Scenario test", "Moves many variables as one story: historical or hypothetical." ] ]
+    },
+    { "trap": "“Stress testing is just a formality.” No. Weaknesses go to the Board for immediate action."
+    }
+   ]
+  },
+  {
+   "t": "Risk-based supervision (RBS)",
+   "at": 1800,
+   "b": [
+    { "sides": [ [ "Old way (CAMELS)", "Stock snapshot", "Compliance on one date: capital, assets, management, earnings, liquidity, systems." ], [ "RBS (since 2012)", "Forward flow", "Inspects by failure chance and impact, not bank size." ] ]
+    },
+    { "p": "Low-risk, low-impact banks may face inspection once in 2 to 3 years. RBI rates inherent risk, controls, and capital, then gives a confidential risk mitigation plan."
+    }
+   ]
+  },
+  {
+   "t": "Prompt Corrective Action (PCA)",
+   "at": 1875,
+   "b": [
+    { "p": "RBI tracks capital (11.5% with buffer, or CET1), net NPA, and leverage ratio. Profit was dropped in January 2022."
+    },
+    { "head": [ "Level", "Triggers", "Curbs" ], "row": [ [ "Threshold 1", "Net NPA 6%, cap <=2.5% short, lev 0.5%", "Dividend curb; owners bring capital" ], [ "Threshold 2", "Net NPA 9%, cap <=4% short, lev 1.0%", "Restrictions on new branches" ], [ "Threshold 3", "Net NPA 12%, cap >4% short, lev 1.5%", "Curbs on big spending" ] ]
+    },
+    { "key": "Exit PCA: four clean quarters in a row (one audited annual) plus RBI comfort."
+    }
+   ]
+  },
+  {
+   "t": "Stress-test case: Apex Bank",
+   "at": 2058,
+   "b": [
+    { "p": "Capital ₹1,200 crore, RWA ₹8,000 crore. Capacity 11.5%, appetite 15%, tolerance ±1%. Bond book ₹2,500 crore; yields jump 2% (4% drop per 1%)."
+    },
+    { "calc": { "t": "Current ratio and alarm", "keys": [ "1200", "÷", "8000", "×", "100", "=" ], "a": "15%", "note": "Lower alarm: 15 − 1 = 14%." }
+    },
+    { "calc": { "t": "Bond loss (4 × 2 = 8%)", "keys": [ "2500", "×", "0.08", "=" ], "a": "₹200 crore" }
+    },
+    { "calc": { "t": "Stressed ratio", "keys": [ "1000", "÷", "8000", "×", "100", "=" ], "a": "12.5%", "note": "Above 11.5% capacity, breaches 14% alarm. Board acts." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 2232,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "A branch spots fraud in its accounts and tightens checks. Which line acts?", "A bank covers ATM shortages via provisions. Name this response and its other name.", "Capital is 8% against 11.5% minimum. Which PCA threshold and new curb apply?", "A test replays a past crash across shares, rates, and liquidity. Name type and subtype.", "A dealer books, values, and settles a forex deal alone. Which office is missing?", "From 1 April 2027, what is the CRO’s minimum tenure, and can the CRO vote?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 2232,
+   "b": [
+    { "ask": [ "First line. The business unit is managing its own operational risk.", "Accept, or risk retention. Small frequent losses are borne via provisions.", "Threshold 2. Shortfall is 3.5 points (<=4); branch expansion is restricted.", "Historical scenario test. Many variables move together from a past event.", "Independent middle office. It tracks market risk in real time apart from dealers.", "Three years; no vote. From April 2027 the CRO sits only as an adviser." ]
+    },
+    { "p": "Missed one? Go back to that page, not the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 2411,
+   "b": [
+    { "p": "Cover the right side with your hand. Say each answer, then look."
+    },
+    { "gaps": [ [ "Capacity, appetite, tolerance?", "Can carry, choose, allowed drift" ], [ "Who approves risk policy?", "Board of Directors" ], [ "RMCB vs RMC?", "Board (non-exec) vs Executives (CEO)" ], [ "CRO dual hatting or targets?", "Neither allowed" ], [ "Three lines of defence?", "Business, Risk/Compliance, Audit" ], [ "COSO 2004 vs 2017?", "4 obj + 8 parts vs 5 parts + 20 rules" ], [ "Sensitivity vs scenario?", "One lever vs many levers" ], [ "RBS inspection trigger?", "Failure chance and impact, not size" ], [ "Three PCA triggers?", "Capital/CET1, net NPA, leverage (no profit)" ] ]
+    }
+   ]
+  }
+ ]
+}

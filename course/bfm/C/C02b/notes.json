@@ -36,7 +36,7 @@
    "t": "7-day VRR & VRRR auctions",
    "at": 399,
    "b": [
-    { "p": "From 30 Sep 2025, 7-day VRR/VRRR replaced 14-day as main transient operation (≥1 day notice; e-Kuber; min ₹1 cr). Durable tools: OMO, >14d VRR/VRRR, forex swaps. TCCFM (Nov 2026) meets quarterly."
+    { "p": "From 30 Sep 2025, 7-day VRR/VRRR replaced 14-day as main transient operation (≥1 day notice; e-Kuber; min ₹1 cr). Durable tools: OMO, >14d VRR/VRRR, forex swaps. The Technical Consultative Committee for Financial Markets (Nov 2026) meets at least quarterly."
     },
     { "head": [ "Auction", "Rejected bids", "Winning order (multiple-price)" ], "row": [ [ "VRR (inject)", "At or below repo", "Highest bids win first" ], [ "VRRR (absorb)", "At or above repo", "Lowest bids win first" ] ]
     },

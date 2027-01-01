@@ -52,7 +52,7 @@
    "b": [
     { "p": "Day 1 short: **Bank Rate + 3%** (9.25% at 6.25% Bank Rate). Day 2+ consecutive: **Bank Rate + 5%** (11.25%). Next-fortnight default brings Sec 42(3A) fines & deposit ban."
     },
-    { "p": "NDTL ₹40,000 cr -> CRR ₹1,200 cr -> 90% floor ₹1,080 cr. Balance ₹1,040 cr -> **₹40 cr shortfall**:"
+    { "p": "NDTL ₹40,000 cr → CRR ₹1,200 cr → 90% floor ₹1,080 cr. Balance ₹1,040 cr → **₹40 cr shortfall**:"
     },
     { "calc": { "t": "Day 1 penal interest at 9.25%", "keys": [ "400000000", "×", "9.25", "%", "÷", "365", "=" ], "a": "₹1,01,369.86" }
     },

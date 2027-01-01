@@ -93,12 +93,17 @@ def keys(K):
         elif k == '=': pass
         else: return None
     return v
+def read(g):
+    """An answer as text: a Gemini with its chat closed saves a Google document, which comes down as .docx."""
+    if g.read_bytes()[:2] != b'PK': return g.read_text(encoding='utf-8-sig')
+    import zipfile, html; X = zipfile.ZipFile(g).read('word/document.xml').decode()
+    return '\n'.join(html.unescape(''.join('\n' if m.startswith('<w:br') else re.sub('<[^>]+>', '', m) for m in re.findall(r'<w:t(?: [^>]*)?>[^<]*</w:t>|<w:br[^>]*/>', q))) for q in X.split('</w:p>'))
 def tidy(o):
     """Small things a Gemini writes again and again, put right here: dashes, and a page with more than it may hold is notes.py's work."""
     if isinstance(o, dict): return {k: v if k in ('video', 'id', 'at') else tidy(v) for k, v in o.items()}
     if isinstance(o, list): return [tidy(v) for v in o]
     if not isinstance(o, str): return o
-    o = re.sub(r'(?<=[\d%])\s?[–—]\s?(?=[₹\d])', ' to ', o); o = re.sub(r'(?<=\w)[–—](?=\w)', ' to ', o); o = re.sub(r'(^|[(= ])[–—](?=[₹\d])', r'\1−', o)
+    o = o.replace('->', '→').replace('`', ''); o = re.sub(r'(?<=[\d%])\s?[–—]\s?(?=[₹\d])', ' to ', o); o = re.sub(r'(?<=[\w%)])[–—](?=[\w₹(])', ' to ', o); o = re.sub(r'(^|[(= ])[–—](?=[₹\d])', r'\1−', o)
     return re.sub(r'\s*[–—]\s*', ', ', o)
 def sums_out(t):
     """Figures that come out of a sum written in the same text: 1,350 ÷ 0.09 = 15,000."""
@@ -139,7 +144,7 @@ if __name__ == '__main__':
         def one(q):
             s, i = q.name.split('_')[1:]; s = s.lower(); x = next(y for y in quiz_job.titles() if y.lower() == f'{s}/{i}'.lower()); g = max(q.glob('from_gemini*'), key=lambda p: p.stat().st_mtime, default=None)
             if not g or len(a) > 1 and x not in a or (folder(x) / 'notes.json').exists() and len(a) == 1: return ''
-            t = handoff.text(g) if hasattr(handoff, 'text') else g.read_text(encoding='utf-8-sig')
+            t = read(g)
             try: N, e = json.JSONDecoder().raw_decode(re.sub(r'\\(?=[*_\[\]&#~<>.+-])', '', t[t.index('{'):]))
             except ValueError as er: return f'{x} NOT JSON {er}'
             N = tidy(N); N.update(id=x.split('/')[1], **fixed(x)); bad, look = check(x, N); f = folder(x) / 'notes.json'; f.write_text(re.sub(r'\n {5,}', ' ', json.dumps(N, ensure_ascii=False, indent=1)) + '\n', encoding='utf-8')
@@ -153,7 +158,7 @@ if __name__ == '__main__':
         for q in sorted(d.glob('NOTESCHECK_*')):
             s, i = q.name.split('_')[1:]; x = next(y for y in quiz_job.titles() if y.lower() == f'{s}/{i}'.lower()); g = max(q.glob('from_gemini*'), key=lambda p: p.stat().st_mtime, default=None)
             if not g or x in was or len(a) > 2 and x != a[2]: continue
-            t = g.read_text(encoding='utf-8-sig'); t = re.sub(r'\\(?=[*_\[\]&#~<>.+-])', '', t)
+            t = read(g); t = re.sub(r'\\(?=[*_\[\]&#~<>.+-])', '', t)
             try: L = json.JSONDecoder().raw_decode(t[t.index('['):])[0]
             except ValueError as er: print(x, 'NOT JSON', er); continue
             f = folder(x) / 'notes.json'; T = f.read_text(encoding='utf-8'); q_ = lambda z: json.dumps(tidy(z), ensure_ascii=False)[1:-1]
@@ -162,7 +167,7 @@ if __name__ == '__main__':
                     if len(a) > 3 and str(k) not in a[3:]: continue
                     if T.count(q_(e['old'])) != 1: print(x, k, 'NOT FOUND ONCE:', e['old'][:80]); continue
                     T = T.replace(q_(e['old']), q_(e['new']))
-                json.loads(T); f.write_text(T, encoding='utf-8'); done.write_text(' '.join([*was, x])); print(x, 'mended')
+                json.loads(T); f.write_text(T, encoding='utf-8'); was.append(x); done.write_text(' '.join(was)); print(x, 'mended')
             else:
                 print(f'== {x}: {len(L)}'); [print(f"{k}. p{e.get('page')} k{e.get('kind')}{'' if T.count(q_(e['old'])) == 1 else ' (NOT FOUND ONCE)'}\n   - {e['old']}\n   + {e['new']}\n   = {e.get('proof', '')[:260]}") for k, e in enumerate(L, 1)]
         sys.exit()

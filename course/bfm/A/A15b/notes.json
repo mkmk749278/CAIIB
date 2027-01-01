@@ -44,7 +44,7 @@
     },
     { "calc": { "t": "Highest PC ₹50,00,000 at 12 paise", "keys": [ "5000000", "÷", "100", "×", "0.12", "=" ], "a": "₹6,000", "note": "Convert paise to rupees first; typing 12 gives ₹6,00,000." }
     },
-    { "head": [ "Other ECIB cover", "What it protects (up to 75%)" ], "row": [ [ "Surety cover", "Bank guarantees like bid and performance bonds (old: export performance guarantee)" ], [ "Export Finance (EF) cover", "Advances against export incentives like duty drawback" ], [ "Buyer’s credit cover", "Bank lending directly to a foreign buyer" ] ]
+    { "head": [ "Other ECIB cover", "What it protects (Surety and EF pay up to 75%)" ], "row": [ [ "Surety cover", "Bank guarantees like bid and performance bonds (old: export performance guarantee)" ], [ "Export Finance (EF) cover", "Advances against export incentives like duty drawback" ], [ "Buyer’s credit cover", "Bank lending directly to a foreign buyer" ] ]
     }
    ]
   },

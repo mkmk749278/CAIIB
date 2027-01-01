@@ -7,7 +7,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "LC case: checklist first", "arms": [ [ "Five-item checklist", [ "Is UCP 600 applied?", "Name every bank and its job", "Payment mode, three dates, what is asked" ] ], [ "Dates and papers", [ "21 calendar days or expiry, whichever earlier", "5 banking days after presentation", "Insurance dated on or before shipment" ] ], [ "Disputes and loss", [ "Only a court order stops payment", "Waiver request never stops the clock", "Pay on bad paper, carry the loss" ] ], [ "Two key variants", [ "Transferable LC: once only", "Standby under ISP 98: statement suffices", "ISP 98: 3 safe, over 7 late, 30 days" ] ] ] }
+    { "map": { "root": "LC case: checklist first", "arms": [ [ "Five-item checklist", [ "Is UCP 600 applied?", "Name every bank and its job", "Payment mode, three dates, what is asked" ] ], [ "Dates and papers", [ "21 calendar days or expiry, whichever earlier", "5 banking days after presentation", "Insurance dated on or before shipment" ] ], [ "Disputes and loss", [ "Only a court order for established fraud or a sanction stops payment", "Waiver request never stops the clock", "Pay on bad paper, carry the loss" ] ], [ "Two key variants", [ "Transferable LC: once only", "Standby under ISP 98: statement suffices", "ISP 98: 3 safe, over 7 late, 30 days" ] ] ] }
     }
    ]
   },
@@ -127,9 +127,9 @@
    "t": "Standby LC under ISP 98",
    "at": 862,
    "b": [
-    { "p": "A standby LC under **ISP 98** (International Standby Practices) is documentary and independent. A **signed, dated statement of default** is enough; the bank does not investigate."
+    { "p": "A standby LC under **ISP 98** (International Standby Practices) is documentary and independent. A **signed, dated statement of default** is enough if the standby asks for nothing more; the bank does not investigate."
     },
-    { "head": [ "Rule", "UCP 600", "ISP 98" ], "row": [ [ "Time to refuse", "Hard 5 banking days", "3 business days always safe; over 7 always too late" ], [ "Closed on expiry", "Next banking day", "30 calendar days after reopening (unless stated otherwise)" ] ]
+    { "head": [ "Rule", "UCP 600", "ISP 98" ], "row": [ [ "Time to refuse", "Hard 5 banking days", "3 business days always safe; over 7 always too late; between 3 and 7 depends on the facts" ], [ "Closed on expiry", "Next banking day", "30 calendar days after reopening (unless stated otherwise)" ] ]
     },
     { "trap": "“A standby gives only the next banking day on closure, or a hard 5-day limit.” Wrong. ISP 98 gives neither."
     }
@@ -141,7 +141,7 @@
    "b": [
     { "p": "Answer them on paper first. The next page has the answers."
     },
-    { "ask": [ "German exporter gets an LC forwarded by Frankfurt bank. Is the exporter the applicant? Must Frankfurt pay?", "Shipped 10 Oct, LC expires 28 Oct. Last date to present complying papers?", "Bad papers arrive Tue 3 Nov (weekends off). Waiver asked 5 Nov, no reply. Last refusal date?", "ISP 98 standby expires on a closed Friday. How many days after reopening to present?", "21 days ended 2 Jun, expiry is 15 Jun. Can seller send a corrected insurance policy on 4 Jun?" ]
+    { "ask": [ "German exporter gets an LC forwarded by Frankfurt bank. Is the exporter the applicant? Must Frankfurt pay?", "Shipped 10 Oct, LC expires 28 Oct. Last date to present complying papers?", "Bad papers arrive Tue 3 Nov (weekends off). Waiver asked 5 Nov, no reply. Last refusal date?", "ISP 98 standby expires on a closed Friday and says nothing else. How many calendar days after reopening to present?", "21 days ended 2 Jun, expiry is 15 Jun. Can seller send a corrected insurance policy on 4 Jun?" ]
     }
    ]
   },
@@ -161,7 +161,7 @@
    "b": [
     { "p": "Cover the right side with your hand. Say each answer, then look."
     },
-    { "gaps": [ [ "Five-item checklist?", "UCP 600, banks, payment, dates, question" ], [ "Presentation deadline?", "21 calendar days or expiry, whichever earlier" ], [ "UCP 600 exam clock?", "5 banking days after presentation" ], [ "Does waiver stop clock?", "No; bank decides, one notice only" ], [ "Goods are poor quality?", "Bank pays; only court fraud order stops" ], [ "Paying bank misses defect?", "Paying bank carries the loss" ], [ "Transferable LC limit?", "Once only; several only if partial allowed" ], [ "ISP 98 clock and closure?", "3 safe, over 7 late, 30 days after reopening" ] ]
+    { "gaps": [ [ "Five-item checklist?", "UCP 600, banks, payment, dates, question" ], [ "Presentation deadline?", "21 calendar days or expiry, whichever earlier" ], [ "UCP 600 exam clock?", "5 banking days after presentation" ], [ "Does waiver stop clock?", "No; bank decides, one notice only" ], [ "Goods are poor quality?", "Bank pays; only court fraud order or sanction stops" ], [ "Paying bank misses defect?", "Paying bank carries the loss" ], [ "Transferable LC limit?", "Once only; several only if partial allowed" ], [ "ISP 98 clock and closure?", "3 safe, over 7 late, 30 days after reopening" ] ]
     }
    ]
   }

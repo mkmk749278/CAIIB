@@ -27,7 +27,7 @@
    "t": "Gross NPA, Net NPA & PCR",
    "at": 360,
    "b": [
-    { "p": "From the three loans: Gross NPA = ₹240L, Specific Provisions = ₹142L, Net NPA = `240 − 142 = **₹98 lakh**`. Provisioning Coverage Ratio (**PCR**) = `142 ÷ 240 × 100 = **59.17%**`."
+    { "p": "From the three loans: Gross NPA = ₹240L, Specific Provisions = ₹142L, Net NPA = 240 − 142 = **₹98 lakh**. Provisioning Coverage Ratio (**PCR**) = 142 ÷ 240 × 100 = **59.17%**."
     },
     { "calc": { "t": "Net NPA % (Gross advances ₹8,000L − ₹142L = ₹7,858L)", "keys": [ "98", "÷", "7858", "×", "100", "=" ], "a": "1.25%" }
     },
@@ -41,7 +41,7 @@
    "b": [
     { "sides": [ [ "Export Credit Guarantee Corp", "ECGC cover", "Counts **only in Doubtful**. Ignored in Sub-standard and Loss assets." ], [ "Credit Guarantee Fund (MSE)", "CGTMSE cover", "Counts at **any NPA stage** (Sub-standard, Doubtful, or Loss)." ] ]
     },
-    { "p": "Example: ₹40L sub-standard MSE loan with ₹24L CGTMSE cover needs `16 × 15% = **₹2.4 lakh**`. **LGD** (Loss Given Default) never enters today’s sums (belongs to ECL from April 2027)."
+    { "p": "Example: ₹40L sub-standard MSE loan with ₹24L CGTMSE cover needs 16 × 15% = **₹2.4 lakh**. **LGD** (Loss Given Default) never enters today’s sums (belongs to ECL from April 2027)."
     }
    ]
   },

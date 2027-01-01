@@ -29,7 +29,7 @@
    "t": "Advance remittances & gold",
    "at": 143,
    "b": [
-    { "p": "Banks set their own threshold for requiring a **standby LC or guarantee** on advances (old USD 200,000 / 5M / 100,000 caps are gone)."
+    { "p": "Banks set their own threshold for requiring a **standby LC or guarantee** on advances (old caps of USD 200,000 general, USD 5M board policy, and USD 100,000 government bodies are gone)."
     },
     { "p": "If goods never come, bring the advance back, or every future advance needs a foreign bank guarantee or standby LC."
     },
@@ -79,7 +79,7 @@
    "t": "Trade credit: tenures & limits",
    "at": 610,
    "b": [
-    { "head": [ "Parameter", "Rule (from shipment date)" ], "row": [ [ "Capital goods tenure", "Up to 3 years" ], [ "Non-capital goods tenure", "1 year or operating cycle, whichever is less" ], [ "Shipyards / shipbuilders", "Non-capital goods up to 3 years (exception)" ], [ "Automatic limit (general)", "USD 50 million per import transaction" ], [ "Oil/gas refining, airlines, shipping", "USD 150 million per import transaction" ] ]
+    { "head": [ "Parameter", "Rule (from shipment date)" ], "row": [ [ "Capital goods tenure", "Up to 3 years" ], [ "Non-capital goods tenure", "1 year or operating cycle, whichever is less" ], [ "Shipyards / shipbuilders", "Non-capital goods up to 3 years (exception)" ], [ "Automatic limit (general)", "USD 50 million per import transaction" ], [ "Oil and gas refining and marketing, airlines, shipping", "USD 150 million per import transaction" ] ]
     },
     { "trap": "“Non-capital trade credit is 1 year or operating cycle, whichever is more.” Wrong. It is always whichever is **less**."
     }

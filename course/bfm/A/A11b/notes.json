@@ -27,7 +27,7 @@
    "t": "Running account and sub-supply",
    "at": 118,
    "b": [
-    { "sides": [ [ "Before any order", "Running account", "For good-record exporters, or EOU (export-oriented) and SEZ units. Export bills mark off the oldest loan first (FIFO)." ], [ "Export house supplier", "Inland LC only", "Sub-suppliers get packing credit against an inland LC for the first stage of production only." ] ]
+    { "sides": [ [ "Before any order", "Running account", "For good-record exporters, or EOU (export-oriented) and SEZ units. Export bills mark off the oldest loan first (FIFO). Each drawal is limited to the sanction period or 360 days, whichever is earlier." ], [ "Export house supplier", "Inland LC only", "Sub-suppliers get packing credit against an inland LC for the first stage of production only." ] ]
     },
     { "trap": "“Sub-suppliers of an export house can get a running account.” Wrong. Running account facility is barred for sub-suppliers."
     }
@@ -37,7 +37,7 @@
    "t": "How much: FOB vs domestic cost",
    "at": 173,
    "b": [
-    { "p": "RBI requires **need-based** limits. Practice: **lower of FOB and domestic cost, less margin**. Never use CIF; strip freight and insurance."
+    { "p": "RBI gives no formula; limits must be **need-based** and not refused just for want of collateral. Practice: **lower of FOB and domestic cost, less margin**. Never use CIF; strip freight and insurance."
     },
     { "calc": { "t": "FOB ₹102L vs cost ₹90L; 10% margin", "keys": [ "90", "×", "0.9", "=" ], "a": "₹81 lakh", "note": "Drawn ₹35L + ₹28L = ₹63L. Balance left: ₹18L (never deduct margin twice)." }
     },

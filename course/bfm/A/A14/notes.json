@@ -17,7 +17,7 @@
    "b": [
     { "p": "**Factoring** means assigning receivables to a factor. Three parties: **assignor** (seller), **debtor** (buyer), and **factor**. Four services: part advance, sales ledger, collection, and (without recourse) bad-debt cover."
     },
-    { "p": "Banks factor without registering under the Factoring Regulation Act. **NBFC factors** register with RBI (at least **50%** income and **50%** assets in factoring)."
+    { "p": "Banks factor without registering under the Factoring Regulation Act. **NBFC factors** register with RBI (at least **50%** income and **50%** assets in factoring). Export factoring usually uses an export factor and an import factor; each bank's own policy governs it."
     },
     { "p": "**TReDS** (Trade Receivables Discounting System) lets **MSME** sellers get **without-recourse** bids. RBI’s 1988 study group: **C. S. Kalyanasundaram**."
     },
@@ -39,9 +39,9 @@
    "t": "Forfaiting: outright, no risk",
    "at": 318,
    "b": [
-    { "p": "**Forfaiting** buys medium-term (6m to 5+ years) **avalised** (bank-guaranteed) notes **always without recourse**. Charges: non-refundable **commitment fee**, discount, documentation. **EXIM Bank** and **AD banks**; **URF 800** if contracted."
+    { "p": "**Forfaiting** buys medium-term (6m to 5+ years) **avalised** (bank-guaranteed) notes **always without recourse**. Charges: usually nonrefundable **commitment fee**, discount, documentation. **EXIM Bank** and **AD banks**; **URF 800** if contracted."
     },
-    { "calc": { "t": "Discount on USD 200,000 note (180d, 6.4%, 360d year)", "keys": [ "200000", "×", "0.064", "×", "180", "÷", "360", "=" ], "a": "USD 6,400", "note": "Net: USD 193,600 (360d note: USD 12,800 off -> USD 187,200)." }
+    { "calc": { "t": "Discount on USD 200,000 note (180d, 6.4%, 360d year)", "keys": [ "200000", "×", "0.064", "×", "180", "÷", "360", "=" ], "a": "USD 6,400", "note": "Net: USD 193,600 (360d note: USD 12,800 off → USD 187,200)." }
     }
    ]
   },

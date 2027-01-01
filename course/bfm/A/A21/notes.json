@@ -90,7 +90,7 @@
    "b": [
     { "p": "A customer refuses the Sec 10(5) declaration. Separately, audit finds a first-time ₹1.20 crore late-reporting breach, which recurs 2 years later."
     },
-    { "steps": [ [ "No declaration", "**Refuse in writing** and report to RBI if a breach is suspected." ], [ "Compounding authority", "**RBI (DGM)**, since not Sec 3(a) and ₹1.20 cr sits in ₹60L, ₹2.5 cr." ], [ "Fee & timeline", "₹10,000 + 18% GST = **₹11,800**; order in **180 days**, pay in **15 days**." ], [ "Repeat in 2 years", "**Not compoundable** (repeat within 3 years is barred)." ] ]
+    { "steps": [ [ "No declaration", "**Refuse in writing** and report to RBI if a breach is suspected." ], [ "Compounding authority", "**RBI (DGM)**, since not Sec 3(a) and ₹1.20 cr sits in ₹60L to ₹2.5 cr." ], [ "Fee & timeline", "₹10,000 + 18% GST = **₹11,800**; order in **180 days**, pay in **15 days**." ], [ "Repeat in 2 years", "**Not compoundable** (repeat within 3 years is barred)." ] ]
     }
    ]
   },

@@ -52,7 +52,7 @@
    "b": [
     { "p": "File **Form ECB 1** via AD bank for Loan Registration Number (**LRN**); **never** draw before LRN. Revised ECB 1 & **event-based Form ECB 2** (no nil returns): **7 calendar days** from month-end (AD forwards in 7d; AD change needs NOC). Missing 4 quarters + unreachable = untraceable (RBI & ED)."
     },
-    { "p": "From 1 Apr 2026, Late Submission Fee (**LSF**): ECB 1 = flat **₹7,500**; ECB 2 = `₹7,500 + (0.025% × A × n)`, max 100% of A, **rounded up** to next ₹100, paid via NEFT/RTGS in 30 days."
+    { "p": "From 1 Apr 2026, Late Submission Fee (**LSF**): ECB 1 = flat **₹7,500**; ECB 2 = ₹7,500 + (0.025% × A × n), max 100% of A, **rounded up** to next ₹100, paid via NEFT/RTGS in 30 days."
     },
     { "calc": { "t": "₹16 crore ECB 2 delayed 6 months (n = 0.5)", "keys": [ "160000000", "×", "0.00025", "×", "0.5", "+", "7500", "=" ], "a": "₹27,500" }
     }

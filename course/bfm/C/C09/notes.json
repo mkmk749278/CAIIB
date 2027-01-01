@@ -37,7 +37,7 @@
    "t": "Intrinsic value & time value",
    "at": 324,
    "b": [
-    { "p": "**Premium = Intrinsic Value + Time Value**. Intrinsic value is `Spot − Strike` (call) or `Strike − Spot` (put), never below zero. Every ATM and OTM option has **zero** intrinsic value. Time value is highest at ATM and drops to **zero** on expiry day."
+    { "p": "**Premium = Intrinsic Value + Time Value**. Intrinsic value is Spot − Strike (call) or Strike − Spot (put), never below zero. Every ATM and OTM option has **zero** intrinsic value. Time value is highest at ATM and drops to **zero** on expiry day."
     },
     { "calc": { "t": "Call: Spot ₹525, Strike ₹510, Premium ₹22", "keys": [ "525", "−", "510", "=" ], "a": "₹15 intrinsic", "note": "Time value = 22 − 15 = ₹7. Reverse: ITM call K = Spot − IV; ITM put K = Spot + IV." }
     }
@@ -57,7 +57,7 @@
    "t": "Payoff vs net profit (4 sides)",
    "at": 603,
    "b": [
-    { "p": "At expiry, time value is zero so payoff = intrinsic value. Buyer net profit = `Payoff − Premium`; seller net profit = `Premium − Payoff`."
+    { "p": "At expiry, time value is zero so payoff = intrinsic value. Buyer net profit = Payoff − Premium; seller net profit = Premium − Payoff."
     },
     { "head": [ "Position", "Breakeven", "Max profit / Max loss" ], "row": [ [ "Long Call", "Strike + Premium", "Unlimited / Premium" ], [ "Long Put", "Strike − Premium", "Strike − Premium / Premium" ], [ "Short Call", "Strike + Premium", "Premium / Unlimited" ], [ "Short Put", "Strike − Premium", "Premium / Strike − Premium" ] ]
     },
@@ -73,7 +73,7 @@
     },
     { "calc": { "t": "Importer’s net profit", "keys": [ "85.20", "−", "84", "−", "0.60", "=", "×", "10000", "=" ], "a": "₹6,000", "note": "Seller loses ₹6,000. Gross payoff was ₹12,000." }
     },
-    { "p": "Share examples: 100-share put (K ₹500, P ₹18, spot ₹465) nets `(35 − 18) × 100 = **₹1,700**`. 100-share call (K ₹520, P ₹14, spot ₹505) lapses: net loss **₹1,400**."
+    { "p": "Share examples: 100-share put (K ₹500, P ₹18, spot ₹465) nets (35 − 18) × 100 = **₹1,700**. 100-share call (K ₹520, P ₹14, spot ₹505) lapses: net loss **₹1,400**."
     }
    ]
   },

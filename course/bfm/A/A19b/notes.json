@@ -134,7 +134,7 @@
    "b": [
     { "p": "Listed auto-parts firm (100% auto): 40L shares + 10L 1:1 CCDs = 50L diluted."
     },
-    { "steps": [ [ "FPI breach", "Orchid holds 4.5L + buys 1L = 5.5L ÷ 50L = **11%** -> crosses into **FDI**." ], [ "Reclassify?", "No prior company concurrence -> **cannot** reclassify; must divest excess within **5 trading days** of settlement." ], [ "Share warrants", "4L warrants × ₹200 = ₹8 cr -> **25% (₹2 crore)** upfront; **₹6 crore** in **18 months**." ], [ "Domestic loan", "At 55% foreign-owned, subsidiary investment is indirect FDI -> **no domestic loan** allowed." ] ]
+    { "steps": [ [ "FPI breach", "Orchid holds 4.5L + buys 1L = 5.5L ÷ 50L = **11%** → crosses into **FDI**." ], [ "Reclassify?", "No prior company concurrence → **cannot** reclassify; must divest excess within **5 trading days** of settlement." ], [ "Share warrants", "4L warrants × ₹200 = ₹8 cr → **25% (₹2 crore)** upfront; **₹6 crore** in **18 months**." ], [ "Domestic loan", "At 55% foreign-owned, subsidiary investment is indirect FDI → **no domestic loan** allowed." ] ]
     },
     { "calc": { "t": "Orchid diluted stake", "keys": [ "5.5", "÷", "50", "×", "100", "=" ], "a": "11%" }
     }
