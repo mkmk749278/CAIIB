@@ -1,0 +1,160 @@
+{
+ "id": "D01b",
+ "title": "ALM, ALCO and funds transfer pricing",
+ "line": "Separate Board, ALCO and Treasury, read buckets, and split a margin.",
+ "video": "D01b",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "ALM, ALCO & FTP", "arms": [ [ "ALM basics", [ "Three pillars: data, team, process", "Goals: earnings, net worth, limits", "Gap = RSA minus RSL" ] ], [ "Governance", [ "Board approves; ALCO steers", "Treasury hedges residual gap", "Bulk ₹3 cr+ online by 10 am" ] ], [ "Policies", [ "Six policies; annual review", "FIMMDA bonds; FEDAI forex", "Credit & ops outside ALCO" ] ], [ "FTP split", [ "Margin splits three ways", "Branch keeps credit risk", "Rate & liquidity to Treasury" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "What ALM is and its pillars",
+   "at": 81,
+   "b": [
+    { "p": "ALM (Asset Liability Management) manages both balance-sheet sides, income, expenses, and off-balance-sheet items. NII (Net Interest Income) = interest earned minus paid; NIM (Net Interest Margin) = NII ÷ average total assets."
+    },
+    { "p": "Three pillars: information systems (data), organisation (top-led team), and process (measuring risk within limits). Three goals: steady earnings, growing net worth, risks within Board limits."
+    },
+    { "p": "Two strands: price matching (spread) and liquidity matching (cash inflows vs outflows)."
+    },
+    { "trap": "“ALM only keeps cash for a few days.” No. It covers cash, interest rates, forex, and market prices together."
+    }
+   ]
+  },
+  {
+   "t": "Liquidity, equity and gaps",
+   "at": 180,
+   "b": [
+    { "p": "Funding liquidity risk: failing to find cash or collateral at fair cost. Market liquidity risk: unable to sell in a thin market. Replacing a maturing deposit turns liquidity risk into interest rate risk."
+    },
+    { "p": "Economic Equity Ratio = owners’ funds ÷ total assets. Net worth = capital + free reserves + share premium − losses − intangibles (excludes revaluation reserve and provisions). Lower ratio = thinner cushion."
+    },
+    { "p": "Gap = Rate Sensitive Assets (RSA) − Rate Sensitive Liabilities (RSL). Positive gap gains if rates rise; negative gains if rates fall. Prepayment brings reinvestment risk; costlier deposits bring refinancing risk."
+    }
+   ]
+  },
+  {
+   "t": "Two tables: rates vs liquidity",
+   "at": 256,
+   "b": [
+    { "p": "In the IRS (Interest Rate Sensitivity) statement, buckets run from 1 to 28 days to over 15 years, plus non-sensitive. Items sit by residual maturity or next rate reset, whichever comes first."
+    },
+    { "head": [ "SLS Liquidity Bucket", "Max Cumulative Negative Mismatch" ], "row": [ [ "Next day", "5% of cumulative outflows" ], [ "2 to 7 days", "10% of cumulative outflows" ], [ "8 to 14 days", "15% of cumulative outflows" ], [ "15 to 30 days", "20% of cumulative outflows" ] ]
+    },
+    { "trap": "Mixing the two tables: the 1 to 28 day bucket belongs to the IRS rate table, while the 5/10/15/20% caps belong to the structural liquidity statement."
+    }
+   ]
+  },
+  {
+   "t": "Four layers of ALM governance",
+   "at": 397,
+   "b": [
+    { "p": "RBI’s 2025 ALM Directions set four layers:"
+    },
+    { "rungs": [ [ "Board of Directors", "Top", "Approves policies, sets risk tolerance, annual review" ], [ "Executive RMC", "Layer 2", "CEO + credit, market, ops risk heads; liquidity links" ], [ "ALCO", "Layer 3", "Chaired by CEO, CMD, or ED; heads of key desks" ], [ "ALM support group", "Layer 4", "Prepares reports and forecasts for ALCO" ] ]
+    },
+    { "key": "Board approves policies and limits; ALCO steers maturity mix, pricing, stress tests, and FTP policy."
+    }
+   ]
+  },
+  {
+   "t": "Bulk deposits and Treasury",
+   "at": 499,
+   "b": [
+    { "p": "From 1 October 2026, bulk deposits (₹3 crore+) must be published online by 10:00 am (10 minutes’ grace), uniform across branches with no bargaining; may price by LCR (Liquidity Coverage Ratio) run-off speed."
+    },
+    { "p": "Treasury runs the central pool, holds HQLA (High Quality Liquid Assets: cash, unencumbered G-secs), executes ALCO calls, and hedges only residual mismatches via IRS (interest rate swaps), FRAs, IRFs, currency swaps, caps, or collars (never exceeding exposure)."
+    },
+    { "trap": "“Treasury removes every mismatch.” No. Lending longer earns the term premium; hedging every rate move swings yearly earnings."
+    }
+   ]
+  },
+  {
+   "t": "Six policies and two codes",
+   "at": 716,
+   "b": [
+    { "head": [ "Written Policy", "Core Scope" ], "row": [ [ "ALM", "ALCO role, risk measures, pricing, earnings/net worth limits" ], [ "Liquidity", "Tolerance, funding mix, caps, stress tests, cash-crunch plan" ], [ "Investment", "Permitted securities, limits, valuation, half-yearly review" ], [ "Derivative", "Appetite, products; new product needs CCO + CRO, then Board" ], [ "Forex & Treasury", "Daylight, overnight, and stop-loss dealer limits" ], [ "Transfer Pricing", "Decided by ALCO within Board risk tolerance" ] ]
+    },
+    { "p": "Board reviews ALM and liquidity policies at least annually. Market codes: FIMMDA (bonds, rupee derivatives) and FEDAI (forex)."
+    },
+    { "trap": "“ALCO approves credit and operational risk policies.” No. Those sit with the Board and its Risk Management Committee."
+    }
+   ]
+  },
+  {
+   "t": "Funds transfer pricing (FTP)",
+   "at": 897,
+   "b": [
+    { "p": "Treasury notionally buys deposits and sells funds to branches. ALCO decides policy; Treasury sets daily rates from market rate, liquidity/hedging cost, and CRR/SLR reserve cost."
+    },
+    { "sides": [ [ "Lending & deposit branch", "Credit risk", "Keeps its booked slice; keeps borrower default risk." ], [ "Central Treasury", "Rate & liquidity", "Takes maturity mismatch spread and rate swings." ] ]
+    },
+    { "trap": "Subtracting 3-year FTP from a 5-year loan hides Treasury’s mismatch spread. Match each leg to its own tenor’s FTP."
+    }
+   ]
+  },
+  {
+   "t": "Case 1: ratio, gap and cap",
+   "at": 1198,
+   "b": [
+    { "p": "Capital ₹400 cr, free reserves ₹600 cr, revaluation ₹200 cr, assets ₹12,500 cr. 1 to 28d RSA ₹3,200 cr, RSL ₹3,800 cr. 8 to 14d inflows ₹1,640 cr, outflows ₹2,000 cr."
+    },
+    { "calc": { "t": "Economic Equity Ratio (no revaluation)", "keys": [ "400", "+", "600", "÷", "12500", "×", "100", "=" ], "a": "8%" }
+    },
+    { "calc": { "t": "1 to 28 day gap", "keys": [ "3200", "−", "3800", "=" ], "a": "-₹600 cr", "note": "Negative gap: rates rise, NII falls." }
+    },
+    { "calc": { "t": "8 to 14 day mismatch %", "keys": [ "1640", "−", "2000", "÷", "2000", "×", "100", "=" ], "a": "-18%", "note": "Cap is 15% (₹300 cr): over by ₹60 cr." }
+    }
+   ]
+  },
+  {
+   "t": "Case 2: three-way FTP split",
+   "at": 1335,
+   "b": [
+    { "p": "₹50 cr book: 2-year deposit at 6.40% (2-yr FTP 7.10%); 4-year loan at 9.75% (4-yr FTP 7.90%)."
+    },
+    { "calc": { "t": "Deposit unit slice", "keys": [ "7.10", "−", "6.40", "=" ], "a": "0.70%", "note": "₹35 lakh a year on ₹50 cr." }
+    },
+    { "calc": { "t": "Lending unit slice", "keys": [ "9.75", "−", "7.90", "=" ], "a": "1.85%", "note": "₹92.5 lakh a year." }
+    },
+    { "calc": { "t": "Treasury slice", "keys": [ "7.90", "−", "7.10", "=" ], "a": "0.80%", "note": "₹40 lakh. Check: 0.70 + 1.85 + 0.80 = 3.35% (₹167.5 lakh)." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1403,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "2 to 7 day outflows are ₹4,000 crore. Maximum net cumulative negative mismatch allowed?", "3 to 6 month RSA is ₹2,450 crore, RSL ₹2,100 crore. Find gap and NII impact if rates drop.", "A company offers ₹5 crore for 1 year and asks 0.25% above the website rate. Allowed?", "A 5-year fixed-rate bond has 2.5 years left. Which IRS bucket?", "3-year loan 9.50%, 3-year FTP 7.80%. Lending spread, and which risk stays with the branch?", "Deposit 6.00% (3-yr FTP 7.00%), loan 9.80% (5-yr FTP 7.50%). Find all three FTP slices." ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1403,
+   "b": [
+    { "ask": [ "₹400 crore. The 2 to 7 day cap is 10% of ₹4,000 crore.", "+₹350 crore; NII falls. Positive gap means more assets than liabilities reprice down.", "No. ₹5 crore is a bulk deposit (₹3 crore+); published morning rate is uniform, no bargaining.", "Over 1 to 3 years. Fixed-rate items sit by residual maturity.", "1.70%; credit risk. Rate and liquidity risk move to Treasury.", "Deposit 1.00%, lending 2.30%, Treasury 0.50%. Check: 1.00 + 2.30 + 0.50 = 3.80% (9.80 − 6.00)." ]
+    },
+    { "p": "Got one wrong? Revisit that page, not the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1592,
+   "b": [
+    { "p": "Cover the right side. Say each answer, then look."
+    },
+    { "gaps": [ [ "Three pillars of ALM?", "Information systems, organisation, process" ], [ "SLS negative mismatch caps?", "5% (1d), 10% (2 to 7d), 15% (8 to 14d), 20% (15 to 30d)" ], [ "Who chairs ALCO?", "CEO, CMD, or Executive Director" ], [ "Board vs ALCO split?", "Board approves policies; ALCO steers mix/pricing" ], [ "Bulk deposit rule (Oct 2026)?", "₹3 cr+, online by 10 am (+10m), uniform" ], [ "New OTC derivative sign-off?", "CCO and CRO sign off, then Board approves" ], [ "FIMMDA vs FEDAI codes?", "FIMMDA: bonds/rupee; FEDAI: forex" ], [ "Risks after FTP?", "Branch: credit; Treasury: rate & liquidity" ] ]
+    }
+   ]
+  }
+ ]
+}
