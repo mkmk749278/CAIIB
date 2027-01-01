@@ -12,10 +12,12 @@ KEY = {"negotiable": "negotiable", "contract act": "contract_act", "transfer of 
        "foreign exchange management act": "fema", "fema": "fema", "banking regulation act": "banking_regulation", "reserve bank of india act": "rbi_act", "rbi act": "rbi_act"}
 for p in a[1:]:
     rows, H = [], None
-    for l in open(p, encoding="utf-8").read().replace("\r", "").split("\n"):
+    for l in open(p, encoding="utf-8").read().replace("\r", "").translate({c: None for c in [0xFEFF, *range(0xE000, 0xF8FF)]}).split("\n"):
         l = l.strip()
         r = [c.strip() for c in l.strip("|").split("|")] if l.startswith("|") else (next(csv.reader(io.StringIO(l)), []) if "," in l else [])
         if "quote" in r and "syllabus_id" in r: H = r; continue
+        if H and len(r) > len(H) and re.match(r"[A-F]\d", r[0]):  # a quote with commas and no quotation marks (HRM D1): the extra pieces belong to it
+            k = H.index("quote"); z = len(H) - k - 1; r = r[:k] + [", ".join(r[k:len(r) - z])] + r[len(r) - z:]
         if H and len(r) == len(H) and re.match(r"[A-F]\d", r[0]): rows.append(dict(zip(H, r)))
     ok = miss = web = 0; bad = []
     for r in rows:
