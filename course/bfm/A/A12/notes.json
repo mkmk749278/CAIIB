@@ -37,7 +37,7 @@
    "t": "Interest up front and NTP",
    "at": 281,
    "b": [
-    { "p": "Interest is taken **up front**. Add **NTP** (Normal Transit Period, 25 days) to find the **notional due date**."
+    { "p": "Interest is taken **up front**. Add **NTP** (Normal Transit Period, 25 days) to find the **notional due date**. Usance post shipment credit cannot exceed 365 days from shipment, including NTP and grace."
     },
     { "sides": [ [ "Sight or after-sight", "Add 25d NTP", "60d after sight = 85d. Sight = 25d." ], [ "Fixed date from shipment", "Skip NTP", "Due date is already known." ] ]
     },
@@ -51,7 +51,7 @@
    "b": [
     { "p": "Unpaid on due date (usance) or after NTP plus grace (sight) means **overdue**. The bank **crystallises** the unpaid dollar debt into a fixed **rupee debt**."
     },
-    { "p": "**Each bank’s policy** sets the crystallisation day (old rule: 30 days). Even with country **externalisation** blocks, crystallisation still applies."
+    { "p": "**Each bank’s policy** sets the crystallisation day (old rule: 30 days). Even with country **externalisation** blocks, crystallisation still applies, even if a local currency payment advice has arrived."
     },
     { "trap": "“Collection bills are crystallised on day 30.” Wrong. No advance was paid, so nothing is crystallised; proceeds convert at TT buying when credited to Nostro."
     }

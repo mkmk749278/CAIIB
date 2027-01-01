@@ -7,7 +7,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "Export trail under FEMA 2026", "arms": [ [ "Two regulators", [ "DGFT gives the 10-character IEC", "RBI tracks cash via AD banks", "Update IEC online every April to June" ] ], [ "Declare on EDF", [ "EDI port: shipping bill is EDF", "Services: 30 days from invoice month-end", "Only traveller’s personal effects exempt" ] ], [ "Realisation clock", [ "9 months normally, 12 in rupees", "Warehouse: 9 months from sale", "AD bank extends; no fixed cap" ] ], [ "EDPMS and defaults", [ "10 lakh on her word (3 uses)", "Set-off: goods, services, group allowed", "1 year overdue: advance or irrevocable LC" ] ] ] }
+    { "map": { "root": "Export trail under FEMA 2026", "arms": [ [ "Two regulators", [ "DGFT gives the 10-character IEC", "RBI tracks cash via AD banks", "Update IEC online every April to June" ] ], [ "Declare on EDF", [ "EDI port: shipping bill is EDF", "Services: 30 days from invoice month-end", "Only traveller’s personal effects exempt" ] ], [ "Realisation clock", [ "9 months normally, 12 in rupees", "Warehouse: 9 months from sale", "AD bank extends; no fixed cap" ] ], [ "EDPMS and defaults", [ "10 lakh on her word (3 uses)", "Set-off: goods, services, group allowed", "1 year overdue: full advance or irrevocable LC" ] ] ] }
     }
    ]
   },
@@ -65,9 +65,9 @@
    "b": [
     { "p": "Most countries pay in any foreign currency or rupees through a bank. **Nepal and Bhutan** pay in rupees; **Asian Clearing Union** members (like Sri Lanka, Bangladesh) settle through the union."
     },
-    { "p": "The AD bank checks the deal is genuine **before** crediting, and closes **EDPMS** at once. Third-party payment (like a parent company) is allowed if genuine."
+    { "p": "The AD bank checks the deal is genuine **before** crediting, and closes or updates **EDPMS** at once. Third-party payment (like a parent company) is allowed if genuine."
     },
-    { "p": "Advance and balance come through the **same AD bank**, with no fixed RBI shipment cap. The bank’s own published policy sets document timelines, and it **cannot** charge a regulatory delay penalty."
+    { "p": "Advance and balance come through the **same AD bank**, with no fixed RBI time limit to ship against an advance. The bank’s own published policy sets document timelines, and it **cannot** charge a regulatory delay penalty."
     }
    ]
   },
@@ -149,7 +149,7 @@
    "t": "The answers, with the reason",
    "at": 1095,
    "b": [
-    { "ask": [ "**10 Dec.** Services in foreign currency get 9 months from invoice date.", "**No.** Up to ₹10 lakh, payment details to the bank count as deemed EDF.", "**1 May, for 9 months.** Warehouse clock runs from date of sale, not shipment.", "**Yes.** Goods against services and group companies are allowed inside the realisation period.", "**No.** Bank policy sets document timing, and no regulatory delay penalty is allowed.", "**5 working days.** Both manual EDFs and services EDFs have this 5-day limit." ]
+    { "ask": [ "**10 Dec.** Services in foreign currency get 9 months from invoice date.", "**No.** Up to ₹10 lakh, payment details to the bank count as deemed EDF.", "**1 May, for 9 months.** Warehouse clock runs from date of sale, not shipment.", "**Yes.** Goods against services and group companies are allowed inside the realisation or extended period.", "**No.** Bank policy sets document timing, and no regulatory delay penalty is allowed.", "**5 working days.** Both manual EDFs and services EDFs have this 5-day limit." ]
     },
     { "p": "Got one wrong? Go back to that page, not the whole class."
     }

@@ -54,7 +54,7 @@
    "b": [
     { "key": "**Shorthand method**: sum all longs separately, sum all shorts separately (**never net them**), and take the **higher side**."
     },
-    { "p": "Example (Total Capital ₹2,000 cr): Longs USD 180 + EUR 70 = ₹250 cr; Shorts GBP 140 + JPY 160 = ₹300 cr -> Shorthand NOP = **₹300 crore**."
+    { "p": "Example (Total Capital ₹2,000 cr): Longs USD 180 + EUR 70 = ₹250 cr; Shorts GBP 140 + JPY 160 = ₹300 cr → Shorthand NOP = **₹300 crore**."
     },
     { "head": [ "Board-set limit (via CIMS)", "RBI ceiling & rule" ], "row": [ [ "NOOPL (overnight open)", "Capped at **25% of total capital**; forex capital charge = **9%** of NOP (new method from 1 Apr 2027)" ], [ "AGL (Aggregate Gap Limit)", "Capped at **6× total capital** (or Board PV01 & VaR for strong-model banks)" ], [ "Daylight vs Overnight", "**Daylight limit is always larger** than overnight (active intraday watch)" ] ]
     }
@@ -74,7 +74,7 @@
    "b": [
     { "p": "Capital ₹1,600 cr. USD: open +$6M, buy $14M, sell $11M, sell $5M forward (₹85). EUR: short 3M (₹90). GBP: short 2M (₹110)."
     },
-    { "steps": [ [ "USD closing", "6 + 14 − 11 − 5 = +$4M -> 4 × 85 ÷ 10 = **₹34 cr long** (10M = 1 cr)." ], [ "Shorts in ₹ cr", "EUR 3 × 90 ÷ 10 = ₹27 cr + GBP 2 × 110 ÷ 10 = ₹22 cr = **₹49 cr short**." ], [ "Shorthand & cap", "Higher side = **₹49 cr** (well inside 25% NOOPL cap of ₹400 cr)." ], [ "Controls", "Mid Office escalates ₹12 lakh stop-loss breach; chief dealer cannot waive or sign confirmation." ] ]
+    { "steps": [ [ "USD closing", "6 + 14 − 11 − 5 = +$4M → 4 × 85 ÷ 10 = **₹34 cr long** (10M = 1 cr)." ], [ "Shorts in ₹ cr", "EUR 3 × 90 ÷ 10 = ₹27 cr + GBP 2 × 110 ÷ 10 = ₹22 cr = **₹49 cr short**." ], [ "Shorthand & cap", "Higher side = **₹49 cr** (well inside 25% NOOPL cap of ₹400 cr)." ], [ "Controls", "Mid Office escalates ₹12 lakh stop-loss breach; chief dealer cannot waive or sign confirmation." ] ]
     },
     { "calc": { "t": "9% forex capital charge on ₹49 cr", "keys": [ "49", "×", "9", "%", "=" ], "a": "₹4.41 crore" }
     }

@@ -8,7 +8,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "Bank Balance Sheet & P&L", "arms": [ [ "Law & forms", [ "BR Act Sec 29: Form A & Form B", "No current/non-current split", "3 copies to RBI in 3m (+3m)" ] ], [ "Form A (Sch 1 to 12)", [ "1 to 5 Sources; 6 to 11 Uses", "Sch 12 below total (no adding)", "Bills for Collection unnumbered" ] ], [ "Placement traps", [ "Overdue FD -> Sch 3 Demand", "Refinance -> Sch 4 Borrowings", "Standard asset prov. -> Sch 5" ] ], [ "Form B & ratios", [ "Sch 13 to 16; Provisions outside 16", "ROA = Net profit ÷ Total assets", "Net worth drops revaluation" ] ] ] }
+    { "map": { "root": "Bank Balance Sheet & P&L", "arms": [ [ "Law & forms", [ "BR Act Sec 29: Form A & Form B", "No current/non-current split", "3 copies to RBI in 3m (+3m)" ] ], [ "Form A (Sch 1 to 12)", [ "1 to 5 Sources; 6 to 11 Uses", "Sch 12 below total (no adding)", "Bills for Collection unnumbered" ] ], [ "Placement traps", [ "Overdue FD → Sch 3 Demand", "Refinance → Sch 4 Borrowings", "Standard asset prov. → Sch 5" ] ], [ "Form B & ratios", [ "Sch 13 to 16; Provisions outside 16", "ROA = Net profit ÷ Total assets", "Net worth drops revaluation" ] ] ] }
     }
    ]
   },
@@ -36,7 +36,7 @@
    "t": "Form A: Uses (Schedules 6 to 12)",
    "at": 561,
    "b": [
-    { "head": [ "Sch", "Head", "Key items" ], "row": [ [ "6", "Cash & RBI", "Cash in hand + CRR (3% NDTL, earns nothing) + buffer" ], [ "7", "Banks & Call/Short Notice", "Bank balances + lending <=14 days (Call overnight, Notice 2 to 14d; Term 15d to 1yr & reverse repo >14d -> Sch 9)" ], [ "8", "Investments", "G-Secs (18% SLR, repo-able), shares, debentures, subsidiaries" ], [ "9", "Advances", "Loans net of NPA (>90d) provisions; earns most, highest credit risk" ], [ "10 / 11", "Fixed / Other Assets", "Fixed earns nothing; Sch 11 has advance tax, net debit inter-office, non-banking assets (sell in **7 yrs**, Sec 9)" ], [ "12", "Contingent (below total)", "Guarantees, LCs, forwards, **DEA Fund** (unclaimed >10 yrs); **Bills for Collection** unnumbered below" ] ]
+    { "head": [ "Sch", "Head", "Key items" ], "row": [ [ "6", "Cash & RBI", "Cash in hand + CRR (3% NDTL, earns nothing) + buffer" ], [ "7", "Banks & Call/Short Notice", "Bank balances + lending <=14 days (Call overnight, Notice 2 to 14d; Term 15d to 1yr & reverse repo >14d → Sch 9)" ], [ "8", "Investments", "G-Secs (18% SLR, repo-able), shares, debentures, subsidiaries" ], [ "9", "Advances", "Loans net of NPA (>90d) provisions; earns most, highest credit risk" ], [ "10 / 11", "Fixed / Other Assets", "Fixed earns nothing; Sch 11 has advance tax, net debit inter-office, non-banking assets (sell in **7 yrs**, Sec 9)" ], [ "12", "Contingent (below total)", "Guarantees, LCs, forwards, **DEA Fund** (unclaimed >10 yrs); **Bills for Collection** unnumbered below" ] ]
     },
     { "p": "Regulators limit balance-sheet growth via three norms: **capital, liquidity, and leverage**."
     }
@@ -60,7 +60,7 @@
    "t": "Six classic placement traps",
    "at": 825,
    "b": [
-    { "head": [ "Tricky item", "Correct schedule (not the trap)" ], "row": [ [ "Overdue / matured FD", "**Sch 3 Demand Deposits** (not Sch 5)" ], [ "Accrued deposit interest not due", "**Sch 5 Other Liabilities** (not Sch 3; earned not received -> Sch 11)" ], [ "NABARD/EXIM refinance or RBI repo", "**Sch 4 Borrowings** (refinanced loans stay full in Sch 9)" ], [ "Standard Asset provisions", "**Sch 5** (never netted from Sch 9; Stage 1 & 2 ECL name starts 1 Apr 2027)" ], [ "Corporate debentures / bonds", "**Sch 8 Investments** (not Sch 9 Advances)" ], [ "Project rights/licences & card dues", "**Sch 9 Unsecured** (interest-bearing staff loans Sch 9; non-interest Sch 11)" ] ]
+    { "head": [ "Tricky item", "Correct schedule (not the trap)" ], "row": [ [ "Overdue / matured FD", "**Sch 3 Demand Deposits** (not Sch 5)" ], [ "Accrued deposit interest not due", "**Sch 5 Other Liabilities** (not Sch 3; earned not received → Sch 11)" ], [ "NABARD/EXIM refinance or RBI repo", "**Sch 4 Borrowings** (refinanced loans stay full in Sch 9)" ], [ "Standard Asset provisions", "**Sch 5** (never netted from Sch 9; Stage 1 & 2 ECL name starts 1 Apr 2027)" ], [ "Corporate debentures / bonds", "**Sch 8 Investments** (not Sch 9 Advances)" ], [ "Project rights/licences & card dues", "**Sch 9 Unsecured** (interest-bearing staff loans Sch 9; non-interest Sch 11)" ] ]
     },
     { "key": "Ignore branch shorthand; place every item by what it legally is."
     }

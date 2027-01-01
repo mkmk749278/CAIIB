@@ -108,7 +108,7 @@
    "b": [
     { "p": "RSA ₹8,000 cr (duration 3.20), RSL ₹6,000 cr (duration 2.00), equity ₹1,200 cr, shock +200 bps."
     },
-    { "steps": [ [ "Duration Gap", "3.20 − (6,000 ÷ 8,000) × 2.00 = 3.20 − 1.50 = **1.70 years**." ], [ "Equity fall", "1.70 × 8,000 × 2% = **₹272 cr**; 272 ÷ 1,200 × 100 = **22.67%** (>20%: **outlier**)." ], [ "After pay-fixed swap", "DG drops to 1.20 -> 1.20 × 8,000 × 2% = ₹192 cr -> **16%** (safe)." ] ]
+    { "steps": [ [ "Duration Gap", "3.20 − (6,000 ÷ 8,000) × 2.00 = 3.20 − 1.50 = **1.70 years**." ], [ "Equity fall", "1.70 × 8,000 × 2% = **₹272 cr**; 272 ÷ 1,200 × 100 = **22.67%** (>20%: **outlier**)." ], [ "After pay-fixed swap", "DG drops to 1.20 → 1.20 × 8,000 × 2% = ₹192 cr → **16%** (safe)." ] ]
     },
     { "calc": { "t": "Godavari Bank % equity fall", "keys": [ "272", "÷", "1200", "×", "100", "=" ], "a": "22.67%" }
     },

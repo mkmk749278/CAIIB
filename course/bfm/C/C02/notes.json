@@ -92,7 +92,7 @@
    "b": [
     { "p": "14d repo on ₹160 cr CP (1.5% haircut) at 6.5%; ₹180 cr overnight call at 5.85%; 60d CP at ₹98.80."
     },
-    { "calc": { "t": "Repo 1st-leg cash", "keys": [ "160", "×", "0.985", "=" ], "a": "₹157.6 crore", "note": "14d interest ₹39.29 lakh -> payback ₹157.9929 cr." }
+    { "calc": { "t": "Repo 1st-leg cash", "keys": [ "160", "×", "0.985", "=" ], "a": "₹157.6 crore", "note": "14d interest ₹39.29 lakh → payback ₹157.9929 cr." }
     },
     { "calc": { "t": "60-day CP yield (on issue price)", "keys": [ "1.2", "÷", "98.8", "×", "365", "÷", "60", "×", "100", "=" ], "a": "7.39%", "note": "Call 1d interest: 180 cr × 5.85% ÷ 365 = ₹2,88,493." }
     }

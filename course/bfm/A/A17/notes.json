@@ -126,7 +126,7 @@
    "b": [
     { "p": "Mr Suresh (Indian citizen, 8 yrs in London) returns permanently next month. NRO FD interest: **₹2,50,000** (no surcharge/treaty). Also holds 1-yr FCNR(B) **USD 40,000** at **4.5%** (365 days), maturing in 3 months."
     },
-    { "steps": [ [ "NRO TDS (31.2%)", "30% = ₹75,000; 4% cess = ₹3,000. Total TDS = **₹78,000**; net credited = **₹1,72,000**." ], [ "FCNR(B) on return", "No need to break; runs to maturity at contracted rate." ], [ "First 180 days", "40,000 × 0.045 × 180 ÷ 360 = USD 900 -> principal **USD 40,900**." ], [ "Next 180 days", "40,900 × 0.045 × 180 ÷ 360 = USD 920.25 -> principal **USD 41,820.25**." ], [ "Last 5 days", "41,820.25 × 0.045 × 5 ÷ 360 = USD 26.14 -> maturity **USD 41,846.39**." ] ]
+    { "steps": [ [ "NRO TDS (31.2%)", "30% = ₹75,000; 4% cess = ₹3,000. Total TDS = **₹78,000**; net credited = **₹1,72,000**." ], [ "FCNR(B) on return", "No need to break; runs to maturity at contracted rate." ], [ "First 180 days", "40,000 × 0.045 × 180 ÷ 360 = USD 900 → principal **USD 40,900**." ], [ "Next 180 days", "40,900 × 0.045 × 180 ÷ 360 = USD 920.25 → principal **USD 41,820.25**." ], [ "Last 5 days", "41,820.25 × 0.045 × 5 ÷ 360 = USD 26.14 → maturity **USD 41,846.39**." ] ]
     }
    ]
   },

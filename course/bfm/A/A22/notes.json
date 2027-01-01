@@ -114,7 +114,7 @@
    "t": "One full case: Meena’s 4 jobs",
    "at": 1193,
    "b": [
-    { "steps": [ [ "FX-Retail fee", "Sells 38,000 + 26,000 = 64,000 dollars -> **USD 14,000** above the 50,000 daily free limit." ], [ "PA-CB cap", "32,000 dollars × ₹85 = **₹27,20,000** -> **₹2,20,000 over** the ₹25 lakh cap (cannot pass)." ], [ "TReDS insurance", "Financier **cannot** charge MSME seller the insurance premium." ], [ "Late wire code", "36-character **UETR** travels in **field 121**." ] ]
+    { "steps": [ [ "FX-Retail fee", "Sells 38,000 + 26,000 = 64,000 dollars → **USD 14,000** above the 50,000 daily free limit." ], [ "PA-CB cap", "32,000 dollars × ₹85 = **₹27,20,000** → **₹2,20,000 over** the ₹25 lakh cap (cannot pass)." ], [ "TReDS insurance", "Financier **cannot** charge MSME seller the insurance premium." ], [ "Late wire code", "36-character **UETR** travels in **field 121**." ] ]
     },
     { "calc": { "t": "PA-CB rupee check", "keys": [ "32000", "×", "85", "=", "-", "2500000", "=" ], "a": "₹2,20,000 over" }
     }

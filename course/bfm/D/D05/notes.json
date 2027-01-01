@@ -26,9 +26,9 @@
    "t": "The six sources of rate risk",
    "at": 149,
    "b": [
-    { "head": [ "Source", "What happens" ], "row": [ [ "Gap (mismatch) risk", "Assets & liabilities reprice on different dates (5-yr fixed loan, 1-yr deposits)" ], [ "Basis risk", "**Same period**, different benchmarks move by **different magnitudes** (incl. off-balance-sheet; cuts both ways)" ], [ "Embedded option risk", "Borrowers prepay when rates fall; depositors break FDs when rates rise (always hurts bank)" ], [ "Yield curve risk", "Different maturities on a flattening/steepening curve (364d vs 182d T-Bills)" ], [ "Price risk", "Market yields rise -> bond prices fall -> loss if sold early" ], [ "Reinvestment risk", "Coupons/repayments return and must be lent again at lower rates" ] ]
+    { "head": [ "Source", "What happens" ], "row": [ [ "Gap (mismatch) risk", "Assets & liabilities reprice on different dates (5-yr fixed loan, 1-yr deposits)" ], [ "Basis risk", "**Same period**, different benchmarks move by **different magnitudes** (incl. off-balance-sheet; cuts both ways)" ], [ "Embedded option risk", "Borrowers prepay when rates fall; depositors break FDs when rates rise (always hurts bank)" ], [ "Yield curve risk", "Different maturities on a flattening/steepening curve (364d vs 182d T-Bills)" ], [ "Price risk", "Market yields rise → bond prices fall → loss if sold early" ], [ "Reinvestment risk", "Coupons/repayments return and must be lent again at lower rates" ] ]
     },
-    { "p": "RBI adds a 7th: **net interest position risk** (more earning assets than paying liabilities -> falling rates cut NII)."
+    { "p": "RBI adds a 7th: **net interest position risk** (more earning assets than paying liabilities → falling rates cut NII)."
     }
    ]
   },
@@ -48,7 +48,7 @@
    "b": [
     { "p": "RBI’s **IRS** (**Interest Rate Sensitivity**, not Interest Rate Swap!) statement sorts items into buckets from **1 to 28 days**, **29 days to 3 months**, **>3 to 6 months**, up to **>15 years**, plus a **non-sensitive** column."
     },
-    { "p": "Place each item by the **earlier of maturity or next reset** (e.g., 5-yr floating loan resetting in 5 months -> >3 to 6 months). Savings deposits and home loans use behavioural studies."
+    { "p": "Place each item by the **earlier of maturity or next reset** (e.g., 5-yr floating loan resetting in 5 months → >3 to 6 months). Savings deposits and home loans use behavioural studies."
     },
     { "key": "Non-sensitive: cash, buildings, capital, reserves, and current deposits (zero interest)."
     }
@@ -62,7 +62,7 @@
     },
     { "p": "South Bank 1-yr gap: RSA = 4,200 + 1,100 + 500 = **₹5,800 cr** (drop cash 300, buildings 400). RSL = 3,600 + 900 + 700 = **₹5,200 cr** (drop current deposits 600, capital 800). Gap = **+₹600 crore**."
     },
-    { "p": "Given total balance sheet (₹12,000 cr) and non-sensitive items: subtract non-sensitive (12,000 − 900 = 11,100; 12,000 − 1,500 = 10,500 -> +₹600 cr)."
+    { "p": "Given total balance sheet (₹12,000 cr) and non-sensitive items: subtract non-sensitive (12,000 − 900 = 11,100; 12,000 − 1,500 = 10,500 → +₹600 cr)."
     },
     { "trap": "“Include ₹600 crore of current deposits in RSL.” Wrong. Current deposits pay zero interest; including them hides the true gap."
     }
@@ -92,7 +92,7 @@
     },
     { "p": "**NPA reversal**: unpaid accrued interest on NPAs must come back out of interest earned before computing NII."
     },
-    { "p": "South Bank: earned ₹750 cr − ₹30 cr NPA reversal = ₹720 cr; paid ₹470 cr -> NII = **₹250 cr** (average total assets ₹10,000 cr)."
+    { "p": "South Bank: earned ₹750 cr − ₹30 cr NPA reversal = ₹720 cr; paid ₹470 cr → NII = **₹250 cr** (average total assets ₹10,000 cr)."
     },
     { "calc": { "t": "South Bank NIM", "keys": [ "250", "÷", "10000", "×", "100", "=" ], "a": "2.5%", "note": "Skipping reversal gives 2.8%; dividing by ₹8,500 cr earning assets gives 2.94%." }
     }
@@ -104,7 +104,7 @@
    "b": [
     { "p": "Gap analysis is quick, but blind in **six places**: (1) timing within a bucket, (2) **basis risk**, (3) customer options (prepayments/early withdrawals), (4) non-parallel yield curve twists, (5) long-run net worth (MVE), (6) non-interest fees/costs."
     },
-    { "p": "**Basis risk proof**: RSA ₹500 cr, RSL ₹600 cr (gap −₹100 cr). Rates fall 1%: gap predicts +₹1 cr. Yet loans fall 1% (−₹5 cr) while deposits fall 0.5% (−₹3 cr) -> NII actually **falls ₹2 crore**!"
+    { "p": "**Basis risk proof**: RSA ₹500 cr, RSL ₹600 cr (gap −₹100 cr). Rates fall 1%: gap predicts +₹1 cr. Yet loans fall 1% (−₹5 cr) while deposits fall 0.5% (−₹3 cr) → NII actually **falls ₹2 crore**!"
     }
    ]
   },

@@ -27,10 +27,14 @@
 "pp": 13
 },
 "bfm/A04": {
-"cc": "b3a1fe51"
+"cc": "b3a1fe51",
+"pdf": "5ad0535b",
+"pp": 13
 },
 "bfm/A05": {
-"cc": "66a6ed49"
+"cc": "66a6ed49",
+"pdf": "a9dbd341",
+"pp": 15
 },
 "bfm/A06": {
 "cc": "3c224606"
@@ -42,43 +46,67 @@
 "cc": "35d45b70"
 },
 "bfm/A09": {
-"cc": "6dbcf534"
+"cc": "6dbcf534",
+"pdf": "8d185537",
+"pp": 13
 },
 "bfm/A10": {
-"cc": "3fee45e4"
+"cc": "3fee45e4",
+"pdf": "8a650039",
+"pp": 14
 },
 "bfm/A11": {
-"cc": "1719871f"
+"cc": "1719871f",
+"pdf": "ddb130ff",
+"pp": 14
 },
 "bfm/A11b": {
-"cc": "86f17c20"
+"cc": "86f17c20",
+"pdf": "47cee1e2",
+"pp": 13
 },
 "bfm/A12": {
-"cc": "01aa75f3"
+"cc": "01aa75f3",
+"pdf": "17fbe9e1",
+"pp": 13
 },
 "bfm/A13": {
-"cc": "0c41b799"
+"cc": "0c41b799",
+"pdf": "0edf8696",
+"pp": 13
 },
 "bfm/A14": {
-"cc": "d832a680"
+"cc": "d832a680",
+"pdf": "fc78b79d",
+"pp": 13
 },
 "bfm/A15": {
-"cc": "c3548cd9"
+"cc": "c3548cd9",
+"pdf": "01dfd978",
+"pp": 16
 },
 "bfm/A15b": {
-"cc": "d8dff20c"
+"cc": "d8dff20c",
+"pdf": "61e62b05",
+"pp": 14
 },
 "bfm/A16": {
 "cc": "97e22afb"
 },
 "bfm/A16b": {
-"cc": "4d98c109"
+"cc": "4d98c109",
+"pdf": "c6c0e092",
+"pp": 13
 },
 "bfm/A17": {
-"cc": "ba6dac51"
+"cc": "ba6dac51",
+"pdf": "0d3a670c",
+"pp": 14
 },
 "bfm/A18": {
-"cc": "f1571b9c"
+"cc": "f1571b9c",
+"pdf": "45fab8b7",
+"pp": 13
 },
 "bfm/A19": {
 "cc": "7cdc2c7a"
@@ -129,31 +157,45 @@
 "cc": "be62679c"
 },
 "bfm/B08": {
-"cc": "07fb4770"
+"cc": "07fb4770",
+"pdf": "7ed770b1",
+"pp": 11
 },
 "bfm/B09": {
-"cc": "bcacdbbe"
+"cc": "bcacdbbe",
+"pdf": "780bf687",
+"pp": 14
 },
 "bfm/B09b": {
-"cc": "9c68d7f8"
+"cc": "9c68d7f8",
+"pdf": "69a48c8e",
+"pp": 13
 },
 "bfm/B10": {
-"cc": "7fa76318"
+"cc": "7fa76318",
+"pdf": "7db7b76c",
+"pp": 14
 },
 "bfm/B11": {
 "cc": "dafa7369"
 },
 "bfm/B11b": {
-"cc": "b5b03176"
+"cc": "b5b03176",
+"pdf": "5b328073",
+"pp": 12
 },
 "bfm/B12": {
-"cc": "0f4aa264"
+"cc": "0f4aa264",
+"pdf": "2f18f701",
+"pp": 12
 },
 "bfm/B13": {
 "cc": "ae9d92ae"
 },
 "bfm/B13b": {
-"cc": "22569890"
+"cc": "22569890",
+"pdf": "89a82fac",
+"pp": 11
 },
 "bfm/B14": {
 "cc": "f6e124e2"
@@ -168,28 +210,40 @@
 "cc": "9d9d6583"
 },
 "bfm/C01b": {
-"cc": "25417858"
+"cc": "25417858",
+"pdf": "56a56764",
+"pp": 11
 },
 "bfm/C02": {
 "cc": "c070e3a0"
 },
 "bfm/C02b": {
-"cc": "11d34dda"
+"cc": "11d34dda",
+"pdf": "221a5220",
+"pp": 12
 },
 "bfm/C03": {
-"cc": "366fc91e"
+"cc": "366fc91e",
+"pdf": "c911dc06",
+"pp": 11
 },
 "bfm/C04": {
-"cc": "3f0cfb93"
+"cc": "3f0cfb93",
+"pdf": "bef06453",
+"pp": 11
 },
 "bfm/C04b": {
-"cc": "004bb531"
+"cc": "004bb531",
+"pdf": "9b96ad93",
+"pp": 14
 },
 "bfm/C05": {
 "cc": "c7c8ef77"
 },
 "bfm/C06": {
-"cc": "d0a10aaf"
+"cc": "d0a10aaf",
+"pdf": "5bb265ce",
+"pp": 13
 },
 "bfm/C07": {
 "cc": "34581bc9"

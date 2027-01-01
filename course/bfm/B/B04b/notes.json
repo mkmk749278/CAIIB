@@ -1,0 +1,144 @@
+{
+ "id": "B04b",
+ "title": "ICAAP, SREP and Pillar Three disclosures",
+ "line": "Separate ICAAP from SREP, apply Pillar Two principles, and check disclosures.",
+ "video": "-Z0jIXF-elM",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Pillars Two and Three", "arms": [ [ "Pillar Two gaps", [ "Covers all material risks", "Controls matter, not just capital", "P1/P3 bank; P2/P4 supervisor" ] ], [ "ICAAP (bank)", [ "Solo and consolidated; Board owns", "8 sections; due end of June", "Group A runs reverse stress" ] ], [ "SREP (RBI)", [ "RBI reviews bank’s ICAAP", "Can add Pillar Two capital", "Numbers need not match Pillar 1" ] ], [ "Pillar Three", [ "Half-yearly; DF-2, 3, 4 quarterly", "DF-13 updated at once", "5 principles; 3-year archive" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Pillar Two closes three gaps",
+   "at": 83,
+   "b": [
+    { "p": "Pillar One covers only credit, market, and operational risk. Pillar Two covers all material risks across three gaps:"
+    },
+    { "head": [ "Gap", "Examples" ], "row": [ [ "Partly covered", "Credit concentration" ], [ "Not covered", "IRRBB, liquidity, strategic, reputational, cyber" ], [ "External forces", "Business cycle shifts" ] ]
+    },
+    { "p": "Supervisors also re-check internal models. Capital alone cannot fix weak controls: tighten limits and provisions too."
+    },
+    { "trap": "“Pillar Two covers credit, market, and operational risk.” No. That is Pillar One; Pillar Two covers all material risks."
+    }
+   ]
+  },
+  {
+   "t": "Four Pillar Two principles",
+   "at": 171,
+   "b": [
+    { "head": [ "Principle", "Owner and rule" ], "row": [ [ "Principle 1", "Bank assesses overall capital against risk profile" ], [ "Principle 2", "Supervisor reviews process and acts if unsatisfied" ], [ "Principle 3", "Bank operates above minimum; supervisor can demand more" ], [ "Principle 4", "Supervisor intervenes early before breach" ] ]
+    },
+    { "key": "Principles 1 and 3 sit on the bank; Principles 2 and 4 sit on the supervisor."
+    },
+    { "p": "Under Principle 4, early action includes closer monitoring, dividend curbs, a capital restoration plan, or fresh capital."
+    }
+   ]
+  },
+  {
+   "t": "ICAAP: the bank’s own mirror",
+   "at": 294,
+   "b": [
+    { "p": "ICAAP (Internal Capital Adequacy Assessment Process) is the bank’s forward-looking self-assessment, run at solo and consolidated levels (foreign branches cover India)."
+    },
+    { "p": "The Board of Directors (CEO for foreign branches) bears ultimate responsibility and reviews it yearly, backed by an independent CRO and timely MIS (including off-balance-sheet items)."
+    },
+    { "p": "Must quantify currency-induced credit risk (unhedged FX borrowers). Proportionality: small banks need no complex model; 3 to 5 years of main losses suffice."
+    }
+   ]
+  },
+  {
+   "t": "Stress groups and June filing",
+   "at": 499,
+   "b": [
+    { "p": "Stress depth scales by risk-weighted assets (1 billion = 100 crore; 1 crore = 10 million):"
+    },
+    { "head": [ "Group", "RWA size", "Minimum test" ], "row": [ [ "Group A", "Above ₹2,000B (₹2 lakh cr)", "Full suite + regular reverse stress" ], [ "Group B", "₹500B to ₹2,000B", "Intermediate stress programme" ], [ "Group C", "Below ₹500B (₹50,000 cr)", "Simple sensitivity tests" ] ]
+    },
+    { "p": "Send the 8-section Board-approved ICAAP to RBI’s Department of Supervision by end of June (Q1). Failing to use it daily fails the use test."
+    }
+   ]
+  },
+  {
+   "t": "SREP: RBI’s own mirror",
+   "at": 634,
+   "b": [
+    { "sides": [ [ "Bank’s mirror", "ICAAP", "Bank assesses all material risks and capital needs, solo and consolidated." ], [ "RBI’s mirror", "SREP", "Supervisory Review and Evaluation Process: RBI reviews ICAAP under risk-based supervision." ] ]
+    },
+    { "p": "RBI can set a Pillar Two add-on above buffers, talk to management, or hire external experts. ICAAP and Pillar One need not match."
+    },
+    { "trap": "“The bank conducts the SREP.” No. The bank runs ICAAP; RBI runs SREP."
+    }
+   ]
+  },
+  {
+   "t": "Pillar Three: the shop window",
+   "at": 745,
+   "b": [
+    { "p": "Pillar Three brings market discipline through fixed-format disclosure. It complements Pillars 1 and 2 and applies at the top consolidated level (stand-alone if not top). Unlisted banks must disclose too."
+    },
+    { "p": "Materiality uses a user test (would omission change an economic decision?), not a fixed rupee limit. The Board approves policy; no external audit is required unless RBI directs."
+    },
+    { "p": "Proprietary/confidential items may be withheld if the bank gives a general view and explains why. Non-disclosure draws RBI penalties."
+    }
+   ]
+  },
+  {
+   "t": "Disclosure tables and archive",
+   "at": 802,
+   "b": [
+    { "head": [ "Item", "Frequency" ], "row": [ [ "General Pillar Three", "At least half-yearly" ], [ "DF-2, DF-3, DF-4", "Quarterly (capital, credit, standardised)" ], [ "DF-13 (instrument terms)", "Updated at once on issue/repay/change" ], [ "Leverage (DF-17, 18)", "Half-yearly; Tier 1, exposure, ratio quarterly" ] ]
+    },
+    { "p": "Publish on website under Regulatory Disclosures Section, linked prominently from home page, with a 3-year archive. Five Basel principles: clear, comprehensive, meaningful, consistent, comparable."
+    }
+   ]
+  },
+  {
+   "t": "Branch case: group and add-on",
+   "at": 957,
+   "b": [
+    { "p": "RWA ₹1,80,000 crore, total capital ₹22,500 crore. Combined minimum is 11.5%. ICAAP flags industry concentration; RBI sets +1% SREP add-on."
+    },
+    { "calc": { "t": "Convert RWA to billions", "keys": [ "180000", "÷", "100", "=" ], "a": "₹1,800 billion", "note": "Group B (₹500B to ₹2,000B)." }
+    },
+    { "calc": { "t": "Capital ratio", "keys": [ "22500", "÷", "180000", "×", "100", "=" ], "a": "12.5%", "note": "1% headroom (₹1,800 cr) is fully absorbed by RBI’s +1% add-on." }
+    },
+    { "trap": "“Divide crore by 1,000 for billions.” No. 1 billion = 100 crore, so divide by 100."
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1106,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "Online Pillar Three lacks a home-page link and keeps 1 year. Which two rules break?", "True or false: external auditors must audit Pillar Three disclosures every year.", "Which stress test works backward from wiped-out capital, and who runs it regularly?", "A bank issues a Tier 2 bond in August. Which table updates, and when?", "RWA ₹60,000 cr, capital ₹7,800 cr. RBI adds 2% over 11.5%. Extra capital needed?", "Does a small bank need a complex mathematical model for ICAAP?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1106,
+   "b": [
+    { "ask": [ "Prominent home-page link and 3-year archive. Both are mandatory website rules.", "False. Disclosures match audited accounts but need no external audit unless RBI directs.", "Reverse stress test; Group A banks. Above ₹2,000 billion RWA.", "DF-13, at once. Main features of capital instruments update immediately.", "₹300 crore. Ratio is 13% (7800÷60000); new floor is 13.5%; 0.5% of ₹60,000 cr = ₹300 cr.", "No. Proportionality lets small banks use 3 to 5 years of main losses." ]
+    },
+    { "p": "Missed one? Go back to that page, not the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1424,
+   "b": [
+    { "p": "Cover the right side with your hand. Say each answer, then look."
+    },
+    { "gaps": [ [ "Pillar Two principles split?", "P1, P3 bank; P2, P4 supervisor" ], [ "Who owns ICAAP and levels?", "Board of Directors; solo and consolidated" ], [ "Annual ICAAP due date?", "End of June (Q1) to RBI Supervision" ], [ "ICAAP vs SREP?", "Bank self-checks vs RBI reviews" ], [ "1 billion in crore?", "100 crore (1 crore = 10 million)" ], [ "Quarterly Pillar Three tables?", "DF-2, DF-3, DF-4 (+ leverage numbers)" ], [ "Updated immediately on bond issue?", "DF-13" ], [ "Pillar Three principles count?", "Five" ], [ "Website archive minimum?", "Three years, linked from home page" ] ]
+    }
+   ]
+  }
+ ]
+}

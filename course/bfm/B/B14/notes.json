@@ -104,7 +104,7 @@
     },
     { "calc": { "t": "Level 1 HQLA", "keys": [ "1000", "+", "600", "+", "2400", "=" ], "a": "₹4,000 crore" }
     },
-    { "calc": { "t": "Post-haircut Level 2 (15%, 50%)", "keys": [ "2000", "×", "0.85", "+", "300", "=" ], "a": "₹2,000 crore", "note": "Both caps pass -> total HQLA = ₹6,000 crore." }
+    { "calc": { "t": "Post-haircut Level 2 (15%, 50%)", "keys": [ "2000", "×", "0.85", "+", "300", "=" ], "a": "₹2,000 crore", "note": "Both caps pass → total HQLA = ₹6,000 crore." }
     }
    ]
   },

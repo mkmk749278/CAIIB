@@ -72,7 +72,7 @@
     },
     { "p": "When an LC needs an original transport document and sets no period, present within 21 calendar days after shipment and not after expiry. Late documents are stale."
     },
-    { "head": [ "Tolerance rule", "Allowed variation" ], "row": [ [ "“About” or “approximately”", "±10% on amount, quantity, or unit price" ], [ "Quantity (no “about”)", "±5%, unless goods are counted in units" ], [ "Partial shipments", "Allowed unless the LC prohibits them" ] ]
+    { "head": [ "Tolerance rule", "Allowed variation" ], "row": [ [ "“About” or “approximately”", "±10% on whatever it refers to" ], [ "Quantity (no “about”)", "±5%, unless goods are counted in units" ], [ "Partial shipments", "Allowed unless the LC prohibits them" ] ]
     }
    ]
   },
@@ -94,7 +94,7 @@
    "b": [
     { "p": "Confirmed USD 200,000 CIF LC. Shipped Mon 6 Oct 2025; expiry Sun 26 Oct; Mon 27 Oct holiday; Sat to Sun closed. Presented Tue 28 Oct, 2 pm."
     },
-    { "steps": [ [ "Last presentation", "6 Oct + 21 = 27 Oct; earlier is Sun 26 Oct -> Art 29 moves to Tue 28 Oct." ], [ "Refusal deadline", "5 banking days after Tue 28 Oct (skip Sat to Sun) = Tue 4 Nov 2025." ] ]
+    { "steps": [ [ "Last presentation", "6 Oct + 21 = 27 Oct; earlier is Sun 26 Oct → Art 29 moves to Tue 28 Oct." ], [ "Refusal deadline", "5 banking days after Tue 28 Oct (skip Sat to Sun) = Tue 4 Nov 2025." ] ]
     },
     { "calc": { "t": "Min insurance (110%)", "keys": [ "200000", "×", "1.1", "=" ], "a": "USD 220,000" }
     }
@@ -106,7 +106,7 @@
    "b": [
     { "key": "URR 725 takes 3 banking days, never sees a document."
     },
-    { "head": [ "URR 725 rule", "Detail" ], "row": [ [ "Rulebook", "Uniform Rules for Bank-to-Bank Reimbursements (when stated)" ], [ "Authorisation", "Separate from LC; carries no expiry date" ], [ "Obligation", "Reimbursing bank pays only if it gave an undertaking" ], [ "Time & charges", "Max 3 banking days; future claim max 10 banking days early; issuing bank pays fees" ], [ "Fallback (Art 13)", "If reimbursing bank does not pay, issuing bank still owes" ] ]
+    { "head": [ "URR 725 rule", "Detail" ], "row": [ [ "Rulebook", "Uniform Rules for Bank-to-Bank Reimbursements (when stated)" ], [ "Authorisation", "Separate from LC; carries no expiry date" ], [ "Obligation", "Reimbursing bank pays only if it gave an undertaking" ], [ "Time & charges", "Max 3 banking days; future claim max 10 banking days early; issuing bank pays fees unless agreed otherwise" ], [ "Fallback (UCP Art 13)", "If reimbursing bank does not pay, issuing bank still owes" ] ]
     }
    ]
   },

@@ -78,7 +78,7 @@
    "t": "NRI housing loans and LTV",
    "at": 641,
    "b": [
-    { "p": "NRIs/OCIs get **resident parity** on quantum, margin, and tenor. **LTV** (Loan-to-Value) slabs: up to ₹30L = **90%**, ₹30L, ₹75L = **80%**, above ₹75L = **75%** (**stamp duty excluded** above ₹10L)."
+    { "p": "NRIs/OCIs get **resident parity** on quantum, margin, and tenor. **LTV** (Loan-to-Value) slabs: up to ₹30L = **90%**, ₹30L to ₹75L = **80%**, above ₹75L = **75%** (**stamp duty excluded** above ₹10L)."
     },
     { "calc": { "t": "₹80 lakh flat (+ ₹5.6L stamp duty), 75% LTV", "keys": [ "80", "×", "0.75", "=" ], "a": "₹60 lakh", "note": "Margin ₹20 lakh. Adding stamp duty gives ₹64.2 lakh (barred)." }
     },
@@ -104,7 +104,7 @@
    "b": [
     { "p": "Vikram (Indian citizen, 6 yrs London) returns permanently **1 Nov 2026** (151 days in India: 30+31+31+28+31), 120 days in 4 prior yrs, ₹20L Indian consulting income."
     },
-    { "steps": [ [ "FEMA on 1 Nov", "**Resident Day 1** (Sec 2(v)(i)(B)); NRE converts to resident rupee or RFC immediately." ], [ "IT Act (UK tax paid)", "**Non-Resident** (151 < 182; 120 < 365; liable to UK tax, so not Deemed Resident)." ], [ "If tax-free Dubai (0 days)", "**Deemed Resident (Sec 6(7)) -> RNOR (Sec 6(13)(c))**; Dubai salary untaxed." ], [ "FCNR(B) loan to brother", "No forex benefit to Vikram, no repatriation, no early break, MCLR/EBLR pricing." ] ]
+    { "steps": [ [ "FEMA on 1 Nov", "**Resident Day 1** (Sec 2(v)(i)(B)); NRE converts to resident rupee or RFC immediately." ], [ "IT Act (UK tax paid)", "**Non-Resident** (151 < 182; 120 < 365; liable to UK tax, so not Deemed Resident)." ], [ "If tax-free Dubai (0 days)", "**Deemed Resident (Sec 6(7)) → RNOR (Sec 6(13)(c))**; Dubai salary untaxed." ], [ "FCNR(B) loan to brother", "No forex benefit to Vikram, no repatriation, no early break, MCLR/EBLR pricing." ] ]
     }
    ]
   },
@@ -112,7 +112,7 @@
    "t": "Case 2: Farida & Rahul, in steps",
    "at": 1080,
    "b": [
-    { "steps": [ [ "Farida (Dubai, 0d, no foreign tax)", "Indian income: ₹9.5L Bengaluru rent + ₹11.5L India-controlled consulting = **₹21 lakh** (>₹15L) -> **Deemed Resident (Sec 6(7)) -> RNOR**. India taxes ₹21L, not ₹45L Dubai salary." ], [ "Rahul (Singapore)", "This year: 45+50+40 = **135 days**. Prior 4 yrs: 95+110+85+105 = **395 days** (>=365). Indian income ₹17.5L (>₹15L) -> 120-day test met -> **Resident & RNOR**." ], [ "Farida’s ₹68L flat (+ ₹4.76L stamp)", "80% LTV on ₹68L = **₹54.4 lakh** loan; margin **₹13.6 lakh**; cash outlay = 13.6 + 4.76 = **₹18.36 lakh**. NRE-funded sale repatriable (up to 2 homes, no lock-in)." ] ]
+    { "steps": [ [ "Farida (Dubai, 0d, no foreign tax)", "Indian income: ₹9.5L Bengaluru rent + ₹11.5L India-controlled consulting = **₹21 lakh** (>₹15L) → **Deemed Resident (Sec 6(7)) → RNOR**. India taxes ₹21L, not ₹45L Dubai salary." ], [ "Rahul (Singapore)", "This year: 45+50+40 = **135 days**. Prior 4 yrs: 95+110+85+105 = **395 days** (>=365). Indian income ₹17.5L (>₹15L) → 120-day test met → **Resident & RNOR**." ], [ "Farida’s ₹68L flat (+ ₹4.76L stamp)", "80% LTV on ₹68L = **₹54.4 lakh** loan; margin **₹13.6 lakh**; cash outlay = 13.6 + 4.76 = **₹18.36 lakh**. NRE-funded sale repatriable (up to 2 homes, no lock-in)." ] ]
     }
    ]
   },

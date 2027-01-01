@@ -67,7 +67,7 @@
    "t": "One full case: Coastal Bank",
    "at": 700,
    "b": [
-    { "steps": [ [ "Base ASF", "₹450 cr cap (100%) + ₹1,200 cr less stable retail (90% = 1,080) + ₹300 cr 9m SIDBI (50% = 150) + ₹250 cr 3m inter-bank (0%) = **₹1,680 cr**." ], [ "Base RSF", "₹180 cr total CRR (0%) + ₹400 cr L1 (5% = 20) + ₹1,000 cr 2y corp (85% = 850) + ₹500 cr 18m NBFC (100% = 500) + ₹300 cr trade LCs (3% = 9) = **₹1,379 cr**." ], [ "Base NSFR", "1,680 ÷ 1,379 × 100 = **121.83%** (compliant)." ], [ "Stress twist", "Swap ₹400 cr less stable retail (90%) for 3m inter-bank (0%): loses ₹360 cr ASF -> new ASF **₹1,320 cr**." ] ]
+    { "steps": [ [ "Base ASF", "₹450 cr cap (100%) + ₹1,200 cr less stable retail (90% = 1,080) + ₹300 cr 9m SIDBI (50% = 150) + ₹250 cr 3m inter-bank (0%) = **₹1,680 cr**." ], [ "Base RSF", "₹180 cr total CRR (0%) + ₹400 cr L1 (5% = 20) + ₹1,000 cr 2y corp (85% = 850) + ₹500 cr 18m NBFC (100% = 500) + ₹300 cr trade LCs (3% = 9) = **₹1,379 cr**." ], [ "Base NSFR", "1,680 ÷ 1,379 × 100 = **121.83%** (compliant)." ], [ "Stress twist", "Swap ₹400 cr less stable retail (90%) for 3m inter-bank (0%): loses ₹360 cr ASF → new ASF **₹1,320 cr**." ] ]
     },
     { "calc": { "t": "Stressed NSFR after deposit swap", "keys": [ "1320", "÷", "1379", "×", "100", "=" ], "a": "95.72%", "note": "Breaches 100% floor (₹59 crore shortfall)." }
     }

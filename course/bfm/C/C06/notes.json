@@ -76,7 +76,7 @@
    "t": "Par-bond shortcut for MD",
    "at": 580,
    "b": [
-    { "p": "For a bond trading **at par** (coupon = yield), skip the table. Example: 5-year 8% semi-annual par bond (10 half-years at 4%). First key `1 ÷ 1.04` ten times = **0.6756**."
+    { "p": "For a bond trading **at par** (coupon = yield), skip the table. Example: 5-year 8% semi-annual par bond (10 half-years at 4%). First key 1 ÷ 1.04 ten times = **0.6756**."
     },
     { "calc": { "t": "Modified Duration directly in years", "keys": [ "1", "−", "0.6756", "=", "÷", "0.04", "÷", "2", "=" ], "a": "4.055 (~4.06)" }
     },

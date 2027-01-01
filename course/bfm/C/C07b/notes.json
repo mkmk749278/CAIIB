@@ -28,7 +28,7 @@
    "t": "Valuation and where changes go",
    "at": 228,
    "b": [
-    { "head": [ "Bucket", "Checked", "Where price change goes" ], "row": [ [ "HTM", "At cost", "Market changes not booked" ], [ "AFS", "At least quarterly", "**AFS Reserve** (counts in CET1; unrealised gains never paid as dividend). Bond sale gain -> P&L" ], [ "FVTPL", "At least quarterly", "Straight to Profit and Loss" ], [ "HFT (in FVTPL)", "**Every day**", "Straight to Profit and Loss immediately" ] ]
+    { "head": [ "Bucket", "Checked", "Where price change goes" ], "row": [ [ "HTM", "At cost", "Market changes not booked" ], [ "AFS", "At least quarterly", "**AFS Reserve** (counts in CET1; unrealised gains never paid as dividend). Bond sale gain → P&L" ], [ "FVTPL", "At least quarterly", "Straight to Profit and Loss" ], [ "HFT (in FVTPL)", "**Every day**", "Straight to Profit and Loss immediately" ] ]
     },
     { "p": "Exception: non-traded **shares** may be irrevocably placed in **AFS** on purchase day; when sold, their gain or loss moves to **Capital Reserve**, never P&L."
     }
@@ -44,7 +44,7 @@
     },
     { "p": "**7 excluded sales** do not count: 4 official (RBI market purchases, Central Govt buybacks/switches, State Govt buybacks/switches, RBI-permitted sales) + 3 issuer/stress (issuer call/buyback, corporate bond sold after downgrade/default, stressed-loan resolution). A **repo** is not a sale; selling for cash **counts**."
     },
-    { "p": "HTM sale profit enters P&L -> tax -> Statutory Reserve -> remainder locked in **Capital Reserve** (not for dividends)."
+    { "p": "HTM sale profit enters P&L → tax → Statutory Reserve → remainder locked in **Capital Reserve** (not for dividends)."
     }
    ]
   },

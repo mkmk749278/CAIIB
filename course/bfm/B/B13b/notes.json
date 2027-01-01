@@ -27,7 +27,7 @@
    "t": "Stock ratio check and IBL cap",
    "at": 264,
    "b": [
-    { "p": "A ₹1,000 cr bank with ₹600 cr core deposits, ₹250 cr volatile liabilities, and ₹200 cr temporary assets: Core/Total = **60%** (above 50% reference benchmark; Board sets own limit); Temp/Volatile = **0.80** (< 1.0 -> strained cover)."
+    { "p": "A ₹1,000 cr bank with ₹600 cr core deposits, ₹250 cr volatile liabilities, and ₹200 cr temporary assets: Core/Total = **60%** (above 50% reference benchmark; Board sets own limit); Temp/Volatile = **0.80** (< 1.0 → strained cover)."
     },
     { "head": [ "Domestic fund-based IBL rule", "Limit / exclusion" ], "row": [ [ "Normal cap (on prev 31 March Net Worth)", "**200%** of Net Worth" ], [ "Higher cap if CRAR ≥ 11.25%", "**300%** of Net Worth" ], [ "Excluded from IBL ceiling", "Collateralised **TREPS** (tri-party repo) and **NABARD / SIDBI** refinance" ] ]
     }

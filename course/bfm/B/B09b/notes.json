@@ -56,9 +56,9 @@
     },
     { "calc": { "t": "₹100 crore bonds, 0.80% volatility, 99%, 1-day", "keys": [ "100", "×", "0.8", "%", "×", "2.33", "=" ], "a": "₹1.864 crore", "note": "Rounded: ₹1.86 crore. 1 crore = 100 lakh." }
     },
-    { "p": "Paise shortcut: ₹98.50 bond, 30 paise SD -> ₹0.30 × 2.33 = ₹0.699; worst valuation = ₹98.50 − ₹0.699 = ₹97.80."
+    { "p": "Paise shortcut: ₹98.50 bond, 30 paise SD → ₹0.30 × 2.33 = ₹0.699; worst valuation = ₹98.50 − ₹0.699 = ₹97.80."
     },
-    { "trap": "Forgetting `%` gives ₹186 crore (bigger than the book); forgetting ÷ 100 on paise inflates VaR 100×."
+    { "trap": "Forgetting % gives ₹186 crore (bigger than the book); forgetting ÷ 100 on paise inflates VaR 100×."
     }
    ]
   },

@@ -1,0 +1,152 @@
+{
+ "id": "B03",
+ "title": "Mean, variance, SD and volatility",
+ "line": "Find mean, variance, SD, compare CV, and scale volatility over time.",
+ "video": "DCGtgzPS73o",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Risk on a calculator", "arms": [ [ "Mean and variance", [ "Mean = sum ÷ n", "Deviations sum to zero", "Average squared deviations" ] ], [ "SD and weights", [ "SD = √variance (real units)", "Sample uses n − 1", "Probabilities replace ÷ n" ] ], [ "CV and bell", [ "CV = SD ÷ mean", "Bell: 68, 95, 99.7%", "One-tail: 1.65 / 2.33" ] ], [ "Volatility", [ "Variance scales with time", "SD scales with √time", "Root first, then ×/÷" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Mean and deviations",
+   "at": 126,
+   "b": [
+    { "p": "Branch A’s five daily shortfalls (₹ thousand): 4, 6, 5, 3, 7. Mean = sum ÷ count (n)."
+    },
+    { "calc": { "t": "Mean of Branch A", "keys": [ "4", "+", "6", "+", "5", "+", "3", "+", "7", "=", "÷", "5", "=" ], "a": "5" }
+    },
+    { "p": "Each deviation is value minus mean: −1, +1, 0, −2, +2. They sum to zero for every dataset, so we square them."
+    }
+   ]
+  },
+  {
+   "t": "Variance vs standard deviation",
+   "at": 238,
+   "b": [
+    { "sides": [ [ "Squared units", "Variance", "Average of squared deviations. No square root. Branch A: 10 ÷ 5 = 2." ], [ "Real units", "Standard deviation (SD)", "Square root of variance (sigma). Branch A: √2 = 1.41; Branch B: √14 = 3.74." ] ]
+    },
+    { "key": "When variance is below 1, its square root (SD) is larger than the variance."
+    },
+    { "trap": "“Variance is in rupees.” No. Variance is in squared units; take √ to get real units."
+    }
+   ]
+  },
+  {
+   "t": "Population n, sample, shortcut",
+   "at": 429,
+   "b": [
+    { "p": "Five bond returns (%): 3, −2, 4, 1, −1. Mean = 1. Squared deviations sum to 26. Divide by n unless a question says sample (then n − 1)."
+    },
+    { "calc": { "t": "Population SD", "keys": [ "26", "÷", "5", "=", "√" ], "a": "2.28%", "note": "Dividing by 4 gives 2.55% (sample)." }
+    },
+    { "calc": { "t": "Shortcut: mean of squares − mean²", "keys": [ "31", "÷", "5", "−", "1", "=" ], "a": "5.2" }
+    }
+   ]
+  },
+  {
+   "t": "Returns with probabilities",
+   "at": 533,
+   "b": [
+    { "p": "When probabilities add to 1, weight each return and squared deviation by probability instead of dividing by n. Example: 18% (0.2) and 8% (0.8)."
+    },
+    { "calc": { "t": "Expected return (18×0.2 + 8×0.8)", "keys": [ "3.6", "+", "6.4", "=" ], "a": "10%" }
+    },
+    { "calc": { "t": "SD (64×0.2 = 12.8; 4×0.8 = 3.2)", "keys": [ "12.8", "+", "3.2", "=", "√" ], "a": "4%", "note": "Variance = 16." }
+    },
+    { "trap": "“Divide by 2 after weighting.” No. Probabilities already sum to 1."
+    }
+   ]
+  },
+  {
+   "t": "Choosing with CV",
+   "at": 668,
+   "b": [
+    { "head": [ "Situation", "Decision rule" ], "row": [ [ "Same mean", "Pick lower SD" ], [ "Same SD", "Pick higher mean" ], [ "Both differ", "Compare CV = SD ÷ mean; lower wins" ] ]
+    },
+    { "p": "Coefficient of variation (CV) measures risk per unit of return. Portfolio P (mean 10%, SD 5): 5 ÷ 10 = 0.5. Portfolio Q (mean 15%, SD 9): 9 ÷ 15 = 0.6. P wins."
+    },
+    { "trap": "“CV is mean ÷ SD, higher wins.” No. Always SD on top, mean on bottom, lower wins."
+    }
+   ]
+  },
+  {
+   "t": "The bell curve and one tail",
+   "at": 768,
+   "b": [
+    { "head": [ "Band / Tail", "Coverage or SDs" ], "row": [ [ "Mean ± 1 SD", "About 68% of outcomes" ], [ "Mean ± 2 SD", "About 95% of outcomes" ], [ "Mean ± 3 SD", "About 99.7% of outcomes" ], [ "One-tail 95% / 99%", "1.65 SD / 2.33 SD (Basel 1996 VaR)" ] ]
+    },
+    { "p": "Downside potential looks only at the loss tail; it combines sensitivity and volatility. Example: mean ₹5,000, SD ₹2,000 gives 95% range ₹1,000 to ₹9,000."
+    }
+   ]
+  },
+  {
+   "t": "Volatility scales by √time",
+   "at": 922,
+   "b": [
+    { "p": "Volatility is the SD of returns. It joins two halves: how restless the market is, and how big your position is."
+    },
+    { "p": "When daily moves are independent, variance grows with time, while SD grows with √time. Always use the trading days given (often 250, 252, or 365)."
+    },
+    { "calc": { "t": "1% daily over 250 days", "keys": [ "250", "√", "×", "1", "=" ], "a": "15.81%" }
+    }
+   ]
+  },
+  {
+   "t": "Three volatility scaling moves",
+   "at": 1046,
+   "b": [
+    { "head": [ "Direction", "Rule" ], "row": [ [ "Short to long", "Multiply by √days (1.2% × √250 = 18.97%)" ], [ "Long to short", "Divide by √days (49d 35% ÷ √49 = 5%)" ], [ "Year to n days", "Multiply by √(n ÷ year days)" ] ]
+    },
+    { "calc": { "t": "20% annual (250d) to 10 days", "keys": [ "10", "÷", "250", "=", "√", "×", "20", "=" ], "a": "4%" }
+    },
+    { "trap": "“Divide 35% by 49 days.” No. Always take the square root first."
+    }
+   ]
+  },
+  {
+   "t": "One full case: three units",
+   "at": 1255,
+   "b": [
+    { "p": "Four-quarter inflows (₹ lakh): Alpha (13, 19, 21, 27), Beta (14, 24, 30, 32), Gamma (mean 40, variance 144). Pledged shares: 25-day vol 15%."
+    },
+    { "steps": [ [ "Alpha", "Mean 20, var 100÷4 = 25, SD 5. CV = 5÷20 = 0.25." ], [ "Beta", "Mean 25, var 196÷4 = 49, SD 7. CV = 7÷25 = 0.28." ], [ "Gamma", "SD = √144 = 12. CV = 12÷40 = 0.30. Alpha wins." ], [ "Shares", "1-day = 15 ÷ √25 = 3%. 9-day = 3 × √9 = 9%." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1479,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "Mean return is 8% and SD is 3%. Between what two returns lie about 68% of outcomes?", "True or false: SD is always smaller than variance.", "Bond earns 14% (p = 0.6) and 4% (p = 0.4). Find expected return and variance.", "Annual volatility is 12% over 225 trading days. Find daily volatility.", "Daily volatility is 1.4%. Find 100-day volatility.", "Desk daily P&L averages 0 with SD ₹40 lakh. Find 99% one-tail daily loss (2.33 SD)." ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1479,
+   "b": [
+    { "ask": [ "5% to 11%. One SD around mean: 8 − 3 and 8 + 3.", "False. For variance 0.25, SD is √0.25 = 0.50, which is larger.", "10% and 24. E(R) = 8.4 + 1.6 = 10; Var = 16×0.6 + 36×0.4 = 24.", "0.8%. √225 = 15; 12 ÷ 15 = 0.8%.", "14%. √100 = 10; 1.4 × 10 = 14%.", "₹93.2 lakh. One-tail loss line = 2.33 × 40." ]
+    },
+    { "p": "Missed one? Go back to that page, not the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1745,
+   "b": [
+    { "p": "Cover the right side with your hand. Say each answer, then look."
+    },
+    { "gaps": [ [ "Sum of all deviations?", "Always zero" ], [ "Variance vs SD units?", "Squared units vs real units" ], [ "When divide by n − 1?", "Only when question says sample" ], [ "Shortcut for variance?", "Mean of squares − mean²" ], [ "Probability-weighted variance?", "Do not divide by n" ], [ "CV formula and winner?", "SD ÷ mean; lower wins" ], [ "Bell curve 1, 2, 3 SD?", "68%, 95%, 99.7%" ], [ "One-tail 95% and 99%?", "1.65 SD and 2.33 SD" ], [ "How volatility scales?", "With √time (root first, then × or ÷)" ] ]
+    }
+   ]
+  }
+ ]
+}
