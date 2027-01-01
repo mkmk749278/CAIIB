@@ -101,8 +101,10 @@ class Account(private val st: Store, private val door: Door?, private val scope:
     fun sync(read: Boolean = false) { if (who != null && (read || sent != st.s)) scope.launch { runCatching { meet(read) } } }
 
     private var seen: Saved? = null; private var at = 0L
-    /** Called every four seconds while the app is open. A change goes out once it has settled; what never settles, a playing class or a running clock, every twenty seconds. Leaving the app is too late: some phones cut its network at once. */
-    fun tick(now: Long = System.currentTimeMillis()) { val s = st.s; if (who != null && sent != s && (seen == s || now - at >= 20_000)) { at = now; sync() }; seen = s }
+    /** What a student would be sad to lose goes out as soon as it has settled: a class or a test finished, a setting, a fresh start. */
+    private fun big(s: Saved?) = s?.let { listOf(it.born, it.prefs, it.lasts, it.seen.count { v -> v.value.done }, it.runs.filterValues { r -> r.done }.keys) }
+    /** Called every four seconds while the app is open. Everything is on the phone at once; the small steps (a playing class, one answer, a running clock) go to the account once a minute, and always on leaving the app (App.onPause). */
+    fun tick(now: Long = System.currentTimeMillis()) { val s = st.s; if (who != null && sent != s && (now - at >= 60_000 || seen == s && big(sent) != big(s))) { at = now; sync() }; seen = s }
 
     /** Leaves only when the progress is safely in the account; then this phone starts clean. */
     suspend fun out() = work { try { meet() } catch (e: CancellationException) { throw e } catch (e: Exception) { throw Said("Your progress could not be saved to your account. Check the internet and try again.") }; door!!.out(); who = null; google = false; last = null; sent = null; stamp = null; st.edit { Saved(prefs = it.prefs.copy(name = "")) } }

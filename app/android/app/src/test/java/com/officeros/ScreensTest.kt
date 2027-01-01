@@ -79,10 +79,10 @@ class ScreensTest {
         fun safe() = ui.onAllNodesWithText("Your progress is safe in your account.").fetchSemanticsNodes().isNotEmpty()
         Assert.assertTrue(safe()); st.at("A00", 1393); ui.waitForIdle(); Assert.assertFalse("Not safe before it is saved", safe())
         me.tick(100_000); ui.waitForIdle(); me.tick(104_000); ui.waitForIdle(); Assert.assertTrue(safe()); Assert.assertTrue("1393" in door.cloud!!)
-        val n = door.saves; for (k in 1..15) { st.at("A00", 1393 + 4 * k); me.tick(104_000 + 4_000L * k); ui.waitForIdle() }; Assert.assertEquals("A playing class: every twenty seconds", n + 3, door.saves)
-        door.down = true; st.at("A00", 2000); me.tick(200_000); ui.waitForIdle(); Assert.assertFalse(safe()); ui.onNodeWithText("Not saved to your account yet. It will try again by itself.").assertExists()
-        door.down = false; me.tick(224_000); ui.waitForIdle(); Assert.assertTrue(safe())
-        door.cloud = JSON.encodeToString(Saved.serializer(), Saved(seen = mapOf("B01" to Seen(9, true, 1)), t = 1)); door.stamp++; st.done("A02", true); me.tick(300_000); ui.waitForIdle(); Assert.assertTrue("Another phone's work is joined, not written over", "B01" in door.cloud!! && "A02" in door.cloud!! && st.seen("B01").done)
+        val n = door.saves; for (k in 1..15) { st.at("A00", 1393 + 4 * k); me.tick(104_000 + 4_000L * k); ui.waitForIdle() }; Assert.assertEquals("A playing class: once a minute", n + 1, door.saves)
+        door.down = true; st.at("A00", 2000); me.tick(230_000); ui.waitForIdle(); Assert.assertFalse(safe()); ui.onNodeWithText("Not saved to your account yet. It will try again by itself.").assertExists()
+        door.down = false; me.tick(292_000); ui.waitForIdle(); Assert.assertTrue(safe())
+        door.cloud = JSON.encodeToString(Saved.serializer(), Saved(seen = mapOf("B01" to Seen(9, true, 1)), t = 1)); door.stamp++; st.done("A02", true); me.tick(296_000); me.tick(300_000); ui.waitForIdle(); Assert.assertTrue("Another phone's work is joined, not written over", "B01" in door.cloud!! && "A02" in door.cloud!! && st.seen("B01").done)
         val back = Store(CONTENT, Saved()); val two = Account(back, door); ui.runOnIdle { two.sync(true) }; Assert.assertTrue("2000" in door.cloud!!)
     }
     /** A new student who skips: one tap to Today, and no more about signing in until there is something to keep. */

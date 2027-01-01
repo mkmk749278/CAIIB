@@ -84,3 +84,21 @@ Prelims papers of 2026 (rural banks), as teachers report the kinds: puzzles (flo
 ## All captions in (29 Dec 2026): 598 files of 546 videos, 27 topic jobs with Gemini
 23 videos that read out a paper are left out. The rest are sorted by title into topics; up to 10 varied videos a topic (20 for the clerk papers) stand as plain text in Drive `BANKJOBS/_packs/`. Jobs `BANKJOBS_TOPIC_<E1…, M1…, R1…, P1, P2, D1, S1, S2, S4, S5, W1, I1>` ask: question kinds, what to know first, methods, where students slip, what the videos do badly, how many classes, one new question of our own per kind. Again: `drive.sh rclone copy gd:BANKJOBS/_downloads/captions .cache/bj/cap`, `tools/research/bankjobs_text.py`, `tools/research/bankjobs_packs.py [--push]`.
 Next, when the answers are in: settle the class list (replaces the draft map above), check every rule and sum ourselves, then the owner sees the plan and one pilot video.
+
+## The class list (1 Jan 2027, from 26 topic answers; S4 left out because it describes one paper closely): `course_plan.csv`, 166 classes
+| Part | Classes | |
+|---|---|---|
+| Start | 3 | exams and clock, a plan, learning from a test |
+| Maths | 44 | M01 is the pilot (percent) |
+| Data and quantity | 14 | tables, charts, stories as tables, "is it enough?" |
+| Reasoning | 47 | R01 is the pilot (eight floors) |
+| English | 26 | |
+| Awareness (main) | 18 | facts only from our checked JAIIB / CAIIB sheets and the primary texts |
+| Computer (rural banks) | 4 | |
+| Writing and interview (officer) | 10 | |
+
+Level: `P` first exam (81 classes), `PM` both, `M` main only, `O` officer only. **Build order: Start, then all P, then PM, then M and O**, so that a student can pass the first exam with the first 84 classes. It replaces the draft map of about 115 classes above: the answers asked for about 250 short classes with many overlaps; same idea taught twice was joined, one idea stays one class.
+**What the answers agree on:** puzzles and seating decide the reasoning marks; fast sums are the sure marks in maths; passages decide English; most failures come from tests taken and never looked at again, from starting awareness and writing after the first exam, and from staying with a hard puzzle. Most videos give the trick without the reason, in Hindi, and too long: our chance.
+**Leads to check in official papers before we say them:** the 2026 changes of the SBI first exam (English 40, maths 30, reasoning 30), word limits in writing, months of news asked. The teachers' mistakes listed in the answers (S2, I1, M, R) are trap ideas, never facts.
+**No question from an answer is used before our own checker has solved it** (`tools/check/bankjobs_pilot.py`, one right option, no second solution).
+Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answered; now Drive jobs `BANKJOBS_LISTEN_M01` and `BANKJOBS_LISTEN_R01`), mend, then the owner hears and sees one pilot video before anything else is written.

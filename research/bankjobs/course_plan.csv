@@ -1,0 +1,167 @@
+id,part,level,title,teaches,from_answers
+S01,Start,all,The exams and their clock,"which exams, stages, marks, minutes, the quarter-mark penalty, who may apply",S1 S5
+S02,Start,all,A plan you can keep,six months for a full-time student and for someone who works; what comes first,S1 S5
+S03,Start,all,Learn from a test,"solve again without a clock, name the slip, the error book, when to skip",S1 S5
+M01,Maths,P,"Percent, without a pen (pilot)",percent as slices and as notes; up and down; the way back,M1 M2 M4 M5 M6 M7 M8
+M02,Maths,P,Adding and taking away fast,"pairs that make ten and hundred, round and repair",M1 M2 M4 M5 M6 M7 M8
+M03,Maths,P,Multiplying fast,"split, near a hundred, times 5, 25, 125, double and half",M1 M2 M4 M5 M6 M7 M8
+M04,Maths,P,Which sign first,"brackets, of, divide and multiply from the left, the bar",M1 M2 M4 M5 M6 M7 M8
+M05,Maths,P,Fractions and mixed numbers,"whole parts apart, borrowing one, decimals as hidden fractions",M1 M2 M4 M5 M6 M7 M8
+M06,Maths,P,"Squares, cubes and their roots","up to 30 and 20 by heart, a root from its neighbours, x squared against the root sign",M1 M2 M4 M5 M6 M7 M8
+M07,Maths,P,Powers and surds,"same base, zero and minus powers, a tower against brackets",M1 M2 M4 M5 M6 M7 M8
+M08,Maths,P,Nearly is enough,"safe rounding, when the last digit may choose the option and when it lies",M1 M2 M4 M5 M6 M7 M8
+M09,Maths,P,Number series: look at the gaps,"first and second differences, squares and cubes nearby",M1 M2 M4 M5 M6 M7 M8
+M10,Maths,P,Number series: times and a half,"multiply and add, halves, two rules in turn",M1 M2 M4 M5 M6 M7 M8
+M11,Maths,PM,"The wrong number, and two series",prove the rule on both sides; carry it to a second row,M1 M2 M4 M5 M6 M7 M8
+M12,Maths,P,"Two equations, one sign table","factors and signs of the roots, comparing x and y",M1 M2 M4 M5 M6 M7 M8
+M13,Maths,PM,Equations with traps,"big numbers, roots and squares, pairs, when nothing can be said",M1 M2 M4 M5 M6 M7 M8
+M14,Maths,P,"Salary, spending, saving","percent in a chain, price up and use down",M1 M2 M4 M5 M6 M7 M8
+M15,Maths,PM,"Marks, votes and groups","what the percent is of, each time",M1 M2 M4 M5 M6 M7 M8
+M16,Maths,P,Ratio as parts,"parts against rupees, comparing fractions, mean and fourth proportional",M1 M2 M4 M5 M6 M7 M8
+M17,Maths,P,Joining and splitting ratios,"one common part, income and spending",M1 M2 M4 M5 M6 M7 M8
+M18,Maths,P,Ages,the gap never changes,M1 M2 M4 M5 M6 M7 M8
+M19,Maths,P,Averages by give and take,"groups, one comes and one goes",M1 M2 M4 M5 M6 M7 M8
+M20,Maths,P,"Cost, selling price, profit","percent on cost, articles against articles",M1 M2 M4 M5 M6 M7 M8
+M21,Maths,P,Marked price and discount,"cost, mark and sale in one chain, two discounts",M1 M2 M4 M5 M6 M7 M8
+M22,Maths,PM,False weights and two things sold,"what was really given; equal prices, equal costs",M1 M2 M4 M5 M6 M7 M8
+M23,Maths,P,Partners,"money times months, joining late, leaving early",M1 M2 M4 M5 M6 M7 M8
+M24,Maths,P,Mixing two things,the crossing method and why it works,M1 M2 M4 M5 M6 M7 M8
+M25,Maths,PM,Taking out and pouring back,"what share stays, again and again",M1 M2 M4 M5 M6 M7 M8
+M26,Maths,P,Simple interest,"percent of the same sum each year, months and days",M1 M2 M4 M5 M6 M7 M8
+M27,Maths,PM,"One sum, two banks","splitting a sum, rates that change",M1 M2 M4 M5 M6 M7 M8
+M28,Maths,P,Compound interest as a tree,"interest on interest, two and three years",M1 M2 M4 M5 M6 M7 M8
+M29,Maths,PM,"Half years, and the gap to simple interest",new rate and new count; the two and three year gap,M1 M2 M4 M5 M6 M7 M8
+M30,Maths,M,Equal instalments,what each payment was worth on day one,M1 M2 M4 M5 M6 M7 M8
+M31,Maths,P,Work as a wall of bricks,"a common total, one day of each worker",M1 M2 M4 M5 M6 M7 M8
+M32,Maths,P,"Leaving, joining, taking turns",who was there and for how long; sharing the wage,M1 M2 M4 M5 M6 M7 M8
+M33,Maths,P,"Men, days and hours",one chain; food that lasts; men and women,M1 M2 M4 M5 M6 M7 M8
+M34,Maths,P,Pipes and leaks,"a worker who takes away, alternate hours",M1 M2 M4 M5 M6 M7 M8
+M35,Maths,P,"Speed, time, distance","metres a second, same road twice, average speed",M1 M2 M4 M5 M6 M7 M8
+M36,Maths,PM,Meeting and catching up,"towards, behind, an early start, after the meeting",M1 M2 M4 M5 M6 M7 M8
+M37,Maths,P,Trains,"length counts; pole, platform, another train, a passenger",M1 M2 M4 M5 M6 M7 M8
+M38,Maths,P,Boats and the river,"up and down, round trips",M1 M2 M4 M5 M6 M7 M8
+M39,Maths,P,Areas: fields and paths,"square, rectangle, path, cost of a fence",M1 M2 M4 M5 M6 M7 M8
+M40,Maths,P,"Circle, triangle and friends","half circles, trapezium, rhombus, wire bent again",M1 M2 M4 M5 M6 M7 M8
+M41,Maths,M,"Solids, water and soil",nothing is lost when it changes shape,M1 M2 M4 M5 M6 M7 M8
+M42,Maths,PM,Arrangements,"words, together and apart, numbers with zero",M1 M2 M4 M5 M6 M7 M8
+M43,Maths,PM,Choosing,"committees, at least one by taking away",M1 M2 M4 M5 M6 M7 M8
+M44,Maths,PM,Chance,"bag, cards, dice, with and without putting back",M1 M2 M4 M5 M6 M7 M8
+D01,Data,P,Tables and bars,"units first, then only the cells you need",D1 R7
+D02,Data,P,Lines and a fine scale,"one small step on the axis, two lines",D1 R7
+D03,Data,P,Pie charts,"percent and degrees, 5 is 18",D1 R7
+D04,Data,PM,Two charts together,two totals in one small table,D1 R7
+D05,Data,PM,Running totals and webs,peel off the years; read a web from outside,D1 R7
+D06,Data,M,Tables with holes,which cell opens the next; which the question gives,D1 R7
+D07,Data,P,A story into a table,"rows, columns, one unknown",D1 R7
+D08,Data,P,Two circles,"only, both, neither",D1 R7
+D09,Data,PM,Three circles,fill from the middle,D1 R7
+D10,Data,M,A chapter inside a chart,"profit, ages or interest told as data",D1 R7
+D11,Data,M,Conditions and trial,"whole, different, odd or even: few cases stay",D1 R7
+D12,Data,P,Which quantity is bigger,compare before you calculate,D1 R7
+D13,Data,PM,Is it enough? Maths,"one clear answer, yes or no, without solving",D1 R7
+D14,Data,M,Three statements,"options first, pairs next, the useless one",D1 R7
+R01,Reasoning,P,"Eight people, eight floors (pilot)","start with the nail, two cases, kill one",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R02,Reasoning,P,The words of a clue,"above, between, who, and; gaps without counting one too many",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R03,Reasoning,P,Floors with a second fact,"a second column, sentences with not",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R04,Reasoning,PM,Floors with two flats,"above the flat, above the floor",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R05,Reasoning,P,Boxes in a stack,no numbers yet: build blocks that float,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R06,Reasoning,P,Days and a day off,calendar days against people,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R07,Reasoning,P,Months and dates,"30 and 31 days, two dates in a month",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R08,Reasoning,PM,Years and ages,write all ages first,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R09,Reasoning,P,One row,"ends first, north and south",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R10,Reasoning,P,Two rows facing,my left is not your left,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R11,Reasoning,P,A round table,all looking in; opposite seats,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R12,Reasoning,P,"A round table, in and out","arrows first, then left and right",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R13,Reasoning,PM,"Square, rectangle, triangle",corners and sides,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R14,Reasoning,P,A row of unknown length,"draw only what is said, count last",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R15,Reasoning,M,A circle of unknown size,arcs and limits,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R16,Reasoning,M,Puzzles ruled by numbers,solve the sum before you seat anyone,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R17,Reasoning,P,"All, some, no",draw once; what must be true,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R18,Reasoning,P,"Only, and only a few",two sentences hidden in one,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R19,Reasoning,P,It could be,"can be, cannot be, never",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R20,Reasoning,P,Either this or that,the two real pairs,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R21,Reasoning,M,"Statements in code, and backwards",decode once; options first,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R22,Reasoning,P,"Bigger, smaller, equal",walk the signs; opposite signs stop you,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R23,Reasoning,P,Either-or with signs,"three conditions, no more",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R24,Reasoning,PM,Signs in code,one box for five meanings,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R25,Reasoning,M,"Not equal, and the missing sign","true, false, cannot say",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R26,Reasoning,P,A family in signs,"plus, minus, lines; in-laws",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R27,Reasoning,P,A family from a passage,start with the person who is named most,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R28,Reasoning,PM,A family in code,"from right to left, count the generations",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R29,Reasoning,P,Turns and distances,"north on top, the three-four-five triangle",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R30,Reasoning,P,From the end to the start,"the way back, shadows",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R31,Reasoning,M,Directions in code,"four columns, either-or",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R32,Reasoning,P,Words in code,"compare two lines, the word that repeats",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R33,Reasoning,PM,Code with a maybe,"either-or, if, cannot say",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R34,Reasoning,M,The long codes of the main exam,"letter places, conditions, symbols",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R35,Reasoning,P,"A row of letters, digits and signs",look for the rare one,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R36,Reasoning,P,"From the left, from the right","plus and minus, half the row turned round",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R37,Reasoning,P,Number sets and word sets,the digit that decides; new words,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R38,Reasoning,P,Places in a queue,"from the left and the right, one change",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R39,Reasoning,PM,Two who overlap,"between, swap, taller and heavier",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R40,Reasoning,M,A machine that sorts,"one end, two ends",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R41,Reasoning,M,A machine that changes,"move and change, numbers and words",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R42,Reasoning,M,Boxes and arrows,"follow the line, check each rule",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R43,Reasoning,PM,Is it enough? Reasoning,each statement alone first,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R44,Reasoning,M,What the speaker takes for granted,assumption; the not test,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R45,Reasoning,M,"Strong reason, sure result",argument and conclusion,P1 P2 R1 R2 R3 R5 R6 R7 R8
+R46,Reasoning,M,What should be done,"action, cause and effect",P1 P2 R1 R2 R3 R5 R6 R7 R8
+R47,Reasoning,M,Stronger or weaker,the link between proof and claim,P1 P2 R1 R2 R3 R5 R6 R7 R8
+E01,English,P,The bones of a sentence,"who does what, without the extras",E1 E2 E3 E4
+E02,English,P,One or many,"the number of, each of, either and neither",E1 E2 E3 E4
+E03,English,P,"A, an, the, and things you count","fewer and less, nouns without plural",E1 E2 E3 E4
+E04,English,P,When did it happen,tenses on a time line,E1 E2 E3 E4
+E05,English,P,If and wish,"four kinds of if, unless",E1 E2 E3 E4
+E06,English,P,Verbs and their partners,"discuss without about, let and make, passive",E1 E2 E3 E4
+E07,English,P,Small words that belong,"comply with, adhere to, despite",E1 E2 E3 E4
+E08,English,PM,"Same shape, fair comparison","lists, than, hardly and when",E1 E2 E3 E4
+E09,English,P,Finding the error,"five forms of the question, no error, turned questions",E1 E2 E3 E4
+E10,English,P,The slot tells the word,"noun, verb, adjective, adverb",E1 E2 E3 E4
+E11,English,P,"One gap, two gaps","meaning, tone and grammar together",E1 E2 E3 E4
+E12,English,P,A passage with gaps,read it whole first,E1 E2 E3 E4
+E13,English,M,Gaps of the main exam,"will not fit, more than one fits",E1 E2 E3 E4
+E14,English,P,Better words for a phrase,"cut by grammar, then by meaning",E1 E2 E3 E4
+E15,English,PM,Phrases that mean something else,idioms and two-word verbs by theme,E1 E2 E3 E4
+E16,English,P,"Swapped, misspelt, mixed up",twin words,E1 E2 E3 E4
+E17,English,P,Join the halves,endings that cannot stand,E1 E2 E3 E4
+E18,English,PM,Words that join sentences,"because, although, however",E1 E2 E3 E4
+E19,English,P,How to read a passage,five words for each paragraph,E1 E2 E3 E4
+E20,English,P,Questions first or passage first,"the order, and facts with who did what",E1 E2 E3 E4
+E21,English,P,Words inside a passage,meaning from the neighbours,E1 E2 E3 E4
+E22,English,PM,"True, false, and one small word","only, all, most, few",E1 E2 E3 E4
+E23,English,PM,Main idea and tone,"the whole, not one example; the writer, not you",E1 E2 E3 E4
+E24,English,M,What follows from the text,"inference, assumption, stronger and weaker",E1 E2 E3 E4
+E25,English,P,Sentences in order: the opener,first sentence and sure pairs,E1 E2 E3 E4
+E26,English,PM,The odd one out,the thread of a paragraph,E1 E2 E3 E4
+A01,Awareness,M,How to study awareness,"which months, what to note, what to leave",S2
+A02,Awareness,M,RBI and what it does,"its work, its parts",S2
+A03,Awareness,M,The policy rates,"repo and its family, cash and liquidity reserves",S2
+A04,Awareness,M,Kinds of banks,"public, private, regional rural, small finance, payments",S2
+A05,Awareness,M,Accounts and who may open them,"savings to fixed deposit, papers, nomination",S2
+A06,Awareness,M,Money that moves,"UPI, IMPS, NEFT, RTGS, limits and times",S2
+A07,Awareness,M,Cheques and other papers,"parties, crossing, dishonour",S2
+A08,Awareness,M,Loans and security,"cash credit, term loan, pledge, mortgage",S2
+A09,Awareness,M,When a loan goes bad,"90 days, stages, courts and sale of security",S2
+A10,Awareness,M,Capital and safety,"why a bank needs capital, deposit insurance",S2
+A11,Awareness,M,Loans the country wants,"priority sector, small firms, farmers",S2
+A12,Awareness,M,Banking for everyone,"accounts, insurance and pension schemes, helpers in villages",S2
+A13,Awareness,M,Money and capital market,"treasury bills, shares, funds, who watches whom",S2
+A14,Awareness,M,Words of the economy,"inflation, growth, deficits",S2
+A15,Awareness,M,Budget and tax,"where the money comes from and goes, GST",S2
+A16,Awareness,M,Banks of the world,"IMF, World Bank, others",S2
+A17,Awareness,M,How we got here,"nationalisation, mergers, committees and laws",S2
+A18,Awareness,M,"Fraud, complaints, cyber safety","ombudsman, customer rights",S2
+C01,Computer (rural banks),M,Parts of a computer,"memory, ports, starting up",S2
+C02,Computer (rural banks),M,Networks and the net,"addresses, layers, mail",S2
+C03,Computer (rural banks),M,Office programs,"cells that stay, shortcuts",S2
+C04,Computer (rural banks),M,"Viruses, data, 40 questions in 15 minutes","safety words, databases, timed round",S2
+W01,Writing (officer),O,An essay in fifteen minutes,"four paragraphs, simple words",W1
+W02,Writing (officer),O,Answers on a passage,"your own words, the limit",W1
+W03,Writing (officer),O,An email,"who, why, what next",W1
+W04,Writing (officer),O,A hard situation in the branch,"facts, choices, decision",W1
+W05,Writing (officer),O,A report,heads and facts,W1
+W06,Writing (officer),O,A third of the length,precis,W1
+I01,Interview (officer),O,Who are you,"a one-minute start, honest gaps",I1
+I02,Interview (officer),O,"Your town, your degree",one page of facts,I1
+I03,Interview (officer),O,Banking and opinion,"why, not only what; both sides",I1
+I04,Interview (officer),O,A customer shouts,"situations, and two weeks before the day",I1
