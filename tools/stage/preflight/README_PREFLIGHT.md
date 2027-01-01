@@ -22,6 +22,9 @@ Then `python3 tools/stage/checks/screen_numbers.py <ID>`: it lists every figure 
 Fix every failure and run again until it prints PASS. Copy `preflight.json` into `video/stage/<ID>/` so it travels
 in the zip, then zip and upload.
 
+**`new_on_board` (new, 1 Jan 2027):** it lists every stretch of 14 s or more in which nothing new comes on the board, from the times in your chapter files. Times in `beats` do not count: they show nothing.
+Ten or more of them and the round comes back without a render. In each stretch put up what the voice says then: the next line of the sum, the example on its own row, the meaning beside the name.
+
 ## What only the render can check
 Duration, fps, audio match and noise floor, `still_board` and `no_board_beat` (picture unchanged for too long while
 the voice runs). Prevent the last two yourself. Chalkboard look: nothing on the board stays the same for 5 s or more while the

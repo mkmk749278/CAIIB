@@ -7,6 +7,14 @@ LIMIT = 12
 norm = lambda s: re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9%₹ ]', ' ', s.lower())).strip()
 END = set('a an the and or but if is are was were does do did when which who why of to in at by for from with as that this its his her their it not than then so can could must may will into under about per be has have had al'.split())
 SKIP = ('id', 'line', 'type', 'kind', 'icon', 'color', 'tone', 'mode', 'line_id')
+def stills(bundle):
+    import json, os, subprocess
+    js = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'stills.js')
+    r = subprocess.run(['node', js, bundle], capture_output=True, text=True)
+    return [{'check': 'still_board', 'time': a, 'ts': f'{int(a // 60)}:{a % 60:04.1f}', 'detail': f'Band 3 frozen for {d:.2f}s starting at {int(a // 60)}:{a % 60:04.1f} (>= 14s): nothing new comes on the board. '
+             'Put there what the voice says then (a time in "beats" alone shows nothing).'} for a, d in json.loads(r.stdout or '[]')]
+
+
 def scan(bundle, script):
     say = ' '.join(l.split('·', 1)[-1] for l in open(script, encoding='utf8') if re.match(r'^[A-Z]\d+\w* ·', l))
     raw = say.split(); words = [norm(w) for w in raw]; join = ' ' + ' '.join(w for w in words if w) + ' '

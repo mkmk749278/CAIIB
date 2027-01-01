@@ -8,9 +8,9 @@ Why these three: together they were about nine in ten of the electives chosen in
 | Step (HRM) | State, 1 Jan 2027 |
 |---|---|
 | 1 Official syllabus with ids | done: `syllabus_official.md`, 25 units, 175 sub-topics, modules A to E (`research/rural/`: 20 / 150; `research/itdb/`: 20 / 118, both ready too) |
-| 2 Past questions | started: 9 web pages in Drive `HRM/_downloads/web_recalls/` (job `HRM_RECALLS r1`); 52 videos in `recalls/videos.tsv` (42 exam reviews and memory-based, June 2022 to December 2026; 10 classes only as a checklist of depth), captions by the phone into Drive `HRM/_downloads/captions/` (running since 5:08 PM IST; the Rural and IT lists follow into `RURAL/` and `ITDB/`) |
+| 2 Past questions | `HRM_RECALLS r1` = 9 web pages; `HRM_RECALLS_2` to `_5` = 29 of the 42 exam-review videos (texts in Drive `HRM/_downloads/recall_captions_txt_1` to `_4`, made by `tools/research/caption_batches.py`), sent 5:40 PM IST. The last 13 videos follow as `HRM_RECALLS_6` when the phone has them (`vtt_to_text.py … --skip` the folders already sent). Then `check_recalls.py`, `bank.py hrm` |
 | 3 Examiner's pattern | after step 2 |
-| 4 Fact sheets, quotes checked | after step 2 |
+| 4 Fact sheets, quotes checked | asked 1 Jan 2027, 5:55 PM IST: `HRM_FACTS_A`, `_B`, `_C`, `_D1` (D15, D16), `_D2` (D17 to D19), `_E`. Check: `check_law.py <law folder> <answer>` for D, page by page for the rest |
 | 5 Class plan | after steps 2 to 4 (`course_plan.csv`) |
 | 6 Scripts | |
 | 7 Two listeners, 8+ | |
@@ -24,11 +24,12 @@ Why these three: together they were about nine in ten of the electives chosen in
 ## The law, already collected (Drive `HRM/_downloads/law/`, text files, 1 Jan 2027)
 Read section by section for D15 to D19, as for BRBL.
 - **All four Labour Codes are in force since 21 Nov 2025**; the Central Rules came on 8 May 2026 (so both are inside the 31 Dec 2026 cut-off; the syllabus names only the Industrial Relations Code 2020). Texts: Industrial Relations Code 2020, its Rules 2026 (G.S.R. 342(E), from the Labour Ministry), Social Security Code 2020, Occupational Safety Code 2020, Wages Rules 2026.
-- Wages Code 2019: only the **Bill as introduced** opened from here. Get the Act before quoting. The Wages Rules were renamed "Wages (Central) Rules, 2026" by a corrigendum of 15 Jul 2026 (lead from a law firm, not seen).
+- Code on Wages 2019 (No. 29 of 2019): the Act itself, from the Labour Ministry (`wages_act`), since 1 Jan 2027. The Wages Rules were renamed "Wages (Central) Rules, 2026" by a corrigendum of 15 Jul 2026 (lead from a law firm, not seen).
 - **Industrial Relations Code (Amendment) Act 2026** (No. 1 of 2026, assent 16 Feb 2026, deemed in force 21 Nov 2025): the Trade Unions Act 1926, Standing Orders Act 1946 and Industrial Disputes Act 1947 stand repealed by s. 104 itself; old tribunals work on until the new ones do.
-- Seen in the Code, all traps against old notes: strike notice under s. 62 is now for **every** industrial establishment (no strike within 60 days of notice, nor within 14 days of giving it); one union with 51 % = sole negotiating union, otherwise a negotiating council with seats for each 20 %; recognition for 3 years, by agreement up to 5. The single-union share (30 % in the Rules, from a law firm's note) is still to be read.
-- POSH Act 2013: a CAG circular with the handbook is there, the Act itself is still to fetch. Complaint within 3 months, 3 more for cause; the change to one year is a proposal only. New: SHe-Box, and the Companies (Accounts) Second Amendment Rules 2025 (figures in the Board's report).
-- Still to fetch: bank disciplinary rules and the settlements, CVC vigilance manual, RBI fraud directions 2026, ILO or Ministry pages for history.
+- Seen in the Code, all traps against old notes: strike notice under s. 62 is now for **every** industrial establishment (no strike within 60 days of notice, nor within 14 days of giving it); one union with 51 % = sole negotiating union, otherwise a negotiating council with seats for each 20 %; recognition for 3 years, by agreement up to 5. **If there is only one registered union, 30 % of the workers is enough** (IR (Central) Rules 2026, the rule on s. 14(2); read 1 Jan 2027): the trap is 51 %.
+- POSH Act 2013 as on 1 Aug 2026 from India Code (`posh_act`). Complaint within 3 months, 3 more for cause; the change to one year is a proposal only. New: SHe-Box, and the Companies (Accounts) Second Amendment Rules 2025 (figures in the Board's report).
+- Discipline: settlement of 10 Apr 2002 for workmen (`settle_2002`: gross and minor misconduct, clauses 5 to 8) and the CVC Vigilance Manual, updated 2021 (`cvc_manual_2021`; CVC has since changed para 8.1, the vigilance angle in public sector banks: read it on cvc.gov.in).
+- Still to fetch: POSH Rules 2013, one bank's Officer Employees' (Discipline and Appeal) Regulations 1976, RBI's fraud directions 2026 (our copy for BFM / BRBL may do), history of unions from ILO or Ministry pages.
 
 ## Use what ABM already has
 ABM Module B is HR too: 20 locked classes (B01 to B16, with B06b, B07b, B08b, B10b) on HRM and HRD, learning, attitudes, talent and succession, personality, teams, diversity and POSH, motivation, job design, roles, pay, appraisal, conflict, HR systems, knowledge. Its checked facts (`research/abm/inbox/gemini_ABM_FACTS_AB_*`, `research/abm/facts/AB_status.md`) and its past questions are the first source for HRM A to C and D17. But HRM students may not have bought ABM, so each HRM class must stand alone: new words, new stories, never a copied script.

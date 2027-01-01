@@ -139,6 +139,13 @@ def main():
         if not ok:
             report['failures'] += [{'check': 'empty_cards', 'time': 0, 'ts': '-', 'detail': f'Empty card {x}: it teaches nothing. Put there the figure, step or rule that the voice says at that moment (voice "seventy-five plus two hundred eighty is three hundred and fifty-five" -> "75 + 280 = 355"), or light up the card being spoken about, or reveal the next step later.'} for x in bad]
 
+    # 2e. Before the render: stretches of 14 s and more in which nothing new comes on the board, read from the chapter files (1 Jan 2027)
+    if args.skip_cut and stage_meta.get('look') == 'room':
+        import clipped
+        bad = clipped.stills(args.bundle)
+        report['summary']['new_on_board'] = {'passed': not bad, 'failures': len(bad)}
+        report['failures'] += bad
+
     # 3. Cut-level checks (freeze, 3-window enhanced audio correlation, noise floor, duration, fps)
     if not args.skip_cut and args.cut and args.audio:
         holds = []
