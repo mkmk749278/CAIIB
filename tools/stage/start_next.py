@@ -17,10 +17,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ids
 from notify_gemini import drive, send_wake, next_job, refresh_quietly, ROOT, REPO
-
-SPECIAL = {'A01': 'A/A1', 'A07': 'A/A9_incoterms'}
-
 
 def order():
     return [l.strip() for l in (ROOT / 'video/stage/ORDER.txt').read_text().splitlines()
@@ -28,10 +26,7 @@ def order():
 
 
 def script_of(i):
-    rel = SPECIAL.get(i)
-    hits = [str(ROOT / 'course/bfm' / rel / 'script_class.md')] if rel else \
-        glob.glob(str(ROOT / f'course/bfm/*/{i}/script_class.md'))
-    return os.path.relpath(hits[0], ROOT) if hits and os.path.exists(hits[0]) else f'course/bfm/<module>/{i}/script_class.md'
+    return ids.script(i)
 
 
 def ls(path):
@@ -59,26 +54,26 @@ def main():
     g.add_argument('--done')
     g.add_argument('--start')
     a = ap.parse_args()
-    ids = order()
+    todo = order()
     started = lambda i: 'to_gemini.md' in ls(f'_gemini/handoff/STAGE_{i}')
     if a.start:
-        if a.start not in ids or started(a.start):
+        if a.start not in todo or started(a.start):
             print(f'{a.start}: not in ORDER.txt, or already started; nothing sent')
             return
         nxt = a.start
     else:
-        later = ids[ids.index(a.done) + 1:] if a.done in ids else []
+        later = todo[todo.index(a.done) + 1:] if a.done in todo else []
         nxt = next((i for i in later if not started(i)), None)
         if not nxt:
             print(f'no lesson left to start after {a.done}')
             return
-    have = ls(f'BFM/{nxt}/stage')
+    have = ls(f'{ids.drv(nxt)}/stage')
     if 'master.wav' not in have or 'words.json' not in have:
         tell_claude(f'[STAGE-NEXT] {a.done or "(start)"} is mastered. Next is {nxt}, but its stage audio '
-                    f'(BFM/{nxt}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
+                    f'({ids.drv(nxt)}/stage/master.wav + words.json) is not in Drive. Claude: build it, then start {nxt}.')
         print(f'{nxt}: stage audio missing; Claude told on the tracking PR')
         return
-    room = ids.index(nxt) >= ids.index('AR')  # the clean look of the first A05 cut (owner, 2026-12-23); 'room' is only the check mode's name
+    room = todo.index(nxt) >= todo.index('AR')  # the clean look of the first A05 cut (owner, 2026-12-23); 'room' is only the check mode's name
     look = ('''- Look: **the clean look** (skill v3, section "Which look?"; the owner chose the first A05 cut). Reference: Drive
   `CAIIB/_gemini/stage_kit/reference/TA05_r1.zip` and `TA05_r1_frames.jpg`; shared parts `video/stage/_shared/room/`. Not the old A00 look.
   A plain dark background, one idea at a time, large and simple, built with the voice. No people, no rooms, no decoration, no
@@ -97,13 +92,13 @@ by the skill `caiib-class-visual-direction`. Read it fresh first: Drive
 
 ## Inputs
 - Spoken script with its cue sheet: GitHub `mkmk749278/CAIIB`, `{script_of(nxt)}` (the board follows the cues).
-- Enhanced voice master and word timings: Drive `CAIIB/BFM/{nxt}/stage/master.wav` and `words.json`
+- Enhanced voice master and word timings: Drive `CAIIB/{ids.drv(nxt)}/stage/master.wav` and `words.json`
   (lines, holds, words with times). Every beat lands on its spoken word; a pause shows the question, never the answer.
 {look}
   The end card never shows our lesson codes (no "A01"): say "See you in the next class".
 
 ## Steps
-1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`,{' `"look": "room"`,' if room else ''} `"audio": "BFM/{nxt}/stage/master.wav"`, the script path).
+1. Build `video/stage/{nxt}/` (stage.json with `"id": "{nxt}"`,{' `"look": "room"`,' if room else ''} `"audio": "{ids.drv(nxt)}/stage/master.wav"`, the script path).
 2. Run the preflight kit (`CAIIB/_gemini/stage_kit/`, README_PREFLIGHT.md) until PASS; put preflight.json in the bundle.
 3. Zip as `{nxt}_r1.zip` into `CAIIB/_gemini/stage_outbox/`. The bridge renders it and the report wakes you.
 4. At PASS, look through the look sheet and your boards once as a student and upload `{nxt}_r<N>_READY.md` in the

@@ -2,7 +2,7 @@
 """clipped.py <ID> …: words on the board that were cut out of a spoken sentence and stop in its middle ("What is the gap, and does"), and machine-made "Key Point · …" cards
 (30 Dec 2026: D02, D04, D01b, D03, D07b and DR passed every other check with 60 to 135 such cards each). run_checks.py fails a class with more than LIMIT of them:
 a good class has 0 to 6, mostly short names that only look cut."""
-import re, sys, glob
+import glob, os, re, sys
 LIMIT = 12
 norm = lambda s: re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9%₹ ]', ' ', s.lower())).strip()
 END = set('a an the and or but if is are was were does do did when which who why of to in at by for from with as that this its his her their it not than then so can could must may will into under about per be has have had al'.split())
@@ -27,7 +27,7 @@ def scan(bundle, script):
     return out
 if __name__ == '__main__':
     for ID in sys.argv[1:]:
-        f = [p for p in glob.glob('course/bfm/*/*/script_class.md') + glob.glob('course/bfm/00_start/script_class.md') if re.search(rf'^# {ID}\b', open(p, encoding='utf8').read(400), re.M)]
+        f = [p for p in glob.glob('course/bfm/*/*/script_class.md') + glob.glob('course/bfm/00_start/script_class.md') if re.search(rf'^# {ID}\b', open(p, encoding='utf8').read(400), re.M)] if '_' not in ID else [p for p in ['course/{}/{}/{}/script_class.md'.format(ID.split('_')[0].lower(), ID.split('_')[1][0], ID.split('_')[1])] if os.path.exists(p)]
         if not f: print(f'== {ID}: no script found'); continue
         r = scan(f'video/stage/{ID}', f[0])
         for x in r: print(ID, x)

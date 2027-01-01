@@ -35,17 +35,18 @@ jobs:
           import json, os, re, subprocess
           S = os.environ["SUBJECT"]
           assert re.fullmatch(r"[A-Z]+", S)
-          def ls(p):
+          def ls(p):  # a class of another subject than the one given: ABM_A01:2
               r = subprocess.run(["tools/drive/drive.sh", "ls", p], capture_output=True, text=True)
               return set(re.findall(r"\bpart_(\d+)\.(?:mp3|wav)", r.stdout))
           out = []
           for t in os.environ["TAKES"].split():
-              m = re.fullmatch(r"([A-Z][A-Za-z0-9]*)(?::(\d+))?", t)
+              m = re.fullmatch(r"(?:([A-Z]+)_)?([A-Z][A-Za-z0-9]*)(?::(\d+))?", t)
               assert m, t
-              raw, done = ls(f"{S}/{m[1]}/voice"), ls(f"{S}/{m[1]}/voice_enhanced")
-              for n in sorted(raw if not m[2] else raw & {m[2]}):
-                  if n not in done and {"id": m[1], "n": n} not in out:
-                      out.append({"id": m[1], "n": n})
+              s = m[1] or S
+              raw, done = ls(f"{s}/{m[2]}/voice"), ls(f"{s}/{m[2]}/voice_enhanced")
+              for n in sorted(raw if not m[3] else raw & {m[3]}):
+                  if n not in done and {"s": s, "id": m[2], "n": n} not in out:
+                      out.append({"s": s, "id": m[2], "n": n})
           print(out)
           assert out, "nothing to do"
           open(os.environ["GITHUB_OUTPUT"], "a").write("parts=" + json.dumps(out) + "\n")
@@ -59,11 +60,11 @@ jobs:
       max-parallel: 14
       matrix:
         part: ${{ fromJSON(needs.list.outputs.parts) }}
-    name: ${{ matrix.part.id }} part ${{ matrix.part.n }}
+    name: ${{ matrix.part.s }} ${{ matrix.part.id }} part ${{ matrix.part.n }}
     env:
       ID: ${{ matrix.part.id }}
       N: ${{ matrix.part.n }}
-      SUBJECT: ${{ inputs.subject }}
+      SUBJECT: ${{ matrix.part.s }}
       RE_ARGS: ${{ inputs.args }}
       DS_BUILD_OPS: "0"
     steps:
