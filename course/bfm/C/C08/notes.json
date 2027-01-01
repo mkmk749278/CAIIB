@@ -16,9 +16,9 @@
    "t": "Derivatives, laws & users",
    "at": 95,
    "b": [
-    { "p": "Defined in Section 45U RBI Act and Section 2(ac) SCRA. Derivatives hedge market risk only (never typing errors or legal risk). RBI is the referee."
+    { "p": "Defined in Section 45U RBI Act and Section 2(ac) Securities Contracts Regulation Act (SCRA). Derivatives hedge market risk only (never typing errors or legal risk). RBI is the referee."
     },
-    { "head": [ "User class", "Who qualifies & what is allowed" ], "row": [ [ "Market-makers", "SCBs, PDs, large NBFCs, 5 AIFIs (IR); AD Cat-I banks & licensed PDs (FX)" ], [ "Non-retail", "Regulated financial firms, foreign entities, or ₹500 cr NW OR ₹1,000 cr turnover; may take IR positions without exposure" ], [ "Retail", "Everyone else; may hedge real exposure only (deliverable FX needs exposure for all)" ] ]
+    { "head": [ "User class", "Who qualifies & what is allowed" ], "row": [ [ "Market-makers", "Scheduled banks, Primary Dealers (PDs), large NBFCs, 5 national finance institutions such as EXIM Bank and NABARD (interest rate); Authorised Dealer Category One banks and licensed PDs (forex)" ], [ "Non-retail", "Regulated financial firms, foreign entities, or ₹500 cr NW OR ₹1,000 cr turnover; may take IR positions without exposure" ], [ "Retail", "Everyone else; may hedge real exposure only (deliverable FX needs exposure for all)" ] ]
     }
    ]
   },
@@ -26,7 +26,7 @@
    "t": "OTC forwards vs exchange",
    "at": 347,
    "b": [
-    { "sides": [ [ "OTC Forward", "Tailored & bilateral", "Custom size/date, counterparty risk, physical delivery, no daily cash." ], [ "Exchange Future", "Standard & cleared", "Fixed lots, Central Counterparty (CCP), initial/ELM margin, daily MTM cash on T+1." ] ]
+    { "sides": [ [ "OTC Forward", "Tailored & bilateral", "Custom size/date, counterparty risk, physical delivery, no daily cash." ], [ "Exchange Future", "Standard & cleared", "Fixed lots, Central Counterparty (CCP), initial and extreme loss margin (ELM), daily mark to market (MTM) cash on T+1." ] ]
     },
     { "trap": "“An interbank deal on an electronic screen is exchange-traded.” Wrong. Without a recognised stock exchange, it stays OTC."
     }
@@ -70,7 +70,7 @@
    "t": "Four RBI rules for the exam",
    "at": 1129,
    "b": [
-    { "head": [ "Rule", "Requirement (as at 31 Dec 2026)" ], "row": [ [ "Doc-free FX hedge", "USD 5 mn across all banks + separate USD 5 mn across exchanges (10 Oct 2026; old USD 100 mn gone); no rebooking cancelled hedges" ], [ "Bank exchange member", "₹500 cr NW, Net NPA ≤ 3%, profit last 3 years, min capital + CCB (not old 10%)" ], [ "FPI IRF limits", "All FPIs combined max ₹5,000 cr net long; short capped at holdings" ], [ "Unpaid derivative", "Turns NPA at 90 days overdue; borrower’s loans at same bank also turn NPA" ] ]
+    { "head": [ "Rule", "Requirement (as at 31 Dec 2026)" ], "row": [ [ "Doc-free FX hedge", "USD 5 mn across all banks + separate USD 5 mn across exchanges (10 Oct 2026; old USD 100 mn gone); no rebooking cancelled hedges" ], [ "Bank exchange member", "₹500 cr net worth, Net NPA ≤ 3%, net profit in each of the last 3 years, min capital plus Capital Conservation Buffer (not old 10%)" ], [ "FPI IRF limits", "All FPIs combined max ₹5,000 cr net long; short capped at holdings" ], [ "Unpaid derivative", "Turns NPA at 90 days overdue; borrower’s loans at same bank also turn NPA" ] ]
     }
    ]
   },
