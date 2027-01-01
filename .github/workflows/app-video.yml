@@ -1,0 +1,34 @@
+# Makes finished class videos ready for our own app (tools/app/hls.sh: 1080p, 720p, 480p), one runner a class, and puts them in Drive app/hls/<subject>/<class>.
+# tools/app/to_store.py then takes them into our store: the key of the store is never on GitHub.
+name: app-video
+run-name: app-video ${{ inputs.classes }}
+on:
+  workflow_dispatch:
+    inputs:
+      classes: { description: "bfm/A05 abm/A03 …", required: true }
+permissions: { contents: read }
+env: { GDRIVE_RCLONE_TOKEN: "${{ secrets.GDRIVE_RCLONE_TOKEN }}" }
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs: { c: "${{ steps.l.outputs.c }}" }
+    steps:
+      - id: l
+        env: { C: "${{ inputs.classes }}" }
+        run: python3 -c "import json,os,re;c=os.environ['C'].split();assert c and all(re.fullmatch('[a-z]{3,5}/[A-Z0-9][A-Za-z0-9]{1,4}',x) for x in c);print('c='+json.dumps(c))" >> "$GITHUB_OUTPUT"
+  make:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 14, matrix: { c: "${{ fromJSON(needs.list.outputs.c) }}" } }
+    env: { C: "${{ matrix.c }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          S=${C%/*}; I=${C#*/}; GDRIVE_INCLUDE=master_1080p60.mp4 tools/drive/drive.sh pull "${S^^}/$I/renders" in >/dev/null
+          tools/app/hls.sh in/master_1080p60.mp4 out
+          a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 in/master_1080p60.mp4); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/v720/list.m3u8)
+          python3 -c "import sys;a,b=map(float,sys.argv[1:]);print(a,b);sys.exit(abs(a-b)>.5)" "$a" "$b"
+          python3 -c "import hashlib,sys;print(hashlib.md5(open('in/master_1080p60.mp4','rb').read()).hexdigest()[:8])" > out/done.txt
+          tools/drive/drive.sh sync "app/hls/$C" out >/dev/null

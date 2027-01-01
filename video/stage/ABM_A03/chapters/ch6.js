@@ -194,7 +194,9 @@ window.ABM_A03_CHAPTERS[6] = [
     "t0": 1903.65,
     "kind": "question",
     "heading": "Case Q4 · Target 6-Month Deposit Average",
-    "question": "5 months averaged ₹12 Cr. What must Month 6 bring for a ₹14 Cr 6-month mean?",
+    "question": "Surat: 5 months done, 1 month to go",
+    "question2At": 1911.6,
+    "question2": "5 months averaged ₹12 Cr. What must Month 6 bring for a ₹14 Cr 6-month mean?",
     "subPrompt": {
       "t": 1915.0,
       "text": "Answer in ₹ crore"

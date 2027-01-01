@@ -436,10 +436,10 @@ window.ABM_A03_CHAPTERS[5] = [
         "tone": "gold"
       },
       {
-        "t": 1701.45,
+        "t": 1706.5,
         "text": "Check: (300 + 300) ÷ 40 = ₹15,000",
         "tone": "teal",
-        "text2At": 1709.5,
+        "text2At": 1713.0,
         "text2": "Last 15 calls (₹20k) beat early batch (₹12k)"
       }
     ],
@@ -453,6 +453,11 @@ window.ABM_A03_CHAPTERS[5] = [
         "t": 1697.05,
         "text": "Remaining: 300 ÷ 15 = ₹20,000",
         "tone": "neutral"
+      },
+      {
+        "t": 1701.45,
+        "text": "Check: 25 × 12 = 300  ·  15 × 20 = 300",
+        "tone": "teal"
       },
       {
         "t": 1712.04,

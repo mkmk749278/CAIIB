@@ -190,7 +190,7 @@ window.ABM_A03_CHAPTERS[4] = [
         "tone": "gold"
       },
       {
-        "t": 1295.19,
+        "t": 1296.2,
         "text": "Check: understated by ₹40k across 20",
         "tone": "teal",
         "text2At": 1301.5,

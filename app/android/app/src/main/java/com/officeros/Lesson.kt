@@ -82,15 +82,24 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
         val speed = st.s.prefs.speed; val onSpeed = { v: Float -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
         val onTime = { t: Int -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }
         val onEnd = { keep(); if (!st.seen(k.id).done) st.done(k.id, true) }; val fail = { w: Said -> if (w.code == 409) shop.elsewhere(); bad = w; tube?.end(); tube = null }
+<<<<<<< Updated upstream
         k.s?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail, if (sample(k.id)) null else listOfNotNull(me.who, shop.purse.mine.code.ifEmpty { null }).joinToString("  ").ifEmpty { null }) { v -> big = v }; return }
+=======
+        (Offline.play(ctx, k) ?: k.s)?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail, if (free(k.id)) null else listOfNotNull(me.who, shop.purse.mine.code.ifEmpty { null }).joinToString("  ").ifEmpty { null }, st.s.prefs.sharp); return }
+>>>>>>> Stashed changes
         tube = Tube(ctx, k.v!!, at, speed, onSpeed, onTime, { s -> if (s == 2) keep(); if (s == 0) onEnd() }, { fail(Said("The video could not start here")) }, { v -> big = v })
     }
     LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
     DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }
+<<<<<<< Updated upstream
     Full(big) { tube?.leaveFull() }
     val w = ctx.activity()?.window; if (k.s != null && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
+=======
+    Full(big) { tube?.leaveFull() }; val own = tube as? Stream; val wide = full && own != null; Wide(wide) { full = false }
+    val w = ctx.activity()?.window; if (k.s != null && !free(k.id) && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
+>>>>>>> Stashed changes
 
-    val scope = rememberCoroutineScope(); val lock = bad ?: if (k.s?.startsWith("https") == false && !sample(k.id) && !shop.purse.open(st.c.id)) Said("This class is part of the full course.", 402) else null
+    val scope = rememberCoroutineScope(); val lock = bad ?: if (k.s?.startsWith("https") == false && !free(k.id) && !shop.purse.open(st.c.id)) Said("This class is part of the full course.", 402) else null
     val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
     Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
         Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
@@ -108,7 +117,28 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 }
             }
         }
+<<<<<<< Updated upstream
         LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 16.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
+=======
+        if (!wide && lock == null) {
+            val w = words; if (w != null && p.caps && tube != null) Strip(w, clock)
+            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(12.dp, 10.dp), Arrangement.spacedBy(7.dp, Alignment.CenterHorizontally)) {
+                if (w != null) { Chip("", Ic.cc, p.caps, "Captions") { st.edit { it.copy(prefs = it.prefs.copy(caps = !p.caps)) } }; Chip("Read", Ic.read, reading, "Read along") { reading = !reading } }
+                Chip(rate(p.speed), label = "Speed ${rate(p.speed)}") { ask = "speed" }
+                if (Offline.what(k) != null) { val at = Offline.going[k.id]; val has = k.id in Offline.kept; val newer = has && k.r != null && Offline.marks[k.id].let { it != null && it != k.r }
+                    Chip(if (at == null && newer) "New version" else if (has) "Saved" else if (at != null) "${(at * 100).toInt()}%" else "Save", if (has && !newer) Ic.tick else Ic.keep, label = if (newer) "A newer version of this class is ready. Touch to save it" else if (has) "Saved on this phone" else if (at != null) "Saving, ${(at * 100).toInt()} percent. Touch to stop" else "Save to watch offline") { if (newer) { tube?.end(); tube = null; Offline.again(ctx, k, if (p.sharp > 0) p.sharp else 720, me::pass) } else if (has) ask = "kept" else if (at != null) Offline.stop(ctx, k.id) else Offline.start(ctx, k, if (p.sharp > 0) p.sharp else 720, me::pass) } }
+                if (k.s != null && (k.id !in Offline.kept || own != null && !own.local)) Chip(if (p.sharp > 0) "${p.sharp}p" else "Auto", label = "Video quality") { ask = "sharp" }
+            }
+        }
+        if (!wide) Offline.why[k.id]?.let { Text(it, Modifier.padding(18.dp, 0.dp, 18.dp, 8.dp), style = T.small.copy(color = Bad), textAlign = TextAlign.Center) }
+        when (ask) {
+            "kept" -> Sheet("Saved on this phone", { ask = "" }) { Text("This class plays without internet. It takes ${mb(Offline.kept[k.id] ?: 0)}."); Quiet("Remove it from this phone", Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp)) { ask = ""; if (own?.local == true) { tube?.end(); tube = null }; Offline.drop(ctx, k.id) } }
+            "speed" -> SpeedSheet(p.speed, k.len, k.s != null || own != null, { ask = "" }) { v -> if (tube != null) tube!!.speed(v) else st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
+            "sharp" -> SharpSheet(p.sharp, own?.tall ?: 0, { ask = "" }) { h -> st.edit { it.copy(prefs = it.prefs.copy(sharp = h)) }; own?.sharp(h) }
+        }
+        if (!wide && reading && words != null) ReadAlong(words!!, k, clock, Modifier.weight(1f).widthIn(max = 640.dp), ::play)
+        else if (!wide) LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 8.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
+>>>>>>> Stashed changes
             item {
                 Text(k.t, Modifier.semantics { heading() }, style = T.h1)
                 val cards = st.c.deck[k.id].orEmpty().size

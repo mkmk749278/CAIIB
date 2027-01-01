@@ -17,7 +17,7 @@
   {
     "t": 17.06,
     "kind": "cards",
-    "label": "Last Class Warm-Up \u00b7 50 Accounts"
+    "label": "Last Class Warm-Up · 50 Accounts"
   },
   {
     "t": 23.0,
@@ -82,12 +82,12 @@
   {
     "t": 81.0,
     "kind": "foot",
-    "label": "x\u0304 = sample mean  \u00b7  \u03bc = population "
+    "label": "x̄ = sample mean  ·  μ = population "
   },
   {
     "t": 87.54,
     "kind": "calcSum",
-    "label": "Alka's Four Loans \u00b7 Step by Step"
+    "label": "Alka's Four Loans · Step by Step"
   },
   {
     "t": 88.5,
@@ -102,7 +102,7 @@
   {
     "t": 95.42,
     "kind": "step",
-    "label": "80 \u00f7 4 = \u20b920 Lakh"
+    "label": "80 ÷ 4 = ₹20 Lakh"
   },
   {
     "t": 99.0,
@@ -112,7 +112,7 @@
   {
     "t": 103.56,
     "kind": "cards",
-    "label": "Deviations Around the Mean (\u20b920L)"
+    "label": "Deviations Around the Mean (₹20L)"
   },
   {
     "t": 106.99,
@@ -122,7 +122,7 @@
   {
     "t": 111.0,
     "kind": "card",
-    "label": "Above \u20b920L"
+    "label": "Above ₹20L"
   },
   {
     "t": 112.15,
@@ -137,12 +137,12 @@
   {
     "t": 118.24,
     "kind": "foot",
-    "label": "Negatives: \u22128 + (\u22122) = \u221210   \u00b7   Pos"
+    "label": "Negatives: −8 + (−2) = −10   ·   Pos"
   },
   {
     "t": 125.0,
     "kind": "foot",
-    "label": "Total deviation: \u221210 + 10 = 0"
+    "label": "Total deviation: −10 + 10 = 0"
   },
   {
     "t": 126.99,
@@ -152,12 +152,12 @@
   {
     "t": 130.36,
     "kind": "seesaw",
-    "label": "Property 1 \u00b7 Balance Point of a See-Saw"
+    "label": "Property 1 · Balance Point of a See-Saw"
   },
   {
     "t": 146.26,
     "kind": "cards",
-    "label": "Property 2 \u00b7 Minimum Sum of Squared Deviations"
+    "label": "Property 2 · Minimum Sum of Squared Deviations"
   },
   {
     "t": 153.0,
@@ -177,7 +177,7 @@
   {
     "t": 159.7,
     "kind": "question",
-    "label": "Check Squared Distances \u00b7 From 20 vs From 21"
+    "label": "Check Squared Distances · From 20 vs From 21"
   },
   {
     "t": 160.61,
@@ -207,7 +207,7 @@
   {
     "t": 194.78,
     "kind": "list",
-    "label": "Simple Mean \u00b7 Three Rules in One Line"
+    "label": "Simple Mean · Three Rules in One Line"
   },
   {
     "t": 198.5,
@@ -222,7 +222,7 @@
   {
     "t": 206.28,
     "kind": "question",
-    "label": "Your Turn \u00b7 Farooq's Cash-Counter Tokens"
+    "label": "Your Turn · Farooq's Cash-Counter Tokens"
   },
   {
     "t": 215.93,
@@ -232,12 +232,12 @@
   {
     "t": 232.35,
     "kind": "calcSum",
-    "label": "Solution \u00b7 24 Tokens"
+    "label": "Solution · 24 Tokens"
   },
   {
     "t": 239.0,
     "kind": "step",
-    "label": "96 \u00f7 4 = 24 tokens"
+    "label": "96 ÷ 4 = 24 tokens"
   },
   {
     "t": 239.53,
@@ -247,12 +247,12 @@
   {
     "t": 243.5,
     "kind": "step",
-    "label": "Evenly spaced (+6): (15 + 33) \u00f7 2 = "
+    "label": "Evenly spaced (+6): (15 + 33) ÷ 2 = "
   },
   {
     "t": 250.48,
     "kind": "calcSum",
-    "label": "Outlier Impact \u00b7 One Giant Factory Loan"
+    "label": "Outlier Impact · One Giant Factory Loan"
   },
   {
     "t": 255.13,
@@ -267,12 +267,12 @@
   {
     "t": 261.92,
     "kind": "step",
-    "label": "New total: 80 + 120 = \u20b9200 lakh"
+    "label": "New total: 80 + 120 = ₹200 lakh"
   },
   {
     "t": 269.0,
     "kind": "step",
-    "label": "New mean: 200 \u00f7 5 = \u20b940 lakh"
+    "label": "New mean: 200 ÷ 5 = ₹40 lakh"
   },
   {
     "t": 270.09,
@@ -282,7 +282,7 @@
   {
     "t": 275.5,
     "kind": "step",
-    "label": "4 loans \u2264 \u20b926L, yet mean doubled fro"
+    "label": "4 loans ≤ ₹26L, yet mean doubled fro"
   },
   {
     "t": 282.0,
@@ -292,22 +292,22 @@
   {
     "t": 288.2,
     "kind": "calcSum",
-    "label": "Change of Origin \u00b7 Flat +\u20b92L Top-Up"
+    "label": "Change of Origin · Flat +₹2L Top-Up"
   },
   {
     "t": 295.0,
     "kind": "step",
-    "label": "Add \u20b92L to every loan: 14, 20, 26, 2"
+    "label": "Add ₹2L to every loan: 14, 20, 26, 2"
   },
   {
     "t": 302.5,
     "kind": "step",
-    "label": "New sum = 88  \u2192  88 \u00f7 4 = \u20b922 lakh"
+    "label": "New sum = 88  →  88 ÷ 4 = ₹22 lakh"
   },
   {
     "t": 309.0,
     "kind": "step",
-    "label": "Mean rose by the exact same +\u20b92 lakh"
+    "label": "Mean rose by the exact same +₹2 lakh"
   },
   {
     "t": 312.03,
@@ -332,7 +332,7 @@
   {
     "t": 325.74,
     "kind": "cards",
-    "label": "Origin & Scale \u00b7 Both Affect the Mean"
+    "label": "Origin & Scale · Both Affect the Mean"
   },
   {
     "t": 332.0,
@@ -342,7 +342,7 @@
   {
     "t": 338.92,
     "kind": "question",
-    "label": "Quick Check \u00b7 Branch Fee Entries"
+    "label": "Quick Check · Branch Fee Entries"
   },
   {
     "t": 341.95,
@@ -352,17 +352,17 @@
   {
     "t": 357.56,
     "kind": "cards",
-    "label": "Answer \u00b7 \u20b935,000"
+    "label": "Answer · ₹35,000"
   },
   {
     "t": 364.0,
     "kind": "foot",
-    "label": "Adding \u20b93,000 to every entry lifts t"
+    "label": "Adding ₹3,000 to every entry lifts t"
   },
   {
     "t": 370.96,
     "kind": "cards",
-    "label": "Grouped Tables \u00b7 Discrete Frequency"
+    "label": "Grouped Tables · Discrete Frequency"
   },
   {
     "t": 384.0,
@@ -377,7 +377,7 @@
   {
     "t": 392.0,
     "kind": "foot",
-    "label": "x\u0304 = \u03a3(f \u00d7 x) \u00f7 \u03a3f"
+    "label": "x̄ = Σ(f × x) ÷ Σf"
   },
   {
     "t": 393.87,
@@ -387,7 +387,7 @@
   {
     "t": 400.24,
     "kind": "calcSum",
-    "label": "Discrete Mean \u00b7 Worked Sum"
+    "label": "Discrete Mean · Worked Sum"
   },
   {
     "t": 407.5,
@@ -397,12 +397,12 @@
   {
     "t": 411.5,
     "kind": "step",
-    "label": "190 \u00f7 10 = \u20b919 Lakh"
+    "label": "190 ÷ 10 = ₹19 Lakh"
   },
   {
     "t": 415.52,
     "kind": "cards",
-    "label": "Continuous Grouped Table \u00b7 Class Marks"
+    "label": "Continuous Grouped Table · Class Marks"
   },
   {
     "t": 425.0,
@@ -412,52 +412,52 @@
   {
     "t": 436.5,
     "kind": "cards",
-    "label": "Inclusive Classes \u00b7 No Gap Adjustment Needed"
+    "label": "Inclusive Classes · No Gap Adjustment Needed"
   },
   {
     "t": 448.0,
     "kind": "card",
-    "label": "Adjusted (9.5\u201319.5)"
+    "label": "Adjusted (9.5–19.5)"
   },
   {
     "t": 452.0,
     "kind": "foot",
-    "label": "Midpoints stay identical \u2014 no need t"
+    "label": "Midpoints stay identical — no need t"
   },
   {
     "t": 457.5,
     "kind": "list",
-    "label": "Lucknow Daily NEFT Table \u00b7 40 Days"
+    "label": "Lucknow Daily NEFT Table · 40 Days"
   },
   {
     "t": 467.66,
     "kind": "item",
-    "label": "10\u201320L: 4 days (m = 15)  \u00b7  20\u201330L: "
+    "label": "10–20L: 4 days (m = 15)  ·  20–30L: "
   },
   {
     "t": 476.5,
     "kind": "item",
-    "label": "30\u201340L: 14 days (m = 35)"
+    "label": "30–40L: 14 days (m = 35)"
   },
   {
     "t": 483.0,
     "kind": "item",
-    "label": "40\u201350L: 10 days (m = 45)"
+    "label": "40–50L: 10 days (m = 45)"
   },
   {
     "t": 489.0,
     "kind": "item",
-    "label": "50\u201360L: 4 days (m = 55)   \u00b7   Total "
+    "label": "50–60L: 4 days (m = 55)   ·   Total "
   },
   {
     "t": 494.56,
     "kind": "calcSum",
-    "label": "Direct Method \u00b7 Multiply f \u00d7 m"
+    "label": "Direct Method · Multiply f × m"
   },
   {
     "t": 498.0,
     "kind": "step",
-    "label": "4 \u00d7 15 = 60    \u00b7    8 \u00d7 25 = 200"
+    "label": "4 × 15 = 60    ·    8 × 25 = 200"
   },
   {
     "t": 502.05,
@@ -467,12 +467,12 @@
   {
     "t": 506.9,
     "kind": "step",
-    "label": "14 \u00d7 35 = 490    \u00b7    10 \u00d7 45 = 450"
+    "label": "14 × 35 = 490    ·    10 × 45 = 450"
   },
   {
     "t": 513.5,
     "kind": "step",
-    "label": "4 \u00d7 55 = 220"
+    "label": "4 × 55 = 220"
   },
   {
     "t": 514.32,
@@ -482,7 +482,7 @@
   {
     "t": 517.84,
     "kind": "calcSum",
-    "label": "Direct Method \u00b7 Sum & Divide by 40 Days"
+    "label": "Direct Method · Sum & Divide by 40 Days"
   },
   {
     "t": 521.85,
@@ -502,7 +502,7 @@
   {
     "t": 535.34,
     "kind": "step",
-    "label": "1,420 \u00f7 40 = \u20b935.5 Lakh per day"
+    "label": "1,420 ÷ 40 = ₹35.5 Lakh per day"
   },
   {
     "t": 539.29,
@@ -517,7 +517,7 @@
   {
     "t": 547.48,
     "kind": "cards",
-    "label": "Direct Grouped Mean \u00b7 Key Takeaway"
+    "label": "Direct Grouped Mean · Key Takeaway"
   },
   {
     "t": 556.42,
@@ -542,7 +542,7 @@
   {
     "t": 588.0,
     "kind": "foot",
-    "label": "Step d = (midpoint \u2212 A) \u00f7 i"
+    "label": "Step d = (midpoint − A) ÷ i"
   },
   {
     "t": 589.63,
@@ -552,22 +552,22 @@
   {
     "t": 593.56,
     "kind": "calcSum",
-    "label": "Step-Deviation \u00b7 Steps d & Products f \u00d7 d"
+    "label": "Step-Deviation · Steps d & Products f × d"
   },
   {
     "t": 601.0,
     "kind": "step",
-    "label": "15\u2192\u22122 \u00b7 25\u2192\u22121 \u00b7 35\u21920 \u00b7 45\u2192+1 \u00b7 55\u2192+2"
+    "label": "15→−2 · 25→−1 · 35→0 · 45→+1 · 55→+2"
   },
   {
     "t": 611.32,
     "kind": "step",
-    "label": "4(\u22122)=\u22128,  8(\u22121)=\u22128,  14(0)=0,  10(+"
+    "label": "4(−2)=−8,  8(−1)=−8,  14(0)=0,  10(+"
   },
   {
     "t": 625.0,
     "kind": "step",
-    "label": "\u03a3(f \u00d7 d) = \u221216 + 18 = +2"
+    "label": "Σ(f × d) = −16 + 18 = +2"
   },
   {
     "t": 628.29,
@@ -577,22 +577,22 @@
   {
     "t": 632.62,
     "kind": "calcSum",
-    "label": "Step-Deviation \u00b7 Final Formula"
+    "label": "Step-Deviation · Final Formula"
   },
   {
     "t": 635.0,
     "kind": "step",
-    "label": "2 \u00f7 40 = 0.05"
+    "label": "2 ÷ 40 = 0.05"
   },
   {
     "t": 640.0,
     "kind": "step",
-    "label": "0.05 \u00d7 10 = 0.5"
+    "label": "0.05 × 10 = 0.5"
   },
   {
     "t": 644.5,
     "kind": "step",
-    "label": "35 + 0.5 = \u20b935.5 Lakh (Matches direc"
+    "label": "35 + 0.5 = ₹35.5 Lakh (Matches direc"
   },
   {
     "t": 650.61,
@@ -602,7 +602,7 @@
   {
     "t": 666.81,
     "kind": "trap",
-    "label": "Boundary Rule \u00b7 Open-Ended Classes"
+    "label": "Boundary Rule · Open-Ended Classes"
   },
   {
     "t": 677.0,
@@ -612,7 +612,7 @@
   {
     "t": 686.43,
     "kind": "question",
-    "label": "Your Turn \u00b7 20 Housing Loans at Lucknow"
+    "label": "Your Turn · 20 Housing Loans at Lucknow"
   },
   {
     "t": 701.64,
@@ -627,12 +627,12 @@
   {
     "t": 722.55,
     "kind": "calcSum",
-    "label": "Solution \u00b7 Direct Method = \u20b926 Lakh"
+    "label": "Solution · Direct Method = ₹26 Lakh"
   },
   {
     "t": 725.5,
     "kind": "step",
-    "label": "4 \u00d7 15 = 60,   10 \u00d7 25 = 250,   6 \u00d7 "
+    "label": "4 × 15 = 60,   10 × 25 = 250,   6 × "
   },
   {
     "t": 728.42,
@@ -642,12 +642,12 @@
   {
     "t": 738.25,
     "kind": "step",
-    "label": "60 + 250 = 310   \u2192   310 + 210 = 520"
+    "label": "60 + 250 = 310   →   310 + 210 = 520"
   },
   {
     "t": 745.5,
     "kind": "step",
-    "label": "520 \u00f7 20 = \u20b926 Lakh"
+    "label": "520 ÷ 20 = ₹26 Lakh"
   },
   {
     "t": 746.96,
@@ -657,27 +657,27 @@
   {
     "t": 750.65,
     "kind": "calcSum",
-    "label": "Second Check \u00b7 Step-Deviation (A = 25, i = 10)"
+    "label": "Second Check · Step-Deviation (A = 25, i = 10)"
   },
   {
     "t": 756.0,
     "kind": "step",
-    "label": "f \u00d7 d: 4(\u22121) = \u22124,  10(0) = 0,  6(+1"
+    "label": "f × d: 4(−1) = −4,  10(0) = 0,  6(+1"
   },
   {
     "t": 763.5,
     "kind": "step",
-    "label": "2 \u00f7 20 = 0.1   \u2192   0.1 \u00d7 10 = 1"
+    "label": "2 ÷ 20 = 0.1   →   0.1 × 10 = 1"
   },
   {
     "t": 767.0,
     "kind": "step",
-    "label": "25 + 1 = \u20b926 Lakh (Verified!)"
+    "label": "25 + 1 = ₹26 Lakh (Verified!)"
   },
   {
     "t": 771.21,
     "kind": "cards",
-    "label": "Repair 1 \u00b7 Missing Frequency"
+    "label": "Repair 1 · Missing Frequency"
   },
   {
     "t": 777.42,
@@ -697,7 +697,7 @@
   {
     "t": 801.13,
     "kind": "list",
-    "label": "Farooq's Deposit Table \u00b7 Given Mean = \u20b930L"
+    "label": "Farooq's Deposit Table · Given Mean = ₹30L"
   },
   {
     "t": 804.16,
@@ -707,22 +707,22 @@
   {
     "t": 807.5,
     "kind": "item",
-    "label": "20\u201330L: x accounts (midpoint = 25)"
+    "label": "20–30L: x accounts (midpoint = 25)"
   },
   {
     "t": 811.5,
     "kind": "item",
-    "label": "30\u201340L: 8 accounts (midpoint = 35)"
+    "label": "30–40L: 8 accounts (midpoint = 35)"
   },
   {
     "t": 815.5,
     "kind": "item",
-    "label": "40\u201350L: 7 accounts (midpoint = 45)"
+    "label": "40–50L: 7 accounts (midpoint = 45)"
   },
   {
     "t": 818.5,
     "kind": "foot",
-    "label": "Given arithmetic mean = \u20b930 lakh"
+    "label": "Given arithmetic mean = ₹30 lakh"
   },
   {
     "t": 819.36,
@@ -732,7 +732,7 @@
   {
     "t": 822.29,
     "kind": "calcSum",
-    "label": "Steps 1 & 2 \u00b7 Express \u03a3f and \u03a3(f \u00d7 m)"
+    "label": "Steps 1 & 2 · Express Σf and Σ(f × m)"
   },
   {
     "t": 827.38,
@@ -747,7 +747,7 @@
   {
     "t": 832.97,
     "kind": "step",
-    "label": "5\u00d715 = 75,   8\u00d735 = 280"
+    "label": "5×15 = 75,   8×35 = 280"
   },
   {
     "t": 839.16,
@@ -757,7 +757,7 @@
   {
     "t": 841.5,
     "kind": "step",
-    "label": "7\u00d745 = 315"
+    "label": "7×45 = 315"
   },
   {
     "t": 841.53,
@@ -775,14 +775,14 @@
     "label": "Key step here"
   },
   {
-    "t": 859.0,
+    "t": 860.5,
     "kind": "step",
-    "label": "\u03a3(f \u00d7 m) = 670 + 25x"
+    "label": "Missing row: 25 × x = 25x"
   },
   {
     "t": 868.33,
     "kind": "calcSum",
-    "label": "Step 3 \u00b7 Solve for Missing Frequency x"
+    "label": "Step 3 · Solve for Missing Frequency x"
   },
   {
     "t": 879.93,
@@ -797,7 +797,7 @@
   {
     "t": 893.33,
     "kind": "step",
-    "label": "30x \u2212 25x = 670 \u2212 600   \u2192   5x = 70"
+    "label": "30x − 25x = 670 − 600   →   5x = 70"
   },
   {
     "t": 895.89,
@@ -807,7 +807,7 @@
   {
     "t": 900.5,
     "kind": "step",
-    "label": "x = 70 \u00f7 5 = 14 accounts"
+    "label": "x = 70 ÷ 5 = 14 accounts"
   },
   {
     "t": 905.64,
@@ -817,7 +817,7 @@
   {
     "t": 908.63,
     "kind": "calcSum",
-    "label": "Verify \u00b7 Plug x = 14 Back In"
+    "label": "Verify · Plug x = 14 Back In"
   },
   {
     "t": 911.76,
@@ -827,17 +827,17 @@
   {
     "t": 914.5,
     "kind": "step",
-    "label": "14 \u00d7 25 = 350   \u2192   Total value = 67"
+    "label": "14 × 25 = 350   →   Total value = 67"
   },
   {
     "t": 922.5,
     "kind": "step",
-    "label": "1,020 \u00f7 34 = \u20b930 Lakh (Exact match!)"
+    "label": "1,020 ÷ 34 = ₹30 Lakh (Exact match!)"
   },
   {
     "t": 928.89,
     "kind": "question",
-    "label": "Your Turn \u00b7 Find Missing Frequency x"
+    "label": "Your Turn · Find Missing Frequency x"
   },
   {
     "t": 932.92,
@@ -847,7 +847,7 @@
   {
     "t": 938.5,
     "kind": "question2",
-    "label": "Mean \u20b923L | 0\u201310: 3 | 10\u201320: 7 | 20\u2013"
+    "label": "Mean ₹23L | 0–10: 3 | 10–20: 7 | 20–"
   },
   {
     "t": 946.9,
@@ -862,7 +862,7 @@
   {
     "t": 966.63,
     "kind": "calcSum",
-    "label": "Solution \u00b7 Set Up \u03a3f and \u03a3(f \u00d7 m)"
+    "label": "Solution · Set Up Σf and Σ(f × m)"
   },
   {
     "t": 968.94,
@@ -872,7 +872,7 @@
   {
     "t": 973.5,
     "kind": "step",
-    "label": "Known count: 3 + 7 + 8 = 18  \u2192  \u03a3f ="
+    "label": "Known count: 3 + 7 + 8 = 18  →  Σf ="
   },
   {
     "t": 973.6,
@@ -882,22 +882,22 @@
   {
     "t": 980.77,
     "kind": "step",
-    "label": "3\u00d75 = 15,   7\u00d715 = 105,   8\u00d735 = 280"
+    "label": "3×5 = 15,   7×15 = 105,   8×35 = 280"
   },
   {
     "t": 990.0,
     "kind": "step",
-    "label": "15 + 105 = 120   \u2192   120 + 280 = 400"
+    "label": "15 + 105 = 120   →   120 + 280 = 400"
   },
   {
     "t": 996.5,
     "kind": "step",
-    "label": "\u03a3(f \u00d7 m) = 400 + 25x"
+    "label": "Σ(f × m) = 400 + 25x"
   },
   {
     "t": 1001.05,
     "kind": "calcSum",
-    "label": "Solution \u00b7 x = 7 Accounts"
+    "label": "Solution · x = 7 Accounts"
   },
   {
     "t": 1008.0,
@@ -912,12 +912,12 @@
   {
     "t": 1018.0,
     "kind": "step",
-    "label": "414 \u2212 400 = 14   \u00b7   25x \u2212 23x = 2x"
+    "label": "414 − 400 = 14   ·   25x − 23x = 2x"
   },
   {
     "t": 1024.0,
     "kind": "step",
-    "label": "x = 14 \u00f7 2 = 7 accounts"
+    "label": "x = 14 ÷ 2 = 7 accounts"
   },
   {
     "t": 1025.3,
@@ -927,12 +927,12 @@
   {
     "t": 1029.5,
     "kind": "step",
-    "label": "Check: (400 + 175) \u00f7 25 = 575 \u00f7 25 ="
+    "label": "Check: (400 + 175) ÷ 25 = 575 ÷ 25 ="
   },
   {
     "t": 1037.99,
     "kind": "calcSum",
-    "label": "Two Missing Frequencies \u00b7 Fact 1 (Count)"
+    "label": "Two Missing Frequencies · Fact 1 (Count)"
   },
   {
     "t": 1044.24,
@@ -947,7 +947,7 @@
   {
     "t": 1062.17,
     "kind": "step",
-    "label": "Missing count: 30 \u2212 5 \u2212 10 = 15 acco"
+    "label": "Missing count: 30 − 5 − 10 = 15 acco"
   },
   {
     "t": 1065.78,
@@ -962,7 +962,7 @@
   {
     "t": 1071.39,
     "kind": "calcSum",
-    "label": "Two Missing Frequencies \u00b7 Fact 2 (Total & Swap)"
+    "label": "Two Missing Frequencies · Fact 2 (Total & Swap)"
   },
   {
     "t": 1073.66,
@@ -972,7 +972,7 @@
   {
     "t": 1079.5,
     "kind": "step",
-    "label": "Left for m=20 & m=40: 750 \u2212 350 = 40"
+    "label": "Left for m=20 & m=40: 750 − 350 = 40"
   },
   {
     "t": 1080.86,
@@ -982,7 +982,7 @@
   {
     "t": 1086.51,
     "kind": "step",
-    "label": "If all 15 sat at 20: 15 \u00d7 20 = 300 ("
+    "label": "If all 15 sat at 20: 15 × 20 = 300 ("
   },
   {
     "t": 1088.58,
@@ -1002,12 +1002,12 @@
   {
     "t": 1096.0,
     "kind": "step",
-    "label": "Moving 1 account 20 \u2192 40 adds +20"
+    "label": "Moving 1 account 20 → 40 adds +20"
   },
   {
     "t": 1100.83,
     "kind": "step",
-    "label": "100 \u00f7 20 = 5 at m=40   \u00b7   10 at m=2"
+    "label": "100 ÷ 20 = 5 at m=40   ·   10 at m=2"
   },
   {
     "t": 1106.65,
@@ -1017,7 +1017,7 @@
   {
     "t": 1108.19,
     "kind": "question",
-    "label": "Quick Puzzle \u00b7 Arithmetic Progression (AP)"
+    "label": "Quick Puzzle · Arithmetic Progression (AP)"
   },
   {
     "t": 1114.64,
@@ -1037,7 +1037,7 @@
   {
     "t": 1138.65,
     "kind": "calcSum",
-    "label": "AP Series \u00b7 16 and 21 (Mean = 18.5)"
+    "label": "AP Series · 16 and 21 (Mean = 18.5)"
   },
   {
     "t": 1144.5,
@@ -1052,12 +1052,12 @@
   {
     "t": 1148.5,
     "kind": "step",
-    "label": "AP Mean = (11 + 26) \u00f7 2 = 18.5"
+    "label": "AP Mean = (11 + 26) ÷ 2 = 18.5"
   },
   {
     "t": 1154.23,
     "kind": "cards",
-    "label": "Repair 2 \u00b7 Wrong Entry Correction"
+    "label": "Repair 2 · Wrong Entry Correction"
   },
   {
     "t": 1161.16,
@@ -1077,12 +1077,12 @@
   {
     "t": 1181.67,
     "kind": "calcSum",
-    "label": "Corrected Mean \u00b7 Step by Step"
+    "label": "Corrected Mean · Step by Step"
   },
   {
     "t": 1184.0,
     "kind": "step",
-    "label": "Wrong total: 25 \u00d7 42 = 1,050"
+    "label": "Wrong total: 25 × 42 = 1,050"
   },
   {
     "t": 1184.86,
@@ -1097,7 +1097,7 @@
   {
     "t": 1192.43,
     "kind": "step",
-    "label": "Drop wrong: 1,050 \u2212 85 = 965"
+    "label": "Drop wrong: 1,050 − 85 = 965"
   },
   {
     "t": 1200.5,
@@ -1112,22 +1112,22 @@
   {
     "t": 1204.5,
     "kind": "step",
-    "label": "Correct mean: 1,000 \u00f7 25 = \u20b940 Lakh"
+    "label": "Correct mean: 1,000 ÷ 25 = ₹40 Lakh"
   },
   {
     "t": 1209.53,
     "kind": "calcSum",
-    "label": "Second Check \u00b7 Spread the Error"
+    "label": "Second Check · Spread the Error"
   },
   {
     "t": 1216.0,
     "kind": "step",
-    "label": "Error per file: 50 \u00f7 25 = \u20b92 Lakh"
+    "label": "Error per file: 50 ÷ 25 = ₹2 Lakh"
   },
   {
     "t": 1222.0,
     "kind": "step",
-    "label": "42 \u2212 2 = \u20b940 Lakh"
+    "label": "42 − 2 = ₹40 Lakh"
   },
   {
     "t": 1224.52,
@@ -1137,7 +1137,7 @@
   {
     "t": 1227.5,
     "kind": "step",
-    "label": "Rule: wrong total \u2212 wrong + right, t"
+    "label": "Rule: wrong total − wrong + right, t"
   },
   {
     "t": 1235.49,
@@ -1152,7 +1152,7 @@
   {
     "t": 1248.83,
     "kind": "question",
-    "label": "Your Turn \u00b7 Correct the Deposit Mean"
+    "label": "Your Turn · Correct the Deposit Mean"
   },
   {
     "t": 1251.36,
@@ -1162,7 +1162,7 @@
   {
     "t": 1255.5,
     "kind": "question2",
-    "label": "20 accounts average \u20b950k. \u20b972k typed"
+    "label": "20 accounts average ₹50k. ₹72k typed"
   },
   {
     "t": 1261.38,
@@ -1172,17 +1172,17 @@
   {
     "t": 1279.04,
     "kind": "calcSum",
-    "label": "Solution \u00b7 \u20b952,000"
+    "label": "Solution · ₹52,000"
   },
   {
     "t": 1284.0,
     "kind": "step",
-    "label": "1,000 \u2212 32 = 968   \u2192   968 + 72 = 1,"
+    "label": "1,000 − 32 = 968   →   968 + 72 = 1,"
   },
   {
     "t": 1290.5,
     "kind": "step",
-    "label": "1,040 \u00f7 20 = \u20b952,000"
+    "label": "1,040 ÷ 20 = ₹52,000"
   },
   {
     "t": 1292.0,
@@ -1190,9 +1190,9 @@
     "label": "Divide by total count"
   },
   {
-    "t": 1295.19,
+    "t": 1296.2,
     "kind": "step",
-    "label": "Check: understated by \u20b940k across 20"
+    "label": "Check: understated by ₹40k across 20"
   },
   {
     "t": 1301.49,
@@ -1212,7 +1212,7 @@
   {
     "t": 1321.63,
     "kind": "cards",
-    "label": "Repair 3 \u00b7 Combined Arithmetic Mean"
+    "label": "Repair 3 · Combined Arithmetic Mean"
   },
   {
     "t": 1328.0,
@@ -1247,12 +1247,12 @@
   {
     "t": 1369.49,
     "kind": "calcSum",
-    "label": "Combined Mean \u00b7 Find Each Group's Total First"
+    "label": "Combined Mean · Find Each Group's Total First"
   },
   {
     "t": 1378.0,
     "kind": "step",
-    "label": "Step 1: Headcount \u00d7 group mean for e"
+    "label": "Step 1: Headcount × group mean for e"
   },
   {
     "t": 1378.1,
@@ -1262,17 +1262,17 @@
   {
     "t": 1387.0,
     "kind": "step",
-    "label": "Officers: 25 \u00d7 40 = 1,000"
+    "label": "Officers: 25 × 40 = 1,000"
   },
   {
     "t": 1392.0,
     "kind": "step",
-    "label": "Clerks: 35 \u00d7 60 = 2,100"
+    "label": "Clerks: 35 × 60 = 2,100"
   },
   {
     "t": 1396.5,
     "kind": "step",
-    "label": "Managers: 20 \u00d7 90 = 1,800"
+    "label": "Managers: 20 × 90 = 1,800"
   },
   {
     "t": 1398.68,
@@ -1282,7 +1282,7 @@
   {
     "t": 1401.55,
     "kind": "calcSum",
-    "label": "Combined Mean \u00b7 \u20b961.25 Thousand (\u20b961,250)"
+    "label": "Combined Mean · ₹61.25 Thousand (₹61,250)"
   },
   {
     "t": 1403.5,
@@ -1302,7 +1302,7 @@
   {
     "t": 1418.0,
     "kind": "step",
-    "label": "4,900 \u00f7 80 = \u20b961.25k (\u20b961,250)"
+    "label": "4,900 ÷ 80 = ₹61.25k (₹61,250)"
   },
   {
     "t": 1425.0,
@@ -1312,7 +1312,7 @@
   {
     "t": 1425.0,
     "kind": "foot",
-    "label": "Total first, count next \u2014 never aver"
+    "label": "Total first, count next — never aver"
   },
   {
     "t": 1425.64,
@@ -1322,22 +1322,22 @@
   {
     "t": 1432.73,
     "kind": "calcSum",
-    "label": "Second Check \u00b7 Deviations from \u20b960k"
+    "label": "Second Check · Deviations from ₹60k"
   },
   {
     "t": 1436.0,
     "kind": "step",
-    "label": "Officers: 25 \u00d7 (\u221220) = \u2212500   \u00b7   Cl"
+    "label": "Officers: 25 × (−20) = −500   ·   Cl"
   },
   {
     "t": 1444.0,
     "kind": "step",
-    "label": "Managers: 20 \u00d7 (+30) = +600   \u2192   Ne"
+    "label": "Managers: 20 × (+30) = +600   →   Ne"
   },
   {
     "t": 1450.5,
     "kind": "step",
-    "label": "100 \u00f7 80 = +1.25   \u2192   60 + 1.25 = \u20b9"
+    "label": "100 ÷ 80 = +1.25   →   60 + 1.25 = ₹"
   },
   {
     "t": 1458.83,
@@ -1357,7 +1357,7 @@
   {
     "t": 1471.69,
     "kind": "question",
-    "label": "Your Turn \u00b7 Branch Weighted Score"
+    "label": "Your Turn · Branch Weighted Score"
   },
   {
     "t": 1481.52,
@@ -1367,7 +1367,7 @@
   {
     "t": 1504.65,
     "kind": "calcSum",
-    "label": "Solution \u00b7 Weighted Mean = 70"
+    "label": "Solution · Weighted Mean = 70"
   },
   {
     "t": 1510.0,
@@ -1377,17 +1377,17 @@
   {
     "t": 1515.0,
     "kind": "step",
-    "label": "420 \u00f7 6 = 70  (Divide by sum of weig"
+    "label": "420 ÷ 6 = 70  (Divide by sum of weig"
   },
   {
     "t": 1520.95,
     "kind": "trap",
-    "label": "Salary-Sheet Trap \u00b7 Mixed Units"
+    "label": "Salary-Sheet Trap · Mixed Units"
   },
   {
     "t": 1548.59,
     "kind": "cards",
-    "label": "Reverse Combined Mean \u00b7 Find the Other Group"
+    "label": "Reverse Combined Mean · Find the Other Group"
   },
   {
     "t": 1562.37,
@@ -1402,12 +1402,12 @@
   {
     "t": 1575.65,
     "kind": "calcSum",
-    "label": "Reverse Mean \u00b7 Three Clean Lines"
+    "label": "Reverse Mean · Three Clean Lines"
   },
   {
     "t": 1577.5,
     "kind": "step",
-    "label": "1. Grand total: 50 \u00d7 30 = 1,500 lakh"
+    "label": "1. Grand total: 50 × 30 = 1,500 lakh"
   },
   {
     "t": 1580.22,
@@ -1417,12 +1417,12 @@
   {
     "t": 1586.29,
     "kind": "step",
-    "label": "2. Known total: 30 \u00d7 26 = 780 lakh"
+    "label": "2. Known total: 30 × 26 = 780 lakh"
   },
   {
     "t": 1593.17,
     "kind": "step",
-    "label": "3. Leftover: 1,500 \u2212 780 = 720  |  C"
+    "label": "3. Leftover: 1,500 − 780 = 720  |  C"
   },
   {
     "t": 1597.24,
@@ -1432,7 +1432,7 @@
   {
     "t": 1605.0,
     "kind": "step",
-    "label": "720 \u00f7 20 = \u20b936 Lakh"
+    "label": "720 ÷ 20 = ₹36 Lakh"
   },
   {
     "t": 1607.3,
@@ -1447,7 +1447,7 @@
   {
     "t": 1622.0,
     "kind": "step",
-    "label": "Verified: 780 + 720 = 1,500  \u2192  1,50"
+    "label": "Verified: 780 + 720 = 1,500  →  1,50"
   },
   {
     "t": 1630.81,
@@ -1467,7 +1467,7 @@
   {
     "t": 1647.45,
     "kind": "question",
-    "label": "Your Turn \u00b7 Farooq's Recovery Calls"
+    "label": "Your Turn · Farooq's Recovery Calls"
   },
   {
     "t": 1649.6,
@@ -1482,7 +1482,7 @@
   {
     "t": 1679.93,
     "kind": "calcSum",
-    "label": "Solution \u00b7 \u20b920,000 per Call"
+    "label": "Solution · ₹20,000 per Call"
   },
   {
     "t": 1683.76,
@@ -1492,12 +1492,12 @@
   {
     "t": 1689.5,
     "kind": "step",
-    "label": "Leftover total: 600 \u2212 300 = 300  |  "
+    "label": "Leftover total: 600 − 300 = 300  |  "
   },
   {
     "t": 1696.0,
     "kind": "step",
-    "label": "300 \u00f7 15 = \u20b920,000"
+    "label": "300 ÷ 15 = ₹20,000"
   },
   {
     "t": 1697.05,
@@ -1505,9 +1505,9 @@
     "label": "Divide by total count"
   },
   {
-    "t": 1701.45,
+    "t": 1706.5,
     "kind": "step",
-    "label": "Check: (300 + 300) \u00f7 40 = \u20b915,000"
+    "label": "Check: (300 + 300) ÷ 40 = ₹15,000"
   },
   {
     "t": 1712.04,
@@ -1517,7 +1517,7 @@
   {
     "t": 1717.49,
     "kind": "cards",
-    "label": "Branch Case Study \u00b7 Sabarmati Bank, Surat"
+    "label": "Branch Case Study · Sabarmati Bank, Surat"
   },
   {
     "t": 1726.0,
@@ -1527,7 +1527,7 @@
   {
     "t": 1733.37,
     "kind": "question",
-    "label": "Case Q1 \u00b7 Mixed-Unit Payroll Sheet"
+    "label": "Case Q1 · Mixed-Unit Payroll Sheet"
   },
   {
     "t": 1734.58,
@@ -1542,27 +1542,27 @@
   {
     "t": 1768.53,
     "kind": "calcSum",
-    "label": "Case A1 \u00b7 \u20b960,000 (\u20b960k)"
+    "label": "Case A1 · ₹60,000 (₹60k)"
   },
   {
     "t": 1775.0,
     "kind": "step",
-    "label": "60 \u00d7 45 = 2,700   \u00b7   20 \u00d7 105 = 2,1"
+    "label": "60 × 45 = 2,700   ·   20 × 105 = 2,1"
   },
   {
     "t": 1782.0,
     "kind": "step",
-    "label": "(2,700 + 2,100) \u00f7 80 = 4,800 \u00f7 80 = "
+    "label": "(2,700 + 2,100) ÷ 80 = 4,800 ÷ 80 = "
   },
   {
     "t": 1789.0,
     "kind": "step",
-    "label": "Not \u20b975k: 60 clerks outweigh 20 offi"
+    "label": "Not ₹75k: 60 clerks outweigh 20 offi"
   },
   {
     "t": 1797.77,
     "kind": "question",
-    "label": "Case Q2 \u00b7 Equal Headcounts"
+    "label": "Case Q2 · Equal Headcounts"
   },
   {
     "t": 1799.08,
@@ -1572,7 +1572,7 @@
   {
     "t": 1822.33,
     "kind": "cards",
-    "label": "Case A2 \u00b7 Yes, \u20b975,000"
+    "label": "Case A2 · Yes, ₹75,000"
   },
   {
     "t": 1826.34,
@@ -1582,12 +1582,12 @@
   {
     "t": 1836.19,
     "kind": "question",
-    "label": "Case Q3 \u00b7 Two Keying Errors at Once"
+    "label": "Case Q3 · Two Keying Errors at Once"
   },
   {
     "t": 1844.5,
     "kind": "question2",
-    "label": "10 loans avg \u20b980L. \u20b964L\u2192\u20b944L & \u20b990L\u2192"
+    "label": "10 loans avg ₹80L. ₹64L→₹44L & ₹90L→"
   },
   {
     "t": 1851.72,
@@ -1597,7 +1597,7 @@
   {
     "t": 1871.31,
     "kind": "calcSum",
-    "label": "Case A3 \u00b7 \u20b981 Lakh"
+    "label": "Case A3 · ₹81 Lakh"
   },
   {
     "t": 1873.32,
@@ -1607,17 +1607,17 @@
   {
     "t": 1878.0,
     "kind": "step",
-    "label": "800 \u2212 44 = 756   \u2192   756 + 64 = 820"
+    "label": "800 − 44 = 756   →   756 + 64 = 820"
   },
   {
     "t": 1886.0,
     "kind": "step",
-    "label": "820 \u2212 100 = 720   \u2192   720 + 90 = 810"
+    "label": "820 − 100 = 720   →   720 + 90 = 810"
   },
   {
     "t": 1893.0,
     "kind": "step",
-    "label": "810 \u00f7 10 = \u20b981 Lakh"
+    "label": "810 ÷ 10 = ₹81 Lakh"
   },
   {
     "t": 1898.0,
@@ -1627,7 +1627,7 @@
   {
     "t": 1903.65,
     "kind": "question",
-    "label": "Case Q4 \u00b7 Target 6-Month Deposit Average"
+    "label": "Case Q4 · Target 6-Month Deposit Average"
   },
   {
     "t": 1905.12,
@@ -1637,32 +1637,32 @@
   {
     "t": 1934.27,
     "kind": "calcSum",
-    "label": "Case A4 \u00b7 \u20b924 Crore"
+    "label": "Case A4 · ₹24 Crore"
   },
   {
     "t": 1936.5,
     "kind": "step",
-    "label": "6 \u00d7 14 = \u20b984 Cr target"
+    "label": "6 × 14 = ₹84 Cr target"
   },
   {
     "t": 1941.5,
     "kind": "step",
-    "label": "5 \u00d7 12 = \u20b960 Cr actual"
+    "label": "5 × 12 = ₹60 Cr actual"
   },
   {
     "t": 1946.0,
     "kind": "step",
-    "label": "84 \u2212 60 = \u20b924 Crore"
+    "label": "84 − 60 = ₹24 Crore"
   },
   {
     "t": 1951.0,
     "kind": "step",
-    "label": "Trap: \u20b916 Cr ignores 5 earlier month"
+    "label": "Trap: ₹16 Cr ignores 5 earlier month"
   },
   {
     "t": 1958.73,
     "kind": "question",
-    "label": "Case Q5 \u00b7 Balance-Beam Ratio"
+    "label": "Case Q5 · Balance-Beam Ratio"
   },
   {
     "t": 1968.3,
@@ -1672,12 +1672,12 @@
   {
     "t": 1969.0,
     "kind": "question2",
-    "label": "Home \u20b950L, vehicle \u20b910L, combined \u20b92"
+    "label": "Home ₹50L, vehicle ₹10L, combined ₹2"
   },
   {
     "t": 1998.21,
     "kind": "calcSum",
-    "label": "Case A5 \u00b7 Ratio 1 : 3 (Home : Vehicle)"
+    "label": "Case A5 · Ratio 1 : 3 (Home : Vehicle)"
   },
   {
     "t": 2004.0,
@@ -1692,17 +1692,17 @@
   {
     "t": 2020.0,
     "kind": "step",
-    "label": "Check: (1\u00d750 + 3\u00d710) \u00f7 4 = 80 \u00f7 4 = "
+    "label": "Check: (1×50 + 3×10) ÷ 4 = 80 ÷ 4 = "
   },
   {
     "t": 2028.69,
     "kind": "question",
-    "label": "Exam Round \u00b7 Q1 of 5"
+    "label": "Exam Round · Q1 of 5"
   },
   {
     "t": 2047.41,
     "kind": "cards",
-    "label": "Exam A1 \u00b7 Always Zero"
+    "label": "Exam A1 · Always Zero"
   },
   {
     "t": 2048.3,
@@ -1712,7 +1712,7 @@
   {
     "t": 2054.65,
     "kind": "question",
-    "label": "Exam Round \u00b7 Q2 of 5"
+    "label": "Exam Round · Q2 of 5"
   },
   {
     "t": 2055.82,
@@ -1722,7 +1722,7 @@
   {
     "t": 2071.39,
     "kind": "cards",
-    "label": "Exam A2 \u00b7 \u20b930 Lakh"
+    "label": "Exam A2 · ₹30 Lakh"
   },
   {
     "t": 2073.16,
@@ -1732,12 +1732,12 @@
   {
     "t": 2080.51,
     "kind": "question",
-    "label": "Exam Round \u00b7 Q3 of 5"
+    "label": "Exam Round · Q3 of 5"
   },
   {
     "t": 2088.5,
     "kind": "question2",
-    "label": "A = 45, i = 10, N = 50, \u03a3(f \u00d7 d) = \u2212"
+    "label": "A = 45, i = 10, N = 50, Σ(f × d) = −"
   },
   {
     "t": 2094.3,
@@ -1747,22 +1747,22 @@
   {
     "t": 2111.49,
     "kind": "calcSum",
-    "label": "Exam A3 \u00b7 42"
+    "label": "Exam A3 · 42"
   },
   {
     "t": 2113.0,
     "kind": "step",
-    "label": "\u221215 \u00f7 50 = \u22120.3   \u2192   \u22120.3 \u00d7 10 = \u22123"
+    "label": "−15 ÷ 50 = −0.3   →   −0.3 × 10 = −3"
   },
   {
     "t": 2119.0,
     "kind": "step",
-    "label": "45 + (\u22123) = 42"
+    "label": "45 + (−3) = 42"
   },
   {
     "t": 2124.65,
     "kind": "question",
-    "label": "Exam Round \u00b7 Q4 of 5"
+    "label": "Exam Round · Q4 of 5"
   },
   {
     "t": 2125.92,
@@ -1772,12 +1772,12 @@
   {
     "t": 2143.45,
     "kind": "cards",
-    "label": "Exam A4 \u00b7 No (Open-Ended Class)"
+    "label": "Exam A4 · No (Open-Ended Class)"
   },
   {
     "t": 2150.87,
     "kind": "question",
-    "label": "Exam Round \u00b7 Q5 of 5"
+    "label": "Exam Round · Q5 of 5"
   },
   {
     "t": 2161.34,
@@ -1787,12 +1787,12 @@
   {
     "t": 2179.07,
     "kind": "calcSum",
-    "label": "Exam A5 \u00b7 \u20b9950 per Account"
+    "label": "Exam A5 · ₹950 per Account"
   },
   {
     "t": 2180.5,
     "kind": "step",
-    "label": "6\u00d7500 = 3,000,  10\u00d71,000 = 10,000,  "
+    "label": "6×500 = 3,000,  10×1,000 = 10,000,  "
   },
   {
     "t": 2181.18,
@@ -1802,7 +1802,7 @@
   {
     "t": 2189.0,
     "kind": "step",
-    "label": "Total = \u20b919,000   \u2192   19,000 \u00f7 20 = "
+    "label": "Total = ₹19,000   →   19,000 ÷ 20 = "
   },
   {
     "t": 2189.86,
@@ -1812,12 +1812,12 @@
   {
     "t": 2195.77,
     "kind": "question",
-    "label": "Recall Check \u00b7 Close Your Eyes"
+    "label": "Recall Check · Close Your Eyes"
   },
   {
     "t": 2212.53,
     "kind": "mindMap",
-    "label": "Class Map \u00b7 Four Sums & Four Warnings"
+    "label": "Class Map · Four Sums & Four Warnings"
   },
   {
     "t": 2218.6,
@@ -1862,7 +1862,7 @@
   {
     "t": 2246.27,
     "kind": "cards",
-    "label": "At-Home Practice \u00b7 Wrong Entry Repair"
+    "label": "At-Home Practice · Wrong Entry Repair"
   },
   {
     "t": 2254.0,
