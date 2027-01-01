@@ -6,6 +6,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 let CAT=null, SUB=[], ALL=[], BY={};          // subjects, classes, class by "bfm.A01"
 let me=null, plan={}, now={};                   // who is on this phone, who has which module, who records what right now
 let ticks={}, ready=false, dbase=null, note='Loading your ticks…';
+let credits=0, scope='', want=0;                 // ElevenLabs credits left (one a character), whose parts are listed, the part a row opens
 let part=0, showText=false, filter='todo', query='', lastKey='', lastSub=null, copied='';
 const texts={}, chain={};
 
@@ -116,17 +117,34 @@ function classPage(c){
 function results(){const w=query.toLowerCase().split(/\s+/).filter(Boolean);
   const r=ALL.filter(c=>{const h=(c.sub.short.replace(/\W/g,'')+' '+c.sub.short+' '+c.id+' '+c.name).toLowerCase();return w.every(x=>h.includes(x))});
   return `<p class="quiet" style="margin-bottom:8px">${r.length} ${r.length===1?'class':'classes'}${r.length>60?', first 60 shown':''}</p>`+r.slice(0,60).map(c=>classRow(c,true)).join('')}
+/* ---------- credits: 4 is 4,000, 4.2 is 4,200; 4200 and 4,200 are taken as written ---------- */
+function toCredits(v){
+  let s=v.toLowerCase().replace(/[\sk]/g,''); s=/^\d{1,3}(,\d{2,3})+$/.test(s)?s.replace(/,/g,''):s.replace(',','.');
+  const n=parseFloat(s); return n>0?Math.round(n<1000?n*1000:n):0;
+}
+const num=n=>n.toLocaleString('en-IN');
+function fits(){
+  if(!ready)return `<p class="quiet">${esc(note||'Your ticks are still loading.')}</p>`;
+  const x=other(), o=x&&stats(x.id).now, open=ALL.flatMap(c=>left(c).filter(n=>!(o&&o.key===c.key&&o.n===n)).map(n=>({c,n,len:c.n[n-1],who:owner(c.mod)})));
+  const mine=open.filter(p=>p.who===me), ok=p=>p.len<=credits, A=mine.filter(ok), B=open.filter(ok), s=scope||(mine.length?'mine':'all'), pool=s==='mine'?mine:open;
+  const list=(s==='mine'?A:B).sort((a,b)=>b.len-a.len), least=Math.min(...pool.map(p=>p.len));
+  return `<h1 tabindex="-1">${list.length?parts(list.length)+(list.length===1?' fits ':' fit ')+num(credits):'Nothing fits '+num(credits)}</h1><p class="quiet" style="margin-top:8px">${list.length?'Not recorded yet, longest first. One credit for each character.':pool.length?'The shortest open part needs '+num(least)+' credits.':'Every part here is recorded.'}</p>`+
+    `<div class="tabs" role="group" aria-label="Whose parts">${[['mine','My modules '+A.length],['all','All subjects '+B.length]].map(f=>`<button data-sc="${f[0]}" aria-current="${s===f[0]}">${f[1]}</button>`).join('')}</div>`+
+    `<div style="margin-top:12px">${list.slice(0,60).map(p=>`<a class="row" data-want="${p.n}" href="#${p.c.sub.id}-${esc(p.c.id)}"><span><b><span class="id">${esc(p.c.sub.short)} ${esc(p.c.id)}</span>${esc(p.c.name)}</b><span class="quiet">Part ${p.n} of ${p.c.n.length}${s==='all'&&p.who&&p.who!==me?' · '+esc(name(p.who))+' has this module':''}</span></span><span class="end">${num(p.len)}</span></a>`).join('')}</div>${list.length>60?`<p class="quiet">First 60 of ${list.length} shown.</p>`:''}`;
+}
+function setCredits(n){credits=Math.max(0,n);$('#cr').value=credits?String(+(credits/1000).toFixed(3)):'';$('#crx').hidden=!$('#cr').value}
 function draw(){
   if(!CAT)return; const {sub,mod,c,who}=place(), ask=!name(me);
   $('#me').hidden=ask; $('#me').textContent=name(me); $('#find').hidden=ask;
   $('#back').hidden=ask||!(sub||who); $('#logo').hidden=!ask&&!!(sub||who);
   $('#where').textContent=c?c.sub.short+' · '+c.id:sub?sub.course.name+' · '+sub.short:who?'Progress':'Voice studio';
-  view.innerHTML=ask?pick():query?results():c?classPage(c):sub?subject(sub,mod):who?person(who):home();
+  view.innerHTML=ask?pick():query?results():c?classPage(c):sub?subject(sub,mod):who?person(who):credits?fits():home();
+  $('#creditbox').hidden=ask||!!query||!!(c||sub||who);
   if(c&&!query&&!ask){const need=c.n.length&&!textNow(c,part);if(need)load(c).then(()=>{const p=place();if(p.c===c)draw()},()=>{const b=$('#copy');if(b){b.textContent='Load again';b.disabled=false}})}
 }
 function route(){
   const p=place(), k=location.hash;
-  if(k!==lastKey){part=0;showText=false;copied='';if(query){query='';$('#q').value='';$('#searchbox').hidden=true;$('#find').setAttribute('aria-expanded','false')}}
+  if(k!==lastKey){part=want;want=0;showText=false;copied='';if(query){query='';$('#q').value='';$('#searchbox').hidden=true;$('#find').setAttribute('aria-expanded','false')}}
   const moved=k!==lastKey, deep=moved&&!(p.mod&&lastKey.startsWith('#'+p.sub.id)&&!BY[lastKey.slice(1).replace('-','.')]); lastKey=k;
   if(p.sub){if(p.sub!==lastSub)filter='todo';lastSub=p.sub;store.set('studio.subject',p.sub.id)}
   const f=()=>{draw();if(deep){scrollTo(0,0);const h=view.querySelector('h1[tabindex]');if(h)h.focus({preventScroll:true})}};
@@ -138,11 +156,13 @@ function advance(c){                            // after "recorded": next part, 
   if(n)go(c.sub.id+'-'+n.id);else go('');
 }
 view.addEventListener('click',e=>{
+  const r=e.target.closest('a[data-want]'); if(r){want=+r.dataset.want;return}
   const b=e.target.closest('button'); if(!b)return; const {c,sub}=place();
   if(b.dataset.me){me=b.dataset.me;store.set('studio.me',me);draw();scrollTo(0,0);return}
   if(b.dataset.own||b.id==='take'){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own||me; if(owner(m)===w)return;
     const was=give(m,w); draw(); toast(modName(m)+' is now '+(w===me?'yours':name(w)+"'s"),()=>{give(m,was);draw()}); return}
-  if(b.dataset.f){filter=b.dataset.f;draw()}
+  if(b.dataset.sc){scope=b.dataset.sc;draw()}
+  else if(b.dataset.f){filter=b.dataset.f;draw()}
   else if(b.dataset.p){part=+b.dataset.p;copied='';draw()}
   else if(b.id==='show'){showText=!showText;draw();$('#show').focus({preventScroll:true})}
   else if(b.id==='copy'){
@@ -153,13 +173,17 @@ view.addEventListener('click',e=>{
   }
   else if(b.id==='rec'){ if(!canSave())return; const n=part;
     if(has(c,n)){setPart(c,n,false);draw();toast('Part '+n+' is open again')}
-    else{setPart(c,n,true);working(null);toast(`${c.id} part ${n} recorded`,()=>{setPart(c,n,false);go(c.sub.id+'-'+c.id);part=n;draw()});advance(c)}}
+    else{const had=credits; setPart(c,n,true);working(null);toast(`${c.id} part ${n} recorded`,()=>{setPart(c,n,false);if(had)setCredits(had);want=n;go(c.sub.id+'-'+c.id);part=n;draw()});
+      if(had){setCredits(had-c.n[n-1]);go('')}else advance(c)}}   // with credits given: what is left of them, and back to the parts that still fit
   else if(b.dataset.k){ if(!canSave())return; const k=b.dataset.k; save(c,{[k]:T(c)[k]?0:1});draw()}
 });
-$('#back').onclick=()=>{const p=place();go(p.c?p.sub.id+'-'+p.c.mod.id:'')};
+$('#back').onclick=()=>{const p=place();go(p.c&&!credits?p.sub.id+'-'+p.c.mod.id:'')};
 $('#me').onclick=()=>{me=null;draw();scrollTo(0,0)};
 $('#find').onclick=()=>{const s=$('#searchbox'),o=s.hidden;s.hidden=!o;$('#find').setAttribute('aria-expanded',o);if(o)$('#q').focus();else if(query){query='';$('#q').value='';draw()}};
 $('#q').oninput=e=>{query=e.target.value.trim();draw()};
+$('#cr').oninput=e=>{credits=toCredits(e.target.value);$('#crx').hidden=!e.target.value;draw()};
+$('#cr').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+$('#crx').onclick=()=>{setCredits(0);draw();$('#cr').focus()};
 addEventListener('hashchange',route);
 
 /* ---------- start ---------- */
