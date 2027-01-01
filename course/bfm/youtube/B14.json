@@ -1,0 +1,61 @@
+{
+ "title": "CAIIB BFM Module B, Class 19: LCR Calculation, HQLA Levels, Haircuts, FALLCR, April 2026 Rules",
+ "intro": "Friday night, markets are frozen, and deposits are leaving through UPI. How much must a bank hold to last thirty days? This class builds the Liquidity Coverage Ratio from zero.\n\nWorked out on the way:\n• The formula, and the 75% cap on inflows that changes the answer\n• Level 1, 2A and 2B: haircuts of 0, 15 and 50%, and the caps of 40 and 15%\n• Which CRR counts and which never does\n• MSF and FALLCR: 2% and 16% of NDTL\n• Run-off rates from 1 April 2026: 7.5%, 12.5% and 40%\n• What a bank does when LCR falls below 100%\n• A full balance-sheet case, then seven exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Four limits from last class"
+  ],
+  [
+   "Chapter 1",
+   "The formula and the stress scenario"
+  ],
+  [
+   "Chapter 2",
+   "HQLA levels, haircuts and caps"
+  ],
+  [
+   "Chapter 3",
+   "Run-off rates and the inflow cap"
+  ],
+  [
+   "Chapter 4",
+   "Below 100%, FALLCR and traps"
+  ],
+  [
+   "Practice",
+   "Full case and seven questions"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The run-off rates are those in force from 1 April 2026. South Bank is illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nThe maturity ladder and its limits are in Class 18 of the Module B playlist.\n\n#CAIIB #BFM #LCR",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "liquidity coverage ratio",
+  "LCR calculation",
+  "HQLA",
+  "HQLA haircut",
+  "FALLCR",
+  "net cash outflows",
+  "run off rates 2026",
+  "Basel III liquidity",
+  "Level 2B cap",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "Gross outflows ₹1,000 crore, expected inflows ₹900 crore, HQLA ₹300 crore. What is the LCR? Watch the inflows.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Panic for 30 days.\nIs 100% enough?",
+  "hand": "inflows have a limit",
+  "art": "LCR",
+  "artsub": "75% is the trap",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 19"
+  ]
+ }
+}
