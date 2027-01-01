@@ -288,6 +288,8 @@ output and the viewer log. The owner approves; only then render the 1080p master
 ## Hard lines
 - Only the enhanced voice take. Never the raw take, never a re-voiced line that is not enhanced.
 - Nothing on screen that the voice does not say; no paragraph numbers or circular numbers on screen.
+- **A chart is a fact too: draw it to scale from the class's own table** (ABM A02, 1 Jan 2027: bars, points and labels were placed by eye). One scale for the whole axis, so a class twice as wide is a bar twice as wide; bar height = density when widths differ; a less-than ogive stands on upper boundaries and starts at 0, a more-than ogive on lower boundaries and starts at the total; a polygon stands on the midpoints. Compute every position from the figures in code, never type a position by eye. Fill the board: the chart takes the height down to the caption line.
+- Name a field only as `shared.js` reads it (`label`, `body`, `big`, `sub`, `text`): a field nobody reads is a text nobody sees. Run `node tools/stage/fields.js <ID>` in the kit before the zip, then `unseen.js`.
 - No personal names, email addresses, other channels or other repositories in visuals, files or commits.
 - No copying of any coaching provider's slides, art or wording.
 - Fonts and any pictures used must be licensed for commercial use (Caveat and DM Sans: SIL OFL).
