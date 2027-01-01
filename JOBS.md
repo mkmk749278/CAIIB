@@ -14,15 +14,11 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `NOTES_BFM_C02.0101-2023`
-   - Read `jobs/NOTES_BFM_C02.0101-2023.md` · save `answers/NOTES_BFM_C02.0101-2023.md`
-2. `NOTES_BFM_C02B.0101-2023`
-   - Read `jobs/NOTES_BFM_C02B.0101-2023.md` · save `answers/NOTES_BFM_C02B.0101-2023.md`
-3. `NOTES_BFM_C05.0101-2023`
+1. `NOTES_BFM_C05.0101-2023`
    - Read `jobs/NOTES_BFM_C05.0101-2023.md` · save `answers/NOTES_BFM_C05.0101-2023.md`
-4. `NOTES_BFM_C08.0101-2023`
+2. `NOTES_BFM_C08.0101-2023`
    - Read `jobs/NOTES_BFM_C08.0101-2023.md` · save `answers/NOTES_BFM_C08.0101-2023.md`
-5. `NOTES_BFM_D01B.0101-2023`
+3. `NOTES_BFM_D01B.0101-2023`
    - Read `jobs/NOTES_BFM_D01B.0101-2023.md` · save `answers/NOTES_BFM_D01B.0101-2023.md`
-6. `NOTES_BFM_D03.0101-2023`
+4. `NOTES_BFM_D03.0101-2023`
    - Read `jobs/NOTES_BFM_D03.0101-2023.md` · save `answers/NOTES_BFM_D03.0101-2023.md`
