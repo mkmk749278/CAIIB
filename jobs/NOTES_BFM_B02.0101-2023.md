@@ -1,0 +1,314 @@
+# Write the notes of one class: CAIIB Bank Financial Management · class B02: Risk Appetite, CRO, Three Lines of Defence, COSO, Stress Test and PCA · 2027-01-01 20:23 IST
+
+You are a great teacher making the notes that a tired Indian bank officer reads on a phone after the class, prints on paper, and opens again the night before the exam.
+The notes are not a transcript and not a summary in long sentences. **One page is one idea**, shown as a picture, a table, a sum with its keys, or a few plain lines.
+
+## Rules
+1. **Only what this class teaches** (its words are at the end, each line with its second in the video). Every fact, figure and date must stand there. Nothing from memory, nothing from outside.
+   Leave nothing out that an exam can ask from this class: every rule, limit, exception, formula, sum and trap of the class is on some page.
+2. Simple English, short sentences, spoken to the reader. Explain a short form the first time. No em dashes. Never say "the class says", "as discussed", or that something was asked in an exam.
+3. 9 to 16 pages. First page: the class as a map. Then the ideas in the order of the class. Then one full case or sum worked in steps (if the class has one), "Your turn" with 5 or 6 questions,
+   (its first line: "Answer them on paper first. The next page has the answers."), "The answers, with the reason", and last "The night before the exam" with 7 to 9 rows to cover and say. Questions come from the class, and no page before them shows the same question with its answer.
+4. **Letters are large, so a page holds little.** Together the blocks of one page hold at most 95 words (a page with a picture or a sum at most 70). Split an idea rather than fill a page.
+   Each page has a heading of at most 30 letters that says the idea ("TT sits next to the market"), not a label ("Concept 1").
+5. Sums: a basic calculator only. KEYS go from left to right, one number or sign a key, and must give exactly the answer written. Money as ₹34,10,876, dollars as 40,000 dollars or USD 40,000.
+6. Every trap block names the wrong idea and why it is wrong. At least three in the notes.
+
+## The form: one JSON file, exactly like the example below
+Blocks you may use (each is one object in "b"): {"p": "text"} · {"key": "the one line to remember"} · {"trap": "text"} · {"head": ["…","…"], "row": [["…","…"], …]} a table of two or three columns, 3 to 7 rows ·
+{"map": {"root": "…", "arms": [["name", ["leaf", …]], …]}} 4 or 6 arms, 2 or 3 leaves each, a leaf at most 8 words · {"sides": [["small line", "Big words", "text"], ["…", "…", "…"]]} two things against each other ·
+{"rungs": [["name", "figure or word", "why"], …], "mid": 2} a ladder or an order, top first, 3 to 6 rungs ("mid" = the number of the rung in the middle, counted from 0; leave it out if there is none) ·
+{"calc": {"t": "what we work out", "keys": ["85.40","×","0.9995","="], "a": "85.3573", "note": "only if needed"}} · {"steps": [["Step", "what to do"], …]} · {"ask": ["…", …]} numbered questions or answers · {"gaps": [["question", "short answer"], …]}
+**Two stars** make words bold. Inside a text use only ’ “ ” as quote marks, never the straight one. "at" is the second of the video where the idea begins, taken from the lines below. "line" on top: at most 12 words, what the reader can do after this class. "title": at most 45 letters.
+"id": "B02", "video" and "rule" exactly as: {"video": "C1YwGZ8nwnI", "rule": "Rules as at 31 December 2026"}
+
+Save it as **from_gemini.md** in this folder: the JSON and nothing else before it; under it a line "MODEL:" with which Gemini and model you are, and a line "DOUBTS:" with anything in the class you think is wrong.
+Write it yourself, page by page; do not write a program for it. Before you save, read each page as the student: is it clear without the video? Is each sum right, key by key? Is every important point of the class there?
+
+## The example: another class, as it should look (do not copy its words)
+{"id": "A01", "title": "Forex buying and selling rates", "line": "Pick the side, build the four rates, name the rate for any deal.", "video": "…", "rule": "FEDAI Rules, 10th edition, as at 31 Dec 2026",
+ "pages": [
+  {"t": "The class on one page", "b": [
+    {"map": {"root": "Whose price? The bank’s", "arms": [
+      ["Which side?", ["In: the bank buys", "Out: the bank sells", "B for buying, B for below"]],
+      ["Which rung?", ["TT: money moves together", "Bill means burden: one rung further out", "Collection means TT buying"]],
+      ["Which margin?", ["The bank sets its own", "Buying: taken off the bid", "Selling: added to the ask, then the bill margin on TT selling"]],
+      ["Deal undone?", ["Flip the side, on TT", "Unpaid import bill: no flip", "A booked contract beats the board"]]]}}]},
+  {"t": "Which side of the counter?", "at": 79, "b": [
+    {"p": "The rate on the board is the **bank’s** price, not the customer’s. So ask one thing: is the foreign currency coming in, or going out?"},
+    {"sides": [["Dollars come in", "Bank buys", "It pays fewer rupees. An exporter’s bill, money a son sends home."], ["Dollars go out", "Bank sells", "It takes more rupees. College fees abroad, an importer paying his supplier."]]},
+    {"key": "B for buying, B for below: the buying rate is the lower number."},
+    {"trap": "“The father is **buying** dollars, so he gets the buying rate.” No. His dollars leave the bank, so the bank sells. He pays the higher rate."}]},
+  {"t": "The ladder: five rungs", "at": 235, "b": [
+    {"p": "Market today: 85.40 bid, 85.42 ask. The bank adds its own margin on both sides."},
+    {"rungs": [["Bill selling", "85.6337", "Import bill: documents to handle"], ["TT selling", "85.5054", "Money goes out, nothing more to do"], ["Market", "85.40 / 85.42", "Bid and ask. The gap is the spread: 2 paise"], ["TT buying", "85.3573", "Dollars already in the Nostro"], ["Bill buying", "85.2719", "Bank pays now, dollars come weeks later"]], "mid": 2},
+    {"key": "TT sits next to the market. Bill means burden, so one rung further out."}]},
+  {"t": "Build the two buying rates", "at": 509, "b": [
+    {"p": "Turn the margin into a multiplier: divide it by 100, then take it from 1. Both buying rates come off the **bid**."},
+    {"calc": {"t": "TT buying, margin 0.05%", "keys": ["85.40", "×", "0.9995", "="], "a": "85.3573"}},
+    {"calc": {"t": "Bill buying, margin 0.15%", "keys": ["85.40", "×", "0.9985", "="], "a": "85.2719"}},
+    {"p": "The exporter’s bill of 40,000 dollars, bought today:"},
+    {"calc": {"t": "Rupees for the exporter", "keys": ["40000", "×", "85.2719", "="], "a": "₹34,10,876", "note": "Before the interest for the waiting days, which is charged separately."}}]},
+  {"t": "Build the two selling rates", "at": 475, "b": [
+    {"p": "Selling is a staircase. First the ask becomes TT selling. Then bill selling is built **on TT selling**."},
+    {"calc": {"t": "TT selling, margin 0.10%", "keys": ["85.42", "×", "1.001", "="], "a": "85.50542", "note": "On the board: 85.5054. Carry the full figure to the next step."}},
+    {"calc": {"t": "Bill selling, margin 0.15%", "keys": ["85.50542", "×", "1.0015", "="], "a": "85.6337"}},
+    {"calc": {"t": "The father’s 18,000 dollars", "keys": ["18000", "×", "85.5054", "="], "a": "₹15,39,097.20"}},
+    {"trap": "85.5481 means you added the bill margin to the ask. If a question names another base, follow the question."}]},
+  {"t": "Which rate for which deal", "at": 694, "b": [
+    {"row": [["Money received from abroad", "TT buying"], ["Export bill bought, discounted or negotiated", "Bill buying"], ["Export bill sent on collection, once the dollars arrive", "TT buying"], ["Money sent abroad", "TT selling"], ["Advance payment for an import", "TT selling"], ["Import bill paid (retired)", "Bill selling"], ["Any of these with a forward contract", "The contract rate"]], "head": ["The deal", "The rate"]},
+    {"trap": "Collection looks like a bill, so many write bill buying. But the bank pays only after the money has come. It waits for nothing: **TT buying**."}]},
+  {"t": "When a deal goes wrong", "at": 809, "b": [
+    {"key": "Undo means flip, on TT."},
+    {"row": [["Export bill bought, buyer does not pay", "TT selling"], ["His dollars come after all", "TT buying, or the contract rate"], ["Forward purchase contract cancelled on its date or after", "TT selling"], ["Forward sale contract cancelled on its date or after", "TT buying"], ["Import bill paid under an LC, importer does not pay", "Bill selling, or the contract rate"]], "head": ["What happened", "The rate"]},
+    {"p": "The last row is **not** an undo: the bank did sell the dollars, and the sale stands."},
+    {"p": "Turning unpaid dollars into a rupee debt is called **crystallisation**. Each bank’s own policy sets the day; in a sum, the case gives it."}]},
+  {"t": "One full case, as asked today", "at": 1110, "b": [
+    {"p": "An importer retires a bill for **25,000 dollars**. No forward contract. Market 84.60 / 84.64. Margins: TT selling 0.15%, bill selling 0.20%, TT buying 0.05%."},
+    {"steps": [["Side and rung", "Dollars go out, import bill: bill selling."], ["TT selling", "84.64 × 1.0015 = 84.76696"], ["Bill selling", "× 1.002 = 84.9365"], ["Rupees", "25,000 × 84.9365 = **₹21,23,412.50**"]]},
+    {"trap": "The TT buying margin is given only to tempt you. And 84.8093 is the planted option: the bill margin put straight on the ask."}]},
+  {"t": "Your turn: six questions", "at": 1255, "b": [
+    {"p": "Answer all six on paper first. The next page has the answers."},
+    {"ask": ["Market 84.60 / 84.64, TT buying margin 0.05%. A customer receives 10,000 dollars. How many rupees?", "An exporter cancels his forward purchase contract on the due date. Which rate?", "True or false: FEDAI fixes the margin banks charge.", "The bank negotiates an export bill today. Which rate?", "Bill selling margin 0.20%. What do you multiply TT selling by?", "Which rate is the lowest on the board, and why?"]}]},
+  {"t": "The answers, with the reason", "at": 1255, "b": [
+    {"ask": ["**₹8,45,577.** Dollars come in, already in the Nostro: 84.60 × 0.9995 = 84.5577, then × 10,000.", "**TT selling.** The bank had agreed to buy, so it undoes that by selling.", "**False.** FEDAI says which rate fits which deal. Each bank sets its own margin.", "**Bill buying.** The bank pays now and waits weeks for the dollars.", "**1.002.** Divide the percent by 100 and add it to 1.", "**Bill buying.** The bank carries the bill until the money arrives, so it pays least."]},
+    {"p": "Got one wrong? Go back to that page, not to the whole class."}]},
+  {"t": "The night before the exam", "at": 1428, "b": [
+    {"p": "Cover the right side with your hand. Say each answer, then look."},
+    {"gaps": [["Dollars in, dollars out?", "In: buys. Out: sells"], ["Which number is buying?", "The lower one"], ["Five rungs, top first?", "Bill selling, TT selling, market, TT buying, bill buying"], ["Bill selling is built on?", "TT selling, not the ask"], ["0.15% up, 0.15% down?", "× 1.0015, × 0.9985"], ["Export bill on collection?", "TT buying"], ["A deal is undone?", "Flip the side, on TT"], ["Unpaid import bill?", "No flip: bill selling"], ["He has a booked contract?", "The contract rate"]]}]}
+ ]}
+
+
+## The words of this class: [second] line
+## Warm-up
+[0] Picture a bank's board meeting at the start of the year. The chairman looks around the table and asks how much risk the bank is willing to take this year.
+[9] Who should answer him: the risk department, because risk is their job, or the people who sanction the loans, because they take the risk every day? What would you tell the chairman?
+[25] Today we build the full risk management framework: who sets the limits, who challenges them, the three lines of defence, and the stress tests. On the way you'll find the chairman's answer.
+[38] Committees, enterprise risk management, and stress tests turn up in almost every paper, and if you joined us from last class, remember our closing question about who manages risk inside a bank.
+[51] Keep a notebook handy and answer out loud whenever I pause.
+[59] First, three quick checks from our risk-types class. One. Rates on two different benchmarks move by different amounts. Which risk?
+[72] Basis risk. Two. By Basel's definition, is reputational risk part of operational risk?
+[84] No. Legal is in, strategic and reputational are out. Three. Under today's rules, which category makes up the trading book for capital?
+[98] HFT, held for trading. Good. And one from your own branch: who sanctions a big loan at your bank, the branch manager alone, or a committee?
+[114] Above a limit, a committee. So you already work inside a risk framework. Today we see the rest of it: how much risk the bank wants, who decides, who checks whom, and how the bank tests itself for a bad day.
+## Opening
+## Chapter 1 · The process, the responses, and the dial
+[128] Start with what managing risk actually means. Last class, we met RBI's four verbs for it. Can you say them out loud?
+[141] Identify, measure, monitor and control. RBI's newer operational-risk note spells out the full chain: identify, measure and assess, monitor and control, mitigate, and report to the Board.
+[156] Mitigate just means reduce the harm.
+[159] Measurement also feeds the price of a loan. A riskier borrower pays a higher rate, so the extra margin covers the loss you expect from such loans. You'll meet risk-based pricing properly in the credit risk classes.
+[172] Now look at what RBI's nineteen ninety-nine guidance says a strong risk set-up needs: a clear organisation, Board-approved policies that match strategy and capital, prudential limits, strong information systems, a risk function independent of operating departments, and regular review.
+[192] For credit, RBI's two thousand two note calls them building blocks, three of them: policy and strategy, organisation, and operations and systems. Keep the chain as the process; these bricks are what hold it up.
+[207] And remember who approves the credit policy and strategy: the Board approves it, and senior management carries it out.
+[214] Quick check on the chain. After monitor and control, what comes next?
+[223] Mitigate, which means reduce the harm, and then report to the Board.
+[228] Now, once a bank sees a risk, it can respond in four ways. Let me give you a branch case for each.
+[235] Avoid. Don't do the business at all. The bank refuses to lend to a sector it doesn't understand.
+[241] Reduce. Do it, but cut the risk. Take collateral, set a lower limit, add controls.
+[247] Share, also called transfer. Pass part of it to someone else. Insurance on the bank's cash, or a guarantee from someone stronger.
+[256] Accept. Keep the risk, because it's small or well paid for. Every bank accepts some.
+[262] Accept is also called risk retention. The bank bears small, frequent losses itself, through its provisions, instead of paying an insurer more than the loss is worth.
+[272] For example, a bank keeps a small provision for routine ATM cash shortages rather than insuring every minor rupee.
+[280] Quick check. A bank insures its cash in transit. Avoid, reduce, share or accept?
+[291] Share. The insurer carries part of the loss.
+[293] Now come back to the chairman's question: how much risk. Picture a dial, where the needle shows how much risk the bank is taking.
+[302] Risk appetite is where the Board wants the needle. In RBI's words, it is the total level and types of risk the bank is willing to take, decided in advance, to meet its goals.
+[313] Risk tolerance is the wiggle room around it. How far the needle may move from the appetite before alarms ring.
+[320] And risk capacity is the red line. The most risk the bank can carry before it breaks the capital and liquidity rules it must meet. Appetite always sits inside capacity.
+[331] So the dial has three marks: the most you can carry, what you choose to carry, and how far you may drift.
+[341] Test that line. The most risk a bank can take before breaching its capital needs: appetite or capacity?
+[352] Capacity. And then the appetite is cut into pieces for each business and each risk. Those pieces are risk limits. It's all written down in a risk appetite statement.
+[363] The Board sets the appetite. And RBI's operational-risk note adds that the Board or its committee reviews the appetite statement, while the Board approves material changes.
+[374] Three cases on the dial. The bank stops lending to a risky sector altogether. Which response?
+[385] Avoid. Second. The variation around the appetite that the bank is willing to live with. What is it called?
+[396] Risk tolerance. Third. Who sets the risk appetite, the risk department, or the Board?
+[407] The Board. If you said the risk department, hold that thought; the three lines will show what the risk department actually does.
+[414] Read the dial once more: capacity is what you can carry, appetite is what you choose, tolerance is how far you may drift.
+[424] Now let's look at the people and committees who run this framework.
+## Chapter 2 · Who does what: the committee tree
+[428] Now the people who run all this. First, name the four ways a bank responds to a risk.
+[438] Avoid, reduce, share, accept. Good. Now a question to start: is the Board's own risk committee made up mostly of the bank's executives, or of outsiders?
+[454] Most people guess executives. Let's check what RBI's rules actually say.
+[458] Let's build the tree. At the top sits the Board. RBI says the Board carries the primary responsibility: it understands the risks and sets the limits by looking at how much risk the bank can bear.
+[471] They've asked who approves the bank's risk policy repeatedly, including December twenty twenty-three and December twenty twenty-six.
+[479] Watch the trap here. The options will name a Board committee, the chief risk officer, or the managing director as the one who approves. It is always the Board of Directors that approves the policy, and senior management that carries it out.
+[494] A quick refresher from JAIIB, because the next rules use these words. Executive directors work full time in the bank, like the managing director and chief executive officer, the MD and CEO.
+[506] Non-executive directors don't work in the bank day to day. And an independent director is a non-executive with no ties to the bank. Every independent director is non-executive, but not every non-executive is independent.
+[520] Under the Board sits its risk committee, RMCB, the Risk Management Committee of the Board.
+[526] Now check your guess. RBI's Governance Directions say the RMCB has a majority of non-executive directors, so mostly outsiders, not executives.
+[537] A few more rules, and the exam likes them. It meets at least once a quarter, with a quorum of three. At least half of those attending are independent directors, and one of them must know risk management.
+[549] It's chaired by an independent director, who doesn't chair the Board or any other Board committee. The Board's own chair can be a member only with risk-management expertise. These rules apply to public and private sector banks alike.
+[564] Quick check. How often must the RMCB meet, at least?
+[573] Once a quarter. Below the Board's committee, the bank runs committees of executives. The top one is the Risk Management Committee, RMC: executives led by the CEO, not directors, tying the others together for an integrated view of all risks.
+[590] Under it work the committees for credit risk, market risk and operational risk, alongside ALCO, the Asset Liability Committee, for the balance sheet. RBI says the RMC's members include the CEO and the heads of the credit, market and operational risk committees.
+[609] The three short names are simple: CRMC for credit risk, MRMC for market risk, and ORMC for operational risk, all working alongside ALCO under the RMC.
+[624] Watch the two names people mix up. A committee whose members include the CEO and the heads of the risk committees: RMCB or RMC?
+[638] The RMC, the executives' committee. The RMCB is the Board's own, mostly non-executive directors and never chaired by the Board chair; watch that one-letter trap in statement questions.
+[650] The credit one is the CRMC, the Credit Risk Management Committee. It is headed by the chairman, CEO or an executive director, puts the Board's credit policy into practice, and watches credit risk across the bank.
+[665] It also decides who can sanction how much, and the limits on big exposures. And under it sits the Credit Risk Management Department, independent of the people who run the loans day to day.
+[676] Now the balance-sheet committee, ALCO. It is headed by the CEO, the chairman and managing director, or an executive director.
+[686] Its members can include the heads of treasury, credit, investment, international banking, risk and economic research. ALCO decides the mix of deposits and loans and the funding plan, within the Board's limits.
+[700] When treasury plans for interest rate risk, it looks at three things together: how much risk the Board wants, where assets and liabilities stand today, and how strongly income moves when rates move.
+[715] And it has a support group of operating staff. The ALM support group, where ALM means asset liability management, prepares the reports and simulations for ALCO.
+[726] In the treasury itself, control rests on a three-way split: the front office strikes the deals, an independent middle office tracks market risk and limits in real time apart from the dealers, and the back office settles, reconciles and accounts for them.
+[742] RBI's guidance calls for that independent middle office so the dealer who strikes a trade never values or settles it alone, and any unauthorised deal gets caught early.
+[753] That's the tree so far. Two quick checks on it. Who heads the CRMC, the credit risk committee?
+[764] The chairman, the CEO or an executive director. And which committee has a majority of non-executive directors, the RMCB or the RMC?
+[777] The RMCB, the Board's committee.
+[779] Now the key person: the Chief Risk Officer, the CRO, a senior official with risk qualifications whose role is set by a Board-approved policy. Should the CRO report to the head of business to stay close to the deals, or to the very top, away from business?
+[801] The top. The CRO reports directly to the MD and CEO, or to the RMCB. And if it is to the MD and CEO, the RMCB must meet the CRO alone, without the MD, at least once a quarter.
+[815] The reason is independence. The CRO has no reporting line to any business department, and gets no business targets. And no dual hatting: the CRO cannot also be the CEO, the chief financial officer, the chief operating officer, the head of internal audit, or anything else.
+[834] The CRO is appointed for a fixed tenure, with the Board's approval. Early transfer or removal needs the Board's approval too, and must be reported to RBI's Department of Supervision.
+[845] One more classic rule. Credit risk management is kept separate from credit sanction. So can the CRO sit in the committee that sanctions loans?
+[858] Yes, in one of two roles fixed in advance: either a full member with a vote, answering for the decision like every other member, or an invited adviser with no vote.
+[870] And where the bank doesn't sanction big loans by committee, the CRO can only be an adviser, with no sanctioning power at all.
+[879] Now one new rule that RBI issued on the twenty-second of December, twenty twenty-six. It starts only on the first of April, twenty twenty-seven, so read the date in the question.
+[890] Three things change for the CRO. First, no more choice about the boss. For his work he reports to the Board or its committee, and only for office matters to the MD and CEO.
+[903] Second, he no longer has a vote on any loan. He can sit there, but only as an adviser. And third, the fixed tenure must be at least three years. The heads of compliance and of internal audit get the same boss and the same three years.
+[920] Let's test the family tree. Who heads ALCO?
+[928] The CEO, the chairman and managing director, or an executive director. Second. Can a CRO be given a deposit-growth target?
+[941] No, no business targets. Third. The CRO reports to the MD and CEO. Who must still meet the CRO alone every quarter?
+[956] The RMCB, the Board's committee, without the MD present.
+[959] So the Board sets, the committees run, and the CRO stays independent of business.
+[969] Next comes the answer to the chairman's question.
+## Chapter 3 · Three lines of defence
+[971] Now, who checks whom inside the bank? One quick check from the committees first: does the RMCB have a majority of executives or non-executives?
+[985] Non-executives. And from chapter one: what sits inside risk capacity?
+[994] Risk appetite. RBI's operational-risk note describes three groups of people who protect the bank, one behind the other: the three lines of defence.
+[1003] The first line is business unit management. The branch, the loan desk, the treasury. They are responsible for finding and managing the risks in their own products and processes.
+[1015] The second line is an independent risk management function, led by the CRO. It gives its own view, sets the methods, and challenges the first line by questioning its numbers. The compliance function usually sits here too.
+[1029] The third line is audit. It gives the Board independent assurance that the whole system works. And its staff don't run any of the risk processes themselves. The lines are roles, not buildings: one department can't stand in two lines.
+[1045] Audit here means internal audit, and under it concurrent audit, which RBI's directions require commercial banks to run. It examines transactions soon after they happen, in areas like loans, treasury and foreign exchange, as an early warning. Above them sits RBI's own inspection.
+[1063] And RBI's operational-risk note takes a principle-based and proportionate approach: banks of different size, complexity and risk profile apply the same principles to different depths.
+[1075] Say them with me. Business. Risk and compliance. Audit.
+[1080] Now come back to our year-start board meeting. Who owns the risk: the risk department, or the business?
+[1091] The business. The first line. The officer who sanctions the loan owns its risk. The risk department oversees and challenges. Audit checks both.
+[1101] So if you thought the risk department owns risk, that's a natural guess. It's the one with "risk" in its name. But it's the second line, not the owner.
+[1109] Quick check. Your branch spots a new fraud pattern in its own accounts and tightens its checks. Which line is acting?
+[1121] The first line, because the business is managing its own risk. It's tempting to pick the second line because fraud sounds like a risk-department job, yet here the branch is fixing its own check.
+[1132] And one more check: where does the compliance function usually sit?
+[1141] The second line, with the risk function.
+[1143] Two checks on the three lines. Which line gives the Board independent assurance?
+[1152] The third line, audit. Second. Can an auditor help design the bank's risk process and then audit it?
+[1163] No. Audit staff stay out of running the risk processes. Otherwise they'd be checking their own work.
+[1168] The business owns the risk, the risk function challenges, audit assures.
+## Chapter 4 · Integrated risk management and COSO
+[1177] Now from one risk to the whole bank. Two warm-ups first. Which line is the business?
+[1186] The first. And from chapter two: can the CRO vote in a sanction committee, and what changes in April twenty twenty-seven?
+[1195] Until the thirty-first of March twenty twenty-seven, only as a full voting member, answering for the decision; otherwise, an adviser with no vote. From the first of April he has no vote at all. Now think about this: why not just manage each risk in its own room?
+[1210] Because, as RBI says, risks are highly interdependent, and a problem in one spills into the others, just like a bad news story turning into a run on deposits.
+[1220] So banks manage all risks together. That is integrated risk management, also called enterprise risk management, ERM, or enterprise-wide risk management, EWRM. RBI says the RMC, the executives' committee, devises the policy for integrated risk management across all exposures.
+[1240] The trend is to centralise it, RBI says. Then the bank sees its total exposure, lets one risk offset another, and reports cleanly to the top.
+[1249] Banks put this in place through four pillars: strategy and policy, set by the Board and the RMC; organisation, meaning the committees and an independent CRO; process, which is identify, measure, monitor, control; and systems, meaning data and reports.
+[1268] Keep those four pillars in order from top to bottom: strategy, organisation, process, and systems.
+[1274] That sounds neat on paper, yet it faces three real challenges: bringing data from every business into one place, resisting business pressure to stretch limits, and building a risk culture across the whole bank.
+[1289] RBI itself noted back in nineteen ninety-nine that banks' information systems needed substantial upgrading. Without good data, there is no single view.
+[1299] Now, the exam asks about one famous framework. COSO. It stands for the Committee of Sponsoring Organizations of the Treadway Commission, a private-sector body. It isn't the Basel Committee.
+[1310] COSO defined ERM in two thousand four as a process, run by the board, management and staff, applied in setting strategy and across the business. It spots events that may affect the firm and keeps risk within its appetite.
+[1325] Why does COSO exist? To give organisations practical frameworks for internal control, risk management, governance, and fraud prevention.
+[1335] Notice the word process. ERM runs all year, not once a year.
+[1340] So when a big sector slows down in the middle of the year, management updates its risk view and limits at once, instead of waiting for the annual review.
+[1348] Before we list them, take a guess: how many parts do you think COSO's framework has?
+[1357] There are two lists, and they're different kinds of thing. Objectives are what the firm wants to achieve. Components are the parts of the risk process that get it there. First, four kinds of objectives. Strategic. Operations. Reporting. Compliance.
+[1373] Say them with me. Strategic. Operations. Reporting. Compliance.
+[1379] Then eight components. Let's walk through them as one story. First, the internal environment, the tone at the top. Then objective setting, because you can't spot risks to goals you haven't set.
+[1393] Three, event identification, finding the events that could hit those goals. Four, risk assessment, judging likelihood and impact.
+[1402] Five, risk response, our four from the start: avoid, reduce, share, accept. COSO is where those four come from. Six, control activities, the policies that make the responses happen.
+[1416] Seven, information and communication. Eight, monitoring.
+[1420] Those eight components are internal environment, objective setting, event identification, risk assessment, risk response, control activities, information and communication, and monitoring. Pause if you want to write them down.
+[1444] COSO's four objectives and eight components are tested very often, right through June twenty twenty-five.
+[1453] Pause there and draw a line under two thousand four. Thirteen years later, in twenty seventeen, COSO refreshed the framework into five components and twenty principles.
+[1464] The five. Governance and culture. Strategy and objective setting. Performance. Review and revision. Information, communication and reporting.
+[1473] So the trap. Eight components belong to two thousand four. Five components belong to twenty seventeen. If a question says eight, it means the older one.
+[1483] A favourite exam format is a not or except question: three real COSO two thousand four components mixed with one business-sounding item that isn't on the list, or the four objectives swapped with the eight components.
+[1497] Three checks on COSO, the part people mix up most. Under COSO two thousand four, is reporting an objective or a component?
+[1510] An objective, one of the four: strategic, operations, reporting, compliance. In two thousand four, the matching component is information and communication. Second. How many components are in COSO twenty seventeen?
+[1527] Five, with twenty principles. Third. Integrated risk management is built in four parts. Name them.
+[1539] Strategy and policy, organisation, process, systems. And its challenges: data in one place, business pressure, and a risk culture across the bank.
+[1549] So ERM means seeing all risks together, and COSO two thousand four has four objectives and eight components.
+## Chapter 5 · What if? Testing, and how R-B-I supervises
+[1558] Now let's move to stress testing and RBI supervision. First, name COSO's four objectives.
+[1569] Strategic, operations, reporting, compliance. And from chapter one: what is risk tolerance?
+[1580] The variation around the appetite that the bank is willing to tolerate. Before the what-if tests, keep three quick names in your pocket for the next few classes, where we actually calculate them: sensitivity, volatility, and downside potential.
+[1596] Sensitivity is how much a value changes for a small move in one factor. Volatility is how much it swings around its average. Downside potential is the worst likely loss, which is value at risk.
+[1610] Now the what-if tests. Stress testing and scenario analysis: two names for the same thing, or two different things?
+[1623] Here is RBI's split. Stress tests check how the bank would stand up to unlikely but plausible events, and RBI groups them into two broad kinds: sensitivity tests and scenario tests.
+[1636] Put in exam language, stress testing looks forward. It asks how the bank's capital and liquidity would stand up to unlikely but plausible shocks, to find weak spots before they hit.
+[1648] And it isn't a box-ticking exercise: RBI expects the findings to drive action, as you'll see in a minute.
+[1655] So a scenario test, also called scenario analysis, is one kind of stress test. Not the same thing, not a separate thing. One family, two members. Banks may run them separately or together.
+[1669] A sensitivity test moves one variable only. For example, a big parallel shift in the yield curve, which means all rates up by the same amount, or a sharp fall in the rupee.
+[1681] It's the same idea as the sensitivity measure from a minute ago, one factor at a time. But in a stress test the move is big and unlikely.
+[1690] Picture it: interest rates jump two per cent overnight. Bond prices fall on that rate rise, while nothing else changes in the test. That's a sensitivity test.
+[1700] A scenario test moves many variables together, as one story. Shares, oil, the rupee, rates and liquidity, all at once.
+[1710] And the story can be historical, something that happened, like a market crash or a natural disaster. Or hypothetical, something plausible that hasn't happened yet, like a region-wide collapse of communications.
+[1722] Sensitivity moves one lever; a scenario moves many levers in one story. Historical means it happened; hypothetical means it could.
+[1735] Expect questions on sensitivity versus scenario analysis; they showed up from July twenty twenty-four right through June twenty twenty-six.
+[1745] In statement questions, watch for two traps: a false line calling stress testing merely a regulatory formality, or a swap that calls a multi-variable story a sensitivity test.
+[1758] Quick check. A test replays a past stock market crash, with shares, rates and liquidity all moving together. Sensitivity or scenario, and which kind?
+[1774] Scenario, historical. Many variables, from a past event.
+[1779] And these tests aren't run and forgotten. RBI's ALM Directions say any weakness found goes to the Board, which makes sure there is a plan of action at once.
+[1789] RBI updated its stress-testing guidelines in twenty thirteen to align with Basel's principles, and every bank must at least run the shocks RBI prescribes.
+[1800] One more idea, from RBI's side of the table. How does RBI decide how often to inspect a bank: by its size?
+[1811] Not by size. RBI moved to risk-based supervision after a high-level committee recommended it in twenty twelve. The older compliance-based approach used the CAMELS rating: capital, asset quality, management, earnings, liquidity and systems.
+[1828] The old way looked at a bank's position on one date, a snapshot. The committee called that a stock. Risk-based supervision is a flow. It looks forward, at the risks the bank will face as it carries out its plans.
+[1841] Under risk-based supervision, how often and how deep RBI inspects depends on the bank's probability of failure and the likely impact of that failure, not on its volume of business.
+[1853] So a bank with low risk and low impact may be inspected only once in two to three years.
+[1859] The rating looks at the bank's inherent risks, meaning risks before controls, then its controls and capital, to judge its chance of failure. Then the bank gets a risk mitigation plan, and what passes between RBI and the bank stays confidential.
+[1875] Catching trouble early lets RBI take prompt corrective action, and RBI runs a framework by that exact name: PCA, Prompt Corrective Action.
+[1886] Prompt Corrective Action, PCA, was asked in both June and December twenty twenty-three.
+[1893] So what does RBI look at before it steps in? Three things. The capital. The bad loans, by the net N-P-A ratio. And the leverage ratio. Profit used to be on this list too. Since January twenty twenty-two it is not.
+[1908] For each of them RBI sets three risk thresholds, like three steps on a staircase, and the third is the worst. Take the net N-P-As. From six per cent the bank stands on threshold one. From nine, on threshold two. From twelve, on threshold three.
+[1922] For capital, RBI measures how far the bank has fallen. The minimum with the buffer is eleven and a half per cent; we build that number in the Basel classes. Up to two and a half points below it is threshold one. Up to four points below is threshold two. More than four, threshold three.
+[1936] So a bank at eight per cent is three and a half points short: threshold two. The leverage ratio works the same way, with half a point for each threshold. And common equity tier one, C-E-T one, the bank's purest capital, has its own limits too. A fall in either one, total capital or C-E-T one, is enough.
+[1956] And what happens there? On the first threshold, no free hand with dividends, and the owners must bring capital. On the second, no new branches as the bank likes. On the third, limits on big spending also.
+[1970] How does the bank come down again? Four quarters in a row with no breach, and one of these results must be the audited one for the year. And RBI itself must feel sure.
+[1980] Try one. A bank has net N-P-As of nine and a half per cent. Which risk threshold, and may it open branches as it likes?
+[1993] Threshold two. And no, branch expansion is restricted from there.
+[1998] Risk-based supervision depends on reliable data from the bank, so that RBI's off-site checks, done from its own office, can be trusted.
+[2005] Three checks on stress tests and supervision. A test moves only the exchange rate, nothing else. Sensitivity or scenario?
+[2018] Sensitivity, one variable. Second. Under risk-based supervision, what decides how often a bank is inspected?
+[2030] Its probability of failure and the impact of failure, not its size. Third. Does compliance-based supervision look at a stock or a flow?
+[2044] A stock, the position on one date. Risk-based is the flow.
+[2049] Sensitivity moves one lever, scenario moves many, and RBI supervises by risk and impact, not by size.
+[2058] Now let's work through a bank-level stress-test case in the exam's multi-step style. Pause if you need extra time on the calculator.
+[2068] Start with the bank's capital base. Apex Bank holds one thousand two hundred crore rupees of regulatory capital against eight thousand crore rupees of risk-weighted assets, that is, its loans and other assets counted by how risky each one is.
+[2079] Next, jot down its three dial markers: a risk capacity floor of eleven point five per cent, the regulator's minimum with its buffer; a Board-set risk appetite of fifteen per cent; and a tolerance band of plus or minus one per cent.
+[2094] Now the stress shock. The ALM support group runs a single-variable sensitivity test on the bank's two thousand five hundred crore rupee government-bond book: yields jump by two hundred basis points, which is two per cent, and bond values drop four per cent for every one per cent rise in yields.
+[2113] Step one: find Apex Bank's current capital ratio and its lower tolerance alarm percentage.
+[2129] One thousand two hundred divided by eight thousand, times one hundred, gives a fifteen per cent current capital ratio. For the lower tolerance alarm, fifteen minus one gives fourteen per cent.
+[2141] Step two: find the rupee stress loss on the two thousand five hundred crore rupee bond portfolio.
+[2157] First scale the sensitivity: four times two gives an eight per cent price drop. Eight per cent of two thousand five hundred crore, so on your calculator two thousand five hundred times zero point zero eight gives a two hundred crore rupee loss.
+[2172] Step three: find the stressed capital and the stressed capital ratio on the same eight thousand crore rupee risk-weighted assets.
+[2190] One thousand two hundred minus two hundred gives one thousand crore rupees of stressed capital. Then one thousand divided by eight thousand, times one hundred, gives a twelve point five per cent stressed capital ratio.
+[2203] Step four: has Apex Bank breached its risk capacity or its risk tolerance, and who must get this finding at once?
+[2217] At twelve point five per cent, it stays above the eleven point five per cent capacity floor, yet it breaches the fourteen per cent tolerance alarm. Under RBI rules, the weakness goes to the Board for an immediate action plan, while ALCO reviews the limits.
+## Mixed practice
+[2232] Now six questions in the way recent papers ask them. First, three statements. One: stress testing looks forward, at unlikely but plausible shocks. Two: it is run only as a regulatory formality. Three: a sensitivity test moves several variables together. Which are correct?
+[2261] Statement one only. Stress testing uncovers real weaknesses for the Board to act on, and a sensitivity test moves one variable; several together is a scenario.
+[2272] Question two, except form. All of these are COSO two thousand four objective categories except one: strategic, operations, monitoring, compliance. Which is the odd one out?
+[2291] Monitoring. It is one of the eight components. The fourth objective is reporting.
+[2296] Question three, a treasury case. A dealer books a foreign-exchange deal, and the same desk also values it at the end of the day and settles it. Which control is broken, and which office should track the risk on its own?
+[2316] Front, middle, and back office separation is broken. An independent middle office must track market risk in real time apart from treasury dealers.
+[2326] Question four, statement form. Statement one: the Board of Directors approves the bank's risk management policy. Statement two: the RMCB has a majority of executive directors. Statement three: moving the CRO out before the end of the tenure needs the Board's approval and is reported to RBI. Which statements are correct?
+[2355] Statements one and three only. Statement two is false because the RMCB must have a majority of non-executive directors.
+[2363] Question five, a case. A bank pays for the small, frequent losses from counterfeit notes at its counters out of its own provisions, and buys no cover for them. Name the response, and its other name.
+[2382] Accept, also called risk retention. The bank self-bears small, predictable expected losses through reserves or provisions.
+[2391] Question six, no options. Give the full form of PCA. Then name the audit that examines transactions soon after they happen, as an early warning.
+[2406] Prompt Corrective Action. And that's concurrent audit, part of the third line.
+## The map, from memory
+[2411] Five parts to rebuild, and you go first each time. Capacity, appetite, tolerance: what is each?
+[2426] Capacity is what you can carry, appetite is what you choose, set by the Board, and tolerance is how far you may drift. Four responses: avoid, reduce, share, accept. Branch two: the committee tree?
+[2447] Board, then the RMCB, mostly non-executives, meeting every quarter; below it the executives' RMC, with the credit, market and operational risk committees and ALCO; and a CRO with no business targets and no dual hatting. Branch three: the three lines?
+[2470] The business owns the risk, the risk function and compliance challenge, audit assures. Branch four: all risks together?
+[2484] ERM, built in four parts: strategy, organisation, process, systems. COSO two thousand four has four objectives and eight components; COSO twenty seventeen has five components and twenty principles. Branch five: what if, and how RBI supervises?
+[2508] Sensitivity moves one lever, scenario moves many levers in one story, historical or hypothetical. And RBI supervises by chance of failure and impact, not size. That's the whole map.
+## Close
+[2522] So that gives you the full risk framework: the process, the four responses, the capacity-appetite-tolerance dial, and the committee tree with the CRO rules.
+[2532] You can name the three lines, the four parts of integrated risk management, COSO's lists, the stress test and its two kinds, and how risk-based supervision works. That covers the risk management framework in the syllabus.
+[2545] If one of them slipped, that chapter is worth ten more minutes. Then sketch the committees and the three lines on a blank page. Two minutes.
+[2554] Next class, we pick up the one tool every risk number needs: the calculator. Think about whether a basic calculator can find a standard deviation before we meet again.
+[2565] That's the framework done. Bring your calculator to the next class; we'll need it from the first minute.
+
+## Where the answer goes
+Only the file named on `JOBS.md`, by one commit on this branch. Nothing in Drive, no working note, no e-mail, no question to the owner.
+One file, complete: a long answer is not cut into parts. A page named above as "in this request's folder in Drive" stands in this repo too.
