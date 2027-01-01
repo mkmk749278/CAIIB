@@ -21,7 +21,7 @@ def qr(u): b = io.BytesIO(); segno.make(u, error='m').save(b, kind='svg', border
 def link(at=0): return f"https://youtu.be/{N['video']}" + (f'?t={at}' if at else '') if N.get('video') else 'https://officeros.in'
 def mm(s): return f'{s // 60}:{s % 60:02d}'
 def block(b):
-    k = next(iter(b)); v = b[k]
+    k = next(x for x in b if x not in ('head', 'mid', 'from')); v = b[k]
     if k == 'p': return f'<p>{e(v)}</p>'
     if k == 'key': return f'<p class="key">{e(v)}</p>'
     if k == 'trap': return f'<div class="trap"><i>Trap</i><p>{e(v)}</p></div>'
@@ -59,7 +59,7 @@ const M=m.getBoundingClientRect(),c=r.getBoundingClientRect();let d='';a.forEach
 O = R / f'.cache/notes/{sid}'; O.mkdir(parents=True, exist_ok=True); h = O / f'{cid}.html'
 h.write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>OfficerOS {sid.upper()} {cid}: {html.escape(N["title"])}</title><style>{font}{CSS}</style>{"".join(out)}<script>{JS}</script></html>', encoding='utf-8')
 # the paper version: one flow in two columns, in black with thin lines, questions and answers at the end
-body = ''.join(f'<div class="idea{" wide" if "map" in p["b"][0] else ""}"><h2>{e(p["t"])}{f"<a href={link(p['at'])}>{mm(p['at'])}</a>" if "at" in p else ""}</h2>' + ''.join(block(b) for b in p['b']) + '</div>' for p in N['pages']).replace('The next page has the answers.', 'The answers come after them.').replace('Go back to that page', 'Go back to that part')
+body = re.sub(r'(Check|Turn to|See) the next page( after)?\.|before checking the next page', lambda m: 'before you look at the answers' if m[0][0] == 'b' else 'The answers come after them.', ''.join(f'<div class="idea{" wide" if "map" in p["b"][0] else ""}"><h2>{e(p["t"])}{f"<a href={link(p['at'])}>{mm(p['at'])}</a>" if "at" in p else ""}</h2>' + ''.join(block(b) for b in p['b']) + '</div>' for p in N['pages'])).replace('The next page has the answers.', 'The answers come after them.').replace('Go back to that page', 'Go back to that part')
 A4 = CSS[CSS.index('*{box-sizing'):] + """@page{size:A4}body{font-size:10.2pt;line-height:1.38}
 .first{margin-bottom:10pt;border-bottom:1.2pt solid #111113;padding-bottom:9pt}.first h1{font-size:21pt;margin:2pt 0 3pt}.first p{font-size:10.5pt}.first small{font-size:9pt}.qr{width:56pt;font-size:7.5pt}.qr svg{width:56pt;height:56pt;margin-bottom:2pt}
 .flow{columns:2;column-gap:20pt;column-rule:.5pt solid #d5d5da}.idea{margin-bottom:14pt;display:flow-root}.idea>*{margin-bottom:7pt;break-inside:avoid}.idea>ol,.idea>table,.idea>.gaps{break-inside:auto}tr,li{break-inside:avoid}tr:has(th),.idea>p:has(+div),.idea>p:has(+ol),.idea>p:has(+table),.idea>.key:has(+table){break-after:avoid}.mine{break-before:avoid}.mine div{height:21pt;border-bottom:.5pt solid #b9b9c1;break-inside:avoid}h2{font-size:13pt;margin-bottom:6pt;break-after:avoid;display:flex;justify-content:space-between;align-items:baseline;gap:8pt}h2 a{font-size:8.5pt;font-weight:500;letter-spacing:0;color:#65656e}h2 a:before{content:"video "}

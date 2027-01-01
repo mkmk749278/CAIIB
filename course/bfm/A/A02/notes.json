@@ -66,7 +66,7 @@
    "b": [
     { "p": "Coexistence with ISO 20022 ended in November 2025 for cross-border payments, though MT (Message Type) codes still appear."
     },
-    { "head": [ "Old MT", "ISO 20022", "Used for" ], "row": [ [ "MT103", "pacs.008", "Customer payment" ], [ "MT202", "pacs.009", "Bank-to-bank payment" ], [ "MT700", "Trade", "Issuing a letter of credit" ], [ "MT707", "Trade", "Amending a letter of credit" ] ]
+    { "head": [ "Old MT", "ISO 20022", "Used for" ], "row": [ [ "MT103", "pacs.008", "Customer payment" ], [ "MT202", "pacs.009", "Bank-to-bank payment" ], [ "MT700", "Stays MT", "Issuing a letter of credit" ], [ "MT707", "Stays MT", "Amending a letter of credit" ] ]
     },
     { "trap": "“MT700 also amends an LC.” No. MT700 issues it; MT707 amends it."
     }
