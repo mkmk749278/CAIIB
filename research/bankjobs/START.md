@@ -108,3 +108,23 @@ Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answer
 **1 Jan 2027:** both pilots mended after the first listens (M01: two Geminis, clarity 7 and 8; R01: one, 9 / 9 / 8.5). Fresh listens out: Drive `BANKJOBS_LISTEN_M01_3` and `BANKJOBS_LISTEN_R01_2`. All 8 or more, then the owner records one pilot and sees one video.
 
 **1 Jan 2027, 4:20 PM IST:** both pilots are in the voice studio under "Bank jobs" (one part each; `course/bankjobs/M/M01`, `R/R01`). Their takes are cleaned and go to a Gemini for the video like ABM (`MORE` in `tools/voice/auto.py`, class ids `BANKJOBS_M01`, `BANKJOBS_R01`).
+
+## Night of 1 to 2 Jan 2027: this course has its own session (branch `claude/bank-jobs-coaching`)
+**Gate unchanged: no further script before the owner has judged one built pilot video.** Both pilots wait for the recording (voice studio, "Bank jobs").
+
+**Official papers, read 1 Jan 2027, 11:10 PM IST.** ibps.in opens for our machine. **sbi.bank.in answers 404 to every request from it**, its public files too, so we stopped; SBI lines below are what a search engine shows of SBI's own pages and files. Before a class says them, a person opens the file on a phone.
+| Point | State |
+|---|---|
+| SBI officer, first exam 2026 | **confirmed in SBI's booklet** (advertisement CRPD/PO/2026-27/09): English 40, maths 30, reasoning 30, 20 minutes each, five options, no cut-off for a part. Held 1 and 2 Aug 2026 |
+| SBI clerk (Junior Associate) 2026, CRPD/CR/2026-27/17 | found. First exam: English 30, numerical 35, reasoning 35, 20 minutes each, a quarter off for a wrong answer, no minimum marks, marks do not count later. Age 20 to 28 on 1 Apr 2026, any degree by 31 Dec 2026, a test of the local language. Form 11 to 31 Aug 2026 |
+| SBI clerk, main exam | awareness 50 questions / 50 marks / 35 min, English 40 / 40 / 35, maths 50 / 50 / 45, reasoning and computer 50 / 60 / 45: 190 questions, 200 marks, 2 h 40 min (maths and reasoning rows from SBI's career page only). Planned for 26 and 27 Nov 2026 |
+| SBI officer, writing | 30 marks in 30 minutes, typed, no spell check. One SBI page still says 50 marks: an older text, or to be checked |
+| Word limits in writing | **not stated** in the IBPS officer notification of 30 Jun 2026 (2 questions, 25 marks, 30 minutes; may be marked by a machine) nor in what we see of SBI. So W01 to W06 say "keep to the limit on the screen", no number |
+| IBPS calendar 2027-28 | **not out** on ibps.in; the last one is of 16 Jan 2026. Look again from the middle of January |
+| IBPS changes since | rural banks: two corrections (9 and 15 Sep 2026), vacancies only; clerk: 23 Dec 2026, vacancies only (read); clerk 29 Sep and officer 24 Dec 2026 seen by name, not read |
+
+**Plans: all 82 other first-exam classes have one** (`plans/`: start 3, maths 30, data 6, reasoning 25, English 18; the list is checked against `course_plan.csv`). Each: how it is asked, what comes first, slow way, fast way and why, slips, three timed tries, when to leave it. `tools/check/bankjobs_plans.py` solves 177 tries on its own; the English ones and the family classes R26, R27 are read by a person only.
+**Practice questions: 520, 26 classes of 20,** in Drive `BANKJOBS/questions/` (`.json` and `.md`), never here. `tools/check/bankjobs_questions.py make|check <folder>`: a second solver works from the printed words; 26 wrong answers planted on purpose were all found. Left out on purpose, because answer keys disagree: "≥" where ">" is certain, "is a possibility" where it is certain. Classes: M01 to M10, M12, M14, M16, R01, R09, R11, R17 to R20, R22, R23, R29, R30, R36, R38.
+**Timed practice in the app:** proposal `app_proposal.md`; the other session owns the app.
+
+**Next:** 1. a pilot is recorded → the video comes by itself → final gate → the owner judges. 2. Questions for the remaining classes, in the order of the plan (M17 to M40, D, R02, R03, R05, R06, R07, R10, R12, R14); English by hand. 3. Plans for `PM`, `M` and `O` classes. 4. The IBPS calendar from the middle of January.
