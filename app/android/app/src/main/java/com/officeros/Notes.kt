@@ -66,27 +66,28 @@ private class Sheets(f: File) {
     LaunchedEffect(tries) { bad = ""; try { val f = Notes.get(ctx, k, pass = me::pass); pages = withContext(Dispatchers.IO) { Sheets(f) }; file = f } catch (e: CancellationException) { throw e } catch (e: Said) { bad = e.message!! } catch (e: Exception) { Notes.file(ctx, k).delete(); bad = "The notes did not open. Try again." } }
     var ask by rememberSaveable { mutableStateOf(false) }; var busy by remember { mutableStateOf(false) }; var said by remember { mutableStateOf("") }; val scope = rememberCoroutineScope()
     DisposableEffect(Unit) { onDispose { pages?.end() } }
-    val free = st.c.id == "bfm" || sample(k.id); val w = ctx.activity()?.window
+    val white = st.s.prefs.white; val free = st.c.id == "bfm" || sample(k.id); val w = ctx.activity()?.window
     if (!free) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
     Column(Modifier.fillMaxSize().background(Panel)) {
-        Head("Notes", back = nav::back, modifier = Modifier.background(Ground)) { if (free && file != null) IconBtn(Ic.send, "Print, save or send") { said = ""; ask = true } }
-        if (ask) Sheet("Print, save or send", { ask = false }) {
+        Head("Notes", back = nav::back, modifier = Modifier.background(Ground)) { if (file != null && (free || shadeName() != "paper")) IconBtn(Ic.send, if (free) "Print, save or send" else "How the pages look") { said = ""; ask = true } }
+        if (ask) Sheet("Your notes", { ask = false }) {
+            if (shadeName() != "paper") Switch("Pages in my theme", "Off: white pages. Printing is always on white.", !white) { on -> st.edit { it.copy(prefs = it.prefs.copy(white = !on)) } }
             fun a4(act: (File) -> Unit) { if (!busy) { busy = true; said = ""; scope.launch { try { act(Notes.get(ctx, k, true, me::pass)); ask = false } catch (e: CancellationException) { throw e } catch (e: Said) { said = e.message!! } catch (e: Exception) { said = "It did not work this time. Try again." }; busy = false } } }
-            RowLine("Print on A4 paper", "Book-size letters in two columns, little ink") { a4 { print(ctx.activity() ?: ctx, it) } }
+            if (free) { RowLine("Print on A4 paper", "Book-size letters in two columns, little ink") { a4 { print(ctx.activity() ?: ctx, it) } }
             RowLine("Save or send the A4 pages", "To print at a shop, or from a computer") { a4 { send(ctx, it) } }
-            RowLine("Save or send the phone pages", "Large letters, to read on a screen") { file?.let { send(ctx, it) }; ask = false }
+            RowLine("Save or send the phone pages", "Large letters, to read on a screen") { file?.let { send(ctx, it) }; ask = false } }
             if (said.isNotEmpty()) Text(said, Modifier.padding(top = 10.dp), style = T.small.copy(color = Bad))
         }
         val s = pages
         if (s == null) Column(Modifier.weight(1f).fillMaxWidth().padding(28.dp), Arrangement.Center, Alignment.CenterHorizontally) { Text(bad.ifEmpty { "Opening your notes" }, style = T.row, textAlign = TextAlign.Center); if (bad.isNotEmpty()) Main("Try again", Modifier.padding(top = 20.dp)) { tries++ } }
         else BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) { val full = maxWidth
             var zoom by rememberSaveable { mutableFloatStateOf(1f) }; val side = rememberScrollState(); val pinch = rememberTransformableState { z, _, _ -> zoom = (zoom * z).coerceIn(1f, 3f) }
-            val room = minOf(full, 720.dp); val wide = with(LocalDensity.current) { (room * zoom).roundToPx() }; val sharp = with(LocalDensity.current) { (room * if (zoom > 1.2f) 2f else 1f).roundToPx() }
+            val look = if (white) null else inks(); val room = minOf(full, 720.dp); val wide = with(LocalDensity.current) { (room * zoom).roundToPx() }; val sharp = with(LocalDensity.current) { (room * if (zoom > 1.2f) 2f else 1f).roundToPx() }
             Box(Modifier.fillMaxSize().transformable(pinch, canPan = { false }).pointerInput(Unit) { detectTapGestures(onDoubleTap = { zoom = if (zoom > 1.1f) 1f else 2f }) }.horizontalScroll(side), Alignment.TopCenter) {
                 LazyColumn(Modifier.width(with(LocalDensity.current) { maxOf(full, wide.toDp()) }).fillMaxHeight(), contentPadding = PaddingValues(0.dp, 10.dp, 0.dp, 24.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()), verticalArrangement = Arrangement.spacedBy(10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     items(s.n, { it }) { i ->
                         val pic by produceState<ImageBitmap?>(null, i, sharp) { value = withContext(Dispatchers.IO) { s.draw(i, sharp)?.asImageBitmap() } ?: value }
-                        Box(Modifier.width(with(LocalDensity.current) { wide.toDp() }).aspectRatio(s.shape).background(Color.White)) { pic?.let { Image(it, "Page ${i + 1} of ${s.n}", Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds) } }
+                        Box(Modifier.width(with(LocalDensity.current) { wide.toDp() }).aspectRatio(s.shape).background(if (look == null) Color.White else Ground)) { pic?.let { Image(it, "Page ${i + 1} of ${s.n}", Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds, colorFilter = look) } }
                     }
                 }
             }

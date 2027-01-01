@@ -1213,6 +1213,7 @@ Play Console shows it for certain (Production locked) once the app is created. S
   ("LC" = letter of credit: `same` in `app/mock/app.json`, changed without an update). A report goes to our own server (`/word`, table `word`) with no name or account; twenty a day from one phone; kept on the phone until
   there is internet. Read them with `python3 tools/app/words.py`, check each against the rule itself, mend, then `words.py done <number>`.
 - **Way in:** GitHub job `app-video` (one runner a class, three qualities, into Drive `app/hls/`), then `tools/app/to_store.py` (the store's key is only in the cloud session).
+- **Notes in the app's theme (owner, 1 Jan 2027, 10:45 PM IST: "themes to PDFs too"), from package 17.** The reader recolours the pages as it draws them (`inks()` in `Parts.kt`: paper, ink, blue and amber of the PDF become the theme's own colours, every shade between follows), so the PDF stays one file and nothing is made again. A switch in the notes ("Pages in my theme") gives white pages back. Print, save and send always give the white pages. A new colour in `notes.py` must be a mix of those four, or it comes out wrong in the dark themes.
 
 ### Changing the app without an update (1 Jan 2027; owner: "make app as flexible as much")
 Everything a student reads comes from outside, from package 14 on. Classes, videos, chapters, titles, cards, questions, subjects: the data files, as before (add, change, take away). `app/mock/app.json` holds the rest: **news** (a card on Today with

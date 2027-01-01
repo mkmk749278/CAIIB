@@ -36,6 +36,15 @@ val SHADES = linkedMapOf(
     "night" to Shade("Night", true, 0xFF0C0C0D, 0xFF18181A, 0xFF27272A, 0xFF2B2B2F, 0xFFF4F4F5, 0xFFA2A2AB, 0xFF8CA8FF, 0xFF55C592, 0xFFFF8A7D, 0xFF141416),
     "ocean" to Shade("Ocean", true, 0xFF0B1420, 0xFF14202F, 0xFF21303F, 0xFF253546, 0xFFEAF1F8, 0xFF9DB0C3, 0xFF62C8DC, 0xFF5CCB98, 0xFFFF9184, 0xFF101B29))
 private var shade by mutableStateOf(SHADES.getValue("paper")); private var letters by mutableStateOf(Type(shade.strong, shade.soft, 1f)); private var ticks = true
+/** The four colours the notes are printed in (paper, ink, blue, amber) become the theme's own; every shade between them follows. Null: the Paper theme, nothing to change. */
+fun inks(): ColorFilter? { val s = shade; if (s === SHADES["paper"]) return null
+    val from = listOf(0xFFFFFFFF, 0xFF111113, 0xFF2F5BE0, 0xFF8A5A00).map { Color(it) }; val to = listOf(s.ground, s.strong, s.accent, Color(if (s.dark) 0xFFF0C36A else 0xFF8A5A00))
+    fun rgb(c: Color) = doubleArrayOf(c.red * 255.0, c.green * 255.0, c.blue * 255.0)
+    val a = Array(4) { i -> rgb(from[i]) + 1.0 + rgb(to[i]) }   // 4 equations, solved for the three outputs together
+    for (c in 0..3) { val p = (c..3).maxBy { kotlin.math.abs(a[it][c]) }; val x = a[c]; a[c] = a[p]; a[p] = x
+        for (j in 6 downTo c) a[c][j] /= a[c][c]; for (r in 0..3) if (r != c) { val k = a[r][c]; for (j in c..6) a[r][j] -= k * a[c][j] } }
+    return ColorFilter.colorMatrix(ColorMatrix(FloatArray(20).also { m -> for (o in 0..2) { for (i in 0..2) m[o * 5 + i] = a[i][4 + o].toFloat(); m[o * 5 + 4] = a[3][4 + o].toFloat() }; m[18] = 1f }))
+}
 fun shadeName() = SHADES.entries.first { it.value === shade }.key
 val Ground get() = shade.ground; val Panel get() = shade.panel; val Lift get() = shade.lift; val Line get() = shade.line; val Strong get() = shade.strong; val Soft get() = shade.soft
 val Accent get() = shade.accent; val Good get() = shade.good; val Bad get() = shade.bad; val T get() = letters

@@ -51,7 +51,9 @@ knob('Pause'); knob('Whole screen'); time.sleep(2.5); shot('15f_whole'); knob('P
 R['our player'] = L = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l]
 if not any('playing true' in l for l in L): raise SystemExit(f'our own player did not play: {L}')
 if [n for n, _ in nodes() if n in ('Try again', 'Sign in')]: raise SystemExit(f'our own player stopped: {L}')
-tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W // 2, H // 4); shot('17b_notes'); alive('notes'); tap('Print, save or send'); shot('17c_print'); tap('Print on A4 paper', 6); shot('17d_printing'); sh('input keyevent BACK'); time.sleep(2); alive('print'); sh('input keyevent BACK'); time.sleep(1.5)
+tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W // 2, H // 4); shot('17b_notes'); alive('notes'); tap('Print, save or send'); shot('17c_print'); tap('Print on A4 paper', 6); shot('17d_printing'); sh('input keyevent BACK'); time.sleep(2); alive('print')
+sh('cmd uimode night yes'); time.sleep(4); shot('17e_notes_night'); tap('Print, save or send'); shot('17f_sheet_night'); tap('Pages in my theme', 2); sh('input keyevent BACK'); time.sleep(2); shot('17g_white_pages'); alive('notes in the theme'); sh('cmd uimode night no'); time.sleep(3)
+sh('input keyevent BACK'); time.sleep(1.5)
 # kept on the phone, then played with no internet at all
 tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = [n for n, _ in nodes() if 'aved' in n]
 if not R['saved']: raise SystemExit('the class was not saved')
