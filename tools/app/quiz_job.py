@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Asks a Gemini to write the app's questions for one class, from the class's own spoken words (PLAYBOOK §9, "Tests for all subjects").
+
+  python3 tools/app/quiz_job.py bfm/B07 abm/A07 …      request QUIZ_<SUBJECT>_<CLASS> in Drive _gemini/handoff/ for each
+  python3 tools/app/quiz_job.py --show bfm/B07         only print it
+
+The repo is public: answers stay in Drive (OfficerOS/questions/), never in git. Then tools/app/quiz_check.py."""
+import json, pathlib, re, subprocess, sys, tempfile
+R = pathlib.Path(__file__).resolve().parents[2]
+PATH = {'bfm': 'course/bfm', 'abm': 'course/abm', 'abfm': 'course/abfm', 'brbl': 'course/brbl', **{s: 'course/jaiib/' + s for s in ('ieifs', 'ppb', 'afm', 'rbwm')}}
+NAME = {'bfm': 'CAIIB Bank Financial Management', 'abm': 'CAIIB Advanced Bank Management', 'abfm': 'CAIIB Advanced Business and Financial Management', 'brbl': 'CAIIB Banking Regulations and Business Laws',
+        'ieifs': 'JAIIB Indian Economy and Indian Financial System', 'ppb': 'JAIIB Principles and Practices of Banking', 'afm': 'JAIIB Accounting and Financial Management for Bankers', 'rbwm': 'JAIIB Retail Banking and Wealth Management'}
+# questions of a class kept for the module tests, the full papers and the case test; besides 5 for the quiz of the class itself
+EXAM = {'bfm': 9, 'abm': 7, 'abfm': 6, 'brbl': 4, 'ppb': 5, 'rbwm': 6, 'ieifs': 6, 'afm': 6}
+TEXT = """# Write exam questions for our study app · {name} · class {cls}: {title} · {{now}}
+
+You are an examiner who has set papers for IIBF for years, and a kind teacher. Write **{n} questions** on this one class: **5 with USE: quiz** (taken right
+after the class) and **{e} with USE: exam** (for full mock papers, weeks later). The learners are Indian bank officers on a phone at night.
+
+## Rules
+1. **Only what this class teaches** (its spoken words are below). Every fact, figure, section number and date must stand in a line of the class; name the line
+   numbers in LINES. If the class does not say it, do not ask it. Our own words and our own new figures and people: never copy a question of any website,
+   book or past paper, and never reuse a case, a sum or a question of the class itself with the same figures.
+2. **Different forms**, as today's paper asks: a situation at the branch ("What must the officer do?"), which statements are right (STATEMENT lines), a sum with four
+   options, a sum **without options** (the learner types the figure), match, order, exception ("which is NOT"), and, where the topic allows, one short CASE used
+   by 2 questions. At most a third may be plain "what is". Where the class teaches sums, at least half of the questions are sums.
+3. **Four options**, one clearly right, three that a tired officer would really choose: the old rule, the neighbour's rule, a slip in the sum. Same length and style for all
+   four: the right one must not be the longest or the most careful. No "all of these", no "none of these". Put the right one in A, B, C and D equally often.
+4. After every wrong option, a bar and **why it is wrong**, one short sentence spoken to the learner ("That is the limit for companies.").
+5. Sums: our examiner allows only a basic calculator (+ − × ÷ √ %, 12 digits, no brackets). Solve each sum **twice, in two ways**, before you write it. KEYS are the
+   exact keys from left to right, one key per space (1 2 . 5 × 3 =), as such a calculator works: it does not wait for × before +. For a sum without options give
+   ANSWER, TOLERANCE, UNIT and 2 or 3 SLIPs: the wrong figure that a usual mistake gives, and the mistake.
+6. Simple English, short sentences. Say everything needed to answer: the date of the rule, rounding, whether the year is simple or compound. No trick by wording.
+7. BOARD: the one line to remember, at most 50 letters. WHY: the reason in one to three short sentences. Never write "the class says" or a line number there.
+8. Rules as at 31 December 2026. If you think a line of the class is wrong or outdated, do not ask about it; list it at the end under DOUBTS.
+
+## Write exactly in this form, plain text, one blank line between questions (no tables, no bold, no code block)
+Q: {code}-1
+USE: quiz
+TOPIC: two to four words
+LINES: N012 N014
+STORY: only for a case or a situation longer than two sentences
+ASK: the question
+STATEMENT: only for "which statements are right" questions, one line for each statement
+THEN: Which are right?   (only after STATEMENT lines)
+A: text of the option | why it is wrong
+B: text of the option
+C: text of the option | why it is wrong
+D: text of the option | why it is wrong
+RIGHT: B
+KEYS: 1 2 . 5 × 3 =        (only for sums)
+BOARD: the line to remember
+WHY: the reason
+
+A sum without options has, in place of A to D and RIGHT:
+ANSWER: 37.5
+TOLERANCE: 0.01
+UNIT: ₹ lakh
+SLIP: 41.2 | You forgot to take off the margin.
+
+## Before you save, be your own strictest reader
+Solve every question again from ASK alone, without looking at RIGHT. If you get another answer, or two options could be right, write it anew. Then save everything as
+**from_gemini.md** in this folder. Say at the top which Gemini and model you are. Write the questions yourself, one by one; do not write a program for it.
+
+## The spoken words of the class
+{lines}
+"""
+def titles():
+    c = json.loads((R / 'app/mock/catalog.json').read_text()); d = {k['id'].replace('.', '/'): k['t'] for s in c for k in s['classes']}
+    return d | {'bfm/' + k['id']: k['t'] for k in json.loads((R / 'app/android/app/src/main/assets/content.json').read_text())['classes']}
+def build(x):
+    s, i = x.split('/'); f = R / PATH[s] / i[0] / i / 'script_class.md'
+    if not f.exists(): f = R / PATH[s] / {'A01': 'A/A1', 'A07': 'A/A9_incoterms'}[i] / 'script_class.md'
+    t = f.read_text(encoding='utf-8'); title = titles()[f'{s}/{i}']
+    L = [re.sub(r'\s+', ' ', l) for l in t.split('\n') if re.match(r'^[A-Z]{1,2}\d+\w* ·', l) or l.startswith('## ')]
+    assert len([l for l in L if l[0] != '#']) > 25, (x, len(L))
+    code = f'{s}.{i}'; return f'QUIZ_{s.upper()}_{i.upper()}', TEXT.format(name=NAME[s], cls=i, title=title, n=5 + EXAM[s], e=EXAM[s], code=code, lines='\n'.join(L))
+if __name__ == '__main__':
+    a = [x for x in sys.argv[1:] if x != '--show']
+    for x in a:
+        n, t = build(x)
+        if '--show' in sys.argv: print(n, len(t)); print(t); continue
+        with tempfile.NamedTemporaryFile('w', suffix='.md', encoding='utf-8') as f:
+            f.write(t); f.flush(); r = subprocess.run([sys.executable, R / 'tools/gemini/handoff.py', 'task', n, 'r1', '--file', f.name], capture_output=True, text=True); print(n, 'sent' if r.returncode == 0 else r.stderr[-300:])

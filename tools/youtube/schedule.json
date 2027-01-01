@@ -408,6 +408,46 @@
    "uploadedAt": "2027-01-01T12:48:20.021817+05:30",
    "pinned": "Gross income: ₹250 crore, then a loss year of minus ₹30 crore, then ₹350 crore. What is the capital charge under the Basic Indicator Approach, and what is the RWA?",
    "comment": null
+  },
+  "B08": {
+   "videoId": "URE2zz-VFQY",
+   "title": "CAIIB BFM Module B, Class 10: Full Capital Adequacy Case Study, CRAR to Dividend, Solved",
+   "publishAt": "2027-01-03T01:30:00Z",
+   "uploadedAt": "2027-01-01T13:31:09.480971+05:30",
+   "pinned": "A bank has CET1 of ₹520 crore on RWA of ₹8,000 crore. What is the ratio, and what share of its earnings must it keep back?",
+   "comment": null
+  },
+  "B09": {
+   "videoId": "HVv5ecwU78E",
+   "title": "CAIIB BFM Module B, Class 11: Market Risk Management, Front, Middle and Back Office, Limits",
+   "publishAt": "2027-01-03T04:30:00Z",
+   "uploadedAt": "2027-01-01T13:31:20.878104+05:30",
+   "pinned": "A swap shows a mark-to-market value of plus ₹2 crore for your bank. Who carries the credit risk today: you, or the other bank?",
+   "comment": null
+  },
+  "B09b": {
+   "videoId": "AlVLEMWG70c",
+   "title": "CAIIB BFM Module B, Class 12: Value at Risk (VaR) Sums, Back-Testing and Stress Testing",
+   "publishAt": "2027-01-03T07:30:00Z",
+   "uploadedAt": "2027-01-01T13:31:32.964492+05:30",
+   "pinned": "Two desks: VaR of ₹6 crore and ₹8 crore, and the correlation is minus one. What is the combined VaR?",
+   "comment": null
+  },
+  "B10": {
+   "videoId": "02VzyxCZU60",
+   "title": "CAIIB BFM Module B, Class 13: Expected Loss (PD, LGD, EAD), Altman Z-Score and CreditMetrics",
+   "publishAt": "2027-01-03T10:30:00Z",
+   "uploadedAt": "2027-01-01T13:31:44.402693+05:30",
+   "pinned": "A loan of ₹50 crore, a 2% chance of default, and 65% is usually recovered. What is the expected loss in lakh? Careful with the 65.",
+   "comment": null
+  },
+  "B11": {
+   "videoId": "AYfIWm5iXbA",
+   "title": "CAIIB BFM Module B, Class 14: SMA, EWS, Large Exposures Framework and Loan Review Mechanism",
+   "publishAt": "2027-01-03T13:30:00Z",
+   "uploadedAt": "2027-01-01T13:31:57.091584+05:30",
+   "pinned": "A cash credit account has been over its drawing power for 20 days in a row. Which SMA bucket is it in?",
+   "comment": null
   }
  },
  "replaced": [
