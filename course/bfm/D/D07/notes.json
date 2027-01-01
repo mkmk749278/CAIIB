@@ -29,7 +29,7 @@
    "b": [
     { "p": "Narasimham Committees (1991, 1998) cut SLR from 38.5% and CRR from 15%. On 1 Apr 2020, 10 PSBs merged into 4, leaving **12 PSBs**."
     },
-    { "head": [ "Feature", "Small Finance Bank (SFB)", "Payments Bank" ], "row": [ [ "Min equity & CRAR", "₹300 cr (UCB ₹150→300 in 5y); 15%", "₹100 cr; 15% CRAR; ≥ 3% leverage" ], [ "Deposits & lending", "Lends; ≥ 50% loans ≤ ₹25 lakh", "CASA max ₹2 lakh; NO loans or cards" ], [ "PSL / G-sec rule", "60% of ANBC/CEOBE (from 2025 to 26)", "≥ 75% of deposits (post-CRR) in ≤ 1y G-secs" ] ]
+    { "head": [ "Feature", "Small Finance Bank (SFB)", "Payments Bank" ], "row": [ [ "Min equity & CRAR", "₹300 cr (UCB ₹150→300 in 5y); 15%", "₹100 cr; 15% CRAR; ≥ 3% leverage" ], [ "Deposits & lending", "Lends; ≥ 50% loans ≤ ₹25 lakh", "CASA max ₹2 lakh; NO loans or credit cards" ], [ "PSL / G-sec rule", "60% of ANBC/CEOBE, whichever is higher (from 2025 to 26)", "≥ 75% of deposits (post-CRR) in ≤ 1y G-secs" ] ]
     },
     { "p": "SFB → Universal Bank (3 Dec 2026 rules): 5 yrs scheduled, profit last 2 yrs, GNPA ≤ 3%, NNPA ≤ 1%, listed, net worth ₹1,000 cr, avg assets ₹50,000 cr (4 quarters)."
     },
