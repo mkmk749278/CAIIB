@@ -1,0 +1,35 @@
+{
+  "id": "ABM_A09",
+  "round": "r1",
+  "mode": "offline_static_plus_node_sweep",
+  "chromium_available": false,
+  "note": "Chromium/Playwright is not installed in the sandbox VM; ran check_captions.py, clipped.py (scan/empty/stumps), stills.js (new_on_board), node -c, and full 0.3s renderAt(t) sweep (7,196 frames).",
+  "summary": {
+    "captions": {
+      "passed": true,
+      "failures": 0,
+      "cues": 595
+    },
+    "clipped": {
+      "passed": true,
+      "failures": 0
+    },
+    "empty_cards": {
+      "passed": true,
+      "failures": 0
+    },
+    "bare_words": {
+      "passed": true,
+      "failures": 0
+    },
+    "new_on_board": {
+      "passed": true,
+      "failures": 0
+    },
+    "render_sweep_0_3s": {
+      "passed": true,
+      "frames": 7196,
+      "bad_frames": 0
+    }
+  }
+}
