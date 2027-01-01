@@ -8,5 +8,5 @@ for f in sorted(glob.glob(f'video/stage/{i}/chapters/*.js')):
     for s in L:
         if s['kind'] != 'question': continue
         r = s.get('revealAt', 9e9)
-        e = [x['text'] for x in s.get('subBeats', []) if x['t'] < r] + [s.get('subPrompt', {}).get(x, '') for x in ('text', 'text2')] + [o['text'] for o in s.get('options', [])]
+        e = [x['text'] for x in s.get('subBeats', []) + s.get('foots', []) if x['t'] < r] + [s.get('subPrompt', {}).get(x, '') for x in ('text', 'text2')] + [o['text'] for o in s.get('options', [])]
         print(f"{s['t0']:.0f} {s['question']}\n     before: {' | '.join(x for x in e if x)}\n     answer: {s.get('answer')}")

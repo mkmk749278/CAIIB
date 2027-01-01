@@ -12,6 +12,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   for(const o of [...(s.cards||[]),...(s.rows||[]),...(s.items||[]),...(s.branches||[]),...(s.steps||[]),...(s.options||[]),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
   if(typeof s.given==='string'){s.given={t:s.t0,text:s.given};n++}
   if(s.calc)set(s.calc,'t',s.calc.t0);
+  if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
   for(const c of s.cards||[]){if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
    if(c.big&&(s.cards.length>2||low(c.sub||'').length>27)&&c.label&&!c.body&&c.tag){set(c,'body',[c.big,c.sub].filter(Boolean).join(' · '));delete c.big;delete c.sub}}
   for(const c of s.steps||[])if(c.text===undefined&&c.val!==undefined){const a=`${c.label}: ${c.val}`;c.text=c.label&&a.length<=35?a:c.val;if(c.text===a||c.text===c.val)delete c.label;delete c.val;n++}
