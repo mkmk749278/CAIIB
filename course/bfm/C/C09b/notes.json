@@ -18,7 +18,7 @@
    "b": [
     { "p": "Under **RBI Act Sec 45V**, an OTC derivative is legally valid only if at least one party is an RBI-regulated entity or authorised central counterparty. **Market-makers** quote prices without an underlying; everyone else is a **user**."
     },
-    { "head": [ "Credit derivative market-makers", "Excluded" ], "row": [ [ "Scheduled commercial banks", "SFBs, Payments, LABs, RRBs" ], [ "Standalone primary dealers", "Regulators (RBI, SEBI) never make markets" ], [ "Upper & middle layer NBFCs (incl. HFCs)", "Smaller NBFCs" ], [ "5 AIFIs: EXIM, NABARD, NHB, SIDBI, NaBFID", "Individuals barred from CDS & TRS" ] ]
+    { "head": [ "Credit derivative market-makers", "Excluded" ], "row": [ [ "Scheduled commercial banks", "SFBs, Payments, LABs, RRBs" ], [ "Standalone primary dealers", "Regulators (RBI, SEBI) never make markets" ], [ "Upper & middle layer NBFCs (incl. HFCs)", "Smaller NBFCs" ], [ "5 All India Financial Institutions (AIFIs): EXIM, NABARD, NHB, SIDBI, NaBFID", "Individuals barred from Credit Default Swaps (CDS) and Total Return Swaps (TRS)" ] ]
     },
     { "p": "Insurers, mutual funds, pension funds, and **AIFs** (Alternative Investment Funds) deal per sectoral regulators. **CDS** (Credit Default Swaps) are also barred on related companies."
     }

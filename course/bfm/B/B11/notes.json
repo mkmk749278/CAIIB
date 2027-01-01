@@ -18,7 +18,7 @@
    "b": [
     { "p": "RBI’s 2025 Credit Risk Management Directions (updated 1 Oct 2026) enforce independent appraisal: never rely on borrower consultants. Infrastructure loans need delay/cost sensitivity tests and genuine equity."
     },
-    { "head": [ "Control", "Rule" ], "row": [ [ "LEI (20-digit)", "Mandatory for non-individuals at ₹5 crore+ (no new/renew/enhance)" ], [ "Approval Grid", "3 to 4 officers above threshold; escalates with size or weak rating" ], [ "CRMD member", "Credit Risk Management Dept officer with zero volume/profit targets" ], [ "Grid voting", "Majority agreement required; dissent placed on record" ] ]
+    { "head": [ "Control", "Rule" ], "row": [ [ "Legal Entity Identifier (LEI, 20 digits)", "Mandatory for non-individuals at ₹5 crore+ (no new/renew/enhance)" ], [ "Approval Grid", "At least 3 or 4 officers above threshold; escalates with size or weak rating" ], [ "CRMD member", "Credit Risk Management Dept officer with zero volume/profit targets" ], [ "Grid voting", "Majority agreement required; dissent placed on record" ] ]
     }
    ]
   },
@@ -48,7 +48,7 @@
    "b": [
     { "p": "Under RBI’s July 2026 Fraud Risk Management Directions, the Board’s Risk Management Committee oversees Early Warning Signals (EWS) and approves alert indicators."
     },
-    { "head": [ "Stage", "Timeline & threshold" ], "row": [ [ "EWS alert review", "Examine preferably within 30 days" ], [ "Red Flagged Account", "Tag any account on fraud suspicion regardless of loan size" ], [ "CRILC RFA report", "Exposure ₹3 crore+: report on CRILC within 7 days" ], [ "Fraud decision", "Confirm fraud or lift RFA flag ordinarily within 180 days" ] ]
+    { "head": [ "Stage", "Timeline & threshold" ], "row": [ [ "EWS alert review", "Examine preferably within 30 days" ], [ "Red Flagged Account", "Tag any account on fraud suspicion regardless of loan size" ], [ "CRILC RFA report", "Aggregate fund and non fund exposure ₹3 crore+: report on CRILC (Central Repository of Information on Large Credits) within 7 days" ], [ "Fraud decision", "Confirm fraud or lift RFA flag ordinarily within 180 days" ] ]
     }
    ]
   },
