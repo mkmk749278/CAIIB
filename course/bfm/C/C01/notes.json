@@ -8,7 +8,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "One integrated treasury", "arms": [ [ "Markets & desks", [ "Forex, money, SLR, global", "Three books: ALM, merchant, trading", "CRR 3%, SLR 18%" ] ], [ "Profit & bars", [ "Spread, coupons, volume, arbitrage", "No equity short-selling", "No subsidiary stakes in HFT" ] ], [ "Arbitrage math", [ "Match rate to tenor", "Short deals: 365-day year", "Lock both legs" ] ], [ "Global & Nostro", [ "Minimum rules, not deregulation", "Cap: 100% Tier 1 / USD 10M", "Sweep to AA- or Aa3" ] ] ] }
+    { "map": { "root": "One integrated treasury", "arms": [ [ "Markets & desks", [ "Forex, money, SLR, global", "Three books: ALM, merchant, trading", "CRR 3%, SLR 18%" ] ], [ "Profit & bars", [ "Spread, coupons, volume, arbitrage", "No equity short-selling", "No subsidiary stakes in HFT" ] ], [ "Arbitrage math", [ "Match rate to tenor", "Short deals: 365-day year", "Lock both legs" ] ], [ "Global & Nostro", [ "Minimum intervention, not deregulation", "Cap: 100% Tier 1 / USD 10M", "Sweep to AA- or Aa3" ] ] ] }
     }
    ]
   },
@@ -18,7 +18,7 @@
    "b": [
     { "p": "An integrated treasury joins money-market, forex, and bond desks because a shock in one moves the others."
     },
-    { "head": [ "Market", "Key products" ], "row": [ [ "Forex", "Cash (same day), tom (next day), spot (2nd day), forward" ], [ "Money", "Short-term rupee funds, overnight call market" ], [ "Securities", "SLR bonds and non-SLR corporate bonds" ], [ "Global", "ADR, GDR, External Commercial Borrowings (ECB), trade credit" ] ]
+    { "head": [ "Market", "Key products" ], "row": [ [ "Forex", "Cash (same day), tom (next working day), spot (2nd working day), forward" ], [ "Money", "Short-term rupee funds, overnight call market" ], [ "Securities", "SLR bonds and non-SLR corporate bonds" ], [ "Global", "ADR, GDR, External Commercial Borrowings (ECB), trade credit" ] ]
     },
     { "trap": "High-leverage bets to chase return on capital are **not** an advantage of integration. Integration is for prudent balance-sheet and client management."
     }
@@ -162,7 +162,7 @@
     },
     { "key": "An idle **Nostro** (own account abroad) earns little or nothing until swept."
     },
-    { "p": "Allowed sweeps: overnight placements, sub-1-year paper rated **AA-** (S&P/Fitch) or **Aa3** (Moody’s), or maturity-matched FCNR(B) bonds."
+    { "p": "Allowed sweeps: overnight placements, sub-1-year paper rated **AA-** (S&P/Fitch) or **Aa3** (Moody’s), or overseas fixed income matching unused FCNR(B) deposit maturity."
     }
    ]
   },

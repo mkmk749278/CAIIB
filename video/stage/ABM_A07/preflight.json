@@ -1,0 +1,26 @@
+{
+  "bundle": "stage_work/ABM_A07_r1",
+  "lesson_id": "ABM_A07",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 533,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 2168,
+        "beats_checked": 336,
+        "sentences_checked": 330
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
