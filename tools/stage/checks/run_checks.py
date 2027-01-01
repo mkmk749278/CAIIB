@@ -48,6 +48,9 @@ def room_extras(bundle):
         lost = {}
         for m in re.finditer(r'^([\d.]+) UNSEEN (.*?)  \(\S+ (N\w+)\)$', r.stdout, re.M):
             lost.setdefault((float(m[1]), m[3]), []).append(m[2])
+        bare = re.findall(r'^([\d.]+) UNSEEN (.*?)  \(\S+ \)$', r.stdout, re.M)  # the ABM chapters carry no line ids: two classes passed with 59 texts each in empty boxes (1 Jan 2027)
+        if len(bare) > 3:
+            out += [{'check': 'never_shown', 'time': float(t), 'ts': stamp(float(t)), 'detail': f'this text never comes on screen: "{x}". The chapter uses a field name that shared.js does not draw (cards, branches: label, body, tone; steps: text; list: items; question: revealAt, answer; calc: t).'} for t, x in bare]
         for (t, lid), texts in lost.items():
             if len(texts) > 1:
                 out.append({'check': 'never_shown', 'time': t, 'ts': stamp(t), 'detail':

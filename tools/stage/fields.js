@@ -1,0 +1,35 @@
+// node tools/stage/fields.js ABM_A08 [folder that holds the bundle]   (1 Jan 2027)
+// The chapters were written with other field names than the drawing code reads (title / note / accent / val / rows), so whole sums, lists and
+// closing maps came out as empty boxes. This adds the names the drawing code knows, moves the strip of running notes off the answer cards,
+// and drops word pairs cut out of the sentence ("Back, Gomti"). It changes nothing that is already right.
+const fs=require('fs'),id=process.argv[2],dir=(process.argv[3]||'video/stage')+'/'+id;let n=0,cut=0;global.window={};
+const set=(o,k,v)=>{if(o&&o[k]===undefined&&v!==undefined&&v!==''){o[k]=v;n++}};
+const low=s=>String(s);
+for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f))){
+ const src=fs.readFileSync(`${dir}/chapters/${f}`,'utf8');window={};global.window=window;eval(src);const V=window[id+'_CHAPTERS'],no=+f.match(/\d+/)[0],L=V&&V[no];
+ if(!Array.isArray(L)){console.log(id,f,'not a plain list of scenes: left alone');continue}const was=JSON.stringify(L);
+ L.forEach((s,i)=>{const end=(L[i+1]||{}).t0??(s.t0+60);
+  for(const o of [...(s.cards||[]),...(s.rows||[]),...(s.items||[]),...(s.branches||[]),...(s.steps||[]),...(s.options||[]),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
+  if(typeof s.given==='string'){s.given={t:s.t0,text:s.given};n++}
+  if(s.calc)set(s.calc,'t',s.calc.t0);
+  for(const c of s.cards||[]){if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
+   if(c.big&&(s.cards.length>2||low(c.sub||'').length>27)&&c.label&&!c.body&&c.tag){set(c,'body',[c.big,c.sub].filter(Boolean).join(' · '));delete c.big;delete c.sub}}
+  for(const c of s.steps||[])if(c.text===undefined&&c.val!==undefined){const a=`${c.label}: ${c.val}`;c.text=c.label&&a.length<=35?a:c.val;if(c.text===a||c.text===c.val)delete c.label;delete c.val;n++}
+  if(s.rows&&s.kind==='list'&&!s.items){s.items=s.rows.map(r=>({t:r.t,label:r.k,body:r.v,tone:r.tone}));delete s.rows;n++}
+  for(const b of s.branches||[]){set(b,'label',b.title);set(b,'body',b.note??b.sub)}
+  if(s.kind==='mindMap')set(s,'center',s.hub??s.hubTitle);
+  if(s.kind==='trap'){if(s.rule&&!s.truth){s.truth=s.rule;delete s.rule;n++}
+   if(s.wrongBig&&!s.myth){s.myth={t:s.t0,label:s.wrongTitle,body:[s.wrongBig,s.wrongSub].filter(Boolean).join(' · ')};s.truth={t:s.tRight,label:s.rightTitle,body:[s.rightBig,s.rightSub].filter(Boolean).join(' · ')};for(const k of Object.keys(s))if(/^(wrong|right)(Title|Big|Sub)$|^tRight$/.test(k))delete s[k];n++}
+   for(const c of [s.myth,s.truth])if(c){set(c,'label',c.title);set(c,'body',c.big&&[c.big,c.sub].filter(Boolean).join(' · '));if(c.body&&c.big){delete c.big;delete c.sub}}}
+  if(s.kind==='question'&&s.answerText!==undefined&&s.answer===undefined){s.revealAt=s.answerT;s.answer=s.answerText;n++;
+   if(s.answerSub){s.answer2=s.answerSub;s.answer2At=+(s.answerT+Math.min(5,(end-s.answerT)/2)).toFixed(2)}
+   for(const o of s.options||[])if(/^[A-D]$/.test(o.k))o.correct=o.k===s.correct;
+   delete s.answerText;delete s.answerSub;delete s.answerT}
+  for(const k of (s.calc||{}).presses||[])if(k.k==='-'){k.k='−';n++}
+  if(s.kind==='list'&&s.subBeats&&(s.items||[]).length>4){delete s.subBeats;n++}
+  if(s.subBeats){const b=s.subBeats.filter(x=>!/^[A-Z][\w'’-]*, [A-Z][\w'’-]*$/.test(x.text)&&x.text!=='Check value');cut+=s.subBeats.length-b.length;if(b.length)s.subBeats=b;else delete s.subBeats}});
+ if(JSON.stringify(L)!==was)fs.writeFileSync(`${dir}/chapters/${f}`,src.slice(0,src.indexOf('window.'))+`window.${id}_CHAPTERS = window.${id}_CHAPTERS || {};\nwindow.${id}_CHAPTERS[${no}] = ${JSON.stringify(L,null,2)};\n`)}
+let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by = 456;',"const nOpt = sc.kind === 'question' ? (sc.options || []).length : 0;\n    const by = nOpt === 3 ? 576 : nOpt ? 500 : (sc.kind === 'trap' && sc.truth && t >= sc.truth.t) ? 584 : (sc.kind === 'calcSum' && (sc.steps || []).length > 3) ? 580 : 456;")
+ .replace('Math.max(120, 444 - yCur)','Math.max(120, (steps.length > 3 ? 566 : 444) - yCur)')
+ .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 :');if(t!==s)fs.writeFileSync(p,t);
+console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');

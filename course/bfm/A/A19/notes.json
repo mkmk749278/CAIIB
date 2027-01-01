@@ -42,7 +42,7 @@
    "b": [
     { "p": "Standard Minimum Average Maturity Period (**MAMP**) is **3 years** (no earlier call/put; old 5/7/10-yr tiers are gone). Fixed all-in-cost ceilings are removed for 3-yr+ ECBs (market cost; related-party arm’s length; commitment fees and Indian taxes excluded). Two-way FX↔INR conversion is allowed."
     },
-    { "head": [ "Rule", "Detail" ], "row": [ [ "Manufacturing 1 to 3 yr", "Up to USD 150M outstanding (was 50M/yr); Trade Credit cap (+300 bps FX / +250 bps INR)" ], [ "Now permitted (3-yr)", "Working capital and general corporate purposes" ], [ "Barred (Reg 3A)", "Chit/Nidhi, real estate/farmhouses, restricted agri, TDR, non-strategic securities, NPA rupee-loan payoff, restricted on-lending" ], [ "RBI guarantee bar", "Banks, AIFIs, NBFCs cannot issue any guarantee, SBLC, LoU, or LoC" ] ]
+    { "head": [ "Rule", "Detail" ], "row": [ [ "Manufacturing 1 to 3 yr", "Up to USD 150M outstanding (was 50M/yr); Trade Credit cap (benchmark + 300 bps FX or + 250 bps INR)" ], [ "Now permitted (3-yr)", "Working capital and general corporate purposes" ], [ "Barred (Reg 3A)", "Chit/Nidhi, real estate/farmhouses, restricted agri, TDR, non-strategic securities, NPA rupee-loan payoff, restricted on-lending" ], [ "RBI guarantee bar", "Banks, AIFIs, NBFCs cannot issue any guarantee, SBLC, LoU, or LoC" ] ]
     }
    ]
   },
@@ -50,9 +50,9 @@
    "t": "LRN, event ECB 2 & late fees",
    "at": 529,
    "b": [
-    { "p": "File **Form ECB 1** via AD bank for Loan Registration Number (**LRN**); **never** draw before LRN. Revised ECB 1 & **event-based Form ECB 2** (no nil returns): **7 calendar days** from month-end (AD forwards in 7d; AD change needs NOC). Missing 4 quarters + unreachable = untraceable (RBI & ED)."
+    { "p": "File **Form ECB 1** via AD bank for Loan Registration Number (**LRN**); **never** draw before LRN. Revised ECB 1 & **event-based Form ECB 2** (no nil returns): **7 calendar days** from month-end (AD forwards in 7d; AD change needs NOC). Missing returns for 4 consecutive quarters, unreachable, and inoperative at registered office = untraceable (reported to RBI and Enforcement Directorate)."
     },
-    { "p": "From 1 Apr 2026, Late Submission Fee (**LSF**): ECB 1 = flat **₹7,500**; ECB 2 = ₹7,500 + (0.025% × A × n), max 100% of A, **rounded up** to next ₹100, paid via NEFT/RTGS in 30 days."
+    { "p": "From 1 Apr 2026, Late Submission Fee (**LSF**): ECB 1 or Revised ECB 1 = flat **₹7,500**; each delayed ECB 2 = ₹7,500 + (0.025% × amount A × years n), max 100% of A, **rounded up** to next ₹100, paid via NEFT/RTGS in 30 days."
     },
     { "calc": { "t": "₹16 crore ECB 2 delayed 6 months (n = 0.5)", "keys": [ "160000000", "×", "0.00025", "×", "0.5", "+", "7500", "=" ], "a": "₹27,500" }
     }

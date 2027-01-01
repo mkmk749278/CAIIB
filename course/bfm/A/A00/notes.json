@@ -138,7 +138,7 @@
     },
     { "p": "Extra interest earned on ₹ is cancelled by a higher forward USD/₹ rate (e.g., ₹85 spot to ~₹87.50 for 3% gap)."
     },
-    { "trap": "Under a direct quote, a forward discount is taken off **both** buying and selling rates, never just one."
+    { "trap": "Under a direct quote, when the forward foreign currency is at a discount, take it off **both** buying and selling rates, never just one."
     }
    ]
   },

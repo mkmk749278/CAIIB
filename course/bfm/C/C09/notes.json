@@ -7,7 +7,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "Options: right vs obligation", "arms": [ [ "Basics & style", [ "Buyer holds right; seller holds obligation", "Call = buy; Put = sell at strike", "Indian exchange & OTC vanilla = European" ] ], [ "Moneyness & premium", [ "Moneyness compares spot and strike only", "Premium = Intrinsic Value + Time Value", "Higher volatility lifts both calls & puts" ] ], [ "Payoffs & profit", [ "Buyer net profit = Payoff − Premium", "Naked short call has unlimited loss", "Check per-unit vs total premium" ] ], [ "Hedging & RBI rules", [ "Protective put floors loss; covered call caps gain", "Retail may only buy (zero-cost collar exception)", "Structured = non-retail; leveraged = barred" ] ] ] }
+    { "map": { "root": "Options: right vs obligation", "arms": [ [ "Basics & style", [ "Buyer holds right; seller holds obligation", "Call = buy; Put = sell at strike", "Indian exchange & OTC vanilla = European" ] ], [ "Moneyness & premium", [ "Moneyness compares spot and strike only", "Premium = Intrinsic Value + Time Value", "Higher volatility lifts both calls & puts" ] ], [ "Payoffs & profit", [ "Buyer net profit = Payoff − Premium", "Naked short call has unlimited loss", "Check per-unit vs total premium" ] ], [ "Hedging & RBI rules", [ "Protective put floors loss; covered call caps gain", "Retail may only buy (rate collar with no net premium earned)", "Structured = non-retail; leveraged = barred" ] ] ] }
     }
    ]
   },

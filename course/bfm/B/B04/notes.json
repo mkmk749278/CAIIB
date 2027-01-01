@@ -118,7 +118,7 @@
    "t": "Menus and India Basel II",
    "at": 976,
    "b": [
-    { "head": [ "Risk", "Approaches" ], "row": [ [ "Credit", "Standardised (external ratings) or IRB" ], [ "Foundation IRB", "Bank estimates **PD** only; supervisor gives rest" ], [ "Advanced IRB", "Bank estimates **PD, LGD, EAD** and **M**" ], [ "Operational", "BIA, Standardised, AMA" ], [ "Market", "Standardised or internal model" ] ]
+    { "head": [ "Risk", "Approaches" ], "row": [ [ "Credit", "Standardised (external ratings) or IRB" ], [ "Foundation IRB", "Bank estimates **PD** only; supervisor gives rest" ], [ "Advanced IRB", "Bank estimates **PD** (probability of default), **LGD** (loss given default), **EAD** (exposure at default), and **M** (effective maturity)" ], [ "Operational", "Basic Indicator Approach (BIA), Standardised Approach, Advanced Measurement Approaches (AMA)" ], [ "Market", "Standardised or internal model" ] ]
     },
     { "p": "India: **31 Mar 2008** (foreign / abroad branches), **31 Mar 2009** (others). **LAB/RRB** left out. Min CRAR: **9%**."
     }
@@ -142,7 +142,7 @@
    "b": [
     { "p": "Cash ₹20 cr, bank claims ₹50 cr, home ₹60 cr, company ₹160 cr. VaR: yesterday ₹2 cr, 60d avg ₹1.5 cr, factor 3. T1 ₹14 cr, T2 ₹16 cr."
     },
-    { "steps": [ [ "Credit RWA", "0 + 10 + 30 + 160 = **₹200 cr**" ], [ "Market RWA", "max(2, 1.5 × 3) = 4.5 × 12.5 = **₹56.25 cr**" ], [ "Total RWA", "200 + 56.25 = **₹256.25 cr**" ], [ "CRAR", "T2 capped at 14 → 28 ÷ 256.25 = **10.93%**" ] ]
+    { "steps": [ [ "Credit RWA", "0 + 10 + 30 + 160 = **₹200 cr**" ], [ "Market RWA", "max(2, 1.5 × 3) = ₹4.5 cr; 4.5 × 12.5 = **₹56.25 cr**" ], [ "Total RWA", "200 + 56.25 = **₹256.25 cr**" ], [ "CRAR", "T2 capped at 14 → 28 ÷ 256.25 = **10.93%**" ] ]
     }
    ]
   },
