@@ -14,17 +14,17 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `NOTES_BFM_A15B.0101-2023`
-   - Read `jobs/NOTES_BFM_A15B.0101-2023.md` · save `answers/NOTES_BFM_A15B.0101-2023.md`
-2. `NOTES_BFM_A16.0101-2023`
-   - Read `jobs/NOTES_BFM_A16.0101-2023.md` · save `answers/NOTES_BFM_A16.0101-2023.md`
-3. `NOTES_BFM_A16B.0101-2023`
-   - Read `jobs/NOTES_BFM_A16B.0101-2023.md` · save `answers/NOTES_BFM_A16B.0101-2023.md`
-4. `NOTES_BFM_A17.0101-2023`
-   - Read `jobs/NOTES_BFM_A17.0101-2023.md` · save `answers/NOTES_BFM_A17.0101-2023.md`
-5. `NOTES_BFM_A18.0101-2023`
+1. `NOTES_BFM_A18.0101-2023`
    - Read `jobs/NOTES_BFM_A18.0101-2023.md` · save `answers/NOTES_BFM_A18.0101-2023.md`
-6. `NOTES_BFM_C07B.0101-2023`
+2. `NOTES_BFM_C07B.0101-2023`
    - Read `jobs/NOTES_BFM_C07B.0101-2023.md` · save `answers/NOTES_BFM_C07B.0101-2023.md`
+3. `NOTES_BFM_C09B.0101-2023`
+   - Read `jobs/NOTES_BFM_C09B.0101-2023.md` · save `answers/NOTES_BFM_C09B.0101-2023.md`
+4. `NOTES_BFM_D01.0101-2023`
+   - Read `jobs/NOTES_BFM_D01.0101-2023.md` · save `answers/NOTES_BFM_D01.0101-2023.md`
+5. `NOTES_BFM_D05.0101-2023`
+   - Read `jobs/NOTES_BFM_D05.0101-2023.md` · save `answers/NOTES_BFM_D05.0101-2023.md`
+6. `NOTES_BFM_D06B.0101-2023`
+   - Read `jobs/NOTES_BFM_D06B.0101-2023.md` · save `answers/NOTES_BFM_D06B.0101-2023.md`
 
 5 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
