@@ -21,6 +21,9 @@ class ScreensTest {
     @Test fun firstDay() { open(); shot("01_today"); tap("Classes"); shot("02_classes"); ui.onNodeWithContentDescription("Module D, Balance sheet").performClick(); shot("03_module_d"); tap("Tests"); shot("04_tests"); tap("Dearer"); shot("05_warm"); tap("Revise"); shot("06_revise") }
     @Test fun aClass() { open(Saved(seen = mapOf("A05" to Seen(700, false, 1))), Screen.Lesson("A05")); shot("10_class"); tap("Mark finished"); shot("11_class_done"); ui.onNode(hasText(plural(CONTENT.deck["A05"]!!.size, "card"))).performClick(); shot("12_card"); tap("Show the answer"); shot("13_card_open")
         ui.onNode(hasText("I knew it") and hasClickAction()).performClick(); shot("14_card_next") }
+    @Test fun readAlong() { val k = CONTENT.klass.getValue("A05"); val c = androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>(); java.io.File(c.filesDir, "read-A05-${k.cc}.json").writeText(java.io.File("../../../.cache/read/bfm/A05.json").takeIf { it.exists() }?.readText() ?: "{\"v\":1,\"c\":[[0.5,900,\"Words\",0]]}")
+        open(Saved(seen = mapOf("A05" to Seen(700, false, 1))), Screen.Lesson("A05")); ui.waitUntil(5000) { ui.onAllNodesWithContentDescription("Read along").fetchSemanticsNodes().isNotEmpty() }; shot("15_class_words"); ui.onNodeWithContentDescription("Read along").performClick(); shot("16_read_along"); ui.onNodeWithContentDescription("Speed 1×").performClick(); shot("17_speed") }
+    @Test fun quality() { ui.setContent { Look { SharpSheet(0, 720, {}) {} } }; shot("18_quality") }
     @Test @Config(qualifiers = "w393dp-h851dp-night-xhdpi") fun atNight() { open(Saved(seen = mapOf("A05" to Seen(700, false, 1)), days = listOf(today() - 2, today()))); shot("50_night_today"); tap("Classes"); shot("51_night_classes"); tap("Tests"); shot("52_night_tests"); tap("Dearer"); shot("53_night_warm") }
     @Test fun coach() {
         val st = open(Saved(coach = true)); tap("Tests"); ui.onNode(hasText("Quick ten") and hasClickAction()).performClick(); ui.onRoot().performTouchInput { swipeUp() }; tap("Start the test"); shot("20_question")
@@ -37,8 +40,8 @@ class ScreensTest {
         ui.onNodeWithContentDescription("Back").performClick(); shot("32_tests_after"); tap("Today"); shot("33_today_after"); tap("Revise"); shot("34_revise_after"); ui.onNodeWithText("Start with 20").performClick(); shot("35_missed_card")
     }
     @Test fun anotherSubject() {
-        val st = open(); ui.onNodeWithContentDescription("CAIIB BFM. Change the subject").performClick(); shot("80_subjects"); ui.onNodeWithText("Advanced Bank Management").performClick(); ui.waitForIdle(); shot("81_abm_today"); tap("See the classes"); shot("82_abm_classes"); tap("Tests"); shot("83_abm_no_tests")
-        ui.runOnIdle { st.add("abm", fakePack()) }; shot("84_abm_tests"); tap("One module"); shot("85_abm_module"); tap("Long cases"); shot("86_abm_cases"); tap("Full papers"); tap("2"); tap("Start the test"); shot("87_abm_paper"); Assert.assertNotNull(st.run("full2"))
+        val st = open(); ui.onNodeWithContentDescription("CAIIB BFM. Change the subject").performClick(); shot("80_subjects"); ui.onNodeWithText("Advanced Business and Financial Management").performClick(); ui.waitForIdle(); shot("81_abm_today"); tap("See the classes"); shot("82_abm_classes"); tap("Tests"); shot("83_abm_no_tests")
+        ui.runOnIdle { st.add("abfm", fakePack("abfm")) }; shot("84_abm_tests"); tap("One module"); shot("85_abm_module"); tap("Long cases"); shot("86_abm_cases"); tap("Full papers"); tap("2"); tap("Start the test"); shot("87_abm_paper"); Assert.assertNotNull(st.run("full2"))
     }
     @Test fun fromOutside() {
         val page = Leaf("f", "Forex formulas", "One page, 3 minutes", c = "A05", parts = listOf(Bit(h = "Forward points"), Bit(p = "Look at the two figures."), Bit(li = "Small then big: add."), Bit(key = "small then big: add the premium"), Bit(row = listOf("Spot", "84.50")), Bit(button = "See the class", link = "class:A05"), Bit(button = "Nowhere", link = "class:Z99")))

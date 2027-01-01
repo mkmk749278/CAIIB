@@ -164,5 +164,11 @@ object Ic {
     val grid by line("grid", box(4f, 4f, 6.5f, 6.5f, 1.5f), box(13.5f, 4f, 6.5f, 6.5f, 1.5f), box(4f, 13.5f, 6.5f, 6.5f, 1.5f), box(13.5f, 13.5f, 6.5f, 6.5f, 1.5f))
     val cards by line("cards", box(3.5f, 7.5f, 13f, 13f, 2.5f), "M8,4h10a2.5,2.5 0 0 1 2.5,2.5V16")
     val person by line("person", "M12,11.5a3.8,3.8 0 1 0 0,-7.6a3.8,3.8 0 0 0 0,7.6z", "M4.8,20.2c.7,-3.6 3.6,-5.6 7.2,-5.6s6.5,2 7.2,5.6"); val home by line("home", "M4,11l8,-7l8,7v8.5a1.5,1.5 0 0 1 -1.5,1.5H15v-6H9v6H5.5A1.5,1.5 0 0 1 4,19.5z")
+    val cc by line("cc", box(3f, 5f, 18f, 14f, 3f), "M10.6,10.6a2.2,2.2 0 1 0 0,2.8M17.2,10.6a2.2,2.2 0 1 0 0,2.8"); val read by line("read", "M5,6h14M5,10.5h14M5,15h14M5,19.5h8"); val page by line("page", "M7,3.5h7l4.5,4.5v11a1.5,1.5 0 0 1 -1.5,1.5H7a1.5,1.5 0 0 1 -1.5,-1.5V5A1.5,1.5 0 0 1 7,3.5z", "M13.5,3.5V8.5H18.5M9,13h6M9,16.5h4")
+    val keep by line("keep", "M12,4v11M7.5,11L12,15.5L16.5,11M5,19.5h14"); val pause by line("pause", "M7,5h3.4v14H7zM13.6,5H17v14h-3.4z", fill = true); val less by line("less", "M6,12h12"); val more by line("more", "M6,12h12M12,6v12"); val send by line("send", "M12,15V4M7.5,8L12,3.5L16.5,8M5,13v5.5A1.5,1.5 0 0 0 6.5,20h11a1.5,1.5 0 0 0 1.5,-1.5V13")
+    val whole by line("whole", "M4,9V4.5H9M15,4.5h5V9M20,15v4.5H15M9,19.5H4V15"); val small by line("small", "M9,4.5V9H4M20,9H15V4.5M15,19.5V15h5M4,15H9v4.5")
+    val gear by line("gear", "M4,7h9M17,7h3M4,17h3M11,17h9", "M15,9.2a2.2,2.2 0 1 0 0,-4.4a2.2,2.2 0 0 0 0,4.4zM9,19.2a2.2,2.2 0 1 0 0,-4.4a2.2,2.2 0 0 0 0,4.4z")
+    val back10 by line("back10", "M12,4.5H8M10.5,2L8,4.5l2.5,2.5", "M8,4.5H12a8,8 0 1 1 -8,8", "M9.2,10.6l1.5,-1v6.2M13,11.4a1.6,1.6 0 0 1 3.2,0v2.6a1.6,1.6 0 0 1 -3.2,0z")
+    val on10 by line("on10", "M13.5,2L16,4.5l-2.5,2.5", "M16,4.5H12a8,8 0 1 0 8,8", "M8.2,10.6l1.5,-1v6.2M12,11.4a1.6,1.6 0 0 1 3.2,0v2.6a1.6,1.6 0 0 1 -3.2,0z")
     val video by line("video", box(3f, 5f, 18f, 14f, 3f), "M10.5,9.3v5.4l4.5,-2.7z"); val test by line("test", box(5f, 4f, 14f, 17f, 2.5f), "M9,3.5h6v2.5H9zM8.8,13l2.2,2.2l4.2,-4.4")
 }

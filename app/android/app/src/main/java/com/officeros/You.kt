@@ -63,7 +63,10 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
                     }
                     val left = st.s.exam?.let { it - today() }
                     RowLine(if (left == null || left < 0) "Set your exam date" else "Exam on ${DAY.format(java.time.LocalDate.ofEpochDay(st.s.exam!!))}", if (left == null || left < 0) "See how many classes a week you need" else plural(left.toInt(), "day") + " to go") { ask = "exam" }
-                    Label("Speed of the classes"); Pick(listOf(1f, 1.25f, 1.5f, 1.75f, 2f).map { it to "${if (it % 1f == 0f) it.toInt() else it}×" }, p.speed) { v -> set { it.copy(speed = v) } }
+                    RowLine("Speed of the classes", rate(p.speed)) { ask = "speed" }
+                    Switch("Captions", "The words under the picture as they are spoken", p.caps) { on -> set { it.copy(caps = on) } }
+                    if (st.subjects().any { s -> s.id != "bfm" && s.classes.any { it.s != null } }) RowLine("Video quality", SHARP.first { it.first == p.sharp }.let { (h, t, s) -> if (h == 0) s else t } + ". BFM classes follow YouTube") { ask = "sharp" }
+                    if (Offline.kept.isNotEmpty()) RowLine("Saved classes", "${plural(Offline.kept.size, "class")}, ${mb(Offline.kept.values.sum())} on this phone") { ask = "kept" }
                     Switch("Vibrate on touch", "A light tick when you press", p.feel) { on -> set { it.copy(feel = on) } }
                 }
             }
@@ -94,6 +97,9 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
     }
     when (ask) {
         "exam" -> ExamDate(st.s.exam, { ask = "" }) { d -> st.edit { it.copy(exam = d) }; ask = "" }
+        "speed" -> SpeedSheet(p.speed, 0, false, { ask = "" }) { v -> set { it.copy(speed = v) } }
+        "sharp" -> SharpSheet(p.sharp, 0, { ask = "" }) { h -> set { it.copy(sharp = h) } }
+        "kept" -> KeptSheet(st, ctx) { ask = "" }
         "bell" -> BellTime(p.bell, { ask = "" }) { ring(it); ask = "" }
         "name" -> { var n by rememberSaveable { mutableStateOf(p.name) }; Sheet("What should we call you?", { ask = "" }) { Field(n, { n = it.take(24) }, "Your name", KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done), ContentType.PersonFirstName); Main("Save", Modifier.padding(top = 18.dp).imePadding()) { set { it.copy(name = n.trim()) }; ask = "" } } }
         "privacy" -> Sheet("Privacy", { ask = "" }) { Column(Modifier.verticalScroll(rememberScrollState())) { PRIVACY.forEach { (h, t) -> Text(h, Modifier.padding(top = 12.dp), style = T.bodyB); Text(t, style = T.body.copy(color = Soft)) }; Spacer(Modifier.height(16.dp)) } }

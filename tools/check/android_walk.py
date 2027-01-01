@@ -32,17 +32,32 @@ def flings(n, x1, y1, x2, y2):
     for _ in range(n): sh(f'input swipe {x1} {y1} {x2} {y2} 120'); time.sleep(.7)
 
 print(adb('install', '-r', '-g', APK)); W, H = [int(v) for v in re.findall(r'(\d+)x(\d+)', sh('wm size'))[-1]]
-sh('settings put global hidden_api_policy 1'); t = []
+sh('settings put global hidden_api_policy 1'); sh('settings put secure immersive_mode_confirmations confirmed'); t = []
 for _ in range(7): sh(f'am force-stop {P}'); time.sleep(1.5); t.append(int((re.search(r'TotalTime: (\d+)', sh(f'am start -W -n {P}/com.officeros.MainActivity')) or [0, 0])[1])); time.sleep(1.5)
 R['cold start ms'] = t; alive('start'); shot('00_welcome')
 tap('Start learning', 2); alive('welcome'); shot('01_today')
 tap('Classes'); shot('02_classes'); frames('scroll the class list', lambda: [flings(5, W // 2, H * 3 // 4, W // 2, H // 4), flings(7, W // 2, H // 4, W // 2, H * 3 // 4)]); alive('classes')
 tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_class'); tap('Play the class', 14); shot('04_playing'); time.sleep(6); shot('05_playing'); alive('video'); R['player'] = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l][:12]
 sh('input keyevent BACK'); time.sleep(1.5); adb('logcat', '-c')
-tap(OURS, 2); tap('Play the class', 12); shot('15_ours'); time.sleep(100); shot('16_ours_after_renewal'); alive('our own player')
+tap(OURS, 2); tap('Play the class', 4); shot('15_ours'); tap('Captions', 2); shot('15b_captions'); tap('Read along', 2); shot('15c_read_along'); tap('Read along'); tap('Video quality'); shot('15d_quality'); tap('480p', 9); tap('Speed 1×'); [tap('Faster', .2) for _ in range(3)]; shot('15e_speed'); sh('input keyevent BACK'); time.sleep(1)
+def knob(n):  # the controls go by themselves after three seconds, sooner than the screen can be read: show them, then touch where the button was last seen
+    for _ in range(8):
+        for x, (a, b, c, d) in nodes():
+            if x == n: sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(.6); return
+        v = next((v for x, v in nodes() if x.startswith('Video') and x != 'Video quality'), None)
+        if v: sh(f'input tap {(v[0] + v[2]) // 2} {(v[1] * 3 + v[3]) // 4}')
+    shot('missing'); raise SystemExit(f'the player has no "{n}"')
+knob('Pause'); knob('Whole screen'); time.sleep(2.5); shot('15f_whole'); knob('Play'); time.sleep(5); shot('15g_whole_words'); sh('input keyevent BACK'); time.sleep(2); shot('15h_back'); alive('the new player'); time.sleep(75); shot('16_ours_after_renewal'); alive('our own player')
 R['our player'] = L = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l]
 if not any('playing true' in l for l in L): raise SystemExit(f'our own player did not play: {L}')
 if [n for n, _ in nodes() if n in ('Try again', 'Sign in')]: raise SystemExit(f'our own player stopped: {L}')
+tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W // 2, H // 4); shot('17b_notes'); alive('notes'); tap('Print, save or send'); shot('17c_print'); tap('Print on A4 paper', 6); shot('17d_printing'); sh('input keyevent BACK'); time.sleep(2); alive('print'); sh('input keyevent BACK'); time.sleep(1.5)
+# kept on the phone, then played with no internet at all
+tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = [n for n, _ in nodes() if 'aved' in n]
+if not R['saved']: raise SystemExit('the class was not saved')
+sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(2); tap(OURS, 2); L = nodes(); tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
+if 'playing true' not in adb('logcat', '-d', '-s', 'officeros'): raise SystemExit('the saved class did not play without internet')
+sh('svc wifi enable; svc data enable'); adb('reverse', 'tcp:8787', 'tcp:8787'); time.sleep(4)
 R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
 sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
 tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')

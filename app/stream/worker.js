@@ -1,5 +1,6 @@
 // The gate to the paid classes (Cloudflare Worker in front of an R2 bucket that nobody can open directly).
 //   GET /play/<course>/<class>     with the student's Firebase pass  →  {url, until}: a link that works for this class for 6 hours
+//   GET /read/<course>/<class>     the captions of a class; /notes/<course>/<class>  its notes as a PDF, /print/… the same for A4 paper: open to all for BFM and the sample class, else with the pass
 //   GET /pack/<course>             the questions and tests of a subject (BFM open to all)
 //   GET /me                        with the pass: which subjects are open, until when, and on which phone; without it only what is on sale
 //   POST /buy                      a payment as Google Play signed it → the subjects the student chose open for six months
@@ -151,13 +152,21 @@ export default {
     if (/^\/(me|buy|swap|here)$/.test(u.pathname)) return env.DB ? desk(env, req, u.pathname) : say(503, 'not open');
     if (req.method !== 'GET' && req.method !== 'HEAD') return say(405, 'method');
     if ((m = u.pathname.match(/^\/play\/([a-z]{2,8})\/([A-Za-z0-9]{2,6})$/))) {
-      const [, course, id] = m, name = course + '/' + id, phone = phoneOf(req), t = Math.floor(Date.now() / 1000), free = id === 'A01' || (env.FREE || '').split(',').includes(name);
+      const [, course, id] = m, name = course + '/' + id, phone = phoneOf(req), t = Math.floor(Date.now() / 1000), free = id === 'A01' || course === 'bfm' || (env.FREE || '').split(',').includes(name);
       if (!free) {
         const uid = await pass(env, req); if (!uid) return say(401, 'sign in'); const no = env.DB ? await shut(env, uid, course, phone, t) : say(402, 'not bought'); if (no) return no;
         await env.DB.prepare("UPDATE access SET seen = seen || ',' || ?3 WHERE uid=?1 AND subject=?2 AND length(seen) < 40 AND instr(seen, ?3) = 0").bind(uid, course, id + ';').run();
       }
       const until = t + Math.round((+env.HOURS || HOURS) * 3600), w = (await mark(env, 'phone ' + phone)).slice(0, 10);  // the link works only on the phone that asked
       return json({ url: `${u.origin}/v/${until}.${w}.${await mark(env, `${until} ${w} ${name}`)}/${name}/master.m3u8`, until });
+    }
+    // the words of a class (captions, and the text to read along) and its notes to print
+    if ((m = u.pathname.match(/^\/(read|notes|print)\/([a-z]{2,8})\/([A-Za-z0-9]{1,6})(\.pdf)?$/))) {
+      const [, kind, course, id] = m;
+      if (course !== 'bfm' && id !== 'A01' && !(env.FREE || '').split(',').includes(course + '/' + id)) { const uid = await pass(env, req); if (!uid) return say(401, 'sign in'); const no = env.DB ? await shut(env, uid, course, phoneOf(req), Math.floor(Date.now() / 1000)) : say(402, 'not bought'); if (no) return no; }
+      const o = await env.VIDEOS.get(`${kind}/${course}/${id}.${kind === 'read' ? 'json' : 'pdf'}`, { onlyIf: req.headers }); if (!o) return say(404, 'not yet');
+      const h = { 'content-type': kind === 'read' ? 'application/json; charset=utf-8' : 'application/pdf', 'cache-control': 'private, max-age=3600', etag: o.httpEtag, ...(kind !== 'read' && { 'content-disposition': `inline; filename="OfficerOS ${course.toUpperCase()} ${id} notes${kind === 'print' ? ' to print' : ''}.pdf"` }) };
+      return new Response(o.body && req.method !== 'HEAD' ? o.body : null, { status: o.body ? 200 : 304, headers: h });
     }
     // the questions of one subject, kept beside the videos as packs/<subject>.json: BFM's for everyone, the others with the same pass as the classes
     if ((m = u.pathname.match(/^\/pack\/([a-z]{2,8})$/))) {

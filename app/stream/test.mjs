@@ -34,7 +34,10 @@ console.log('the pages stand');
   assert.equal((await ask('/pack/abm')).status, 401); assert.equal((await ask('/pack/abm', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await ask('/pack/abm', auth(await pass({}, thief)))).status, 401);
   const r = await ask('/pack/abm', auth(await pass())); assert.equal(r.status, 200); assert.equal(await r.text(), '{"v":1}'); assert.equal(r.headers.get('cache-control'), 'no-store');
   assert.equal((await ask('/pack/brbl', auth(await pass()))).status, 404); assert.equal((await ask('/pack/../abm/A01')).status, 404); 
-  store['packs/abm-free.json'] = '{"v":1,"sample":true}'; assert.match(await (await ask('/pack/abm')).text(), /sample/, 'who has not bought gets the sample'); assert.equal(await (await ask('/pack/abm', auth(await pass()))).text(), '{"v":1}'); console.log('the packs hold'); }
+  store['packs/abm-free.json'] = '{"v":1,"sample":true}'; assert.match(await (await ask('/pack/abm')).text(), /sample/, 'who has not bought gets the sample'); assert.equal(await (await ask('/pack/abm', auth(await pass()))).text(), '{"v":1}'); console.log('the packs hold');
+  Object.assign(store, { 'read/bfm/B07.json': 'w', 'read/abm/A01.json': 'w', 'read/abm/A05.json': 'w', 'notes/bfm/B07.pdf': 'p', 'print/bfm/B07.pdf': 'p' });
+  for (const p of ['/read/bfm/B07', '/read/abm/A01', '/notes/bfm/B07', '/notes/bfm/B07.pdf', '/print/bfm/B07']) assert.equal((await ask(p)).status, 200, p); assert.equal((await ask('/read/bfm/B07', { 'if-none-match': '"e1"' })).status, 304);
+  assert.equal((await ask('/read/abm/A05')).status, 401, 'the words of a paid class are paid too'); assert.equal((await ask('/read/abm/A05', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await ask('/read/abm/A05', auth(await pass()))).status, 200); assert.equal((await ask('/read/bfm/B99')).status, 404); console.log('captions and notes hold'); }
 
 { // the till
   const key = await crypto.subtle.generateKey({ ...alg, hash: 'SHA-1' }, true, ['sign', 'verify']), PLAY_KEY = Buffer.from(await crypto.subtle.exportKey('spki', key.publicKey)).toString('base64'), DB = d1(), e = { ...env, DB, PLAY_KEY, SALE: 'abm,brbl' }; let n = 0;

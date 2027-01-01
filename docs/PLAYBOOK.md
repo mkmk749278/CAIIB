@@ -636,6 +636,16 @@ took under two minutes. Full takes still need a Kaggle GPU. Details: `course/bfm
 ## 6. Next-gen PDF (draft)
 - One mind map per module; a traps page; a formula sheet with a worked example per formula; a rule-version stamp
   (which cut-off date it follows); a QR code to the lesson on every page; a one-page night-before sheet per module.
+- **Pilot, 1 Jan 2027 (owner: "what about next gen pdfs"): notes per class, BFM A01, 11 pages.** `tools/app/notes.py bfm/A01 --push`
+  makes the PDF from `notes.json` beside the class script (the blocks are listed at the top of the tool). Half-A4 pages with
+  14.5 pt letters: readable on a phone without zooming, two pages on one printed A4. One page is one idea: the class as a map, the
+  pictures, each sum with its calculator keys, the traps, one full case, six questions, answers with reasons, and a cover-and-say
+  page for the night before. QR code on page 1, "Watch from 3:55" on every other page. Nothing in it that the class does not teach.
+  In the app: lesson page → "Notes of this class" (`Notes.kt`).
+- **Two versions of every class, same words (owner, 1 Jan 2027: "fine for reading on mobile, but print out not come out good, so provide another version also"):**
+  the phone pages, and A4 to print (10 pt letters, two columns, thin lines and no dark areas, ruled lines for own notes). `notes.py` always makes both.
+- **All BFM classes (owner's yes, 1 Jan 2027):** a Gemini writes `notes.json` from the class's own words (`tools/app/notes_job.py bfm/A05 …`), `notes_job.py pull`
+  tests the form, every sum key by key, and every figure against the script; Claude reads and mends; `notes.py <class> --push`.
 
 ## 7. Decisions log
 - 2026-12-08: **Heard, not read; and the listener review.** The first real listener (the owner's friend, on the C07
@@ -1181,6 +1191,21 @@ Play Console shows it for certain (Production locked) once the app is created. S
 - **Before the first real sale:** (1) the owner's yes, prices, and a CA's word on GST; (2) refunds: built 1 Jan 2027 (`refunds` in `worker.js`, every 6 hours): it takes back exactly the months a refunded payment opened. It waits for the gate's secret `GOOGLE`, the key file of a Google service account that may see orders in Play Console; the owner puts it straight into Cloudflare, never into chat or git. Last reading: table `note`, row `refunds`; (3) Data safety form: add "Purchase history"; content rating: "digital goods: Yes"; (4) the subject's classes and tests are ready; (5) a real purchase and refund by the owner.
 
 **The phone tells only what is new (1 Jan 2027; owner: "almost showing same every time").** `auto.py` now runs as two jobs: `--clean` (sort, start cleanings, one run a part) and `--video` (start the videos). The notification carries a part to read again, a video started, new recordings, and one line of how far all is; the full list stands in Drive `VOICE_STATUS.txt`.
+
+### The player (1 Jan 2027; owner: "no video quality settings and custom speed… no captions… some might read while listening")
+- **Our own player** (`Player.kt`, `Stream.kt`): Auto / 1080p / 720p / 480p (about 100 / 75 / 60 MB an hour, measured on ABM A01), speed 0.5× to 2× in
+  steps of 0.05, double touch skips ten seconds, a held finger doubles the speed, the line shows the chapters, whole screen without a break.
+- **YouTube's player** (BFM): its rules forbid anything over the picture, and the quality can only be changed in YouTube's own menu. So captions stand
+  below the picture, and speed goes in quarters.
+- **Captions and read along, both players:** the words come from the class's own caption file. After a new class is public or in our store:
+  `python3 tools/app/captions.py --push` → `node tools/app/android_content.js` → merge. The mark in `app/stream/extras.json` tells phones that a newer
+  copy is there. Of a paid class the words are paid too (the gate's `/read/` and `/notes/` ask for the same pass as the video).
+- **Offline (owner, 1 Jan 2027: "making videos to watch offline"):** "Save" under the picture keeps a class inside the app (`Offline.kt`, 720p unless the student fixed another quality);
+  it goes on where the internet stopped, never goes into a backup or the gallery, and a paid class opens only while its subject is open. Settings lists what is kept.
+- **BFM from our own store (owner, 1 Jan 2027: "make bfm also our own like without attaching YouTube links, because updation and modifications become simple"):** YouTube cannot swap a video,
+  our store can. A class named in `app/stream/ready.json` as `bfm/…` plays from our store, open to everybody, with no YouTube link; its mark `r` tells a phone that keeps the class that a mended one is ready.
+  YouTube stays the public channel; views in the app no longer count there. All of BFM is about 7 GB in three qualities.
+- **Way in:** GitHub job `app-video` (one runner a class, three qualities, into Drive `app/hls/`), then `tools/app/to_store.py` (the store's key is only in the cloud session).
 
 ### Changing the app without an update (1 Jan 2027; owner: "make app as flexible as much")
 Everything a student reads comes from outside, from package 14 on. Classes, videos, chapters, titles, cards, questions, subjects: the data files, as before (add, change, take away). `app/mock/app.json` holds the rest: **news** (a card on Today with

@@ -14,13 +14,10 @@ const out = {
   courses: JSON.parse(fs.readFileSync(dir + 'catalog.json', 'utf8')),  // the other subjects (tools/app/catalog.py); older versions of the app pass over this
   setup: JSON.parse(fs.readFileSync(dir + 'app.json', 'utf8'))  // notices, kinds of tests, pages to read, the line about the rules, the oldest version allowed, changed words (Setup.kt)
 };
-<<<<<<< Updated upstream
-=======
 // the marks of the captions and notes that lie ready in our own store (tools/app/captions.py, notes.py): they stand for the newest copy, so a phone fetches a mended one by itself
 const X = JSON.parse(fs.readFileSync(R + '/app/stream/extras.json', 'utf8')); for (const k of [...out.classes, ...out.courses.flatMap(c => c.classes)]) Object.assign(k, X[k.id.includes('.') ? k.id.replace('.', '/') : 'bfm/' + k.id]);
 // a BFM class that lies in our own store (tools/app/to_store.py) plays from there, with no YouTube link (owner, 1 Jan 2027); until then from YouTube
 const OWN = JSON.parse(fs.readFileSync(R + '/app/stream/ready.json', 'utf8')); for (const k of out.classes) if (OWN['bfm/' + k.id] && k.on) { k.s = 'bfm/' + k.id; k.r = OWN['bfm/' + k.id].r; delete k.v; }
->>>>>>> Stashed changes
 check(out);
 const f = R + '/app/android/app/src/main/assets/content.json'; fs.mkdirSync(path.dirname(f), { recursive: true });
 fs.writeFileSync(f, JSON.stringify(out)); console.log(out.classes.length, 'classes', out.classes.filter(c => c.v || c.s).length, 'with video,', out.classes.filter(c => c.s).length, 'of them ours;', out.cards.length, 'cards;', out.questions.length, 'questions;', out.courses.length, 'more subjects with', out.courses.reduce((n, c) => n + c.classes.length, 0), 'classes;', fs.statSync(f).size >> 10, 'KB');
