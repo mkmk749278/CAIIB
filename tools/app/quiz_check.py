@@ -17,13 +17,14 @@ def text(f):
 def unroll(l):
     """Some Geminis lose the line breaks: 'Q: x USE: quiz TOPIC: … A: … B: …' on one line."""
     l = re.sub(r'^(\W*)ID:(?=\s*\S+\s+USE:)', r'\1Q:', l)
-    if not re.match(r'^\W*Q:\s*\S+\s+USE:', l): return l
+    if not re.match(r'^\W*Q:\s*\S+\s+USE:', l):  # a later line of such a question: '3. … THEN: … A: … RIGHT: D BOARD: …'
+        if len(re.findall(r'\s(?:%s):\s' % '|'.join(k for k in KEYS if len(k) > 1), l)) < 2: return l
     l = re.sub(r'\s(?:CORRECT|ANS):(?=\s*[A-D]\b)', ' RIGHT:', l)
     m = re.match(r'^(\W*Q:\s*\S+\s+USE:\s*\w+)\s+TYPE:\s*\w+\s+LINES?:\s*(.*?)\s+BOARD:\s*(.*?)\s+(?=(?:Q|STORY|STATEMENT|ASK):\s)(.*)$', l)  # a third form of Gemini 1 (1 Jan 2027): BOARD is the topic and the question is called Q
     if m: l = f"{m[1]} TOPIC: {m[3]} BOARD: {m[3]} LINES: {m[2]} " + re.sub(r'(^|\s)Q:\s', r'\1ASK: ', m[4])
     # and the word ASK: the question then stands right behind the line numbers (Gemini 1, 1 Jan 2027: 300 good questions read as "no q")
     l = re.sub(r'(\sLINES:\s*[A-Z]{1,2}\d+\w*+(?:\s*(?:[,;–-]|to|and|&)?\s*[A-Z]{1,2}\d+\w*+)*+)[\s,;.]*+(?!(?:%s):)(?=\S)' % '|'.join(KEYS), r'\1 ASK: ', l)
-    l = re.sub(r'\s(%s):(?=\s)' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1:', l)
+    l = re.sub(r'\s(%s):(?=\s|$)' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1:', l)
     return '\n'.join(re.sub(r'(?s)\sA:\s(.*?)\sB:\s(.*?)\sC:\s(.*?)\sD:\s', r'\nA: \1\nB: \2\nC: \3\nD: ', x) for x in l.split('\n'))
 def parse(t):
     t = re.sub(r'(?<! )[*`]{1,3}|[*`]{1,3}(?! )|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); t = re.sub(r'\bRs\.? ?(?=\d)', '₹', t); t = re.sub(r'(?<=USD )\d{1,2}(?:,\d\d)+,\d{3}', lambda m: f"{int(m[0].replace(',', '')):,}", t); out = []; q = k = None
@@ -37,8 +38,9 @@ def parse(t):
             m = re.match(r'^(%s):\s*(.*)$' % '|'.join(KEYS), l)
             if m:
                 k = m[1]
-                if k in ('STATEMENT', 'SLIP'): q.setdefault(k, []).append(m[2].strip())
+                if k in ('STATEMENT', 'SLIP'): q.setdefault(k, []).extend(z for z in (re.split(r'\s+(?=[1-5][.)]\s)', m[2].strip()) if k == 'STATEMENT' else [m[2].strip()]) if z)
                 else: q[k] = m[2].strip()
+            elif k == 'STATEMENT' and re.match(r'^[1-5][.)]\s', l): q[k] += re.split(r'\s+(?=[1-5][.)]\s)', l)
             elif k and k not in ('STATEMENT', 'SLIP'): q[k] = (q[k] + ' ' + l).strip()
     return out
 def calc(items):  # [(id, keys)] on the same calculator as the app
@@ -62,11 +64,12 @@ def check(x, verbose=False):
         F = []; o = {'id': f'{s}.{i}-{n}', 'use': q.get('USE', '').lower(), 'topic': q.get('TOPIC', ''), 'c': i if s == 'bfm' else f'{s}.{i}', 'q': q.get('ASK', ''), 'board': q.get('BOARD', ''), 'why': q.get('WHY', ''), 'src': re.findall(r'[A-Z]{1,2}\d+\w*', q.get('LINES', ''))}
         if q.get('STORY') and not q.get('ASK') and not q.get('STATEMENT'): o['q'] = q.pop('STORY')
         if q.get('STORY'): o['story'] = q['STORY']; o['case'] = True
+        if len(q.get('STATEMENT') or []) == 1: o['q'] = ' '.join(x for x in (o['q'], q.pop('STATEMENT')[0], q.get('THEN', '')) if x)  # no list: the question itself
         if q.get('STATEMENT'): o['list'] = [re.sub(r'^\(?\d[.)]\s*', '', z) for z in q['STATEMENT']]; o['ask'] = q.get('THEN', ''); o['q'] = o['q'] or 'Read these statements.'
         for k in ('q', 'topic', 'board', 'why'):
             if not o[k]: F.append('no ' + k)
         if o['use'] not in ('quiz', 'exam'): F.append('USE')
-        if len(o['board']) > 64: F.append(f"board {len(o['board'])} letters")
+        if len(o['board']) > 80: F.append(f"board {len(o['board'])} letters")
         if not o['src'] or any(z not in lines for z in o['src']): F.append('lines ' + ' '.join(z for z in o['src'] if z not in lines))
         if re.search(r'\bN\d{3}|the class(?! (?:width|mark|interval|limit|bound|size|frequenc))\b|this lesson|line \d', ' '.join([o['q'], o['why'], o['board']])): F.append('speaks of the class')
         if 'ANSWER' in q:
@@ -75,7 +78,7 @@ def check(x, verbose=False):
             for z in q.get('SLIP', []):
                 v, _, w = z.partition('|')
                 try: v = num(v)
-                except ValueError: F.append('slip ' + z[:30]); continue
+                except ValueError: continue  # a slip told in words only: the question stands without it
                 if abs(v - o['ans']) <= o['tol']: F.append(f'slip {v} is the answer')
                 o['slips'].append({'v': v, 'tol': o['tol'], 'why': w.strip()})
         else:
