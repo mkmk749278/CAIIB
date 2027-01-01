@@ -44,3 +44,5 @@ put("const my = y + h / 2;\n      strikeSvg","const my = y + h / 2 + (cfg.label 
 put("Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);","Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);");
 if(t3!==s)fs.writeFileSync(p,t3);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');
+// a page that asks for font files the builder does not have is drawn in another font (ABM A10, 2 Jan 2027): one DM Sans, all weights
+{const h=`${dir}/${id.toLowerCase()}_full.html`;if(fs.existsSync(h)){const a=fs.readFileSync(h,'utf8');let first=true;const b=a.replace(/[ \t]*@font-face *\{[^}]*DMSans-[^}]*\}\n?/g,()=>{const r=first?'  @font-face {\n    font-family: "DM Sans";\n    src: url("fonts/DMSans.ttf") format("truetype");\n    font-weight: 100 1000;\n    font-style: normal;\n  }\n':'';first=false;return r});if(b!==a){fs.writeFileSync(h,b);console.log(id,'font files named right')}}}
