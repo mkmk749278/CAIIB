@@ -1,0 +1,1692 @@
+{
+  "lesson": "ABM_C03",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Pull",
+      "what": "RBI Credit Rules"
+    },
+    {
+      "t": 6.38,
+      "band": 3,
+      "line_id": "N001",
+      "word": "alert",
+      "what": "Kolhapur"
+    },
+    {
+      "t": 10.3,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Last",
+      "what": "RBI Stops Loans"
+    },
+    {
+      "t": 20.02,
+      "band": 3,
+      "line_id": "N002",
+      "word": "target,",
+      "what": "Target · Ceiling · Ban"
+    },
+    {
+      "t": 23.42,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Today",
+      "what": "Today: Target alone"
+    },
+    {
+      "t": 27.64,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Inside",
+      "what": "Bhima Bank · Kolhapur"
+    },
+    {
+      "t": 33.8,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Head",
+      "what": "Behind PSL target"
+    },
+    {
+      "t": 40.38,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Omkar,",
+      "what": "Omkar"
+    },
+    {
+      "t": 44.28,
+      "band": 3,
+      "line_id": "N005",
+      "word": "asks",
+      "what": "Deposits grew strongly"
+    },
+    {
+      "t": 49.66,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Vaishali",
+      "what": "Vaishali: Deposits are NOT the base"
+    },
+    {
+      "t": 57.8,
+      "band": 3,
+      "line_id": "N006",
+      "word": "five",
+      "what": "Five borrowers teach the rulebook"
+    },
+    {
+      "t": 62.66,
+      "band": 3,
+      "line_id": "N007",
+      "word": "First,",
+      "what": "Why Priority Targets?"
+    },
+    {
+      "t": 69.48,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Left",
+      "what": "Pure Profit"
+    },
+    {
+      "t": 76.58,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Vital",
+      "what": "Credit-Starved"
+    },
+    {
+      "t": 87.06,
+      "band": 3,
+      "line_id": "N009",
+      "word": "So",
+      "what": "RBI Mandate"
+    },
+    {
+      "t": 95.18,
+      "band": 3,
+      "line_id": "N009",
+      "word": "spanning",
+      "what": "Farms to renewable energy"
+    },
+    {
+      "t": 103.52,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Now",
+      "what": "Omkar's First Mistake"
+    },
+    {
+      "t": 110.96,
+      "band": 3,
+      "line_id": "N011",
+      "word": "RBI",
+      "what": "RBI Credit Base"
+    },
+    {
+      "t": 123.78,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Between",
+      "what": "Which one does the bank use?"
+    },
+    {
+      "t": 128.52,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Whichever",
+      "what": "Whichever is HIGHER"
+    },
+    {
+      "t": 130.34,
+      "band": 3,
+      "line_id": "N013",
+      "word": "And",
+      "what": "Which date do you take?"
+    },
+    {
+      "t": 132.76,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Not",
+      "what": "Not today's balance sheet"
+    },
+    {
+      "t": 134.54,
+      "band": 3,
+      "line_id": "N013",
+      "word": "You",
+      "what": "Preceding year's same date"
+    },
+    {
+      "t": 138.86,
+      "band": 3,
+      "line_id": "N014",
+      "word": "In",
+      "what": "Net Bank Credit (NBC)"
+    },
+    {
+      "t": 144.76,
+      "band": 3,
+      "line_id": "N014",
+      "word": "subtract",
+      "what": "Minus bills rediscounted"
+    },
+    {
+      "t": 149.42,
+      "band": 3,
+      "line_id": "N014",
+      "word": "That",
+      "what": "Result"
+    },
+    {
+      "t": 151.98,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Then",
+      "what": "Six adjustments follow NBC"
+    },
+    {
+      "t": 157.88,
+      "band": 3,
+      "line_id": "N014",
+      "word": "exam",
+      "what": "Usually given in exams"
+    },
+    {
+      "t": 161.3,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "In",
+      "what": "ANBC · Add 3 Items"
+    },
+    {
+      "t": 168.02,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "added,",
+      "what": "Work like priority sector money"
+    },
+    {
+      "t": 172.48,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "deposits",
+      "what": "1. Shortfall deposits with NABARD"
+    },
+    {
+      "t": 178.08,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "Two,",
+      "what": "2. Eligible PSL investments"
+    },
+    {
+      "t": 181.82,
+      "band": 3,
+      "line_id": "N014a",
+      "word": "three,",
+      "what": "3. Non-SLR bonds held to maturity"
+    },
+    {
+      "t": 188.2,
+      "band": 3,
+      "line_id": "N014b",
+      "word": "And",
+      "what": "ANBC · Subtract 3 Items"
+    },
+    {
+      "t": 191.92,
+      "band": 3,
+      "line_id": "N014b",
+      "word": "One,",
+      "what": "1. Long-term infra / housing bond loans"
+    },
+    {
+      "t": 197.7,
+      "band": 3,
+      "line_id": "N014b",
+      "word": "Two,",
+      "what": "2. CRR-free fresh NRI deposit loans"
+    },
+    {
+      "t": 202.98,
+      "band": 3,
+      "line_id": "N014b",
+      "word": "three,",
+      "what": "3. PSB Govt recapitalisation bonds"
+    },
+    {
+      "t": 210.82,
+      "band": 3,
+      "line_id": "N014c",
+      "word": "Try",
+      "what": "Try One · Compute ANBC"
+    },
+    {
+      "t": 251.8,
+      "band": 3,
+      "line_id": "N014d",
+      "word": "Nine",
+      "what": "NBC: 900 − 50 = 850 cr"
+    },
+    {
+      "t": 253.92,
+      "band": 3,
+      "line_id": "N014d",
+      "word": "Plus",
+      "what": "850 + 30 − 60 + 20 = ₹840 cr"
+    },
+    {
+      "t": 259.98,
+      "band": 3,
+      "line_id": "N014e",
+      "word": "And",
+      "what": "Ignore provisions"
+    },
+    {
+      "t": 263.06,
+      "band": 3,
+      "line_id": "N014e",
+      "word": "never",
+      "what": "Provisions are NEVER deducted"
+    },
+    {
+      "t": 264.72,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Why",
+      "what": "Why Compare CEOBSE?"
+    },
+    {
+      "t": 269.36,
+      "band": 3,
+      "line_id": "N015",
+      "word": "Because",
+      "what": "Off-Balance Sheet"
+    },
+    {
+      "t": 278.26,
+      "band": 3,
+      "line_id": "N016",
+      "word": "For",
+      "what": "Higher of ANBC or CEOBSE"
+    },
+    {
+      "t": 286.38,
+      "band": 3,
+      "line_id": "N017",
+      "word": "For",
+      "what": "Domestic & ≥20 Foreign"
+    },
+    {
+      "t": 295.94,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Let",
+      "what": "Bhima Bank · 40% Target"
+    },
+    {
+      "t": 308.72,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Which",
+      "what": "Higher base = ₹2,000 cr"
+    },
+    {
+      "t": 312.02,
+      "band": 3,
+      "line_id": "N019",
+      "word": "So",
+      "what": "Base = ₹2,000 cr (ANBC)"
+    },
+    {
+      "t": 314.56,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Now",
+      "what": "40% × 2,000 = ₹800 cr"
+    },
+    {
+      "t": 322.48,
+      "band": 3,
+      "line_id": "N021",
+      "word": "That",
+      "what": "Overall PSL Goal = ₹800 cr"
+    },
+    {
+      "t": 328.34,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Now",
+      "what": "Your Turn · Base & Target"
+    },
+    {
+      "t": 357.48,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Let",
+      "what": "Let us check base"
+    },
+    {
+      "t": 358.62,
+      "band": 3,
+      "line_id": "N024",
+      "word": "One",
+      "what": "Higher = ₹1,600 cr (CEOBSE)"
+    },
+    {
+      "t": 365.38,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Forty",
+      "what": "40% × 1,600 = ₹640 cr"
+    },
+    {
+      "t": 371.26,
+      "band": 3,
+      "line_id": "N025",
+      "word": "caught",
+      "what": "CEOBSE beat ANBC!"
+    },
+    {
+      "t": 378.98,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Vaishali",
+      "what": "Borrower 1 · Bhausaheb Patil"
+    },
+    {
+      "t": 385.68,
+      "band": 3,
+      "line_id": "N026",
+      "word": "sub-targets",
+      "what": "Beyond 40%"
+    },
+    {
+      "t": 388.22,
+      "band": 3,
+      "line_id": "N026",
+      "word": "cent.",
+      "what": "Sugarcane Grower"
+    },
+    {
+      "t": 396.66,
+      "band": 3,
+      "line_id": "N027",
+      "word": "owns",
+      "what": "₹3 lakh crop loan"
+    },
+    {
+      "t": 401.88,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Omkar",
+      "what": "Does it count? Under which head?"
+    },
+    {
+      "t": 406.34,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Vaishali",
+      "what": "Agriculture Sub-Targets"
+    },
+    {
+      "t": 414.3,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Inside",
+      "what": "Non-Corporate"
+    },
+    {
+      "t": 428.08,
+      "band": 3,
+      "line_id": "N031",
+      "word": "And",
+      "what": "Small & Marginal"
+    },
+    {
+      "t": 436.14,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Who",
+      "what": "Marginal vs Small Farmer"
+    },
+    {
+      "t": 438.4,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Marginal",
+      "what": "Marginal"
+    },
+    {
+      "t": 442.46,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Small",
+      "what": "Small"
+    },
+    {
+      "t": 445.58,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Bhausaheb",
+      "what": "Bhausaheb: 1.5 ha = Small"
+    },
+    {
+      "t": 451.0,
+      "band": 3,
+      "line_id": "N033",
+      "word": "three",
+      "what": "₹3L → Agri + NCF + SMF"
+    },
+    {
+      "t": 459.08,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Wait,",
+      "what": "Weaker Sections · 12%"
+    },
+    {
+      "t": 463.34,
+      "band": 3,
+      "line_id": "N034",
+      "word": "fourth",
+      "what": "Sub-Target 4"
+    },
+    {
+      "t": 469.42,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Weaker",
+      "what": "Overlapping umbrella"
+    },
+    {
+      "t": 472.32,
+      "band": 3,
+      "line_id": "N035",
+      "word": "covers",
+      "what": "SMF, SC/ST, Women ≤₹2L, SHGs"
+    },
+    {
+      "t": 486.14,
+      "band": 3,
+      "line_id": "N036",
+      "word": "Notice",
+      "what": "PwD Rule"
+    },
+    {
+      "t": 493.64,
+      "band": 3,
+      "line_id": "N036",
+      "word": "happened",
+      "what": "One ₹3L loan, four sub-targets"
+    },
+    {
+      "t": 497.54,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Under",
+      "what": "1 main head: Agriculture"
+    },
+    {
+      "t": 507.86,
+      "band": 3,
+      "line_id": "N037",
+      "word": "simultaneously",
+      "what": "Agri + NCF + SMF + Weaker"
+    },
+    {
+      "t": 514.4,
+      "band": 3,
+      "line_id": "N038",
+      "word": "Now",
+      "what": "Borrower 2 · Shobha Jadhav"
+    },
+    {
+      "t": 522.76,
+      "band": 3,
+      "line_id": "N038",
+      "word": "wants",
+      "what": "Working capital loan"
+    },
+    {
+      "t": 527.08,
+      "band": 3,
+      "line_id": "N039",
+      "word": "All",
+      "what": "MSME & Micro"
+    },
+    {
+      "t": 535.24,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Within",
+      "what": "Dedicated Micro target"
+    },
+    {
+      "t": 541.7,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Shobha's",
+      "what": "Micro Enterprise: ₹40,000 counts"
+    },
+    {
+      "t": 551.18,
+      "band": 3,
+      "line_id": "N040",
+      "word": "woman",
+      "what": "Woman ≤₹2L → Also Weaker Sections"
+    },
+    {
+      "t": 557.1,
+      "band": 3,
+      "line_id": "N040a",
+      "word": "Stay",
+      "what": "Khadi & NBFC On-Lending"
+    },
+    {
+      "t": 563.0,
+      "band": 3,
+      "line_id": "N040a",
+      "word": "village",
+      "what": "Khadi & Village"
+    },
+    {
+      "t": 568.92,
+      "band": 3,
+      "line_id": "N040a",
+      "word": "sector",
+      "what": "Count as Micro loans"
+    },
+    {
+      "t": 572.58,
+      "band": 3,
+      "line_id": "N040a",
+      "word": "size",
+      "what": "Size does not matter"
+    },
+    {
+      "t": 575.28,
+      "band": 3,
+      "line_id": "N040b",
+      "word": "Second,",
+      "what": "NBFC On-Lending"
+    },
+    {
+      "t": 583.04,
+      "band": 3,
+      "line_id": "N040b",
+      "word": "lends",
+      "what": "Bank → NBFC → Borrower"
+    },
+    {
+      "t": 588.1,
+      "band": 3,
+      "line_id": "N040b",
+      "word": "farmer,",
+      "what": "Farmer term loan ≤₹10L"
+    },
+    {
+      "t": 591.82,
+      "band": 3,
+      "line_id": "N040b",
+      "word": "business,",
+      "what": "Small business ≤₹20L"
+    },
+    {
+      "t": 598.88,
+      "band": 3,
+      "line_id": "N040b",
+      "word": "five",
+      "what": "Max 5% of bank's PSL"
+    },
+    {
+      "t": 603.06,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Put",
+      "what": "Domestic Bank Targets"
+    },
+    {
+      "t": 606.64,
+      "band": 3,
+      "line_id": "N041",
+      "word": "forty",
+      "what": "Overall"
+    },
+    {
+      "t": 608.32,
+      "band": 3,
+      "line_id": "N041",
+      "word": "eighteen",
+      "what": "Agriculture"
+    },
+    {
+      "t": 610.2,
+      "band": 3,
+      "line_id": "N041",
+      "word": "seven",
+      "what": "Micro"
+    },
+    {
+      "t": 612.54,
+      "band": 3,
+      "line_id": "N041",
+      "word": "twelve",
+      "what": "Weaker"
+    },
+    {
+      "t": 615.02,
+      "band": 3,
+      "line_id": "N041",
+      "word": "inside",
+      "what": "NCF 14% · SMF 10%"
+    },
+    {
+      "t": 621.5,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Quick",
+      "what": "Quick Check · Sub-Targets"
+    },
+    {
+      "t": 644.22,
+      "band": 3,
+      "line_id": "N043",
+      "word": "Twelve",
+      "what": "Weaker: 12% × 2,000 = ₹240 cr"
+    },
+    {
+      "t": 649.92,
+      "band": 3,
+      "line_id": "N043",
+      "word": "seven",
+      "what": "Micro: 7.5% × 2,000 = ₹150 cr"
+    },
+    {
+      "t": 656.246,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Before",
+      "what": "Borrower 3 · Aniket Shelke"
+    },
+    {
+      "t": 663.286,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Past",
+      "what": "Asked often in past papers"
+    },
+    {
+      "t": 666.046,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Borrower",
+      "what": "Aniket Shelke"
+    },
+    {
+      "t": 671.466,
+      "band": 3,
+      "line_id": "N045",
+      "word": "needs",
+      "what": "Needs ₹22L edu loan"
+    },
+    {
+      "t": 674.726,
+      "band": 3,
+      "line_id": "N046",
+      "word": "Omkar",
+      "what": "Education Loan Limit"
+    },
+    {
+      "t": 686.802,
+      "band": 3,
+      "line_id": "N047",
+      "word": "twenty-five",
+      "what": "RBI 2025 Directions"
+    },
+    {
+      "t": 697.006,
+      "band": 3,
+      "line_id": "N048",
+      "word": "So",
+      "what": "₹22L counts ✓"
+    },
+    {
+      "t": 700.306,
+      "band": 3,
+      "line_id": "N048",
+      "word": "Had",
+      "what": "₹28L > ₹25L → Outside PSL ✗"
+    },
+    {
+      "t": 706.526,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Right",
+      "what": "Borrower 4 · Girls' School"
+    },
+    {
+      "t": 719.166,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Wait,",
+      "what": "Faizan asks: Is this Education?"
+    },
+    {
+      "t": 728.246,
+      "band": 3,
+      "line_id": "N051",
+      "word": "No.",
+      "what": "No — Not Education"
+    },
+    {
+      "t": 729.286,
+      "band": 3,
+      "line_id": "N051",
+      "word": "Education",
+      "what": "Education is individuals studying ≤₹25L"
+    },
+    {
+      "t": 735.966,
+      "band": 3,
+      "line_id": "N052",
+      "word": "A",
+      "what": "Social Infra: School / Water / Sanitation ≤₹8 cr"
+    },
+    {
+      "t": 748.446,
+      "band": 3,
+      "line_id": "N052",
+      "word": "qualifies",
+      "what": "₹5 cr school qualifies under Social Infra"
+    },
+    {
+      "t": 751.346,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Now",
+      "what": "Borrower 5 · Housing Ladder"
+    },
+    {
+      "t": 758.586,
+      "band": 3,
+      "line_id": "N053",
+      "word": "costs",
+      "what": "Flat cost ₹40 lakh"
+    },
+    {
+      "t": 763.586,
+      "band": 3,
+      "line_id": "N054",
+      "word": "Housing",
+      "what": "Two Tests"
+    },
+    {
+      "t": 771.166,
+      "band": 3,
+      "line_id": "N054",
+      "word": "two",
+      "what": "Both Loan & Cost must fit"
+    },
+    {
+      "t": 776.946,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Step",
+      "what": "3-Step Housing Limits"
+    },
+    {
+      "t": 787.766,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Step",
+      "what": "10L – <50L"
+    },
+    {
+      "t": 799.606,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Step",
+      "what": "<10L & Rural"
+    },
+    {
+      "t": 812.046,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Kolhapur",
+      "what": "Testing Kolhapur (<10L)"
+    },
+    {
+      "t": 820.486,
+      "band": 3,
+      "line_id": "N058",
+      "word": "forty",
+      "what": "Flat ₹40L ≤ 44L"
+    },
+    {
+      "t": 823.306,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Both",
+      "what": "Both tests pass!"
+    },
+    {
+      "t": 825.846,
+      "band": 3,
+      "line_id": "N059",
+      "word": "What",
+      "what": "If Flat ₹50L"
+    },
+    {
+      "t": 834.166,
+      "band": 3,
+      "line_id": "N059",
+      "word": "breaks",
+      "what": "Cost ₹50L > 44L"
+    },
+    {
+      "t": 838.206,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Remember",
+      "what": "50 · 45 · 35 — Both loan & cost fit"
+    },
+    {
+      "t": 846.576,
+      "band": 3,
+      "line_id": "N061",
+      "word": "Hearing",
+      "what": "Staff Housing Trap"
+    },
+    {
+      "t": 868.016,
+      "band": 3,
+      "line_id": "N063",
+      "word": "Never.",
+      "what": "Never — Own employees barred"
+    },
+    {
+      "t": 870.536,
+      "band": 3,
+      "line_id": "N063",
+      "word": "bars",
+      "what": "Barred regardless of loan or house size"
+    },
+    {
+      "t": 879.416,
+      "band": 3,
+      "line_id": "N064",
+      "word": "Now",
+      "what": "Zero-Charge PSL Zone"
+    },
+    {
+      "t": 893.636,
+      "band": 3,
+      "line_id": "N065",
+      "word": "common",
+      "what": "RBI Rule"
+    },
+    {
+      "t": 905.936,
+      "band": 3,
+      "line_id": "N066",
+      "word": "For",
+      "what": "SHG / JLG: ₹50,000 per member"
+    },
+    {
+      "t": 920.016,
+      "band": 3,
+      "line_id": "N067",
+      "word": "outdated;",
+      "what": "Today's rule: ₹50,000"
+    },
+    {
+      "t": 923.836,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Before",
+      "what": "Five More Limits (1–2)"
+    },
+    {
+      "t": 927.696,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Omkar",
+      "what": "Omkar's drawer notes"
+    },
+    {
+      "t": 931.596,
+      "band": 3,
+      "line_id": "N068",
+      "word": "First,",
+      "what": "1. Renewable Energy"
+    },
+    {
+      "t": 936.696,
+      "band": 3,
+      "line_id": "N068",
+      "word": "thirty-five",
+      "what": "Roof solar ₹10L"
+    },
+    {
+      "t": 942.896,
+      "band": 3,
+      "line_id": "N068s",
+      "word": "In",
+      "what": "Old: ₹30 cr"
+    },
+    {
+      "t": 946.116,
+      "band": 3,
+      "line_id": "N068s",
+      "word": "Today",
+      "what": "Today: ₹35 cr"
+    },
+    {
+      "t": 948.076,
+      "band": 3,
+      "line_id": "N068a",
+      "word": "Second,",
+      "what": "2. Start-Ups"
+    },
+    {
+      "t": 953.516,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "Third,",
+      "what": "Five More Limits (3–5)"
+    },
+    {
+      "t": 958.376,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "store",
+      "what": "Store & borrow 12m"
+    },
+    {
+      "t": 963.436,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "electronic",
+      "what": "e-NWR ₹90L"
+    },
+    {
+      "t": 967.456,
+      "band": 3,
+      "line_id": "N068b",
+      "word": "ordinary",
+      "what": "Ordinary NWR ₹60L"
+    },
+    {
+      "t": 969.976,
+      "band": 3,
+      "line_id": "N068c",
+      "word": "Fourth,",
+      "what": "4. Agri Infra"
+    },
+    {
+      "t": 973.176,
+      "band": 3,
+      "line_id": "N068c",
+      "word": "infrastructure,",
+      "what": "All banks together"
+    },
+    {
+      "t": 979.216,
+      "band": 3,
+      "line_id": "N068c",
+      "word": "Food",
+      "what": "Food processing too"
+    },
+    {
+      "t": 981.536,
+      "band": 3,
+      "line_id": "N068d",
+      "word": "And",
+      "what": "5. Hospital"
+    },
+    {
+      "t": 987.076,
+      "band": 3,
+      "line_id": "N068d",
+      "word": "counts",
+      "what": "Up to ₹12 crore"
+    },
+    {
+      "t": 989.496,
+      "band": 3,
+      "line_id": "N068d",
+      "word": "school",
+      "what": "Girls' school was ₹8 cr"
+    },
+    {
+      "t": 991.296,
+      "band": 3,
+      "line_id": "N068d",
+      "word": "hospital",
+      "what": "Hospital > School"
+    },
+    {
+      "t": 993.416,
+      "band": 3,
+      "line_id": "N068e",
+      "word": "A",
+      "what": "Renewable Cap Check"
+    },
+    {
+      "t": 1006.436,
+      "band": 3,
+      "line_id": "N068f",
+      "word": "No.",
+      "what": "No — Exceeds cap"
+    },
+    {
+      "t": 1007.636,
+      "band": 3,
+      "line_id": "N068f",
+      "word": "Together",
+      "what": "Total ₹37 cr > ₹35 cr limit"
+    },
+    {
+      "t": 1011.656,
+      "band": 3,
+      "line_id": "N069",
+      "word": "After",
+      "what": "Targets by Bank Type"
+    },
+    {
+      "t": 1014.516,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Does",
+      "what": "Same 40%?"
+    },
+    {
+      "t": 1019.876,
+      "band": 3,
+      "line_id": "N070",
+      "word": "No,",
+      "what": "No — says Vaishali"
+    },
+    {
+      "t": 1021.976,
+      "band": 3,
+      "line_id": "N070",
+      "word": "matches",
+      "what": "Matched to bank role"
+    },
+    {
+      "t": 1026.316,
+      "band": 3,
+      "line_id": "N070",
+      "word": "build",
+      "what": "Table built row by row"
+    },
+    {
+      "t": 1028.316,
+      "band": 3,
+      "line_id": "N071",
+      "word": "First,",
+      "what": "Domestic & ≥20 Foreign"
+    },
+    {
+      "t": 1037.176,
+      "band": 3,
+      "line_id": "N071",
+      "word": "eighteen",
+      "what": "18% Agri · 7.5% Micro · 12% Weaker"
+    },
+    {
+      "t": 1042.936,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Row",
+      "what": "Foreign (<20) & RRBs"
+    },
+    {
+      "t": 1047.456,
+      "band": 3,
+      "line_id": "N072",
+      "word": "Their",
+      "what": "No farm / micro / weaker"
+    },
+    {
+      "t": 1056.776,
+      "band": 3,
+      "line_id": "N073",
+      "word": "Instead,",
+      "what": "≤32% Export · ≥8% Other"
+    },
+    {
+      "t": 1065.516,
+      "band": 3,
+      "line_id": "N074",
+      "word": "Row",
+      "what": "RRBs"
+    },
+    {
+      "t": 1078.636,
+      "band": 3,
+      "line_id": "N075",
+      "word": "To",
+      "what": "15% cap: Med/Soc/Renew"
+    },
+    {
+      "t": 1091.016,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Row",
+      "what": "SFBs & UCBs · Cut to 60%"
+    },
+    {
+      "t": 1095.516,
+      "band": 3,
+      "line_id": "N076",
+      "word": "Old",
+      "what": "Cut 75% → 60% (Jan 2026)"
+    },
+    {
+      "t": 1104.016,
+      "band": 3,
+      "line_id": "N077",
+      "word": "Their",
+      "what": "18% Agri · 7.5% Micro · 12% Weaker"
+    },
+    {
+      "t": 1115.776,
+      "band": 3,
+      "line_id": "N078",
+      "word": "Row",
+      "what": "Urban Co-op Banks"
+    },
+    {
+      "t": 1127.736,
+      "band": 3,
+      "line_id": "N078",
+      "word": "cent.",
+      "what": "7.5% Micro · 12% Weaker"
+    },
+    {
+      "t": 1137.456,
+      "band": 3,
+      "line_id": "N080",
+      "word": "Notice",
+      "what": "Old books say 75% — Now 60%!"
+    },
+    {
+      "t": 1149.216,
+      "band": 3,
+      "line_id": "N080",
+      "word": "cent.",
+      "what": "Quarterly Check & PSLCs"
+    },
+    {
+      "t": 1158.956,
+      "band": 3,
+      "line_id": "N082",
+      "word": "First,",
+      "what": "RBI Review"
+    },
+    {
+      "t": 1162.356,
+      "band": 3,
+      "line_id": "N082",
+      "word": "looks",
+      "what": "Checked every quarter"
+    },
+    {
+      "t": 1168.356,
+      "band": 3,
+      "line_id": "N082",
+      "word": "March",
+      "what": "March alone cannot save"
+    },
+    {
+      "t": 1170.916,
+      "band": 3,
+      "line_id": "N083",
+      "word": "A",
+      "what": "PSLC Market"
+    },
+    {
+      "t": 1173.756,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Before",
+      "what": "Market tool: PSLC"
+    },
+    {
+      "t": 1181.576,
+      "band": 3,
+      "line_id": "N084",
+      "word": "Think",
+      "what": "Traded on e-Kuber"
+    },
+    {
+      "t": 1193.196,
+      "band": 3,
+      "line_id": "N085",
+      "word": "There",
+      "what": "Four Types of PSLCs"
+    },
+    {
+      "t": 1205.056,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Notice",
+      "what": "PSLC-SMF Power"
+    },
+    {
+      "t": 1218.436,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Now",
+      "what": "PSLC · Risk & Expiry"
+    },
+    {
+      "t": 1235.496,
+      "band": 3,
+      "line_id": "N088",
+      "word": "No.",
+      "what": "No!"
+    },
+    {
+      "t": 1236.396,
+      "band": 3,
+      "line_id": "N088",
+      "word": "Only",
+      "what": "Only PSL obligation moves"
+    },
+    {
+      "t": 1240.896,
+      "band": 3,
+      "line_id": "N088",
+      "word": "zero",
+      "what": "Zero transfer of assets or credit risk"
+    },
+    {
+      "t": 1247.336,
+      "band": 3,
+      "line_id": "N089",
+      "word": "The",
+      "what": "Buyer: expense · Seller: misc income"
+    },
+    {
+      "t": 1254.356,
+      "band": 3,
+      "line_id": "N090",
+      "word": "And",
+      "what": "PSLC Expiry Date"
+    },
+    {
+      "t": 1257.736,
+      "band": 3,
+      "line_id": "N090",
+      "word": "Every",
+      "what": "Bought July or 30 March → 31 Mar"
+    },
+    {
+      "t": 1266.216,
+      "band": 3,
+      "line_id": "N091",
+      "word": "What",
+      "what": "Year-End Shortfall · RIDF"
+    },
+    {
+      "t": 1269.396,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Then",
+      "what": "Forced Funds"
+    },
+    {
+      "t": 1281.016,
+      "band": 3,
+      "line_id": "N092",
+      "word": "NABARD:",
+      "what": "NABARD · NHB · SIDBI · MUDRA"
+    },
+    {
+      "t": 1290.764,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Why",
+      "what": "Why Dreaded?"
+    },
+    {
+      "t": 1295.104,
+      "band": 3,
+      "line_id": "N093",
+      "word": "Because",
+      "what": "Deeper miss = harsher cut"
+    },
+    {
+      "t": 1305.344,
+      "band": 3,
+      "line_id": "N094",
+      "word": "Step",
+      "what": "RIDF Interest Slabs"
+    },
+    {
+      "t": 1313.884,
+      "band": 3,
+      "line_id": "N095",
+      "word": "Step",
+      "what": "5 to < 10 pp"
+    },
+    {
+      "t": 1324.584,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Step",
+      "what": "≥ 10 pp"
+    },
+    {
+      "t": 1332.484,
+      "band": 3,
+      "line_id": "N097",
+      "word": "And",
+      "what": "Missed only a sub-target?"
+    },
+    {
+      "t": 1340.984,
+      "band": 3,
+      "line_id": "N097",
+      "word": "Then",
+      "what": "Sub-target only miss too"
+    },
+    {
+      "t": 1344.844,
+      "band": 3,
+      "line_id": "N098",
+      "word": "Now",
+      "what": "Your Turn · RIDF Cost"
+    },
+    {
+      "t": 1401.654,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Let",
+      "what": "Walk it together"
+    },
+    {
+      "t": 1403.224,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Forty",
+      "what": "40% − 36% = 4 pp shortfall"
+    },
+    {
+      "t": 1408.164,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Four",
+      "what": "4% × 10,000 = ₹400 cr"
+    },
+    {
+      "t": 1412.384,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Since",
+      "what": "RIDF: 6.5% − 2% = 4.5%"
+    },
+    {
+      "t": 1422.784,
+      "band": 3,
+      "line_id": "N102",
+      "word": "cent.",
+      "what": "4.5% × 400 = ₹18 cr (RIDF)"
+    },
+    {
+      "t": 1428.964,
+      "band": 3,
+      "line_id": "N103",
+      "word": "normal",
+      "what": "Normal 9.5% × 400 = ₹38 cr"
+    },
+    {
+      "t": 1434.304,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Subtract",
+      "what": "Loss: 38 − 18 = ₹20 cr"
+    },
+    {
+      "t": 1441.764,
+      "band": 3,
+      "line_id": "N104",
+      "word": "cross-check:",
+      "what": "Check: 5% gap × ₹400 cr = ₹20 cr"
+    },
+    {
+      "t": 1447.964,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Let",
+      "what": "Manjira Bank · Q1 Targets"
+    },
+    {
+      "t": 1529.404,
+      "band": 3,
+      "line_id": "N108",
+      "word": "Between",
+      "what": "Higher base = ₹5,400 cr (CEOBSE)"
+    },
+    {
+      "t": 1540.464,
+      "band": 3,
+      "line_id": "N109",
+      "word": "Forty",
+      "what": "40% Overall = ₹2,160 cr"
+    },
+    {
+      "t": 1546.824,
+      "band": 3,
+      "line_id": "N109",
+      "word": "Eighteen",
+      "what": "18% Agri = ₹972 cr"
+    },
+    {
+      "t": 1551.424,
+      "band": 3,
+      "line_id": "N109",
+      "word": "Twelve",
+      "what": "12% Weaker = ₹648 cr"
+    },
+    {
+      "t": 1556.084,
+      "band": 3,
+      "line_id": "N110",
+      "word": "Question",
+      "what": "Manjira Bank · Q2 Multi-Head"
+    },
+    {
+      "t": 1567.684,
+      "band": 3,
+      "line_id": "N110",
+      "word": "priority",
+      "what": "Which priority sector heads?"
+    },
+    {
+      "t": 1581.164,
+      "band": 3,
+      "line_id": "N111",
+      "word": "Its",
+      "what": "Main: Agriculture · 0.8 ha = Marginal"
+    },
+    {
+      "t": 1591.464,
+      "band": 3,
+      "line_id": "N111",
+      "word": "counts",
+      "what": "Agri · NCF · SMF · Weaker · Overall"
+    },
+    {
+      "t": 1600.084,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Question",
+      "what": "Manjira Bank · Q3 Ineligible?"
+    },
+    {
+      "t": 1618.844,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Do",
+      "what": "Do either of these count as PSL?"
+    },
+    {
+      "t": 1628.744,
+      "band": 3,
+      "line_id": "N113",
+      "word": "Neither",
+      "what": "Neither counts"
+    },
+    {
+      "t": 1629.924,
+      "band": 3,
+      "line_id": "N113",
+      "word": "First,",
+      "what": "Staff home loans are strictly barred"
+    },
+    {
+      "t": 1643.184,
+      "band": 3,
+      "line_id": "N114",
+      "word": "Second,",
+      "what": "Edu cap ₹25L — ₹30L exceeds limit"
+    },
+    {
+      "t": 1652.344,
+      "band": 3,
+      "line_id": "N115",
+      "word": "Question",
+      "what": "Manjira Bank · Q4 Shortfall"
+    },
+    {
+      "t": 1699.724,
+      "band": 3,
+      "line_id": "N116",
+      "word": "Let",
+      "what": "Shortfall: 6% × 5,400 = ₹324 cr"
+    },
+    {
+      "t": 1707.804,
+      "band": 3,
+      "line_id": "N117",
+      "word": "Because",
+      "what": "6 pp → RIDF = 6.5% − 3% = 3.5%"
+    },
+    {
+      "t": 1721.124,
+      "band": 3,
+      "line_id": "N117",
+      "word": "cent.",
+      "what": "3.5% × 324 = ₹11.34 cr (RIDF)"
+    },
+    {
+      "t": 1727.284,
+      "band": 3,
+      "line_id": "N118",
+      "word": "Normal",
+      "what": "Normal 10.5% = ₹34.02 cr"
+    },
+    {
+      "t": 1733.424,
+      "band": 3,
+      "line_id": "N119",
+      "word": "The",
+      "what": "Loss: 34.02 − 11.34 = ₹22.68 cr"
+    },
+    {
+      "t": 1742.824,
+      "band": 3,
+      "line_id": "N119",
+      "word": "Check:",
+      "what": "Check: 7% × ₹324 cr = ₹22.68 cr"
+    },
+    {
+      "t": 1750.744,
+      "band": 3,
+      "line_id": "N120",
+      "word": "Question",
+      "what": "Manjira Bank · Q5 PSLC-SMF"
+    },
+    {
+      "t": 1763.284,
+      "band": 3,
+      "line_id": "N120",
+      "word": "Does",
+      "what": "Risk transfer? Targets? Expiry?"
+    },
+    {
+      "t": 1782.284,
+      "band": 3,
+      "line_id": "N121",
+      "word": "Credit",
+      "what": "No risk transfer — stays with seller"
+    },
+    {
+      "t": 1790.244,
+      "band": 3,
+      "line_id": "N121",
+      "word": "PSLC",
+      "what": "SMF · Weaker · NCF · Agri · Overall · 31 Mar"
+    },
+    {
+      "t": 1802.364,
+      "band": 3,
+      "line_id": "N122",
+      "word": "To",
+      "what": "Priority Sector · Map"
+    },
+    {
+      "t": 1833.159,
+      "band": 3,
+      "line_id": "N123",
+      "word": "Higher",
+      "what": "Base: ANBC / CEOBSE"
+    },
+    {
+      "t": 1837.624,
+      "band": 3,
+      "line_id": "N123",
+      "word": "Forty",
+      "what": "Targets: 40% · SFB/UCB 60%"
+    },
+    {
+      "t": 1849.044,
+      "band": 3,
+      "line_id": "N123",
+      "word": "cent.",
+      "what": "Ceilings: Edu 25L · Home 50/45/35"
+    },
+    {
+      "t": 1858.564,
+      "band": 3,
+      "line_id": "N124",
+      "word": "PSLCs",
+      "what": "PSLC: Seller risk · 31 Mar"
+    },
+    {
+      "t": 1864.704,
+      "band": 3,
+      "line_id": "N125",
+      "word": "That",
+      "what": "Floor Done"
+    },
+    {
+      "t": 1878.384,
+      "band": 3,
+      "line_id": "N126",
+      "word": "Think",
+      "what": "OfficerOS end card"
+    }
+  ]
+}
