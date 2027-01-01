@@ -1,0 +1,277 @@
+# Write the notes of one class: CAIIB Bank Financial Management · class C07: Stop-Loss, BPV, VaR, NOOPL, Gap Limits and Settlement Risk · 2027-01-01 20:23 IST
+
+You are a great teacher making the notes that a tired Indian bank officer reads on a phone after the class, prints on paper, and opens again the night before the exam.
+The notes are not a transcript and not a summary in long sentences. **One page is one idea**, shown as a picture, a table, a sum with its keys, or a few plain lines.
+
+## Rules
+1. **Only what this class teaches** (its words are at the end, each line with its second in the video). Every fact, figure and date must stand there. Nothing from memory, nothing from outside.
+   Leave nothing out that an exam can ask from this class: every rule, limit, exception, formula, sum and trap of the class is on some page.
+2. Simple English, short sentences, spoken to the reader. Explain a short form the first time. No em dashes. Never say "the class says", "as discussed", or that something was asked in an exam.
+3. 9 to 16 pages. First page: the class as a map. Then the ideas in the order of the class. Then one full case or sum worked in steps (if the class has one), "Your turn" with 5 or 6 questions,
+   (its first line: "Answer them on paper first. The next page has the answers."), "The answers, with the reason", and last "The night before the exam" with 7 to 9 rows to cover and say. Questions come from the class, and no page before them shows the same question with its answer.
+4. **Letters are large, so a page holds little.** Together the blocks of one page hold at most 95 words (a page with a picture or a sum at most 70). Split an idea rather than fill a page.
+   Each page has a heading of at most 30 letters that says the idea ("TT sits next to the market"), not a label ("Concept 1").
+5. Sums: a basic calculator only. KEYS go from left to right, one number or sign a key, and must give exactly the answer written. Money as ₹34,10,876, dollars as 40,000 dollars or USD 40,000.
+6. Every trap block names the wrong idea and why it is wrong. At least three in the notes.
+
+## The form: one JSON file, exactly like the example below
+Blocks you may use (each is one object in "b"): {"p": "text"} · {"key": "the one line to remember"} · {"trap": "text"} · {"head": ["…","…"], "row": [["…","…"], …]} a table of two or three columns, 3 to 7 rows ·
+{"map": {"root": "…", "arms": [["name", ["leaf", …]], …]}} 4 or 6 arms, 2 or 3 leaves each, a leaf at most 8 words · {"sides": [["small line", "Big words", "text"], ["…", "…", "…"]]} two things against each other ·
+{"rungs": [["name", "figure or word", "why"], …], "mid": 2} a ladder or an order, top first, 3 to 6 rungs ("mid" = the number of the rung in the middle, counted from 0; leave it out if there is none) ·
+{"calc": {"t": "what we work out", "keys": ["85.40","×","0.9995","="], "a": "85.3573", "note": "only if needed"}} · {"steps": [["Step", "what to do"], …]} · {"ask": ["…", …]} numbered questions or answers · {"gaps": [["question", "short answer"], …]}
+**Two stars** make words bold. Inside a text use only ’ “ ” as quote marks, never the straight one. "at" is the second of the video where the idea begins, taken from the lines below. "line" on top: at most 12 words, what the reader can do after this class. "title": at most 45 letters.
+"id": "C07", "video" and "rule" exactly as: {"video": "gH6gHhGG-Lw", "rule": "Rules as at 31 December 2026"}
+
+Save it as **from_gemini.md** in this folder: the JSON and nothing else before it; under it a line "MODEL:" with which Gemini and model you are, and a line "DOUBTS:" with anything in the class you think is wrong.
+Write it yourself, page by page; do not write a program for it. Before you save, read each page as the student: is it clear without the video? Is each sum right, key by key? Is every important point of the class there?
+
+## The example: another class, as it should look (do not copy its words)
+{"id": "A01", "title": "Forex buying and selling rates", "line": "Pick the side, build the four rates, name the rate for any deal.", "video": "…", "rule": "FEDAI Rules, 10th edition, as at 31 Dec 2026",
+ "pages": [
+  {"t": "The class on one page", "b": [
+    {"map": {"root": "Whose price? The bank’s", "arms": [
+      ["Which side?", ["In: the bank buys", "Out: the bank sells", "B for buying, B for below"]],
+      ["Which rung?", ["TT: money moves together", "Bill means burden: one rung further out", "Collection means TT buying"]],
+      ["Which margin?", ["The bank sets its own", "Buying: taken off the bid", "Selling: added to the ask, then the bill margin on TT selling"]],
+      ["Deal undone?", ["Flip the side, on TT", "Unpaid import bill: no flip", "A booked contract beats the board"]]]}}]},
+  {"t": "Which side of the counter?", "at": 79, "b": [
+    {"p": "The rate on the board is the **bank’s** price, not the customer’s. So ask one thing: is the foreign currency coming in, or going out?"},
+    {"sides": [["Dollars come in", "Bank buys", "It pays fewer rupees. An exporter’s bill, money a son sends home."], ["Dollars go out", "Bank sells", "It takes more rupees. College fees abroad, an importer paying his supplier."]]},
+    {"key": "B for buying, B for below: the buying rate is the lower number."},
+    {"trap": "“The father is **buying** dollars, so he gets the buying rate.” No. His dollars leave the bank, so the bank sells. He pays the higher rate."}]},
+  {"t": "The ladder: five rungs", "at": 235, "b": [
+    {"p": "Market today: 85.40 bid, 85.42 ask. The bank adds its own margin on both sides."},
+    {"rungs": [["Bill selling", "85.6337", "Import bill: documents to handle"], ["TT selling", "85.5054", "Money goes out, nothing more to do"], ["Market", "85.40 / 85.42", "Bid and ask. The gap is the spread: 2 paise"], ["TT buying", "85.3573", "Dollars already in the Nostro"], ["Bill buying", "85.2719", "Bank pays now, dollars come weeks later"]], "mid": 2},
+    {"key": "TT sits next to the market. Bill means burden, so one rung further out."}]},
+  {"t": "Build the two buying rates", "at": 509, "b": [
+    {"p": "Turn the margin into a multiplier: divide it by 100, then take it from 1. Both buying rates come off the **bid**."},
+    {"calc": {"t": "TT buying, margin 0.05%", "keys": ["85.40", "×", "0.9995", "="], "a": "85.3573"}},
+    {"calc": {"t": "Bill buying, margin 0.15%", "keys": ["85.40", "×", "0.9985", "="], "a": "85.2719"}},
+    {"p": "The exporter’s bill of 40,000 dollars, bought today:"},
+    {"calc": {"t": "Rupees for the exporter", "keys": ["40000", "×", "85.2719", "="], "a": "₹34,10,876", "note": "Before the interest for the waiting days, which is charged separately."}}]},
+  {"t": "Build the two selling rates", "at": 475, "b": [
+    {"p": "Selling is a staircase. First the ask becomes TT selling. Then bill selling is built **on TT selling**."},
+    {"calc": {"t": "TT selling, margin 0.10%", "keys": ["85.42", "×", "1.001", "="], "a": "85.50542", "note": "On the board: 85.5054. Carry the full figure to the next step."}},
+    {"calc": {"t": "Bill selling, margin 0.15%", "keys": ["85.50542", "×", "1.0015", "="], "a": "85.6337"}},
+    {"calc": {"t": "The father’s 18,000 dollars", "keys": ["18000", "×", "85.5054", "="], "a": "₹15,39,097.20"}},
+    {"trap": "85.5481 means you added the bill margin to the ask. If a question names another base, follow the question."}]},
+  {"t": "Which rate for which deal", "at": 694, "b": [
+    {"row": [["Money received from abroad", "TT buying"], ["Export bill bought, discounted or negotiated", "Bill buying"], ["Export bill sent on collection, once the dollars arrive", "TT buying"], ["Money sent abroad", "TT selling"], ["Advance payment for an import", "TT selling"], ["Import bill paid (retired)", "Bill selling"], ["Any of these with a forward contract", "The contract rate"]], "head": ["The deal", "The rate"]},
+    {"trap": "Collection looks like a bill, so many write bill buying. But the bank pays only after the money has come. It waits for nothing: **TT buying**."}]},
+  {"t": "When a deal goes wrong", "at": 809, "b": [
+    {"key": "Undo means flip, on TT."},
+    {"row": [["Export bill bought, buyer does not pay", "TT selling"], ["His dollars come after all", "TT buying, or the contract rate"], ["Forward purchase contract cancelled on its date or after", "TT selling"], ["Forward sale contract cancelled on its date or after", "TT buying"], ["Import bill paid under an LC, importer does not pay", "Bill selling, or the contract rate"]], "head": ["What happened", "The rate"]},
+    {"p": "The last row is **not** an undo: the bank did sell the dollars, and the sale stands."},
+    {"p": "Turning unpaid dollars into a rupee debt is called **crystallisation**. Each bank’s own policy sets the day; in a sum, the case gives it."}]},
+  {"t": "One full case, as asked today", "at": 1110, "b": [
+    {"p": "An importer retires a bill for **25,000 dollars**. No forward contract. Market 84.60 / 84.64. Margins: TT selling 0.15%, bill selling 0.20%, TT buying 0.05%."},
+    {"steps": [["Side and rung", "Dollars go out, import bill: bill selling."], ["TT selling", "84.64 × 1.0015 = 84.76696"], ["Bill selling", "× 1.002 = 84.9365"], ["Rupees", "25,000 × 84.9365 = **₹21,23,412.50**"]]},
+    {"trap": "The TT buying margin is given only to tempt you. And 84.8093 is the planted option: the bill margin put straight on the ask."}]},
+  {"t": "Your turn: six questions", "at": 1255, "b": [
+    {"p": "Answer all six on paper first. The next page has the answers."},
+    {"ask": ["Market 84.60 / 84.64, TT buying margin 0.05%. A customer receives 10,000 dollars. How many rupees?", "An exporter cancels his forward purchase contract on the due date. Which rate?", "True or false: FEDAI fixes the margin banks charge.", "The bank negotiates an export bill today. Which rate?", "Bill selling margin 0.20%. What do you multiply TT selling by?", "Which rate is the lowest on the board, and why?"]}]},
+  {"t": "The answers, with the reason", "at": 1255, "b": [
+    {"ask": ["**₹8,45,577.** Dollars come in, already in the Nostro: 84.60 × 0.9995 = 84.5577, then × 10,000.", "**TT selling.** The bank had agreed to buy, so it undoes that by selling.", "**False.** FEDAI says which rate fits which deal. Each bank sets its own margin.", "**Bill buying.** The bank pays now and waits weeks for the dollars.", "**1.002.** Divide the percent by 100 and add it to 1.", "**Bill buying.** The bank carries the bill until the money arrives, so it pays least."]},
+    {"p": "Got one wrong? Go back to that page, not to the whole class."}]},
+  {"t": "The night before the exam", "at": 1428, "b": [
+    {"p": "Cover the right side with your hand. Say each answer, then look."},
+    {"gaps": [["Dollars in, dollars out?", "In: buys. Out: sells"], ["Which number is buying?", "The lower one"], ["Five rungs, top first?", "Bill selling, TT selling, market, TT buying, bill buying"], ["Bill selling is built on?", "TT selling, not the ask"], ["0.15% up, 0.15% down?", "× 1.0015, × 0.9985"], ["Export bill on collection?", "TT buying"], ["A deal is undone?", "Flip the side, on TT"], ["Unpaid import bill?", "No flip: bill selling"], ["He has a booked contract?", "The contract rate"]]}]}
+ ]}
+
+
+## The words of this class: [second] line
+## Warm-up
+[0] Twelve noon at South Bank's treasury desk. Dealer Meera started the morning holding one hundred crore rupees of government bonds. By lunchtime, two crore rupees of that value has vanished.
+[13] Nobody cheated her, and no borrower defaulted. New bonds simply started paying higher interest this morning, pulling down the market price of Meera's older bonds.
+[23] Two questions hit the desk right away: who has the authority to stop Meera, and at what exact number?
+[35] Keep one more question in mind too: once Meera is stopped, is the bank actually safe for the rest of the day?
+[45] You already know the bond seesaw from our last two classes: when market yields rise, bond prices fall, and that is where Meera's two crore went this morning.
+[55] A loss caused by market prices moving is called market risk. It covers interest rates, exchange rates, bond and share prices, even gold.
+[65] On a treasury desk it is the biggest risk, because the desk holds things in order to trade them, and their prices change all day.
+## Chapter 1 · Why anyone must stop her
+[73] First, look at why a trading desk needs tighter brakes than a normal branch loan.
+[78] When the branch lends ten lakh, the worst case is clear.
+[82] The borrower never pays, and the bank loses the ten lakh plus the interest. No more.
+[87] A trading desk is different. Its losses have no such natural limit, and three things make that dangerous.
+[94] One: a handful of dealers handle very large amounts. A single deal can be worth hundreds of crores.
+[102] Two: much of it is done with borrowed money. Dealers call that leverage.
+[107] Here is why borrowed money matters. Say a desk holds bonds worth ten times the money it really has.
+[113] Then a fall of just ten per cent in their price wipes out all of its own money.
+[119] Three: prices move in minutes, and a loss, once taken, cannot be undone.
+[125] So a desk needs two things that a branch loan does not.
+[128] It needs someone who watches it all day, and a loss figure, fixed in advance, at which it must stop.
+[135] First, who is watching her book?
+## Chapter 2 · Who stops her: three offices
+[138] Recall the three-office walls from our treasury organisation class: Meera deals in the Front Office, the Back Office settles and confirms so no dealer ever confirms her own trade, and Farhan sits in the independent Mid-Office measuring risk daily.
+[154] Because Farhan's Mid-Office reports to ALCO, the Asset Liability Committee, independently of the treasury, and not to Meera's treasury head, he can stop her the same day.
+[165] Watching alone is not enough. Farhan needs a clear rupee limit fixed before any loss starts.
+## Chapter 3 · At what number: the stop-loss
+[171] That number is the stop-loss. A stop-loss is a loss amount fixed in advance.
+[177] When the loss reaches it, her position, meaning the bonds she holds, must be cut.
+[183] It works like a fuse that blows when the current is too high.
+[187] Who fixes Meera's stop-loss: Meera herself, the Reserve Bank, or the bank's own Board?
+[197] Neither Meera nor RBI. A losing dealer will always want a little more room, and each bank's appetite for risk is different.
+[206] The bank's Board of Directors sets its risk policy and its limits, through a committee of directors: the Risk Management Committee.
+[214] That committee approves the stop-loss limits every year.
+[217] And ALCO, the committee of senior managers that Farhan reports to, makes sure the limits are kept.
+[223] Don't mix up the two committees: the Board's Risk Management Committee sets the limits, and ALCO, the senior managers, watches that they are kept.
+[233] Farhan watches the number. When it is reached, the position is cut, or the matter goes straight up to ALCO and the bank's top managers.
+[242] Now the number itself. To get it, we need one measure that dealers use all day.
+[247] From last class: Meera's one-hundred-crore bond book has a Modified Duration of five, so a one percent rise in yields cuts it by five percent, five crore. A basis point is one-hundredth of a percent, so her Basis Point Value, BPV, is five lakh rupees per basis point.
+[266] Before using BPV on Meera, check last class's practice sum: a ten-crore bond with MD four point five, and yields up ten basis points.
+[276] What were its BPV and its rupee loss?
+[287] A full one percent rise costs four point five percent of ten crore, which is forty-five lakh rupees.
+[293] A basis point is a hundredth of that: forty-five thousand rupees. So ten basis points cost four lakh fifty thousand.
+[301] Now Meera. Her stop-loss is two crore, and every basis point costs her five lakh.
+[307] How many basis points can yields rise before she has lost two crore rupees?
+[317] Divide two crore by five lakh: forty basis points.
+[321] And that is exactly what happened this morning.
+[324] Yields rose forty basis points, her loss hit two crore by noon, and Farhan stepped in to cut the position.
+[330] A common slip gives four instead of forty.
+[333] That slip takes a basis point as zero point one percent instead of zero point zero one percent.
+[339] Then BPV comes out ten times too big, fifty lakh, and two crore divided by fifty lakh gives four.
+[346] Remember, a basis point is zero point zero one percent.
+[350] Notice one more thing: the bigger the BPV, the fewer basis points it takes to hit the stop-loss.
+[357] Stop-loss came as a five-mark case in December twenty twenty-five. Always find BPV first, then divide the stop-loss by BPV to get the trigger.
+[367] So the first part of our question is answered.
+[369] The Board's committee fixes the stop-loss, Farhan watches it, and for Meera the number is forty basis points.
+[376] But when the fuse blows, Meera has to sell. And selling brings a danger of its own, called liquidity risk.
+[384] Liquidity simply means how easily you can turn something into cash.
+[388] What if nobody wants to buy her bonds at a fair price?
+[395] That is market liquidity risk, meaning trouble exiting an asset quickly without a steep discount. There is a second, bigger kind of liquidity risk too, which we will look at shortly.
+## Chapter 4 · Half past four: the forex desk before closing
+[407] Meera finds her buyers and closes out. That settles the bond desk, but the bank is not safe yet.
+[413] At half past four, Farhan walks next door, to the forex desk, which buys and sells currencies.
+[420] The dealer there is Imran. Today he has bought two million dollars from exporters without selling them on yet, leaving him long and holding an open position that can move overnight while London and New York trade.
+[433] Recall the two forex open-position ceilings from our treasury organisation class. First, the Net Overnight Open Position Limit, the most the bank may leave open overnight, capped at twenty-five percent of total capital.
+[447] To measure the open position across multiple currencies, convert each to rupees, add all net longs, add all net shorts, and take the higher of the two totals.
+[457] Never subtract one from the other, and never add both. December twenty twenty-six asked this as a no-options sum. On that open position, the bank holds nine percent capital, the same nine percent RBI asks on risk-weighted assets.
+[472] Second, the Aggregate Gap Limit, or AGL, which caps the mismatched dates of dollars received and paid over the coming months, at six times total capital. So a bank with one thousand crore of capital may leave two hundred fifty crore open overnight, while its gaps may add up to six thousand crore.
+[491] These are RBI's outer ceilings. Inside them, the bank's own Board fixes its actual limits and informs RBI straight away; RBI's prior approval is not needed.
+[503] A bank with stronger risk systems may set maturity-bucket limits using PV zero one, another name for BPV, and Value at Risk, which we unpack shortly, in place of this gap limit. In December twenty twenty-six, the gap limit came as a case with maturity buckets from overnight to a few months.
+[522] So let us work one. Imran's bank expects these dollars. In the first month, thirty million come in and twenty-two million go out. In the second month, fifteen million come in and twenty-five million go out. What is the gap in each month?
+[549] Plus eight million in the first month, minus ten million in the second. A gap is simply what comes in less what goes out, in that bucket.
+[559] Now suppose the Board allows nine million for any one month. That is the Individual Gap Limit. Which month breaks it?
+[572] The second. Minus or plus does not matter there, because ten million is bigger than nine.
+[578] The aggregate limit then looks at all the months together. How they are added up is written in the bank's own policy, so read the question for it. If it says add them ignoring the signs, eight and ten make eighteen million.
+[593] The Board's figure is then shared out among the dealers. Imran gets an overnight share, and also a daylight limit for the working day.
+[601] Which would you make larger: his daylight limit or his overnight limit?
+[610] The daylight limit. During the day, Imran is at his screen and can close a position in minutes. At night, nobody can.
+[619] A December twenty twenty-five paper asked about the daylight limit and daylight loss. A larger daylight limit still lets a loss build up within the day, and the stop-loss is what cuts it off.
+## Chapter 5 · Five o'clock: a bank on the other side is in trouble
+[631] By the close, Imran has sold enough dollars to bring his open position within his overnight share.
+[637] Then, at five, a message reaches Farhan: another bank, one that South Bank deals with, is in trouble.
+[644] This is the third danger of the day. Not prices moving, but the other side failing to pay. That is called credit risk.
+[653] The bank on the other side of a deal is called the counterparty.
+[656] Last week, South Bank agreed to buy one million dollars from this bank, at eighty-five rupees.
+[663] Both sides will pay in one month, on what is called settlement day.
+[667] The counterparty can fail at two different moments, and the loss is very different at each. Many people mix them up.
+[675] Moment one: it fails before settlement day, when nobody has paid anything yet. This is called pre-settlement risk.
+[683] South Bank has lost no money yet.
+[685] But it still needs its dollars, so it buys them from someone else. Suppose the rate is now eighty-six.
+[691] It pays one rupee more per dollar. On one million dollars, that is ten lakh rupees extra.
+[697] That extra cost of replacing the deal is called the replacement cost. In pre-settlement risk, that is the loss.
+[705] And if the rate had moved the other way, down to eighty-four rupees?
+[713] Replacing the deal would cost less, so there would be no credit loss at all.
+[717] Moment two: it fails on settlement day itself. One million dollars at eighty-five rupees is eight crore fifty lakh rupees.
+[726] South Bank pays that, and the dollars never arrive. This is called settlement risk.
+[732] Now the loss is the whole eight crore fifty lakh, the full amount paid.
+[736] Same deal, two very different losses. Ten lakh if it fails before settlement day; eight crore fifty lakh if it fails on the day.
+[745] But how can money go out and nothing come back? Each currency is paid in its own country, in that country's working hours. You met this in our treasury organisation class as Herstatt risk, after a German bank was shut in nineteen seventy-four. For forex, CLS cures it with Payment versus Payment. For Indian bonds, CCIL uses Delivery versus Payment, and it has three models. One: bonds and money both gross. Two: bonds gross, money net. Three: both net.
+[776] And what control keeps any single counterparty failure small?
+[784] Every counterparty gets a limit on how much business may be running with it at a time.
+[789] So desk limits guard against market risk, while counterparty limits guard against credit risk.
+## Chapter 6 · Evening: one number for tomorrow
+[794] Look back at Farhan's day. The stop-loss acted only after Meera had lost two crore.
+[800] The other limits cap how big a position can get, but none says what the desk could lose tomorrow.
+[807] ALCO also wants a warning in advance.
+[810] So every evening, Farhan sends ALCO one forward-looking number: how much could the desk lose tomorrow on a bad day?
+[820] That estimate is called Value at Risk, or VaR for short.
+[825] Say Meera's one-day VaR, at ninety-nine percent confidence, is one crore rupees.
+[830] It means this. On ninety-nine days out of a hundred, in normal markets, she should not lose more than one crore in a day.
+[838] On the remaining one day in a hundred, she can lose more. And VaR does not tell you how much more.
+[845] So VaR is not the worst possible loss. That is a favourite wrong option.
+[849] Nor does VaR replace the stop-loss. They do different jobs: VaR warns before a loss, and the stop-loss acts after.
+[859] Banks use both, along with BPV limits.
+[862] VaR has one big weakness. It is built on normal days, so it can miss a rare crash. Banks check it in two ways.
+[871] Back-testing looks back. It compares each day's VaR with what the desk actually lost that day.
+[877] Stress testing looks ahead. It asks what-if questions, like what if yields jump two per cent overnight.
+[885] Now settle the second part of our opening question: once Meera is stopped, is the bank completely safe?
+[896] Safer, not completely safe. Limits cut losses, and VaR warns ahead of time, yet extreme losses can still get through.
+[904] The bank's own capital absorbs those extreme losses, and that is what we unpack in the next class.
+## Exam cards
+[910] Farhan's day is over. Before our closing case, seven short rules from around his desk that come up often.
+[918] All of today's rules are as on thirty-one December twenty twenty-six, the date your exam follows.
+[924] Card one, desk safeguards: every dealer must take a continuous two-week leave each year, so another pair of eyes runs the book, and deal-size caps stop any single ticket from blowing the fuse.
+[936] Card two, brokers: one ordinary broker may get at most five percent of the bank's yearly brokered deal value, and any breach is recorded in writing and reported to the Board. Primary Dealers, the large government-bond dealers approved by RBI, trade for themselves, not as middlemen, so the cap does not apply to them.
+[957] Card three: the exam's three names for today's controls.
+[961] The walls between the three offices are organisational controls.
+[965] Meera's stop-loss, the deal-size cap and Imran's overnight limit are position and stop-loss limits: limits on the desk itself.
+[974] The counterparty limits and the broker cap are exposure ceilings: limits on the outsiders the desk deals with.
+[982] Card four: the other side of liquidity. Meera's worry, finding a buyer at a fair price, is market liquidity risk.
+[990] Funding liquidity risk is the bank itself running short of cash. Say it borrowed short-term money to hold long bonds, and cannot repay on time.
+[999] That one worries the whole bank, so ALCO watches it, and Module D takes it up properly.
+[1006] Card five: three kinds of currency exposure.
+[1009] The first is transaction exposure: deals already agreed but not yet settled, like the dollar deals on Imran's desk.
+[1018] The second sounds similar but is different. Translation exposure shows up in the accounts. South Bank's London branch keeps its books in pounds.
+[1027] If the pound falls, those books are worth fewer rupees when they are added into the bank's accounts.
+[1033] Economic exposure shows up in future business.
+[1036] If the rupee stays strong for years, the exporters the bank lends to earn less, and in time, so does the bank.
+[1043] The desk's limits deal with the first kind, the open deals.
+[1047] Card six. Meera's government bonds fell because the whole market moved.
+[1052] A company bond can also fall for its own reasons, even when nobody misses a payment.
+[1058] A company bond carries two risks.
+[1060] Its price moves with market rates, which is market risk, and the company may not pay, which is credit risk.
+[1068] Buyers want extra return for that second risk.
+[1070] So a company bond's yield is the government bond yield plus an extra margin, called the credit spread.
+[1077] Now say a rating agency cuts the company's grade, its credit rating. Buyers want a bigger spread, so the yield rises and the price falls.
+[1086] When one company's own trouble pulls its bond down like this, the exam calls it specific risk, also called unsystematic.
+[1094] When the whole market falls together, as Meera's bonds did this morning, it is general market risk, also called systematic.
+[1102] Quick check: Imran's open dollars lose money when the rupee moves. Is that market risk or credit risk?
+[1113] Market risk. A price moved; nobody failed to pay. Credit risk is only when the other side does not pay.
+[1121] Card seven: VaR when it sets capital.
+[1125] Farhan's internal VaR uses a confidence level the bank chooses, from ninety-five to ninety-nine percent.
+[1131] For capital, the rules come from Basel: the international rules for bank capital, agreed by regulators meeting in Basel, in Switzerland.
+[1140] There the level is fixed: ninety-nine percent confidence over a ten-day holding period.
+[1146] To stretch a one-day VaR to ten days, you do not multiply by ten.
+[1151] You multiply by the square root of ten, about three point one six.
+[1155] On your calculator, that is ten, then the square root key.
+[1159] Why multiply by the square root of ten instead of ten?
+[1167] Because over ten days, bad days and good days partly cancel out, so the likely loss grows more slowly than the number of days.
+[1176] So Meera's one crore becomes about three point one six crore over ten days.
+[1182] Now a full desk case in recent exam style. Coastal Bank has total capital of eight hundred crore rupees, and its Board's overnight limit is twenty percent of capital.
+[1192] Step one: its bond desk holds sixty crore rupees with Modified Duration four, and a stop-loss of one crore twenty lakh rupees. What is the BPV? Give the keys a go yourself before I go on.
+[1218] Four percent of sixty crore is two crore forty lakh, divided by one hundred: two lakh forty thousand rupees per basis point.
+[1226] Step two: how many basis points can yields rise before the stop-loss blows?
+[1239] One crore twenty lakh divided by two lakh forty thousand: fifty basis points.
+[1245] Step three, pause if you need a pen: at close, the forex desk has two longs, dollars ninety-five crore and pounds forty-five crore, and two shorts, euros sixty crore and yen fifty crore. What is the net open position, and is it within the Board's limit?
+[1277] Longs add to one hundred forty crore, shorts add to one hundred ten crore; take the higher, one hundred forty crore. The Board's twenty percent limit on eight hundred crore is one hundred sixty crore, so it is within.
+[1290] Step four: what is the capital charge on that position at nine percent?
+[1303] Twelve crore sixty lakh rupees: one hundred forty crore times nine percent.
+## Close
+[1307] Let's test the whole day with one audit. Three things happened at South Bank this month.
+[1313] The forex desk broke its overnight limit.
+[1316] One ordinary broker got eight per cent of the year's brokered deals, with no reason recorded. And a dealer confirmed his own deal.
+[1325] How many of these three are control failures?
+[1332] All three. A limit was broken, the broker cap was crossed without written reasons, and the Back Office was bypassed.
+[1339] Before we close, four exam-style questions. Question one, three statements. One: the overnight and gap limits need RBI's prior approval. Two: the Board's Risk Management Committee approves market-risk limits and ALCO sees they are kept. Three: the Mid-Office monitors limits and reports risk to ALCO independently of the treasury. Which are correct?
+[1370] Two and three only. The Board fixes the limits within RBI's ceilings and only informs RBI.
+[1378] Question two, no options, pause if you need a pen: total capital is twelve hundred crore rupees. At close, longs are dollars one hundred ten crore and pounds seventy crore; shorts are euros one hundred thirty-five crore and Swiss francs sixty-five crore. What is the open position, and the capital at nine percent?
+[1414] Longs add to one hundred eighty crore, shorts to two hundred crore: the open position is two hundred crore, inside the twenty-five percent ceiling of three hundred crore. Capital at nine percent is eighteen crore rupees.
+[1428] Question three, no options: a fifty-crore bond book has Modified Duration six and a stop-loss of seventy-five lakh rupees. Pause the video if you need a moment: how many basis points trigger it?
+[1453] Twenty-five basis points. Six percent of fifty crore is three crore, divided by one hundred gives a BPV of three lakh rupees, and seventy-five lakh divided by three lakh is twenty-five.
+[1465] Question four, three statements. One: CLS uses Payment versus Payment. Two: under DvP One, bonds settle gross and money net. Three: under DvP Three, both settle net. Which are correct?
+[1486] One and three only. DvP One is gross for both; gross bonds with net money is DvP Two.
+[1493] Now without looking: who fixes the stop-loss, what are the two settlement losses, and what does VaR actually mean?
+[1506] Here is how I would say it. The Board's Risk Management Committee fixes the stop-loss, and the Mid-Office watches it.
+[1512] If the counterparty fails before settlement, you lose the replacement cost. On settlement day, you can lose the entire principal paid.
+[1520] And VaR is an advance warning of a bad day's loss at a chosen confidence level, never the worst possible loss.
+[1529] One practice sum before next time on the broker cap: a bank's brokered deals this year total four thousand crore rupees.
+[1536] Bring next time the maximum amount one ordinary broker may receive.
+[1541] And carry this question forward: before any bond reaches Meera's desk, the bank must decide which investment bucket it belongs in.
+[1549] Next class we look at the bank's investment buckets and see why that choice changes profit every quarter.
+[1555] Tonight you sat in Farhan's chair. Step away from the screen for a while; that broker cap opens our next class.
+
+## Where the answer goes
+Only the file named on `JOBS.md`, by one commit on this branch. Nothing in Drive, no working note, no e-mail, no question to the owner.
+One file, complete: a long answer is not cut into parts. A page named above as "in this request's folder in Drive" stands in this repo too.
