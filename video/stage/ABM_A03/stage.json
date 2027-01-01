@@ -1,0 +1,16 @@
+{
+  "id": "ABM_A03",
+  "paper": "ABM",
+  "module": "A",
+  "title": "Arithmetic Mean: Simple, Grouped, Combined",
+  "look": "room",
+  "audio": "ABM/A03/stage/master.wav",
+  "script": "course/abm/A/A03/script_class.md",
+  "duration": 2288.839,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "abm_a03_full.html",
+  "words": "data/abm_a03_words.json",
+  "beats": "data/abm_a03_beats.json"
+}

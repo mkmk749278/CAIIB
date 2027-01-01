@@ -1,0 +1,44 @@
+{
+ "abm/A01": {
+  "on": "2027-01-01T12:30:00Z",
+  "len": 776,
+  "ch": [
+   [
+    0,
+    "Welcome: the four modules of ABM"
+   ],
+   [
+    69,
+    "One page of figures"
+   ],
+   [
+    194,
+    "Three ways a true figure misleads"
+   ],
+   [
+    210,
+    "Trap one: the average that hides a tail"
+   ],
+   [
+    294,
+    "Trap two: a percentage without its base"
+   ],
+   [
+    337,
+    "Trap three: a sample of the wrong people"
+   ],
+   [
+    383,
+    "What statistics cannot do: four checks"
+   ],
+   [
+    505,
+    "The words the paper uses"
+   ],
+   [
+    697,
+    "Close"
+   ]
+  ]
+ }
+}
