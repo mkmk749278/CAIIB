@@ -48,6 +48,8 @@ def now():
 
 def next_slot(s):
     after = now() + dt.timedelta(hours=LEAD)
+    if os.environ.get('NOT_BEFORE'):  # NOT_BEFORE=2027-01-02: the owner named the first public day
+        after = max(after, dt.datetime.fromisoformat(os.environ['NOT_BEFORE']).replace(tzinfo=IST))
     taken = [dt.datetime.fromisoformat(v['publishAt'].replace('Z', '+00:00')) for v in s['videos'].values()
              if v.get('publishAt')]
     if taken:

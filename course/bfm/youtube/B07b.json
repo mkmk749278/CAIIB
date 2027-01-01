@@ -1,0 +1,68 @@
+{
+ "title": "CAIIB BFM Module B, Class 9: Operational Risk Capital (BIA, TSA, AMA) and Full CRAR Sums",
+ "intro": "The core-banking server crashes for three hours on salary day. Nobody defaulted and no price moved, yet the bank has lost money. RBI wants capital for that too, and it is worked out from the bank's income.\n\nWe go through:\n• What counts as operational risk: legal risk is in, strategic and reputational risk are out\n• Gross income built up from net profit, and the one-off items that come out\n• The Basic Indicator Approach at 15%, and what to do with a loss year\n• The Standardised Approach: eight business lines and their betas\n• The Advanced Measurement Approach, and the new method due from April 2027\n• Credit, market and operational risk in one total RWA\n• A year-end bank: CET1, Tier 1 and total capital, with and without the buffer\n• Ten exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "A crash on salary day"
+  ],
+  [
+   "Chapter 1",
+   "Operational risk and gross income"
+  ],
+  [
+   "Chapter 2",
+   "Basic Indicator Approach"
+  ],
+  [
+   "Chapter 3",
+   "TSA, AMA and April 2027"
+  ],
+  [
+   "Chapter 4",
+   "All three risks in one RWA"
+  ],
+  [
+   "A bank's year-end case",
+   "Does it clear the buffer?"
+  ],
+  [
+   "Past-exam round",
+   "Ten questions"
+  ],
+  [
+   "The jars from memory",
+   "Say it back"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam: the Basic Indicator Approach is today's method, and the business indicator is taught as coming. The banks in the sums are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nThe market-risk charge used here is built in Class 8 of the Module B playlist, and the capital layers in Class 6.\n\n#CAIIB #BFM #OperationalRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "operational risk",
+  "basic indicator approach",
+  "standardised approach beta",
+  "advanced measurement approach",
+  "gross income operational risk",
+  "CRAR calculation",
+  "total RWA",
+  "capital conservation buffer",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "Gross income: ₹250 crore, then a loss year of minus ₹30 crore, then ₹350 crore. What is the capital charge under the Basic Indicator Approach, and what is the RWA?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "One loss year.\nDivide by 2 or 3?",
+  "hand": "the average that trips people",
+  "art": "15%",
+  "artsub": "alpha, on gross income",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 9"
+  ]
+ }
+}

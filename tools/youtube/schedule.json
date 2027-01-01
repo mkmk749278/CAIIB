@@ -311,7 +311,7 @@
    "publishAt": "2026-12-30T10:30:00Z",
    "uploadedAt": "2026-12-30T07:59:38.742566+05:30",
    "pinned": "A 60-day CP is issued at ₹98.80. What is its yearly yield? Tell me which price you divided by, because that is where marks are lost.",
-   "comment": null
+   "comment": "UgxUVSNA3UHWmHMLdMB4AaABAg"
   },
   "C02b": {
    "videoId": "bqvvqqj1obg",
@@ -319,7 +319,7 @@
    "publishAt": "2026-12-30T13:30:00Z",
    "uploadedAt": "2026-12-30T07:59:49.890326+05:30",
    "pinned": "Repo is 6%. In a ₹50,000 crore VRR auction, one bank bids 6.08% and another bids exactly 6%. What happens to each bid? Tell me the reason too.",
-   "comment": null
+   "comment": "UgyGTp1qDTVcmd0V1iN4AaABAg"
   },
   "C03": {
    "videoId": "_d2fJqTKv4U",
@@ -327,7 +327,7 @@
    "publishAt": "2026-12-30T16:00:00Z",
    "uploadedAt": "2026-12-30T08:00:00.072557+05:30",
    "pinned": "A 91-day T-Bill is bought at ₹98.60. What is its yearly yield, to two decimals? Tell me your divisor as well as your answer.",
-   "comment": null
+   "comment": "UgyKg9vQ4EyoHIyYFr14AaABAg"
   },
   "C04": {
    "videoId": "njkmbEsdgZ0",
@@ -335,7 +335,7 @@
    "publishAt": "2026-12-31T01:30:00Z",
    "uploadedAt": "2026-12-30T13:33:59.926503+05:30",
    "pinned": "NDTL is ₹60,000 crore. Give me the CRR, the 90% daily floor and the SLR. Three numbers, no notes.",
-   "comment": null
+   "comment": "UgwUdiRjVeJUbpNI96t4AaABAg"
   },
   "C04b": {
    "videoId": "OauRB1HKnHQ",
@@ -343,7 +343,7 @@
    "publishAt": "2026-12-31T04:30:00Z",
    "uploadedAt": "2026-12-30T13:34:57.097700+05:30",
    "pinned": "A bank buys ₹200 crore of a bond at ₹99 and sells ₹120 crore of the same bond at ₹100 on the same day. Under DvP III, how much cash moves?",
-   "comment": null
+   "comment": "UgyGChhKQSLNQ-nJ-kF4AaABAg"
   },
   "C05": {
    "videoId": "Z5-1DJ82w5g",
@@ -351,7 +351,7 @@
    "publishAt": "2026-12-31T07:30:00Z",
    "uploadedAt": "2026-12-30T13:35:12.873198+05:30",
    "pinned": "A bond pays 7.5% on ₹100 and trades at ₹94. What is its current yield to two decimals? And will its YTM be higher or lower than that?",
-   "comment": null
+   "comment": "UgyCOmo3I2kgUViOvU14AaABAg"
   },
   "C06": {
    "videoId": "d8GVmNkZMx4",
@@ -359,7 +359,7 @@
    "publishAt": "2026-12-31T10:30:00Z",
    "uploadedAt": "2026-12-30T13:35:25.513888+05:30",
    "pinned": "A half-yearly bond has a Macaulay duration of 3.09 years and yields 6%. What is its modified duration? Tell me the number you divided by.",
-   "comment": null
+   "comment": "UgyU9-ViEIFocXDXq-F4AaABAg"
   },
   "C07": {
    "videoId": "gH6gHhGG-Lw",
@@ -367,6 +367,46 @@
    "publishAt": "2026-12-31T13:30:00Z",
    "uploadedAt": "2026-12-30T13:35:40.914600+05:30",
    "pinned": "A ₹50 crore bond book has Modified Duration 6 and a stop-loss of ₹75 lakh. How many basis points can yields rise before the desk must cut? Show your BPV first.",
+   "comment": "UgyjL7kZMzrje6aZ0wt4AaABAg"
+  },
+  "B04b": {
+   "videoId": "-Z0jIXF-elM",
+   "title": "CAIIB BFM Module B, Class 5: ICAAP, SREP and Pillar Three Disclosures (Basel Pillar 2 and 3)",
+   "publishAt": "2027-01-02T01:30:00Z",
+   "uploadedAt": "2027-01-01T12:47:31.368740+05:30",
+   "pinned": "Risk-weighted assets are ₹1,20,000 crore and total capital is ₹15,600 crore. RBI asks this bank for one percentage point over 11.5%. How many crore of headroom are left?",
+   "comment": null
+  },
+  "B05": {
+   "videoId": "hFq_S6YEoW0",
+   "title": "CAIIB BFM Module B, Class 6: CET1, AT1, Tier 2, CCB, D-SIB Buffers and Leverage Ratio with Sums",
+   "publishAt": "2027-01-02T04:30:00Z",
+   "uploadedAt": "2027-01-01T12:47:43.929278+05:30",
+   "pinned": "A bank that is not a D-SIB has Tier 1 capital of ₹4,200 crore. What is the largest exposure it can carry under the leverage ratio? Show your steps.",
+   "comment": null
+  },
+  "B06": {
+   "videoId": "4Ju6O2PasDQ",
+   "title": "CAIIB BFM Module B, Class 7: Credit Risk Weights, CCF, Haircuts and CRM with Solved Sums",
+   "publishAt": "2027-01-02T07:30:00Z",
+   "uploadedAt": "2027-01-01T12:47:57.004246+05:30",
+   "pinned": "Try this one: a ₹40 crore performance guarantee for an unrated company. What are the risk-weighted assets, and which two numbers did you multiply?",
+   "comment": null
+  },
+  "B07": {
+   "videoId": "yj1xDnHLySU",
+   "title": "CAIIB BFM Module B, Class 8: Market Risk Capital, Duration Method and Disallowance Sums",
+   "publishAt": "2027-01-02T10:30:00Z",
+   "uploadedAt": "2027-01-01T12:48:08.641534+05:30",
+   "pinned": "The forex limit is ₹90 crore, but the open position tonight is ₹110 crore. Work out the capital charge, scale it, and turn it into RWA. What do you get?",
+   "comment": null
+  },
+  "B07b": {
+   "videoId": "gD4JHswaMWk",
+   "title": "CAIIB BFM Module B, Class 9: Operational Risk Capital (BIA, TSA, AMA) and Full CRAR Sums",
+   "publishAt": "2027-01-02T13:30:00Z",
+   "uploadedAt": "2027-01-01T12:48:20.021817+05:30",
+   "pinned": "Gross income: ₹250 crore, then a loss year of minus ₹30 crore, then ₹350 crore. What is the capital charge under the Basic Indicator Approach, and what is the RWA?",
    "comment": null
   }
  },
