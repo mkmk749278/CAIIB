@@ -1,19 +1,26 @@
 // node app/stream/test.mjs: every way in, and every way that must stay shut.
-import gate from './worker.js'; import assert from 'node:assert/strict';
+import gate from './worker.js'; import assert from 'node:assert/strict'; import { DatabaseSync } from 'node:sqlite'; import fs from 'node:fs'; import { account } from './worker.js';
+// Cloudflare's database, stood in for by the one inside Node: the same SQL runs here
+export const d1 = () => { const q = new DatabaseSync(':memory:'); q.exec(fs.readFileSync(new URL('./schema.sql', import.meta.url), 'utf8'));
+  const st = (sql, a = []) => ({ bind: (...b) => st(sql, b), first: async () => q.prepare(sql).get(...a) ?? null, all: async () => ({ results: q.prepare(sql).all(...a) }), run: async () => q.prepare(sql).run(...a), now: () => q.prepare(sql).run(...a) });
+  return { q, prepare: st, batch: async L => { q.exec('BEGIN'); try { for (const x of L) x.now(); q.exec('COMMIT'); } catch (e) { q.exec('ROLLBACK'); throw e; } } }; };
+const P1 = 'a'.repeat(32), P2 = 'b'.repeat(32), DB = d1();
 const b64 = x => Buffer.from(typeof x === 'string' ? x : JSON.stringify(x)).toString('base64url'), now = Math.floor(Date.now() / 1000);
 const alg = { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]) }, pair = await crypto.subtle.generateKey(alg, true, ['sign', 'verify']), thief = await crypto.subtle.generateKey(alg, true, ['sign', 'verify']);
 const jwk = { ...(await crypto.subtle.exportKey('jwk', pair.publicKey)), kid: 'k1' }; globalThis.fetch = async () => new Response(JSON.stringify({ keys: [jwk] }));
 const pass = async (p = {}, k = pair, h = { alg: 'RS256', kid: 'k1' }) => { const t = b64(h) + '.' + b64({ aud: 'oos', iss: 'https://securetoken.google.com/oos', sub: 'u1', iat: now - 5, exp: now + 3000, ...p }); return t + '.' + Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', k.privateKey, Buffer.from(t))).toString('base64url'); };
-const data = Buffer.from('0123456789'), files = { 'abm/A01/master.m3u8': data, 'abm/A01/v720/s_001.m4s': data, 'abm/A02/master.m3u8': data };
-const env = { PROJECT: 'oos', SECRET: 'long-secret', FREE: 'abm/A02', PAID: { get: async u => u === 'u1' ? ['abm'] : null }, VIDEOS: { get: async (k, o) => { const f = files[k]; if (!f) return null; const r = o.range.get('range')?.match(/(\d+)-(\d*)/), a = r ? +r[1] : 0, b = r && r[2] ? +r[2] : f.length - 1; return { size: f.length, httpEtag: '"e"', range: { offset: a, length: b - a + 1 }, body: f.subarray(a, b + 1) }; } } };
-const go = (p, h = {}, method = 'GET') => gate.fetch(new Request('https://v.test' + p, { headers: h, method }), env), auth = t => ({ authorization: 'Bearer ' + t });
-const ok = await go('/play/abm/A01', auth(await pass())); assert.equal(ok.status, 200); const { url } = await ok.json(), path = new URL(url).pathname;
+const data = Buffer.from('0123456789'), files = { 'abm/A01/master.m3u8': data, 'abm/A01/v720/s_001.m4s': data, 'abm/A02/master.m3u8': data, 'abm/A03/master.m3u8': data, 'abm/A03/v720/s_001.m4s': data };
+const env = { PROJECT: 'oos', SECRET: 'long-secret', FREE: 'abm/A02', DB, VIDEOS: { get: async (k, o) => { const f = files[k]; if (!f) return null; const r = o.range.get('range')?.match(/(\d+)-(\d*)/), a = r ? +r[1] : 0, b = r && r[2] ? +r[2] : f.length - 1; return { size: f.length, httpEtag: '"e"', range: { offset: a, length: b - a + 1 }, body: f.subarray(a, b + 1) }; } } };
+DB.q.exec(`INSERT INTO access (uid, subject, since, until) VALUES ('u1', 'abm', ${now - 100}, ${now + 9999})`);
+const go = (p, h = {}, method = 'GET') => gate.fetch(new Request('https://v.test' + p, { headers: { 'x-phone': P1, ...h }, method }), env), auth = t => ({ authorization: 'Bearer ' + t });
+const ok = await go('/play/abm/A03', auth(await pass())); assert.equal(ok.status, 200); const { url } = await ok.json(), path = new URL(url).pathname;
 assert.equal((await go(path)).status, 200); assert.equal((await go(path.replace('master.m3u8', 'v720/s_001.m4s'))).status, 200);
 const r = await go(path, { range: 'bytes=2-4' }); assert.equal(r.status, 206); assert.equal(r.headers.get('content-range'), 'bytes 2-4/10'); assert.equal(await r.text(), '234');
-for (const [n, t] of Object.entries({ none: '', forged: await pass({}, thief), old: await pass({ exp: now - 1 }), other: await pass({ aud: 'x' }), noalg: await pass({}, pair, { alg: 'none', kid: 'k1' }), key: await pass({}, pair, { alg: 'RS256', kid: 'zz' }) })) assert.equal((await go('/play/abm/A01', auth(t))).status, 401, n);
-assert.equal((await go('/play/abm/A01', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await go('/play/brbl/A01', auth(await pass()))).status, 402);
-assert.equal((await go('/play/abm/A02')).status, 200, 'a free class needs no pass');
-assert.equal((await go(path.replace('A01', 'A02'))).status, 403, 'a link opens its own class only'); assert.equal((await go(path.replace(/\/v\/(\d+)/, (_, t) => '/v/' + (+t + 9999)))).status, 403, 'its time cannot be stretched');
+for (const [n, t] of Object.entries({ none: '', forged: await pass({}, thief), old: await pass({ exp: now - 1 }), other: await pass({ aud: 'x' }), noalg: await pass({}, pair, { alg: 'none', kid: 'k1' }), key: await pass({}, pair, { alg: 'RS256', kid: 'zz' }) })) assert.equal((await go('/play/abm/A03', auth(t))).status, 401, n);
+assert.equal((await go('/play/abm/A03', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await go('/play/brbl/A03', auth(await pass()))).status, 402);
+assert.equal((await go('/play/abm/A02')).status, 200, 'a free class needs no pass'); assert.equal((await go('/play/brbl/A01')).status, 200, 'so does the sample class');
+assert.equal((await go(path, { 'x-phone': P2 })).status, 403, 'a copied link is worth nothing on another phone'); assert.equal((await go('/play/abm/A03', { ...auth(await pass()), 'x-phone': P2 })).status, 409, 'one phone at a time');
+assert.equal((await go(path.replace('A03', 'A02'))).status, 403, 'a link opens its own class only'); assert.equal((await go(path.replace(/\/v\/(\d+)/, (_, t) => '/v/' + (+t + 9999)))).status, 403, 'its time cannot be stretched');
 assert.equal((await go(path.replace('master.m3u8', '../A02/master.m3u8'))).status, 403); assert.equal((await go('/abm/A01/master.m3u8')).status, 404); assert.equal((await go(path, {}, 'POST')).status, 405);
 const real = Date.now; Date.now = () => real() + 7 * 3600e3; assert.equal((await go(path)).status, 403, 'over after six hours'); Date.now = real;
 console.log('the gate holds');
@@ -22,8 +29,37 @@ for (const p of ['/privacy', '/delete']) { const r = await gate.fetch(new Reques
 console.log('the pages stand');
 
 { const store = { 'packs/abm.json': '{"v":1}', 'packs/bfm.json': '{"v":1}' }, V = { head: async k => store[k] ? { size: 7 } : null, get: async (k, o) => store[k] ? { httpEtag: '"e1"', body: o.onlyIf.get('if-none-match') === '"e1"' ? undefined : store[k] } : null };
-  const ask = (p, h = {}) => gate.fetch(new Request('https://v.test' + p, { headers: h }), { ...env, VIDEOS: V });
+  const ask = (p, h = {}) => gate.fetch(new Request('https://v.test' + p, { headers: { 'x-phone': P1, ...h } }), { ...env, VIDEOS: V });
   assert.equal((await ask('/pack/bfm')).status, 200, 'BFM is open'); assert.equal((await ask('/pack/bfm', { 'if-none-match': '"e1"' })).status, 304);
   assert.equal((await ask('/pack/abm')).status, 401); assert.equal((await ask('/pack/abm', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await ask('/pack/abm', auth(await pass({}, thief)))).status, 401);
   const r = await ask('/pack/abm', auth(await pass())); assert.equal(r.status, 200); assert.equal(await r.text(), '{"v":1}'); assert.equal(r.headers.get('cache-control'), 'no-store');
-  assert.equal((await ask('/pack/brbl', auth(await pass()))).status, 404); assert.equal((await ask('/pack/../abm/A01')).status, 404); console.log('the packs hold'); }
+  assert.equal((await ask('/pack/brbl', auth(await pass()))).status, 404); assert.equal((await ask('/pack/../abm/A01')).status, 404); 
+  store['packs/abm-free.json'] = '{"v":1,"sample":true}'; assert.match(await (await ask('/pack/abm')).text(), /sample/, 'who has not bought gets the sample'); assert.equal(await (await ask('/pack/abm', auth(await pass()))).text(), '{"v":1}'); console.log('the packs hold'); }
+
+{ // the till
+  const key = await crypto.subtle.generateKey({ ...alg, hash: 'SHA-1' }, true, ['sign', 'verify']), PLAY_KEY = Buffer.from(await crypto.subtle.exportKey('spki', key.publicKey)).toString('base64'), DB = d1(), e = { ...env, DB, PLAY_KEY, SALE: 'abm,brbl' }; let n = 0;
+  const ask = async (how, p, uid, body, phone = P1, E = e) => { const r = await gate.fetch(new Request('https://v.test' + p, { method: how, headers: { 'x-phone': phone, ...(uid ? auth(await pass({ sub: uid })) : {}) }, body: body && JSON.stringify(body) }), E); return [r.status, await r.json()]; };
+  const bill = async (uid, product, subjects, more = {}, k = key) => { const data = JSON.stringify({ orderId: 'GPA.' + ++n, packageName: 'in.officeros.app', productId: product, purchaseTime: Date.now(), purchaseState: 0, purchaseToken: 't' + n, obfuscatedAccountId: await account(uid), obfuscatedProfileId: subjects, ...more }); return { data, sign: Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', k.privateKey, Buffer.from(data))).toString('base64') }; };
+  const bad = await crypto.subtle.generateKey({ ...alg, hash: 'SHA-1' }, true, ['sign', 'verify']), six = (t = Date.now(), m = 6) => { const d = new Date(t); d.setUTCMonth(d.getUTCMonth() + m); return d.getTime() / 1000; }, near = (a, b, w) => assert.ok(Math.abs(a - b) < 5, `${w}: ${a} ${b}`);
+  assert.deepEqual(await ask('GET', '/me'), [200, { sale: ['abm', 'brbl'] }]); assert.deepEqual((await ask('GET', '/me', null, null, P1, { ...e, PLAY_KEY: '' }))[1].sale, [], 'no key, nothing on sale');
+  const first = (await ask('GET', '/me', 's1'))[1]; assert.match(first.code, /^[2-9A-Z]{7}$/); assert.deepEqual([first.has, first.phone, first.left], [{}, 'none', 3]);
+  for (const [w, b, st] of [['forged', await bill('s1', 'subjects_1', 'abm', {}, bad), 403], ['other app', await bill('s1', 'subjects_1', 'abm', { packageName: 'x.y' }), 403], ['other account', await bill('s2', 'subjects_1', 'abm'), 403], ['UPI still on its way', await bill('s1', 'subjects_1', 'abm', { purchaseState: 4 }), 425], ['no product', await bill('s1', 'gold', 'abm'), 400], ['no subject', await bill('s1', 'subjects_1', 'bfm'), 400], ['half price for the first time', await bill('s1', 'again_1', 'abm'), 403], ['rubbish', { data: 7 }, 400]]) assert.equal((await ask('POST', '/buy', 's1', b))[0], st, w);
+  const changed = await bill('s1', 'subjects_1', 'abm'); changed.data = changed.data.replace('"abm"', '"abm.brbl"'); assert.equal((await ask('POST', '/buy', 's1', changed))[0], 403, 'the choice cannot be changed after paying'); assert.equal((await ask('POST', '/buy', null, await bill('s1', 'subjects_1', 'abm')))[0], 401);
+  assert.deepEqual(Object.keys((await ask('GET', '/me', 's1'))[1].has), [], 'nothing opened by any of these');
+  const b = await bill('s1', 'subjects_2', 'abm.brbl.afm'), [st, got] = await ask('POST', '/buy', 's1', b); assert.equal(st, 200); assert.deepEqual(Object.keys(got.has).sort(), ['abm', 'brbl'], 'two paid, two opened'); near(got.has.abm.until, six(), 'six months');
+  const again = await Promise.all([1, 2, 3].map(() => ask('POST', '/buy', 's1', b))); for (const [s, g] of again) { assert.equal(s, 200); assert.equal(g.has.abm.until, got.has.abm.until, 'the same payment opens nothing twice'); }
+  const more = (await ask('POST', '/buy', 's1', await bill('s1', 'again_1', 'abm')))[1]; near(more.has.abm.until, six(got.has.abm.until * 1000), 'an extension is added at the end'); assert.equal(more.has.brbl.until, got.has.brbl.until);
+  // phones
+  const play = (c, phone, uid = 's1') => gate.fetch(new Request('https://v.test/play/' + c, { headers: { 'x-phone': phone, authorization: 'Bearer ' + tok[uid] } }), e), tok = { s1: await pass({ sub: 's1' }), s2: await pass({ sub: 's2' }) };
+  assert.equal((await play('abm/A03', P1)).status, 200); assert.equal((await play('abm/A03', P2)).status, 409); assert.equal((await ask('GET', '/me', 's1', null, P2))[1].phone, 'other'); assert.equal((await play('abm/A03', '')).status, 409); assert.equal((await play('abm/A03', P1, 's2')).status, 402);
+  const P = i => String(i).repeat(32); for (const i of [2, 3, 4]) assert.equal((await ask('POST', '/here', 's1', {}, P(i)))[0], 200); assert.equal((await play('abm/A03', P1)).status, 409, 'the old phone is out'); assert.equal((await play('abm/A03', P(4))).status, 200);
+  assert.equal((await ask('POST', '/here', 's1', {}, P(5)))[0], 429, 'three changes in thirty days'); assert.equal((await ask('POST', '/here', 's1', {}, P(4)))[0], 200, 'the same phone is no change'); DB.q.exec(`UPDATE student SET moves='[${now - 31 * 86400},${now - 31 * 86400},${now}]'`); assert.equal((await ask('POST', '/here', 's1', {}, P(5)))[0], 200);
+  // changing the subject
+  const sw = (from, to, uid = 's1') => ask('POST', '/swap', uid, { from, to }, P(5)); assert.equal((await sw('abm', 'brbl'))[0], 400, 'already open'); assert.equal((await sw('abm', 'afm'))[0], 400, 'not on sale'); assert.equal((await sw('abm', 'afm', 's2'))[0], 403);
+  DB.q.exec("UPDATE student SET test=1 WHERE uid='s1'"); assert.equal((await ask('GET', '/me', 's1'))[1].sale.length, 7, 'a tester sees them all'); const [x, y] = await sw('brbl', 'afm'); assert.equal(x, 200); assert.equal(y.has.brbl, undefined); assert.equal(y.has.afm.until, got.has.brbl.until); assert.equal(y.has.afm.swap, false); assert.equal((await sw('afm', 'ppb'))[0], 403, 'one change only');
+  assert.equal(y.has.abm.swap, true); await play('abm/A03', P(5)); await play('abm/A04', P(5)); assert.equal((await ask('GET', '/me', 's1'))[1].has.abm.swap, true, 'two classes are allowed'); await play('abm/A05', P(5)); assert.equal((await sw('abm', 'ppb'))[0], 403, 'three are not');
+  DB.q.exec("UPDATE access SET seen='' WHERE subject='abm'"); DB.q.exec(`UPDATE access SET since=${now - 8 * 86400} WHERE subject='abm'`); assert.equal((await sw('abm', 'ppb'))[0], 403, 'after seven days');
+  DB.q.exec(`UPDATE access SET until=${now - 9} WHERE subject='abm'`); assert.equal((await play('abm/A03', P(5))).status, 402, 'over after its time'); near((await ask('POST', '/buy', 's1', await bill('s1', 'again_1', 'abm')))[1].has.abm.until, six(), 'and from today when it had ended');
+  assert.equal((await ask('GET', '/buy', 's1'))[0], 405); assert.equal((await ask('POST', '/buy', 's1', { data: 'x'.repeat(30000) }))[0], 413);
+  assert.equal((await ask('DELETE', '/me', 's1'))[0], 200); assert.equal(DB.q.prepare("SELECT count(*) n FROM access WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM student WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM paid WHERE uid='s1'").get().n, 0); assert.equal(DB.q.prepare('SELECT count(*) n FROM paid').get().n, 3);
+  console.log('the till holds'); }

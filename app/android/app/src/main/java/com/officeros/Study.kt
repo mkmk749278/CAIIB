@@ -56,6 +56,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
             }
         }
         news.filter { !it.top }.forEach { n -> item("news ${n.id}") { NewsCard(n, st, nav) } }
+        item { Offer(st, nav, Modifier.padding(14.dp, 7.dp)) }
         if (me.ready && me.who == null && st.askToKeep()) item { KeepCard(st, nav) }
         else if (done > 0 && s.prefs.bell == null && !s.prefs.noBell) item { BellCard(st) }
         item {
@@ -111,6 +112,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 }
                 Text(st.c.modules[m].orEmpty(), Modifier.semantics { heading() }, style = T.h1)
                 Text(if (ready > 0) "$ready of ${L.size} classes open${if (done > 0) ", $done finished" else ""}.${if (st.c.id == "bfm") " Free to watch." else ""}" else "${plural(L.size, "class")}, being made. Each opens here by itself.", Modifier.padding(top = 4.dp, bottom = 10.dp), style = T.tiny)
+                Offer(st, nav, Modifier.padding(bottom = 10.dp))
             }
         }
         items(L, { it.id }) { k ->
@@ -122,7 +124,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                     }
                     Column(Modifier.weight(1f)) {
                         Text(k.t, style = T.bodyM.copy(color = if (o) Strong else Soft))
-                        Text(if (o) (if (p > 0 && p < 1) "${mins(k.len - st.seen(k.id).at)} left of ${mins(k.len)}" else mins(k.len)) else if (k.v != null || k.s != null) "Opens ${opens(k)}" else "Being made", Modifier.padding(top = 2.dp), style = T.tiny)
+                        Text(if (o) (if (p > 0 && p < 1) "${mins(k.len - st.seen(k.id).at)} left of ${mins(k.len)}" else mins(k.len) + if (k.s != null && sample(k.id) && LocalShop.current?.purse?.open(st.c.id) != true) " · free sample" else "") else if (k.v != null || k.s != null) "Opens ${opens(k)}" else "Being made", Modifier.padding(top = 2.dp), style = T.tiny)
                         if (p > 0 && p < 1) Bar(p, Modifier.padding(top = 10.dp))
                     }
                 }

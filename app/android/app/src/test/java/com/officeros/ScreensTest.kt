@@ -57,6 +57,7 @@ class ScreensTest {
     private class Fake(var cloud: String? = null, override val asksGoogle: Boolean = false) : Door {
         override var google = false; var says = ""; var asked = 0
         override suspend fun google(from: android.app.Activity): String? { asked++; if (says.isNotEmpty()) throw Said(says); google = true; who = "asha@example.com"; return "Asha" }
+        override val uid get() = who?.let { "u1" }
         override var who: String? = null; var stamp = 0; private var n = ""
         override suspend fun send(phone: String, from: android.app.Activity?, again: Boolean): Boolean { n = phone; return false }
         override suspend fun check(code: String) { if (code != "123456") throw Said("That code is not right. Look at the message again."); who = n }
@@ -69,6 +70,48 @@ class ScreensTest {
         var saves = 0; var down = false
         override suspend fun save(state: String, stamp: String?): String? { if (down) error("no network"); if (cloud != null && stamp != "${this.stamp}") throw Moved(); cloud = state; saves++; return "${++this.stamp}" }
     }
+    /** Google Play and our server, in memory. */
+    private class Play : Till { override var late: () -> Unit = {}; var next: (() -> List<Paid>?) = { null }; val waiting = mutableListOf<Paid>(); val done = mutableListOf<String>(); var bought = ""
+        override suspend fun prices(ids: List<String>) = ids.associateWith { val n = it.last().digitToInt(); val rs = listOf(999L, 1799, 2499, 2999)[n - 1] / (if (it.startsWith("again")) 2 else 1); Price("₹" + "%,d".format(rs), rs * 1_000_000) }
+        override suspend fun pay(from: android.app.Activity, id: String, account: String, what: String): List<Paid>? { bought = "$id $what ${account.length}"; return next()?.also { waiting += it } }
+        override suspend fun open() = waiting.toList()
+        override suspend fun done(p: Paid) { waiting -= p; done += p.token } }
+    private val soon = System.currentTimeMillis() / 1000 + 181 * 86400L
+    private class Gatekeeper(var mine: Mine, val buy: (String) -> Map<String, Own>) { var down = false; val asked = mutableListOf<String>()
+        suspend fun ask(how: String, path: String, pass: String?, body: String?): Pair<Int, String> { if (down) throw java.io.IOException("no net"); asked += "$how $path"
+            if (pass == null) return 200 to JSON.encodeToString(Mine(sale = mine.sale)); when (path) { "/buy" -> mine = mine.copy(has = mine.has + buy(body!!)); "/here" -> if (mine.left == 0) return 429 to "{}" else mine = mine.copy(phone = "here", left = mine.left - 1)
+                "/swap" -> { val o = JSON.parseToJsonElement(body!!).let { it as kotlinx.serialization.json.JsonObject }; val a = o["from"].toString().trim('"'); val b = o["to"].toString().trim('"'); mine = mine.copy(has = mine.has - a + (b to mine.has.getValue(a).copy(swap = false))) } }
+            return 200 to JSON.encodeToString(mine) } }
+    @Test fun buyingTwoSubjects() {
+        val door = Fake().apply { who = "asha@example.com" }; val play = Play(); val g = Gatekeeper(Mine("K7F3QDX", listOf("abm", "brbl", "ppb"))) { mapOf("abm" to Own(soon, true), "brbl" to Own(soon, true)) }
+        val st = Store(CONTENT, Saved(course = "abm", t = 1)); val me = Account(st, door); val purse = Purse(); val shop = Shop(purse, me, play, g::ask); ui.setContent { Look { OfficerOS(st, me, shop = shop) } }; ui.waitForIdle()
+        shot("a0_offer"); tap("Open all of ABM"); shot("a1_shop"); ui.onNodeWithText("Banking Regulations and Business Laws").performClick(); shot("a2_two"); ui.onNodeWithText("₹199 less than one by one").assertExists()
+        tap("Pay ₹1,799"); ui.waitForIdle(); Assert.assertEquals("subjects_2 abm.brbl 64", play.bought); ui.onNodeWithText("Pay ₹1,799").assertExists(); Assert.assertTrue("closing Google's window buys nothing", purse.now().isEmpty())
+        // UPI: not confirmed yet, then it arrives by itself
+        play.next = { listOf(Paid("d", "s", true, "t1")) }; tap("Pay ₹1,799"); shot("a3_pending"); Assert.assertTrue(purse.now().isEmpty()); Assert.assertTrue("POST /buy" !in g.asked); play.waiting[0] = Paid("d", "s", false, "t1"); ui.runOnIdle { play.late() }; ui.waitForIdle()
+        Assert.assertEquals(setOf("abm", "brbl"), purse.now()); Assert.assertEquals(listOf("t1"), play.done); tap("Back to Today"); shot("a4_today"); ui.onNodeWithText("Open all of ABM").assertDoesNotExist()
+        ui.onNodeWithContentDescription("You and settings").performClick(); ui.onNode(hasScrollToNodeAction()).performScrollToIndex(3); shot("a5_you"); ui.onNode(hasScrollToNodeAction()).performScrollToNode(hasText("Add a subject")); tap("Add a subject"); shot("a6_yours")
+        ui.onNode(hasScrollToNodeAction()).performScrollToNode(hasText("Yours")); ui.onNode(hasScrollToNodeAction()).performTouchInput { swipeUp() }; ui.onAllNodesWithText("Change this subject")[0].performClick(); ui.waitForIdle(); shot("a7_change"); ui.onAllNodesWithText("Principles and Practices of Banking").onLast().performClick(); ui.waitForIdle(); shot("a8_sure"); tap("Change it"); ui.waitForIdle(); Assert.assertTrue("ppb" in purse.now() && purse.now().size == 2)
+    }
+    @Test fun paidButOurServerIsAway() {
+        val door = Fake().apply { who = "a" }; val play = Play(); val g = Gatekeeper(Mine("K", listOf("abm"))) { mapOf("abm" to Own(soon)) }; val st = Store(CONTENT, Saved(course = "abm", t = 1)); val me = Account(st, door); val shop = Shop(Purse(), me, play, g::ask)
+        ui.setContent { Look { OfficerOS(st, me, shop = shop, first = listOf(Screen.Today, Screen.Shop("abm"))) } }; ui.waitForIdle(); play.next = { g.down = true; listOf(Paid("d", "s", false, "t9")) }; tap("Pay ₹999"); ui.waitForIdle(); shot("a9_safe"); ui.onNodeWithText("Your payment is safe.", substring = true).assertExists(); Assert.assertTrue("not handed over yet", play.done.isEmpty()); ui.onNodeWithText("Pay ₹999").assertDoesNotExist()
+        g.down = false; kotlinx.coroutines.runBlocking { shop.refresh() }; Assert.assertEquals(listOf("t9"), play.done); Assert.assertTrue(shop.purse.open("abm"))
+    }
+    @Test fun anotherPhoneAndTheEnd() {
+        val door = Fake().apply { who = "a" }; val g = Gatekeeper(Mine("K7F3QDX", listOf("abm", "ppb"), mapOf("abm" to Own(soon)), "other", 1)) { mapOf("abm" to Own(soon)) }; val st = Store(CONTENT, Saved(course = "abm", t = 1)); val me = Account(st, door); val purse = Purse(); val shop = Shop(purse, me, Play(), g::ask)
+        ui.setContent { Look { OfficerOS(st, me, shop = shop) } }; ui.waitForIdle(); shot("b0_other_phone"); tap("Use ABM on this phone"); ui.onNodeWithText("Use ABM on this phone").assertDoesNotExist(); Assert.assertEquals("here", purse.mine.phone)
+        ui.runOnIdle { shop.elsewhere() }; g.mine = g.mine.copy(left = 0, phone = "other"); tap("Use ABM on this phone"); ui.waitForIdle(); ui.onNodeWithText("three times", substring = true).assertExists(); shot("b1_too_many")
+        val end = System.currentTimeMillis() / 1000 + 9 * 86400; ui.runOnIdle { purse.set(Mine("K", listOf("abm", "ppb"), mapOf("abm" to Own(end)), "here")) }; shot("b2_ends"); tap("ABM closes on ${day(end)}"); shot("b3_again"); ui.onNodeWithText("50% less than the first time").assertExists(); ui.onNodeWithText("Principles and Practices of Banking").assertDoesNotExist()
+    }
+    @Test fun aLockedClass() {
+        val c = CONTENT.copy(courses = CONTENT.courses.map { k -> if (k.id == "abm") k.copy(classes = k.classes.mapIndexed { i, z -> if (i < 3) z.copy(s = "abm/" + z.id.substringAfter('.'), on = "2027-01-01T00:00:00Z", len = 1500) else z }) else k }); val two = c.courses.first { it.id == "abm" }.classes[1].id
+        val st = Store(c, Saved(course = "abm", t = 1)); val g = Gatekeeper(Mine(sale = listOf("abm"))) { emptyMap() }; val me = Account(st, Fake()); val shop = Shop(Purse(), me, Play(), g::ask)
+        ui.setContent { Look { OfficerOS(st, me, shop = shop, first = listOf(Screen.Today, Screen.Classes, Screen.Lesson(two))) } }; ui.waitForIdle(); shot("b4_locked"); tap("Open ABM"); ui.onNodeWithText("Sign in to go on").assertExists(); shot("b5_sign_in_first"); ui.onNodeWithContentDescription("Back").performClick(); ui.onNodeWithContentDescription("Back").performClick(); shot("b6_classes"); ui.onNodeWithText("free sample", substring = true).assertExists()
+    }
+    @Test fun nothingOnSaleNoShop() { val st = open(Saved(course = "abm", t = 1)); ui.onNodeWithText("Open all of ABM").assertDoesNotExist(); ui.onNodeWithContentDescription("You and settings").performClick(); ui.onNodeWithText("Your subjects").assertDoesNotExist() }
+    @Test @Config(qualifiers = "w320dp-h568dp-night-xhdpi", fontScale = 1.3f) fun shopOnASmallPhone() { val st = Store(CONTENT, Saved(t = 1)); val me = Account(st, Fake().apply { who = "a" }); val g = Gatekeeper(Mine("K", CONTENT.courses.map { it.id })) { emptyMap() }
+        ui.setContent { Look { OfficerOS(st, me, shop = Shop(Purse(), me, Play(), g::ask), first = listOf(Screen.Today, Screen.Shop("abm"))) } }; shot("b7_small_shop"); ui.onNode(hasScrollToNodeAction()).performTouchInput { swipeUp() }; shot("b8_small_shop_end") }
     @Test fun accountAndSettings() {
         val far = Saved(seen = mapOf("A00" to Seen(0, true, 5)), t = 5); val door = Fake(JSON.encodeToString(Saved.serializer(), far)); val st = Store(CONTENT, Saved(seen = mapOf("A05" to Seen(700, false, 9)), t = 9)); val me = Account(st, door)
         ui.setContent { Look(st.s.prefs) { OfficerOS(st, me) } }

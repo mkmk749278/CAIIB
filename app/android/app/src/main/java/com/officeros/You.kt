@@ -31,14 +31,15 @@ import kotlinx.coroutines.launch
 private val PRIVACY = listOf(
     "Without signing in" to "Your answers, progress and name stay on this phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.",
     "When you sign in" to "With Google, we get your name, email address and profile picture link from Google. With a phone code, we get your mobile number. We keep these and your progress, so that it reaches your next phone. Google Firebase stores them for us and sends the code. We never see your Google password or your messages.",
+    "If you buy a subject" to "Google Play takes the payment; we never see your card, bank or UPI details. We keep the order number, its time and your subjects with your account, and a random number made on this phone, because paid subjects are open on one phone at a time.",
     "Class videos" to "They play from YouTube, under YouTube’s own terms. Nothing is asked of YouTube until you press play. To find new classes the app asks our own server, and tells it nothing about you.",
     "What we never do" to "No advertising, no selling of your details, no reading of your contacts, photos or messages.",
-    "Leaving" to "Delete your account on this page at any time. Your details and all we keep are removed at once.")
+    "Leaving" to "Delete your account on this page at any time. Your details and all we keep are removed at once. If you bought a subject, only the order number, its time and the subjects stay, without your name.")
 fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2, '0')} ${if (m < 720) "AM" else "PM"}"
 
 /** The student's account and every setting, on one page. */
 @Composable fun YouScreen(st: Store, me: Account, nav: Nav) {
-    val p = st.s.prefs; val ctx = LocalContext.current; val scope = rememberCoroutineScope()
+    val p = st.s.prefs; val shop = LocalShop.current!!; val ctx = LocalContext.current; val scope = rememberCoroutineScope()
     var ask by rememberSaveable { mutableStateOf("") }; var off by remember { mutableStateOf(false) }; var said by remember { mutableStateOf("") }
     fun set(f: (Prefs) -> Prefs) = st.edit { it.copy(prefs = f(it.prefs)) }
     fun ring(m: Int?) { set { it.copy(bell = m) }; Bell.set(ctx, m) }
@@ -66,6 +67,13 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
                     Switch("Vibrate on touch", "A light tick when you press", p.feel) { on -> set { it.copy(feel = on) } }
                 }
             }
+            val has = shop.purse.mine.has
+            if (has.isNotEmpty() || shop.purse.mine.sale.isNotEmpty()) item {
+                Part("Your subjects") {
+                    has.entries.sortedBy { it.value.until }.forEach { (id, o) -> st.subjects().firstOrNull { it.id == id }?.let { k -> RowLine(k.short, if (shop.purse.open(id)) "Open until ${day(o.until)}" else "Ended on ${day(o.until)}") { nav.go(Screen.Shop()) } } }
+                    if (shop.purse.mine.sale.any { !shop.purse.open(it) }) RowLine(if (has.isEmpty()) "Choose your subjects" else "Add a subject", "Only the ones you still have to clear") { nav.go(Screen.Shop()) }
+                }
+            }
             item {
                 Part("Your progress") {
                     val done = st.c.classes.count { st.seen(it.id).done }; val tests = st.papers.count { st.run(it)?.done == true }
@@ -79,6 +87,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
                 Part("About") {
                     RowLine("Privacy", "What we keep, and what we never ask") { ask = "privacy" }
                     Text("OfficerOS ${BuildConfig.VERSION_NAME}. ${st.c.rules} Independent; not affiliated with IIBF.", Modifier.padding(top = 12.dp), style = T.tiny)
+                    if (shop.purse.mine.code.isNotEmpty()) Text("Your student number: ${shop.purse.mine.code}. Give it when you write to us.", Modifier.padding(top = 8.dp), style = T.tiny)
                 }
             }
         }
@@ -90,7 +99,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
         "privacy" -> Sheet("Privacy", { ask = "" }) { Column(Modifier.verticalScroll(rememberScrollState())) { PRIVACY.forEach { (h, t) -> Text(h, Modifier.padding(top = 12.dp), style = T.bodyB); Text(t, style = T.body.copy(color = Soft)) }; Spacer(Modifier.height(16.dp)) } }
         "clear" -> Sure("Start again from the beginning?", "Every class, test and card goes back to the start${if (me.who != null) ", in your account too" else ""}. This cannot be undone.", "Clear my progress", { ask = "" }) { st.clear(); me.sync(); ask = ""; null }
         "out" -> Sure("Sign out?", "Your progress is saved in your account first, then removed from this phone.", "Sign out", { ask = "" }) { me.out(); ask = ""; null }
-        "delete" -> Sure("Delete your account?", "Your details and the progress we keep are removed for good. What is on this phone stays here.", "Delete my account", { ask = "" }) { me.delete(); ask = ""; null }
+        "delete" -> Sure("Delete your account?", "Your details and the progress we keep are removed for good. ${shop.purse.mine.has.keys.filter(shop.purse::open).let { L -> if (L.isEmpty()) "" else "The subjects you bought (${L.joinToString { it.uppercase() }}) close too, and are not paid back. " }}What is on this phone stays here.", "Delete my account", { ask = "" }) { val pass = me.pass(); me.delete(); shop.forget(pass); ask = ""; null }
     }
 }
 private val DAY = java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", java.util.Locale.ENGLISH)
@@ -126,7 +135,7 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
     }
     Text(s.name, Modifier.padding(top = 6.dp), style = T.tiny.copy(color = if (on) Strong else Soft), maxLines = 1)
 }
-@Composable private fun Sure(title: String, text: String, yes: String, close: () -> Unit, act: suspend () -> Unit?) = Sheet(title, close) {
+@Composable fun Sure(title: String, text: String, yes: String, close: () -> Unit, act: suspend () -> Unit?) = Sheet(title, close) {
     val scope = rememberCoroutineScope(); var bad by remember { mutableStateOf("") }; var on by remember { mutableStateOf(false) }
     Text(text, style = T.body.copy(color = Soft)); if (bad.isNotEmpty()) Text(bad, Modifier.padding(top = 10.dp).liveRegion(), style = T.small.copy(color = Bad))
     Main(if (on) "One moment" else yes, Modifier.padding(top = 20.dp)) { if (!on) { on = true; scope.launch { try { act() } catch (e: Said) { bad = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { bad = "It did not work. Check the internet and try again." }; on = false } } }

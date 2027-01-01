@@ -69,6 +69,7 @@ dependencies {
     implementation("androidx.credentials:credentials:1.6.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.6.0")
     implementation("com.google.android.libraries.identity.googleid:googleid:1.2.1")
+    implementation("com.android.billingclient:billing:9.2.1")
     listOf("exoplayer", "exoplayer-hls", "ui").forEach { implementation("androidx.media3:media3-$it:1.11.2") }
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")

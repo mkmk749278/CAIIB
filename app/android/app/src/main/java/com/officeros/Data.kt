@@ -45,8 +45,8 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 
 /** One subject as the list of classes names it; its questions come apart, as a [Pack]. */
 @Immutable @Serializable data class Course(val id: String, val paper: String, val short: String, val name: String, val modules: Map<String, String>, val classes: List<Clazz>)
-/** The questions, tests and cards of one subject (app/stream/worker.js, /pack/<subject>). */
-@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList(), val pages: List<Leaf> = emptyList(), val kinds: List<Kind> = emptyList())
+/** The questions, tests and cards of one subject (app/stream/worker.js, /pack/<subject>). [sample]: only the free part of it. */
+@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList(), val pages: List<Leaf> = emptyList(), val kinds: List<Kind> = emptyList(), val sample: Boolean = false)
 
 /** The subject [id] as the screens see it. This content is BFM's own, with the list of the others. */
 fun Content.of(id: String, pack: Pack?): Content {
@@ -61,18 +61,21 @@ object Packs {
     private fun file(c: Context, id: String) = File(c.filesDir, "pack-$id.json")
     private fun read(s: String) = JSON.decodeFromString<Pack>(s).takeIf { it.v == 1 }
     fun kept(c: Context, id: String): Pack? = file(c, id).takeIf { it.exists() }?.let { runCatching { read(it.readText()) }.getOrNull() }
+    /** What the student has of these subjects has changed: ask again at once. */
+    fun old(c: Context, ids: Collection<String>) = ids.forEach { File(c.filesDir, "pack-$it.json.tag").delete() }
     /** The new pack; null when nothing is new. Throws [Said] with words for the student. */
     fun fresh(c: Context, id: String, pass: String?): Pack? {
         val f = file(c, id); val tag = File(c.filesDir, "${f.name}.tag")
         if (f.exists() && System.currentTimeMillis() - tag.lastModified() < LOOK) return null
         val h = URL("${BuildConfig.GATE}/pack/$id").openConnection() as HttpURLConnection
         try {
-            h.connectTimeout = 10_000; h.readTimeout = 30_000; if (pass != null) h.setRequestProperty("Authorization", "Bearer $pass"); if (f.exists() && tag.exists()) h.setRequestProperty("If-None-Match", tag.readText())
+            h.connectTimeout = 10_000; h.readTimeout = 30_000; h.setRequestProperty("x-phone", Gate.phone); if (pass != null) h.setRequestProperty("Authorization", "Bearer $pass"); if (f.exists() && tag.exists()) h.setRequestProperty("If-None-Match", tag.readText())
             when (h.responseCode) {
                 200 -> { val t = h.inputStream.bufferedReader().use { it.readText() }; val p = read(t) ?: return null; Source.write(f, t); tag.writeText(h.getHeaderField("ETag") ?: ""); return p }
                 304 -> { tag.setLastModified(System.currentTimeMillis()); return null }
-                401 -> throw Said("Sign in to open the tests of this subject.")
-                402 -> throw Said("The tests of this subject are part of the full course.")
+                401 -> throw Said("Sign in to open the tests of this subject.", 401)
+                402 -> throw Said("The tests of this subject are part of the full course.", 402)
+                409 -> throw Said("Your subjects are open on another phone.", 409)
                 404 -> throw Said("The tests of this subject are being written. They come here by themselves.")
                 else -> throw Said("The tests could not be fetched. Try again in a minute.")
             }
