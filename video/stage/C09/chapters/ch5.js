@@ -55,7 +55,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1135.429,
       "end": 1140.429,
-      "dur": 5.0
+      "dur": 5
     }
   },
   {
@@ -112,7 +112,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1167.683,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1168.105,
@@ -136,7 +136,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1170.219,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1170.642,
@@ -187,7 +187,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1155.029,
       "end": 1165.029,
-      "dur": 10.0,
+      "dur": 10,
       "pauseSign": true
     }
   },
@@ -236,7 +236,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1205.366,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1205.38,
@@ -280,7 +280,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1205.523,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1205.538,
@@ -311,7 +311,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1192.749,
       "end": 1204.749,
-      "dur": 12.0,
+      "dur": 12,
       "pauseSign": true
     }
   },
@@ -341,7 +341,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1222.139,
       "end": 1227.139,
-      "dur": 5.0
+      "dur": 5
     }
   },
   {
@@ -378,7 +378,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1257.539,
       "end": 1263.539,
-      "dur": 6.0
+      "dur": 6
     }
   },
   {
@@ -405,7 +405,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1277.559,
       "end": 1286.559,
-      "dur": 9.0,
+      "dur": 9,
       "pauseSign": true
     }
   },
@@ -440,7 +440,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1309.989,
       "end": 1315.989,
-      "dur": 6.0
+      "dur": 6
     }
   },
   {
@@ -469,7 +469,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1329.889,
       "end": 1335.889,
-      "dur": 6.0
+      "dur": 6
     }
   },
   {
@@ -515,7 +515,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1373.585,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1373.964,
@@ -547,7 +547,7 @@ window.C09_CHAPTERS[5] = [
         },
         {
           "t": 1376.615,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 1376.994,
@@ -574,7 +574,7 @@ window.C09_CHAPTERS[5] = [
     "hold": {
       "start": 1359.949,
       "end": 1371.949,
-      "dur": 12.0,
+      "dur": 12,
       "pauseSign": true
     }
   }

@@ -522,7 +522,7 @@
       if (sc.answer4 && sc.answer4At && t >= sc.answer4At) aText = sc.answer4;
       if (sc.answer5 && sc.answer5At && t >= sc.answer5At) aText = sc.answer5;
       if (sc.answer6 && sc.answer6At && t >= sc.answer6At) aText = sc.answer6;
-      const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 : (hasSub ? 288 : 445);
+      const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 : (hasSub ? 288 : 445);
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;
