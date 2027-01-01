@@ -26,5 +26,3 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
    - Read `jobs/NOTESCHECK_BFM_A06.0101-2107.md` · save `answers/NOTESCHECK_BFM_A06.0101-2107.md`
 6. `NOTESCHECK_BFM_A08.0101-2107`
    - Read `jobs/NOTESCHECK_BFM_A08.0101-2107.md` · save `answers/NOTESCHECK_BFM_A08.0101-2107.md`
-
-1 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
