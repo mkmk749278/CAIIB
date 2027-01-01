@@ -25,10 +25,21 @@ def scan(bundle, script):
                     if at is not None and at + len(q) - 1 not in ends: why = 'CUT'
                 if why: out.append(f'{why} {p.split("/")[-1]}:{k} {m[1]}: {t}')
     return out
+# Empty cards (1 Jan 2027): ABM_A03 r2 passed every check with 113 cards such as "Follow the board" and "Next step on board", put there only to have a change in every sentence
+EMPTY = re.compile(r"^((follow|look at|see|watch) the (board|screen|sum|steps?)|next step( on (the )?board)?|(check|verify|note|read) (each|every|the|all)( \w+)? (figures?|steps?|numbers?|mean|data|board)|verify on (the )?calculator|key (step|point|idea)( here)?|(add|subtract|multiply|divide|solve|read|look|watch|calculate|listen)( it)? (carefully|closely)|(add|check|solve|work) (it )?on (the |your )?calculator|solve step by step|step by step|divide by total count|compute the total|use class midpoint|note each group.?s data|pause if needed|keep going|stay with (me|this)|think carefully|remember this|important( point)?)[.!]?$", re.I)
+def empty(bundle):
+    out = []
+    for p in sorted(glob.glob(f'{bundle}/chapters/*.js')):
+        for k, l in enumerate(open(p, encoding='utf8'), 1):
+            for m in re.finditer(r'"?(text|note|sub|footer|label|hint)"?:\s*"((?:[^"\\]|\\.)+)"', l):
+                if EMPTY.match(m[2].strip()): out.append(f'{p.split("/")[-1]}:{k} "{m[2]}"')
+    return out
 if __name__ == '__main__':
     for ID in sys.argv[1:]:
         f = [p for p in glob.glob('course/bfm/*/*/script_class.md') + glob.glob('course/bfm/00_start/script_class.md') if re.search(rf'^# {ID}\b', open(p, encoding='utf8').read(400), re.M)] if '_' not in ID else [p for p in ['course/{}/{}/{}/script_class.md'.format(ID.split('_')[0].lower(), ID.split('_')[1][0], ID.split('_')[1])] if os.path.exists(p)]
         if not f: print(f'== {ID}: no script found'); continue
         r = scan(f'video/stage/{ID}', f[0])
         for x in r: print(ID, x)
-        print(f'== {ID}: {len(r)} to read')
+        e = empty(f'video/stage/{ID}')
+        for x in e: print(ID, 'EMPTY', x)
+        print(f'== {ID}: {len(r)} to read, {len(e)} empty')

@@ -131,6 +131,14 @@ def main():
         if not ok:
             report['failures'] += [{'check': 'whole_thoughts', 'time': 0, 'ts': '-', 'detail': f'Card cut out of a spoken sentence: {x}. Write a short whole thought instead (rule, figure or example of that moment); a "Key Point · …" heading is never one.'} for x in bad]
 
+    # 2d. Cards that say nothing (1 Jan 2027)
+    if stage_meta.get('look') == 'room':
+        import clipped
+        bad = clipped.empty(args.bundle); ok = len(bad) <= 2
+        report['summary']['empty_cards'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
+        if not ok:
+            report['failures'] += [{'check': 'empty_cards', 'time': 0, 'ts': '-', 'detail': f'Empty card {x}: it teaches nothing. Put there the figure, step or rule that the voice says at that moment (voice "seventy-five plus two hundred eighty is three hundred and fifty-five" -> "75 + 280 = 355"), or light up the card being spoken about, or reveal the next step later.'} for x in bad]
+
     # 3. Cut-level checks (freeze, 3-window enhanced audio correlation, noise floor, duration, fps)
     if not args.skip_cut and args.cut and args.audio:
         holds = []
