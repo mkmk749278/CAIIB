@@ -1,0 +1,257 @@
+[
+  {
+    "t0": 0.0,
+    "kind": "cards",
+    "heading": "Recap \u00b7 Thousand-Account Bayes Tree"
+  },
+  {
+    "t0": 26.56,
+    "kind": "cards",
+    "heading": "New Retail Loan \u00b7 Three Scenarios"
+  },
+  {
+    "t0": 59.3,
+    "kind": "list",
+    "heading": "Today's Toolkit \u00b7 Risk & Return"
+  },
+  {
+    "t0": 82.02,
+    "kind": "cards",
+    "heading": "What Is a Random Variable (X)?"
+  },
+  {
+    "t0": 111.28,
+    "kind": "cards",
+    "heading": "Discrete vs Continuous Random Variable"
+  },
+  {
+    "t0": 146.28,
+    "kind": "cards",
+    "heading": "Continuous Rule \u00b7 Interval Only"
+  },
+  {
+    "t0": 172.6,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Discrete or Continuous?"
+  },
+  {
+    "t0": 213.08,
+    "kind": "list",
+    "heading": "Probability Distribution (PMF)"
+  },
+  {
+    "t0": 251.24,
+    "kind": "cards",
+    "heading": "Two Validity Checks \u00b7 Every Table"
+  },
+  {
+    "t0": 278.54,
+    "kind": "calcSum",
+    "heading": "Find Missing Probability \u00b7 Downturn"
+  },
+  {
+    "t0": 300.08,
+    "kind": "question",
+    "heading": "Calculator Check \u00b7 Lobby ATM Cash-Outs"
+  },
+  {
+    "t0": 352.18,
+    "kind": "list",
+    "heading": "Cumulative Distribution Function \u00b7 F(x)"
+  },
+  {
+    "t0": 397.047,
+    "kind": "cards",
+    "heading": "Sort the Three Names \u00b7 PMF vs PDF"
+  },
+  {
+    "t0": 424.44,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Measured Variable"
+  },
+  {
+    "t0": 445.42,
+    "kind": "cards",
+    "heading": "Exponential Distribution \u00b7 Wait / Life"
+  },
+  {
+    "t0": 476.04,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Exponential Life"
+  },
+  {
+    "t0": 512.56,
+    "kind": "trap",
+    "heading": "Trap \u00b7 Simple Unweighted Average"
+  },
+  {
+    "t0": 544.56,
+    "kind": "cards",
+    "heading": "Expected Value \u00b7 E(X) or \u03bc"
+  },
+  {
+    "t0": 577.24,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Expected Profit E(X)"
+  },
+  {
+    "t0": 625.18,
+    "kind": "cards",
+    "heading": "What +\u20b93.8 Lakh Really Means"
+  },
+  {
+    "t0": 642.16,
+    "kind": "question",
+    "heading": "Exam Check \u00b7 Deposit Prize Draw"
+  },
+  {
+    "t0": 696.53,
+    "kind": "cards",
+    "heading": "Measuring Risk \u00b7 Variance & SD"
+  },
+  {
+    "t0": 730.27,
+    "kind": "cards",
+    "heading": "No-x\u00b2 Calculator Shortcut \u00b7 Variance"
+  },
+  {
+    "t0": 760.21,
+    "kind": "calcSum",
+    "heading": "Step 1 \u00b7 Build E(X\u00b2) Row by Row"
+  },
+  {
+    "t0": 814.89,
+    "kind": "calcSum",
+    "heading": "Steps 2\u20134 \u00b7 Variance & SD (Lucknow)"
+  },
+  {
+    "t0": 861.87,
+    "kind": "question",
+    "heading": "Board Table \u00b7 Daily ATM Outages"
+  },
+  {
+    "t0": 931.85,
+    "kind": "calcSum",
+    "heading": "Solution \u00b7 Daily ATM Outages"
+  },
+  {
+    "t0": 1018.75,
+    "kind": "cards",
+    "heading": "Exam Extension \u00b7 Standard Error (SE)"
+  },
+  {
+    "t0": 1040.728,
+    "kind": "cards",
+    "heading": "Single Yes/No Trial \u00b7 Bernoulli"
+  },
+  {
+    "t0": 1101.95,
+    "kind": "calcSum",
+    "heading": "Linear Rule \u00b7 Expected Daily Cost"
+  },
+  {
+    "t0": 1158.45,
+    "kind": "cards",
+    "heading": "Linear Rule \u00b7 Spread & Variance"
+  },
+  {
+    "t0": 1209.79,
+    "kind": "cards",
+    "heading": "Bar Chart & Lucknow Cost Spread"
+  },
+  {
+    "t0": 1255.81,
+    "kind": "question",
+    "heading": "Exam Favorite \u00b7 Variance of 4X + 2"
+  },
+  {
+    "t0": 1303.406,
+    "kind": "list",
+    "heading": "Case Study \u00b7 Jamshedpur POS Tickets"
+  },
+  {
+    "t0": 1353.426,
+    "kind": "question",
+    "heading": "Case Q1 \u00b7 Find Missing Probability k"
+  },
+  {
+    "t0": 1388.946,
+    "kind": "question",
+    "heading": "Case Q2 \u00b7 Expected Daily Tickets E(X)"
+  },
+  {
+    "t0": 1445.766,
+    "kind": "question",
+    "heading": "Case Q3 \u00b7 Variance & SD of Tickets"
+  },
+  {
+    "t0": 1534.306,
+    "kind": "question",
+    "heading": "Case Q4 \u00b7 Expected Daily Support Cost"
+  },
+  {
+    "t0": 1570.866,
+    "kind": "question",
+    "heading": "Case Q5 \u00b7 SD of Daily Support Cost"
+  },
+  {
+    "t0": 1612.326,
+    "kind": "question",
+    "heading": "Rapid-Fire 1 \u00b7 Definition"
+  },
+  {
+    "t0": 1631.786,
+    "kind": "question",
+    "heading": "Rapid-Fire 2 \u00b7 NOT Continuous"
+  },
+  {
+    "t0": 1656.366,
+    "kind": "question",
+    "heading": "Rapid-Fire 3 \u00b7 Normal Bell Curve"
+  },
+  {
+    "t0": 1671.326,
+    "kind": "question",
+    "heading": "Rapid-Fire 4 \u00b7 Single Exact Point"
+  },
+  {
+    "t0": 1695.971,
+    "kind": "question",
+    "heading": "Rapid-Fire 5 \u00b7 Single EMI Trial"
+  },
+  {
+    "t0": 1723.935,
+    "kind": "question",
+    "heading": "Rapid-Fire 6 \u00b7 Capital F(3)"
+  },
+  {
+    "t0": 1747.106,
+    "kind": "question",
+    "heading": "Closing Recall \u00b7 Four Steps in Order"
+  },
+  {
+    "t0": 1765.866,
+    "kind": "mindMap",
+    "heading": "Class Mind Map \u00b7 Random Variables"
+  },
+  {
+    "t0": 1789.206,
+    "kind": "cards",
+    "heading": "One Picture to Remember"
+  },
+  {
+    "t0": 1804.85,
+    "kind": "safeEnd",
+    "heading": "Weigh first, then add."
+  },
+  {
+    "t0": 1821.0,
+    "kind": "safeEnd",
+    "heading": "Weigh First, Then Add."
+  },
+  {
+    "t0": 1823.8,
+    "kind": "safeEnd",
+    "heading": "Next: Binomial & Poisson"
+  }
+]

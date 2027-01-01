@@ -1,0 +1,26 @@
+{
+  "bundle": "video/stage/ABM_A10",
+  "lesson_id": "ABM_A10",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 112,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1829,
+        "beats_checked": 51,
+        "sentences_checked": 226
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
