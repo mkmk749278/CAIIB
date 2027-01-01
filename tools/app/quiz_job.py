@@ -5,7 +5,7 @@
   python3 tools/app/quiz_job.py --show bfm/B07         only print it
 
 The repo is public: answers stay in Drive (OfficerOS/questions/), never in git. Then tools/app/quiz_check.py."""
-import json, pathlib, re, subprocess, sys, tempfile
+import json, pathlib, re, sys, tempfile
 R = pathlib.Path(__file__).resolve().parents[2]
 PATH = {'bfm': 'course/bfm', 'abm': 'course/abm', 'abfm': 'course/abfm', 'brbl': 'course/brbl', **{s: 'course/jaiib/' + s for s in ('ieifs', 'ppb', 'afm', 'rbwm')}}
 NAME = {'bfm': 'CAIIB Bank Financial Management', 'abm': 'CAIIB Advanced Bank Management', 'abfm': 'CAIIB Advanced Business and Financial Management', 'brbl': 'CAIIB Banking Regulations and Business Laws',
@@ -23,14 +23,15 @@ after the class) and **{e} with USE: exam** (for full mock papers, weeks later).
    book or past paper, and never reuse a case, a sum or a question of the class itself with the same figures.
 2. **Different forms**, as today's paper asks: a situation at the branch ("What must the officer do?"), which statements are right (STATEMENT lines), a sum with four
    options, a sum **without options** (the learner types the figure), match, order, exception ("which is NOT"), and, where the topic allows, one short CASE used
-   by 2 questions. At most a third may be plain "what is". Where the class teaches sums, at least half of the questions are sums.
+   by 2 questions: write the same STORY in both, and let neither of the two show the answer of the other. At most a third may be plain "what is". Where the class teaches sums, at least half of the questions are sums.
 3. **Four options**, one clearly right, three that a tired officer would really choose: the old rule, the neighbour's rule, a slip in the sum. Same length and style for all
    four: the right one must not be the longest or the most careful. No "all of these", no "none of these". Put the right one in A, B, C and D equally often.
 4. After every wrong option, a bar and **why it is wrong**, one short sentence spoken to the learner ("That is the limit for companies.").
 5. Sums: our examiner allows only a basic calculator (+ − × ÷ √ %, 12 digits, no brackets). Solve each sum **twice, in two ways**, before you write it. KEYS are the
    exact keys from left to right, one key per space (1 2 . 5 × 3 =), as such a calculator works: it does not wait for × before +. For a sum without options give
    ANSWER, TOLERANCE, UNIT and 2 or 3 SLIPs: the wrong figure that a usual mistake gives, and the mistake.
-6. Simple English, short sentences. Say everything needed to answer: the date of the rule, rounding, whether the year is simple or compound. No trick by wording.
+6. Simple English, short sentences. Say everything needed to answer: rounding, simple or compound, the day count. No trick by wording.
+   Name the date of a rule only where the rule has just changed or will change soon; otherwise the app itself says that all rules are as at 31 December 2026.
 7. BOARD: the one line to remember, at most 50 letters. WHY: the reason in one to three short sentences. Never write "the class says" or a line number there.
 8. Rules as at 31 December 2026. If you think a line of the class is wrong or outdated, do not ask about it; list it at the end under DOUBTS.
 
@@ -77,8 +78,13 @@ def build(x):
     code = f'{s}.{i}'; return f'QUIZ_{s.upper()}_{i.upper()}', TEXT.format(name=NAME[s], cls=i, title=title, n=5 + EXAM[s], e=EXAM[s], code=code, lines='\n'.join(L))
 if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if x != '--show']
+    if '--show' in sys.argv: [print(build(x)[1]) for x in a]; sys.exit()
+    # all requests in one upload: one by one took a minute each. A class that was asked before is left alone.
+    sys.path.insert(0, str(R / 'tools/gemini')); import handoff
+    have = handoff.drive('rclone', 'lsf', '--dirs-only', 'gd:_gemini/handoff').split(); d = pathlib.Path(tempfile.mkdtemp()); sent = []
     for x in a:
         n, t = build(x)
-        if '--show' in sys.argv: print(n, len(t)); print(t); continue
-        with tempfile.NamedTemporaryFile('w', suffix='.md', encoding='utf-8') as f:
-            f.write(t); f.flush(); r = subprocess.run([sys.executable, R / 'tools/gemini/handoff.py', 'task', n, 'r1', '--file', f.name], capture_output=True, text=True); print(n, 'sent' if r.returncode == 0 else r.stderr[-300:])
+        if n + '/' in have: print(n, 'asked before'); continue
+        (d / n).mkdir(); (d / n / 'to_gemini.md').write_text(t.replace('{now}', handoff.ist()) + handoff.WAKE, encoding='utf-8'); sent.append(n)
+    if sent: handoff.drive('rclone', 'copy', str(d), 'gd:_gemini/handoff', '--transfers', '8')
+    print(len(sent), 'sent')

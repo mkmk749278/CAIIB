@@ -121,12 +121,32 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
 @Composable fun Rule() = Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
 
 /** Two or more choices beside each other. */
-@Composable fun Choice(title: String, sub: String, on: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) =
-    Column(modifier.tap(fill = if (on) Color.Transparent else Panel, edge = if (on) Strong else null, edgeWidth = 2.dp, role = Role.RadioButton, chosen = on, onClick = onClick).padding(14.dp, 12.dp)) {
+@Composable fun Choice(title: String, sub: String, on: Boolean, modifier: Modifier = Modifier, side: Dp = 14.dp, onClick: () -> Unit) =
+    Column(modifier.tap(fill = if (on) Color.Transparent else Panel, edge = if (on) Strong else null, edgeWidth = 2.dp, role = Role.RadioButton, chosen = on, onClick = onClick).padding(side, 12.dp)) {
         Text(title, style = T.bodyM); Text(sub, style = T.tiny)
     }
 @Composable fun Note(title: String, sub: String, onClick: () -> Unit) = Row(Modifier.fillMaxWidth().tap(fill = Panel, onClick = onClick).padding(16.dp, 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
     Column(Modifier.weight(1f)) { Text(title, style = T.bodyM); Text(sub, style = T.tiny) }; Icon(Ic.go, null, Modifier.size(20.dp), Soft)
+}
+/** The subject being studied, and the way to another one. */
+@Composable fun Subject(st: Store) {
+    var open by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    Row(Modifier.tap(Pill, Panel, label = "${st.c.label}. Change the subject") { open = true }.heightIn(min = 48.dp).padding(start = 16.dp, end = 12.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
+        Text(st.c.short, style = T.small.copy(color = Strong, fontWeight = FontWeight.Medium), maxLines = 1); Icon(Ic.down, null, Modifier.size(18.dp), Soft)
+    }
+    if (open) Sheet("Choose a subject", { open = false }) {
+        Column(Modifier.verticalScroll(rememberScrollState())) {
+            st.subjects().groupBy { it.paper }.forEach { (paper, L) ->
+                Text(paper, Modifier.padding(top = 14.dp, bottom = 6.dp).semantics { heading() }, style = T.small)
+                L.forEach { k -> val on = k.id == st.c.id; val out = k.classes.count { it.out() }
+                    Row(Modifier.fillMaxWidth().tap(R12, role = Role.RadioButton, chosen = on) { open = false; st.course(k.id) }.padding(2.dp, 11.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) { Text(k.name, style = T.bodyM); Text("${k.short} · " + if (out > 0) "$out of ${k.classes.size} classes open${if (k.id == "bfm") ", free" else ""}" else "${k.classes.size} classes, being made", style = T.tiny) }
+                        if (on) Icon(Ic.tick, "Chosen", Modifier.size(22.dp), Accent)
+                    }
+                }
+            }
+        }
+    }
 }
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable fun Sheet(title: String, onClose: () -> Unit, content: @Composable ColumnScope.() -> Unit) = ModalBottomSheet(onClose, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true), containerColor = MaterialTheme.colorScheme.surface, scrimColor = Color(0x99000000)) {
@@ -138,7 +158,7 @@ object Ic {
         ImageVector.Builder(name, 24.dp, 24.dp, 24f, 24f).apply { d.forEach { addPath(PathParser().parsePathString(it).toNodes(), fill = if (fill) SolidColor(Color.White) else null, stroke = if (fill) null else SolidColor(Color.White), strokeLineWidth = 1.7f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round) } }.build()
     }
     private fun box(x: Float, y: Float, w: Float, h: Float, r: Float) = "M${x + r},${y}h${w - 2 * r}a$r,$r 0 0 1 $r,${r}v${h - 2 * r}a$r,$r 0 0 1 -$r,${r}h-${w - 2 * r}a$r,$r 0 0 1 -$r,-${r}v-${h - 2 * r}a$r,$r 0 0 1 $r,-${r}z"
-    val back by line("back", "M15,5l-7,7l7,7"); val go by line("go", "M9,6l6,6l-6,6"); val tick by line("tick", "M5,12.5l4.5,4.5L19,7.5"); val play by line("play", "M8,5.5v13l10.5,-6.5z", fill = true)
+    val back by line("back", "M15,5l-7,7l7,7"); val down by line("down", "M6,9l6,6l6,-6"); val go by line("go", "M9,6l6,6l-6,6"); val tick by line("tick", "M5,12.5l4.5,4.5L19,7.5"); val play by line("play", "M8,5.5v13l10.5,-6.5z", fill = true)
     val calc by line("calc", box(5f, 3f, 14f, 18f, 2.5f), "M8.5,7.5h7M8.5,12h.01M12,12h.01M15.5,12h.01M8.5,16h.01M12,16h.01M15.5,16h.01")
     val flag by line("flag", "M6,21V4h11l-2,4l2,4H6"); val flagOn by line("flagOn", "M5.2,3.2h13.2l-2.4,4.8l2.4,4.8H7v8.2H5.2z", fill = true)
     val grid by line("grid", box(4f, 4f, 6.5f, 6.5f, 1.5f), box(13.5f, 4f, 6.5f, 6.5f, 1.5f), box(4f, 13.5f, 6.5f, 6.5f, 1.5f), box(13.5f, 13.5f, 6.5f, 6.5f, 1.5f))

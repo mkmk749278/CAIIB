@@ -1,5 +1,6 @@
 // The gate to the paid classes (Cloudflare Worker in front of an R2 bucket that nobody can open directly).
 //   GET /play/<course>/<class>     with the student's Firebase pass  →  {url, until}: a link that works for this class for 6 hours
+//   GET /pack/<course>             the questions and tests of a subject (BFM open to all)
 //   GET /v/<until>.<who>.<mark>/<course>/<class>/<file>              →  the video's own files, only while the link is good
 // Settings: VIDEOS (R2), PAID (KV: "<uid>" → ["abm", …]; written only when a purchase is confirmed), PROJECT (Firebase project id), SECRET (a long random word), FREE (classes open to all, "abm/A01,…").
 const HOURS = 6, KEYS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
@@ -55,6 +56,17 @@ export default {
       }
       const until = Math.floor(Date.now() / 1000) + Math.round((+env.HOURS || HOURS) * 3600), w = (await mark(env, 'who ' + uid)).slice(0, 10);
       return new Response(JSON.stringify({ url: `${u.origin}/v/${until}.${w}.${await mark(env, `${until} ${w} ${name}`)}/${name}/master.m3u8`, until }), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+    }
+    // the questions of one subject, kept beside the videos as packs/<subject>.json: BFM's for everyone, the others with the same pass as the classes
+    if ((m = u.pathname.match(/^\/pack\/([a-z]{2,8})$/))) {
+      if (m[1] !== 'bfm') {
+        const o = await env.VIDEOS.head(`packs/${m[1]}.json`); if (!o) return say(404, 'being written');
+        const uid = await who(env, (req.headers.get('authorization') || '').replace(/^Bearer /, '')); if (!uid) return say(401, 'sign in');
+        if (!((await env.PAID.get(uid, 'json')) || []).includes(m[1])) return say(402, 'not bought');
+      }
+      const o = await env.VIDEOS.get(`packs/${m[1]}.json`, { onlyIf: req.headers }); if (!o) return say(404, 'being written');
+      const h = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', etag: o.httpEtag };
+      return new Response(o.body && req.method !== 'HEAD' ? o.body : null, { status: o.body ? 200 : 304, headers: h });
     }
     if ((m = u.pathname.match(/^\/v\/(\d+)\.([0-9a-f]{10})\.([0-9a-f]{32})\/([a-z]{2,8}\/[A-Za-z0-9]{2,6})\/((?:[a-z0-9_]+\/)?[a-z0-9_]+\.([a-z0-9]+))$/))) {
       const [, until, w, sig, name, file, ext] = m;

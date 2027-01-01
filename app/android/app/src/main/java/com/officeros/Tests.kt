@@ -32,49 +32,57 @@ import kotlinx.coroutines.launch
 private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasury", "D" to "Balance sheet")
 
 @Composable fun TestsScreen(st: Store, nav: Nav, list: LazyListState) {
-    val s = st.s; val p = s.paper.takeIf { it != "fix" || st.run("fix") != null } ?: "full"; val r = st.run(p); val open = r != null && !r.done; val ids = r?.ids ?: st.ids(p); val n = ids.size
+    val s = st.s; val fulls = remember(st.c) { st.many("full") }; val p = s.paper.takeIf { if (it == "fix") st.run("fix") != null else it in st.c.tests } ?: fulls.firstOrNull() ?: st.c.tests.keys.firstOrNull { !it.startsWith("quiz.") }.orEmpty(); val r = st.run(p); val open = r != null && !r.done; val ids = r?.ids ?: st.ids(p); val n = ids.size
     val mod = p.startsWith("mod"); val weak = remember(s.runs, s.lasts, st.c) { st.weakest() }; val other = if (open) null else st.waiting(p); val sums = ids.count { st.c.byId.getValue(it).typed }
-    var just by remember { mutableStateOf(false) }; val warmTop = just || (s.warm == null && !open && other == null)
+    var just by remember { mutableStateOf(false) }; val warmTop = st.c.warm != null && (just || (s.warm == null && !open && other == null))
     fun pick(x: String) = st.edit { it.copy(paper = x) }
     Page(list) {
-        item { Head("Tests", "CAIIB BFM", tab = true) }
+        item { Head("Tests", tab = true) { Subject(st) } }
+        if (p.isEmpty()) { item { Hero { Text("${st.c.short} tests are on the way", Modifier.semantics { heading() }, style = T.title); Text(st.why.ifEmpty { "The tests of this subject are being written. They come here by themselves." }, Modifier.padding(top = 10.dp))
+            Text("Coming: a quiz after every class, two tests for each module, four full papers and a test of long cases.", Modifier.padding(top = 10.dp), style = T.small) } }; return@Page }
         if (warmTop) item("warm") { WarmUp(st) { just = true } }
         item {
             Column(Side.padding(top = 24.dp), Arrangement.spacedBy(12.dp)) {
-                if (other != null) { val o = st.run(other)!!; Note("Pick up where you left off: ${title(other)}", "${o.answered} of ${o.ids.size} answered · ${mmss(o.left)} left") { nav.go(Screen.Test(other)) } }
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Choice("Full paper", "100 in 2 hours", p == "full", Modifier.weight(1f)) { pick("full") }; Choice("Quick ten", "10 in 12 minutes", p == "ten", Modifier.weight(1f)) { pick("ten") } }
+                if (other != null) { val o = st.run(other)!!; Note("Pick up where you left off: ${st.title(other)}", "${o.answered} of ${o.ids.size} answered · ${mmss(o.left)} left") { nav.go(Screen.Test(other)) } }
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { if (fulls.isNotEmpty()) Choice(if (fulls.size > 1) "Full papers" else "Full paper", if (fulls.size > 1) "${fulls.size} of 100 each" else "100 in 2 hours", p in fulls, Modifier.weight(1f)) { if (p !in fulls) pick(fulls.firstOrNull { st.last(it) == null } ?: fulls[0]) }; if (st.c.ten.isNotEmpty()) Choice("Quick ten", "10 in 12 minutes", p == "ten", Modifier.weight(1f)) { pick("ten") } }
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Choice("One module", "15 to 30 questions", mod, Modifier.weight(1f)) { if (!mod) pick("mod${weak?.first ?: "A"}") }
+                    if ("modA" in st.c.tests) Choice("One module", "15 to 30 questions", mod, Modifier.weight(1f)) { if (!mod) pick("mod${weak?.first ?: "A"}") }
+                    if ("cases" in st.c.tests) Choice("Long cases", "${st.ids("cases").size} questions", p == "cases", Modifier.weight(1f)) { pick("cases") }
+                }
+                if (st.run("fix") != null) Row {
                     st.run("fix")?.let { Choice("Your misses", "${it.ids.size} to fix", p == "fix", Modifier.weight(1f)) { pick("fix") } }
                 }
                 AnimatedVisibility(mod) {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         if (weak != null) Text("Weakest last time: Module ${weak.first} (${st.c.modules[weak.first]}, ${weak.second} of ${weak.third}).", style = T.small.copy(color = Strong))
                         MODS.chunked(2).forEach { two -> Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { two.forEach { m ->
-                            val c = st.ids("mod$m").size; val o = st.run("mod$m"); val l = s.lasts["mod$m"]
-                            Choice("$m · ${SHORT[m]}", if (o?.waiting == true) "${o.answered} of $c done" else if (l != null) "Last: $l of $c" else "$c in ${minutes(c)} min", p == "mod$m", Modifier.weight(1f)) { pick("mod$m") }
+                            val c = st.ids("mod$m").size; val two = st.many("mod$m"); val o = st.run("mod$m"); val l = st.last("mod$m")
+                            Choice("$m · ${if (st.c.id == "bfm") SHORT[m] else st.c.modules[m]}", if (two.size > 1) "${two.size} tests of $c" else if (o?.waiting == true) "${o.answered} of $c done" else if (l != null) "Last: $l of $c" else "$c in ${minutes(c)} min", p.startsWith("mod$m"), Modifier.weight(1f)) { if (!p.startsWith("mod$m")) pick(two.firstOrNull { st.last(it) == null } ?: "mod$m") }
                         } } }
                     }
                 }
-                Text(if (open) "Your test is waiting" else if (p == "fix") "Only what you missed" else if (mod) "Module ${p.last()}: ${st.c.modules[p.takeLast(1)]}" else if (n > 20) "The whole paper" else "Ten, at exam pace", Modifier.padding(top = 14.dp).semantics { heading() }, style = T.h1)
+                // the papers of the chosen kind, each with its last score
+                val row = if (p in fulls) fulls else if (mod) st.many(p.take(4)) else emptyList()
+                if (row.size > 1) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { row.forEach { k -> val l = st.last(k); Choice(if (mod) "Test ${nth(k)}" else "${nth(k)}", if (st.run(k)?.waiting == true) "Open" else if (l != null) (if (mod) "Last: $l of ${st.ids(k).size}" else "$l") else "New", k == p, Modifier.weight(1f), if (row.size > 2) 9.dp else 14.dp) { pick(k) } } }
+                Text(if (open) "Your test is waiting" else if (p == "fix") "Only what you missed" else if (mod) "Module ${p[3]}: ${st.c.modules[p.substring(3, 4)]}" else if (p == "cases") "Long cases, against the clock" else if (n > 20) (if (fulls.size > 1) "Full paper ${nth(p)}" else "The whole paper") else "Ten, at exam pace", Modifier.padding(top = 14.dp).semantics { heading() }, style = T.h1)
                 if (open) {
                     Text("${r.answered} of $n answered, ${mmss(r.left)} left.", style = T.body.copy(color = Soft))
                     Main("Continue the test") { nav.go(Screen.Test(p)) }
                     Quiet("Start again", Modifier.align(Alignment.CenterHorizontally)) { st.start(p, r.ids); nav.go(Screen.Test(p)) }
                 } else {
-                    Text(if (p == "fix") "${plural(n, "question")} from your last test." else if (mod) "$n questions in ${minutes(n)} minutes, at exam pace. $sums sums have no options." else if (n > 20) "All four modules, mixed as in the exam, with four case studies. $sums sums have no options. Close it any time: it keeps your place and stops the clock." else "$n questions in ${minutes(n)} minutes. $sums sums have no options, as in the exam.", style = T.body.copy(color = Soft))
+                    Text(if (p == "fix") "${plural(n, "question")} from your last test." else if (mod) "$n questions in ${minutes(n)} minutes, at exam pace. $sums sums have no options." else if (p == "cases") "$n questions on long cases, in ${minutes(n)} minutes. It trains you to read fast." else if (n > 20) "All four modules, mixed as in the exam, with case studies. $sums sums have no options. Close it any time: it keeps your place and stops the clock." else "$n questions in ${minutes(n)} minutes. $sums sums have no options, as in the exam.", style = T.body.copy(color = Soft))
                     if (p != "fix") Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Choice("Exam", "Answers at the end", !s.coach, Modifier.weight(1f)) { st.edit { it.copy(coach = false) } }; Choice("Coach", "Explained as you go", s.coach, Modifier.weight(1f)) { st.edit { it.copy(coach = true) } } }
                     Main("Start the test") { st.start(p, ids); nav.go(Screen.Test(p)) }
                     if (r?.done == true) Quiet("See your last result: ${st.score(r)} of $n", Modifier.align(Alignment.CenterHorizontally)) { nav.go(Screen.Result(p)) }
                 }
             }
         }
-        if (!warmTop) item("warm") { WarmUp(st, Modifier.padding(top = 28.dp)) {} }
+        if (!warmTop && st.c.warm != null) item("warm") { WarmUp(st, Modifier.padding(top = 28.dp)) {} }
         item { Text("The questions are our own, not IIBF’s. Rules as at 31 December 2026, for the May/June 2027 exam.", Side.padding(top = 24.dp), style = T.tiny) }
     }
 }
 @Composable private fun WarmUp(st: Store, modifier: Modifier = Modifier, done: () -> Unit) = Hero(modifier) {
-    val w = st.c.warm; val me = st.s.warm
+    val w = st.c.warm ?: return@Hero; val me = st.s.warm
     Text("Try one now", Modifier.semantics { heading() }, style = T.title); Text(w.q, Modifier.padding(top = 14.dp, bottom = 22.dp), style = T.ask)
     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { w.opts.forEachIndexed { i, o ->
         Box(Modifier.weight(1f).marked(me != null && i == w.a).tap(fill = Lift, enabled = me == null) { done(); st.edit { it.copy(warm = i) } }.heightIn(min = 64.dp), Alignment.Center) { Text(o, style = T.row.copy(fontWeight = FontWeight.Bold, color = if (me == null) Strong else if (i == w.a) Good else if (i == me) Bad else Soft, textDecoration = if (me != null && i == me && i != w.a) TextDecoration.LineThrough else null)) }
@@ -220,10 +228,10 @@ private val GROUPS = listOf(Group("Sure, but wrong", "Fix these first. In the ex
     val r = st.run(p); if (r == null || !r.done) { LaunchedEffect(Unit) { nav.back() }; return }
     val ctx = LocalContext.current; val qs = remember(r) { st.questions(r) }; val n = qs.size; val score = remember(r) { st.score(r) }; val sets = remember(r) { GROUPS.map { g -> qs.indices.filter { g.on(qs[it].right(r.a[it]), r.a[it]) } } }
     val danger = sets[0].size; val missed = sets[0] + sets[1]; var open by rememberSaveable { mutableIntStateOf(missed.firstOrNull() ?: -1) }
-    val mods = remember(r) { if (p == "full") st.byModule(r) else emptyList() }; val weak = if (p == "full" && score < n) st.weakest() else null
+    val mods = remember(r) { if (p.startsWith("full")) st.byModule(r) else emptyList() }; val weak = if (p.startsWith("full") && score < n) st.weakest() else null
     fun again(p: String, ids: List<String>) { st.start(p, ids); nav.swap(Screen.Test(p)) }
     Column(Modifier.fillMaxSize().background(Ground)) {
-        Head("Your result", title(p), back = nav::back)
+        Head("Your result", st.title(p), back = nav::back)
         Page(rememberLazyListState(), 28.dp, false) {
             item { Score(score, n, sets.map { it.size }, if (score == n) "Every one right." else if (danger > 0) "You were sure of ${if (danger == 1) "one answer that was" else "$danger answers that were"} wrong. Start there." else if (score * 2 >= n) "Past the halfway line. Now close the gaps." else "Below the halfway line today. The list below is your plan.", "${mmss(minutes(n) * 60 - r.left)} used of ${minutes(n)}:00") }
             if (mods.isNotEmpty()) item {
@@ -233,12 +241,12 @@ private val GROUPS = listOf(Group("Sure, but wrong", "Fix these first. In the ex
                 Column(Side.padding(top = 20.dp), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
                     if (weak != null) Note("Tomorrow night: start with Module ${weak.first}", "${st.c.modules[weak.first]} · ${weak.second} of ${weak.third}") { again("mod${weak.first}", st.ids("mod${weak.first}")) }
                     // a short test ends at the class that closes the biggest gap: most misses first, and among equals the one the student was sure of
-                    val gap = if (p == "full") null else remember(r) { missed.groupBy { qs[it].c }.maxByOrNull { it.value.size }?.let { g -> st.c.classes.firstOrNull { it.id == g.key && it.out() }?.let { it to qs[g.value.first()].topic } } }
+                    val gap = if (p.startsWith("full")) null else remember(r) { missed.groupBy { qs[it].c }.maxByOrNull { it.value.size }?.let { g -> st.c.classes.firstOrNull { it.id == g.key && it.out() }?.let { it to qs[g.value.first()].topic } } }
                     if (gap != null) Note("Watch next: ${gap.first.t}", "You missed ${gap.second.replaceFirstChar { if (it.isUpperCase() && gap.second.drop(1).take(1).any(Char::isLowerCase)) it.lowercase() else it.toString() }}. Module ${gap.first.m}, class ${gap.first.n}, ${mins(gap.first.len)}") { nav.go(Screen.Lesson(gap.first.id)) }
                     if (missed.isNotEmpty()) {
                         if (danger > 0 && missed.size > danger) { Main("Fix the ${if (danger == 1) "one" else "$danger"} you were sure of first") { again("fix", sets[0].map { qs[it].id }) }; Quiet("Or practise all ${missed.size} you missed") { again("fix", missed.map { qs[it].id }) } }
                         else Main("Practise the ${if (missed.size == 1) "one" else "${missed.size}"} you missed") { again("fix", missed.map { qs[it].id }) }
-                        Quiet("Send these to my notes") { ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "OfficerOS · CAIIB BFM · my misses\n\n" + missed.joinToString("\n") { "${qs[it].topic}: ${qs[it].board}" }), null)) }
+                        Quiet("Send these to my notes") { ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "OfficerOS · ${st.c.label} · my misses\n\n" + missed.joinToString("\n") { "${qs[it].topic}: ${qs[it].board}" }), null)) }
                     } else Main("Take it again") { again(p, r.ids) }
                 }
             }

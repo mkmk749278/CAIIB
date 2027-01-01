@@ -115,7 +115,9 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                     if (cards > 0) Row(Modifier.weight(1f).tap(fill = Panel) { tube?.pause(); nav.go(Screen.Cards(k.id)) }.heightIn(min = 52.dp).padding(8.dp), Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally), Alignment.CenterVertically) { Icon(Ic.cards, null, Modifier.size(22.dp), Strong); Text(plural(cards, "card"), style = T.bodyM) }
                 }
                 if (seen.done && cards > 0) Text("The cards of this class are now in Revise.", Modifier.padding(top = 10.dp), style = T.small.copy(color = Good))
-                Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
+                st.ids("quiz.${k.id}").size.let { n -> if (n > 0) { val p = "quiz.${k.id}"; val l = st.last(p); val open = st.run(p)?.waiting == true
+                    Box(Modifier.padding(top = 10.dp)) { Note(if (open) "Your class quiz is waiting" else "Test yourself: $n quick questions", if (open) "${st.run(p)!!.answered} of $n answered" else if (l != null) "Last time: $l of $n" else "Explained one by one, about ${mins(n * 60)}") { tube?.pause(); if (!open) st.start(p); nav.go(Screen.Test(p)) } } } }
+                if (k.ch.isNotEmpty()) Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
             }
             itemsIndexed(k.ch, { i, _ -> i }) { i, c ->
                 Column {
