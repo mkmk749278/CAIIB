@@ -1,0 +1,1287 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "Homework Check · Open-Ended Table"
+  },
+  {
+    "t": 6.2,
+    "kind": "foot",
+    "label": "Range breaks: no top limit"
+  },
+  {
+    "t": 8.92,
+    "kind": "card",
+    "label": "Quartile Dev."
+  },
+  {
+    "t": 9.99,
+    "kind": "foot",
+    "label": "Quartile deviation still works"
+  },
+  {
+    "t": 14.08,
+    "kind": "cards",
+    "label": "Two Branches · Which Is Steadier?"
+  },
+  {
+    "t": 19.85,
+    "kind": "foot",
+    "label": "Lucknow: Mean ₹40L, SD ₹6L"
+  },
+  {
+    "t": 22.88,
+    "kind": "card",
+    "label": "Kanpur"
+  },
+  {
+    "t": 23.77,
+    "kind": "foot",
+    "label": "Kanpur: Mean ₹80L, SD ₹8L"
+  },
+  {
+    "t": 27.09,
+    "kind": "foot",
+    "label": "Which branch is steadier?"
+  },
+  {
+    "t": 28.28,
+    "kind": "list",
+    "label": "Today's Spread Toolkit"
+  },
+  {
+    "t": 38.6,
+    "kind": "item",
+    "label": "2. Shift, scale & combined SD"
+  },
+  {
+    "t": 45.98,
+    "kind": "item",
+    "label": "3. Standard error & CV"
+  },
+  {
+    "t": 48.39,
+    "kind": "foot",
+    "label": "CV settles the two-branch contest"
+  },
+  {
+    "t": 52.86,
+    "kind": "cards",
+    "label": "Same Mean · Very Different Risk"
+  },
+  {
+    "t": 58.0,
+    "kind": "foot",
+    "label": "Mean shows centre, not risk"
+  },
+  {
+    "t": 63.5,
+    "kind": "card",
+    "label": "Volatile Branch"
+  },
+  {
+    "t": 74.84,
+    "kind": "list",
+    "label": "Why Variance & Standard Deviation?"
+  },
+  {
+    "t": 83.0,
+    "kind": "item",
+    "label": "Mean Deviation drops signs (blocks algebra)"
+  },
+  {
+    "t": 91.0,
+    "kind": "item",
+    "label": "Need every observation + clean algebra"
+  },
+  {
+    "t": 97.04,
+    "kind": "item",
+    "label": "Answer: Variance (σ²) & Standard Deviation (σ)"
+  },
+  {
+    "t": 101.68,
+    "kind": "list",
+    "label": "Logic of Variance & SD"
+  },
+  {
+    "t": 109.5,
+    "kind": "item",
+    "label": "2. Measure gaps (x − x̄); raw sum = 0"
+  },
+  {
+    "t": 117.5,
+    "kind": "item",
+    "label": "3. Square gaps & average → Variance"
+  },
+  {
+    "t": 124.5,
+    "kind": "item",
+    "label": "4. Take square root → Standard Deviation"
+  },
+  {
+    "t": 131.64,
+    "kind": "cards",
+    "label": "Units & Non-Negativity"
+  },
+  {
+    "t": 139.0,
+    "kind": "card",
+    "label": "Standard Dev."
+  },
+  {
+    "t": 146.0,
+    "kind": "card",
+    "label": "Always ≥ 0"
+  },
+  {
+    "t": 153.14,
+    "kind": "cards",
+    "label": "Exam Calculator · Lucknow ATM Alerts"
+  },
+  {
+    "t": 160.0,
+    "kind": "card",
+    "label": "Squaring Key"
+  },
+  {
+    "t": 166.06,
+    "kind": "card",
+    "label": "5 Days Alerts"
+  },
+  {
+    "t": 178.26,
+    "kind": "calcSum",
+    "label": "Step 1 · Arithmetic Mean (Lucknow)"
+  },
+  {
+    "t": 182.0,
+    "kind": "step",
+    "label": "Sum = 14 + 18 + 22 + 26 + 30 = 110"
+  },
+  {
+    "t": 189.0,
+    "kind": "step",
+    "label": "Mean x̄ = 110 ÷ 5 = 22 alerts"
+  },
+  {
+    "t": 194.94,
+    "kind": "calcSum",
+    "label": "Step 2 · Deviations from Mean (22)"
+  },
+  {
+    "t": 200.5,
+    "kind": "step",
+    "label": "14 − 22 = −8  |  18 − 22 = −4"
+  },
+  {
+    "t": 208.5,
+    "kind": "step",
+    "label": "22 − 22 = 0  |  26 − 22 = +4"
+  },
+  {
+    "t": 215.0,
+    "kind": "step",
+    "label": "30 − 22 = +8"
+  },
+  {
+    "t": 218.5,
+    "kind": "step",
+    "label": "Check: −8 − 4 + 0 + 4 + 8 = 0"
+  },
+  {
+    "t": 223.5,
+    "kind": "calcSum",
+    "label": "Step 3 · Square Each Deviation"
+  },
+  {
+    "t": 233.0,
+    "kind": "step",
+    "label": "8 × 8 = 64  |  4 × 4 = 16"
+  },
+  {
+    "t": 239.5,
+    "kind": "step",
+    "label": "0 × 0 = 0  |  4 × 4 = 16"
+  },
+  {
+    "t": 244.0,
+    "kind": "step",
+    "label": "8 × 8 = 64"
+  },
+  {
+    "t": 247.44,
+    "kind": "calcSum",
+    "label": "Step 4 · Sum of Squared Deviations"
+  },
+  {
+    "t": 250.5,
+    "kind": "step",
+    "label": "64 + 16 + 0 = 80"
+  },
+  {
+    "t": 255.5,
+    "kind": "step",
+    "label": "80 + 16 + 64 = 160"
+  },
+  {
+    "t": 260.0,
+    "kind": "step",
+    "label": "Σ(x − x̄)² = 160"
+  },
+  {
+    "t": 264.84,
+    "kind": "calcSum",
+    "label": "Population Variance & SD (÷ N)"
+  },
+  {
+    "t": 274.6,
+    "kind": "step",
+    "label": "Full audit week → Population N = 5"
+  },
+  {
+    "t": 283.5,
+    "kind": "step",
+    "label": "Pop. Variance σ² = 160 ÷ 5 = 32"
+  },
+  {
+    "t": 292.5,
+    "kind": "step",
+    "label": "Pop. SD σ = √32 = 5.66 alerts"
+  },
+  {
+    "t": 300.18,
+    "kind": "calcSum",
+    "label": "Sample Variance & SD (÷ n − 1)"
+  },
+  {
+    "t": 309.5,
+    "kind": "step",
+    "label": "Sample Variance s² = 160 ÷ 4 = 40"
+  },
+  {
+    "t": 318.0,
+    "kind": "step",
+    "label": "Sample SD s = √40 = 6.32 alerts"
+  },
+  {
+    "t": 324.9,
+    "kind": "cards",
+    "label": "Why Sample Divides by (n − 1)"
+  },
+  {
+    "t": 334.0,
+    "kind": "card",
+    "label": "Dividing by n−1"
+  },
+  {
+    "t": 341.88,
+    "kind": "cards",
+    "label": "Independent Check · Shortcut Formula"
+  },
+  {
+    "t": 351.0,
+    "kind": "card",
+    "label": "Best Use Case"
+  },
+  {
+    "t": 357.74,
+    "kind": "calcSum",
+    "label": "Shortcut Step 1 · Square Raw Values"
+  },
+  {
+    "t": 361.5,
+    "kind": "step",
+    "label": "14² = 196  |  18² = 324"
+  },
+  {
+    "t": 367.5,
+    "kind": "step",
+    "label": "22² = 484  |  26² = 676  |  30² = 900"
+  },
+  {
+    "t": 374.0,
+    "kind": "step",
+    "label": "Σx² = 2,580"
+  },
+  {
+    "t": 378.3,
+    "kind": "calcSum",
+    "label": "Shortcut Step 2 · Subtract n · x̄²"
+  },
+  {
+    "t": 382.5,
+    "kind": "step",
+    "label": "5 × 22 × 22 = 2,420"
+  },
+  {
+    "t": 389.5,
+    "kind": "step",
+    "label": "2,580 − 2,420 = 160 (exact match)"
+  },
+  {
+    "t": 398.24,
+    "kind": "cards",
+    "label": "Reading SD on a Branch Dashboard"
+  },
+  {
+    "t": 405.5,
+    "kind": "card",
+    "label": "Routine Day"
+  },
+  {
+    "t": 412.5,
+    "kind": "card",
+    "label": "Outlier Day"
+  },
+  {
+    "t": 420.84,
+    "kind": "cards",
+    "label": "Exam-Hall Divisor Habit"
+  },
+  {
+    "t": 431.5,
+    "kind": "card",
+    "label": "Sample"
+  },
+  {
+    "t": 443.08,
+    "kind": "calcSum",
+    "label": "One-Tap Exam Question · Variance to SD"
+  },
+  {
+    "t": 452.0,
+    "kind": "step",
+    "label": "Do not re-square — tap √ once"
+  },
+  {
+    "t": 458.0,
+    "kind": "step",
+    "label": "SD σ = √64 = 8"
+  },
+  {
+    "t": 463.0,
+    "kind": "step",
+    "label": "Population ÷ N  |  Sample ÷ (n − 1)"
+  },
+  {
+    "t": 469.38,
+    "kind": "question",
+    "label": "Your Turn · Cheque-Clearing Delays"
+  },
+  {
+    "t": 478.5,
+    "kind": "subPrompt",
+    "label": "Find Mean, Pop SD (σ) & Sample SD (s)"
+  },
+  {
+    "t": 522.46,
+    "kind": "calcSum",
+    "label": "Check · Cheque-Clearing Delays"
+  },
+  {
+    "t": 525.0,
+    "kind": "step",
+    "label": "Sum = 50 → Mean x̄ = 10 min"
+  },
+  {
+    "t": 532.5,
+    "kind": "step",
+    "label": "Gaps: −4, −2, 0, +2, +4 → Σd² = 40"
+  },
+  {
+    "t": 541.5,
+    "kind": "step",
+    "label": "Pop σ = √(40 ÷ 5) = √8 = 2.83 min"
+  },
+  {
+    "t": 548.5,
+    "kind": "step",
+    "label": "Sample s = √(40 ÷ 4) = √10 = 3.16 min"
+  },
+  {
+    "t": 554.56,
+    "kind": "cards",
+    "label": "The 5-Step SD Recipe"
+  },
+  {
+    "t": 562.5,
+    "kind": "list",
+    "label": "Grouped Frequency Table · Method"
+  },
+  {
+    "t": 573.5,
+    "kind": "item",
+    "label": "1. Each midpoint m represents its class"
+  },
+  {
+    "t": 584.5,
+    "kind": "item",
+    "label": "2. Multiply each squared gap by f"
+  },
+  {
+    "t": 592.0,
+    "kind": "item",
+    "label": "3. Sum f·(m − x̄)², divide by N, press √"
+  },
+  {
+    "t": 599.44,
+    "kind": "cards",
+    "label": "Lucknow Loan Turnaround Table"
+  },
+  {
+    "t": 605.0,
+    "kind": "card",
+    "label": "Midpoint 20h"
+  },
+  {
+    "t": 608.5,
+    "kind": "card",
+    "label": "Midpoint 30h"
+  },
+  {
+    "t": 612.0,
+    "kind": "card",
+    "label": "Midpoint 40h"
+  },
+  {
+    "t": 616.6,
+    "kind": "calcSum",
+    "label": "Step 1 · Total N & Grouped Mean"
+  },
+  {
+    "t": 620.5,
+    "kind": "step",
+    "label": "N = 2 + 3 + 3 + 2 = 10"
+  },
+  {
+    "t": 628.0,
+    "kind": "step",
+    "label": "f·m: 20, 60, 90, 80"
+  },
+  {
+    "t": 637.5,
+    "kind": "step",
+    "label": "Σf·m = 250 → Mean x̄ = 250 ÷ 10 = 25h"
+  },
+  {
+    "t": 647.04,
+    "kind": "calcSum",
+    "label": "Step 2 · Midpoint Gaps from 25"
+  },
+  {
+    "t": 652.0,
+    "kind": "step",
+    "label": "Row 1: 10 − 25 = −15"
+  },
+  {
+    "t": 657.0,
+    "kind": "step",
+    "label": "Row 2: 20 − 25 = −5"
+  },
+  {
+    "t": 661.0,
+    "kind": "step",
+    "label": "Row 3: 30 − 25 = +5"
+  },
+  {
+    "t": 664.5,
+    "kind": "step",
+    "label": "Row 4: 40 − 25 = +15"
+  },
+  {
+    "t": 668.34,
+    "kind": "calcSum",
+    "label": "Step 3 · Weighted Squared Gaps f·d²"
+  },
+  {
+    "t": 674.0,
+    "kind": "step",
+    "label": "Row 1: 15² × 2 = 225 × 2 = 450"
+  },
+  {
+    "t": 683.0,
+    "kind": "step",
+    "label": "Row 2: 5² × 3 = 25 × 3 = 75"
+  },
+  {
+    "t": 690.5,
+    "kind": "step",
+    "label": "Row 3: 5² × 3 = 25 × 3 = 75"
+  },
+  {
+    "t": 696.5,
+    "kind": "step",
+    "label": "Row 4: 15² × 2 = 225 × 2 = 450"
+  },
+  {
+    "t": 703.34,
+    "kind": "calcSum",
+    "label": "Step 4 · Grouped Variance & Pop SD"
+  },
+  {
+    "t": 707.5,
+    "kind": "step",
+    "label": "Σf·d² = 450 + 75 + 75 + 450 = 1,050"
+  },
+  {
+    "t": 716.0,
+    "kind": "step",
+    "label": "Pop. Variance σ² = 1,050 ÷ 10 = 105"
+  },
+  {
+    "t": 723.5,
+    "kind": "step",
+    "label": "Pop. SD σ = √105 = 10.25 hours"
+  },
+  {
+    "t": 729.14,
+    "kind": "calcSum",
+    "label": "Grouped Shortcut · Compute Σf·m²"
+  },
+  {
+    "t": 738.5,
+    "kind": "step",
+    "label": "R1: 10²×2 = 200  |  R2: 20²×3 = 1,200"
+  },
+  {
+    "t": 749.5,
+    "kind": "step",
+    "label": "R3: 30²×3 = 2,700 | R4: 40²×2 = 3,200"
+  },
+  {
+    "t": 761.0,
+    "kind": "step",
+    "label": "Σf·m² = 7,300"
+  },
+  {
+    "t": 766.86,
+    "kind": "calcSum",
+    "label": "Shortcut Check & Common Slip"
+  },
+  {
+    "t": 771.0,
+    "kind": "step",
+    "label": "N·x̄² = 10 × 25 × 25 = 6,250"
+  },
+  {
+    "t": 777.0,
+    "kind": "step",
+    "label": "7,300 − 6,250 = 1,050 (matches!)"
+  },
+  {
+    "t": 786.0,
+    "kind": "step",
+    "label": "Divide by total N (10), never rows (4)"
+  },
+  {
+    "t": 797.32,
+    "kind": "question",
+    "label": "Your Turn · Grouped Pop SD"
+  },
+  {
+    "t": 806.5,
+    "kind": "subPrompt",
+    "label": "Find Population Standard Deviation (σ)"
+  },
+  {
+    "t": 850.06,
+    "kind": "calcSum",
+    "label": "Check · Grouped Pop SD"
+  },
+  {
+    "t": 855.0,
+    "kind": "step",
+    "label": "Mean x̄ = 200 ÷ 10 = 20"
+  },
+  {
+    "t": 863.0,
+    "kind": "step",
+    "label": "Gaps: −10, 0, +10 → f·d²: 200, 0, 200"
+  },
+  {
+    "t": 873.0,
+    "kind": "step",
+    "label": "Σf·d² = 400 → σ² = 400 ÷ 10 = 40"
+  },
+  {
+    "t": 879.5,
+    "kind": "step",
+    "label": "Pop. SD σ = √40 = 6.32"
+  },
+  {
+    "t": 884.84,
+    "kind": "cards",
+    "label": "Three Quick Spread Properties"
+  },
+  {
+    "t": 891.5,
+    "kind": "card",
+    "label": "Target Scaling"
+  },
+  {
+    "t": 898.3,
+    "kind": "cards",
+    "label": "Property 1 · Identical Observations"
+  },
+  {
+    "t": 907.5,
+    "kind": "card",
+    "label": "Spread Result"
+  },
+  {
+    "t": 916.58,
+    "kind": "cards",
+    "label": "Property 2 · Change of Origin (+b)"
+  },
+  {
+    "t": 927.5,
+    "kind": "card",
+    "label": "Mean Shifts"
+  },
+  {
+    "t": 938.0,
+    "kind": "card",
+    "label": "Gaps Frozen"
+  },
+  {
+    "t": 948.0,
+    "kind": "card",
+    "label": "Origin Rule"
+  },
+  {
+    "t": 957.94,
+    "kind": "cards",
+    "label": "Property 3 · Change of Scale (SD)"
+  },
+  {
+    "t": 967.0,
+    "kind": "card",
+    "label": "New SD"
+  },
+  {
+    "t": 974.5,
+    "kind": "card",
+    "label": "Negative k"
+  },
+  {
+    "t": 982.46,
+    "kind": "cards",
+    "label": "Property 3 · Change of Scale (Variance)"
+  },
+  {
+    "t": 992.0,
+    "kind": "card",
+    "label": "Formula"
+  },
+  {
+    "t": 1000.0,
+    "kind": "card",
+    "label": "Drop Constant"
+  },
+  {
+    "t": 1008.36,
+    "kind": "calcSum",
+    "label": "Scaling Rule · Y = 3X + 10"
+  },
+  {
+    "t": 1019.0,
+    "kind": "step",
+    "label": "Drop +10 (origin shift = no spread change)"
+  },
+  {
+    "t": 1029.5,
+    "kind": "step",
+    "label": "New SD = 3 × 5 = 15"
+  },
+  {
+    "t": 1040.0,
+    "kind": "step",
+    "label": "New Var = 3² × 25 = 9 × 25 = 225"
+  },
+  {
+    "t": 1051.5,
+    "kind": "step",
+    "label": "Rule: SD scales by |k|, Var by k²"
+  },
+  {
+    "t": 1062.8,
+    "kind": "question",
+    "label": "Your Turn · Scaling Rule"
+  },
+  {
+    "t": 1071.5,
+    "kind": "subPrompt",
+    "label": "Find New Variance & New SD"
+  },
+  {
+    "t": 1093.18,
+    "kind": "calcSum",
+    "label": "Check · Y = 5X − 4"
+  },
+  {
+    "t": 1095.5,
+    "kind": "step",
+    "label": "Drop −4 completely (shift ignored)"
+  },
+  {
+    "t": 1101.0,
+    "kind": "step",
+    "label": "New Var = 5² × 7 = 25 × 7 = 175"
+  },
+  {
+    "t": 1108.5,
+    "kind": "step",
+    "label": "New SD = √175 = 13.23"
+  },
+  {
+    "t": 1115.62,
+    "kind": "cards",
+    "label": "Merging Two Groups · Combined SD"
+  },
+  {
+    "t": 1126.5,
+    "kind": "card",
+    "label": "Part 2"
+  },
+  {
+    "t": 1136.24,
+    "kind": "cards",
+    "label": "Combined SD · Equal Groups (10 & 10)"
+  },
+  {
+    "t": 1143.5,
+    "kind": "card",
+    "label": "Team 2 (n = 10)"
+  },
+  {
+    "t": 1151.98,
+    "kind": "calcSum",
+    "label": "Combined SD · Equal Groups Solution"
+  },
+  {
+    "t": 1158.0,
+    "kind": "step",
+    "label": "Within variance: 3² = 9"
+  },
+  {
+    "t": 1164.0,
+    "kind": "step",
+    "label": "Between gap: d² = 2² = 4 → 9 + 4 = 13"
+  },
+  {
+    "t": 1173.0,
+    "kind": "step",
+    "label": "Combined SD = √13 = 3.61"
+  },
+  {
+    "t": 1179.5,
+    "kind": "step",
+    "label": "Trap: answer is 3.61, NOT 3"
+  },
+  {
+    "t": 1187.56,
+    "kind": "calcSum",
+    "label": "Unequal Groups · Step 1 Combined Mean"
+  },
+  {
+    "t": 1198.0,
+    "kind": "step",
+    "label": "Weight each group by its size (n₁, n₂)"
+  },
+  {
+    "t": 1209.0,
+    "kind": "step",
+    "label": "40 × 10 = 400  |  60 × 15 = 900"
+  },
+  {
+    "t": 1216.5,
+    "kind": "step",
+    "label": "Combined Mean = 1,300 ÷ 100 = 13L"
+  },
+  {
+    "t": 1222.44,
+    "kind": "cards",
+    "label": "Unequal Groups · Step 2 (σ² + d²)"
+  },
+  {
+    "t": 1231.0,
+    "kind": "card",
+    "label": "40 Loans: Total"
+  },
+  {
+    "t": 1239.5,
+    "kind": "card",
+    "label": "60 Loans: Own Var"
+  },
+  {
+    "t": 1247.5,
+    "kind": "card",
+    "label": "60 Loans: Total"
+  },
+  {
+    "t": 1255.32,
+    "kind": "calcSum",
+    "label": "Unequal Groups · Step 3 Combined SD"
+  },
+  {
+    "t": 1261.5,
+    "kind": "step",
+    "label": "40 × 18 = 720  |  60 × 20 = 1,200"
+  },
+  {
+    "t": 1270.0,
+    "kind": "step",
+    "label": "Total = 1,920 → Var = 1,920 ÷ 100 = 19.2"
+  },
+  {
+    "t": 1279.0,
+    "kind": "step",
+    "label": "Combined SD = √19.2 = 4.38L"
+  },
+  {
+    "t": 1285.62,
+    "kind": "cards",
+    "label": "Exam Terminology · Two Variation Parts"
+  },
+  {
+    "t": 1292.0,
+    "kind": "card",
+    "label": "Group vs Combined"
+  },
+  {
+    "t": 1298.78,
+    "kind": "calcSum",
+    "label": "Standard Error · SE = SD ÷ √n"
+  },
+  {
+    "t": 1309.5,
+    "kind": "step",
+    "label": "Formula: Standard Error = SD ÷ √n"
+  },
+  {
+    "t": 1320.5,
+    "kind": "step",
+    "label": "Example: SD = 10 min, n = 25 → √25 = 5"
+  },
+  {
+    "t": 1328.5,
+    "kind": "step",
+    "label": "SE = 10 ÷ 5 = 2 minutes"
+  },
+  {
+    "t": 1336.5,
+    "kind": "question",
+    "label": "Your Turn · Standard Error"
+  },
+  {
+    "t": 1344.5,
+    "kind": "subPrompt",
+    "label": "Find Standard Deviation & Standard Error"
+  },
+  {
+    "t": 1377.66,
+    "kind": "calcSum",
+    "label": "Check · Standard Error"
+  },
+  {
+    "t": 1378.5,
+    "kind": "step",
+    "label": "SD = √1.06 = 1.03  |  √40 = 6.32"
+  },
+  {
+    "t": 1384.5,
+    "kind": "step",
+    "label": "SE = 1.03 ÷ 6.32 = 0.16 (never ÷ 40)"
+  },
+  {
+    "t": 1391.1,
+    "kind": "cards",
+    "label": "Back to Kalpana's Two-Branch Contest"
+  },
+  {
+    "t": 1401.5,
+    "kind": "card",
+    "label": "Kanpur"
+  },
+  {
+    "t": 1413.14,
+    "kind": "cards",
+    "label": "Why Raw SD Misleads · Enter CV"
+  },
+  {
+    "t": 1423.5,
+    "kind": "card",
+    "label": "Different Units"
+  },
+  {
+    "t": 1434.0,
+    "kind": "card",
+    "label": "Relative Spread"
+  },
+  {
+    "t": 1442.5,
+    "kind": "card",
+    "label": "As Percentage"
+  },
+  {
+    "t": 1450.8,
+    "kind": "calcSum",
+    "label": "CV Settles Lucknow vs Kanpur"
+  },
+  {
+    "t": 1455.5,
+    "kind": "step",
+    "label": "Lucknow: (6 ÷ 40) × 100 = 15%"
+  },
+  {
+    "t": 1463.5,
+    "kind": "step",
+    "label": "Kanpur: (8 ÷ 80) × 100 = 10%"
+  },
+  {
+    "t": 1470.92,
+    "kind": "cards",
+    "label": "Lower CV = More Consistent"
+  },
+  {
+    "t": 1481.0,
+    "kind": "card",
+    "label": "Kanpur CV"
+  },
+  {
+    "t": 1493.18,
+    "kind": "cards",
+    "label": "Two CV Exam Traps"
+  },
+  {
+    "t": 1502.0,
+    "kind": "card",
+    "label": "Lucknow Example"
+  },
+  {
+    "t": 1511.5,
+    "kind": "card",
+    "label": "Mean = 0 Trap"
+  },
+  {
+    "t": 1520.0,
+    "kind": "card",
+    "label": "Near-Zero Mean"
+  },
+  {
+    "t": 1528.52,
+    "kind": "cards",
+    "label": "Back-Solving Mean from SD & CV"
+  },
+  {
+    "t": 1539.0,
+    "kind": "card",
+    "label": "Rearranged"
+  },
+  {
+    "t": 1549.5,
+    "kind": "card",
+    "label": "Credit Portfolio"
+  },
+  {
+    "t": 1561.38,
+    "kind": "calcSum",
+    "label": "Back-Solve Mean · Worked Example"
+  },
+  {
+    "t": 1562.5,
+    "kind": "step",
+    "label": "12 ÷ 25 = 0.48 → × 100 = ₹48 lakh"
+  },
+  {
+    "t": 1574.0,
+    "kind": "step",
+    "label": "Check: (12 ÷ 48) × 100 = 25%"
+  },
+  {
+    "t": 1584.5,
+    "kind": "step",
+    "label": "Traps: keep ×100; units in ₹ lakh (no %)"
+  },
+  {
+    "t": 1595.5,
+    "kind": "step",
+    "label": "Lower CV = steadier performance"
+  },
+  {
+    "t": 1604.96,
+    "kind": "question",
+    "label": "Your Turn · Back-Solve Mean"
+  },
+  {
+    "t": 1611.0,
+    "kind": "subPrompt",
+    "label": "Find Arithmetic Mean in ₹ lakh"
+  },
+  {
+    "t": 1633.64,
+    "kind": "calcSum",
+    "label": "Check · Back-Solve Mean"
+  },
+  {
+    "t": 1635.5,
+    "kind": "step",
+    "label": "9 ÷ 15 = 0.60 → × 100 = ₹60 lakh"
+  },
+  {
+    "t": 1644.5,
+    "kind": "step",
+    "label": "Check: (9 ÷ 60) × 100 = 15%"
+  },
+  {
+    "t": 1650.94,
+    "kind": "cards",
+    "label": "Case Study · Vedavati Bank, Kadapa"
+  },
+  {
+    "t": 1658.5,
+    "kind": "card",
+    "label": "Review Team"
+  },
+  {
+    "t": 1666.22,
+    "kind": "question",
+    "label": "Kadapa Q1 · North vs South Wing CV"
+  },
+  {
+    "t": 1677.5,
+    "kind": "subPrompt",
+    "label": "Compute both CVs & pick the steadier wing"
+  },
+  {
+    "t": 1719.64,
+    "kind": "cards",
+    "label": "Kadapa Q1 Answer · CV Comparison"
+  },
+  {
+    "t": 1728.5,
+    "kind": "card",
+    "label": "South Wing"
+  },
+  {
+    "t": 1738.5,
+    "kind": "card",
+    "label": "Exam Trap"
+  },
+  {
+    "t": 1748.24,
+    "kind": "question",
+    "label": "Kadapa Q2 · Variance to SD"
+  },
+  {
+    "t": 1756.0,
+    "kind": "subPrompt",
+    "label": "Find Population Standard Deviation (σ)"
+  },
+  {
+    "t": 1772.62,
+    "kind": "calcSum",
+    "label": "Kadapa Q2 Answer · Pop SD"
+  },
+  {
+    "t": 1776.5,
+    "kind": "step",
+    "label": "Tap √ once: σ = √54.76 = 7.40"
+  },
+  {
+    "t": 1784.0,
+    "kind": "step",
+    "label": "Check: 7.4 × 7.4 = 54.76"
+  },
+  {
+    "t": 1790.4,
+    "kind": "question",
+    "label": "Kadapa Q3 · Teller Queue SD"
+  },
+  {
+    "t": 1799.0,
+    "kind": "subPrompt",
+    "label": "Find Pop SD (σ) & Sample SD (s)"
+  },
+  {
+    "t": 1842.74,
+    "kind": "calcSum",
+    "label": "Kadapa Q3 Answer · Teller Queue SD"
+  },
+  {
+    "t": 1845.5,
+    "kind": "step",
+    "label": "Sum = 64 → Mean x̄ = 16"
+  },
+  {
+    "t": 1852.0,
+    "kind": "step",
+    "label": "Gaps: ±6, ±2 → Σd² = 36+4+4+36 = 80"
+  },
+  {
+    "t": 1860.5,
+    "kind": "step",
+    "label": "Pop σ = √(80 ÷ 4) = √20 = 4.47"
+  },
+  {
+    "t": 1867.5,
+    "kind": "step",
+    "label": "Sample s = √(80 ÷ 3) = √26.67 = 5.16"
+  },
+  {
+    "t": 1874.7,
+    "kind": "cards",
+    "label": "Kadapa Q4 · Budget Revision"
+  },
+  {
+    "t": 1881.5,
+    "kind": "card",
+    "label": "Next Year Plan"
+  },
+  {
+    "t": 1887.0,
+    "kind": "question",
+    "label": "Kadapa Q4 · Budget Scaling"
+  },
+  {
+    "t": 1894.5,
+    "kind": "subPrompt",
+    "label": "Find New Standard Deviation & New Variance"
+  },
+  {
+    "t": 1916.72,
+    "kind": "calcSum",
+    "label": "Kadapa Q4 Answer · Y = 2X + 10"
+  },
+  {
+    "t": 1918.5,
+    "kind": "step",
+    "label": "Drop +10 (constant shift ignored)"
+  },
+  {
+    "t": 1924.0,
+    "kind": "step",
+    "label": "New SD = 2 × 12 = ₹24 lakh"
+  },
+  {
+    "t": 1931.5,
+    "kind": "step",
+    "label": "New Var = 2² × 144 = 4 × 144 = 576"
+  },
+  {
+    "t": 1939.0,
+    "kind": "step",
+    "label": "Check: 24 × 24 = 576"
+  },
+  {
+    "t": 1944.4,
+    "kind": "question",
+    "label": "Kadapa Q5 · Find SD from Mean & CV"
+  },
+  {
+    "t": 1954.0,
+    "kind": "subPrompt",
+    "label": "Find Standard Deviation in ₹ lakh"
+  },
+  {
+    "t": 1984.08,
+    "kind": "calcSum",
+    "label": "Kadapa Q5 Answer · SD from CV"
+  },
+  {
+    "t": 1990.5,
+    "kind": "step",
+    "label": "12.5 × 60 = 750 → ÷ 100 = ₹7.50 lakh"
+  },
+  {
+    "t": 2000.5,
+    "kind": "step",
+    "label": "Check: (7.5 ÷ 60) × 100 = 12.5%"
+  },
+  {
+    "t": 2009.28,
+    "kind": "question",
+    "label": "No-Calculator Q1 · Identical Balances"
+  },
+  {
+    "t": 2018.5,
+    "kind": "subPrompt",
+    "label": "State Variance & Standard Deviation"
+  },
+  {
+    "t": 2031.3,
+    "kind": "cards",
+    "label": "Q1 Answer · Zero Spread"
+  },
+  {
+    "t": 2041.34,
+    "kind": "question",
+    "label": "No-Calculator Q2 · Zero Mean"
+  },
+  {
+    "t": 2046.5,
+    "kind": "subPrompt",
+    "label": "Why is Coefficient of Variation undefined?"
+  },
+  {
+    "t": 2058.32,
+    "kind": "cards",
+    "label": "Q2 Answer · Division by Zero"
+  },
+  {
+    "t": 2067.78,
+    "kind": "question",
+    "label": "Recap · Six Tools Today"
+  },
+  {
+    "t": 2085.48,
+    "kind": "mindMap",
+    "label": "Class Map · Spread & Consistency"
+  },
+  {
+    "t": 2096.5,
+    "kind": "branch",
+    "label": "3. Shift & Scale"
+  },
+  {
+    "t": 2102.0,
+    "kind": "branch",
+    "label": "4–5. Combined & SE"
+  },
+  {
+    "t": 2108.5,
+    "kind": "branch",
+    "label": "6. CV Contest"
+  },
+  {
+    "t": 2114.08,
+    "kind": "cards",
+    "label": "At-Home Practice · Turn CV Round"
+  },
+  {
+    "t": 2123.0,
+    "kind": "card",
+    "label": "Fund 2"
+  },
+  {
+    "t": 2132.32,
+    "kind": "safeEnd",
+    "label": "Contest Settled"
+  },
+  {
+    "t": 2140.0,
+    "kind": "safeEnd",
+    "label": "Same Mean, Same SD"
+  },
+  {
+    "t": 2149.0,
+    "kind": "safeEnd",
+    "label": "Next Class · Skewness"
+  },
+  {
+    "t": 2158.2,
+    "kind": "safeEnd",
+    "label": "safeEnd"
+  }
+]
