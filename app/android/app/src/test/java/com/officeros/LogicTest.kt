@@ -17,6 +17,18 @@ class LogicTest {
         assertEquals(listOf("abm", "abfm", "brbl", "ieifs", "ppb", "afm", "rbwm"), CONTENT.courses.map { it.id }); assertTrue(CONTENT.courses.sumOf { it.classes.size } > 800)
         val all = CONTENT.courses.flatMap { it.classes } + CONTENT.classes; assertEquals(all.size, all.map { it.id }.toSet().size); CONTENT.courses.forEach { c -> assertEquals(MODS, c.modules.keys.toList()); assertTrue(c.classes.all { it.id.startsWith(c.id + ".") && it.t.length in 3..66 }) }
     }
+    /** Everything here comes from outside, without a new version of the app. */
+    @Test fun changedFromOutside() {
+        val q = CONTENT.questions.take(6).map { it.id }; val d = 100L; fun day(n: Long) = java.time.LocalDate.ofEpochDay(n).toString()
+        val set = Setup(listOf(News("a", "A"), News("b", "B", until = day(d - 1)), News("c", "C", from = day(d + 1)), News("e", "E", course = "abm"), News("f", "F", under = 5), News("g", "G", from = day(d), until = day(d))), listOf(Kind("rules", "New rules", minutes = 9), Kind("cases", "Case studies")), rules = mapOf("abm" to "R"))
+        val st = Store(CONTENT.copy(setup = set), Saved()); assertEquals(listOf("a", "g"), st.news(d, 5).map { it.id }); assertEquals(listOf("a", "f", "g"), st.news(d, 4).map { it.id })
+        st.edit { it.copy(read = listOf("a")) }; assertEquals(listOf("g"), st.news(d, 5).map { it.id }); assertTrue(st.others().isEmpty())
+        st.add("bfm", Pack(1, emptyList(), mapOf("rules" to q, "rules2" to q, "odd" to q))); assertEquals(listOf("rules"), st.others()); assertEquals("New rules 2", st.title("rules2")); assertEquals("Case studies", st.title("cases")); st.start("rules2"); assertEquals(540, st.run("rules2")!!.left); assertEquals("rules2", st.papers.first { it == "rules2" })
+        st.course("abm"); assertEquals("R", st.c.rules); assertTrue(st.news(d, 5).any { it.id == "e" }); assertTrue(CONTENT.rules.startsWith("Rules as at"))
+        // a class, a card and a test taken away: nothing of the student's breaks
+        val old = Store(CONTENT, Saved(seen = mapOf("A05" to Seen(700, false, 1)), deck = q, runs = mapOf("full" to Run(CONTENT.questions.map { it.id }, false, 60)))); old.renew(CONTENT.copy(classes = CONTENT.classes.filter { it.id != "A05" }, questions = CONTENT.questions.drop(6), ten = emptyList()))
+        assertNull(old.going()); assertNull(old.run("full")); assertTrue(old.missed().isEmpty()); assertNotNull(old.next())
+    }
     @Test fun eachSubjectKeepsItsOwn() {
         val st = Store(CONTENT, Saved()); assertEquals(listOf("full"), st.many("full")); assertEquals(28, st.ids("modA").size); st.start("full"); st.answer("full", 0) { it.copy(v = "0") }; st.done("A00", true)
         st.course("abm"); assertEquals("CAIIB ABM", st.c.label); assertTrue(st.c.tests.isEmpty()); assertNull(st.run("full")); assertNull(st.waiting()); assertTrue(st.pool().isEmpty()); assertNull(st.next())

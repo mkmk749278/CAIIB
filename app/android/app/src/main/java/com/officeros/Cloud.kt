@@ -119,7 +119,7 @@ fun join(a: Saved, b: Saved): Saved {
     val (new, old) = if (a.t >= b.t) a to b else b to a
     fun Run.far() = (if (done) 1000 else 0) + answered
     return new.copy(born = maxOf(a.born, b.born), t = new.t,
-        runs = old.runs + new.runs.mapValues { (p, r) -> old.runs[p]?.takeIf { it.ids == r.ids && it.far() > r.far() } ?: r }, lasts = old.lasts + new.lasts,
+        runs = old.runs + new.runs.mapValues { (p, r) -> old.runs[p]?.takeIf { it.ids == r.ids && it.far() > r.far() } ?: r }, lasts = old.lasts + new.lasts, read = (old.read + new.read).distinct().takeLast(60),
         seen = old.seen + new.seen.mapValues { (k, v) -> old.seen[k]?.takeIf { it.t > v.t } ?: v }, cards = old.cards + new.cards, deck = (old.deck + new.deck).distinct(),
         days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm, prefs = new.prefs.copy(name = new.prefs.name.ifEmpty { old.prefs.name }))
 }

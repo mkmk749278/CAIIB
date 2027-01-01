@@ -78,7 +78,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
             item {
                 Part("About") {
                     RowLine("Privacy", "What we keep, and what we never ask") { ask = "privacy" }
-                    Text("OfficerOS ${BuildConfig.VERSION_NAME}. Rules as at 31 December 2026. Independent; not affiliated with IIBF.", Modifier.padding(top = 12.dp), style = T.tiny)
+                    Text("OfficerOS ${BuildConfig.VERSION_NAME}. ${st.c.rules} Independent; not affiliated with IIBF.", Modifier.padding(top = 12.dp), style = T.tiny)
                 }
             }
         }

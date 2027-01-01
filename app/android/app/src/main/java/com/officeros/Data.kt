@@ -10,6 +10,8 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.time.Instant
 
+/** How long a phone waits before it asks again whether something changed. */
+const val LOOK = 30 * 60_000L
 val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNulls = false }
 
 @Immutable @Serializable data class Chapter(val at: Int, val t: String)
@@ -29,7 +31,7 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 }
 @Immutable @Serializable data class Warm(val q: String, val opts: List<String>, val a: Int, val board: String, val right: String, val wrong: String)
 @Immutable @Serializable data class Content(val v: Int = 1, val modules: Map<String, String>, val warm: Warm? = null, val classes: List<Clazz>, val cards: List<CardText> = emptyList(), val questions: List<Question> = emptyList(), val ten: List<String> = emptyList(),
-    val courses: List<Course> = emptyList(), val id: String = "bfm", val paper: String = "CAIIB", val short: String = "BFM", val name: String = "Bank Financial Management", val own: Map<String, List<String>> = emptyMap()) {
+    val courses: List<Course> = emptyList(), val id: String = "bfm", val paper: String = "CAIIB", val short: String = "BFM", val name: String = "Bank Financial Management", val own: Map<String, List<String>> = emptyMap(), val setup: Setup = Setup()) {
     val label get() = "$paper $short"
     /** Every test of the subject and its questions: full, full2 …, modA, modA2 …, cases, ten, quiz.<class>. */
     val tests: Map<String, List<String>> by lazy {
@@ -44,14 +46,14 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 /** One subject as the list of classes names it; its questions come apart, as a [Pack]. */
 @Immutable @Serializable data class Course(val id: String, val paper: String, val short: String, val name: String, val modules: Map<String, String>, val classes: List<Clazz>)
 /** The questions, tests and cards of one subject (app/stream/worker.js, /pack/<subject>). */
-@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList())
+@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList(), val pages: List<Leaf> = emptyList(), val kinds: List<Kind> = emptyList())
 
 /** The subject [id] as the screens see it. This content is BFM's own, with the list of the others. */
 fun Content.of(id: String, pack: Pack?): Content {
-    val x = if (id == this.id) this else courses.firstOrNull { it.id == id }?.let { Content(modules = it.modules, classes = it.classes, id = it.id, paper = it.paper, short = it.short, name = it.name, courses = courses) } ?: this
+    val x = if (id == this.id) this else courses.firstOrNull { it.id == id }?.let { Content(modules = it.modules, classes = it.classes, id = it.id, paper = it.paper, short = it.short, name = it.name, courses = courses, setup = setup) } ?: this
     if (pack == null || x.id != id) return x
     val mine = pack.questions.mapTo(HashSet()) { it.id }
-    return x.copy(questions = x.questions.filter { it.id !in mine } + pack.questions, cards = x.cards + pack.cards, ten = pack.tests["ten"] ?: x.ten, own = x.tests + pack.tests)
+    return x.copy(questions = x.questions.filter { it.id !in mine } + pack.questions, cards = x.cards + pack.cards, ten = pack.tests["ten"] ?: x.ten, own = x.tests + pack.tests, setup = setup.copy(pages = setup.pages + pack.pages, kinds = pack.kinds + setup.kinds))
 }
 
 /** The questions of a subject, kept on the phone so that tests work without internet; a newer pack replaces the old one. */
@@ -62,7 +64,7 @@ object Packs {
     /** The new pack; null when nothing is new. Throws [Said] with words for the student. */
     fun fresh(c: Context, id: String, pass: String?): Pack? {
         val f = file(c, id); val tag = File(c.filesDir, "${f.name}.tag")
-        if (f.exists() && System.currentTimeMillis() - tag.lastModified() < 3 * 3600_000L) return null
+        if (f.exists() && System.currentTimeMillis() - tag.lastModified() < LOOK) return null
         val h = URL("${BuildConfig.GATE}/pack/$id").openConnection() as HttpURLConnection
         try {
             h.connectTimeout = 10_000; h.readTimeout = 30_000; if (pass != null) h.setRequestProperty("Authorization", "Bearer $pass"); if (f.exists() && tag.exists()) h.setRequestProperty("If-None-Match", tag.readText())
@@ -95,7 +97,7 @@ object Source {
     fun fresh(c: Context): Content? = runCatching {
         if (FROM.isEmpty()) return null
         val f = file(c); val tag = File(c.filesDir, "${f.name}.tag")
-        if (tag.exists() && System.currentTimeMillis() - tag.lastModified() < 3 * 3600_000L) return null
+        if (tag.exists() && System.currentTimeMillis() - tag.lastModified() < LOOK) return null
         val h = URL(FROM).openConnection() as HttpURLConnection
         h.connectTimeout = 10_000; h.readTimeout = 15_000
         if (tag.exists()) h.setRequestProperty("If-None-Match", tag.readText())
