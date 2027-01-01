@@ -60,7 +60,7 @@
    "b": [
     { "p": "Allowed: travel, studies, medical (including an attendant), and **gifts to anyone abroad** (the relative rule is for maintenance, not gifts). A rupee gift to an NRI or **PIO** (Person of Indian Origin) relative (Companies Act list: spouse, parents, children, son’s wife, daughter’s husband, siblings, HUF members) counts in the donor’s jar, goes by crossed cheque or electronic transfer, and credits **NRO, never NRE**."
     },
-    { "head": [ "Barred even inside LRS", "Why" ], "row": [ [ "Dollars to another resident’s foreign account", "Resident-to-resident forex gift barred" ], [ "Margin money / forex trading abroad", "Speculative margin calls barred" ], [ "Indian companies’ FCCBs abroad", "Secondary-market purchase barred" ], [ "FATF non-co-operative / terror lists", "Capital transfers or terror-listed persons barred" ] ]
+    { "head": [ "Barred even inside LRS", "Why" ], "row": [ [ "Dollars to another resident’s foreign account", "Resident-to-resident forex gift barred" ], [ "Margin money / forex trading abroad", "Speculative margin calls barred" ], [ "Indian companies’ FCCBs abroad", "Secondary-market purchase barred" ], [ "Financial Action Task Force (FATF) non cooperative countries or terror lists", "Capital transfers or terror-listed persons barred" ] ]
     }
    ]
   },

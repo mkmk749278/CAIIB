@@ -42,7 +42,7 @@
    "t": "Level 1 HQLA & FALLCR",
    "at": 349,
    "b": [
-    { "head": [ "Level 1 item", "Rule (0% standard haircut)" ], "row": [ [ "Cash, SDF, excess SLR", "Fully included (from 1 Apr 2026 G-secs absorb LAF/MSF margin haircuts)" ], [ "Excess CRR only", "Statutory mandatory CRR is completely excluded" ], [ "MSF carve-out", "2% of Net Demand and Time Liabilities (NDTL)" ], [ "FALLCR carve-out", "16% of NDTL (total SLR carve-out = 18% NDTL); draw repo + 200 bps, max 90 days" ] ]
+    { "head": [ "Level 1 item", "Rule (0% standard haircut)" ], "row": [ [ "Cash, SDF, excess SLR", "Fully included (from 1 Apr 2026 G-secs absorb LAF/MSF margin haircuts)" ], [ "Excess CRR only", "Statutory mandatory CRR is completely excluded" ], [ "MSF carve-out", "2% of Net Demand and Time Liabilities (NDTL)" ], [ "FALLCR (Facility to Avail Liquidity for Liquidity Coverage Ratio) carve-out", "16% of NDTL (total SLR carve-out = 18% NDTL); draw repo + 200 bps, max 90 days" ] ]
     },
     { "trap": "“Mandatory CRR counts, or FALLCR is a separate loan window outside SLR.” Wrong on both; FALLCR is an SLR carve-out tapped only after all other HQLA."
     }

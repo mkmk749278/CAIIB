@@ -60,7 +60,7 @@
    "t": "Four RBI governance tiers",
    "at": 490,
    "b": [
-    { "head": [ "Tier", "Core role" ], "row": [ [ "Board of Directors", "Approves policy (annually), risk tolerance, and minimum survival horizon" ], [ "Board RMC", "Risk Management Committee oversees enterprise-wide alignment" ], [ "ALCO", "Headed by CEO, CMD, or Executive Director; executes strategy and enforces limits" ], [ "ALM Support Group", "Compiles data, builds maturity ladders, and prepares reports" ] ]
+    { "head": [ "Tier", "Core role" ], "row": [ [ "Board of Directors", "Approves policy (annually), risk tolerance, and minimum survival horizon (days the bank can honour obligations without fresh unsecured market funding)" ], [ "Board RMC", "Risk Management Committee oversees enterprise-wide alignment" ], [ "ALCO", "Headed by CEO, CMD, or Executive Director; executes strategy and enforces limits" ], [ "ALM Support Group", "Compiles data, builds maturity ladders, and prepares reports" ] ]
     },
     { "p": "Run behavioural variance checks at least every 6 months."
     },

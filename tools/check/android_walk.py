@@ -41,18 +41,20 @@ tap('Forex Buying and Selling Rates, TT and Bill Rates Explained', 2); shot('03_
 sh('input keyevent BACK'); time.sleep(1.5); adb('logcat', '-c')
 tap(OURS, 2); tap('Play the class', 4); shot('15_ours'); tap('Captions', 2); shot('15b_captions'); tap('Read along', 2); shot('15c_read_along'); tap('Read along'); tap('Video quality'); shot('15d_quality'); tap('480p', 9); tap('Speed 1×'); [tap('Faster', .2) for _ in range(3)]; shot('15e_speed'); sh('input keyevent BACK'); time.sleep(1)
 def knob(n):  # the controls go by themselves after three seconds, sooner than the screen can be read: show them, then touch where the button was last seen
-    for _ in range(8):
-        for x, (a, b, c, d) in nodes():
+    for i in range(10):
+        L = nodes()
+        if n == 'Pause' and i > 3 and any(x == 'Play' for x, _ in L): return  # paused by the blind touch below
+        for x, (a, b, c, d) in L:
             if x == n: sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(.6); return
-        v = next((v for x, v in nodes() if x.startswith('Video') and x != 'Video quality'), None)
-        if v: sh(f'input tap {(v[0] + v[2]) // 2} {(v[1] * 3 + v[3]) // 4}')
+        v = next((v for x, v in L if x.startswith('Video') and x != 'Video quality'), None)
+        if v: sh(f'input tap {(v[0] + v[2]) // 2} {(v[1] * 3 + v[3]) // 4}' + (f'; sleep 0.5; input tap {(v[0] + v[2]) // 2} {(v[1] + v[3]) // 2}' if n == 'Pause' and i > 2 else ''))  # a slow phone never lets Pause be read in time: it stands in the middle
     shot('missing'); raise SystemExit(f'the player has no "{n}"')
 knob('Pause'); knob('Whole screen'); time.sleep(2.5); shot('15f_whole'); knob('Play'); time.sleep(5); shot('15g_whole_words'); sh('input keyevent BACK'); time.sleep(2); shot('15h_back'); alive('the new player'); time.sleep(75); shot('16_ours_after_renewal'); alive('our own player')
 R['our player'] = L = [l.split('officeros')[-1].strip(' :') for l in adb('logcat', '-d', '-s', 'officeros').split('\n') if ' officeros' in l]
 if not any('playing true' in l for l in L): raise SystemExit(f'our own player did not play: {L}')
 if [n for n, _ in nodes() if n in ('Try again', 'Sign in')]: raise SystemExit(f'our own player stopped: {L}')
 tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W // 2, H // 4); shot('17b_notes'); alive('notes'); tap('Print, save or send'); shot('17c_print'); tap('Print on A4 paper', 6); shot('17d_printing'); sh('input keyevent BACK'); time.sleep(2); alive('print')
-sh('cmd uimode night yes'); time.sleep(4); shot('17e_notes_night'); tap('Print, save or send'); shot('17f_sheet_night'); tap('Pages in my theme', 2); sh('input keyevent BACK'); time.sleep(2); shot('17g_white_pages'); alive('notes in the theme'); sh('cmd uimode night no'); time.sleep(3)
+sh('cmd uimode night yes'); time.sleep(4); shot('17e_notes_night'); tap('Print, save or send'); shot('17f_sheet_night'); tap('Pages in my theme', 2) if any(n.startswith('Pages in my theme') for n, _ in nodes()) or int(sh('getprop ro.build.version.sdk').strip()) > 28 else None; sh('input keyevent BACK'); time.sleep(2); shot('17g_white_pages'); alive('notes in the theme'); sh('cmd uimode night no'); time.sleep(3)
 sh('input keyevent BACK'); time.sleep(1.5)
 # kept on the phone, then played with no internet at all
 tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = [n for n, _ in nodes() if 'aved' in n]
