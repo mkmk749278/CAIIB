@@ -1,0 +1,1374 @@
+[
+  {
+    "t": 0.0,
+    "band": 3,
+    "line_id": "N001",
+    "word": "At",
+    "what": "Last Class Homework: Kurtosis Check"
+  },
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "At",
+    "what": "Closing the skewness and kurtosis sheet"
+  },
+  {
+    "t": 13.68,
+    "band": 3,
+    "line_id": "N002",
+    "word": "squaring",
+    "what": "Variance squared: 25 × 25 = 625"
+  },
+  {
+    "t": 17.52,
+    "band": 3,
+    "line_id": "N002",
+    "word": "dividing",
+    "what": "1,875 ÷ 625 = 3 (Excess = 0)"
+  },
+  {
+    "t": 24.54,
+    "band": 3,
+    "line_id": "N002",
+    "word": "mesokurtic,",
+    "what": "Mesokurtic — normal bell shape"
+  },
+  {
+    "t": 26.88,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Just",
+    "what": "Probability: Hard Odds for Branch Risk"
+  },
+  {
+    "t": 40.36,
+    "band": 3,
+    "line_id": "N003",
+    "word": "default",
+    "what": "Measure default risk and document errors"
+  },
+  {
+    "t": 45.8,
+    "band": 3,
+    "line_id": "N004",
+    "word": "Today",
+    "what": "Probability puts a hard number on chance"
+  },
+  {
+    "t": 53.54,
+    "band": 3,
+    "line_id": "N005",
+    "word": "single-event,",
+    "what": "Single-event, combined, conditional & Bayes"
+  },
+  {
+    "t": 58.82,
+    "band": 3,
+    "line_id": "N005",
+    "word": "basic",
+    "what": "Solve on a basic exam calculator"
+  },
+  {
+    "t": 63.32,
+    "band": 3,
+    "line_id": "N006",
+    "word": "Alka",
+    "what": "Three Building Blocks of Probability"
+  },
+  {
+    "t": 74.74,
+    "band": 3,
+    "line_id": "N007",
+    "word": "If",
+    "what": "What is the chance of a gold loan?"
+  },
+  {
+    "t": 88.32,
+    "band": 3,
+    "line_id": "N008",
+    "word": "random",
+    "what": "Random Experiment"
+  },
+  {
+    "t": 94.82,
+    "band": 3,
+    "line_id": "N008",
+    "word": "event",
+    "what": "Target Event"
+  },
+  {
+    "t": 96.42,
+    "band": 3,
+    "line_id": "N009",
+    "word": "Because",
+    "what": "Classical Probability: Equally Likely Outcomes"
+  },
+  {
+    "t": 103.47,
+    "band": 3,
+    "line_id": "N009",
+    "word": "probability:",
+    "what": "Each folder has equal chance of selection"
+  },
+  {
+    "t": 111.22,
+    "band": 3,
+    "line_id": "N010",
+    "word": "press",
+    "what": "P(Gold) = 10 ÷ 20"
+  },
+  {
+    "t": 115.74,
+    "band": 3,
+    "line_id": "N010",
+    "word": "five,",
+    "what": "= 0.50 (One-half of the tray)"
+  },
+  {
+    "t": 119.94,
+    "band": 3,
+    "line_id": "N011",
+    "word": "Every",
+    "what": "The Probability Fence: Always 0 to 1"
+  },
+  {
+    "t": 130.4,
+    "band": 3,
+    "line_id": "N011",
+    "word": "add",
+    "what": "All mutually exclusive outcomes sum to 1"
+  },
+  {
+    "t": 138.54,
+    "band": 3,
+    "line_id": "N012",
+    "word": "Check",
+    "what": "3/20 = 0.15 · 7/20 = 0.35 · 10/20 = 0.50"
+  },
+  {
+    "t": 148.42,
+    "band": 3,
+    "line_id": "N012",
+    "word": "Add",
+    "what": "0.15 + 0.35 + 0.50 = 1.00 exactly"
+  },
+  {
+    "t": 155.58,
+    "band": 3,
+    "line_id": "N013",
+    "word": "What",
+    "what": "Three Approaches to Probability"
+  },
+  {
+    "t": 163.91,
+    "band": 3,
+    "line_id": "N013",
+    "word": "you",
+    "what": "Count observed defaults from past branch records"
+  },
+  {
+    "t": 172.54,
+    "band": 3,
+    "line_id": "N013",
+    "word": "relative",
+    "what": "Empirical is also called relative frequency"
+  },
+  {
+    "t": 174.82,
+    "band": 3,
+    "line_id": "N013a",
+    "word": "And",
+    "what": "No Past Record"
+  },
+  {
+    "t": 185.68,
+    "band": 3,
+    "line_id": "N013a",
+    "word": "subjective",
+    "what": "Used for a brand-new loan scheme"
+  },
+  {
+    "t": 189.2,
+    "band": 3,
+    "line_id": "N013a",
+    "word": "classical,",
+    "what": "Equally Likely"
+  },
+  {
+    "t": 191.64,
+    "band": 3,
+    "line_id": "N014",
+    "word": "In",
+    "what": "Exam Classic: Standard 52-Card Deck"
+  },
+  {
+    "t": 199.06,
+    "band": 3,
+    "line_id": "N014",
+    "word": "four",
+    "what": "P(Ace) = 4 ÷ 52"
+  },
+  {
+    "t": 207.28,
+    "band": 3,
+    "line_id": "N014",
+    "word": "thirteen,",
+    "what": "= 1/13 ≈ 0.0769"
+  },
+  {
+    "t": 211.1,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Now",
+    "what": "Your Turn: Two Fair Dice (Prime Sum)"
+  },
+  {
+    "t": 261.14,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Let",
+    "what": "Reveal: Counts: 2(1) + 3(2) + 5(4) + 7(6) + 11(2"
+  },
+  {
+    "t": 267.68,
+    "band": 3,
+    "line_id": "N016",
+    "word": "happens",
+    "what": "Sum 2: 1 way · Sum 3: 2 · Sum 5: 4 · Sum 7: 6"
+  },
+  {
+    "t": 273.98,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Remember",
+    "what": "1 and 9 are not prime numbers"
+  },
+  {
+    "t": 285.56,
+    "band": 3,
+    "line_id": "N017",
+    "word": "fifteen,",
+    "what": "Press 15 ÷ 36 = 0.4167 (reduces to 5/12)"
+  },
+  {
+    "t": 303.08,
+    "band": 3,
+    "line_id": "N018",
+    "word": "understate",
+    "what": "Missing one case understates true risk"
+  },
+  {
+    "t": 306.8,
+    "band": 3,
+    "line_id": "N019",
+    "word": "Next,",
+    "what": "Addition Rule: Mutually Exclusive (OR)"
+  },
+  {
+    "t": 315.0,
+    "band": 3,
+    "line_id": "N019",
+    "word": "self-employed",
+    "what": "No borrower sits in two buckets at once"
+  },
+  {
+    "t": 321.54,
+    "band": 3,
+    "line_id": "N020",
+    "word": "Alka",
+    "what": "Find P(Salaried or Self-Employed)"
+  },
+  {
+    "t": 329.42,
+    "band": 3,
+    "line_id": "N021",
+    "word": "Notice",
+    "what": "Cannot overlap → 'OR' means simple addition"
+  },
+  {
+    "t": 340.14,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Press",
+    "what": "(8 + 5) ÷ 20 = 13 ÷ 20 = 0.65 (65%)"
+  },
+  {
+    "t": 352.0,
+    "band": 3,
+    "line_id": "N023",
+    "word": "Now",
+    "what": "General Addition Rule: Subtract the Overlap"
+  },
+  {
+    "t": 361.82,
+    "band": 3,
+    "line_id": "N023",
+    "word": "files",
+    "what": "10 files carry both documentation defects"
+  },
+  {
+    "t": 378.36,
+    "band": 3,
+    "line_id": "N025",
+    "word": "Look",
+    "what": "10 overlapping files were counted twice"
+  },
+  {
+    "t": 400.96,
+    "band": 3,
+    "line_id": "N026",
+    "word": "probability",
+    "what": "Subtract the overlap once for non-exclusive events"
+  },
+  {
+    "t": 409.46,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Let",
+    "what": "30 + 20 − 10 = 40 files with a defect"
+  },
+  {
+    "t": 419.15,
+    "band": 3,
+    "line_id": "N027",
+    "word": "zero",
+    "what": "40 ÷ 100 = 0.40 (40%, not 50%)"
+  },
+  {
+    "t": 426.16,
+    "band": 3,
+    "line_id": "N028",
+    "word": "Your",
+    "what": "Your Turn: General Addition Rule"
+  },
+  {
+    "t": 453.96,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Key",
+    "what": "Reveal: 20 + 15 − 5 = 30 → 30 ÷ 50 = 0.60 (60%)"
+  },
+  {
+    "t": 464.28,
+    "band": 3,
+    "line_id": "N029",
+    "word": "forgot",
+    "what": "Forgetting −5 gives 0.70 (10% too high)"
+  },
+  {
+    "t": 480.32,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Now",
+    "what": "Multiplication Rule: Independent Events (AND)"
+  },
+  {
+    "t": 489.88,
+    "band": 3,
+    "line_id": "N031",
+    "word": "an",
+    "what": "Two separate digital checks before loan clearance"
+  },
+  {
+    "t": 498.1,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Because",
+    "what": "One server has zero effect on the other"
+  },
+  {
+    "t": 505.86,
+    "band": 3,
+    "line_id": "N033",
+    "word": "Hold",
+    "what": "OR adds & trims overlap · AND multiplies"
+  },
+  {
+    "t": 514.5,
+    "band": 3,
+    "line_id": "N033",
+    "word": "probability",
+    "what": "P(A and B) = P(A) × P(B) for independent events"
+  },
+  {
+    "t": 521.16,
+    "band": 3,
+    "line_id": "N034",
+    "word": "On",
+    "what": "0.90 × 0.80 = 0.72 (72% pass both)"
+  },
+  {
+    "t": 533.12,
+    "band": 3,
+    "line_id": "N035",
+    "word": "The",
+    "what": "Two fair dice, both 3: 1/6 × 1/6 = 1/36"
+  },
+  {
+    "t": 541.41,
+    "band": 3,
+    "line_id": "N035",
+    "word": "die",
+    "what": "First die does not influence the second die"
+  },
+  {
+    "t": 548.98,
+    "band": 3,
+    "line_id": "N036",
+    "word": "Now",
+    "what": "Without Replacement: Dependent Draws"
+  },
+  {
+    "t": 559.31,
+    "band": 3,
+    "line_id": "N036",
+    "word": "are",
+    "what": "Pick 3 bulbs without putting any bulb back"
+  },
+  {
+    "t": 570.2,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Think",
+    "what": "1st working: 4/10 · 2nd: 3/9 · 3rd: 2/8"
+  },
+  {
+    "t": 577.38,
+    "band": 3,
+    "line_id": "N038",
+    "word": "Because",
+    "what": "After 1st pick: 9 bulbs left, 3 working"
+  },
+  {
+    "t": 589.52,
+    "band": 3,
+    "line_id": "N039",
+    "word": "For",
+    "what": "After 2nd pick: 8 bulbs left, 2 working"
+  },
+  {
+    "t": 597.72,
+    "band": 3,
+    "line_id": "N039",
+    "word": "These",
+    "what": "Each pick changes the pool — dependent draws"
+  },
+  {
+    "t": 607.82,
+    "band": 3,
+    "line_id": "N040",
+    "word": "numerators:",
+    "what": "Top: 4 × 3 × 2 = 24 · Bottom: 10 × 9 × 8 = 720"
+  },
+  {
+    "t": 611.34,
+    "band": 3,
+    "line_id": "N040",
+    "word": "twenty-four.",
+    "what": "24 ÷ 720 = 0.0333 = 1/30"
+  },
+  {
+    "t": 624.24,
+    "band": 3,
+    "line_id": "N040",
+    "word": "equals",
+    "what": "24 ÷ 720 = 0.0333 (exact fraction 1/30)"
+  },
+  {
+    "t": 635.66,
+    "band": 3,
+    "line_id": "N042",
+    "word": "Now",
+    "what": "Your Turn: Without Replacement (52 Cards)"
+  },
+  {
+    "t": 665.57,
+    "band": 3,
+    "line_id": "N043",
+    "word": "Check",
+    "what": "Reveal: 4/52 × 3/51 = 12 ÷ 2,652 = 0.0045 (1/221"
+  },
+  {
+    "t": 676.79,
+    "band": 3,
+    "line_id": "N043",
+    "word": "twelve.",
+    "what": "Top: 4 × 3 = 12 · Bottom: 52 × 51 = 2,652"
+  },
+  {
+    "t": 686.67,
+    "band": 3,
+    "line_id": "N043",
+    "word": "point",
+    "what": "12 ÷ 2,652 = 0.0045 (simplifies to 1/221)"
+  },
+  {
+    "t": 705.91,
+    "band": 3,
+    "line_id": "N045",
+    "word": "Before",
+    "what": "Exam Trap: Mutually Exclusive ≠ Independent"
+  },
+  {
+    "t": 719.53,
+    "band": 3,
+    "line_id": "N046",
+    "word": "Picture",
+    "what": "A loan cannot be Standard and Loss together"
+  },
+  {
+    "t": 729.29,
+    "band": 3,
+    "line_id": "N047",
+    "word": "Now",
+    "what": "If Standard, P(Loss) drops straight to 0"
+  },
+  {
+    "t": 738.23,
+    "band": 3,
+    "line_id": "N047",
+    "word": "to",
+    "what": "Knowing one happened completely changed the other"
+  },
+  {
+    "t": 743.37,
+    "band": 3,
+    "line_id": "N048",
+    "word": "That",
+    "what": "Non-zero mutually exclusive events are strongly dependent"
+  },
+  {
+    "t": 752.17,
+    "band": 3,
+    "line_id": "N048",
+    "word": "that",
+    "what": "Hook: mutually exclusive blocks, independent ignores"
+  },
+  {
+    "t": 759.89,
+    "band": 3,
+    "line_id": "N049",
+    "word": "Around",
+    "what": "Complement Rule: 'At Least One'"
+  },
+  {
+    "t": 768.4,
+    "band": 3,
+    "line_id": "N049",
+    "word": "a",
+    "what": "Find the chance that at least one alert fires"
+  },
+  {
+    "t": 775.67,
+    "band": 3,
+    "line_id": "N050",
+    "word": "If",
+    "what": "Direct sum takes 7 separate cases — too slow"
+  },
+  {
+    "t": 788.89,
+    "band": 3,
+    "line_id": "N051",
+    "word": "Instead,",
+    "what": "P(At least one) = 1 − P(None fire)"
+  },
+  {
+    "t": 798.29,
+    "band": 3,
+    "line_id": "N051",
+    "word": "its",
+    "what": "An event and its complement always sum to 1"
+  },
+  {
+    "t": 805.61,
+    "band": 3,
+    "line_id": "N052",
+    "word": "Watch",
+    "what": "Each alert has 0.20 fire, 0.80 silent chance"
+  },
+  {
+    "t": 812.43,
+    "band": 3,
+    "line_id": "N052",
+    "word": "eight",
+    "what": "P(All 3 silent) = 0.80 × 0.80 × 0.80 = 0.512"
+  },
+  {
+    "t": 819.53,
+    "band": 3,
+    "line_id": "N052",
+    "word": "point",
+    "what": "0.80 × 0.80 × 0.80 = 0.512 all silent"
+  },
+  {
+    "t": 827.03,
+    "band": 3,
+    "line_id": "N053",
+    "word": "Now",
+    "what": "1 − 0.512 = 0.488 (48.8% at least one)"
+  },
+  {
+    "t": 841.15,
+    "band": 3,
+    "line_id": "N054",
+    "word": "Try",
+    "what": "Your Turn: Complement Rule"
+  },
+  {
+    "t": 864.45,
+    "band": 3,
+    "line_id": "N055",
+    "word": "Each",
+    "what": "Reveal: 1 − (0.90 × 0.90) = 1 − 0.81 = 0.19 (19%"
+  },
+  {
+    "t": 874.99,
+    "band": 3,
+    "line_id": "N055",
+    "word": "eight",
+    "what": "Both stay online: 0.90 × 0.90 = 0.81"
+  },
+  {
+    "t": 897.79,
+    "band": 3,
+    "line_id": "N057",
+    "word": "Now",
+    "what": "Conditional Probability: 'Given' Shrinks the Room"
+  },
+  {
+    "t": 922.1,
+    "band": 3,
+    "line_id": "N058",
+    "word": "on-time",
+    "what": "30 of 200 loans are overdue (15% overall)"
+  },
+  {
+    "t": 930.57,
+    "band": 3,
+    "line_id": "N058",
+    "word": "cent.",
+    "what": "Find P(Overdue | Self-Employed)"
+  },
+  {
+    "t": 939.21,
+    "band": 3,
+    "line_id": "N060",
+    "word": "That",
+    "what": "P(B | A) keeps only rows matching the condition"
+  },
+  {
+    "t": 948.21,
+    "band": 3,
+    "line_id": "N060",
+    "word": "space",
+    "what": "Throw away every row outside the given group"
+  },
+  {
+    "t": 955.33,
+    "band": 3,
+    "line_id": "N061",
+    "word": "Because",
+    "what": "Universe shrinks from 200 to 80 Self-Employed"
+  },
+  {
+    "t": 967.21,
+    "band": 3,
+    "line_id": "N062",
+    "word": "Press",
+    "what": "18 ÷ 80 = 0.225 (22.5% vs 15% branch avg)"
+  },
+  {
+    "t": 978.35,
+    "band": 3,
+    "line_id": "N062a",
+    "word": "As",
+    "what": "Conditional Formula & Dependent Multiplication"
+  },
+  {
+    "t": 984.01,
+    "band": 3,
+    "line_id": "N062a",
+    "word": "eighteen",
+    "what": "(18/200) ÷ (80/200) = 18 ÷ 80 = 0.225"
+  },
+  {
+    "t": 992.42,
+    "band": 3,
+    "line_id": "N062a",
+    "word": "both",
+    "what": "Both denominators of 200 cancel out cleanly"
+  },
+  {
+    "t": 998.17,
+    "band": 3,
+    "line_id": "N062b",
+    "word": "Turn",
+    "what": "Dependent AND: P(A and B) = P(A) × P(B | A)"
+  },
+  {
+    "t": 1010.06,
+    "band": 3,
+    "line_id": "N062b",
+    "word": "four,",
+    "what": "0.40 × 0.225 = 0.09 (= 18/200)"
+  },
+  {
+    "t": 1021.87,
+    "band": 3,
+    "line_id": "N063",
+    "word": "Now",
+    "what": "Your Turn: Do Not Flip the Given"
+  },
+  {
+    "t": 1050.57,
+    "band": 3,
+    "line_id": "N064",
+    "word": "Here",
+    "what": "Reveal: 12 ÷ 30 = 0.40 (40% — universe is 30 ove"
+  },
+  {
+    "t": 1059.35,
+    "band": 3,
+    "line_id": "N064",
+    "word": "Press",
+    "what": "Divide 12 salaried overdue by 30 total overdue"
+  },
+  {
+    "t": 1076.08,
+    "band": 3,
+    "line_id": "N065",
+    "word": "and",
+    "what": "12/120 = 10% vs 12/30 = 40% — huge gap"
+  },
+  {
+    "t": 1084.97,
+    "band": 3,
+    "line_id": "N065",
+    "word": "Flipping",
+    "what": "Flipping the given changes the denominator"
+  },
+  {
+    "t": 1099.63,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Now",
+    "what": "Bayes' Theorem: The 1,000-Loan Tree"
+  },
+  {
+    "t": 1110.13,
+    "band": 3,
+    "line_id": "N067",
+    "word": "Branch",
+    "what": "Branch 60% at 2% NPA · DSAs 40% at 5% NPA"
+  },
+  {
+    "t": 1119.15,
+    "band": 3,
+    "line_id": "N068",
+    "word": "A",
+    "what": "A random loan turned NPA — did it come from DSA?"
+  },
+  {
+    "t": 1129.07,
+    "band": 3,
+    "line_id": "N069",
+    "word": "No",
+    "what": "Assume 1,000 loans and draw two branches"
+  },
+  {
+    "t": 1136.69,
+    "band": 3,
+    "line_id": "N070",
+    "word": "First",
+    "what": "Split 1,000 loans: 600 Branch · 400 DSAs"
+  },
+  {
+    "t": 1147.13,
+    "band": 3,
+    "line_id": "N071",
+    "word": "Now",
+    "what": "Branch NPAs: 600 × 0.02 = 12 · DSA NPAs: 400 × 0.05 = 20"
+  },
+  {
+    "t": 1159.89,
+    "band": 3,
+    "line_id": "N072",
+    "word": "On",
+    "what": "DSA side: 400 × 0.05 = 20 NPAs"
+  },
+  {
+    "t": 1169.85,
+    "band": 3,
+    "line_id": "N073",
+    "word": "Now",
+    "what": "Total NPAs = 12 + 20 = 32 bad loans"
+  },
+  {
+    "t": 1179.57,
+    "band": 3,
+    "line_id": "N074",
+    "word": "Out",
+    "what": "P(DSA | NPA) = 20 ÷ 32 = 0.625 (62.5%)"
+  },
+  {
+    "t": 1191.53,
+    "band": 3,
+    "line_id": "N075",
+    "word": "Look",
+    "what": "Prior → Posterior & Bayes' Formula"
+  },
+  {
+    "t": 1203.16,
+    "band": 3,
+    "line_id": "N075",
+    "word": "probability",
+    "what": "Prior probability was 40% before the NPA flag"
+  },
+  {
+    "t": 1213.79,
+    "band": 3,
+    "line_id": "N075",
+    "word": "posterior",
+    "what": "Bayes updates prior odds into 62.5% posterior"
+  },
+  {
+    "t": 1217.39,
+    "band": 3,
+    "line_id": "N075a",
+    "word": "Some",
+    "what": "Formula: (Target branch) ÷ (Sum of all branches)"
+  },
+  {
+    "t": 1225.45,
+    "band": 3,
+    "line_id": "N075a",
+    "word": "the",
+    "what": "Prior times evidence on top · all branches below"
+  },
+  {
+    "t": 1232.45,
+    "band": 3,
+    "line_id": "N076",
+    "word": "In",
+    "what": "(0.40 × 0.05) ÷ (0.60 × 0.02 + 0.40 × 0.05) = 0.625"
+  },
+  {
+    "t": 1243.66,
+    "band": 3,
+    "line_id": "N076",
+    "word": "six",
+    "what": "Tree and decimal formula both give 0.625"
+  },
+  {
+    "t": 1260.87,
+    "band": 3,
+    "line_id": "N078",
+    "word": "Your",
+    "what": "Your Turn: 1,000-Loan Bayes Tree"
+  },
+  {
+    "t": 1301.97,
+    "band": 3,
+    "line_id": "N079",
+    "word": "Walk",
+    "what": "Reveal: Branch: 20 NPAs · DSAs: 30 NPAs · Total "
+  },
+  {
+    "t": 1308.87,
+    "band": 3,
+    "line_id": "N079",
+    "word": "DSAs",
+    "what": "500 × 4% = 20 Branch · 500 × 6% = 30 DSA"
+  },
+  {
+    "t": 1333.65,
+    "band": 3,
+    "line_id": "N080",
+    "word": "biggest",
+    "what": "Tightening DSA underwriting pays off faster"
+  },
+  {
+    "t": 1341.11,
+    "band": 3,
+    "line_id": "N081",
+    "word": "Before",
+    "what": "Combinations (nCr) vs Permutations (nPr)"
+  },
+  {
+    "t": 1353.02,
+    "band": 3,
+    "line_id": "N081",
+    "word": "matter:",
+    "what": "Order does not change who sits on the committee"
+  },
+  {
+    "t": 1364.71,
+    "band": 3,
+    "line_id": "N082",
+    "word": "Whenever",
+    "what": "Order Doesn't Matter"
+  },
+  {
+    "t": 1378.29,
+    "band": 3,
+    "line_id": "N083",
+    "word": "seven",
+    "what": "Top: 7 × 6 × 5 = 210 · Bottom: 3 × 2 × 1 = 6"
+  },
+  {
+    "t": 1389.82,
+    "band": 3,
+    "line_id": "N083",
+    "word": "three:",
+    "what": "Divide 210 by 6 to get 35 committees"
+  },
+  {
+    "t": 1400.27,
+    "band": 3,
+    "line_id": "N084",
+    "word": "What",
+    "what": "Order Matters"
+  },
+  {
+    "t": 1418.33,
+    "band": 3,
+    "line_id": "N084",
+    "word": "no",
+    "what": "Stop after multiplying top: 7 × 6 × 5 = 210"
+  },
+  {
+    "t": 1425.09,
+    "band": 3,
+    "line_id": "N085",
+    "word": "In",
+    "what": "Combinations: 2 Cards, Exactly 1 Ace"
+  },
+  {
+    "t": 1434.79,
+    "band": 3,
+    "line_id": "N085",
+    "word": "cards",
+    "what": "Find P(exactly 1 ace) when picking 2 cards"
+  },
+  {
+    "t": 1443.37,
+    "band": 3,
+    "line_id": "N086",
+    "word": "Do",
+    "what": "Total pairs: 52C2 = (52 × 51) ÷ 2 = 1,326"
+  },
+  {
+    "t": 1451.65,
+    "band": 3,
+    "line_id": "N086",
+    "word": "C",
+    "what": "52 × 51 ÷ 2 = 1,326 total two-card hands"
+  },
+  {
+    "t": 1459.13,
+    "band": 3,
+    "line_id": "N087",
+    "word": "Second,",
+    "what": "Favorable: 4C1 × 48C1 = 4 × 48 = 192"
+  },
+  {
+    "t": 1467.46,
+    "band": 3,
+    "line_id": "N087",
+    "word": "is",
+    "what": "4 aces × 48 non-aces = 192 favorable pairs"
+  },
+  {
+    "t": 1474.27,
+    "band": 3,
+    "line_id": "N087",
+    "word": "and",
+    "what": "192 ÷ 1,326 = 0.1448 = 32/221"
+  },
+  {
+    "t": 1492.87,
+    "band": 3,
+    "line_id": "N088a",
+    "word": "Now",
+    "what": "Your Turn: At Least One Ace"
+  },
+  {
+    "t": 1512.61,
+    "band": 3,
+    "line_id": "N088b",
+    "word": "Go",
+    "what": "Reveal: Go through None: 48C2 = (48 × 47) ÷ 2 = "
+  },
+  {
+    "t": 1530.52,
+    "band": 3,
+    "line_id": "N088b",
+    "word": "and",
+    "what": "198 ÷ 1,326 = 0.1493 (includes 1 or 2 aces)"
+  },
+  {
+    "t": 1535.61,
+    "band": 3,
+    "line_id": "N089",
+    "word": "Try",
+    "what": "Your Turn: Branch Combination Sum"
+  },
+  {
+    "t": 1567.73,
+    "band": 3,
+    "line_id": "N090",
+    "word": "Total",
+    "what": "Reveal: Total 6C2 = 15 · Favorable 2C2 = 1 → 1/1"
+  },
+  {
+    "t": 1576.85,
+    "band": 3,
+    "line_id": "N090",
+    "word": "one",
+    "what": "1 ÷ 15 = 0.0667 (only 1 way to pick both gold)"
+  },
+  {
+    "t": 1603.15,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Now",
+    "what": "Gwalior Branch Case Study: Given Figures"
+  },
+  {
+    "t": 1611.27,
+    "band": 3,
+    "line_id": "N092",
+    "word": "Manager",
+    "what": "Preparing Gwalior branch for regional inspection"
+  },
+  {
+    "t": 1618.53,
+    "band": 3,
+    "line_id": "N093",
+    "word": "Listen",
+    "what": "1,000 Retail Loans"
+  },
+  {
+    "t": 1637.99,
+    "band": 3,
+    "line_id": "N094",
+    "word": "Second,",
+    "what": "100 Audited Files"
+  },
+  {
+    "t": 1647.77,
+    "band": 3,
+    "line_id": "N094",
+    "word": "Third,",
+    "what": "5-Officer Team"
+  },
+  {
+    "t": 1657.79,
+    "band": 3,
+    "line_id": "N095",
+    "word": "Question",
+    "what": "Gwalior Q1: Document Audit (OR)"
+  },
+  {
+    "t": 1682.05,
+    "band": 3,
+    "line_id": "N096",
+    "word": "Add",
+    "what": "Reveal: (25 + 15 − 5) ÷ 100 = 35 ÷ 100 = 0.35 (3"
+  },
+  {
+    "t": 1693.93,
+    "band": 3,
+    "line_id": "N096",
+    "word": "mix",
+    "what": "Do not pick 0.40 — subtract the 5 overlap"
+  },
+  {
+    "t": 1699.27,
+    "band": 3,
+    "line_id": "N097",
+    "word": "Question",
+    "what": "Gwalior Q2: Channel Independence Claim"
+  },
+  {
+    "t": 1706.33,
+    "band": 3,
+    "line_id": "N097",
+    "word": "both",
+    "what": "Branch Counter and Digital App cannot overlap"
+  },
+  {
+    "t": 1713.27,
+    "band": 3,
+    "line_id": "N097",
+    "word": "right",
+    "what": "Right — independent"
+  },
+  {
+    "t": 1713.95,
+    "band": 3,
+    "line_id": "N097",
+    "word": "wrong,",
+    "what": "Wrong — strongly dependent"
+  },
+  {
+    "t": 1722.61,
+    "band": 3,
+    "line_id": "N098",
+    "word": "Mukesh",
+    "what": "Reveal: Wrong! Mutually exclusive forces the oth"
+  },
+  {
+    "t": 1731.67,
+    "band": 3,
+    "line_id": "N098",
+    "word": "dependent,",
+    "what": "Knowing Branch Counter forces P(Digital App) = 0"
+  },
+  {
+    "t": 1740.27,
+    "band": 3,
+    "line_id": "N098",
+    "word": "slip",
+    "what": "Never mix up mutually exclusive with independent"
+  },
+  {
+    "t": 1745.15,
+    "band": 3,
+    "line_id": "N099",
+    "word": "Question",
+    "what": "Gwalior Q3: Bayes' Theorem (NPA Source)"
+  },
+  {
+    "t": 1772.32,
+    "band": 3,
+    "line_id": "N100",
+    "word": "Total",
+    "what": "Reveal: Total NPAs = 14 + 21 = 35 → 21 ÷ 35 = 0."
+  },
+  {
+    "t": 1783.49,
+    "band": 3,
+    "line_id": "N100",
+    "word": "pick",
+    "what": "Not 0.07 (forward rate) or 0.30 (prior share)"
+  },
+  {
+    "t": 1793.71,
+    "band": 3,
+    "line_id": "N101",
+    "word": "Question",
+    "what": "Gwalior Q4: Three Independent ATMs"
+  },
+  {
+    "t": 1825.77,
+    "band": 3,
+    "line_id": "N102",
+    "word": "Use",
+    "what": "Reveal: P(All 3 up) = 0.90 × 0.90 × 0.90 = 0.729"
+  },
+  {
+    "t": 1846.37,
+    "band": 3,
+    "line_id": "N102",
+    "word": "cent.",
+    "what": "Adding 10% three times ignores multi-ATM overlap"
+  },
+  {
+    "t": 1855.51,
+    "band": 3,
+    "line_id": "N103",
+    "word": "Question",
+    "what": "Gwalior Q5: Vault Inspection Pair"
+  },
+  {
+    "t": 1886.73,
+    "band": 3,
+    "line_id": "N104",
+    "word": "Total",
+    "what": "Reveal: Total 5C2 = 10 · Favorable 2C1 × 3C1 = 6"
+  },
+  {
+    "t": 1898.03,
+    "band": 3,
+    "line_id": "N104",
+    "word": "equals",
+    "what": "Favorable 2 × 3 = 6 out of 10 pairs"
+  },
+  {
+    "t": 1906.31,
+    "band": 3,
+    "line_id": "N104",
+    "word": "by",
+    "what": "Do not use 5P2 = 20 when order does not matter"
+  },
+  {
+    "t": 1912.57,
+    "band": 3,
+    "line_id": "N105",
+    "word": "Six",
+    "what": "Quick Point 1 of 6: Probability Fence"
+  },
+  {
+    "t": 1929.81,
+    "band": 3,
+    "line_id": "N107",
+    "word": "No,",
+    "what": "Reveal: No — probability must lie between 0 and "
+  },
+  {
+    "t": 1940.45,
+    "band": 3,
+    "line_id": "N108",
+    "word": "Two.",
+    "what": "Quick Point 2 of 6: Classical Chance"
+  },
+  {
+    "t": 1954.83,
+    "band": 3,
+    "line_id": "N109",
+    "word": "Three",
+    "what": "Reveal: 3 ÷ 10 = 0.30 (30%)"
+  },
+  {
+    "t": 1958.61,
+    "band": 3,
+    "line_id": "N110",
+    "word": "Three.",
+    "what": "Quick Point 3 of 6: Empirical Frequency"
+  },
+  {
+    "t": 1975.25,
+    "band": 3,
+    "line_id": "N111",
+    "word": "Six",
+    "what": "Reveal: 6 ÷ 30 = 0.20 (1/5)"
+  },
+  {
+    "t": 1980.89,
+    "band": 3,
+    "line_id": "N112",
+    "word": "Four.",
+    "what": "Quick Point 4 of 6: Order Matters"
+  },
+  {
+    "t": 1999.25,
+    "band": 3,
+    "line_id": "N113",
+    "word": "Permutations,",
+    "what": "Reveal: Permutations (distinct posts): 6 × 5 = 3"
+  },
+  {
+    "t": 2005.93,
+    "band": 3,
+    "line_id": "N114",
+    "word": "Five,",
+    "what": "Quick Point 5 of 6: Best-Case Counting Check"
+  },
+  {
+    "t": 2017.35,
+    "band": 3,
+    "line_id": "N114",
+    "word": "Each",
+    "what": "Replace any defective bulbs found, return all 3"
+  },
+  {
+    "t": 2047.75,
+    "band": 3,
+    "line_id": "N115",
+    "word": "All",
+    "what": "Reveal: All 10 bulbs working (Day 1 → 7 · Day 2 "
+  },
+  {
+    "t": 2051.25,
+    "band": 3,
+    "line_id": "N115",
+    "word": "three",
+    "what": "Days 3 and 4 stay at 10 working bulbs"
+  },
+  {
+    "t": 2062.55,
+    "band": 3,
+    "line_id": "N116",
+    "word": "Six.",
+    "what": "Quick Point 6 of 6: Bayes' Terms"
+  },
+  {
+    "t": 2070.17,
+    "band": 3,
+    "line_id": "N116",
+    "word": "After",
+    "what": "Bayes' Theorem updates 40% to 62.5%"
+  },
+  {
+    "t": 2088.21,
+    "band": 3,
+    "line_id": "N117",
+    "word": "Prior",
+    "what": "Reveal: Prior probability (40%) → Posterior prob"
+  },
+  {
+    "t": 2095.17,
+    "band": 3,
+    "line_id": "N118",
+    "word": "Four",
+    "what": "Probability Mind Map — Four Core Rules"
+  },
+  {
+    "t": 2109.73,
+    "band": 3,
+    "line_id": "N119",
+    "word": "Those",
+    "what": "Addition Rule"
+  },
+  {
+    "t": 2113.31,
+    "band": 3,
+    "line_id": "N119",
+    "word": "Multiplication",
+    "what": "Multiplication Rule"
+  },
+  {
+    "t": 2115.49,
+    "band": 3,
+    "line_id": "N119",
+    "word": "Complement",
+    "what": "Complement Rule"
+  },
+  {
+    "t": 2117.91,
+    "band": 3,
+    "line_id": "N119",
+    "word": "Bayes'",
+    "what": "Bayes' Theorem"
+  },
+  {
+    "t": 2121.45,
+    "band": 3,
+    "line_id": "N120",
+    "word": "Here",
+    "what": "Desk habit: sketch a 1,000-loan tree for NPA splits"
+  },
+  {
+    "t": 2129.22,
+    "band": 3,
+    "line_id": "N120",
+    "word": "sketch",
+    "what": "Check bad-loan rates before blaming volume"
+  },
+  {
+    "t": 2136.09,
+    "band": 3,
+    "line_id": "N121",
+    "word": "Today",
+    "what": "Next Class Preview"
+  },
+  {
+    "t": 2150.37,
+    "band": 3,
+    "line_id": "N122",
+    "word": "Keep",
+    "what": "safeEnd"
+  }
+]
