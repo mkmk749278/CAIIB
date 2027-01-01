@@ -1,0 +1,1112 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "Last Class Recap \u00b7 Cash Van Speed"
+  },
+  {
+    "t": 12.47,
+    "kind": "card",
+    "label": "Harmonic Mean"
+  },
+  {
+    "t": 17.42,
+    "kind": "foot",
+    "label": "2 \u00d7 30 \u00d7 60 \u00f7 90 = 40"
+  },
+  {
+    "t": 21.92,
+    "kind": "cards",
+    "label": "When One Giant Loan Breaks the Mean"
+  },
+  {
+    "t": 35.78,
+    "kind": "card",
+    "label": "1 Bungalow"
+  },
+  {
+    "t": 42.74,
+    "kind": "foot",
+    "label": "Plain mean jumps to \u20b956L"
+  },
+  {
+    "t": 53.5,
+    "kind": "foot",
+    "label": "One outlier distorts average"
+  },
+  {
+    "t": 60.21,
+    "kind": "foot",
+    "label": "That same distortion has hit"
+  },
+  {
+    "t": 63.74,
+    "kind": "list",
+    "label": "Today's Four Tools"
+  },
+  {
+    "t": 67.36,
+    "kind": "item",
+    "label": "2. Three quartiles \u2014 Q1, Q2, Q3"
+  },
+  {
+    "t": 70.46,
+    "kind": "item",
+    "label": "3. Mode & smudged frequency"
+  },
+  {
+    "t": 71.69,
+    "kind": "foot",
+    "label": "And you'll see how two"
+  },
+  {
+    "t": 74.56,
+    "kind": "item",
+    "label": "4. Empirical link of 3 averages"
+  },
+  {
+    "t": 85.9,
+    "kind": "calcSum",
+    "label": "Raw Median \u00b7 Odd Count (n = 5)"
+  },
+  {
+    "t": 97.82,
+    "kind": "step",
+    "label": "Sort Small \u2192 Large"
+  },
+  {
+    "t": 107.32,
+    "kind": "step",
+    "label": "Middle (3rd of 5)"
+  },
+  {
+    "t": 117.14,
+    "kind": "foot",
+    "label": "42L \u2192 400L: median stays \u20b921L"
+  },
+  {
+    "t": 127.74,
+    "kind": "foot",
+    "label": "Positional average ignores outliers"
+  },
+  {
+    "t": 137.94,
+    "kind": "calcSum",
+    "label": "Raw Median \u00b7 Even Count (n = 6)"
+  },
+  {
+    "t": 144.92,
+    "kind": "step",
+    "label": "Sorted Line"
+  },
+  {
+    "t": 153.54,
+    "kind": "step",
+    "label": "Middle Pair"
+  },
+  {
+    "t": 163.08,
+    "kind": "step",
+    "label": "Average Pair"
+  },
+  {
+    "t": 175.8,
+    "kind": "foot",
+    "label": "Keys: 21 + 25 = \u00f7 2 = 23"
+  },
+  {
+    "t": 184.92,
+    "kind": "foot",
+    "label": "Never skip sorting first!"
+  },
+  {
+    "t": 193.76,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Raw Median"
+  },
+  {
+    "t": 202.87,
+    "kind": "foot",
+    "label": "What is the median"
+  },
+  {
+    "t": 220.02,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Raw Median"
+  },
+  {
+    "t": 226.91,
+    "kind": "step",
+    "label": "Middle Pair"
+  },
+  {
+    "t": 231.83,
+    "kind": "foot",
+    "label": "Sort first, cut centre, ignore giant"
+  },
+  {
+    "t": 236.42,
+    "kind": "cards",
+    "label": "Quartiles \u00b7 Quarter-Cutters"
+  },
+  {
+    "t": 250.0,
+    "kind": "card",
+    "label": "Quartiles"
+  },
+  {
+    "t": 262.0,
+    "kind": "foot",
+    "label": "4 slices need only 3 cuts"
+  },
+  {
+    "t": 268.9,
+    "kind": "cards",
+    "label": "Three Quartiles \u00b7 Never Four"
+  },
+  {
+    "t": 274.02,
+    "kind": "card",
+    "label": "Q2 = Median"
+  },
+  {
+    "t": 278.84,
+    "kind": "card",
+    "label": "Q3"
+  },
+  {
+    "t": 283.9,
+    "kind": "foot",
+    "label": "3 cuts = 4 equal slices"
+  },
+  {
+    "t": 291.8,
+    "kind": "calcSum",
+    "label": "Raw Quartiles \u00b7 Position Rule"
+  },
+  {
+    "t": 301.62,
+    "kind": "step",
+    "label": "Q1 Place"
+  },
+  {
+    "t": 308.82,
+    "kind": "step",
+    "label": "Q3 Place"
+  },
+  {
+    "t": 311.41,
+    "kind": "foot",
+    "label": "The third quartile is at"
+  },
+  {
+    "t": 314.18,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Raw Q1 & Q3 (n = 11)"
+  },
+  {
+    "t": 318.11,
+    "kind": "foot",
+    "label": "They are already sorted"
+  },
+  {
+    "t": 319.27,
+    "kind": "foot",
+    "label": "First two three and five"
+  },
+  {
+    "t": 322.27,
+    "kind": "foot",
+    "label": "Then six eight and nine"
+  },
+  {
+    "t": 325.19,
+    "kind": "foot",
+    "label": "Then ten twelve and fifteen"
+  },
+  {
+    "t": 328.17,
+    "kind": "foot",
+    "label": "And last eighteen and twenty"
+  },
+  {
+    "t": 330.89,
+    "kind": "foot",
+    "label": "What are the first and"
+  },
+  {
+    "t": 358.02,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Raw Q1 & Q3"
+  },
+  {
+    "t": 363.88,
+    "kind": "step",
+    "label": "Q3 Place"
+  },
+  {
+    "t": 364.77,
+    "kind": "foot",
+    "label": "Three times three is nine"
+  },
+  {
+    "t": 368.68,
+    "kind": "cards",
+    "label": "Mode \u00b7 Most Frequent Value"
+  },
+  {
+    "t": 388.19,
+    "kind": "card",
+    "label": "Unique Edge"
+  },
+  {
+    "t": 398.28,
+    "kind": "cards",
+    "label": "Bimodal Trap \u00b7 Never Average Ties"
+  },
+  {
+    "t": 409.62,
+    "kind": "card",
+    "label": "Bimodal"
+  },
+  {
+    "t": 421.68,
+    "kind": "card",
+    "label": "Exam Trap"
+  },
+  {
+    "t": 432.68,
+    "kind": "list",
+    "label": "Lucknow Book \u00b7 80 Loans (\u20b9L \u00b7 f \u00b7 cf)"
+  },
+  {
+    "t": 450.08,
+    "kind": "item",
+    "label": "0\u201310:  f = 5  |  cf = 5"
+  },
+  {
+    "t": 454.11,
+    "kind": "item",
+    "label": "10\u201320:  f = 13  |  cf = 18"
+  },
+  {
+    "t": 457.82,
+    "kind": "item",
+    "label": "20\u201330:  f = 27  |  cf = 45"
+  },
+  {
+    "t": 461.36,
+    "kind": "item",
+    "label": "30\u201340:  f = 20  |  cf = 65"
+  },
+  {
+    "t": 464.27,
+    "kind": "item",
+    "label": "40\u201350:  f = 15  |  cf = 80"
+  },
+  {
+    "t": 466.62,
+    "kind": "foot",
+    "label": "Build less-than CF column first"
+  },
+  {
+    "t": 483.04,
+    "kind": "foot",
+    "label": "Grouped median uses N \u00f7 2 = 40"
+  },
+  {
+    "t": 485.65,
+    "kind": "foot",
+    "label": "For a continuous grouped series"
+  },
+  {
+    "t": 492.91,
+    "kind": "foot",
+    "label": "Here eighty divided by two"
+  },
+  {
+    "t": 495.42,
+    "kind": "foot",
+    "label": "First CF \u2265 40 is 45 \u2192 class 20\u201330"
+  },
+  {
+    "t": 509.86,
+    "kind": "calcSum",
+    "label": "Grouped Median Formula"
+  },
+  {
+    "t": 520.11,
+    "kind": "foot",
+    "label": "The top of that fraction"
+  },
+  {
+    "t": 525.93,
+    "kind": "foot",
+    "label": "The bottom is the median"
+  },
+  {
+    "t": 528.26,
+    "kind": "step",
+    "label": "Values"
+  },
+  {
+    "t": 542.02,
+    "kind": "step",
+    "label": "Watch Out"
+  },
+  {
+    "t": 549.3,
+    "kind": "step",
+    "label": "Preceding cf"
+  },
+  {
+    "t": 556.58,
+    "kind": "foot",
+    "label": "Using 45 gives negative 40 \u2212 45"
+  },
+  {
+    "t": 568.58,
+    "kind": "calcSum",
+    "label": "Lucknow Grouped Median \u00b7 Solve"
+  },
+  {
+    "t": 574.93,
+    "kind": "step",
+    "label": "Step 2"
+  },
+  {
+    "t": 580.92,
+    "kind": "step",
+    "label": "Median"
+  },
+  {
+    "t": 587.14,
+    "kind": "foot",
+    "label": "Check from top: 30 \u2212 (5\u00f727)\u00d710"
+  },
+  {
+    "t": 591.53,
+    "kind": "foot",
+    "label": "Forty-five minus forty leaves five"
+  },
+  {
+    "t": 600.36,
+    "kind": "foot",
+    "label": "30 \u2212 1.85 = \u20b928.15L \u2713"
+  },
+  {
+    "t": 606.97,
+    "kind": "foot",
+    "label": "Remember preceding cumulative freq"
+  },
+  {
+    "t": 611.76,
+    "kind": "cards",
+    "label": "Boundary Rule \u00b7 Exclusive vs Inclusive"
+  },
+  {
+    "t": 624.32,
+    "kind": "card",
+    "label": "Inclusive"
+  },
+  {
+    "t": 635.87,
+    "kind": "foot",
+    "label": "Always use true lower boundary L"
+  },
+  {
+    "t": 645.67,
+    "kind": "calcSum",
+    "label": "Grouped First Quartile (Q1)"
+  },
+  {
+    "t": 655.2,
+    "kind": "step",
+    "label": "Q1 Class"
+  },
+  {
+    "t": 673.03,
+    "kind": "step",
+    "label": "Compute"
+  },
+  {
+    "t": 683.67,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 689.91,
+    "kind": "foot",
+    "label": "For Q3, target = 3N/4 = 60"
+  },
+  {
+    "t": 699.95,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Grouped Q3"
+  },
+  {
+    "t": 707.2,
+    "kind": "foot",
+    "label": "Stop the video if you"
+  },
+  {
+    "t": 738.79,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Grouped Q3"
+  },
+  {
+    "t": 752.83,
+    "kind": "step",
+    "label": "Compute"
+  },
+  {
+    "t": 762.27,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 767.77,
+    "kind": "foot",
+    "label": "Check: 40 \u2212 (5\u00f720)\u00d710 = 37.50 \u2713"
+  },
+  {
+    "t": 782.25,
+    "kind": "cards",
+    "label": "Grouped Mode \u00b7 The Mountain Peak"
+  },
+  {
+    "t": 793.69,
+    "kind": "foot",
+    "label": "Spot highest frequency class first"
+  },
+  {
+    "t": 806.03,
+    "kind": "card",
+    "label": "Neighbours"
+  },
+  {
+    "t": 818.95,
+    "kind": "foot",
+    "label": "Heavier f2 (20 > 13) pulls mode up"
+  },
+  {
+    "t": 830.75,
+    "kind": "calcSum",
+    "label": "Grouped Mode Formula & Rules"
+  },
+  {
+    "t": 839.18,
+    "kind": "foot",
+    "label": "On top of the fraction"
+  },
+  {
+    "t": 848.17,
+    "kind": "step",
+    "label": "Conditions"
+  },
+  {
+    "t": 851.84,
+    "kind": "foot",
+    "label": "The class intervals must have"
+  },
+  {
+    "t": 857.6,
+    "kind": "step",
+    "label": "Strengths"
+  },
+  {
+    "t": 865.13,
+    "kind": "calcSum",
+    "label": "Lucknow Grouped Mode \u00b7 Solve"
+  },
+  {
+    "t": 876.75,
+    "kind": "step",
+    "label": "Fraction"
+  },
+  {
+    "t": 889.75,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 904.91,
+    "kind": "foot",
+    "label": "Step-downs: d1=14, d2=7"
+  },
+  {
+    "t": 917.0,
+    "kind": "foot",
+    "label": "14 \u00f7 (14+7) \u00d7 10 + 20 = 26.67 \u2713"
+  },
+  {
+    "t": 917.63,
+    "kind": "foot",
+    "label": "Fourteen divided by fourteen plus"
+  },
+  {
+    "t": 927.37,
+    "kind": "calcSum",
+    "label": "Smudged Mode \u00b7 Missing Peak f1"
+  },
+  {
+    "t": 938.05,
+    "kind": "step",
+    "label": "Neighbours"
+  },
+  {
+    "t": 955.85,
+    "kind": "step",
+    "label": "Peel L & h"
+  },
+  {
+    "t": 967.89,
+    "kind": "step",
+    "label": "Fraction"
+  },
+  {
+    "t": 971.12,
+    "kind": "foot",
+    "label": "On top we have f-one"
+  },
+  {
+    "t": 981.01,
+    "kind": "calcSum",
+    "label": "Solve for Missing f1"
+  },
+  {
+    "t": 983.8,
+    "kind": "foot",
+    "label": "On the left f-one minus"
+  },
+  {
+    "t": 986.22,
+    "kind": "foot",
+    "label": "On the right zero point"
+  },
+  {
+    "t": 991.48,
+    "kind": "foot",
+    "label": "Then open the bracket zero"
+  },
+  {
+    "t": 1004.17,
+    "kind": "step",
+    "label": "Collect"
+  },
+  {
+    "t": 1008.62,
+    "kind": "foot",
+    "label": "Sixteen point eight minus twelve"
+  },
+  {
+    "t": 1012.48,
+    "kind": "foot",
+    "label": "Then move the one f-one"
+  },
+  {
+    "t": 1019.93,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1032.79,
+    "kind": "foot",
+    "label": "Check: 12 \u00f7 (48\u221228) = 0.6 \u2713"
+  },
+  {
+    "t": 1035.4,
+    "kind": "foot",
+    "label": "Twelve divided by twenty is"
+  },
+  {
+    "t": 1043.83,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Missing f2"
+  },
+  {
+    "t": 1049.88,
+    "kind": "foot",
+    "label": "The figures stand on the"
+  },
+  {
+    "t": 1062.76,
+    "kind": "foot",
+    "label": "Find the missing succeeding"
+  },
+  {
+    "t": 1065.74,
+    "kind": "foot",
+    "label": "Stop the video if you"
+  },
+  {
+    "t": 1093.43,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Missing f2"
+  },
+  {
+    "t": 1100.41,
+    "kind": "step",
+    "label": "Fraction"
+  },
+  {
+    "t": 1111.33,
+    "kind": "step",
+    "label": "Solve"
+  },
+  {
+    "t": 1124.53,
+    "kind": "foot",
+    "label": "Check: 8 \u00f7 20 \u00d7 10 + 20 = 24 \u2713"
+  },
+  {
+    "t": 1137.51,
+    "kind": "calcSum",
+    "label": "Smudged Median \u00b7 Missing Class f"
+  },
+  {
+    "t": 1142.1,
+    "kind": "foot",
+    "label": "Suppose Kalpana's gold-loan sheet"
+  },
+  {
+    "t": 1155.75,
+    "kind": "step",
+    "label": "Peel & Set"
+  },
+  {
+    "t": 1158.4,
+    "kind": "foot",
+    "label": "Twenty-six minus twenty is six"
+  },
+  {
+    "t": 1160.82,
+    "kind": "foot",
+    "label": "Total divided by two is"
+  },
+  {
+    "t": 1169.14,
+    "kind": "step",
+    "label": "Solve"
+  },
+  {
+    "t": 1170.38,
+    "kind": "foot",
+    "label": "Multiply twelve by ten to"
+  },
+  {
+    "t": 1177.03,
+    "kind": "foot",
+    "label": "Check: 12\u00f720\u00d710 + 20 = 26 \u2713"
+  },
+  {
+    "t": 1186.79,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Missing Preceding cf"
+  },
+  {
+    "t": 1199.12,
+    "kind": "foot",
+    "label": "Find the missing preceding"
+  },
+  {
+    "t": 1229.04,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Missing Preceding cf"
+  },
+  {
+    "t": 1238.55,
+    "kind": "step",
+    "label": "Solve"
+  },
+  {
+    "t": 1248.59,
+    "kind": "foot",
+    "label": "Check: (40\u221228)\u00f724\u00d710+30 = 35 \u2713"
+  },
+  {
+    "t": 1256.69,
+    "kind": "cards",
+    "label": "Empirical Relation \u00b7 Moderately Skewed"
+  },
+  {
+    "t": 1275.95,
+    "kind": "foot",
+    "label": "Mean \u2212 Mode \u2248 3(Mean \u2212 Median)"
+  },
+  {
+    "t": 1290.51,
+    "kind": "foot",
+    "label": "Rearranged: 3 Median \u2212 2 Mean"
+  },
+  {
+    "t": 1298.59,
+    "kind": "card",
+    "label": "Warning"
+  },
+  {
+    "t": 1311.27,
+    "kind": "foot",
+    "label": "Lucknow: est 27.69 vs true 26.67"
+  },
+  {
+    "t": 1332.0,
+    "kind": "foot",
+    "label": "Close useful and not identical"
+  },
+  {
+    "t": 1334.5,
+    "kind": "foot",
+    "label": "Never swap to 2 Median \u2212 3 Mean"
+  },
+  {
+    "t": 1347.95,
+    "kind": "foot",
+    "label": "Never swap the weights into"
+  },
+  {
+    "t": 1351.44,
+    "kind": "calcSum",
+    "label": "Solving Backwards for Median"
+  },
+  {
+    "t": 1360.97,
+    "kind": "step",
+    "label": "Rearrange"
+  },
+  {
+    "t": 1367.96,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1373.4,
+    "kind": "foot",
+    "label": "Sanity check: 1:2 split (2 vs 4)"
+  },
+  {
+    "t": 1390.24,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Empirical Median"
+  },
+  {
+    "t": 1398.61,
+    "kind": "foot",
+    "label": "Using the empirical relation find"
+  },
+  {
+    "t": 1416.38,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Empirical Median"
+  },
+  {
+    "t": 1424.79,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1429.5,
+    "kind": "foot",
+    "label": "Split: 2 from 18, 4 from 12 \u2713"
+  },
+  {
+    "t": 1433.92,
+    "kind": "list",
+    "label": "Kota Case \u00b7 60 Overdrafts (\u20b9L \u00b7 f \u00b7 cf)"
+  },
+  {
+    "t": 1450.33,
+    "kind": "item",
+    "label": "11\u201320:  f = 12  |  cf = 16"
+  },
+  {
+    "t": 1454.92,
+    "kind": "item",
+    "label": "21\u201330:  f = 20  |  cf = 36"
+  },
+  {
+    "t": 1459.72,
+    "kind": "item",
+    "label": "31\u201340:  f = 18  |  cf = 54"
+  },
+  {
+    "t": 1463.89,
+    "kind": "item",
+    "label": "41\u201350:  f = 6  |  cf = 60"
+  },
+  {
+    "t": 1467.82,
+    "kind": "question",
+    "label": "Kota Q1 \u00b7 True Lower Boundary"
+  },
+  {
+    "t": 1484.68,
+    "kind": "cards",
+    "label": "Kota Q1 Answer \u00b7 True Lower Boundary"
+  },
+  {
+    "t": 1495.38,
+    "kind": "card",
+    "label": "Avoid Trap"
+  },
+  {
+    "t": 1497.21,
+    "kind": "foot",
+    "label": "Do not plug twenty-one straight"
+  },
+  {
+    "t": 1504.82,
+    "kind": "question",
+    "label": "Kota Q2 \u00b7 Grouped Median"
+  },
+  {
+    "t": 1509.09,
+    "kind": "foot",
+    "label": "The true lower boundary is"
+  },
+  {
+    "t": 1513.31,
+    "kind": "foot",
+    "label": "The count before the median"
+  },
+  {
+    "t": 1518.79,
+    "kind": "foot",
+    "label": "Calculate the grouped median"
+  },
+  {
+    "t": 1563.3,
+    "kind": "calcSum",
+    "label": "Kota Q2 Answer \u00b7 Grouped Median"
+  },
+  {
+    "t": 1573.09,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1582.32,
+    "kind": "foot",
+    "label": "Avoid 28.0 (raw 21) or cf=36"
+  },
+  {
+    "t": 1591.8,
+    "kind": "question",
+    "label": "Kota Q3 \u00b7 Grouped Mode"
+  },
+  {
+    "t": 1600.37,
+    "kind": "foot",
+    "label": "There are twelve just before"
+  },
+  {
+    "t": 1604.71,
+    "kind": "foot",
+    "label": "Find the grouped mode in"
+  },
+  {
+    "t": 1647.18,
+    "kind": "calcSum",
+    "label": "Kota Q3 Answer \u00b7 Grouped Mode"
+  },
+  {
+    "t": 1657.73,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1665.64,
+    "kind": "foot",
+    "label": "Avoid 29.0 (raw 21) or adding f0+f2"
+  },
+  {
+    "t": 1674.12,
+    "kind": "question",
+    "label": "Kota Q4 \u00b7 Empirical Mode"
+  },
+  {
+    "t": 1684.73,
+    "kind": "foot",
+    "label": "Estimate the mode using the"
+  },
+  {
+    "t": 1702.43,
+    "kind": "calcSum",
+    "label": "Kota Q4 Answer \u00b7 Empirical Mode"
+  },
+  {
+    "t": 1711.03,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1713.35,
+    "kind": "foot",
+    "label": "Swap mean and median and"
+  },
+  {
+    "t": 1716.19,
+    "kind": "foot",
+    "label": "Swapping gives +38L or \u221238L"
+  },
+  {
+    "t": 1721.98,
+    "kind": "question",
+    "label": "Kota Q5 \u00b7 Open-Ended Top Slab"
+  },
+  {
+    "t": 1733.13,
+    "kind": "foot",
+    "label": "Between the arithmetic mean and"
+  },
+  {
+    "t": 1745.58,
+    "kind": "cards",
+    "label": "Kota Q5 Answer \u00b7 Open-Ended Slab"
+  },
+  {
+    "t": 1746.97,
+    "kind": "foot",
+    "label": "Because the median depends only"
+  },
+  {
+    "t": 1755.7,
+    "kind": "card",
+    "label": "Avoid"
+  },
+  {
+    "t": 1764.52,
+    "kind": "question",
+    "label": "Rapid-Fire Q1 \u00b7 Quartiles Count"
+  },
+  {
+    "t": 1768.55,
+    "kind": "foot",
+    "label": "Question one how many quartiles"
+  },
+  {
+    "t": 1779.56,
+    "kind": "cards",
+    "label": "Q1 Answer"
+  },
+  {
+    "t": 1786.22,
+    "kind": "question",
+    "label": "Rapid-Fire Q2 \u00b7 Median Quartile"
+  },
+  {
+    "t": 1795.24,
+    "kind": "cards",
+    "label": "Q2 Answer"
+  },
+  {
+    "t": 1800.98,
+    "kind": "question",
+    "label": "Rapid-Fire Q3 \u00b7 Raw Mode"
+  },
+  {
+    "t": 1812.01,
+    "kind": "foot",
+    "label": "What is the mode of"
+  },
+  {
+    "t": 1823.98,
+    "kind": "cards",
+    "label": "Q3 Answer \u00b7 Bimodal"
+  },
+  {
+    "t": 1833.46,
+    "kind": "question",
+    "label": "Rapid-Fire Q4 \u00b7 Qualitative Labels"
+  },
+  {
+    "t": 1842.95,
+    "kind": "foot",
+    "label": "Which measure of central tendency"
+  },
+  {
+    "t": 1853.38,
+    "kind": "cards",
+    "label": "Q4 Answer"
+  },
+  {
+    "t": 1861.7,
+    "kind": "question",
+    "label": "Rapid-Fire Q5 \u00b7 Unsorted Median"
+  },
+  {
+    "t": 1871.49,
+    "kind": "foot",
+    "label": "What is the median"
+  },
+  {
+    "t": 1884.72,
+    "kind": "cards",
+    "label": "Q5 Answer"
+  },
+  {
+    "t": 1897.22,
+    "kind": "question",
+    "label": "Rapid-Fire Q6 \u00b7 Empirical Mean"
+  },
+  {
+    "t": 1904.05,
+    "kind": "foot",
+    "label": "Using the empirical relation find"
+  },
+  {
+    "t": 1932.97,
+    "kind": "calcSum",
+    "label": "Q6 Answer \u00b7 Empirical Mean"
+  },
+  {
+    "t": 1938.85,
+    "kind": "step",
+    "label": "Result"
+  },
+  {
+    "t": 1944.24,
+    "kind": "question",
+    "label": "Recap \u00b7 Four Tools Today"
+  },
+  {
+    "t": 1960.36,
+    "kind": "mindMap",
+    "label": "Class Map \u00b7 Four Positional Tools"
+  },
+  {
+    "t": 1963.38,
+    "kind": "branch",
+    "label": "Quartiles"
+  },
+  {
+    "t": 1966.41,
+    "kind": "branch",
+    "label": "Mode"
+  },
+  {
+    "t": 1969.8,
+    "kind": "branch",
+    "label": "Empirical"
+  },
+  {
+    "t": 1972.46,
+    "kind": "cards",
+    "label": "At-Home Practice \u00b7 Empirical Mode"
+  },
+  {
+    "t": 1979.67,
+    "kind": "card",
+    "label": "Your Turn"
+  },
+  {
+    "t": 1983.0,
+    "kind": "safeEnd",
+    "label": "Next Class \u00b7 Dispersion"
+  },
+  {
+    "t": 1998.5,
+    "kind": "safeEnd",
+    "label": "end"
+  }
+]
