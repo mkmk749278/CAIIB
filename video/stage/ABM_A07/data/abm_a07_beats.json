@@ -1,0 +1,1682 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "Homework Check \u00b7 Open-Ended Table"
+  },
+  {
+    "t": 6.2,
+    "kind": "foot",
+    "label": "Range breaks: no top limit"
+  },
+  {
+    "t": 8.92,
+    "kind": "card",
+    "label": "Quartile Dev."
+  },
+  {
+    "t": 9.99,
+    "kind": "foot",
+    "label": "Quartile deviation still works"
+  },
+  {
+    "t": 14.08,
+    "kind": "cards",
+    "label": "Two Branches \u00b7 Which Is Steadier?"
+  },
+  {
+    "t": 19.85,
+    "kind": "foot",
+    "label": "Lucknow averages forty lakh with"
+  },
+  {
+    "t": 22.88,
+    "kind": "card",
+    "label": "Kanpur"
+  },
+  {
+    "t": 23.77,
+    "kind": "foot",
+    "label": "Kanpur averages eighty lakh with"
+  },
+  {
+    "t": 27.09,
+    "kind": "foot",
+    "label": "Which branch is steadier"
+  },
+  {
+    "t": 28.28,
+    "kind": "list",
+    "label": "Today's Spread Toolkit"
+  },
+  {
+    "t": 38.6,
+    "kind": "item",
+    "label": "2. Shift, scale & combined SD"
+  },
+  {
+    "t": 45.98,
+    "kind": "item",
+    "label": "3. Standard error & CV"
+  },
+  {
+    "t": 48.39,
+    "kind": "foot",
+    "label": "And at the end the"
+  },
+  {
+    "t": 52.86,
+    "kind": "cards",
+    "label": "Same Mean \u00b7 Very Different Risk"
+  },
+  {
+    "t": 60.11,
+    "kind": "foot",
+    "label": "Knowing a branch averages forty"
+  },
+  {
+    "t": 66.12,
+    "kind": "card",
+    "label": "Wild Branch"
+  },
+  {
+    "t": 74.84,
+    "kind": "foot",
+    "label": "Range & MD block deeper algebra"
+  },
+  {
+    "t": 87.91,
+    "kind": "foot",
+    "label": "Statisticians needed a spread"
+  },
+  {
+    "t": 97.04,
+    "kind": "foot",
+    "label": "Enter Variance & Standard Deviation"
+  },
+  {
+    "t": 101.68,
+    "kind": "calcSum",
+    "label": "Logic of Variance & SD"
+  },
+  {
+    "t": 104.43,
+    "kind": "foot",
+    "label": "First find the arithmetic mean"
+  },
+  {
+    "t": 106.71,
+    "kind": "foot",
+    "label": "Next measure how far each"
+  },
+  {
+    "t": 113.99,
+    "kind": "step",
+    "label": "2. Square gaps \u2192 average = Variance"
+  },
+  {
+    "t": 123.96,
+    "kind": "step",
+    "label": "3. Take \u221a \u2192 Standard Deviation"
+  },
+  {
+    "t": 129.03,
+    "kind": "foot",
+    "label": "That square root is Standard"
+  },
+  {
+    "t": 131.64,
+    "kind": "foot",
+    "label": "Variance & SD are never negative"
+  },
+  {
+    "t": 145.15,
+    "kind": "foot",
+    "label": "And notice right away since"
+  },
+  {
+    "t": 153.14,
+    "kind": "calcSum",
+    "label": "Ungrouped Sum \u00b7 5 Days ATM Alerts"
+  },
+  {
+    "t": 166.41,
+    "kind": "foot",
+    "label": "Farooq reads out five days"
+  },
+  {
+    "t": 175.49,
+    "kind": "foot",
+    "label": "Find the variance and standard"
+  },
+  {
+    "t": 178.26,
+    "kind": "step",
+    "label": "Mean = 110 \u00f7 5 = 22 alerts"
+  },
+  {
+    "t": 181.39,
+    "kind": "foot",
+    "label": "Add fourteen plus eighteen plus"
+  },
+  {
+    "t": 189.69,
+    "kind": "foot",
+    "label": "Press divide by five equals"
+  },
+  {
+    "t": 194.94,
+    "kind": "step",
+    "label": "Gaps: \u22128, \u22124, 0, +4, +8 (sum = 0)"
+  },
+  {
+    "t": 201.43,
+    "kind": "foot",
+    "label": "Fourteen minus twenty-two is minus"
+  },
+  {
+    "t": 203.75,
+    "kind": "foot",
+    "label": "Eighteen minus twenty-two is minus"
+  },
+  {
+    "t": 206.47,
+    "kind": "foot",
+    "label": "Twenty-two minus twenty-two is"
+  },
+  {
+    "t": 209.11,
+    "kind": "foot",
+    "label": "Twenty-six minus twenty-two is"
+  },
+  {
+    "t": 212.19,
+    "kind": "foot",
+    "label": "Thirty minus twenty-two is plus"
+  },
+  {
+    "t": 215.33,
+    "kind": "foot",
+    "label": "Quick check minus eight minus"
+  },
+  {
+    "t": 223.5,
+    "kind": "step",
+    "label": "Squares: 64, 16, 0, 16, 64"
+  },
+  {
+    "t": 235.29,
+    "kind": "foot",
+    "label": "Press eight times eight equals"
+  },
+  {
+    "t": 238.21,
+    "kind": "foot",
+    "label": "Four times four equals sixteen"
+  },
+  {
+    "t": 240.52,
+    "kind": "foot",
+    "label": "Zero times zero equals zero"
+  },
+  {
+    "t": 242.6,
+    "kind": "foot",
+    "label": "Four times four equals sixteen"
+  },
+  {
+    "t": 244.8,
+    "kind": "foot",
+    "label": "Eight times eight equals"
+  },
+  {
+    "t": 247.44,
+    "kind": "step",
+    "label": "Sum of squares = 160"
+  },
+  {
+    "t": 250.97,
+    "kind": "foot",
+    "label": "Sixty-four plus sixteen is eighty"
+  },
+  {
+    "t": 259.49,
+    "kind": "foot",
+    "label": "Write that running total down"
+  },
+  {
+    "t": 264.84,
+    "kind": "cards",
+    "label": "Population (\u00f7 N) vs Sample (\u00f7 n\u22121)"
+  },
+  {
+    "t": 270.23,
+    "kind": "foot",
+    "label": "What do we divide one"
+  },
+  {
+    "t": 274.6,
+    "kind": "card",
+    "label": "Population (\u00f7 5)"
+  },
+  {
+    "t": 283.51,
+    "kind": "foot",
+    "label": "One hundred sixty divided by"
+  },
+  {
+    "t": 287.55,
+    "kind": "foot",
+    "label": "That is the population variance"
+  },
+  {
+    "t": 291.0,
+    "kind": "foot",
+    "label": "\u221a32 = 5.66 alerts (Pop SD)"
+  },
+  {
+    "t": 300.18,
+    "kind": "card",
+    "label": "Sample (\u00f7 4)"
+  },
+  {
+    "t": 310.33,
+    "kind": "foot",
+    "label": "One hundred sixty divided by"
+  },
+  {
+    "t": 313.93,
+    "kind": "foot",
+    "label": "That is the sample variance"
+  },
+  {
+    "t": 317.23,
+    "kind": "foot",
+    "label": "Press the square-root key on"
+  },
+  {
+    "t": 324.9,
+    "kind": "foot",
+    "label": "n \u2212 1 corrects sample underestimation"
+  },
+  {
+    "t": 329.07,
+    "kind": "foot",
+    "label": "Because sample figures sit"
+  },
+  {
+    "t": 339.27,
+    "kind": "foot",
+    "label": "Dividing by n minus one"
+  },
+  {
+    "t": 341.88,
+    "kind": "calcSum",
+    "label": "Shortcut \u00b7 \u03a3x\u00b2 \u2212 n\u00b7x\u0304\u00b2"
+  },
+  {
+    "t": 352.65,
+    "kind": "foot",
+    "label": "This shortcut is a lifesaver"
+  },
+  {
+    "t": 357.74,
+    "kind": "step",
+    "label": "\u03a3x\u00b2 = 196+324+484+676+900 = 2,580"
+  },
+  {
+    "t": 361.37,
+    "kind": "foot",
+    "label": "Fourteen squared is one hundred"
+  },
+  {
+    "t": 363.62,
+    "kind": "foot",
+    "label": "Eighteen squared three hundred"
+  },
+  {
+    "t": 366.23,
+    "kind": "foot",
+    "label": "Twenty-two squared four hundred"
+  },
+  {
+    "t": 369.15,
+    "kind": "foot",
+    "label": "Twenty-six squared six hundred"
+  },
+  {
+    "t": 372.51,
+    "kind": "foot",
+    "label": "And thirty squared nine hundred"
+  },
+  {
+    "t": 374.77,
+    "kind": "foot",
+    "label": "Add the five and the"
+  },
+  {
+    "t": 378.3,
+    "kind": "step",
+    "label": "n\u00b7x\u0304\u00b2 = 5 \u00d7 22 \u00d7 22 = 2,420"
+  },
+  {
+    "t": 389.0,
+    "kind": "step",
+    "label": "2,580 \u2212 2,420 = 160 \u2713"
+  },
+  {
+    "t": 389.57,
+    "kind": "foot",
+    "label": "Subtract two thousand five hundred"
+  },
+  {
+    "t": 398.24,
+    "kind": "foot",
+    "label": "Typical swing: 22 \u00b1 5.66 alerts"
+  },
+  {
+    "t": 403.23,
+    "kind": "foot",
+    "label": "Around an average of twenty-two"
+  },
+  {
+    "t": 420.84,
+    "kind": "foot",
+    "label": "Population \u2192 \u00f7N \u00b7 Sample \u2192 \u00f7(n\u22121)"
+  },
+  {
+    "t": 432.13,
+    "kind": "foot",
+    "label": "If an Indian banking exam"
+  },
+  {
+    "t": 443.08,
+    "kind": "foot",
+    "label": "Given Variance 64 \u2192 \u221a64 = 8"
+  },
+  {
+    "t": 462.38,
+    "kind": "foot",
+    "label": "Pop \u00f7 N, Sample \u00f7 (n \u2212 1)"
+  },
+  {
+    "t": 469.38,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Cheque-Clearing Delays"
+  },
+  {
+    "t": 479.51,
+    "kind": "foot",
+    "label": "Compute the arithmetic mean the"
+  },
+  {
+    "t": 485.15,
+    "kind": "foot",
+    "label": "Stop the video and take"
+  },
+  {
+    "t": 522.46,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Cheque-Clearing Delays"
+  },
+  {
+    "t": 524.33,
+    "kind": "foot",
+    "label": "The five values add up"
+  },
+  {
+    "t": 526.49,
+    "kind": "foot",
+    "label": "Divide by five and the"
+  },
+  {
+    "t": 529.25,
+    "kind": "foot",
+    "label": "The gaps from ten are"
+  },
+  {
+    "t": 533.95,
+    "kind": "foot",
+    "label": "Square them"
+  },
+  {
+    "t": 536.62,
+    "kind": "step",
+    "label": "Pop: 40 \u00f7 5 = 8 \u2192 \u03c3 = 2.83 min"
+  },
+  {
+    "t": 537.69,
+    "kind": "foot",
+    "label": "Forty in total"
+  },
+  {
+    "t": 545.11,
+    "kind": "step",
+    "label": "Sample: 40 \u00f7 4 = 10 \u2192 s = 3.16 min"
+  },
+  {
+    "t": 547.57,
+    "kind": "foot",
+    "label": "Sample variance is forty divided"
+  },
+  {
+    "t": 554.56,
+    "kind": "foot",
+    "label": "Mean \u2192 gaps \u2192 square \u2192 avg \u2192 \u221a"
+  },
+  {
+    "t": 562.5,
+    "kind": "list",
+    "label": "Grouped SD \u00b7 10 Loan Turnaround Times"
+  },
+  {
+    "t": 572.43,
+    "kind": "foot",
+    "label": "How does the method change"
+  },
+  {
+    "t": 575.76,
+    "kind": "foot",
+    "label": "Weight every squared gap by f"
+  },
+  {
+    "t": 578.49,
+    "kind": "foot",
+    "label": "Each class midpoint m stands"
+  },
+  {
+    "t": 588.23,
+    "kind": "foot",
+    "label": "So after you square a"
+  },
+  {
+    "t": 599.44,
+    "kind": "item",
+    "label": "Midpoint m=20, f=3 \u2192 fm=60"
+  },
+  {
+    "t": 608.46,
+    "kind": "item",
+    "label": "Midpoint m=30, f=3 \u2192 fm=90"
+  },
+  {
+    "t": 614.23,
+    "kind": "foot",
+    "label": "Find the population standard"
+  },
+  {
+    "t": 616.95,
+    "kind": "foot",
+    "label": "Step one find total frequency"
+  },
+  {
+    "t": 621.07,
+    "kind": "foot",
+    "label": "Add frequencies two plus three"
+  },
+  {
+    "t": 630.08,
+    "kind": "item",
+    "label": "Midpoint m=40, f=2 \u2192 fm=80  (N=10)"
+  },
+  {
+    "t": 639.97,
+    "kind": "foot",
+    "label": "Grouped Mean = 250 \u00f7 10 = 25 hrs"
+  },
+  {
+    "t": 642.95,
+    "kind": "foot",
+    "label": "Divide two hundred fifty by"
+  },
+  {
+    "t": 647.04,
+    "kind": "calcSum",
+    "label": "Grouped SD \u00b7 Weighted Squared Gaps"
+  },
+  {
+    "t": 652.21,
+    "kind": "foot",
+    "label": "Row one ten minus twenty-five"
+  },
+  {
+    "t": 656.37,
+    "kind": "foot",
+    "label": "Row two twenty minus twenty-five"
+  },
+  {
+    "t": 660.49,
+    "kind": "foot",
+    "label": "Row three thirty minus twenty-five"
+  },
+  {
+    "t": 664.59,
+    "kind": "foot",
+    "label": "Row four forty minus twenty-five"
+  },
+  {
+    "t": 668.34,
+    "kind": "step",
+    "label": "f\u00b7d\u00b2: 450, 75, 75, 450"
+  },
+  {
+    "t": 674.03,
+    "kind": "foot",
+    "label": "Row one fifteen times fifteen"
+  },
+  {
+    "t": 682.53,
+    "kind": "foot",
+    "label": "Row two five times five"
+  },
+  {
+    "t": 689.15,
+    "kind": "foot",
+    "label": "Row three five times five"
+  },
+  {
+    "t": 695.23,
+    "kind": "foot",
+    "label": "Row four fifteen times fifteen"
+  },
+  {
+    "t": 703.34,
+    "kind": "step",
+    "label": "\u03a3f\u00b7d\u00b2 = 1,050 \u2192 \u03c3\u00b2 = 1,050 \u00f7 10 = 105"
+  },
+  {
+    "t": 719.67,
+    "kind": "step",
+    "label": "\u03c3 = \u221a105 = 10.25 hours"
+  },
+  {
+    "t": 722.95,
+    "kind": "foot",
+    "label": "Press square root once on"
+  },
+  {
+    "t": 729.14,
+    "kind": "calcSum",
+    "label": "Grouped Shortcut \u00b7 \u03a3f\u00b7m\u00b2 \u2212 N\u00b7x\u0304\u00b2"
+  },
+  {
+    "t": 737.97,
+    "kind": "foot",
+    "label": "Take the first row ten"
+  },
+  {
+    "t": 744.45,
+    "kind": "foot",
+    "label": "Second row twenty times twenty"
+  },
+  {
+    "t": 750.41,
+    "kind": "foot",
+    "label": "Third row thirty times thirty"
+  },
+  {
+    "t": 756.83,
+    "kind": "foot",
+    "label": "Fourth row forty times forty"
+  },
+  {
+    "t": 763.19,
+    "kind": "foot",
+    "label": "Add the four rows and"
+  },
+  {
+    "t": 766.86,
+    "kind": "step",
+    "label": "N\u00b7x\u0304\u00b2 = 10 \u00d7 25 \u00d7 25 = 6,250"
+  },
+  {
+    "t": 774.72,
+    "kind": "step",
+    "label": "7,300 \u2212 6,250 = 1,050 \u2713"
+  },
+  {
+    "t": 775.75,
+    "kind": "foot",
+    "label": "Seven thousand three hundred minus"
+  },
+  {
+    "t": 781.68,
+    "kind": "foot",
+    "label": "Divide by total N (10), never rows (4)"
+  },
+  {
+    "t": 797.32,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Grouped Pop SD"
+  },
+  {
+    "t": 801.67,
+    "kind": "foot",
+    "label": "Value ten has frequency two"
+  },
+  {
+    "t": 808.73,
+    "kind": "foot",
+    "label": "Compute the population standard"
+  },
+  {
+    "t": 812.93,
+    "kind": "foot",
+    "label": "Stop the video and take"
+  },
+  {
+    "t": 850.06,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Grouped Pop SD"
+  },
+  {
+    "t": 852.19,
+    "kind": "foot",
+    "label": "Total frequency N is ten"
+  },
+  {
+    "t": 854.61,
+    "kind": "foot",
+    "label": "The mean is two hundred"
+  },
+  {
+    "t": 858.35,
+    "kind": "foot",
+    "label": "The gaps from twenty are"
+  },
+  {
+    "t": 864.35,
+    "kind": "step",
+    "label": "\u03a3f\u00b7d\u00b2 = 200 + 0 + 200 = 400"
+  },
+  {
+    "t": 867.13,
+    "kind": "foot",
+    "label": "Row one one hundred times"
+  },
+  {
+    "t": 870.75,
+    "kind": "foot",
+    "label": "Row two is zero"
+  },
+  {
+    "t": 872.61,
+    "kind": "foot",
+    "label": "Row three is two hundred"
+  },
+  {
+    "t": 874.56,
+    "kind": "step",
+    "label": "\u03c3\u00b2 = 40 \u2192 \u03c3 = \u221a40 = 6.32"
+  },
+  {
+    "t": 877.29,
+    "kind": "foot",
+    "label": "Divide by ten to get"
+  },
+  {
+    "t": 879.89,
+    "kind": "foot",
+    "label": "Press square root and the"
+  },
+  {
+    "t": 884.84,
+    "kind": "cards",
+    "label": "Three Properties of Spread"
+  },
+  {
+    "t": 898.3,
+    "kind": "card",
+    "label": "All Equal"
+  },
+  {
+    "t": 916.58,
+    "kind": "card",
+    "label": "Shift (+b)"
+  },
+  {
+    "t": 924.07,
+    "kind": "foot",
+    "label": "Suppose Gomti Bank pays every"
+  },
+  {
+    "t": 931.99,
+    "kind": "foot",
+    "label": "The average salary rises by"
+  },
+  {
+    "t": 937.94,
+    "kind": "foot",
+    "label": "Adding \u20b910k moves mean & data equally"
+  },
+  {
+    "t": 940.37,
+    "kind": "foot",
+    "label": "Every data point moves right"
+  },
+  {
+    "t": 949.95,
+    "kind": "foot",
+    "label": "Therefore adding or subtracting a"
+  },
+  {
+    "t": 957.94,
+    "kind": "card",
+    "label": "Scale (\u00d7k)"
+  },
+  {
+    "t": 964.61,
+    "kind": "foot",
+    "label": "Suppose every branch's daily cash"
+  },
+  {
+    "t": 969.97,
+    "kind": "foot",
+    "label": "Every gap from the mean"
+  },
+  {
+    "t": 982.46,
+    "kind": "foot",
+    "label": "Var(aX + b) = a\u00b2 \u00d7 Var(X)"
+  },
+  {
+    "t": 987.47,
+    "kind": "foot",
+    "label": "Because Variance squares every gap"
+  },
+  {
+    "t": 996.17,
+    "kind": "foot",
+    "label": "That is why Variance of"
+  },
+  {
+    "t": 1008.36,
+    "kind": "calcSum",
+    "label": "Scaling Rule \u00b7 Y = 3X + 10"
+  },
+  {
+    "t": 1012.67,
+    "kind": "foot",
+    "label": "Let us check it with"
+  },
+  {
+    "t": 1015.49,
+    "kind": "foot",
+    "label": "Suppose a series X has"
+  },
+  {
+    "t": 1020.37,
+    "kind": "foot",
+    "label": "We transform every value using"
+  },
+  {
+    "t": 1027.74,
+    "kind": "step",
+    "label": "Drop +10 \u00b7 New SD = 3 \u00d7 5 = 15"
+  },
+  {
+    "t": 1034.87,
+    "kind": "foot",
+    "label": "Next scale by three new"
+  },
+  {
+    "t": 1041.28,
+    "kind": "step",
+    "label": "New Var = 3\u00b2 \u00d7 25 = 9 \u00d7 25 = 225"
+  },
+  {
+    "t": 1048.99,
+    "kind": "foot",
+    "label": "Check fifteen times fifteen equals"
+  },
+  {
+    "t": 1052.88,
+    "kind": "foot",
+    "label": "Shift: no change \u00b7 Scale: k & k\u00b2"
+  },
+  {
+    "t": 1062.8,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Scaling Rule"
+  },
+  {
+    "t": 1068.59,
+    "kind": "foot",
+    "label": "Every observation is transformed"
+  },
+  {
+    "t": 1073.77,
+    "kind": "foot",
+    "label": "Find the new variance and"
+  },
+  {
+    "t": 1093.18,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Y = 5X \u2212 4"
+  },
+  {
+    "t": 1094.69,
+    "kind": "foot",
+    "label": "Drop the minus four completely"
+  },
+  {
+    "t": 1100.09,
+    "kind": "foot",
+    "label": "Square the multiplier five five"
+  },
+  {
+    "t": 1106.8,
+    "kind": "step",
+    "label": "New SD = \u221a175 = 13.23"
+  },
+  {
+    "t": 1109.37,
+    "kind": "foot",
+    "label": "Press the square-root key on"
+  },
+  {
+    "t": 1115.62,
+    "kind": "calcSum",
+    "label": "Combined SD \u00b7 Equal Groups (10 & 10)"
+  },
+  {
+    "t": 1121.17,
+    "kind": "foot",
+    "label": "Both of them change one"
+  },
+  {
+    "t": 1123.21,
+    "kind": "foot",
+    "label": "But now the Regional Office"
+  },
+  {
+    "t": 1130.55,
+    "kind": "foot",
+    "label": "It has two parts then"
+  },
+  {
+    "t": 1136.59,
+    "kind": "foot",
+    "label": "Let us work one together"
+  },
+  {
+    "t": 1138.09,
+    "kind": "foot",
+    "label": "Two teams have ten clerks"
+  },
+  {
+    "t": 1140.71,
+    "kind": "foot",
+    "label": "Team one clears four files"
+  },
+  {
+    "t": 1148.15,
+    "kind": "foot",
+    "label": "We want the standard deviation"
+  },
+  {
+    "t": 1151.98,
+    "kind": "step",
+    "label": "Combined mean = 6  |  d = 2 each"
+  },
+  {
+    "t": 1157.41,
+    "kind": "foot",
+    "label": "Start with the spread inside"
+  },
+  {
+    "t": 1159.89,
+    "kind": "foot",
+    "label": "Three squared is nine"
+  },
+  {
+    "t": 1161.47,
+    "kind": "foot",
+    "label": "Then comes the distance"
+  },
+  {
+    "t": 1163.86,
+    "kind": "step",
+    "label": "Within (3\u00b2=9) + Between (2\u00b2=4) = 13"
+  },
+  {
+    "t": 1167.87,
+    "kind": "foot",
+    "label": "Nine plus four is thirteen"
+  },
+  {
+    "t": 1172.57,
+    "kind": "step",
+    "label": "Combined SD = \u221a13 = 3.61"
+  },
+  {
+    "t": 1174.69,
+    "kind": "foot",
+    "label": "Press the square root and"
+  },
+  {
+    "t": 1178.96,
+    "kind": "foot",
+    "label": "Never answer 3 \u2014 groups differ!"
+  },
+  {
+    "t": 1183.53,
+    "kind": "foot",
+    "label": "The teams are different from"
+  },
+  {
+    "t": 1187.56,
+    "kind": "calcSum",
+    "label": "Combined SD \u00b7 Unequal Groups (40 & 60)"
+  },
+  {
+    "t": 1192.53,
+    "kind": "foot",
+    "label": "So we multiply each group's"
+  },
+  {
+    "t": 1199.55,
+    "kind": "foot",
+    "label": "Forty loans average ten lakh"
+  },
+  {
+    "t": 1209.82,
+    "kind": "step",
+    "label": "Combined mean = (400+900) \u00f7 100 = 13"
+  },
+  {
+    "t": 1211.89,
+    "kind": "foot",
+    "label": "First the combined mean"
+  },
+  {
+    "t": 1213.71,
+    "kind": "foot",
+    "label": "Forty times ten is four"
+  },
+  {
+    "t": 1216.15,
+    "kind": "foot",
+    "label": "Sixty times fifteen is nine"
+  },
+  {
+    "t": 1219.19,
+    "kind": "foot",
+    "label": "Their sum divided by one"
+  },
+  {
+    "t": 1222.44,
+    "kind": "step",
+    "label": "Grp 1: 9+9=18  |  Grp 2: 16+4=20"
+  },
+  {
+    "t": 1229.75,
+    "kind": "foot",
+    "label": "Take the forty loans first"
+  },
+  {
+    "t": 1231.69,
+    "kind": "foot",
+    "label": "Their variance is nine"
+  },
+  {
+    "t": 1233.33,
+    "kind": "foot",
+    "label": "Their mean of ten is"
+  },
+  {
+    "t": 1238.89,
+    "kind": "foot",
+    "label": "That makes eighteen"
+  },
+  {
+    "t": 1240.57,
+    "kind": "foot",
+    "label": "Write eighteen beside the forty"
+  },
+  {
+    "t": 1243.35,
+    "kind": "foot",
+    "label": "Then the sixty loans"
+  },
+  {
+    "t": 1245.07,
+    "kind": "foot",
+    "label": "Their variance is sixteen"
+  },
+  {
+    "t": 1246.97,
+    "kind": "foot",
+    "label": "Their mean of fifteen is"
+  },
+  {
+    "t": 1251.39,
+    "kind": "foot",
+    "label": "That makes twenty"
+  },
+  {
+    "t": 1253.05,
+    "kind": "foot",
+    "label": "Write twenty beside the sixty"
+  },
+  {
+    "t": 1255.32,
+    "kind": "step",
+    "label": "(40\u00d718 + 60\u00d720) \u00f7 100 = 19.2"
+  },
+  {
+    "t": 1262.23,
+    "kind": "foot",
+    "label": "Multiply each line"
+  },
+  {
+    "t": 1263.81,
+    "kind": "foot",
+    "label": "Forty times eighteen is seven"
+  },
+  {
+    "t": 1266.81,
+    "kind": "foot",
+    "label": "Sixty times twenty is one"
+  },
+  {
+    "t": 1270.07,
+    "kind": "foot",
+    "label": "Add the two and you"
+  },
+  {
+    "t": 1275.35,
+    "kind": "step",
+    "label": "Combined SD = \u221a19.2 = 4.38"
+  },
+  {
+    "t": 1277.99,
+    "kind": "foot",
+    "label": "That is the combined variance"
+  },
+  {
+    "t": 1280.45,
+    "kind": "foot",
+    "label": "Press the square root once"
+  },
+  {
+    "t": 1285.62,
+    "kind": "foot",
+    "label": "Within-group + Between-group variation"
+  },
+  {
+    "t": 1289.45,
+    "kind": "foot",
+    "label": "The spread inside each group"
+  },
+  {
+    "t": 1293.35,
+    "kind": "foot",
+    "label": "The distance between the group"
+  },
+  {
+    "t": 1298.78,
+    "kind": "question",
+    "label": "Standard Error \u00b7 SE = SD \u00f7 \u221an"
+  },
+  {
+    "t": 1302.53,
+    "kind": "foot",
+    "label": "But take one sample of"
+  },
+  {
+    "t": 1306.75,
+    "kind": "foot",
+    "label": "Their averages will also differ"
+  },
+  {
+    "t": 1309.45,
+    "kind": "foot",
+    "label": "This wobble of the average"
+  },
+  {
+    "t": 1313.19,
+    "kind": "foot",
+    "label": "Past papers like to place"
+  },
+  {
+    "t": 1316.45,
+    "kind": "foot",
+    "label": "The formula is short standard"
+  },
+  {
+    "t": 1322.29,
+    "kind": "foot",
+    "label": "Say the standard deviation is"
+  },
+  {
+    "t": 1327.05,
+    "kind": "foot",
+    "label": "The root of twenty-five is"
+  },
+  {
+    "t": 1329.84,
+    "kind": "foot",
+    "label": "Ten divided by five is"
+  },
+  {
+    "t": 1332.17,
+    "kind": "foot",
+    "label": "So the average wobbles by"
+  },
+  {
+    "t": 1338.31,
+    "kind": "foot",
+    "label": "Now your turn and pause"
+  },
+  {
+    "t": 1341.93,
+    "kind": "foot",
+    "label": "This time you get the"
+  },
+  {
+    "t": 1345.65,
+    "kind": "foot",
+    "label": "The variance is one point"
+  },
+  {
+    "t": 1349.77,
+    "kind": "foot",
+    "label": "What are the standard deviation"
+  },
+  {
+    "t": 1377.66,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Standard Error"
+  },
+  {
+    "t": 1381.59,
+    "kind": "foot",
+    "label": "The root of forty is"
+  },
+  {
+    "t": 1384.89,
+    "kind": "step",
+    "label": "SE = 1.03 \u00f7 6.32 = 0.16"
+  },
+  {
+    "t": 1388.17,
+    "kind": "foot",
+    "label": "Divide by \u221an, never by n itself"
+  },
+  {
+    "t": 1391.1,
+    "kind": "cards",
+    "label": "Coefficient of Variation \u00b7 CV = (SD \u00f7 Mean) \u00d7 100"
+  },
+  {
+    "t": 1398.97,
+    "kind": "foot",
+    "label": "Lucknow averages forty lakh with"
+  },
+  {
+    "t": 1403.81,
+    "kind": "foot",
+    "label": "Kanpur averages eighty lakh with"
+  },
+  {
+    "t": 1408.07,
+    "kind": "foot",
+    "label": "At first glance six lakh"
+  },
+  {
+    "t": 1413.14,
+    "kind": "foot",
+    "label": "Cannot compare raw SDs on unequal means"
+  },
+  {
+    "t": 1414.79,
+    "kind": "foot",
+    "label": "A six lakh swing on"
+  },
+  {
+    "t": 1423.21,
+    "kind": "foot",
+    "label": "Just as you cannot compare"
+  },
+  {
+    "t": 1436.38,
+    "kind": "foot",
+    "label": "CV expresses spread as % of mean"
+  },
+  {
+    "t": 1450.8,
+    "kind": "card",
+    "label": "Kanpur"
+  },
+  {
+    "t": 1455.97,
+    "kind": "foot",
+    "label": "For Lucknow six divided by"
+  },
+  {
+    "t": 1470.92,
+    "kind": "foot",
+    "label": "Lower CV = steadier \u2192 Kanpur wins!"
+  },
+  {
+    "t": 1476.01,
+    "kind": "foot",
+    "label": "So a lower CV means"
+  },
+  {
+    "t": 1482.43,
+    "kind": "foot",
+    "label": "Kanpur's CV of ten per"
+  },
+  {
+    "t": 1493.18,
+    "kind": "foot",
+    "label": "Coeff. of SD = SD \u00f7 Mean (no \u00d7100)"
+  },
+  {
+    "t": 1495.45,
+    "kind": "foot",
+    "label": "Some papers ask for the"
+  },
+  {
+    "t": 1501.27,
+    "kind": "foot",
+    "label": "It is the same division"
+  },
+  {
+    "t": 1504.99,
+    "kind": "foot",
+    "label": "For Lucknow it is zero"
+  },
+  {
+    "t": 1507.5,
+    "kind": "foot",
+    "label": "Mean must be > 0 (never \u00f7 0)"
+  },
+  {
+    "t": 1517.87,
+    "kind": "foot",
+    "label": "If the mean is zero"
+  },
+  {
+    "t": 1528.52,
+    "kind": "calcSum",
+    "label": "Back-Solving Mean from SD & CV"
+  },
+  {
+    "t": 1538.69,
+    "kind": "foot",
+    "label": "Rearranging CV equals SD over"
+  },
+  {
+    "t": 1547.33,
+    "kind": "foot",
+    "label": "Let us work one together"
+  },
+  {
+    "t": 1551.73,
+    "kind": "foot",
+    "label": "Suppose a credit portfolio has"
+  },
+  {
+    "t": 1559.15,
+    "kind": "foot",
+    "label": "Find the arithmetic mean"
+  },
+  {
+    "t": 1561.38,
+    "kind": "step",
+    "label": "12 \u00f7 25 = 0.48 \u2192 \u00d7 100 = \u20b948L"
+  },
+  {
+    "t": 1566.47,
+    "kind": "foot",
+    "label": "Do not stop there multiply"
+  },
+  {
+    "t": 1569.64,
+    "kind": "foot",
+    "label": "Zero point four eight times"
+  },
+  {
+    "t": 1582.28,
+    "kind": "foot",
+    "label": "Keep \u00d7100; Mean is in \u20b9L, not %"
+  },
+  {
+    "t": 1597.36,
+    "kind": "foot",
+    "label": "Lower CV = steadier performance"
+  },
+  {
+    "t": 1604.96,
+    "kind": "question",
+    "label": "Your Turn \u00b7 Back-Solve Mean"
+  },
+  {
+    "t": 1614.73,
+    "kind": "foot",
+    "label": "Find the arithmetic mean in"
+  },
+  {
+    "t": 1633.64,
+    "kind": "calcSum",
+    "label": "Check \u00b7 Back-Solve Mean"
+  },
+  {
+    "t": 1635.99,
+    "kind": "foot",
+    "label": "Nine divided by fifteen equals"
+  },
+  {
+    "t": 1639.69,
+    "kind": "foot",
+    "label": "Multiply by one hundred the"
+  },
+  {
+    "t": 1644.35,
+    "kind": "foot",
+    "label": "Quick check nine divided by"
+  },
+  {
+    "t": 1650.94,
+    "kind": "question",
+    "label": "Kadapa Q1 \u00b7 North vs South Wing CV"
+  },
+  {
+    "t": 1655.17,
+    "kind": "foot",
+    "label": "At Vedavati Bank's Kadapa branch"
+  },
+  {
+    "t": 1666.57,
+    "kind": "foot",
+    "label": "Question one comes from"
+  },
+  {
+    "t": 1671.05,
+    "kind": "foot",
+    "label": "Kadapa's North Wing averages fifty"
+  },
+  {
+    "t": 1682.39,
+    "kind": "foot",
+    "label": "Compute both coefficients of"
+  },
+  {
+    "t": 1687.75,
+    "kind": "foot",
+    "label": "Pause the video if you"
+  },
+  {
+    "t": 1719.64,
+    "kind": "cards",
+    "label": "Kadapa Q1 Answer \u00b7 CV Comparison"
+  },
+  {
+    "t": 1730.3,
+    "kind": "card",
+    "label": "South Wing"
+  },
+  {
+    "t": 1735.15,
+    "kind": "foot",
+    "label": "Because sixteen per cent is"
+  },
+  {
+    "t": 1740.85,
+    "kind": "foot",
+    "label": "The common trap is picking"
+  },
+  {
+    "t": 1748.24,
+    "kind": "question",
+    "label": "Kadapa Q2 \u00b7 Variance to SD"
+  },
+  {
+    "t": 1758.77,
+    "kind": "foot",
+    "label": "Find the population standard"
+  },
+  {
+    "t": 1772.62,
+    "kind": "calcSum",
+    "label": "Kadapa Q2 Answer \u00b7 Pop SD"
+  },
+  {
+    "t": 1784.67,
+    "kind": "foot",
+    "label": "Check it by multiplying seven"
+  },
+  {
+    "t": 1790.4,
+    "kind": "question",
+    "label": "Kadapa Q3 \u00b7 Teller Queue SD"
+  },
+  {
+    "t": 1793.99,
+    "kind": "foot",
+    "label": "Over four days the teller"
+  },
+  {
+    "t": 1800.61,
+    "kind": "foot",
+    "label": "Compute both the population"
+  },
+  {
+    "t": 1805.53,
+    "kind": "foot",
+    "label": "Stop the video and take"
+  },
+  {
+    "t": 1842.74,
+    "kind": "calcSum",
+    "label": "Kadapa Q3 Answer \u00b7 Teller Queue SD"
+  },
+  {
+    "t": 1845.71,
+    "kind": "foot",
+    "label": "Divide by four and the"
+  },
+  {
+    "t": 1848.87,
+    "kind": "foot",
+    "label": "The gaps from sixteen are"
+  },
+  {
+    "t": 1853.29,
+    "kind": "foot",
+    "label": "Square them thirty-six and four"
+  },
+  {
+    "t": 1856.84,
+    "kind": "step",
+    "label": "Pop: 80 \u00f7 4 = 20 \u2192 \u03c3 = 4.47"
+  },
+  {
+    "t": 1857.39,
+    "kind": "foot",
+    "label": "That is eighty in total"
+  },
+  {
+    "t": 1865.29,
+    "kind": "step",
+    "label": "Sample: 80 \u00f7 3 = 26.67 \u2192 s = 5.16"
+  },
+  {
+    "t": 1866.99,
+    "kind": "foot",
+    "label": "Sample variance is eighty divided"
+  },
+  {
+    "t": 1874.7,
+    "kind": "question",
+    "label": "Kadapa Q4 \u00b7 Budget Scaling Y = 2X + 10"
+  },
+  {
+    "t": 1885.79,
+    "kind": "foot",
+    "label": "Next year Prakash adds a"
+  },
+  {
+    "t": 1892.31,
+    "kind": "foot",
+    "label": "The five also doubles to"
+  },
+  {
+    "t": 1898.47,
+    "kind": "foot",
+    "label": "What are the new standard"
+  },
+  {
+    "t": 1916.72,
+    "kind": "calcSum",
+    "label": "Kadapa Q4 Answer \u00b7 Y = 2X + 10"
+  },
+  {
+    "t": 1921.61,
+    "kind": "foot",
+    "label": "Multiply old standard deviation by"
+  },
+  {
+    "t": 1930.18,
+    "kind": "step",
+    "label": "New Var = 4 \u00d7 144 = 576"
+  },
+  {
+    "t": 1940.05,
+    "kind": "foot",
+    "label": "Check twenty-four times twenty-fou"
+  },
+  {
+    "t": 1944.4,
+    "kind": "question",
+    "label": "Kadapa Q5 \u00b7 Find SD from Mean & CV"
+  },
+  {
+    "t": 1955.95,
+    "kind": "foot",
+    "label": "This time the mean is"
+  },
+  {
+    "t": 1959.43,
+    "kind": "foot",
+    "label": "Find the standard deviation in"
+  },
+  {
+    "t": 1984.08,
+    "kind": "calcSum",
+    "label": "Kadapa Q5 Answer \u00b7 SD from CV"
+  },
+  {
+    "t": 1991.25,
+    "kind": "foot",
+    "label": "Multiply twelve point five by"
+  },
+  {
+    "t": 2001.41,
+    "kind": "foot",
+    "label": "Check seven point five divided"
+  },
+  {
+    "t": 2009.28,
+    "kind": "question",
+    "label": "No-Calculator Q1 \u00b7 Identical Balances"
+  },
+  {
+    "t": 2012.49,
+    "kind": "foot",
+    "label": "Question one a branch records"
+  },
+  {
+    "t": 2020.79,
+    "kind": "foot",
+    "label": "Without touching your calculator"
+  },
+  {
+    "t": 2031.3,
+    "kind": "cards",
+    "label": "Q1 Answer"
+  },
+  {
+    "t": 2041.34,
+    "kind": "question",
+    "label": "No-Calculator Q2 \u00b7 Zero Mean"
+  },
+  {
+    "t": 2048.71,
+    "kind": "foot",
+    "label": "Why can nobody give its"
+  },
+  {
+    "t": 2058.32,
+    "kind": "cards",
+    "label": "Q2 Answer"
+  },
+  {
+    "t": 2063.37,
+    "kind": "foot",
+    "label": "For such a branch you"
+  },
+  {
+    "t": 2067.78,
+    "kind": "question",
+    "label": "Recap \u00b7 Six Tools Today"
+  },
+  {
+    "t": 2085.48,
+    "kind": "mindMap",
+    "label": "Class Map \u00b7 Measuring Spread & Consistency"
+  },
+  {
+    "t": 2094.1,
+    "kind": "foot",
+    "label": "Grouped SD: weight gaps by f"
+  },
+  {
+    "t": 2100.0,
+    "kind": "branch",
+    "label": "Shift & Scale"
+  },
+  {
+    "t": 2103.6,
+    "kind": "branch",
+    "label": "Merged & SE"
+  },
+  {
+    "t": 2108.48,
+    "kind": "branch",
+    "label": "CV"
+  },
+  {
+    "t": 2114.08,
+    "kind": "cards",
+    "label": "At-Home Practice \u00b7 Turn CV Round"
+  },
+  {
+    "t": 2123.82,
+    "kind": "card",
+    "label": "Fund 2"
+  },
+  {
+    "t": 2127.75,
+    "kind": "foot",
+    "label": "Work out the standard deviation"
+  },
+  {
+    "t": 2132.32,
+    "kind": "safeEnd",
+    "label": "Kanpur Wins \u00b7 10% CV"
+  },
+  {
+    "t": 2139.6,
+    "kind": "safeEnd",
+    "label": "Next Class \u00b7 Skewness & Shape"
+  },
+  {
+    "t": 2158.2,
+    "kind": "safeEnd",
+    "label": "end"
+  }
+]

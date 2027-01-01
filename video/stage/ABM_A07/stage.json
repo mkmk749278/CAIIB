@@ -1,0 +1,16 @@
+{
+  "id": "ABM_A07",
+  "paper": "ABM",
+  "module": "A",
+  "title": "Variance, Standard Deviation and CV",
+  "look": "room",
+  "audio": "ABM/A07/stage/master.wav",
+  "script": "course/abm/A/A07/script_class.md",
+  "duration": 2167.604,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "abm_a07_full.html",
+  "words": "data/abm_a07_words.json",
+  "beats": "data/abm_a07_beats.json"
+}
