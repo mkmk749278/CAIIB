@@ -13,21 +13,35 @@ permissions:
   actions: write
   issues: write
   pull-requests: write
-concurrency:
-  group: voice-auto
-  cancel-in-progress: false
+# two jobs side by side (1 Jan 2027): starting a video takes half an hour and must not keep the next recordings waiting
 jobs:
-  auto:
+  clean:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 120
+    concurrency: { group: voice-auto, cancel-in-progress: false }
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v4.2.2
+      - &code
+        uses: actions/checkout@v4.2.2
         with:
           ref: main
-      - run: |
+      - &tools
+        run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q faster-whisper numpy soundfile
-      - run: python3 tools/voice/auto.py
+      - run: python3 tools/voice/auto.py --clean
+  video:
+    needs: clean
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    concurrency: { group: voice-video, cancel-in-progress: false }
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - *code
+      - *tools
+      - run: python3 tools/voice/auto.py --video

@@ -1,7 +1,7 @@
 # M01 · Percent, without a pen
 
 - Course: bank jobs (clerk and officer) · Maths base · pilot class (28 Dec 2026)
-- Status: DRAFT 2 (1 Jan 2027): two student listens (clarity 7 and 8, flow 8 and 9, speed 7, next class 9) mended; sums checked by `tools/check/bankjobs_pilot.py`; fresh listen open
+- Status: READY TO RECORD (1 Jan 2027): fresh listen passed (clarity 9, flow 9, live teacher 9, speed 8, next class 9), its three clearer wordings taken; sums checked by `tools/check/bankjobs_pilot.py`
 - Learner can: turn a percent into a fraction or into tens, go up and down, go back to the old price, and say when to skip
 
 ## The price tag
@@ -49,7 +49,7 @@ N012 · These slices you should know by heart. Don't mug them up now, only see t
 N013 · Your turn. Sixteen and two thirds per cent of seven hundred and seventy-four. Say the slice first, then the answer.
 > 3 C: "16⅔% of 774 = ?" · H: 18 s
 
-N014 · One sixth. Six hundred by six is a hundred, and the other hundred and seventy-four by six is twenty-nine. One hundred and twenty-nine.
+N014 · One sixth. Break seven hundred and seventy-four into easy pieces. Six hundred by six is a hundred. One hundred and twenty by six is twenty. The last fifty-four by six is nine. Together, one hundred and twenty-nine.
 > 3 B: "600 ÷ 6 = 100 · 174 ÷ 6 = 29 → 129 ✓"
 
 ## When there is no slice
@@ -83,7 +83,7 @@ N022 · Most people say yes. Count it. Twenty per cent of five hundred is one hu
 N023 · Four hundred and eighty. Twenty rupees are gone. The second twenty per cent was taken from a bigger number, so it was a bigger bite.
 > 5 C: "₹480 · THE SECOND PERCENT BITES THE NEW NUMBER"
 
-N024 · There's a fast way, with slices. Twenty per cent is one fifth. So up means six slices for every five, and down means four for every five. Six times four is twenty-four. Five times five is twenty-five. So out of twenty-five parts, one is gone. And one out of twenty-five is the same as four out of a hundred. Four per cent.
+N024 · There's a fast way, with slices. Twenty per cent is one fifth. Going up turns five parts into six. Coming down turns five parts into four. One change comes on top of the other, so we multiply. Six times four is twenty-four. Five times five is twenty-five. So out of twenty-five parts, one is gone. And one out of twenty-five is the same as four out of a hundred. Four per cent.
 > 5 B: "6/5 × 4/5 = 24/25 · 1/25 = 4/100 → −4%"
 
 N025 · When the same per cent goes up and then down, it's even shorter. Multiply it by itself, and divide by a hundred. Twenty times twenty is four hundred. Divide by a hundred, and it's four. Four per cent, and always a loss. How much do you lose with ten up and ten down?
@@ -123,7 +123,7 @@ N034 · Now you alone. Three questions, and each has thirty seconds. Pen down, i
 N035 · One. To pass, a student needs forty per cent. He got one hundred and fifty marks, and he failed by thirty. How many marks is the whole paper?
 > 7 C: "1. Pass = 40% · got 150 · failed by 30 → full marks?" · H: 30 s
 
-N036 · He needed one hundred and eighty, and that's forty per cent. Twenty per cent is one fifth, so forty is two slices of five. One slice is ninety. The paper has four hundred and fifty.
+N036 · He needed one hundred and eighty, and that's forty per cent. Twenty per cent is one fifth, so forty is two slices of five. If two slices are one hundred and eighty, one slice is half of that, ninety. Five slices make four hundred and fifty. That's the full paper.
 > 7 A: "150 + 30 = 180 = 2/5 · 1/5 = 90 · 5 × 90 = 450 ✓"
 
 N037 · Two. A phone costs twelve thousand, less twelve and a half per cent. What do you pay?
