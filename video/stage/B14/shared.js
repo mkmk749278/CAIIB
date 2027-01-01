@@ -31,7 +31,7 @@
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/"/g, '&quot;').replace(/x\u0304(&\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');
   }
 
   function clamp(v, lo, hi) {
@@ -152,7 +152,7 @@
       const p = easeOut(extra.strikeProg);
       const x1 = x + 28;
       const x2 = x + 28 + (w - 56) * p;
-      const my = y + h / 2;
+      const my = y + h / 2 + (cfg.label && cfg.body && !cfg.big ? 24 : 0);
       strikeSvg = `<line x1="${x1}" y1="${my}" x2="${x2}" y2="${my}" stroke="${P.coral}" stroke-width="6" stroke-linecap="round"/>`;
     }
 
@@ -316,7 +316,7 @@
     if (myth && t >= myth.t) {
       const op = fade(t, myth.t, 0.20);
       const sp = myth.strikeAt && t >= myth.strikeAt ? (t - myth.strikeAt) / 0.32 : 0;
-      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);
+      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);
       if (myth.body2 && myth.body2At && t >= myth.body2At) cfg.body = myth.body2;
       svg += renderCard(150, 140, 980, 175, cfg, op, { strikeProg: sp });
     }
@@ -458,8 +458,24 @@
     if (sc.question2 && sc.question2At && t >= sc.question2At) qStr = sc.question2;
     if (sc.question3 && sc.question3At && t >= sc.question3At) qStr = sc.question3;
     if (sc.question4 && sc.question4At && t >= sc.question4At) qStr = sc.question4;
+    const keptLines = []; let show1 = 0;
+    if (!sc.foots && !sc.foot) {
+      let cur = sc.question || '';
+      for (const n of [2, 3, 4, 5]) {
+        const q = sc['question' + n], at = sc['question' + n + 'At'];
+        if (q && at != null && t >= at) { if (cur && cur !== q) keptLines.push(cur); cur = q; }
+      }
+      if (cur) qStr = cur;
+      const gone = sc.answer2 && sc.answer2At && t >= sc.answer2At && !(sc.options || []).length;
+      const show = gone ? [] : (sc.options || []).length ? keptLines.filter((x) => /\d/.test(x)).slice(-1) : keptLines.slice(-3);
+      show.forEach((x, i) => {
+        const y = (sc.options || []).length ? 112 : 202 - (show.length - 1 - i) * 40;
+        if ((sc.options || []).length) show1 = 1;
+        svg += `<text data-skip-word-count="1" x="640" y="${y}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${x.length > 84 ? 28 : 32}" font-weight="600" fill="${P.muted}">${esc(x)}</text>`;
+      });
+    }
     const qLines = wrapText(qStr, 42);
-    const qStartY = sc.options && sc.options.length ? 156 : 240;
+    const qStartY = sc.options && sc.options.length ? (show1 ? 168 : 156) : keptLines.length ? 264 : 240;
     if (qOp > 0.01 && !movedOn) {
       svg += renderTextLines(qLines, 640, qStartY, 48, {
         size: 38,
@@ -471,7 +487,7 @@
 
     if (sc.subPrompt && t >= sc.subPrompt.t && (!sc.revealAt || t < sc.revealAt)) {
       const spOp = fade(t, sc.subPrompt.t, 0.20);
-      svg += `<text x="640" y="365" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="700" fill="${P.gold}" opacity="${spOp.toFixed(3)}">${esc((sc.subPrompt.text2 && sc.subPrompt.text2At && t >= sc.subPrompt.text2At) ? sc.subPrompt.text2 : sc.subPrompt.text)}</text>`;
+      svg += `<text x="640" y="${(sc.options || []).length === 2 ? 545 : 365}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="700" fill="${P.gold}" opacity="${spOp.toFixed(3)}">${esc((sc.subPrompt.text2 && sc.subPrompt.text2At && t >= sc.subPrompt.text2At) ? sc.subPrompt.text2 : sc.subPrompt.text)}</text>`;
     }
 
     const revealed = sc.revealAt != null && t >= sc.revealAt;
@@ -519,7 +535,7 @@
       if (sc.answer4 && sc.answer4At && t >= sc.answer4At) aText = sc.answer4;
       if (sc.answer5 && sc.answer5At && t >= sc.answer5At) aText = sc.answer5;
       if (sc.answer6 && sc.answer6At && t >= sc.answer6At) aText = sc.answer6;
-      const ay = opts.length ? 635 : 445;
+      const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 : 445;
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;

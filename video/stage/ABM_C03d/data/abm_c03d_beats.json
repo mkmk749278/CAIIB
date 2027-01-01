@@ -1,0 +1,1279 @@
+{
+  "lesson": "ABM_C03d",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Shobha",
+      "what": "Two Questions · One Law"
+    },
+    {
+      "t": 8.112,
+      "band": 3,
+      "line_id": "N001",
+      "word": "hundred",
+      "what": "200 pairs delivered in Aug"
+    },
+    {
+      "t": 10.46,
+      "band": 3,
+      "line_id": "N001",
+      "word": "paid",
+      "what": "Buyer still unpaid"
+    },
+    {
+      "t": 12.12,
+      "band": 3,
+      "line_id": "N002",
+      "word": "Behind",
+      "what": "Enterprise Size"
+    },
+    {
+      "t": 16.76,
+      "band": 3,
+      "line_id": "N002",
+      "word": "decides",
+      "what": "Who decides if small?"
+    },
+    {
+      "t": 18.24,
+      "band": 3,
+      "line_id": "N003",
+      "word": "Vaishali",
+      "what": "One law for both"
+    },
+    {
+      "t": 21.04,
+      "band": 3,
+      "line_id": "N003",
+      "word": "answers",
+      "what": "One law answers both"
+    },
+    {
+      "t": 23.62,
+      "band": 3,
+      "line_id": "N003",
+      "word": "MSMED",
+      "what": "MSMED Act, 2006"
+    },
+    {
+      "t": 25.14,
+      "band": 3,
+      "line_id": "N003",
+      "word": "two",
+      "what": "MSMED Act, 2006"
+    },
+    {
+      "t": 26.78,
+      "band": 3,
+      "line_id": "N004",
+      "word": "The",
+      "what": "MSME Limits · w.e.f. 1 Apr 2025"
+    },
+    {
+      "t": 31.24,
+      "band": 3,
+      "line_id": "N004",
+      "word": "machines?",
+      "what": "Micro"
+    },
+    {
+      "t": 33.16,
+      "band": 3,
+      "line_id": "N004",
+      "word": "sell",
+      "what": "2 rulers: Plant/Machinery & Turnover"
+    },
+    {
+      "t": 34.78,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Since",
+      "what": "New limits: 1 Apr 2025"
+    },
+    {
+      "t": 39.86,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Micro",
+      "what": "≤ ₹2.5 Cr · ≤ ₹10 Cr"
+    },
+    {
+      "t": 45.44,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Small",
+      "what": "Small"
+    },
+    {
+      "t": 49.68,
+      "band": 3,
+      "line_id": "N007",
+      "word": "And",
+      "what": "Medium"
+    },
+    {
+      "t": 55.76,
+      "band": 3,
+      "line_id": "N008",
+      "word": "Two",
+      "what": "2.5 → 25 → 125 Cr"
+    },
+    {
+      "t": 60.72,
+      "band": 3,
+      "line_id": "N008",
+      "word": "ten,",
+      "what": "Pattern: ×10 then ×5"
+    },
+    {
+      "t": 63.3,
+      "band": 3,
+      "line_id": "N008",
+      "word": "sales",
+      "what": "10 → 100 → 500 Cr"
+    },
+    {
+      "t": 68.9,
+      "band": 3,
+      "line_id": "N008",
+      "word": "four",
+      "what": "Sales = 4 × Machines"
+    },
+    {
+      "t": 70.82,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Say",
+      "what": "Recall · Small Enterprise"
+    },
+    {
+      "t": 73.48,
+      "band": 3,
+      "line_id": "N009",
+      "word": "small",
+      "what": "How far does a Small enterprise go?"
+    },
+    {
+      "t": 81.26,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Twenty-five",
+      "what": "₹25 Cr machines · ₹100 Cr sales"
+    },
+    {
+      "t": 84.84,
+      "band": 3,
+      "line_id": "N011",
+      "word": "Old",
+      "what": "Old books have old rulers"
+    },
+    {
+      "t": 89.38,
+      "band": 3,
+      "line_id": "N011",
+      "word": "fifty,",
+      "what": "Old trap: 1/5 · 10/50 · 50/250"
+    },
+    {
+      "t": 92.7,
+      "band": 3,
+      "line_id": "N011",
+      "word": "exam",
+      "what": "Old numbers sit beside new ones in exams"
+    },
+    {
+      "t": 96.9,
+      "band": 3,
+      "line_id": "N012",
+      "word": "Now",
+      "what": "Both Rulers Must Fit"
+    },
+    {
+      "t": 100.04,
+      "band": 3,
+      "line_id": "N012",
+      "word": "below",
+      "what": "Machines far below ₹25 Cr"
+    },
+    {
+      "t": 102.5,
+      "band": 3,
+      "line_id": "N012",
+      "word": "nearly",
+      "what": "Nearly fits Micro on machines"
+    },
+    {
+      "t": 106.12,
+      "band": 3,
+      "line_id": "N012",
+      "word": "twenty",
+      "what": "Sales = ₹20 Cr — which class?"
+    },
+    {
+      "t": 115.98,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Small.",
+      "what": "Small."
+    },
+    {
+      "t": 117.2,
+      "band": 3,
+      "line_id": "N013",
+      "word": "rulers",
+      "what": "Both rulers must fit"
+    },
+    {
+      "t": 119.86,
+      "band": 3,
+      "line_id": "N013",
+      "word": "long",
+      "what": "Exceed either limit → move up a class"
+    },
+    {
+      "t": 123.08,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Two",
+      "what": "Two Exclusions When Measuring"
+    },
+    {
+      "t": 125.38,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Land",
+      "what": "Excluded · Assets"
+    },
+    {
+      "t": 129.3,
+      "band": 3,
+      "line_id": "N014",
+      "word": "countries",
+      "what": "Excluded · Sales"
+    },
+    {
+      "t": 133.38,
+      "band": 3,
+      "line_id": "N014",
+      "word": "punish",
+      "what": "Exports not penalised"
+    },
+    {
+      "t": 135.22,
+      "band": 3,
+      "line_id": "N015",
+      "word": "So,",
+      "what": "Quick Check · Export Exclusion"
+    },
+    {
+      "t": 141.06,
+      "band": 3,
+      "line_id": "N015",
+      "word": "forty",
+      "what": "₹40 Cr is exports — Micro, Small, or Medium?"
+    },
+    {
+      "t": 154.38,
+      "band": 3,
+      "line_id": "N016",
+      "word": "One",
+      "what": "130 − 40 = ₹90 Cr"
+    },
+    {
+      "t": 157.84,
+      "band": 3,
+      "line_id": "N016",
+      "word": "below",
+      "what": "Below ₹100 Cr → Small enterprise"
+    },
+    {
+      "t": 161.7,
+      "band": 3,
+      "line_id": "N016",
+      "word": "forgot",
+      "what": "Forget exports → wrong answer (Medium)"
+    },
+    {
+      "t": 164.8,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Who",
+      "what": "Registration · Udyam & Retail"
+    },
+    {
+      "t": 168.48,
+      "band": 3,
+      "line_id": "N017",
+      "word": "registers",
+      "what": "Bank relies on Udyam Certificate"
+    },
+    {
+      "t": 174.68,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Shobha",
+      "what": "Informal / no GST: Udyam Assist Platform"
+    },
+    {
+      "t": 180.62,
+      "band": 3,
+      "line_id": "N018",
+      "word": "Assist",
+      "what": "UAP certificate = valid"
+    },
+    {
+      "t": 185.08,
+      "band": 3,
+      "line_id": "N018",
+      "word": "micro.",
+      "what": "Counts as Micro enterprise"
+    },
+    {
+      "t": 185.96,
+      "band": 3,
+      "line_id": "N019",
+      "word": "And",
+      "what": "Retail / wholesale traders"
+    },
+    {
+      "t": 189.34,
+      "band": 3,
+      "line_id": "N019",
+      "word": "buys",
+      "what": "Buys & sells — may register"
+    },
+    {
+      "t": 194.3,
+      "band": 3,
+      "line_id": "N019",
+      "word": "priority",
+      "what": "Traders: PSL benefit ONLY"
+    },
+    {
+      "t": 198.22,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Shobha",
+      "what": "Collateral-Free MSE Loans"
+    },
+    {
+      "t": 202.54,
+      "band": 3,
+      "line_id": "N020",
+      "word": "form",
+      "what": "Officer asks house papers"
+    },
+    {
+      "t": 206.5,
+      "band": 3,
+      "line_id": "N020",
+      "word": "hand",
+      "what": "Manager stops the form"
+    },
+    {
+      "t": 210.06,
+      "band": 3,
+      "line_id": "N021",
+      "word": "must",
+      "what": "MUST NOT ask collateral"
+    },
+    {
+      "t": 216.42,
+      "band": 3,
+      "line_id": "N022",
+      "word": "Most",
+      "what": "Limits"
+    },
+    {
+      "t": 219.86,
+      "band": 3,
+      "line_id": "N022",
+      "word": "March",
+      "what": "₹10L till Mar 2026"
+    },
+    {
+      "t": 223.14,
+      "band": 3,
+      "line_id": "N022",
+      "word": "record,",
+      "what": "Good track: ₹25 L"
+    },
+    {
+      "t": 227.64,
+      "band": 3,
+      "line_id": "N023",
+      "word": "But",
+      "what": "Voluntary pledge: OK"
+    },
+    {
+      "t": 234.1,
+      "band": 3,
+      "line_id": "N023",
+      "word": "ask",
+      "what": "Bank never asked"
+    },
+    {
+      "t": 236.36,
+      "band": 3,
+      "line_id": "N024",
+      "word": "missing?",
+      "what": "Medium excluded"
+    },
+    {
+      "t": 239.16,
+      "band": 3,
+      "line_id": "N024",
+      "word": "micro",
+      "what": "Micro & Small only"
+    },
+    {
+      "t": 241.12,
+      "band": 3,
+      "line_id": "N025",
+      "word": "There",
+      "what": "PMEGP · Agency, Caps & Subsidy"
+    },
+    {
+      "t": 244.96,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Prime",
+      "what": "PMEGP = first-time small unit scheme"
+    },
+    {
+      "t": 251.32,
+      "band": 3,
+      "line_id": "N025",
+      "word": "first",
+      "what": "Helps start first small unit"
+    },
+    {
+      "t": 255.0,
+      "band": 3,
+      "line_id": "N025",
+      "word": "twenty",
+      "what": "No collateral up to ₹20 L"
+    },
+    {
+      "t": 255.96,
+      "band": 3,
+      "line_id": "N026",
+      "word": "And",
+      "what": "Who runs PMEGP? Not NABARD / SIDBI"
+    },
+    {
+      "t": 257.38,
+      "band": 3,
+      "line_id": "N026",
+      "word": "NABARD,",
+      "what": "Not NABARD, not SIDBI → KVIC"
+    },
+    {
+      "t": 259.64,
+      "band": 3,
+      "line_id": "N026",
+      "word": "KVIC,",
+      "what": "Run by KVIC (Khadi & Village)"
+    },
+    {
+      "t": 263.88,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "How",
+      "what": "Project size caps"
+    },
+    {
+      "t": 265.98,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "factory,",
+      "what": "Max Mfg: ₹50 L"
+    },
+    {
+      "t": 269.32,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "service,",
+      "what": "Mfg ₹50 L · Service ₹20 L"
+    },
+    {
+      "t": 274.0,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "subsidy.",
+      "what": "Govt subsidy included"
+    },
+    {
+      "t": 275.18,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "town",
+      "what": "General: Urban 15% · Rural 25%"
+    },
+    {
+      "t": 278.92,
+      "band": 3,
+      "line_id": "N026a",
+      "word": "women,",
+      "what": "Special: Urban 25% · Rural 35%"
+    },
+    {
+      "t": 286.9,
+      "band": 3,
+      "line_id": "N026b",
+      "word": "The",
+      "what": "PMEGP Sum · Rural Woman Unit"
+    },
+    {
+      "t": 292.86,
+      "band": 3,
+      "line_id": "N026b",
+      "word": "woman",
+      "what": "Rural woman · ₹20L project"
+    },
+    {
+      "t": 297.34,
+      "band": 3,
+      "line_id": "N026b",
+      "word": "subsidy,",
+      "what": "Find Subsidy & Own contribution?"
+    },
+    {
+      "t": 309.65,
+      "band": 3,
+      "line_id": "N026c",
+      "word": "Thirty-five",
+      "what": "Subsidy: 35% × ₹20 L = ₹7 L"
+    },
+    {
+      "t": 315.2,
+      "band": 3,
+      "line_id": "N027",
+      "word": "And",
+      "what": "Memory hook: Village → KVIC"
+    },
+    {
+      "t": 319.9,
+      "band": 3,
+      "line_id": "N027",
+      "word": "person",
+      "what": "Village unit → Khadi & Village (KVIC)"
+    },
+    {
+      "t": 326.62,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Omkar",
+      "what": "CGTMSE · Credit Guarantee Trust"
+    },
+    {
+      "t": 328.02,
+      "band": 3,
+      "line_id": "N028",
+      "word": "Fifteen",
+      "what": "Trust backs nil-collateral loan"
+    },
+    {
+      "t": 333.3,
+      "band": 3,
+      "line_id": "N028",
+      "word": "CGTMSE,",
+      "what": "CGTMSE Guarantee Trust"
+    },
+    {
+      "t": 342.58,
+      "band": 3,
+      "line_id": "N028",
+      "word": "bad,",
+      "what": "Trust covers default loss"
+    },
+    {
+      "t": 345.96,
+      "band": 3,
+      "line_id": "N029",
+      "word": "How",
+      "what": "Ceiling"
+    },
+    {
+      "t": 348.0,
+      "band": 3,
+      "line_id": "N029",
+      "word": "ceiling",
+      "what": "Ceiling: ₹10 Cr (Apr 2025)"
+    },
+    {
+      "t": 352.92,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "And",
+      "what": "How much loss covered?"
+    },
+    {
+      "t": 355.5,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "Between",
+      "what": "Cover: 75%–90%"
+    },
+    {
+      "t": 358.02,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "usual",
+      "what": "Usual: 75%"
+    },
+    {
+      "t": 366.1,
+      "band": 3,
+      "line_id": "N029a",
+      "word": "eighty-five;",
+      "what": "SC/ST 85% · Women 90%"
+    },
+    {
+      "t": 369.42,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "Now",
+      "what": "Case · Not Eligible for CGTMSE"
+    },
+    {
+      "t": 372.18,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "fit",
+      "what": "Unit does not fit CGTMSE rules"
+    },
+    {
+      "t": 374.12,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "business",
+      "what": "Good business, sound plan"
+    },
+    {
+      "t": 378.86,
+      "band": 3,
+      "line_id": "N029b",
+      "word": "away?",
+      "what": "Should the bank reject the loan?"
+    },
+    {
+      "t": 384.78,
+      "band": 3,
+      "line_id": "N029c",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 386.82,
+      "band": 3,
+      "line_id": "N029c",
+      "word": "help",
+      "what": "Trust is only a help for the bank"
+    },
+    {
+      "t": 388.6,
+      "band": 3,
+      "line_id": "N029c",
+      "word": "stands",
+      "what": "Loan stands on business viability"
+    },
+    {
+      "t": 391.1,
+      "band": 3,
+      "line_id": "N029c",
+      "word": "good,",
+      "what": "If business is good → approve it"
+    },
+    {
+      "t": 392.7,
+      "band": 3,
+      "line_id": "N030",
+      "word": "But",
+      "what": "CGTMSE · Borrower Liability"
+    },
+    {
+      "t": 396.14,
+      "band": 3,
+      "line_id": "N030",
+      "word": "owes",
+      "what": "Borrower still owes full loan"
+    },
+    {
+      "t": 398.22,
+      "band": 3,
+      "line_id": "N030",
+      "word": "helps",
+      "what": "Only helps bank say yes"
+    },
+    {
+      "t": 400.42,
+      "band": 3,
+      "line_id": "N031",
+      "word": "A",
+      "what": "Turnaround & Composite Loan"
+    },
+    {
+      "t": 407.34,
+      "band": 3,
+      "line_id": "N031",
+      "word": "fourteen",
+      "what": "≤ ₹25 L: decide in 14 working days"
+    },
+    {
+      "t": 409.1,
+      "band": 3,
+      "line_id": "N032",
+      "word": "And",
+      "what": "Machine + WC: no two counters"
+    },
+    {
+      "t": 415.36,
+      "band": 3,
+      "line_id": "N032",
+      "word": "window,",
+      "what": "Both from one window: up to ₹1 Cr"
+    },
+    {
+      "t": 418.36,
+      "band": 3,
+      "line_id": "N032",
+      "word": "composite",
+      "what": "Called a Composite Loan (≤ ₹1 Cr)"
+    },
+    {
+      "t": 419.62,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "Some",
+      "what": "Watch out for ₹1 Cr vs ₹25 Cr"
+    },
+    {
+      "t": 424.78,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "Only",
+      "what": "RBI Composite cap = ₹1 Cr only"
+    },
+    {
+      "t": 432.24,
+      "band": 3,
+      "line_id": "N032a",
+      "word": "framework",
+      "what": "₹25 Cr = Stressed MSME Revival"
+    },
+    {
+      "t": 437.0,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "Does",
+      "what": "Rating Exemption & SRI Fund"
+    },
+    {
+      "t": 440.72,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "capital",
+      "what": "Exempt up to ₹7.5 Cr"
+    },
+    {
+      "t": 447.86,
+      "band": 3,
+      "line_id": "N032b",
+      "word": "retail",
+      "what": "Retail-type borrower"
+    },
+    {
+      "t": 449.74,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "And",
+      "what": "SRI Fund"
+    },
+    {
+      "t": 453.0,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "partner",
+      "what": "Equity capital for growing MSMEs"
+    },
+    {
+      "t": 456.26,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "Self-Reliant",
+      "what": "Self-Reliant India Fund"
+    },
+    {
+      "t": 459.304,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "thousand",
+      "what": "₹10k Cr Govt + ₹40k Cr Pvt"
+    },
+    {
+      "t": 466.26,
+      "band": 3,
+      "line_id": "N032c",
+      "word": "called",
+      "what": "Fund of Funds (equity)"
+    },
+    {
+      "t": 470.98,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Beyond",
+      "what": "RBI Yearly Targets & Revival"
+    },
+    {
+      "t": 483.64,
+      "band": 3,
+      "line_id": "N033",
+      "word": "accounts",
+      "what": "Micro Accounts"
+    },
+    {
+      "t": 485.64,
+      "band": 3,
+      "line_id": "N033",
+      "word": "sixty",
+      "what": "Micro Share"
+    },
+    {
+      "t": 493.24,
+      "band": 3,
+      "line_id": "N034",
+      "word": "Finally,",
+      "what": "Stressed ≤ ₹25 Cr: Revival"
+    },
+    {
+      "t": 504.94,
+      "band": 3,
+      "line_id": "N035",
+      "word": "Now",
+      "what": "Delayed Payments · MSMED Act"
+    },
+    {
+      "t": 508.98,
+      "band": 3,
+      "line_id": "N035",
+      "word": "ninety",
+      "what": "Is a 90-day payment term allowed?"
+    },
+    {
+      "t": 515.36,
+      "band": 3,
+      "line_id": "N036",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 519.64,
+      "band": 3,
+      "line_id": "N036",
+      "word": "forty-five",
+      "what": "Max 45 days even by written agreement"
+    },
+    {
+      "t": 521.0,
+      "band": 3,
+      "line_id": "N037",
+      "word": "And",
+      "what": "MSMED Act · Timelines & Penalty"
+    },
+    {
+      "t": 523.7,
+      "band": 3,
+      "line_id": "N037",
+      "word": "fifteen",
+      "what": "Strictly 15 days only"
+    },
+    {
+      "t": 525.0,
+      "band": 3,
+      "line_id": "N038",
+      "word": "After",
+      "what": "Late Penalty"
+    },
+    {
+      "t": 529.26,
+      "band": 3,
+      "line_id": "N038",
+      "word": "three",
+      "what": "Compounded monthly rests"
+    },
+    {
+      "t": 533.32,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Let",
+      "what": "Delayed Payment · Compound Interest"
+    },
+    {
+      "t": 536.68,
+      "band": 3,
+      "line_id": "N039",
+      "word": "cent.",
+      "what": "3 × 6.25% = 18.75% p.a."
+    },
+    {
+      "t": 541.36,
+      "band": 3,
+      "line_id": "N039",
+      "word": "ten",
+      "what": "Bill ₹10 L · 2 months late"
+    },
+    {
+      "t": 544.74,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Eighteen",
+      "what": "Monthly = 18.75% ÷ 12 = 1.5625%"
+    },
+    {
+      "t": 550.9,
+      "band": 3,
+      "line_id": "N040",
+      "word": "Multiply",
+      "what": "₹10 L × (1.015625)^2 = ₹10,31,494"
+    },
+    {
+      "t": 563.12,
+      "band": 3,
+      "line_id": "N041",
+      "word": "So",
+      "what": "Interest due = ₹31,494"
+    },
+    {
+      "t": 570.3,
+      "band": 3,
+      "line_id": "N041",
+      "word": "looks",
+      "what": "₹31,494 penalty on ₹10 L in 2 months"
+    },
+    {
+      "t": 572.4,
+      "band": 3,
+      "line_id": "N042",
+      "word": "And",
+      "what": "File claim at State MSE Facilitation Council"
+    },
+    {
+      "t": 576.14,
+      "band": 3,
+      "line_id": "N042",
+      "word": "lawyer.",
+      "what": "No costly lawyer — MSEFC resolves"
+    },
+    {
+      "t": 579.42,
+      "band": 3,
+      "line_id": "N042",
+      "word": "Facilitation",
+      "what": "Disputes: State MSE Facilitation Council"
+    },
+    {
+      "t": 582.06,
+      "band": 3,
+      "line_id": "N043",
+      "word": "One",
+      "what": "Your Turn · Penalty Rate"
+    },
+    {
+      "t": 592.98,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Sixteen",
+      "what": "16.5% p.a. with monthly rests"
+    },
+    {
+      "t": 596.5,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Let",
+      "what": "Rapid Drill · 5 Credit Files"
+    },
+    {
+      "t": 600.46,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Mahad.",
+      "what": "Another branch desk"
+    },
+    {
+      "t": 601.6,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Revati",
+      "what": "Manager & new officer"
+    },
+    {
+      "t": 604.98,
+      "band": 3,
+      "line_id": "N046",
+      "word": "File",
+      "what": "File 1 of 5 · Classification"
+    },
+    {
+      "t": 606.1,
+      "band": 3,
+      "line_id": "N046",
+      "word": "oil",
+      "what": "Machines ₹2 Cr · Sales ₹12 Cr"
+    },
+    {
+      "t": 611.24,
+      "band": 3,
+      "line_id": "N046",
+      "word": "micro",
+      "what": "Called Micro (2 < 2.5) — right?"
+    },
+    {
+      "t": 621.52,
+      "band": 3,
+      "line_id": "N047",
+      "word": "No.",
+      "what": "No — Sales 12 > 10 Cr → Small"
+    },
+    {
+      "t": 625.22,
+      "band": 3,
+      "line_id": "N048",
+      "word": "File",
+      "what": "File 2 of 5 · Classification"
+    },
+    {
+      "t": 628.1,
+      "band": 3,
+      "line_id": "N048",
+      "word": "thirty",
+      "what": "Machines ₹30 Cr · Sales ₹90 Cr — class?"
+    },
+    {
+      "t": 636.54,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Medium.",
+      "what": "Medium."
+    },
+    {
+      "t": 638.38,
+      "band": 3,
+      "line_id": "N049",
+      "word": "machines.",
+      "what": "Machines ₹30 Cr > ₹25 Cr → Medium"
+    },
+    {
+      "t": 639.6,
+      "band": 3,
+      "line_id": "N050",
+      "word": "File",
+      "what": "File 3 of 5 · Collateral"
+    },
+    {
+      "t": 641.58,
+      "band": 3,
+      "line_id": "N050",
+      "word": "eighteen",
+      "what": "Micro unit wants ₹18 L"
+    },
+    {
+      "t": 643.74,
+      "band": 3,
+      "line_id": "N050",
+      "word": "house,",
+      "what": "Officer writes mortgage of house"
+    },
+    {
+      "t": 647.16,
+      "band": 3,
+      "line_id": "N050",
+      "word": "What",
+      "what": "What does the manager do?"
+    },
+    {
+      "t": 654.54,
+      "band": 3,
+      "line_id": "N051",
+      "word": "She",
+      "what": "Strikes out mortgage"
+    },
+    {
+      "t": 656.58,
+      "band": 3,
+      "line_id": "N051",
+      "word": "twenty",
+      "what": "Up to ₹20 L: no collateral allowed"
+    },
+    {
+      "t": 660.52,
+      "band": 3,
+      "line_id": "N051",
+      "word": "CGTMSE.",
+      "what": "May use CGTMSE guarantee cover"
+    },
+    {
+      "t": 662.12,
+      "band": 3,
+      "line_id": "N052",
+      "word": "File",
+      "what": "File 4 of 5 · Spot the Wrong One"
+    },
+    {
+      "t": 666.06,
+      "band": 3,
+      "line_id": "N052",
+      "word": "KVIC.",
+      "what": "1. PMEGP is run by KVIC"
+    },
+    {
+      "t": 667.4,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Exports",
+      "what": "2. Exports counted · 3. ₹20L in 14 days"
+    },
+    {
+      "t": 673.76,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Which",
+      "what": "Which statement is NOT correct?"
+    },
+    {
+      "t": 683.68,
+      "band": 3,
+      "line_id": "N053",
+      "word": "The",
+      "what": "2 is wrong — Exports are excluded"
+    },
+    {
+      "t": 684.58,
+      "band": 3,
+      "line_id": "N054",
+      "word": "And",
+      "what": "File 5 of 5 · Delayed Payment"
+    },
+    {
+      "t": 686.66,
+      "band": 3,
+      "line_id": "N054",
+      "word": "sold",
+      "what": "Micro unit sold goods, no agreement"
+    },
+    {
+      "t": 690.78,
+      "band": 3,
+      "line_id": "N054",
+      "word": "June,",
+      "what": "Delivered 1 June · Paid 1 July"
+    },
+    {
+      "t": 693.64,
+      "band": 3,
+      "line_id": "N054",
+      "word": "late?",
+      "what": "Was the buyer late?"
+    },
+    {
+      "t": 700.6,
+      "band": 3,
+      "line_id": "N055",
+      "word": "Yes.",
+      "what": "Yes."
+    },
+    {
+      "t": 702.68,
+      "band": 3,
+      "line_id": "N055",
+      "word": "fifteen",
+      "what": "Without written agreement: 15 days only"
+    },
+    {
+      "t": 703.93,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "MSME Finance · Class Map"
+    },
+    {
+      "t": 708.19,
+      "band": 3,
+      "line_id": "N056",
+      "word": "rulers.",
+      "what": "2 Rulers: 2.5/10 · 25/100 · 125/500"
+    },
+    {
+      "t": 709.45,
+      "band": 3,
+      "line_id": "N056",
+      "word": "left",
+      "what": "Bank Must: ₹20L nil collat · 14d"
+    },
+    {
+      "t": 712.55,
+      "band": 3,
+      "line_id": "N056",
+      "word": "right",
+      "what": "Buyer Must: ≤45d/15d · 3× Bank Rate"
+    },
+    {
+      "t": 718.33,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Udyam,",
+      "what": "Key Names: Udyam · KVIC · CGTMSE"
+    },
+    {
+      "t": 726.61,
+      "band": 3,
+      "line_id": "N057",
+      "word": "And",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 729.87,
+      "band": 3,
+      "line_id": "N057",
+      "word": "limits",
+      "what": "Investment & turnover limits?"
+    },
+    {
+      "t": 732.83,
+      "band": 3,
+      "line_id": "N057",
+      "word": "above",
+      "what": "Above what loan may bank ask collateral?"
+    },
+    {
+      "t": 745.13,
+      "band": 3,
+      "line_id": "N058",
+      "word": "One",
+      "what": "₹125 Cr & ₹500 Cr"
+    },
+    {
+      "t": 748.21,
+      "band": 3,
+      "line_id": "N058",
+      "word": "only",
+      "what": "Collateral only above ₹20 L"
+    },
+    {
+      "t": 750.43,
+      "band": 3,
+      "line_id": "N059",
+      "word": "Tejal",
+      "what": "Next Question"
+    },
+    {
+      "t": 764.31,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Shobha",
+      "what": "OfficerOS end card"
+    }
+  ]
+}

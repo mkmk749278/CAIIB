@@ -101,7 +101,7 @@ DOM_AUDIT_JS = r"""
   const hdrEl = document.querySelector('#band1, .band-header, #hdr-tag, header');
   const inCaption = (el) => capEl ? (capEl === el || capEl.contains(el)) : (el.getBoundingClientRect().top >= 615);
   const inHeader = (el) => hdrEl ? (hdrEl === el || hdrEl.contains(el)) : ((el.getBoundingClientRect().top + el.getBoundingClientRect().height / 2) < 54);
-  const inWordSkip = (el) => Boolean(el.closest('[data-calc-key], [data-calc-display], [data-icon], [data-scenery]'));
+  const inWordSkip = (el) => Boolean(el.closest('[data-calc-key], [data-calc-display], [data-icon], [data-scenery], [data-skip-word-count]'));
 
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   let tn;

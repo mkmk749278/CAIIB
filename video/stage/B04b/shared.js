@@ -458,9 +458,25 @@
     const qAt = sc.questionAt != null ? sc.questionAt : sc.t0;
     const qOp = fade(t, qAt, 0.20);
     const movedOn = Boolean(sc.answer2 && sc.answer2At && t >= sc.answer2At && !(sc.options || []).length);
-    const qStr = (sc.question2 && sc.question2At && t >= sc.question2At) ? sc.question2 : (sc.question || '');
+    let qStr = (sc.question2 && sc.question2At && t >= sc.question2At) ? sc.question2 : (sc.question || '');
+    const keptLines = []; let show1 = 0;
+    if (!sc.foots && !sc.foot) {
+      let cur = sc.question || '';
+      for (const n of [2, 3, 4, 5]) {
+        const q = sc['question' + n], at = sc['question' + n + 'At'];
+        if (q && at != null && t >= at) { if (cur && cur !== q) keptLines.push(cur); cur = q; }
+      }
+      if (cur) qStr = cur;
+      const gone = sc.answer2 && sc.answer2At && t >= sc.answer2At && !(sc.options || []).length;
+      const show = gone ? [] : (sc.options || []).length ? keptLines.filter((x) => /\d/.test(x)).slice(-1) : keptLines.slice(-3);
+      show.forEach((x, i) => {
+        const y = (sc.options || []).length ? 112 : 202 - (show.length - 1 - i) * 40;
+        if ((sc.options || []).length) show1 = 1;
+        svg += `<text data-skip-word-count="1" x="640" y="${y}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${x.length > 84 ? 28 : 32}" font-weight="600" fill="${P.muted}">${esc(x)}</text>`;
+      });
+    }
     const qLines = wrapText(qStr, 42);
-    const qStartY = sc.options && sc.options.length ? 156 : 240;
+    const qStartY = sc.options && sc.options.length ? (show1 ? 168 : 156) : keptLines.length ? 264 : 240;
     if (qOp > 0.01 && !movedOn) {
       svg += renderTextLines(qLines, 640, qStartY, 48, {
         size: 38,
@@ -519,7 +535,7 @@
       if (sc.answer3 && sc.answer3At && t >= sc.answer3At) aText = sc.answer3;
       if (sc.answer4 && sc.answer4At && t >= sc.answer4At) aText = sc.answer4;
       if (sc.answer5 && sc.answer5At && t >= sc.answer5At) aText = sc.answer5;
-      const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 : 445;
+      const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 : 445;
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;
