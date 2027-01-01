@@ -18,7 +18,9 @@ def unroll(l):
     """Some Geminis lose the line breaks: 'Q: x USE: quiz TOPIC: … A: … B: …' on one line."""
     l = re.sub(r'^(\W*)ID:(?=\s*\S+\s+USE:)', r'\1Q:', l)
     if not re.match(r'^\W*Q:\s*\S+\s+USE:', l): return l
-    l = re.sub(r'\sCORRECT:(?=\s*[A-D]\b)', ' RIGHT:', l)
+    l = re.sub(r'\s(?:CORRECT|ANS):(?=\s*[A-D]\b)', ' RIGHT:', l)
+    m = re.match(r'^(\W*Q:\s*\S+\s+USE:\s*\w+)\s+TYPE:\s*\w+\s+LINES?:\s*(.*?)\s+BOARD:\s*(.*?)\s+(?=(?:Q|STORY|STATEMENT|ASK):\s)(.*)$', l)  # a third form of Gemini 1 (1 Jan 2027): BOARD is the topic and the question is called Q
+    if m: l = f"{m[1]} TOPIC: {m[3]} BOARD: {m[3]} LINES: {m[2]} " + re.sub(r'(^|\s)Q:\s', r'\1ASK: ', m[4])
     # and the word ASK: the question then stands right behind the line numbers (Gemini 1, 1 Jan 2027: 300 good questions read as "no q")
     l = re.sub(r'(\sLINES:\s*[A-Z]{1,2}\d+\w*+(?:\s*(?:[,;–-]|to|and|&)?\s*[A-Z]{1,2}\d+\w*+)*+)[\s,;.]*+(?!(?:%s):)(?=\S)' % '|'.join(KEYS), r'\1 ASK: ', l)
     l = re.sub(r'\s(%s):(?=\s)' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1:', l)
@@ -44,11 +46,18 @@ def calc(items):  # [(id, keys)] on the same calculator as the app
     return {i: (v, s) for i, v, s in json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)}
 def keys(s): return ' '.join(re.sub(r'(\d|\.)', r' \1 ', s.replace('*', '×').replace('/', '÷').replace('-', '−').replace('–', '−').replace(',', '')).split())
 
+def presses(s):
+    """The keys as one can press them: no results in between ('1900 + 500 = 2400; 2400 ÷ …'), no memory keys or words (our calculator has neither): then None."""
+    out = []
+    for z in re.split(r'\s*;\s*', re.sub(r'sqrt', '√', s).strip()):
+        z = re.sub(r'=[\d.,\s]+$', '=', z.strip()); out.append(z if z.endswith(('=', '√', '%')) else z + ' =')
+    k = keys(' '.join(out)); return k if re.fullmatch(r'(?:[\d.+−×÷%√=] ?)+', k) and re.search(r'[+−×÷√%]', k) else None
+
 def check(x, verbose=False):
     s, i = x.split('/'); f = next(iter(sorted((IN / f'{s}.{i}').glob('*'))), None)
     if not f: return print(x, 'no answer')
     t = text(f); Q = parse(t); _, job = quiz_job.build(x); lines = {m[1]: m[2] for m in re.finditer(r'^([A-Z]{1,2}\d+\w*) · (.*)$', job, re.M)}; spoken = ' '.join(lines.values())
-    good, bad, at, longest = [], [], [0] * 4, 0; C = calc([(q['id'], keys(q['KEYS'])) for q in Q if q.get('KEYS')])
+    good, bad, at, longest = [], [], [0] * 4, 0; lost = 0; C = calc([(q['id'], presses(q['KEYS'])) for q in Q if presses(q.get('KEYS', ''))])
     for n, q in enumerate(Q, 1):
         F = []; o = {'id': f'{s}.{i}-{n}', 'use': q.get('USE', '').lower(), 'topic': q.get('TOPIC', ''), 'c': i if s == 'bfm' else f'{s}.{i}', 'q': q.get('ASK', ''), 'board': q.get('BOARD', ''), 'why': q.get('WHY', ''), 'src': re.findall(r'[A-Z]{1,2}\d+\w*', q.get('LINES', ''))}
         if q.get('STORY') and not q.get('ASK') and not q.get('STATEMENT'): o['q'] = q.pop('STORY')
@@ -69,7 +78,6 @@ def check(x, verbose=False):
                 except ValueError: F.append('slip ' + z[:30]); continue
                 if abs(v - o['ans']) <= o['tol']: F.append(f'slip {v} is the answer')
                 o['slips'].append({'v': v, 'tol': o['tol'], 'why': w.strip()})
-            if not q.get('KEYS'): F.append('no keys')
         else:
             O = [q.get(k, '').partition('|') for k in 'ABCD']; free = [k for k, z in enumerate(O) if not z[2].strip()]; r = 'ABCD'.find(q['RIGHT'][:1]) if q.get('RIGHT') else free[0] if len(free) == 1 else -1  # a lost RIGHT line: the one option without a reason
             if r < 0 or not all(a[0].strip() for a in O): F.append('options'); bad.append((q['id'], F)); continue
@@ -79,12 +87,13 @@ def check(x, verbose=False):
             if re.search(r'\b(all|none|both) of (these|the above)', ' '.join(z['t'] for z in o['opts']), re.I): F.append('all / none of these')
             L = [len(z['t']) for z in o['opts']]; long = L[r] > 1.25 * max(L[:r] + L[r + 1:]); longest += long
             if long and longest > 3: F.append('right answer again the longest')
-        if q.get('KEYS'):
-            o['keys'] = keys(q['KEYS']); v, show = C[q['id']]; want = [o['ans']] if 'ans' in o else [num(z) for z in re.findall(r'\d[\d,]*\.?\d*', o['opts'][o['a']]['t'])]
-            if v is None or not any(abs(y - w) <= o.get('tol', 0) + 10 ** -len((str(w).split('.') + [''])[1]) * .51 for w in want for y in (v, -v, v / 100, v * 100, v / 1e5, v / 1e7)): F.append(f'keys give {show}, answer {want}')
+        if q['id'] in C:  # keys that do not reach the answer are left out, not the question: another Gemini solves it blind anyway
+            v = C[q['id']][0]; want = [(num(z), len((z.split('.') + [''])[1])) for z in ([q['ANSWER']] if 'ans' in o else re.findall(r'\d[\d,]*(?:\.\d+)?', o['opts'][o['a']]['t']))]
+            if v is not None and any(abs(y - w) <= o.get('tol', 0) + 10 ** -d * .51 for w, d in want for y in (v, -v, v / 100, v * 100, v / 1e5, v / 1e7)): o['keys'] = presses(q['KEYS'])
+            else: lost += 1
         (bad if F else good).append((q['id'], F) if F else o)
     OK.mkdir(parents=True, exist_ok=True); (OK / f'{s}.{i}.json').write_text(json.dumps(good, ensure_ascii=False, indent=1), encoding='utf-8')
-    need = 5 + quiz_job.exam(s, i); sums = sum('keys' in o for o in good); print(f"{x}: {len(good)} of {len(Q)} good (asked {need}), quiz {sum(o['use'] == 'quiz' for o in good)}, sums {sums}, typed {sum('ans' in o for o in good)}, right at {'/'.join(map(str, at))}, right is longest {longest}")
+    need = 5 + quiz_job.exam(s, i); sums = sum('keys' in o for o in good); print(f"{x}: {len(good)} of {len(Q)} good (asked {need}), quiz {sum(o['use'] == 'quiz' for o in good)}, sums {sums}, typed {sum('ans' in o for o in good)}, right at {'/'.join(map(str, at))}, right is longest {longest}" + (f', keys left out {lost}' if lost else ''))
     for i_, F in bad: print('   ', i_, '; '.join(F))
     d = re.search(r'DOUBTS.*', t, re.S)
     if d and verbose: print(d[0][:600])
