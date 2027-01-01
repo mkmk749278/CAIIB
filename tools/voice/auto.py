@@ -23,7 +23,7 @@ NUM = set('zero oh one two three four five six seven eight nine ten eleven twelv
           'fifty sixty seventy eighty ninety hundred thousand lakh lakhs crore crores million billion point percent per cent rupees dollars'.split())
 toks = lambda t: [w for w in re.findall(r'[a-z]+', t.lower().replace("'", '').replace('’', '').replace('^', '')) if w not in NUM]
 
-MORE = ['ABM']  # other subjects whose takes are cleaned and turned into videos (ABM since 1 Jan 2027); BFM always goes first
+MORE = ['ABM', 'BANKJOBS']  # other subjects whose takes are cleaned and turned into videos (ABM, and the two bank-job pilots, since 1 Jan 2027); BFM always goes first
 
 
 def rc(*a, env=None, check=True):

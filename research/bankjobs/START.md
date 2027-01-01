@@ -75,7 +75,7 @@ About 115 classes. **How a class must differ from CAIIB:** one question kind, so
 ## Next
 1. The 2027-28 IBPS calendar (January) and the SBI clerk notification; the prelims booklets of 2026.
 2. Check the topic list against official samples and a public syllabus of each kind (leads only), and set the order.
-3. **Two pilot classes are written (28 Dec 2026):** `course/bankjobs/M01/` (percent as slices) and `R01/` (eight people, eight floors), ten questions each in `practice.md`; every sum and puzzle solved by `tools/check/bankjobs_pilot.py` (one solution each). Jobs `BANK_M01_1/2`, `BANK_R01_1/2` ask both Geminis to hear them as students. Then the owner judges a built video before anything else is written.
+3. **Two pilot classes are written (28 Dec 2026):** `course/bankjobs/M/M01/` (percent as slices) and `course/bankjobs/R/R01/` (eight people, eight floors), ten questions each in `practice.md`; every sum and puzzle solved by `tools/check/bankjobs_pilot.py` (one solution each). Jobs `BANK_M01_1/2`, `BANK_R01_1/2` ask both Geminis to hear them as students. Then the owner judges a built video before anything else is written.
 4. The checker grows with every class: one right option, no second solution.
 
 ## From the captions (123 files read by title, two analyses read, 28 Dec 2026; leads only)
@@ -106,3 +106,5 @@ Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answer
 **1 Jan 2027, 3:45 PM IST:** M01 passed its fresh listen (9, 9, 9, 8, 9) and R01 its second (9, 9, 9, 8, 9): both are ready to record.
 
 **1 Jan 2027:** both pilots mended after the first listens (M01: two Geminis, clarity 7 and 8; R01: one, 9 / 9 / 8.5). Fresh listens out: Drive `BANKJOBS_LISTEN_M01_3` and `BANKJOBS_LISTEN_R01_2`. All 8 or more, then the owner records one pilot and sees one video.
+
+**1 Jan 2027, 4:20 PM IST:** both pilots are in the voice studio under "Bank jobs" (one part each; `course/bankjobs/M/M01`, `R/R01`). Their takes are cleaned and go to a Gemini for the video like ABM (`MORE` in `tools/voice/auto.py`, class ids `BANKJOBS_M01`, `BANKJOBS_R01`).

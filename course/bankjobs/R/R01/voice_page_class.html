@@ -1,0 +1,150 @@
+<title>R01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>R01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bankjobs/R/R01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The house + A small house first + Nikhil's house + Five marks + Now you, with the clock + When to walk away (N001–N041)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N041", "text": "Kavya's cousin Nikhil can't sleep. He's been sitting on the steps of the saree shop with a sheet of paper for forty minutes. Eight people live in a house with eight floors, he says, and I've got three different houses now. Which one's right? One puzzle like this gives you five questions together. Get the drawing right, and you have five marks in four minutes. Get it wrong, and all five are gone, and the minus marks come on top. So it's worth learning properly. Nikhil isn't slow, and he isn't bad at it. He makes just one mistake. He begins with the first sentence. Let's take a small house, with five floors. The ground floor is number one, the top one is five. Asha, Bala, Chitra, Dev and Esha live there, one on each floor. Three sentences. Asha lives just above Dev. There are two floors between Bala and Chitra. Bala lives on the fourth floor. Read them again on the screen. With which one do you start? With the last. It's the only one that you can write down at once, without thinking. Bala, four. I call this a nail. You hammer it in, and it stays. What hangs on this nail? Look for Bala in the other sentences. Two floors between Bala and Chitra. Go up from four, and there's no room. So down. Three and two are between them, and Chitra is on one. Which floors are still empty? Two, three and five. And Asha is just above Dev, they need two floors that touch. So where do they live? Dev on two, Asha on three. And for Esha, there's only the top. Did you notice that not one sentence spoke about Esha? That's normal. Whoever isn't mentioned gets the last empty floor. So the order is, first the nail, then whatever hangs on the nail, and then the rest. Not the order on the paper. Now the big one. Eight floors, one at the bottom, eight at the top. The names are on the screen, from Arun to Hema. On paper you write only the first letter of each. And here are his seven sentences. Read them slowly, and don't solve anything yet. Which one is the nail? Number seven. Divya, three. And now ask again, who hangs on Divya? Farah. One floor between them. And here it gets interesting, because now there's room on both sides. Farah can be on one, or on five. This is the moment when Nikhil guesses. Please don't. Draw a second house next to the first. In the left house, put Farah on floor one. In the right house, put Farah on floor five. Divya stays on three in both. Two houses aren't more work. They're less, because you never have to rub anything out. And now we feed both with the same sentence. Farah lives just below Gopi. So where's Gopi in each house? On two in the left one, on six in the right one. Next sentence, three floors between Gopi and Hema. First only the left house. Go up from two, skip three, four and five, and Hema's on six. Now the right house. Gopi is on six. Where's Hema? She can't go up from six. So down, over five, four and three. Hema's on two. Both houses are still alive. And now, Bina lives just above Hema. Look at the right house. Bina would have to be on three. But Divya lives there, and she's our nail. So the right house falls down. Cross it out, with a big, happy cross. In the left one, Hema's on six, so Bina goes to seven. Now count what's empty. Four, five and eight. And three people are left. Arun, Chand and Ezra. Ezra isn't at the top, and not next to Divya. Divya's on three, so four is forbidden. What's left for Ezra? Five. And Arun lives above Chand. So Arun has the roof, and Chand has four. The house is full. Now the step that nearly everybody forgets. Run through all seven sentences once more, with your finger on the drawing. It takes ten seconds, and five marks hang on it. And now we collect. The questions are easy as soon as the house stands. One. Who lives on the top floor? Arun. Two. How many floors are there between Chand and Bina? Two, the fifth and the sixth. Count the floors between them, not the steps. From four to seven it's three steps, and three is surely among the options. Next, who lives just below Ezra? Chand. Question four is the odd one out. Five pairs. Farah and Gopi. Gopi and Divya. Chand and Ezra. Hema and Bina. Divya and Ezra. Find each pair in your drawing. Four of them have the same thing in common, and one breaks it. Which one? The last. In all the others the two are neighbours. Between Divya and Ezra there's Chand. And five. Which sentence is wrong? Hema lives on an even floor. Bina lives above Ezra. Farah lives at the bottom. Gopi lives just above Divya. The last again. Gopi is just below Divya, not above. Exam setters love to swap the words above and below, so keep your finger on the drawing here too. Six boxes are standing one on top of the other. Red, blue, green, yellow, white and black. And look, this time number one is at the top, and six is at the bottom. You have two minutes. One drawing, or two, if you need two. Exactly two boxes are above the green one. Black is just above yellow. Two boxes are between green and white. Red doesn't touch green. Blue is above green. Stop the video here, and start the clock. The nail is green, on place three from the top. White hangs on it. Two between them, so white is at the bottom. Blue is above green, on one or on two. Black and yellow need two places that touch. Above green there are only two places, and blue needs one of them. So they go below, black on four and yellow on five. Now one and two are left, for red and blue. Red doesn't touch green, so red's right at the top, and blue's on two. If you had it under two minutes, very good. If it took five, that's just as good for today. Speed comes from the same steps, repeated. It doesn't come from hurrying. In the exam there may be three or four such puzzles, and one of them is a beast. How do you recognise it, before it eats up your time? Read all the sentences once, and look for a nail. No nail, and nearly every sentence only tells you what isn't true? Then go on to the next one. And one more brake. If a third house has to be drawn, stop, and take a different puzzle first. You can come back. Close your eyes for a moment. What do you look for first? What do you do when somebody fits in two places? And what do you do before the first question? The nail. A second house beside the first. And all the sentences once more, with the finger. Nikhil's folded his paper into a boat. Two puzzles are waiting for you under this class, five questions each. Do one tonight and one tomorrow morning, before you start scrolling on your phone. And look for the nail."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

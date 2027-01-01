@@ -9,5 +9,7 @@
   {"id": "ieifs", "short": "IE & IFS", "name": "Indian Economy and Indian Financial System", "path": "course/jaiib/ieifs", "drive": "JAIIB/IEIFS", "modules": {"A": "Indian Economic Architecture", "B": "Economic Concepts Related to Banking", "C": "Indian Financial Architecture", "D": "Financial Products and Services"}},
   {"id": "ppb", "short": "PPB", "name": "Principles and Practices of Banking", "path": "course/jaiib/ppb", "drive": "JAIIB/PPB", "modules": {"A": "General Banking Operations", "B": "Functions of Banks", "C": "Banking Technology", "D": "Ethics in Banks"}},
   {"id": "afm", "short": "AFM", "name": "Accounting and Financial Management for Bankers", "path": "course/jaiib/afm", "drive": "JAIIB/AFM", "modules": {"A": "Accounting Principles and Processes", "B": "Financial Statements and Core Banking Systems", "C": "Financial Management", "D": "Taxation and Fundamentals of Costing"}},
-  {"id": "rbwm", "short": "RBWM", "name": "Retail Banking and Wealth Management", "path": "course/jaiib/rbwm", "drive": "JAIIB/RBWM", "modules": {"A": "Retail Banking", "B": "Retail Products and Recovery", "C": "Support Services: Marketing", "D": "Wealth Management"}}]}
+  {"id": "rbwm", "short": "RBWM", "name": "Retail Banking and Wealth Management", "path": "course/jaiib/rbwm", "drive": "JAIIB/RBWM", "modules": {"A": "Retail Banking", "B": "Retail Products and Recovery", "C": "Support Services: Marketing", "D": "Wealth Management"}}]},
+ {"id": "bankjobs", "name": "Bank jobs", "subjects": [
+  {"id": "bankjobs", "short": "Bank jobs", "name": "Bank exams: clerk and officer", "path": "course/bankjobs", "drive": "BANKJOBS", "modules": {"M": "Maths", "R": "Reasoning"}}]}
 ]}
