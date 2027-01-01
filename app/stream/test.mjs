@@ -62,4 +62,17 @@ console.log('the pages stand');
   DB.q.exec(`UPDATE access SET until=${now - 9} WHERE subject='abm'`); assert.equal((await play('abm/A03', P(5))).status, 402, 'over after its time'); near((await ask('POST', '/buy', 's1', await bill('s1', 'again_1', 'abm')))[1].has.abm.until, six(), 'and from today when it had ended');
   assert.equal((await ask('GET', '/buy', 's1'))[0], 405); assert.equal((await ask('POST', '/buy', 's1', { data: 'x'.repeat(30000) }))[0], 413);
   assert.equal((await ask('DELETE', '/me', 's1'))[0], 200); assert.equal(DB.q.prepare("SELECT count(*) n FROM access WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM student WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM paid WHERE uid='s1'").get().n, 0); assert.equal(DB.q.prepare('SELECT count(*) n FROM paid').get().n, 3);
+  // money given back by Google
+  const rsa = await crypto.subtle.generateKey({ ...alg, hash: 'SHA-256' }, true, ['sign', 'verify']), pem = '-----BEGIN PRIVATE KEY-----\n' + Buffer.from(await crypto.subtle.exportKey('pkcs8', rsa.privateKey)).toString('base64').replace(/.{64}/g, '$&\n') + '\n-----END PRIVATE KEY-----\n';
+  const G = { ...e, GOOGLE: JSON.stringify({ client_email: 'x@y.test', private_key: pem }) }, was = globalThis.fetch; let void1 = [], void2 = [], down = false;
+  globalThis.fetch = async (u, o) => { u = String(u); if (down) return new Response('', { status: 403 });
+    if (u.startsWith('https://oauth2')) { const [h, c, sig] = new URLSearchParams(o.body).get('assertion').split('.'); assert.ok(await crypto.subtle.verify(alg.name, rsa.publicKey, Buffer.from(sig, 'base64url'), new TextEncoder().encode(h + '.' + c))); return Response.json({ access_token: 'T' }); }
+    if (u.includes('voidedpurchases')) { assert.equal(o.headers.authorization, 'Bearer T'); const two = u.includes('token=p2'); return Response.json({ voidedPurchases: (two ? void2 : void1).map(purchaseToken => ({ purchaseToken, orderId: 'GPA' })), ...(two ? {} : { tokenPagination: { nextPageToken: 'p2' } }) }); } return was(u, o); };
+  const tokenOf = b => JSON.parse(b.data).purchaseToken, has = async u => (await ask('GET', '/me', u))[1].has, now1 = Date.now() / 1000;
+  const r1 = await bill('r1', 'subjects_2', 'abm.brbl'), r2 = await bill('r1', 'again_1', 'abm'), r3 = await bill('r2', 'subjects_1', 'abm'), r4 = await bill('r3', 'subjects_1', 'abm');
+  await ask('POST', '/buy', 'r1', r1); await ask('POST', '/buy', 'r1', r2); await ask('POST', '/buy', 'r2', r3); void2 = [tokenOf(r2)]; await gate.scheduled({}, G); let h = await has('r1'); near(h.abm.until, six(), 'only the extension is taken back'); assert.ok(h.brbl.until > now1); near((await has('r2')).abm.until, six(), 'others keep theirs');
+  await gate.scheduled({}, G); near((await has('r1')).abm.until, six(), 'taken back once, not twice'); void1 = [tokenOf(r1), tokenOf(r4)]; await gate.scheduled({}, G); h = await has('r1'); assert.ok(h.abm.until <= now1 + 4 * 86400 && h.brbl.until <= now1 + 4 * 86400, 'all given back, all closed');
+  assert.equal((await ask('POST', '/buy', 'r3', r4))[0], 200); assert.deepEqual(await has('r3'), {}, 'refunded before it was handed over: opens nothing');
+  await ask('POST', '/swap', 'r2', { from: 'abm', to: 'brbl' }); void1 = [tokenOf(r3)]; await gate.scheduled({}, G); assert.ok((await has('r2')).brbl.until <= now1 + 4 * 86400, 'a changed subject closes too');
+  down = true; await assert.rejects(gate.scheduled({}, G), /Google 403/); await gate.scheduled({}, e); globalThis.fetch = was;
   console.log('the till holds'); }

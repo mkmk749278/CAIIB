@@ -1,7 +1,7 @@
 # R01 · Eight people, eight floors: your first puzzle
 
 - Course: bank jobs (clerk and officer) · Reasoning base · pilot class (28 Dec 2026)
-- Status: DRAFT 2 (1 Jan 2027): first student listen (clarity 9, flow 9, live 8.5, speed 7.5, next class 9.5) mended, every puzzle solved by `tools/check/bankjobs_pilot.py`; second listen open
+- Status: READY TO RECORD (1 Jan 2027): second student listen passed (clarity 9, flow 9, live 9, speed 8, next class 9), its five clearer wordings taken; every puzzle solved by `tools/check/bankjobs_pilot.py`
 - Learner can: pick the clue to start with, keep two cases side by side, kill one, and answer five questions from one drawing
 
 ## The house
@@ -61,7 +61,7 @@ N016 · This is the moment when Nikhil guesses. Please don't. Draw a second hous
 N017 · Two houses aren't more work. They're less, because you never have to rub anything out. And now we feed both with the same sentence. Farah lives just below Gopi. So where's Gopi in each house?
 > 3 C: "FEED BOTH HOUSES: Farah just below Gopi → G = ? | ?" · H: 9 s
 
-N018 · On two in the left one, on six in the right one. Next sentence, three floors between Gopi and Hema. First only the left house. Go up from two, leave three floors free, and she's on six. Now the right house. Gopi is on six. Where's Hema?
+N018 · On two in the left one, on six in the right one. Next sentence, three floors between Gopi and Hema. First only the left house. Go up from two, skip three, four and five, and Hema's on six. Now the right house. Gopi is on six. Where's Hema?
 > 3 B: "LEFT: G2 · H6 · RIGHT: G6 · H = ?" · H: 9 s
 
 N019 · She can't go up from six. So down, over five, four and three. Hema's on two. Both houses are still alive. And now, Bina lives just above Hema. Look at the right house.
@@ -93,7 +93,7 @@ N026 · Arun. Two. How many floors are there between Chand and Bina?
 N027 · Two, the fifth and the sixth. Count the floors between them, not the steps. From four to seven it's three steps, and three is surely among the options. Next, who lives just below Ezra?
 > 4 C: "BETWEEN 4 and 7: floors 5, 6 = 2 (✗ 3) · 3. Just below Ezra?" · H: 5 s
 
-N028 · Chand. Question four is the odd one out. You see five pairs. Check each one in the drawing. Four of them follow the same pattern, and one breaks it. Which one?
+N028 · Chand. Question four is the odd one out. Five pairs. Farah and Gopi. Gopi and Divya. Chand and Ezra. Hema and Bina. Divya and Ezra. Find each pair in your drawing. Four of them have the same thing in common, and one breaks it. Which one?
 > 4 C: "4. F–G · G–D · C–E · H–B · D–E → ODD ONE?" · H: 15 s
 
 N029 · The last. In all the others the two are neighbours. Between Divya and Ezra there's Chand.
@@ -102,7 +102,7 @@ N029 · The last. In all the others the two are neighbours. Between Divya and Ez
 N030 · And five. Which sentence is wrong? Hema lives on an even floor. Bina lives above Ezra. Farah lives at the bottom. Gopi lives just above Divya.
 > 4 C: "5. WRONG: Hema even · Bina above Ezra · Farah at the bottom · Gopi just above Divya?" · H: 13 s
 
-N031 · The last again. Gopi is just below Divya, not above. The words above and below are changed very quickly in such options, so put your finger on the drawing here too.
+N031 · The last again. Gopi is just below Divya, not above. Exam setters love to swap the words above and below, so keep your finger on the drawing here too.
 > 4 A: "Gopi 2, Divya 3 → BELOW ✓"
 
 ## Now you, with the clock
@@ -116,7 +116,7 @@ N033 · Exactly two boxes are above the green one. Black is just above yellow. T
 N034 · The nail is green, on place three from the top. White hangs on it. Two between them, so white is at the bottom. Blue is above green, on one or on two.
 > 5 B: "3 GREEN · 6 WHITE · BLUE = 1 or 2"
 
-N035 · Black and yellow need two places that touch. Above green, blue's sitting on one of the two. So they're on four and five. Then red goes up as well, and since it doesn't touch green, it's right at the top.
+N035 · Black and yellow need two places that touch. Above green there are only two places, and blue needs one of them. So they go below, black on four and yellow on five. Now one and two are left, for red and blue. Red doesn't touch green, so red's right at the top, and blue's on two.
 > 5 B: "1 RED · 2 BLUE · 3 GREEN · 4 BLACK · 5 YELLOW · 6 WHITE ✓"
 
 N036 · If you had it under two minutes, very good. If it took five, that's just as good for today. Speed comes from the same steps, repeated. It doesn't come from hurrying.
@@ -136,5 +136,5 @@ N039 · Close your eyes for a moment. What do you look for first? What do you do
 N040 · The nail. A second house beside the first. And all the sentences once more, with the finger.
 > 6 M: "PUZZLE | START: read all, find the NAIL, not sentence 1 | BUILD: what hangs on the nail → two places = two houses, feed both → a clash kills one | END: empty floors, who is left → check every sentence | QUESTIONS: between = floors, not steps · above / below | LEAVE: no nail, many NOTs, a third house"
 
-N041 · Nikhil's folded his paper into a boat. Two puzzles are waiting for you under this class, five questions each. Do one tonight and one tomorrow morning, before the phone gets your head. And look for the nail.
+N041 · Nikhil's folded his paper into a boat. Two puzzles are waiting for you under this class, five questions each. Do one tonight and one tomorrow morning, before you start scrolling on your phone. And look for the nail.
 > 6 C: "2 PUZZLES · 10 QUESTIONS · one tonight, one in the morning"

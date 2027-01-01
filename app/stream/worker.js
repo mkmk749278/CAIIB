@@ -104,7 +104,8 @@ async function buy(env, uid, body) {
 async function swap(env, uid, me, { from, to }, t) {
   const a = await one(env, 'SELECT * FROM access WHERE uid=? AND subject=?', uid, String(from)), b = await one(env, 'SELECT until FROM access WHERE uid=? AND subject=?', uid, String(to));
   if (!a || !swappable(a, t)) return say(403, 'too late'); if (!onSale(env, me).includes(to) || b && b.until > t) return say(400, 'not that one');
-  await env.DB.batch([env.DB.prepare('DELETE FROM access WHERE uid=? AND subject=? AND until<=?').bind(uid, to, t), env.DB.prepare("UPDATE access SET subject=?, swapped=1, seen='' WHERE uid=? AND subject=? AND swapped=0").bind(to, uid, from)]);
+  await env.DB.batch([env.DB.prepare('DELETE FROM access WHERE uid=? AND subject=? AND until<=?').bind(uid, to, t), env.DB.prepare("UPDATE access SET subject=?, swapped=1, seen='' WHERE uid=? AND subject=? AND swapped=0").bind(to, uid, from),
+    env.DB.prepare("UPDATE paid SET subjects = trim(replace(',' || subjects || ',', ',' || ?1 || ',', ',' || ?2 || ','), ',') WHERE uid=?3 AND back=0").bind(from, to, uid)]);  // a refund then closes the new subject
   return null;
 }
 async function here(env, uid, me, phone, t) {
@@ -123,7 +124,28 @@ async function desk(env, req, path) {
   return no || json(await mine(env, uid, phone, t));
 }
 
+/** Google gives money back without telling us. Every few hours its list of the last 29 days is read (GOOGLE: the key file of a service account that may see orders in Play Console),
+ *  and the months that such a payment opened are taken back, once. A payment refunded before the app handed it over is written down too, so that it can never open anything. */
+async function refunds(env, now = Date.now()) {
+  const g = JSON.parse(env.GOOGLE), b = x => btoa(x).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), t = Math.floor(now / 1000), raw = a => String.fromCharCode(...new Uint8Array(a));
+  const head = b(JSON.stringify({ alg: 'RS256', typ: 'JWT' })) + '.' + b(JSON.stringify({ iss: g.client_email, scope: 'https://www.googleapis.com/auth/androidpublisher', aud: 'https://oauth2.googleapis.com/token', iat: t, exp: t + 600 }));
+  const k = await crypto.subtle.importKey('pkcs8', un64(g.private_key.replace(/-----[^-]+-----|\s/g, '')), { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']), ask = async (u, o) => { const r = await fetch(u, o); if (!r.ok) throw new Error('Google ' + r.status); return r.json(); };
+  const { access_token } = await ask('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: head + '.' + b(raw(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', k, enc.encode(head)))) }) });
+  let next = '', n = 0;
+  do {
+    const d = await ask(`https://androidpublisher.googleapis.com/androidpublisher/v3/applications/${APP}/purchases/voidedpurchases?startTime=${now - 29 * DAY * 1000}&maxResults=1000${next && '&token=' + encodeURIComponent(next)}`, { headers: { authorization: 'Bearer ' + access_token } });
+    for (const v of d.voidedPurchases || []) {
+      const key = hex(await sha(v.purchaseToken)), p = await one(env, 'SELECT * FROM paid WHERE token=?', key); if (p?.back) continue; n++;
+      if (!p) { await env.DB.prepare("INSERT OR IGNORE INTO paid (token, uid, product, subjects, at, ord, back) VALUES (?,'','','',?,?,?)").bind(key, t, v.orderId || '', t).run(); continue; }
+      await env.DB.batch([...p.subjects.split(',').map(s => env.DB.prepare(`UPDATE access SET until = CAST(strftime('%s', until, 'unixepoch', '-${MONTHS} months') AS INTEGER) WHERE uid=? AND subject=? AND EXISTS (SELECT 1 FROM paid WHERE token=? AND back=0)`).bind(p.uid, s, key)), env.DB.prepare('UPDATE paid SET back=? WHERE token=?').bind(t, key)]);
+    }
+    next = d.tokenPagination?.nextPageToken || '';
+  } while (next);
+  await env.DB.prepare("INSERT INTO note (k, v) VALUES ('refunds', ?) ON CONFLICT(k) DO UPDATE SET v=excluded.v").bind(JSON.stringify({ at: t, n })).run(); return n;
+}
+
 export default {
+  async scheduled(event, env) { if (env.DB && env.GOOGLE) await refunds(env); },
   async fetch(req, env) {
     const u = new URL(req.url); let m;
     if (/^\/(me|buy|swap|here)$/.test(u.pathname)) return env.DB ? desk(env, req, u.pathname) : say(503, 'not open');
