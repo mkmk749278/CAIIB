@@ -117,6 +117,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 if (seen.done && cards > 0) Text("The cards of this class are now in Revise.", Modifier.padding(top = 10.dp), style = T.small.copy(color = Good))
                 st.ids("quiz.${k.id}").size.let { n -> if (n > 0) { val p = "quiz.${k.id}"; val l = st.last(p); val open = st.run(p)?.waiting == true
                     Box(Modifier.padding(top = 10.dp)) { Note(if (open) "Your class quiz is waiting" else "Test yourself: $n quick questions", if (open) "${st.run(p)!!.answered} of $n answered" else if (l != null) "Last time: $l of $n" else "Explained one by one, about ${mins(n * 60)}") { tube?.pause(); if (!open) st.start(p); nav.go(Screen.Test(p)) } } } }
+                st.c.setup.pages.filter { it.c == k.id }.forEach { p -> Box(Modifier.padding(top = 10.dp)) { Note(p.title, p.sub.ifEmpty { "Notes of this class" }) { tube?.pause(); nav.go(Screen.Read(p.id)) } } }
                 if (k.ch.isNotEmpty()) Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
             }
             itemsIndexed(k.ch, { i, _ -> i }) { i, c ->

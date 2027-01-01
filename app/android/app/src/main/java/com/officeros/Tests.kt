@@ -49,6 +49,8 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
                     if ("modA" in st.c.tests) Choice("One module", "15 to 30 questions", mod, Modifier.weight(1f)) { if (!mod) pick("mod${weak?.first ?: "A"}") }
                     if ("cases" in st.c.tests) Choice("Long cases", "${st.ids("cases").size} questions", p == "cases", Modifier.weight(1f)) { pick("cases") }
                 }
+                st.others().chunked(2).forEach { two -> Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { two.forEach { k -> val z = st.many(k); val y = st.kind(k)!!
+                    Choice(y.name, y.sub.ifEmpty { if (z.size > 1) "${z.size} tests" else "${st.ids(z[0]).size} questions" }, p in z, Modifier.weight(1f)) { if (p !in z) pick(z.firstOrNull { st.last(it) == null } ?: z[0]) } } } }
                 if (st.run("fix") != null) Row {
                     st.run("fix")?.let { Choice("Your misses", "${it.ids.size} to fix", p == "fix", Modifier.weight(1f)) { pick("fix") } }
                 }
@@ -62,15 +64,15 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
                     }
                 }
                 // the papers of the chosen kind, each with its last score
-                val row = if (p in fulls) fulls else if (mod) st.many(p.take(4)) else emptyList()
+                val row = if (p in fulls) fulls else if (mod) st.many(p.take(4)) else if (p == "fix") emptyList() else st.many(p.trimEnd { it.isDigit() })
                 if (row.size > 1) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { row.forEach { k -> val l = st.last(k); Choice(if (mod) "Test ${nth(k)}" else "${nth(k)}", if (st.run(k)?.waiting == true) "Open" else if (l != null) (if (mod) "Last: $l of ${st.ids(k).size}" else "$l") else "New", k == p, Modifier.weight(1f), if (row.size > 2) 9.dp else 14.dp) { pick(k) } } }
-                Text(if (open) "Your test is waiting" else if (p == "fix") "Only what you missed" else if (mod) "Module ${p[3]}: ${st.c.modules[p.substring(3, 4)]}" else if (p == "cases") "Long cases, against the clock" else if (n > 20) (if (fulls.size > 1) "Full paper ${nth(p)}" else "The whole paper") else "Ten, at exam pace", Modifier.padding(top = 14.dp).semantics { heading() }, style = T.h1)
+                Text(if (open) "Your test is waiting" else if (st.kind(p)?.name?.isNotEmpty() == true) st.title(p) else if (p == "fix") "Only what you missed" else if (mod) "Module ${p[3]}: ${st.c.modules[p.substring(3, 4)]}" else if (p == "cases") "Long cases, against the clock" else if (n > 20) (if (fulls.size > 1) "Full paper ${nth(p)}" else "The whole paper") else "Ten, at exam pace", Modifier.padding(top = 14.dp).semantics { heading() }, style = T.h1)
                 if (open) {
                     Text("${r.answered} of $n answered, ${mmss(r.left)} left.", style = T.body.copy(color = Soft))
                     Main("Continue the test") { nav.go(Screen.Test(p)) }
                     Quiet("Start again", Modifier.align(Alignment.CenterHorizontally)) { st.start(p, r.ids); nav.go(Screen.Test(p)) }
                 } else {
-                    Text(if (p == "fix") "${plural(n, "question")} from your last test." else if (mod) "$n questions in ${minutes(n)} minutes, at exam pace. $sums sums have no options." else if (p == "cases") "$n questions on long cases, in ${minutes(n)} minutes. It trains you to read fast." else if (n > 20) "All four modules, mixed as in the exam, with case studies. $sums sums have no options. Close it any time: it keeps your place and stops the clock." else "$n questions in ${minutes(n)} minutes. $sums sums have no options, as in the exam.", style = T.body.copy(color = Soft))
+                    Text(if (st.kind(p)?.text?.isNotEmpty() == true) "$n questions in ${st.time(p, n)} minutes. ${st.kind(p)!!.text}" else if (p == "fix") "${plural(n, "question")} from your last test." else if (mod) "$n questions in ${minutes(n)} minutes, at exam pace. $sums sums have no options." else if (p == "cases") "$n questions on long cases, in ${minutes(n)} minutes. It trains you to read fast." else if (n > 20) "All four modules, mixed as in the exam, with case studies. $sums sums have no options. Close it any time: it keeps your place and stops the clock." else "$n questions in ${minutes(n)} minutes. $sums sums have no options, as in the exam.", style = T.body.copy(color = Soft))
                     if (p != "fix") Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Choice("Exam", "Answers at the end", !s.coach, Modifier.weight(1f)) { st.edit { it.copy(coach = false) } }; Choice("Coach", "Explained as you go", s.coach, Modifier.weight(1f)) { st.edit { it.copy(coach = true) } } }
                     Main("Start the test") { st.start(p, ids); nav.go(Screen.Test(p)) }
                     if (r?.done == true) Quiet("See your last result: ${st.score(r)} of $n", Modifier.align(Alignment.CenterHorizontally)) { nav.go(Screen.Result(p)) }
@@ -78,7 +80,7 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
             }
         }
         if (!warmTop && st.c.warm != null) item("warm") { WarmUp(st, Modifier.padding(top = 28.dp)) {} }
-        item { Text("The questions are our own, not IIBF’s. Rules as at 31 December 2026, for the May/June 2027 exam.", Side.padding(top = 24.dp), style = T.tiny) }
+        item { Text("The questions are our own, not IIBF’s. ${st.c.rules}", Side.padding(top = 24.dp), style = T.tiny) }
     }
 }
 @Composable private fun WarmUp(st: Store, modifier: Modifier = Modifier, done: () -> Unit) = Hero(modifier) {

@@ -36,6 +36,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
     var pick by rememberSaveable { mutableStateOf(false) }
     Page(list) {
         item { val tight = LocalConfiguration.current.let { it.screenWidthDp / it.fontScale < 300 }; Head(if (tight) "Today" else "OfficerOS", tab = true) { Subject(st); Box(Modifier.size(48.dp).tap(Pill, label = "You and settings") { nav.go(Screen.You) }, Alignment.Center) { Face(s.prefs.name, 38.dp) } } }
+        val news = st.news(); news.filter { it.top }.forEach { n -> item("news ${n.id}") { NewsCard(n, st, nav) } }
         item {
             Hero {
                 if (k != null) {
@@ -54,6 +55,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 }
             }
         }
+        news.filter { !it.top }.forEach { n -> item("news ${n.id}") { NewsCard(n, st, nav) } }
         if (me.ready && me.who == null && st.askToKeep()) item { KeepCard(st, nav) }
         else if (done > 0 && s.prefs.bell == null && !s.prefs.noBell) item { BellCard(st) }
         item {
@@ -83,7 +85,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
                 Text("$done of $total classes finished", style = T.tiny)
             }
         }
-        item { Text("Rules as at 31 December 2026, for the May/June 2027 exam. OfficerOS is independent and not affiliated with IIBF.", Side.padding(top = 28.dp), style = T.tiny) }
+        item { Text("${st.c.rules} OfficerOS is independent and not affiliated with IIBF.", Side.padding(top = 28.dp), style = T.tiny) }
     }
     if (pick) ExamDate(s.exam, { pick = false }) { d -> st.edit { it.copy(exam = d) }; pick = false }
 }
@@ -144,6 +146,8 @@ val Side = Modifier.padding(horizontal = 18.dp)
             }
         }
         item { Text("A card you know comes back after 1 day, then 3, 7, 16 and 35. One you miss comes back the same night. Swipe a card right if you knew it, left if not.", Side.padding(top = 16.dp, bottom = 26.dp), style = T.tiny) }
+        val pages = st.c.setup.pages.filter { it.course == st.c.id }
+        if (pages.isNotEmpty()) { item { Text("Pages to read", Side.padding(bottom = 4.dp), style = T.h2) }; items(pages, { "page ${it.id}" }) { p -> Column(Side) { RowLine(p.title, p.sub.ifEmpty { "Read it in a few minutes" }) { nav.go(Screen.Read(p.id)) } } }; item { Spacer(Modifier.height(26.dp)) } }
         item { Text("Cards by class", Side.padding(bottom = 4.dp), style = T.h2) }
         if (s.deck.isNotEmpty()) item { Column(Side) { Deck("Questions you got wrong", st, st.missed(), true) { nav.go(Screen.Cards("missed")) } } }
         items(L, { it.id }) { k -> Column(Side) { Deck(k.t, st, remember(k.id, st.c) { st.deck(k.id) }, st.seen(k.id).done) { nav.go(Screen.Cards(k.id)) } } }

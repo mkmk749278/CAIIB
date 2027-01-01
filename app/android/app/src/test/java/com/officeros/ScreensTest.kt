@@ -40,6 +40,13 @@ class ScreensTest {
         val st = open(); ui.onNodeWithContentDescription("CAIIB BFM. Change the subject").performClick(); shot("80_subjects"); ui.onNodeWithText("Advanced Bank Management").performClick(); ui.waitForIdle(); shot("81_abm_today"); tap("See the classes"); shot("82_abm_classes"); tap("Tests"); shot("83_abm_no_tests")
         ui.runOnIdle { st.add("abm", fakePack()) }; shot("84_abm_tests"); tap("One module"); shot("85_abm_module"); tap("Long cases"); shot("86_abm_cases"); tap("Full papers"); tap("2"); tap("Start the test"); shot("87_abm_paper"); Assert.assertNotNull(st.run("full2"))
     }
+    @Test fun fromOutside() {
+        val page = Leaf("f", "Forex formulas", "One page, 3 minutes", c = "A05", parts = listOf(Bit(h = "Forward points"), Bit(p = "Look at the two figures."), Bit(li = "Small then big: add."), Bit(key = "small then big: add the premium"), Bit(row = listOf("Spot", "84.50")), Bit(button = "See the class", link = "class:A05"), Bit(button = "Nowhere", link = "class:Z99")))
+        val set = Setup(listOf(News("n", "RBI changed the CRR rule", "It is asked in May. Read what is new.", "Read it", "page:f")), listOf(Kind("rules", "New rules", "Changed in 2026", "Only what RBI changed this year.")), listOf(page), words = mapOf("This week" to "Your last seven days"))
+        val st = Store(CONTENT.copy(setup = set), Saved(t = 1)); ui.setContent { Look { OfficerOS(st) } }; shot("70_news"); ui.onNodeWithText("Your last seven days").assertExists(); tap("Read it"); shot("71_page"); ui.onNodeWithText("Nowhere").assertDoesNotExist(); tap("See the class"); ui.onNodeWithText("Forex formulas").assertExists()
+        ui.onNodeWithContentDescription("Back").performClick(); ui.onNodeWithContentDescription("Back").performClick(); tap("Got it"); ui.onNodeWithText("RBI changed the CRR rule").assertDoesNotExist(); tap("Revise"); shot("72_pages"); tap("Tests"); ui.runOnIdle { st.add("bfm", Pack(1, emptyList(), mapOf("rules" to CONTENT.questions.take(12).map { it.id }))) }
+        tap("New rules"); shot("73_new_kind"); ui.runOnIdle { st.renew(CONTENT.copy(setup = Setup(least = 9999))) }; shot("74_update"); ui.onNodeWithText("Please update OfficerOS").assertExists()
+    }
     @Test fun classQuiz() {
         val q = CONTENT.questions.filter { it.c == "A05" }; val st = open(Saved(), Screen.Lesson("A05")); ui.runOnIdle { st.add("bfm", Pack(1, q, mapOf("quiz.A05" to q.map { it.id }))) }; shot("88_quiz_on_class")
         ui.onNodeWithText("Test yourself: 2 quick questions").performClick(); shot("89_quiz"); Assert.assertTrue(st.run("quiz.A05")!!.coach); Assert.assertEquals(100, st.ids("full").size)

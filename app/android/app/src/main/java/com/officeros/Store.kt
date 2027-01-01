@@ -25,7 +25,7 @@ import kotlin.math.abs
 @Immutable @Serializable data class Seen(val at: Int = 0, val done: Boolean = false, val t: Long = 0)
 @Immutable @Serializable data class Box(val b: Int, val d: Long)
 @Immutable @Serializable data class Saved(val runs: Map<String, Run> = emptyMap(), val lasts: Map<String, Int> = emptyMap(), val paper: String = "full", val coach: Boolean = false, val warm: Int? = null,
-    val module: String = "A", val course: String = "bfm", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null,
+    val module: String = "A", val course: String = "bfm", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null, val read: List<String> = emptyList(),
     val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
 
 /** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight; no, noTill: how often "Not now" was said to signing in, and the day we may ask again. */
@@ -79,12 +79,18 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
     fun ids(p: String): List<String> = if (p == "fix") s.runs[key(p)]?.ids.orEmpty() else c.tests[p].orEmpty()
     /** The tests of one kind, in order: many("full"), many("modB"). */
     fun many(kind: String) = c.tests.keys.filter { it.trimEnd { x -> x.isDigit() } == kind }.sortedBy(::nth)
-    fun title(p: String) = when { p == "ten" -> "Quick ten"; p == "fix" -> "Your misses"; p == "cases" -> "Long cases"; p.startsWith("quiz.") -> "Class quiz"; p.startsWith("mod") -> "Module ${p[3]}" + if (many(p.take(4)).size > 1) ", test ${nth(p)}" else ""; else -> "Full paper" + if (many("full").size > 1) " ${nth(p)}" else "" }
+    /** What we said from outside about this kind of test ([Kind]). */
+    fun kind(p: String) = c.setup.kinds.firstOrNull { it.id == p.trimEnd { x -> x.isDigit() } }
+    fun time(p: String, n: Int) = kind(p)?.minutes?.takeIf { it > 0 } ?: minutes(n)
+    /** Tests of a kind this version was not built with: shown with the name we sent. */
+    fun others() = c.tests.keys.map { it.trimEnd { x -> x.isDigit() } }.distinct().filter { k -> k !in OWN && !k.startsWith("quiz.") && !k.startsWith("mod") && kind(k)?.name?.isNotEmpty() == true }
+    fun news(day: Long = today(), version: Int = BuildConfig.VERSION_CODE) = c.setup.news.filter { it.id !in s.read && it.on(c.id, day, version) }.take(3)
+    fun title(p: String) = kind(p)?.name?.ifEmpty { null }?.let { it + if (many(p.trimEnd { x -> x.isDigit() }).size > 1) " ${nth(p)}" else "" } ?: when { p == "ten" -> "Quick ten"; p == "fix" -> "Your misses"; p == "cases" -> "Long cases"; p.startsWith("quiz.") -> "Class quiz"; p.startsWith("mod") -> "Module ${p[3]}" + if (many(p.take(4)).size > 1) ", test ${nth(p)}" else ""; else -> "Full paper" + if (many("full").size > 1) " ${nth(p)}" else "" }
     /** The run of this paper, if every question in it still exists. */
     fun run(p: String): Run? = s.runs[key(p)]?.takeIf { r -> r.ids.isNotEmpty() && r.a.size == r.ids.size && r.ids.all(c.byId::containsKey) }
     fun questions(r: Run) = r.ids.map { c.byId.getValue(it) }
     fun start(p: String, ids: List<String> = ids(p), coach: Boolean = s.coach) = edit { val quiz = p.startsWith("quiz.")
-        it.copy(paper = if (quiz) it.paper else p, runs = (if (quiz) it.runs.filterKeys { k -> "quiz." !in k } else it.runs) + (key(p) to Run(ids, coach || quiz || p == "fix", minutes(ids.size) * 60))) }  // of the class quizzes only the newest is kept; the scores stay in lasts
+        it.copy(paper = if (quiz) it.paper else p, runs = (if (quiz) it.runs.filterKeys { k -> "quiz." !in k } else it.runs) + (key(p) to Run(ids, coach || quiz || p == "fix", time(p, ids.size) * 60))) }  // of the class quizzes only the newest is kept; the scores stay in lasts
     fun run(p: String, f: (Run) -> Run) { s.runs[key(p)]?.let { r -> edit { it.copy(runs = it.runs + (key(p) to f(r))) } } }
     fun answer(p: String, i: Int, f: (Ans) -> Ans) { run(p) { r -> r.copy(a = r.a.mapIndexed { k, a -> if (k == i) f(a) else a }) }; did() }
     fun finish(p: String) {
@@ -129,6 +135,7 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
     companion object {
         val GAPS = listOf(1, 3, 7, 16, 35)
         const val SESSION = 20
+        private val OWN = setOf("full", "ten", "cases", "fix")
         /** Opens the saved progress and keeps it saved: at most one write a second, off the main thread. */
         fun open(ctx: Context, content: Content): Store {
             val f = File(ctx.filesDir, "state.json")
