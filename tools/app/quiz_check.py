@@ -61,7 +61,7 @@ def check(x, verbose=False):
     t = text(f); Q = parse(t); _, job = quiz_job.build(x); lines = {m[1]: m[2] for m in re.finditer(r'^([A-Z]{1,2}\d+\w*) · (.*)$', job, re.M)}; spoken = ' '.join(lines.values())
     good, bad, at, longest = [], [], [0] * 4, 0; lost = 0; C = calc([(q['id'], presses(q['KEYS'])) for q in Q if presses(q.get('KEYS', ''))])
     for n, q in enumerate(Q, 1):
-        F = []; o = {'id': f'{s}.{i}-{n}', 'use': q.get('USE', '').lower(), 'topic': q.get('TOPIC', ''), 'c': i if s == 'bfm' else f'{s}.{i}', 'q': q.get('ASK', ''), 'board': q.get('BOARD', ''), 'why': q.get('WHY', ''), 'src': re.findall(r'[A-Z]{1,2}\d+\w*', q.get('LINES', ''))}
+        F = []; o = {'id': f'{s}.{i}-{n}', 'use': q.get('USE', '').lower(), 'topic': q.get('TOPIC', ''), 'c': (i if s == 'bfm' else f'{s}.{i}').removesuffix('x'), 'q': q.get('ASK', ''), 'board': q.get('BOARD', ''), 'why': q.get('WHY', ''), 'src': re.findall(r'[A-Z]{1,2}\d+\w*', q.get('LINES', ''))}
         if q.get('STORY') and not q.get('ASK') and not q.get('STATEMENT'): o['q'] = q.pop('STORY')
         if q.get('STORY'): o['story'] = q['STORY']; o['case'] = True
         if len(q.get('STATEMENT') or []) == 1: o['q'] = ' '.join(x for x in (o['q'], q.pop('STATEMENT')[0], q.get('THEN', '')) if x)  # no list: the question itself

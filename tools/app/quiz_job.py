@@ -14,6 +14,7 @@ NAME = {'bfm': 'CAIIB Bank Financial Management', 'abm': 'CAIIB Advanced Bank Ma
 # enough for two module tests, four papers and the cases, shared out over the classes of the module
 MIX = {'bfm': dict(A=28, B=30, C=27, D=15)}
 def exam(s, i):
+    if i[-1] == 'x': return 1  # only two cases, see CASES
     n = sum(k.startswith(f'{s}/{i[0]}') and not k.endswith('R') for k in titles()); need = 56 + MIX.get(s, {}).get(i[0], 25) * (3 if s == 'bfm' else 4)
     return min(14, max(4, -(-need * 108 // 100 // n)))
 TEXT = """# Write exam questions for our study app · {name} · class {cls}: {title} · {{now}}
@@ -70,16 +71,21 @@ Solve every question again from ASK alone, without looking at RIGHT. If you get 
 ## The spoken words of the class
 {lines}
 """
+# a class id with x behind it (bfm/D03x): two cases more for the case test, where the classes of a module gave too few (1 Jan 2027: BFM module D had none)
+CASES = '''Write **6 questions, all with USE: exam, as TWO CASES of 3 questions each** on this one class (for the case test and the full mock papers). Each case is a real
+branch or treasury situation of 50 to 90 words with its own people and figures, written as STORY, the same words in all its 3 questions. The 3 questions ask different things
+of the same case (one decision, one sum where the class teaches sums, one rule), each can be answered without the other two, and none shows the answer of another. The learners'''
 def titles():
     c = json.loads((R / 'app/mock/catalog.json').read_text()); d = {k['id'].replace('.', '/'): k['t'] for s in c for k in s['classes']}
     return d | {'bfm/' + k['id']: k['t'] for k in json.loads((R / 'app/android/app/src/main/assets/content.json').read_text())['classes']}
 def build(x):
-    s, i = x.split('/'); f = R / PATH[s] / i[0] / i / 'script_class.md'
+    s, code = x.split('/'); i = code.removesuffix('x'); f = R / PATH[s] / i[0] / i / 'script_class.md'
     if not f.exists(): f = R / PATH[s] / {'A01': 'A/A1', 'A07': 'A/A9_incoterms'}[i] / 'script_class.md'
     t = f.read_text(encoding='utf-8'); title = titles()[f'{s}/{i}']
     L = [re.sub(r'\s+', ' ', l) for l in t.split('\n') if re.match(r'^[A-Z]{1,2}\d+\w* ·', l) or l.startswith('## ')]
     assert len([l for l in L if l[0] != '#']) > 25, (x, len(L))
-    code = f'{s}.{i}'; return f'QUIZ_{s.upper()}_{i.upper()}', TEXT.format(name=NAME[s], cls=i, title=title, n=5 + exam(s, i), e=exam(s, i), code=code, lines='\n'.join(L))
+    text = TEXT if i == code else re.sub(r'Write \*\*\{n\} questions.*?The learners', lambda m: CASES, TEXT, flags=re.S).replace('USE: quiz\n', 'USE: exam\n').replace(', and, where the topic allows, one short CASE used\n   by 2 questions: write the same STORY in both, and let neither of the two show the answer of the other.', '.').replace('STORY: only for a case or a situation longer than two sentences', 'STORY: the case, the same words in its three questions')
+    return f'QUIZ_{s.upper()}_{code.upper()}', text.format(name=NAME[s], cls=i, title=title, n=5 + exam(s, i), e=exam(s, i), code=f'{s}.{code}', lines='\n'.join(L))
 if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if x[0] != '-']
     if '--show' in sys.argv: [print(build(x)[1]) for x in a]; sys.exit()

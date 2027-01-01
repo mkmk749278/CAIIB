@@ -20,6 +20,8 @@ def moments(i):
     return t
 def build(s):
     want = sorted((k.split('/')[1] for k in quiz_job.titles() if k.startswith(s + '/') and not k.endswith('R')), key=order); got = {i: json.loads((Q / 'done' / f'{s}.{i}.json').read_text()) for i in want if (Q / 'done' / f'{s}.{i}.json').exists()}
+    for i in got:  # two cases more, asked by their own job (quiz_job.py, CASES)
+        f = Q / 'done' / f'{s}.{i}x.json'; got[i] += json.loads(f.read_text()) if f.exists() else []
     tests, allq = {}, []; groups = {m: [] for m in 'ABCD'}; cid = lambda i: i if s == 'bfm' else f'{s}.{i}'
     for i, L in got.items():
         t = moments(i) if s == 'bfm' else {}
