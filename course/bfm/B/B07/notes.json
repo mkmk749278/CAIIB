@@ -8,7 +8,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "Market risk to RWA", "arms": [ [ "What is charged", [ "Bonds & shares: HFT (trading book) only", "Forex & gold: entire bank, daily", "Standardised duration approach; no Tier 3" ] ], [ "Bond specific risk", [ "Govt 0%; good bonds 0.28 / 1.13 / 1.8%", "Unrated 9%; BB-below & SRs 13.5%", "Derivatives: 0% (except specific-bond futures)" ] ], [ "Duration & disallowances", [ "Duration × yield shock × market value", "15 bands, 3 zones; 5% vertical first", "Horizontal: 40/30 inside, 40 neighbour, 100 far" ] ], [ "Shares, forex & RWA", [ "Listed HFT shares: 11.25% + 9% = 20.25%", "Forex: 9% of higher of limit or actual", "Scale 1.2 / 2 / 1.1, then × 12.5" ] ] ] }
+    { "map": { "root": "Market risk to RWA", "arms": [ [ "What is charged", [ "Bonds & shares: HFT (trading book) only", "Forex & gold: entire bank, daily", "Standardised duration approach; no Tier 3" ] ], [ "Bond specific risk", [ "Govt 0%; good bonds 0.28 / 1.13 / 1.8%", "Unrated 9%; BB-below & SRs 13.5%", "IR swaps, FRAs, FX forwards, rate futures: 0% (not specific bond futures)" ] ], [ "Duration & disallowances", [ "Duration × yield shock × market value", "15 bands, 3 zones; 5% vertical first", "Horizontal: 40/30 inside, 40 neighbour, 100 far" ] ], [ "Shares, forex & RWA", [ "Listed HFT shares: 11.25% + 9% = 20.25%", "Forex: 9% of higher of limit or actual", "Scale 1.2 / 2 / 1.1, then × 12.5" ] ] ] }
     }
    ]
   },
@@ -40,7 +40,7 @@
    "t": "General risk: duration method",
    "at": 482,
    "b": [
-    { "p": "Charge = **Modified Duration × Yield Shock × Market Value**. Shock: **1%** (up to 1y) down to **0.6%** (>7.3y). **15 bands** in **3 zones** (4 + 3 + 8)."
+    { "p": "Charge = **Modified Duration × Yield Shock × Market Value**. For percentage price change, use minus Modified Duration times Yield Shock because yield up means price down. Shock: **1%** (up to 1y) down to **0.6%** (>7.3y). **15 bands** in **3 zones**: Zone 1 up to 1y (4 bands), Zone 2 from 1y to 3.6y (3 bands), Zone 3 over 3.6y (8 bands)."
     },
     { "calc": { "t": "₹100 cr Govt bond, MD 4, shock 0.7%", "keys": [ "100", "×", "4", "×", "0.007", "=" ], "a": "₹2.8 crore", "note": "Zero credit/specific risk, still needs ₹2.8 cr capital." }
     },
