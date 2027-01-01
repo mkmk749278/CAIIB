@@ -1,0 +1,65 @@
+{
+ "title": "CAIIB BFM Module B, Class 16: Operational Risk, 7 Event Types, 8 Business Lines, RCSA and KRI",
+ "intro": "One branch has a forged cheque, another has a dead ATM network, and a data centre is under water. All three are the same risk. Which one, and how do we sort them?\n\nWhat we cover:\n• What sits inside operational risk, and the two risks that stay outside\n• Seven Basel event types, with a branch example for each group\n• Eight business lines and their 12%, 15% and 18% betas\n• Three lines of defence: who owns, who challenges, who checks\n• RCSA, loss data and key risk indicators, with one score worked out\n• Capital under the Basic Indicator Approach when one year is negative\n• RTO and RPO without mixing them up\n• Six exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "Which two are unfunded?"
+  ],
+  [
+   "Chapter 1",
+   "Seven events, eight business lines"
+  ],
+  [
+   "Chapter 2",
+   "Principles and three lines of defence"
+  ],
+  [
+   "Chapter 3",
+   "Mapping, RCSA, loss data, KRIs"
+  ],
+  [
+   "Chapter 4",
+   "Measuring, insurance and resilience"
+  ],
+  [
+   "Trap Cards",
+   "A BIA case and six questions"
+  ],
+  [
+   "Map Recap",
+   "The whole risk on one map"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The new Standardised Approach of April 2027 is named only as coming. Godavari Bank is illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nThe full operational-risk capital sums are in Class 9 of the Module B playlist.\n\n#CAIIB #BFM #OperationalRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "operational risk",
+  "Basel event types",
+  "business lines beta",
+  "three lines of defence",
+  "RCSA",
+  "key risk indicators",
+  "basic indicator approach",
+  "RTO and RPO",
+  "operational resilience",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "A dealer is told to sell euros and keys in a buy by mistake. Which of the seven Basel event types is this?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Forgery, dead ATM,\nflood: one risk?",
+  "hand": "seven event types",
+  "art": "7",
+  "artsub": "can you name them all?",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 16"
+  ]
+ }
+}

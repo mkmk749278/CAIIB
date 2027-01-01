@@ -63,4 +63,4 @@ OfficerOS is independent. It is not affiliated with, or approved by, the Indian 
 1. **The public key:** Monetize with Play, Monetization setup, Licensing: the long text. It goes into the gate's setting PLAY_KEY.
 2. **Eight one-time products** (after package 15 is on the closed test): `subjects_1`, `subjects_2`, `subjects_3`, `subjects_4`, `again_1`, `again_2`, `again_3`, `again_4`. Names: "1 subject, 6 months" and so on; "1 subject, 6 more months" and so on. Only India, one purchase option "Buy", no multiple quantity.
 3. **Settings, License testing:** the Google address the tester uses in the Play Store. Google then shows "Test card" and takes no money.
-
+4. **Prices (owner, 1 Jan 2027: "Prices are fine"), in rupees, tax included as Play shows it:** subjects_1 999, subjects_2 1,799, subjects_3 2,499, subjects_4 2,999; half for six more months: again_1 499, again_2 899, again_3 1,249, again_4 1,499.
