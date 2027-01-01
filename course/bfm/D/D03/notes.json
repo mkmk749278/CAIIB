@@ -1,0 +1,164 @@
+{
+ "id": "D03",
+ "title": "Loan provisioning, UFCE and PCR",
+ "line": "Price standard loans, UFCE, NPAs, frauds, wilful defaulters, and PCR.",
+ "video": "D03",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Provisioning & PCR", "arms": [ [ "Standard & UFCE", [ "0.25% to 2% by sector", "Project loans: 2-phase table", "UFCE add-on: 20 to 80 bps" ] ], [ "NPA ladder", [ "Sub-std: 15% / 25% / 20%", "Doubtful: split sec & unsec", "Loss: 100%, ignore salvage" ] ], [ "Fraud & wilful", [ "Fraud: 100% or 4 quarters", "Repeat wilful: 5% standard", "Accel: D1 40%, D2+ 100%" ] ], [ "PCR & buffers", [ "PCR = NPA prov ÷ gross NPA", "No RBI minimum floor today", "Standard prov stays out" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Standard asset provision rates",
+   "at": 120,
+   "b": [
+    { "p": "Provisions are charged to P&L for expected loss; reserves come after profit. Standard provisions sit in Schedule 5, never cut Net NPA, and count in Tier 2 up to 1.25% of credit RWA."
+    },
+    { "head": [ "Standard Loan Category", "Rate" ], "row": [ [ "Farm, individual housing, Small & Micro", "0.25%" ], [ "Medium Enterprise, personal/cards, others", "0.40%" ], [ "CRE residential housing (builder flats)", "0.75%" ], [ "Commercial Real Estate (CRE)", "1.00%" ], [ "Teaser home (0.40% 1 yr after reset)", "2.00%" ], [ "Calamity-restructured (from July 2026)", "+5% extra" ] ]
+    },
+    { "trap": "“Medium Enterprises get 0.25%.” No. Only Small and Micro get 0.25%; Medium sits at 0.40%."
+    }
+   ]
+  },
+  {
+   "t": "Project loans and UFCE add-on",
+   "at": 202,
+   "b": [
+    { "p": "Project loans (not tied up by 1 Oct 2025): Construction 1.25% CRE, 1.00% rest; Operational 1.00% CRE, 0.75% CRE residential, 0.40% non-CRE."
+    },
+    { "p": "UFCE (Unhedged Foreign Currency Exposure): loss = UFCE × worst 10-year USD/INR swing (FEDAI), checked quarterly vs EBID (PAT + depreciation + debt interest + lease rentals)."
+    },
+    { "head": [ "Loss / EBID", "Add-on (whole loan)" ], "row": [ [ "Up to 15%", "0 bps" ], [ ">15% to 30%", "+20 bps (0.20%)" ], [ ">30% to 50%", "+40 bps (0.40%)" ], [ ">50% to 75%", "+60 bps (0.60%)" ], [ "Above 75%", "+80 bps & +25% RW" ] ]
+    },
+    { "p": "Small entities (≤₹50 cr): flat 10 bps. Excludes Govt, banks, individuals, NPAs."
+    }
+   ]
+  },
+  {
+   "t": "UFCE worked sum: Bapatla",
+   "at": 380,
+   "b": [
+    { "p": "₹40 cr general loan, ₹10 cr UFCE, 12% swing. PAT ₹0.80, dep ₹0.50, interest ₹0.40, lease ₹0.30 cr."
+    },
+    { "calc": { "t": "EBID", "keys": [ "0.80", "+", "0.50", "+", "0.40", "+", "0.30", "=" ], "a": "₹2 cr" }
+    },
+    { "calc": { "t": "Loss % of EBID", "keys": [ "10", "×", "12", "%", "÷", "2", "×", "100", "=" ], "a": "60%", "note": "Band >50 to 75%: +60 bps." }
+    },
+    { "calc": { "t": "Total provision (0.40% + 0.60%)", "keys": [ "40", "×", "1", "%", "=" ], "a": "₹40 lakh" }
+    },
+    { "trap": "Charging the add-on on the possible loss instead of the borrower’s whole ₹40 cr loan."
+    }
+   ]
+  },
+  {
+   "t": "Sub-standard, doubtful, loss",
+   "at": 555,
+   "b": [
+    { "p": "Security = tangible charged asset at realisable value (guarantees and ECGC do not count). Remove interest suspense first."
+    },
+    { "head": [ "NPA Class", "Provision Rate" ], "row": [ [ "Sub-standard (≤12m), secured", "15% (security & ECGC ignored)" ], [ "Sub-standard, unsecured ab initio", "25% (20% infra with escrow)" ], [ "Doubtful (unsecured part)", "100%" ], [ "Doubtful (secured part)", "D1 25%, D2 40%, D3 100%" ], [ "Loss asset", "100% (ignore salvage)" ] ]
+    },
+    { "trap": "Taking 40% of a whole D2 balance. Split doubtful loans: 100% on unsecured, graded rate on secured."
+    }
+   ]
+  },
+  {
+   "t": "Age trap and two 10% tests",
+   "at": 632,
+   "b": [
+    { "p": "Two 10% tests: Realisable security ≤10% at start (ab initio) = unsecured sub-standard (25%). Security eroding now below 10% = jumps straight to Loss (100%)."
+    },
+    { "p": "Example: ₹50 lakh loan with ₹4 lakh security from day one → ₹12.5 lakh. ₹40 lakh security falling to ₹4 lakh → ₹50 lakh."
+    },
+    { "p": "Doubtful clock: First 12 months as NPA are sub-standard; doubtful begins after month 12. ₹120 lakh NPA on 31 Mar 2025 (security ₹80 lakh) on 31 Dec 2026 = 9m in doubtful (D1): ₹40 + ₹20 = ₹60 lakh."
+    }
+   ]
+  },
+  {
+   "t": "Fraud and wilful defaulters",
+   "at": 907,
+   "b": [
+    { "p": "Fraud: 100% at once (offset financial collateral only), or spread over 4 quarters; crossing 31 Mar debits other reserves (never Sec 17(2) statutory reserve). Under ECL (from 1 Apr 2027), 4-quarter spread ends."
+    },
+    { "p": "Repeat wilful defaulter (≥₹25 lakh; Govt/FI nominee exempt; non-cooperative ended July 2024): 5% standard + accelerated NPA: Sub-std sec 15%/25%, unsec 25%/40% (no 20% infra relief); D1 sec 40%, D2+ 100% both parts."
+    },
+    { "p": "Large borrower (≥₹1,500 cr): 30d review; no plan in +180d → +20%; +365d from review start → +15% more (+35%, cap 100%)."
+    }
+   ]
+  },
+  {
+   "t": "PCR, floating and buffers",
+   "at": 1202,
+   "b": [
+    { "p": "PCR (Provisioning Coverage Ratio) = NPA provisions ÷ Gross NPAs × 100. Net NPA = Gross NPAs − NPA provisions."
+    },
+    { "p": "No RBI minimum PCR today (70% was a one-time target for 30 Sep 2010; surplus became the countercyclical buffer, usable in a downturn with RBI prior approval)."
+    },
+    { "p": "Floating provisions: voluntary, not loan-specific, used only in extraordinary events with Board + RBI prior approval, never written back to P&L; reduce Net NPA or count in Tier 2 (1.25% cap)."
+    },
+    { "trap": "Adding standard asset provisions into PCR or Net NPA. Standard provisions stay out of both."
+    }
+   ]
+  },
+  {
+   "t": "Case 1: four Guntur accounts",
+   "at": 1355,
+   "b": [
+    { "p": "31 Dec 2026 (₹ lakh): (1) Std Medium ₹50; (2) Unsecured ₹20, NPA 8m, repeat wilful; (3) ₹90, NPA since 31 Mar 2024, security ₹50; (4) Loss ₹10, salvage ₹1."
+    },
+    { "steps": [ [ "Account 1 (Std Medium)", "0.40% × 50 = ₹0.20 lakh (stays out of PCR)." ], [ "Account 2 (Accel Sub-std)", "Unsecured >6m: 40% × 20 = ₹8 lakh." ], [ "Account 3 (D2 split)", "21m in doubtful (D2): ₹40 (100%) + 40% × 50 (₹20) = ₹60 lakh." ], [ "Account 4 (Loss)", "Ignore salvage → ₹10 lakh." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Case 2: branch Net NPA & PCR",
+   "at": 1475,
+   "b": [
+    { "p": "Three NPA accounts (₹20, ₹90, ₹10 lakh), provisions (₹8, ₹60, ₹10 lakh). Exclude ₹0.20 lakh standard provision."
+    },
+    { "calc": { "t": "Gross NPA", "keys": [ "20", "+", "90", "+", "10", "=" ], "a": "₹120 lakh" }
+    },
+    { "calc": { "t": "Total NPA provision", "keys": [ "8", "+", "60", "+", "10", "=" ], "a": "₹78 lakh" }
+    },
+    { "calc": { "t": "Net NPA", "keys": [ "120", "−", "78", "=" ], "a": "₹42 lakh" }
+    },
+    { "calc": { "t": "PCR", "keys": [ "78", "÷", "120", "×", "100", "=" ], "a": "65%" }
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1528,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "Standard Medium Enterprise loan ₹30 crore, possible currency loss 25% of EBID. Total provision?", "Unsecured infra loan with escrow, repeat-wilful director, NPA 4 months. Rate?", "₹500 crore lent to a ₹1,800 crore borrower; no plan 365 days after review start. Extra provision?", "Standard CRE loan ₹50 crore, possible currency loss 40% of EBID. Total provision?", "Which reserve may never absorb a fraud’s unprovided part across 31 March?", "Loan NPA 20 months ago, balance ₹60 lakh, security ₹40 lakh. Band and provision?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1528,
+   "b": [
+    { "ask": [ "₹18 lakh. 0.40% + 20 bps = 0.60% of ₹30 crore.", "25%. Escrow’s 20% relief is lost under the accelerated table.", "₹175 crore. 20% (+180d) + 15% (+365d) = 35% of ₹500 crore.", "₹70 lakh. 1.00% CRE + 40 bps (>30 to 50% EBID) = 1.40% of ₹50 crore.", "Section 17(2) statutory reserve. Only other reserves may absorb it.", "D1; ₹30 lakh. 8m in doubtful: ₹20 lakh (100%) + ₹10 lakh (25% of ₹40 lakh)." ]
+    },
+    { "p": "Got one wrong? Revisit that page, not the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1677,
+   "b": [
+    { "p": "Cover the right side. Say each answer, then look."
+    },
+    { "gaps": [ [ "Small/Micro vs Medium?", "0.25% vs 0.40%" ], [ "CRE vs CRE residential?", "1.00% vs 0.75%" ], [ "UFCE >75% of EBID?", "+80 bps & +25% RW" ], [ "Sub-std sec / unsec / infra?", "15% / 25% / 20% (escrow)" ], [ "Doubtful secured rates?", "D1 25%, D2 40%, D3 100%" ], [ "Repeat wilful std & D1/D2?", "5% std; D1 40%, D2+ 100%" ], [ "Fraud 4-qtr reserve rule?", "Other reserves; never Sec 17(2)" ], [ "ECL start date?", "1 Apr 2027 (ends 4-qtr spread)" ], [ "PCR formula & floor?", "NPA prov ÷ gross NPA; no floor" ] ]
+    }
+   ]
+  }
+ ]
+}
