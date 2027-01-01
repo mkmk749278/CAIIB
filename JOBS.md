@@ -14,15 +14,7 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `NOTESCHECK_BFM_A20.0101-2119`
-   - Read `jobs/NOTESCHECK_BFM_A20.0101-2119.md` · save `answers/NOTESCHECK_BFM_A20.0101-2119.md`
-2. `NOTESCHECK_BFM_A21.0101-2119`
-   - Read `jobs/NOTESCHECK_BFM_A21.0101-2119.md` · save `answers/NOTESCHECK_BFM_A21.0101-2119.md`
-3. `NOTESCHECK_BFM_A22.0101-2119`
-   - Read `jobs/NOTESCHECK_BFM_A22.0101-2119.md` · save `answers/NOTESCHECK_BFM_A22.0101-2119.md`
-4. `NOTESCHECK_BFM_AR.0101-2119`
-   - Read `jobs/NOTESCHECK_BFM_AR.0101-2119.md` · save `answers/NOTESCHECK_BFM_AR.0101-2119.md`
-5. `NOTESCHECK_BFM_B06.0101-2222`
+1. `NOTESCHECK_BFM_B06.0101-2222`
    - Read `jobs/NOTESCHECK_BFM_B06.0101-2222.md` · save `answers/NOTESCHECK_BFM_B06.0101-2222.md`
 
 6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
