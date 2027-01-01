@@ -11,7 +11,7 @@ starts a new Gmail thread (Gemini wakes only on a new thread).
   python3 tools/stage/notify_gemini.py --stage S00 --round 4 --report final_out/report.json \
       --report-md final_out/S00_r4_720p_report.md [--pr 247]
 """
-import argparse, json, os, smtplib, ssl, subprocess, sys, tempfile
+import argparse, json, os, re, smtplib, ssl, subprocess, sys, tempfile
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
@@ -53,6 +53,7 @@ def main():
                 f'`video/stage/{st}/`, zip the whole folder as `{st}_r{nxt}.zip` and upload it to '
                 f'`CAIIB/_gemini/stage_outbox/`. The bridge renders it and the next report wakes you the same way. '
                 f'A check you believe is wrong: say why in `from_gemini.md` and queue notify_claude instead.')
+        todo += still_words(st, rep)
     job = {'action': 'notify_claude', 'repo': REPO, 'slug': f'stage-{st.lower()}', 'task_type': 'stage-visuals',
            'verdict': '<READY or BLOCKED>', 'doc_url': '<Drive link of the READY file or from_gemini>',
            'summary': '<one plain line>'}
@@ -73,6 +74,25 @@ def main():
     refresh_quietly()
 
     send_wake(f'STAGE {st} r{rnd} stage-visuals', f'STAGE {st} (r{rnd}) stage-visuals', url)
+
+
+def still_words(st, rep):
+    """What the voice says while the board stands still. Told only "the board stands still", Gemini put up 110 cards like "Follow the board" (ABM_A03 r2, 1 Jan 2027)."""
+    f = ROOT / 'video/stage' / st / 'data' / f'{st.lower()}_captions.js'
+    still = [x for x in rep.get('failures', []) if x.get('check') == 'still_board']
+    if not still or not f.exists():
+        return ''
+    try:
+        t = f.read_text(encoding='utf-8'); caps = json.loads(t[t.index('['):t.rindex(']') + 1])
+    except ValueError:
+        return ''
+    out = []
+    for x in still:
+        a = float(x.get('time', 0)); m = re.search(r'frozen for ([\d.]+)s', x.get('detail', '') or json.dumps(x)); b = a + (float(m[1]) if m else 14)
+        out.append(f"- {int(a // 60)}:{a % 60:04.1f} to {int(b // 60)}:{b % 60:04.1f}: " + ' '.join(c['text'] for c in caps if c['t1'] > a + 1 and c['t0'] < b - 1))
+    return ('\n\n### What the voice says while the board stands still\nIn each stretch draw what these words say, piece by piece, as each is spoken: the sum line by line, the name '
+            'with its meaning, the example on its own row, the arrow from cause to result. Never a card that says nothing ("Follow the board", "Listen", "Key point"): the check `empty_cards` fails them. '
+            'In a thinking pause the question stays and nothing is given away.\n' + '\n'.join(out) + '\n')
 
 
 def send_wake(subject_tail, task, url):
