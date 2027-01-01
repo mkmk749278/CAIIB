@@ -8,7 +8,7 @@
   {
    "t": "The class on one page",
    "b": [
-    { "map": { "root": "Bank risk framework", "arms": [ [ "Process and dial", [ "Identify, control, mitigate, report", "Avoid, reduce, share, accept", "Capacity, appetite, tolerance" ] ], [ "Committees and CRO", [ "Board approves; RMCB non-exec", "RMC, CRMC, MRMC, ORMC, ALCO", "Independent CRO; no 2027 vote" ] ], [ "Lines and COSO", [ "Business, risk/compliance, audit", "COSO 2004: 4 obj, 8 parts", "COSO 2017: 5 parts, 20 principles" ] ], [ "Tests and PCA", [ "Sensitivity: 1; scenario: many", "RBS: failure chance and impact", "PCA: capital, net NPA, leverage" ] ] ] }
+    { "map": { "root": "Bank risk framework", "arms": [ [ "Process and dial", [ "Identify, measure, monitor, control, mitigate, report", "Avoid, reduce, share, accept", "Capacity, appetite, tolerance" ] ], [ "Committees and CRO", [ "Board approves; RMCB non-exec", "RMC, CRMC, MRMC, ORMC, ALCO", "Independent CRO; no 2027 vote" ] ], [ "Lines and COSO", [ "Business, risk/compliance, audit", "COSO 2004: 4 obj, 8 parts", "COSO 2017: 5 parts, 20 principles" ] ], [ "Tests and PCA", [ "Sensitivity: 1; scenario: many", "RBS: failure chance and impact", "PCA: capital, net NPA, leverage" ] ] ] }
     }
    ]
   },
@@ -42,7 +42,7 @@
    "b": [
     { "p": "The Board of Directors approves the risk policy; senior management carries it out. Below sits RMCB (Risk Management Committee of the Board), covering public and private banks."
     },
-    { "head": [ "RMCB rule", "Requirement" ], "row": [ [ "Members", "Majority non-executive directors" ], [ "Meetings", "At least once a quarter; quorum of three" ], [ "Attendance", "Half independent directors; one knows risk" ], [ "Chair", "Independent director; chairs no other committee" ] ]
+    { "head": [ "RMCB rule", "Requirement" ], "row": [ [ "Members", "Majority non-executive directors" ], [ "Meetings", "At least once a quarter; quorum of three" ], [ "Attendance", "At least half independent; one knows risk" ], [ "Chair", "Independent director; chairs neither Board nor other committee" ] ]
     },
     { "trap": "“The CEO or CRO approves the risk policy.” No. Only the Board approves it."
     }
@@ -66,7 +66,7 @@
    "b": [
     { "p": "The CRO (Chief Risk Officer) gets no business targets and no dual hatting (not CEO, CFO, COO, or audit head). Early removal needs Board approval and RBI notice."
     },
-    { "sides": [ [ "To 31 Mar 2027", "Current rule", "Reports to MD/CEO (solo quarterly RMCB meet) or RMCB. Loan panel: voter or adviser." ], [ "From 1 Apr 2027", "New RBI rule", "Reports to Board/RMCB (MD admin only). Adviser only, no vote. At least 3-year tenure." ] ]
+    { "sides": [ [ "To 31 Mar 2027", "Current rule", "Reports to MD/CEO (solo quarterly RMCB meet) or RMCB. Loan panel: voter or adviser (if no panel, adviser only)." ], [ "From 1 Apr 2027", "New RBI rule", "Reports to Board/RMCB (MD admin only). Adviser only, no vote. At least 3-year tenure." ] ]
     }
    ]
   },
@@ -122,7 +122,7 @@
    "t": "Risk-based supervision (RBS)",
    "at": 1800,
    "b": [
-    { "sides": [ [ "Old way (CAMELS)", "Stock snapshot", "Compliance on one date: capital, assets, management, earnings, liquidity, systems." ], [ "RBS (since 2012)", "Forward flow", "Inspects by failure chance and impact, not bank size." ] ]
+    { "sides": [ [ "Old way (CAMELS)", "Stock snapshot", "Compliance on one date: capital, assets, management, earnings, liquidity, systems." ], [ "RBS (recommended 2012)", "Forward flow", "Inspects by failure chance and impact, not bank size." ] ]
     },
     { "p": "Low-risk, low-impact banks may face inspection once in 2 to 3 years. RBI rates inherent risk, controls, and capital, then gives a confidential risk mitigation plan."
     }
@@ -134,7 +134,7 @@
    "b": [
     { "p": "RBI tracks capital (11.5% with buffer, or CET1), net NPA, and leverage ratio. Profit was dropped in January 2022."
     },
-    { "head": [ "Level", "Triggers", "Curbs" ], "row": [ [ "Threshold 1", "Net NPA 6%, cap <=2.5% short, lev 0.5%", "Dividend curb; owners bring capital" ], [ "Threshold 2", "Net NPA 9%, cap <=4% short, lev 1.0%", "Restrictions on new branches" ], [ "Threshold 3", "Net NPA 12%, cap >4% short, lev 1.5%", "Curbs on big spending" ] ]
+    { "head": [ "Level", "Triggers", "Curbs" ], "row": [ [ "Threshold 1", "Net NPA 6%+, cap <=2.5% short, lev <=0.5% short", "Dividend curb; owners bring capital" ], [ "Threshold 2", "Net NPA 9%+, cap <=4% short, lev <=1.0% short", "Restrictions on new branches" ], [ "Threshold 3", "Net NPA 12%+, cap >4% short, lev >1.0% short", "Curbs on big spending also" ] ]
     },
     { "key": "Exit PCA: four clean quarters in a row (one audited annual) plus RBI comfort."
     }

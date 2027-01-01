@@ -33,5 +33,14 @@ let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by =
  .replace('Math.max(120, 444 - yCur)','Math.max(120, (steps.length > 3 ? 566 : 444) - yCur)')
  .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 :');
 // the class font has no x-bar: the bar slid beside the x ("x⁻") in the finished video (ABM A07, 1 Jan 2027). Draw the bar over it.
-const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);if(t2!==s)fs.writeFileSync(p,t2);
+const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);// the strip of short lines lay over the third sum row, and the strike-through ran between heading and sentence (ABM A09, 2 Jan 2027)
+let t3=t2;const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
+if(!t3.includes("sc.kind === 'calcSum' ? 584")&&t3.includes('y="452" width="1104"')){
+ put("const stepH = steps.length <= 3 ? 114 : 92;","const stepH = steps.length > 3 ? 82 : (sc.subBeats && sc.subBeats.length) ? 100 : 114;");
+ put("    const op = fade(t, active.t, 0.22);\n    const isAlt","    if (sc.kind === 'calcSum' && sc.foot && t >= sc.foot.t) return '';\n    const by = sc.kind === 'calcSum' ? 584 : 452;\n    const op = fade(t, active.t, 0.22);\n    const isAlt");
+ if(t3.includes('const by = sc.kind')){put('y="452" width="1104"','y="${by}" width="1104"');put('y="452" width="14"','y="${by}" width="14"');put('<text x="122" y="500"','<text x="122" y="${by + 48}"')}}
+put("const my = y + h / 2;\n      strikeSvg","const my = y + h / 2 + (cfg.label && cfg.body && !cfg.big ? 24 : 0);\n      strikeSvg");
+// what comes after the strike is the reason, not the mistake: no line through it
+put("Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);","Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);");
+if(t3!==s)fs.writeFileSync(p,t3);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');

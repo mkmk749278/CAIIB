@@ -1,0 +1,245 @@
+cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,claimed_answer,syllabus_id,confidence
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[0:00],Which type of HR analytics focuses on determining what should happen for a business?,"Options: Descriptive, Predictive, Prescriptive, Diagnostic",Prescriptive analytics,E23.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[3:05],"Under the Sexual Harassment of Women at Workplace (POSH) Act 2013, what is the minimum number of employees requiring an organisation to form an Internal Complaints Committee (ICC)?","Options: 5 or more, 10 or more, 15 or more, 20 or more",10 or more,D19.10,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[4:37],Which of the following is NOT a legislation on working conditions in India?,"Options: Factories Act 1948, Mines Act 1952, Apprentices Act 1961, Contract Labour Act 1970",Apprentices Act 1961 (old law),D15.3,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[7:11],"Under the Industrial Disputes Act 1947, how many days of advance notice must employees give before going on strike?","Options: 7 days, 10 days, 14 days, 21 days",14 days (old law),D15.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[8:11],"In Carroll's CSR Pyramid, which level focuses on contributing to the community and improving quality of life?","Options: Economic, Legal, Ethical, Philanthropic responsibility",Philanthropic responsibility,E25.9,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[10:13],"According to Albert Mehrabian's research, what percentages of communication are conveyed through body language and voice tone?","Options: 50% and 40%, 55% and 38%, 60% and 30%",55% body language and 38% voice tone,B8.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[12:19],What are the four main perspectives of the Balanced Scorecard framework?,"Options: Learning & Growth / Business Process / Customer / Financial Data vs Market Share, Innovation, Employee Satisfaction variants","Learning and Growth, Business Process, Customer Perspective, Financial Data",B10.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[14:19],What does the Outside-In HRM model primarily address?,"Options: Internal efficiency, External challenges (climate change, corruption, migration, poverty, youth employment), Internal recruitment, Training and development","External challenges such as climate change, corruption, migration, poverty, youth employment",E22.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[16:23],Which of the following is NOT a stage of Fink's model of crisis management?,"Options: Prodromal stage, Acute stage, Chronic stage, Recovery stage","Recovery stage (answer looks wrong: Fink's model has 4 stages—Prodromal, Acute, Chronic, and Resolution—not 3, though Recovery is not the 4th stage name)",E24.7,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[18:26],Which statement correctly describes Cuspers?,Options: Exclusively Millennials 1977-1995; Born 1977-1980 with traits of both Gen X and Millennials; Echo Boomers 1977-1995; 1981-1995 distinct from both,Born between 1977 and 1980 and exhibit traits of both Millennials and Gen X,E20.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[21:00],Which of the following is an example of tacit knowledge?,"Options: Grandmother's apple pie recipe, Steps in assembling furniture, Rules of chess, All of the above",All of the above (answer looks wrong: written rules of chess and furniture assembly steps are explicit knowledge; only the grandmother's recipe is tacit),A5.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[23:04],Which statement is most consistent with McGregor's Theory X?,Options: Workers are naturally lazy and avoid work; Motivated by money and security; Capable of self-direction; Creative and enjoy problem solving,Workers are naturally lazy and avoid work whenever possible,C12.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[26:39],Which of the following is NOT a key step of the Management by Objectives (MBO) process?,"Options: Define objectives, Share objectives with employees, Encourage employees to participate in goal setting, Monitor progress and evaluate performance",Encourage employees to participate in goal setting (answer looks wrong: joint/participative goal setting is a core step of MBO),B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[28:42],Which of the following is NOT a principle of Natural Justice?,"Options: Nemo judex in causa sua, Audi alteram partem, Res judicata, Rule against bias",Res judicata,D19.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[30:14],What does the acronym BANI stand for?,Options: Brittle Anxious Non-linear Incomprehensible; Volatile Uncertain Complex Ambiguous; Builders Association of North East India; None of the above,"Brittle, Anxious, Non-linear, Incomprehensible",E24.5,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[30:44],What is a Quality Circle?,Options: Team of employees meeting regularly to solve workplace quality issues; Circle of QC inspectors; Zero-defect managerial approach; Senior executives for compliance,A team of employees who meet regularly to discuss and solve quality-related workplace issues,A2.9,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[32:15],"Case study: Sara, an ambitious newly hired junior executive who sets high goals, attends growth seminars, and mentors colleagues, is primarily focused on which level of Maslow's hierarchy of needs?","Options: Physiological, Safety, Social, Esteem, Self-actualisation",Esteem needs,C12.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[34:16],Which of the following is NOT a characteristic of effective communication?,"Options: Clear and concise, Active listening and understanding, Use of complex jargon and technical language, Feedback and clarification",Use of complex jargon and technical language,B8.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[35:18],What is the definition of generic competency?,Options: Transferable and applicable across different roles and industries; Only for entry-level roles; Solely technical skills,"Transferable skills, knowledge and abilities applicable across different roles and industries",B10.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[36:28],"According to Herzberg's Two-Factor Theory, which workplace factors are considered motivators?","Options: Salary and benefits, Job security and working conditions, Recognition and career growth, Supervision and company policies",Recognition and career growth,C12.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[38:00],Which of the following is NOT a general purpose of training?,"Options: Enhancing skills and knowledge, Improving job performance, Increasing employee turnover, Promoting career development",Increasing employee turnover,C13.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[39:01],"Case study: Samantha, a strong 3-year sales performer whose recent 6-month output dipped due to family illness despite strong effort and dedication, should best be evaluated using which performance appraisal approach?","Options: Trait-based, Behavioural-based, Results-based, Peer-based",Behavioural-based approach,B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[40:31],What is the key difference between HRM and HRD?,Options: HRM focuses on recruitment/selection/compensation while HRD focuses on training and development (vs 3 other pairings),"HRM focuses on recruitment, selection and compensation while HRD focuses on employee training and development",A1.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[41:01],Case study: XYZ multinational is losing top talent to competitors and wants to align individual goals with organisational objectives. Which HR function should it prioritise?,"Options: Recruitment and selection, Training and development, Performance management, Employee management",Performance management,B10.1,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[42:02],"A project costs USD 10,000 to implement and yields total benefits of USD 15,000. What is the Return on Investment (ROI) percentage?","Cost = USD 10,000; Benefit = USD 15,000; Formula = (Benefit - Cost)/Cost * 100; Options: 150%, 50%, 100%, 200%",50%,C14.14,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[42:33],What is generic competency (read aloud by speaker as genetic competency)?,,Ability to understand and apply principles of genetics (answer looks wrong: speaker misread generic competency),B10.4,"low, caption unclear"
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[42:33],"A staff member committed a fraud of ₹10,000 and was dismissed. What is the appropriate view of this disciplinary penalty?","Fraud amount = 10,000; Options: Harsh punishment, Integrity is doubtful so dismissal is valid, Only warning with recovery","Since integrity is doubtful, dismissal is valid",D19.5,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[43:03],Case study: XYZ Corp is expanding its workforce and hiring for multiple roles. What is the first step in its recruitment and selection process?,"Options: Conducting interviews, Reviewing resumes, Posting job openings on various platforms, Background checks",Posting job openings on various platforms,B9.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[43:34],"Case study: In XYZ Corp's recruitment and selection process, what is the purpose of reviewing resumes and applications?","Options: Initial screening of candidates, Negotiating salary, Reference checks, Assessing interview performance",Conducting initial screening of candidates,B9.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[44:05],"Case study: In XYZ Corp's hiring process, which of the following is an example of a selection tool?","Options: Aptitude test, Employee referral program, Performance appraisal, Employee orientation program",Aptitude test,B9.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[44:05],"Case study: In XYZ Corp's hiring process, what is the main purpose of conducting interviews?","Options: Verify employment history, Evaluate technical skills, Determine salary expectations, Assess candidate fit with organisational culture and job requirements",Assessing candidate fit with organisational culture and job requirements,B9.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[44:35],"Case study: In XYZ Corp's performance appraisal system, what is the main purpose of performance appraisal?","Options: Determine promotion and pay rise, Identify training and development needs, Assess job satisfaction, Take disciplinary action",Identifying training and development needs,B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[45:06],"Case study: In XYZ Corp's performance appraisal system, which is a key benefit?","Options: Increased turnover, Decreased morale, Enhanced employee motivation, Limited growth opportunities",Enhanced employee motivation,B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[45:06],Case study: Who is typically involved in XYZ Corp's performance appraisal process?,"Options: HR only, Immediate supervisor only, Peers only, HR department, immediate supervisor and employee","HR department, immediate supervisor and employee",B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[45:37],Case study: What is the role of feedback in XYZ Corp's performance appraisal process?,"Options: Determine promotion, Enforce discipline, Provide guidance for improvement, Set compensation",Providing guidance for improvement,B10.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[45:37],Case study: Which of the following is the best example of a performance appraisal method?,"Options: Team building activities, 360-degree feedback, Employee recognition program",360-degree feedback,B10.3,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[46:07],"According to Herzberg's Two-Factor Theory, which of the following is a hygiene factor?","Options: Achievement, Recognition, Job security, Personal growth",Job security,C12.2,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[46:07],"Case study: ABC Corp values diversity and inclusion; newly hired female employee Emily excels, shares innovative ideas, and collaborates well. What best reflects the impact of her presence?","Options: Increased team morale and motivation, Decreased productivity, Gender bias, Limited growth",Increased team morale and motivation,D19.8,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[47:08],Which trait is associated with effective leadership?,"Options: Introversion and shyness, Lack of confidence, Emotional intelligence and empathy, Micromanagement and control",Emotional intelligence and empathy,A2.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[47:08],What is the main role of succession planning?,"Options: Prepare for unexpected organisational change, Eliminate competition, Discourage career growth",Preparing for unexpected organisational change by developing qualified successors for critical roles,B7.4,high
+2023-2024,,,https://youtu.be/N_gfsA39JFA,youtube,[47:38],What is the primary purpose of HR planning?,"Options: Determine salary structure, Forecast and align human resources with organisational goals, Assess performance, Administer benefits",Forecasting and aligning human resources with organisational goals,B9.1,high
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[7:46],Question on VUCA framework (repeated from Shift 1),,not given,E24.4,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[7:46],Question on BANI framework (repeated from Shift 1),,not given,E24.5,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[7:46],Question on Daniel Goleman's Leadership Styles,,not given,A2.5,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[9:19],Question on Adult Learning,,not given,C11.2,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[14:31],Question on the Shannon-Weaver model of communication,,not given,B8.1,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[14:31],Question on Crisis Management,,not given,E24.2,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[15:02],Question on Works Committee threshold and maximum number of members,100 workers; 20 members,100 workers and maximum 20 members,D18.2,medium
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[15:32],Question on 'indication training' (probably induction training),,not given,C14.4,"low, caption unclear"
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[15:32],Question on John Stuart Mill's ethical theory,,not given,E25.3,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[16:04],Question on which Act/Code covers working conditions,,not given,D15.3,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[16:34],Question on Benchmarking,,not given,A2.7,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[17:05],Question on appointment of Chief Strategic Officer,,not given,B6.1,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[17:05],Question on stages of group development (specifically the forming stage),,Forming stage,A2.3,medium
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[17:05],Question on the Balanced Scorecard,,not given,B10.1,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[17:36],Question on the Delphi technique,,not given,B9.1,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[18:06],Question on the Four Ps of Marketing,,not given,B6.6,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[18:37],Question on CSR eligibility thresholds and spending requirement,"₹1,000 crore turnover; net worth; 2% profit",not given,E25.10,medium
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[19:08],Question on HRM challenges in global management,,not given,A4.4,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[19:08],Question on American Association for Training and Development (ASTD),,not given,C13.2,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[20:09],Question on Blake and Mouton leadership theory,,not given,A2.4,low
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[20:09],"In the DIKAR ('Dicker') model, what does R stand for?",,not given,A5.1,medium
+Dec 2026,,2,https://youtu.be/NosEeByTqrk,youtube,[22:14],Question on earlier recruitment agencies in Indian banking,,not given,B9.2,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[0:43],Question on Trade Unions,,not given,D16.2,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[1:21],Question on Natural Justice ('neutral justice' in caption),,not given,D19.4,"low, caption unclear"
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[1:52],Case study and questions on Leadership Styles,,not given,A2.4,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[2:22],Question on one-way vs two-way communication: which type is used in the military?,,One-way communication,B8.2,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[2:22],"Question on BANI framework (Brittle, Anxious, Non-linear, Incomprehensible) and adaptive leadership style in BANI",,Adaptive leadership,E24.5,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[2:22],Question on Artificial General Intelligence (AI General),,not given,E23.5,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[2:52],"Under the POSH Act, what is quid pro quo sexual harassment (superior asking for sexual favours in exchange for promotion/increment)?",,Quid pro quo,D19.10,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[3:23],Question on Job Family (grouping people with similar skill sets),,Job family,B7.5,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[3:53],Question on Gen X and Gen Y (Millennials),,not given,E20.4,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[3:53],Question on meaning of Human Capital (skills and talent of employees rather than headcount),,Skills and talent of employees,A1.2,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[4:25],Question on Baby Boomers (time period 1946/1947 to 1964),,1947 to 1964 (caption; standard is 1946-1964),E20.4,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[4:55],Question on Tacit Knowledge (uncodified knowledge held in personal experience),,Tacit knowledge,A5.1,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[4:55],Who are called Echo Boomers?,,Gen Y (Millennials),E20.4,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[4:55],Question on Green Hiring under Green HRM,,Green HRM / digital hiring,E22.4,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[5:56],"Question / case study on Corporate Sustainability (economic, social, environmental)",,not given,E22.1,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[6:26],Question on 360-degree performance appraisal,,"Appraisal by seniors, juniors, peers, customers and self",B10.3,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[7:27],What is the advance notice period required for a strike?,,14 days,D15.4,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[8:28],"Question on HR Analytics (descriptive, predictive, prescriptive, diagnostic)",,not given,E23.1,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[8:28],Question on which Acts come under Industrial Relations / working conditions (merging of Acts in 2020 Code),,not given,D15.4,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[8:28],Case study / question on Job Enlargement (horizontal loading) and Job Enrichment (vertical loading),,Job enlargement = horizontal loading; Job enrichment = vertical loading,C12.5,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[11:01],Question on Steven Fink's crisis management stages (Prodromal stage),,Prodromal stage (speaker says 5 stages; Fink's model has 4 stages),E24.7,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[11:01],Question on Responsibility Charting,,Responsibility chart,A3.5,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[11:33],Question on Workers' Participation in Management (WPM): what is the highest level of participation?,,Participation in decision making,D18.1,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[12:03],Question on Organisational Behaviour,,not given,A2.1,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[12:34],Question on Job Rotation,,Moving employees across departments temporarily,C12.7,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[12:34],Question on Transformational Leadership,,not given,A2.6,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[16:40],"In VUCA, how is Volatility countered?",,Vision,E24.4,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[17:41],Question on Corporate Social Responsibility (CSR) and penalties for non-compliance,Company penalty: lower of 2x unspent amount or ₹1 crore; Officer penalty: lower of 1/10th unspent or ₹2 lakh,not given,E25.10,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[17:41],Question on Cognitive learning / cognitive reasoning,,Cognitive,C11.2,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[18:47],What is Enculturation (process of adopting group/organisational values and environment)?,,Enculturation,E21.1,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[19:17],Question on 'work dividend' (probably demographic dividend),,not given,A4.4,"low, caption unclear"
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[19:47],What is knowledge that can be codified and written down called?,,Explicit knowledge,A5.1,high
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[20:18],Two questions / case study on Employee Attrition Rate,,not given,B9.7,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[21:18],Question on DBMS (Database Management System) in HR,,Database Management System,A5.4,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[21:49],Question on Person-Job Fit,,Appointing the right person to the right job,A2.2,medium
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[26:57],Question on Payment Banks / Digital Transformation,,not given,A4.5,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[29:31],Question on Job Description,,not given,B9.1,low
+2026,,1,https://youtu.be/NpoqEi4Zego,youtube,[29:31],"Under the Industrial Relations Code 2020, what percentage of workers' support is required for a Trade Union to be recognised as the sole negotiating union?",51%,51%,D15.4,high
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[0:09],Question on Maternity Benefit Act: duration of maternity leave (26 weeks),26 weeks,"26 weeks (old law; Code on Social Security 2020 replaced Maternity Benefit Act on 21 Nov 2025, retaining 26 weeks)",D15.6,high
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[0:39],"Question on Smouldering Crisis (gradual crisis that builds up before being detected, vs sudden crisis)",,Smouldering crisis,E24.1,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Case study on Douglas McGregor's Theory X and Theory Y (Theory X: lazy/avoids work; Theory Y: self-motivated),,Theory X and Theory Y,C12.2,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],"Question on Red Hot Stove Rule of discipline (consistent, impersonal, immediate, forewarned)",,Red Hot Stove rule (consistent and impersonal),D19.2,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Question on Generation X,,not given,E20.4,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Question on Change Management,,not given,A3.3,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Question on Meltdown ('mel down' in caption) stage after Moment of Truth (business slowing down due to lack of resources),,Meltdown,E24.7,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Question on Tacit Knowledge ('packet knowledge' in caption; knowledge based on personal experience),,Tacit knowledge,A5.1,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:17],Question on Responsibility Charting (assigning who does what),,Responsibility charting,A3.5,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:47],"Full form of DIKAR ('bekar'/'dicker' in caption: Data, Information, Knowledge, Action, Result; what R stands for)",,"Data, Information, Knowledge, Action, Result",A5.1,high
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:47],Question on Employee Turnover / Attrition,,Employee turnover,B9.7,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:47],Question on Administrative Participation under Workers' Participation in Management (WPM),,Administrative participation,D18.1,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[1:47],Question on Flexicurity ('flexi purity' in caption) under Open2u / U-Work flexible employment models,,Flexicurity (engaging for flexible time),E20.9,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[2:19],Case study on Moonlighting (working for multiple employers simultaneously),,Moonlighting,E20.10,high
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[3:21],Question on Corporate Social Responsibility (CSR) definition,,Corporate Social Responsibility,E25.8,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[3:21],Question on Green HRM (environment-friendly HR practices such as paperless recruitment),,Green HRM,E22.4,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[3:54],Question on Kant's Deontological Theory of Ethics (focus on duty regardless of consequences),,Kant's deontological theory,E25.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[4:26],Question on Daniel Goleman's Leadership / Emotional Intelligence,,not given,A2.5,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[4:26],"Question on BANI full form (Brittle, Anxious, Non-linear, Incomprehensible)",,"Brittle, Anxious, Non-linear, Incomprehensible",E24.5,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[4:57],Question on 'dictionary management' (probably Disciplinary Management),,not given,D19.2,"low, caption unclear"
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[5:28],"Question on Balanced Scorecard (4 quadrants: Financial, Customer, Internal Business Process, Learning & Growth; by Kaplan & Norton)",,Four perspectives of Balanced Scorecard,B10.1,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[5:28],Question on MBO (Management by Objectives) in Performance Appraisal,,MBO,B10.2,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[5:28],Question on 360-degree Appraisal,,360-degree appraisal,B10.3,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[6:42],Question on Organisational Culture,,not given,E21.1,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[6:42],Question on Principles of Natural Justice in domestic enquiry (hearing both parties fairly),,Principles of Natural Justice,D19.4,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[8:46],Question on Industrial Peace (absence of strikes and lockouts between employer and employees),,Industrial peace,D16.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[8:46],Question on Laissez-faire / Delegative leadership style (leader delegates completely with minimal interference),,Laissez-faire (delegative) leadership,A2.4,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[9:17],"Question on VUCA full form (Volatility, Uncertainty, Complexity, Ambiguity)",,"Volatility, Uncertainty, Complexity, Ambiguity",E24.4,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[10:53],Question on Social Sustainability,,not given,E22.1,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[10:53],Question on Artificial Intelligence in HR,,Artificial Intelligence,E23.5,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[11:25],Question on HR Analytics (Descriptive analytics),,Descriptive analytics,E23.1,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[11:25],Question on Alderfer's ERG Theory of Motivation,,ERG theory,C12.2,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[12:58],Question on Interpersonal Barrier and Perceptual Barrier to communication,,Interpersonal and perceptual barriers,B8.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[13:28],Question on Collective Bargaining,,Negotiation process with management,D16.4,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[15:33],Question on Augmented Learning (creating real-life training situations using AR/VR technology),,Augmented learning,C14.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[17:23],"Question on stages of Group Dynamics (Forming, Storming, Norming, Performing, Adjourning)",,"Forming, Storming, Norming, Performing, Adjourning",A2.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[17:54],Question on Quality Circle (8-10 employees meeting for workplace problem solving),,Quality circle,A2.9,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[22:59],Question on Hybrid Model of working (combining work from home and work from office),,Hybrid model,E20.8,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[24:03],Question on Conflict Management,,not given,D17.4,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[25:37],Question on Grapevine Communication (informal communication where rumours spread fast),,Grapevine (informal communication),B8.2,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[25:37],Question on Pygmalion Effect (higher manager expectations lead to higher employee performance),,Pygmalion effect,C12.3,medium
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[27:43],Case study on union conflict / union fighting with HR manager (situational HR decision),,not given,D16.3,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[29:58],Case study: Zonal office managers go on a trip and one manager gets injured; what action / compensation applies?,,not given,D15.6,low
+Jun 2023,,1,https://youtu.be/TgB6bBRU6O0,youtube,[33:19],"Case study on Blake and Mouton Managerial Grid (Impoverished Management 1,1 style)",,"Impoverished management (1,1)",A2.4,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[2:38],Multiple questions on HR Analytics,,not given,E23.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[4:11],Question on Transactional Analysis,,not given,A2.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[4:44],Question on Meltdown stage in crisis/business lifecycle,,not given,E24.7,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[5:14],Question on 11th Bipartite Settlement (and 12th Bipartite in morning shift),,not given,D16.4,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[5:44],Question on Aristotle's Virtue Theory of Ethics,,not given,E25.3,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[6:17],Question on Learning Organisation,,not given,C14.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[6:49],Question on Vroom's Expectancy Theory: what does V stand for?,,Valence,C12.2,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[6:49],"Question on VUCA full form (Volatility, Uncertainty, Complexity, Ambiguity)",,"Volatility, Uncertainty, Complexity, Ambiguity",E24.4,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[7:20],"Full form of DIKAR / RAKID ('racket' in caption: Data, Information, Knowledge, Action, Result)",,"Data, Information, Knowledge, Action, Result",A5.1,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[7:50],"Under Bipartite Settlement Performance Linked Incentive (PLI), how many days' pay is paid as PLI for the given net profit growth slab?",10 days PLI,10 days,B9.6,"medium, caption unclear"
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[8:22],"Under the POSH Act 2013, what is the monetary penalty on an employer for non-compliance?","₹50,000","₹50,000",D19.10,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[9:58],"In communication, what percentage is conveyed through body language?",55%,55%,B8.2,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[10:28],Question on Self-Determination Theory (Deci & Ryan; heard as 'self reliance'),,Self-Determination Theory,C12.2,"low, caption unclear"
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[10:28],Case study on CEO and HR,,not given,B7.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[11:01],Question on Enculturation (and Acculturation),,Enculturation,E21.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[11:01],Question on Prodromal stage of Fink's crisis management model,,Prodromal stage,E24.7,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:16],Question on Payment of Wages Act (employee/applicability threshold),,not given (old law; Code on Wages 2019 replaced Payment of Wages Act on 21 Nov 2025),D15.5,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:16],Question on elements of Organisational Culture,,not given,E21.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:16],Question on Six Sigma,,not given,A2.10,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:16],Case study / question on difference between HR Metrics and HR Analytics,,not given,E23.2,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:47],Question on Deep Learning / AI in HR,,not given,E23.5,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[12:47],"Under the Payment of Gratuity Act, what is the minimum number of employees for applicability?",10,"10 (old law; Code on Social Security 2020 replaced Gratuity Act on 21 Nov 2025, retaining 10)",D15.6,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[13:50],Question on Industrial Relations (IR),,not given,D16.3,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[14:27],Question on Reminiscence / recollection ('recollection renence' in caption: recalling happy/positive memories),,Reminiscence,A2.11,"low, caption unclear"
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[14:27],Question on Employee Attrition,,not given,B9.7,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[14:57],Case studies on Leadership Theories,,not given,A2.4,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[14:57],Question on Generation Y (Millennials) and how to motivate/engage them,,not given,E20.4,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[14:57],Question on perception-based motivation theory,,Vroom's Expectancy Theory,C12.2,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[15:27],"Question on Leavitt's Communication Patterns (star, circle, wheel/ring, Y)",,Leavitt's communication patterns,B8.2,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[15:59],Question on 'To err is human' ('to error' in caption: human mistakes),,not given,A2.1,"low, caption unclear"
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[16:32],"Question on Tuckman's stages of group development (FSNPA: Forming, Storming, Norming, Performing, Adjourning)",,"Forming, Storming, Norming, Performing, Adjourning",A2.3,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[16:32],Situational question: course of action if placed as an HR manager,,not given,A4.2,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[17:04],What is the nature of domestic enquiry proceedings?,,Quasi-judicial proceeding,D19.4,high
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[17:47],Question on challenges for leaders today,,not given,A2.4,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[17:47],Question on CLO (Chief Learning Officer / heard as Chief Labour Officer),,CLO,C14.1,"low, caption unclear"
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[19:25],Question on Johari Window,,not given,B8.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[20:27],Question on Workers' Participation in Management (WPM),,not given,D18.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[20:57],Question on Structural Equation Modelling (under Factor Analysis in HRM),,Structural Equation Modelling,B6.5,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[21:58],Question on Zero Attrition / Zero Turnover (no employee joins or leaves),,Zero attrition,B9.7,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[21:58],Question on Corporate Social Responsibility (CSR) and Corporate Sustainability (CS),,not given,E25.8,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[21:58],Question on Hersey-Blanchard Situational Leadership Theory ('Harsh Blanket' in caption),,Hersey-Blanchard Situational Leadership Theory,A2.5,medium
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[21:58],Question on Elton Mayo (Human Relations approach),,Elton Mayo,A1.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[22:30],Question on Moonlighting,,not given,E20.10,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[22:30],Question on Reformative Theory (of punishment/discipline),,not given,D19.2,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[23:00],Question on Learning Styles / Leadership Styles,,not given,C11.3,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[23:59],Question on Delphi Technique,,not given,B9.1,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[26:41],Question on Green HRM,,not given,E22.4,low
+Dec 2023,,2,https://youtu.be/rZdPYiPt6Wo,youtube,[26:41],Question on Associative Participation under WPM (management has a moral obligation to accept unanimous decisions),,Associative participation,D18.1,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[1:12],What is the full form of VUCA?,,"Volatility, Uncertainty, Complexity, Ambiguity",E24.4,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[1:42],What is the full form of BANI?,,"Brittle, Anxious, Non-linear, Incomprehensible",E24.5,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[2:12],Question on the 7-38-55 rule of communication,7% words; 38% voice tone; 55% body language,"7% words, 38% voice tone, 55% body language",B8.2,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[2:45],"Difference between Quality Control (reactive, post-production, specific team) and Total Quality Management (proactive, holistic, involves everyone)",,QC is reactive/specific-team; TQM is proactive/holistic involving everyone,A2.8,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[4:20],Question on Six Sigma DMAIC (and T) approach full form,,"Define, Measure, Analyse, Improve, Control (and Transfer best practices)",A2.10,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[5:23],Question on Maslow's Hierarchy of Needs (5 levels from physiological to self-actualisation),,"Physiological, Safety, Social, Self-esteem, Self-actualisation",C12.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[6:27],"Question on Triple Bottom Line (3 Ps: People, Planet, Profit)",,"People, Planet, Profit",E22.1,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[7:28],"Question on Green HRM practices (green recruitment, training, performance management, compensation)",,Green HRM,E22.4,low
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[8:30],"Question on Roles of CEO (leadership, liaison, monitor, entrepreneur, resource allocator)",,not given,B7.1,low
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[9:01],Question on Classical Conditioning Theory of learning (Pavlov; neutral stimulus paired with natural stimulus),,Classical conditioning,C11.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[10:06],Question on Shannon-Weaver Model of Communication (linear model; noise affects communication),,Shannon-Weaver model (noise),B8.1,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[11:13],"Question on Johari Window (4 quadrants: Open, Blind, Hidden, Unknown)",,"Open, Blind, Hidden, Unknown",B8.1,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[12:48],"Question on Industrial Democracy (applying democratic principles at workplace, workers as partners)",,Industrial democracy,D18.1,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[13:20],Question on Concept of Hedonism (behaviour motivated by maximising pleasure and minimising pain),,Hedonism,C12.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[13:52],"Question on Daniel Goleman's Leadership Theory / Emotional Intelligence (self-awareness, self-regulation, motivation, empathy, social skills)",,Emotional intelligence components,A2.5,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[15:26],Question on strike notice period and validity,At least 14 days notice; valid for 60 days,14 days notice; valid for 60 days,D15.4,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[16:12],"Question on Halo Effect (judging overall positively based on one positive trait, vs Horn Effect)",,Halo effect,B10.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[16:54],Question on Pygmalion Effect (higher expectations lead to higher performance),,Pygmalion effect,C12.3,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[17:26],What is ISO 14001 ('ISO 14401' in caption) based on?,ISO 14001,Environmental Management System (EMS),E22.4,high
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[18:30],Question on Kaizen Theory (Japanese philosophy of continuous incremental improvement),,Kaizen,A2.8,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[19:33],"Question on Hot Stove Rule of discipline (forewarning, immediacy, consistency, impartiality)",,Hot Stove Rule,D19.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[21:04],"Question on Alderfer's ERG Theory (Existence, Relatedness, Growth)",,"Existence, Relatedness, Growth",C12.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[21:04],Question on Douglas McGregor's Theory X and Theory Y,,Theory X and Theory Y,C12.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[21:04],"Question on Vroom's Expectancy Theory (Expectancy, Instrumentality, Valence)",,"Expectancy, Instrumentality, Valence",C12.2,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[22:56],Question on Illusion of Control (cognitive bias of overestimating one's control over outcomes),,Illusion of control,A2.1,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[23:58],Question on Distributive Bargaining (win-lose competitive negotiation),,Distributive bargaining,D16.4,medium
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[24:30],Which of the following does NOT come under the Talent Management System?,,not given,C14.10,low
+Dec 2025,2025-12-21,1,https://youtu.be/sKpUXKFsV1o,youtube,[24:30],What is the worker threshold for Joint Management Council / Joint Working Committee vs Works Committee?,500 workers; 100 workers,500 workers for Joint Management Council; 100 workers for Works Committee,D18.2,high
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[0:31],Question on Blake and Mouton Leadership Theory,,not given,A2.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[2:06],Question on VUCA full form,,not given,E24.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[3:07],Question on BANI full form,,not given,E24.5,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[3:38],Case study on Moonlighting,,not given,E20.10,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[4:10],Question on Grapevine Communication,,not given,B8.2,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[4:10],Question on Three Elements of CSR,,not given,E25.8,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[4:41],Case study on Leadership,,not given,A2.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[5:11],Question on Hybrid Model of working,,not given,E20.8,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[5:11],Question on difference between Corporate Sustainability (CS) and Corporate Social Responsibility (CSR),,not given,E22.1,medium
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[5:54],Question on Alderfer's ERG Theory of motivation,,not given,C12.2,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:24],Question on Kant's Ethical Theory,,not given,E25.3,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:24],Question on Social Loafing / Ringelmann Effect,,Social loafing / Ringelmann effect,A2.3,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:55],Question on Employee Engagement,,not given,E20.1,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:55],Question on Workers' Participation in Management (WPM),,not given,D18.1,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:55],Question on Sustainable HRM,,not given,E22.2,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[6:55],Question on Linear Communication Pattern,,not given,B8.1,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[7:25],Question on Industrial Relations Code 2020,,not given,D15.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[7:56],Working conditions fall under which Act?,,Factories Act 1948 (old law; OSH Code 2020 replaced it on 21 Nov 2025),D15.3,medium
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[8:30],Question on Demographic Dividend,,not given,A4.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[8:30],Question on Triple Bottom Line,,not given,E22.1,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[8:30],Question on Green HRM,,not given,E22.4,low
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[9:02],Question on Flexicurity ('flexi purity' in caption; Open2u flexible work model),,Flexicurity,E20.9,medium
+Jun 2023,,2-3,https://youtu.be/sr0q6pUAOyM,youtube,[9:02],Question on Pygmalion Effect,,not given,C12.3,low
