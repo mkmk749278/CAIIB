@@ -1,0 +1,16 @@
+{
+  "id": "D07b",
+  "paper": "BFM",
+  "module": "D",
+  "title": "RAROC, RORAC, RAPM, EVA & WACC",
+  "look": "room",
+  "audio": "BFM/D07b/stage/master.wav",
+  "script": "course/bfm/D/D07b/script_class.md",
+  "duration": 1057.356,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "d07b_full.html",
+  "words": "data/d07b_words.json",
+  "beats": "data/d07b_beats.json"
+}
