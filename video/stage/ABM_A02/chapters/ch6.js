@@ -1,0 +1,295 @@
+window.ABM_A02_CHAPTERS = window.ABM_A02_CHAPTERS || {};
+window.ABM_A02_CHAPTERS[6] = [
+  {
+    "t0": 1731.663,
+    "kind": "calcSum",
+    "heading": "Exam Check 1 · Number of Classes",
+    "given": {
+      "t": 1731.663,
+      "text": "Low 120 · High 225 · Width 15"
+    },
+    "prompt": {
+      "t": 1734.663,
+      "text": "How many class intervals?",
+      "until": 1765.223
+    },
+    "hold": {
+      "start": 1752.933,
+      "end": 1764.933,
+      "dur": 12.0
+    },
+    "steps": [
+      {
+        "t": 1765.223,
+        "text": "(225 − 120) ÷ 15 = 7 classes",
+        "tone": "teal"
+      },
+      {
+        "t": 1772.923,
+        "text": "Check: 120 + (7 × 15) = 225",
+        "tone": "gold"
+      }
+    ],
+    "calc": {
+      "t": 1765.223,
+      "presses": [
+        {
+          "t": 1766.223,
+          "k": "2"
+        },
+        {
+          "t": 1766.503,
+          "k": "2"
+        },
+        {
+          "t": 1766.783,
+          "k": "5"
+        },
+        {
+          "t": 1767.063,
+          "k": "−"
+        },
+        {
+          "t": 1767.343,
+          "k": "1"
+        },
+        {
+          "t": 1767.623,
+          "k": "2"
+        },
+        {
+          "t": 1767.903,
+          "k": "0"
+        },
+        {
+          "t": 1768.183,
+          "k": "="
+        },
+        {
+          "t": 1768.463,
+          "k": "÷"
+        },
+        {
+          "t": 1768.743,
+          "k": "1"
+        },
+        {
+          "t": 1769.023,
+          "k": "5"
+        },
+        {
+          "t": 1769.303,
+          "k": "="
+        }
+      ]
+    },
+    "beats": [
+      1734.013,
+      1743.303,
+      1751.533,
+      1765.613,
+      1768.303,
+      1771.323,
+      1775.903
+    ]
+  },
+  {
+    "t0": 1779.943,
+    "kind": "question",
+    "heading": "Exam Check 2 · True Width",
+    "question": "Classes: 0–4, 5–9, 10–14. Inclusive or exclusive? True width?",
+    "hold": {
+      "start": 1794.653,
+      "end": 1801.653,
+      "dur": 7.0
+    },
+    "revealAt": 1801.923,
+    "answer": "Inclusive · True Width = 5",
+    "answerTone": "teal",
+    "beats": [
+      1783.893,
+      1791.363,
+      1803.908,
+      1811.588
+    ]
+  },
+  {
+    "t0": 1817.803,
+    "kind": "question",
+    "heading": "Exam Check 3 · True Boundaries",
+    "question": "Inclusive 60–69, 70–79. Where is 70 & true boundaries?",
+    "hold": {
+      "start": 1830.653,
+      "end": 1837.653,
+      "dur": 7.0
+    },
+    "revealAt": 1837.963,
+    "answer": "70–79 · Boundaries 69.5 to 79.5",
+    "answerTone": "teal",
+    "beats": [
+      1824.073,
+      1843.203
+    ]
+  },
+  {
+    "t0": 1848.563,
+    "kind": "question",
+    "heading": "Exam Check 4 · Survey Mode",
+    "question": "2,000 rural borrowers, low English literacy, high response needed. Which mode?",
+    "hold": {
+      "start": 1866.903,
+      "end": 1871.903,
+      "dur": 5.0
+    },
+    "revealAt": 1872.118,
+    "answer": "Direct Personal Interviews",
+    "answerTone": "teal",
+    "beats": [
+      1854.813,
+      1864.196,
+      1872.97,
+      1877.343
+    ]
+  },
+  {
+    "t0": 1881.463,
+    "kind": "question",
+    "heading": "Exam Check 5 · Stub vs Caption",
+    "question": "States down the left, quarters across the top. Technical names?",
+    "hold": {
+      "start": 1895.323,
+      "end": 1900.323,
+      "dur": 5.0
+    },
+    "revealAt": 1900.743,
+    "answer": "Stub (rows) · Caption (columns)",
+    "answerTone": "gold",
+    "beats": [
+      1888.183,
+      1902.573
+    ]
+  },
+  {
+    "t0": 1904.803,
+    "kind": "question",
+    "heading": "Exam Check 6 · Ogive Axis",
+    "question": "Which class boundary goes on the horizontal axis for each ogive?",
+    "hold": {
+      "start": 1914.673,
+      "end": 1922.673,
+      "dur": 8.0
+    },
+    "revealAt": 1922.923,
+    "answer": "Less-than: Upper · More-than: Lower",
+    "answerTone": "gold",
+    "beats": [
+      1909.613,
+      1925.863
+    ]
+  },
+  {
+    "t0": 1928.803,
+    "kind": "mindMap",
+    "heading": "Class Mind Map · Four Steps",
+    "hub": "Organising Data",
+    "hold": {
+      "start": 1936.323,
+      "end": 1948.323,
+      "dur": 12.0
+    },
+    "doneAt": 1964.643,
+    "branches": [
+      {
+        "t": 1948.643,
+        "title": "1. Gather & Sort",
+        "sub": "Primary · 5 modes · 4 bases",
+        "tone": "teal"
+      },
+      {
+        "t": 1954.203,
+        "title": "2. Freq Table",
+        "sub": "Width · Limits · Midpoint",
+        "tone": "gold"
+      },
+      {
+        "t": 1959.583,
+        "title": "3. Unpack",
+        "sub": "Cumulative · Share · Density",
+        "tone": "coral"
+      },
+      {
+        "t": 1965.523,
+        "title": "4. Charts",
+        "sub": "Histogram · Polygon · Ogives",
+        "tone": "teal"
+      }
+    ],
+    "beats": [
+      1931.223,
+      1935.043,
+      1949.623,
+      1952.223,
+      1956.543,
+      1962.193,
+      1968.433
+    ]
+  },
+  {
+    "t0": 1971.983,
+    "kind": "list",
+    "heading": "Four Anchors to Keep",
+    "items": [
+      {
+        "t": 1971.983,
+        "text": "1. Stub = row · Caption = column",
+        "tone": "gold"
+      },
+      {
+        "t": 1977.463,
+        "text": "2. Exclusive kicks up · Inclusive keeps both",
+        "tone": "coral"
+      },
+      {
+        "t": 1982.863,
+        "text": "3. ÷ Total = share · ÷ Width = density",
+        "tone": "teal"
+      },
+      {
+        "t": 1988.383,
+        "text": "4. Two ogives cross at Median",
+        "tone": "gold"
+      }
+    ],
+    "beats": [
+      1972.463,
+      1975.043,
+      1980.163,
+      1985.043,
+      1988.913
+    ]
+  },
+  {
+    "t0": 1990.603,
+    "kind": "safeEnd",
+    "title": "Homework · 50 Accounts",
+    "body": "<10L = 14 · <30L = 38 → Freq, Rel. Freq & Density of 10–30L",
+    "title2": "Next Class",
+    "title2At": 2009.003,
+    "body2": "Which single average represents the whole table?",
+    "body2At": 2009.003,
+    "tone": "gold",
+    "beats": [
+      1991.543,
+      1996.253,
+      2004.513,
+      2016.043
+    ]
+  },
+  {
+    "t0": 2023.603,
+    "kind": "safeEnd",
+    "isBrand": true,
+    "sub2At": 2027.143,
+    "tone": "teal"
+  }
+];
