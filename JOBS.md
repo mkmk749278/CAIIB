@@ -14,7 +14,7 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `NOTESCHECK_BFM_D06B.0101-2119`
+1. `NOTESCHECK_BFM_D06B.0101-2119` · **waiting 3 hours**
    - Read `jobs/NOTESCHECK_BFM_D06B.0101-2119.md` · save `answers/NOTESCHECK_BFM_D06B.0101-2119.md`
 
-6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
+5 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
