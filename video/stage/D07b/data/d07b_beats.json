@@ -1,0 +1,1262 @@
+[
+  {
+    "t": 0.5,
+    "kind": "cards",
+    "label": "Bengaluru South Bank's credi"
+  },
+  {
+    "t": 3.56,
+    "kind": "cards",
+    "label": "Sahana has two fifty-crore"
+  },
+  {
+    "t": 13.56,
+    "kind": "cards",
+    "label": "First a quick warm-up"
+  },
+  {
+    "t": 19.7,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 25.36,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 26.59,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 26.89,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 35.2,
+    "kind": "cards",
+    "label": "Thirty squared is nine"
+  },
+  {
+    "t": 44.3,
+    "kind": "cards",
+    "label": "They add to three"
+  },
+  {
+    "t": 50.3,
+    "kind": "question",
+    "label": "And one distinction from"
+  },
+  {
+    "t": 52.8,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 57.0,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 60.32,
+    "kind": "cards",
+    "label": "RAROC risk-adjusted return o"
+  },
+  {
+    "t": 63.62,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 69.3,
+    "kind": "cards",
+    "label": "RORAC divides an ordinary"
+  },
+  {
+    "t": 74.08,
+    "kind": "cards",
+    "label": "Now back to Sahana's"
+  },
+  {
+    "t": 77.94,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 82.16,
+    "kind": "cards",
+    "label": "Loan A goes to"
+  },
+  {
+    "t": 85.47,
+    "kind": "foot",
+    "label": "Loan B goes to"
+  },
+  {
+    "t": 88.42,
+    "kind": "question",
+    "label": "Both seem to earn"
+  },
+  {
+    "t": 90.92,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 92.76,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 97.04,
+    "kind": "cards",
+    "label": "Keep your answer chapter"
+  },
+  {
+    "t": 100.62,
+    "kind": "cards",
+    "label": "Every RAROC follows three"
+  },
+  {
+    "t": 106.66,
+    "kind": "cards",
+    "label": "Two allocate economic capita"
+  },
+  {
+    "t": 110.82,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 114.84,
+    "kind": "cards",
+    "label": "Three measure performance th"
+  },
+  {
+    "t": 119.96,
+    "kind": "cards",
+    "label": "The formula revenue minus"
+  },
+  {
+    "t": 126.32,
+    "kind": "cards",
+    "label": "Some books write it"
+  },
+  {
+    "t": 131.42,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 135.56,
+    "kind": "cards",
+    "label": "Both the meaning and"
+  },
+  {
+    "t": 139.38,
+    "kind": "cards",
+    "label": "The hurdle rate is"
+  },
+  {
+    "t": 143.46,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 149.34,
+    "kind": "cards",
+    "label": "Sum one. A hundred-crore"
+  },
+  {
+    "t": 150.77,
+    "kind": "foot",
+    "label": "A hundred-crore loan earns"
+  },
+  {
+    "t": 156.14,
+    "kind": "cards",
+    "label": "PD probability of default"
+  },
+  {
+    "t": 161.81,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 166.64,
+    "kind": "cards",
+    "label": "Expected loss first. One"
+  },
+  {
+    "t": 171.36,
+    "kind": "cards",
+    "label": "Eleven point five minus"
+  },
+  {
+    "t": 175.26,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 178.36,
+    "kind": "cards",
+    "label": "Divide by ten times"
+  },
+  {
+    "t": 182.8,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 186.38,
+    "kind": "cards",
+    "label": "Two slips. Leave out"
+  },
+  {
+    "t": 190.82,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 195.15,
+    "kind": "cards",
+    "label": "Two more traps to"
+  },
+  {
+    "t": 197.0,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 199.56,
+    "kind": "cards",
+    "label": "And ignore planted figures"
+  },
+  {
+    "t": 207.92,
+    "kind": "cards",
+    "label": "RAROC uses only the"
+  },
+  {
+    "t": 211.96,
+    "kind": "question",
+    "label": "Quick check. A bank"
+  },
+  {
+    "t": 214.46,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 218.43,
+    "kind": "foot",
+    "label": "Is its risk-adjusted performance"
+  },
+  {
+    "t": 220.51,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 223.72,
+    "kind": "cards",
+    "label": "No. Leverage lifts ROE"
+  },
+  {
+    "t": 227.4,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 230.62,
+    "kind": "cards",
+    "label": "Back to Sahana's loans."
+  },
+  {
+    "t": 235.58,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 239.24,
+    "kind": "cards",
+    "label": "Loan A expected loss"
+  },
+  {
+    "t": 243.6,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 248.62,
+    "kind": "cards",
+    "label": "Loan A. Five minus"
+  },
+  {
+    "t": 252.5,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 256.02,
+    "kind": "cards",
+    "label": "Your turn Loan B"
+  },
+  {
+    "t": 261.46,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 265.4,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 266.86,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 267.16,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 282.4,
+    "kind": "cards",
+    "label": "Five minus three point"
+  },
+  {
+    "t": 286.98,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 289.65,
+    "kind": "foot",
+    "label": "Below the sixteen per"
+  },
+  {
+    "t": 291.78,
+    "kind": "cards",
+    "label": "So the same ten"
+  },
+  {
+    "t": 296.52,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 301.84,
+    "kind": "cards",
+    "label": "To set the right"
+  },
+  {
+    "t": 306.4,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 310.9,
+    "kind": "cards",
+    "label": "Loan B's capital is"
+  },
+  {
+    "t": 315.06,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 319.2,
+    "kind": "cards",
+    "label": "Expected loss is zero"
+  },
+  {
+    "t": 323.96,
+    "kind": "cards",
+    "label": "Add the seven per"
+  },
+  {
+    "t": 330.27,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 332.26,
+    "kind": "cards",
+    "label": "At ten per cent"
+  },
+  {
+    "t": 337.4,
+    "kind": "cards",
+    "label": "RBI's lending-rate rules say"
+  },
+  {
+    "t": 341.28,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 346.38,
+    "kind": "question",
+    "label": "Mr. Venkat has two"
+  },
+  {
+    "t": 346.95,
+    "kind": "foot",
+    "label": "Venkat has two treasury"
+  },
+  {
+    "t": 348.88,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 352.07,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 355.26,
+    "kind": "cards",
+    "label": "Not until we see"
+  },
+  {
+    "t": 359.4,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 363.74,
+    "kind": "cards",
+    "label": "On a trading desk"
+  },
+  {
+    "t": 369.8,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 376.48,
+    "kind": "cards",
+    "label": "zed is one point"
+  },
+  {
+    "t": 383.3,
+    "kind": "cards",
+    "label": "Keep both in memory"
+  },
+  {
+    "t": 387.88,
+    "kind": "cards",
+    "label": "The foreign exchange desk"
+  },
+  {
+    "t": 391.26,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 395.2,
+    "kind": "cards",
+    "label": "Two hundred times six"
+  },
+  {
+    "t": 399.16,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 404.16,
+    "kind": "cards",
+    "label": "Six divided by twenty-seven"
+  },
+  {
+    "t": 407.3,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 411.02,
+    "kind": "cards",
+    "label": "Your turn the bond"
+  },
+  {
+    "t": 417.66,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 423.38,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 424.8,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 425.1,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 440.32,
+    "kind": "cards",
+    "label": "One hundred fifty times"
+  },
+  {
+    "t": 445.42,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 450.5,
+    "kind": "cards",
+    "label": "Skip zed and the"
+  },
+  {
+    "t": 453.86,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 457.7,
+    "kind": "cards",
+    "label": "Same rupee profit but"
+  },
+  {
+    "t": 463.26,
+    "kind": "question",
+    "label": "Quick check. A desk's"
+  },
+  {
+    "t": 465.76,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 468.93,
+    "kind": "foot",
+    "label": "What happens to its"
+  },
+  {
+    "t": 470.66,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 474.08,
+    "kind": "cards",
+    "label": "Halves. Risk capital doubles"
+  },
+  {
+    "t": 477.1,
+    "kind": "cards",
+    "label": "RAROC is a per"
+  },
+  {
+    "t": 482.34,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 487.62,
+    "kind": "cards",
+    "label": "The cost of capital"
+  },
+  {
+    "t": 492.14,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 495.76,
+    "kind": "cards",
+    "label": "EVA is sixty minus"
+  },
+  {
+    "t": 500.16,
+    "kind": "cards",
+    "label": "Short EVA numericals like"
+  },
+  {
+    "t": 502.8,
+    "kind": "cards",
+    "label": "To see where the"
+  },
+  {
+    "t": 506.7,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 508.05,
+    "kind": "foot",
+    "label": "First, the cost of"
+  },
+  {
+    "t": 513.62,
+    "kind": "cards",
+    "label": "Cost of equity equals"
+  },
+  {
+    "t": 518.22,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 523.6,
+    "kind": "cards",
+    "label": "RBI's lending-rate direction"
+  },
+  {
+    "t": 529.68,
+    "kind": "cards",
+    "label": "Second the weighted average"
+  },
+  {
+    "t": 535.68,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 541.36,
+    "kind": "cards",
+    "label": "A bank with one"
+  },
+  {
+    "t": 544.64,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 548.69,
+    "kind": "cards",
+    "label": "Thirteen minus seven six."
+  },
+  {
+    "t": 553.57,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 558.12,
+    "kind": "cards",
+    "label": "Equity forty per cent"
+  },
+  {
+    "t": 565.78,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 568.08,
+    "kind": "cards",
+    "label": "six per cent after"
+  },
+  {
+    "t": 569.98,
+    "kind": "cards",
+    "label": "Zero point four times"
+  },
+  {
+    "t": 573.9,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 577.36,
+    "kind": "cards",
+    "label": "Add them for WACC"
+  },
+  {
+    "t": 579.44,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 581.04,
+    "kind": "cards",
+    "label": "Your turn. Operating profit"
+  },
+  {
+    "t": 586.42,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 590.84,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 591.79,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 592.09,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 607.3,
+    "kind": "cards",
+    "label": "One thousand times nine"
+  },
+  {
+    "t": 609.68,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 614.92,
+    "kind": "cards",
+    "label": "Eighty-five crore of profit"
+  },
+  {
+    "t": 619.8,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 624.74,
+    "kind": "cards",
+    "label": "Match the pieces so"
+  },
+  {
+    "t": 628.1,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 632.3,
+    "kind": "cards",
+    "label": "If the profit given"
+  },
+  {
+    "t": 637.96,
+    "kind": "cards",
+    "label": "Before our case study"
+  },
+  {
+    "t": 641.24,
+    "kind": "cards",
+    "label": "earnings at risk is"
+  },
+  {
+    "t": 651.82,
+    "kind": "question",
+    "label": "Quick check. A loan's"
+  },
+  {
+    "t": 654.32,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 657.68,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 660.94,
+    "kind": "cards",
+    "label": "Zero when EVA is"
+  },
+  {
+    "t": 664.24,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 667.9,
+    "kind": "cards",
+    "label": "Now everything in one"
+  },
+  {
+    "t": 672.88,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 677.56,
+    "kind": "cards",
+    "label": "Capital eight hundred crore"
+  },
+  {
+    "t": 680.98,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 683.9,
+    "kind": "cards",
+    "label": "The desk's operating profit"
+  },
+  {
+    "t": 689.36,
+    "kind": "cards",
+    "label": "Risk-free six per cent"
+  },
+  {
+    "t": 694.28,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 698.46,
+    "kind": "question",
+    "label": "Step one find the"
+  },
+  {
+    "t": 701.147,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 707.48,
+    "kind": "cards",
+    "label": "Twelve minus six is"
+  },
+  {
+    "t": 709.33,
+    "kind": "foot",
+    "label": "Times one point two"
+  },
+  {
+    "t": 712.06,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 714.55,
+    "kind": "foot",
+    "label": "The twelve per cent"
+  },
+  {
+    "t": 717.88,
+    "kind": "question",
+    "label": "Step two find debt"
+  },
+  {
+    "t": 720.38,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 722.407,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 730.82,
+    "kind": "cards",
+    "label": "Ten times zero point"
+  },
+  {
+    "t": 733.32,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 736.3,
+    "kind": "cards",
+    "label": "half of seven is"
+  },
+  {
+    "t": 738.82,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 741.76,
+    "kind": "question",
+    "label": "Step three find the"
+  },
+  {
+    "t": 744.547,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 750.76,
+    "kind": "cards",
+    "label": "Eight hundred times ten"
+  },
+  {
+    "t": 754.61,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 759.94,
+    "kind": "cards",
+    "label": "Step four a new"
+  },
+  {
+    "t": 769.34,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 778.48,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 779.92,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 780.217,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 792.46,
+    "kind": "cards",
+    "label": "Expected loss one hundred"
+  },
+  {
+    "t": 799.43,
+    "kind": "cards",
+    "label": "Thirteen point two minus"
+  },
+  {
+    "t": 805.78,
+    "kind": "cards",
+    "label": "Over fifteen nineteen point"
+  },
+  {
+    "t": 811.76,
+    "kind": "question",
+    "label": "The last seven of"
+  },
+  {
+    "t": 815.217,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 818.6,
+    "kind": "question",
+    "label": "First no options. Profit"
+  },
+  {
+    "t": 821.1,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 826.43,
+    "kind": "foot",
+    "label": "What is EVA?"
+  },
+  {
+    "t": 827.987,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 834.2,
+    "kind": "cards",
+    "label": "One hundred ten crore."
+  },
+  {
+    "t": 835.91,
+    "kind": "foot",
+    "label": "The charge is two"
+  },
+  {
+    "t": 839.98,
+    "kind": "cards",
+    "label": "Second no options. An"
+  },
+  {
+    "t": 844.7,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 846.41,
+    "kind": "foot",
+    "label": "PD two per cent,"
+  },
+  {
+    "t": 850.72,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 851.5,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 851.797,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 859.96,
+    "kind": "cards",
+    "label": "Twenty-five per cent. Expect"
+  },
+  {
+    "t": 864.56,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 868.8,
+    "kind": "cards",
+    "label": "Third four statements. One"
+  },
+  {
+    "t": 871.45,
+    "kind": "foot",
+    "label": "One: RAROC takes off"
+  },
+  {
+    "t": 874.31,
+    "kind": "foot",
+    "label": "Two: RAROC divides by"
+  },
+  {
+    "t": 878.24,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 882.39,
+    "kind": "foot",
+    "label": "Four: RAROC below the"
+  },
+  {
+    "t": 886.06,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 887.27,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 887.567,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 893.78,
+    "kind": "cards",
+    "label": "The third. Leverage flatters"
+  },
+  {
+    "t": 895.31,
+    "kind": "foot",
+    "label": "Leverage flatters ROE; RAROC"
+  },
+  {
+    "t": 899.12,
+    "kind": "cards",
+    "label": "Fourth three statements abou"
+  },
+  {
+    "t": 901.83,
+    "kind": "foot",
+    "label": "One: it is a"
+  },
+  {
+    "t": 905.04,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 907.75,
+    "kind": "foot",
+    "label": "Three: it charges for"
+  },
+  {
+    "t": 911.44,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 912.14,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 912.437,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 918.68,
+    "kind": "cards",
+    "label": "One and three. Accounting"
+  },
+  {
+    "t": 923.7,
+    "kind": "cards",
+    "label": "Fifth no options. Funding"
+  },
+  {
+    "t": 929.74,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 936.3,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 937.77,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 938.067,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 946.32,
+    "kind": "cards",
+    "label": "Ten per cent. The"
+  },
+  {
+    "t": 947.03,
+    "kind": "foot",
+    "label": "The capital charge is"
+  },
+  {
+    "t": 952.38,
+    "kind": "cards",
+    "label": "Sixth. An equity desk"
+  },
+  {
+    "t": 958.9,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 964.02,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 965.54,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 965.837,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 974.04,
+    "kind": "cards",
+    "label": "Thirty-seven and a half"
+  },
+  {
+    "t": 980.08,
+    "kind": "cards",
+    "label": "Seventh. Risk-free six and"
+  },
+  {
+    "t": 981.37,
+    "kind": "foot",
+    "label": "Risk-free six and a"
+  },
+  {
+    "t": 987.73,
+    "kind": "card",
+    "label": "Check"
+  },
+  {
+    "t": 994.68,
+    "kind": "question",
+    "label": "Pause & Think"
+  },
+  {
+    "t": 995.47,
+    "kind": "subPrompt",
+    "label": "Work it out"
+  },
+  {
+    "t": 995.767,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1005.91,
+    "kind": "cards",
+    "label": "Eight point four six"
+  },
+  {
+    "t": 1007.6,
+    "kind": "cards",
+    "label": "Cost of equity comes"
+  },
+  {
+    "t": 1018.5,
+    "kind": "question",
+    "label": "Three tools came out"
+  },
+  {
+    "t": 1021.0,
+    "kind": "subPrompt",
+    "label": "Pause & compute"
+  },
+  {
+    "t": 1022.537,
+    "kind": "hold",
+    "label": "hold"
+  },
+  {
+    "t": 1027.82,
+    "kind": "cards",
+    "label": "RAROC three steps expected"
+  },
+  {
+    "t": 1036.82,
+    "kind": "cards",
+    "label": "RAPM profit over zed-scaled"
+  },
+  {
+    "t": 1036.82,
+    "kind": "safeEnd",
+    "label": "OfficerOS"
+  },
+  {
+    "t": 1040.26,
+    "kind": "card",
+    "label": "Detail"
+  },
+  {
+    "t": 1040.4,
+    "kind": "body2",
+    "label": "EVA: profit − capital × cost"
+  },
+  {
+    "t": 1049.4,
+    "kind": "title2",
+    "label": "Module D Complete"
+  },
+  {
+    "t": 1050.8,
+    "kind": "safeEnd",
+    "label": "Next: Whole-Map Revision"
+  }
+]
