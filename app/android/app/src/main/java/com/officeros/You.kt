@@ -125,7 +125,7 @@ private fun spaced(p: String) = if (p.startsWith("+91") && p.length == 13) "+91 
 
 @Composable private fun Part(title: String, content: @Composable ColumnScope.() -> Unit) = Column(Side.padding(top = 30.dp)) { Text(title, Modifier.padding(bottom = 6.dp).semantics { heading() }, style = T.h2); content() }
 @Composable private fun Label(t: String) = Text(t, Modifier.padding(top = 18.dp, bottom = 8.dp), style = T.bodyM)
-@Composable private fun Switch(title: String, sub: String, on: Boolean, set: (Boolean) -> Unit) = Row(Modifier.fillMaxWidth().tap(R12, role = Role.Switch, onClick = { set(!on) }).semantics { toggleableState = androidx.compose.ui.state.ToggleableState(on) }.padding(2.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+@Composable fun Switch(title: String, sub: String, on: Boolean, set: (Boolean) -> Unit) = Row(Modifier.fillMaxWidth().tap(R12, role = Role.Switch, onClick = { set(!on) }).semantics { toggleableState = androidx.compose.ui.state.ToggleableState(on) }.padding(2.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
     Column(Modifier.weight(1f)) { Text(title, style = T.row); Text(sub, style = T.small) }
     val k by androidx.compose.animation.core.animateFloatAsState(if (on) 1f else 0f, androidx.compose.animation.core.spring(stiffness = 700f), label = "switch"); val a = Strong; val b = Lift; val c = if (on) Ground else Soft
     Canvas(Modifier.size(48.dp, 28.dp)) { val r = size.height / 2; drawRoundRect(lerp(b, a, k), cornerRadius = androidx.compose.ui.geometry.CornerRadius(r)); drawCircle(c, r - 4.dp.toPx(), androidx.compose.ui.geometry.Offset(r + (size.width - 2 * r) * k, r)) }
