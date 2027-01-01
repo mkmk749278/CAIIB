@@ -37,7 +37,7 @@ class LogicTest {
     }
     @Test fun eachSubjectKeepsItsOwn() {
         val st = Store(CONTENT, Saved()); assertEquals(listOf("full"), st.many("full")); assertEquals(28, st.ids("modA").size); st.start("full"); st.answer("full", 0) { it.copy(v = "0") }; st.done("A00", true)
-        st.course("abm"); assertEquals("CAIIB ABM", st.c.label); assertTrue(st.c.tests.isEmpty()); assertNull(st.run("full")); assertNull(st.waiting()); assertTrue(st.pool().isEmpty()); assertNull(st.next())
+        st.course("abm"); assertEquals("CAIIB ABM", st.c.label); assertTrue(st.c.tests.isEmpty()); assertNull(st.run("full")); assertNull(st.waiting()); assertTrue(st.pool().isEmpty()); assertEquals(CONTENT.courses.single { it.id == "abm" }.classes.firstOrNull { it.out() }?.id, st.next()?.id)
         st.add("abfm", fakePack("abfm")); assertTrue("a late answer for another subject is not taken", st.c.tests.isEmpty()); st.add("abm", fakePack())
         assertEquals(4, st.many("full").size); assertEquals("Full paper 2", st.title("full2")); assertEquals("Module B, test 2", st.title("modB2")); assertEquals("A", st.questions(Run(st.ids("modA"), false, 1)).map { it.module }.distinct().single())
         val z = "quiz.abm.A01"; st.start(z); assertTrue(st.run(z)!!.coach); st.questions(st.run(z)!!).forEachIndexed { i, q -> st.answer(z, i) { it.copy(v = if (q.typed) "0.001" else "${(q.a + 1) % 4}") } }; assertEquals(z, st.waiting()); st.finish(z)
@@ -50,6 +50,11 @@ class LogicTest {
         val L = JSON.decodeFromString<List<List<String>>>(javaClass.getResource("/calc.json")!!.readText())
         val bad = L.mapNotNull { (k, want) -> val c = Calc(); k.split(" ").forEach(c::press); if (c.shown == want || (want == "-0" && c.shown == "0")) null else "$k → ${c.shown}, web $want" }
         assertTrue("${bad.size} of ${L.size}: ${bad.take(8)}", bad.isEmpty())
+    }
+    @Test fun theWordsFollowTheVoice() {
+        val w = Words.read("""{"v":1,"c":[[0.5,2.0,"One",0],[2.0,3.0,"two.",0],[9.0,10.0,"Three",1]]}""")!!
+        assertEquals(listOf(-1, 0, 1, 1, 2), listOf(0f, .5f, 2.5f, 8f, 50f).map(w::line)); assertEquals(listOf("", "One", "two.", "", "Three"), listOf(0f, 1f, 4f, 6f, 9.5f).map(w::shown)); assertEquals(2, w.parts.size); assertEquals(listOf(0, 0, 1), listOf(0, 1, 2).map(w::part)); assertNull(Words.read("""{"v":2,"c":[]}"""))
+        assertEquals(listOf("1×", "1.25×", "0.9×", "2×"), listOf(1f, 1.25f, .9f, 2f).map(::rate)); assertEquals(listOf("bfm/B07b", "abm/A01"), listOf(Clazz("B07b", "B", 1, ""), Clazz("abm.A01", "A", 1, "")).map { it.path })
     }
     @Test fun lcd() { assertEquals("12,34,567".replace("12,34", "1,234"), Calc.lcd("1234567")); assertEquals("-1,234.5", Calc.lcd("-1234.5")); assertEquals("Error", Calc.lcd("Error")) }
     @Test fun everyQuestionCanBeAnsweredAndExplained() {

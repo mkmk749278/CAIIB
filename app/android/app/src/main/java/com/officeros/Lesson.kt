@@ -32,7 +32,7 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 
 /** YouTube's own player, so every watch counts there. Nothing is asked of YouTube before Play is pressed. It tells the app where it is; that is how the app keeps the student's place. */
 @SuppressLint("SetJavaScriptEnabled")
-class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpeed: (Float) -> Unit, private val onTime: (Int) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) : Player2 {
+class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpeed: (Float) -> Unit, private val onTime: (Float) -> Unit, private val onState: (Int) -> Unit, private val failed: () -> Unit, private val full: (View?) -> Unit) : Player2 {
     override val view: View get() = web
     private val site = "https://${ctx.packageName}"
     val web = WebView(ctx).apply {
@@ -40,7 +40,7 @@ class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpe
         setBackgroundColor(SysColor.BLACK); isVerticalScrollBarEnabled = false; isHorizontalScrollBarEnabled = false; overScrollMode = View.OVER_SCROLL_NEVER
         settings.apply { javaScriptEnabled = true; domStorageEnabled = true; mediaPlaybackRequiresUserGesture = false; allowFileAccess = false; allowContentAccess = false }
         addJavascriptInterface(object {
-            @JavascriptInterface fun time(s: Double) { post { onTime(s.toInt()) } }
+            @JavascriptInterface fun time(s: Double) { post { onTime(s.toFloat()) } }
             @JavascriptInterface fun speed(s: Double) { post { onSpeed(s.toFloat()) } }
             @JavascriptInterface fun state(s: Int) { android.util.Log.i("officeros", "player state $s"); post { keepScreenOn = s == 1 || s == 3; onState(s) } }
             @JavascriptInterface fun error(s: Int) { android.util.Log.w("officeros", "YouTube refused the player: $s"); post { failed() } }
@@ -59,13 +59,14 @@ class Tube(ctx: Context, video: String, at: Int, speed: Float, private val onSpe
     private var leave: WebChromeClient.CustomViewCallback? = null
     override fun leaveFull() { leave?.onCustomViewHidden() }
     override fun seek(at: Int) = web.evaluateJavascript("y&&y.seekTo&&(y.seekTo($at,true),y.playVideo())", null)
+    override fun speed(v: Float) = web.evaluateJavascript("y&&y.setPlaybackRate&&y.setPlaybackRate($v)", null)
     override fun pause() = web.evaluateJavascript("y&&y.pauseVideo&&y.pauseVideo()", null)
     override fun end() { leaveFull(); (web.parent as? ViewGroup)?.removeView(web); web.destroy() }
     private fun page(v: String, at: Int, speed: Float) = """<!DOCTYPE html><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin">
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe,#p{width:100%;height:100%;border:0;display:block}</style><div id="p"></div><script>var y;
 function onYouTubeIframeAPIReady(){y=new YT.Player('p',{width:'100%',height:'100%',videoId:'$v',playerVars:{autoplay:1,playsinline:1,rel:0,start:$at,origin:'$site',widget_referrer:'$site'},
 events:{onReady:function(e){e.target.setPlaybackRate($speed);e.target.playVideo()},onPlaybackRateChange:function(e){App.speed(e.data)},onStateChange:function(e){App.state(e.data)},onError:function(e){App.error(e.data)}}});
-setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.getCurrentTime())},1000)}</script><script src="https://www.youtube.com/iframe_api"></script>"""
+setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.getCurrentTime())},250)}</script><script src="https://www.youtube.com/iframe_api"></script>"""
 }
 
 
@@ -76,38 +77,31 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
     var tube by remember { mutableStateOf<Player2?>(null) }; val shop = LocalShop.current!!; var bad by remember { mutableStateOf<Said?>(null) }; var big by remember { mutableStateOf<View?>(null) }
     var now by rememberSaveable { mutableIntStateOf(from) }; var more by rememberSaveable { mutableStateOf(false) }
     val saved = remember { intArrayOf(from) }
+    val clock = remember { mutableFloatStateOf(from.toFloat()) }; var full by rememberSaveable { mutableStateOf(false) }; var reading by rememberSaveable { mutableStateOf(false) }; var ask by rememberSaveable { mutableStateOf("") }
+    val p = st.s.prefs; var words by remember { mutableStateOf<Words?>(null) }; LaunchedEffect(k.cc, me.who, shop.purse.now()) { if (words == null) words = Words.of(ctx, k, me::pass) }
     fun keep() { if (now > 0 && now != saved[0]) { saved[0] = now; st.at(k.id, now) } }
     fun play(at: Int) {
-        now = at; st.did(); tube?.let { it.seek(at); return }; bad = null
-        val speed = st.s.prefs.speed; val onSpeed = { v: Float -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
-        val onTime = { t: Int -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }
+        now = at; clock.floatValue = at.toFloat(); st.did(); tube?.let { it.seek(at); return }; bad = null
+        val speed = st.s.prefs.speed; val onSpeed = { v: Float -> if (v in .5f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
+        val onTime = { s: Float -> clock.floatValue = s; val t = s.toInt(); if (t > 0 && t != now) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }
         val onEnd = { keep(); if (!st.seen(k.id).done) st.done(k.id, true) }; val fail = { w: Said -> if (w.code == 409) shop.elsewhere(); bad = w; tube?.end(); tube = null }
-<<<<<<< Updated upstream
-        k.s?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail, if (sample(k.id)) null else listOfNotNull(me.who, shop.purse.mine.code.ifEmpty { null }).joinToString("  ").ifEmpty { null }) { v -> big = v }; return }
-=======
         (Offline.play(ctx, k) ?: k.s)?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail, if (free(k.id)) null else listOfNotNull(me.who, shop.purse.mine.code.ifEmpty { null }).joinToString("  ").ifEmpty { null }, st.s.prefs.sharp); return }
->>>>>>> Stashed changes
         tube = Tube(ctx, k.v!!, at, speed, onSpeed, onTime, { s -> if (s == 2) keep(); if (s == 0) onEnd() }, { fail(Said("The video could not start here")) }, { v -> big = v })
     }
     LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
     DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }
-<<<<<<< Updated upstream
-    Full(big) { tube?.leaveFull() }
-    val w = ctx.activity()?.window; if (k.s != null && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
-=======
     Full(big) { tube?.leaveFull() }; val own = tube as? Stream; val wide = full && own != null; Wide(wide) { full = false }
     val w = ctx.activity()?.window; if (k.s != null && !free(k.id) && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
->>>>>>> Stashed changes
 
     val scope = rememberCoroutineScope(); val lock = bad ?: if (k.s?.startsWith("https") == false && !free(k.id) && !shop.purse.open(st.c.id)) Said("This class is part of the full course.", 402) else null
     val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
-    Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
-        Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
+    Column(Modifier.fillMaxSize().background(if (wide) Color.Black else Ground), horizontalAlignment = Alignment.CenterHorizontally) {
+        if (!wide) Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
         // the player stays in view while the chapters scroll under it
-        BoxWithConstraints(Modifier.fillMaxWidth(), Alignment.Center) {
-            Box(Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp).background(Color.Black)) {
+        BoxWithConstraints(if (wide) Modifier.fillMaxSize() else Modifier.fillMaxWidth(), Alignment.Center) {
+            Box((if (wide) Modifier.fillMaxSize() else Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp)).background(Color.Black)) {
                 val t = tube
-                if (t != null) AndroidView({ t.view }, Modifier.fillMaxSize())
+                if (t != null) { AndroidView({ t.view }, Modifier.fillMaxSize()); if (own != null) Controls(own, k, words, p.caps, wide, { on -> st.edit { it.copy(prefs = it.prefs.copy(caps = on)) } }, { full = it }, { ask = "speed" }, { ask = "sharp" }) }
                 else Column(Modifier.fillMaxSize().background(Panel).padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
                     Text(lock?.message ?: k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
                     if (lock != null && (lock.code == 402 || lock.code == 409)) { if (lock.code == 409 || shop.sold(st.c.id)) Row(Modifier.tap(Pill, Strong) { if (lock.code == 402) nav.go(Screen.Shop(st.c.id)) else scope.launch { bad = try { shop.here(); null } catch (e: Said) { e } } }.heightIn(min = 52.dp).padding(horizontal = 24.dp), verticalAlignment = Alignment.CenterVertically) { Text(if (lock.code == 402) "Open ${st.c.short}" else "Use this phone instead", style = T.row.copy(color = Ground)) } }
@@ -117,9 +111,6 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 }
             }
         }
-<<<<<<< Updated upstream
-        LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 16.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
-=======
         if (!wide && lock == null) {
             val w = words; if (w != null && p.caps && tube != null) Strip(w, clock)
             Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(12.dp, 10.dp), Arrangement.spacedBy(7.dp, Alignment.CenterHorizontally)) {
@@ -138,7 +129,6 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
         }
         if (!wide && reading && words != null) ReadAlong(words!!, k, clock, Modifier.weight(1f).widthIn(max = 640.dp), ::play)
         else if (!wide) LazyColumn(Modifier.weight(1f).widthIn(max = 640.dp), contentPadding = PaddingValues(18.dp, 8.dp, 18.dp, 28.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
->>>>>>> Stashed changes
             item {
                 Text(k.t, Modifier.semantics { heading() }, style = T.h1)
                 val cards = st.c.deck[k.id].orEmpty().size
@@ -151,6 +141,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 st.ids("quiz.${k.id}").size.let { n -> if (n > 0) { val p = "quiz.${k.id}"; val l = st.last(p); val open = st.run(p)?.waiting == true
                     Box(Modifier.padding(top = 10.dp)) { Note(if (open) "Your class quiz is waiting" else "Test yourself: $n quick questions", if (open) "${st.run(p)!!.answered} of $n answered" else if (l != null) "Last time: $l of $n" else "Explained one by one, about ${mins(n * 60)}") { tube?.pause(); if (!open) st.start(p); nav.go(Screen.Test(p)) } } } }
                 st.c.setup.pages.filter { it.c == k.id }.forEach { p -> Box(Modifier.padding(top = 10.dp)) { Note(p.title, p.sub.ifEmpty { "Notes of this class" }) { tube?.pause(); nav.go(Screen.Read(p.id)) } } }
+                if (k.pdf != null) Box(Modifier.padding(top = 10.dp)) { Note("Notes of this class", "${plural(k.pp, "page")} to read, save or print") { tube?.pause(); nav.go(Screen.Notes(k.id)) } }
                 if (k.ch.isNotEmpty()) Text("Chapters", Modifier.padding(top = 28.dp, bottom = 4.dp), style = T.h2)
             }
             itemsIndexed(k.ch, { i, _ -> i }) { i, c ->
@@ -182,6 +173,18 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
         root.addView(v, FrameLayout.LayoutParams(-1, -1)); v.setBackgroundColor(SysColor.BLACK)
         bars.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE; bars.hide(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
         onDispose { root.removeView(v); bars.show(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = was }
+    }
+}
+
+/** The same for our own player: the picture stays where it is and the page around it goes, so nothing stops or blinks. */
+@Composable private fun Wide(on: Boolean, leave: () -> Unit) {
+    val act = LocalContext.current.activity()
+    BackHandler(on, leave)
+    DisposableEffect(on) {
+        if (!on || act == null) return@DisposableEffect onDispose { }
+        val bars = WindowCompat.getInsetsController(act.window, act.window.decorView); val was = act.requestedOrientation
+        bars.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE; bars.hide(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+        onDispose { bars.show(WindowInsetsCompat.Type.systemBars()); act.requestedOrientation = was }
     }
 }
 

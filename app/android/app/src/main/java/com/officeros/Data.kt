@@ -16,15 +16,11 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 
 @Immutable @Serializable data class Chapter(val at: Int, val t: String)
 @Immutable @Serializable data class Clazz(val id: String, val m: String, val n: Int, val t: String, val h: String = "", val v: String? = null, val s: String? = null, val on: String? = null, val len: Int = 0,
-<<<<<<< Updated upstream
-    val ch: List<Chapter> = emptyList(), val pts: List<String> = emptyList()) {
-=======
     val ch: List<Chapter> = emptyList(), val pts: List<String> = emptyList(),
     /** The marks of its captions and of its notes (a PDF of [pp] pages); none: not made yet. */
     val cc: String? = null, val pdf: String? = null, val pp: Int = 0,
     /** The mark of its video in our own store: a mended video has another one, so a phone that keeps the class knows. */
     val r: String? = null) {
->>>>>>> Stashed changes
     val opens: Long by lazy { on?.let { Instant.parse(it).toEpochMilli() } ?: Long.MAX_VALUE }
     fun out(now: Long = System.currentTimeMillis()) = (v != null || s != null) && opens <= now
 }

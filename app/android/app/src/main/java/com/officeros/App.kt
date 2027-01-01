@@ -42,7 +42,7 @@ import kotlinx.serialization.Serializable
 /** Starts reading the classes and the student's progress before the first screen is even made. */
 class App : Application() {
     lateinit var store: Deferred<Store>; lateinit var me: Deferred<Account>; lateinit var shop: Deferred<Shop>
-    override fun onCreate() { super.onCreate(); val purse = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Gate.start(this@App); Purse.open(this@App) }
+    override fun onCreate() { super.onCreate(); Offline.look(this); val purse = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Gate.start(this@App); Purse.open(this@App) }
         store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val p = purse.await(); Store.open(this@App, Source.load(this@App), p::open) }; me = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val s = store.await(); Account(s, runCatching { Fire.open(this@App) }.getOrNull()) }
         shop = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Shop(purse.await(), me.await(), PlayTill(this@App), Gate::ask) } }
 }
@@ -85,6 +85,7 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data object You : Screen
     @Serializable data class Shop(val pick: String = "", val again: Boolean = false) : Screen
     @Serializable data class Read(val id: String) : Screen
+    @Serializable data class Notes(val id: String) : Screen
     @Serializable data class SignIn(val phone: Boolean = false) : Screen  // phone: straight to the mobile number
     @Serializable data object Welcome : Screen
     @Serializable data class Cards(val of: String = "") : Screen
@@ -122,6 +123,7 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
                 entry<Screen.Read> { ReadScreen(store, nav, it.id) }
+                entry<Screen.Notes> { NotesScreen(store, me, nav, it.id) }
                 entry<Screen.Shop> { ShopScreen(store, me, shop, nav, it) }
                 entry<Screen.You> { YouScreen(store, me, nav) }
                 entry<Screen.SignIn> { SignInScreen(store, me, nav, it.phone) }

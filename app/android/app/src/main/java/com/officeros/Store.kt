@@ -29,7 +29,9 @@ import kotlin.math.abs
     val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
 
 /** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight; no, noTill: how often "Not now" was said to signing in, and the day we may ask again. */
-@Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "", val no: Int = 0, val noTill: Long = 0, val noBell: Boolean = false)
+@Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "", val no: Int = 0, val noTill: Long = 0, val noBell: Boolean = false,
+    /** sharp: the height of our own videos, 0 follows the connection; caps: the words under the picture. */
+    val sharp: Int = 0, val caps: Boolean = false)
 
 /** A card to revise: one written for a class, or a test question answered wrong. */
 @Immutable data class Card(val id: String, val c: String, val q: String, val a: String, val x: Question? = null)
