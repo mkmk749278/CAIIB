@@ -102,3 +102,13 @@ jobs:
           echo "raw $a s, cleaned $b s, mean $v dB"
           python3 -c "import sys;a,b,v=map(float,sys.argv[1:]);sys.exit(abs(a-b)>0.5 or v<-45)" "$a" "$b" "$v"
           tools/drive/drive.sh push "$SUBJECT/$ID/voice_enhanced" "out/part_$N.wav"
+  # GitHub does not wake voice-auto by itself for a run that a job started (1 Jan 2027: three cleaned classes stood still for hours)
+  next:
+    needs: [list, enhance]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    permissions: { actions: write }
+    steps:
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/voice-auto.yml/dispatches" -f ref=main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
