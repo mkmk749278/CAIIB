@@ -86,3 +86,19 @@ Not mended, both right: 3 working days (today) and 5 calendar days (electronic f
 - **HRA 50 %:** press says eight cities since 1 Apr 2026 (Bengaluru, Hyderabad, Pune, Ahmedabad new); AFM D02 says "in the largest cities fifty", which stays right.
 - **Not opened by us:** incometaxindia.gov.in refuses our machines (403). TCS "only on the part above ₹10 lakh" and the IFSC tax holiday (20 of 25 years) rest on Gemini's reading of that site.
 - **RBI, 24 Dec 2026:** three new payment Directions (ids 13806, 13807, 13808) gather old circulars; no exam figure changed. Looked at up to 28 Dec: do it once more on 1 Jan 2027, with the small-savings rates for January to March.
+
+## 1 Jan 2027, 1 PM IST: last look at 29 to 31 December 2026. No class changes
+RBI's own site refused our machine all day ("Request Rejected"; not worked around), so these come from news and two rule trackers (taxguru, corplawupdates): leads, to be read once in RBI's own text when the site opens. Each was searched for in all 1,000+ scripts.
+| Issued | What | Our classes |
+|---|---|---|
+| 31 Dec | small-savings rates January to March 2027 unchanged (PPF 7.1, SCSS and Sukanya 8.2, NSC 7.7) | no class says a figure; nothing to change |
+| 31 Dec (press release 2026-2027/1824), from 1 Jan 2027 | States' Ways and Means Advances ₹61,008 crore → ₹67,839 crore; special drawing 75 % against reserve funds | BRBL A02, A26, IE & IFS D01, D02, D13 teach the idea without the figure |
+| 29 Dec (351) | nominated banks may no longer act as Special Category Clients at the bullion exchange | BFM A13, AR teach only the jeweller's 11 days: stands |
+| 29 Dec (352) | one circular for government-sponsored schemes (DAY-NRLM, interest help for farmers, DRI, PM Vishwakarma); 24 old ones gone | schemes taught without circular numbers |
+| 29 Dec | digital banking channels: list of rule books rewritten | not taught |
+| 29 Dec, draft only | notice before an NBFC closes a branch | not taught (draft) |
+| 22 Dec (339 to 349), from 1 Apr 2027 | control functions: head three years, no sales target, no outsourcing | ABM D02, D05 already teach it |
+| Bill of 24 Dec | bank governance bill (foreign share in public banks up to 49 %) | only a bill: not law |
+| Supreme Court, s. 182(1) | no order of 2026 found; the judgment of 15 Feb 2024 and 7.5 % stand | BRBL D25 right |
+
+**The freeze is closed on 31 Dec 2026** except for one read of the RBI rows above in RBI's own text.
