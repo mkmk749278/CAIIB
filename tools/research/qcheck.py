@@ -17,9 +17,9 @@ def table(s, base):
             row = [c.strip() for c in l.strip().strip('`').replace('"', '').split(',')]
             if len(row) < 3: continue
             if row[0].upper() in ('CHECK', 'SAME') and last: row = [last, row[0], *row[2:]]
-            if not re.fullmatch(r'[A-D]\d\d[a-z]?', row[0]) or not re.fullmatch(r'(Step )?\d+|MOVE|SAME|CHECK', row[1], re.I): continue
+            if not re.fullmatch(r'[A-F]\d\d[a-z]?', row[0]) or not re.fullmatch(r'(Step )?\d+|MOVE|SAME|CHECK', row[1], re.I): continue
             if row[1].upper() != 'MOVE': last = row[0]
-            if row[0][:3] == base: q += [i for i in ' '.join(row[2:]).split() if re.fullmatch(r'[A-D]\d+\.\d+-\d+', i)]
+            if row[0][:3] == base: q += [i for i in ' '.join(row[2:]).split() if re.fullmatch(r'[A-F]\d+\.\d+-\d+', i)]
     return list(dict.fromkeys(q))
 def spoken(s, i): return re.findall(r'(?m)^([NRM]\d+\w*) · (.*)$', (R / f'course/{s}/{i[0]}/{i}/script_class.md').read_text())
 def groups(s, m):
@@ -96,7 +96,7 @@ def read(s, mods, quiet=False):
     ALL = norm(' '.join(x for p in glob.glob(str(R / f'course/{s}/*/*/script_class.md')) for _, x in spoken(s, Path(p).parent.name))); O = {}; found = {}
     for p in tmp.glob(f'{U}_QOPEN_*/from_gemini*'):
         t = p.read_text(encoding='utf-8-sig', errors='replace'); (R / f'research/{s}/inbox/gemini_{p.parent.name}_r1.md').write_text(t)
-        for z in re.finditer(r'(?m)^`?([A-D]\d+\.\d+-\d+)\s*,\s*(YES|CLASH)\s*,([^,]*),\s*(.*)$', t):
+        for z in re.finditer(r'(?m)^`?([A-F]\d+\.\d+-\d+)\s*,\s*(YES|CLASH)\s*,([^,]*),\s*(.*)$', t):
             if len(norm(z[4]).split()) > 3 and norm(z[4]) in ALL and O.get(z[1], ('',))[0] != 'YES': O[z[1]] = (z[2], z[3].strip())
     H = {}  # answers put together from several classes, read by Claude: every phrase must still stand in its class
     if (R / f'research/{s}/recalls/qcheck_parts.csv').exists():
@@ -108,7 +108,7 @@ def read(s, mods, quiet=False):
         A = {}
         for p in tmp.glob(f'{U}_QCHECK_{m}*/from_gemini*'):
             t = p.read_text(encoding='utf-8-sig', errors='replace'); (R / f'research/{s}/inbox/gemini_{p.parent.name}_r1.md').write_text(t)
-            for z in re.finditer(r'(?m)^`?([A-D]\d+\.\d+-\d+)\s*,\s*(\w+)\s*,([^,]*),\s*(.*)$', t): A[z[1]] = (z[2].upper(), z[3].strip(), z[4].strip(' "`'))
+            for z in re.finditer(r'(?m)^`?([A-F]\d+\.\d+-\d+)\s*,\s*(\w+)\s*,([^,]*),\s*(.*)$', t): A[z[1]] = (z[2].upper(), z[3].strip(), z[4].strip(' "`'))
         tot = ok = re_ = el = pa = old = 0; bad = []
         for b, cl in groups(s, m).items():
             L = [norm(x) for i in cl for _, x in spoken(s, i)]; W = ' '.join(L)

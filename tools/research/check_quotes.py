@@ -7,11 +7,11 @@ for f in a[1:]:
     H = None; ok = web = 0; bad = []; ids = collections.Counter()
     for l in open(f, encoding="utf-8").read().replace("\r", "").split("\n"):
         l = l.strip()
-        if "syllabus_id" in l and "quote" in l and not re.match(r"[A-D]\d+\.", l): md = l.startswith("|"); H = [c.strip() for c in (l.strip("|").split("|") if md else l.split(","))]; continue
+        if "syllabus_id" in l and "quote" in l and not re.match(r"[A-F]\d+\.", l): md = l.startswith("|"); H = [c.strip() for c in (l.strip("|").split("|") if md else l.split(","))]; continue
         if l.startswith(("qid,", "```")): H = None
         if not H or not l: continue
         r = [c.strip() for c in l.strip("|").split("|")] if md else next(csv.reader(io.StringIO(l)))
-        if not re.match(r"[A-D]\d+\.\d+", r[0]): continue
+        if not re.match(r"[A-F]\d+\.\d+", r[0]): continue
         if len(r) != len(H): bad.append(("MALFORMED", str(len(r)), l[:90])); continue
         d = dict(zip(H, r)); ids[d["syllabus_id"]] += 1; q = [x for x in (n(y) for y in re.split(r"…|\.\.\.|\[[^\]]*\]", d["quote"])) if x]
         if q and any(all(x in T for x in q) for T in L.values()): ok += 1

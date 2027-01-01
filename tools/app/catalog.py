@@ -17,14 +17,14 @@ ready = json.loads((R / 'app/stream/ready.json').read_text()) if (R / 'app/strea
 
 def plan(f):
     t = (R / f).read_text(encoding='utf-8')
-    if f.endswith('.md'): return {m[1]: m[2].strip() for m in re.finditer(r'^\|\s*([A-D]\w+)\s*\|([^|]+)\|', t, re.M)}
+    if f.endswith('.md'): return {m[1]: m[2].strip() for m in re.finditer(r'^\|\s*([A-F]\w+)\s*\|([^|]+)\|', t, re.M)}
     return {r['lesson']: r['title'].strip() for r in csv.DictReader(t.splitlines())}
-def order(i): m = re.match(r'([A-D])(\d+|R)(\w*)$', i); return (m[1], 999 if m[2] == 'R' else int(m[2]), m[3])
+def order(i): m = re.match(r'([A-F])(\d+|R)(\w*)$', i); return (m[1], 999 if m[2] == 'R' else int(m[2]), m[3])
 
 out, bad = [], []
 for sid, paper, f in SUB:
     s, P, L, n = names[sid], plan(f), [], {}
-    for d in sorted((p for p in (R / s['path']).glob('[A-D]/*') if (p / 'script_class.md').exists()), key=lambda p: order(p.name)):
+    for d in sorted((p for p in (R / s['path']).glob('[A-F]/*') if (p / 'script_class.md').exists()), key=lambda p: order(p.name)):
         i = d.name; t = own.get((sid, i)) or P.get(i); m = i[0]; n[m] = n.get(m, 0) + 1
         if not t: bad.append(f'{sid} {i}: no title · {(d / "script_class.md").open().readline().strip()[:110]}'); continue
         if len(t) > 66: bad.append(f'{sid} {i} {len(t)}: {t}')

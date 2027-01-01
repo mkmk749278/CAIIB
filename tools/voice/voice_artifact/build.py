@@ -34,7 +34,7 @@ NAMES = {('abm', 'C01'): 'Credit: Importance, History, Principles'}
 SPECIAL = {'A/A1': 'A01', 'A/A9_incoterms': 'A07', '00_start': '00'}
 
 def key(i):
-    m = re.match(r'([0A-D])(\d*)(\w*)', i)
+    m = re.match(r'([0A-F])(\d*)(\w*)', i)
     return ('0ABCD'.index(m.group(1)), int(m.group(2) or (99 if m.group(3) else 0)), m.group(3))  # a revision (AR) comes last
 
 def lessons():
@@ -51,7 +51,7 @@ def lessons():
         name = m.group(1) if m else re.split(r'\s·\s*CLASS EDITION', head[2:])[0].split('·', 1)[-1].strip()
         name = re.sub(r'\s*[—-]+\s*Class Script\s*$', '', name)
         if PAPER:  # file-style headings: take the title out, or use the plan's
-            name = re.sub(r'^(Module \w · )?(Lesson )?[A-D]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-D]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', name).strip()
+            name = re.sub(r'^(Module \w · )?(Lesson )?[A-F]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-F]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', name).strip()
             if not name or re.match(r'(Class|Lesson) ', name):
                 t = re.search(r'^# Title: (.+)$', open(s).read(), re.M)
                 name = t.group(1) if t else NAMES.get((PAPER, i), i)

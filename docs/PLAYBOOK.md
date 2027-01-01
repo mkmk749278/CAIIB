@@ -42,7 +42,8 @@ Source: https://www.iibf.org.in/documents/RulesSyllabus/2026/FlagshipCourses/60%
   Management, Central Banking).
 - **Electives (owner asked, 1 Jan 2027: "But we have elective subjects too right?"): none of ours covers them yet.** One elective at a time, all on one day; CAIIB holders may take the others later, each for a certificate (IIBF, 63_CAIIB-Elective, 12 Mar 2026).
   Modules: Rural Banking 4, HRM 5, IT & Digital Banking 4, Risk Management 6, Central Banking 6. Chosen in 2024-25 (a coaching site, naming IIBF's annual report; not checked in the report): HRM 48 %, Rural 24 %, IT 19 %, Central 5 %, Risk 4 %.
-  Order proposed to the owner: HRM first, Rural Banking, IT. Shop: BFM is free, so ABM + ABFM + BRBL + one elective = `subjects_4`; no new product. To add one: `PAID` in `app/stream/worker.js`, the catalog, `tools/voice/auto.py`.
+  **Owner's yes, 1 Jan 2027: HRM first, then Rural Banking, then IT & Digital Banking, one after another by the eight steps of §4c** (state, sources and what to read in the law: `research/hrm/START.md`). HRM's past questions for every exam since 2022 were found the same day: 42 exam-review videos and 9 pages.
+  Shop: BFM is free, so ABM + ABFM + BRBL + one elective = `subjects_4`; no new product. To add one: `PAID` in `app/stream/worker.js`, the catalog, `tools/voice/auto.py`.
 - Each paper: 100 objective questions, 100 marks, including case studies/caselets; IIBF may vary the number.
   Some numerical questions have **no options** (answer keyed in). Online only. **No negative marking.** 2 hours.
 - Pass: 50/100 per subject, or at least 45 in each with 50% aggregate in one attempt. Credits kept within the time

@@ -3,7 +3,7 @@
 Reads research/<s>/recalls/recalls_*.csv and the fact tables in research/<s>/inbox; writes recalls/bank.csv (qid, how many sources and exams) and facts_all.csv (fid)."""
 import csv, glob, os, io, re, sys, collections
 S = sys.argv[1]; R = f'research/{S}/'
-ids = dict(re.findall(r'(?m)^- ([A-D]\d+\.\d+)\s+(.*)', open(R + 'syllabus_official.md', encoding='utf-8').read()))
+ids = dict(re.findall(r'(?m)^- ([A-F]\d+\.\d+)\s+(.*)', open(R + 'syllabus_official.md', encoding='utf-8').read()))
 key = lambda i: (i[0], *map(int, i[1:].split('.')))
 STOP = set('the a an of in is are was to for and or which what following on by with as from that it its be find calculate given question questions asked about under based case study numerical concept related regarding not between'.split())
 def words(q): return frozenset(re.sub(r'(ies|es|s|ing|ed)$', '', w) if len(w) > 4 else w for w in re.findall(r'[a-z0-9.]+', q.lower()) if w.strip('.') and w not in STOP)
@@ -48,7 +48,7 @@ for f in sorted(glob.glob(R + f'inbox/*_{S.upper()}_*')):
         if 'syllabus_id' in l and 'quote' in l: md = l[0] == '|'; H = [c.strip() for c in (l.strip('|').split('|') if md else l.split(','))]; continue
         if not H or not l: continue
         r = [c.strip() for c in l.strip('|').split('|')] if md else next(csv.reader(io.StringIO(l)))
-        m = re.match(r'\**([A-D]\d+\.\d+)', r[0])
+        m = re.match(r'\**([A-F]\d+\.\d+)', r[0])
         if not m or len(r) != len(H): continue
         d = dict(zip(H, r)); p = d.get('point') or d.get('formula_or_point') or ''; k = (m[1], re.sub(r'\W+', '', p.lower())[:90])
         if not p or k in seen: continue

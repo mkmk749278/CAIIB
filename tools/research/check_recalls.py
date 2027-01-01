@@ -9,7 +9,7 @@ reply, folder, out = sys.argv[1:4]; n = int(sys.argv[4]) if len(sys.argv) > 4 el
 COL = "cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,claimed_answer,syllabus_id,confidence".split(",")
 SUB = sys.argv[5] if len(sys.argv) > 5 else "abm"
 t = "\n".join(open(f, encoding="utf-8").read() for f in reply.split(","))
-ids = set(re.findall(r"\b([A-D]\d+\.\d+)\b", open(f"research/{SUB}/syllabus_official.md", encoding="utf-8").read()))
+ids = set(re.findall(r"\b([A-F]\d+\.\d+)\b", open(f"research/{SUB}/syllabus_official.md", encoding="utf-8").read()))
 cap = {}
 for f in sorted(glob.glob(folder + "/*.txt")):
     if os.path.basename(f) == "_index.txt": continue
