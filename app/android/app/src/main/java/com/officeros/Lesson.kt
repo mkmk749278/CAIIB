@@ -123,6 +123,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
         }
         if (!wide) Offline.why[k.id]?.let { Text(it, Modifier.padding(18.dp, 0.dp, 18.dp, 8.dp), style = T.small.copy(color = Bad), textAlign = TextAlign.Center) }
         when (ask) {
+            "wrong" -> Report("class ${st.c.id}/${k.id.substringAfter('.')} at ${mmss(now)}", listOf("A fact or figure is wrong", "Old rule or figure", "Hard to understand", "Picture, sound or captions", "Something else")) { ask = "" }
             "kept" -> Sheet("Saved on this phone", { ask = "" }) { Text("This class plays without internet. It takes ${mb(Offline.kept[k.id] ?: 0)}."); Quiet("Remove it from this phone", Modifier.align(Alignment.CenterHorizontally).padding(top = 12.dp)) { ask = ""; if (own?.local == true) { tube?.end(); tube = null }; Offline.drop(ctx, k.id) } }
             "speed" -> SpeedSheet(p.speed, k.len, k.s != null || own != null, { ask = "" }) { v -> if (tube != null) tube!!.speed(v) else st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
             "sharp" -> SharpSheet(p.sharp, own?.tall ?: 0, { ask = "" }) { h -> st.edit { it.copy(prefs = it.prefs.copy(sharp = h)) }; own?.sharp(h) }
@@ -157,6 +158,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 if (more) Column(Modifier.padding(bottom = 12.dp), Arrangement.spacedBy(8.dp)) { k.pts.forEach { Row { Text("•", Modifier.width(20.dp), style = T.body.copy(color = Accent)); Text(it) } } }
                 val open = st.c.classes.filter { it.out() }; val nx = open.getOrNull(open.indexOf(k) + 1)
                 if (nx != null) Column(Modifier.fillMaxWidth().padding(top = 12.dp).tap(fill = Panel) { nav.swap(Screen.Lesson(nx.id)) }.padding(18.dp, 16.dp)) { Text("Next class", style = T.small); Text(nx.t, style = T.bodyM) }
+                Quiet("Report a mistake", Modifier.padding(top = 10.dp)) { tube?.pause(); ask = "wrong" }
                 if (k.v != null) Quiet("Watch or comment on YouTube", Modifier.padding(top = 10.dp)) { tube?.pause(); ctx.open("https://youtu.be/${k.v}?t=$now") }
             }
         }

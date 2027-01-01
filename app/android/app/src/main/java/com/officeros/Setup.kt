@@ -29,7 +29,7 @@ private fun dayOf(s: String) = runCatching { LocalDate.parse(s).toEpochDay() }.g
 /** A page to read: a formula sheet, a rule that changed, the notes of a class ([c]). */
 @Immutable @Serializable data class Leaf(val id: String, val title: String, val sub: String = "", val course: String = "bfm", val c: String? = null, val parts: List<Bit> = emptyList())
 /** [least]: the oldest version that may still be used. [words]: a fixed sentence of the app, and what it should say instead. [rules]: the line about the rules, for one subject or "all". */
-@Immutable @Serializable data class Setup(val news: List<News> = emptyList(), val kinds: List<Kind> = emptyList(), val pages: List<Leaf> = emptyList(), val rules: Map<String, String> = emptyMap(), val least: Int = 0, val words: Map<String, String> = emptyMap())
+@Immutable @Serializable data class Setup(val news: List<News> = emptyList(), val kinds: List<Kind> = emptyList(), val pages: List<Leaf> = emptyList(), val rules: Map<String, String> = emptyMap(), val least: Int = 0, val words: Map<String, String> = emptyMap(), val same: Map<String, String> = emptyMap())
 
 val Content.rules get() = setup.rules[id] ?: setup.rules["all"] ?: "Rules as at 31 December 2026, for the May/June 2027 exam."
 var words by mutableStateOf(emptyMap<String, String>())

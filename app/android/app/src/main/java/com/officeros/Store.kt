@@ -61,6 +61,8 @@ fun minutes(n: Int) = (n * 12 + 9) / 10
 class Store(private var home: Content, start: Saved, private val packs: (String) -> Pack? = { null }, private val write: (Saved) -> Unit = {}) {
     private var pack: Pair<String, Pack?> = start.course to packs(start.course)
     /** The subject being studied now. Each subject keeps its own tests, classes and cards; days and settings are shared. */
+    /** BFM with the list of all other subjects, whatever is chosen now. */
+    val all get() = home
     var c by mutableStateOf(home.of(start.course, pack.second)); private set
     var s by mutableStateOf(start); private set
     /** Why there are no tests yet, when the gate said so. */

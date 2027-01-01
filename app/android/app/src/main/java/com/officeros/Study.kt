@@ -104,7 +104,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
 @Composable fun ClassesScreen(st: Store, nav: Nav, list: LazyListState) {
     val m = st.s.module; val L = remember(m, st.c) { st.c.classes.filter { it.m == m } }; val ready = L.count { it.out() }; val done = L.count { st.seen(it.id).done }
     Page(list) {
-        item { Head("Classes", tab = true) { Subject(st) } }
+        item { Head("Classes", tab = true) { IconBtn(Ic.find, "Search") { nav.go(Screen.Find) }; Subject(st) } }
         item {
             Column(Side) {
                 Row(Modifier.padding(top = 4.dp, bottom = 22.dp), Arrangement.spacedBy(8.dp)) {

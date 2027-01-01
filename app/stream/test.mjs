@@ -65,6 +65,11 @@ console.log('the pages stand');
   DB.q.exec(`UPDATE access SET until=${now - 9} WHERE subject='abm'`); assert.equal((await play('abm/A03', P(5))).status, 402, 'over after its time'); near((await ask('POST', '/buy', 's1', await bill('s1', 'again_1', 'abm')))[1].has.abm.until, six(), 'and from today when it had ended');
   assert.equal((await ask('GET', '/buy', 's1'))[0], 405); assert.equal((await ask('POST', '/buy', 's1', { data: 'x'.repeat(30000) }))[0], 413);
   assert.equal((await ask('DELETE', '/me', 's1'))[0], 200); assert.equal(DB.q.prepare("SELECT count(*) n FROM access WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM student WHERE uid='s1'").get().n + DB.q.prepare("SELECT count(*) n FROM paid WHERE uid='s1'").get().n, 0); assert.equal(DB.q.prepare('SELECT count(*) n FROM paid').get().n, 3);
+  // a mistake reported, with no account
+  const w = (b, p = 'c'.repeat(32), how = 'POST') => gate.fetch(new Request('https://g.test/word', { method: how, headers: { 'x-phone': p }, ...(how === 'POST' && { body: typeof b === 'string' ? b : JSON.stringify(b) }) }), e).then(r => r.status);
+  assert.equal(await w({ about: 'class bfm/B07 at 3:10', what: 'Old rule or figure', text: 'x'.repeat(900), app: 16 }), 200); const row = DB.q.prepare('SELECT * FROM word').get(); assert.equal(row.text.length, 600); assert.ok(!JSON.stringify(row).includes('cccc'), 'the phone is not written down');
+  assert.equal(await w({ about: 'x' }), 400); assert.equal(await w('{'), 400); assert.equal(await w(null), 400); assert.equal(await w({ about: 'a', what: 'b' }, 'short'), 400); assert.equal(await w('', undefined, 'GET'), 405);
+  for (let i = 0; i < 19; i++) assert.equal(await w({ about: 'a', what: 'b' }), 200); assert.equal(await w({ about: 'a', what: 'b' }), 429); assert.equal(await w({ about: 'a', what: 'b' }, 'd'.repeat(32)), 200);
   // money given back by Google
   const rsa = await crypto.subtle.generateKey({ ...alg, hash: 'SHA-256' }, true, ['sign', 'verify']), pem = '-----BEGIN PRIVATE KEY-----\n' + Buffer.from(await crypto.subtle.exportKey('pkcs8', rsa.privateKey)).toString('base64').replace(/.{64}/g, '$&\n') + '\n-----END PRIVATE KEY-----\n';
   const G = { ...e, GOOGLE: JSON.stringify({ client_email: 'x@y.test', private_key: pem }) }, was = globalThis.fetch; let void1 = [], void2 = [], down = false;
