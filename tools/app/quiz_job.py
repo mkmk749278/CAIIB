@@ -32,14 +32,14 @@ after the class) and **{e} with USE: exam** (for full mock papers, weeks later).
    four: the right one must not be the longest or the most careful. No "all of these", no "none of these". Put the right one in A, B, C and D equally often.
 4. After every wrong option, a bar and **why it is wrong**, one short sentence spoken to the learner ("That is the limit for companies.").
 5. Sums: our examiner allows only a basic calculator (+ − × ÷ √ %, 12 digits, no brackets). Solve each sum **twice, in two ways**, before you write it. KEYS are the
-   exact keys from left to right, one key per space (1 2 . 5 × 3 =), as such a calculator works: it does not wait for × before +. For a sum without options give
+   exact keys from left to right up to the final answer, one key per space (1 2 . 5 × 3 =), as such a calculator works: it does not wait for × before +. For a sum without options give
    ANSWER, TOLERANCE, UNIT and 2 or 3 SLIPs: the wrong figure that a usual mistake gives, and the mistake.
 6. Simple English, short sentences. Say everything needed to answer: rounding, simple or compound, the day count. No trick by wording.
    Name the date of a rule only where the rule has just changed or will change soon; otherwise the app itself says that all rules are as at 31 December 2026.
-7. BOARD: the one line to remember, at most 50 letters. WHY: the reason in one to three short sentences. Never write "the class says" or a line number there.
+7. BOARD: the one line to remember, at most 50 letters. Money is ₹ (never Rs), dollars as USD 420,000. WHY: the reason in one to three short sentences. Never write "the class says" or a line number there.
 8. Rules as at 31 December 2026. If you think a line of the class is wrong or outdated, do not ask about it; list it at the end under DOUBTS.
 
-## Write exactly in this form, plain text, one blank line between questions (no tables, no bold, no code block)
+## Write exactly in this form, plain text, one blank line between questions (no tables, no bold, no code block). **Every line of the form on its own line**, in this order, and RIGHT always there
 Q: {code}-1
 USE: quiz
 TOPIC: two to four words

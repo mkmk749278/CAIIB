@@ -42,7 +42,7 @@ def send(L):
 def judge():
     t = Q / 'solved'; quiz_check.drive('copy', 'gd:_gemini/handoff', str(t), '--include', 'SOLVE_*/from_gemini*', '--drive-export-formats', 'docx,txt'); said = json.loads((Q / 'said.json').read_text()) if (Q / 'said.json').exists() else {}; tot = [0, 0]
     for d in sorted(t.glob('SOLVE_*')):
-        _, s, i = d.name.split('_', 2); i = i[:-1] + i[-1].lower() if len(i) > 3 else i; x = f'{s.lower()}/{i}'; f = max(d.glob('from_gemini*'), key=lambda f: f.stat().st_mtime); A = {m[1]: (m[2].strip(), m[3].strip()) for m in re.finditer(r'^[\s*`-]*([a-z]+\.\w+-\d+)[*`]*:\s*([^|\n]+)\|(.*)$', quiz_check.text(f).replace('\\', ''), re.M)}
+        _, s, i = d.name.split('_', 2); i = i[:-1] + i[-1].lower() if len(i) > 3 else i; x = f'{s.lower()}/{i}'; f = max(d.glob('from_gemini*'), key=lambda f: f.stat().st_mtime); A = {m[1]: (m[2].strip(), m[3].strip()) for m in re.finditer(r'([a-z]+\.\w+-\d+)[*`]*:\s*([^|\n]+?)\s*\|(.*?)(?=\s[*`-]*[a-z]+\.\w+-\d+[*`]*:|\Z)', quiz_check.text(f).replace('\\', ''), re.S)}
         good = []
         for o in json.loads((Q / 'ok' / f'{s.lower()}.{i}.json').read_text()):
             a, w = A.get(o['id'], ('', 'not answered')); v = said.get(o['id'])

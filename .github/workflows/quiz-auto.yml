@@ -1,0 +1,20 @@
+# Questions for the app (PLAYBOOK, "Tests for all subjects"): fetch what the Geminis wrote, test it, have another Gemini solve it blind. The log is public: counts only.
+name: quiz-auto
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+permissions: { contents: read, actions: write }
+concurrency: { group: quiz-auto, cancel-in-progress: false }
+jobs:
+  quiz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q python-docx
+      - run: python3 tools/app/quiz_auto.py 2>/dev/null
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/gemini-pool.yml/dispatches" -f ref=main
