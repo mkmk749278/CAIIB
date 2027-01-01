@@ -1,0 +1,274 @@
+[
+  {
+    "t": 0.5,
+    "label": "Module C · Credit Management"
+  },
+  {
+    "t": 29.34,
+    "label": "Proposal 1 · Trader's Land Loan"
+  },
+  {
+    "t": 78.92,
+    "label": "Proposal 2 · Modest Pump Unit"
+  },
+  {
+    "t": 118.92,
+    "label": "Financial Intermediation · Core Role"
+  },
+  {
+    "t": 159.88,
+    "label": "Macro Watch · GDP & Budget Deficits"
+  },
+  {
+    "t": 194.3,
+    "label": "Public Borrowing · Hugh Dalton Rule"
+  },
+  {
+    "t": 209.36,
+    "label": "Bank Balance Sheet · Return vs Risk"
+  },
+  {
+    "t": 232.76,
+    "label": "Productive vs Non-Productive Credit"
+  },
+  {
+    "t": 268.26,
+    "label": "Credit Risk · Internal & External"
+  },
+  {
+    "t": 301.3,
+    "label": "Extreme Loss · Annihilation Risk"
+  },
+  {
+    "t": 317.58,
+    "label": "Quick Check 1 · Speculative Credit"
+  },
+  {
+    "t": 332.58,
+    "label": "Check 1 Answer · Inflationary Pressure"
+  },
+  {
+    "t": 340.26,
+    "label": "Quick Check 2 · Credit Risk Sources"
+  },
+  {
+    "t": 356.18,
+    "label": "Check 2 Answer · False"
+  },
+  {
+    "t": 365.4,
+    "label": "Indian Banking · Three Waves"
+  },
+  {
+    "t": 404.96,
+    "label": "Wave 1 · 1969 Milestones"
+  },
+  {
+    "t": 434.04,
+    "label": "Wave 1 · Tandon, Chore & Reach"
+  },
+  {
+    "t": 489.22,
+    "label": "Wave 2 · Narasimham Reforms"
+  },
+  {
+    "t": 521.4,
+    "label": "Narasimham · Mergers & 3-Tier Map"
+  },
+  {
+    "t": 549.4,
+    "label": "Wave 3 · Modern Recovery Laws"
+  },
+  {
+    "t": 585.76,
+    "label": "Quick Check 3 · 1975 Committee"
+  },
+  {
+    "t": 605.52,
+    "label": "Check 3 Answer · Tandon Committee"
+  },
+  {
+    "t": 615.24,
+    "label": "Quick Check 4 · 1969 Milestones"
+  },
+  {
+    "t": 632.98,
+    "label": "Check 4 Answer · 1969 Milestones"
+  },
+  {
+    "t": 640.97,
+    "label": "Six Cardinal Principles of Lending"
+  },
+  {
+    "t": 659.67,
+    "label": "Cardinal Principles · Safety & Liquidity"
+  },
+  {
+    "t": 714.29,
+    "label": "Cardinal Principles · Profitability & Purpose"
+  },
+  {
+    "t": 761.31,
+    "label": "Cardinal Principles · Spread & Security"
+  },
+  {
+    "t": 814.57,
+    "label": "Quick Check 5 · Asset vs Cash Timing"
+  },
+  {
+    "t": 837.21,
+    "label": "Check 5 Answer · Liquidity"
+  },
+  {
+    "t": 845.53,
+    "label": "Quick Check 6 · High Rate vs Repayment"
+  },
+  {
+    "t": 862.43,
+    "label": "Check 6 Answer · Safety"
+  },
+  {
+    "t": 868.39,
+    "label": "Due Diligence · Check Facts Yourself"
+  },
+  {
+    "t": 903.91,
+    "label": "Classic Three Cs of Credit"
+  },
+  {
+    "t": 947.87,
+    "label": "C4 & C5 · Backup & World Outside"
+  },
+  {
+    "t": 970.19,
+    "label": "Independent Credit Appraisal"
+  },
+  {
+    "t": 998.05,
+    "label": "Quick Check 7 · Spot the Two Cs"
+  },
+  {
+    "t": 1024.25,
+    "label": "Check 7 Answer · Character & Capital"
+  },
+  {
+    "t": 1030.57,
+    "label": "Quick Check 8 · Independent Appraisal"
+  },
+  {
+    "t": 1046.67,
+    "label": "Check 8 Answer · Conflict of Interest"
+  },
+  {
+    "t": 1057.41,
+    "label": "Case Study · Jalgaon Branch"
+  },
+  {
+    "t": 1072.55,
+    "label": "Jalgaon Proposals · Trader vs Cold Storage"
+  },
+  {
+    "t": 1117.03,
+    "label": "Case Q1 · Declining Cotton Hoarding"
+  },
+  {
+    "t": 1142.17,
+    "label": "Case Q1 Answer · Purpose & Safety"
+  },
+  {
+    "t": 1158.65,
+    "label": "Case Q2 · Sectoral Cap Sum"
+  },
+  {
+    "t": 1188.23,
+    "label": "Case Q2 Answer · ₹10 Crore"
+  },
+  {
+    "t": 1208.31,
+    "label": "Case Q3 · Freezing Cotton Loans"
+  },
+  {
+    "t": 1228.47,
+    "label": "Case Q3 Answer · Diversification"
+  },
+  {
+    "t": 1237.45,
+    "label": "Case Q4 · Cold Storage Review"
+  },
+  {
+    "t": 1258.73,
+    "label": "Case Q4 Answer · Classic Three Cs"
+  },
+  {
+    "t": 1263.55,
+    "label": "Case Q5 · Matching Rival Rate"
+  },
+  {
+    "t": 1290.95,
+    "label": "Case Q5 Answer · Profitability"
+  },
+  {
+    "t": 1302.31,
+    "label": "Rapid Fire 1 · Bank Mergers"
+  },
+  {
+    "t": 1320.07,
+    "label": "Answer 1 · Narasimham Committee"
+  },
+  {
+    "t": 1328.93,
+    "label": "Rapid Fire 2 · Monsoon Failure"
+  },
+  {
+    "t": 1342.73,
+    "label": "Answer 2 · Conditions"
+  },
+  {
+    "t": 1350.05,
+    "label": "Rapid Fire 3 · May 2016 Law"
+  },
+  {
+    "t": 1365.69,
+    "label": "Answer 3 · IBC 2016"
+  },
+  {
+    "t": 1369.77,
+    "label": "Rapid Fire 4 · Dec 1980 Cash Credit"
+  },
+  {
+    "t": 1385.13,
+    "label": "Answer 4 · Chore Committee"
+  },
+  {
+    "t": 1391.97,
+    "label": "Rapid Fire 5 · July 1969 Scope"
+  },
+  {
+    "t": 1404.47,
+    "label": "Answer 5 · False"
+  },
+  {
+    "t": 1411.79,
+    "label": "Rapid Fire 6 · Role of Security"
+  },
+  {
+    "t": 1427.29,
+    "label": "Answer 6 · Security Last"
+  },
+  {
+    "t": 1435.99,
+    "label": "Class Map · Credit Management"
+  },
+  {
+    "t": 1450.95,
+    "label": "Next Class · Types of Borrowers"
+  },
+  {
+    "t": 1463.69,
+    "label": "Golden Rule · Safety First"
+  },
+  {
+    "t": 1469.5,
+    "label": "safeEnd"
+  }
+]
