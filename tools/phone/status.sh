@@ -6,6 +6,10 @@
 set -euo pipefail
 export GDRIVE_CAIIB_FOLDER_ID=root; D="$(cd "$(dirname "$0")/../.." && pwd)/tools/drive/drive.sh"
 a="${1:-}"; [[ $a == restart ]] && a=restart_heavy; [[ $a == update ]] && a=update_worker
+if [[ $a == captions ]]; then  # status.sh captions <slug> <list in the repo, on main> <Drive folder in CAIIB>; gd: is My Drive here, in drive.sh alone it is CAIIB/ (1 Jan 2027: three jobs lay in CAIIB/Studio-Queue)
+  t=$(mktemp -d); f="$(TZ=IST-5:30 date +%Y%m%d_%H%M)_captions_$2.json"; printf '{"action":"fetch_captions","repo":"CAIIB","slug":"%s","list":"%s","dest":"%s"}\n' "$2" "$3" "$4" > "$t/$f"
+  "$D" rclone copyto "$t/$f" "gd:Studio-Queue/pending/$f" && echo "asked: $f"; rm -r "${t:?}"; exit
+fi
 if [[ $a == *_* ]]; then
   t=$(mktemp -d); f="$(TZ=IST-5:30 date +%Y%m%d_%H%M)_$a.json"; echo "{\"action\":\"$a\"}" > "$t/$f"
   "$D" rclone copyto "$t/$f" "gd:Studio-Queue/pending/$f" && echo "asked: $f"; rm -r "${t:?}"; exit

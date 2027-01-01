@@ -986,6 +986,7 @@ now posts [STAGE-ALERT] on #244 itself: `stage-retry` never sees runs started wi
   A job is claimed by moving it `pending/` → `running/`; after a restart unfinished jobs go back, except a workflow start (it may have run: → `failed/`, look before repeating).
   Each lane has its own copy of the Drive settings; Drive is tested every round and the phone gets one alert when it refuses. A second wake-up waits its turn. Old job files work unchanged.
   Which projects it serves and where their files go: Drive `Studio-Queue/worker/routes.tsv` (private, never in this public repo); the worker renews it every 10 minutes (v3.2).
+  **Put a caption list on the phone only with `tools/phone/status.sh captions <slug> <list on main> <Drive folder>`** (1 Jan 2027: in `drive.sh` alone `gd:` is the folder CAIIB, so three hand-made jobs lay where the phone never looks).
   New job: `{"action":"fetch_captions","repo":"CAIIB","slug":"abm","list":"research/abm/…tsv","dest":"ABM/_downloads/…"}`; it takes 10 videos at a time and gives way to film jobs.
   **2026-12-23:** the heavy lane had been still since 22 Dec 6:21 PM while the quick lane went on, so two films waited for their clips. The installer showed it was
   frozen, not dead. Now the queue's Drive calls have time limits, and the quick lane restarts a heavy lane that has stopped or shows no sign of life for 20 minutes (4 hours inside a job). The same day 176 notices for finished ABM work sat in `pending/`, sent one every 5 minutes: moved to `done/`; listening, batch and research requests
