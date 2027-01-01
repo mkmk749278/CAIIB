@@ -11,7 +11,11 @@ PATH = {'bfm': 'course/bfm', 'abm': 'course/abm', 'abfm': 'course/abfm', 'brbl':
 NAME = {'bfm': 'CAIIB Bank Financial Management', 'abm': 'CAIIB Advanced Bank Management', 'abfm': 'CAIIB Advanced Business and Financial Management', 'brbl': 'CAIIB Banking Regulations and Business Laws',
         'ieifs': 'JAIIB Indian Economy and Indian Financial System', 'ppb': 'JAIIB Principles and Practices of Banking', 'afm': 'JAIIB Accounting and Financial Management for Bankers', 'rbwm': 'JAIIB Retail Banking and Wealth Management'}
 # questions of a class kept for the module tests, the full papers and the case test; besides 5 for the quiz of the class itself
-EXAM = {'bfm': 9, 'abm': 7, 'abfm': 6, 'brbl': 4, 'ppb': 5, 'rbwm': 6, 'ieifs': 6, 'afm': 6}
+# enough for two module tests, four papers and the cases, shared out over the classes of the module
+MIX = {'bfm': dict(A=28, B=30, C=27, D=15)}
+def exam(s, i):
+    n = sum(k.startswith(f'{s}/{i[0]}') and not k.endswith('R') for k in titles()); need = 56 + MIX.get(s, {}).get(i[0], 25) * (3 if s == 'bfm' else 4)
+    return min(14, max(4, -(-need * 108 // 100 // n)))
 TEXT = """# Write exam questions for our study app · {name} · class {cls}: {title} · {{now}}
 
 You are an examiner who has set papers for IIBF for years, and a kind teacher. Write **{n} questions** on this one class: **5 with USE: quiz** (taken right
@@ -75,16 +79,16 @@ def build(x):
     t = f.read_text(encoding='utf-8'); title = titles()[f'{s}/{i}']
     L = [re.sub(r'\s+', ' ', l) for l in t.split('\n') if re.match(r'^[A-Z]{1,2}\d+\w* ·', l) or l.startswith('## ')]
     assert len([l for l in L if l[0] != '#']) > 25, (x, len(L))
-    code = f'{s}.{i}'; return f'QUIZ_{s.upper()}_{i.upper()}', TEXT.format(name=NAME[s], cls=i, title=title, n=5 + EXAM[s], e=EXAM[s], code=code, lines='\n'.join(L))
+    code = f'{s}.{i}'; return f'QUIZ_{s.upper()}_{i.upper()}', TEXT.format(name=NAME[s], cls=i, title=title, n=5 + exam(s, i), e=exam(s, i), code=code, lines='\n'.join(L))
 if __name__ == '__main__':
-    a = [x for x in sys.argv[1:] if x != '--show']
+    a = [x for x in sys.argv[1:] if x[0] != '-']
     if '--show' in sys.argv: [print(build(x)[1]) for x in a]; sys.exit()
     # all requests in one upload: one by one took a minute each. A class that was asked before is left alone.
     sys.path.insert(0, str(R / 'tools/gemini')); import handoff
     have = handoff.drive('rclone', 'lsf', '--dirs-only', 'gd:_gemini/handoff').split(); d = pathlib.Path(tempfile.mkdtemp()); sent = []
     for x in a:
         n, t = build(x)
-        if n + '/' in have: print(n, 'asked before'); continue
+        if n + '/' in have and '--again' not in sys.argv: print(n, 'asked before'); continue
         (d / n).mkdir(); (d / n / 'to_gemini.md').write_text(t.replace('{now}', handoff.ist()) + handoff.WAKE, encoding='utf-8'); sent.append(n)
     if sent: handoff.drive('rclone', 'copy', str(d), 'gd:_gemini/handoff', '--transfers', '8')
     print(len(sent), 'sent')

@@ -1109,19 +1109,21 @@ written twice. "Smooth" is measured, not felt: start time, missed frames while s
 Every subject gets the same set: **a five-question quiz after every class, two tests for each of the four modules (25 questions, 30 min), four full papers (100 questions, 2 hours), one long-case test, and quick ten.** So 13 long tests a subject, 104 in all, and about 900 class quizzes.
 Why four papers: enough to see a rise from one to the next before the exam; more would only repeat topics. Quiz questions never come back in a full paper, so a paper measures knowledge, not memory of the quiz.
 
-| Subject | Classes | For the class quizzes | For module tests, papers and cases | Questions |
+| Subject | Classes | Class quizzes | Long tests | Questions to write |
 |---|---|---|---|---|
-| BFM | 74 | 370 | about 660 (+ the 100 we have) | 1,130 |
-| ABM | 95 | 475 | 665 | 1,140 |
-| ABFM | 111 | 555 | 666 | 1,221 |
-| BRBL | 161 | 805 | 644 | 1,449 |
-| IE & IFS | 104 | 520 | 624 | 1,144 |
-| PPB | 147 | 735 | 735 | 1,470 |
-| AFM | 105 | 525 | 630 | 1,155 |
-| RBWM | 107 | 535 | 642 | 1,177 |
+| BFM | 74 | 73 | 13 | about 960 (+ the 100 we have) |
+| ABM | 95 | 95 | 13 | 1,200 |
+| ABFM | 111 | 111 | 13 | 1,285 |
+| BRBL | 161 | 161 | 13 | 1,575 |
+| IE & IFS | 104 | 104 | 13 | 1,255 |
+| PPB | 147 | 147 | 13 | 1,495 |
+| AFM | 105 | 105 | 13 | 1,240 |
+| RBWM | 107 | 107 | 13 | 1,250 |
+
+Together 903 class quizzes, 104 long tests, about 10,250 questions. How many a class gives is worked out in `quiz_job.exam()`.
 
 **How a question is made:** `tools/app/quiz_job.py <subject>/<class>` asks a Gemini (Drive `_gemini/handoff/QUIZ_<SUBJECT>_<CLASS>`), from the class's own locked words → `tools/app/quiz_check.py` (form, keys on the exam calculator, lines exist, right answer not the longest) → **another** Gemini
-solves them blind, without the key → every difference is read by Claude in the class's own words; a doubtful question is thrown away, never argued for. A pilot of eight classes, one a subject, comes first. Our own questions only. Commands: `quiz_job.py <s>/<ID> …` (one upload for any number), `quiz_check.py pull`, `quiz_solve.py send …`, `quiz_solve.py judge`, then `drop` / `keep`; the pool never lets the writer solve its own class.
+solves them blind, without the key → every difference is read by Claude in the class's own words; a doubtful question is thrown away, never argued for. A pilot of eight classes, one a subject, comes first. Our own questions only. Commands: `quiz_job.py <s>/<ID> …` (one upload for any number), `quiz_check.py pull`, `quiz_solve.py send …`, `quiz_solve.py judge`, then `drop` / `keep`, then `quiz_pack.py <s> --push`; the working folder `.cache/quiz` is kept in Drive with `quiz_pack.py --save` / `--load`; the pool never lets the writer solve its own class.
 **Where they live:** never in this public repo (answers of paid subjects): Drive `OfficerOS/questions/<subject>/`, then as one pack a subject in our own store behind the gate (`/pack/<subject>`, same pass as the videos); the phone keeps the pack, so tests work without internet. BFM's pack is open to all.
 **Classes of all subjects in the app:** `tools/app/catalog.py` → `app/mock/catalog.json` (titles: `app/mock/titles.csv`, else the course plan) → `content.json` `courses`. A class opens by itself when `app/stream/ready.json` names its video. Ids of the other subjects carry the subject in front (`abm.A01`), so saved progress never mixes.
 
