@@ -1,0 +1,527 @@
+{
+  "lesson": "ABM_C06",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "what": "Profit vs Cash",
+      "band": 3
+    },
+    {
+      "t": 12.7,
+      "line_id": "N002",
+      "what": "Same Year Profit",
+      "band": 3
+    },
+    {
+      "t": 22.5,
+      "line_id": "N004",
+      "what": "Two Statements Answer It",
+      "band": 3
+    },
+    {
+      "t": 27.92,
+      "line_id": "N004",
+      "what": "Statement 2",
+      "band": 3
+    },
+    {
+      "t": 40.7,
+      "line_id": "N006",
+      "what": "Operating Profit Before WC",
+      "band": 3
+    },
+    {
+      "t": 53.2,
+      "line_id": "N007",
+      "what": "+ Depreciation ₹80 L (non-cash)",
+      "band": 3
+    },
+    {
+      "t": 63.8,
+      "line_id": "N009",
+      "what": "Step students often miss",
+      "band": 3
+    },
+    {
+      "t": 70.8,
+      "line_id": "N009",
+      "what": "Already cut before Net Profit",
+      "band": 3
+    },
+    {
+      "t": 80.98,
+      "line_id": "N010",
+      "what": "Add back ₹70 L here",
+      "band": 3
+    },
+    {
+      "t": 93.28,
+      "line_id": "N011",
+      "what": "FD interest is Investing",
+      "band": 3
+    },
+    {
+      "t": 100.2,
+      "line_id": "N012",
+      "what": "Working Capital Adjustments",
+      "band": 3
+    },
+    {
+      "t": 106.5,
+      "line_id": "N013",
+      "what": "− Stock up ₹90 L (godown)",
+      "band": 3
+    },
+    {
+      "t": 116.34,
+      "line_id": "N014",
+      "what": "Debtors took pumps, unpaid",
+      "band": 3
+    },
+    {
+      "t": 127.98,
+      "line_id": "N015",
+      "what": "+ Creditors up ₹20 L",
+      "band": 3
+    },
+    {
+      "t": 136.22,
+      "line_id": "N016",
+      "what": "Operating Cash Flow = ₹160 L",
+      "band": 3
+    },
+    {
+      "t": 139.5,
+      "line_id": "N016",
+      "what": "Three Cash Flow Heads",
+      "band": 3
+    },
+    {
+      "t": 148.7,
+      "line_id": "N019",
+      "what": "Investing",
+      "band": 3
+    },
+    {
+      "t": 150.06,
+      "line_id": "N019",
+      "what": "Financing",
+      "band": 3
+    },
+    {
+      "t": 189.4,
+      "line_id": "N024",
+      "what": "Net Cash Change · Sarang Pumps",
+      "band": 3
+    },
+    {
+      "t": 190.756,
+      "line_id": "N024",
+      "what": "+160 − 120 = +40",
+      "band": 3
+    },
+    {
+      "t": 195.34,
+      "line_id": "N024",
+      "what": "+40 − 80 − 70 = −₹110 L",
+      "band": 3
+    },
+    {
+      "t": 206.96,
+      "line_id": "N025",
+      "what": "Closing: 130 − 110 = ₹20 L",
+      "band": 3
+    },
+    {
+      "t": 212.74,
+      "line_id": "N025",
+      "what": "Profit real, cash locked",
+      "band": 3
+    },
+    {
+      "t": 220.94,
+      "line_id": "N026",
+      "what": "Cheque bounced",
+      "band": 3
+    },
+    {
+      "t": 223.22,
+      "line_id": "N026",
+      "what": "Non-Cash Transactions",
+      "band": 3
+    },
+    {
+      "t": 240.0,
+      "line_id": "N027a",
+      "what": "AS 3 vs Ind AS 7",
+      "band": 3
+    },
+    {
+      "t": 245.04,
+      "line_id": "N027a",
+      "what": "Ind AS 7",
+      "band": 3
+    },
+    {
+      "t": 258.32,
+      "line_id": "N027a",
+      "what": "Interest & Dividends",
+      "band": 3
+    },
+    {
+      "t": 283.38,
+      "line_id": "N030",
+      "what": "Bank",
+      "band": 3
+    },
+    {
+      "t": 301.36,
+      "line_id": "N032",
+      "what": "Past Exam Check · Dividend Paid",
+      "band": 3
+    },
+    {
+      "t": 314.14,
+      "line_id": "N034",
+      "what": "Financing",
+      "band": 3
+    },
+    {
+      "t": 320.0,
+      "line_id": "N035",
+      "what": "Your Turn · Operating Cash Flow",
+      "band": 3
+    },
+    {
+      "t": 381.9,
+      "line_id": "N038",
+      "what": "80 + 25 + 15 = ₹120 L",
+      "band": 3
+    },
+    {
+      "t": 385.56,
+      "line_id": "N038",
+      "what": "120 − 5 (FD interest) = ₹115 L",
+      "band": 3
+    },
+    {
+      "t": 392.96,
+      "line_id": "N039",
+      "what": "115 − 30 − 20 + 10 = ₹75 L",
+      "band": 3
+    },
+    {
+      "t": 396.36,
+      "line_id": "N039",
+      "what": "Answer: ₹75 lakh",
+      "band": 3
+    },
+    {
+      "t": 399.34,
+      "line_id": "N039",
+      "what": "No interest given? Skip step",
+      "band": 3
+    },
+    {
+      "t": 404.08,
+      "line_id": "N042",
+      "what": "Why Funds Flow Matters",
+      "band": 3
+    },
+    {
+      "t": 416.7,
+      "line_id": "N042",
+      "what": "Core Measure",
+      "band": 3
+    },
+    {
+      "t": 425.0,
+      "line_id": "N043",
+      "what": "Funds Flow Inputs & Structure",
+      "band": 3
+    },
+    {
+      "t": 438.52,
+      "line_id": "N043a",
+      "what": "Two Parts",
+      "band": 3
+    },
+    {
+      "t": 450.46,
+      "line_id": "N043b",
+      "what": "Quick Check · Working Capital",
+      "band": 3
+    },
+    {
+      "t": 461.46,
+      "line_id": "N043d",
+      "what": "No change",
+      "band": 3
+    },
+    {
+      "t": 467.36,
+      "line_id": "N044",
+      "what": "Long-Term Sources vs Uses",
+      "band": 3
+    },
+    {
+      "t": 483.52,
+      "line_id": "N044",
+      "what": "Long-Term Uses",
+      "band": 3
+    },
+    {
+      "t": 492.24,
+      "line_id": "N046",
+      "what": "Sarang Pumps · Funds Flow Check",
+      "band": 3
+    },
+    {
+      "t": 494.86,
+      "line_id": "N046",
+      "what": "Sources (Accruals): PAT + Dep",
+      "band": 3
+    },
+    {
+      "t": 501.283,
+      "line_id": "N047",
+      "what": "Uses: Machine 120 + Loan 80 = ₹200 L",
+      "band": 3
+    },
+    {
+      "t": 510.885,
+      "line_id": "N048",
+      "what": "230 − 200 = +₹30 L surplus",
+      "band": 3
+    },
+    {
+      "t": 518.06,
+      "line_id": "N048",
+      "what": "Mohite did nothing wrong",
+      "band": 3
+    },
+    {
+      "t": 520.18,
+      "line_id": "N048",
+      "what": "Diversion of Short-Term Funds",
+      "band": 3
+    },
+    {
+      "t": 533.1,
+      "line_id": "N050",
+      "what": "−₹40 L",
+      "band": 3
+    },
+    {
+      "t": 549.54,
+      "line_id": "N051",
+      "what": "Your Turn · Net Working Capital",
+      "band": 3
+    },
+    {
+      "t": 594.507,
+      "line_id": "N054",
+      "what": "Sources: 70 + 80 = ₹150 L",
+      "band": 3
+    },
+    {
+      "t": 599.157,
+      "line_id": "N054",
+      "what": "Uses: 95 + 25 + 10 = ₹130 L",
+      "band": 3
+    },
+    {
+      "t": 601.28,
+      "line_id": "N055",
+      "what": "NWC = 150 − 130 = +₹20 L",
+      "band": 3
+    },
+    {
+      "t": 603.64,
+      "line_id": "N055",
+      "what": "+₹20 L NWC · No Diversion",
+      "band": 3
+    },
+    {
+      "t": 605.04,
+      "line_id": "N056",
+      "what": "Case Study · Swamimalai Spinning",
+      "band": 3
+    },
+    {
+      "t": 613.48,
+      "line_id": "N056",
+      "what": "Borrower",
+      "band": 3
+    },
+    {
+      "t": 618.2,
+      "line_id": "N056",
+      "what": "Case Q1 · Operating Cash Flow",
+      "band": 3
+    },
+    {
+      "t": 679.7,
+      "line_id": "N063",
+      "what": "90 + 30 + 12 − 10 = ₹122 L",
+      "band": 3
+    },
+    {
+      "t": 685.68,
+      "line_id": "N064",
+      "what": "122 − 40 − 25 + 15 = ₹72 L",
+      "band": 3
+    },
+    {
+      "t": 688.455,
+      "line_id": "N064",
+      "what": "Operating Cash Flow = ₹72 L",
+      "band": 3
+    },
+    {
+      "t": 691.12,
+      "line_id": "N065",
+      "what": "Got 70? Missed both interest lines",
+      "band": 3
+    },
+    {
+      "t": 694.46,
+      "line_id": "N065",
+      "what": "Case Q2 · Loan Converted to Shares",
+      "band": 3
+    },
+    {
+      "t": 716.34,
+      "line_id": "N067",
+      "what": "Nowhere",
+      "band": 3
+    },
+    {
+      "t": 721.54,
+      "line_id": "N068",
+      "what": "Case Q3 · Funds Flow & Bank Action",
+      "band": 3
+    },
+    {
+      "t": 770.72,
+      "line_id": "N069",
+      "what": "Long-term In = 120 + 60 = ₹180 L",
+      "band": 3
+    },
+    {
+      "t": 774.88,
+      "line_id": "N070",
+      "what": "Shortfall = 180 − 210 = −₹30 L",
+      "band": 3
+    },
+    {
+      "t": 782.06,
+      "line_id": "N070",
+      "what": "Ask owner for ₹30 L long-term funds",
+      "band": 3
+    },
+    {
+      "t": 785.1,
+      "line_id": "N070",
+      "what": "Case Q4 · Bank's Own Cash Flow",
+      "band": 3
+    },
+    {
+      "t": 810.015,
+      "line_id": "N072",
+      "what": "Both interests: Operating",
+      "band": 3
+    },
+    {
+      "t": 813.58,
+      "line_id": "N072",
+      "what": "Case Q5 · Higher Cash Credit Limit?",
+      "band": 3
+    },
+    {
+      "t": 832.46,
+      "line_id": "N074",
+      "what": "Not now",
+      "band": 3
+    },
+    {
+      "t": 838.8,
+      "line_id": "N074",
+      "what": "Credit Officer's Conditions",
+      "band": 3
+    },
+    {
+      "t": 844.2,
+      "line_id": "N074",
+      "what": "Condition 2",
+      "band": 3
+    },
+    {
+      "t": 846.846,
+      "line_id": "N074",
+      "what": "Growing Dividend Outflow",
+      "band": 3
+    },
+    {
+      "t": 871.846,
+      "line_id": "N080b",
+      "what": "Year 1: ₹11,000 · Year 2: ₹12,100",
+      "band": 3
+    },
+    {
+      "t": 879.5,
+      "line_id": "N080b",
+      "what": "Growing Dividend · Cash Flow Head",
+      "band": 3
+    },
+    {
+      "t": 883.366,
+      "line_id": "N080c",
+      "what": "Cash Management Habits",
+      "band": 3
+    },
+    {
+      "t": 896.546,
+      "line_id": "N080c",
+      "what": "Idle Cash",
+      "band": 3
+    },
+    {
+      "t": 906.8,
+      "line_id": "N080s",
+      "what": "Two Cash Models",
+      "band": 3
+    },
+    {
+      "t": 912.346,
+      "line_id": "N080s",
+      "what": "Volatile Cash Need",
+      "band": 3
+    },
+    {
+      "t": 918.866,
+      "line_id": "N075",
+      "what": "Picture to Remember",
+      "band": 3
+    },
+    {
+      "t": 946.426,
+      "line_id": "N076",
+      "what": "Company: Financing",
+      "band": 3
+    },
+    {
+      "t": 953.5,
+      "line_id": "N076",
+      "what": "Cash & Funds Flow",
+      "band": 3
+    },
+    {
+      "t": 965.246,
+      "line_id": "N081",
+      "what": "OfficerOS",
+      "band": 3
+    }
+  ]
+}
