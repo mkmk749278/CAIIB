@@ -1142,6 +1142,10 @@ solves them blind, without the key → every difference is read by Claude in the
 **Where they live:** never in this public repo (answers of paid subjects): Drive `OfficerOS/questions/<subject>/`, then as one pack a subject in our own store behind the gate (`/pack/<subject>`, same pass as the videos); the phone keeps the pack, so tests work without internet. BFM's pack is open to all.
 **Classes of all subjects in the app:** `tools/app/catalog.py` → `app/mock/catalog.json` (titles: `app/mock/titles.csv`, else the course plan) → `content.json` `courses`. A class opens by itself when `app/stream/ready.json` names its video. Ids of the other subjects carry the subject in front (`abm.A01`), so saved progress never mixes.
 
+**One list, two doors (owner, 1 Jan 2027: "if I send continue on Gemini with the GitHub connector, can it continue with what is pending?").** Before, the GitHub pages were written by hand: on 1 January they held two
+finished jobs while 66 stood open in Drive, so "continue" did nothing. Now the pool writes the page itself (`tools/gemini/chat_lane.py`, branches `gemini/chat-1` and `chat-2`), from the same one-Gemini-per-job list, and
+carries each answer to its request in Drive, so nothing is done twice and a closed chat loses nothing. This repo is public: questions, recalled questions, sound and videos stay on the Drive list.
+
 **quiz-auto every hour (1 Jan 2027):** GitHub's own timer never started it; the Gemini pool, which always runs, now starts it once an hour.
 
 **A still board comes back before the render (1 Jan 2027).** The first rounds of ABM_A02, A04 and A05 each cost a full render only to hear that the board stands still (61, 78 and 14 stretches). `tools/stage/stills.js <bundle>` reads the same from the chapter files in a second; of the finished classes all but nine show none at all. It is in the kit as `new_on_board`, and `stage-render` sends a round 1 to 3 with ten or more back at once (`tools/stage/early.py`): report to Drive, PR and Gemini, with the words spoken in each stretch. AR, B02 and B05 use another kind of board and show many although they are fine: so a later round is always rendered.
