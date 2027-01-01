@@ -21,7 +21,7 @@ def title(s, i, sid):
     n = m[1] if m else re.split(r'\s·\s*CLASS EDITION', head[2:])[0].split('·', 1)[-1].strip()
     n = re.sub(r'\s*[—-]+\s*Class Script\s*$', '', n)
     if sid != 'bfm':
-        n = re.sub(r'^(Module \w · )?(Lesson )?[A-Z]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-D]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', n).strip()
+        n = re.sub(r'^(Module \w · )?(Lesson )?[A-Z]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-F]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', n).strip()
         if not n or re.match(r'(Class|Lesson) ', n):
             t = re.search(r'^# Title: (.+)$', s, re.M); n = t[1] if t else NAMES.get(f'{sid}.{i}', i)
     return n

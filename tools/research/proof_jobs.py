@@ -11,7 +11,7 @@ key = lambda i: (i[0], *map(int, i[1:].split('.')))
 P = {r['qid']: r for r in rd('recalls/proof.csv')}; done = {q for q, r in P.items() if not (AGAIN and r['verdict'] in ('PARTLY', 'NO'))}
 if AGAIN: done |= {r['qid'] for r in rd('recalls/bank.csv') if r['qid'] not in P}
 if not AGAIN: done |= {r['qid'] for f in glob.glob(f'.cache/proof_{S}/*_PROOF_*/questions_*.csv') for r in csv.DictReader(open(f, encoding='utf-8'))}  # last jobs, perhaps still open
-Q = [r for r in rd('recalls/bank.csv') if r['qid'] not in done and re.match(r'[A-D]\d', r['syllabus_id'])]
+Q = [r for r in rd('recalls/bank.csv') if r['qid'] not in done and re.match(r'[A-F]\d', r['syllabus_id'])]
 for r in Q: r['missing_before'] = P[r['qid']]['missing'] if AGAIN else ''
 F = rd('facts_all.csv'); out = pathlib.Path(f'.cache/proof_{S}'); shutil.rmtree(out, ignore_errors=True)
 def split(rows, cols, base, d):
@@ -38,7 +38,7 @@ for m in 'ABCD':
     k = max([int(x) for f in glob.glob(R + f'tasks/task_{U}_{KIND}_{m}*_r*.md') for x in re.findall(rf'{KIND}_{m}(\d+)_', f)] or [1])
     for j in jobs:
         k += 1; name = f'{U}_{KIND}_{m}{k}'; d = out / name; d.mkdir(parents=True); qs = [r for r in q if r['syllabus_id'] in j]
-        lo, hi = key(j[0]), key(j[-1]); rid = {x for r in qs if AGAIN for x in re.findall(r'[A-D]\d+\.\d+', P[r['qid']]['right_id'])}
+        lo, hi = key(j[0]), key(j[-1]); rid = {x for r in qs if AGAIN for x in re.findall(r'[A-F]\d+\.\d+', P[r['qid']]['right_id'])}
         fs = [r for r in F if (r['syllabus_id'][0] == m and lo <= key(r['syllabus_id']) <= hi and (not AGAIN or r['syllabus_id'] in j)) or r['syllabus_id'] in rid]
         a = split(qs, ['qid', 'question', 'numbers_given', 'printed_answers', 'cycles'] + ['missing_before'] * AGAIN, 'questions', d); b = split(fs, ['fid', 'point', 'other', 'trap'], 'facts', d)
         t = T.replace('{NAME}', name).replace('{PAPER}', PAPER).replace('{N}', str(len(qs))).replace('{RANGE}', f'{j[0]} to {j[-1]}').replace('{QF}', a).replace('{FF}', b).replace('{S}', S).replace('{U}', U)

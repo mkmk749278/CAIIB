@@ -16,7 +16,7 @@ for p in a[1:]:
         l = l.strip()
         r = [c.strip() for c in l.strip("|").split("|")] if l.startswith("|") else (next(csv.reader(io.StringIO(l)), []) if "," in l else [])
         if "quote" in r and "syllabus_id" in r: H = r; continue
-        if H and len(r) == len(H) and re.match(r"[A-D]\d", r[0]): rows.append(dict(zip(H, r)))
+        if H and len(r) == len(H) and re.match(r"[A-F]\d", r[0]): rows.append(dict(zip(H, r)))
     ok = miss = web = 0; bad = []
     for r in rows:
         q = n(r["quote"]); d = (r.get("document") or r.get("source", "")).lower()

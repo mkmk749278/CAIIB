@@ -16,7 +16,7 @@ if sys.argv[2] == '--check':
     for f in sorted(glob.glob(R + f'inbox/gemini_{U}_PLAN_{m}*')):
         for l in open(f, encoding='utf-8'):  # line by line: a lone quote mark in the text must not swallow a table row
             row = l.strip().strip('`').replace('"', '').split(',')
-            if len(row) < 3 or not re.fullmatch(r'[A-D]\d\d[a-z]?|[A-D]\d+\.\d+', row[0].strip()): continue
+            if len(row) < 3 or not re.fullmatch(r'[A-F]\d\d[a-z]?|[A-F]\d+\.\d+', row[0].strip()): continue
             step = row[1].strip().upper(); kinds[step if step in ('MOVE', 'SAME', 'CHECK') else 'taught'] += 1
             for i in ' '.join(row[2:]).split():
                 got[i].append((row[0].strip(), step)); i in known or odd.append(i)

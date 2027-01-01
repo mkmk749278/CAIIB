@@ -3,7 +3,7 @@
 Counts malformed rows, unknown syllabus ids and, with the page texts, rows whose key words and figures are not on the page they name."""
 import csv, glob, io, re, sys, collections
 S = sys.argv[1]; H0 = 'cycle,exam_date,shift,source_url,source_type,timestamp,question,numbers_given,claimed_answer,syllabus_id,confidence'.split(',')
-ids = set(re.findall(r'(?m)^- ([A-D]\d+\.\d+)', open(f'research/{S}/syllabus_official.md', encoding='utf-8').read())); R = []
+ids = set(re.findall(r'(?m)^- ([A-F]\d+\.\d+)', open(f'research/{S}/syllabus_official.md', encoding='utf-8').read())); R = []
 for f in sorted(glob.glob(f'research/{S}/inbox/gemini_{S.upper()}_RECALLS_r*.md')):
     on = False; n = bad = 0
     for l in open(f, encoding='utf-8').read().split('\n'):

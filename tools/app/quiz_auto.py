@@ -15,6 +15,6 @@ D = {}
 for z in handoff.drive('rclone', 'lsf', '-R', '--files-only', '--include', 'QUIZ_*/*', 'gd:_gemini/handoff').split('\n'):
     if '/' in z: a, b = z.split('/', 1); D[a] = D.get(a, False) or b.startswith('from_gemini')
 key = lambda x: (ROW.index(x.split('/')[0]), x.split('/')[1][0], int((re.findall(r'\d+', x) or [0])[0]), x)
-todo = [x for x in sorted(quiz_job.titles(), key=key) if re.search(r'/[A-D]\d', x) and 'QUIZ_' + x.replace('/', '_').upper() not in D]; room = FULL - sum(not v for v in D.values())
+todo = [x for x in sorted(quiz_job.titles(), key=key) if re.search(r'/[A-F]\d', x) and 'QUIZ_' + x.replace('/', '_').upper() not in D]; room = FULL - sum(not v for v in D.values())
 if todo and room > 0 and D: print('next classes:', run(T / 'quiz_job.py', *todo[:room]).strip().split('\n')[-1], f'({len(todo)} were still to ask)')
 print(f"{len(new) if new != ['none'] else 0} new classes, {len(good)} good, too few good questions: {' '.join(weak) or 'none'}; to the solver: {sent}; compared: {last}")
