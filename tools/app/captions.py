@@ -11,6 +11,11 @@ R = pathlib.Path(__file__).resolve().parents[2]; X = R / 'app/stream/extras.json
 def name(d): return 'bfm/' + {'S00': '00'}.get(d, d) if '_' not in d else d.split('_')[0].lower() + '/' + d.split('_')[1]
 def read(d):
     t = next((d / 'data').glob('*_captions.js')).read_text(encoding='utf-8'); L = json.loads(t[t.index('['):t.rindex(']') + 1]); out = []; n = -1; last = None; W = sorted((w['start'], w['line_id']) for w in json.loads(next((d / 'data').glob('*_words.json')).read_text(encoding='utf-8'))['words'])
+    if not L:  # a bundle with an empty list (ABM A06, 2 Jan 2027): short lines from the words themselves
+        for w in json.loads(next((d / 'data').glob('*_words.json')).read_text())['words']:
+            p = L[-1] if L else None
+            if p and p['id'] == w['line_id'] and len(p['text']) + len(w['word']) < 54 and not re.search(r'[.?!]$', p['text']): p['text'] += ' ' + w['word']; p['end'] = w['end']
+            else: L.append({'id': w['line_id'], 'start': w['start'], 'end': w['end'], 'text': w['word']})
     for c in L:
         g = lambda *k: next((c[x] for x in k if x in c), None); a, b, i = g('start', 't0', 's'), g('end', 't1', 'e'), g('line_id', 'id'); s = re.sub(r'\s+', ' ', re.sub(r'\[[^\]]*\]', '', g('text', 't'))).strip()
         if i is None: i = next((l for z, l in W if z >= a - .05), last)  # some bundles do not name the line: the word spoken then does
