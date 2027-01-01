@@ -1,0 +1,330 @@
+{
+  "lesson": "ABM_C07",
+  "duration": 1230.861,
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "what": "Testing Projections & Rearranging Accounts",
+      "band": 3
+    },
+    {
+      "t": 28.66,
+      "line_id": "N004",
+      "what": "Red Flags",
+      "band": 3
+    },
+    {
+      "t": 81.0,
+      "line_id": "N009",
+      "what": "Same Balance Sheet, Two Stories",
+      "band": 3
+    },
+    {
+      "t": 101.64,
+      "line_id": "N011",
+      "what": "Banker / Lender",
+      "band": 3
+    },
+    {
+      "t": 137.48,
+      "line_id": "N014a",
+      "what": "Common-Size Statement (Base = 100%)",
+      "band": 3
+    },
+    {
+      "t": 191.76,
+      "line_id": "N014d",
+      "what": "Reveal: Common-Size Statement (Base = 100%)",
+      "band": 3
+    },
+    {
+      "t": 195.18,
+      "line_id": "N014e",
+      "what": "Trend Analysis (Base Year = 100)",
+      "band": 3
+    },
+    {
+      "t": 219.12,
+      "line_id": "N015",
+      "what": "Guess 1: Testing +45% Sales Jump",
+      "band": 3
+    },
+    {
+      "t": 248.7,
+      "line_id": "N018",
+      "what": "Banker's Rule",
+      "band": 3
+    },
+    {
+      "t": 278.12,
+      "line_id": "N020",
+      "what": "Guess 2: Stock 46 Days \u2192 20 Days",
+      "band": 3
+    },
+    {
+      "t": 307.62,
+      "line_id": "N023",
+      "what": "Factory Reality",
+      "band": 3
+    },
+    {
+      "t": 336.56,
+      "line_id": "N025",
+      "what": "Guess 3: Overtrading & Cash Need",
+      "band": 3
+    },
+    {
+      "t": 395.28,
+      "line_id": "N030",
+      "what": "Reveal: Guess 3: Overtrading & Cash Need",
+      "band": 3
+    },
+    {
+      "t": 409.56,
+      "line_id": "N031",
+      "what": "Sensitivity Analysis: Base Case",
+      "band": 3
+    },
+    {
+      "t": 429.8,
+      "line_id": "N033",
+      "what": "Sales \u20b91,000 L \u2212 Variable \u20b9700 L",
+      "band": 3
+    },
+    {
+      "t": 446.16,
+      "line_id": "N034",
+      "what": "\u20b9300 L \u2212 Fixed \u20b9200 L = \u20b9100 L Profit",
+      "band": 3
+    },
+    {
+      "t": 451.26,
+      "line_id": "N035",
+      "what": "Stress Test 1: Sales Fall 10%",
+      "band": 3
+    },
+    {
+      "t": 470.3,
+      "line_id": "N038",
+      "what": "Fixed costs stay put: \u20b9200 L",
+      "band": 3
+    },
+    {
+      "t": 489.66,
+      "line_id": "N041",
+      "what": "Sales \u221210% \u2192 Profit \u221230%",
+      "band": 3
+    },
+    {
+      "t": 511.4,
+      "line_id": "N044",
+      "what": "Stress Test 2: Variable Costs +5%",
+      "band": 3
+    },
+    {
+      "t": 553.04,
+      "line_id": "N046",
+      "what": "Reveal: Stress Test 2: Variable Costs +5%",
+      "band": 3
+    },
+    {
+      "t": 589.76,
+      "line_id": "N050",
+      "what": "CMA Move 1: 12-Month Term-Loan Dues",
+      "band": 3
+    },
+    {
+      "t": 632.76,
+      "line_id": "N054",
+      "what": "Reveal: CMA Move 1: 12-Month Term-Loan Dues",
+      "band": 3
+    },
+    {
+      "t": 649.44,
+      "line_id": "N055",
+      "what": "CMA Move 2: Debtors Overdue > 6 Months",
+      "band": 3
+    },
+    {
+      "t": 661.36,
+      "line_id": "N056",
+      "what": "Reveal: CMA Move 2: Debtors Overdue > 6 Months",
+      "band": 3
+    },
+    {
+      "t": 672.68,
+      "line_id": "N057",
+      "what": "CMA Move 3: Goodwill & Fictitious Items",
+      "band": 3
+    },
+    {
+      "t": 688.66,
+      "line_id": "N058",
+      "what": "Reveal: CMA Move 3: Goodwill & Fictitious Items",
+      "band": 3
+    },
+    {
+      "t": 699.0,
+      "line_id": "N059",
+      "what": "CMA Move 4: Dead Stock (> 12 Months)",
+      "band": 3
+    },
+    {
+      "t": 742.04,
+      "line_id": "N063",
+      "what": "Rearranging Sarang Pumps: CA & CL",
+      "band": 3
+    },
+    {
+      "t": 767.3,
+      "line_id": "N066",
+      "what": "Term Loan \u20b9400 L: \u20b980 L due within 12 mo",
+      "band": 3
+    },
+    {
+      "t": 786.16,
+      "line_id": "N068",
+      "what": "TNW & Net Working Capital Impact",
+      "band": 3
+    },
+    {
+      "t": 803.66,
+      "line_id": "N070",
+      "what": "NWC = Current Assets \u2212 Current Liabiliti",
+      "band": 3
+    },
+    {
+      "t": 825.28,
+      "line_id": "N072",
+      "what": "\u20b9180 L cushion vanished without \u20b91 leavi",
+      "band": 3
+    },
+    {
+      "t": 845.6,
+      "line_id": "N074",
+      "what": "Case: Agro Mill Working-Capital Proposal",
+      "band": 3
+    },
+    {
+      "t": 880.2,
+      "line_id": "N078",
+      "what": "Projection",
+      "band": 3
+    },
+    {
+      "t": 906.9,
+      "line_id": "N081",
+      "what": "Case Q1: Which Guesses Fail First?",
+      "band": 3
+    },
+    {
+      "t": 924.44,
+      "line_id": "N082",
+      "what": "Reveal: Case Q1: Which Guesses Fail First?",
+      "band": 3
+    },
+    {
+      "t": 945.24,
+      "line_id": "N084",
+      "what": "Case Q2: Extra Cash Stuck in Debtors",
+      "band": 3
+    },
+    {
+      "t": 988.46,
+      "line_id": "N086",
+      "what": "Reveal: Case Q2: Extra Cash Stuck in Debtors",
+      "band": 3
+    },
+    {
+      "t": 1021.88,
+      "line_id": "N090",
+      "what": "Case Q3: Grain Cost Stress (+6%)",
+      "band": 3
+    },
+    {
+      "t": 1048.26,
+      "line_id": "N091",
+      "what": "Reveal: Case Q3: Grain Cost Stress (+6%)",
+      "band": 3
+    },
+    {
+      "t": 1060.98,
+      "line_id": "N093",
+      "what": "Case Q4: What Must the Bank Ask For?",
+      "band": 3
+    },
+    {
+      "t": 1083.12,
+      "line_id": "N094",
+      "what": "Reveal: Case Q4: What Must the Bank Ask For?",
+      "band": 3
+    },
+    {
+      "t": 1101.74,
+      "line_id": "N095",
+      "what": "Case Q5: Sanction Basis",
+      "band": 3
+    },
+    {
+      "t": 1120.64,
+      "line_id": "N096",
+      "what": "Reveal: Case Q5: Sanction Basis",
+      "band": 3
+    },
+    {
+      "t": 1130.04,
+      "line_id": "N097",
+      "what": "Recall 1: Rapid Sales, Zero Fresh Capital",
+      "band": 3
+    },
+    {
+      "t": 1151.11,
+      "line_id": "N099",
+      "what": "Reveal: Recall 1: Rapid Sales, Zero Fresh Capital",
+      "band": 3
+    },
+    {
+      "t": 1152.3,
+      "line_id": "N100",
+      "what": "Recall 2: Law vs CMA Practice",
+      "band": 3
+    },
+    {
+      "t": 1176.48,
+      "line_id": "N101",
+      "what": "Reveal: Recall 2: Law vs CMA Practice",
+      "band": 3
+    },
+    {
+      "t": 1185.32,
+      "line_id": "N102",
+      "what": "Recall 3: Why Profit Falls Faster",
+      "band": 3
+    },
+    {
+      "t": 1198.08,
+      "line_id": "N103",
+      "what": "Reveal: Recall 3: Why Profit Falls Faster",
+      "band": 3
+    },
+    {
+      "t": 1207.14,
+      "line_id": "N104",
+      "what": "Class Mind Map",
+      "band": 3
+    },
+    {
+      "t": 1218.06,
+      "line_id": "N105",
+      "what": "One Picture to Remember",
+      "band": 3
+    },
+    {
+      "t": 1225.0,
+      "line_id": "N105",
+      "what": "OfficerOS",
+      "band": 3
+    }
+  ]
+}
