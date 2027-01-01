@@ -1,7 +1,7 @@
 # M01 · Percent, without a pen
 
 - Course: bank jobs (clerk and officer) · Maths base · pilot class (28 Dec 2026)
-- Status: DRAFT 1, sums checked by `tools/check/bankjobs_pilot.py`; two student listens open
+- Status: DRAFT 2 (1 Jan 2027): two student listens (clarity 7 and 8, flow 8 and 9, speed 7, next class 9) mended; sums checked by `tools/check/bankjobs_pilot.py`; fresh listen open
 - Learner can: turn a percent into a fraction or into tens, go up and down, go back to the old price, and say when to skip
 
 ## The price tag
@@ -32,9 +32,9 @@ N007 · Take a dosa, and cut it in half. How many per cent is one half?
 > 3 C: "1/2 = ?%" · H: 3 s
 
 N008 · Fifty. Cut the half again, and you have a quarter, twenty-five. And once more?
-> 3 C: "1/2 = 50% · 1/4 = 25% · 1/8 = ?" · H: 4 s
+> 3 C: "1/2 = 50% · 1/4 = 25% · 1/8 = ?" · H: 6 s
 
-N009 · Twelve and a half. One eighth of the dosa. Now look at the price tag again. Thirty-seven and a half is three times twelve and a half. So it's three of the eight slices.
+N009 · Twelve and a half. One eighth of the dosa. Now look at the price tag again. Twelve and a half and twelve and a half is twenty-five, and one more makes thirty-seven and a half. So it's three of the eight slices.
 > 3 C: "12.5% = 1/8 · 37.5% = 3/8"
 
 N010 · Six hundred and forty in eight slices, that's eighty each. Three slices, two hundred and forty. Done.
@@ -43,33 +43,33 @@ N010 · Six hundred and forty in eight slices, that's eighty each. Three slices,
 N011 · Did you see what happened? The ugly number became a small one. It works because the examiner needs a clean answer, so behind an ugly percent there's nearly always a simple slice.
 > 3 C: "UGLY PERCENT → SIMPLE SLICE"
 
-N012 · These are the slices that you should know in your sleep. Don't learn them now. Look only at the pattern. One divided by three, thirty-three and a third. By six, half of that. By seven, by nine, by eleven. The list is under the video, write it on the inside of your cupboard door.
-> 3 T: "1/3 = 33⅓ · 1/4 = 25 · 1/5 = 20 · 1/6 = 16⅔ · 1/7 = 14 2/7 · 1/8 = 12½ · 1/9 = 11 1/9 · 1/10 = 10 · 1/11 = 9 1/11 · 1/12 = 8⅓"
+N012 · These slices you should know by heart. Don't mug them up now, only see the pattern. One third is thirty-three and a third per cent. One sixth is half of that, sixteen and two thirds. One fifth is twenty, and one tenth is half of that, ten. The full list is under the video. Write it on a slip, and stick it inside your cupboard door.
+> 3 T: "1/3 = 33⅓ → 1/6 = 16⅔ · 1/5 = 20 → 1/10 = 10 · FULL LIST BELOW THE VIDEO"
 
 N013 · Your turn. Sixteen and two thirds per cent of seven hundred and seventy-four. Say the slice first, then the answer.
-> 3 C: "16⅔% of 774 = ?" · H: 12 s
+> 3 C: "16⅔% of 774 = ?" · H: 18 s
 
-N014 · A sixth. Seven hundred and seventy-four by six is one hundred and twenty-nine.
-> 3 B: "774 ÷ 6 = 129 ✓"
+N014 · One sixth. Six hundred by six is a hundred, and the other hundred and seventy-four by six is twenty-nine. One hundred and twenty-nine.
+> 3 B: "600 ÷ 6 = 100 · 174 ÷ 6 = 29 → 129 ✓"
 
 ## When there is no slice
 
-N015 · Now fifteen per cent of four hundred and sixty. Which slice is fifteen? None that you'd like. So we build it, like a price from notes and coins.
+N015 · Now fifteen per cent of four hundred and sixty. Is fifteen a nice slice? No. So we build it, as you pay a bill with a ten, a five and a one.
 > 4 C: "15% of 460 · no nice slice → BUILD IT"
 
-N016 · Ten per cent is easy, the point moves one place. Forty-six. And five per cent is half of that, twenty-three. Together?
-> 4 B: "10% = 46 · 5% = 23 · 15% = ?" · H: 4 s
+N016 · Ten per cent is easy, take away the last zero. Forty-six. And five per cent is half of that, twenty-three. Together?
+> 4 B: "10% = 46 · 5% = 23 · 15% = ?" · H: 5 s
 
 N017 · Sixty-nine. Ten, five and one, with these three notes you can pay nearly every percent. How would you pay twenty-one per cent?
 > 4 C: "NOTES: 10% · 5% · 1% → 21% = ?" · H: 5 s
 
-N018 · Ten, and ten, and one. So for twenty-one per cent of three hundred, thirty, thirty and three. Sixty-three.
+N018 · Ten, and ten, and one. Try it on three hundred. Ten per cent is thirty, and once more thirty. For one per cent, take away two zeros, that's three. Thirty, thirty and three. Sixty-three.
 > 4 B: "30 + 30 + 3 = 63 ✓"
 
-N019 · And one little trick, just for joy. Eighteen per cent of fifty. Turn it round. Fifty per cent of eighteen. It's the same.
-> 4 B: "18% of 50 = 50% of 18 = 9"
+N019 · And here is a small trick you'll like. Eighteen per cent of fifty. Turn it round, fifty per cent of eighteen. Both give the same answer. So, how much is it?
+> 4 B: "18% of 50 = 50% of 18 = ?" · H: 4 s
 
-N020 · Nine. It's always the same, because in both you multiply the two numbers and divide by a hundred. So before you calculate, look whether the other way round is nicer.
+N020 · Nine. It's always the same, because both times you multiply the two numbers and divide by a hundred. So before you calculate, look whether the other way round is nicer.
 > 4 C: "a% of b = b% of a"
 
 ## Up and down again
@@ -83,10 +83,10 @@ N022 · Most people say yes. Count it. Twenty per cent of five hundred is one hu
 N023 · Four hundred and eighty. Twenty rupees are gone. The second twenty per cent was taken from a bigger number, so it was a bigger bite.
 > 5 C: "₹480 · THE SECOND PERCENT BITES THE NEW NUMBER"
 
-N024 · The fast way is with slices. Up by a fifth means, six fifths of it. Down by a fifth, four fifths. Six times four is twenty-four, over twenty-five. So one part in twenty-five is lost, four per cent.
-> 5 B: "6/5 × 4/5 = 24/25 → −4%"
+N024 · There's a fast way, with slices. Twenty per cent is one fifth. So up means six slices for every five, and down means four for every five. Six times four is twenty-four. Five times five is twenty-five. So out of twenty-five parts, one is gone. And one out of twenty-five is the same as four out of a hundred. Four per cent.
+> 5 B: "6/5 × 4/5 = 24/25 · 1/25 = 4/100 → −4%"
 
-N025 · And for the same percent up and down there's a shortcut. Multiply it by itself, and divide by a hundred. Twenty times twenty is four hundred, that's four per cent. It's always a loss. How much do you lose with ten up and ten down?
+N025 · When the same per cent goes up and then down, it's even shorter. Multiply it by itself, and divide by a hundred. Twenty times twenty is four hundred. Divide by a hundred, and it's four. Four per cent, and always a loss. How much do you lose with ten up and ten down?
 > 5 C: "SAME % UP AND DOWN: x × x ÷ 100 = LOSS · 10 and 10 → ?" · H: 5 s
 
 N026 · One per cent.
@@ -97,7 +97,7 @@ N026 · One per cent.
 N027 · Now the question where most marks are lost. A salary went up by twenty-five per cent. Now it's thirty-five thousand. What was it before?
 > 6 C: "After +25%: ₹35,000 → before?" · H: 10 s
 
-N028 · If you took twenty-five per cent off thirty-five thousand, you've stepped into the hole. You'd get twenty-six thousand two hundred and fifty. But the twenty-five per cent was added to the old salary, and that one we don't know yet.
+N028 · Did you take twenty-five per cent off thirty-five thousand? Then you fell into the trap. The twenty-five per cent was added to the old salary, and that one we don't know yet.
 > 6 C: "✗ 35,000 − 25% = 26,250"
 
 N029 · So think in slices. The old salary is four slices. A quarter more, that's one more slice. Now there are five, and they are thirty-five thousand. One slice is?
@@ -123,7 +123,7 @@ N034 · Now you alone. Three questions, and each has thirty seconds. Pen down, i
 N035 · One. To pass, a student needs forty per cent. He got one hundred and fifty marks, and he failed by thirty. How many marks is the whole paper?
 > 7 C: "1. Pass = 40% · got 150 · failed by 30 → full marks?" · H: 30 s
 
-N036 · He needed one hundred and eighty, and that's forty per cent, two slices of five. One slice is ninety. The paper has four hundred and fifty.
+N036 · He needed one hundred and eighty, and that's forty per cent. Twenty per cent is one fifth, so forty is two slices of five. One slice is ninety. The paper has four hundred and fifty.
 > 7 A: "150 + 30 = 180 = 2/5 · 1/5 = 90 · 5 × 90 = 450 ✓"
 
 N037 · Two. A phone costs twelve thousand, less twelve and a half per cent. What do you pay?
