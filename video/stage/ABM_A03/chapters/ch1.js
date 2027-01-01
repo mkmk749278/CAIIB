@@ -252,12 +252,13 @@ window.ABM_A03_CHAPTERS[1] = [
       "tone": "coral"
     },
     "right": {
-      "t": 130.36,
+      "t": 136.0,
       "label": "Above Mean",
       "big": "+10",
       "tone": "teal"
     },
-    "tiltAt": 138.0,
+    "tiltFrom": -9,
+    "tiltAt": 136.0,
     "tiltDeg": 0,
     "hedge": {
       "t": 136.0,

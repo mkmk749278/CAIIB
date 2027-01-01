@@ -663,9 +663,9 @@
   function renderSeesaw(t, sc) {
     let svg = renderHeading(t, sc);
     const baseOp = fade(t, sc.t0, 0.22);
-    let tilt = 0;
+    let tilt = sc.tiltFrom || 0;
     if (sc.tiltAt && t >= sc.tiltAt) {
-      tilt = easeOut((t - sc.tiltAt) / 0.65) * (sc.tiltDeg ?? 11);
+      { const k = easeOut((t - sc.tiltAt) / 0.65), a = sc.tiltFrom || 0; tilt = a + k * ((sc.tiltDeg ?? 11) - a); }
     }
     const cx = 640, cy = 405;
     // Fulcrum triangle

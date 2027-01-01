@@ -110,6 +110,11 @@ window.ABM_A03_CHAPTERS[3] = [
         "t": 852.0,
         "text": "355 + 315 = 670",
         "tone": "gold"
+      },
+      {
+        "t": 860.5,
+        "text": "Missing row: 25 × x = 25x",
+        "tone": "teal"
       }
     ],
     "foots": [
@@ -140,11 +145,11 @@ window.ABM_A03_CHAPTERS[3] = [
       },
       {
         "t": 854.54,
-        "text": "Missing row: 25 × x = 25x → 670 + 25x",
+        "text": "Next, the missing row: midpoint 25",
         "tone": "gold"
       },
       {
-        "t": 859.0,
+        "t": 864.0,
         "text": "Σ(f × m) = 670 + 25x",
         "tone": "gold"
       }

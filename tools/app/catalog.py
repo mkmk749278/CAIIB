@@ -29,7 +29,7 @@ for sid, paper, f in SUB:
         if not t: bad.append(f'{sid} {i}: no title · {(d / "script_class.md").open().readline().strip()[:110]}'); continue
         if len(t) > 66: bad.append(f'{sid} {i} {len(t)}: {t}')
         k = {'id': f'{sid}.{i}', 'm': m, 'n': n[m], 't': t}; r = ready.get(f'{sid}/{i}')
-        if r: k.update(s=f'{sid}/{i}', **{x: r[x] for x in ('on', 'len', 'pts') if x in r}, ch=[{'at': a, 't': c} for a, c in r.get('ch', [])])
+        if r: k.update(s=f'{sid}/{i}', **{x: r[x] for x in ('on', 'len', 'pts', 'r') if x in r}, ch=[{'at': a, 't': c} for a, c in r.get('ch', [])])
         L.append(k)
     out.append({'id': sid, 'paper': paper, 'short': s['short'], 'name': s['name'], 'modules': s['modules'], 'classes': L})
 if bad and '--long' in sys.argv: print('\n'.join(bad))

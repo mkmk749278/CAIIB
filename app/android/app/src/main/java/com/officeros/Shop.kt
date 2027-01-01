@@ -46,6 +46,8 @@ import kotlin.coroutines.resume
         return Purse(runCatching { JSON.decodeFromString<Mine>(f.readText()) }.getOrDefault(Mine())) { m, changed -> Packs.old(c, changed); runCatching { Source.write(f, JSON.encodeToString(m)) } } } }
 }
 /** The first class of every subject is free. */
+/** Open to everybody: all of BFM, and the first class of every other subject. */
+fun free(id: String) = '.' !in id || sample(id)
 fun sample(id: String) = id.substringAfter('.') == "A01"
 private val DATE = DateTimeFormatter.ofPattern("d MMMM yyyy", Locale.ENGLISH).withZone(ZoneId.of("Asia/Kolkata"))
 fun day(seconds: Long): String = DATE.format(Instant.ofEpochSecond(seconds))
