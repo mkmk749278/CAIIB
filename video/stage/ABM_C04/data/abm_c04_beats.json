@@ -1,0 +1,1825 @@
+{
+  "lesson": "ABM_C04",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "We",
+      "what": "Reading Borrower Accounts"
+    },
+    {
+      "t": 7.2,
+      "band": 3,
+      "line_id": "N002",
+      "word": "we",
+      "what": "How does a banker read accounts?"
+    },
+    {
+      "t": 13.4,
+      "band": 3,
+      "line_id": "N002",
+      "word": "it",
+      "what": "Two steps to judge repayment"
+    },
+    {
+      "t": 15.38,
+      "band": 3,
+      "line_id": "N003",
+      "word": "before",
+      "what": "Check full set of accounts"
+    },
+    {
+      "t": 21.74,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Then",
+      "what": "Step 2"
+    },
+    {
+      "t": 25.96,
+      "band": 3,
+      "line_id": "N005",
+      "word": "Right",
+      "what": "Working capital renewal request"
+    },
+    {
+      "t": 35.16,
+      "band": 3,
+      "line_id": "N006",
+      "word": "a",
+      "what": "Single sheet ≠ full accounts"
+    },
+    {
+      "t": 38.98,
+      "band": 3,
+      "line_id": "N006",
+      "word": "one-page",
+      "what": "One-page profit summary sent"
+    },
+    {
+      "t": 42.94,
+      "band": 3,
+      "line_id": "N007",
+      "word": "up",
+      "what": "Profit page alone rejected"
+    },
+    {
+      "t": 49.74,
+      "band": 3,
+      "line_id": "N008",
+      "word": "leans",
+      "what": "What does company law require?"
+    },
+    {
+      "t": 56.42,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Under",
+      "what": "5 Parts · Sec 2(40), Companies Act"
+    },
+    {
+      "t": 65.06,
+      "band": 3,
+      "line_id": "N010",
+      "word": "The",
+      "what": "1. Balance Sheet (closing day)"
+    },
+    {
+      "t": 74.08,
+      "band": 3,
+      "line_id": "N011",
+      "word": "The",
+      "what": "2. Profit & Loss (12 months)"
+    },
+    {
+      "t": 83.32,
+      "band": 3,
+      "line_id": "N012",
+      "word": "company",
+      "what": "2. P&L (NPO: Income & Exp)"
+    },
+    {
+      "t": 91.6,
+      "band": 3,
+      "line_id": "N013",
+      "word": "The",
+      "what": "3. Cash Flow (Op · Inv · Fin)"
+    },
+    {
+      "t": 101.66,
+      "band": 3,
+      "line_id": "N014",
+      "word": "paper",
+      "what": "3. Cash Flow (profit ≠ cash)"
+    },
+    {
+      "t": 108.26,
+      "band": 3,
+      "line_id": "N015",
+      "word": "The",
+      "what": "4. Changes in Equity"
+    },
+    {
+      "t": 117.28,
+      "band": 3,
+      "line_id": "N016",
+      "word": "The",
+      "what": "Part 5 & Two Key Sections"
+    },
+    {
+      "t": 120.6,
+      "band": 3,
+      "line_id": "N016",
+      "word": "the",
+      "what": "5. Notes: policies & assets"
+    },
+    {
+      "t": 125.8,
+      "band": 3,
+      "line_id": "N016",
+      "word": "contingent",
+      "what": "5. Notes: contingent liabilities"
+    },
+    {
+      "t": 131.74,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Two",
+      "what": "Sec 128: Accrual + Double-entry"
+    },
+    {
+      "t": 134.8,
+      "band": 3,
+      "line_id": "N017",
+      "word": "one",
+      "what": "Sec 128: Accrual basis required"
+    },
+    {
+      "t": 140.76,
+      "band": 3,
+      "line_id": "N017",
+      "word": "come",
+      "what": "Sec 128: Double-entry system"
+    },
+    {
+      "t": 143.0,
+      "band": 3,
+      "line_id": "N018",
+      "word": "And",
+      "what": "Sec 129: True and fair view"
+    },
+    {
+      "t": 149.34,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Pause",
+      "what": "Quick Check · 5 Parts"
+    },
+    {
+      "t": 152.0,
+      "band": 3,
+      "line_id": "N019",
+      "word": "of",
+      "what": "Which part holds policies & contingent liabilities?"
+    },
+    {
+      "t": 165.9,
+      "band": 3,
+      "line_id": "N020",
+      "word": "The",
+      "what": "Explanatory Notes"
+    },
+    {
+      "t": 167.98,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Read",
+      "what": "Read Notes before signing any appraisal"
+    },
+    {
+      "t": 171.06,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Tejal",
+      "what": "Cash Flow · 4 Exempt Companies"
+    },
+    {
+      "t": 173.5,
+      "band": 3,
+      "line_id": "N021",
+      "word": "told",
+      "what": "Borrower claims Small Co exemption"
+    },
+    {
+      "t": 179.4,
+      "band": 3,
+      "line_id": "N022",
+      "word": "does",
+      "what": "Act exempts 4 company types"
+    },
+    {
+      "t": 181.92,
+      "band": 3,
+      "line_id": "N023",
+      "word": "There",
+      "what": "1. One Person Company (OPC)"
+    },
+    {
+      "t": 185.02,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Small",
+      "what": "1. OPC · 2. Small Company"
+    },
+    {
+      "t": 186.44,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Dormant",
+      "what": "3. Dormant · 4. Private Start-up"
+    },
+    {
+      "t": 190.9,
+      "band": 3,
+      "line_id": "N024",
+      "word": "real",
+      "what": "Does this borrower qualify?"
+    },
+    {
+      "t": 197.1,
+      "band": 3,
+      "line_id": "N025",
+      "word": "The",
+      "what": "Small Company Limits · 1 Dec 2025"
+    },
+    {
+      "t": 203.5,
+      "band": 3,
+      "line_id": "N026",
+      "word": "company",
+      "what": "Capital ≤ ₹10 Cr · Sales ≤ ₹100 Cr"
+    },
+    {
+      "t": 214.9,
+      "band": 3,
+      "line_id": "N027",
+      "word": "word",
+      "what": "Notice the word AND"
+    },
+    {
+      "t": 216.9,
+      "band": 3,
+      "line_id": "N027",
+      "word": "limits",
+      "what": "Both limits required together"
+    },
+    {
+      "t": 220.0,
+      "band": 3,
+      "line_id": "N027",
+      "word": "one",
+      "what": "Crossing either loses exemption"
+    },
+    {
+      "t": 224.0,
+      "band": 3,
+      "line_id": "N028",
+      "word": "for",
+      "what": "Watch out for old figures"
+    },
+    {
+      "t": 227.8,
+      "band": 3,
+      "line_id": "N028",
+      "word": "two",
+      "what": "Old trap: ₹4 Cr & ₹40 Cr"
+    },
+    {
+      "t": 234.38,
+      "band": 3,
+      "line_id": "N029",
+      "word": "Now",
+      "what": "Example & Twist"
+    },
+    {
+      "t": 238.2,
+      "band": 3,
+      "line_id": "N029",
+      "word": "is",
+      "what": "Capital ₹5 Cr ≤ ₹10 Cr"
+    },
+    {
+      "t": 242.2,
+      "band": 3,
+      "line_id": "N029",
+      "word": "are",
+      "what": "Sales ₹20 Cr ≤ ₹100 Cr"
+    },
+    {
+      "t": 246.5,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Tejal's",
+      "what": "Accountant is legally right"
+    },
+    {
+      "t": 250.8,
+      "band": 3,
+      "line_id": "N030",
+      "word": "limits",
+      "what": "Exempt under new limits"
+    },
+    {
+      "t": 259.4,
+      "band": 3,
+      "line_id": "N031",
+      "word": "the",
+      "what": "Now the banker's twist"
+    },
+    {
+      "t": 262.2,
+      "band": 3,
+      "line_id": "N031",
+      "word": "in",
+      "what": "Bank can still demand it"
+    },
+    {
+      "t": 271.42,
+      "band": 3,
+      "line_id": "N032",
+      "word": "is",
+      "what": "Credit condition for renewal"
+    },
+    {
+      "t": 280.76,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Let",
+      "what": "Test · Small Company Exemption"
+    },
+    {
+      "t": 284.5,
+      "band": 3,
+      "line_id": "N033",
+      "word": "has",
+      "what": "Capital ₹8 Cr · Turnover ₹115 Cr"
+    },
+    {
+      "t": 291.5,
+      "band": 3,
+      "line_id": "N033",
+      "word": "omit",
+      "what": "May it omit Cash Flow?"
+    },
+    {
+      "t": 304.44,
+      "band": 3,
+      "line_id": "N034",
+      "word": "No.",
+      "what": "No — Turnover ₹115 Cr > ₹100 Cr"
+    },
+    {
+      "t": 311.32,
+      "band": 3,
+      "line_id": "N034",
+      "word": "both",
+      "what": "Both conditions must hold together"
+    },
+    {
+      "t": 314.08,
+      "band": 3,
+      "line_id": "N035",
+      "word": "After",
+      "what": "Users of Financial Statements"
+    },
+    {
+      "t": 321.2,
+      "band": 3,
+      "line_id": "N036",
+      "word": "reads",
+      "what": "Who reads these statements?"
+    },
+    {
+      "t": 323.5,
+      "band": 3,
+      "line_id": "N036",
+      "word": "groups:",
+      "what": "Internal & External users"
+    },
+    {
+      "t": 329.52,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Inside,",
+      "what": "Management: costs & plans"
+    },
+    {
+      "t": 333.88,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Employees",
+      "what": "Employees: job safety"
+    },
+    {
+      "t": 337.18,
+      "band": 3,
+      "line_id": "N038",
+      "word": "External",
+      "what": "External Users"
+    },
+    {
+      "t": 346.84,
+      "band": 3,
+      "line_id": "N039",
+      "word": "and",
+      "what": "Investors: growth & dividends"
+    },
+    {
+      "t": 355.32,
+      "band": 3,
+      "line_id": "N040",
+      "word": "creditors",
+      "what": "Suppliers & Tax authorities"
+    },
+    {
+      "t": 362.06,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Government",
+      "what": "Govt & tax: income tax, GST & compliance"
+    },
+    {
+      "t": 371.32,
+      "band": 3,
+      "line_id": "N042",
+      "word": "check",
+      "what": "Customers & Rating agencies"
+    },
+    {
+      "t": 380.94,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Next",
+      "what": "Concepts 1 & 2 · Entity & Money"
+    },
+    {
+      "t": 385.2,
+      "band": 3,
+      "line_id": "N045",
+      "word": "them,",
+      "what": "Errors found in draft"
+    },
+    {
+      "t": 389.7,
+      "band": 3,
+      "line_id": "N046",
+      "word": "On",
+      "what": "Personal car removed from firm books"
+    },
+    {
+      "t": 398.4,
+      "band": 3,
+      "line_id": "N047",
+      "word": "strikes",
+      "what": "Car entry struck out"
+    },
+    {
+      "t": 400.3,
+      "band": 3,
+      "line_id": "N047",
+      "word": "accounts,",
+      "what": "Owner ≠ Business"
+    },
+    {
+      "t": 405.0,
+      "band": 3,
+      "line_id": "N047",
+      "word": "car",
+      "what": "Personal car excluded"
+    },
+    {
+      "t": 408.2,
+      "band": 3,
+      "line_id": "N048",
+      "word": "is",
+      "what": "Business Entity Concept"
+    },
+    {
+      "t": 411.8,
+      "band": 3,
+      "line_id": "N048",
+      "word": "why",
+      "what": "Capital = Liability"
+    },
+    {
+      "t": 419.72,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Two",
+      "what": "2. Money Measure"
+    },
+    {
+      "t": 431.2,
+      "band": 3,
+      "line_id": "N050",
+      "word": "it",
+      "what": "₹50L skill removed"
+    },
+    {
+      "t": 433.5,
+      "band": 3,
+      "line_id": "N050",
+      "word": "only",
+      "what": "Rupee items only"
+    },
+    {
+      "t": 436.6,
+      "band": 3,
+      "line_id": "N050",
+      "word": "loyalty",
+      "what": "Skill & loyalty excluded"
+    },
+    {
+      "t": 438.8,
+      "band": 3,
+      "line_id": "N051",
+      "word": "the",
+      "what": "Money Measurement rule"
+    },
+    {
+      "t": 441.4,
+      "band": 3,
+      "line_id": "N051",
+      "word": "is",
+      "what": "Not on Balance Sheet"
+    },
+    {
+      "t": 445.62,
+      "band": 3,
+      "line_id": "N052",
+      "word": "Next,",
+      "what": "Concepts 3, 4 & 5"
+    },
+    {
+      "t": 454.7,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Omkar",
+      "what": "Not shutting down"
+    },
+    {
+      "t": 462.0,
+      "band": 3,
+      "line_id": "N054",
+      "word": "the",
+      "what": "Going Concern Concept"
+    },
+    {
+      "t": 464.7,
+      "band": 3,
+      "line_id": "N054",
+      "word": "a",
+      "what": "Scrap only on closure"
+    },
+    {
+      "t": 469.68,
+      "band": 3,
+      "line_id": "N055",
+      "word": "But",
+      "what": "4. Period"
+    },
+    {
+      "t": 474.5,
+      "band": 3,
+      "line_id": "N055",
+      "word": "wait",
+      "what": "Annual profit check"
+    },
+    {
+      "t": 479.4,
+      "band": 3,
+      "line_id": "N056",
+      "word": "the",
+      "what": "Accounting Period rule"
+    },
+    {
+      "t": 482.1,
+      "band": 3,
+      "line_id": "N056",
+      "word": "India",
+      "what": "1 Apr to 31 Mar"
+    },
+    {
+      "t": 486.88,
+      "band": 3,
+      "line_id": "N057",
+      "word": "Turning",
+      "what": "5. Cost"
+    },
+    {
+      "t": 497.4,
+      "band": 3,
+      "line_id": "N058",
+      "word": "Sheet",
+      "what": "Still shown at ₹1 Cr"
+    },
+    {
+      "t": 500.2,
+      "band": 3,
+      "line_id": "N058",
+      "word": "asset",
+      "what": "Record at ₹1 Cr cost"
+    },
+    {
+      "t": 505.6,
+      "band": 3,
+      "line_id": "N058",
+      "word": "is",
+      "what": "Historical Cost Concept"
+    },
+    {
+      "t": 509.3,
+      "band": 3,
+      "line_id": "N059",
+      "word": "deed",
+      "what": "Sale deed verifiable"
+    },
+    {
+      "t": 511.4,
+      "band": 3,
+      "line_id": "N059",
+      "word": "opinion",
+      "what": "Opinion not booked"
+    },
+    {
+      "t": 513.36,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Five",
+      "what": "Concept 6 · Dual Aspect & Golden Rules"
+    },
+    {
+      "t": 515.4,
+      "band": 3,
+      "line_id": "N060",
+      "word": "sixth,",
+      "what": "Check the Balance Sheet"
+    },
+    {
+      "t": 518.6,
+      "band": 3,
+      "line_id": "N060",
+      "word": "correction",
+      "what": "Both sides stay equal"
+    },
+    {
+      "t": 523.22,
+      "band": 3,
+      "line_id": "N061",
+      "word": "That",
+      "what": "Totals always agree"
+    },
+    {
+      "t": 526.6,
+      "band": 3,
+      "line_id": "N061",
+      "word": "has",
+      "what": "Every entry: Dr & Cr"
+    },
+    {
+      "t": 531.1,
+      "band": 3,
+      "line_id": "N061a",
+      "word": "side",
+      "what": "Which side gets debit?"
+    },
+    {
+      "t": 533.1,
+      "band": 3,
+      "line_id": "N061a",
+      "word": "never",
+      "what": "How to remember Dr/Cr?"
+    },
+    {
+      "t": 535.1,
+      "band": 3,
+      "line_id": "N061a",
+      "word": "says,",
+      "what": "3 types → 3 rules"
+    },
+    {
+      "t": 540.66,
+      "band": 3,
+      "line_id": "N061b",
+      "word": "First",
+      "what": "Personal: People & firms"
+    },
+    {
+      "t": 543.1,
+      "band": 3,
+      "line_id": "N061b",
+      "word": "and",
+      "what": "Personal: Bank, borrower"
+    },
+    {
+      "t": 547.4,
+      "band": 3,
+      "line_id": "N061b",
+      "word": "something",
+      "what": "Personal: Dr Receiver · Cr Giver"
+    },
+    {
+      "t": 551.38,
+      "band": 3,
+      "line_id": "N061c",
+      "word": "Second",
+      "what": "Real: Assets owned"
+    },
+    {
+      "t": 554.0,
+      "band": 3,
+      "line_id": "N061c",
+      "word": "you",
+      "what": "Real: Dr Comes In · Cr Goes Out"
+    },
+    {
+      "t": 561.02,
+      "band": 3,
+      "line_id": "N061d",
+      "word": "And",
+      "what": "Nominal: Income & expense"
+    },
+    {
+      "t": 568.5,
+      "band": 3,
+      "line_id": "N061d",
+      "word": "losses",
+      "what": "Nominal: Dr Exp · Cr Inc"
+    },
+    {
+      "t": 572.88,
+      "band": 3,
+      "line_id": "N061e",
+      "word": "Tejal",
+      "what": "Quick Check · Golden Rules"
+    },
+    {
+      "t": 576.6,
+      "band": 3,
+      "line_id": "N061e",
+      "word": "do",
+      "what": "Debit which account? Credit which?"
+    },
+    {
+      "t": 587.88,
+      "band": 3,
+      "line_id": "N061f",
+      "word": "Debit",
+      "what": "Debit Rent (Expense)"
+    },
+    {
+      "t": 591.3,
+      "band": 3,
+      "line_id": "N061f",
+      "word": "because",
+      "what": "Dr Rent (Exp) · Cr Cash (Out)"
+    },
+    {
+      "t": 593.34,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Next,",
+      "what": "Concepts 7, 8 & 9"
+    },
+    {
+      "t": 596.6,
+      "band": 3,
+      "line_id": "N062",
+      "word": "electricity",
+      "what": "Unpaid March bill"
+    },
+    {
+      "t": 600.2,
+      "band": 3,
+      "line_id": "N062",
+      "word": "went",
+      "what": "Credit pump sales"
+    },
+    {
+      "t": 604.5,
+      "band": 3,
+      "line_id": "N063",
+      "word": "belong",
+      "what": "Both belong to this year"
+    },
+    {
+      "t": 606.5,
+      "band": 3,
+      "line_id": "N063",
+      "word": "income",
+      "what": "Book when earned"
+    },
+    {
+      "t": 610.9,
+      "band": 3,
+      "line_id": "N063",
+      "word": "the",
+      "what": "Cash date irrelevant"
+    },
+    {
+      "t": 613.5,
+      "band": 3,
+      "line_id": "N063",
+      "word": "is",
+      "what": "Accrual Concept"
+    },
+    {
+      "t": 615.38,
+      "band": 3,
+      "line_id": "N064",
+      "word": "And",
+      "what": "8. Matching"
+    },
+    {
+      "t": 621.8,
+      "band": 3,
+      "line_id": "N064",
+      "word": "the",
+      "what": "Matching Concept"
+    },
+    {
+      "t": 623.98,
+      "band": 3,
+      "line_id": "N065",
+      "word": "two,",
+      "what": "No shifting bills"
+    },
+    {
+      "t": 629.44,
+      "band": 3,
+      "line_id": "N066",
+      "word": "The",
+      "what": "9. Realisation"
+    },
+    {
+      "t": 632.5,
+      "band": 3,
+      "line_id": "N066",
+      "word": "rupees",
+      "what": "₹30L booked early"
+    },
+    {
+      "t": 639.0,
+      "band": 3,
+      "line_id": "N067",
+      "word": "was",
+      "what": "No pump made or sent"
+    },
+    {
+      "t": 641.4,
+      "band": 3,
+      "line_id": "N067",
+      "word": "cancels",
+      "what": "Entry cancelled"
+    },
+    {
+      "t": 643.5,
+      "band": 3,
+      "line_id": "N067",
+      "word": "the",
+      "what": "Realisation rule"
+    },
+    {
+      "t": 648.1,
+      "band": 3,
+      "line_id": "N068",
+      "word": "is",
+      "what": "Book only on delivery"
+    },
+    {
+      "t": 654.6,
+      "band": 3,
+      "line_id": "N068",
+      "word": "is",
+      "what": "Enquiry ≠ sale"
+    },
+    {
+      "t": 658.16,
+      "band": 3,
+      "line_id": "N069",
+      "word": "Let",
+      "what": "Quick Check · Concept Breached"
+    },
+    {
+      "t": 661.0,
+      "band": 3,
+      "line_id": "N069",
+      "word": "his",
+      "what": "Booked as office expense"
+    },
+    {
+      "t": 667.94,
+      "band": 3,
+      "line_id": "N069",
+      "word": "breached?",
+      "what": "Which concept is breached?"
+    },
+    {
+      "t": 676.9,
+      "band": 3,
+      "line_id": "N070",
+      "word": "That",
+      "what": "Business Entity Concept"
+    },
+    {
+      "t": 683.36,
+      "band": 3,
+      "line_id": "N070",
+      "word": "drawings,",
+      "what": "Record personal expenses as drawings"
+    },
+    {
+      "t": 686.407,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Those",
+      "what": "4 Accounting Conventions"
+    },
+    {
+      "t": 688.8,
+      "band": 3,
+      "line_id": "N071",
+      "word": "habits",
+      "what": "Common accounting habits"
+    },
+    {
+      "t": 693.3,
+      "band": 3,
+      "line_id": "N071",
+      "word": "called",
+      "what": "Called Conventions"
+    },
+    {
+      "t": 695.6,
+      "band": 3,
+      "line_id": "N072",
+      "word": "is",
+      "what": "1. Prudence / Conservatism"
+    },
+    {
+      "t": 699.9,
+      "band": 3,
+      "line_id": "N072",
+      "word": "every",
+      "what": "1. Prudence: Losses yes, gains no"
+    },
+    {
+      "t": 704.987,
+      "band": 3,
+      "line_id": "N073",
+      "word": "the",
+      "what": "1. Prudence: Protects lenders"
+    },
+    {
+      "t": 710.947,
+      "band": 3,
+      "line_id": "N074",
+      "word": "The",
+      "what": "2. Consistency: Same method"
+    },
+    {
+      "t": 713.2,
+      "band": 3,
+      "line_id": "N074",
+      "word": "the",
+      "what": "2. Consistency: Same dep. rule"
+    },
+    {
+      "t": 719.0,
+      "band": 3,
+      "line_id": "N074",
+      "word": "can",
+      "what": "2. Consistency: Enables comparison"
+    },
+    {
+      "t": 721.307,
+      "band": 3,
+      "line_id": "N075",
+      "word": "may",
+      "what": "2. Disclose change + ₹ impact"
+    },
+    {
+      "t": 732.427,
+      "band": 3,
+      "line_id": "N076",
+      "word": "The",
+      "what": "3. Full Disclosure: All facts"
+    },
+    {
+      "t": 739.547,
+      "band": 3,
+      "line_id": "N077",
+      "word": "The",
+      "what": "4. Materiality: Key items"
+    },
+    {
+      "t": 743.4,
+      "band": 3,
+      "line_id": "N077",
+      "word": "to",
+      "what": "4. Focus on material items"
+    },
+    {
+      "t": 747.4,
+      "band": 3,
+      "line_id": "N078",
+      "word": "stapler",
+      "what": "4. ₹50 stapler lasts 3 yrs"
+    },
+    {
+      "t": 753.0,
+      "band": 3,
+      "line_id": "N078",
+      "word": "stationery",
+      "what": "4. ₹50 stapler → expense now"
+    },
+    {
+      "t": 755.287,
+      "band": 3,
+      "line_id": "N079",
+      "word": "Now",
+      "what": "AS-1 · Disclosure of Accounting Policies"
+    },
+    {
+      "t": 758.0,
+      "band": 3,
+      "line_id": "N079",
+      "word": "One,",
+      "what": "3 assumed silently"
+    },
+    {
+      "t": 764.8,
+      "band": 3,
+      "line_id": "N079",
+      "word": "exam",
+      "what": "Exam favourite!"
+    },
+    {
+      "t": 766.927,
+      "band": 3,
+      "line_id": "N080",
+      "word": "three",
+      "what": "Going Concern · Cons · Accrual"
+    },
+    {
+      "t": 773.8,
+      "band": 3,
+      "line_id": "N081",
+      "word": "company",
+      "what": "Silent if all 3 followed"
+    },
+    {
+      "t": 777.5,
+      "band": 3,
+      "line_id": "N081",
+      "word": "even",
+      "what": "Disclose ONLY if NOT followed"
+    },
+    {
+      "t": 780.567,
+      "band": 3,
+      "line_id": "N082",
+      "word": "The",
+      "what": "3 Policy Criteria"
+    },
+    {
+      "t": 786.0,
+      "band": 3,
+      "line_id": "N082",
+      "word": "and",
+      "what": "3 policy selection criteria"
+    },
+    {
+      "t": 789.3,
+      "band": 3,
+      "line_id": "N082",
+      "word": "Form",
+      "what": "Reality over legal paper"
+    },
+    {
+      "t": 794.3,
+      "band": 3,
+      "line_id": "N082",
+      "word": "firm",
+      "what": "Machine on finance lease"
+    },
+    {
+      "t": 800.8,
+      "band": 3,
+      "line_id": "N082",
+      "word": "says,",
+      "what": "Paper says lessor owns"
+    },
+    {
+      "t": 803.6,
+      "band": 3,
+      "line_id": "N082",
+      "word": "still",
+      "what": "Shown as firm's asset"
+    },
+    {
+      "t": 806.407,
+      "band": 3,
+      "line_id": "N083",
+      "word": "Try",
+      "what": "AS-1 Check · Silent Accounts"
+    },
+    {
+      "t": 808.4,
+      "band": 3,
+      "line_id": "N083",
+      "word": "accounts",
+      "what": "No mention of accounting assumptions"
+    },
+    {
+      "t": 811.4,
+      "band": 3,
+      "line_id": "N083",
+      "word": "the",
+      "what": "What is taken for granted?"
+    },
+    {
+      "t": 821.287,
+      "band": 3,
+      "line_id": "N084",
+      "word": "That",
+      "what": "Going Concern · Consistency · Accrual"
+    },
+    {
+      "t": 826.8,
+      "band": 3,
+      "line_id": "N084",
+      "word": "adds",
+      "what": "Watch out for Prudence trap"
+    },
+    {
+      "t": 830.1,
+      "band": 3,
+      "line_id": "N084",
+      "word": "helps",
+      "what": "Prudence = policy criterion, not assumption"
+    },
+    {
+      "t": 835.107,
+      "band": 3,
+      "line_id": "N085",
+      "word": "Prudence",
+      "what": "AS-2 · Valuation of Inventories"
+    },
+    {
+      "t": 843.8,
+      "band": 3,
+      "line_id": "N086",
+      "word": "Two",
+      "what": "AS-2 sets the rule"
+    },
+    {
+      "t": 846.2,
+      "band": 3,
+      "line_id": "N086",
+      "word": "stock",
+      "what": "Cost or Net Realisable Value"
+    },
+    {
+      "t": 851.7,
+      "band": 3,
+      "line_id": "N086",
+      "word": "say",
+      "what": "Short form: NRV"
+    },
+    {
+      "t": 854.507,
+      "band": 3,
+      "line_id": "N087",
+      "word": "Realisable",
+      "what": "NRV = SP − Comp − Sell"
+    },
+    {
+      "t": 864.5,
+      "band": 3,
+      "line_id": "N088",
+      "word": "the",
+      "what": "Why take the lower?"
+    },
+    {
+      "t": 866.2,
+      "band": 3,
+      "line_id": "N088",
+      "word": "will",
+      "what": "NRV > Cost → keep Cost"
+    },
+    {
+      "t": 870.8,
+      "band": 3,
+      "line_id": "N088",
+      "word": "fetch",
+      "what": "NRV < Cost → write down"
+    },
+    {
+      "t": 874.947,
+      "band": 3,
+      "line_id": "N089",
+      "word": "One",
+      "what": "Raw Material"
+    },
+    {
+      "t": 878.6,
+      "band": 3,
+      "line_id": "N089",
+      "word": "finished",
+      "what": "FG ≥ cost → keep RM at cost"
+    },
+    {
+      "t": 886.0,
+      "band": 3,
+      "line_id": "N089",
+      "word": "even",
+      "what": "Only if FG < cost"
+    },
+    {
+      "t": 889.2,
+      "band": 3,
+      "line_id": "N090",
+      "word": "raw",
+      "what": "Write down to replacement cost"
+    },
+    {
+      "t": 895.407,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Now",
+      "what": "Worked Sum · 3 Inventory Batches"
+    },
+    {
+      "t": 898.2,
+      "band": 3,
+      "line_id": "N091",
+      "word": "Sarang",
+      "what": "Value 3 closing stock batches"
+    },
+    {
+      "t": 902.487,
+      "band": 3,
+      "line_id": "N092",
+      "word": "consists",
+      "what": "Batch A: Cost ₹18L · SP ₹22L · Sell ₹1L"
+    },
+    {
+      "t": 913.167,
+      "band": 3,
+      "line_id": "N093",
+      "word": "First",
+      "what": "A: NRV = 22 − 1 = ₹21L"
+    },
+    {
+      "t": 922.1,
+      "band": 3,
+      "line_id": "N094",
+      "word": "of",
+      "what": "Compare ₹18L vs ₹21L"
+    },
+    {
+      "t": 926.1,
+      "band": 3,
+      "line_id": "N094",
+      "word": "lower",
+      "what": "Batch A = ₹18L (lower of 18 & 21)"
+    },
+    {
+      "t": 930.8,
+      "band": 3,
+      "line_id": "N095",
+      "word": "consists",
+      "what": "Batch B: Obsolete pumps"
+    },
+    {
+      "t": 934.5,
+      "band": 3,
+      "line_id": "N095",
+      "word": "is",
+      "what": "Batch B: Cost ₹12L · SP ₹10L · Costs ₹1.5L"
+    },
+    {
+      "t": 943.327,
+      "band": 3,
+      "line_id": "N096",
+      "word": "Calculate",
+      "what": "B: NRV = 10 − 1.5 = ₹8.5L"
+    },
+    {
+      "t": 951.5,
+      "band": 3,
+      "line_id": "N097",
+      "word": "of",
+      "what": "Compare ₹12L vs ₹8.5L"
+    },
+    {
+      "t": 955.6,
+      "band": 3,
+      "line_id": "N097",
+      "word": "figure,",
+      "what": "Batch B written down to ₹8.5L"
+    },
+    {
+      "t": 961.2,
+      "band": 3,
+      "line_id": "N098",
+      "word": "is",
+      "what": "Batch C: Copper windings (RM)"
+    },
+    {
+      "t": 967.0,
+      "band": 3,
+      "line_id": "N098",
+      "word": "is",
+      "what": "Batch C (RM): Cost ₹6L · Repl ₹5.5L"
+    },
+    {
+      "t": 973.067,
+      "band": 3,
+      "line_id": "N099",
+      "word": "Do",
+      "what": "C: Check finished Batch A first"
+    },
+    {
+      "t": 976.1,
+      "band": 3,
+      "line_id": "N099",
+      "word": "finished",
+      "what": "C: Batch A > cost → keep ₹6L"
+    },
+    {
+      "t": 986.467,
+      "band": 3,
+      "line_id": "N100",
+      "word": "Because",
+      "what": "AS-2 keeps raw material at ₹6L cost"
+    },
+    {
+      "t": 994.547,
+      "band": 3,
+      "line_id": "N101",
+      "word": "Now",
+      "what": "Total = 18 + 8.5 + 6 = ₹32.5L"
+    },
+    {
+      "t": 1006.927,
+      "band": 3,
+      "line_id": "N102",
+      "word": "Tejal's",
+      "what": "Booked at cost: ₹36L vs ₹32.5L"
+    },
+    {
+      "t": 1015.507,
+      "band": 3,
+      "line_id": "N103",
+      "word": "two",
+      "what": "Overstated by ₹3.50 lakh"
+    },
+    {
+      "t": 1024.0,
+      "band": 3,
+      "line_id": "N103",
+      "word": "stock",
+      "what": "Profit inflated by ₹3.50 lakh"
+    },
+    {
+      "t": 1031.0,
+      "band": 3,
+      "line_id": "N103",
+      "word": "and",
+      "what": "Higher stock → lower COGS"
+    },
+    {
+      "t": 1036.0,
+      "band": 3,
+      "line_id": "N103",
+      "word": "overstated",
+      "what": "Write down Batch B before sanction"
+    },
+    {
+      "t": 1039.387,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Quick",
+      "what": "Your Turn · Valve Stock Value"
+    },
+    {
+      "t": 1043.0,
+      "band": 3,
+      "line_id": "N104",
+      "word": "batch",
+      "what": "Cost ₹25L · SP ₹26L · Sell ₹3L"
+    },
+    {
+      "t": 1054.667,
+      "band": 3,
+      "line_id": "N104",
+      "word": "Balance",
+      "what": "What enters the Balance Sheet?"
+    },
+    {
+      "t": 1076.127,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Net",
+      "what": "NRV = 26 − 3 = ₹23L"
+    },
+    {
+      "t": 1082.447,
+      "band": 3,
+      "line_id": "N105",
+      "word": "Comparing",
+      "what": "Lower of ₹25L & ₹23L = ₹23 lakh"
+    },
+    {
+      "t": 1089.487,
+      "band": 3,
+      "line_id": "N106",
+      "word": "Now",
+      "what": "Case Study · 4 Draft Facts"
+    },
+    {
+      "t": 1094.3,
+      "band": 3,
+      "line_id": "N106",
+      "word": "Commercial",
+      "what": "Branch manager reviewing renewal"
+    },
+    {
+      "t": 1098.2,
+      "band": 3,
+      "line_id": "N106",
+      "word": "is",
+      "what": "Credit officer flags draft issues"
+    },
+    {
+      "t": 1103.2,
+      "band": 3,
+      "line_id": "N107",
+      "word": "is",
+      "what": "Manair Agro Components renewal"
+    },
+    {
+      "t": 1109.0,
+      "band": 3,
+      "line_id": "N107",
+      "word": "facts",
+      "what": "Note 4 facts from draft accounts"
+    },
+    {
+      "t": 1111.187,
+      "band": 3,
+      "line_id": "N108",
+      "word": "First,",
+      "what": "1. Cap ₹6Cr · Sales ₹60Cr · No CF"
+    },
+    {
+      "t": 1121.547,
+      "band": 3,
+      "line_id": "N109",
+      "word": "Second,",
+      "what": "2. Stock: Cost ₹120L · NRV ₹40L"
+    },
+    {
+      "t": 1133.087,
+      "band": 3,
+      "line_id": "N110",
+      "word": "Third,",
+      "what": "3. WDV→SLM switch undisclosed"
+    },
+    {
+      "t": 1143.507,
+      "band": 3,
+      "line_id": "N111",
+      "word": "Fourth,",
+      "what": "4. March wages ₹15L booked in Apr"
+    },
+    {
+      "t": 1153.147,
+      "band": 3,
+      "line_id": "N112",
+      "word": "Question",
+      "what": "Case Q1 · Small Co & Cash Flow"
+    },
+    {
+      "t": 1155.2,
+      "band": 3,
+      "line_id": "N112",
+      "word": "law,",
+      "what": "Exempt by law? Can bank still insist?"
+    },
+    {
+      "t": 1180.687,
+      "band": 3,
+      "line_id": "N113",
+      "word": "Yes",
+      "what": "Yes to both"
+    },
+    {
+      "t": 1182.6,
+      "band": 3,
+      "line_id": "N113",
+      "word": "the",
+      "what": "Small Co: ≤₹10Cr cap & ≤₹100Cr sales"
+    },
+    {
+      "t": 1190.0,
+      "band": 3,
+      "line_id": "N113",
+      "word": "turnover,",
+      "what": "Legally exempt from Cash Flow"
+    },
+    {
+      "t": 1196.487,
+      "band": 3,
+      "line_id": "N114",
+      "word": "so,",
+      "what": "Bank can still insist as credit term"
+    },
+    {
+      "t": 1206.727,
+      "band": 3,
+      "line_id": "N115",
+      "word": "Question",
+      "what": "Case Q2 · Profit Overstatement"
+    },
+    {
+      "t": 1209.1,
+      "band": 3,
+      "line_id": "N115",
+      "word": "lakh",
+      "what": "Profit overstated by how many lakh?"
+    },
+    {
+      "t": 1233.147,
+      "band": 3,
+      "line_id": "N116",
+      "word": "Under",
+      "what": "₹80 lakh (120 − 40)"
+    },
+    {
+      "t": 1245.227,
+      "band": 3,
+      "line_id": "N117",
+      "word": "Question",
+      "what": "Case Q3 · Silent Depreciation Switch"
+    },
+    {
+      "t": 1247.5,
+      "band": 3,
+      "line_id": "N117",
+      "word": "depreciation",
+      "what": "Which 2 conventions are breached?"
+    },
+    {
+      "t": 1265.847,
+      "band": 3,
+      "line_id": "N118",
+      "word": "That",
+      "what": "Consistency & Full Disclosure"
+    },
+    {
+      "t": 1276.927,
+      "band": 3,
+      "line_id": "N119",
+      "word": "Question",
+      "what": "Case Q4 · Unpaid March Wages"
+    },
+    {
+      "t": 1279.2,
+      "band": 3,
+      "line_id": "N119",
+      "word": "lakh",
+      "what": "Which 2 accounting concepts breached?"
+    },
+    {
+      "t": 1297.407,
+      "band": 3,
+      "line_id": "N120",
+      "word": "That",
+      "what": "Accrual Concept & Matching Concept"
+    },
+    {
+      "t": 1308.387,
+      "band": 3,
+      "line_id": "N121",
+      "word": "Question",
+      "what": "Case Q5 · Drawing Power Impact"
+    },
+    {
+      "t": 1310.3,
+      "band": 3,
+      "line_id": "N121",
+      "word": "credit",
+      "what": "Effect on Cash Credit Drawing Power?"
+    },
+    {
+      "t": 1331.887,
+      "band": 3,
+      "line_id": "N122",
+      "word": "Because",
+      "what": "Drawing Power drops sharply"
+    },
+    {
+      "t": 1341.727,
+      "band": 3,
+      "line_id": "N122",
+      "word": "reduce",
+      "what": "Bank reduces limit before release"
+    },
+    {
+      "t": 1346.367,
+      "band": 3,
+      "line_id": "N123",
+      "word": "The",
+      "what": "Rapid Fire 1 of 4 · Companies Act"
+    },
+    {
+      "t": 1348.5,
+      "band": 3,
+      "line_id": "N123",
+      "word": "short",
+      "what": "4 short exam questions"
+    },
+    {
+      "t": 1350.287,
+      "band": 3,
+      "line_id": "N124",
+      "word": "under",
+      "what": "Which section mandates accrual & double-entry?"
+    },
+    {
+      "t": 1367.787,
+      "band": 3,
+      "line_id": "N125",
+      "word": "Section",
+      "what": "Section 128"
+    },
+    {
+      "t": 1369.707,
+      "band": 3,
+      "line_id": "N128",
+      "word": "Second:",
+      "what": "Rapid Fire 2 of 4 · Cash Flow Exemption"
+    },
+    {
+      "t": 1386.807,
+      "band": 3,
+      "line_id": "N129",
+      "word": "A",
+      "what": "OPC · Small · Dormant · Private Start-up"
+    },
+    {
+      "t": 1393.567,
+      "band": 3,
+      "line_id": "N130",
+      "word": "Third:",
+      "what": "Rapid Fire 3 of 4 · Purchase Order"
+    },
+    {
+      "t": 1408.067,
+      "band": 3,
+      "line_id": "N131",
+      "word": "The",
+      "what": "Goods not delivered"
+    },
+    {
+      "t": 1410.5,
+      "band": 3,
+      "line_id": "N131",
+      "word": "order",
+      "what": "An order is not a sale"
+    },
+    {
+      "t": 1412.2,
+      "band": 3,
+      "line_id": "N131",
+      "word": "is",
+      "what": "Realisation Concept"
+    },
+    {
+      "t": 1414.767,
+      "band": 3,
+      "line_id": "N132",
+      "word": "Fourth:",
+      "what": "Rapid Fire 4 of 4 · AS-2 Raw Material"
+    },
+    {
+      "t": 1428.567,
+      "band": 3,
+      "line_id": "N133",
+      "word": "Only",
+      "what": "Only when finished product sells below cost"
+    },
+    {
+      "t": 1432.606,
+      "band": 3,
+      "line_id": "N134",
+      "word": "Close",
+      "what": "Financial Statements · Class Map"
+    },
+    {
+      "t": 1435.1,
+      "band": 3,
+      "line_id": "N134",
+      "word": "from",
+      "what": "4 Key Anchors"
+    },
+    {
+      "t": 1438.146,
+      "band": 3,
+      "line_id": "N134",
+      "word": "First,",
+      "what": "1. Parts: 5 full parts"
+    },
+    {
+      "t": 1442.226,
+      "band": 3,
+      "line_id": "N134",
+      "word": "Second,",
+      "what": "2. Small Co: ₹10Cr / ₹100Cr"
+    },
+    {
+      "t": 1446.146,
+      "band": 3,
+      "line_id": "N134",
+      "word": "Third,",
+      "what": "3. AS-1: G · C · A"
+    },
+    {
+      "t": 1449.906,
+      "band": 3,
+      "line_id": "N134",
+      "word": "fourth,",
+      "what": "4. AS-2: Cost or NRV"
+    },
+    {
+      "t": 1489.526,
+      "band": 3,
+      "line_id": "N135",
+      "word": "Five",
+      "what": "Picture to Remember · 4 Answers"
+    },
+    {
+      "t": 1494.126,
+      "band": 3,
+      "line_id": "N136",
+      "word": "Ten",
+      "what": "2. ₹10Cr cap & ₹100Cr sales"
+    },
+    {
+      "t": 1499.8,
+      "band": 3,
+      "line_id": "N136",
+      "word": "then,",
+      "what": "2. Bank can still ask CF"
+    },
+    {
+      "t": 1503.146,
+      "band": 3,
+      "line_id": "N137",
+      "word": "Going",
+      "what": "3. Going Concern · Cons · Accrual"
+    },
+    {
+      "t": 1506.486,
+      "band": 3,
+      "line_id": "N138",
+      "word": "And",
+      "what": "4. Lower of Cost or NRV"
+    },
+    {
+      "t": 1511.2,
+      "band": 3,
+      "line_id": "N138",
+      "word": "stays",
+      "what": "4. RM at cost if FG ≥ cost"
+    },
+    {
+      "t": 1515.946,
+      "band": 3,
+      "line_id": "N139",
+      "word": "Take",
+      "what": "Next Question"
+    },
+    {
+      "t": 1526.326,
+      "band": 3,
+      "line_id": "N140",
+      "word": "Hold",
+      "what": "OfficerOS end card"
+    }
+  ]
+}
