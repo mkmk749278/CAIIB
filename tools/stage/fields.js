@@ -9,9 +9,13 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
  const src=fs.readFileSync(`${dir}/chapters/${f}`,'utf8');window={};global.window=window;eval(src);const V=window[id+'_CHAPTERS'],no=+f.match(/\d+/)[0],L=V&&V[no];
  if(!Array.isArray(L)){console.log(id,f,'not a plain list of scenes: left alone');continue}const was=JSON.stringify(L);
  L.forEach((s,i)=>{const end=(L[i+1]||{}).t0??(s.t0+60);
-  for(const o of [...(s.cards||[]),...(s.rows||[]),...(s.items||[]),...(s.branches||[]),...(s.steps||[]),...(s.options||[]),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
+  const A=x=>Array.isArray(x)?x:[];
+  for(const o of [...A(s.cards),...A(s.rows),...A(s.items),...A(s.branches),...A(s.steps),...A(s.options),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
   if(typeof s.given==='string'){s.given={t:s.t0,text:s.given};n++}
   if(s.calc)set(s.calc,'t',s.calc.t0);
+  if(s.kind==='mindMap'&&!s.branches&&Array.isArray(s.nodes)){s.branches=s.nodes.map(o=>({t:o.t,label:o.label||o.title,body:o.body||o.sub,tone:o.tone}));delete s.nodes;n++} // B04b: an empty map
+  if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
+   if(s.hub){s.hubTitle=s.hub;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
   if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
   for(const c of s.cards||[]){if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
    if(c.big&&(s.cards.length>2||low(c.sub||'').length>27)&&c.label&&!c.body&&c.tag){set(c,'body',[c.big,c.sub].filter(Boolean).join(' · '));delete c.big;delete c.sub}}

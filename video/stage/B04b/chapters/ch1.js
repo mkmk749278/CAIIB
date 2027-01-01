@@ -49,7 +49,7 @@ window.B04b_CHAPTERS[1] = [
     "hold": {
       "start": 23.17,
       "end": 27.17,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -66,7 +66,7 @@ window.B04b_CHAPTERS[1] = [
     "hold": {
       "start": 36.74,
       "end": 40.74,
-      "dur": 4.0
+      "dur": 4
     },
     "foots": [
       {
@@ -243,12 +243,14 @@ window.B04b_CHAPTERS[1] = [
     "myth": {
       "t": 139.7,
       "title": "Myth",
-      "text": "Pillar 2 covers only Credit, Market & Operational"
+      "text": "Pillar 2 covers only Credit, Market & Operational",
+      "label": "Myth"
     },
     "truth": {
       "t": 150.4,
       "title": "Fact",
-      "text": "All material risks (those 3 + missed risks)"
+      "text": "All material risks (those 3 + missed risks)",
+      "label": "Fact"
     },
     "foots": [
       {
@@ -269,7 +271,7 @@ window.B04b_CHAPTERS[1] = [
         "tone": "coral"
       },
       {
-        "t": 164.0,
+        "t": 164,
         "text": "Tighten risk limits",
         "tone": "gold"
       },
@@ -306,7 +308,7 @@ window.B04b_CHAPTERS[1] = [
     "hold": {
       "start": 180.83,
       "end": 184.83,
-      "dur": 4.0
+      "dur": 4
     },
     "foots": [
       {
@@ -450,7 +452,7 @@ window.B04b_CHAPTERS[1] = [
     "hold": {
       "start": 272.58,
       "end": 276.58,
-      "dur": 4.0
+      "dur": 4
     },
     "reveal": {
       "t": 276.9,
@@ -488,7 +490,7 @@ window.B04b_CHAPTERS[1] = [
     "hold": {
       "start": 293.38,
       "end": 294.38,
-      "dur": 1.0
+      "dur": 1
     }
   }
 ];

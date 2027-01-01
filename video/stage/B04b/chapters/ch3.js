@@ -14,7 +14,7 @@ window.B04b_CHAPTERS[3] = [
     "hold": {
       "start": 640.174,
       "end": 644.174,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -59,12 +59,14 @@ window.B04b_CHAPTERS[3] = [
     "myth": {
       "t": 670.61,
       "title": "Wrong",
-      "text": "Pillar 1 ratio & ICAAP must match"
+      "text": "Pillar 1 ratio & ICAAP must match",
+      "label": "Wrong"
     },
     "truth": {
       "t": 681.5,
       "title": "Right",
-      "text": "Different risks — check fit & capital adequacy"
+      "text": "Different risks — check fit & capital adequacy",
+      "label": "Right"
     },
     "foots": [
       {
@@ -130,7 +132,7 @@ window.B04b_CHAPTERS[3] = [
     "hold": {
       "start": 723.734,
       "end": 727.734,
-      "dur": 4.0
+      "dur": 4
     },
     "reveal": {
       "t": 727.974,
@@ -180,7 +182,7 @@ window.B04b_CHAPTERS[3] = [
     "hold": {
       "start": 743.994,
       "end": 744.994,
-      "dur": 1.0
+      "dur": 1
     }
   }
 ];
