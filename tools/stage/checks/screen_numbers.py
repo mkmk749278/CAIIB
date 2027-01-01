@@ -53,7 +53,7 @@ def main():
         W = json.load(open(wf))["words"]; seen = {}
         for w in W: seen.setdefault(w["line_id"], [w["start"], w["end"]])[1] = w["end"]
         lines = [(k, a, b) for k, (a, b) in seen.items()]
-        sf = glob.glob(f"course/bfm/*/{I}/script_class.md")[0]; txt = {}
+        sf = glob.glob(f"course/{('bfm_' + I).split('_')[-2].lower()}/*/{I.split('_')[-1]}/script_class.md")[0]; txt = {}
         for l in open(sf, encoding="utf8"):
             m = re.match(r"^(?:- )?\**(N\d+[a-z]?)\**\s*·\s*(.+)", l)
             if m: txt[m.group(1)] = m.group(2)

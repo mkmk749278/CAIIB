@@ -21,6 +21,7 @@ import difflib, glob, json, os, re, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(ROOT, 'tools', 'video'), os.path.join(ROOT, 'tools', 'voice'),
                 os.path.join(ROOT, 'tools', 'stage')]
+from ids import drv, script as script_path  # noqa: E402
 from voice_blocks import parse  # noqa: E402  same spoken text as the voice page the owner read
 from cut_lines import script_holds, toks  # noqa: E402
 from fix_holds import fix as fix_holds  # noqa: E402  every pause into the real silence
@@ -44,9 +45,7 @@ def sr_of(p):
 
 
 def lesson_paths(lid):
-    """course/bfm/<module>/<ID>, with the folders that kept older names (A01 = A/A1, A07 = A/A9_incoterms)."""
-    known = {'A01': 'A/A1', 'A07': 'A/A9_incoterms', '00': '00_start'}
-    path = os.path.join(ROOT, 'course', 'bfm', known.get(lid, f'{lid[0]}/{lid}'))
+    path = os.path.join(ROOT, os.path.dirname(script_path(lid)))
     if not os.path.isfile(os.path.join(path, 'script_class.md')):
         sys.exit(f'{lid}: no script_class.md in {path}')
     return path
@@ -196,7 +195,7 @@ def build(lid, parts_dir, words_dir, out_dir):
     run('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c:a', 'pcm_s16le', master)
     total = round(dur_of(master), 3)
     drift = abs(total - t - 2.0)
-    json.dump(dict(duration=total, fps=FPS, audio=f'BFM/{lid}/stage/master.wav', words=words, lines=lines, holds=hold_out),
+    json.dump(dict(duration=total, fps=FPS, audio=f'{drv(lid)}/stage/master.wav', words=words, lines=lines, holds=hold_out),
               open(os.path.join(out_dir, 'words.json'), 'w'), indent=1)
     report.append(f'{lid}: {len(lines)} lines, {len(words)} words, {len(hold_out)} holds, {total / 60:.2f} min '
                   f'(timeline drift {drift:.3f} s)')
@@ -213,5 +212,5 @@ if __name__ == '__main__':
     build(*a)
     if '--push' in sys.argv:
         out = a[3]
-        run(os.path.join(ROOT, 'tools', 'drive', 'drive.sh'), 'push', f'BFM/{a[0]}/stage',
+        run(os.path.join(ROOT, 'tools', 'drive', 'drive.sh'), 'push', f'{drv(a[0])}/stage',
             os.path.join(out, 'master.wav'), os.path.join(out, 'words.json'))

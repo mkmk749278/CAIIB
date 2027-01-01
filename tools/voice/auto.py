@@ -14,10 +14,14 @@ import difflib, glob, json, os, re, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; os.chdir(ROOT); sys.path[:0] = [str(ROOT / 'tools/stage'), str(ROOT / 'tools/video'), str(ROOT / 'tools/voice')]
+from ids import split, drv as drv_of
+seen_as = lambda c: c.replace('_', ':')  # how sort_takes.py writes it
 D = 'tools/drive/drive.sh'; dry = '--dry' in sys.argv; REPO = os.environ.get('GITHUB_REPOSITORY', 'mkmk749278/CAIIB')
 NUM = set('zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty '
           'fifty sixty seventy eighty ninety hundred thousand lakh lakhs crore crores million billion point percent per cent rupees dollars'.split())
 toks = lambda t: [w for w in re.findall(r'[a-z]+', t.lower().replace("'", '').replace('’', '').replace('^', '')) if w not in NUM]
+
+MORE = ['ABM']  # other subjects whose takes are cleaned and turned into videos (ABM since 1 Jan 2027); BFM always goes first
 
 
 def rc(*a, env=None, check=True):
@@ -33,11 +37,12 @@ def gh(*a):
 
 
 def classes():
-    """{ID: (folder, number of parts)} for every BFM class that has a voice page (module A and 00 are done)."""
+    """{ID: (folder, number of parts)} for every class that has a voice page: BFM (module A and 00 are done) and the subjects in MORE, as ABM_A01."""
     out = {}
-    for f in glob.glob('course/bfm/[B-Z]/*/voice_class.md') + glob.glob('course/bfm/A/AR/voice_class.md'):
+    for f in glob.glob('course/bfm/[B-Z]/*/voice_class.md') + glob.glob('course/bfm/A/AR/voice_class.md') + [f for s in MORE for f in glob.glob(f'course/{s.lower()}/*/*/voice_class.md')]:
         n = len(re.findall(r'(?m)^## part_\d+\.mp3', open(f, encoding='utf-8').read()))
-        if n: out[os.path.basename(os.path.dirname(f))] = (os.path.dirname(f), n)
+        s, c = f.split('/')[1].upper(), os.path.basename(os.path.dirname(f))
+        if n: out[c if s == 'BFM' else f'{s}_{c}'] = (os.path.dirname(f), n)
     return out
 
 
@@ -93,7 +98,7 @@ def differ(raw, enh):
 def video(c, folder, n):
     """All parts cleaned: check the words, build the stage audio, start the video and the listening. Returns what to tell."""
     w = Path(f'.cache/auto/{c}'); subprocess.run(['rm', '-rf', str(w)]); (w / 'words').mkdir(parents=True)
-    for k in ('voice', 'voice_enhanced'): rc('copy', f'gd:BFM/{c}/{k}', str(w / k), '--include', '/part_*.*')
+    for k in ('voice', 'voice_enhanced'): rc('copy', f'gd:{drv_of(c)}/{k}', str(w / k), '--include', '/part_*.*')
     note, bad = [f'{c}: words of the recording against the script and the raw take ({datetime.now(timezone.utc):%d %b %Y %H:%M} UTC)'], []
     for i in range(1, n + 1):
         W = hear(w / f'voice_enhanced/part_{i}.wav'); json.dump(W, open(w / f'words/enh__{c}_part_{i}.wav.json', 'w'))
@@ -103,11 +108,11 @@ def video(c, folder, n):
     (w / 'voice_check.txt').write_text('\n'.join(note) + '\n', encoding='utf-8')
     if bad:
         (w / 'voice_hold.txt').write_text('; '.join(bad), encoding='utf-8')
-        subprocess.run([D, 'push', f'BFM/{c}/stage', str(w / 'voice_check.txt'), str(w / 'voice_hold.txt')], check=True, stdout=subprocess.DEVNULL)
+        subprocess.run([D, 'push', f'{drv_of(c)}/stage', str(w / 'voice_check.txt'), str(w / 'voice_hold.txt')], check=True, stdout=subprocess.DEVNULL)
         return
     subprocess.run([sys.executable, 'tools/stage/stage_audio.py', c, str(w / 'voice_enhanced'), str(w / 'words'), str(w / 'out'), '--push'], check=True)
-    subprocess.run([D, 'push', f'BFM/{c}/stage', str(w / 'voice_check.txt')], check=True, stdout=subprocess.DEVNULL)
-    subprocess.run([sys.executable, 'tools/voice/voice_listen.py', 'bfm', c, 'r1', str(w / 'voice_enhanced')], check=False)
+    subprocess.run([D, 'push', f'{drv_of(c)}/stage', str(w / 'voice_check.txt')], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, 'tools/voice/voice_listen.py', split(c)[0].lower(), split(c)[1], 'r1', str(w / 'voice_enhanced')], check=False)
     subprocess.run([sys.executable, 'tools/stage/start_next.py', '--start', c], check=True)
 
 
@@ -117,8 +122,8 @@ def main():
     print(r.stdout, r.stderr[-1500:], flush=True)
     sorted_ok = r.returncode == 0 or 'No new recordings' in r.stderr
     drv = {}  # {class: {folder: {part: (time, id)}}}, the newest of two files with one name
-    for x in json.loads(rc('lsjson', '-R', '--files-only', 'gd:BFM', '--include', '/*/{voice,voice_enhanced,stage}/*')):
-        c, f, name = x['Path'].split('/'); k = drv.setdefault(c, {}).setdefault(f, {}); m = re.fullmatch(r'part_(\d+)\.(mp3|wav)', name); key = int(m[1]) if m else name
+    for s, x in [(s, x) for s in ['BFM', *MORE] for x in json.loads(rc('lsjson', '-R', '--files-only', f'gd:{s}', '--include', '/*/{voice,voice_enhanced,stage}/*'))]:
+        c, f, name = x['Path'].split('/'); c = c if s == 'BFM' else f'{s}_{c}'; k = drv.setdefault(c, {}).setdefault(f, {}); m = re.fullmatch(r'part_(\d+)\.(mp3|wav)', name); key = int(m[1]) if m else name
         if key not in k or k[key] < x['ModTime']: k[key] = x['ModTime']
     begun = {s[6:].strip('/') for s in rc('lsf', '--dirs-only', 'gd:_gemini/handoff').split() if s.startswith('STAGE_')}
     seen = json.loads(rc('cat', 'gd:BFM/_shared/takes_seen.json', check=False) or '{}')
@@ -128,13 +133,13 @@ def main():
     say, work = [], []; CL = classes()
     # 20 GitHub machines in all, and a video render wants 18: on 29 Dec 2026 seventeen cleanings kept three videos waiting for 50 minutes
     room = 10 - sum(int(i) not in drv.get(c, {}).get('voice_enhanced', {}) for x in live for c, i in re.findall(r'(\w+):(\d+)', x['display_title']))
-    for c, (folder, n) in sorted(CL.items()):
+    for c, (folder, n) in sorted(CL.items(), key=lambda x: (split(x[0])[0] != 'BFM', x[0])):
         d = drv.get(c, {}); raw, enh, st = d.get('voice', {}), d.get('voice_enhanced', {}), d.get('stage', {}); parts = range(1, n + 1)
         if c in begun: continue
-        old = [i for i in parts if i not in raw and any(v[0] == f'OLD {c} part {i}' for v in seen.values())]
+        old = [i for i in parts if i not in raw and any(v[0] == f'OLD {seen_as(c)} part {i}' for v in seen.values())]
         if not old and not any(i in raw for i in parts): continue
         miss = [i for i in parts if i not in raw and i not in old]
-        last = {i: max([v[1] for v in seen.values() if v[0] == f'{c} part {i}'], default='') for i in parts}  # when it was uploaded; the filed copy can be younger
+        last = {i: max([v[1] for v in seen.values() if v[0] == f'{seen_as(c)} part {i}'], default='') for i in parts}  # when it was uploaded; the filed copy can be younger
         stale = [i for i in parts if i in raw and i in enh and last[i] > enh[i]]  # read again after it was cleaned
         need = [i for i in parts if i in raw and (i not in enh or i in stale)]
         busy = [i for i in need if blind or any(f'{c}:{i}' in x['display_title'].split() for x in live)]
@@ -142,7 +147,7 @@ def main():
         go = [i for i in need if i not in busy and i not in dead]; wait = go[max(room, 0):]; go = go[:max(room, 0)]; room -= len(go)
         if go and not dry:
             for i in stale:
-                if i in go: rc('moveto', f'gd:BFM/{c}/voice_enhanced/part_{i}.wav', f'gd:BFM/{c}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
+                if i in go: rc('moveto', f'gd:{drv_of(c)}/voice_enhanced/part_{i}.wav', f'gd:{drv_of(c)}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
             gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', 'inputs[takes]=' + ' '.join(f'{c}:{i}' for i in go))
         P = lambda L: 'part ' + ', '.join(map(str, L)) if len(L) < 2 else 'parts ' + ', '.join(map(str, L))
         t = []
@@ -153,14 +158,14 @@ def main():
         if dead: t.append(f'cleaning failed twice for {P(dead)}: Claude looks at it')
         if not t:
             if 'voice_hold.txt' in st and st['voice_hold.txt'] > max(enh[i] for i in parts):
-                t.append('READ AGAIN ' + rc('cat', f'gd:BFM/{c}/stage/voice_hold.txt') + ': some lines are missing or have old words')
+                t.append('READ AGAIN ' + rc('cat', f'gd:{drv_of(c)}/stage/voice_hold.txt') + ': some lines are missing or have old words')
             else: work.append(c); t.append('all parts cleaned; the video is being started')
         say.append([c, '; '.join(t)])
-    # other subjects (29 Dec 2026): their takes are only filed for now; cleaning and video start when BFM's machines are free
+    # other subjects (29 Dec 2026): their takes are only filed until the subject is in MORE
     others = {}
     for v in seen.values():
         m = re.fullmatch(r'(OLD |SECOND )?(\w+:\w+) part (\d+)', v[0])
-        if m: others.setdefault(m[2], {}).setdefault('old' if m[1] == 'OLD ' else 'ok', set()).add(int(m[3]))
+        if m and m[2].split(':')[0] not in MORE: others.setdefault(m[2], {}).setdefault('old' if m[1] == 'OLD ' else 'ok', set()).add(int(m[3]))
     for c, k in sorted(others.items()):
         ok, old = k.get('ok', set()), k.get('old', set()) - k.get('ok', set())
         say.append([c.replace(':', ' '), '; '.join(x for x in ('recorded and filed: part ' + ', '.join(map(str, sorted(ok))) if ok else '', 'READ AGAIN part ' + ', '.join(map(str, sorted(old))) if old else '') if x)])

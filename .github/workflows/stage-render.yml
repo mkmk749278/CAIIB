@@ -272,14 +272,14 @@ jobs:
           (cd out_segs && ls seg_*.mp4 | sort | sed "s/.*/file '&'/" > concat.txt)  # paths are relative to the list file
           ffmpeg -y -loglevel error -f concat -safe 0 -i out_segs/concat.txt -c copy final_out/video_only.mp4
 
-          LESSON_ID="${{ needs.plan.outputs.lesson_id }}"
+          LESSON_ID="${{ needs.plan.outputs.lesson_id }}"; HOME_DIR=$(python3 tools/stage/ids.py drive "$LESSON_ID")
           if [ "${{ needs.plan.outputs.mode }}" = "master" ]; then
             OUT_NAME="master_1080p60.mp4"
           else
             # Round from the branch name gemini/stage-<ID>-r<N> (the bridge and Gemini's pushes); else next free r<N>
             ROUND=$(sed -n 's#^gemini/stage-.*-r\([0-9][0-9]*\)$#\1#p' <<< "${GITHUB_REF_NAME}")
             # Pick next free r<N>_720p.mp4 in Drive CAIIB/BFM/<id>/renders/
-            EXISTING=$(tools/drive/drive.sh ls "BFM/${LESSON_ID}/renders" 2>/dev/null || true)
+            EXISTING=$(tools/drive/drive.sh ls "${HOME_DIR}/renders" 2>/dev/null || true)
             NEXT_N=$(python3 -c '
           import re, sys
           nums = [int(m) for m in re.findall(r"r(\d+)_720p\.mp4", sys.stdin.read())]
@@ -317,13 +317,13 @@ jobs:
       - name: Upload cut and look sheet to Drive
         id: upload
         run: |
-          LESSON_ID="${{ needs.plan.outputs.lesson_id }}"
-          CUT_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/${{ steps.mux.outputs.out_name }}" | tail -n 1)
+          LESSON_ID="${{ needs.plan.outputs.lesson_id }}"; HOME_DIR=$(python3 tools/stage/ids.py drive "$LESSON_ID")
+          CUT_LINE=$(tools/drive/drive.sh push "${HOME_DIR}/renders" "final_out/${{ steps.mux.outputs.out_name }}" | tail -n 1)
           # a review cut gets its own public link (Gemini's Drive connector stops at 10 MB); a master stays private
-          if [ "${{ needs.plan.outputs.mode }}" = "review" ]; then
-            tools/drive/drive.sh share "BFM/${LESSON_ID}/renders/${{ steps.mux.outputs.out_name }}" > /dev/null || echo "::warning::the cut has no public link"
+          if [ "${{ needs.plan.outputs.mode }}" = "review" ] && [[ "$HOME_DIR" == BFM/* ]]; then  # only BFM is free: a cut of a paid subject never gets a public link
+            tools/drive/drive.sh share "${HOME_DIR}/renders/${{ steps.mux.outputs.out_name }}" > /dev/null || echo "::warning::the cut has no public link"
           fi
-          SHEET_LINE=$(tools/drive/drive.sh push "BFM/${LESSON_ID}/renders" "final_out/looksheet_12frames.png" | tail -n 1)
+          SHEET_LINE=$(tools/drive/drive.sh push "${HOME_DIR}/renders" "final_out/looksheet_12frames.png" | tail -n 1)
           echo "cut_link=$(awk '{print $NF}' <<< "$CUT_LINE")" >> "$GITHUB_OUTPUT"
           echo "sheet_link=$(awk '{print $NF}' <<< "$SHEET_LINE")" >> "$GITHUB_OUTPUT"
       - name: Write the report (PR comment and Drive copy for Gemini)
@@ -339,7 +339,7 @@ jobs:
           rep = json.load(open('final_out/report.json'))
           status = "PASS" if rep['passed'] else "FAIL"
           print(f"## Stage Render Report — `{rep['bundle']}` ({os.environ['MODE']}, {os.environ['OUT_NAME']}) — **{status}**\n")
-          print(f"- **Cut (Drive, this one file is public: download it through this link, any size):** {os.environ['CUT_LINK']}")
+          print(f"- **Cut (Drive; for BFM this one file is public: download it through this link, any size):** {os.environ['CUT_LINK']}")
           print(f"- **12-Frame Look Sheet:** {os.environ['SHEET_LINK']}\n")
           print("| Check Group | Status | Failures |")
           print("| --- | --- | --- |")
