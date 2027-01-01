@@ -4,6 +4,8 @@
 - Status: READY TO RECORD (1 Jan 2027): fresh listen passed (clarity 9, flow 9, live teacher 9, speed 8, next class 9), its three clearer wordings taken; sums checked by `tools/check/bankjobs_pilot.py`
 - Learner can: turn a percent into a fraction or into tens, go up and down, go back to the old price, and say when to skip
 
+---
+
 ## The price tag
 
 N001 · Kavya sells sarees in a shop in Anantapur. At nine at night the shutter comes down, and then she studies for the bank exam, on the counter, between the folded cloth. Tonight a customer was in a hurry. Six hundred and forty rupees, he said, and thirty-seven and a half per cent off. How much do I save?

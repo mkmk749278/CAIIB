@@ -1,0 +1,150 @@
+<title>M01 Voice Parts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column of copy cards, one card per audio file, in recording order. */
+:root {
+  --bg: #F3F5F7; --card: #FFFFFF; --fg: #17202A; --dim: #5B6773; --line: #D9DFE5;
+  --accent: #0E6E5C; --accent-fg: #FFFFFF; --teacher: #0E6E5C; --meera: #A2456E; --ravi: #8A5A12;
+  --done: #E7F3EF; --tag: #6B4FA0;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0F1418; --card: #182027; --fg: #E6ECF1; --dim: #95A3AF; --line: #2A353F;
+  --accent: #39B89C; --accent-fg: #062019; --teacher: #39B89C; --meera: #E487AE; --ravi: #E0B05A;
+  --done: #15302A; --tag: #B9A2E8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; text-wrap: balance; }
+.sub { color: var(--dim); margin: 2px 0 0; }
+details.tips { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+details.tips summary { font-weight: 600; cursor: pointer; }
+details.tips ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px 14px; }
+.opt input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex: none; }
+.opt small { display: block; color: var(--dim); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+.card.is-done { background: var(--done); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.file { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.who { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.who.Teacher { color: var(--teacher); } .who.Meera { color: var(--meera); } .who.Ravi { color: var(--ravi); }
+.meta { color: var(--dim); font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+button.copy { font: 600 16px var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 10px;
+  padding: 12px 18px; min-width: 150px; cursor: pointer; }
+button.copy:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid var(--tag); outline-offset: 2px; }
+label.mark { display: flex; gap: 8px; align-items: center; color: var(--dim); font-size: 14px; }
+label.mark input { width: 18px; height: 18px; accent-color: var(--accent); }
+details.text summary { color: var(--dim); font-size: 14px; cursor: pointer; }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--body); font-size: 14px; margin: 8px 0 0;
+  max-height: 340px; overflow: auto; border-top: 1px solid var(--line); padding-top: 8px; user-select: all; }
+pre .t { color: var(--tag); font-weight: 600; }
+.foot { color: var(--dim); font-size: 13px; }
+.part { display: grid; gap: 10px; }
+.part h2 { font-family: var(--display); font-size: 20px; margin: 10px 0 0; }
+.part .pm { color: var(--dim); font-size: 13px; margin: 0; }
+.turn { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c, var(--line)); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; }
+.turn.is-done { background: var(--done); }
+.turn.Teacher { --c: var(--teacher); } .turn.Meera { --c: var(--meera); } .turn.Ravi { --c: var(--ravi); }
+.turn .row { justify-content: space-between; }
+.turn .txt { font-size: 14px; margin: 0; color: var(--fg); max-height: 4.6em; overflow: hidden; white-space: pre-wrap; word-break: break-word; }
+.turn.open .txt { max-height: none; }
+.more { background: none; border: 0; color: var(--dim); font: 13px var(--body); padding: 0; cursor: pointer; text-align: left; }
+button.copy { padding: 10px 16px; min-width: 120px; font-size: 15px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>M01 voice · one teacher</h1>
+    <p class="sub">One voice, in order. Each part is one generation in ElevenLabs text to speech.</p>
+  </header>
+
+  <details class="tips" open>
+    <summary>How to use it</summary>
+    <ul>
+      <li>Pick one voice for the teacher (e.g. Prithvi) and keep it, with the same settings, for every part.</li>
+      <li>For each part: tap <b>Copy</b>, paste into text to speech, tap <b>Generate</b>, download it as the file name shown.</li>
+      <li>If the app says the text is too long, tell Claude and the parts will be made smaller.</li>
+      <li>Listen to the first minute of part 1 before doing the rest. Each generation uses credits.</li>
+      <li>"Into" means times.</li>
+    </ul>
+  </details>
+
+  <label class="opt" for="tags">
+    <input type="checkbox" id="tags" checked>
+    <span><b>Keep expression tags</b> like [chuckles] and [laughs]
+      <small>Works on Eleven v3. If a voice reads the words out loud, turn this off and copy again.</small></span>
+  </label>
+
+  <main id="list" style="display:grid;gap:14px"></main>
+  <p class="foot">From course/bankjobs/M/M01/script_class.md. Line ids are kept, so the video can be cut automatically from each part.</p>
+</div>
+
+<script>
+const PARTS = [{"file": "part_1.mp3", "section": "The price tag + The slow road, once + Percent is a slice + When there is no slice + Up and down again + The way back + Three against the clock + Before the shutter opens (N001–N044)", "turns": [{"speaker": "Teacher", "first": "N001", "last": "N044", "text": "Kavya sells sarees in a shop in Anantapur. At nine at night the shutter comes down, and then she studies for the bank exam, on the counter, between the folded cloth. Tonight a customer was in a hurry. Six hundred and forty rupees, he said, and thirty-seven and a half per cent off. How much do I save? Kavya reached for the calculator. In the exam there is none. There are thirty-five maths questions, and twenty minutes. That's about thirty-four seconds for one question, reading included. Two hundred and forty. That's the answer, and you can have it in five seconds, without writing one digit. Let me show you how. First the way from school. Per cent means, out of a hundred. So you write thirty-seven point five over a hundred, times six hundred and forty. Then you multiply. Thirty-seven point five times six hundred and forty is twenty-four thousand. Divide by a hundred. Two hundred and forty. It's right. And it takes a minute, so it costs you the next question. We don't want a faster hand. We want less work. Take a dosa, and cut it in half. How many per cent is one half? Fifty. Cut the half again, and you have a quarter, twenty-five. And once more? Twelve and a half. One eighth of the dosa. Now look at the price tag again. Twelve and a half and twelve and a half is twenty-five, and one more makes thirty-seven and a half. So it's three of the eight slices. Six hundred and forty in eight slices, that's eighty each. Three slices, two hundred and forty. Done. Did you see what happened? The ugly number became a small one. It works because the examiner needs a clean answer, so behind an ugly percent there's nearly always a simple slice. These slices you should know by heart. Don't mug them up now, only see the pattern. One third is thirty-three and a third per cent. One sixth is half of that, sixteen and two thirds. One fifth is twenty, and one tenth is half of that, ten. The full list is under the video. Write it on a slip, and stick it inside your cupboard door. Your turn. Sixteen and two thirds per cent of seven hundred and seventy-four. Say the slice first, then the answer. One sixth. Break seven hundred and seventy-four into easy pieces. Six hundred by six is a hundred. One hundred and twenty by six is twenty. The last fifty-four by six is nine. Together, one hundred and twenty-nine. Now fifteen per cent of four hundred and sixty. Is fifteen a nice slice? No. So we build it, as you pay a bill with a ten, a five and a one. Ten per cent is easy, take away the last zero. Forty-six. And five per cent is half of that, twenty-three. Together? Sixty-nine. Ten, five and one, with these three notes you can pay nearly every percent. How would you pay twenty-one per cent? Ten, and ten, and one. Try it on three hundred. Ten per cent is thirty, and once more thirty. For one per cent, take away two zeros, that's three. Thirty, thirty and three. Sixty-three. And here is a small trick you'll like. Eighteen per cent of fifty. Turn it round, fifty per cent of eighteen. Both give the same answer. So, how much is it? Nine. It's always the same, because both times you multiply the two numbers and divide by a hundred. So before you calculate, look whether the other way round is nicer. Before Diwali, Kavya's boss puts all prices up by twenty per cent. After Diwali he takes twenty per cent off again. A saree was five hundred. Is it five hundred again? Most people say yes. Count it. Twenty per cent of five hundred is one hundred. So six hundred. And now twenty per cent off, but off six hundred. That's one hundred and twenty. Four hundred and eighty. Twenty rupees are gone. The second twenty per cent was taken from a bigger number, so it was a bigger bite. There's a fast way, with slices. Twenty per cent is one fifth. Going up turns five parts into six. Coming down turns five parts into four. One change comes on top of the other, so we multiply. Six times four is twenty-four. Five times five is twenty-five. So out of twenty-five parts, one is gone. And one out of twenty-five is the same as four out of a hundred. Four per cent. When the same per cent goes up and then down, it's even shorter. Multiply it by itself, and divide by a hundred. Twenty times twenty is four hundred. Divide by a hundred, and it's four. Four per cent, and always a loss. How much do you lose with ten up and ten down? One per cent. Now the question where most marks are lost. A salary went up by twenty-five per cent. Now it's thirty-five thousand. What was it before? Did you take twenty-five per cent off thirty-five thousand? Then you fell into the trap. The twenty-five per cent was added to the old salary, and that one we don't know yet. So think in slices. The old salary is four slices. A quarter more, that's one more slice. Now there are five, and they are thirty-five thousand. One slice is? Seven thousand. And the old one had four. Twenty-eight thousand. Check it in your head. A quarter of twenty-eight is seven, and twenty-eight and seven is thirty-five. That's two seconds, and they're worth it. The same picture answers another old favourite. Ravi earns twenty-five per cent more than Sita. How many per cent less does Sita earn than Ravi? Not twenty-five. Draw the slices. Sita has four slices, Ravi has five. She has one less, but one out of his five. Twenty per cent. Now you alone. Three questions, and each has thirty seconds. Pen down, if you dare. If you don't see a way after ten seconds, say skip aloud. That's allowed. One. To pass, a student needs forty per cent. He got one hundred and fifty marks, and he failed by thirty. How many marks is the whole paper? He needed one hundred and eighty, and that's forty per cent. Twenty per cent is one fifth, so forty is two slices of five. If two slices are one hundred and eighty, one slice is half of that, ninety. Five slices make four hundred and fifty. That's the full paper. Two. A phone costs twelve thousand, less twelve and a half per cent. What do you pay? An eighth of twelve thousand is fifteen hundred. So ten thousand five hundred. Three. Seventeen point three per cent of eight hundred and ninety-three, plus nineteen point seven per cent of six hundred and eleven. Exactly. I hope that you said skip. There's no slice in it, there are no notes in it, and it eats two minutes. A strong candidate isn't the one who can solve this. It's the one who's already at the next question. And why not simply guess? A wrong answer costs a quarter of the mark. A question that you leave costs nothing. Look away from the screen. Three questions to yourself. What do you look for first in an ugly percent? How do you pay fifteen per cent? And when a price has gone up by a quarter, how many slices has the new one? A slice. Ten and five. And five, where the old price had four. Tomorrow, look at every price tag that you pass, and say the saving before you've walked by. Kavya does it with her own shop window. Ten questions with a clock are waiting under this class. Do them tonight, while it's still warm. And next time, Kavya's cousin comes with a puzzle about eight people in one house, and nobody knows who lives where."}]}];
+const list = document.getElementById('list');
+const tags = document.getElementById('tags');
+const TAG = /\[[a-z ]+\]\s*/gi;
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+const clean = s => tags.checked ? s : s.replace(TAG, '');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  list.innerHTML = '';
+  PARTS.forEach((p, pi) => {
+    const sec = document.createElement('section');
+    sec.className = 'part';
+    const chars = p.turns.reduce((a, t) => a + clean(t.text).length, 0);
+    sec.innerHTML = '<h2>Part ' + (pi + 1) + ' · ' + p.file + '</h2><p class="pm">' + esc(p.section) + ' · ' + (p.turns.length > 1 ? p.turns.length + ' turns · ' : '') + chars + ' characters</p>';
+    p.turns.forEach((t, ti) => {
+      const key = 'd-' + p.file + '-' + ti;
+      const text = clean(t.text);
+      const done = store.get(key) === '1';
+      const el = document.createElement('div');
+      el.className = 'turn ' + t.speaker + (done ? ' is-done' : '');
+      const uid = pi + '-' + ti;
+      el.innerHTML =
+        '<div class="row"><span><span class="file">' + (ti + 1) + '.</span> <span class="who ' + t.speaker + '">' + t.speaker + '</span></span>' +
+        '<button class="copy" id="copy-' + uid + '" type="button">Copy</button></div>' +
+        '<p class="txt" id="txt-' + uid + '">' + esc(text).replace(/\[[a-z ]+\]/gi, m => '<span class="t" style="color:var(--tag);font-weight:600">' + m + '</span>') + '</p>' +
+        '<div class="row"><button class="more" type="button">Show all</button>' +
+        '<label class="mark"><input type="checkbox" id="done-' + uid + '"' + (done ? ' checked' : '') + '> Pasted</label></div>';
+      sec.appendChild(el);
+      const btn = el.querySelector('.copy');
+      const mark = el.querySelector('input');
+      const setDone = v => { mark.checked = v; el.classList.toggle('is-done', v); store.set(key, v ? '1' : '0'); };
+      btn.addEventListener('click', () => {
+        const ok = () => { btn.textContent = 'Copied ✓'; setDone(true); setTimeout(() => btn.textContent = 'Copy', 1600); };
+        const fallback = () => {
+          el.classList.add('open');
+          const r = document.createRange(); r.selectNodeContents(el.querySelector('.txt'));
+          const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          btn.textContent = 'Long-press, Copy';
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(clean(t.text)).then(ok, fallback);
+        else fallback();
+      });
+      el.querySelector('.more').addEventListener('click', e => {
+        const o = el.classList.toggle('open'); e.target.textContent = o ? 'Show less' : 'Show all';
+      });
+      mark.addEventListener('change', e => setDone(e.target.checked));
+    });
+    list.appendChild(sec);
+  });
+}
+const saved = store.get('tags'); if (saved !== null) tags.checked = saved === '1';
+tags.addEventListener('change', () => { store.set('tags', tags.checked ? '1' : '0'); render(); });
+render();
+</script>

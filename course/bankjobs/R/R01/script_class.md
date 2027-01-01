@@ -4,6 +4,8 @@
 - Status: READY TO RECORD (1 Jan 2027): second student listen passed (clarity 9, flow 9, live 9, speed 8, next class 9), its five clearer wordings taken; every puzzle solved by `tools/check/bankjobs_pilot.py`
 - Learner can: pick the clue to start with, keep two cases side by side, kill one, and answer five questions from one drawing
 
+---
+
 ## The house
 
 N001 · Kavya's cousin Nikhil can't sleep. He's been sitting on the steps of the saree shop with a sheet of paper for forty minutes. Eight people live in a house with eight floors, he says, and I've got three different houses now. Which one's right?

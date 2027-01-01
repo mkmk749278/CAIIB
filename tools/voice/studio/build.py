@@ -21,7 +21,7 @@ def title(s, i, sid):
     n = m[1] if m else re.split(r'\s·\s*CLASS EDITION', head[2:])[0].split('·', 1)[-1].strip()
     n = re.sub(r'\s*[—-]+\s*Class Script\s*$', '', n)
     if sid != 'bfm':
-        n = re.sub(r'^(Module \w · )?(Lesson )?[A-D]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-D]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', n).strip()
+        n = re.sub(r'^(Module \w · )?(Lesson )?[A-Z]\d+\w* *[·—-] *|^(CAIIB )?AB\w+ (Script|[A-D]\d+)?[^—]*— *|^Module \w · Lesson \w+( *[·—] *|$)|\s*\(r\d\)', '', n).strip()
         if not n or re.match(r'(Class|Lesson) ', n):
             t = re.search(r'^# Title: (.+)$', s, re.M); n = t[1] if t else NAMES.get(f'{sid}.{i}', i)
     return n
@@ -36,7 +36,7 @@ def main():
                 p = p.rstrip('/'); f = p + '/script_class.md'
                 if not os.path.exists(f): continue
                 src = open(f).read(); i = SPECIAL.get(f'{sid}:{os.path.relpath(p, base)}', os.path.basename(p)); v = p + '/voice_page_class.html'
-                ready = sid == 'bfm' or re.search(r'(?mi)^[-*] +\**Status.*\bLOCKED', src[:3000])   # not 'BLOCKED ACCOUNT' in the text
+                ready = sid == 'bfm' or re.search(r'(?mi)^[-*] +\**Status.*\b(?:LOCKED|READY TO RECORD)', src[:3000])   # not 'BLOCKED ACCOUNT' in the text
                 row = {'id': i, 'name': title(src, i, sid), 'n': []}
                 if ready:
                     assert os.path.exists(v), f'no voice page: {p}'
