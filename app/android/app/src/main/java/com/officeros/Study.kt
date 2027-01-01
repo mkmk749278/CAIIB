@@ -35,7 +35,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
     val total = st.c.classes.size; val done = remember(s, st.c) { st.c.classes.count { st.seen(it.id).done } }; val due = remember(s, st.c) { st.due().size }; val wait = st.waiting()
     var pick by rememberSaveable { mutableStateOf(false) }
     Page(list) {
-        item { Head("OfficerOS", "CAIIB BFM", tab = true) { Box(Modifier.size(48.dp).tap(Pill, label = "You and settings") { nav.go(Screen.You) }, Alignment.Center) { Face(s.prefs.name, 38.dp) } } }
+        item { val tight = LocalConfiguration.current.let { it.screenWidthDp / it.fontScale < 300 }; Head(if (tight) "Today" else "OfficerOS", tab = true) { Subject(st); Box(Modifier.size(48.dp).tap(Pill, label = "You and settings") { nav.go(Screen.You) }, Alignment.Center) { Face(s.prefs.name, 38.dp) } } }
         item {
             Hero {
                 if (k != null) {
@@ -48,7 +48,9 @@ val Side = Modifier.padding(horizontal = 18.dp)
                     Main(if (going != null) "Continue at ${mmss(at)}" else "Watch it now", Modifier.padding(top = 20.dp)) { nav.go(Screen.Lesson(k.id, at)) }
                 } else {
                     val soon = st.c.classes.filter { (it.v != null || it.s != null) && !it.out() }.minByOrNull { it.opens }
-                    Text("You are up to date", style = T.title); Text(if (soon != null) "The next class opens ${opens(soon)}." else "New classes are on the way.", Modifier.padding(top = 10.dp))
+                    val none = st.c.classes.none { it.out() }
+                    Text(if (none) "${st.c.short} is on the way" else "You are up to date", style = T.title); Text(if (none && soon == null) "${plural(total, "class")} in four modules are being made. Each one opens here by itself." else if (soon != null) "The next class opens ${opens(soon)}." else "New classes are on the way.", Modifier.padding(top = 10.dp))
+                    if (none) Main("See the classes", Modifier.padding(top = 20.dp)) { nav.tab(Screen.Classes) }
                 }
             }
         }
@@ -57,9 +59,9 @@ val Side = Modifier.padding(horizontal = 18.dp)
         item {
             Column(Side.padding(top = 14.dp)) {
                 RowLine(if (due > 0) "${plural(due, "card")} to revise" else "Revision cards", if (due > 0) "About ${mins(maxOf(60, minOf(due, Store.SESSION) * 20))}" else if (st.pool().isNotEmpty()) "Nothing due today" else "They start when you finish a class") { nav.tab(Screen.Revise) }
-                if (wait != null) { val r = st.run(wait)!!; RowLine("Your test is waiting", "${title(wait)} · ${r.answered} of ${r.ids.size} answered · ${mmss(r.left)} left") { nav.go(Screen.Test(wait)) } }
-                else if (s.seen.isEmpty() && s.runs.isEmpty() && s.lasts.isEmpty()) RowLine("Studied this before?", "Ten quick questions show where you stand") { st.start("ten"); nav.go(Screen.Test("ten")) }
-                else RowLine("Mock test", "Full paper, one module, or quick ten") { nav.tab(Screen.Tests) }
+                if (wait != null) { val r = st.run(wait)!!; RowLine("Your test is waiting", "${st.title(wait)} · ${r.answered} of ${r.ids.size} answered · ${mmss(r.left)} left") { nav.go(Screen.Test(wait)) } }
+                else if (st.c.ten.isNotEmpty() && s.seen.isEmpty() && s.runs.isEmpty() && s.lasts.isEmpty()) RowLine("Studied this before?", "Ten quick questions show where you stand") { st.start("ten"); nav.go(Screen.Test("ten")) }
+                else if (st.c.tests.isNotEmpty()) RowLine("Mock test", "Full paper, one module, or quick ten") { nav.tab(Screen.Tests) }
                 val left = s.exam?.let { (it - today()).toInt() }
                 RowLine(if (left == null || left < 0) "Set your exam date" else if (left == 0) "Your exam is today" else "${plural(left, "day")} to your exam",
                     if (left == null || left < 0) "See how many classes a week you need" else if (left == 0) "Answer every question. There is no negative marking." else if (total == done) "Every class finished. Revise and take tests." else "${plural(total - done, "class")} left, about ${pace(total - done, left)} a week") { pick = true }
@@ -99,14 +101,14 @@ val Side = Modifier.padding(horizontal = 18.dp)
 @Composable fun ClassesScreen(st: Store, nav: Nav, list: LazyListState) {
     val m = st.s.module; val L = remember(m, st.c) { st.c.classes.filter { it.m == m } }; val ready = L.count { it.out() }; val done = L.count { st.seen(it.id).done }
     Page(list) {
-        item { Head("Classes", "CAIIB BFM", tab = true) }
+        item { Head("Classes", tab = true) { Subject(st) } }
         item {
             Column(Side) {
                 Row(Modifier.padding(top = 4.dp, bottom = 22.dp), Arrangement.spacedBy(8.dp)) {
                     MODS.forEach { k -> Box(Modifier.weight(1f).height(50.dp).tap(R14, if (k == m) Strong else Panel, role = Role.Tab, chosen = k == m, label = "Module $k, ${st.c.modules[k]}") { st.edit { it.copy(module = k) } }, Alignment.Center) { Text(k, style = T.h2.copy(color = if (k == m) Ground else Soft)) } }
                 }
                 Text(st.c.modules[m].orEmpty(), Modifier.semantics { heading() }, style = T.h1)
-                Text(if (ready > 0) "$ready of ${L.size} classes open${if (done > 0) ", $done finished" else ""}. Free to watch." else "${plural(L.size, "class")}, opening after the module before it.", Modifier.padding(top = 4.dp, bottom = 10.dp), style = T.tiny)
+                Text(if (ready > 0) "$ready of ${L.size} classes open${if (done > 0) ", $done finished" else ""}.${if (st.c.id == "bfm") " Free to watch." else ""}" else "${plural(L.size, "class")}, being made. Each opens here by itself.", Modifier.padding(top = 4.dp, bottom = 10.dp), style = T.tiny)
             }
         }
         items(L, { it.id }) { k ->
@@ -132,7 +134,7 @@ val Side = Modifier.padding(horizontal = 18.dp)
     val s = st.s; val pool = remember(s.seen, s.deck, st.c) { st.pool() }; val due = pool.count(st::isDue)
     val L = remember(st.c) { st.c.classes.filter { it.out() && st.c.deck[it.id] != null } }
     Page(list) {
-        item { Head("Revise", if (pool.isEmpty()) "" else plural(pool.size, "card"), tab = true) }
+        item { Head("Revise", tab = true) { Subject(st) } }
         item {
             Hero {
                 Text(if (due > 0) "Before you sleep" else if (pool.isNotEmpty()) "Nothing due today" else "Your cards start here", Modifier.semantics { heading() }, style = T.title)

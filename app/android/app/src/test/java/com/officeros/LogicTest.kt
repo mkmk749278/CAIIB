@@ -7,7 +7,27 @@ import kotlin.math.abs
 
 val CONTENT = JSON.decodeFromString<Content>(File("src/main/assets/content.json").readText())
 
+/** A made-up pack of a paid subject, built from BFM's own questions. */
+fun fakePack(sub: String = "abm"): Pack { val cl = CONTENT.courses.first { it.id == sub }.classes
+    val q = CONTENT.questions.mapIndexed { i, q -> val m = cl.filter { it.m == "ABCD"[i % 4].toString() }; q.copy(id = "$sub.q$i", c = m[i % m.size].id) }; fun ids(f: (Question) -> Boolean) = q.filter(f).map { it.id }
+    return Pack(1, q, mapOf("full" to q.map { it.id }, "full2" to q.reversed().map { it.id }, "full3" to q.map { it.id }, "full4" to q.map { it.id }, "cases" to q.take(20).map { it.id }, "ten" to q.take(10).map { it.id }, "quiz.$sub.A01" to q.take(5).map { it.id }) + MODS.flatMap { m -> listOf("mod$m" to ids { it.module == m }, "mod${m}2" to ids { it.module == m }.reversed()) })
+}
 class LogicTest {
+    @Test fun everySubjectIsThere() {
+        assertEquals(listOf("abm", "abfm", "brbl", "ieifs", "ppb", "afm", "rbwm"), CONTENT.courses.map { it.id }); assertTrue(CONTENT.courses.sumOf { it.classes.size } > 800)
+        val all = CONTENT.courses.flatMap { it.classes } + CONTENT.classes; assertEquals(all.size, all.map { it.id }.toSet().size); CONTENT.courses.forEach { c -> assertEquals(MODS, c.modules.keys.toList()); assertTrue(c.classes.all { it.id.startsWith(c.id + ".") && it.t.length in 3..66 }) }
+    }
+    @Test fun eachSubjectKeepsItsOwn() {
+        val st = Store(CONTENT, Saved()); assertEquals(listOf("full"), st.many("full")); assertEquals(28, st.ids("modA").size); st.start("full"); st.answer("full", 0) { it.copy(v = "0") }; st.done("A00", true)
+        st.course("abm"); assertEquals("CAIIB ABM", st.c.label); assertTrue(st.c.tests.isEmpty()); assertNull(st.run("full")); assertNull(st.waiting()); assertTrue(st.pool().isEmpty()); assertNull(st.next())
+        st.add("abfm", fakePack("abfm")); assertTrue("a late answer for another subject is not taken", st.c.tests.isEmpty()); st.add("abm", fakePack())
+        assertEquals(4, st.many("full").size); assertEquals("Full paper 2", st.title("full2")); assertEquals("Module B, test 2", st.title("modB2")); assertEquals("A", st.questions(Run(st.ids("modA"), false, 1)).map { it.module }.distinct().single())
+        val z = "quiz.abm.A01"; st.start(z); assertTrue(st.run(z)!!.coach); st.questions(st.run(z)!!).forEachIndexed { i, q -> st.answer(z, i) { it.copy(v = if (q.typed) "0.001" else "${(q.a + 1) % 4}") } }; assertEquals(z, st.waiting()); st.finish(z)
+        assertEquals(0, st.last(z)); assertEquals(5, st.missed().size); assertEquals("full", st.s.paper); st.start("full2"); st.finish("full2"); assertEquals(0, st.last("full2")); assertNotNull(st.weakest())
+        st.course("bfm"); assertEquals("full", st.waiting()); assertTrue(st.missed().isEmpty()); assertTrue(st.seen("A00").done); assertEquals("Full paper", st.title("full"))
+        val back = Store(CONTENT, JSON.decodeFromString(JSON.encodeToString(st.s.copy(course = "abm"))), { fakePack() }); assertEquals("ABM", back.c.short); assertEquals(0, back.last("full2"))
+        back.renew(CONTENT); assertEquals(4, back.many("full").size); back.edit { it.copy(course = "bfm") }; assertEquals("another phone chose BFM", "BFM", back.c.short)
+    }
     @Test fun calculatorMatchesTheWebApp() {
         val L = JSON.decodeFromString<List<List<String>>>(javaClass.getResource("/calc.json")!!.readText())
         val bad = L.mapNotNull { (k, want) -> val c = Calc(); k.split(" ").forEach(c::press); if (c.shown == want || (want == "-0" && c.shown == "0")) null else "$k → ${c.shown}, web $want" }

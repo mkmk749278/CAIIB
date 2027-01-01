@@ -20,3 +20,10 @@ console.log('the gate holds');
 assert.equal((await go('/privacy')).status, 404, 'no page without an address to write to');
 for (const p of ['/privacy', '/delete']) { const r = await gate.fetch(new Request('https://v.test' + p), { ...env, CONTACT: 'a@b.test' }), t = await r.text(); assert.equal(r.status, 200); assert.ok(t.includes('mailto:a@b.test') && !t.includes('CONTACT') && t.includes('OfficerOS')); }
 console.log('the pages stand');
+
+{ const store = { 'packs/abm.json': '{"v":1}', 'packs/bfm.json': '{"v":1}' }, V = { head: async k => store[k] ? { size: 7 } : null, get: async (k, o) => store[k] ? { httpEtag: '"e1"', body: o.onlyIf.get('if-none-match') === '"e1"' ? undefined : store[k] } : null };
+  const ask = (p, h = {}) => gate.fetch(new Request('https://v.test' + p, { headers: h }), { ...env, VIDEOS: V });
+  assert.equal((await ask('/pack/bfm')).status, 200, 'BFM is open'); assert.equal((await ask('/pack/bfm', { 'if-none-match': '"e1"' })).status, 304);
+  assert.equal((await ask('/pack/abm')).status, 401); assert.equal((await ask('/pack/abm', auth(await pass({ sub: 'u2' })))).status, 402); assert.equal((await ask('/pack/abm', auth(await pass({}, thief)))).status, 401);
+  const r = await ask('/pack/abm', auth(await pass())); assert.equal(r.status, 200); assert.equal(await r.text(), '{"v":1}'); assert.equal(r.headers.get('cache-control'), 'no-store');
+  assert.equal((await ask('/pack/brbl', auth(await pass()))).status, 404); assert.equal((await ask('/pack/../abm/A01')).status, 404); console.log('the packs hold'); }

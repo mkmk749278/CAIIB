@@ -25,7 +25,7 @@ import kotlin.math.abs
 @Immutable @Serializable data class Seen(val at: Int = 0, val done: Boolean = false, val t: Long = 0)
 @Immutable @Serializable data class Box(val b: Int, val d: Long)
 @Immutable @Serializable data class Saved(val runs: Map<String, Run> = emptyMap(), val lasts: Map<String, Int> = emptyMap(), val paper: String = "full", val coach: Boolean = false, val warm: Int? = null,
-    val module: String = "A", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null,
+    val module: String = "A", val course: String = "bfm", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null,
     val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
 
 /** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight; no, noTill: how often "Not now" was said to signing in, and the day we may ask again. */
@@ -51,38 +51,56 @@ fun money(v: String, u: String) = when { u == "rupees" -> "₹$v"; u.startsWith(
 fun Question.mark() = if (typed) money(show, unit) else opts[a].t
 fun Question.yours(r: Ans) = if (typed) money(r.v!!, unit) else opts[r.v!!.toInt()].t
 
-fun title(p: String) = when { p == "ten" -> "Quick ten"; p == "fix" -> "Your misses"; p.startsWith("mod") -> "Module ${p.last()}"; else -> "Full paper" }
+/** The number of a paper: full is 1, full2 is 2, modB is 1, modB2 is 2. */
+fun nth(p: String) = p.takeLastWhile(Char::isDigit).ifEmpty { "1" }.toInt()
 fun minutes(n: Int) = (n * 12 + 9) / 10
 
 /** The student's progress and every rule about it. It stays on the phone, and in the account of a student who signs in. */
-class Store(content: Content, start: Saved, private val write: (Saved) -> Unit = {}) {
-    var c by mutableStateOf(content)
+class Store(private var home: Content, start: Saved, private val packs: (String) -> Pack? = { null }, private val write: (Saved) -> Unit = {}) {
+    private var pack: Pair<String, Pack?> = start.course to packs(start.course)
+    /** The subject being studied now. Each subject keeps its own tests, classes and cards; days and settings are shared. */
+    var c by mutableStateOf(home.of(start.course, pack.second)); private set
     var s by mutableStateOf(start); private set
-    fun edit(mine: Boolean = true, f: (Saved) -> Saved) { s = f(s).let { if (mine) it.copy(t = System.currentTimeMillis()) else it }; write(s) }
-    fun clear() = edit { Saved(prefs = it.prefs, born = System.currentTimeMillis()) }
+    /** Why there are no tests yet, when the gate said so. */
+    var why by mutableStateOf("")
+    fun course(id: String) { if (id == s.course) return; why = ""; pack = id to packs(id); edit { it.copy(course = id, paper = "full", module = "A") } ; c = home.of(id, pack.second) }
+    /** A newer list of classes, or the questions of a subject, have arrived. */
+    fun renew(h: Content) { home = h; c = h.of(s.course, pack.second) }
+    fun add(id: String, p: Pack) { if (id == s.course) { pack = id to p; why = ""; c = home.of(id, p) } }
+    /** Every subject of the app, in the order of the two exams. */
+    fun subjects(): List<Course> = listOf(Course(home.id, home.paper, home.short, home.name, home.modules, home.classes)) + home.courses
+    private fun settle() { if (s.course != c.id && home.courses.any { it.id == s.course } || s.course == home.id && c.id != home.id) { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) } }
+    private fun key(p: String) = if (c.id == "bfm") p else "${c.id}.$p"
+    fun last(p: String) = s.lasts[key(p)]
+    fun edit(mine: Boolean = true, f: (Saved) -> Saved) { s = f(s).let { if (mine) it.copy(t = System.currentTimeMillis()) else it }; if (s.course != c.id) settle(); write(s) }
+    fun clear() = edit { Saved(prefs = it.prefs, course = it.course, born = System.currentTimeMillis()) }
 
     /* tests */
-    fun ids(p: String): List<String> = when { p == "fix" -> s.runs["fix"]?.ids.orEmpty(); p == "ten" -> c.ten; p.startsWith("mod") -> c.questions.filter { it.module == p.takeLast(1) }.map { it.id }; else -> c.questions.map { it.id } }
+    fun ids(p: String): List<String> = if (p == "fix") s.runs[key(p)]?.ids.orEmpty() else c.tests[p].orEmpty()
+    /** The tests of one kind, in order: many("full"), many("modB"). */
+    fun many(kind: String) = c.tests.keys.filter { it.trimEnd { x -> x.isDigit() } == kind }.sortedBy(::nth)
+    fun title(p: String) = when { p == "ten" -> "Quick ten"; p == "fix" -> "Your misses"; p == "cases" -> "Long cases"; p.startsWith("quiz.") -> "Class quiz"; p.startsWith("mod") -> "Module ${p[3]}" + if (many(p.take(4)).size > 1) ", test ${nth(p)}" else ""; else -> "Full paper" + if (many("full").size > 1) " ${nth(p)}" else "" }
     /** The run of this paper, if every question in it still exists. */
-    fun run(p: String): Run? = s.runs[p]?.takeIf { r -> r.ids.isNotEmpty() && r.a.size == r.ids.size && r.ids.all(c.byId::containsKey) }
+    fun run(p: String): Run? = s.runs[key(p)]?.takeIf { r -> r.ids.isNotEmpty() && r.a.size == r.ids.size && r.ids.all(c.byId::containsKey) }
     fun questions(r: Run) = r.ids.map { c.byId.getValue(it) }
-    fun start(p: String, ids: List<String> = ids(p), coach: Boolean = s.coach) = edit { it.copy(paper = p, runs = it.runs + (p to Run(ids, coach || p == "fix", minutes(ids.size) * 60))) }
-    fun run(p: String, f: (Run) -> Run) { s.runs[p]?.let { r -> edit { it.copy(runs = it.runs + (p to f(r))) } } }
+    fun start(p: String, ids: List<String> = ids(p), coach: Boolean = s.coach) = edit { val quiz = p.startsWith("quiz.")
+        it.copy(paper = if (quiz) it.paper else p, runs = (if (quiz) it.runs.filterKeys { k -> "quiz." !in k } else it.runs) + (key(p) to Run(ids, coach || quiz || p == "fix", minutes(ids.size) * 60))) }  // of the class quizzes only the newest is kept; the scores stay in lasts
+    fun run(p: String, f: (Run) -> Run) { s.runs[key(p)]?.let { r -> edit { it.copy(runs = it.runs + (key(p) to f(r))) } } }
     fun answer(p: String, i: Int, f: (Ans) -> Ans) { run(p) { r -> r.copy(a = r.a.mapIndexed { k, a -> if (k == i) f(a) else a }) }; did() }
     fun finish(p: String) {
         val r = run(p) ?: return; if (r.done) return
         val q = questions(r); val wrong = q.indices.filter { r.a[it].has && !q[it].right(r.a[it]) }.map { q[it].id }
-        edit { it.copy(runs = it.runs + (p to r.copy(done = true)), lasts = it.lasts + (p to score(r)), deck = (it.deck + wrong).distinct(), cards = it.cards - wrong.map { w -> "q:$w" }.toSet()) }
+        edit { it.copy(runs = it.runs + (key(p) to r.copy(done = true)), lasts = it.lasts + (key(p) to score(r)), deck = (it.deck + wrong).distinct(), cards = it.cards - wrong.map { w -> "q:$w" }.toSet()) }
     }
     fun score(r: Run) = questions(r).withIndex().count { (i, q) -> q.right(r.a[i]) }
     /** The weakest module: from the last full paper, else from the module tests taken. */
     fun weakest(): Triple<String, Int, Int>? {
-        val full = run("full")?.takeIf { it.done }
-        val all = if (full != null) byModule(full) else MODS.mapNotNull { m -> s.lasts["mod$m"]?.let { Triple(m, it, ids("mod$m").size) } }
+        val full = many("full").reversed().firstNotNullOfOrNull { p -> run(p)?.takeIf { it.done } }
+        val all = if (full != null) byModule(full) else MODS.mapNotNull { m -> last("mod$m")?.let { Triple(m, it, ids("mod$m").size) } }
         return all.filter { it.third > 0 && it.second < it.third }.minByOrNull { it.second / it.third.toFloat() }
     }
     fun byModule(r: Run) = questions(r).let { q -> MODS.map { m -> val k = q.indices.filter { q[it].module == m }; Triple(m, k.count { q[it].right(r.a[it]) }, k.size) } }
-    val papers get() = listOf("full", "ten") + MODS.map { "mod$it" } + "fix"
+    val papers get() = c.tests.keys.filter { !it.startsWith("quiz.") } + "fix" + listOfNotNull(s.runs.keys.firstOrNull { "quiz." in it && it.startsWith(key("quiz.")) }?.let { if (c.id == "bfm") it else it.substringAfter("${c.id}.") })
     fun waiting(except: String? = null) = papers.firstOrNull { it != except && run(it)?.waiting == true }
 
     /* classes */
@@ -118,7 +136,7 @@ class Store(content: Content, start: Saved, private val write: (Saved) -> Unit =
                 runCatching { f.copyTo(File(ctx.filesDir, "state-broken.json"), true) }; Saved() }
             val q = Channel<Saved>(Channel.CONFLATED)
             CoroutineScope(SupervisorJob() + Dispatchers.IO).launch { for (x in q) { runCatching { Source.write(f, JSON.encodeToString(x)) }; delay(700) } }
-            return Store(content, old) { q.trySend(it) }
+            return Store(content, old, { id -> Packs.kept(ctx, id) }) { q.trySend(it) }
         }
     }
 }

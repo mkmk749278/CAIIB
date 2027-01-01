@@ -146,6 +146,8 @@ def boxes():
 # ---------- who does what (no Drive, no mail: tested by tools/gemini/test_pool.py)
 def cls(slug):
     """BRBL_LISTEN_C29 and JAIIB_PPB_LISTEN_A05_r4a -> the class that is heard; other jobs -> ''."""
+    q = re.match(r'(?:QUIZ|SOLVE)_(.+)', slug)  # the questions of a class for the app: another Gemini solves what one wrote
+    if q: return 'QUIZ_' + q[1]
     m = re.match(r'.+_LISTEN_[A-Z]+\d*[a-z]?(?=_|$)', slug); return m[0] if m else ''
 
 

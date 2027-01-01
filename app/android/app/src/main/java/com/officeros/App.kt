@@ -53,11 +53,11 @@ class MainActivity : ComponentActivity() {
         installSplashScreen().setKeepOnScreenCondition { store == null }
         bars()
         super.onCreate(savedInstanceState)
-        lifecycleScope.launch { val s = (application as App).store.await(); me = (application as App).me.await(); store = s; me?.sync(); Bell.set(this@MainActivity, s.s.prefs.bell); withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.c = it } }
+        lifecycleScope.launch { val s = (application as App).store.await(); me = (application as App).me.await(); store = s; me?.sync(); Bell.set(this@MainActivity, s.s.prefs.bell); withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.renew(it) } }
         setContent {
             val s = store; val prefs by remember(s) { derivedStateOf { s?.s?.prefs ?: Prefs() } }; val night = isSystemInDarkTheme(); val dark = SHADES[prefs.theme]?.dark ?: night
             LaunchedEffect(dark) { bars(dark) }
-            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a, remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }) }
+            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a, remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }) { id -> val p = a.pass(); withContext(Dispatchers.IO) { Packs.fresh(this@MainActivity, id, p) } } }
         }
     }
     override fun onStart() { super.onStart(); me?.sync(true); beat = lifecycleScope.launch { while (true) { delay(4_000); me?.tick() } } }
@@ -91,8 +91,10 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
 }
 private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Screen.Classes, "Classes", { Ic.video }), Triple(Screen.Tests, "Tests", { Ic.test }), Triple(Screen.Revise, "Revise", { Ic.cards }))
 
-@Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today)) {
+@Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today), packs: (suspend (String) -> Pack?)? = null) {
     val nav = remember2(first)
+    // the questions of the subject on the screen: asked for when it is chosen, and again after signing in
+    val course = store.s.course; if (packs != null) LaunchedEffect(course, me.who) { try { packs(course)?.let { store.add(course, it) } } catch (e: Said) { if (course != "bfm") store.why = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { } }
     val top = nav.stack.last(); val tabbed = TABS.any { it.first == top }
     val lists = TABS.map { rememberLazyListState() }
     val move = spring<IntOffset>(dampingRatio = 1f, stiffness = 420f); val fade = tween<Float>(160)
