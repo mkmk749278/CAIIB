@@ -1,0 +1,11 @@
+{
+  "id": "ABM_C08",
+  "look": "room",
+  "audio": "ABM/C08/stage/master.wav",
+  "script": "course/abm/C/C08/script_class.md",
+  "entry": "abm_c08_full.html",
+  "duration": 1200.308,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}

@@ -1,0 +1,450 @@
+{
+  "lesson": "ABM_C08",
+  "duration": 1200.308,
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "what": "Why Profit Alone Is Not Enough",
+      "band": 3
+    },
+    {
+      "t": 21.32,
+      "line_id": "N004",
+      "what": "Ratio Analysis",
+      "band": 3
+    },
+    {
+      "t": 39.64,
+      "line_id": "N006",
+      "what": "Liquidity \u00b7 Current Ratio",
+      "band": 3
+    },
+    {
+      "t": 59.2,
+      "line_id": "N009",
+      "what": "Current Ratio = 400 \u00f7 320 = 1.25",
+      "band": 3
+    },
+    {
+      "t": 69.5,
+      "line_id": "N012",
+      "what": "2nd Method: 25% CA from LT funds",
+      "band": 3
+    },
+    {
+      "t": 85.28,
+      "line_id": "N013",
+      "what": "Liquidity \u00b7 Quick (Acid-Test) Ratio",
+      "band": 3
+    },
+    {
+      "t": 117.0,
+      "line_id": "N019",
+      "what": "Quick Assets = 400 \u2212 180 = \u20b9220 L",
+      "band": 3
+    },
+    {
+      "t": 121.0,
+      "line_id": "N020",
+      "what": "Quick Ratio = 220 \u00f7 320 = 0.69",
+      "band": 3
+    },
+    {
+      "t": 132.66,
+      "line_id": "N022",
+      "what": "Practice \u00b7 Current & Quick Ratio",
+      "band": 3
+    },
+    {
+      "t": 165.4,
+      "line_id": "N023",
+      "what": "Current Ratio = 150 \u00f7 100 = 1.50",
+      "band": 3
+    },
+    {
+      "t": 168.0,
+      "line_id": "N024",
+      "what": "Quick Assets = 150 \u2212 60 = \u20b990 L",
+      "band": 3
+    },
+    {
+      "t": 170.8,
+      "line_id": "N025",
+      "what": "Quick Ratio = 90 \u00f7 100 = 0.90",
+      "band": 3
+    },
+    {
+      "t": 178.2,
+      "line_id": "N025a",
+      "what": "Exam Sum \u00b7 ST Loan for Machine",
+      "band": 3
+    },
+    {
+      "t": 226.8,
+      "line_id": "N025b",
+      "what": "Machine = Fixed Asset \u2192 CA stays \u20b95,000",
+      "band": 3
+    },
+    {
+      "t": 231.0,
+      "line_id": "N025b",
+      "what": "Max CL = 5,000 \u00f7 1.25 = \u20b94,000",
+      "band": 3
+    },
+    {
+      "t": 234.8,
+      "line_id": "N025b",
+      "what": "New Loan = 4,000 \u2212 3,000 = \u20b91,000",
+      "band": 3
+    },
+    {
+      "t": 237.14,
+      "line_id": "N025c",
+      "what": "Current Ratio \u00b7 Same-Amount Rule",
+      "band": 3
+    },
+    {
+      "t": 250.18,
+      "line_id": "N025d",
+      "what": "Exam Shortcut",
+      "band": 3
+    },
+    {
+      "t": 262.36,
+      "line_id": "N026",
+      "what": "Leverage \u00b7 Debt-to-Equity Ratio",
+      "band": 3
+    },
+    {
+      "t": 299.2,
+      "line_id": "N030",
+      "what": "D/E = 320 \u00f7 650 = 0.49",
+      "band": 3
+    },
+    {
+      "t": 307.94,
+      "line_id": "N031",
+      "what": "Leverage \u00b7 TOL / TNW & Exam Twist",
+      "band": 3
+    },
+    {
+      "t": 331.8,
+      "line_id": "N034",
+      "what": "TOL / TNW = 640 \u00f7 650 = 0.98 (Good)",
+      "band": 3
+    },
+    {
+      "t": 340.0,
+      "line_id": "N034a",
+      "what": "Twist: Denominator = Total Tangible Asse",
+      "band": 3
+    },
+    {
+      "t": 359.62,
+      "line_id": "N035",
+      "what": "Practice \u00b7 D/E & TOL / TNW",
+      "band": 3
+    },
+    {
+      "t": 390.2,
+      "line_id": "N036",
+      "what": "D/E = 200 \u00f7 100 = 2.0",
+      "band": 3
+    },
+    {
+      "t": 392.2,
+      "line_id": "N037",
+      "what": "TOL = 200 + 100 = \u20b9300 L",
+      "band": 3
+    },
+    {
+      "t": 396.5,
+      "line_id": "N038",
+      "what": "TOL / TNW = 300 \u00f7 100 = 3.0",
+      "band": 3
+    },
+    {
+      "t": 402.92,
+      "line_id": "N039",
+      "what": "Coverage \u00b7 Interest Coverage Ratio",
+      "band": 3
+    },
+    {
+      "t": 431.0,
+      "line_id": "N042",
+      "what": "ICR = 270 \u00f7 70 = 3.86\u00d7",
+      "band": 3
+    },
+    {
+      "t": 437.68,
+      "line_id": "N043",
+      "what": "Coverage \u00b7 DSCR (Interest + Principal)",
+      "band": 3
+    },
+    {
+      "t": 469.0,
+      "line_id": "N047",
+      "what": "Debt Service = 70 + 80 = \u20b9150 L",
+      "band": 3
+    },
+    {
+      "t": 475.0,
+      "line_id": "N048",
+      "what": "DSCR = 300 \u00f7 150 = 2.0",
+      "band": 3
+    },
+    {
+      "t": 481.22,
+      "line_id": "N049",
+      "what": "Whole-Loan DSCR \u00b7 Never Average!",
+      "band": 3
+    },
+    {
+      "t": 529.0,
+      "line_id": "N052",
+      "what": "Total Cash = 100 + 90 = \u20b9190 L",
+      "band": 3
+    },
+    {
+      "t": 531.0,
+      "line_id": "N052",
+      "what": "Total Due = 100 + 30 = \u20b9130 L",
+      "band": 3
+    },
+    {
+      "t": 533.0,
+      "line_id": "N052",
+      "what": "Whole-Loan DSCR = 190 \u00f7 130 = 1.46",
+      "band": 3
+    },
+    {
+      "t": 540.18,
+      "line_id": "N053",
+      "what": "Activity \u00b7 Inventory Turnover",
+      "band": 3
+    },
+    {
+      "t": 578.5,
+      "line_id": "N058",
+      "what": "Inventory Turnover = 1,400 \u00f7 175 = 8\u00d7",
+      "band": 3
+    },
+    {
+      "t": 585.5,
+      "line_id": "N059",
+      "what": "Holding Days = 365 \u00f7 8 \u2248 46 days",
+      "band": 3
+    },
+    {
+      "t": 592.2,
+      "line_id": "N060",
+      "what": "Activity \u00b7 Debtors Turnover & Cash Cycle",
+      "band": 3
+    },
+    {
+      "t": 606.5,
+      "line_id": "N062",
+      "what": "Debtors Turnover = 2,000 \u00f7 225 = 8.89\u00d7",
+      "band": 3
+    },
+    {
+      "t": 610.0,
+      "line_id": "N063",
+      "what": "Collection Days = 365 \u00f7 8.89 \u2248 41 days",
+      "band": 3
+    },
+    {
+      "t": 615.5,
+      "line_id": "N064",
+      "what": "46 (stock) + 41 (dealers) = 87 days",
+      "band": 3
+    },
+    {
+      "t": 627.44,
+      "line_id": "N065",
+      "what": "Practice \u00b7 Debtors Collection Days",
+      "band": 3
+    },
+    {
+      "t": 654.2,
+      "line_id": "N066",
+      "what": "Reveal: Practice \u00b7 Debtors Collection Days",
+      "band": 3
+    },
+    {
+      "t": 667.45,
+      "line_id": "N067",
+      "what": "Profitability \u00b7 Gross, Operating & Net Margins",
+      "band": 3
+    },
+    {
+      "t": 732.0,
+      "line_id": "N068c",
+      "what": "Gross Margin = 4 \u00f7 12 = 33.3%",
+      "band": 3
+    },
+    {
+      "t": 735.5,
+      "line_id": "N068c",
+      "what": "Operating Margin = 3 \u00f7 12 = 25%",
+      "band": 3
+    },
+    {
+      "t": 744.61,
+      "line_id": "N069",
+      "what": "Profitability \u00b7 ROCE & ROE",
+      "band": 3
+    },
+    {
+      "t": 766.13,
+      "line_id": "N072",
+      "what": "ROE (Owners Only)",
+      "band": 3
+    },
+    {
+      "t": 779.29,
+      "line_id": "N073",
+      "what": "DuPont Analysis \u00b7 3 Drivers of ROE",
+      "band": 3
+    },
+    {
+      "t": 807.21,
+      "line_id": "N076",
+      "what": "Risk Check",
+      "band": 3
+    },
+    {
+      "t": 817.51,
+      "line_id": "N076a",
+      "what": "Share Ratios \u00b7 EPS & P/E Ratio",
+      "band": 3
+    },
+    {
+      "t": 862.2,
+      "line_id": "N076c",
+      "what": "EPS = (50 \u2212 10) \u00f7 8 = \u20b95 / share",
+      "band": 3
+    },
+    {
+      "t": 865.5,
+      "line_id": "N076c",
+      "what": "P/E = 60 \u00f7 5 = 12 times",
+      "band": 3
+    },
+    {
+      "t": 868.29,
+      "line_id": "N076d",
+      "what": "Next Ratios & Sarang Pumps Verdict",
+      "band": 3
+    },
+    {
+      "t": 888.17,
+      "line_id": "N077",
+      "what": "Sarang Verdict",
+      "band": 3
+    },
+    {
+      "t": 899.07,
+      "line_id": "N078",
+      "what": "Case Q1 \u00b7 Paying a Supplier in Cash",
+      "band": 3
+    },
+    {
+      "t": 949.5,
+      "line_id": "N081",
+      "what": "Reveal: Case Q1 \u00b7 Paying a Supplier in Cash",
+      "band": 3
+    },
+    {
+      "t": 968.11,
+      "line_id": "N083",
+      "what": "Case Q2 \u00b7 DSCR Check",
+      "band": 3
+    },
+    {
+      "t": 999.0,
+      "line_id": "N084",
+      "what": "Cash = 40 + 20 + 20 = \u20b980 L",
+      "band": 3
+    },
+    {
+      "t": 1001.5,
+      "line_id": "N085",
+      "what": "Debt Service = 20 + 30 = \u20b950 L",
+      "band": 3
+    },
+    {
+      "t": 1004.8,
+      "line_id": "N086",
+      "what": "DSCR = 80 \u00f7 50 = 1.60",
+      "band": 3
+    },
+    {
+      "t": 1010.97,
+      "line_id": "N087",
+      "what": "Case Q3 \u00b7 DuPont Risk Comparison",
+      "band": 3
+    },
+    {
+      "t": 1043.0,
+      "line_id": "N088",
+      "what": "Reveal: Case Q3 \u00b7 DuPont Risk Comparison",
+      "band": 3
+    },
+    {
+      "t": 1050.99,
+      "line_id": "N089",
+      "what": "Case Q4 \u00b7 Debtors Collection Delay",
+      "band": 3
+    },
+    {
+      "t": 1079.6,
+      "line_id": "N090",
+      "what": "Debtors Turnover = 480 \u00f7 60 = 8\u00d7",
+      "band": 3
+    },
+    {
+      "t": 1082.5,
+      "line_id": "N091",
+      "what": "Collection Days = 360 \u00f7 8 = 45 days",
+      "band": 3
+    },
+    {
+      "t": 1090.15,
+      "line_id": "N092",
+      "what": "Case Q5 \u00b7 Spot the Deal-Breaker",
+      "band": 3
+    },
+    {
+      "t": 1112.2,
+      "line_id": "N093",
+      "what": "Reveal: Case Q5 \u00b7 Spot the Deal-Breaker",
+      "band": 3
+    },
+    {
+      "t": 1119.97,
+      "line_id": "N094",
+      "what": "4-Point Memory Recall",
+      "band": 3
+    },
+    {
+      "t": 1167.4,
+      "line_id": "N095",
+      "what": "Reveal: 4-Point Memory Recall",
+      "band": 3
+    },
+    {
+      "t": 1179.8,
+      "line_id": "N095",
+      "what": "One Doubt to Keep",
+      "band": 3
+    },
+    {
+      "t": 1195.0,
+      "line_id": "N098",
+      "what": "OfficerOS",
+      "band": 3
+    }
+  ]
+}
