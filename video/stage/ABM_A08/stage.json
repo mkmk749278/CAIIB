@@ -1,0 +1,15 @@
+{
+  "id": "ABM_A08",
+  "look": "room",
+  "title": "Skewness and Kurtosis",
+  "audio": "ABM/A08/stage/master.wav",
+  "script": "course/abm/A/A08/script_class.md",
+  "entry": "abm_a08_full.html",
+  "words": "data/abm_a08_words.json",
+  "captions": "data/abm_a08_captions.js",
+  "beats": "data/abm_a08_beats.json",
+  "duration": 2021.445,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
