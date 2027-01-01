@@ -31,10 +31,14 @@ def show(o):
     return '\n'.join(L + ([f"  {'ABCD'[k]}: {z['t']}" for k, z in enumerate(o['opts'])] if 'opts' in o else [f"  (type the figure, in {o['unit']})"]))
 def done(x): return Q / 'done' / (x.replace('/', '.') + '.json')
 def send(L):
-    have = handoff.drive('rclone', 'lsf', '--dirs-only', 'gd:_gemini/handoff').split(); d = pathlib.Path(tempfile.mkdtemp()); n = 0
+    have = {}
+    for z in handoff.drive('rclone', 'lsf', '-R', '--files-only', '--include', 'SOLVE_*/*', 'gd:_gemini/handoff').split('\n'):
+        if '/' in z: a, b = z.split('/', 1); h = have.setdefault(a, {'done': False, 'size': None}); h['done'] |= b.startswith('from_gemini'); h['size'] = 1 if b == 'to_gemini.md' else h['size']
+    fresh = [x for x in L if x in MORE]; d = pathlib.Path(tempfile.mkdtemp()); n = 0
     for x in L:
         name, job = quiz_job.build(x); name = name.replace('QUIZ_', 'SOLVE_'); o = json.loads((Q / 'ok' / (x.replace('/', '.') + '.json')).read_text())
-        if name + '/' in have or len(o) < 2: print(x, 'asked before, or nothing to solve'); continue
+        sent = have.get(name)  # an open request is written again when questions were added to it since
+        if sent is not None and (sent['done'] or sent['size'] is None or x not in fresh) or len(o) < 2: print(x, 'asked before, or nothing to solve'); continue
         s, i = x.split('/'); (d / name).mkdir(); n += 1
         (d / name / 'to_gemini.md').write_text(TEXT.format(name=quiz_job.NAME[s], cls=i, now=handoff.ist(), first=o[0]['id'], second=o[1]['id'], qs='\n\n'.join(map(show, o)), lines=job.split('## The spoken words of the class\n')[1]) + handoff.WAKE, encoding='utf-8')
     if n: handoff.drive('rclone', 'copy', str(d), 'gd:_gemini/handoff', '--transfers', '8')
@@ -54,7 +58,7 @@ def judge():
         (Q / 'done').mkdir(exist_ok=True); done(x).write_text(json.dumps(good, ensure_ascii=False, indent=1), encoding='utf-8'); tot[0] += len(good)
     print(f'\n{tot[0]} agreed, {tot[1]} to read')
 if __name__ == '__main__':
-    c, *a = sys.argv[1:]
+    c, *a = sys.argv[1:]; MORE = a if '--more' in a else []; a = [x for x in a if x[0] != '-']
     if c == 'send': send(a)
     elif c == 'judge': judge()
     elif c in ('drop', 'keep'): f = Q / 'said.json'; d = json.loads(f.read_text()) if f.exists() else {}; d.update({k: c for k in a}); f.write_text(json.dumps(d, indent=0))
