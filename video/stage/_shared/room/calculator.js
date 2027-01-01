@@ -10,6 +10,7 @@
 
   function formatNum(n, maxDec = 4) {
     if (n === null || n === undefined || Number.isNaN(n)) return '0';
+    if (n && Math.abs(n) < 0.01) maxDec = Math.max(maxDec, 6); // 0.000268, never 0.0003
     const fixed = Number(n).toFixed(maxDec);
     return fixed.replace(/\.?0+$/, '') || '0';
   }
