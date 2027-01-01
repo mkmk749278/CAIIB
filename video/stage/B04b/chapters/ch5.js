@@ -167,12 +167,14 @@ window.B04b_CHAPTERS[5] = [
     "myth": {
       "t": 1097.512,
       "title": "Slip 1",
-      "text": "÷ 1,000 instead of ÷ 100 (cr → bn)"
+      "text": "÷ 1,000 instead of ÷ 100 (cr → bn)",
+      "label": "Slip 1"
     },
     "truth": {
       "t": 1101.834,
       "title": "Slip 2",
-      "text": "RBI sets add-on (SREP), not the bank"
+      "text": "RBI sets add-on (SREP), not the bank",
+      "label": "Slip 2"
     }
   },
   {

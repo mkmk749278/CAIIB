@@ -31,7 +31,7 @@
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/"/g, '&quot;').replace(/x\u0304(&\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');
   }
 
   function clamp(v, lo, hi) {
@@ -175,7 +175,7 @@
       const p = easeOut(extra.strikeProg);
       const x1 = x + 28;
       const x2 = x + 28 + (w - 56) * p;
-      const my = y + h / 2;
+      const my = y + h / 2 + (cfg.label && cfg.body && !cfg.big ? 24 : 0);
       strikeSvg = `<line x1="${x1}" y1="${my}" x2="${x2}" y2="${my}" stroke="${P.coral}" stroke-width="6" stroke-linecap="round"/>`;
     }
 
@@ -332,7 +332,7 @@
     if (myth && t >= myth.t) {
       const op = fade(t, myth.t, 0.20);
       const sp = myth.strikeAt && t >= myth.strikeAt ? (t - myth.strikeAt) / 0.32 : 0;
-      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);
+      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);
       if (myth.body2 && myth.body2At && t >= myth.body2At) cfg.body = myth.body2;
       svg += renderCard(150, 140, 980, 175, cfg, op, { strikeProg: sp });
     }
@@ -519,7 +519,7 @@
       if (sc.answer3 && sc.answer3At && t >= sc.answer3At) aText = sc.answer3;
       if (sc.answer4 && sc.answer4At && t >= sc.answer4At) aText = sc.answer4;
       if (sc.answer5 && sc.answer5At && t >= sc.answer5At) aText = sc.answer5;
-      const ay = opts.length ? 635 : 445;
+      const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 : 445;
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;
