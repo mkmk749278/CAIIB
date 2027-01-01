@@ -1,0 +1,1286 @@
+{
+  "lesson": "ABM_C03c",
+  "beats": [
+    {
+      "t": 0.5,
+      "band": 3,
+      "line_id": "N001",
+      "word": "Two",
+      "what": "Two Angry Letters"
+    },
+    {
+      "t": 7.24,
+      "band": 3,
+      "line_id": "N002",
+      "word": "The",
+      "what": "Small Enterprise"
+    },
+    {
+      "t": 14.36,
+      "band": 3,
+      "line_id": "N002",
+      "word": "weeks",
+      "what": "Moved in weeks"
+    },
+    {
+      "t": 18.66,
+      "band": 3,
+      "line_id": "N003",
+      "word": "The",
+      "what": "Large Factory"
+    },
+    {
+      "t": 26.72,
+      "band": 3,
+      "line_id": "N003",
+      "word": "months.",
+      "what": "Flat for months"
+    },
+    {
+      "t": 28.44,
+      "band": 3,
+      "line_id": "N004",
+      "word": "Same",
+      "what": "Same Bank · Same Branch"
+    },
+    {
+      "t": 33.1,
+      "band": 3,
+      "line_id": "N004",
+      "word": "mistake?",
+      "what": "Did somebody make a mistake?"
+    },
+    {
+      "t": 38.12,
+      "band": 3,
+      "line_id": "N005",
+      "word": "No.",
+      "what": "No."
+    },
+    {
+      "t": 41.14,
+      "band": 3,
+      "line_id": "N005",
+      "word": "hooks.",
+      "what": "Two loans hang on two different hooks"
+    },
+    {
+      "t": 44.24,
+      "band": 3,
+      "line_id": "N005",
+      "word": "letters",
+      "what": "You will answer both letters today"
+    },
+    {
+      "t": 46.0,
+      "band": 3,
+      "line_id": "N006",
+      "word": "Every",
+      "what": "Floating Rate = 2 Parts"
+    },
+    {
+      "t": 48.8,
+      "band": 3,
+      "line_id": "N006",
+      "word": "number",
+      "what": "Benchmark"
+    },
+    {
+      "t": 52.72,
+      "band": 3,
+      "line_id": "N006",
+      "word": "benchmark,",
+      "what": "The Hook"
+    },
+    {
+      "t": 57.06,
+      "band": 3,
+      "line_id": "N006",
+      "word": "spread.",
+      "what": "Spread"
+    },
+    {
+      "t": 59.6,
+      "band": 3,
+      "line_id": "N007",
+      "word": "In",
+      "what": "Fixed stays flat"
+    },
+    {
+      "t": 63.56,
+      "band": 3,
+      "line_id": "N007",
+      "word": "floating",
+      "what": "Moves up & down"
+    },
+    {
+      "t": 68.12,
+      "band": 3,
+      "line_id": "N008",
+      "word": "And",
+      "what": "Floor: never lend below"
+    },
+    {
+      "t": 70.96,
+      "band": 3,
+      "line_id": "N008",
+      "word": "spread",
+      "what": "Zero allowed, never < 0"
+    },
+    {
+      "t": 74.68,
+      "band": 3,
+      "line_id": "N009",
+      "word": "Vaishali",
+      "what": "RBI Benchmark Timeline"
+    },
+    {
+      "t": 80.12,
+      "band": 3,
+      "line_id": "N009",
+      "word": "dates,",
+      "what": "Know the 3 benchmark shifts"
+    },
+    {
+      "t": 83.58,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Benchmark",
+      "what": "BPLR · Benchmark Prime Lending Rate"
+    },
+    {
+      "t": 85.86,
+      "band": 3,
+      "line_id": "N010",
+      "word": "ended",
+      "what": "BPLR · Ended mid-2010"
+    },
+    {
+      "t": 89.2,
+      "band": 3,
+      "line_id": "N010",
+      "word": "Base",
+      "what": "Base Rate · 1 Jul 2010"
+    },
+    {
+      "t": 95.98,
+      "band": 3,
+      "line_id": "N010",
+      "word": "quarter.",
+      "what": "Base Rate · 1 Jul 2010 (quarterly)"
+    },
+    {
+      "t": 96.84,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "The",
+      "what": "BPLR: a closer look"
+    },
+    {
+      "t": 103.02,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "made",
+      "what": "BPLR had 3 parts inside"
+    },
+    {
+      "t": 105.54,
+      "band": 3,
+      "line_id": "N010a",
+      "word": "money",
+      "what": "BPLR: Funds + Opex + Margin"
+    },
+    {
+      "t": 113.06,
+      "band": 3,
+      "line_id": "N011",
+      "word": "On",
+      "what": "MCLR · 1 Apr 2016"
+    },
+    {
+      "t": 119.6,
+      "band": 3,
+      "line_id": "N011",
+      "word": "marginal",
+      "what": "MCLR · Marginal Cost of Funds"
+    },
+    {
+      "t": 122.8,
+      "band": 3,
+      "line_id": "N012",
+      "word": "And",
+      "what": "External Benchmark · Oct 2019"
+    },
+    {
+      "t": 129.08,
+      "band": 3,
+      "line_id": "N013",
+      "word": "Marginal",
+      "what": "What 'Marginal' Means"
+    },
+    {
+      "t": 132.62,
+      "band": 3,
+      "line_id": "N013",
+      "word": "old",
+      "what": "Old Deposits"
+    },
+    {
+      "t": 134.42,
+      "band": 3,
+      "line_id": "N013",
+      "word": "new",
+      "what": "New Money"
+    },
+    {
+      "t": 136.84,
+      "band": 3,
+      "line_id": "N014",
+      "word": "Inside",
+      "what": "4 Parts Inside MCLR"
+    },
+    {
+      "t": 140.58,
+      "band": 3,
+      "line_id": "N014",
+      "word": "milk",
+      "what": "1. Funds"
+    },
+    {
+      "t": 143.58,
+      "band": 3,
+      "line_id": "N015",
+      "word": "First,",
+      "what": "Marginal Cost"
+    },
+    {
+      "t": 145.7,
+      "band": 3,
+      "line_id": "N015",
+      "word": "bank",
+      "what": "Cost of funds"
+    },
+    {
+      "t": 149.74,
+      "band": 3,
+      "line_id": "N016",
+      "word": "Second,",
+      "what": "2. CRR"
+    },
+    {
+      "t": 152.8,
+      "band": 3,
+      "line_id": "N016",
+      "word": "keeps",
+      "what": "RBI pays 0% on CRR"
+    },
+    {
+      "t": 159.28,
+      "band": 3,
+      "line_id": "N016",
+      "word": "negative",
+      "what": "Negative carry"
+    },
+    {
+      "t": 161.64,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "On",
+      "what": "Which deposits count?"
+    },
+    {
+      "t": 166.66,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "India.",
+      "what": "India only"
+    },
+    {
+      "t": 169.52,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "London.",
+      "what": "Foreign branch excluded"
+    },
+    {
+      "t": 171.92,
+      "band": 3,
+      "line_id": "N016a",
+      "word": "counted.",
+      "what": "India only"
+    },
+    {
+      "t": 172.96,
+      "band": 3,
+      "line_id": "N017",
+      "word": "Third,",
+      "what": "3. Opex"
+    },
+    {
+      "t": 177.16,
+      "band": 3,
+      "line_id": "N018",
+      "word": "And",
+      "what": "4. Tenor"
+    },
+    {
+      "t": 185.28,
+      "band": 3,
+      "line_id": "N019",
+      "word": "Now",
+      "what": "Recall · 4 Parts of MCLR"
+    },
+    {
+      "t": 191.16,
+      "band": 3,
+      "line_id": "N019",
+      "word": "bicycle,",
+      "what": "Funds · Unlent cash · Running · Lock-in"
+    },
+    {
+      "t": 203.8,
+      "band": 3,
+      "line_id": "N020",
+      "word": "Funds,",
+      "what": "Funds · CRR Carry · Opex · Tenor"
+    },
+    {
+      "t": 209.56,
+      "band": 3,
+      "line_id": "N021",
+      "word": "And",
+      "what": "Exam Favourite"
+    },
+    {
+      "t": 213.74,
+      "band": 3,
+      "line_id": "N021",
+      "word": "not",
+      "what": "Which one is NOT in MCLR?"
+    },
+    {
+      "t": 215.66,
+      "band": 3,
+      "line_id": "N021",
+      "word": "Tenor",
+      "what": "Tenor · Opex · Risk Premium?"
+    },
+    {
+      "t": 224.0,
+      "band": 3,
+      "line_id": "N022",
+      "word": "The",
+      "what": "Risk Premium"
+    },
+    {
+      "t": 226.32,
+      "band": 3,
+      "line_id": "N022",
+      "word": "same",
+      "what": "4 parts are same for every borrower"
+    },
+    {
+      "t": 228.54,
+      "band": 3,
+      "line_id": "N022",
+      "word": "risky",
+      "what": "How risky you are is about you"
+    },
+    {
+      "t": 232.36,
+      "band": 3,
+      "line_id": "N022",
+      "word": "rope,",
+      "what": "Borrower risk sits in the Spread"
+    },
+    {
+      "t": 234.18,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Another",
+      "what": "Exam Trap · CRR vs SLR"
+    },
+    {
+      "t": 237.14,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Negative",
+      "what": "Wrong Option"
+    },
+    {
+      "t": 240.06,
+      "band": 3,
+      "line_id": "N023",
+      "word": "away",
+      "what": "Strike myth"
+    },
+    {
+      "t": 241.52,
+      "band": 3,
+      "line_id": "N023",
+      "word": "SLR",
+      "what": "Correct Rule"
+    },
+    {
+      "t": 245.76,
+      "band": 3,
+      "line_id": "N023",
+      "word": "Only",
+      "what": "Only CRR earns 0%"
+    },
+    {
+      "t": 248.0,
+      "band": 3,
+      "line_id": "N024",
+      "word": "Let",
+      "what": "1-Year MCLR · 3 Steps"
+    },
+    {
+      "t": 251.78,
+      "band": 3,
+      "line_id": "N024",
+      "word": "calculator,",
+      "what": "3 steps · grab your calculator"
+    },
+    {
+      "t": 255.04,
+      "band": 3,
+      "line_id": "N025",
+      "word": "Step",
+      "what": "1. Cost of Funds"
+    },
+    {
+      "t": 259.96,
+      "band": 3,
+      "line_id": "N025",
+      "word": "six",
+      "what": "New deposits & borrowings: 6.5%"
+    },
+    {
+      "t": 262.48,
+      "band": 3,
+      "line_id": "N025",
+      "word": "fourteen",
+      "what": "Owners want 14% on equity"
+    },
+    {
+      "t": 265.9,
+      "band": 3,
+      "line_id": "N026",
+      "word": "ninety-two",
+      "what": "Weights: 92% deposits · 8% equity"
+    },
+    {
+      "t": 271.28,
+      "band": 3,
+      "line_id": "N026",
+      "word": "six",
+      "what": "6.5×0.92 = 5.98 · 14×0.08 = 1.12"
+    },
+    {
+      "t": 279.64,
+      "band": 3,
+      "line_id": "N026",
+      "word": "Together",
+      "what": "6.5% (92%) + 14% (8%) = 7.10%"
+    },
+    {
+      "t": 281.48,
+      "band": 3,
+      "line_id": "N027",
+      "word": "Step",
+      "what": "2. Unlent reserve (CRR)"
+    },
+    {
+      "t": 285.14,
+      "band": 3,
+      "line_id": "N027",
+      "word": "three",
+      "what": "CRR = 3% · 97 lent covers 3"
+    },
+    {
+      "t": 289.12,
+      "band": 3,
+      "line_id": "N027",
+      "word": "ninety-seven.",
+      "what": "CRR 3% → Lendable = 97%"
+    },
+    {
+      "t": 297.5,
+      "band": 3,
+      "line_id": "N028",
+      "word": "gives",
+      "what": "(3 × 7.10) ÷ 97 = 0.22%"
+    },
+    {
+      "t": 299.46,
+      "band": 3,
+      "line_id": "N029",
+      "word": "The",
+      "what": "Slip: never divide by 100"
+    },
+    {
+      "t": 302.5,
+      "band": 3,
+      "line_id": "N029",
+      "word": "forget",
+      "what": "3 rupees are gone — divide by 97"
+    },
+    {
+      "t": 304.96,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Step",
+      "what": "Step 3: Opex 0.60% · Tenor 0.20%"
+    },
+    {
+      "t": 311.715,
+      "band": 3,
+      "line_id": "N030",
+      "word": "Seven",
+      "what": "3. 7.10 + 0.22 + 0.60 + 0.20"
+    },
+    {
+      "t": 317.082,
+      "band": 3,
+      "line_id": "N031",
+      "word": "Eight",
+      "what": "1-Year MCLR = 8.12%"
+    },
+    {
+      "t": 322.36,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Now",
+      "what": "Your Turn · Compute MCLR"
+    },
+    {
+      "t": 325.44,
+      "band": 3,
+      "line_id": "N032",
+      "word": "Cost",
+      "what": "Funds 8% · CRR 4% · Opex 0.5% · Tenor 0.17%"
+    },
+    {
+      "t": 333.54,
+      "band": 3,
+      "line_id": "N032",
+      "word": "What",
+      "what": "What is the MCLR?"
+    },
+    {
+      "t": 360.46,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Four",
+      "what": "CRR carry = (4 × 8) ÷ 96 = 0.33%"
+    },
+    {
+      "t": 362.9,
+      "band": 3,
+      "line_id": "N033",
+      "word": "ninety-six,",
+      "what": "MCLR = 9.00% exactly"
+    },
+    {
+      "t": 365.828,
+      "band": 3,
+      "line_id": "N033",
+      "word": "Eight,",
+      "what": "8.00 + 0.33 + 0.50 + 0.17"
+    },
+    {
+      "t": 372.96,
+      "band": 3,
+      "line_id": "N034",
+      "word": "A",
+      "what": "Tenors & Reset Rule"
+    },
+    {
+      "t": 376.44,
+      "band": 3,
+      "line_id": "N034",
+      "word": "five.",
+      "what": "Min 5 Tenors"
+    },
+    {
+      "t": 377.78,
+      "band": 3,
+      "line_id": "N034",
+      "word": "night,",
+      "what": "O/N · 1M · 3M · 6M · 1Y"
+    },
+    {
+      "t": 381.76,
+      "band": 3,
+      "line_id": "N035",
+      "word": "The",
+      "what": "Review"
+    },
+    {
+      "t": 389.26,
+      "band": 3,
+      "line_id": "N036",
+      "word": "But",
+      "what": "Loan Reset"
+    },
+    {
+      "t": 393.28,
+      "band": 3,
+      "line_id": "N036",
+      "word": "reset",
+      "what": "Contract has reset date"
+    },
+    {
+      "t": 395.96,
+      "band": 3,
+      "line_id": "N036",
+      "word": "sleeps.",
+      "what": "Rate sleeps until reset"
+    },
+    {
+      "t": 399.44,
+      "band": 3,
+      "line_id": "N036",
+      "word": "year",
+      "what": "Max gap: 1 year"
+    },
+    {
+      "t": 400.76,
+      "band": 3,
+      "line_id": "N037",
+      "word": "Can",
+      "what": "Why the Factory Waited"
+    },
+    {
+      "t": 403.56,
+      "band": 3,
+      "line_id": "N037",
+      "word": "linked",
+      "what": "Linked to 1-year MCLR"
+    },
+    {
+      "t": 406.82,
+      "band": 3,
+      "line_id": "N037",
+      "word": "May,",
+      "what": "Cut in May · Reset in Jan — when does it move?"
+    },
+    {
+      "t": 416.56,
+      "band": 3,
+      "line_id": "N038",
+      "word": "In",
+      "what": "In January"
+    },
+    {
+      "t": 418.82,
+      "band": 3,
+      "line_id": "N038",
+      "word": "mistake.",
+      "what": "No mistake — loan was asleep"
+    },
+    {
+      "t": 421.4,
+      "band": 3,
+      "line_id": "N039",
+      "word": "Many",
+      "what": "External Benchmark (EBLR)"
+    },
+    {
+      "t": 426.0,
+      "band": 3,
+      "line_id": "N039",
+      "word": "waited",
+      "what": "Problem"
+    },
+    {
+      "t": 430.92,
+      "band": 3,
+      "line_id": "N039",
+      "word": "outside",
+      "what": "Hook moved outside bank"
+    },
+    {
+      "t": 433.88,
+      "band": 3,
+      "line_id": "N040",
+      "word": "What",
+      "what": "Allowed Hooks"
+    },
+    {
+      "t": 436.6,
+      "band": 3,
+      "line_id": "N040",
+      "word": "repo",
+      "what": "RBI Repo"
+    },
+    {
+      "t": 438.96,
+      "band": 3,
+      "line_id": "N040",
+      "word": "treasury",
+      "what": "3M or 6M T-Bill yield"
+    },
+    {
+      "t": 443.48,
+      "band": 3,
+      "line_id": "N040",
+      "word": "FBIL",
+      "what": "Or any FBIL benchmark"
+    },
+    {
+      "t": 447.9,
+      "band": 3,
+      "line_id": "N041",
+      "word": "Who",
+      "what": "Who Gets EBLR?"
+    },
+    {
+      "t": 450.4,
+      "band": 3,
+      "line_id": "N041",
+      "word": "personal",
+      "what": "Mandatory"
+    },
+    {
+      "t": 455.32,
+      "band": 3,
+      "line_id": "N041",
+      "word": "micro,",
+      "what": "All MSME floating loans"
+    },
+    {
+      "t": 458.62,
+      "band": 3,
+      "line_id": "N041",
+      "word": "others",
+      "what": "Reset Cycle"
+    },
+    {
+      "t": 461.9,
+      "band": 3,
+      "line_id": "N042",
+      "word": "And",
+      "what": "Moves quickly"
+    },
+    {
+      "t": 466.38,
+      "band": 3,
+      "line_id": "N042",
+      "word": "three",
+      "what": "Reset ≥ once in 3 months"
+    },
+    {
+      "t": 467.24,
+      "band": 3,
+      "line_id": "N043",
+      "word": "So",
+      "what": "Why the Small Firm Jumped Fast"
+    },
+    {
+      "t": 470.2,
+      "band": 3,
+      "line_id": "N043",
+      "word": "fast?",
+      "what": "Why did interest go up so fast?"
+    },
+    {
+      "t": 476.26,
+      "band": 3,
+      "line_id": "N044",
+      "word": "Sarang",
+      "what": "Small enterprise (MSME)"
+    },
+    {
+      "t": 479.68,
+      "band": 3,
+      "line_id": "N044",
+      "word": "repo",
+      "what": "Repo hook — resets within 3 months"
+    },
+    {
+      "t": 483.66,
+      "band": 3,
+      "line_id": "N044",
+      "word": "cuts",
+      "what": "Rate cuts also reach first"
+    },
+    {
+      "t": 486.9,
+      "band": 3,
+      "line_id": "N045",
+      "word": "Omkar",
+      "what": "Spread & Uniformity Rules"
+    },
+    {
+      "t": 491.08,
+      "band": 3,
+      "line_id": "N045",
+      "word": "longer.",
+      "what": "Idea: hike spread across board"
+    },
+    {
+      "t": 492.96,
+      "band": 3,
+      "line_id": "N045",
+      "word": "half",
+      "what": "Add +0.5% for everyone?"
+    },
+    {
+      "t": 495.0,
+      "band": 3,
+      "line_id": "N046",
+      "word": "No,",
+      "what": "Not allowed!"
+    },
+    {
+      "t": 500.44,
+      "band": 3,
+      "line_id": "N046",
+      "word": "credit",
+      "what": "Risk premium: only if credit weakens"
+    },
+    {
+      "t": 504.62,
+      "band": 3,
+      "line_id": "N047",
+      "word": "The",
+      "what": "Other EBLR spread: once in 3 yrs"
+    },
+    {
+      "t": 510.38,
+      "band": 3,
+      "line_id": "N047",
+      "word": "down",
+      "what": "Other spread: 3 yrs (cuts anytime)"
+    },
+    {
+      "t": 512.28,
+      "band": 3,
+      "line_id": "N048",
+      "word": "And",
+      "what": "1 category = 1 benchmark"
+    },
+    {
+      "t": 520.38,
+      "band": 3,
+      "line_id": "N049",
+      "word": "Faizan",
+      "what": "Exempt from MCLR"
+    },
+    {
+      "t": 523.74,
+      "band": 3,
+      "line_id": "N049",
+      "word": "linked",
+      "what": "Staff home loan — MCLR? No"
+    },
+    {
+      "t": 527.1,
+      "band": 3,
+      "line_id": "N049",
+      "word": "staff",
+      "what": "Staff loans exempt"
+    },
+    {
+      "t": 531.2,
+      "band": 3,
+      "line_id": "N049",
+      "word": "deposit.",
+      "what": "Staff & own-deposit loans"
+    },
+    {
+      "t": 532.16,
+      "band": 3,
+      "line_id": "N050",
+      "word": "Fixed",
+      "what": "Fixed-rate loans > 3 years"
+    },
+    {
+      "t": 535.1,
+      "band": 3,
+      "line_id": "N050",
+      "word": "restructured",
+      "what": "Restructured & Govt schemes"
+    },
+    {
+      "t": 543.62,
+      "band": 3,
+      "line_id": "N051",
+      "word": "wrong",
+      "what": "Exam trap: dollar loan on MCLR"
+    },
+    {
+      "t": 546.7,
+      "band": 3,
+      "line_id": "N051",
+      "word": "rupee",
+      "what": "MCLR is for ₹ loans only"
+    },
+    {
+      "t": 547.92,
+      "band": 3,
+      "line_id": "N051",
+      "word": "foreign",
+      "what": "Forex loans use market rates"
+    },
+    {
+      "t": 551.42,
+      "band": 3,
+      "line_id": "N052",
+      "word": "One",
+      "what": "Monthly Rests & Agriculture"
+    },
+    {
+      "t": 554.44,
+      "band": 3,
+      "line_id": "N052",
+      "word": "often",
+      "what": "How often is interest added?"
+    },
+    {
+      "t": 558.3,
+      "band": 3,
+      "line_id": "N052",
+      "word": "once",
+      "what": "Once a month = Monthly rests"
+    },
+    {
+      "t": 560.04,
+      "band": 3,
+      "line_id": "N052",
+      "word": "books,",
+      "what": "Monthly compounding = Monthly rests"
+    },
+    {
+      "t": 564.46,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Then",
+      "what": "Jan interest earns interest in Feb"
+    },
+    {
+      "t": 568.98,
+      "band": 3,
+      "line_id": "N053",
+      "word": "Twelve",
+      "what": "12% p.a. = 1% per month"
+    },
+    {
+      "t": 573.0,
+      "band": 3,
+      "line_id": "N053",
+      "word": "multiplied",
+      "what": "(1.01)^12 = 1.1268"
+    },
+    {
+      "t": 580.34,
+      "band": 3,
+      "line_id": "N054",
+      "word": "So",
+      "what": "Effective rate = 12.68% p.a."
+    },
+    {
+      "t": 584.7,
+      "band": 3,
+      "line_id": "N054",
+      "word": "farmer",
+      "what": "Farmers: harvest-linked rests"
+    },
+    {
+      "t": 588.24,
+      "band": 3,
+      "line_id": "N054",
+      "word": "harvest,",
+      "what": "Agri: linked to harvest"
+    },
+    {
+      "t": 591.48,
+      "band": 3,
+      "line_id": "N055",
+      "word": "And",
+      "what": "Small farmer cap: Interest ≤ Loan"
+    },
+    {
+      "t": 595.92,
+      "band": 3,
+      "line_id": "N055",
+      "word": "never",
+      "what": "Small farmer cap: Interest ≤ Principal"
+    },
+    {
+      "t": 598.84,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Now",
+      "what": "Rapid Drill · 5 Desk Cases"
+    },
+    {
+      "t": 603.46,
+      "band": 3,
+      "line_id": "N056",
+      "word": "manager",
+      "what": "Manager & new officer"
+    },
+    {
+      "t": 606.9,
+      "band": 3,
+      "line_id": "N056",
+      "word": "Five",
+      "what": "5 files waiting on desk"
+    },
+    {
+      "t": 609.08,
+      "band": 3,
+      "line_id": "N057",
+      "word": "The",
+      "what": "Case 1 of 5 · Large Corporate"
+    },
+    {
+      "t": 613.86,
+      "band": 3,
+      "line_id": "N057",
+      "word": "floating",
+      "what": "Takes a floating rupee loan today"
+    },
+    {
+      "t": 616.18,
+      "band": 3,
+      "line_id": "N057",
+      "word": "hook",
+      "what": "On which hook does it hang?"
+    },
+    {
+      "t": 624.92,
+      "band": 3,
+      "line_id": "N058",
+      "word": "On",
+      "what": "MCLR"
+    },
+    {
+      "t": 626.48,
+      "band": 3,
+      "line_id": "N059",
+      "word": "The",
+      "what": "Case 2 of 5 · Floating Car Loan"
+    },
+    {
+      "t": 630.82,
+      "band": 3,
+      "line_id": "N059",
+      "word": "one-year",
+      "what": "Linked to 1-year MCLR — right?"
+    },
+    {
+      "t": 638.32,
+      "band": 3,
+      "line_id": "N060",
+      "word": "Wrong.",
+      "what": "Wrong."
+    },
+    {
+      "t": 640.34,
+      "band": 3,
+      "line_id": "N060",
+      "word": "retail",
+      "what": "Retail loan — must use External Benchmark"
+    },
+    {
+      "t": 644.14,
+      "band": 3,
+      "line_id": "N061",
+      "word": "The",
+      "what": "Case 3 of 5 · Rate & Month-1 Interest"
+    },
+    {
+      "t": 647.86,
+      "band": 3,
+      "line_id": "N061",
+      "word": "eight",
+      "what": "1Y MCLR 8.4% · Strategy 0.3% · Risk 1.15%"
+    },
+    {
+      "t": 658.24,
+      "band": 3,
+      "line_id": "N061",
+      "word": "pay?",
+      "what": "Find effective rate?"
+    },
+    {
+      "t": 660.72,
+      "band": 3,
+      "line_id": "N061",
+      "word": "first",
+      "what": "And Month-1 interest on ₹10 Cr?"
+    },
+    {
+      "t": 693.46,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Nine",
+      "what": "Rate = 8.4 + 0.3 + 1.15 = 9.85%"
+    },
+    {
+      "t": 695.62,
+      "band": 3,
+      "line_id": "N062",
+      "word": "ten",
+      "what": "Annual = 9.85% × ₹10 Cr = ₹98.50 L"
+    },
+    {
+      "t": 699.72,
+      "band": 3,
+      "line_id": "N062",
+      "word": "Divided",
+      "what": "Month 1 = ₹98.50 L ÷ 12 ≈ ₹8.21 L"
+    },
+    {
+      "t": 704.12,
+      "band": 3,
+      "line_id": "N063",
+      "word": "The",
+      "what": "Case 4 of 5 · Spread Hike"
+    },
+    {
+      "t": 707.4,
+      "band": 3,
+      "line_id": "N063",
+      "word": "risk",
+      "what": "Raise client's risk premium — allowed?"
+    },
+    {
+      "t": 716.3,
+      "band": 3,
+      "line_id": "N064",
+      "word": "No.",
+      "what": "No — only if borrower weakens"
+    },
+    {
+      "t": 720.26,
+      "band": 3,
+      "line_id": "N065",
+      "word": "And",
+      "what": "Case 5 of 5 · Spot the Wrong One"
+    },
+    {
+      "t": 724.2,
+      "band": 3,
+      "line_id": "N065",
+      "word": "reviewed",
+      "what": "1. MCLR reviewed monthly"
+    },
+    {
+      "t": 726.06,
+      "band": 3,
+      "line_id": "N065",
+      "word": "external",
+      "what": "2. EBLR reset ≤ every 3 months"
+    },
+    {
+      "t": 730.2,
+      "band": 3,
+      "line_id": "N065",
+      "word": "Base",
+      "what": "3. Base Rate for new loans — wrong?"
+    },
+    {
+      "t": 741.48,
+      "band": 3,
+      "line_id": "N066",
+      "word": "The",
+      "what": "3 is wrong."
+    },
+    {
+      "t": 742.26,
+      "band": 3,
+      "line_id": "N066",
+      "word": "Old",
+      "what": "Base Rate only for old loans till repaid"
+    },
+    {
+      "t": 748.839,
+      "band": 3,
+      "line_id": "N067",
+      "word": "Draw",
+      "what": "Two Hooks · Class Map"
+    },
+    {
+      "t": 750.959,
+      "band": 3,
+      "line_id": "N067",
+      "word": "wall",
+      "what": "Reset: MCLR ≤1Y · EBLR ≤3M"
+    },
+    {
+      "t": 753.039,
+      "band": 3,
+      "line_id": "N067",
+      "word": "left",
+      "what": "Inside Bank: MCLR · 4 parts"
+    },
+    {
+      "t": 758.659,
+      "band": 3,
+      "line_id": "N067",
+      "word": "right",
+      "what": "Outside Bank: EBLR · Repo / T-Bill"
+    },
+    {
+      "t": 764.379,
+      "band": 3,
+      "line_id": "N067",
+      "word": "spread,",
+      "what": "Spread: Borrower risk · ≥ 0"
+    },
+    {
+      "t": 767.699,
+      "band": 3,
+      "line_id": "N068",
+      "word": "Which",
+      "what": "Picture to Remember"
+    },
+    {
+      "t": 771.319,
+      "band": 3,
+      "line_id": "N068",
+      "word": "long",
+      "what": "2. Max sleep on MCLR?"
+    },
+    {
+      "t": 774.459,
+      "band": 3,
+      "line_id": "N068",
+      "word": "divides",
+      "what": "3. CRR divisor: 100 or less?"
+    },
+    {
+      "t": 788.579,
+      "band": 3,
+      "line_id": "N069",
+      "word": "The",
+      "what": "External · 1 Year"
+    },
+    {
+      "t": 791.899,
+      "band": 3,
+      "line_id": "N069",
+      "word": "minus",
+      "what": "External · 1 Year · 100 − CRR"
+    },
+    {
+      "t": 793.719,
+      "band": 3,
+      "line_id": "N070",
+      "word": "We",
+      "what": "Next Question"
+    },
+    {
+      "t": 804.099,
+      "band": 3,
+      "line_id": "N071",
+      "word": "Keep",
+      "what": "OfficerOS end card"
+    }
+  ]
+}
