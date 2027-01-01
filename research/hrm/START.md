@@ -8,9 +8,10 @@ Why these three: together they were about nine in ten of the electives chosen in
 | Step (HRM) | State, 1 Jan 2027 |
 |---|---|
 | 1 Official syllabus with ids | done: `syllabus_official.md`, 25 units, 175 sub-topics, modules A to E (`research/rural/`: 20 / 150; `research/itdb/`: 20 / 118, both ready too) |
-| 2 Past questions | all sent, 1 Jan 2027: `HRM_RECALLS r1` = 9 web pages; `HRM_RECALLS_2` to `_7` = all 42 exam-review videos (texts in Drive `HRM/_downloads/recall_captions_txt_1` to `_6`, made by `tools/research/caption_batches.py`). Then `check_recalls.py`, `bank.py hrm` |
+| 2 Past questions | all sent, 1 Jan 2027: `HRM_RECALLS r1` = 9 web pages; `HRM_RECALLS_2` to `_7` = all 42 exam-review videos (texts in Drive `HRM/_downloads/recall_captions_txt_1` to `_6`, made by `tools/research/caption_batches.py`). Then `check_recalls.py`, `bank.py hrm`. **In and checked, 1 Jan, 8 PM:** `_3` (217 rows), `_5` (216 rows, half from December 2026): no fault; files `recalls/r3.csv`, `r5.csv`. Job number n = caption folder `_n-1` |
 | 3 Examiner's pattern | after step 2 |
 | 4 Fact sheets, quotes checked | asked 1 Jan 2027, 5:55 PM IST: `HRM_FACTS_A`, `_B`, `_C`, `_D1` (D15, D16), `_D2` (D17 to D19), `_E`. Check: `check_law.py <law folder> <answer>` for D, page by page for the rest |
+| 4a Facts that are in | **A, 1 Jan 2027, 8 PM:** 193 facts, 145 quotes found again word for word; the other 48 stand nearly all on pages that refuse our machine (ASQ, an RBI speech, PIB): read those again before the script uses one |
 | 5 Class plan | after steps 2 to 4 (`course_plan.csv`) |
 | 6 Scripts | |
 | 7 Two listeners, 8+ | |
