@@ -32,7 +32,7 @@
     },
     { "p": "UFCE (Unhedged Foreign Currency Exposure): loss = UFCE × worst 10-year USD/INR swing (FEDAI), checked quarterly vs EBID (PAT + depreciation + debt interest + lease rentals)."
     },
-    { "head": [ "Loss / EBID", "Add-on (whole loan)" ], "row": [ [ "Up to 15%", "0 bps" ], [ ">15% to 30%", "+20 bps (0.20%)" ], [ ">30% to 50%", "+40 bps (0.40%)" ], [ ">50% to 75%", "+60 bps (0.60%)" ], [ "Above 75%", "+80 bps & +25% RW" ] ]
+    { "head": [ "Loss / EBID", "Add-on (whole loan)" ], "row": [ [ "Up to 15%", "0 bps" ], [ ">15% to 30%", "+20 bps (0.20%)" ], [ ">30% to 50%", "+40 bps (0.40%)" ], [ ">50% to 75%", "+60 bps (0.60%)" ], [ "Above 75%", "+80 bps & +25 points RW (50% becomes 75%)" ] ]
     },
     { "p": "Small entities (≤₹50 cr): flat 10 bps. Excludes Govt, banks, individuals, NPAs."
     }
@@ -84,7 +84,7 @@
    "b": [
     { "p": "Fraud: 100% at once (offset financial collateral only), or spread over 4 quarters; crossing 31 Mar debits other reserves (never Sec 17(2) statutory reserve). Under ECL (from 1 Apr 2027), 4-quarter spread ends."
     },
-    { "p": "Repeat wilful defaulter (≥₹25 lakh; Govt/FI nominee exempt; non-cooperative ended July 2024): 5% standard + accelerated NPA: Sub-std sec 15%/25%, unsec 25%/40% (no 20% infra relief); D1 sec 40%, D2+ 100% both parts."
+    { "p": "Repeat wilful defaulter (≥₹25 lakh; Govt/FI nominee exempt; non-cooperative ended July 2024): 5% standard + accelerated NPA: Sub-std first 6m / next 6m: sec 15% / 25%, unsec 25% / 40% (no 20% infra relief); D1 sec 40%, D2+ 100% both parts."
     },
     { "p": "Large borrower (≥₹1,500 cr): 30d review; no plan in +180d → +20%; +365d from review start → +15% more (+35%, cap 100%)."
     }
@@ -156,7 +156,7 @@
    "b": [
     { "p": "Cover the right side. Say each answer, then look."
     },
-    { "gaps": [ [ "Small/Micro vs Medium?", "0.25% vs 0.40%" ], [ "CRE vs CRE residential?", "1.00% vs 0.75%" ], [ "UFCE >75% of EBID?", "+80 bps & +25% RW" ], [ "Sub-std sec / unsec / infra?", "15% / 25% / 20% (escrow)" ], [ "Doubtful secured rates?", "D1 25%, D2 40%, D3 100%" ], [ "Repeat wilful std & D1/D2?", "5% std; D1 40%, D2+ 100%" ], [ "Fraud 4-qtr reserve rule?", "Other reserves; never Sec 17(2)" ], [ "ECL start date?", "1 Apr 2027 (ends 4-qtr spread)" ], [ "PCR formula & floor?", "NPA prov ÷ gross NPA; no floor" ] ]
+    { "gaps": [ [ "Small/Micro vs Medium?", "0.25% vs 0.40%" ], [ "CRE vs CRE residential?", "1.00% vs 0.75%" ], [ "UFCE >75% of EBID?", "+80 bps & +25 points RW (50% becomes 75%)" ], [ "Sub-std sec / unsec / infra?", "15% / 25% / 20% (escrow)" ], [ "Doubtful secured rates?", "D1 25%, D2 40%, D3 100%" ], [ "Repeat wilful std & D1/D2?", "5% std; D1 40%, D2+ 100%" ], [ "Fraud 4-qtr reserve rule?", "Other reserves; never Sec 17(2)" ], [ "ECL start date?", "1 Apr 2027 (ends 4-qtr spread)" ], [ "PCR formula & floor?", "NPA prov ÷ gross NPA; no floor" ] ]
     }
    ]
   }

@@ -138,7 +138,7 @@
    "b": [
     { "p": "Cover the right column. Say each answer aloud, then check."
     },
-    { "gaps": [ [ "Least vs most for seller?", "EXW (least) vs DDP (most)" ], [ "Only rule seller unloads?", "DPU (replaced DAT in 2020)" ], [ "4 sea-only rules?", "FAS, FOB, CFR, CIF" ], [ "Better rules for containers?", "FCA and CIP" ], [ "Rules needing seller insurance?", "CIF (Clauses C) and CIP (Clauses A)" ], [ "Minimum insurance cover?", "110% of CIF or CIP (UCP 600 Art 28)" ], [ "Insurance document date rule?", "Not later than shipment date" ], [ "Who clears export / import?", "Seller export (except EXW); buyer import (except DDP)" ] ]
+    { "gaps": [ [ "Least vs most for seller?", "EXW (least) vs DDP (most)" ], [ "Only rule seller unloads?", "DPU (replaced DAT in 2020)" ], [ "4 sea-only rules?", "FAS, FOB, CFR, CIF" ], [ "Better rules for containers?", "FCA and CIP" ], [ "Rules needing seller insurance?", "CIF (Clauses C) and CIP (Clauses A)" ], [ "Minimum insurance cover?", "110% of CIF or CIP (UCP 600 Art 28)" ], [ "Insurance document date rule?", "Not later than shipment date, unless it shows cover started by then" ], [ "Who clears export / import?", "Seller export (except EXW); buyer import (except DDP)" ] ]
     }
    ]
   }

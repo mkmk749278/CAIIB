@@ -163,6 +163,10 @@ def handle_zip(name, stage_id, rnd, work: Path):
     if 'script' not in meta and old_stage and 'script' in json.loads(old_stage):
         meta['script'] = json.loads(old_stage)['script']
         (bundle / 'stage.json').write_text(json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
+    try:  # field names the drawing code does not read -> the ones it does (1 Jan 2027: whole sums and maps came out as empty boxes)
+        print(sh('node', 'tools/stage/fields.js', stage_id))
+    except Exception as e:
+        print(f'fields.js did not run: {e}')
     sh('git', 'add', '-A', f'video/stage/{stage_id}')
     if not sh('git', 'diff', '--cached', '--name-only').strip():
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/rejected/{name}')

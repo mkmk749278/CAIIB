@@ -66,7 +66,7 @@
    "b": [
     { "p": "Market risk: loss from moves in **four prices**: interest rates, FX, equities, commodities (on and off balance sheet)."
     },
-    { "p": "**General** market risk = whole market moves. **Specific** risk = one issuer alone."
+    { "p": "**General** market risk = whole market moves. **Specific** risk = one issuer alone. Even a AAA bond with almost no default risk still carries **market risk** as interest rates move."
     },
     { "trap": "Confining FX and commodity risk to the trading book. Under Basel, only interest rate and equity stay there. **FX and commodity** cover both books."
     },
@@ -92,7 +92,7 @@
    "b": [
     { "p": "Hits **NII** (net interest income) or **MVE** (market value of equity)."
     },
-    { "head": [ "Type", "Trigger" ], "row": [ [ "Gap / mismatch", "Amounts or reset dates differ" ], [ "Basis", "Same maturity, different benchmark move" ], [ "Embedded option", "Borrower prepays or depositor breaks FD" ], [ "Yield curve", "Different maturities move unevenly" ], [ "Price", "Selling a bond early at a loss" ], [ "Reinvestment", "Unknown rate for returning cash" ], [ "Net interest position", "Free float balances (natural hedge)" ] ]
+    { "head": [ "Type", "Trigger" ], "row": [ [ "Gap / mismatch", "Amounts or reset dates differ" ], [ "Basis", "Same maturity, different benchmark move" ], [ "Embedded option", "Borrower prepays or depositor breaks FD" ], [ "Yield curve", "Different maturities move unevenly" ], [ "Price", "Selling a bond early at a loss" ], [ "Reinvestment", "Unknown rate for returning cash" ], [ "Net interest position", "More earning assets than paying liabilities (rate fall cuts income; large float is a natural hedge)" ] ]
     },
     { "trap": "Calling equal-amount, same-day benchmark divergence gap risk. It is **basis risk**."
     }
