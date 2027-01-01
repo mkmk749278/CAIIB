@@ -1,6 +1,6 @@
 """The second door to the same job list (owner, 1 Jan 2027: "if I send continue on Gemini with the GitHub connector, can it continue with what is pending?").
 
-Gemini 1 and 2 can work in an open chat through GitHub, where no save waits for a tap. Nothing is asked twice: the pool gives each job to ONE Gemini
+Every Gemini can work in an open chat through GitHub (1 and 2 first, 3 to 5 since the evening of 1 Jan 2027), where no save waits for a tap. Nothing is asked twice: the pool gives each job to ONE Gemini
 (pool.py); what it holds stands in its Drive list, which its hourly task reads with the chat closed, and, when the job may be public, also here:
   branch gemini/chat-<n>:  JOBS.md (the page to read)   jobs/<id>.md (the full request)   answers/<id>.md (its answer)
 The pool carries an answer from the branch to the request in Drive within two minutes and puts the next job on the page. This repo is public: only

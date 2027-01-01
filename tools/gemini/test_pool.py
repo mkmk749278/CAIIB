@@ -111,7 +111,7 @@ pool.pickup(s, J, {'2': None}); ok('folder not shared yet: nothing changes', s['
 pool.CFG['geminis']['1']['skip'] = 'JAIIB_'; pool.PASSED = {}; s = state('1', '2'); J = {'x': job(T, slug='JAIIB_AFM_LISTEN_B04_r4a'), 'y': job(T + 1, slug='OTHER')}
 ok('a job that goes through GitHub is not given in Drive', sorted(gives(pool.decide(J, s, T + 3))), [('x', '2'), ('y', '1')])
 import chat_lane
-pool.CFG['chat'] = 'NOTES_|.*_LISTEN_'; pool.CFG['hold'] = 2; pool.CFG['geminis']['1'].pop('skip', 0); pool.CFG['geminis']['1']['chat'] = True; pool.CFG['geminis']['2'].pop('chat', 0)
+pool.CFG['chat'] = 'NOTES_|.*_LISTEN_'; pool.CFG['hold'] = 2; pool.CFG['geminis']['1'].pop('skip', 0); pool.CFG['geminis']['1']['chat'] = True; [pool.CFG['geminis'][g].pop('chat', 0) for g in '2345']
 s = state('1', '2'); J = {f'q{i}': job(T + i, slug=f'QUIZ_A{i}') for i in range(8)}; J.update({f'n{i}': job(T + 20 + i, slug=f'NOTES_A{i}') for i in range(2)})
 for j in J.values(): j['repo'] = 'CAIIB'
 pool.decide(J, s, T + 40); ok('jobs of the open chat go to the Gemini that has one, beside its others', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
