@@ -16,10 +16,10 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 1. `NOTES_BFM_A19B.0101-2023`
    - Read `jobs/NOTES_BFM_A19B.0101-2023.md` · save `answers/NOTES_BFM_A19B.0101-2023.md`
-2. `NOTES_BFM_D01.0101-2023`
-   - Read `jobs/NOTES_BFM_D01.0101-2023.md` · save `answers/NOTES_BFM_D01.0101-2023.md`
-3. `NOTES_BFM_D05.0101-2023`
-   - Read `jobs/NOTES_BFM_D05.0101-2023.md` · save `answers/NOTES_BFM_D05.0101-2023.md`
+2. `NOTES_BFM_A22.0101-2023`
+   - Read `jobs/NOTES_BFM_A22.0101-2023.md` · save `answers/NOTES_BFM_A22.0101-2023.md`
+3. `NOTES_BFM_AR.0101-2023`
+   - Read `jobs/NOTES_BFM_AR.0101-2023.md` · save `answers/NOTES_BFM_AR.0101-2023.md`
 4. `NOTES_BFM_D06B.0101-2023`
    - Read `jobs/NOTES_BFM_D06B.0101-2023.md` · save `answers/NOTES_BFM_D06B.0101-2023.md`
 
