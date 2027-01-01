@@ -1,0 +1,9 @@
+{
+  "id": "ABM_C04b",
+  "look": "room",
+  "audio": "ABM/C04b/stage/master.wav",
+  "script": "course/abm/C/C04b/script_class.md",
+  "entry": "abm_c04b_full.html",
+  "duration": 1776.17,
+  "fps": 30
+}
