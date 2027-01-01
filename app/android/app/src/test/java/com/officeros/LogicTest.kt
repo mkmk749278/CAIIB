@@ -103,4 +103,11 @@ class LogicTest {
     }
     private fun androidx.compose.ui.graphics.Color.luminance2(): Float { fun f(v: Float) = if (v <= .04045f) v / 12.92f else Math.pow((v + .055) / 1.055, 2.4).toFloat()
         return .2126f * f(red) + .7152f * f(green) + .0722f * f(blue) }
+    @Test fun search() {
+        fun ids(t: String, first: String = "bfm") = find(CONTENT, CONTENT.cards, t, first)
+        for (t in listOf("letter of credit", "crar", "duration", "LRS", "npa", "Forward")) assertTrue(t, ids(t).isNotEmpty())
+        assertTrue(ids("LC").any { it.k.id == "A08" }); assertTrue(ids("letter of credit").size >= ids("LC").size / 2); assertTrue(ids("capital adequacy").any { it.k.m == "B" })
+        assertTrue(ids("zzqq").isEmpty()); assertTrue(ids("a").isEmpty()); assertTrue(ids("  ").isEmpty())
+        assertEquals("abm", ids("statistics", "abm").first().course.id); val L = ids("risk"); assertTrue(L.first().k.out()); assertEquals(L.size, L.map { it.course.id + it.k.id }.toSet().size)
+    }
 }

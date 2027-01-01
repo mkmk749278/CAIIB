@@ -46,6 +46,7 @@ OfficerOS is independent. It is not affiliated with, or approved by, the Indian 
 
 ## Data safety
 - Collects data: yes. Encrypted on the way: yes. Can be deleted: yes, https://officeros-gate.officeros.workers.dev/delete
+- Other user-generated content, under App activity (from package 16, "Report a mistake"): collected, not shared, optional, for app functionality. It carries no name and no account.
 - Email address (from package 11, Google sign-in): collected, not shared, optional, for app functionality and account management.
 - Phone number: collected, not shared, optional, for app functionality and account management.
 - Name: collected, not shared, optional, for app functionality.

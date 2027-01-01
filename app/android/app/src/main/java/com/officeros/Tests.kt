@@ -184,6 +184,8 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
     val ok = q.right(me)
     Text(if (ok) good ?: "Right." else "The answer is ${q.mark()}.", style = T.h2.copy(color = if (ok) Good else Strong)); if (!ok) Text(q.reason(me), Modifier.padding(top = 4.dp), style = T.body.copy(color = Bad))
     Point(q.board, Modifier.padding(top = 10.dp)); Text(q.why); if (q.keys != null) Keys(q); Watch(st, nav, q)
+    var wrong by rememberSaveable(q.id) { mutableStateOf(false) }; Quiet("Report a mistake", Modifier.padding(top = 6.dp)) { wrong = true }
+    if (wrong) Report("question " + q.id, listOf("The answer is wrong", "Two answers can be right", "Old rule or figure", "Hard to understand", "Something else"), me.v.orEmpty()) { wrong = false }
 }
 @OptIn(ExperimentalLayoutApi::class)
 @Composable private fun Keys(q: Question) {

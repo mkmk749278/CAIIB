@@ -6,6 +6,7 @@
 //   POST /buy                      a payment as Google Play signed it → the subjects the student chose open for six months
 //   POST /swap {from,to}           one change of subject, within 7 days and with no more than two classes watched
 //   POST /here                     "use this phone instead": paid subjects are open on one phone at a time, three changes in 30 days
+//   POST /word {about,what,text}  a mistake a student reports; no name and no account is kept with it, twenty a day from one phone
 //   DELETE /me                     everything about this student goes; the order itself stays, with no name on it
 //   GET /v/<until>.<who>.<mark>/<course>/<class>/<file>              →  the video's own files, only while the link is good
 // Settings: VIDEOS (R2), DB (D1, tables in schema.sql), PLAY_KEY (Play Console's public licensing key; without it nothing is on sale), SALE (subjects on sale, "abm,brbl"), PROJECT (Firebase project id), SECRET (a long random word), FREE (more classes open to all, "bfm/TEST"; class A01 of every subject is the free sample).
@@ -20,7 +21,8 @@ const PAGES = {
 <h2>If you do not sign in</h2><p>Your answers, your progress and the name you type stay on your phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.</p>
 <h2>If you sign in</h2><p>With Google, we receive your name, your email address and the link to your profile picture from Google; we never see your password. With a phone code, we receive your mobile number. We keep these, the name you type (you may leave it empty), and your study progress: classes watched, test answers, revision cards, exam date and settings. We use them only to sign you in and to bring your progress to your next phone.</p><p>Google Firebase signs you in, sends the code by SMS if you choose that way, checks that the request comes from a real phone, and stores this for us. For this it also handles technical details such as your internet address. All of it travels encrypted.</p>
 <h2>If you buy a subject</h2><p>Google Play takes the payment. We never see your card, bank or UPI details. Google tells us the order number, the time and which subjects you chose. We keep these with your account, and a random number made on your phone, because paid subjects are open on one phone at a time.</p>
-<h2>Class videos</h2><p>The classes of Bank Financial Management play in YouTube’s own player, under YouTube’s terms and Google’s privacy policy. Nothing is asked of YouTube until you press play. Classes of the other subjects come from our own store on Cloudflare; for a bought class, our server checks with your sign-in that the subject is yours. To find new classes, the app asks our server, which runs on Cloudflare, and tells it nothing about you beyond the internet address every connection carries.</p>
+<h2>Class videos</h2><p>The classes come from our own store on Cloudflare; for a bought class, our server checks with your sign-in that the subject is open for you. A few classes of Bank Financial Management may still play in YouTube’s own player, under YouTube’s terms and Google’s privacy policy; nothing is asked of YouTube until you press play. A class you save stays inside the app on your phone. To find new classes, the app asks our server, which runs on Cloudflare, and tells it nothing about you beyond the internet address every connection carries.</p>
+<h2>If you report a mistake</h2><p>We receive what you chose and wrote, and which class or question it is about. It comes without your name or your account. Please do not write personal details in it.</p>
 <h2>What we never do</h2><p>No advertising. No selling or renting of your details. The app does not read your contacts, photos, messages or location.</p>
 <h2>How long we keep it</h2><p>Until you delete your account. Then your email address, number, name and progress are removed from our records. If you bought a subject, only the order number, its time and the subjects stay, without your name, because accounts must be kept.</p>
 <h2>Who it is for</h2><p>Bank officers and other adults. It is not meant for anyone under 18.</p>
@@ -145,10 +147,19 @@ async function refunds(env, now = Date.now()) {
   await env.DB.prepare("INSERT INTO note (k, v) VALUES ('refunds', ?) ON CONFLICT(k) DO UPDATE SET v=excluded.v").bind(JSON.stringify({ at: t, n })).run(); return n;
 }
 
+/** A mistake in a class or a question. [by] is a mark of the phone that changes every day: enough to stop a flood, not enough to know who wrote. */
+async function word(env, req) {
+  if (req.method !== 'POST') return say(405, 'method'); const phone = phoneOf(req), text = await req.text(); if (!phone || text.length > 4000) return say(400, 'unreadable');
+  let b; try { b = JSON.parse(text); } catch { return say(400, 'unreadable'); } const f = (x, n) => typeof x === 'string' ? x.slice(0, n) : '', about = f(b?.about, 60), what = f(b?.what, 60); if (!about || !what) return say(400, 'nothing said');
+  const t = Math.floor(Date.now() / 1000), by = (await mark(env, `word ${Math.floor(t / DAY)} ${phone}`)).slice(0, 10); if ((await one(env, 'SELECT count(*) n FROM word WHERE by=?', by)).n >= 20) return say(429, 'enough for today');
+  await env.DB.prepare('INSERT INTO word (at, by, about, what, text, app, mine) VALUES (?,?,?,?,?,?,?)').bind(t, by, about, what, f(b.text, 600), Number.isInteger(b.app) ? b.app : 0, f(b.mine, 40)).run(); return json({ ok: true });
+}
+
 export default {
   async scheduled(event, env) { if (env.DB && env.GOOGLE) await refunds(env); },
   async fetch(req, env) {
     const u = new URL(req.url); let m;
+    if (u.pathname === '/word') return env.DB ? word(env, req) : say(503, 'not open');
     if (/^\/(me|buy|swap|here)$/.test(u.pathname)) return env.DB ? desk(env, req, u.pathname) : say(503, 'not open');
     if (req.method !== 'GET' && req.method !== 'HEAD') return say(405, 'method');
     if ((m = u.pathname.match(/^\/play\/([a-z]{2,8})\/([A-Za-z0-9]{2,6})$/))) {

@@ -6,3 +6,6 @@ CREATE TABLE IF NOT EXISTS paid (token TEXT PRIMARY KEY, uid TEXT NOT NULL, prod
 CREATE INDEX IF NOT EXISTS paid_uid ON paid (uid);
 -- back: when Google gave the money back (0: not). note: when the list of refunds was last read.
 CREATE TABLE IF NOT EXISTS note (k TEXT PRIMARY KEY, v TEXT NOT NULL);
+-- Mistakes that students report (POST /word; read with tools/app/words.py). seen: when we dealt with it.
+CREATE TABLE IF NOT EXISTS word (id INTEGER PRIMARY KEY, at INTEGER NOT NULL, by TEXT NOT NULL, about TEXT NOT NULL, what TEXT NOT NULL, text TEXT NOT NULL DEFAULT '', app INTEGER NOT NULL DEFAULT 0, mine TEXT NOT NULL DEFAULT '', seen INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS word_by ON word (by);

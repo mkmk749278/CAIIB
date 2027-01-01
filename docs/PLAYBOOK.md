@@ -1205,6 +1205,9 @@ Play Console shows it for certain (Production locked) once the app is created. S
 - **BFM from our own store (owner, 1 Jan 2027: "make bfm also our own like without attaching YouTube links, because updation and modifications become simple"):** YouTube cannot swap a video,
   our store can. A class named in `app/stream/ready.json` as `bfm/…` plays from our store, open to everybody, with no YouTube link; its mark `r` tells a phone that keeps the class that a mended one is ready.
   YouTube stays the public channel; views in the app no longer count there. All of BFM is about 7 GB in three qualities.
+- **Search and "Report a mistake" (owner, 1 Jan 2027, package 16; `Find.kt`):** search looks in titles, chapters, points and cards of all subjects, opens the class at the right second, and knows short forms
+  ("LC" = letter of credit: `same` in `app/mock/app.json`, changed without an update). A report goes to our own server (`/word`, table `word`) with no name or account; twenty a day from one phone; kept on the phone until
+  there is internet. Read them with `python3 tools/app/words.py`, check each against the rule itself, mend, then `words.py done <number>`.
 - **Way in:** GitHub job `app-video` (one runner a class, three qualities, into Drive `app/hls/`), then `tools/app/to_store.py` (the store's key is only in the cloud session).
 
 ### Changing the app without an update (1 Jan 2027; owner: "make app as flexible as much")
