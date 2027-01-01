@@ -5,7 +5,7 @@ Gemini 1 and 2 can work in an open chat through GitHub, where no save waits for 
   branch gemini/chat-<n>:  JOBS.md (the page to read)   jobs/<id>.md (the full request)   answers/<id>.md (its answer)
 The pool carries an answer from the branch to the request in Drive within two minutes and puts the next job on the page. This repo is public: only
 kinds in pool.json "chat" go here (never questions, recalled questions, sound or videos), and no text with an e-mail address in it."""
-import base64, datetime as dt, hashlib, json, os, re, subprocess, urllib.error, urllib.request
+import base64, datetime as dt, hashlib, json, os, re, subprocess, time, urllib.error, urllib.request
 
 REPO = os.environ.get('GITHUB_REPOSITORY') or 'mkmk749278/CAIIB'
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -65,6 +65,7 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 1. Work on the branch `{branch(g)}` only. Change nothing but new files inside `answers/`. Never commit to `main`, never merge, open no pull request.
 2. For each job: open its file in `jobs/`, read it to the end, do exactly what it says (other files of this project that it names: read them on `main`), and commit the answer under the name given here. Skip a job whose answer is already there.
 3. After every commit open this page again, fresh: a finished job leaves the page within two minutes and new ones come. A job that is no longer here was given to somebody else: leave it.
+   **Page empty after a commit? The next jobs are on their way: open it again, up to three times, before you write "All done".** Your turn ends only then, or when the app stops you; the owner's "continue" starts you again.
 4. First line of every LISTEN answer: `Listener: Gemini {g} · Model: <the model you run on now, as the app shows it>`; if you cannot see it, `not known`. On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no
    LISTEN job and say so. A LISTEN quotes the five weakest lines word for word, with an OLD / NEW edit for each, also when the scores are high.
 5. In the chat write one short line per job: its name, saved or not saved. If GitHub refuses a save, write the exact message and go on with the next job.
@@ -91,6 +92,7 @@ def collect(cfg, st, jobs, save):
             seen.append(f['sha']); del seen[:-500]
             if len(text.strip()) < 200: continue  # an empty or broken save is no answer
             x = re.fullmatch(r'to_gemini(.*?)(?:_add\d+)?\.md', j['name'])[1]
+            st.setdefault('chat_last', {})[g] = time.time()
             save(f"{j['folder']}/from_gemini{x}.md", text)
             if k in st['held']: st['held'][k]['g'] = g  # the one that did it gets the credit
             out.append(f['name'])
