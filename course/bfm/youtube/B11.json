@@ -1,0 +1,66 @@
+{
+ "title": "CAIIB BFM Module B, Class 14: SMA, EWS, Large Exposures Framework and Loan Review Mechanism",
+ "intro": "Six months after sanction, a ₹40 crore file shows old stock statements and repeated overdrafts. Nothing is 90 days overdue yet. Should the branch wait?\n\nWe follow the file through:\n• Before sanction: independent appraisal, LEI and the approval grid\n• Early warning signals and red-flagged accounts\n• SMA buckets, and the one that cash credit does not have\n• ₹3 crore, ₹5 crore and ₹10 crore: three limits that get mixed up\n• Large exposures: 20% and 25% of Tier 1, and who stays outside\n• A connected-group case, worked in four steps\n• The Loan Review Mechanism: who reviews, how much, how often\n• Seven exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "A Z-score to check"
+  ],
+  [
+   "Opening",
+   "Three warning lights on one file"
+  ],
+  [
+   "Chapter 1",
+   "Before the money goes out"
+  ],
+  [
+   "Chapter 2",
+   "EWS, red flags and SMA"
+  ],
+  [
+   "Chapter 3",
+   "The whole loan book and large exposures"
+  ],
+  [
+   "Chapter 4",
+   "Loan review, then seven questions"
+  ],
+  [
+   "Close",
+   "One file in four parts"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The expected-credit-loss rules of April 2027 are named only as coming. The borrowers and the bank are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nMeasuring credit risk, with expected loss and the Z-score, is Class 13 of the Module B playlist.\n\n#CAIIB #BFM #CreditRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "SMA classification",
+  "early warning signals",
+  "red flagged account",
+  "CRILC reporting",
+  "large exposures framework",
+  "single borrower limit Tier 1",
+  "group of connected counterparties",
+  "loan review mechanism",
+  "legal entity identifier",
+  "credit risk control",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "A cash credit account has been over its drawing power for 20 days in a row. Which SMA bucket is it in?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "20 days over limit.\nWhich SMA bucket?",
+  "hand": "cash credit is different",
+  "art": "SMA",
+  "artsub": "0, 1 or 2?",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 14"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "title": "CAIIB BFM Module B, Class 12: Value at Risk (VaR) Sums, Back-Testing and Stress Testing",
+ "intro": "A 99% VaR of ₹2 crore: is that the most the desk can lose tomorrow? Many candidates say yes. Work out why it is not, and then do the sums on a basic calculator.\n\nYou will practise:\n• VaR for one position, and the two z-scores to remember\n• One day to ten days, and 95% to 99%, without the two usual slips\n• Mean, variance, volatility and VaR in one chain, from five daily returns\n• Two books together, with correlation\n• Variance-covariance, historical simulation and Monte Carlo told apart\n• Back-testing: green, yellow and red zones\n• Stress testing, and what it can see that VaR cannot\n• Seven fresh exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "The square root of time"
+  ],
+  [
+   "Opening",
+   "Is 99% the worst case?"
+  ],
+  [
+   "Chapter 1",
+   "What VaR means, three methods"
+  ],
+  [
+   "Chapter 2",
+   "VaR on the calculator"
+  ],
+  [
+   "Chapter 3",
+   "Two books with correlation"
+  ],
+  [
+   "Chapter 4",
+   "Back-testing, stress tests, seven questions"
+  ],
+  [
+   "Close",
+   "The four ideas again"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. RBI's new market-risk Directions begin in April 2027 and are named only as coming. The desk and its figures are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nThe people who watch this number are in Class 11 of the Module B playlist.\n\n#CAIIB #BFM #ValueAtRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "value at risk",
+  "VaR calculation",
+  "VaR square root of time",
+  "z score 2.33",
+  "historical simulation",
+  "Monte Carlo simulation",
+  "back testing VaR",
+  "Basel traffic light",
+  "stress testing",
+  "portfolio VaR correlation",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "Two desks: VaR of ₹6 crore and ₹8 crore, and the correlation is minus one. What is the combined VaR?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "99% VaR: the most\nyou can lose?",
+  "hand": "most people say yes",
+  "art": "2.33",
+  "artsub": "the number to remember",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 12"
+  ]
+ }
+}

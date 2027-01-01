@@ -1,0 +1,70 @@
+{
+ "title": "CAIIB BFM Module B, Class 11: Market Risk Management, Front, Middle and Back Office, Limits",
+ "intro": "A dealer is sitting on ₹500 crore of bonds and the price is falling. Who decided how much he may hold? Who is watching him? And who tells him to stop?\n\nOn the dealing floor:\n• What moves the price, and the second name the exam uses for market risk\n• When a swap carries credit risk for your bank, and when it does not\n• Board, RMC, ALCO and the middle office: who does what\n• Front office, middle office and back office kept apart\n• Sensitivity limits, VaR limits and stop-losses, and what happens at a breach\n• RBI's November 2025 Guidance Note, and the old 2002 points to drop\n• Market liquidity and funding liquidity told apart\n• A month-end risk report to read, then eight exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "One bad day on ₹500 crore"
+  ],
+  [
+   "Chapter 1",
+   "What moves the price"
+  ],
+  [
+   "Chapter 2",
+   "Who does what"
+  ],
+  [
+   "Chapter 3",
+   "Limits, triggers and reports"
+  ],
+  [
+   "Chapter 4",
+   "When nobody wants to buy"
+  ],
+  [
+   "A case from the risk report",
+   "Four lines to judge"
+  ],
+  [
+   "Past-exam round",
+   "Eight questions"
+  ],
+  [
+   "The floor from memory",
+   "Say it back"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. The dealer, the bank and the figures are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nClass 12 of the Module B playlist works out the VaR number that this floor watches every day.\n\n#CAIIB #BFM #MarketRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "market risk management",
+  "price risk",
+  "front office middle office back office",
+  "middle office functions",
+  "ALCO",
+  "risk management committee",
+  "stop loss limit",
+  "PVBP",
+  "market liquidity risk",
+  "RBI guidance note market risk",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "A swap shows a mark-to-market value of plus ₹2 crore for your bank. Who carries the credit risk today: you, or the other bank?",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "The loss crosses\nthe stop-loss.",
+  "hand": "who tells the dealer to stop?",
+  "art": "3",
+  "artsub": "rooms on one floor",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 11"
+  ]
+ }
+}
