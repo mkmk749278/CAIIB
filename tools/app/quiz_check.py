@@ -16,11 +16,15 @@ def text(f):
     return '\n'.join(p.text for p in docx.Document(f).paragraphs)
 def unroll(l):
     """Some Geminis lose the line breaks: 'Q: x USE: quiz TOPIC: … A: … B: …' on one line."""
+    l = re.sub(r'^(\W*)ID:(?=\s*\S+\s+USE:)', r'\1Q:', l)
     if not re.match(r'^\W*Q:\s*\S+\s+USE:', l): return l
+    l = re.sub(r'\sCORRECT:(?=\s*[A-D]\b)', ' RIGHT:', l)
+    # and the word ASK: the question then stands right behind the line numbers (Gemini 1, 1 Jan 2027: 300 good questions read as "no q")
+    l = re.sub(r'(\sLINES:\s*[A-Z]{1,2}\d+\w*+(?:\s*(?:[,;–-]|to|and|&)?\s*[A-Z]{1,2}\d+\w*+)*+)[\s,;.]*+(?!(?:%s):)(?=\S)' % '|'.join(KEYS), r'\1 ASK: ', l)
     l = re.sub(r'\s(%s):(?=\s)' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1:', l)
     return '\n'.join(re.sub(r'(?s)\sA:\s(.*?)\sB:\s(.*?)\sC:\s(.*?)\sD:\s', r'\nA: \1\nB: \2\nC: \3\nD: ', x) for x in l.split('\n'))
 def parse(t):
-    t = re.sub(r'[*`]{1,3}|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); t = re.sub(r'\bRs\.? ?(?=\d)', '₹', t); t = re.sub(r'(?<=USD )\d{1,2}(?:,\d\d)+,\d{3}', lambda m: f"{int(m[0].replace(',', '')):,}", t); out = []; q = k = None
+    t = re.sub(r'(?<! )[*`]{1,3}|[*`]{1,3}(?! )|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); t = re.sub(r'\bRs\.? ?(?=\d)', '₹', t); t = re.sub(r'(?<=USD )\d{1,2}(?:,\d\d)+,\d{3}', lambda m: f"{int(m[0].replace(',', '')):,}", t); out = []; q = k = None
     for l in t.split('\n'):
         for l in re.split(r'[\v\n]', unroll(l)):
             l = l.strip().lstrip('-•').strip()
@@ -55,7 +59,7 @@ def check(x, verbose=False):
         if o['use'] not in ('quiz', 'exam'): F.append('USE')
         if len(o['board']) > 64: F.append(f"board {len(o['board'])} letters")
         if not o['src'] or any(z not in lines for z in o['src']): F.append('lines ' + ' '.join(z for z in o['src'] if z not in lines))
-        if re.search(r'\bN\d{3}|the class|this lesson|line \d', ' '.join([o['q'], o['why'], o['board']])): F.append('speaks of the class')
+        if re.search(r'\bN\d{3}|the class(?! (?:width|mark|interval|limit|bound|size|frequenc))\b|this lesson|line \d', ' '.join([o['q'], o['why'], o['board']])): F.append('speaks of the class')
         if 'ANSWER' in q:
             try: o.update(ans=num(q['ANSWER']), show=q['ANSWER'].strip(), tol=num(q.get('TOLERANCE', '0.01')) + 1e-4, unit=q.get('UNIT', ''), slips=[])
             except ValueError: F.append('answer is no number: ' + q['ANSWER']); bad.append((q['id'], F)); continue
