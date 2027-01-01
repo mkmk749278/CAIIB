@@ -50,7 +50,7 @@ window.ABM_A10_CHAPTERS[1] = [
         "tag": "STRONG YEAR",
         "tone": "gold",
         "label": "STRONG YEAR",
-        "body": "+₹10 L · High profit"
+        "body": "+₹10 L · Boom profit"
       },
       {
         "t": 39.04,
@@ -66,13 +66,13 @@ window.ABM_A10_CHAPTERS[1] = [
         "tag": "DOWNTURN",
         "tone": "coral",
         "label": "DOWNTURN",
-        "body": "−₹6 L · Loss in bad economy"
+        "body": "−₹6 L · Downturn loss"
       }
     ],
     "subBeats": [
       {
         "t": 54.72,
-        "text": "Two questions: average return & risk?"
+        "text": "Average return & risk?"
       }
     ],
     "beats": [
@@ -123,18 +123,18 @@ window.ABM_A10_CHAPTERS[1] = [
       {
         "t": 82.02,
         "accent": "gold",
-        "tag": "RANDOM OUTCOME",
+        "tag": "OUTCOME",
         "big": "X = Number",
-        "sub": "Rupees or ATM cash-outs",
+        "sub": "Rupees or cash-outs",
         "tone": "gold",
-        "label": "RANDOM OUTCOME"
+        "label": "OUTCOME"
       },
       {
         "t": 100.16,
         "accent": "teal",
         "tag": "TWO KINDS",
         "big": "Count / Measure",
-        "sub": "Steps vs scale",
+        "sub": "Count vs measure",
         "tone": "teal",
         "label": "TWO KINDS"
       }
@@ -147,7 +147,7 @@ window.ABM_A10_CHAPTERS[1] = [
     "subBeats": [
       {
         "t": 86.87,
-        "text": "X gives every outcome a number"
+        "text": "X maps each outcome to a number"
       }
     ]
   },
@@ -161,7 +161,7 @@ window.ABM_A10_CHAPTERS[1] = [
         "accent": "gold",
         "tag": "DISCRETE",
         "big": "0, 1, 2, 3",
-        "sub": "ATM cash-outs",
+        "sub": "Cash-outs · Coins",
         "tone": "gold",
         "label": "DISCRETE"
       },
@@ -170,7 +170,7 @@ window.ABM_A10_CHAPTERS[1] = [
         "accent": "teal",
         "tag": "CONTINUOUS",
         "big": "Any Value",
-        "sub": "Wait time, gold weight",
+        "sub": "Time · Yield · Gold",
         "tone": "teal",
         "label": "CONTINUOUS"
       }
@@ -182,7 +182,7 @@ window.ABM_A10_CHAPTERS[1] = [
       },
       {
         "t": 125.6,
-        "text": "Discrete: listed one by one with clear gaps"
+        "text": "Discrete: countable with gaps"
       },
       {
         "t": 135.8,
@@ -207,30 +207,30 @@ window.ABM_A10_CHAPTERS[1] = [
       {
         "t": 146.28,
         "accent": "coral",
-        "tag": "ONE EXACT POINT",
+        "tag": "EXACT POINT",
         "big": "P(X = 4) = 0",
         "sub": "Zero chance",
         "tone": "coral",
-        "label": "ONE EXACT POINT"
+        "label": "EXACT POINT"
       },
       {
         "t": 162.88,
         "accent": "teal",
-        "tag": "OVER AN INTERVAL",
+        "tag": "INTERVAL",
         "big": "3 to 5 min",
-        "sub": "Always a range",
+        "sub": "Use a range",
         "tone": "teal",
-        "label": "OVER AN INTERVAL"
+        "label": "INTERVAL"
       }
     ],
     "subBeats": [
       {
         "t": 154.5,
-        "text": "Exact point chance = 0 · Use intervals (3–5 min)"
+        "text": "Point = 0 · Use interval"
       },
       {
         "t": 166.36,
-        "text": "Count it for discrete · measure for continuous"
+        "text": "Count discrete · measure continuous"
       }
     ],
     "beats": [

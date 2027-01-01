@@ -10,18 +10,18 @@ window.ABM_A10_CHAPTERS[4] = [
         "accent": "gold",
         "tag": "VARIANCE (σ²)",
         "big": "Squared Swing",
-        "sub": "Weighted squared distance",
+        "sub": "Squared distance",
         "tone": "gold",
         "label": "VARIANCE (σ²)"
       },
       {
         "t": 714.03,
         "accent": "teal",
-        "tag": "STD DEVIATION (σ)",
+        "tag": "SD (σ)",
         "big": "√Variance",
-        "sub": "Back in plain lakh rupees",
+        "sub": "In lakh rupees",
         "tone": "teal",
-        "label": "STD DEVIATION (σ)"
+        "label": "SD (σ)"
       }
     ],
     "beats": [
@@ -33,7 +33,7 @@ window.ABM_A10_CHAPTERS[4] = [
     "subBeats": [
       {
         "t": 707.98,
-        "text": "Spread = how wide outcomes swing"
+        "text": "Spread = swing around mean"
       },
       {
         "t": 717.92,
@@ -86,7 +86,7 @@ window.ABM_A10_CHAPTERS[4] = [
     "heading": "Step 1 · Build E(X²) Row by Row",
     "given": {
       "t": 760.21,
-      "text": "E(X) = 3.8  ·  Squares are never negative"
+      "text": "E(X) = 3.8 · Squares ≥ 0"
     },
     "steps": [
       {
@@ -322,7 +322,11 @@ window.ABM_A10_CHAPTERS[4] = [
       },
       {
         "t": 845.55,
-        "text": "SD ₹5.55L > Mean ₹3.8L"
+        "label": "Risk verdict",
+        "val": "SD ₹5.55L > Mean ₹3.8L",
+        "text": "Risk: SD ₹5.55L > Mean ₹3.8L",
+        "text2At": 853.8,
+        "text2": "High volatility → tight credit cap"
       }
     ],
     "calc": {
@@ -419,15 +423,19 @@ window.ABM_A10_CHAPTERS[4] = [
     "subBeats": [
       {
         "t": 821.86,
-        "text": "Jot down: 14.44"
+        "text": "Jot down 14.44 (3.8²)"
       },
       {
         "t": 836.72,
-        "text": "Press √ on 30.76 → SD = ₹5.55 lakh"
+        "text": "√30.76 → SD = ₹5.55 L"
       },
       {
-        "t": 856.88,
-        "text": "High risk: SD ₹5.55 L > mean ₹3.8 L"
+        "t": 846,
+        "text": "Swing ₹5.55 L > mean ₹3.8 L"
+      },
+      {
+        "t": 854,
+        "text": "High volatility → credit cap"
       }
     ]
   },
@@ -436,12 +444,26 @@ window.ABM_A10_CHAPTERS[4] = [
     "kind": "question",
     "heading": "Board Table · Daily ATM Outages",
     "question": "X=0(0.25), 1(0.15), 2(0.20), 3(0.40). Find E(X), Var, SD:",
-    "options": [],
+    "options": [
+      {
+        "k": "A",
+        "text": "Check ∑P(x) = 1 first",
+        "t": 884.25,
+        "correct": true
+      },
+      {
+        "k": "B",
+        "text": "Then E(X), E(X²), Var, √Var",
+        "t": 887.97,
+        "correct": false
+      }
+    ],
     "hold": {
       "start": 892.7,
       "end": 917.7,
       "dur": 25
     },
+    "correct": "A",
     "beats": [
       861.92,
       869.08,
@@ -452,23 +474,19 @@ window.ABM_A10_CHAPTERS[4] = [
     "subBeats": [
       {
         "t": 869.08,
-        "text": "Table: 0(0.25), 1(0.15), 2(0.20), 3(0.40)"
+        "text": "0(0.25), 1(0.15), 2(0.20), 3(0.40)"
       },
       {
         "t": 876.5,
-        "text": "Each value carries its own chance"
+        "text": "Check ∑P(x) = 1 first"
       },
       {
-        "t": 883.9,
-        "text": "Step 1: Check ∑P(x) = 1 before calculating"
-      },
-      {
-        "t": 890.28,
-        "text": "Pause and solve E(X), Variance, and SD"
+        "t": 884,
+        "text": "Find E(X), Var & SD"
       },
       {
         "t": 920.58,
-        "text": "Sum check: 0.25 + 0.15 + 0.20 + 0.40 = 1.00"
+        "text": "Sum: 0.25+0.15+0.20+0.40 = 1.00"
       }
     ],
     "revealAt": 917.95,
@@ -487,11 +505,23 @@ window.ABM_A10_CHAPTERS[4] = [
     "steps": [
       {
         "t": 931.85,
-        "text": "0 + 0.15 + 0.40 + 1.20 = 1.75"
+        "label": "E(X) = ∑ x·P(x)",
+        "val": "0 + 0.15 + 0.40 + 1.20 = 1.75",
+        "text": "E(X): 0(0.25)=0 · 1(0.15)=0.15",
+        "text2At": 940,
+        "text2": "2(0.20)=0.40 · 3(0.40)=1.20",
+        "text3At": 948,
+        "text3": "E(X) = 0.15+0.40+1.20 = 1.75"
       },
       {
         "t": 956.93,
-        "text": "0 + 0.15 + 0.80 + 3.60 = 4.55"
+        "label": "E(X²) = ∑ x²·P(x)",
+        "val": "0 + 0.15 + 0.80 + 3.60 = 4.55",
+        "text": "E(X²): 0²(0.25)=0 · 1²(0.15)=0.15",
+        "text2At": 966.5,
+        "text2": "2²(0.20)=0.80 · 3²(0.40)=3.60",
+        "text3At": 976.34,
+        "text3": "E(X²) = 0.15+0.80+3.60 = 4.55"
       },
       {
         "t": 983.95,
@@ -499,7 +529,11 @@ window.ABM_A10_CHAPTERS[4] = [
       },
       {
         "t": 1000.83,
-        "text": "SD = √1.4875: 1.2196 ≈ 1.22 outages"
+        "label": "SD = √1.4875",
+        "val": "1.2196 ≈ 1.22 outages",
+        "text": "SD = √1.4875 ≈ 1.22 outages",
+        "text2At": 1009.5,
+        "text2": "SD ≈ 1.22 (basic calc only)"
       }
     ],
     "calc": {
@@ -607,24 +641,44 @@ window.ABM_A10_CHAPTERS[4] = [
     ],
     "subBeats": [
       {
+        "t": 932.5,
+        "text": "E(X): 0×0.25=0 · 1×0.15=0.15"
+      },
+      {
         "t": 940,
-        "text": "E(X): 0(0.25) + 1(0.15) + 2(0.20) + 3(0.40)"
+        "text": "2×0.20=0.40 · 3×0.40=1.20"
       },
       {
         "t": 948,
-        "text": "Sum: 0.15 + 0.40 + 1.20 = 1.75 outages/day"
+        "text": "Sum E(X) = 1.75 outages/day"
+      },
+      {
+        "t": 957.5,
+        "text": "E(X²): 0²×0.25=0 · 1²×0.15=0.15"
       },
       {
         "t": 966.5,
-        "text": "E(X²): 0²(0.25) + 1²(0.15) + 2²(0.20) + 3²(0.40)"
+        "text": "2²×0.20=0.80 · 3²×0.40=3.60"
       },
       {
         "t": 976.34,
-        "text": "E(X²) = 0.15 + 0.80 + 3.60 = 4.55"
+        "text": "Sum E(X²) = 4.55"
       },
       {
-        "t": 1011.36,
-        "text": "Basic calc finds E(X), Var & SD"
+        "t": 984.5,
+        "text": "Var = 4.55 − 1.75² = 1.4875"
+      },
+      {
+        "t": 992.5,
+        "text": "4.55 − 3.0625 = 1.4875 (Variance)"
+      },
+      {
+        "t": 1001.2,
+        "text": "√1.4875 = 1.2196 ≈ 1.22"
+      },
+      {
+        "t": 1009.5,
+        "text": "Basic calc: no brackets/x² key"
       }
     ]
   },

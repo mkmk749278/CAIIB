@@ -222,11 +222,15 @@ window.ABM_A10_CHAPTERS[2] = [
     "subBeats": [
       {
         "t": 320.11,
-        "text": "Find missing probability P(3) so total equals 1"
+        "text": "Find P(3) so sum = 1"
+      },
+      {
+        "t": 334,
+        "text": "0.40 + 0.30 + 0.20 = 0.90"
       },
       {
         "t": 343.51,
-        "text": "1 − 0.90 = 0.10 (10% chance of 3 cash-outs)"
+        "text": "1 − 0.90 = 0.10 (10% chance)"
       }
     ],
     "revealAt": 333.135,
@@ -289,20 +293,20 @@ window.ABM_A10_CHAPTERS[2] = [
       {
         "t": 397.047,
         "accent": "gold",
-        "tag": "PMF · DISCRETE",
+        "tag": "PMF",
         "big": "Exact Chance",
-        "sub": "Things you count",
+        "sub": "Countable X",
         "tone": "gold",
-        "label": "PMF · DISCRETE"
+        "label": "PMF"
       },
       {
         "t": 408.84,
         "accent": "teal",
-        "tag": "PDF · CONTINUOUS",
+        "tag": "PDF",
         "big": "Curve Height",
         "sub": "Area = chance",
         "tone": "teal",
-        "label": "PDF · CONTINUOUS"
+        "label": "PDF"
       }
     ],
     "subBeats": [
@@ -312,19 +316,19 @@ window.ABM_A10_CHAPTERS[2] = [
       },
       {
         "t": 405.87,
-        "text": "Exact chance per value"
+        "text": "PMF: exact chance for discrete X"
       },
       {
         "t": 413.31,
-        "text": "PDF = curve height"
+        "text": "PDF gives curve height for continuous variables"
       },
       {
         "t": 415.49,
-        "text": "Area under curve = probability"
+        "text": "Continuous probability equals area under the curve"
       },
       {
         "t": 420.02,
-        "text": "Height ≠ probability; area is"
+        "text": "PDF height ≠ probability; area gives chance"
       }
     ],
     "beats": [
@@ -340,17 +344,17 @@ window.ABM_A10_CHAPTERS[2] = [
     "t0": 424.44,
     "kind": "question",
     "heading": "Quick Check · Measured Variable",
-    "question": "Which gives probability directly for continuous X?",
+    "question": "Direct probability for continuous X?",
     "options": [
       {
         "k": "A",
-        "text": "PDF (curve height)",
+        "text": "PDF (height)",
         "t": 433.82,
         "correct": false
       },
       {
         "k": "B",
-        "text": "CDF (running total)",
+        "text": "CDF (total)",
         "t": 424.64,
         "correct": true
       }
@@ -370,16 +374,16 @@ window.ABM_A10_CHAPTERS[2] = [
     "subBeats": [
       {
         "t": 426.37,
-        "text": "Height or running total?"
+        "text": "Curve height vs running total"
       },
       {
         "t": 442.31,
-        "text": "PDF still needs area"
+        "text": "CDF gives chance directly"
       }
     ],
     "revealAt": 441,
-    "answer": "CDF: directly",
-    "answer2": "Only gives height",
+    "answer": "CDF (running total)",
+    "answer2": "PDF needs area",
     "answer2At": 443.21
   },
   {
