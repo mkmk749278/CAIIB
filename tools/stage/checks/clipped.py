@@ -42,6 +42,25 @@ def empty(bundle):
             for m in re.finditer(r'"?(text|note|sub|footer|label|hint)"?:\s*"((?:[^"\\]|\\.)+)"', l):
                 if EMPTY.match(m[2].strip()): out.append(f'{p.split("/")[-1]}:{k} "{m[2]}"')
     return out
+# Stumps (1 Jan 2027): told that its boards stood still, a Gemini filled ABM_A02 r2 with 200 bare words picked out of the sentence being said ("Gives", "Farooq", "End class drawer")
+STUMPS = 25  # the 76 finished classes have 0 to 15 (Yes / No, True / False, a name)
+WHY = 'A learner who looks up must understand the line without the voice: take the stray words away and show the figure, the step of the sum, the rule or the contrast that the voice gives at that moment, in 3 to 8 words ("Third party answers for the absent borrower").'
+def stumps(bundle, script):
+    say = [norm(w) for l in open(script, encoding='utf8') if re.match(r'^[A-Z]+\d+\w* ·', l) for w in l.split('·', 1)[-1].split()]; say = [w for w in say if w]
+    at = {}; out = []
+    for i, w in enumerate(say): at.setdefault(w, []).append(i)
+    for p in sorted(glob.glob(f'{bundle}/chapters/*.js')):
+        T = re.sub(r'\s+', ' ', open(p, encoding='utf8').read())
+        for m in re.finditer(r'"?t"?: ?[\d.]+, ?"?text"?: ?"((?:[^"\\]|\\.)+)"', T):
+            s = m[1].strip(); q = norm(s).split()
+            if not q or len(q) > 5 or re.search(r'[^A-Za-z\' ’-]', s): continue
+            if len(q) == 1: out.append(f'{p.split("/")[-1]}: "{s}"'); continue
+            for i in at.get(q[0], []):
+                j = i
+                for w in q[1:]:
+                    j = None if j is None else next((k for k in range(j + 1, min(j + 5, len(say))) if say[k] == w), None)
+                if j is not None and j - i > len(q) - 1: out.append(f'{p.split("/")[-1]}: "{s}"'); break
+    return out
 if __name__ == '__main__':
     for ID in sys.argv[1:]:
         f = [p for p in glob.glob('course/bfm/*/*/script_class.md') + glob.glob('course/bfm/00_start/script_class.md') if re.search(rf'^# {ID}\b', open(p, encoding='utf8').read(400), re.M)] if '_' not in ID else [p for p in ['course/{}/{}/{}/script_class.md'.format(ID.split('_')[0].lower(), ID.split('_')[1][0], ID.split('_')[1])] if os.path.exists(p)]
@@ -50,4 +69,6 @@ if __name__ == '__main__':
         for x in r: print(ID, x)
         e = empty(f'video/stage/{ID}')
         for x in e: print(ID, 'EMPTY', x)
-        print(f'== {ID}: {len(r)} to read, {len(e)} empty')
+        u = stumps(f'video/stage/{ID}', f[0])
+        if len(u) > 5: [print(ID, 'STUMP', x) for x in u]
+        print(f'== {ID}: {len(r)} to read, {len(e)} empty, {len(u)} stumps')

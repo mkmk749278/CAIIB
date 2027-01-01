@@ -11,15 +11,18 @@ LEAST = 10
 st, dry = sys.argv[1], '--dry' in sys.argv; B = f'video/stage/{st}'; meta = json.loads((R / B / 'stage.json').read_text()); os.chdir(R)
 m = re.search(r'-r(\d+)$', os.environ.get('GITHUB_REF_NAME', '')); n = int(m[1]) if m else 0
 if meta.get('look') != 'room' or not (dry or 1 <= n <= 3): sys.exit(print('not looked at'))
-F = clipped.stills(B)
-if len(F) < LEAST: sys.exit(print(f'{len(F)} still stretches: render'))
-S = {'new_on_board': {'passed': False, 'failures': len(F)}}; s = meta.get('script')
+F = clipped.stills(B); s = meta.get('script'); w = clipped.stumps(B, s) if s and os.path.exists(s) else []
+if len(F) < LEAST and len(w) <= clipped.STUMPS: sys.exit(print(f'{len(F)} still stretches, {len(w)} bare words: render'))
+S = {'new_on_board': {'passed': len(F) < LEAST, 'failures': len(F)}}
 if s and os.path.exists(s):
     bad = clipped.scan(B, s)
     if len(bad) > clipped.LIMIT: S['whole_thoughts'] = {'passed': False, 'failures': len(bad)}; F += [{'check': 'whole_thoughts', 'time': 0, 'ts': '-', 'detail': f'Card cut out of a spoken sentence: {x}. Write a short whole thought instead.'} for x in bad]
+if len(w) > clipped.STUMPS: S['bare_words'] = {'passed': False, 'failures': len(w)}; F += [{'check': 'bare_words', 'time': 0, 'ts': '-', 'detail': f'Bare word {x}'} for x in w]
 bad = clipped.empty(B)
 if len(bad) > 2: S['empty_cards'] = {'passed': False, 'failures': len(bad)}; F += [{'check': 'empty_cards', 'time': 0, 'ts': '-', 'detail': f'Empty card {x}: it teaches nothing.'} for x in bad]
-text = f'## Stage Report before the render: `{B}` (round {n}): **FAIL**, nothing was rendered\n\nFor {sum(1 for x in F if x["check"] == "still_board")} stretches of 14 s or more nothing new comes on the board. Mend them, run the preflight kit (`new_on_board`) until it passes, then send the next round.\n\n### Failures ({len(F)})\n' + '\n'.join(f"- `[{x['ts']}]` **{x['check']}**: {x['detail']}" for x in F[:60]) + '\n'
+k = sum(1 for x in F if x['check'] == 'still_board')
+head = (f'For {k} stretches of 14 s or more nothing new comes on the board. ' if k else '') + (f'{len(w)} cards are bare words picked out of the sentence being said. {clipped.WHY} A still board is not mended by stray words. ' if 'bare_words' in S else '') + 'Mend this, run the preflight kit until it passes, then send the next round.'
+text = f'## Stage Report before the render: `{B}` (round {n}): **FAIL**, nothing was rendered\n\n{head}\n\n### Failures ({len(F)})\n' + '\n'.join(f"- `[{x['ts']}]` **{x['check']}**: {x['detail']}" for x in F[:130]) + '\n'
 if dry: sys.exit(print(text))
 o = R / 'early_out'; o.mkdir(exist_ok=True); md = o / f'{st}_r{n}_early_report.md'; md.write_text(text); (o / 'LATEST.md').write_text(text); (o / 'report.json').write_text(json.dumps({'bundle': B, 'passed': False, 'summary': S, 'failures': F}))
 subprocess.run(['tools/drive/drive.sh', 'push', f'_gemini/stage_reports/{st}', str(md), str(o / 'LATEST.md')], check=True, stdout=subprocess.DEVNULL)

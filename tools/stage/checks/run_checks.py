@@ -134,6 +134,9 @@ def main():
     # 2d. Cards that say nothing (1 Jan 2027)
     if stage_meta.get('look') == 'room':
         import clipped
+        bad = clipped.stumps(args.bundle, script_path) if script_path and os.path.exists(script_path) else []; ok = len(bad) <= clipped.STUMPS
+        report['summary']['bare_words'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
+        if not ok: report['failures'] += [{'check': 'bare_words', 'time': 0, 'ts': '-', 'detail': f'Bare word {x}. {clipped.WHY}'} for x in bad]
         bad = clipped.empty(args.bundle); ok = len(bad) <= 2
         report['summary']['empty_cards'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
         if not ok:
