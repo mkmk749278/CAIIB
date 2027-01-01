@@ -4,7 +4,7 @@
 :root{color-scheme:dark;--ground:#12171c;--slate:#1b232b;--lift:#26313b;--line:#3a4753;--ivory:#f5f0e6;--soft:#b4bec8;--amber:#e8b05c;--sage:#62c79b}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;min-height:100vh;background:var(--ground);color:var(--ivory);font:400 17px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-header,main,#searchbox{max-width:680px;margin:auto;padding-inline:18px}
+header,main,#searchbox,#creditbox{max-width:680px;margin:auto;padding-inline:18px}
 header{display:flex;align-items:center;gap:10px;height:64px}
 header b{font-size:18px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #logo{width:34px;height:34px;border-radius:10px}
@@ -69,3 +69,9 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 .own{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}.own span{margin-right:4px}
 .own button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);color:var(--soft);font-weight:600}
 .own [aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1c1509}
+/* credits left: which open parts still fit */
+#creditbox{padding-bottom:16px;display:flex;align-items:center;gap:12px}
+#creditbox label{font-weight:600;flex:none}
+#cr{flex:1;height:52px;border-radius:16px;border:1px solid var(--line);background:var(--slate);padding:0 18px;font-size:19px;font-weight:600}
+#cr::placeholder{color:var(--soft);font-weight:400;font-size:17px}
+#crx{width:48px;display:grid;place-items:center;border-radius:14px;flex:none;margin-left:-6px}
