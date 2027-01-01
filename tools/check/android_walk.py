@@ -57,7 +57,11 @@ tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W
 sh('cmd uimode night yes'); time.sleep(4); shot('17e_notes_night'); tap('Print, save or send'); shot('17f_sheet_night'); tap('Pages in my theme', 2) if any(n.startswith('Pages in my theme') for n, _ in nodes()) or int(sh('getprop ro.build.version.sdk').strip()) > 28 else None; sh('input keyevent BACK'); time.sleep(2); shot('17g_white_pages'); alive('notes in the theme'); sh('cmd uimode night no'); time.sleep(3)
 sh('input keyevent BACK'); time.sleep(1.5)
 # kept on the phone, then played with no internet at all
-tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = [n for n, _ in nodes() if 'aved' in n]
+tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = []
+for _ in range(8):  # the download may still run, and a slow phone reads its screen late
+    R['saved'] = [n for n, _ in nodes() if 'aved' in n]
+    if R['saved']: break
+    time.sleep(2)
 if not R['saved']: raise SystemExit('the class was not saved')
 sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(2); tap(OURS, 2); L = nodes(); tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
 if 'playing true' not in adb('logcat', '-d', '-s', 'officeros'): raise SystemExit('the saved class did not play without internet')
