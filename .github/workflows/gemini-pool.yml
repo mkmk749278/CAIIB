@@ -11,7 +11,7 @@ on:
         description: 'Geminis to ask for the sign-in job first, e.g. "1 2 3" (empty = none)'
         default: ''
 permissions:
-  contents: read
+  contents: write  # the job pages and answers on the branches gemini/chat-<n> (chat_lane.py)
   issues: write
   pull-requests: write
   actions: write

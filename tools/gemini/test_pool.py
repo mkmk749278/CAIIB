@@ -110,4 +110,14 @@ pool.CFG['hold'] = 4; J['v'] = job(T, slug='STAGE_B02'); s['held'] = {}; pool.de
 pool.pickup(s, J, {'2': None}); ok('folder not shared yet: nothing changes', s['geminis']['2']['box'], False)
 pool.CFG['geminis']['1']['skip'] = 'JAIIB_'; pool.PASSED = {}; s = state('1', '2'); J = {'x': job(T, slug='JAIIB_AFM_LISTEN_B04_r4a'), 'y': job(T + 1, slug='OTHER')}
 ok('a job that goes through GitHub is not given in Drive', sorted(gives(pool.decide(J, s, T + 3))), [('x', '2'), ('y', '1')])
+import chat_lane
+pool.CFG['chat'] = 'NOTES_|.*_LISTEN_'; pool.CFG['hold'] = 2; pool.CFG['geminis']['1'].pop('skip', 0); pool.CFG['geminis']['1']['chat'] = True; pool.CFG['geminis']['2'].pop('chat', 0)
+s = state('1', '2'); J = {f'q{i}': job(T + i, slug=f'QUIZ_A{i}') for i in range(8)}; J.update({f'n{i}': job(T + 20 + i, slug=f'NOTES_A{i}') for i in range(2)})
+for j in J.values(): j['repo'] = 'CAIIB'
+pool.decide(J, s, T + 40); ok('jobs of the open chat go to the Gemini that has one, beside its others', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
+ok('never questions in public', [chat_lane.may(pool.CFG, dict(repo='CAIIB', slug=x)) for x in ('QUIZ_ABM_A01', 'SOLVE_ABM_A01', 'HRM_RECALLS_2', 'VOICE_ABM_A07', 'STAGE_ABM_A01', 'NOTES_BFM_A05')], [False] * 5 + [True])
+ok('no address in public', chat_lane.request('x' * 300 + ' a.b@example.com'), None); ok('steps about Drive are cut', 'Studio-Queue' in chat_lane.request('x' * 300 + '\n## When you are done\nStudio-Queue'), False)
+text = 'y' * 300; J = {'a': dict(job(T, slug='NOTES_A1'), repo='CAIIB', name='to_gemini_r2.md', folder='F')}; kept = {}; s = dict(held={'a': dict(g='2')})
+chat_lane.api = lambda p, *a: [dict(name=chat_lane.key(J['a']) + '.md', sha='1')] if p.startswith('contents') else dict(content=chat_lane.base64.b64encode(text.encode()).decode())
+ok('an answer on GitHub is carried to its request once', (chat_lane.collect(pool.CFG, s, J, kept.__setitem__), chat_lane.collect(pool.CFG, s, J, kept.__setitem__), kept, s['held']['a']['g']), ([chat_lane.key(J['a']) + '.md'], [], {'F/from_gemini_r2.md': text}, '1'))
 print(f'pool: {n} cases PASS')

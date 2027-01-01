@@ -18,6 +18,8 @@ list, which it reads after every job and in its hourly backup: CAIIB/_gemini/poo
 import concurrent.futures as cf, datetime as dt, io, json, os, re, smtplib, ssl, subprocess, sys, tempfile, time, urllib.request, zipfile
 from email.message import EmailMessage
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import chat_lane
 
 ROOT = Path(__file__).resolve().parents[2]
 CFG = json.loads((ROOT / 'tools/gemini/pool.json').read_text())
@@ -215,6 +217,8 @@ def decide(jobs, st, now):
     cold = lambda g: bool(G[g].get('free_at')) and now - G[g]['free_at'] > CFG.get('cold_hours', 4) * 3600
     left_out = lambda g, j: bool(CFG['geminis'].get(g, {}).get('skip')) and bool(re.match(CFG['geminis'][g]['skip'], j['slug']))  # jobs this Gemini gets through GitHub instead (owner, 28 Dec 2026)
     cap = lambda g: 1 if cold(g) else CFG.get('hold', 2)
+    chat = lambda g, j: bool(CFG['geminis'].get(g, {}).get('chat')) and chat_lane.may(CFG, j)  # a job it can also do in an open chat (1 Jan 2027)
+    full = lambda g, j: (len(on(g)) if cold(g) else sum(chat(g, jobs[x]) == chat(g, j) for x in on(g))) >= cap(g)  # such jobs have six places of their own
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
             mine = sorted((k for k in on(g) if not started(k) and not jobs[k]['slug'].startswith('POOL_HELLO_G')), key=lambda k: (jobs[k]['stage'], held[k]['given'], k))
@@ -245,13 +249,13 @@ def decide(jobs, st, now):
             if not tried[-1] == 'told': tried.append('told'); acts.append(('stuck', k, ''))
             continue
         same = st['last'].get(k); first = same if j['stage'] and same in G else ''  # only a lesson goes back to its builder
-        turn = lambda g: (G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
+        turn = lambda g: (chat_lane.may(CFG, j) and not chat(g, j), G[g].get('last_given', 0), g != j['home'], g)  # true rotation: whose last job was longest ago (owner, 2026-12-23)
         old = heard_by(k, jobs, st); new_ears = [g for g in G if G[g].get('signed_in') and g not in old]
         if cls(j['slug']) in PASSED:  # 26 Dec 2026: 51 listens waited for Gemini 2 and 4, who were asleep, while three others had nothing to do
             # the class was mended since; one that did not pass it may hear the new words, one that passed it never counts as the second
             if not new_ears or now - j['asked'] > FRESH: old = set(PASSED[cls(j['slug'])])
         elif not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and len(on(g)) < cap(g) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and not full(g, j) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -280,7 +284,7 @@ def list_text(g, jobs, st, now):
     head = f"""# Jobs of Gemini {g} · {clock(now)} IST
 
 Only these jobs are yours. Do them from the top, one at a time.
-**When the owner writes "Check", or this task wakes you, that is the go-ahead: do every job here now, without asking first.**
+**When the owner writes "continue", "check", "go on" or "start", or this task wakes you, that is the go-ahead: do every job here now, without asking first.**
 1. Before a job: open its folder. If a `from_gemini` answer newer than the request is there, skip it.
    **A job with LISTEN in its name: save no working note, only the finished answer, and make its first line `Listener: Gemini {g} · Model: <the model you run on now, as the app shows it, for example Neon>`.
    Do not guess: if you cannot see it, write `Model: not known`. The owner accepts Neon or stronger only: on a lighter model (Helium, Hydrogen, Flash, Flash-Lite) do no LISTEN job and say so in the chat.**
@@ -431,7 +435,11 @@ def round_(dry=False):
         new = pickup(st, jobs, boxes())
         for g, i, name, folder in ([] if dry else new): fetch(CFG['geminis'][g]['box'], i, name, folder); print(f'collected {name} of Gemini {g}')
         if new and not dry: jobs = scan()
-    except RuntimeError as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
+        if CFG['live'] and not dry:
+            got = chat_lane.collect(CFG, st, jobs, put)
+            for name in got: print(f'collected {name} from GitHub')
+            if got: jobs = scan()
+    except (RuntimeError, OSError) as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
     if not CFG['live']: jobs = {k: j for k, j in jobs.items() if j['slug'].startswith('POOL_HELLO_G')}
     acts = decide(jobs, st, now)
     for kind, k, g in acts:
@@ -444,6 +452,9 @@ def round_(dry=False):
     if json.dumps(st, sort_keys=True) != before or acts:
         with cf.ThreadPoolExecutor(3) as ex:
             list(ex.map(lambda g: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now)), CFG['geminis']))
+        if CFG['live']:
+            try: chat_lane.show(CFG, st, jobs, now, lambda j: rc('backend', 'copyid', 'gd:', j['id'], '/tmp/chat_lane.md') or Path('/tmp/chat_lane.md').read_text(encoding='utf-8'))
+            except (RuntimeError, OSError) as e: print(f'page on GitHub not written, next round: {e}', file=sys.stderr)
         put(f'{POOL}/state.json', json.dumps(st, indent=1))  # before the mails: a crash must not send them twice
         ids = {f['Name']: f['ID'] for f in ls(POOL)}
         for kind, k, g in acts:

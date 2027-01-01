@@ -1,16 +1,6 @@
-# ABM listening jobs through GitHub: Gemini 2
+# Gemini 2: this page has moved
 
-For Gemini 2. The owner asked for this: requests and answers in GitHub, no Drive. It works while this chat stays open.
+Your open jobs now stand on the branch `gemini/chat-2`, in the file `JOBS.md`. Open that page and work by it, from the top, without stopping.
+https://github.com/mkmk749278/CAIIB/blob/gemini/chat-2/JOBS.md
 
-1. Make the branch `gemini/abm-listen-2` from `main` (use it if it is there already). Commit only to this branch and only new files inside `research/abm/tasks/github/answers/`.
-   Never commit to `main`, never merge, never change another file.
-2. Do the jobs one at a time, in this order. The job `D01_r8` is the file `research/abm/tasks/task_ABM_LISTEN_D01_r8.md`. Read only that file, line by line: no script, no answer of another Gemini.
-   Its last line of Part 3 says where to save in Drive: do not do that. Save the answer as `research/abm/tasks/github/answers/D01_r8.md` on your branch.
-   Skip a job whose answer is already there. Commit after every job, not at the end. Go on by yourself, without asking, until every job has an answer.
-
-   
-
-3. First line of every answer: `Listener: Gemini 2 · Model: <the model you run on now, as the app shows it>`. If you cannot see it, write `not known`.
-   On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no job, and say so.
-4. After it Part 1, Part 2 and Part 3 as the job asks, with the four scores as `Clarity: 8/10`. Name the faults also when the scores are high.
-5. In the chat write one line per job: saved or not saved. If GitHub refuses something, write the exact message.
+The owner's word "continue" (or "check", "go on", "start") always means: open that page again and do every job on it. The list here is closed: do nothing more by it.

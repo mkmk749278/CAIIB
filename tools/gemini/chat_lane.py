@@ -1,0 +1,113 @@
+"""The second door to the same job list (owner, 1 Jan 2027: "if I send continue on Gemini with the GitHub connector, can it continue with what is pending?").
+
+Gemini 1 and 2 can work in an open chat through GitHub, where no save waits for a tap. Nothing is asked twice: the pool gives each job to ONE Gemini
+(pool.py); what it holds stands in its Drive list, which its hourly task reads with the chat closed, and, when the job may be public, also here:
+  branch gemini/chat-<n>:  JOBS.md (the page to read)   jobs/<id>.md (the full request)   answers/<id>.md (its answer)
+The pool carries an answer from the branch to the request in Drive within two minutes and puts the next job on the page. This repo is public: only
+kinds in pool.json "chat" go here (never questions, recalled questions, sound or videos), and no text with an e-mail address in it."""
+import base64, datetime as dt, hashlib, json, os, re, subprocess, urllib.error, urllib.request
+
+REPO = os.environ.get('GITHUB_REPOSITORY') or 'mkmk749278/CAIIB'
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+branch = lambda g: f'gemini/chat-{g}'
+at = lambda t: dt.datetime.fromtimestamp(t, IST).strftime('%d %b %I:%M %p')
+key = lambda j: f"{j['slug']}.{dt.datetime.fromtimestamp(j['asked'], IST):%d%m-%H%M}"  # a new round of a request has a new name
+
+
+def api(path, body=None, method=None):
+    tok = os.environ.get('GH_TOKEN', '')
+    if tok:
+        r = urllib.request.Request(f'https://api.github.com/repos/{REPO}/{path}', data=json.dumps(body).encode() if body else None, method=method,
+                                   headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(r, timeout=60) as x: return json.loads(x.read() or b'{}')
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            raise
+    r = subprocess.run(['gh', 'api', f'repos/{REPO}/{path}', *(['-X', method] if method else []), *(['--input', '-'] if body else [])],
+                       input=json.dumps(body) if body else None, capture_output=True, text=True)
+    if r.returncode:
+        if '404' in r.stderr: return None
+        raise OSError(r.stderr.strip()[-200:])
+    return json.loads(r.stdout or '{}')
+
+
+def put(g, path, text, note):
+    old = api(f'contents/{path}?ref={branch(g)}')
+    if old and base64.b64decode(old.get('content') or '') == text.encode(): return
+    api(f'contents/{path}', dict(message=note, branch=branch(g), content=base64.b64encode(text.encode()).decode(), **({'sha': old['sha']} if old else {})), 'PUT')
+
+
+def ready(g):
+    if api(f'git/ref/heads/{branch(g)}'): return
+    api('git/refs', dict(ref=f'refs/heads/{branch(g)}', sha=api('git/ref/heads/main')['object']['sha']), 'POST')
+
+
+def may(cfg, j): return j['repo'] == 'CAIIB' and bool(re.match(cfg.get('chat') or '$.', j['slug']))
+
+
+def request(text):
+    """The request as it is, without its steps about Drive; None when it may not stand in a public place."""
+    text = re.split(r'\n## (?:When you are done|Before you start, and before you stop)', text)[0].rstrip()
+    if re.search(r'[\w.+-]+@[\w-]+\.\w{2,}', text) or len(text) < 200: return None
+    return text + '\n\n## Where the answer goes\nOnly the file named on `JOBS.md`, by one commit on this branch. Nothing in Drive, no working note, no e-mail, no question to the owner.\n' \
+                  'One file, complete: a long answer is not cut into parts. A page named above as "in this request\'s folder in Drive" stands in this repo too.\n'
+
+
+def page(g, mine, now, more):
+    late = lambda j: f" · **waiting {int((now - j['asked']) // 3600)} hours**" if now - j['asked'] > 3 * 3600 else ''
+    L = '\n'.join(f"{i}. `{key(j)}`{late(j)}\n   - Read `jobs/{key(j)}.md` · save `answers/{key(j)}.md`" for i, j in enumerate(mine, 1))
+    return f"""# Gemini {g}: your open jobs
+
+**When the owner writes "continue" (or "check", "go on", "start"), that is the full go-ahead. Do every job on this page now, from the top, one after another, and do not stop between two jobs:
+no question, no plan, no "shall I go on".** With the chat closed nothing is lost: your hourly task does the same jobs from your list in Drive.
+
+1. Work on the branch `{branch(g)}` only. Change nothing but new files inside `answers/`. Never commit to `main`, never merge, open no pull request.
+2. For each job: open its file in `jobs/`, read it to the end, do exactly what it says (other files of this project that it names: read them on `main`), and commit the answer under the name given here. Skip a job whose answer is already there.
+3. After every commit open this page again, fresh: a finished job leaves the page within two minutes and new ones come. A job that is no longer here was given to somebody else: leave it.
+4. First line of every LISTEN answer: `Listener: Gemini {g} · Model: <the model you run on now, as the app shows it>`; if you cannot see it, `not known`. On a light model (Helium, Hydrogen, Flash, Flash-Lite) do no
+   LISTEN job and say so. A LISTEN quotes the five weakest lines word for word, with an OLD / NEW edit for each, also when the scores are high.
+5. In the chat write one short line per job: its name, saved or not saved. If GitHub refuses a save, write the exact message and go on with the next job.
+6. When this page is empty and you can open Drive in this chat, go on with your Drive list `CAIIB/_gemini/pool/jobs_G{g}.md` by the rules on its top. Else write "All done".
+
+## Jobs, the longest waiting first
+
+{L or 'Nothing here now.'}
+{f'''
+{more} more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
+''' if more else ''}"""
+
+
+def collect(cfg, st, jobs, save):
+    """Answers on the branches -> their requests in Drive. Returns the names."""
+    out = []; seen = st.setdefault('chat_picked', [])
+    for g, c in cfg['geminis'].items():
+        if not c.get('chat'): continue
+        files = {f['name'][:-3]: f for f in api(f'contents/answers?ref={branch(g)}') or [] if f['name'].endswith('.md')}
+        for k, j in jobs.items():
+            f = files.get(key(j))
+            if not f or not may(cfg, j) or j['answered'] > j['asked'] or f['sha'] in seen: continue
+            text = base64.b64decode(api(f"git/blobs/{f['sha']}")['content']).decode('utf-8', 'replace')
+            seen.append(f['sha']); del seen[:-500]
+            if len(text.strip()) < 200: continue  # an empty or broken save is no answer
+            x = re.fullmatch(r'to_gemini(.*?)(?:_add\d+)?\.md', j['name'])[1]
+            save(f"{j['folder']}/from_gemini{x}.md", text)
+            if k in st['held']: st['held'][k]['g'] = g  # the one that did it gets the credit
+            out.append(f['name'])
+    return out
+
+
+def show(cfg, st, jobs, now, read):
+    """Write the pages of the Geminis with an open-chat door. read(job) = the text of its request."""
+    told = st.setdefault('chat_page', {})
+    for g, c in cfg['geminis'].items():
+        if not c.get('chat'): continue
+        held = [jobs[k] for k, h in st['held'].items() if h['g'] == g and k in jobs]
+        mine = sorted((j for j in held if may(cfg, j)), key=lambda j: j['asked'])
+        sign = hashlib.md5(json.dumps([[key(j) for j in mine], len(held) - len(mine), page(g, [], 0, 0)]).encode()).hexdigest()
+        if told.get(g) == sign: continue
+        ready(g); good = []
+        for j in mine:
+            text = request(read(j))
+            if text: put(g, f'jobs/{key(j)}.md', text, f'job {key(j)}'); good.append(j)
+        put(g, 'JOBS.md', page(g, good, now, len(held) - len(good)), f'{len(good)} open jobs of Gemini {g}'); told[g] = sign
