@@ -3,6 +3,8 @@
 
   python3 tools/app/notes_job.py bfm/A05 …          request NOTES_BFM_A05 in Drive _gemini/handoff/ for each (--again: a second time, --show: only print)
   python3 tools/app/notes_job.py pull [bfm/A05 …]   fetch the answers, test them, put the good ones beside the script as notes.json and build the PDFs (no push)
+  python3 tools/app/notes_job.py ask-check bfm/A05 …   another Gemini reads the finished notes against the class (NOTESCHECK_BFM_A05)
+  python3 tools/app/notes_job.py checks                its corrections, to be judged one by one; `checks apply bfm/A05 [1 3 …]` puts them in (all, or only these numbers)
 What the tests say under LOOK is for Claude: a figure that stands nowhere in the class script, a sum that does not come out. Then notes.py <class> --push."""
 import json, pathlib, re, subprocess, sys, tempfile
 R = pathlib.Path(__file__).resolve().parents[2]; sys.path[:0] = [str(R / 'tools/app'), str(R / 'tools/gemini')]; import quiz_job
@@ -39,6 +41,26 @@ Write it yourself, page by page; do not write a program for it. Before you save,
 ## The words of this class: [second] line
 {lines}
 """
+CHECK = """# Read the finished notes of one class against the class itself: {name} · class {cls} · {{now}}
+
+Another Gemini wrote these notes. Thousands of bank officers will learn from them the night before the exam. **Find what is wrong. Do not praise, do not polish.**
+Go through the notes page by page, line by line, and look up every statement in the words of the class below:
+1. **Wrong or twisted:** a fact, figure, date, limit, condition, name or direction (buy / sell, more / less, who pays whom) that the class says differently, or that the shortening made untrue (an "only", "always", "never", "no limit" the class does not say; an exception lost so that the line misleads).
+2. **Not in the class:** a statement that stands nowhere in its words. 3. **Sums:** do every sum again on a basic calculator, each key, each rounding, and each answer under "The answers".
+4. **Questions:** is each answer right, is there only one right answer, is everything given that one needs? 5. **Missing:** a rule, limit, exception or trap an exam can ask from this class that stands on no page.
+6. **Not clear:** a line an officer new to the topic cannot understand or reads the wrong way.
+
+Save **from_gemini.md** in this folder: one JSON list and nothing before it; an empty list [] if nothing is wrong. Each fault:
+{{"page": 4, "kind": 1, "old": "words copied exactly from the notes", "new": "the words to put there instead", "proof": "the class's own words that show it, with [second]"}}
+"old" stands once in the notes, exactly as written there with its two stars, and lies inside one text. "new" is no longer than needed, in simple English, without dashes. For something missing (kind 5) "old" is the text it should join, "new" that text with the addition.
+Only real faults: a fault without a proof from the class does not count. Under the list: "MODEL:" with which Gemini and model you are, and "READ:" with the number of pages you checked and how many sums you did again.
+
+## The notes
+{notes}
+
+## The words of this class: [second] line
+{lines}
+"""
 def folder(x):
     s, i = x.split('/'); d = R / quiz_job.PATH[s] / i[0] / i
     return d if (d / 'script_class.md').exists() else R / quiz_job.PATH[s] / {'A01': 'A/A1', 'A07': 'A/A9_incoterms', '00': '00_start'}[i]
@@ -53,13 +75,15 @@ def build(x):
     L = [re.sub(r'\s+', ' ', l) for l in script(x).split('\n') if re.match(r'^[A-Z]{1,2}\d+\w* ·', l) or l.startswith('## ')]; L = [l if l[0] == '#' else f"[{int(at[l.split(' ·')[0]])}] {l.split('· ', 1)[1]}" for l in L if l[0] == '#' or l.split(' ·')[0] in at]
     assert len(L) > 30, (x, len(L)); ex = re.sub(r'"video": "[^"]*"', '"video": "…"', (R / 'course/bfm/A/A1/notes.json').read_text())
     return f'NOTES_{s.upper()}_{i.upper()}', TEXT.format(name=quiz_job.NAME[s], cls=i, title=quiz_job.titles().get(x, i), fixed=json.dumps(fixed(x), ensure_ascii=False), example=ex, lines='\n'.join(L))
+def build_check(x):
+    s, i = x.split('/'); return f'NOTESCHECK_{s.upper()}_{i.upper()}', CHECK.format(name=quiz_job.NAME[s], cls=i, notes=(folder(x) / 'notes.json').read_text(encoding='utf-8'), lines=build(x)[1].rsplit('## The words of this class: [second] line\n', 1)[1])
 def texts(o):
     if isinstance(o, str): yield o
     elif isinstance(o, dict): yield from (t for k, v in o.items() if k not in ('video', 'id', 'at') for t in texts(v))
     elif isinstance(o, list): yield from (t for v in o for t in texts(v))
 def keys(K):
     """What a basic calculator shows: left to right, no × before +."""
-    v, op = None, None
+    v, op = None, None; K = re.sub(r'(\d) %', r'\1%', ' '.join(k.strip() for k in K)).split()
     for k in K:
         k = k.strip(); n = re.fullmatch(r'[₹]?([\d,]*\.?\d+)(%?)', k)
         if n:
@@ -69,6 +93,23 @@ def keys(K):
         elif k == '=': pass
         else: return None
     return v
+def tidy(o):
+    """Small things a Gemini writes again and again, put right here: dashes, and a page with more than it may hold is notes.py's work."""
+    if isinstance(o, dict): return {k: v if k in ('video', 'id', 'at') else tidy(v) for k, v in o.items()}
+    if isinstance(o, list): return [tidy(v) for v in o]
+    if not isinstance(o, str): return o
+    o = re.sub(r'(?<=[\d%])\s?[–—]\s?(?=[₹\d])', ' to ', o); o = re.sub(r'(?<=\w)[–—](?=\w)', ' to ', o); o = re.sub(r'(^|[(= ])[–—](?=[₹\d])', r'\1−', o)
+    return re.sub(r'\s*[–—]\s*', ', ', o)
+def sums_out(t):
+    """Figures that come out of a sum written in the same text: 1,350 ÷ 0.09 = 15,000."""
+    ok = set(); num = r'₹?\d[\d,]*(?:\.\d+)?%?'; v = lambda s: float(s.replace(',', '').strip('₹%')) / (100 if s.endswith('%') else 1)
+    for m in re.finditer(rf'({num}(?:\s*[+−×÷-]\s*{num})+)\s*=\s*(₹?[\d,]*\.?\d+%?)', t):
+        K = re.findall(rf'{num}|[+−×÷-]', m[1]); y = keys(K); a = m[2]; w = a.replace(',', '').strip('₹%'); d = len(w.split('.')[1]) if '.' in w else 0
+        if y is not None and any(abs(y * k - float(w)) <= .51 * 10 ** -d + 1e-9 for k in (1, 100, .01)): ok |= {re.sub(r'[₹,%]', '', z) for z in [*K, a]}
+    return ok
+def known(z, f):
+    """A figure of the class in another dress: 0.85 and 85 per cent, 40,00,000 and 40 lakh, 0.80 crore and 80 lakh."""
+    y = float(z); return any(re.search(rf'(?<![\d.]){re.escape(f"{y * k:.6f}".rstrip("0").rstrip("."))}(?![\d])', f) for k in (1, 100, 1e-5, 1e-7, .01) if y * k >= .01)
 def check(x, N):
     bad, look = [], []; f = re.sub(r'(?<=\d),(?=\d)', '', script(x)); K = {'p', 'key', 'trap', 'row', 'map', 'sides', 'rungs', 'calc', 'steps', 'ask', 'gaps'}
     if not 8 <= len(N['pages']) <= 18: bad.append(f"{len(N['pages'])} pages")
@@ -84,28 +125,52 @@ def check(x, N):
     if 'gaps' not in N['pages'][-1]['b'][-1]: bad.append('no last page to cover and say')
     sums = [b['calc']['a'] for p in N['pages'] for b in p['b'] if 'calc' in b]
     for t in texts(N):
+        ok = sums_out(t)
         if '—' in t or '–' in t: bad.append('a dash: ' + t[:60])
         for g in re.findall(r'\d[\d,]*(?:\.\d+)?', t):
             z = g.replace(',', '').rstrip('.')
-            if len(z) > 1 and z not in f and not any(z in a.replace(',', '') for a in sums): look.append(f'figure {g}: {t[:90]}')
+            if len(z) > 1 and z not in f and z not in ok and not known(z, f) and not any(z in a.replace(',', '') for a in sums): look.append(f'figure {g}: {t[:90]}')
     return bad, list(dict.fromkeys(look))
 if __name__ == '__main__':
     import handoff; a = [x for x in sys.argv[1:] if x[0] != '-']
     if '--show' in sys.argv: [print(build(x)[1]) for x in a]; sys.exit()
     if a[0] == 'pull':
         d = R / '.cache/notes_in'; d.mkdir(parents=True, exist_ok=True); handoff.drive('rclone', 'copy', 'gd:_gemini/handoff', str(d), '--include', 'NOTES_*/from_gemini*', '--transfers', '8')
-        for q in sorted(d.iterdir()):
+        def one(q):
             s, i = q.name.split('_')[1:]; s = s.lower(); x = next(y for y in quiz_job.titles() if y.lower() == f'{s}/{i}'.lower()); g = max(q.glob('from_gemini*'), key=lambda p: p.stat().st_mtime, default=None)
-            if not g or len(a) > 1 and x not in a or (folder(x) / 'notes.json').exists() and len(a) == 1: continue
+            if not g or len(a) > 1 and x not in a or (folder(x) / 'notes.json').exists() and len(a) == 1: return ''
             t = handoff.text(g) if hasattr(handoff, 'text') else g.read_text(encoding='utf-8-sig')
             try: N, e = json.JSONDecoder().raw_decode(re.sub(r'\\(?=[*_\[\]&#~<>.+-])', '', t[t.index('{'):]))
-            except ValueError as er: print(x, 'NOT JSON', er); continue
-            N.update(id=x.split('/')[1], **fixed(x)); bad, look = check(x, N); f = folder(x) / 'notes.json'; f.write_text(re.sub(r'\n {5,}', ' ', json.dumps(N, ensure_ascii=False, indent=1)) + '\n', encoding='utf-8')
-            r = subprocess.run([sys.executable, str(R / 'tools/app/notes.py'), x], capture_output=True, text=True); print(x, len(N['pages']), 'pages', 'BAD ' + ' · '.join(bad) if bad else 'form fine', r.stderr.strip().replace('\n', ' · ')); print(*('   LOOK ' + l for l in look), sep='\n', end='\n' if look else '')
+            except ValueError as er: return f'{x} NOT JSON {er}'
+            N = tidy(N); N.update(id=x.split('/')[1], **fixed(x)); bad, look = check(x, N); f = folder(x) / 'notes.json'; f.write_text(re.sub(r'\n {5,}', ' ', json.dumps(N, ensure_ascii=False, indent=1)) + '\n', encoding='utf-8')
+            r = subprocess.run([sys.executable, str(R / 'tools/app/notes.py'), x], capture_output=True, text=True); doubt = re.search(r'DOUBTS:(.*)', t[t.index('{') + e:], re.S)
+            return '\n'.join([f"{x} {len(N['pages'])} pages {'BAD ' + ' · '.join(bad) if bad else 'form fine'} {r.stderr.strip()[-200:]}", *('   LOOK ' + l for l in look)] + (['   DOUBTS ' + re.sub(r'\s+', ' ', doubt[1]).strip()[:400]] if doubt and len(doubt[1].strip()) > 12 else []))
+        import concurrent.futures as cf
+        with cf.ThreadPoolExecutor(3) as ex: [print(z, flush=True) for z in ex.map(one, sorted(d.iterdir())) if z]
         sys.exit()
+    if a[0] == 'checks':
+        d = R / '.cache/notes_check'; d.mkdir(parents=True, exist_ok=True); handoff.drive('rclone', 'copy', 'gd:_gemini/handoff', str(d), '--include', 'NOTESCHECK_*/from_gemini*', '--transfers', '8'); done = d / 'done.txt'; was = done.read_text().split() if done.exists() else []
+        for q in sorted(d.glob('NOTESCHECK_*')):
+            s, i = q.name.split('_')[1:]; x = next(y for y in quiz_job.titles() if y.lower() == f'{s}/{i}'.lower()); g = max(q.glob('from_gemini*'), key=lambda p: p.stat().st_mtime, default=None)
+            if not g or x in was or len(a) > 2 and x != a[2]: continue
+            t = g.read_text(encoding='utf-8-sig'); t = re.sub(r'\\(?=[*_\[\]&#~<>.+-])', '', t)
+            try: L = json.JSONDecoder().raw_decode(t[t.index('['):])[0]
+            except ValueError as er: print(x, 'NOT JSON', er); continue
+            f = folder(x) / 'notes.json'; T = f.read_text(encoding='utf-8'); q_ = lambda z: json.dumps(tidy(z), ensure_ascii=False)[1:-1]
+            if a[1:2] == ['apply']:
+                for k, e in enumerate(L, 1):
+                    if len(a) > 3 and str(k) not in a[3:]: continue
+                    if T.count(q_(e['old'])) != 1: print(x, k, 'NOT FOUND ONCE:', e['old'][:80]); continue
+                    T = T.replace(q_(e['old']), q_(e['new']))
+                json.loads(T); f.write_text(T, encoding='utf-8'); done.write_text(' '.join([*was, x])); print(x, 'mended')
+            else:
+                print(f'== {x}: {len(L)}'); [print(f"{k}. p{e.get('page')} k{e.get('kind')}{'' if T.count(q_(e['old'])) == 1 else ' (NOT FOUND ONCE)'}\n   - {e['old']}\n   + {e['new']}\n   = {e.get('proof', '')[:260]}") for k, e in enumerate(L, 1)]
+        sys.exit()
+    make = build
+    if a[0] == 'ask-check': a = a[1:]; make = build_check
     have = handoff.drive('rclone', 'lsf', '--dirs-only', 'gd:_gemini/handoff').split(); d = pathlib.Path(tempfile.mkdtemp()); n = 0
     for x in a:
-        k, t = build(x)
+        k, t = make(x)
         if k + '/' in have and '--again' not in sys.argv: print(k, 'asked before'); continue
         (d / k).mkdir(); (d / k / 'to_gemini.md').write_text(t.replace('{now}', handoff.ist()) + handoff.WAKE, encoding='utf-8'); n += 1
     if n: handoff.drive('rclone', 'copy', str(d), 'gd:_gemini/handoff', '--transfers', '8')

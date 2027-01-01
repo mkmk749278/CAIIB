@@ -1,0 +1,146 @@
+{
+ "id": "A07",
+ "title": "Incoterms 2020: all 11 rules & LC desk",
+ "line": "Place all 11 rules on one road and check LC insurance.",
+ "video": "A07",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Incoterms 2020 (11 rules)", "arms": [ [ "What they set", [ "Delivery point and risk transfer", "Who pays which costs", "Export and import customs" ] ], [ "Four groups", [ "E: seller’s door (least)", "F: main freight on buyer", "C: risk early, cost paid", "D: delivered at destination" ] ], [ "Transport mode", [ "4 sea and inland waterway only", "7 work for any mode", "Containers fit FCA and CIP" ] ], [ "Insurance & LC", [ "Only CIF and CIP need cover", "Minimum 110% of CIF or CIP", "Dated on or before shipment" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "What Incoterms 2020 decide",
+   "at": 190,
+   "b": [
+    { "p": "Published by the International Chamber of Commerce (ICC), Incoterms 2020 took effect on 1 January 2020. They are not law; write the version into the contract."
+    },
+    { "sides": [ [ "Incoterms decide", "3 contract duties", "Where delivery and risk pass, who pays costs, and who clears export and import customs." ], [ "Sales contract decides", "Outside Incoterms", "Price, how or when payment is made, and when ownership passes." ] ]
+    },
+    { "key": "Risk (who bears loss) and cost (who pays freight) are two separate things."
+    }
+   ]
+  },
+  {
+   "t": "The road: E and F rules",
+   "at": 332,
+   "b": [
+    { "head": [ "Rule", "Delivery & risk point", "Key duty" ], "row": [ [ "EXW (Ex Works)", "Seller’s premises", "Least for seller; buyer loads and clears export" ], [ "FCA (Free Carrier)", "Handed to buyer’s carrier", "Seller loads if at own premises; clears export" ], [ "FAS (Free Alongside Ship)", "Next to ship at port", "Buyer pays main sea freight" ], [ "FOB (Free on Board)", "Loaded on board ship", "Buyer pays main sea freight" ] ]
+    },
+    { "key": "In all F rules, the seller is free of main freight; the buyer pays it."
+    }
+   ]
+  },
+  {
+   "t": "C rules split risk from cost",
+   "at": 378,
+   "b": [
+    { "key": "C rules split the baton from the bill: risk passes early, cost runs to destination."
+    },
+    { "head": [ "Rule", "Risk passes at", "Seller pays to destination" ], "row": [ [ "CFR", "On board ship", "Main sea freight" ], [ "CIF", "On board ship", "Main sea freight + insurance" ], [ "CPT", "First carrier", "Main carriage" ], [ "CIP", "First carrier", "Main carriage + insurance" ] ]
+    },
+    { "trap": "“Under CIF, the seller insured the cargo, so sea loss is hers.” Wrong. Risk passes on board at shipment; under Uniform Customs and Practice (UCP 600) Article 5, banks pay compliant documents."
+    }
+   ]
+  },
+  {
+   "t": "D rules: delivered at end",
+   "at": 426,
+   "b": [
+    { "head": [ "Rule", "Delivery & risk point", "Special point" ], "row": [ [ "DAP (Delivered at Place)", "Destination, ready to unload", "Buyer unloads goods" ], [ "DPU (Delivered at Place Unloaded)", "Destination, unloaded", "Only rule where seller unloads; replaced DAT" ], [ "DDP (Delivered Duty Paid)", "Destination, import cleared", "Most for seller (best deal for buyer)" ] ]
+    },
+    { "key": "EXW leaves export clearance to the buyer; DDP leaves import clearance to the seller."
+    }
+   ]
+  },
+  {
+   "t": "Transport modes and containers",
+   "at": 537,
+   "b": [
+    { "key": "Four touch the ship; seven travel any way (11 rules in 4 groups, not old 13)."
+    },
+    { "sides": [ [ "Sea & waterway only (4)", "FAS, FOB, CFR, CIF", "Use the ship itself as the delivery point." ], [ "Any mode (7)", "EXW, FCA, CPT, CIP, DAP, DPU, DDP", "Work for air, rail, road, sea, or multimodal." ] ]
+    },
+    { "trap": "“Use FOB or CIF for containers.” Wrong. Containers are handed over at a terminal before loading, so ICC says FCA and CIP fit better."
+    }
+   ]
+  },
+  {
+   "t": "Insurance: CIF vs CIP",
+   "at": 625,
+   "b": [
+    { "key": "CIF wears C, CIP wears A, both at 110%."
+    },
+    { "p": "Only CIF and CIP require the seller to buy insurance for the buyer. Cover must be in the contract currency and at least 110% of CIF or CIP value (UCP 600 Article 28)."
+    },
+    { "sides": [ [ "CIF (sea bulk)", "Institute Cargo Clauses C", "Basic minimum cover unless parties agree otherwise." ], [ "CIP (manufactured)", "Institute Cargo Clauses A", "Wide all-risks cover under the 2020 upgrade." ] ]
+    }
+   ]
+  },
+  {
+   "t": "CIF price and 110% cover",
+   "at": 723,
+   "b": [
+    { "p": "Tiruppur knitwear to Rotterdam: FOB value USD 45,000, sea freight USD 2,400, insurance premium USD 600."
+    },
+    { "calc": { "t": "CIF price (Cost + Insurance + Freight)", "keys": [ "45000", "+", "2400", "+", "600", "=" ], "a": "USD 48,000" }
+    },
+    { "calc": { "t": "Minimum insurance cover (110%)", "keys": [ "48000", "×", "1.1", "=" ], "a": "USD 52,800" }
+    },
+    { "trap": "Taking 110% of FOB gives USD 49,500, which is wrong. Always apply 110% to the full CIF or CIP value."
+    }
+   ]
+  },
+  {
+   "t": "Checking documents at LC desk",
+   "at": 805,
+   "b": [
+    { "head": [ "Letter of credit (LC) check", "What the bank verifies" ], "row": [ [ "LC states CIF or CIP", "Seller must present an insurance document" ], [ "LC states FOB or FCA", "Buyer insures; no seller insurance document needed" ], [ "Insurance date (Art 28)", "Not after shipment date, unless cover started by then" ], [ "Bill of lading freight (C/D)", "Usually marked “freight prepaid”" ], [ "Bill of lading freight (F)", "Usually marked “freight collect”" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Worked case: Coimbatore CIP",
+   "at": 917,
+   "b": [
+    { "p": "A pump maker ships a container on CIP Hamburg, Incoterms 2020 under an LC. Carrier price 31,000 euros, carriage 1,800, insurance 200."
+    },
+    { "steps": [ [ "1. CIP price", "31,000 + 1,800 + 200 = 33,000 euros." ], [ "2. Cover (110%)", "33,000 × 1.1 = 36,300 euros, Institute Cargo Clauses A." ], [ "3. Depot drop", "Forklift drops it after carrier takes charge: buyer’s risk." ], [ "4. Policy date", "Dated 2 days after shipment with no earlier cover: rejected (Art 28)." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six quick questions",
+   "at": 1033,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "Under CPT, where does risk pass: at the destination or when goods go to the first carrier?", "A CIF price is 1,25,400 dollars and the LC is silent on insurance amount. What is the minimum cover?", "How many Incoterms 2020 rules exist, and in how many groups?", "In which single rule is export customs clearance the buyer’s job?", "Which of these is not a sea-only rule: FAS, FOB, CFR, or FCA?", "A CIP price is 30,000 euros. What is the minimum insurance cover?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1033,
+   "b": [
+    { "ask": [ "First carrier. CPT is a C rule: risk passes early, though the seller pays carriage.", "USD 1,37,940. Multiply 1,25,400 by 1.1 for the 110% UCP 600 minimum.", "11 rules in 4 groups (E, F, C, and D).", "EXW. In all other ten rules, the seller clears export customs.", "FCA. It works for any mode of transport.", "33,000 euros. Minimum cover is 110% of CIP: 30,000 × 1.1." ]
+    },
+    { "p": "Missed one? Revisit only that page, not the whole set."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1142,
+   "b": [
+    { "p": "Cover the right column. Say each answer aloud, then check."
+    },
+    { "gaps": [ [ "Least vs most for seller?", "EXW (least) vs DDP (most)" ], [ "Only rule seller unloads?", "DPU (replaced DAT in 2020)" ], [ "4 sea-only rules?", "FAS, FOB, CFR, CIF" ], [ "Better rules for containers?", "FCA and CIP" ], [ "Rules needing seller insurance?", "CIF (Clauses C) and CIP (Clauses A)" ], [ "Minimum insurance cover?", "110% of CIF or CIP (UCP 600 Art 28)" ], [ "Insurance document date rule?", "Not later than shipment date" ], [ "Who clears export / import?", "Seller export (except EXW); buyer import (except DDP)" ] ]
+    }
+   ]
+  }
+ ]
+}

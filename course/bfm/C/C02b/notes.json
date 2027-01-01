@@ -1,0 +1,130 @@
+{
+ "id": "C02b",
+ "title": "LAF corridor, VRR auctions, FPI & SOFR",
+ "line": "Map the LAF corridor, allot VRR bids, and name global benchmarks.",
+ "video": "bqvvqqj1obg",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "RBI Corridor & Benchmarks", "arms": [ [ "LAF corridor", [ "Repo 6.00% targets WACR", "SDF 5.75%: zero collateral", "MSF 6.25%: 2% SLR dip" ] ], [ "VRR auctions", [ "7d VRR/VRRR lead (Sep 2025)", "e-Kuber; multiple-price bids", "Durable: OMO, LT VRR, swaps" ] ], [ "Global links", [ "FAR: zero cap on G-secs", "Single Access: corporate bonds", "ADR holders bear FX risk" ] ], [ "Benchmarks", [ "SOFR & SARON are secured", "FBIL runs 6 benchmarks", "SORR launched Jul 2025" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "LAF corridor: 50 bps road",
+   "at": 108,
+   "b": [
+    { "rungs": [ [ "MSF ceiling (= Bank Rate)", "6.25%", "Repo + 25 bps; 2% SLR dip; PDs barred" ], [ "Policy Repo Rate", "6.00%", "From 4 Dec 2026; targets overnight WACR" ], [ "SDF floor", "5.75%", "Repo − 25 bps; zero collateral; SLR only" ] ], "mid": 1
+    },
+    { "p": "Both SDF and MSF run 7 pm to 11:59 pm daily (min ₹1 cr). RBI’s operating target is overnight Weighted Average Call Rate (WACR)."
+    }
+   ]
+  },
+  {
+   "t": "SDF vs MSF rules & traps",
+   "at": 166,
+   "b": [
+    { "sides": [ [ "SDF (Apr 2022)", "Zero collateral", "Min ₹1 cr, no cap; counts toward SLR only, never CRR; PDs allowed." ], [ "MSF ceiling", "2% of NDTL", "Dip SLR (2nd preceding fortnight) without waiver; ₹1 cr multiples; PDs barred." ] ]
+    },
+    { "trap": "“SDF needs G-sec collateral, or MSF allows a 3% SLR dip.” Wrong. SDF is collateral-free (Sec 17 RBI Act), and the 3% Covid dip ended in Dec 2021."
+    }
+   ]
+  },
+  {
+   "t": "7-day VRR & VRRR auctions",
+   "at": 399,
+   "b": [
+    { "p": "From 30 Sep 2025, 7-day VRR/VRRR replaced 14-day as main transient operation (≥1 day notice; e-Kuber; min ₹1 cr). Durable tools: OMO, >14d VRR/VRRR, forex swaps. TCCFM (Nov 2026) meets quarterly."
+    },
+    { "head": [ "Auction", "Rejected bids", "Winning order (multiple-price)" ], "row": [ [ "VRR (inject)", "At or below repo", "Highest bids win first" ], [ "VRRR (absorb)", "At or above repo", "Lowest bids win first" ] ]
+    },
+    { "trap": "“VRR/VRRR use uniform-price allotment.” Wrong. Multiple-price: each winner pays or receives its own bid rate."
+    }
+   ]
+  },
+  {
+   "t": "Case: Mumbai bank Friday cash",
+   "at": 645,
+   "b": [
+    { "p": "NDTL ₹36,000 cr; Repo 6%, MSF 6.25%. Morning 7d VRR bid ₹500 cr at 6.05% (40% pro-rata). Evening needs ₹900 cr, zero excess SLR."
+    },
+    { "calc": { "t": "Morning VRR allotment", "keys": [ "500", "×", "0.4", "=" ], "a": "₹200 crore", "note": "At own bid 6.05%." }
+    },
+    { "calc": { "t": "Max 2% MSF dip", "keys": [ "36000", "×", "0.02", "=" ], "a": "₹720 crore", "note": "₹180 cr stays uncovered." }
+    },
+    { "calc": { "t": "1-night MSF interest (₹72,000 lakh)", "keys": [ "72000", "×", "0.0625", "÷", "365", "=" ], "a": "₹12.33 lakh" }
+    }
+   ]
+  },
+  {
+   "t": "FPI debt routes (4 Dec 2026)",
+   "at": 818,
+   "b": [
+    { "head": [ "FPI debt route", "Scope & ceiling (4 Dec 2026)" ], "row": [ [ "General Route", "G-secs only: 6% Central G-secs, 2% State securities" ], [ "Fully Accessible Route (FAR)", "Specified Central G-secs; zero investment ceiling until maturity" ], [ "Single Access Route", "Corporate bonds; no ceiling, no issue limit, no min residual maturity" ], [ "Voluntary Retention Route", "Closed to new money on 4 Dec 2026 (old 15% corp cap gone)" ] ]
+    },
+    { "p": "OTC corporate bond trades must be reported on recognised exchanges within 15 minutes."
+    }
+   ]
+  },
+  {
+   "t": "Overseas borrowing & ADRs",
+   "at": 891,
+   "b": [
+    { "p": "Bank overseas borrowing cap: 100% of unimpaired Tier 1 or USD 10 million, whichever is higher. Above 50% Tier 1 needs Board policy, 12% CRAR, and ≥3-year tenor. Export-credit borrowings sit outside."
+    },
+    { "p": "ADRs / GDRs: foreign-currency receipts backed by rupee shares; the overseas holder bears currency risk. Bank treasury investments sit in HTM, AFS, or FVTPL (including HFT)."
+    }
+   ]
+  },
+  {
+   "t": "Global benchmarks after LIBOR",
+   "at": 1056,
+   "b": [
+    { "p": "Panel USD LIBOR and MIFOR ceased 30 Jun 2023; synthetic USD LIBOR ended 30 Sep 2024. Five overnight Alternative Reference Rates replaced them:"
+    },
+    { "head": [ "Rate", "Currency", "Secured or unsecured?" ], "row": [ [ "SOFR", "USD", "Secured by US Treasury repo (FRB of New York)" ], [ "SARON", "CHF", "Secured by repo" ], [ "SONIA", "GBP", "Unsecured" ], [ "€STR / TONA", "EUR / JPY", "Unsecured" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Indian benchmarks & FBIL",
+   "at": 1129,
+   "b": [
+    { "p": "Financial Benchmarks India Private Limited (FBIL) (min ₹5 cr net worth) runs all 6 Significant Benchmarks: Overnight MIBOR (published 12:45 pm since Aug 2025; non-banks also use MIBOR-OIS), USD/INR Reference Rate, T-Bills, G-Sec & SDL valuation, and Modified MIFOR (Adjusted SOFR + Forward Premia)."
+    },
+    { "p": "SORR (Secured Overnight Rupee Rate, launched 7 Jul 2025) uses Basket Repo and TREPS."
+    },
+    { "trap": "“FIMMDA administers India’s significant benchmarks.” Wrong. FIMMDA is a market association; FBIL administers them."
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1316,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. What does SOFR stand for, and who publishes it?", "2. Which is secured: SONIA, €STR, TONA, or SARON?", "3. Find 1-day interest on ₹100 cr at SDF (5.75%) vs MSF (6.25%).", "4. A bank’s Tier 1 is ₹420 cr at ₹84/USD. Overseas borrowing cap?", "5. Can Standalone Primary Dealers borrow under MSF?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1316,
+   "b": [
+    { "ask": [ "1. Secured Overnight Financing Rate, published by the Federal Reserve Bank of New York.", "2. SARON. Like SOFR, it is repo-secured; the other three are unsecured.", "3. ₹1.58 lakh (SDF) vs ₹1.71 lakh (MSF) (gap ₹13,699 on 365-day year).", "4. USD 50 million (420 × 10 ÷ 84), since USD 50 million exceeds USD 10 million.", "5. No. Standalone PDs access SDF and repo auctions, never MSF." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1430,
+   "b": [
+    { "gaps": [ [ "RBI operating target?", "Overnight WACR" ], [ "LAF corridor (Repo 6.00%)?", "SDF 5.75% floor; MSF 6.25% ceiling" ], [ "SDF collateral & reserve status?", "Zero collateral; SLR only, never CRR" ], [ "MSF SLR dip limit?", "2% NDTL (2nd prior fortnight)" ], [ "Main transient liquidity tool?", "7-day VRR/VRRR (multiple-price, e-Kuber)" ], [ "FPI G-sec & corp bond routes?", "FAR (no cap G-sec); Single Access (corp)" ], [ "Overseas bank borrowing cap?", "100% Tier 1 or USD 10 mn (export exempt)" ], [ "Secured global overnight rates?", "SOFR (USD, FRB NY) and SARON (CHF)" ], [ "FBIL benchmarks & Jul 2025 rate?", "6 Significant Benchmarks; SORR (repo/TREPS)" ] ]
+    }
+   ]
+  }
+ ]
+}

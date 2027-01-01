@@ -1,0 +1,158 @@
+{
+ "id": "A04",
+ "title": "Cross rates and the chain rule",
+ "line": "Build any cross rate or chain cleanly on a basic calculator.",
+ "video": "A04",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Cross rates and chain rule", "arms": [ [ "Quote basics", [ "Left currency is always 1 unit", "Direct quote: rupees per foreign unit", "Indirect quote: flip and swap" ] ], [ "Multiply rule", [ "Dollar on opposite sides: multiply", "Multiply bid with bid, ask with ask", "EUR, GBP, AUD, NZD always multiply" ] ], [ "Divide rule", [ "Dollar on same side: divide", "Cross sides: small over big for bid", "Yen quoted per 100 units" ] ], [ "Chain rule", [ "Links rings by matching currency", "Right side on top, left below", "Works from two links upward" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Base currency and quotes",
+   "at": 48,
+   "b": [
+    { "p": "In any pair, the left currency is the base (always 1 unit) and the right currency shows its price. Bid buys the base; ask sells it."
+    },
+    { "sides": [ [ "Direct (India)", "Buy low, sell high", "Rupees per 1 foreign unit, such as USD/INR 85.60 / 85.62." ], [ "Indirect", "Buy high, sell low", "Foreign units per 100 rupees. Flip and swap: indirect bid = 100 ÷ direct ask." ] ]
+    },
+    { "key": "Indirect quote: 100 ÷ direct ask = indirect bid; 100 ÷ direct bid = indirect ask."
+    }
+   ]
+  },
+  {
+   "t": "Cross rate vs chain rule",
+   "at": 162,
+   "b": [
+    { "sides": [ [ "Cross rate", "The final rate", "Exchange rate between two currencies found through a third, usually the dollar." ], [ "Chain rule", "The method", "Arithmetic method used to derive that cross rate when no direct quote exists." ] ]
+    },
+    { "p": "Around 1:30 PM daily, Financial Benchmarks India Limited (FBIL) publishes USD, EUR, GBP, and JPY reference rates. FBIL quotes yen per 100 to two decimals; merchant cross rates use four decimals."
+    }
+   ]
+  },
+  {
+   "t": "Opposite sides multiply",
+   "at": 256,
+   "b": [
+    { "p": "In EUR/USD (1.0850 / 1.0855) and USD/INR (85.60 / 85.62), USD sits on opposite sides. Multiply like with like: bid with bid, ask with ask."
+    },
+    { "calc": { "t": "EUR/INR bid", "keys": [ "1.085", "×", "85.6", "=" ], "a": "92.8760" }
+    },
+    { "calc": { "t": "EUR/INR ask", "keys": [ "1.0855", "×", "85.62", "=" ], "a": "92.9405" }
+    },
+    { "trap": "Getting 92.8977 means you multiplied EUR/USD bid by USD/INR ask. Always keep bid with bid and ask with ask."
+    }
+   ]
+  },
+  {
+   "t": "Which pairs always multiply",
+   "at": 350,
+   "b": [
+    { "p": "By market convention, four major currencies quote the dollar on the right, so they always multiply with USD/INR. The same rules also apply to forward quotes."
+    },
+    { "head": [ "Currency", "Market pair", "Action with USD/INR" ], "row": [ [ "Euro (EUR)", "EUR/USD", "Multiply like with like" ], [ "Pound (GBP)", "GBP/USD", "Multiply like with like" ], [ "Australian dollar (AUD)", "AUD/USD", "Multiply like with like" ], [ "New Zealand dollar (NZD)", "NZD/USD", "Multiply like with like" ] ]
+    },
+    { "key": "Never round early. Keep all decimals while multiplying and round only the final cross rate to four decimals."
+    }
+   ]
+  },
+  {
+   "t": "Same side divides and crosses",
+   "at": 457,
+   "b": [
+    { "key": "Same side divides, small over big for bid."
+    },
+    { "p": "USD/INR (85.60 / 85.62) and USD/JPY (149.50 / 149.60) both put USD on the left. Divide and cross sides, then × 100 for yen."
+    },
+    { "calc": { "t": "JPY/INR bid (per 100)", "keys": [ "85.6", "÷", "149.6", "×", "100", "=" ], "a": "57.2193" }
+    },
+    { "calc": { "t": "JPY/INR ask (per 100)", "keys": [ "85.62", "÷", "149.5", "×", "100", "=" ], "a": "57.2709" }
+    },
+    { "trap": "Dividing bid by bid gives a bid (57.2575) higher than the ask (57.2326). Always verify bid is below ask, and remember × 100 for yen."
+    }
+   ]
+  },
+  {
+   "t": "The chain rule: link the rings",
+   "at": 655,
+   "b": [
+    { "p": "Chain rule links rates like rings: each new line starts with the currency that ended the previous line. Example: 1 GBP = 1.17 EUR, 1 EUR = 1.085 USD, 1 USD = 85.60 INR."
+    },
+    { "calc": { "t": "Rupees per 1 pound", "keys": [ "1.17", "×", "1.085", "×", "85.6", "=" ], "a": "108.6649" }
+    },
+    { "trap": "“Chain rule needs at least three links.” Wrong. Even a two-link GBP to USD to INR cross rate uses the chain rule."
+    }
+   ]
+  },
+  {
+   "t": "Right on top, left below",
+   "at": 745,
+   "b": [
+    { "key": "Multiply all right-hand numbers, divide by all left-hand numbers."
+    },
+    { "p": "Suppose 1 GBP = 1.17 EUR, 0.9217 EUR = 1 USD, 1 USD = 149.5 JPY, and 100 JPY = 57.22 INR."
+    },
+    { "calc": { "t": "Rupees per 1 pound", "keys": [ "1.17", "×", "149.5", "×", "57.22", "÷", "0.9217", "÷", "100", "=" ], "a": "108.5889" }
+    },
+    { "trap": "Multiplying by 0.9217 gives 92.2496, which is far too low. Any number on the left side of a ring must divide."
+    }
+   ]
+  },
+  {
+   "t": "Working backwards and Vostro",
+   "at": 979,
+   "b": [
+    { "p": "Given EUR/INR (92.8760 / 92.9405) and EUR/USD (1.0850 / 1.0855), EUR is the base in both. Same side divides and crosses sides."
+    },
+    { "calc": { "t": "Implied USD/INR bid", "keys": [ "92.876", "÷", "1.0855", "=" ], "a": "85.5606", "note": "Ask is 92.9405 ÷ 1.085 = 85.6594." }
+    },
+    { "p": "When a foreign bank funds its rupee Vostro account by sending dollars to your Nostro, your bank buys dollars at telegraphic transfer (TT) buying."
+    }
+   ]
+  },
+  {
+   "t": "Worked case: two branch deals",
+   "at": 1094,
+   "b": [
+    { "p": "Screen: USD/INR 83.24 / 83.26, GBP/USD 1.2670 / 1.2680, USD/JPY 154.40 / 154.60. Margin: 0.10% on both deals."
+    },
+    { "steps": [ [ "1. Export 80,000 GBP", "Bid × bid: 1.2670 × 83.24 = 105.4651." ], [ "2. Buying margin", "105.4651 × 0.999 = 105.3596; × 80,000 = ₹84,28,768." ], [ "3. Import 15 lakh JPY", "Ask ÷ bid × 100: 83.26 ÷ 154.4 × 100 = 53.9249." ], [ "4. Selling margin", "53.9249 × 1.001 = 53.9788; × 15,000 = ₹8,09,682." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six quick questions",
+   "at": 1335,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "Direct USD/INR is 85.60 / 85.62. Which figure gives the indirect bid per 100 rupees?", "USD/INR is 82.5445 / 82.6025 and GBP/USD is 1.2212 / 1.2413. Find the GBP/INR bid to four decimals.", "At ₹108.6649 per pound, how many pounds do you get for ₹5,00,000?", "True or false: the chain rule is used even when a direct quote is already available.", "An importer needs 10 lakh yen. USD/INR is 84.00 / 84.10 and USD/JPY is 150.00 / 150.20. Ignore margin. How many rupees?", "GBP/USD is 1.2800 / 1.2820 and USD/INR is 83.00 / 83.10. Find the GBP/INR bid." ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1335,
+   "b": [
+    { "ask": [ "85.62 (direct ask). Flip and swap: indirect bid = 100 ÷ direct ask.", "100.8033. Opposite sides multiply bid with bid: 1.2212 × 82.5445 = 100.80334.", "4,601.30 pounds. You have rupees and want pounds, so divide: 5,00,000 ÷ 108.6649.", "False. The chain rule is used specifically when no direct quote exists.", "₹5,60,667. Selling rate = 84.10 ÷ 150 × 100 = 56.0667 per 100 yen; × 10,000 hundreds.", "106.2400. Opposite sides multiply bid with bid: 1.28 × 83.00 = 106.2400." ]
+    },
+    { "p": "Missed one? Revisit only that page, not the whole set."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1683,
+   "b": [
+    { "p": "Cover the right column. Say each answer aloud, then check."
+    },
+    { "gaps": [ [ "Left currency in a pair?", "Base currency, always 1 unit" ], [ "Indirect bid rule?", "Flip and swap: 100 ÷ direct ask" ], [ "Dollar on opposite sides?", "Multiply like with like (bid × bid)" ], [ "Dollar on same side?", "Divide, small over big for bid" ], [ "Four pairs that multiply?", "EUR, GBP, AUD, NZD with USD/INR" ], [ "Yen quote unit?", "Per 100 yen (multiply by 100)" ], [ "Chain rule fraction?", "Right side on top, left side below" ], [ "Quick check after dividing?", "Confirm bid is below ask" ] ]
+    }
+   ]
+  }
+ ]
+}

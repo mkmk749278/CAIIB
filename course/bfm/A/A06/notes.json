@@ -1,0 +1,160 @@
+{
+ "id": "A06",
+ "title": "Forward cancellation, early & rollover",
+ "line": "Price cancellations, early deliveries, rollovers, and defaults under 2026 rules.",
+ "video": "A06",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Changes to forward contracts", "arms": [ [ "Cancellation", [ "Mirror deal on TT rate", "Before maturity uses forward TT", "Loss may split in quarterly parts" ] ], [ "Early delivery", [ "Optional for bank to accept", "Priced as swap plus outlay", "Swap cost charged even notionally" ] ], [ "Rollover (2026)", [ "Settle old, book new current rate", "No rebooking after 10 Oct 2026", "USD 5 million limit without papers" ] ], [ "Customer silence", [ "Auto-cancel within 3 working days", "Customer always pays any loss", "Bank keeps gain on default" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Option period and maturity",
+   "at": 34,
+   "b": [
+    { "p": "On normal maturity, multiply the dollar amount by the contracted forward rate. Forward rate equals spot plus premium, or spot minus discount."
+    },
+    { "head": [ "Bank’s option-period deal", "Date bank prices (best for bank)" ], "row": [ [ "Bank buys at a premium", "Start of option period" ], [ "Bank sells at a discount", "Start of option period" ], [ "Bank buys at a discount", "End of option period" ], [ "Bank sells at a premium", "End of option period" ] ]
+    },
+    { "key": "In an option delivery period, the bank always prices the date best for itself."
+    }
+   ]
+  },
+  {
+   "t": "Cancel means mirror on TT",
+   "at": 102,
+   "b": [
+    { "key": "Cancel means the mirror deal on telegraphic transfer (TT) for the same date."
+    },
+    { "sides": [ [ "Bank purchase contract", "Cancel at TT selling", "Customer pays if cancellation rate is above contract rate." ], [ "Bank sale contract", "Cancel at TT buying", "Customer pays if cancellation rate is below contract rate." ] ]
+    },
+    { "p": "Before maturity, use the forward TT rate. A loss can be paid in lump sum or quarterly instalments up to original maturity."
+    },
+    { "trap": "“Importer books a forward purchase, so cancel at TT selling.” Wrong. An importer’s purchase is the bank’s sale, undone at TT buying."
+    }
+   ]
+  },
+  {
+   "t": "Cancellation sum on maturity",
+   "at": 176,
+   "b": [
+    { "p": "Bank’s purchase contract: 1,00,000 dollars at 86.05. Cancelled on maturity. Spot: 86.38 / 86.40. TT selling margin: 0.12%."
+    },
+    { "calc": { "t": "TT selling rate (from ask)", "keys": [ "86.4", "×", "1.0012", "=" ], "a": "86.5037" }
+    },
+    { "calc": { "t": "Loss paid by exporter", "keys": [ "86.5037", "−", "86.05", "×", "100000", "=" ], "a": "₹45,370" }
+    },
+    { "p": "Because 86.5037 exceeds 86.05, the exporter pays ₹45,370. Had it been below 86.05, the bank would pay him."
+    }
+   ]
+  },
+  {
+   "t": "Early delivery: swap + outlay",
+   "at": 401,
+   "b": [
+    { "key": "Early delivery is optional for the bank: swap cost plus outlay interest."
+    },
+    { "p": "To match its market hedge, the bank does a swap: sells spot today (first or near leg) and buys forward on original maturity (second, far, or forward leg)."
+    },
+    { "p": "Swap cost is charged even if no actual swap is done. Swap gains go to the customer. Early payment of an export bill refunds interest plus a notional swap."
+    }
+   ]
+  },
+  {
+   "t": "Early delivery worked sum",
+   "at": 472,
+   "b": [
+    { "p": "Exporter delivers 1,00,000 dollars (booked at 86.05) two months early. Spot 85.70 / 85.72; 2-month points 0.36 / 0.39; outlay interest 10%."
+    },
+    { "calc": { "t": "Swap cost (ask fwd − bid spot)", "keys": [ "85.72", "+", "0.39", "−", "85.70", "×", "100000", "=" ], "a": "₹41,000" }
+    },
+    { "calc": { "t": "Outlay interest on ₹35,000", "keys": [ "35000", "×", "0.1", "×", "2", "÷", "12", "=" ], "a": "₹583.33", "note": "Outlay = (86.05 − 85.70) × 1,00,000." }
+    },
+    { "calc": { "t": "Net rupees paid", "keys": [ "8605000", "−", "41000", "−", "583.33", "=" ], "a": "₹85,63,416.67" }
+    }
+   ]
+  },
+  {
+   "t": "Rollover and Oct 2026 ban",
+   "at": 635,
+   "b": [
+    { "key": "Rollover on maturity at the current rate; never cancel and rebook."
+    },
+    { "p": "Under Foreign Exchange Dealers’ Association of India (FEDAI) rules, a rollover settles the old contract at today’s rate and books a new one at the current forward rate."
+    },
+    { "p": "From 10 October 2026, Reserve Bank of India (RBI) barred rebooking any cancelled rupee forward contract with any bank. Rollover on the maturity date remains allowed."
+    },
+    { "trap": "“Cancel with Bank A and rebook with Bank B.” Wrong. Since 10 October 2026, a cancelled rupee forward cannot be rebooked with any bank."
+    }
+   ]
+  },
+  {
+   "t": "Limits and counterparty risk",
+   "at": 766,
+   "b": [
+    { "head": [ "Rule or risk item", "Current position (2026)" ], "row": [ [ "Hedging without underlying papers", "USD 5 million across all banks + undertaking" ], [ "Exchange-traded currency derivatives", "Separate USD 5 million across all exchanges" ], [ "Old USD 100M / past-performance", "Replaced; no longer valid" ], [ "Over-the-counter (OTC) credit risk", "Current replacement + potential future exposure" ], [ "RBI cash deposit (some contracts)", "20% of rupee value held with RBI" ] ]
+    },
+    { "p": "Forwards hedge transaction exposure: a known foreign-currency amount on a known date."
+    }
+   ]
+  },
+  {
+   "t": "When the customer goes quiet",
+   "at": 884,
+   "b": [
+    { "key": "Silence cancels in 3 working days: customer pays loss, bank keeps gain."
+    },
+    { "p": "If maturity passes with no instructions, the bank cancels within 3 working days, recovers swap cost, and sends a written advice."
+    },
+    { "p": "A defaulting customer gets no exchange gain unless the delay was beyond his control. Even after a government ban, the customer must request cancellation."
+    },
+    { "trap": "“Automatic cancellation happens on maturity day or after 15 days.” Wrong. The rule window is within 3 working days after maturity."
+    }
+   ]
+  },
+  {
+   "t": "Worked case: Surat rollover",
+   "at": 991,
+   "b": [
+    { "p": "Purchase contract: 1,50,000 dollars at 86.40. On maturity, 1-month rollover requested. Spot 86.10 / 86.16; 1m premium 0.20 / 0.24; TT sell 0.15%, TT buy 0.10%."
+    },
+    { "steps": [ [ "1. Original payout", "1,50,000 × 86.40 = ₹1,29,60,000." ], [ "2. Cancel (TT sell)", "86.16 × 1.0015 = 86.2892." ], [ "3. Customer gain", "(86.40 − 86.2892) × 1,50,000 = ₹16,620 (bank pays)." ], [ "4. New 1m purchase", "(86.10 + 0.20) × 0.999 = 86.2137." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six quick questions",
+   "at": 1225,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "An importer books a forward purchase of 80,000 dollars from the bank at 87.25. How many rupees are payable at maturity?", "An exporter cancels a forward sale on maturity. Spot is 85.40 / 85.46 and TT margin is 0.20%. Find the cancellation rate to four decimals.", "A forward contract is cancelled one month before maturity. Does the bank use spot TT or forward TT?", "A bank’s sale contract for 40,000 dollars at 86.50 matures with no instructions. Two working days later it cancels at TT buying 86.80. Who gets the ₹12,000 gain?", "What two components make up a bank’s counterparty credit exposure on an OTC forward?", "A customer books an option-period bank sale at a forward premium for month three. Does the bank price the start or end of month three?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1225,
+   "b": [
+    { "ask": [ "₹69,80,000. Normal maturity settlement is 80,000 × 87.25.", "85.6309. Bank undoes its purchase at TT selling: 85.46 × 1.002 = 85.63092.", "Forward TT. Cancellation uses today’s opposite TT rate for the original maturity date.", "The bank keeps it. A defaulting customer past maturity is not entitled to exchange gains.", "Current replacement exposure plus potential future exposure.", "End of month three. On a bank sale at a premium, the higher end rate is best for the bank." ]
+    },
+    { "p": "Missed one? Revisit only that page, not the whole set."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1538,
+   "b": [
+    { "p": "Cover the right column. Say each answer aloud, then check."
+    },
+    { "gaps": [ [ "Cancel bank purchase contract?", "TT selling rate" ], [ "Cancel bank sale contract?", "TT buying rate" ], [ "Early delivery formula?", "Swap cost + outlay interest (optional)" ], [ "Two legs of a swap?", "Near/first (spot) and far/forward (second)" ], [ "Rebook cancelled forward (2026)?", "Barred with any bank (from 10 Oct 2026)" ], [ "No-underlying hedge limit?", "USD 5 million across all banks" ], [ "No instructions after maturity?", "Auto-cancel within 3 working days" ], [ "Gain on overdue auto-cancel?", "Bank keeps it (unless beyond control)" ] ]
+    }
+   ]
+  }
+ ]
+}

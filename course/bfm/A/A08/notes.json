@@ -1,0 +1,158 @@
+{
+ "id": "A08",
+ "title": "Letters of credit: parties, types & risks",
+ "line": "Pick the right LC type, name every party, and spot risks.",
+ "video": "A08",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Letters of Credit (UCP 600)", "arms": [ [ "Payment ladder", [ "Advance: safest for exporter", "LC: bank’s definite promise", "Collection: URC 522, no guarantee" ] ], [ "Core pillars", [ "Every LC is irrevocable", "Separate from sales contract", "Documents pay, never goods" ] ], [ "Key parties", [ "Applicant and beneficiary", "Issuing and advising banks", "Confirming, nominated, reimbursing" ] ], [ "Special types", [ "Revolving, red, green clause", "Transferable and back-to-back", "Standby LC (ISP 98 / UCP 600)" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Four trade payment methods",
+   "at": 47,
+   "b": [
+    { "rungs": [ [ "Advance payment", "Safest for exporter", "Buyer pays first; max risk on importer" ], [ "Letter of Credit (LC)", "Balanced", "Issuing bank pays on complying documents" ], [ "Documentary collection", "URC 522", "Banks handle papers only; DP or DA" ], [ "Open account", "Safest for buyer", "Goods ship first; max risk on exporter" ] ]
+    },
+    { "p": "Collections follow Uniform Rules for Collections (URC 522), not Uniform Customs and Practice (UCP 600)."
+    }
+   ]
+  },
+  {
+   "t": "Two pillars of every LC",
+   "at": 140,
+   "b": [
+    { "p": "Under UCP 600, every Letter of Credit is irrevocable once issued. Older UCP 500 allowed revocable credits."
+    },
+    { "sides": [ [ "Pillar 1: Independence", "Separate contract", "An LC stands apart from the underlying sale contract." ], [ "Pillar 2: Documents only", "Papers, not goods", "Banks check documents alone, never the cargo quality." ] ]
+    },
+    { "key": "Documents pay, never the goods."
+    }
+   ]
+  },
+  {
+   "t": "The seven LC parties",
+   "at": 222,
+   "b": [
+    { "head": [ "Party", "Role in the LC" ], "row": [ [ "Applicant", "Buyer who asks the bank to open the LC" ], [ "Issuing bank", "Buyer’s bank; sends LC via SWIFT MT 700" ], [ "Advising bank", "Checks apparent authenticity; no payment promise" ], [ "Beneficiary", "Exporter who ships and presents documents" ], [ "Confirming bank", "Adds second definite promise; pays without recourse" ], [ "Nominated bank", "Bank authorised to honour or negotiate documents" ], [ "Reimbursing bank", "Third bank that pays the nominated bank" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Non-parties and amendments",
+   "at": 360,
+   "b": [
+    { "p": "A confirming bank may refuse to confirm and still advise the LC. Negotiation means buying complying documents early."
+    },
+    { "p": "Changing or cancelling an LC needs three to agree: issuing bank, confirming bank (if any), and beneficiary."
+    },
+    { "trap": "“Collecting bank, remitting bank, and trade agent are LC parties.” Wrong. Collecting and remitting banks belong to URC 522 collections; the buyer is the applicant."
+    },
+    { "trap": "“Partial acceptance of an amendment binds the rest.” Wrong. Partial acceptance counts as full rejection, and silent-acceptance clauses are ignored."
+    }
+   ]
+  },
+  {
+   "t": "Four ways an LC pays",
+   "at": 511,
+   "b": [
+    { "head": [ "Payment type", "How it works", "Honour or buy?" ], "row": [ [ "Sight LC", "Paid immediately on complying presentation", "Honour" ], [ "Acceptance LC", "Bank signs a usance draft for maturity", "Honour" ], [ "Deferred payment", "Paid on a future date with no draft", "Honour" ], [ "Negotiation LC", "Nominated bank buys documents early", "Negotiate" ] ]
+    },
+    { "p": "Negotiation can be restricted (one named bank) or freely negotiable (any bank)."
+    },
+    { "trap": "“A usance draft under an LC can be drawn on the buyer.” Wrong. LC drafts must be drawn on a bank, never on the applicant."
+    }
+   ]
+  },
+  {
+   "t": "Revolving, red & green clause",
+   "at": 609,
+   "b": [
+    { "head": [ "Special LC", "Core feature & risk" ], "row": [ [ "Revolving LC", "Amount refills by time or value; cumulative (unused rolls over) or non-cumulative" ], [ "Red clause LC", "Unsecured pre-shipment advance to exporter; risk sits on issuing bank and buyer" ], [ "Green clause LC", "Pre-shipment advance secured by goods stored in a warehouse with warehouse receipt" ] ]
+    },
+    { "key": "Red = unsecured pre-shipment cash; Green = secured by warehouse receipt."
+    }
+   ]
+  },
+  {
+   "t": "Transferable & back-to-back",
+   "at": 690,
+   "b": [
+    { "sides": [ [ "Transferable LC", "One LC, split once", "First beneficiary transfers once; substitutes invoice for margin." ], [ "Back-to-back LC", "Two separate LCs", "Second LC opens independently, backed by the first." ] ]
+    },
+    { "p": "Multiple second beneficiaries need partial shipments allowed. Transfer may cut amount, price, or dates; only insurance % may rise."
+    },
+    { "key": "Non-transferable LCs still allow assignment of proceeds (Art 39): money only, never shipment."
+    }
+   ]
+  },
+  {
+   "t": "Standby LC and 2026 rules",
+   "at": 790,
+   "b": [
+    { "p": "A Standby LC works like a bank guarantee: it pays only if the applicant defaults and the beneficiary presents a default statement."
+    },
+    { "p": "It may follow UCP 600 or International Standby Practices (ISP 98)."
+    },
+    { "p": "Under 2026 guarantee rules, the underlying deal must be allowed under the Foreign Exchange Management Act (FEMA), and the issuing bank reports quarterly in Form GRN."
+    },
+    { "key": "Commercial LC is meant to be drawn; Standby LC is meant to stay undrawn."
+    }
+   ]
+  },
+  {
+   "t": "Case: transferable LC split",
+   "at": 855,
+   "b": [
+    { "p": "Dubai buyer opens a transferable LC for USD 150,000 (10,000 shirts at USD 15), partial shipments allowed. Mumbai trader transfers to Mill A (6,000 at USD 12) and Mill B (4,000 at USD 11.50)."
+    },
+    { "calc": { "t": "Mill A transfer", "keys": [ "6000", "×", "12", "=" ], "a": "USD 72,000" }
+    },
+    { "calc": { "t": "Mill B transfer", "keys": [ "4000", "×", "11.5", "=" ], "a": "USD 46,000" }
+    },
+    { "calc": { "t": "Trader’s margin", "keys": [ "150000", "-", "72000", "-", "46000", "=" ], "a": "USD 32,000" }
+    }
+   ]
+  },
+  {
+   "t": "Risks & the fraud exception",
+   "at": 1041,
+   "b": [
+    { "head": [ "Risk", "How LC rules handle it" ], "row": [ [ "Discrepant papers", "Fix before expiry, or seek buyer’s waiver" ], [ "Issuing bank / country", "Add confirmation by a local confirming bank" ], [ "Bad goods shipped", "Bank still pays complying documents" ], [ "Unpaid red advance", "Loss falls on issuing bank and buyer" ] ]
+    },
+    { "p": "Banks are not liable for fake shipping papers, goods quality, postal delays, strikes, or wars. Only clear fraud or a court injunction stops payment."
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1151,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. Which is NOT an LC party: applicant, advising bank, collecting bank, or confirming bank?", "2. Which SWIFT message opens a documentary LC?", "3. A Surat USD 90,000 LC gives a 15% pre-shipment advance with no warehouse receipt. Name the type and amount.", "4. On a non-transferable LC, how can the exporter share the payout?", "5. Documents comply, but bearings are faulty with no court order. Must the bank pay?", "6. Can Mill A re-transfer USD 20,000 to its yarn supplier?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1151,
+   "b": [
+    { "ask": [ "1. Collecting bank. It belongs to URC 522 collections, not LCs.", "2. MT 700. Issuing banks open credits over SWIFT MT 700.", "3. Red clause LC; USD 13,500 (90,000 × 0.15). Unsecured advance means red clause.", "4. Assignment of proceeds (Art 39). Transfers payout only, not shipment.", "5. Yes, honour. Documents pay, not goods; only a court order stops payment.", "6. No. Transferable LCs transfer once; Mill A can only transfer back to the first beneficiary." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "b": [
+    { "gaps": [ [ "LC rulebook & status?", "UCP 600; every LC is irrevocable" ], [ "SWIFT code to issue?", "MT 700" ], [ "Who approves amendment?", "Issuing bank, confirming bank, beneficiary" ], [ "Payment type with no draft?", "Deferred payment LC" ], [ "Red vs Green clause?", "Red = unsecured; Green = warehouse receipt" ], [ "Max transfers allowed?", "Once only (back to first allowed)" ], [ "Share payout, non-transferable?", "Assignment of proceeds (Art 39)" ], [ "Standby rules & 2026 form?", "UCP 600 or ISP 98; Form GRN" ], [ "What stops complying payment?", "Clear fraud or court stay order" ] ]
+    }
+   ],
+   "at": 1151
+  }
+ ]
+}

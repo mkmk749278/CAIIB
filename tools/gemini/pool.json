@@ -2,7 +2,7 @@
  "note": "The shared Gemini work pool (owner, 2026-12-22). No addresses here: they are repo secrets. Paths start in My Drive.",
  "live": true,
  "hold": 6,
- "chat": "NOTES_|(HRM|RURAL|ITDB)_FACTS|.*_LISTEN_",
+ "chat": "NOTES_|NOTESCHECK_|(HRM|RURAL|ITDB)_FACTS|.*_LISTEN_",
  "geminis": {
   "1": {"tag": "GEMINI-1", "to": "HANDOFF_TO", "box": "Gemini1_Answers", "chat": true},
   "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO", "box": "Gemini2_Answers", "chat": true},

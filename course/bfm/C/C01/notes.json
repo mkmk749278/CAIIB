@@ -1,0 +1,200 @@
+{
+ "id": "C01",
+ "title": "Integrated treasury and the forex market",
+ "line": "Map treasury desks, solve arbitrage sums, and apply global rules.",
+ "video": "XA7_NNOrnUs",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "One integrated treasury", "arms": [ [ "Markets & desks", [ "Forex, money, SLR, global", "Three books: ALM, merchant, trading", "CRR 3%, SLR 18%" ] ], [ "Profit & bars", [ "Spread, coupons, volume, arbitrage", "No equity short-selling", "No subsidiary stakes in HFT" ] ], [ "Arbitrage math", [ "Match rate to tenor", "Short deals: 365-day year", "Lock both legs" ] ], [ "Global & Nostro", [ "Minimum rules, not deregulation", "Cap: 100% Tier 1 / USD 10M", "Sweep to AA- or Aa3" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Four markets, one spillover",
+   "at": 102,
+   "b": [
+    { "p": "An integrated treasury joins money-market, forex, and bond desks because a shock in one moves the others."
+    },
+    { "head": [ "Market", "Key products" ], "row": [ [ "Forex", "Cash (same day), tom (next day), spot (2nd day), forward" ], [ "Money", "Short-term rupee funds, overnight call market" ], [ "Securities", "SLR bonds and non-SLR corporate bonds" ], [ "Global", "ADR, GDR, External Commercial Borrowings (ECB), trade credit" ] ]
+    },
+    { "trap": "High-leverage bets to chase return on capital are **not** an advantage of integration. Integration is for prudent balance-sheet and client management."
+    }
+   ]
+  },
+  {
+   "t": "Reserves and RBI returns",
+   "at": 224,
+   "b": [
+    { "p": "Treasury holds statutory reserves and files returns online on RBI’s **CIMS** portal with two officers’ digital signatures."
+    },
+    { "head": [ "Reserve / Return", "Current rule" ], "row": [ [ "CRR (0% interest)", "3% of Net Demand and Time Liabilities (NDTL)" ], [ "Daily min CRR", "90% of required CRR (from 1 Dec 2026)" ], [ "SLR", "18% of NDTL: cash, gold, approved G-secs" ], [ "Form A (CRR)", "Fortnightly; single filing since Dec 2025" ], [ "Form VIII (SLR)", "Monthly filing on CIMS" ] ]
+    },
+    { "trap": "99% daily min CRR ran only from mid-October to November 2026. Today it is back to **90%**."
+    }
+   ]
+  },
+  {
+   "t": "Five active treasury functions",
+   "at": 303,
+   "b": [
+    { "p": "Treasury does far more than park spare cash. It runs five active functions:"
+    },
+    { "head": [ "Function", "What it does" ], "row": [ [ "Reserves", "Maintains CRR, SLR, and files RBI returns" ], [ "ALM & FTP", "Sits on ALCO; sets internal transfer price" ], [ "Merchant", "Quotes hedges; clears FC loan cost and funds" ], [ "Investments", "HTM, AFS, and FVTPL (includes HFT) buckets" ], [ "Risk mgmt", "Hedges rate and currency risk via derivatives" ] ]
+    },
+    { "trap": "Insuring physical cash in transit is a **branch administration** job, not a treasury function."
+    }
+   ]
+  },
+  {
+   "t": "Three roles and three books",
+   "at": 414,
+   "b": [
+    { "p": "Keep the three **roles** separate from the three **books**."
+    },
+    { "sides": [ [ "Three roles", "What it manages", "Liquidity management, proprietary trading, and risk management." ], [ "Three books", "Where deals sit", "ALM book (reserves), merchant book (clients), and trading book (bank’s own positions)." ] ]
+    },
+    { "trap": "An exporter’s forward hedge goes in the **merchant book**, not the trading book. The trading book is only for the bank’s own bets."
+    }
+   ]
+  },
+  {
+   "t": "Profit centre and RBI limits",
+   "at": 521,
+   "b": [
+    { "p": "Post-1990s reforms turned treasury into a profit centre via low credit risk, leverage, low cost, and huge volume."
+    },
+    { "head": [ "Rule or ban", "Active detail" ], "row": [ [ "Four income sources", "Merchant spread, money market, coupons, trading" ], [ "Net Overnight Open Position", "Capped at 25% of total capital" ], [ "Subsidiary/JV stakes", "Held at cost; barred from HFT book" ], [ "Short-selling", "Only dated G-secs and permitted derivatives" ], [ "IFR buffer", "Discontinued from 18 May 2026" ] ]
+    },
+    { "trap": "A bank **cannot** short-sell listed equity shares to profit from a falling market."
+    }
+   ]
+  },
+  {
+   "t": "Six-month arbitrage sum",
+   "at": 640,
+   "b": [
+    { "p": "Borrow USD 10,00,000 for 6 months at 4% p.a. Spot ₹84. Invest ₹ at 7% p.a. 6m forward ₹84.80."
+    },
+    { "calc": { "t": "Dollar repayment (halve 4% to 2%)", "keys": [ "1000000", "×", "1.02", "=" ], "a": "10,20,000 dollars" }
+    },
+    { "calc": { "t": "Rupee maturity (halve 7% to 3.5%)", "keys": [ "84000000", "×", "1.035", "=" ], "a": "₹8,69,40,000" }
+    },
+    { "calc": { "t": "Buy dollars at locked forward", "keys": [ "86940000", "÷", "84.80", "=" ], "a": "10,25,235.85 dollars" }
+    },
+    { "trap": "Do not use full annual rates (4% or 7%). Match the rate to the 6-month tenor first."
+    }
+   ]
+  },
+  {
+   "t": "Parity kills free profit",
+   "at": 745,
+   "b": [
+    { "p": "Interest-rate parity sets the forward rate where arbitrage profit hits zero."
+    },
+    { "calc": { "t": "6-month parity rate", "keys": [ "84", "×", "1.035", "÷", "1.02", "=" ], "a": "85.2353" }
+    },
+    { "p": "For short tenors (7 or 14 days), use a **365-day year**:"
+    },
+    { "key": "((Forward − Spot) ÷ Spot) × (365 ÷ Days) × 100 + Foreign rate − Rupee rate."
+    }
+   ]
+  },
+  {
+   "t": "Case: 14-day rupee arbitrage",
+   "at": 895,
+   "b": [
+    { "p": "Kaveri Bank has **₹10 crore** for 14 days. Rupee rate 6.00%; USD rate 4.20%. Spot 83.48/83.50; 14d forward 83.62/83.65."
+    },
+    { "steps": [ [ "Quotes", "Buy USD spot at ask 83.50; sell forward at bid 83.62. Premium = ₹0.12." ], [ "Annualise", "0.12 ÷ 83.50 × 365 ÷ 14 × 100 = 3.7468% (3.75%)." ], [ "Net gain", "3.7468 + 4.20 − 6.00 = **1.95% p.a.** (exact 1.9468%)." ], [ "Book", "Trading book; **arbitrage** (both legs locked on day one)." ] ]
+    },
+    { "trap": "A 360-day year gives 1.90%, a planted wrong answer. Always use **365 days**."
+    }
+   ]
+  },
+  {
+   "t": "Globalisation is not no rules",
+   "at": 1174,
+   "b": [
+    { "p": "Globalisation eases four cross-border flows: investment, wealth transfer, capital flow, and technology/people exchange."
+    },
+    { "key": "What helps globalisation is **minimum regulatory intervention**, never zero rules."
+    },
+    { "p": "RBI, SEBI, IRDAI, and FEMA still actively supervise cross-border flows."
+    },
+    { "p": "It also brought **CCIL** (central clearing), depositories, interest-rate futures, Credit Default Swaps (CDS), and Total Return Swaps (TRS)."
+    }
+   ]
+  },
+  {
+   "t": "Current vs capital account",
+   "at": 1247,
+   "b": [
+    { "p": "India has full current-account convertibility, but only partial capital-account convertibility under FEMA."
+    },
+    { "sides": [ [ "Current account", "Income & trade", "Trade, services, interest, travel, royalty, and technical collaboration fees." ], [ "Capital account", "Assets & debt", "FDI, FPI, ECB, ADR/GDR, FCCB, and cross-border mergers." ] ]
+    },
+    { "trap": "Royalty and technical collaboration fees sound like buying assets, but sit on the **current account**."
+    }
+   ]
+  },
+  {
+   "t": "Overseas borrowing limits",
+   "at": 1361,
+   "b": [
+    { "p": "Overseas foreign-currency borrowing follows a two-tier Tier 1 capital rule."
+    },
+    { "rungs": [ [ "Overall cap", "100% Tier 1", "Or USD 10 million, whichever is higher" ], [ "Extra-rules line", "Above 50%", "Needs Board policy, 12% CRAR, 3-year maturity" ], [ "Outside cap", "Excluded", "Export-credit borrowing and Tier 2 HO sub-debt" ] ], "mid": 1
+    },
+    { "trap": "50% of Tier 1 is **not** the cap anymore. It is where extra rules start."
+    }
+   ]
+  },
+  {
+   "t": "Forex market and Nostro cash",
+   "at": 1504,
+   "b": [
+    { "p": "The forex market is global, virtual, screen-based, 24-hour, two-way quoted, and narrow-spread (deep liquidity)."
+    },
+    { "p": "Onshore rupee hours: **9:00 a.m. to 5:00 p.m.** Banks may deal after hours within limits."
+    },
+    { "key": "An idle **Nostro** (own account abroad) earns little or nothing until swept."
+    },
+    { "p": "Allowed sweeps: overnight placements, sub-1-year paper rated **AA-** (S&P/Fitch) or **Aa3** (Moody’s), or maturity-matched FCNR(B) bonds."
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1622,
+   "b": [
+    { "p": "Answer all six on paper first. The next page has the answers."
+    },
+    { "ask": [ "Borrow USD 5,00,000, 6m at 5% p.a. Spot ₹85, ₹ rate 8% p.a., forward ₹86. Net ₹ profit?", "Spot 80.00, 7-day forward 80.07, foreign 1.50%, ₹ rate 4%. Yearly gain (365-day year)?", "Monday deal, dollars settle Wednesday. Value date?", "Dealer holds USD overnight expecting ₹ to fall. Arbitrage or speculation?", "Tier 1 is ₹800 crore. Overseas borrowing limit before extra rules start?", "Minimum rating for sub-1-year overseas sweeps?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1622,
+   "b": [
+    { "ask": [ "**₹1,25,000.** ₹4,25,00,000 × 1.04 = ₹4,42,00,000; repay 5,12,500 USD × 86 = ₹4,40,75,000.", "**2.06%.** (0.07 ÷ 80) × (365 ÷ 7) × 100 = 4.5625; +1.50 − 4.00 = 2.0625%.", "**Spot.** Second working day after Monday.", "**Speculation.** Unhedged directional bet with full market risk.", "**₹400 crore.** Extra rules trigger above 50% of Tier 1 capital.", "**AA- (S&P/Fitch) or Aa3 (Moody’s).** Active RBI credit-rating floor." ]
+    },
+    { "p": "Got one wrong? Go back to that page, not to the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1893,
+   "b": [
+    { "p": "Cover the right side with your hand. Say each answer, then look."
+    },
+    { "gaps": [ [ "Daily min CRR today?", "90% of required CRR" ], [ "Form A vs Form VIII?", "A: CRR fortnightly. VIII: SLR monthly" ], [ "Cash-in-transit insurance?", "Branch job, not treasury" ], [ "Exporter hedge book?", "Merchant book" ], [ "NOOP forex cap?", "25% of total capital" ], [ "Short-tenor day count?", "365 days, never 360" ], [ "IFR discontinued date?", "18 May 2026" ], [ "Royalty fee account?", "Current account" ], [ "Overseas borrowing cap?", "100% Tier 1 or USD 10M (higher)" ] ]
+    }
+   ]
+  }
+ ]
+}

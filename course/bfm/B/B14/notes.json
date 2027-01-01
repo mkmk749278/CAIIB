@@ -1,0 +1,150 @@
+{
+ "id": "B14",
+ "title": "Liquidity Coverage Ratio (LCR): the sums",
+ "line": "Build HQLA tiers, apply April 2026 run-offs, and compute LCR.",
+ "video": "B14",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Basel III LCR (≥ 100%)", "arms": [ [ "Formula & stress", [ "30-day acute stress", "Unencumbered HQLA on top", "Inflows capped at 75%" ] ], [ "HQLA tiers", [ "Excess CRR + 18% SLR", "Haircuts: 0%, 15%, 50%", "Caps: L2 40%, L2B 15%" ] ], [ "Apr 2026 run-offs", [ "IMB retail: 7.5% & 12.5%", "Non-financial entities: 40%", "SBC ceiling: ₹7.5 crore" ] ], [ "Breach & FX", [ "Report breach to RBI DoS", "FALLCR: repo + 200 bps, 90d", "FX LCR at 5% liabilities" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "LCR formula & 30-day stress",
+   "at": 0,
+   "b": [
+    { "key": "LCR = High-Quality Liquid Assets (HQLA) ÷ 30-day net cash outflows ≥ 100%."
+    },
+    { "p": "The 30-calendar-day stress blends bank-specific and market-wide shocks simultaneously: retail runs, wholesale freeze, rating drop up to 3 notches, extra collateral and haircuts, credit-line draws, and debt buyback."
+    },
+    { "p": "Eligible HQLA must be unencumbered (never repo-pledged), low risk, easily valued, liquid, and central-bank eligible."
+    }
+   ]
+  },
+  {
+   "t": "Inflow cap & HQLA shortfall",
+   "at": 212,
+   "b": [
+    { "p": "Only contractual inflows from performing assets count (never contingent lines or central-bank facilities), capped at 75% of gross outflows."
+    },
+    { "calc": { "t": "Target HQLA at 115% on ₹600 cr", "keys": [ "600", "×", "1.15", "=" ], "a": "₹690 crore" }
+    },
+    { "calc": { "t": "Net outflow (₹1,000 cr gross, ₹900 cr in)", "keys": [ "1000", "-", "750", "=" ], "a": "₹250 crore", "note": "Inflows cap at 75% = ₹750 cr." }
+    },
+    { "trap": "“Divide by gross outflows or uncapped inflows.” Wrong. Always cap inflows at 75% first."
+    }
+   ]
+  },
+  {
+   "t": "Level 1 HQLA & FALLCR",
+   "at": 349,
+   "b": [
+    { "head": [ "Level 1 item", "Rule (0% standard haircut)" ], "row": [ [ "Cash, SDF, excess SLR", "Fully included (from 1 Apr 2026 G-secs absorb LAF/MSF margin haircuts)" ], [ "Excess CRR only", "Statutory mandatory CRR is completely excluded" ], [ "MSF carve-out", "2% of Net Demand and Time Liabilities (NDTL)" ], [ "FALLCR carve-out", "16% of NDTL (total SLR carve-out = 18% NDTL); draw repo + 200 bps, max 90 days" ] ]
+    },
+    { "trap": "“Mandatory CRR counts, or FALLCR is a separate loan window outside SLR.” Wrong on both; FALLCR is an SLR carve-out tapped only after all other HQLA."
+    }
+   ]
+  },
+  {
+   "t": "Level 2 haircuts & two caps",
+   "at": 500,
+   "b": [
+    { "head": [ "Tier", "Assets & haircut", "Share cap" ], "row": [ [ "Level 2A", "AA−+ corporate bonds, 20% RW sovereign/multilateral (15% haircut)", "Total Level 2 ≤ 40% of HQLA" ], [ "Level 2B", "A+ to BBB− corporate bonds, index equities (50% haircut)", "Level 2B ≤ 15% of HQLA" ] ]
+    },
+    { "p": "Cap shortcuts: Level 2 ≤ 2/3 of Level 1; Level 2B ≤ 15/85 of (L1 + L2A) (or 15/60 of L1 if the 40% cap also bites)."
+    },
+    { "trap": "“Level 2B has a 15% haircut.” Wrong. 50% is the Level 2B haircut; 15% is its share cap."
+    }
+   ]
+  },
+  {
+   "t": "Cap tricks in action",
+   "at": 588,
+   "b": [
+    { "p": "Example 1: Level 1 ₹600 cr, post-haircut L2A ₹350 cr, L2B ₹100 cr (actual L2 = ₹450 cr)."
+    },
+    { "calc": { "t": "40% Level 2 cap (2/3 of L1)", "keys": [ "600", "×", "2", "÷", "3", "=" ], "a": "₹400 crore", "note": "Drop ₹50 cr excess; HQLA = ₹1,000 cr." }
+    },
+    { "p": "Example 2: L1 ₹1,500 cr, L2A ₹200 cr, L2B ₹400 cr."
+    },
+    { "calc": { "t": "15% Level 2B cap", "keys": [ "1700", "×", "15", "÷", "85", "=" ], "a": "₹300 crore", "note": "Drop ₹100 cr; HQLA = ₹2,000 cr." }
+    }
+   ]
+  },
+  {
+   "t": "Run-off rates (1 Apr 2026)",
+   "at": 788,
+   "b": [
+    { "p": "RBI’s amendment effective 1 April 2026 adds +2.5% for Internet and Mobile Banking (IMB, incl. UPI) on retail and Small Business Customers (SBC, non-financial ≤ ₹7.5 crore)."
+    },
+    { "head": [ "Deposit / funding type", "Run-off (1 Apr 2026)" ], "row": [ [ "Stable retail / SBC (IMB vs non-IMB)", "7.5% (non-IMB 5%)" ], [ "Less stable retail / SBC (IMB vs non-IMB)", "12.5% (non-IMB 10%)" ], [ "Non-financial trusts, LLPs, partnerships (>₹7.5 cr)", "40% (down from 100%)" ], [ "Operational deposits (clearing/custody)", "25% (insured 5%)" ] ]
+    },
+    { "p": "Non-callable FDs pledged as loan collateral are treated as callable for LCR."
+    }
+   ]
+  },
+  {
+   "t": "Breach, FX LCR & rules",
+   "at": 1020,
+   "b": [
+    { "p": "Commercial banks (excluding Payment Banks, RRBs, Local Area Banks) hold ≥ 100% LCR daily (solo and consolidated) and report monthly."
+    },
+    { "head": [ "Operational rule", "Requirement" ], "row": [ [ "Stress breach (<100%)", "Allowed in genuine stress; report immediately to RBI DoS with restoration plan" ], [ "Significant FX LCR", "Separate LCR when liabilities in a foreign currency ≥ 5% of total liabilities" ], [ "Market access test", "Treasury periodically monetises a small HQLA sample via repo or sale" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Case: South Bank HQLA",
+   "at": 1293,
+   "b": [
+    { "p": "Cash ₹1,000 cr, mandatory CRR ₹2,500 cr (drop), excess CRR ₹600 cr, excess SLR ₹2,400 cr; L2A ₹2,000 cr, L2B ₹600 cr."
+    },
+    { "calc": { "t": "Level 1 HQLA", "keys": [ "1000", "+", "600", "+", "2400", "=" ], "a": "₹4,000 crore" }
+    },
+    { "calc": { "t": "Post-haircut Level 2 (15%, 50%)", "keys": [ "2000", "×", "0.85", "+", "300", "=" ], "a": "₹2,000 crore", "note": "Both caps pass -> total HQLA = ₹6,000 crore." }
+    }
+   ]
+  },
+  {
+   "t": "Case: South Bank LCR",
+   "at": 1402,
+   "b": [
+    { "p": "Gross outflows = ₹3,000 (IMB stable) + ₹5,000 (IMB less stable) + ₹4,000 (trusts 40%) + ₹13,000 (wholesale) = ₹25,000 cr. Inflows ₹19,500 cr cap at 75% (₹18,750 cr)."
+    },
+    { "calc": { "t": "30-day net cash outflows", "keys": [ "25000", "-", "18750", "=" ], "a": "₹6,250 crore" }
+    },
+    { "calc": { "t": "South Bank LCR", "keys": [ "6000", "÷", "6250", "×", "100", "=" ], "a": "96%", "note": "Shortfall = ₹250 crore (4 percentage points)." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1562,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. HQLA is ₹900 cr and 30-day net outflows are ₹750 cr. Find LCR.", "2. Up to what funding amount does a Small Business Customer get retail run-offs?", "3. L1 ₹3,200 cr, L2A ₹1,200 cr, L2B ₹400 cr (pre-haircut); net outflows ₹4,000 cr. Find LCR.", "4. IMB less stable retail ₹500 cr + non-financial partnership ₹300 cr. Combined outflow?", "5. Total liabilities ₹80,000 cr; Euro liabilities ₹4,400 cr. Separate Euro LCR needed?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1562,
+   "b": [
+    { "ask": [ "1. 120% (900 ÷ 750 × 100). Passes the 100% floor.", "2. ₹7.5 crore. Larger non-financial entities take 40%.", "3. 110.5%. HQLA = 3,200 + 1,020 (1,200 × 0.85) + 200 (400 × 0.5) = ₹4,420 cr; 4,420 ÷ 4,000 × 100 = 110.5%.", "4. ₹182.5 crore. (500 × 0.125 = 62.5) + (300 × 0.40 = 120).", "5. Yes. 4,400 ÷ 80,000 = 5.5%, crossing the 5% threshold." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1859,
+   "b": [
+    { "gaps": [ [ "LCR floor & inflow cap?", "≥100%, 30d; inflows ≤75%" ], [ "Mandatory vs excess CRR?", "Only excess CRR enters Level 1" ], [ "SLR carve-out (MSF + FALLCR)?", "2% + 16% = 18% of NDTL" ], [ "FALLCR cost & max period?", "Repo + 200 bps; up to 90 days" ], [ "Haircuts: L1, L2A, L2B?", "0% (G-sec LAF/MSF), 15%, 50%" ], [ "Level 2 & Level 2B caps?", "L2 ≤ 40%; L2B ≤ 15% of HQLA" ], [ "IMB retail (1 Apr 2026)?", "7.5% stable; 12.5% less stable" ], [ "Non-financial entities (>₹7.5 cr)?", "40% run-off (down from 100%)" ], [ "Significant FX LCR threshold?", "5% of total liabilities" ] ]
+    }
+   ]
+  }
+ ]
+}

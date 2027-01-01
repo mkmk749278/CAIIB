@@ -1,0 +1,136 @@
+{
+ "id": "C05",
+ "title": "Bond price, YTM, current yield & dirty price",
+ "line": "Price bonds, compute YTM and dirty price, and classify SLR.",
+ "video": "Z5-1DJ82w5g",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Bonds, Yields & Dirty Price", "arms": [ [ "G-secs & STRIPS", [ "Dated G-secs: 3 to 50 years", "Non-comp: 5% Central, 10% State", "STRIPS include State G-secs" ] ], [ "SLR & buckets", [ "G-secs SLR; corp/oil non-SLR", "All holdings electronic", "HTM, AFS, FVTPL (HFT inside)" ] ], [ "Price & YTM", [ "Price & yield move inversely", "Semi-annual: halve rate, 2× periods", "Double half-year YTM" ] ], [ "Dirty & curve", [ "Quote clean, settle dirty (30/360)", "Broken-period interest to P&L", "Zeros remove reinvestment risk" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "G-secs, auctions & holidays",
+   "at": 105,
+   "b": [
+    { "head": [ "G-sec rule", "Detail" ], "row": [ [ "Central G-secs", "T-Bills (91/182/364d), CMBs (<91d), dated 3 to 50 yrs (not old 5 to 40)" ], [ "State G-secs (SGS)", "Dated bonds only; half-yearly coupon on ₹100 face" ], [ "Non-competitive quota", "Up to 5% Central issue, 10% State issue (e-Kuber, weighted avg price)" ], [ "Holiday payment", "Coupon: next working day; maturity redemption: previous working day" ] ]
+    },
+    { "p": "RBI’s Public Debt Office keeps the register; banks hold excess gilt-edged paper for safety, liquidity, and steady coupon."
+    }
+   ]
+  },
+  {
+   "t": "Bond varieties & STRIPS",
+   "at": 202,
+   "b": [
+    { "p": "Seven varieties: fixed-rate, floating-rate (T-Bill + spread), zero-coupon (no reinvestment risk), STRIPS, callable (issuer calls if rates fall), putable (holder exits if rates rise), step-up, and convertible debentures."
+    },
+    { "p": "STRIPS split coupons and principal into zero-coupon G-secs (5-yr bond = 10 coupons + 1 principal = 11 pieces; not auctioned; AFS/FVTPL; no P&L on stripping). Since 12 Jun 2025, fixed-coupon State G-secs (≤14 yrs, ≥₹1,000 cr) also qualify. Reassembling on e-Kuber is reconstitution."
+    }
+   ]
+  },
+  {
+   "t": "SLR, demat & three buckets",
+   "at": 318,
+   "b": [
+    { "sides": [ [ "Approved SLR", "Unencumbered gilt", "Central dated G-secs, T-Bills, CMBs, State G-secs, and STRIPS." ], [ "Non-SLR", "Excluded from SLR", "Corporate bonds, debentures, and oil or fertiliser special bonds." ] ]
+    },
+    { "p": "All holdings must be electronic (G-secs in RBI SGL; corporate debt in demat). RBI 2025 buckets: HTM, AFS, and FVTPL (with HFT inside FVTPL)."
+    },
+    { "trap": "“HFT is a separate third bucket beside HTM and AFS.” Wrong. HFT sits inside FVTPL."
+    }
+   ]
+  },
+  {
+   "t": "Bond price & semi-annual trap",
+   "at": 438,
+   "b": [
+    { "p": "Fair price = present value of cash flows discounted at Yield to Maturity (YTM). Indian G-secs pay half-yearly: halve coupon, halve YTM, double periods."
+    },
+    { "calc": { "t": "1-yr ₹100 bond, 8% half-yearly, 10% YTM", "keys": [ "104", "÷", "1.05", "÷", "1.05", "+", "3.81", "=" ], "a": "₹98.14", "note": "Period 1: 4 ÷ 1.05 = 3.81; Period 2: 94.33." }
+    },
+    { "trap": "“Use annual rate on a semi-annual G-sec.” Wrong. Halve rate and double periods."
+    }
+   ]
+  },
+  {
+   "t": "Three yields & YTM shortcut",
+   "at": 684,
+   "b": [
+    { "p": "Current yield = annual coupon ÷ market price (ignores capital gain). Approx YTM = (coupon + periodic gain) ÷ average of face and price; for half-yearly bonds, double the half-year YTM."
+    },
+    { "calc": { "t": "3-yr ₹100 G-sec, 8% half-yr, price ₹96", "keys": [ "4.6667", "÷", "98", "×", "200", "=" ], "a": "9.52%", "note": "Half-yr: 4 + (4÷6) = 4.6667; stopping at 4.76% is the trap." }
+    },
+    { "key": "Discount bond: YTM > Current Yield > Coupon. Premium: reverse."
+    }
+   ]
+  },
+  {
+   "t": "Clean price, dirty price & P&L",
+   "at": 869,
+   "b": [
+    { "p": "NDS-OM quotes clean price; actual settlement uses dirty price = clean price + accrued (broken-period) interest."
+    },
+    { "head": [ "Instrument", "Accrued interest day-count" ], "row": [ [ "Indian dated G-secs", "30 / 360 (every month = 30 days)" ], [ "Treasury Bills", "Actual / 365" ], [ "Listed corporate bonds", "Actual / Actual" ] ]
+    },
+    { "p": "Unquoted rated corporate bonds take ≥50 bps credit spread over G-secs; FBIL (not FIMMDA) publishes G-sec valuations."
+    },
+    { "trap": "“Capitalise broken-period interest into bond cost.” Wrong. Expense it to Profit and Loss."
+    }
+   ]
+  },
+  {
+   "t": "Yield curve & bond risks",
+   "at": 1028,
+   "b": [
+    { "head": [ "Curve / risk", "Meaning" ], "row": [ [ "Normal vs inverted", "Normal slopes upward; inverted slopes downward (10-yr < 1-yr)" ], [ "Zero-coupon curve", "Built from discount bonds; avoids constant-reinvestment assumption" ], [ "3 G-sec risks", "Interest-rate risk, reinvestment risk, and liquidity risk" ], [ "Extra bond risks", "Corporate bonds add credit risk; callable bonds add call risk" ] ]
+    },
+    { "key": "Zero-coupon bonds and STRIPS eliminate reinvestment risk completely."
+    }
+   ]
+  },
+  {
+   "t": "Case: Meera’s ₹10 cr G-sec",
+   "at": 1134,
+   "b": [
+    { "p": "₹10 cr face, 8.10% half-yearly G-sec, 2 yrs left, clean ₹98, 40 days after last coupon."
+    },
+    { "calc": { "t": "Current yield", "keys": [ "8.1", "÷", "98", "×", "100", "=" ], "a": "8.27%" }
+    },
+    { "calc": { "t": "Approx annual YTM (half-yr 4.55)", "keys": [ "4.55", "÷", "99", "×", "200", "=" ], "a": "9.19%" }
+    },
+    { "calc": { "t": "Dirty price per ₹100 (30/360)", "keys": [ "8.1", "×", "40", "÷", "360", "+", "98", "=" ], "a": "₹98.90", "note": "Pay ₹9.89 cr; ₹9 lakh broken-period interest to P&L." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1271,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. Are Government oil and fertiliser special bonds approved SLR securities?", "2. A 6.40% coupon bond (face ₹100) trades at ₹96. Find its current yield.", "3. What is the non-competitive bidding quota in State G-sec auctions?", "4. A 9% G-sec quotes clean ₹102.50, 60 days after coupon. Find dirty price.", "5. A 7.2% G-sec quotes clean ₹101.20, 90 days after coupon. Find dirty price." ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1271,
+   "b": [
+    { "ask": [ "1. No. Oil and fertiliser special securities are non-SLR.", "2. 6.67% (6.40 ÷ 96 × 100).", "3. 10%. 5% is the Central G-sec quota.", "4. ₹104.00. Accrued = 9 × 60 ÷ 360 = ₹1.50; 102.50 + 1.50 = ₹104.00.", "5. ₹103.00. Accrued = 7.2 × 90 ÷ 360 = ₹1.80; 101.20 + 1.80 = ₹103.00." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1415,
+   "b": [
+    { "gaps": [ [ "Dated G-sec tenor & non-comp?", "3 to 50 yrs; 5% Central, 10% State" ], [ "Holiday: coupon vs maturity?", "Coupon next day; maturity previous day" ], [ "State G-sec STRIPS (Jun 2025)?", "Fixed coupon, ≤14 yrs, ≥₹1,000 cr" ], [ "Three investment buckets?", "HTM, AFS, FVTPL (HFT inside FVTPL)" ], [ "Semi-annual bond rule?", "Halve coupon & YTM; double periods" ], [ "Discount bond yield order?", "YTM > Current Yield > Coupon" ], [ "G-sec, T-Bill, corp day-count?", "30/360; Actual/365; Actual/Actual" ], [ "Broken-period interest rule?", "Expense to P&L, never capitalise" ], [ "What removes reinvestment risk?", "Zero-coupon bonds or STRIPS" ] ]
+    }
+   ]
+  }
+ ]
+}

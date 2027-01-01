@@ -150,6 +150,7 @@ def cls(slug):
     """BRBL_LISTEN_C29 and JAIIB_PPB_LISTEN_A05_r4a -> the class that is heard; other jobs -> ''."""
     q = re.match(r'(?:QUIZ|SOLVE)_(.+)', slug)  # the questions of a class for the app: another Gemini solves what one wrote
     if q: return 'QUIZ_' + q[1]
+    if slug.startswith('NOTESCHECK_'): return slug  # the notes of a class, read by another Gemini than the one that wrote them
     m = re.match(r'.+_LISTEN_[A-Z]+\d*[a-z]?(?=_|$)', slug); return m[0] if m else ''
 
 
@@ -162,6 +163,7 @@ def heard_by(k, jobs, st):
     """Geminis that already heard this class (an earlier round) or have its other listen in hand: 'two fresh listeners' means two
     Geminis (25 Dec 2026: 31 ABFM / BRBL classes and three JAIIB ones had been heard twice by the same one)."""
     c = cls(jobs[k]['slug'])
+    if c.startswith('NOTESCHECK_'): return set(st.get('heard', {}).get(c, [])) | {st['last'][x] for x, j in jobs.items() if j['slug'] == 'NOTES_' + c[11:] and x in st['last']}
     return set() if not c else set(st.get('heard', {}).get(c, [])) | {h['g'] for x, h in st['held'].items() if x != k and x in jobs and cls(jobs[x]['slug']) == c}
 
 
