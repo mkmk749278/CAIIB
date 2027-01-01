@@ -21,5 +21,5 @@ if [ -n "$PLAY" ]; then
 fi
 cd "$R/app/android"; OOS_KEY="$K/officeros_preview.jks" OOS_KEY_PASS="$(cat "$K/officeros_preview.pass")" OOS_BUILD=$N ./gradlew :app:assemblePreview --console=plain -q
 A="$R/.cache/OfficerOS_$N.apk"; mkdir -p "$R/.cache"; cp app/build/outputs/apk/preview/app-preview.apk "$A"; ls -l "$A" | awk '{print $5/1048576 " MB"}'
-"$ANDROID_HOME"/build-tools/37.0.0/apksigner verify --print-certs "$A" | grep -E "SHA-(256|1) digest" | head -2
+"${ANDROID_HOME:-/opt/android}"/build-tools/37.0.0/apksigner verify --print-certs "$A" | grep -E "SHA-(256|1) digest" | head -2
 "$R/tools/drive/drive.sh" rclone copy "$A" gd:app/

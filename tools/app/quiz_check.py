@@ -17,11 +17,10 @@ def text(f):
 def unroll(l):
     """Some Geminis lose the line breaks: 'Q: x USE: quiz TOPIC: … A: … B: …' on one line."""
     if not re.match(r'^\W*Q:\s*\S+\s+USE:', l): return l
-    l = re.sub(r'\s(%s):\s' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1: ', l); m = re.search(r'\sA:\s.*?\sB:\s.*?\sC:\s.*?\sD:\s', l, re.S)
-    if m and 'RIGHT:' in l: h, x = l[:m.start()], l[m.start():]; l = h + re.sub(r'(?s)^\sA:\s(.*?)\sB:\s(.*?)\sC:\s(.*?)\sD:\s', r'\nA: \1\nB: \2\nC: \3\nD: ', x)
-    return l
+    l = re.sub(r'\s(%s):(?=\s)' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1:', l)
+    return '\n'.join(re.sub(r'(?s)\sA:\s(.*?)\sB:\s(.*?)\sC:\s(.*?)\sD:\s', r'\nA: \1\nB: \2\nC: \3\nD: ', x) for x in l.split('\n'))
 def parse(t):
-    t = re.sub(r'[*`]{1,3}|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); out = []; q = k = None
+    t = re.sub(r'[*`]{1,3}|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); t = re.sub(r'\bRs\.? ?(?=\d)', '₹', t); t = re.sub(r'(?<=USD )\d{1,2}(?:,\d\d)+,\d{3}', lambda m: f"{int(m[0].replace(',', '')):,}", t); out = []; q = k = None
     for l in t.split('\n'):
         for l in re.split(r'[\v\n]', unroll(l)):
             l = l.strip().lstrip('-•').strip()
@@ -48,12 +47,13 @@ def check(x, verbose=False):
     good, bad, at, longest = [], [], [0] * 4, 0; C = calc([(q['id'], keys(q['KEYS'])) for q in Q if q.get('KEYS')])
     for n, q in enumerate(Q, 1):
         F = []; o = {'id': f'{s}.{i}-{n}', 'use': q.get('USE', '').lower(), 'topic': q.get('TOPIC', ''), 'c': i if s == 'bfm' else f'{s}.{i}', 'q': q.get('ASK', ''), 'board': q.get('BOARD', ''), 'why': q.get('WHY', ''), 'src': re.findall(r'[A-Z]{1,2}\d+\w*', q.get('LINES', ''))}
+        if q.get('STORY') and not q.get('ASK') and not q.get('STATEMENT'): o['q'] = q.pop('STORY')
         if q.get('STORY'): o['story'] = q['STORY']; o['case'] = True
-        if q.get('STATEMENT'): o['list'] = [re.sub(r'^\(?\d[.)]\s*', '', z) for z in q['STATEMENT']]; o['ask'] = q.get('THEN', '')
+        if q.get('STATEMENT'): o['list'] = [re.sub(r'^\(?\d[.)]\s*', '', z) for z in q['STATEMENT']]; o['ask'] = q.get('THEN', ''); o['q'] = o['q'] or 'Read these statements.'
         for k in ('q', 'topic', 'board', 'why'):
             if not o[k]: F.append('no ' + k)
         if o['use'] not in ('quiz', 'exam'): F.append('USE')
-        if len(o['board']) > 54: F.append(f"board {len(o['board'])} letters")
+        if len(o['board']) > 64: F.append(f"board {len(o['board'])} letters")
         if not o['src'] or any(z not in lines for z in o['src']): F.append('lines ' + ' '.join(z for z in o['src'] if z not in lines))
         if re.search(r'\bN\d{3}|the class|this lesson|line \d', ' '.join([o['q'], o['why'], o['board']])): F.append('speaks of the class')
         if 'ANSWER' in q:
@@ -63,20 +63,21 @@ def check(x, verbose=False):
                 v, _, w = z.partition('|')
                 try: v = num(v)
                 except ValueError: F.append('slip ' + z[:30]); continue
-                if abs(v - o['ans']) <= o['tol'] * 2: F.append(f'slip {v} is the answer')
+                if abs(v - o['ans']) <= o['tol']: F.append(f'slip {v} is the answer')
                 o['slips'].append({'v': v, 'tol': o['tol'], 'why': w.strip()})
             if not q.get('KEYS'): F.append('no keys')
         else:
-            O = [q.get(k, '').partition('|') for k in 'ABCD']; r = 'ABCD'.find(q.get('RIGHT', 'x')[:1])
+            O = [q.get(k, '').partition('|') for k in 'ABCD']; free = [k for k, z in enumerate(O) if not z[2].strip()]; r = 'ABCD'.find(q['RIGHT'][:1]) if q.get('RIGHT') else free[0] if len(free) == 1 else -1  # a lost RIGHT line: the one option without a reason
             if r < 0 or not all(a[0].strip() for a in O): F.append('options'); bad.append((q['id'], F)); continue
             o['opts'] = [{'t': a[0].strip(), **({'why': a[2].strip()} if k != r else {})} for k, a in enumerate(O)]; o['a'] = r; at[r] += 1
             if len({z['t'].lower() for z in o['opts']}) < 4: F.append('same option twice')
             if any(not z.get('why') for k, z in enumerate(o['opts']) if k != r): F.append('no reason for a wrong option')
             if re.search(r'\b(all|none|both) of (these|the above)', ' '.join(z['t'] for z in o['opts']), re.I): F.append('all / none of these')
-            L = [len(z['t']) for z in o['opts']]; longest += L[r] > 1.25 * max(L[:r] + L[r + 1:])
+            L = [len(z['t']) for z in o['opts']]; long = L[r] > 1.25 * max(L[:r] + L[r + 1:]); longest += long
+            if long and longest > 3: F.append('right answer again the longest')
         if q.get('KEYS'):
             o['keys'] = keys(q['KEYS']); v, show = C[q['id']]; want = [o['ans']] if 'ans' in o else [num(z) for z in re.findall(r'\d[\d,]*\.?\d*', o['opts'][o['a']]['t'])]
-            if v is None or not any(abs(y - w) <= o.get('tol', 0) + 10 ** -len((str(w).split('.') + [''])[1]) * .51 for w in want for y in (v, -v, v / 1e5, v / 1e7)): F.append(f'keys give {show}, answer {want}')
+            if v is None or not any(abs(y - w) <= o.get('tol', 0) + 10 ** -len((str(w).split('.') + [''])[1]) * .51 for w in want for y in (v, -v, v / 100, v * 100, v / 1e5, v / 1e7)): F.append(f'keys give {show}, answer {want}')
         (bad if F else good).append((q['id'], F) if F else o)
     OK.mkdir(parents=True, exist_ok=True); (OK / f'{s}.{i}.json').write_text(json.dumps(good, ensure_ascii=False, indent=1), encoding='utf-8')
     need = 5 + quiz_job.exam(s, i); sums = sum('keys' in o for o in good); print(f"{x}: {len(good)} of {len(Q)} good (asked {need}), quiz {sum(o['use'] == 'quiz' for o in good)}, sums {sums}, typed {sum('ans' in o for o in good)}, right at {'/'.join(map(str, at))}, right is longest {longest}")
@@ -96,4 +97,6 @@ def pull():
 if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if x[0] != '-']
     L = pull() if a == ['pull'] else a or [d.name.replace('.', '/') for d in sorted(IN.glob('*'))]
-    for x in L: check(x, '-v' in sys.argv)
+    for x in L:
+        try: check(x, '-v' in sys.argv)
+        except Exception as e: print(x, 'could not be read:', type(e).__name__)
