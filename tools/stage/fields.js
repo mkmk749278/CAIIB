@@ -31,5 +31,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
  if(JSON.stringify(L)!==was)fs.writeFileSync(`${dir}/chapters/${f}`,src.slice(0,src.indexOf('window.'))+`window.${id}_CHAPTERS = window.${id}_CHAPTERS || {};\nwindow.${id}_CHAPTERS[${no}] = ${JSON.stringify(L,null,2)};\n`)}
 let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by = 456;',"const nOpt = sc.kind === 'question' ? (sc.options || []).length : 0;\n    const by = nOpt === 3 ? 576 : nOpt ? 500 : (sc.kind === 'trap' && sc.truth && t >= sc.truth.t) ? 584 : (sc.kind === 'calcSum' && (sc.steps || []).length > 3) ? 580 : 456;")
  .replace('Math.max(120, 444 - yCur)','Math.max(120, (steps.length > 3 ? 566 : 444) - yCur)')
- .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 :');if(t!==s)fs.writeFileSync(p,t);
+ .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && hasSub ? 690 : opts.length ? 635 :');
+// the class font has no x-bar: the bar slid beside the x ("x⁻") in the finished video (ABM A07, 1 Jan 2027). Draw the bar over it.
+const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);if(t2!==s)fs.writeFileSync(p,t2);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');
