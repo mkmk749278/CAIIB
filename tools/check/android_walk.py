@@ -63,7 +63,12 @@ for _ in range(8):  # the download may still run, and a slow phone reads its scr
     if R['saved']: break
     time.sleep(2)
 if not R['saved']: raise SystemExit('the class was not saved')
-sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(2); tap(OURS, 2); L = nodes(); tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
+sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(3)
+for _ in range(4):  # the list is still sliding back on a slow phone: be sure it is our class that opened
+    tap(OURS, 3); L = nodes()
+    if any(n == OURS for n, _ in L) and not any(n == 'Revise' for n, _ in L): break
+    sh('input keyevent BACK'); time.sleep(3)
+tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
 if 'playing true' not in adb('logcat', '-d', '-s', 'officeros'): raise SystemExit('the saved class did not play without internet')
 sh('svc wifi enable; svc data enable'); adb('reverse', 'tcp:8787', 'tcp:8787'); time.sleep(4)
 R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
