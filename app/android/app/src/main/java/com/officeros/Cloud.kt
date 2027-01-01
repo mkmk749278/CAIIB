@@ -37,6 +37,8 @@ import kotlin.coroutines.resumeWithException
 interface Door {
     /** The Google address or the mobile number of the student who is in; null when nobody is. */
     val who: String?
+    /** Firebase's own name for the account; never shown. */
+    val uid: String?
     /** Can this build ask Google at all? */
     val asksGoogle: Boolean
     /** Is Google one of this account's ways in? */
@@ -54,7 +56,8 @@ interface Door {
     /** Gives back the stamp of what was written. */
     suspend fun save(state: String, stamp: String?): String?
 }
-class Said(message: String) : Exception(message)
+/** [code]: the gate's answer, where a button depends on it: 401 sign in, 402 not bought, 409 open on another phone. */
+class Said(message: String, val code: Int = 0) : Exception(message)
 /** Another phone wrote in between: read again. */
 class Moved : Exception()
 
@@ -62,6 +65,7 @@ class Moved : Exception()
 class Account(private val st: Store, private val door: Door?, private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)) {
     val ready get() = door != null
     var who by mutableStateOf(door?.who); private set
+    val uid get() = door?.uid
     val asksGoogle get() = door?.asksGoogle == true
     var google by mutableStateOf(door?.google == true); private set
     var busy by mutableStateOf(false); private set
@@ -153,6 +157,7 @@ class Fire private constructor(private val ctx: Context, private val auth: Fireb
     private var ticket: String? = null; private var number = ""; private var more: PhoneAuthProvider.ForceResendingToken? = null
     private val byGoogle get() = auth.currentUser?.providerData?.firstOrNull { it.providerId == GoogleAuthProvider.PROVIDER_ID }
     override val who get() = auth.currentUser?.let { u -> byGoogle?.email ?: u.phoneNumber?.ifEmpty { null } ?: u.email ?: "Signed in" }
+    override val uid get() = auth.currentUser?.uid
     override val asksGoogle get() = BuildConfig.FB_WEB.isNotEmpty()
     override val google get() = byGoogle != null
 

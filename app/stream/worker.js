@@ -1,8 +1,14 @@
 // The gate to the paid classes (Cloudflare Worker in front of an R2 bucket that nobody can open directly).
 //   GET /play/<course>/<class>     with the student's Firebase pass  →  {url, until}: a link that works for this class for 6 hours
 //   GET /pack/<course>             the questions and tests of a subject (BFM open to all)
+//   GET /me                        with the pass: which subjects are open, until when, and on which phone; without it only what is on sale
+//   POST /buy                      a payment as Google Play signed it → the subjects the student chose open for six months
+//   POST /swap {from,to}           one change of subject, within 7 days and with no more than two classes watched
+//   POST /here                     "use this phone instead": paid subjects are open on one phone at a time, three changes in 30 days
+//   DELETE /me                     everything about this student goes; the order itself stays, with no name on it
 //   GET /v/<until>.<who>.<mark>/<course>/<class>/<file>              →  the video's own files, only while the link is good
-// Settings: VIDEOS (R2), PAID (KV: "<uid>" → ["abm", …]; written only when a purchase is confirmed), PROJECT (Firebase project id), SECRET (a long random word), FREE (classes open to all, "abm/A01,…").
+// Settings: VIDEOS (R2), DB (D1, tables in schema.sql), PLAY_KEY (Play Console's public licensing key; without it nothing is on sale), SALE (subjects on sale, "abm,brbl"), PROJECT (Firebase project id), SECRET (a long random word), FREE (more classes open to all, "bfm/TEST"; class A01 of every subject is the free sample).
+const PAID = ['abm', 'abfm', 'brbl', 'ieifs', 'ppb', 'afm', 'rbwm'], DAY = 86400, MONTHS = 6, MOVES = 3, APP = 'in.officeros.app';
 const HOURS = 6, KEYS = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com';
 const CONTENT = 'https://raw.githubusercontent.com/mkmk749278/CAIIB/main/app/android/app/src/main/assets/content.json';
 const TYPES = { m3u8: 'application/vnd.apple.mpegurl', m4s: 'video/iso.segment', mp4: 'video/mp4', jpg: 'image/jpeg' };
@@ -12,16 +18,17 @@ const PAGES = {
   '/privacy': ['Privacy', `<p>OfficerOS is a study app for the CAIIB exam. This page says what the app keeps, why, and how to have it removed. In force from 30 December 2026.</p>
 <h2>If you do not sign in</h2><p>Your answers, your progress and the name you type stay on your phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.</p>
 <h2>If you sign in</h2><p>With Google, we receive your name, your email address and the link to your profile picture from Google; we never see your password. With a phone code, we receive your mobile number. We keep these, the name you type (you may leave it empty), and your study progress: classes watched, test answers, revision cards, exam date and settings. We use them only to sign you in and to bring your progress to your next phone.</p><p>Google Firebase signs you in, sends the code by SMS if you choose that way, checks that the request comes from a real phone, and stores this for us. For this it also handles technical details such as your internet address. All of it travels encrypted.</p>
+<h2>If you buy a subject</h2><p>Google Play takes the payment. We never see your card, bank or UPI details. Google tells us the order number, the time and which subjects you chose. We keep these with your account, and a random number made on your phone, because paid subjects are open on one phone at a time.</p>
 <h2>Class videos</h2><p>Free classes play in YouTube’s own player, under YouTube’s terms and Google’s privacy policy. Nothing is asked of YouTube until you press play. To find new classes, the app asks our server, which runs on Cloudflare, and tells it nothing about you beyond the internet address every connection carries.</p>
 <h2>What we never do</h2><p>No advertising. No selling or renting of your details. The app does not read your contacts, photos, messages or location.</p>
-<h2>How long we keep it</h2><p>Until you delete your account. Then your email address, number, name and progress are removed from our records.</p>
+<h2>How long we keep it</h2><p>Until you delete your account. Then your email address, number, name and progress are removed from our records. If you bought a subject, only the order number, its time and the subjects stay, without your name, because accounts must be kept.</p>
 <h2>Who it is for</h2><p>Bank officers and other adults. It is not meant for anyone under 18.</p>
 <h2>Your rights, and how to reach us</h2><p>You may ask what we hold about you, have it corrected or have it removed. Write to CONTACT. To remove your account, see <a href="/delete">Delete your account</a>.</p>
 <p>OfficerOS is independent and is not affiliated with the Indian Institute of Banking and Finance.</p>`],
   '/delete': ['Delete your account', `<p>You can have your OfficerOS account, and everything kept in it, removed at any time.</p>
 <h2>Without the app</h2><p>Write to CONTACT with the subject “Delete my account”, and give the Google address or the mobile number you signed in with. We check that it is yours, and remove the account within 7 days. You do not need to install the app again.</p>
 <h2>In the app</h2><p>Open <b>You</b>, then <b>Delete my account</b>. It is removed at once.</p>
-<h2>What is removed</h2><p>Your email address or mobile number, your name, and all study progress saved in your account. We keep nothing back.</p><p>What is stored on your own phone stays there until you remove the app or clear its data.</p>`],
+<h2>What is removed</h2><p>Your email address or mobile number, your name, and all study progress saved in your account. Subjects you have bought close with it. If you bought one, only the order number, its time and the subjects stay, without your name, because accounts must be kept.</p><p>What is stored on your own phone stays there until you remove the app or clear its data.</p>`],
 };
 const page = (title, body, to) => `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · OfficerOS</title><style>:root{color-scheme:light dark}body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 22px 64px}h1{font-size:30px;line-height:1.2;margin:6px 0 20px}h2{font-size:19px;margin:30px 0 4px}p{margin:8px 0}small{opacity:.7}a{color:inherit}</style><small>OfficerOS</small><h1>${title}</h1>${body.replaceAll('CONTACT', `<a href="mailto:${to}">${to}</a>`)}</html>`;
 let keys = null, keysUntil = 0;
@@ -44,33 +51,106 @@ export async function who(env, pass, now = Date.now()) {
   } catch { return null; }
 }
 
+const json = (o, n = 200) => new Response(JSON.stringify(o), { status: n, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+const sha = async t => [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(t)))];
+const hex = b => b.map(x => x.toString(16).padStart(2, '0')).join('');
+/** What Google is told instead of who the student is; the app counts the same (Shop.kt). */
+export const account = async uid => hex(await sha('officeros ' + uid));
+/** The student's number, to read out when writing to us: seven letters and digits that cannot be confused. */
+const code = async uid => (await sha('number ' + uid)).slice(0, 7).map(b => '23456789ABCDEFGHJKMNPQRSTUVWXYZ'[b % 31]).join('');
+const pass = (env, req) => who(env, (req.headers.get('authorization') || '').replace(/^Bearer /, ''));
+const phoneOf = req => { const p = req.headers.get('x-phone') || ''; return /^[0-9a-f]{32}$/.test(p) ? p : ''; };
+const onSale = (env, me) => !env.PLAY_KEY ? [] : me?.test ? PAID : (env.SALE || '').split(',').filter(x => PAID.includes(x));
+const one = (env, q, ...a) => env.DB.prepare(q).bind(...a).first();
+const student = (env, uid) => one(env, 'SELECT * FROM student WHERE uid=?', uid);
+const moves = (me, t) => JSON.parse(me?.moves || '[]').filter(x => x > t - 30 * DAY);
+
+/** May this student use this subject on this phone, now? null = yes. The first phone that asks becomes the student's phone. */
+async function shut(env, uid, subject, phone, t) {
+  const a = await one(env, 'SELECT until FROM access WHERE uid=? AND subject=?', uid, subject); if (!a || a.until <= t) return say(402, 'not bought');
+  if (!phone) return say(409, 'other phone'); let me = await student(env, uid);
+  if (!me?.phone) { await env.DB.prepare('INSERT INTO student (uid, code, phone, born) VALUES (?,?,?,?) ON CONFLICT(uid) DO UPDATE SET phone=excluded.phone WHERE phone IS NULL').bind(uid, await code(uid), phone, t).run(); me = await student(env, uid); }
+  return me.phone === phone ? null : say(409, 'other phone');
+}
+/** All the app needs to know about what the student has. */
+async function mine(env, uid, phone, t) {
+  let me = await student(env, uid); if (!me) { await env.DB.prepare('INSERT INTO student (uid, code, born) VALUES (?,?,?) ON CONFLICT(uid) DO NOTHING').bind(uid, await code(uid), t).run(); me = await student(env, uid); }
+  const { results } = await env.DB.prepare('SELECT * FROM access WHERE uid=?').bind(uid).all(), has = {};
+  for (const a of results) has[a.subject] = { until: a.until, swap: swappable(a, t) };
+  return { code: me.code, sale: onSale(env, me), has, phone: !me.phone ? 'none' : me.phone === phone ? 'here' : 'other', left: Math.max(0, MOVES - moves(me, t).length) };
+}
+const swappable = (a, t) => !a.swapped && a.until > t && a.since > t - 7 * DAY && a.seen.split(',').filter(Boolean).length <= 2;
+const row = (env, uid, s, at) => env.DB.prepare(`INSERT INTO access (uid, subject, since, until) VALUES (?1, ?2, ?3, CAST(strftime('%s', ?3, 'unixepoch', '+${MONTHS} months') AS INTEGER))
+  ON CONFLICT(uid, subject) DO UPDATE SET until = CAST(strftime('%s', max(until, ?3), 'unixepoch', '+${MONTHS} months') AS INTEGER)`).bind(uid, s, at);
+
+/** A payment is believed only when Google's own signature is on it, and opens what Google says was chosen, for the account that paid. The same payment twice opens nothing twice. */
+async function buy(env, uid, body) {
+  if (!env.PLAY_KEY) return say(503, 'not open'); let d;
+  try {
+    const k = await crypto.subtle.importKey('spki', un64(env.PLAY_KEY), { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-1' }, false, ['verify']);
+    if (!await crypto.subtle.verify('RSASSA-PKCS1-v1_5', k, un64(body.sign), enc.encode(body.data))) return say(403, 'not from Google'); d = JSON.parse(body.data);
+  } catch { return say(400, 'unreadable'); }
+  if (d.packageName !== APP || !d.purchaseToken) return say(403, 'another app'); if (d.purchaseState === 4) return say(425, 'not paid yet');
+  if (d.obfuscatedAccountId !== await account(uid)) return say(403, 'another account');
+  const m = /^(subjects|again)_([1-4])$/.exec(d.productId || d.productIds?.[0] || ''); if (!m) return say(400, 'no such product');
+  const want = [...new Set((d.obfuscatedProfileId || '').split('.').filter(x => PAID.includes(x)))].slice(0, +m[2]); if (!want.length) return say(400, 'no subject');
+  if (m[1] === 'again') for (const s of want) if (!await one(env, 'SELECT 1 AS y FROM access WHERE uid=? AND subject=?', uid, s)) return say(403, 'never had');
+  const key = hex(await sha(d.purchaseToken)), at = Math.min(Math.floor(d.purchaseTime / 1000) || 0, Math.floor(Date.now() / 1000)); if (!at) return say(400, 'no time');
+  if (await one(env, 'SELECT 1 AS y FROM paid WHERE token=?', key)) return null;
+  try { await env.DB.batch([env.DB.prepare('INSERT INTO paid (token, uid, product, subjects, at, ord) VALUES (?,?,?,?,?,?)').bind(key, uid, m[0], want.join(','), at, d.orderId || ''), ...want.map(s => row(env, uid, s, at))]); }
+  catch (e) { if (!await one(env, 'SELECT 1 AS y FROM paid WHERE token=?', key)) throw e; }  // the same payment came twice at once: the other call did it
+  return null;
+}
+async function swap(env, uid, me, { from, to }, t) {
+  const a = await one(env, 'SELECT * FROM access WHERE uid=? AND subject=?', uid, String(from)), b = await one(env, 'SELECT until FROM access WHERE uid=? AND subject=?', uid, String(to));
+  if (!a || !swappable(a, t)) return say(403, 'too late'); if (!onSale(env, me).includes(to) || b && b.until > t) return say(400, 'not that one');
+  await env.DB.batch([env.DB.prepare('DELETE FROM access WHERE uid=? AND subject=? AND until<=?').bind(uid, to, t), env.DB.prepare("UPDATE access SET subject=?, swapped=1, seen='' WHERE uid=? AND subject=? AND swapped=0").bind(to, uid, from)]);
+  return null;
+}
+async function here(env, uid, me, phone, t) {
+  if (!phone) return say(400, 'no phone'); if (!me) return say(400, 'nothing yet'); if (me.phone === phone) return null; const old = moves(me, t); if (me.phone && old.length >= MOVES) return say(429, 'too many');
+  await env.DB.prepare('UPDATE student SET phone=?, moves=? WHERE uid=?').bind(phone, JSON.stringify(me.phone ? [...old, t] : old), uid).run(); return null;
+}
+async function desk(env, req, path) {
+  const t = Math.floor(Date.now() / 1000), phone = phoneOf(req), uid = await pass(env, req);
+  if (path === '/me' && req.method === 'GET' && !req.headers.get('authorization')) return json({ sale: onSale(env) });
+  if (!uid) return say(401, 'sign in'); let no = null;
+  if (req.method === 'DELETE') { if (path !== '/me') return say(405, 'method'); await env.DB.batch(['DELETE FROM access WHERE uid=?', 'DELETE FROM student WHERE uid=?', "UPDATE paid SET uid='' WHERE uid=?"].map(q => env.DB.prepare(q).bind(uid))); return json({}); }
+  if (req.method === 'POST') {
+    const text = await req.text(); if (text.length > 20000) return say(413, 'too long'); let b; try { b = JSON.parse(text || '{}'); } catch { return say(400, 'unreadable'); }
+    no = path === '/buy' ? await buy(env, uid, b) : path === '/swap' ? await swap(env, uid, await student(env, uid), b, t) : path === '/here' ? await here(env, uid, await student(env, uid), phone, t) : say(405, 'method');
+  } else if (path !== '/me') return say(405, 'method');
+  return no || json(await mine(env, uid, phone, t));
+}
+
 export default {
   async fetch(req, env) {
     const u = new URL(req.url); let m;
+    if (/^\/(me|buy|swap|here)$/.test(u.pathname)) return env.DB ? desk(env, req, u.pathname) : say(503, 'not open');
     if (req.method !== 'GET' && req.method !== 'HEAD') return say(405, 'method');
     if ((m = u.pathname.match(/^\/play\/([a-z]{2,8})\/([A-Za-z0-9]{2,6})$/))) {
-      const [, course, id] = m, name = course + '/' + id, free = (env.FREE || '').split(',').includes(name); let uid = 'free';
+      const [, course, id] = m, name = course + '/' + id, phone = phoneOf(req), t = Math.floor(Date.now() / 1000), free = id === 'A01' || (env.FREE || '').split(',').includes(name);
       if (!free) {
-        uid = await who(env, (req.headers.get('authorization') || '').replace(/^Bearer /, '')); if (!uid) return say(401, 'sign in');
-        if (!((await env.PAID.get(uid, 'json')) || []).includes(course)) return say(402, 'not bought');
+        const uid = await pass(env, req); if (!uid) return say(401, 'sign in'); const no = env.DB ? await shut(env, uid, course, phone, t) : say(402, 'not bought'); if (no) return no;
+        await env.DB.prepare("UPDATE access SET seen = seen || ',' || ?3 WHERE uid=?1 AND subject=?2 AND length(seen) < 40 AND instr(seen, ?3) = 0").bind(uid, course, id + ';').run();
       }
-      const until = Math.floor(Date.now() / 1000) + Math.round((+env.HOURS || HOURS) * 3600), w = (await mark(env, 'who ' + uid)).slice(0, 10);
-      return new Response(JSON.stringify({ url: `${u.origin}/v/${until}.${w}.${await mark(env, `${until} ${w} ${name}`)}/${name}/master.m3u8`, until }), { headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+      const until = t + Math.round((+env.HOURS || HOURS) * 3600), w = (await mark(env, 'phone ' + phone)).slice(0, 10);  // the link works only on the phone that asked
+      return json({ url: `${u.origin}/v/${until}.${w}.${await mark(env, `${until} ${w} ${name}`)}/${name}/master.m3u8`, until });
     }
     // the questions of one subject, kept beside the videos as packs/<subject>.json: BFM's for everyone, the others with the same pass as the classes
     if ((m = u.pathname.match(/^\/pack\/([a-z]{2,8})$/))) {
-      if (m[1] !== 'bfm') {
-        const o = await env.VIDEOS.head(`packs/${m[1]}.json`); if (!o) return say(404, 'being written');
-        const uid = await who(env, (req.headers.get('authorization') || '').replace(/^Bearer /, '')); if (!uid) return say(401, 'sign in');
-        if (!((await env.PAID.get(uid, 'json')) || []).includes(m[1])) return say(402, 'not bought');
+      let f = `packs/${m[1]}.json`;
+      if (m[1] !== 'bfm') {  // whoever has not bought the subject gets its sample, if there is one
+        const uid = await pass(env, req), no = !uid ? say(401, 'sign in') : env.DB ? await shut(env, uid, m[1], phoneOf(req), Math.floor(Date.now() / 1000)) : say(402, 'not bought');
+        if (no?.status === 409) return no; if (no) { const part = `packs/${m[1]}-free.json`; if (await env.VIDEOS.head(part)) f = part; else return await env.VIDEOS.head(f) ? no : say(404, 'being written'); }
       }
-      const o = await env.VIDEOS.get(`packs/${m[1]}.json`, { onlyIf: req.headers }); if (!o) return say(404, 'being written');
+      const o = await env.VIDEOS.get(f, { onlyIf: req.headers }); if (!o) return say(404, 'being written');
       const h = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', etag: o.httpEtag };
       return new Response(o.body && req.method !== 'HEAD' ? o.body : null, { status: o.body ? 200 : 304, headers: h });
     }
     if ((m = u.pathname.match(/^\/v\/(\d+)\.([0-9a-f]{10})\.([0-9a-f]{32})\/([a-z]{2,8}\/[A-Za-z0-9]{2,6})\/((?:[a-z0-9_]+\/)?[a-z0-9_]+\.([a-z0-9]+))$/))) {
       const [, until, w, sig, name, file, ext] = m;
-      if (!same(sig, await mark(env, `${until} ${w} ${name}`)) || +until < Date.now() / 1000 || !TYPES[ext]) return say(403, 'link over');
+      if (!same(sig, await mark(env, `${until} ${w} ${name}`)) || !same(w, (await mark(env, 'phone ' + phoneOf(req))).slice(0, 10)) || +until < Date.now() / 1000 || !TYPES[ext]) return say(403, 'link over');
       const o = await env.VIDEOS.get(name + '/' + file, { range: req.headers, onlyIf: req.headers }); if (!o) return say(404, 'no file');
       const h = new Headers({ 'content-type': TYPES[ext], 'accept-ranges': 'bytes', etag: o.httpEtag, 'cache-control': 'private, max-age=21600' });
       if (!o.body) return new Response(null, { status: 304, headers: h });

@@ -55,6 +55,8 @@ def build(s):
         if s != 'bfm': tests['ten'] = [x for m in 'ABCD' for x in bins[f'full:{m}'][:3]][:10]
     used = {x for v in tests.values() for x in v}; qs = [{k: v for k, v in o.items() if k not in ('use', 'src')} for o in allq if o['id'] in used]
     f = Q / 'packs' / f'{s}.json'; f.parent.mkdir(exist_ok=True); f.write_text(json.dumps({'v': 1, 'questions': qs, 'tests': tests}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    k = 'quiz.' + cid('A01')  # the free part of a paid subject: the quiz of its first class
+    if s != 'bfm' and k in tests: (f.parent / f'{s}-free.json').write_text(json.dumps({'v': 1, 'sample': True, 'questions': [q for q in qs if q['id'] in tests[k]], 'tests': {k: tests[k]}}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print(f"{s}: {len(got)} of {len(want)} classes, {len(allq)} questions, {len(qs)} used; quizzes {sum(k.startswith('quiz.') for k in tests)}, tests {' '.join(k for k in tests if not k.startswith('quiz.')) or 'none yet'}; {f.stat().st_size >> 10} KB"); print('  short:', ', '.join(short) or 'nothing') if whole else None
     return f
 if __name__ == '__main__':
@@ -62,4 +64,4 @@ if __name__ == '__main__':
     if '--load' in sys.argv: drive('copy', 'gd:OfficerOS/questions', str(Q)); sys.exit()
     for s in [a for a in sys.argv[1:] if a[0] != '-']:
         f = build(s)
-        if '--push' in sys.argv: subprocess.run([sys.executable, R / 'tools/app/r2_push.py', 'pack', s, f], check=True)
+        if '--push' in sys.argv: subprocess.run([sys.executable, R / 'tools/app/r2_push.py', 'pack', s, f], check=True); x = f.with_name(f'{s}-free.json'); x.exists() and subprocess.run([sys.executable, R / 'tools/app/r2_push.py', 'pack', s + '-free', x], check=True)

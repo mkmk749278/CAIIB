@@ -13,6 +13,12 @@ fun fakePack(sub: String = "abm"): Pack { val cl = CONTENT.courses.first { it.id
     return Pack(1, q, mapOf("full" to q.map { it.id }, "full2" to q.reversed().map { it.id }, "full3" to q.map { it.id }, "full4" to q.map { it.id }, "cases" to q.take(20).map { it.id }, "ten" to q.take(10).map { it.id }, "quiz.$sub.A01" to q.take(5).map { it.id }) + MODS.flatMap { m -> listOf("mod$m" to ids { it.module == m }, "mod${m}2" to ids { it.module == m }.reversed()) })
 }
 class LogicTest {
+    @Test fun aSubjectClosesOnItsDay() {
+        val now = System.currentTimeMillis() / 1000; var told = emptySet<String>(); val p = Purse(Mine(has = mapOf("abm" to Own(now + 99), "ppb" to Own(now - 1)))) { _, c -> told = c }
+        assertTrue(p.open("bfm") && p.open("abm") && !p.open("ppb") && !p.open("brbl")); p.set(Mine(has = mapOf("brbl" to Own(now + 99)))); assertEquals(setOf("abm", "brbl"), told)
+        val st = Store(CONTENT, Saved(course = "abm"), { id -> fakePack().takeIf { it.sample || p.open(id) } }); assertTrue(st.c.tests.isEmpty()); p.set(Mine(has = mapOf("abm" to Own(now + 99)))); st.again(); assertTrue(st.c.tests.isNotEmpty())
+        assertEquals("the same sum as on our server", "2db5c78f7021eea9ce788b952ccea5ca0bb0f1423d385eee83f775a5f1147c41", account("u1")); assertTrue(sample("abm.A01") && !sample("abm.A01b"))
+    }
     @Test fun everySubjectIsThere() {
         assertEquals(listOf("abm", "abfm", "brbl", "ieifs", "ppb", "afm", "rbwm"), CONTENT.courses.map { it.id }); assertTrue(CONTENT.courses.sumOf { it.classes.size } > 800)
         val all = CONTENT.courses.flatMap { it.classes } + CONTENT.classes; assertEquals(all.size, all.map { it.id }.toSet().size); CONTENT.courses.forEach { c -> assertEquals(MODS, c.modules.keys.toList()); assertTrue(c.classes.all { it.id.startsWith(c.id + ".") && it.t.length in 3..66 }) }

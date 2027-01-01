@@ -41,28 +41,31 @@ import kotlinx.serialization.Serializable
 
 /** Starts reading the classes and the student's progress before the first screen is even made. */
 class App : Application() {
-    lateinit var store: Deferred<Store>; lateinit var me: Deferred<Account>
-    override fun onCreate() { super.onCreate(); store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Store.open(this@App, Source.load(this@App)) }; me = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val s = store.await(); Account(s, runCatching { Fire.open(this@App) }.getOrNull()) } }
+    lateinit var store: Deferred<Store>; lateinit var me: Deferred<Account>; lateinit var shop: Deferred<Shop>
+    override fun onCreate() { super.onCreate(); val purse = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Gate.start(this@App); Purse.open(this@App) }
+        store = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val p = purse.await(); Store.open(this@App, Source.load(this@App), p::open) }; me = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { val s = store.await(); Account(s, runCatching { Fire.open(this@App) }.getOrNull()) }
+        shop = CoroutineScope(SupervisorJob() + Dispatchers.IO).async { Shop(purse.await(), me.await(), PlayTill(this@App), Gate::ask) } }
 }
 
 class MainActivity : ComponentActivity() {
-    private var store by mutableStateOf<Store?>(null); private var me by mutableStateOf<Account?>(null)
+    private var store by mutableStateOf<Store?>(null); private var me by mutableStateOf<Account?>(null); private var shop by mutableStateOf<Shop?>(null)
     private fun bars(dark: Boolean? = null) = (if (dark == null) SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT) else SystemBarStyle.auto(SysColor.TRANSPARENT, SysColor.TRANSPARENT) { dark }).let { enableEdgeToEdge(it, it) }
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen().setKeepOnScreenCondition { store == null }
         bars()
         super.onCreate(savedInstanceState)
-        lifecycleScope.launch { val s = (application as App).store.await(); me = (application as App).me.await(); store = s; me?.sync(); Bell.set(this@MainActivity, s.s.prefs.bell) }
+        lifecycleScope.launch { val s = (application as App).store.await(); me = (application as App).me.await(); shop = (application as App).shop.await(); store = s; me?.sync(); Bell.set(this@MainActivity, s.s.prefs.bell) }
         setContent {
             val s = store; val prefs by remember(s) { derivedStateOf { s?.s?.prefs ?: Prefs() } }; val night = isSystemInDarkTheme(); val dark = SHADES[prefs.theme]?.dark ?: night
             LaunchedEffect(dark) { bars(dark) }
-            Look(prefs, night) { val a = me; if (s != null && a != null) OfficerOS(s, a, remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }) { id -> val p = a.pass(); withContext(Dispatchers.IO) { Packs.fresh(this@MainActivity, id, p) } } }
+            Look(prefs, night) { val a = me; val b = shop; if (s != null && a != null && b != null) OfficerOS(s, a, shop = b, first = remember(s) { listOf(if (s.s.t == 0L) Screen.Welcome else Screen.Today) }, packs = { id -> val p = a.pass(); withContext(Dispatchers.IO) { Packs.fresh(this@MainActivity, id, p) } }) }
         }
     }
     override fun onStart() { super.onStart(); me?.sync(true)
         // every time the app is opened: has anything changed? At most once in half an hour
         lifecycleScope.launch { val s = (application as App).store.await(); val a = (application as App).me.await(); withContext(Dispatchers.IO) { Source.fresh(this@MainActivity) }?.let { s.renew(it) }
             val id = s.s.course; if (Packs.kept(this@MainActivity, id) != null) try { val p = a.pass(); withContext(Dispatchers.IO) { Packs.fresh(this@MainActivity, id, p) }?.let { s.add(id, it) } } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { } }
+        lifecycleScope.launch { (application as App).shop.await().refresh() }
         beat = lifecycleScope.launch { while (true) { delay(4_000); me?.tick() } } }
     private var beat: Job? = null
     override fun onPause() { super.onPause(); me?.sync() }
@@ -80,6 +83,7 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data class Test(val p: String) : Screen
     @Serializable data class Result(val p: String) : Screen
     @Serializable data object You : Screen
+    @Serializable data class Shop(val pick: String = "", val again: Boolean = false) : Screen
     @Serializable data class Read(val id: String) : Screen
     @Serializable data class SignIn(val phone: Boolean = false) : Screen  // phone: straight to the mobile number
     @Serializable data object Welcome : Screen
@@ -95,11 +99,12 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
 }
 private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Screen.Classes, "Classes", { Ic.video }), Triple(Screen.Tests, "Tests", { Ic.test }), Triple(Screen.Revise, "Revise", { Ic.cards }))
 
-@Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today), packs: (suspend (String) -> Pack?)? = null) {
+@Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today), shop: Shop = remember { Shop(Purse(), me, null) }, packs: (suspend (String) -> Pack?)? = null) = CompositionLocalProvider(LocalShop provides shop) {
     val nav = remember2(first); val setup = store.c.setup; SideEffect { words = setup.words }
-    if (BuildConfig.VERSION_CODE < setup.least) { UpdateScreen(); return }
+    if (BuildConfig.VERSION_CODE < setup.least) { UpdateScreen(); return@CompositionLocalProvider }
     // the questions of the subject on the screen: asked for when it is chosen, and again after signing in
-    val course = store.s.course; if (packs != null) LaunchedEffect(course, me.who) { try { packs(course)?.let { store.add(course, it) } } catch (e: Said) { if (course != "bfm") store.why = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { } }
+    val course = store.s.course; val has = shop.purse.now(); LaunchedEffect(me.who) { shop.refresh() }; val was = remember { arrayOf(has) }; LaunchedEffect(has) { if (was[0] != has) { was[0] = has; store.again() } }
+    if (packs != null) LaunchedEffect(course, me.who, has, shop.purse.mine.phone) { try { packs(course)?.let { store.add(course, it) } } catch (e: Said) { if (e.code == 409) shop.elsewhere(); if (course != "bfm") store.why = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { } }
     val top = nav.stack.last(); val tabbed = TABS.any { it.first == top }
     val lists = TABS.map { rememberLazyListState() }
     val move = spring<IntOffset>(dampingRatio = 1f, stiffness = 420f); val fade = tween<Float>(160)
@@ -117,6 +122,7 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
                 entry<Screen.Read> { ReadScreen(store, nav, it.id) }
+                entry<Screen.Shop> { ShopScreen(store, me, shop, nav, it) }
                 entry<Screen.You> { YouScreen(store, me, nav) }
                 entry<Screen.SignIn> { SignInScreen(store, me, nav, it.phone) }
                 entry<Screen.Welcome> { WelcomeScreen(store, me, nav) }

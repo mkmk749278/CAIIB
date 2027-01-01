@@ -66,6 +66,8 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
     fun course(id: String) { if (id == s.course) return; why = ""; pack = id to packs(id); edit { it.copy(course = id, paper = "full", module = "A") } ; c = home.of(id, pack.second) }
     /** A newer list of classes, or the questions of a subject, have arrived. */
     fun renew(h: Content) { home = h; c = h.of(s.course, pack.second) }
+    /** The subject's questions may or may not be opened now: look again. */
+    fun again() { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) }
     fun add(id: String, p: Pack) { if (id == s.course) { pack = id to p; why = ""; c = home.of(id, p) } }
     /** Every subject of the app, in the order of the two exams. */
     fun subjects(): List<Course> = listOf(Course(home.id, home.paper, home.short, home.name, home.modules, home.classes)) + home.courses
@@ -137,13 +139,13 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
         const val SESSION = 20
         private val OWN = setOf("full", "ten", "cases", "fix")
         /** Opens the saved progress and keeps it saved: at most one write a second, off the main thread. */
-        fun open(ctx: Context, content: Content): Store {
+        fun open(ctx: Context, content: Content, may: (String) -> Boolean = { true }): Store {
             val f = File(ctx.filesDir, "state.json")
             val old = if (!f.exists() && !File(ctx.filesDir, "state.json.bak").exists()) Saved() else runCatching { JSON.decodeFromString<Saved>(AtomicFile(f).readFully().decodeToString()) }.getOrElse {
                 runCatching { f.copyTo(File(ctx.filesDir, "state-broken.json"), true) }; Saved() }
             val q = Channel<Saved>(Channel.CONFLATED)
             CoroutineScope(SupervisorJob() + Dispatchers.IO).launch { for (x in q) { runCatching { Source.write(f, JSON.encodeToString(x)) }; delay(700) } }
-            return Store(content, old, { id -> Packs.kept(ctx, id) }) { q.trySend(it) }
+            return Store(content, old, { id -> Packs.kept(ctx, id)?.takeIf { it.sample || may(id) } }) { q.trySend(it) }
         }
     }
 }

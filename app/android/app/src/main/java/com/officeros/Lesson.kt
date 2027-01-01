@@ -1,5 +1,6 @@
 package com.officeros
 
+import kotlinx.coroutines.launch
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
@@ -72,7 +73,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
     val k = st.c.klass[to.id]
     if (k == null || !k.out()) { LaunchedEffect(Unit) { nav.back() }; return }
     val ctx = LocalContext.current; val seen = st.seen(k.id); val from = rememberSaveable { if (to.at >= 0) to.at else if (seen.done) 0 else seen.at }
-    var tube by remember { mutableStateOf<Player2?>(null) }; var bad by remember { mutableStateOf<String?>(null) }; var big by remember { mutableStateOf<View?>(null) }
+    var tube by remember { mutableStateOf<Player2?>(null) }; val shop = LocalShop.current!!; var bad by remember { mutableStateOf<Said?>(null) }; var big by remember { mutableStateOf<View?>(null) }
     var now by rememberSaveable { mutableIntStateOf(from) }; var more by rememberSaveable { mutableStateOf(false) }
     val saved = remember { intArrayOf(from) }
     fun keep() { if (now > 0 && now != saved[0]) { saved[0] = now; st.at(k.id, now) } }
@@ -80,15 +81,16 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
         now = at; st.did(); tube?.let { it.seek(at); return }; bad = null
         val speed = st.s.prefs.speed; val onSpeed = { v: Float -> if (v in 1f..2f && v != st.s.prefs.speed) st.edit { it.copy(prefs = it.prefs.copy(speed = v)) } }
         val onTime = { t: Int -> if (t > 0) { now = t; if (kotlin.math.abs(t - saved[0]) >= 5) keep(); if (t > k.len * .95 && !st.seen(k.id).done) st.done(k.id, true) } }
-        val onEnd = { keep(); if (!st.seen(k.id).done) st.done(k.id, true) }; val fail = { w: String -> bad = w; tube?.end(); tube = null }
-        k.s?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail) { v -> big = v }; return }
-        tube = Tube(ctx, k.v!!, at, speed, onSpeed, onTime, { s -> if (s == 2) keep(); if (s == 0) onEnd() }, { fail("The video could not start here") }, { v -> big = v })
+        val onEnd = { keep(); if (!st.seen(k.id).done) st.done(k.id, true) }; val fail = { w: Said -> if (w.code == 409) shop.elsewhere(); bad = w; tube?.end(); tube = null }
+        k.s?.let { tube = Stream(ctx, it, at, speed, me::pass, onSpeed, onTime, onEnd, fail, if (sample(k.id)) null else listOfNotNull(me.who, shop.purse.mine.code.ifEmpty { null }).joinToString("  ").ifEmpty { null }) { v -> big = v }; return }
+        tube = Tube(ctx, k.v!!, at, speed, onSpeed, onTime, { s -> if (s == 2) keep(); if (s == 0) onEnd() }, { fail(Said("The video could not start here")) }, { v -> big = v })
     }
     LifecycleEventEffect(Lifecycle.Event.ON_PAUSE) { tube?.pause(); keep() }
     DisposableEffect(Unit) { onDispose { keep(); tube?.end() } }
     Full(big) { tube?.leaveFull() }
     val w = ctx.activity()?.window; if (k.s != null && BuildConfig.GATE.startsWith("https")) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
 
+    val scope = rememberCoroutineScope(); val lock = bad ?: if (k.s?.startsWith("https") == false && !sample(k.id) && !shop.purse.open(st.c.id)) Said("This class is part of the full course.", 402) else null
     val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
     Column(Modifier.fillMaxSize().background(Ground), horizontalAlignment = Alignment.CenterHorizontally) {
         Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
@@ -98,8 +100,9 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
                 val t = tube
                 if (t != null) AndroidView({ t.view }, Modifier.fillMaxSize())
                 else Column(Modifier.fillMaxSize().background(Panel).padding(horizontal = 24.dp), Arrangement.spacedBy(18.dp, Alignment.CenterVertically), Alignment.CenterHorizontally) {
-                    Text(bad ?: k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
-                    Row(Modifier.tap(Pill, Strong) { if (bad != null && k.s == null) ctx.open("https://youtu.be/${k.v}?t=$now") else if (bad != null && me.who == null && me.ready) nav.go(Screen.SignIn()) else play(if (bad != null && now > 0) now else from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                    Text(lock?.message ?: k.h.capital(), style = T.h1, textAlign = TextAlign.Center)
+                    if (lock != null && (lock.code == 402 || lock.code == 409)) { if (lock.code == 409 || shop.sold(st.c.id)) Row(Modifier.tap(Pill, Strong) { if (lock.code == 402) nav.go(Screen.Shop(st.c.id)) else scope.launch { bad = try { shop.here(); null } catch (e: Said) { e } } }.heightIn(min = 52.dp).padding(horizontal = 24.dp), verticalAlignment = Alignment.CenterVertically) { Text(if (lock.code == 402) "Open ${st.c.short}" else "Use this phone instead", style = T.row.copy(color = Ground)) } }
+                    else Row(Modifier.tap(Pill, Strong) { if (bad != null && k.s == null) ctx.open("https://youtu.be/${k.v}?t=$now") else if (bad != null && me.who == null && me.ready) nav.go(Screen.SignIn()) else play(if (bad != null && now > 0) now else from) }.heightIn(min = 52.dp).padding(start = 18.dp, end = 24.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                         Icon(Ic.play, null, Modifier.size(26.dp), Ground); Text(if (bad != null && k.s == null) "Open it on YouTube" else if (bad != null) (if (me.who == null && me.ready) "Sign in" else "Try again") else if (from > 20) "Play from ${mmss(from)}" else "Play the class", style = T.row.copy(color = Ground))
                     }
                 }

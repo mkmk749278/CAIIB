@@ -130,7 +130,7 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
 }
 /** The subject being studied, and the way to another one. */
 @Composable fun Subject(st: Store) {
-    var open by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
+    var open by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }; val shop = LocalShop.current
     Row(Modifier.tap(Pill, Panel, label = "${st.c.label}. Change the subject") { open = true }.heightIn(min = 48.dp).padding(start = 16.dp, end = 12.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
         Text(st.c.short, style = T.small.copy(color = Strong, fontWeight = FontWeight.Medium), maxLines = 1); Icon(Ic.down, null, Modifier.size(18.dp), Soft)
     }
@@ -140,7 +140,7 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
                 Text(paper, Modifier.padding(top = 14.dp, bottom = 6.dp).semantics { heading() }, style = T.small)
                 L.forEach { k -> val on = k.id == st.c.id; val out = k.classes.count { it.out() }
                     Row(Modifier.fillMaxWidth().tap(R12, role = Role.RadioButton, chosen = on) { open = false; st.course(k.id) }.padding(2.dp, 11.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) { Text(k.name, style = T.bodyM); Text("${k.short} · " + if (out > 0) "$out of ${k.classes.size} classes open${if (k.id == "bfm") ", free" else ""}" else "${k.classes.size} classes, being made", style = T.tiny) }
+                        Column(Modifier.weight(1f)) { Text(k.name, style = T.bodyM); Text("${k.short} · " + if (k.id != "bfm" && shop?.purse?.open(k.id) == true) "open until ${day(shop.purse.mine.has.getValue(k.id).until)}" else if (out > 0) "$out of ${k.classes.size} classes open${if (k.id == "bfm") ", free" else ""}" else "${k.classes.size} classes, being made", style = T.tiny) }
                         if (on) Icon(Ic.tick, "Chosen", Modifier.size(22.dp), Accent)
                     }
                 }

@@ -39,7 +39,8 @@ private val SHORT = mapOf("A" to "International", "B" to "Risk", "C" to "Treasur
     Page(list) {
         item { Head("Tests", tab = true) { Subject(st) } }
         if (p.isEmpty()) { item { Hero { Text("${st.c.short} tests are on the way", Modifier.semantics { heading() }, style = T.title); Text(st.why.ifEmpty { "The tests of this subject are being written. They come here by themselves." }, Modifier.padding(top = 10.dp))
-            Text("Coming: a quiz after every class, two tests for each module, four full papers and a test of long cases.", Modifier.padding(top = 10.dp), style = T.small) } }; return@Page }
+            Text("Coming: a quiz after every class, two tests for each module, four full papers and a test of long cases.", Modifier.padding(top = 10.dp), style = T.small) } }; item { Offer(st, nav, Modifier.padding(14.dp, 14.dp)) }; return@Page }
+        item { Offer(st, nav, Modifier.padding(14.dp, 7.dp)) }
         if (warmTop) item("warm") { WarmUp(st) { just = true } }
         item {
             Column(Side.padding(top = 24.dp), Arrangement.spacedBy(12.dp)) {
