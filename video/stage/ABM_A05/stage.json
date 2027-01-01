@@ -1,0 +1,16 @@
+{
+  "id": "ABM_A05",
+  "paper": "ABM",
+  "module": "A",
+  "title": "Median, Quartiles and Mode",
+  "look": "room",
+  "audio": "ABM/A05/stage/master.wav",
+  "script": "course/abm/A/A05/script_class.md",
+  "duration": 2003.642,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "abm_a05_full.html",
+  "words": "data/abm_a05_words.json",
+  "beats": "data/abm_a05_beats.json"
+}

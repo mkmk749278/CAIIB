@@ -1,0 +1,26 @@
+{
+  "bundle": "kit/video/stage/ABM_A05",
+  "lesson_id": "ABM_A05",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 503,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 2004,
+        "beats_checked": 222,
+        "sentences_checked": 197
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
