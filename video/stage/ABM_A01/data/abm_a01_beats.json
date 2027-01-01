@@ -1,0 +1,1073 @@
+[
+  {
+    "t": 0.0,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Welcome",
+    "what": "scene:cards:Advanced Bank Management · ABM"
+  },
+  {
+    "t": 0.5,
+    "band": 3,
+    "line_id": "N001",
+    "word": "Welcome",
+    "what": "card:ABM"
+  },
+  {
+    "t": 5.42,
+    "band": 3,
+    "line_id": "N001",
+    "word": "first",
+    "what": "card_sub:First class · Paper overview"
+  },
+  {
+    "t": 9.2,
+    "band": 3,
+    "line_id": "N002",
+    "word": "The",
+    "what": "scene:list:ABM Paper · Four Modules"
+  },
+  {
+    "t": 12.26,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Statistics",
+    "what": "item:Module A · Statistics"
+  },
+  {
+    "t": 14.16,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Human",
+    "what": "item:Module B · Human Resourc"
+  },
+  {
+    "t": 17.52,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Credit",
+    "what": "item:Module C · Credit Manage"
+  },
+  {
+    "t": 19.74,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Compliance",
+    "what": "item:Module D · Compliance & "
+  },
+  {
+    "t": 23.44,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Credit",
+    "what": "item2:Module C · Largest recal"
+  },
+  {
+    "t": 24.32,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Human",
+    "what": "item2:Module B · Largest recal"
+  },
+  {
+    "t": 30.24,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Statistics",
+    "what": "item2:Module A · Steady numeri"
+  },
+  {
+    "t": 34.16,
+    "band": 3,
+    "line_id": "N002",
+    "word": "Compliance",
+    "what": "item2:Module D · Rounds out th"
+  },
+  {
+    "t": 36.66,
+    "band": 3,
+    "line_id": "N002",
+    "word": "In",
+    "what": "foot:Module A: a calm method "
+  },
+  {
+    "t": 40.2,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Here",
+    "what": "scene:cards:Module A · Starting From Zero"
+  },
+  {
+    "t": 40.9,
+    "band": 3,
+    "line_id": "N003",
+    "word": "promise",
+    "what": "card:Start at 0"
+  },
+  {
+    "t": 42.94,
+    "band": 3,
+    "line_id": "N003",
+    "word": "start",
+    "what": "card_sub:No prior maths"
+  },
+  {
+    "t": 47.62,
+    "band": 3,
+    "line_id": "N003",
+    "word": "you",
+    "what": "card_sub:No one left behind"
+  },
+  {
+    "t": 51.88,
+    "band": 3,
+    "line_id": "N003",
+    "word": "six",
+    "what": "card:6 Keys Only"
+  },
+  {
+    "t": 56.0,
+    "band": 3,
+    "line_id": "N003",
+    "word": "Plus",
+    "what": "card_sub:+  −  ×  ÷  =  √"
+  },
+  {
+    "t": 60.54,
+    "band": 3,
+    "line_id": "N003",
+    "word": "no",
+    "what": "card_sub:No brackets · No x²"
+  },
+  {
+    "t": 65.26,
+    "band": 3,
+    "line_id": "N003",
+    "word": "call",
+    "what": "foot:Keys called in order"
+  },
+  {
+    "t": 69.0,
+    "band": 3,
+    "line_id": "N004",
+    "word": "Let",
+    "what": "scene:list:Branch Sheet · Four Weekly Items"
+  },
+  {
+    "t": 75.68,
+    "band": 3,
+    "line_id": "N004",
+    "word": "single",
+    "what": "item:One sheet · Credit & Ope"
+  },
+  {
+    "t": 85.6,
+    "band": 3,
+    "line_id": "N004",
+    "word": "new",
+    "what": "item2:1. New savings balances"
+  },
+  {
+    "t": 87.28,
+    "band": 3,
+    "line_id": "N004",
+    "word": "gold-loan",
+    "what": "item:2. Gold-loan sanctions"
+  },
+  {
+    "t": 88.56,
+    "band": 3,
+    "line_id": "N004",
+    "word": "customer",
+    "what": "item:3. Customer ages"
+  },
+  {
+    "t": 89.96,
+    "band": 3,
+    "line_id": "N004",
+    "word": "quick",
+    "what": "item:4. Mobile banking survey"
+  },
+  {
+    "t": 92.2,
+    "band": 3,
+    "line_id": "N005",
+    "word": "What",
+    "what": "scene:cards:What Is Statistics?"
+  },
+  {
+    "t": 95.0,
+    "band": 3,
+    "line_id": "N005",
+    "word": "word",
+    "what": "card:Status"
+  },
+  {
+    "t": 100.16,
+    "band": 3,
+    "line_id": "N005",
+    "word": "facts",
+    "what": "card_sub:Land & people records"
+  },
+  {
+    "t": 104.3,
+    "band": 3,
+    "line_id": "N005",
+    "word": "statistics",
+    "what": "card:4 Steps"
+  },
+  {
+    "t": 112.14,
+    "band": 3,
+    "line_id": "N005",
+    "word": "not",
+    "what": "card_sub:Not formulas for their own sake"
+  },
+  {
+    "t": 117.76,
+    "band": 3,
+    "line_id": "N005",
+    "word": "understand",
+    "what": "card_sub:Understand figures before deciding"
+  },
+  {
+    "t": 122.5,
+    "band": 3,
+    "line_id": "N006",
+    "word": "So",
+    "what": "scene:list:What Statistics Does for a Branch"
+  },
+  {
+    "t": 125.98,
+    "band": 3,
+    "line_id": "N006",
+    "word": "turns",
+    "what": "item:1. Summarise heaps at a "
+  },
+  {
+    "t": 131.8,
+    "band": 3,
+    "line_id": "N006",
+    "word": "compare,",
+    "what": "item:2. Compare weeks & branc"
+  },
+  {
+    "t": 136.2,
+    "band": 3,
+    "line_id": "N006",
+    "word": "a",
+    "what": "item:3. Show trends (deposits"
+  },
+  {
+    "t": 140.36,
+    "band": 3,
+    "line_id": "N006",
+    "word": "decide",
+    "what": "item:4. Decide under uncertai"
+  },
+  {
+    "t": 142.9,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "One",
+    "what": "scene:cards:Two Meanings of 'Statistics'"
+  },
+  {
+    "t": 148.14,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "Statistics",
+    "what": "card:The Figures"
+  },
+  {
+    "t": 150.54,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "deposit",
+    "what": "card_sub:e.g. bank deposit statistics"
+  },
+  {
+    "t": 153.42,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "the",
+    "what": "card:The Method"
+  },
+  {
+    "t": 154.6,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "collect",
+    "what": "card_sub:Collect & arrange figures"
+  },
+  {
+    "t": 157.6,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "analyse",
+    "what": "card_sub:Present, analyse & conclude"
+  },
+  {
+    "t": 160.34,
+    "band": 3,
+    "line_id": "N006a",
+    "word": "Both",
+    "what": "foot:Both meanings appear in "
+  },
+  {
+    "t": 164.8,
+    "band": 3,
+    "line_id": "N007",
+    "word": "Now",
+    "what": "scene:cards:Two Halves of Statistics"
+  },
+  {
+    "t": 170.88,
+    "band": 3,
+    "line_id": "N007",
+    "word": "splits",
+    "what": "card:Descriptive"
+  },
+  {
+    "t": 175.84,
+    "band": 3,
+    "line_id": "N007",
+    "word": "organise",
+    "what": "card_sub:Organise & summarise data"
+  },
+  {
+    "t": 179.5,
+    "band": 3,
+    "line_id": "N007",
+    "word": "tables,",
+    "what": "card_sub:Tables · Charts · Averages"
+  },
+  {
+    "t": 184.68,
+    "band": 3,
+    "line_id": "N007",
+    "word": "inspect",
+    "what": "card:Inferential"
+  },
+  {
+    "t": 188.58,
+    "band": 3,
+    "line_id": "N007",
+    "word": "judge",
+    "what": "card_sub:Judge health of whole branch"
+  },
+  {
+    "t": 193.6,
+    "band": 3,
+    "line_id": "N008",
+    "word": "Before",
+    "what": "scene:cards:How Honest Numbers Still Mislead"
+  },
+  {
+    "t": 197.82,
+    "band": 3,
+    "line_id": "N008",
+    "word": "where",
+    "what": "card:3 Traps"
+  },
+  {
+    "t": 203.32,
+    "band": 3,
+    "line_id": "N008",
+    "word": "three",
+    "what": "card_sub:Three branch headlines to test"
+  },
+  {
+    "t": 209.6,
+    "band": 3,
+    "line_id": "N009",
+    "word": "Farooq",
+    "what": "scene:question:Trap 1 · Savings Average Headline"
+  },
+  {
+    "t": 213.88,
+    "band": 3,
+    "line_id": "N009",
+    "word": "Last",
+    "what": "update:question2At"
+  },
+  {
+    "t": 221.24,
+    "band": 3,
+    "line_id": "N009",
+    "word": "moment",
+    "what": "update:question3At"
+  },
+  {
+    "t": 228.36,
+    "band": 3,
+    "line_id": "N009",
+    "word": "What",
+    "what": "update:question4At"
+  },
+  {
+    "t": 236.18,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Now",
+    "what": "scene:cards:Trap 1 · The Five Actual Accounts"
+  },
+  {
+    "t": 240.42,
+    "band": 3,
+    "line_id": "N010",
+    "word": "Four",
+    "what": "card:₹20k–₹28k"
+  },
+  {
+    "t": 245.65,
+    "band": 3,
+    "line_id": "N010",
+    "word": "twenty-two",
+    "what": "card_sub:₹22,000 · ₹28,000"
+  },
+  {
+    "t": 249.14,
+    "band": 3,
+    "line_id": "N010",
+    "word": "fifth",
+    "what": "card:₹9,05,000"
+  },
+  {
+    "t": 254.8,
+    "band": 3,
+    "line_id": "N011",
+    "word": "Check",
+    "what": "scene:calcSum:Trap 1 · Check the Arithmetic"
+  },
+  {
+    "t": 265.7,
+    "band": 3,
+    "line_id": "N011",
+    "word": "equals:",
+    "what": "step:Total = ₹10,00,000 (10 l"
+  },
+  {
+    "t": 270.38,
+    "band": 3,
+    "line_id": "N011",
+    "word": "equals:",
+    "what": "step:10,00,000 ÷ 5 = ₹2,00,00"
+  },
+  {
+    "t": 277.36,
+    "band": 3,
+    "line_id": "N011",
+    "word": "misleading",
+    "what": "step:Math right · Story misle"
+  },
+  {
+    "t": 282.6,
+    "band": 3,
+    "line_id": "N012",
+    "word": "In",
+    "what": "scene:trap:Trap 1 · The Outlier Effect"
+  },
+  {
+    "t": 288.06,
+    "band": 3,
+    "line_id": "N012",
+    "word": "outlier.",
+    "what": "trap:strike"
+  },
+  {
+    "t": 294.32,
+    "band": 3,
+    "line_id": "N013",
+    "word": "Now",
+    "what": "scene:question:Trap 2 · Gold-Loan Headline"
+  },
+  {
+    "t": 297.32,
+    "band": 3,
+    "line_id": "N013",
+    "word": "Our",
+    "what": "update:question2At"
+  },
+  {
+    "t": 300.86,
+    "band": 3,
+    "line_id": "N013",
+    "word": "If",
+    "what": "update:question3At"
+  },
+  {
+    "t": 310.8,
+    "band": 3,
+    "line_id": "N014",
+    "word": "Alka",
+    "what": "scene:calcSum:Trap 2 · 100% of What?"
+  },
+  {
+    "t": 315.84,
+    "band": 3,
+    "line_id": "N014",
+    "word": "flips",
+    "what": "given:text2At"
+  },
+  {
+    "t": 317.32,
+    "band": 3,
+    "line_id": "N014",
+    "word": "Last",
+    "what": "given:text3At"
+  },
+  {
+    "t": 320.28,
+    "band": 3,
+    "line_id": "N014",
+    "word": "This",
+    "what": "given:text4At"
+  },
+  {
+    "t": 324.72,
+    "band": 3,
+    "line_id": "N014",
+    "word": "equals",
+    "what": "step:2 − 1 = 1 extra loan"
+  },
+  {
+    "t": 326.9,
+    "band": 3,
+    "line_id": "N014",
+    "word": "equals",
+    "what": "step:1 ÷ 1 = 1"
+  },
+  {
+    "t": 329.46,
+    "band": 3,
+    "line_id": "N014",
+    "word": "equals",
+    "what": "step:1 × 100 = 100% jump"
+  },
+  {
+    "t": 331.34,
+    "band": 3,
+    "line_id": "N014",
+    "word": "cent.",
+    "what": "step:Missing base creates fak"
+  },
+  {
+    "t": 337.0,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Here",
+    "what": "scene:question:Trap 3 · Cash-Counter Survey"
+  },
+  {
+    "t": 339.74,
+    "band": 3,
+    "line_id": "N015",
+    "word": "cash",
+    "what": "update:question2At"
+  },
+  {
+    "t": 348.5,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Eighty",
+    "what": "update:question3At"
+  },
+  {
+    "t": 352.04,
+    "band": 3,
+    "line_id": "N015",
+    "word": "Should",
+    "what": "update:question4At"
+  },
+  {
+    "t": 360.6,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Look",
+    "what": "scene:cards:Trap 3 · Biased Sample"
+  },
+  {
+    "t": 362.74,
+    "band": 3,
+    "line_id": "N016",
+    "word": "ten",
+    "what": "card:Convenience"
+  },
+  {
+    "t": 371.28,
+    "band": 3,
+    "line_id": "N016",
+    "word": "Customers",
+    "what": "card:Representative"
+  },
+  {
+    "t": 376.94,
+    "band": 3,
+    "line_id": "N016",
+    "word": "convenience",
+    "what": "card_sub:Easiest people to reach"
+  },
+  {
+    "t": 380.72,
+    "band": 3,
+    "line_id": "N016",
+    "word": "representative",
+    "what": "card_sub:Need sample of whole branch"
+  },
+  {
+    "t": 382.88,
+    "band": 3,
+    "line_id": "N017",
+    "word": "Those",
+    "what": "scene:cards:Formal Limitations of Statistics"
+  },
+  {
+    "t": 383.76,
+    "band": 3,
+    "line_id": "N017",
+    "word": "three",
+    "what": "card:4 Statements"
+  },
+  {
+    "t": 391.68,
+    "band": 3,
+    "line_id": "N017",
+    "word": "Here",
+    "what": "card_sub:Test each statement"
+  },
+  {
+    "t": 393.8,
+    "band": 3,
+    "line_id": "N018",
+    "word": "Statement",
+    "what": "scene:question:Limitation 1 · True or False?"
+  },
+  {
+    "t": 407.5,
+    "band": 3,
+    "line_id": "N019",
+    "word": "False.",
+    "what": "reveal:False"
+  },
+  {
+    "t": 409.04,
+    "band": 3,
+    "line_id": "N019",
+    "word": "with",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 414.58,
+    "band": 3,
+    "line_id": "N019",
+    "word": "One",
+    "what": "update:answer3At"
+  },
+  {
+    "t": 421.4,
+    "band": 3,
+    "line_id": "N020",
+    "word": "Statement",
+    "what": "scene:question:Limitation 2 · True or False?"
+  },
+  {
+    "t": 437.1,
+    "band": 3,
+    "line_id": "N021",
+    "word": "False.",
+    "what": "reveal:False"
+  },
+  {
+    "t": 438.7,
+    "band": 3,
+    "line_id": "N021",
+    "word": "only",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 446.34,
+    "band": 3,
+    "line_id": "N021",
+    "word": "enter",
+    "what": "update:answer3At"
+  },
+  {
+    "t": 451.5,
+    "band": 3,
+    "line_id": "N022",
+    "word": "Statement",
+    "what": "scene:question:Limitation 3 · True or False?"
+  },
+  {
+    "t": 467.38,
+    "band": 3,
+    "line_id": "N023",
+    "word": "True.",
+    "what": "reveal:True"
+  },
+  {
+    "t": 468.68,
+    "band": 3,
+    "line_id": "N023",
+    "word": "law",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 472.7,
+    "band": 3,
+    "line_id": "N023",
+    "word": "default",
+    "what": "update:answer3At"
+  },
+  {
+    "t": 479.4,
+    "band": 3,
+    "line_id": "N024",
+    "word": "Statement",
+    "what": "scene:question:Limitation 4 · True or False?"
+  },
+  {
+    "t": 494.04,
+    "band": 3,
+    "line_id": "N025",
+    "word": "False.",
+    "what": "reveal:False — right math can s"
+  },
+  {
+    "t": 500.72,
+    "band": 3,
+    "line_id": "N025",
+    "word": "until",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 504.9,
+    "band": 3,
+    "line_id": "N026",
+    "word": "Now",
+    "what": "scene:cards:Pair 1 · Population vs Sample"
+  },
+  {
+    "t": 512.14,
+    "band": 3,
+    "line_id": "N026",
+    "word": "population",
+    "what": "card:Population"
+  },
+  {
+    "t": 514.9,
+    "band": 3,
+    "line_id": "N026",
+    "word": "complete",
+    "what": "card_sub:All 5,000 branch accounts"
+  },
+  {
+    "t": 522.28,
+    "band": 3,
+    "line_id": "N026",
+    "word": "measure",
+    "what": "card_sub:Population measure = Parameter"
+  },
+  {
+    "t": 527.1,
+    "band": 3,
+    "line_id": "N026",
+    "word": "P",
+    "what": "foot:P for Population · P for"
+  },
+  {
+    "t": 530.7,
+    "band": 3,
+    "line_id": "N026",
+    "word": "sample",
+    "what": "card:Sample"
+  },
+  {
+    "t": 539.24,
+    "band": 3,
+    "line_id": "N026",
+    "word": "a",
+    "what": "card_sub:Measure = Statistic"
+  },
+  {
+    "t": 541.04,
+    "band": 3,
+    "line_id": "N026",
+    "word": "S",
+    "what": "card_sub:S for Sample · S for Statistic"
+  },
+  {
+    "t": 544.5,
+    "band": 3,
+    "line_id": "N027",
+    "word": "Second",
+    "what": "scene:cards:Pair 2 · Primary vs Secondary Data"
+  },
+  {
+    "t": 546.14,
+    "band": 3,
+    "line_id": "N027",
+    "word": "primary",
+    "what": "card:Primary"
+  },
+  {
+    "t": 558.96,
+    "band": 3,
+    "line_id": "N027",
+    "word": "collected",
+    "what": "card_sub:Collected for your own purpose"
+  },
+  {
+    "t": 561.12,
+    "band": 3,
+    "line_id": "N027",
+    "word": "When",
+    "what": "card:Secondary"
+  },
+  {
+    "t": 570.54,
+    "band": 3,
+    "line_id": "N027",
+    "word": "someone",
+    "what": "card_sub:Collected for another purpose"
+  },
+  {
+    "t": 573.2,
+    "band": 3,
+    "line_id": "N028",
+    "word": "Third",
+    "what": "scene:cards:Pair 3 · Attribute vs Variate"
+  },
+  {
+    "t": 576.44,
+    "band": 3,
+    "line_id": "N028",
+    "word": "attribute",
+    "what": "card:Attribute"
+  },
+  {
+    "t": 579.64,
+    "band": 3,
+    "line_id": "N028",
+    "word": "characteristic",
+    "what": "card_sub:Occupation · Gender · District"
+  },
+  {
+    "t": 589.0,
+    "band": 3,
+    "line_id": "N028",
+    "word": "When",
+    "what": "card:Variate"
+  },
+  {
+    "t": 597.12,
+    "band": 3,
+    "line_id": "N028",
+    "word": "or",
+    "what": "card_sub:Quantitative variable"
+  },
+  {
+    "t": 599.2,
+    "band": 3,
+    "line_id": "N028a",
+    "word": "one",
+    "what": "card_sub:Exam tip: no 'variable'? Pick Attribute"
+  },
+  {
+    "t": 608.48,
+    "band": 3,
+    "line_id": "N028a",
+    "word": "If",
+    "what": "foot:No 'variable' option → c"
+  },
+  {
+    "t": 613.1,
+    "band": 3,
+    "line_id": "N029",
+    "word": "Now",
+    "what": "scene:cards:Two Kinds of Numerical Variate"
+  },
+  {
+    "t": 616.76,
+    "band": 3,
+    "line_id": "N029",
+    "word": "discrete",
+    "what": "card:Discrete"
+  },
+  {
+    "t": 629.22,
+    "band": 3,
+    "line_id": "N029",
+    "word": "how",
+    "what": "card_sub:Students becoming doctors (of 100)"
+  },
+  {
+    "t": 633.66,
+    "band": 3,
+    "line_id": "N029",
+    "word": "have",
+    "what": "card_sub:Cannot have 3.4 customers"
+  },
+  {
+    "t": 637.02,
+    "band": 3,
+    "line_id": "N029",
+    "word": "continuous",
+    "what": "card:Continuous"
+  },
+  {
+    "t": 644.16,
+    "band": 3,
+    "line_id": "N029",
+    "word": "percentage",
+    "what": "card_sub:% marks · Income · Test time"
+  },
+  {
+    "t": 648.8,
+    "band": 3,
+    "line_id": "N030",
+    "word": "Now",
+    "what": "scene:question:Classify Four Branch Items"
+  },
+  {
+    "t": 657.46,
+    "band": 3,
+    "line_id": "N030",
+    "word": "Which",
+    "what": "update:question2At"
+  },
+  {
+    "t": 679.36,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Customers",
+    "what": "reveal:1. Discrete (whole count"
+  },
+  {
+    "t": 683.52,
+    "band": 3,
+    "line_id": "N031",
+    "word": "Time",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 691.5,
+    "band": 3,
+    "line_id": "N031",
+    "word": "a",
+    "what": "update:answer3At"
+  },
+  {
+    "t": 694.0,
+    "band": 3,
+    "line_id": "N031",
+    "word": "is",
+    "what": "update:answer4At"
+  },
+  {
+    "t": 696.5,
+    "band": 3,
+    "line_id": "N032",
+    "word": "Before",
+    "what": "scene:mindMap:Class Mind Map · Statistics"
+  },
+  {
+    "t": 701.1,
+    "band": 3,
+    "line_id": "N033",
+    "word": "Question",
+    "what": "scene:question:Quick Check 1 · Parameter or Statistic?"
+  },
+  {
+    "t": 717.27,
+    "band": 3,
+    "line_id": "N034",
+    "word": "A",
+    "what": "reveal:A Statistic"
+  },
+  {
+    "t": 718.51,
+    "band": 3,
+    "line_id": "N034",
+    "word": "S",
+    "what": "update:answer2At"
+  },
+  {
+    "t": 721.87,
+    "band": 3,
+    "line_id": "N034",
+    "word": "taken",
+    "what": "update:answer3At"
+  },
+  {
+    "t": 725.55,
+    "band": 3,
+    "line_id": "N035",
+    "word": "Question",
+    "what": "scene:question:Quick Check 2 · Identify the Term"
+  },
+  {
+    "t": 731.63,
+    "band": 3,
+    "line_id": "N035",
+    "word": "What",
+    "what": "update:question2At"
+  },
+  {
+    "t": 739.59,
+    "band": 3,
+    "line_id": "N036",
+    "word": "An",
+    "what": "reveal:An Outlier"
+  },
+  {
+    "t": 741.05,
+    "band": 3,
+    "line_id": "N037",
+    "word": "Question",
+    "what": "scene:question:Quick Check 3 · Primary or Secondary?"
+  },
+  {
+    "t": 755.89,
+    "band": 3,
+    "line_id": "N038",
+    "word": "Secondary",
+    "what": "scene:safeEnd:Quick Check 3 · Secondary Data"
+  },
+  {
+    "t": 757.05,
+    "band": 3,
+    "line_id": "N038",
+    "word": "Somebody",
+    "what": "update:body2At"
+  },
+  {
+    "t": 760.43,
+    "band": 3,
+    "line_id": "N039",
+    "word": "So",
+    "what": "scene:safeEnd:Statistics · Key Takeaway"
+  },
+  {
+    "t": 766.51,
+    "band": 3,
+    "line_id": "N039",
+    "word": "Next",
+    "what": "update:title2At"
+  },
+  {
+    "t": 770.35,
+    "band": 3,
+    "line_id": "N039",
+    "word": "and",
+    "what": "scene:safeEnd:end"
+  },
+  {
+    "t": 772.71,
+    "band": 3,
+    "line_id": "N039",
+    "word": "clean",
+    "what": "update:sub2At"
+  }
+]
