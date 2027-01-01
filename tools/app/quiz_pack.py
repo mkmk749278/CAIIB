@@ -10,7 +10,7 @@ import collections, json, pathlib, re, subprocess, sys
 R = pathlib.Path(__file__).resolve().parents[2]; Q = R / '.cache/quiz'; sys.path[:0] = [str(R / 'tools/app')]; import quiz_job
 MIX = quiz_job.MIX  # BFM as the recalled paper of December 2025; the others 25 from each module
 CASES = 24
-drive = lambda *a: subprocess.run([R / 'tools/drive/drive.sh', 'rclone', *a], check=True)
+drive = lambda *a: subprocess.run([R / 'tools/drive/drive.sh', 'rclone', *a, '--transfers', '16', '--checkers', '16', '--drive-pacer-min-sleep', '20ms'], check=True)
 mod = lambda o: o['c'].split('.')[-1][0]
 def order(i): m = re.match(r'([A-D])(\d+|R)(\w*)$', i); return m[1], 999 if m[2] == 'R' else int(m[2]), m[3]
 def moments(i):
