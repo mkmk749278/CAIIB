@@ -20,7 +20,7 @@ jobs:
     needs: list
     runs-on: ubuntu-24.04
     timeout-minutes: 120
-    strategy: { fail-fast: false, max-parallel: 14, matrix: { c: "${{ fromJSON(needs.list.outputs.c) }}" } }
+    strategy: { fail-fast: false, max-parallel: 8, matrix: { c: "${{ fromJSON(needs.list.outputs.c) }}" } }
     env: { C: "${{ matrix.c }}" }
     steps:
       - uses: actions/checkout@v4
