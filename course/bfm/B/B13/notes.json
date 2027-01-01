@@ -1,0 +1,134 @@
+{
+ "id": "B13",
+ "title": "Liquidity risk: forms, governance & stress",
+ "line": "Split liquidity forms, map governance, and calculate stressed funding gaps.",
+ "video": "B13",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Liquidity Risk", "arms": [ [ "Forms & Basel", [ "Funding, time, call risk", "Basel: funding, market, intraday", "Solvency is not liquidity" ] ], [ "Governance", [ "BCBS: 17 Sound Principles", "Board approves; ALCO enforces", "Behavioural checks every 6 months" ] ], [ "Flow approach", [ "Maturity ladder: 3 scenarios", "Diversify funding sources", "Exclude MAC credit lines" ] ], [ "Stress & CFP", [ "5 business days: bank-specific", "1 month: market or combined", "Inform RBI DoS immediately" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Solvency vs liquidity",
+   "at": 57,
+   "b": [
+    { "sides": [ [ "Solvency", "Positive net worth", "Total assets exceed total liabilities over time." ], [ "Liquidity", "Cash right now", "Honour withdrawals today without fire-sale losses." ] ]
+    },
+    { "key": "A profitable, solvent bank can still fail before lunch if counter cash runs out."
+    },
+    { "p": "Keep risks separate: basis risk (different repricing benchmarks) and duration gap are interest rate risk, not liquidity risk."
+    }
+   ]
+  },
+  {
+   "t": "Three operational forms",
+   "at": 94,
+   "b": [
+    { "head": [ "Form", "Trigger" ], "row": [ [ "Funding risk", "Deposit runs, rollover/refinancing failure, or maturity mismatch (short FD funding long loan)" ], [ "Time risk", "Expected loan inflows arrive late or turn Non-Performing Asset (NPA)" ], [ "Call risk", "Crystallisation of contingent liabilities (guarantees, LCs, credit lines) or missed profitable deals" ] ]
+    },
+    { "trap": "“A performing loan turning NPA and delaying cash inflows is funding risk.” Wrong. Delayed asset inflows are time risk, not funding risk."
+    }
+   ]
+  },
+  {
+   "t": "Basel split & trading book",
+   "at": 217,
+   "b": [
+    { "head": [ "Basel type", "What fails" ], "row": [ [ "Funding liquidity", "Cannot meet cash or collateral needs without hurting operations" ], [ "Market liquidity", "Cannot sell a bond near fair value when market depth freezes" ], [ "Intraday liquidity", "Cannot settle real-time payment or clearing duties during the day" ] ]
+    },
+    { "p": "A trading book carries four risks: market, liquidity, credit/default, and operational. Internal drivers include wholesale funding, negative gaps, and thin buffers; external include rumours and bulk withdrawals."
+    }
+   ]
+  },
+  {
+   "t": "BCBS 17 Sound Principles",
+   "at": 446,
+   "b": [
+    { "p": "In September 2008, the Basel Committee on Banking Supervision (BCBS) issued 17 Sound Principles for liquidity risk management."
+    },
+    { "sides": [ [ "Principles 1 to 13", "For banks", "Price liquidity into loans and deposits; manage intraday liquidity (Principle 8)." ], [ "Principles 14 to 17", "For supervisors", "Guide supervisory review and cross-border liquidity oversight." ] ]
+    },
+    { "key": "Separate encumbered (pledged) from unencumbered (free) collateral, and hold high-quality liquid assets."
+    }
+   ]
+  },
+  {
+   "t": "Four RBI governance tiers",
+   "at": 490,
+   "b": [
+    { "head": [ "Tier", "Core role" ], "row": [ [ "Board of Directors", "Approves policy (annually), risk tolerance, and minimum survival horizon" ], [ "Board RMC", "Risk Management Committee oversees enterprise-wide alignment" ], [ "ALCO", "Headed by CEO, CMD, or Executive Director; executes strategy and enforces limits" ], [ "ALM Support Group", "Compiles data, builds maturity ladders, and prepares reports" ] ]
+    },
+    { "p": "Run behavioural variance checks at least every 6 months."
+    },
+    { "trap": "“ALCO approves liquidity risk tolerance and minimum survival horizon.” Wrong. Only the Board approves them; ALCO enforces them."
+    }
+   ]
+  },
+  {
+   "t": "Flow approach & ladders",
+   "at": 668,
+   "b": [
+    { "p": "The flow approach projects Net Funding Requirement on a maturity ladder across three scenarios: normal going-concern, bank-specific crisis, and general market crisis."
+    },
+    { "p": "Non-maturity items (savings, cash credit) are slotted using behavioural studies. Banks diversify across instruments, counterparties, and geographies."
+    },
+    { "trap": "“Count an undrawn inter-bank line with a Material Adverse Change (MAC) clause as guaranteed crisis cash.” Wrong. Lenders invoke MAC clauses and withdraw the line right when crisis hits."
+    }
+   ]
+  },
+  {
+   "t": "Stress tests & CFP",
+   "at": 825,
+   "b": [
+    { "head": [ "Stress scenario", "Minimum horizon" ], "row": [ [ "Institution-specific", "At least 5 business days" ], [ "General market-wide", "At least 1 calendar month" ], [ "Combined stress", "At least 1 calendar month" ] ]
+    },
+    { "p": "Report stress vulnerabilities to the Board with an action plan and immediately to RBI’s Department of Supervision (DoS)."
+    },
+    { "p": "The Contingency Funding Plan (CFP) sets emergency sources, triggers, liquidation lead times, crisis team, and comms; tested regularly and Board-reviewed annually."
+    }
+   ]
+  },
+  {
+   "t": "Case: mismatch & stressed gap",
+   "at": 1003,
+   "b": [
+    { "p": "₹800 lakh 5-yr loan, 2-yr FD (35% repaid Yr 2). Ladder: inflows ₹420 cr (−20%), outflows ₹390 cr (+25%); ₹160 cr buffer + ₹100 cr MAC."
+    },
+    { "calc": { "t": "Year-2 funding shortfall", "keys": [ "800", "×", "0.65", "=" ], "a": "₹520 lakh", "note": "35% = ₹280 lakh repaid; 800 − 280 = ₹520 lakh." }
+    },
+    { "calc": { "t": "Stressed net deficit", "keys": [ "390", "×", "1.25", "-", "336", "=" ], "a": "₹151.5 crore", "note": "Inflows 420 × 0.8 = ₹336 cr; cushion 160 − 151.5 = ₹8.5 cr (ignore MAC)." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1177,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. Who heads ALCO, and how often are behavioural assumptions checked?", "2. A bank misses a 2 pm RTGS settlement though flush by evening. Which Basel risk?", "3. A ₹600 lakh 6-yr loan funded by a 2-yr FD has 40% repaid by Year 2. Shortfall?", "4. Normal 14-day inflows ₹500 cr (−15% stress), outflows ₹460 cr (+10%). Stressed deficit?", "5. Repo-linked loans funded by card-rate deposits plus retail runs: which two risks?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1177,
+   "b": [
+    { "ask": [ "1. CEO, CMD, or Executive Director; every 6 months. ALM Support Group never heads ALCO.", "2. Intraday liquidity risk. Failure to settle real-time payments during the day.", "3. ₹360 lakh (600 − 240). 40% repaid is ₹240 lakh, leaving ₹360 lakh funding risk.", "4. ₹81 crore. Inflows 500 × 0.85 = ₹425 cr; outflows 460 × 1.10 = ₹506 cr; 506 − 425 = ₹81 cr.", "5. Funding liquidity risk (runs) and basis risk (interest rate risk from different benchmarks)." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1410,
+   "b": [
+    { "gaps": [ [ "Funding, time, call risk?", "Outflows; late loans; contingent claims" ], [ "Basel three liquidity types?", "Funding, market, intraday liquidity" ], [ "BCBS 2008 Sound Principles?", "17 total (1 to 13 banks, 14 to 17 supervisors)" ], [ "Who approves vs enforces?", "Board approves; ALCO enforces" ], [ "Who heads ALCO?", "CEO, CMD, or Executive Director" ], [ "Behavioural check & CFP review?", "Behavioural 6 months; CFP annually" ], [ "MAC clause credit line?", "Exclude from guaranteed crisis cash" ], [ "Stress test minimum horizons?", "5 business days bank; 1 month market/combined" ], [ "Who is informed immediately?", "RBI’s Department of Supervision" ] ]
+    }
+   ]
+  }
+ ]
+}

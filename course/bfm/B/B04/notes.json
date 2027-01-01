@@ -1,0 +1,180 @@
+{
+ "id": "B04",
+ "title": "Basel I, II and III with CRAR sums",
+ "line": "Trace Basel rules, check India dates, and work CRAR sums.",
+ "video": "LEsanBQZBxU",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "A failure, then a rule", "arms": [ [ "Why & who", [ "Herstatt 1974 to BCBS", "Risk-based capital rule", "RBI must adopt first" ] ], [ "Basel I & 1996", [ "1988: credit only, 8%", "Tier 2 capped at Tier 1", "1996: VaR market risk" ] ], [ "Basel II", [ "Three pillars, 2004/2006", "Adds operational risk", "India: 2008/2009 at 9%" ] ], [ "Basel III", [ "2007 to 09 crisis response", "Buffers, LCR, NSFR, leverage", "India: 1 Apr 2013" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Why regulate, and who writes",
+   "at": 156,
+   "b": [
+    { "p": "Banks need rules for three reasons: protect **depositors**, stop **contagion**, and keep the **payment system** running."
+    },
+    { "p": "Fixed ratios gave way to **risk-based rules**: more risk means more capital."
+    },
+    { "p": "**BCBS** (Basel Committee on Banking Supervision) sits at **BIS** (est. 1930) in Basel, Switzerland. Started with 10 countries; now **45 institutions, 28 jurisdictions**. India’s member is **RBI**."
+    },
+    { "trap": "Thinking a Basel rule binds India at once. BCBS has **no power of law**. It binds only after RBI writes it in."
+    }
+   ]
+  },
+  {
+   "t": "Herstatt and early rules",
+   "at": 291,
+   "b": [
+    { "p": "June 26, 1974: Germany shut **Bankhaus Herstatt** before its New York dollar leg paid. That FX failure led to BCBS."
+    },
+    { "head": [ "Year", "Milestone" ], "row": [ [ "1974", "G10 governors form BCBS" ], [ "1975", "Basel Concordat: home vs host supervision" ], [ "1997", "25 Core Principles for supervisors" ], [ "2012 / 2024", "Expanded to **29** Core Principles (kept Apr 2024)" ] ]
+    },
+    { "trap": "Mixing Principle 10 and Principle 13. **Principle 13** is home/host links; Principle 10 is bank reports to supervisors."
+    }
+   ]
+  },
+  {
+   "t": "Basel I: weights and CRAR",
+   "at": 386,
+   "b": [
+    { "p": "July **1988** (deadline end-1992). **Credit risk only.** Min **CRAR** (Cooke ratio): **8%**, Tier 1 at least **4%**."
+    },
+    { "head": [ "Asset", "Risk weight" ], "row": [ [ "Cash, central govt / central bank", "0%" ], [ "Claims on banks (short-term)", "20%" ], [ "Home loans, fully mortgaged", "50%" ], [ "Company loans and all else", "100%" ] ]
+    },
+    { "key": "CRAR = Capital ÷ Risk-weighted assets (RWA). Capital always on top."
+    }
+   ]
+  },
+  {
+   "t": "Tier 1, Tier 2 and four caps",
+   "at": 494,
+   "b": [
+    { "sides": [ [ "Core cushion", "Tier 1", "Paid-up equity, disclosed reserves, perpetual non-cumulative preference shares." ], [ "Softer supplement", "Tier 2", "General provisions, hybrids, revaluation reserves, subordinated debt." ] ]
+    },
+    { "p": "**Four caps:** Tier 2 ≤ **Tier 1**; sub-debt ≤ **50%** Tier 1; general provisions ≤ **1.25%** RWA; latent revaluation reserves: **55% discount**."
+    },
+    { "trap": "Adding all Tier 2 above Tier 1. Cap Tier 2 first, then divide."
+    }
+   ]
+  },
+  {
+   "t": "Basel I CRAR worked sums",
+   "at": 455,
+   "b": [
+    { "p": "Govt ₹50 cr (0%) + home ₹80 cr (50%) + company ₹100 cr (100%) = **₹140 cr RWA**."
+    },
+    { "calc": { "t": "Capital ₹14 cr", "keys": [ "14", "÷", "140", "×", "100", "=" ], "a": "10%" }
+    },
+    { "calc": { "t": "Tier 1 ₹6 cr, Tier 2 ₹8 cr (cap at 6 → 12)", "keys": [ "12", "÷", "140", "×", "100", "=" ], "a": "8.57%" }
+    }
+   ]
+  },
+  {
+   "t": "1996: market risk and VaR",
+   "at": 660,
+   "b": [
+    { "p": "Jan **1996** (effective end-1997) added **market risk**. Banks could use internal **VaR** (Value at Risk) or standardised method."
+    },
+    { "head": [ "VaR standard", "Rule" ], "row": [ [ "Confidence", "Daily, 99% one-tailed" ], [ "Holding period", "10 trading days (1-day × √10)" ], [ "Past data", "≥ 1 year, updated quarterly" ], [ "Multiplier", "Min **3**, plus up to **+1** back-testing" ] ]
+    },
+    { "key": "Charge = max(yesterday’s VaR, 60-day avg × factor). RWA = charge × **12.5**."
+    }
+   ]
+  },
+  {
+   "t": "VaR sum and old Tier 3",
+   "at": 783,
+   "b": [
+    { "calc": { "t": "60d avg ₹5 cr × 3 = ₹15 cr (beats ₹6 cr)", "keys": [ "15", "×", "12.5", "=" ], "a": "₹187.5 cr", "note": "1 ÷ 0.08 = 12.5." }
+    },
+    { "p": "Bad day: yesterday ₹20 cr beats 5 × 3.4 = ₹17 cr, so charge = **₹20 cr**."
+    },
+    { "p": "**Tier 3:** sub-debt (≥ 2 yrs), **market risk only**, max **250%** of Tier 1 for market risk."
+    },
+    { "trap": "Using Tier 3 today or for credit risk. **Basel III removed it.**"
+    }
+   ]
+  },
+  {
+   "t": "Basel II: three pillars",
+   "at": 917,
+   "b": [
+    { "p": "June **2004** (comprehensive June **2006**). Fixed Basel I’s blunt 100% weight for all companies."
+    },
+    { "rungs": [ [ "Pillar 3", "Disclosure", "Market can judge the bank" ], [ "Pillar 2", "Supervisory review", "Bank assesses; supervisor checks" ], [ "Pillar 1", "Minimum capital", "Credit + market + **operational risk**" ] ]
+    },
+    { "p": "Operational risk leaves out strategic and reputational risk. Applies consolidated and stand-alone (insurance subsidiaries deducted)."
+    },
+    { "trap": "Saying Basel III drove home-host cooperation. **Basel II** pushed home-host links (home leads)."
+    }
+   ]
+  },
+  {
+   "t": "Menus and India Basel II",
+   "at": 976,
+   "b": [
+    { "head": [ "Risk", "Approaches" ], "row": [ [ "Credit", "Standardised (external ratings) or IRB" ], [ "Foundation IRB", "Bank estimates **PD** only; supervisor gives rest" ], [ "Advanced IRB", "Bank estimates **PD, LGD, EAD** and **M**" ], [ "Operational", "BIA, Standardised, AMA" ], [ "Market", "Standardised or internal model" ] ]
+    },
+    { "p": "India: **31 Mar 2008** (foreign / abroad branches), **31 Mar 2009** (others). **LAB/RRB** left out. Min CRAR: **9%**."
+    }
+   ]
+  },
+  {
+   "t": "Basel III and India timeline",
+   "at": 1165,
+   "b": [
+    { "p": "Answer to **2007 to 09 crisis**. Issued **2010**, finalised **2017**. Keeps all three pillars."
+    },
+    { "head": [ "Addition", "Purpose" ], "row": [ [ "Better capital & buffers", "Absorb losses, build in good times" ], [ "Leverage ratio", "Simple cap ignoring risk weights" ], [ "LCR (liquidity coverage)", "Liquid assets for **30 days** stress" ], [ "NSFR (net stable funding)", "Stable long-term funding for loans" ] ]
+    },
+    { "p": "India: **1 Apr 2013** (solo + consolidated; insurance/non-financial out). **LAB/RRB** out; SFB/PB have own rules. Final reforms: **Apr 2027**."
+    }
+   ]
+  },
+  {
+   "t": "Full case: Coastal Bank",
+   "at": 1330,
+   "b": [
+    { "p": "Cash ₹20 cr, bank claims ₹50 cr, home ₹60 cr, company ₹160 cr. VaR: yesterday ₹2 cr, 60d avg ₹1.5 cr, factor 3. T1 ₹14 cr, T2 ₹16 cr."
+    },
+    { "steps": [ [ "Credit RWA", "0 + 10 + 30 + 160 = **₹200 cr**" ], [ "Market RWA", "max(2, 1.5 × 3) = 4.5 × 12.5 = **₹56.25 cr**" ], [ "Total RWA", "200 + 56.25 = **₹256.25 cr**" ], [ "CRAR", "T2 capped at 14 → 28 ÷ 256.25 = **10.93%**" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1481,
+   "b": [
+    { "p": "Answer all six before looking ahead."
+    },
+    { "ask": [ "Basel I: discount on latent revaluation reserves in Tier 2?", "Which risk did the January 1996 amendment add?", "Under Foundation IRB, which input does the bank estimate itself?", "True or false: Basel III added Tier 3 capital.", "Yesterday’s VaR ₹9 cr, 60d avg ₹4 cr, factor 3.2. Charge and RWA?", "Which two risks are outside Basel’s operational risk definition?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1481,
+   "b": [
+    { "ask": [ "**55%.** Latent paper gains count only after a 55% discount.", "**Market risk.** Effective from the end of 1997.", "**PD only.** Probability of default; supervisor supplies the rest.", "**False.** Basel III **removed** Tier 3 capital.", "**₹12.8 cr, ₹160 cr.** 4 × 3.2 = 12.8 (> 9); × 12.5 = 160.", "**Strategic and reputational.** Legal risk is included." ]
+    },
+    { "p": "Missed one? Return to that page."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1670,
+   "b": [
+    { "p": "Cover the right side. Say each answer, then look."
+    },
+    { "gaps": [ [ "Does BCBS bind India?", "Only after RBI adopts it" ], [ "Core Principles count?", "29 (2012, kept Apr 2024)" ], [ "Basel I (1988) covers?", "Credit risk only; 8% CRAR" ], [ "Sub-debt cap in Basel I?", "Half of Tier 1" ], [ "1996 VaR multiplier?", "Min 3 (+ up to 1 back-test)" ], [ "Capital charge → RWA?", "Multiply by 12.5" ], [ "Basel II pillars order?", "Capital, review, disclosure" ], [ "India Basel II min CRAR?", "9% (2008 / 2009)" ], [ "Basel III in India from?", "1 April 2013 (final Apr 2027)" ] ]
+    }
+   ]
+  }
+ ]
+}

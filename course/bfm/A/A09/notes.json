@@ -1,0 +1,140 @@
+{
+ "id": "A09",
+ "title": "UCP 600: five banking days, 21 days, URR",
+ "line": "Count every LC deadline, check documents, and apply URR 725.",
+ "video": "A09",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "UCP 600 & URR 725", "arms": [ [ "Rulebook", [ "39 articles if stated", "Art 5: documents only", "Art 34 & 37: shields" ] ], [ "Checking", [ "5 banking days max", "1 refusal notice (16d)", "After hours rolls next" ] ], [ "Documents", [ "Invoice, BL, insurance", "ISBP 745 / 821: guide", "Min cover: 110% CIF/CIP" ] ], [ "Dates & URR", [ "21 calendar days limit", "Holiday extends, cyclone no", "URR 725: 3 days" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "UCP 600 scope & protections",
+   "at": 58,
+   "b": [
+    { "p": "Uniform Customs and Practice for Documentary Credits (UCP 600) from the International Chamber of Commerce (ICC) has 39 articles (UCP 500 had 49). It applies only when written into the Letter of Credit (LC)."
+    },
+    { "head": [ "Article", "What it says" ], "row": [ [ "Art 5", "Banks deal in documents, never goods or services" ], [ "Art 34", "No liability for genuineness or falsification of papers" ], [ "Art 35", "Complying docs lost in transit must still be paid" ], [ "Art 37", "No liability if an instructed bank fails to act" ] ]
+    }
+   ]
+  },
+  {
+   "t": "The five-banking-day clock",
+   "at": 208,
+   "b": [
+    { "p": "Nominated, confirming, and issuing banks each get 5 banking days following the day of presentation (UCP 500 allowed up to 7). Expiry inside those 5 days never shortens the clock."
+    },
+    { "p": "Under Article 33, documents arriving after banking hours may be treated as presented on the next banking day."
+    },
+    { "trap": "“Count five calendar days, or start on Monday when papers arrive at 5:30 pm after a 5 pm close.” Wrong. Count five banking days from Tuesday (day 1 = Wednesday)."
+    }
+   ]
+  },
+  {
+   "t": "Discrepancies & single notice",
+   "at": 346,
+   "b": [
+    { "p": "Data must not conflict across documents. Non-documentary conditions are ignored. A document may be dated before LC issue, never after presentation."
+    },
+    { "p": "Under Article 16(d), a refusing bank sends one single notice listing every discrepancy within 5 banking days. Missing it precludes refusal."
+    },
+    { "trap": "“Asking the buyer for a waiver pauses the 5-day clock, or a bank can add a missed discrepancy next day.” Wrong. One notice only, and waiver talks never pause the clock."
+    }
+   ]
+  },
+  {
+   "t": "ISBP & commercial invoice",
+   "at": 478,
+   "b": [
+    { "sides": [ [ "UCP 600", "Binding rules", "Applies once incorporated in the LC unless expressly excluded." ], [ "ISBP 745 / 821", "Practice guide", "International Standard Banking Practice (821 in 2023) guides checkers; not law." ] ]
+    },
+    { "p": "Commercial invoice: issued by beneficiary to applicant in LC currency; need not be signed; goods description must correspond with the LC. Over-amount invoice may be accepted, paid up to LC limit."
+    }
+   ]
+  },
+  {
+   "t": "Bill of lading & insurance",
+   "at": 555,
+   "b": [
+    { "head": [ "Document", "Key checks" ], "row": [ [ "Bill of lading", "Signed by carrier, master, or agent; full set of originals; shipped on board named vessel" ], [ "BL date & clean", "On-board date = shipment date; no damage note (word “clean” unneeded); no on-deck" ], [ "Insurance issuer", "Insurer, underwriter, or agent (broker as broker fails; cover note never accepted)" ], [ "Insurance date", "On or before shipment, unless cover starts from shipment; min 110% of CIF/CIP (Art 28)" ] ]
+    }
+   ]
+  },
+  {
+   "t": "21 calendar days & tolerances",
+   "at": 658,
+   "b": [
+    { "key": "21 calendar days, earlier limit wins."
+    },
+    { "p": "When an LC needs an original transport document and sets no period, present within 21 calendar days after shipment and not after expiry. Late documents are stale."
+    },
+    { "head": [ "Tolerance rule", "Allowed variation" ], "row": [ [ "“About” or “approximately”", "±10% on amount, quantity, or unit price" ], [ "Quantity (no “about”)", "±5%, unless goods are counted in units" ], [ "Partial shipments", "Allowed unless the LC prohibits them" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Holidays vs force majeure",
+   "at": 719,
+   "b": [
+    { "sides": [ [ "Article 29: Holiday", "Extends expiry", "Ordinary weekend or bank holiday moves expiry to the next banking day." ], [ "Article 36: Force majeure", "No extra day", "Cyclone, strike, riot, or war gives no extension; needs agreed amendment." ] ]
+    },
+    { "key": "Holiday extends (29); cyclone gives no extra day (36); latest shipment date never moves."
+    },
+    { "trap": "“A holiday also extends the latest shipment date.” Wrong. Latest shipment date never moves."
+    }
+   ]
+  },
+  {
+   "t": "Case: Coimbatore CIF credit",
+   "at": 871,
+   "b": [
+    { "p": "Confirmed USD 200,000 CIF LC. Shipped Mon 6 Oct 2025; expiry Sun 26 Oct; Mon 27 Oct holiday; Sat to Sun closed. Presented Tue 28 Oct, 2 pm."
+    },
+    { "steps": [ [ "Last presentation", "6 Oct + 21 = 27 Oct; earlier is Sun 26 Oct -> Art 29 moves to Tue 28 Oct." ], [ "Refusal deadline", "5 banking days after Tue 28 Oct (skip Sat to Sun) = Tue 4 Nov 2025." ] ]
+    },
+    { "calc": { "t": "Min insurance (110%)", "keys": [ "200000", "×", "1.1", "=" ], "a": "USD 220,000" }
+    }
+   ]
+  },
+  {
+   "t": "URR 725: bank reimbursements",
+   "at": 1057,
+   "b": [
+    { "key": "URR 725 takes 3 banking days, never sees a document."
+    },
+    { "head": [ "URR 725 rule", "Detail" ], "row": [ [ "Rulebook", "Uniform Rules for Bank-to-Bank Reimbursements (when stated)" ], [ "Authorisation", "Separate from LC; carries no expiry date" ], [ "Obligation", "Reimbursing bank pays only if it gave an undertaking" ], [ "Time & charges", "Max 3 banking days; future claim max 10 banking days early; issuing bank pays fees" ], [ "Fallback (Art 13)", "If reimbursing bank does not pay, issuing bank still owes" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1219,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. Under Art 37, is an instructing bank liable if its chosen bank fails to act?", "2. A bank pays after expiry without safeguard. Who bears the risk, and what safeguard protects it?", "3. A USD 150,000 CIF LC is silent on insurance. Minimum insured amount?", "4. Branch (10 to 4, Sundays closed) gets papers at 4:30 pm Thu 6 Nov 2025. Last refusal day?", "5. Which ICC rules govern bank reimbursements, and how many banking days to process?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1219,
+   "b": [
+    { "ask": [ "1. No. Art 37 protects the instructing bank even when it chose the other bank.", "2. Negotiating bank. It should have paid under reserve (or against indemnity) to recover funds if refused.", "3. USD 165,000 (150,000 × 1.1). Art 28 requires at least 110% of CIF value.", "4. Thu 13 Nov 2025. After-hours rolls to Fri 7 Nov (Art 33); 5 banking days skipping Sun 9 Nov end Thu 13 Nov.", "5. URR 725; max 3 banking days after receiving the claim." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1443,
+   "b": [
+    { "gaps": [ [ "UCP 600 articles & trigger?", "39 articles; applies only if stated" ], [ "Checking clock & refusal?", "5 banking days; 1 notice (Art 16d)" ], [ "Arrival after banking hours?", "Rolls to next banking day (Art 33)" ], [ "ISBP 745 / 821 status?", "Standard banking practice, not law" ], [ "Default presentation period?", "21 calendar days; earlier wins" ], [ "Holiday vs force majeure?", "Art 29 extends; Art 36 does not" ], [ "Date that never moves?", "Latest shipment date" ], [ "Min CIF/CIP insurance?", "110% (Art 28); no cover note" ], [ "Reimbursement rules & days?", "URR 725; 3 days; no documents" ] ]
+    }
+   ]
+  }
+ ]
+}

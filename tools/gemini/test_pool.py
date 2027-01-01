@@ -119,6 +119,7 @@ ok('never questions in public', [chat_lane.may(pool.CFG, dict(repo='CAIIB', slug
 ok('no address in public', chat_lane.request('x' * 300 + ' a.b@example.com'), None); ok('steps about Drive are cut', 'Studio-Queue' in chat_lane.request('x' * 300 + '\n## When you are done\nStudio-Queue'), False)
 s['chat_last'] = {'1': T + 79 * MIN}; pool.decide(J, s, T + 80 * MIN); ok('nothing is taken from a chat that works', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
 s['held']['n0']['g'] = s['held']['n1']['g'] = '2'; s['tried'] = {'n0': ['1']}; pool.decide(J, s, T + 81 * MIN); ok('a working chat gets what others have not begun', [s['held'][k]['g'] for k in ('n0', 'n1')], ['1', '1'])
+ok('the writer of the notes does not check them', pool.heard_by('c', {'c': dict(slug='NOTESCHECK_BFM_A09'), 'w': dict(slug='NOTES_BFM_A09')}, {'held': {}, 'last': {'w': '3'}}), {'3'})
 text = 'y' * 300; J = {'a': dict(job(T, slug='NOTES_A1'), repo='CAIIB', name='to_gemini_r2.md', folder='F')}; kept = {}; s = dict(held={'a': dict(g='2')})
 chat_lane.api = lambda p, *a: [dict(name=chat_lane.key(J['a']) + '.md', sha='1')] if p.startswith('contents') else dict(content=chat_lane.base64.b64encode(text.encode()).decode())
 ok('an answer on GitHub is carried to its request once', (chat_lane.collect(pool.CFG, s, J, kept.__setitem__), chat_lane.collect(pool.CFG, s, J, kept.__setitem__), kept, s['held']['a']['g']), ([chat_lane.key(J['a']) + '.md'], [], {'F/from_gemini_r2.md': text}, '1'))

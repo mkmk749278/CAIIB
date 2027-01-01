@@ -1,0 +1,116 @@
+{
+ "id": "C08",
+ "title": "Forwards, currency futures & IRF sums",
+ "line": "Distinguish OTC from exchange, hedge bonds, and compute MTM.",
+ "video": "C08",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Forwards & Futures", "arms": [ [ "Users & OTC", [ "Market risk; RBI referee", "Non-retail: ₹500 cr NW", "OTC custom; exchange CCP" ] ], [ "FX futures", [ "USD 1,000 lot; ₹0.0025 tick", "MTM T+1; FBIL T+2", "Stops 2 days pre-end" ] ], [ "IRF & bonds", [ "₹2 lakh lot; sell hedges", "Duration ratio sets lots", "Bond fwd: May 2025 G-sec" ] ], [ "RBI rules", [ "USD 5 mn doc-free (2026)", "No cancelled rebooking", "Unpaid = NPA at 90 days" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Derivatives, laws & users",
+   "at": 95,
+   "b": [
+    { "p": "Defined in Section 45U RBI Act and Section 2(ac) SCRA. Derivatives hedge market risk only (never typing errors or legal risk). RBI is the referee."
+    },
+    { "head": [ "User class", "Who qualifies & what is allowed" ], "row": [ [ "Market-makers", "SCBs, PDs, large NBFCs, 5 AIFIs (IR); AD Cat-I banks & licensed PDs (FX)" ], [ "Non-retail", "Regulated financial firms, foreign entities, or ₹500 cr NW OR ₹1,000 cr turnover; may take IR positions without exposure" ], [ "Retail", "Everyone else; may hedge real exposure only (deliverable FX needs exposure for all)" ] ]
+    }
+   ]
+  },
+  {
+   "t": "OTC forwards vs exchange",
+   "at": 347,
+   "b": [
+    { "sides": [ [ "OTC Forward", "Tailored & bilateral", "Custom size/date, counterparty risk, physical delivery, no daily cash." ], [ "Exchange Future", "Standard & cleared", "Fixed lots, Central Counterparty (CCP), initial/ELM margin, daily MTM cash on T+1." ] ]
+    },
+    { "trap": "“An interbank deal on an electronic screen is exchange-traded.” Wrong. Without a recognised stock exchange, it stays OTC."
+    }
+   ]
+  },
+  {
+   "t": "Currency futures & MTM",
+   "at": 615,
+   "b": [
+    { "p": "NSE launched currency futures on 29 Aug 2008 (7 pairs, up to 12 months). Lot = USD 1,000; tick = ₹0.0025; stops 2 working days before month-end (not last Wednesday)."
+    },
+    { "p": "Daily MTM settles T+1 (vs prior day’s settlement); final settlement uses FBIL rate on T+2. Long gains (Final − Futures) × dollars; Short gains (Futures − Final) × dollars. Basis converges to 0 at expiry."
+    },
+    { "trap": "“Multiply paisa move by lots, or use today’s spot rate.” Wrong. Multiply by dollars and ignore spot."
+    }
+   ]
+  },
+  {
+   "t": "Interest Rate Futures (IRF)",
+   "at": 862,
+   "b": [
+    { "p": "Launches: IRF Jun 2003; 10-yr cash-settled Jan 2014; 6-yr & 13-yr Jun 2015. One lot = ₹2 lakh face (2,000 bonds × ₹100)."
+    },
+    { "calc": { "t": "Duration hedge lots (₹10 cr MD 4.5 vs MD 7.5)", "keys": [ "100000000", "×", "4.5", "÷", "200000", "÷", "7.5", "=" ], "a": "300 lots" }
+    },
+    { "trap": "“Buy IRFs to hedge a bond book against rising rates.” Wrong. Rates up = prices down, so sell IRFs short."
+    }
+   ]
+  },
+  {
+   "t": "Bond forwards (2 May 2025)",
+   "at": 1033,
+   "b": [
+    { "p": "Allowed by RBI from 2 May 2025: private OTC forward on dated G-secs (never Treasury Bills) for non-retail clients only (forward sale only to hedge bonds already held)."
+    },
+    { "p": "Quoted by commercial banks and Primary Dealers; SFBs, Payments Banks, LABs, and RRBs are barred. Settled via CCIL delivery or cash. Covered bonds still count for SLR and repo."
+    }
+   ]
+  },
+  {
+   "t": "Four RBI rules for the exam",
+   "at": 1129,
+   "b": [
+    { "head": [ "Rule", "Requirement (as at 31 Dec 2026)" ], "row": [ [ "Doc-free FX hedge", "USD 5 mn across all banks + separate USD 5 mn across exchanges (10 Oct 2026; old USD 100 mn gone); no rebooking cancelled hedges" ], [ "Bank exchange member", "₹500 cr NW, Net NPA ≤ 3%, profit last 3 years, min capital + CCB (not old 10%)" ], [ "FPI IRF limits", "All FPIs combined max ₹5,000 cr net long; short capped at holdings" ], [ "Unpaid derivative", "Turns NPA at 90 days overdue; borrower’s loans at same bank also turn NPA" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Case: Coromandel Pharma hedge",
+   "at": 1310,
+   "b": [
+    { "p": "Exporter expects USD 75,000 at month-end; spot ₹85.40 (distractor); sells month-end USD/INR futures at ₹86.10; final FBIL rate = ₹85.62."
+    },
+    { "calc": { "t": "Lots to sell short", "keys": [ "75000", "÷", "1000", "=" ], "a": "75 lots" }
+    },
+    { "calc": { "t": "Short futures gain (received)", "keys": [ "86.10", "-", "85.62", "=", "×", "75000", "=" ], "a": "₹36,000", "note": "Offsets weaker dollar; ignores spot ₹85.40." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1445,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. Importer buys 30 lots at ₹86.25 (spot ₹85.80); final FBIL ₹85.90. Profit or loss?", "2. Bank holds ₹4 cr G-secs, sells IRF at ₹100.80, falls to ₹100.30. Futures gain?", "3. An RRB quotes a bond forward on a 91-day T-Bill to a retail firm. How many rules broken?", "4. Trader sells 20 lots at ₹84.80; next day settles ₹84.95. Credit or debit, and ₹?", "5. Company has ₹400 cr net worth and ₹1,200 cr turnover. Retail or non-retail?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1445,
+   "b": [
+    { "ask": [ "1. Loss of ₹10,500 ((85.90 − 86.25) × 30,000). Spot ₹85.80 is a distractor.", "2. ₹2 lakh. 200 lots (4 cr ÷ 2 lakh) × ₹0.50 × 2,000 bonds = ₹2,00,000.", "3. Three rules. RRBs cannot quote, T-Bills are barred, and client must be non-retail.", "4. Debit of ₹3,000 ((84.95 − 84.80) × 20,000). Short loses when dollar rises.", "5. Non-retail. Rule is ₹500 cr NW or ₹1,000 cr turnover." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1620,
+   "b": [
+    { "gaps": [ [ "Non-retail thresholds?", "₹500 cr NW or ₹1,000 cr turnover" ], [ "FX lot, tick, expiry?", "USD 1,000; ₹0.0025; 2 days pre-end" ], [ "MTM vs final clock?", "MTM T+1; final FBIL T+2" ], [ "IRF lot & bond hedge?", "₹2 lakh; sell IRF short" ], [ "Bond forwards (May 2025)?", "Dated G-secs, non-retail; SLR intact" ], [ "Doc-free FX (Oct 2026)?", "USD 5 mn banks + USD 5 mn exchanges" ], [ "Cancelled FX rebooking?", "Barred; rollover at maturity only" ], [ "Bank FX member gates?", "₹500 cr NW, ≤3% NNPA, 3-yr profit, CCB" ], [ "Unpaid derivative NPA?", "90 days; borrower loans turn NPA" ] ]
+    }
+   ]
+  }
+ ]
+}

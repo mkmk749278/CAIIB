@@ -1,0 +1,128 @@
+{
+ "id": "C02",
+ "title": "Call money, repo, TREPS, CP, CD & bills",
+ "line": "Place every money-market tool, check limits, and compute yields.",
+ "video": "LG7JvFgOycs",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Money Market (≤ 1 Year)", "arms": [ [ "Unsecured", [ "Call, Notice, Term Money", "Board caps: SCBs & SFBs", "365d year; MIBOR on NDS" ] ], [ "Repo & TREPS", [ "1d to 1yr DvP; no related", "Municipal: 2% haircut", "TREPS replaced CBLO" ] ], [ "CP & CD", [ "Min ₹5 lakh; 7d buyback", "CP: A3, no ₹4 cr floor", "AIFI CDs: no buyback" ] ], [ "Bills & OMO", [ "Genuine usance bills only", "Never repo collateral", "OMO: buy injects, sell absorbs" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Call, Notice & Term Money",
+   "at": 55,
+   "b": [
+    { "head": [ "Market", "Tenor", "Who participates (30 Nov 2026)" ], "row": [ [ "Call Money", "Overnight (next working day)", "Banks and standalone Primary Dealers (PDs) only" ], [ "Notice Money", "2 to 14 days inclusive", "Banks and standalone Primary Dealers only" ], [ "Term Money", "15 days to 1 year", "Banks, PDs, AIFIs, eligible NBFCs; corporates lend only; Payments Banks borrow only" ] ]
+    },
+    { "p": "All three are unsecured (direct counterparty risk). Hours: 9 am to 7 pm; off-NDS Call trades reported in 15 minutes; FBIL publishes overnight MIBOR (used in OIS); 365-day year."
+    }
+   ]
+  },
+  {
+   "t": "Unsecured borrowing limits",
+   "at": 138,
+   "b": [
+    { "head": [ "Participant", "Borrowing limit (30 Nov 2026)" ], "row": [ [ "Commercial & SFBs", "Board-approved limits within interbank norms" ], [ "RRBs & Payments Banks", "100% fortnightly average, 125% single-day peak of capital funds" ], [ "Co-operative Banks", "2% of previous financial year’s aggregate deposits" ], [ "Standalone PDs", "225% NOF (Call/Notice); 400% NOF (Term + ICDs)" ], [ "Eligible NBFCs", "200% of Net Owned Fund (NOF) in Term Money" ] ]
+    },
+    { "trap": "“Commercial banks and SFBs are capped by RBI at 100%/125%.” Wrong. Both use Board-approved limits now."
+    }
+   ]
+  },
+  {
+   "t": "Market Repo & TREPS",
+   "at": 425,
+   "b": [
+    { "p": "Section 45U RBI Act; Nov 2025 Directions (excludes LAF/MSF): 1 day to 1 year, T+0/T+1 Delivery versus Payment (DvP), OTC reported in 15 min. Individuals/HUFs barred."
+    },
+    { "head": [ "Collateral / rule", "Detail" ], "row": [ [ "Eligible collateral", "G-secs, listed corporate bonds, CP/CD (min 1.5% haircut), Debt ETFs, Municipal bonds (min 2% haircut)" ], [ "CRR / SLR relief", "Only G-sec repos are exempt; corporate-bond repos count as liabilities" ], [ "TREPS (2018)", "Replaced CBLO; Clearcorp screen, CCIL Tri-Party Agent & CCP, ₹5 lakh lot" ] ]
+    },
+    { "trap": "“Borrow in repo against a subsidiary’s listed bonds.” Wrong. Own or related-entity securities are strictly barred."
+    }
+   ]
+  },
+  {
+   "t": "Two-year-count G-sec repo sum",
+   "at": 626,
+   "b": [
+    { "p": "G-sec face value ₹10 cr, clean ₹99, coupon 7.2%, 50 days accrued, haircut 2%, repo 6%, 10 days."
+    },
+    { "calc": { "t": "Dirty price (360-day bond year)", "keys": [ "7.2", "×", "50", "÷", "360", "+", "99", "=" ], "a": "₹100", "note": "Value = ₹10 cr; after 2% haircut cash = ₹9.80 cr." }
+    },
+    { "calc": { "t": "10-day repo interest (365-day year)", "keys": [ "98000000", "×", "0.06", "×", "10", "÷", "365", "=" ], "a": "₹1,61,096", "note": "Repay ₹9,81,61,096. Two day-counts: 360 bond, 365 repo." }
+    }
+   ]
+  },
+  {
+   "t": "Commercial Paper (CP)",
+   "at": 853,
+   "b": [
+    { "head": [ "CP feature", "RBI 2024 rule" ], "row": [ [ "Form, tenor & lot", "Unsecured demat discount note; 7d to 1yr; ₹5 lakh multiples; T+4" ], [ "Eligible issuers", "Companies, NBFCs, InvITs/REITs, AIFIs; co-ops/LLPs (₹100 cr+ NW); no trusts; all loans Standard" ], [ "Rating & IPA", "Min A3 (dual-rating dropped); bank IPA funded by 3 pm (no grace); F-TRAC" ], [ "Buyback & caps", "Buyback after 7 days (not 30); individuals/HUFs max 25% primary" ], [ "Default bar", "No fresh CP until repayment or 6 months, whichever is earlier" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Certificate of Deposit (CD)",
+   "at": 1138,
+   "b": [
+    { "p": "Negotiable demat note; min ₹5 lakh (not ₹1 lakh); bank CDs attract CRR/SLR; no loans against CDs."
+    },
+    { "sides": [ [ "Bank CDs", "7 days to 1 year", "SCBs, RRBs, SFBs; may buy back after 7 days at market price to all." ], [ "AIFI CDs", "1 to 3 years", "All-India Financial Institutions; strictly barred from buyback." ] ]
+    },
+    { "trap": "“A company can issue a CD, or an AIFI can buy back its CD.” Wrong on both."
+    }
+   ]
+  },
+  {
+   "t": "Bill rediscounting & OMO",
+   "at": 1300,
+   "b": [
+    { "sides": [ [ "Bill rediscounting", "Genuine usance only", "Usance trade bills held by other banks; NBFCs only commercial vehicles/2-3 wheelers; no accommodation/services bills; never repo collateral." ], [ "OMO", "Durable liquidity", "RBI buys G-secs outright to inject liquidity; sells outright to absorb liquidity." ] ]
+    },
+    { "key": "Discounted or rediscounted bills can never be pledged in repo."
+    }
+   ]
+  },
+  {
+   "t": "Case: Deccan Bank treasury",
+   "at": 1434,
+   "b": [
+    { "p": "14d repo on ₹160 cr CP (1.5% haircut) at 6.5%; ₹180 cr overnight call at 5.85%; 60d CP at ₹98.80."
+    },
+    { "calc": { "t": "Repo 1st-leg cash", "keys": [ "160", "×", "0.985", "=" ], "a": "₹157.6 crore", "note": "14d interest ₹39.29 lakh -> payback ₹157.9929 cr." }
+    },
+    { "calc": { "t": "60-day CP yield (on issue price)", "keys": [ "1.2", "÷", "98.8", "×", "365", "÷", "60", "×", "100", "=" ], "a": "7.39%", "note": "Call 1d interest: 180 cr × 5.85% ÷ 365 = ₹2,88,493." }
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1627,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. A 180-day CP is issued at ₹96.40 (face ₹100). Find its annual yield.", "2. Krishna Foods has ₹3 cr net worth, A3 rating, all loans Standard. Can it issue CP?", "3. An eligible NBFC has ₹650 cr NOF. Max Term Money borrowing?", "4. Can a bank pledge rediscounted trade bills as market repo collateral?", "5. An Urban Co-operative Bank has ₹1,500 cr previous-year deposits. Combined Call/Notice/Term cap?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1627,
+   "b": [
+    { "ask": [ "1. 7.57% (3.60 ÷ 96.40 × 365 ÷ 180 × 100). Always divide discount by issue price.", "2. Yes. No ₹4 cr net-worth floor for companies now; A3 and all Standard suffice.", "3. ₹1,300 crore (650 × 2). Eligible NBFCs may borrow up to 200% of NOF in Term Money.", "4. No. Discounted or rediscounted bills are strictly barred as repo collateral.", "5. ₹30 crore (1,500 × 0.02). Co-operative banks are capped at 2% of prior-year deposits." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1815,
+   "b": [
+    { "gaps": [ [ "Call, Notice, Term tenors?", "1d; 2 to 14d; 15d to 1yr (365-day year)" ], [ "SCB & SFB call borrowing cap?", "Board-approved limits (not 100%/125%)" ], [ "PD & NBFC borrowing caps?", "PD 225% Call/Notice, 400% Term; NBFC 200%" ], [ "Repo haircuts (Muni & CP/CD)?", "Municipal 2%; CP/CD 1.5%; no related bonds" ], [ "G-sec repo two day-counts?", "360d bond accrued; 365d repo interest" ], [ "CP/CD min lot & buyback?", "₹5 lakh; 7d lock-in (AIFI CDs no buyback)" ], [ "CP individuals/HUF cap?", "25% primary; default bar 6m/repaid earlier" ], [ "Bill rediscounting eligible?", "Genuine usance bills held by other banks" ], [ "OMO inject vs absorb?", "Buy outright injects; sell outright absorbs" ] ]
+    }
+   ]
+  }
+ ]
+}

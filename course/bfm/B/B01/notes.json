@@ -1,0 +1,190 @@
+{
+ "id": "B01",
+ "title": "Risk types, losses and two books",
+ "line": "Sort bank risks, separate two losses, and assign the right book.",
+ "video": "Hx70MAFYxr8",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Bank risks and two books", "arms": [ [ "Losses", [ "Expected: pricing, provisions", "Unexpected: capital" ] ], [ "Credit", [ "Default and downgrade", "Counterparty and Herstatt", "Country and transfer" ] ], [ "Market & cash", [ "4 prices in Basel", "Funding, time, call" ] ], [ "Interest rate", [ "7 types to tell apart", "Gap, basis, yield curve" ] ], [ "Ops & whole bank", [ "Legal in, rep/strat out", "Model and climate risk" ] ], [ "Two books", [ "Trading = HFT only", "Promises can crystallise" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Risk is not the same as loss",
+   "at": 108,
+   "b": [
+    { "p": "Risk is **uncertainty** that outcomes differ from expected. Banks manage risk: identify, measure, monitor, control."
+    },
+    { "sides": [ [ "Average yearly loss", "Expected loss", "Covered by **pricing** and **provisions**." ], [ "Surprise spike", "Unexpected loss", "Absorbed by **capital**." ] ]
+    },
+    { "p": "Risk, capital and return move together. **RAROC** (risk-adjusted return on capital) compares deals on one scale."
+    },
+    { "trap": "Charging a huge, sudden fraud to provisions. It is unexpected, so it eats **capital**."
+    }
+   ]
+  },
+  {
+   "t": "Credit risk beyond default",
+   "at": 358,
+   "b": [
+    { "p": "Credit risk is **inability** (cannot pay) or **unwillingness** (will not pay) to meet commitments."
+    },
+    { "head": [ "Level / type", "What it means" ], "row": [ [ "Transaction / default", "Risk on a single loan" ], [ "Intrinsic risk", "Built into borrowers or industries" ], [ "Concentration risk", "Too much in one group or sector" ], [ "Downgrade / migration", "Credit quality drops, even without default" ] ]
+    },
+    { "key": "A bond downgraded with every interest paid is still credit risk."
+    }
+   ]
+  },
+  {
+   "t": "Counterparty and Herstatt",
+   "at": 429,
+   "b": [
+    { "sides": [ [ "While deal is open", "Counterparty risk", "Also pre-settlement or replacement cost risk. **Bilateral**: either side can lose on a forward." ], [ "On payment day", "Settlement risk", "Also **Herstatt risk** (1974). You pay, other leg never arrives. Full amount lost." ] ]
+    },
+    { "p": "Herstatt is **two risks**: credit (full loss) and liquidity (missing cash today)."
+    },
+    { "trap": "Calling a paid-away FX leg just pre-settlement risk. Once you pay, it is **settlement risk**."
+    }
+   ]
+  },
+  {
+   "t": "Country risk and its parts",
+   "at": 535,
+   "b": [
+    { "head": [ "Risk", "Plain meaning" ], "row": [ [ "Transfer risk", "Core: borrower has cash, govt blocks remittance" ], [ "Sovereign risk", "Lending to a foreign govt (may claim immunity)" ], [ "Political risk", "Foreign govt takes over assets (nationalisation)" ], [ "Cross-border risk", "Borrower lives outside booking country" ], [ "Currency risk", "Exchange rates cut what returns" ] ]
+    },
+    { "key": "One foreign dollar floating-rate loan holds credit, rate, FX and country risk together."
+    }
+   ]
+  },
+  {
+   "t": "Market risk and two books",
+   "at": 682,
+   "b": [
+    { "p": "Market risk: loss from moves in **four prices**: interest rates, FX, equities, commodities (on and off balance sheet)."
+    },
+    { "p": "**General** market risk = whole market moves. **Specific** risk = one issuer alone."
+    },
+    { "trap": "Confining FX and commodity risk to the trading book. Under Basel, only interest rate and equity stay there. **FX and commodity** cover both books."
+    },
+    { "p": "RBI (1999) lists **five** market risks: includes liquidity and interest rate."
+    }
+   ]
+  },
+  {
+   "t": "Three liquidity risks",
+   "at": 773,
+   "b": [
+    { "p": "A profitable bank can still fail if it cannot pay cash due. Funding long assets with short deposits creates liquidity risk."
+    },
+    { "rungs": [ [ "Funding risk", "Deposits", "Withdrawals or non-renewals need replacing" ], [ "Time risk", "Loans", "Expected inflow stops (loan turns NPA)" ], [ "Call risk", "Guarantees", "Contingent promise crystallises, or missed chance" ] ]
+    },
+    { "key": "Funding is deposits. Time is loans. Call is guarantees."
+    }
+   ]
+  },
+  {
+   "t": "Seven interest rate risks",
+   "at": 910,
+   "b": [
+    { "p": "Hits **NII** (net interest income) or **MVE** (market value of equity)."
+    },
+    { "head": [ "Type", "Trigger" ], "row": [ [ "Gap / mismatch", "Amounts or reset dates differ" ], [ "Basis", "Same maturity, different benchmark move" ], [ "Embedded option", "Borrower prepays or depositor breaks FD" ], [ "Yield curve", "Different maturities move unevenly" ], [ "Price", "Selling a bond early at a loss" ], [ "Reinvestment", "Unknown rate for returning cash" ], [ "Net interest position", "Free float balances (natural hedge)" ] ]
+    },
+    { "trap": "Calling equal-amount, same-day benchmark divergence gap risk. It is **basis risk**."
+    }
+   ]
+  },
+  {
+   "t": "Operational risk: Basel rule",
+   "at": 1263,
+   "b": [
+    { "p": "Loss from failed internal **processes, people, systems**, or **external events**."
+    },
+    { "sides": [ [ "Inside Basel ops risk", "Legal risk IN", "Fines, penalties, punitive damages, missing papers, unenforceable contracts." ], [ "Outside Basel ops risk", "Two exclusions", "**Strategic risk** and **reputational risk** stay outside." ] ]
+    },
+    { "p": "RBI notes the top cause is breakdown in internal controls and governance."
+    },
+    { "trap": "Counting news damage after a fraud as operational risk. Fraud is ops; name damage is **reputational**."
+    }
+   ]
+  },
+  {
+   "t": "Whole-bank and look-alikes",
+   "at": 1356,
+   "b": [
+    { "head": [ "Risk", "Meaning" ], "row": [ [ "Compliance", "Fines, loss, bad name from breaking laws" ], [ "Reputational", "Bad view costs business, funding (Pillar 2)" ], [ "Strategic", "Wrong decision or weak execution" ], [ "Systemic", "Domino failure across banks" ], [ "Systematic", "Market-wide risk; diversification cannot cut" ], [ "Unsystematic", "One firm/sector; spreading cuts it" ], [ "Model (Dec 2026)", "Error, wrong use, or outdated model" ] ]
+    },
+    { "p": "**Inherent** risk = before controls. **Residual** risk = after controls. Credit, market, ops are **direct**; strategic, reputational are **indirect**."
+    }
+   ]
+  },
+  {
+   "t": "Climate risk: two paths",
+   "at": 1542,
+   "b": [
+    { "sides": [ [ "Weather and nature", "Physical risk", "**Acute**: floods, storms, heatwaves. **Chronic**: rising seas." ], [ "Low-carbon shift", "Transition risk", "New climate rules, tech, changing demand." ] ]
+    },
+    { "p": "Some add **liability risk** (lawsuits). **COP** = Conference of the Parties."
+    },
+    { "trap": "Calling a borrower downgrade from a subsidy shift compliance risk. It is **transition → credit downgrade**. Compliance needs a bank rule breach."
+    }
+   ]
+  },
+  {
+   "t": "Two books and promises",
+   "at": 1753,
+   "b": [
+    { "head": [ "Category", "Valuation", "Book (since 1 Apr 2024)" ], "row": [ [ "HTM (held to maturity)", "Cost / accrual", "Banking book" ], [ "AFS (available for sale)", "Quarterly, AFS reserve", "Banking book" ], [ "FVTPL (other)", "Straight to P&L", "Banking book" ], [ "HFT (held for trading)", "Daily, P&L", "**Trading book only**" ] ]
+    },
+    { "p": "April 2027 keeps **HFT only**. Off-balance-sheet promises (LC, guarantee) crystallise into **credit + call risk**."
+    },
+    { "trap": "Putting AFS or a subsidiary stake in the trading book. Both sit in the **banking book**."
+    }
+   ]
+  },
+  {
+   "t": "Full case: bonds and loans",
+   "at": 2096,
+   "b": [
+    { "p": "G-secs: HTM ₹400 cr (−3%), AFS ₹300 cr (−2%), HFT ₹200 cr (−1.5%). Loans ₹1,000 cr: EL 1.2%, actual ₹27 cr (floods)."
+    },
+    { "steps": [ [ "Trading book & P&L", "HFT only (₹200 cr). 200 × 0.015 = **₹3 cr** P&L loss." ], [ "AFS reserve", "300 × 0.02 = **₹6 cr** (trims core capital, not P&L)." ], [ "Loan EL and UL", "EL: 1,000 × 0.012 = **₹12 cr**. UL: 27 − 12 = **₹15 cr**." ], [ "Combined hit", "3 + 15 = **₹18 cr**. Flood = acute physical climate risk." ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 2317,
+   "b": [
+    { "p": "Answer all six before turning the page."
+    },
+    { "ask": [ "True or false: FX and commodity risk apply only to the trading book.", "Which model-risk source is missing: model error, wrong use, or…?", "Which is outside Basel ops risk: processes, external fraud, fines, or negative publicity?", "Opening 40 branches without study, plus a global recession: name both risks.", "Open swap fails a week early; then paid INR hours before USD arrives. Name both.", "True or false: HTM bonds are marked to market every quarter." ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 2317,
+   "b": [
+    { "ask": [ "**False.** They apply across both banking and trading books.", "**Outdated model.** A model no longer fits today’s world.", "**Negative publicity.** Reputational risk is excluded; legal fines stay in.", "**Strategic, then systematic.** Bad decision, then market-wide drop.", "**Pre-settlement, then settlement (Herstatt).** Open value vs full paid amount.", "**False.** HTM stays at cost; AFS is quarterly; HFT is daily." ]
+    },
+    { "p": "Missed one? Re-read that page alone."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 2516,
+   "b": [
+    { "p": "Cover the right side. Say each answer, then look."
+    },
+    { "gaps": [ [ "EL vs UL cover?", "EL: pricing, provisions. UL: capital" ], [ "Core of country risk?", "Transfer risk" ], [ "Herstatt risk?", "Settlement risk: credit + liquidity" ], [ "3 liquidity risks?", "Funding, time, call" ], [ "Gap vs basis vs yield curve?", "Mismatch, 2 rates, 2 maturities" ], [ "Basel ops risk IN / OUT?", "Legal IN. Strategic, reputational OUT" ], [ "Systemic vs systematic?", "Domino banks vs market-wide" ], [ "Trading book since Apr 2024?", "HFT only (valued daily)" ], [ "LC devolves = which liquidity?", "Call risk" ] ]
+    }
+   ]
+  }
+ ]
+}

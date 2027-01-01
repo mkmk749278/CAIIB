@@ -1,0 +1,150 @@
+{
+ "id": "B11",
+ "title": "SMA, EWS, Large Exposures & Loan Review",
+ "line": "Tag EWS and SMA, cap large exposures, and run LRM.",
+ "video": "AYfIWm5iXbA",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one map",
+   "b": [
+    { "map": { "root": "Credit Risk Controls", "arms": [ [ "Pre-sanction", [ "Independent appraisal only", "LEI mandatory at ₹5 cr+", "Target-free CRMD on grid" ] ], [ "EWS & SMA", [ "Stock statement ≤ 3 months", "RFA ₹3 cr+ CRILC in 7 days", "CC/OD has no SMA-0 bucket" ] ], [ "Portfolio & LEF", [ "Tier 1: 20% single, 25% group", "Large exposure = 10%+ Tier 1", "Watch macro correlation" ] ], [ "Loan Review", [ "Early weakness detection", "30 to 40% portfolio yearly", "Reports direct to Board" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Pre-sanction credit controls",
+   "at": 122,
+   "b": [
+    { "p": "RBI’s 2025 Credit Risk Management Directions (updated 1 Oct 2026) enforce independent appraisal: never rely on borrower consultants. Infrastructure loans need delay/cost sensitivity tests and genuine equity."
+    },
+    { "head": [ "Control", "Rule" ], "row": [ [ "LEI (20-digit)", "Mandatory for non-individuals at ₹5 crore+ (no new/renew/enhance)" ], [ "Approval Grid", "3 to 4 officers above threshold; escalates with size or weak rating" ], [ "CRMD member", "Credit Risk Management Dept officer with zero volume/profit targets" ], [ "Grid voting", "Majority agreement required; dissent placed on record" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Rating reviews & risk pricing",
+   "at": 260,
+   "b": [
+    { "p": "Review internal credit ratings quarterly or half-yearly, delinked from loan renewal (shorter for weak accounts). Keep rating assignment and approval separate."
+    },
+    { "p": "Risk-based pricing and Risk-Adjusted Return on Capital (RAROC) price loans from expected loss, required capital return, margin, rating, tenor, collateral, and guarantees."
+    },
+    { "trap": "“Internal ratings refresh only at annual renewal, and operating income is a risk-based pricing input.” Wrong on both: ratings are delinked from renewal, and operating income is not a pricing factor."
+    }
+   ]
+  },
+  {
+   "t": "Working capital & CA rules",
+   "at": 408,
+   "b": [
+    { "head": [ "Rule", "Threshold & limit" ], "row": [ [ "Stock statement", "Not older than 3 months for drawing power (4 months = irregular)" ], [ "Limit review", "Within 3 months of due date; unreviewed 180 days = NPA" ], [ "Current account", "At ₹10 crore+ exposure, only ≥10% share banks run CA/OD" ], [ "Non-eligible bank", "Collection account only; remit funds within 2 working days" ], [ "WC loan share", "At ₹150 crore+ fund-based limits, ≥60% as loan component" ] ]
+    }
+   ]
+  },
+  {
+   "t": "EWS & Red Flagged Accounts",
+   "at": 477,
+   "b": [
+    { "p": "Under RBI’s July 2026 Fraud Risk Management Directions, the Board’s Risk Management Committee oversees Early Warning Signals (EWS) and approves alert indicators."
+    },
+    { "head": [ "Stage", "Timeline & threshold" ], "row": [ [ "EWS alert review", "Examine preferably within 30 days" ], [ "Red Flagged Account", "Tag any account on fraud suspicion regardless of loan size" ], [ "CRILC RFA report", "Exposure ₹3 crore+: report on CRILC within 7 days" ], [ "Fraud decision", "Confirm fraud or lift RFA flag ordinarily within 180 days" ] ]
+    }
+   ]
+  },
+  {
+   "t": "SMA buckets & CRILC lines",
+   "at": 529,
+   "b": [
+    { "head": [ "Bucket", "Term loan overdue", "Cash credit / OD over limit" ], "row": [ [ "SMA-0", "1 to 30 days", "None (CC/OD skips SMA-0)" ], [ "SMA-1", "31 to 60 days", "More than 30 to 60 days" ], [ "SMA-2", "61 to 90 days", "61 to 90 days" ] ]
+    },
+    { "p": "At ₹5 crore+: report SMA monthly and defaults every Friday on CRILC. Default starts a 30-day Review Period and Inter-Creditor Agreement (75% value, 60% number); ₹1,500 cr+ plan in 180 days. (Expected Credit Loss rules apply 1 Apr 2027.)"
+    },
+    { "trap": "“A cash credit account 20 days over drawing power is SMA-0.” Wrong. CC/OD has no SMA-0."
+    }
+   ]
+  },
+  {
+   "t": "Portfolio caps & correlation",
+   "at": 726,
+   "b": [
+    { "p": "CRMD tracks rating migration every quarter or half-year to spot quiet book erosion before NPA."
+    },
+    { "head": [ "Portfolio cap / tool", "Limit or role" ], "row": [ [ "REITs exposure", "Max 10% of eligible capital" ], [ "Capital market cap", "Max 40% of eligible capital (direct investment max 20%)" ], [ "Macro correlation", "Steel and cement with separate promoters still share capex risk" ], [ "Credit VaR & active", "99% 1-year VaR; loan sales, securitisation, credit derivatives" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Large Exposures Framework",
+   "at": 791,
+   "b": [
+    { "p": "Under RBI’s 2025 Concentration Risk Management Directions, Large Exposures Framework (LEF) limits are measured strictly on Tier 1 capital."
+    },
+    { "head": [ "Category", "Tier 1 capital limit" ], "row": [ [ "Large Exposure", "10% or more of Tier 1" ], [ "Single counterparty", "20% (Board exceptional +5% = 25%)" ], [ "Connected group", "25% (>50% voting control or economic interdependence)" ] ]
+    },
+    { "trap": "“Single limit is 15% and group limit is 40% of total capital funds.” Wrong. Replaced in April 2019; always use 20% and 25% of Tier 1 only."
+    }
+   ]
+  },
+  {
+   "t": "LEF exemptions & NBFC caps",
+   "at": 884,
+   "b": [
+    { "sides": [ [ "Outside LEF", "Exempt exposures", "GoI, States, RBI, full GoI guarantees, intraday interbank, food credit, NABARD/SIDBI shortfall deposits." ], [ "Inside LEF", "NBFC caps", "Single NBFC: 20% of Tier 1. Gold-loan NBFC: 7.5% of capital funds (older rule)." ] ]
+    },
+    { "key": "Full GoI guarantee (principal + interest) sits outside the LEF cap."
+    }
+   ]
+  },
+  {
+   "t": "Case: Alpha Steel & Beta Power",
+   "at": 1094,
+   "b": [
+    { "p": "Equity ₹4,200 cr, reserves ₹2,800 cr, Tier 2 ₹2,500 cr. Alpha (₹1,100 cr + ₹450 cr guarantee) owns 60% of Beta (₹300 cr)."
+    },
+    { "calc": { "t": "Tier 1 base (ignore Tier 2)", "keys": [ "4200", "+", "2800", "=" ], "a": "₹7,000 crore" }
+    },
+    { "calc": { "t": "Normal 20% single cap", "keys": [ "7000", "×", "0.2", "=" ], "a": "₹1,400 crore", "note": "Alpha ₹1,550 cr needs Board nod (inside 25% = ₹1,750 cr)." }
+    },
+    { "calc": { "t": "Group breach over ₹1,750 cr", "keys": [ "1550", "+", "300", "-", "1750", "=" ], "a": "₹100 crore", "note": "₹1,850 cr = 26.43%; Beta ₹300 cr < ₹700 cr 10% LE." }
+    }
+   ]
+  },
+  {
+   "t": "Loan Review Mechanism (LRM)",
+   "at": 1302,
+   "b": [
+    { "key": "Primary objective: early detection of weakness and deterioration in loan accounts."
+    },
+    { "head": [ "LRM rule", "Requirement" ], "row": [ [ "Independence", "No sanctioning role; report directly to Board or Board Committee" ], [ "Annual coverage", "At least 30 to 40% of total book (all above cut-off + group + 5 to 10% small/retail sample)" ], [ "Fresh high-value", "Review in 3 to 6 months of sanction (3 months for large accounts)" ], [ "Ongoing cycle", "High-risk: 3 months; average: 6 months; low-risk: 1 year" ], [ "Where conducted", "On-site at sanctioning branch; no borrower factory visit needed" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Your turn",
+   "at": 1516,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "1. A ₹2 crore account shows EWS fraud signs. Can it be red-flagged, and must it go on CRILC?", "2. Tier 1 is ₹6,500 crore and Tier 2 is ₹1,500 crore. What is the normal single LEF limit?", "3. A term loan instalment is 40 days overdue. Which SMA bucket?", "4. Total book is ₹12,000 crore (₹3,000 crore smaller loans). Minimum 5% LRM random sample?", "5. A cash credit account is 45 days over drawing power. Which SMA bucket?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1516,
+   "b": [
+    { "ask": [ "1. Red-flag yes; CRILC no. Any size can be RFA, but CRILC RFA reporting starts at ₹3 crore.", "2. ₹1,300 crore (6,500 × 0.20). LEF uses 20% of Tier 1 only, ignoring Tier 2.", "3. SMA-1. Term loans 31 to 60 days overdue sit in SMA-1.", "4. ₹150 crore (3,000 × 0.05). The 5 to 10% sample applies to smaller loans below cut-off.", "5. SMA-1. Cash credit skips SMA-0 and enters SMA-1 after 30 days." ]
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1770,
+   "b": [
+    { "gaps": [ [ "₹3 cr, ₹5 cr, ₹10 cr?", "RFA; LEI/CRILC SMA; CA rule" ], [ "Max stock statement age?", "3 months (unreviewed 180d = NPA)" ], [ "EWS & RFA timelines?", "EWS ≤ 30d; RFA CRILC in 7d" ], [ "CC/OD SMA-0 bucket?", "None; SMA-1 after 30 days" ], [ "LEF single & group caps?", "20% (25% Board) & 25% Tier 1" ], [ "Large Exposure line?", "10%+ of Tier 1 capital" ], [ "Gold-loan NBFC cap?", "7.5% capital funds (NBFC 20% T1)" ], [ "LRM primary objective?", "Early detection of account weakness" ], [ "LRM coverage & report?", "30 to 40% yearly; direct to Board" ] ]
+    }
+   ]
+  }
+ ]
+}

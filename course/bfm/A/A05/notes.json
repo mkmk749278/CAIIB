@@ -1,0 +1,186 @@
+{
+ "id": "A05",
+ "title": "Forward rates, options and usance bills",
+ "line": "Date forwards, price points, pick option dates, buy usance bills.",
+ "video": "Xwj_-u08HjY",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Pricing money that moves later", "arms": [ [ "Value dates", [ "Spot: second working day", "Forwards count from spot", "Known back, sudden forward" ] ], [ "Swap points", [ "Small then big: add", "Big then small: cut", "Reflects the interest gap" ] ], [ "Option period", [ "One month at most", "Customer picks the day", "Bank picks best date" ] ], [ "Usance bills", [ "Usance plus transit days", "Round in bank’s favour", "Then apply bill margin" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Value dates and spot",
+   "at": 47,
+   "b": [
+    { "p": "Every deal has a deal date and a **value date** (when money moves)."
+    },
+    { "rungs": [ [ "Forward", "After spot", "Counts from spot" ], [ "Spot", "Day 2", "Second working day" ], [ "Tom", "Day 1", "Next working day" ], [ "Cash / ready", "Day 0", "Same day" ] ]
+    },
+    { "p": "Deal Thu 3 Dec: Saturday is closed, so spot is **Mon 7 Dec**."
+    },
+    { "trap": "Counting a European holiday on USD/INR. Only India and US holidays count."
+    }
+   ]
+  },
+  {
+   "t": "Holiday rules on delivery",
+   "at": 112,
+   "b": [
+    { "p": "A one-month forward from Monday 7 Dec falls on **7 Jan**."
+    },
+    { "sides": [ [ "≥ 3 working days ahead", "Known holiday", "Pulls delivery **back** to the working day before." ], [ "No advance notice", "Sudden holiday", "Pushes delivery **forward** to the next working day." ] ]
+    },
+    { "key": "Known pulls back, sudden pushes forward."
+    },
+    { "p": "This applies to a fixed delivery date and the last day of an option period."
+    }
+   ]
+  },
+  {
+   "t": "Forward vs currency future",
+   "at": 152,
+   "b": [
+    { "sides": [ [ "Over the counter (OTC)", "Bank forward", "Any amount and any date, agreed directly with the bank." ], [ "On an exchange", "Currency future", "Standard terms. Deposit topped up daily. Clearing corporation guarantees deals." ] ]
+    },
+    { "key": "Forwards are custom bank deals. Futures are standard exchange deals."
+    }
+   ]
+  },
+  {
+   "t": "Premium, discount and points",
+   "at": 222,
+   "b": [
+    { "p": "Forward rate = spot plus or minus **points** (also called swap points)."
+    },
+    { "sides": [ [ "Small then big", "Premium: add", "Dollar costs more later. Example: 0.36 / 0.39." ], [ "Big then small", "Discount: cut", "Dollar costs less later. Example: 0.24 / 0.20." ] ]
+    },
+    { "trap": "Reading **28 / 32** as 28 and 32 paise on a four-decimal quote like 83.2500. Match decimals: 0.0028 and 0.0032."
+    }
+   ]
+  },
+  {
+   "t": "Price forwards from points",
+   "at": 303,
+   "b": [
+    { "p": "Spot 85.60 / 85.62. Two-month points 0.36 / 0.39 (small then big, so add)."
+    },
+    { "calc": { "t": "Two-month forward bid", "keys": [ "85.60", "+", "0.36", "=" ], "a": "85.96" }
+    },
+    { "calc": { "t": "Two-month forward ask", "keys": [ "85.62", "+", "0.39", "=" ], "a": "86.01" }
+    },
+    { "trap": "Using a **cash-to-spot** line for forwards. Ignore it. With a flat margin, cut it from bid (export) or add to ask (import)."
+    }
+   ]
+  },
+  {
+   "t": "Why the dollar costs more",
+   "at": 377,
+   "b": [
+    { "p": "Not a rupee-fall guess. The **interest rate gap** drives the premium. Forward = spot × rupee growth ÷ dollar growth."
+    },
+    { "calc": { "t": "3m forward: spot 85.60, INR 6.5%, USD 4.5%", "keys": [ "85.60", "×", "1.01625", "÷", "1.01125", "=" ], "a": "86.0232", "note": "Quarter year: 6.5 ÷ 4 = 1.625%; 4.5 ÷ 4 = 1.125%." }
+    },
+    { "key": "The higher-interest currency trades at a forward discount."
+    }
+   ]
+  },
+  {
+   "t": "Annualised premium and parity",
+   "at": 499,
+   "b": [
+    { "calc": { "t": "Annualised premium % (3m)", "keys": [ "86.0232", "−", "85.60", "÷", "85.60", "×", "4", "×", "100", "=" ], "a": "1.98%" }
+    },
+    { "calc": { "t": "Reverse: 83.50, 2.4% p.a., 2 months", "keys": [ "83.50", "×", "1.004", "=" ], "a": "83.8340", "note": "2.4 ÷ 12 × 2 = 0.4%." }
+    },
+    { "p": "Saudi riyal at higher rate than rupee trades at a **discount**. Parity holds fully only if both currencies are freely convertible."
+    }
+   ]
+  },
+  {
+   "t": "Option period: bank’s best",
+   "at": 692,
+   "b": [
+    { "p": "Window is **at most one month**. First and last dates are stated. Customer picks the delivery day (except non-deliverable derivatives)."
+    },
+    { "head": [ "Bank side and rate", "Date bank picks", "Why" ], "row": [ [ "Sells at premium", "Last date", "Highest rupee rate" ], [ "Buys at premium", "First date", "Lowest rupee rate" ], [ "Buys at discount", "Last date", "Biggest cut, lowest rate" ], [ "Sells at discount", "First date", "Smaller cut, higher rate" ] ]
+    },
+    { "trap": "Using the **mid-point** of the window. The bank always prices at the date that favours itself."
+    }
+   ]
+  },
+  {
+   "t": "Option period sums",
+   "at": 754,
+   "b": [
+    { "p": "Importer buys **50,000 dollars**, second month. Premium, so bank picks last date (86.01)."
+    },
+    { "calc": { "t": "TT selling (0.12% margin)", "keys": [ "86.01", "×", "1.0012", "=" ], "a": "86.1132", "note": "Rounded to 4 decimals: × 50,000 = ₹43,05,660." }
+    },
+    { "p": "Exporter sells, third month. 2m bid 85.96, 3m bid 86.14, TT buying 0.08%. Bank picks **2m bid**."
+    },
+    { "calc": { "t": "Exporter’s rate", "keys": [ "85.96", "×", "0.9992", "=" ], "a": "85.8912" }
+    }
+   ]
+  },
+  {
+   "t": "Usance bills and transit",
+   "at": 969,
+   "b": [
+    { "p": "Wait = usance + **normal transit period** (FEDAI, Foreign Exchange Dealers’ Association of India)."
+    },
+    { "head": [ "Bill type", "Transit" ], "row": [ [ "Foreign currency, no LC", "25 days" ], [ "Rupee bill, no LC", "20 days" ], [ "Rupee bill under LC", "3, 7 or 20 days" ], [ "Exports, UN guidelines", "Max 120 days" ] ]
+    },
+    { "p": "Premium buy: round **down** to completed months. Discount buy: round **up**. Fixed due date: no transit added."
+    },
+    { "p": "Quarter-paisa rounding: 68.4871 → **68.4875**."
+    }
+   ]
+  },
+  {
+   "t": "Full case: Tiruppur firm",
+   "at": 1128,
+   "b": [
+    { "p": "Spot 84.0000 / 84.0400. 6m rates: INR 6%, USD 2%. Points: 2m 0.32 / 0.36, 3m 0.48 / 0.52. Bill buy 0.15%, TT sell 0.10%."
+    },
+    { "steps": [ [ "6m parity", "84.00 × 1.03 ÷ 1.01 = 85.6634 (prem ₹1.6634)" ], [ "Wait (60d sight, no LC)", "60 + 25 = 85 days → 2m bid (premium)" ], [ "30,000 dollar bill", "84.32 × 0.9985 = 84.1935 → **₹25,25,805**" ], [ "10,000 dollar 3m sell", "84.56 × 1.001 = 84.6446 → **₹8,46,446**" ] ]
+    },
+    { "key": "Usance plus transit, rounded in bank’s favour, then margin."
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 1402,
+   "b": [
+    { "p": "Work all six on paper before checking the next page."
+    },
+    { "ask": [ "Spot 84.1200 / 84.1600, 1m swap points 35 / 30. What is the 1m forward selling rate?", "True or false: a known holiday moves delivery to the next working day.", "Spot 90.00, 3m forward 90.67. Annualised forward premium %?", "Spot 82.50 / 82.52, cash-to-spot 4 / 6, 3m points 45 / 50, flat margin 5 paise. Export rate?", "FCY bill, no LC, 30 days sight at a premium. Which month’s bid?", "Bank sells at a discount in an option period. First date or last?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 1402,
+   "b": [
+    { "ask": [ "**84.1570.** Falling points = discount; 30 is 0.0030 off the ask.", "**False.** Known pulls back; only a sudden holiday pushes forward.", "**2.98%.** (90.67 − 90) ÷ 90 × 4 × 100 = 2.9778%.", "**82.90.** Ignore cash-to-spot; 82.50 + 0.45 − 0.05.", "**1 month.** 30 + 25 = 55 days; round down at a premium.", "**First date.** Smaller discount leaves a higher selling rate." ]
+    },
+    { "p": "Missed one? Return to that single page."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 1671,
+   "b": [
+    { "p": "Cover the right side. Say each answer, then check."
+    },
+    { "gaps": [ [ "Spot value date?", "Second working day after deal" ], [ "Forwards count from?", "Spot date, not deal date" ], [ "Known vs sudden holiday?", "Known back, sudden forward" ], [ "Small then big points?", "Premium: add to spot" ], [ "Higher-interest currency?", "Trades at a forward discount" ], [ "Max option period?", "One month at most" ], [ "Option period rate?", "Bank’s best date" ], [ "FCY bill no LC transit?", "25 days" ], [ "Fixed due date bill?", "No transit added" ] ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "A00",
+ "title": "Forex basics, value dates and rupee rate",
+ "line": "Define forex, name value dates, and explain how India’s rate moves.",
+ "video": "f5Q3DmhqEmE",
+ "rule": "Rules as at 31 December 2026",
+ "pages": [
+  {
+   "t": "The class on one page",
+   "b": [
+    { "map": { "root": "Foreign exchange basics", "arms": [ [ "FEMA & quotes", [ "Money plus three pockets", "Direct quote; inverse 1 ÷ rate", "GBP, EUR, AUD, NZD indirect" ] ], [ "Market & risk", [ "OTC, 24h; interbank and merchant", "Transaction, translation, economic" ] ], [ "Value dates", [ "Cash T+0, Tom T+1, Spot T+2", "Forward counts from spot", "Skip weekends and both holidays" ] ], [ "Rates & RBI", [ "Supply, demand, inflation, parity", "Market rate since March 1993", "RBI calms swings; FBIL benchmark" ] ] ] }
+    }
+   ]
+  },
+  {
+   "t": "Foreign currency vs forex",
+   "at": 158,
+   "b": [
+    { "p": "Under **FEMA 1999** (in force June 2000; replaced FERA 1973), currency includes cheques, drafts, cards, and bills. Only **currency notes** means notes and coins."
+    },
+    { "head": [ "Term", "What it covers" ], "row": [ [ "Foreign currency", "Any currency other than Indian currency" ], [ "Pocket 1", "Deposits/balances in foreign currency" ], [ "Pocket 2", "Rupee paper paid out in foreign currency" ], [ "Pocket 3", "Paper drawn abroad, payable in rupees" ] ]
+    },
+    { "trap": "A **London draft** payable in rupees is forex (Pocket 3). A Chennai draft paid in Mumbai in rupees is **not** forex."
+    }
+   ]
+  },
+  {
+   "t": "Direct and indirect quotes",
+   "at": 365,
+   "b": [
+    { "p": "India uses **direct quotes**: rupees per 1 foreign unit. **Indirect (inverse)** is foreign units per ₹1."
+    },
+    { "calc": { "t": "Inverse of ₹85 per dollar", "keys": [ "1", "÷", "85", "=" ], "a": "0.0118", "note": "Calculator shows 0.0117647; round to 4 decimals." }
+    },
+    { "key": "Four currencies quoted per unit against USD: **GBP, EUR, AUD, NZD**."
+    },
+    { "p": "Rates between two non-quoted currencies are built via USD as a **cross rate**."
+    }
+   ]
+  },
+  {
+   "t": "Strong vs weak rupee",
+   "at": 481,
+   "b": [
+    { "sides": [ [ "More ₹ per dollar", "Weaker rupee", "Each rupee buys less. Exporters gain; importers pay more." ], [ "Fewer ₹ per dollar", "Stronger rupee", "Each rupee buys more. Importers gain; exporters get less." ] ]
+    },
+    { "p": "Moving from ₹85.20 to ₹85.65 per dollar means the rupee fell a little overnight."
+    }
+   ]
+  },
+  {
+   "t": "OTC market and two floors",
+   "at": 531,
+   "b": [
+    { "p": "Forex is **over-the-counter (OTC)**: screen-based, no building, open 24 hours on weekdays. Onshore India hours: **9 a.m. to 5 p.m.**"
+    },
+    { "head": [ "Category", "Details" ], "row": [ [ "Six players", "RBI, banks, companies, funds, brokers, individuals" ], [ "Interbank floor", "Wholesale deals between banks (USD mio = millions)" ], [ "Merchant floor", "Any customer deal = interbank rate + bank margin" ] ]
+    },
+    { "key": "OTC means no exchange in the middle, not your branch counter."
+    }
+   ]
+  },
+  {
+   "t": "Five motives and arbitrage",
+   "at": 598,
+   "b": [
+    { "p": "Five reasons to trade: trade, investment, **hedging** (protecting), **speculation** (betting), and **arbitrage** (locking a price gap)."
+    },
+    { "p": "Two centres: **simple** arbitrage. Three or more currencies: **compound** arbitrage."
+    },
+    { "calc": { "t": "Simple arbitrage profit on USD 10,000", "keys": [ "84.35", "−", "84.20", "=", "×", "10000", "=" ], "a": "₹1,500" }
+    }
+   ]
+  },
+  {
+   "t": "Three types of forex risk",
+   "at": 716,
+   "b": [
+    { "p": "Forex risk is loss from adverse exchange-rate moves on open positions."
+    },
+    { "head": [ "Type", "Where it hits" ], "row": [ [ "Transaction risk", "Cash loss on a contracted trade bill or loan" ], [ "Translation risk", "Accounting loss restating overseas books at period end" ], [ "Economic risk", "Long-term hit to future earning power and competitiveness" ] ]
+    }
+   ]
+  },
+  {
+   "t": "Four value dates from FEDAI",
+   "at": 891,
+   "b": [
+    { "p": "FEDAI sets the four **value dates** (settlement days):"
+    },
+    { "rungs": [ [ "Forward", "Beyond spot", "Counted from spot date, not deal date" ], [ "Spot (default)", "T + 2", "Second working day after deal" ], [ "Tom", "T + 1", "Next working day" ], [ "Cash / Ready", "T + 0", "Same day" ] ], "mid": 1
+    },
+    { "trap": "**Spot** does not mean today. A Monday spot deal settles **Wednesday**; Friday spot settles **Tuesday** (Saturday never counts)."
+    }
+   ]
+  },
+  {
+   "t": "Holidays and forward dates",
+   "at": 1044,
+   "b": [
+    { "p": "For a USD/INR deal, **both** India and the US must be open on settlement day. Ignore third-country holidays (like EU or Japan)."
+    },
+    { "sides": [ [ "Known ≥ 3 working days", "Go back", "Customer forward settles on the prior working day." ], [ "Sudden holiday", "Go forward", "Customer forward settles on the next working day." ] ]
+    },
+    { "trap": "On a USD/INR Thursday spot deal, skip a US Friday holiday, but **do not** skip a Japan Monday holiday."
+    }
+   ]
+  },
+  {
+   "t": "Case: Friday Tom branch deal",
+   "at": 1217,
+   "b": [
+    { "p": "Friday, **13 March 2026**. Importer books Tom USD 1,50,000 at ₹84.40. Subsidiary needs GBP 5,000 at ₹108.20."
+    },
+    { "steps": [ [ "Tom date", "Skip Sat/Sun: settles **Monday, 16 March 2026**." ], [ "USD cost", "1,50,000 × 84.40 = **₹1,26,60,000**." ], [ "Inverse quote", "1 ÷ 84.40 = **0.0118** USD per ₹1 (4 decimals)." ], [ "GBP cost", "5,000 × 108.20 = **₹5,41,000**." ] ]
+    }
+   ]
+  },
+  {
+   "t": "What moves the rupee rate",
+   "at": 1393,
+   "b": [
+    { "p": "More USD buyers weaken the rupee; more USD sellers strengthen it. Causes fall in three groups:"
+    },
+    { "head": [ "Group", "Examples" ], "row": [ [ "Fundamental", "BoP current/capital, rates, growth, fiscal, FDI" ], [ "Technical", "Govt controls, outflow limits, daily order balance" ], [ "Speculative", "Traders’ mood and rate expectations" ] ]
+    },
+    { "trap": "Higher inflation in India makes the rupee **weaker** (purchasing power parity): each rupee buys less."
+    }
+   ]
+  },
+  {
+   "t": "Interest rate parity trap",
+   "at": 1633,
+   "b": [
+    { "p": "The rate gap between two currencies comes from **RBI policy**, **money-market demand/supply**, and **global rates**."
+    },
+    { "key": "Higher ₹ rate lifts the rupee **today**, but puts it at a **forward discount**."
+    },
+    { "p": "Extra interest earned on ₹ is cancelled by a higher forward USD/₹ rate (e.g., ₹85 spot to ~₹87.50 for 3% gap)."
+    },
+    { "trap": "Under a direct quote, a forward discount is taken off **both** buying and selling rates, never just one."
+    }
+   ]
+  },
+  {
+   "t": "India’s road to market rate",
+   "at": 1785,
+   "b": [
+    { "head": [ "Year", "Step" ], "row": [ [ "Pre-1971", "Par value (fixed Bretton Woods)" ], [ "1971 / 1975", "Linked to GBP, then currency basket" ], [ "Jul 1991", "Official **devaluation** (~18%, 2 rounds)" ], [ "Mar 1992", "LERMS dual rate (40% RBI, 60% market)" ], [ "Mar 1993", "Unified **market-determined** rate" ], [ "Aug 1994", "Current account convertible (IMF Art VIII)" ] ]
+    },
+    { "p": "Today: **managed float**. RBI calms wild swings. **FBIL** (since July 2018) publishes the noon reference rate at ~1:30 p.m."
+    }
+   ]
+  },
+  {
+   "t": "Your turn: six questions",
+   "at": 2133,
+   "b": [
+    { "p": "Answer them on paper first. The next page has the answers."
+    },
+    { "ask": [ "A travellers cheque worded in rupees, paid out in dollars. Foreign exchange, and which pocket?", "A Friday deal for Tom. Which settlement day?", "Which currency is quoted as USD per unit: JPY, CHF, or AUD?", "A foreign subsidiary shows lower ₹ value at year-end with no cash flow. Which forex risk?", "On Fri 27 Mar 2026, Tom USD 2,00,000 at ₹83.50 (no holiday Mon). Date and ₹ amount?", "Was India’s 1991 cut a devaluation or a depreciation?" ]
+    }
+   ]
+  },
+  {
+   "t": "The answers, with the reason",
+   "at": 2133,
+   "b": [
+    { "ask": [ "**Yes, Pocket 2.** Rupee paper paid out in foreign currency.", "**Monday.** Tom is T+1; skip Saturday and Sunday.", "**AUD.** With GBP, EUR, and NZD; JPY and CHF are per USD.", "**Translation risk.** Accounting restatement, not a cash flow.", "**Mon 30 Mar 2026; ₹1,67,00,000.** 2,00,000 × 83.50.", "**Devaluation.** An official cut under a fixed rate." ]
+    },
+    { "p": "Got one wrong? Go back to that page, not to the whole class."
+    }
+   ]
+  },
+  {
+   "t": "The night before the exam",
+   "at": 2428,
+   "b": [
+    { "p": "Cover the right side with your hand. Say each answer, then look."
+    },
+    { "gaps": [ [ "FEMA year & old law?", "1999 (replaced FERA 1973)" ], [ "Four indirect currencies?", "GBP, EUR, AUD, NZD" ], [ "Simple vs compound arbitrage?", "2 centres vs 3+ currencies" ], [ "Spot value date?", "T+2 (skip Sat, Sun, holidays)" ], [ "Forward holiday ≥3 days notice?", "Go back to prior day" ], [ "Higher inflation in India?", "Weaker rupee" ], [ "Higher ₹ interest rate?", "Spot stronger; forward discount" ], [ "Market rate since when?", "March 1993" ], [ "Reference rate publisher?", "FBIL (since July 2018)" ] ]
+    }
+   ]
+  }
+ ]
+}
