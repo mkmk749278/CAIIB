@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""auto.py [--dry]: from a recording to a video in work, with no Claude (owner, 29 Dec 2026: "when I add recordings to the Priyanka folder then auto
+"""auto.py [--clean | --video] [--dry]: from a recording to a video in work, with no Claude (owner, 29 Dec 2026: "when I add recordings to the Priyanka folder then auto
 enhance, auto start video work; final decision and 1080p wait for you"). GitHub job `voice-auto`; the phone worker starts it when a recording arrives.
 
 1. sort_takes.py files every new recording under its class and part.
 2. Every filed part without a cleaned take gets a `voice-enhance` run (one run a class; a part that failed twice is reported, not tried again).
 3. A class with every part cleaned: whisper hears it, every script line is looked for, the stage audio is built, a Gemini gets the video and
    another one the recording to listen to. Two lines in a row that nobody said = the class waits and the status says which.
-4. Status in plain words: Drive CAIIB/VOICE_STATUS.txt; what a person must know goes to the phone (Studio-Queue/worker/voice_note.txt).
+4. Status in plain words: Drive CAIIB/VOICE_STATUS.txt. The phone (Studio-Queue/worker/voice_note.txt) is told only what is new, and how far all is
+   (1 Jan 2027: with 29 classes waiting, the whole list came again and again and always began with the same lines).
+--clean does 1, 2 and 4, --video does 3, as two jobs side by side: on 1 Jan 2027 two videos being started kept free machines idle for an hour.
 For Claude at the final gate: Drive BFM/<ID>/stage/voice_check.txt (weak lines, words that differ from the raw take) and
 _gemini/handoff/VOICE_BFM_<ID>/from_gemini_r1. A class whose video was already started is never touched again here.
 """
@@ -16,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; os.chdir(ROOT); sys.path[:0] = [str(ROOT / 'tools/stage'), str(ROOT / 'tools/video'), str(ROOT / 'tools/voice')]
 from ids import split, drv as drv_of
 seen_as = lambda c: c.replace('_', ':')  # how sort_takes.py writes it
-D = 'tools/drive/drive.sh'; dry = '--dry' in sys.argv; REPO = os.environ.get('GITHUB_REPOSITORY', 'mkmk749278/CAIIB')
+D = 'tools/drive/drive.sh'; dry = '--dry' in sys.argv; CLEAN, VIDEO = '--clean' in sys.argv, '--video' in sys.argv; REPO = os.environ.get('GITHUB_REPOSITORY', 'mkmk749278/CAIIB')
 NUM = set('zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty '
           'fifty sixty seventy eighty ninety hundred thousand lakh lakhs crore crores million billion point percent per cent rupees dollars'.split())
 toks = lambda t: [w for w in re.findall(r'[a-z]+', t.lower().replace("'", '').replace('’', '').replace('^', '')) if w not in NUM]
@@ -116,11 +118,33 @@ def video(c, folder, n):
     subprocess.run([sys.executable, 'tools/stage/start_next.py', '--start', c], check=True)
 
 
+def news(say, n, far, old):
+    """(text for the phone or '', what has been told). Only what a person has to do, a video started, and new recordings; never the whole list again."""
+    new = dict(old, n=max(n, old.get('n', 0))); L = []
+    for c, t in say:
+        x = next((y for y in t.split('; ') if 'READ AGAIN' in y or 'failed twice' in y or 'Gemini is making' in y), '')
+        if x and old.get(c) != x: L.append(f"{c.replace('_', ' ')}: {x}"); new[c] = x
+        elif not x and 'READ AGAIN' in old.get(c, ''): new.pop(c)  # read again since; a second time is told again
+    if 'n' in old and n > old['n']: L.append(f"{n - old['n']} new recording{'s' * (n - old['n'] > 1)} received and filed.")
+    return ('\n'.join(L[:5] + ([f'and {len(L) - 5} more in VOICE_STATUS.txt'] if len(L) > 5 else []) + [far]) if L else ''), new
+
+
+def tell(say, n, far, w):
+    at = 'gd:BFM/_shared/voice_news.json'; text, new = news(say, n, far, json.loads(rc('cat', at, check=False) or '{}'))
+    (w / 'news.json').write_text(json.dumps(new, ensure_ascii=False, indent=1), encoding='utf-8')
+    if text:
+        (w / 'voice_note.txt').write_text(text + '\n', encoding='utf-8')
+        rc('copyto', str(w / 'voice_note.txt'), 'gd:Studio-Queue/worker/voice_note.txt', env={'GDRIVE_CAIIB_FOLDER_ID': 'root'})
+    rc('copyto', str(w / 'news.json'), at)
+
+
 def main():
     subprocess.run([sys.executable, 'tools/voice/studio/build.py'], check=True, stdout=subprocess.DEVNULL)
-    r = subprocess.run([sys.executable, 'tools/voice/sort_takes.py', 'bfm', *(['--dry'] if dry else [])], capture_output=True, text=True)
-    print(r.stdout, r.stderr[-1500:], flush=True)
-    sorted_ok = r.returncode == 0 or 'No new recordings' in r.stderr
+    sorted_ok = True
+    if not VIDEO:
+        r = subprocess.run([sys.executable, 'tools/voice/sort_takes.py', 'bfm', *(['--dry'] if dry else [])], capture_output=True, text=True)
+        print(r.stdout, r.stderr[-1500:], flush=True)
+        sorted_ok = r.returncode == 0 or 'No new recordings' in r.stderr
     drv = {}  # {class: {folder: {part: (time, id)}}}, the newest of two files with one name
     for s, x in [(s, x) for s in ['BFM', *MORE] for x in json.loads(rc('lsjson', '-R', '--files-only', f'gd:{s}', '--include', '/*/{voice,voice_enhanced,stage}/*'))]:
         c, f, name = x['Path'].split('/'); c = c if s == 'BFM' else f'{s}_{c}'; k = drv.setdefault(c, {}).setdefault(f, {}); m = re.fullmatch(r'part_(\d+)\.(mp3|wav)', name); key = int(m[1]) if m else name
@@ -145,10 +169,10 @@ def main():
         busy = [i for i in need if blind or any(f'{c}:{i}' in x['display_title'].split() for x in live)]
         dead = [i for i in need if i not in busy and failed(f'{c}:{i}') >= 2]
         go = [i for i in need if i not in busy and i not in dead]; wait = go[max(room, 0):]; go = go[:max(room, 0)]; room -= len(go)
-        if go and not dry:
+        if go and not dry and not VIDEO:
             for i in stale:
                 if i in go: rc('moveto', f'gd:{drv_of(c)}/voice_enhanced/part_{i}.wav', f'gd:{drv_of(c)}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
-            gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', 'inputs[takes]=' + ' '.join(f'{c}:{i}' for i in go))
+            for i in go: gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[takes]={c}:{i}')  # one run a part: each end frees its machine at once
         P = lambda L: 'part ' + ', '.join(map(str, L)) if len(L) < 2 else 'parts ' + ', '.join(map(str, L))
         t = []
         if old: t.append(f'READ AGAIN {P(old)}: the recording had old or wrong words; take the text from the voice studio')
@@ -172,7 +196,7 @@ def main():
     print('\n'.join(': '.join(x) for x in say), flush=True)
     if dry: return
     errs = []
-    for c in work:
+    for c in [] if CLEAN else work:
         try: video(c, *CL[c])
         except Exception as e: errs.append(c); print(f'{c}: {e!r}', file=sys.stderr, flush=True)
         t = next(x for x in say if x[0] == c)
@@ -180,11 +204,12 @@ def main():
         elif Path(f'.cache/auto/{c}/voice_hold.txt').exists(): t[1] = 'READ AGAIN ' + Path(f'.cache/auto/{c}/voice_hold.txt').read_text() + ': some lines are missing or have old words'
         else: t[1] = 'recording complete; a Gemini is making the video'
     ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30); w = Path('.cache/auto'); w.mkdir(parents=True, exist_ok=True)
+    mine = [(c, i) for c, d in drv.items() if c in CL and split(c)[0] in MORE for i in d.get('voice', {}) if isinstance(i, int)]; clean = sum(i in drv[c].get('voice_enhanced', {}) for c, i in mine); now = sum(t.count(',') + 1 for _, x in say for t in re.findall(r'cleaning (parts? [\d, ]+)', x) if 'waits' not in t)
+    far = f'{clean} of {len(mine)} recorded parts are clean' + (f', {now} are being cleaned now.' if now else '.')
     body = '\n'.join(f'{c}: {t}' for c, t in say) or 'Every recording so far has its video in work or finished.'
-    (w / 'VOICE_STATUS.txt').write_text(f'Recordings, {ist:%d %b %Y %I:%M %p} IST\n\n{body}\n\nAfter that Gemini makes the video, and Claude gives the final OK and the 1080p.\n', encoding='utf-8')
-    (w / 'voice_note.txt').write_text(body + '\n', encoding='utf-8')
+    (w / 'VOICE_STATUS.txt').write_text(f'Recordings, {ist:%d %b %Y %I:%M %p} IST\n{far}\n\n{body}\n\nAfter that Gemini makes the video, and Claude gives the final OK and the 1080p.\n', encoding='utf-8')
     rc('copyto', str(w / 'VOICE_STATUS.txt'), 'gd:VOICE_STATUS.txt')
-    rc('copyto', str(w / 'voice_note.txt'), 'gd:Studio-Queue/worker/voice_note.txt', env={'GDRIVE_CAIIB_FOLDER_ID': 'root'})
+    tell(say, sum(isinstance(i, int) for d in drv.values() for i in d.get('voice', {})), far, w)
     if errs or not sorted_ok: sys.exit(1)
 
 
