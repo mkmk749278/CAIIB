@@ -20,7 +20,7 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(9):
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
-            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 6 and (b + d) / 2 > H * .94): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
