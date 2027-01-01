@@ -68,7 +68,8 @@ if 'playing true' not in adb('logcat', '-d', '-s', 'officeros'): raise SystemExi
 sh('svc wifi enable; svc data enable'); adb('reverse', 'tcp:8787', 'tcp:8787'); time.sleep(4)
 R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
 sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
-tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')
+tap('Tests'); tap('Dearer', 4); shot('07_warm'); tap('Quick ten', 2); tap('Quick ten');  # the explanation unfolds and moves the page: a slow phone is touched twice
+tap('Coach'); tap('Start the test', 2); shot('08_question')
 tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe the questions', lambda: [flings(6, W * 9 // 10, H // 2, W // 10, H // 2), flings(6, W // 10, H // 2, W * 9 // 10, H // 2)])
 tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
 tap('Today'); tap('You and settings'); shot('12_you'); tap('Ocean'); shot('13_ocean'); tap('Privacy'); shot('14_privacy'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('settings')
