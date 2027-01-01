@@ -14,17 +14,17 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `NOTESCHECK_BFM_A10.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A10.0101-2107.md` · save `answers/NOTESCHECK_BFM_A10.0101-2107.md`
-2. `NOTESCHECK_BFM_A11.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A11.0101-2107.md` · save `answers/NOTESCHECK_BFM_A11.0101-2107.md`
-3. `NOTESCHECK_BFM_A11B.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A11B.0101-2107.md` · save `answers/NOTESCHECK_BFM_A11B.0101-2107.md`
-4. `NOTESCHECK_BFM_A12.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A12.0101-2107.md` · save `answers/NOTESCHECK_BFM_A12.0101-2107.md`
-5. `NOTESCHECK_BFM_A13.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A13.0101-2107.md` · save `answers/NOTESCHECK_BFM_A13.0101-2107.md`
-6. `NOTESCHECK_BFM_A14.0101-2107`
-   - Read `jobs/NOTESCHECK_BFM_A14.0101-2107.md` · save `answers/NOTESCHECK_BFM_A14.0101-2107.md`
+1. `NOTESCHECK_BFM_B13B.0101-2107`
+   - Read `jobs/NOTESCHECK_BFM_B13B.0101-2107.md` · save `answers/NOTESCHECK_BFM_B13B.0101-2107.md`
+2. `NOTESCHECK_BFM_C01B.0101-2107`
+   - Read `jobs/NOTESCHECK_BFM_C01B.0101-2107.md` · save `answers/NOTESCHECK_BFM_C01B.0101-2107.md`
+3. `NOTESCHECK_BFM_C03.0101-2109`
+   - Read `jobs/NOTESCHECK_BFM_C03.0101-2109.md` · save `answers/NOTESCHECK_BFM_C03.0101-2109.md`
+4. `NOTESCHECK_BFM_C04.0101-2109`
+   - Read `jobs/NOTESCHECK_BFM_C04.0101-2109.md` · save `answers/NOTESCHECK_BFM_C04.0101-2109.md`
+5. `NOTESCHECK_BFM_C04B.0101-2109`
+   - Read `jobs/NOTESCHECK_BFM_C04B.0101-2109.md` · save `answers/NOTESCHECK_BFM_C04B.0101-2109.md`
+6. `NOTESCHECK_BFM_C06.0101-2109`
+   - Read `jobs/NOTESCHECK_BFM_C06.0101-2109.md` · save `answers/NOTESCHECK_BFM_C06.0101-2109.md`
 
-6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
+3 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
