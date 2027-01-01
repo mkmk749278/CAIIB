@@ -11,6 +11,8 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
  L.forEach((s,i)=>{const end=(L[i+1]||{}).t0??(s.t0+60);
   const A=x=>Array.isArray(x)?x:[];
   for(const o of [...A(s.cards),...A(s.rows),...A(s.items),...A(s.branches),...A(s.steps),...A(s.options),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
+  if(s.kind==='question'&&Array.isArray(s.questionStages)&&!s.question2){s.questionStages.slice(0,4).forEach((q,i)=>{s['question'+(i+2)]=q.text;s['question'+(i+2)+'At']=q.t});delete s.questionStages;n++} // ABM C04: no stage was ever drawn
+  if(s.kind==='calcSum'&&s.hold&&s.given&&Array.isArray(s.given.stages)&&!s.prompt){const g=s.given,q=g.stages[g.stages.length-1];if(/\?\s*$/.test(q.text)&&q.t<=s.hold.start){g.stages.pop();s.prompt={t:q.t,text:q.text,until:((s.steps||[])[0]||{}).t||s.hold.end};n++}}
   if(typeof s.given==='string'){s.given={t:s.t0,text:s.given};n++}
   // "What is the MCLR?" took the place of its own figures just when the student has to work (ABM C03c, BFM C07b, 2 Jan 2027): the question stands below them
   {const g=s.given,d=x=>/\d.*\d/.test(x||'');if(g&&g.text3&&s.hold&&!s.prompt&&!s.facts&&!((s.steps||[]).some(x=>x.t<g.text3At))&&!Array.isArray(g)&&d(g.text2||g.text)){
@@ -57,6 +59,11 @@ if(!t3.includes('keptLines'))put("const qLines = wrapText(qStr","const keptLines
 {const q=": (hasF ? 150 : 240);";if(t3.includes('keptLines')){put(q,': (hasF ? 150 : keptLines.length ? 264 : 240);');put('.length ? 156 : 240;','.length ? (show1 ? 168 : 156) : keptLines.length ? 264 : 240;')}}
 // a second line lay behind the two answer cards (BR, 2 Jan 2027)
 put('<text x="640" y="365"','<text x="640" y="${(sc.options || []).length === 2 ? 545 : 365}"');
+// the same in a sum: "net profit 80, depreciation 25" was gone in the forty seconds the student had for it (ABM C06, BFM D07; 2 Jan 2027)
+if(!t3.includes('keptGiven'))put("let yCur = 122;\n    if (sc.given","let yCur = 122;\n    if (sc.given && sc.hold && t < sc.hold.end) {\n      const g = sc.given, keptGiven = [];\n      let cur = g.text;\n      for (const n of [2, 3, 4]) if (g['text' + n] && g['text' + n + 'At'] && t >= g['text' + n + 'At']) { if (/\\d/.test(cur || '') && /[+%₹=]|\\d.*\\d/.test(cur)) keptGiven.push(cur); cur = g['text' + n]; }\n      for (const x of keptGiven) {\n        svg += `<g data-skip-word-count=\"1\"><rect x=\"${leftX}\" y=\"${yCur}\" width=\"${leftW}\" height=\"64\" rx=\"14\" fill=\"${P.panelSoft}\" stroke=\"${P.neutralBorder}\" stroke-width=\"2\"/><text x=\"${leftX + leftW / 2}\" y=\"${yCur + 43}\" text-anchor=\"middle\" font-family=${JSON.stringify(FONT)} font-size=\"32\" font-weight=\"700\" fill=\"${P.muted}\">${esc(x)}</text></g>`;\n        yCur += 74;\n      }\n    }\n    if (sc.given");
+// the closing line of a sum ran through the fourth step (ABM C06)
+put('const fText = (sc.foot.text2 && sc.foot.text2At && t >= sc.foot.text2At) ? sc.foot.text2 : sc.foot.text;\n      svg += `<text x="640" y="660"','const fText = (sc.foot.text2 && sc.foot.text2At && t >= sc.foot.text2At) ? sc.foot.text2 : sc.foot.text;\n      svg += `<text x="640" y="${steps.filter((x) => t >= x.t).length >= 4 ? 694 : 660}"');
+put('if (sc.foot.stages) fText = pickStage(fText, sc.foot.stages, t);\n      svg += `<text x="640" y="660"','if (sc.foot.stages) fText = pickStage(fText, sc.foot.stages, t);\n      svg += `<text x="640" y="${steps.filter((x) => t >= x.t).length >= 4 ? 694 : 660}"');
 // a reading bar that steps on every sentence hides a board that stands still from the checks, and touches the first box (ABM A04: 70 sentences)
 put("body += renderBeatPulse(t, sc);","body += ''; // no reading bar");
 if(t3!==s)fs.writeFileSync(p,t3);
