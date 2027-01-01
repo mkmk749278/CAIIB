@@ -299,3 +299,8 @@ D02 and D04 reached the final gate with cards cut out of the middle of a sentenc
 - An option never carries its reason before the answer is given ("No", not "No (< ₹5 cr)").
 - The centre of the closing map is this class's own name (`sc.center`), never one left over from another class, and each branch shows its small note.
 Before READY run `node tools/stage/pauses.js <ID> out.txt` and read every BOARD line as a student who hears nothing.
+
+## No empty cards (1 Jan 2027)
+ABM_A03 r2 had 113 small lines such as "Follow the board", "Next step on board", "Check each figure", "Multiply carefully", put there only to have a change in every sentence. A student reads them and learns nothing;
+one even named another sum. The check `empty_cards` now fails such a class. When a sentence needs a change, use what the voice says in it: the running sum ("75 + 280 = 355"), the next term, the rule in four words; or light up the
+card being spoken about; or let the steps of a sum come one by one, each on its own words, instead of two at once.
