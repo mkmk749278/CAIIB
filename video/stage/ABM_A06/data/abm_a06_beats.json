@@ -1,0 +1,197 @@
+[
+  {
+    "t0": 0.0,
+    "kind": "calcSum",
+    "heading": "Warm-up \u00b7 Empirical Mode"
+  },
+  {
+    "t0": 24.56,
+    "kind": "cards",
+    "heading": "Same Mean, Different Spread"
+  },
+  {
+    "t0": 71.66,
+    "kind": "list",
+    "heading": "Three Measures Today"
+  },
+  {
+    "t0": 83.54,
+    "kind": "cards",
+    "heading": "Absolute vs Relative Dispersion"
+  },
+  {
+    "t0": 146.02,
+    "kind": "calcSum",
+    "heading": "Absolute Range"
+  },
+  {
+    "t0": 173.48,
+    "kind": "calcSum",
+    "heading": "Coefficient of Range"
+  },
+  {
+    "t0": 210.06,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Range & Coefficient"
+  },
+  {
+    "t0": 253.28,
+    "kind": "trap",
+    "heading": "Range \u00b7 Fast but Fragile"
+  },
+  {
+    "t0": 286.217,
+    "kind": "calcSum",
+    "heading": "Grouped Table Range Tip"
+  },
+  {
+    "t0": 306.14,
+    "kind": "cards",
+    "heading": "Trimming Extreme Quarters"
+  },
+  {
+    "t0": 333.4,
+    "kind": "trap",
+    "heading": "Exam Trap \u00b7 IQR vs QD"
+  },
+  {
+    "t0": 381.36,
+    "kind": "calcSum",
+    "heading": "Worked Quartile Deviation"
+  },
+  {
+    "t0": 412.8,
+    "kind": "calcSum",
+    "heading": "Coefficient of Quartile Deviation"
+  },
+  {
+    "t0": 457.4,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Quartile Deviation"
+  },
+  {
+    "t0": 502.82,
+    "kind": "cards",
+    "heading": "QD \u00b7 Strengths & Limitation"
+  },
+  {
+    "t0": 530.66,
+    "kind": "cards",
+    "heading": "Mean Deviation (Average Deviation)"
+  },
+  {
+    "t0": 568.56,
+    "kind": "calcSum",
+    "heading": "Mean Deviation from Mean"
+  },
+  {
+    "t0": 634.477,
+    "kind": "calcSum",
+    "heading": "Coefficient of Mean Deviation"
+  },
+  {
+    "t0": 648.277,
+    "kind": "calcSum",
+    "heading": "MD from Median (Always Least)"
+  },
+  {
+    "t0": 710.017,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Mean Deviation"
+  },
+  {
+    "t0": 787.537,
+    "kind": "calcSum",
+    "heading": "Grouped Mean Deviation"
+  },
+  {
+    "t0": 856.737,
+    "kind": "trap",
+    "heading": "Mean Deviation's Flaw"
+  },
+  {
+    "t0": 886.417,
+    "kind": "cards",
+    "heading": "Branch Case \u00b7 Two Lending Desks"
+  },
+  {
+    "t0": 921.877,
+    "kind": "question",
+    "heading": "Case \u00b7 Q1 of 5 (Range)"
+  },
+  {
+    "t0": 962.137,
+    "kind": "question",
+    "heading": "Case \u00b7 Q2 of 5 (Retail QD)"
+  },
+  {
+    "t0": 995.577,
+    "kind": "question",
+    "heading": "Case \u00b7 Q3 of 5 (Coeff of QD)"
+  },
+  {
+    "t0": 1067.437,
+    "kind": "question",
+    "heading": "Case \u00b7 Q4 of 5 (MD from Median)"
+  },
+  {
+    "t0": 1124.737,
+    "kind": "question",
+    "heading": "Case \u00b7 Q5 of 5 (Rupees vs Days)"
+  },
+  {
+    "t0": 1160.517,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 1 of 6"
+  },
+  {
+    "t0": 1196.097,
+    "kind": "cards",
+    "heading": "Outlier Fence Rule"
+  },
+  {
+    "t0": 1214.517,
+    "kind": "question",
+    "heading": "Outlier Check"
+  },
+  {
+    "t0": 1253.077,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 2 of 6"
+  },
+  {
+    "t0": 1276.037,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 3 of 6"
+  },
+  {
+    "t0": 1296.377,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 4 of 6"
+  },
+  {
+    "t0": 1320.797,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 5 of 6"
+  },
+  {
+    "t0": 1359.597,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 6 of 6"
+  },
+  {
+    "t0": 1381.277,
+    "kind": "mindMap",
+    "heading": "Class Mind Map \u00b7 Four Tools"
+  },
+  {
+    "t0": 1402.937,
+    "kind": "safeEnd",
+    "heading": "Think at Home \u00b7 Open-Ended Class"
+  },
+  {
+    "t0": 1416.717,
+    "kind": "safeEnd",
+    "heading": "End"
+  }
+]
