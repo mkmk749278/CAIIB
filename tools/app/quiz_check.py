@@ -14,10 +14,16 @@ def text(f):
     if f.suffix != '.docx': return f.read_text(encoding='utf-8')
     import docx
     return '\n'.join(p.text for p in docx.Document(f).paragraphs)
+def unroll(l):
+    """Some Geminis lose the line breaks: 'Q: x USE: quiz TOPIC: … A: … B: …' on one line."""
+    if not re.match(r'^\W*Q:\s*\S+\s+USE:', l): return l
+    l = re.sub(r'\s(%s):\s' % '|'.join(k for k in KEYS if len(k) > 1), r'\n\1: ', l); m = re.search(r'\sA:\s.*?\sB:\s.*?\sC:\s.*?\sD:\s', l, re.S)
+    if m and 'RIGHT:' in l: h, x = l[:m.start()], l[m.start():]; l = h + re.sub(r'(?s)^\sA:\s(.*?)\sB:\s(.*?)\sC:\s(.*?)\sD:\s', r'\nA: \1\nB: \2\nC: \3\nD: ', x)
+    return l
 def parse(t):
     t = re.sub(r'[*`]{1,3}|\\(?=[^\w\s])|\u200b', '', t).replace('\u00a0', ' '); out = []; q = k = None
     for l in t.split('\n'):
-        for l in re.split(r'\v', l):
+        for l in re.split(r'[\v\n]', unroll(l)):
             l = l.strip().lstrip('-•').strip()
             m = re.match(r'^#*\s*Q:\s*(\S+)', l)
             if m: q = {'id': m[1]}; out.append(q); k = None; continue
@@ -73,7 +79,7 @@ def check(x, verbose=False):
             if v is None or not any(abs(y - w) <= o.get('tol', 0) + 10 ** -len((str(w).split('.') + [''])[1]) * .51 for w in want for y in (v, -v, v / 1e5, v / 1e7)): F.append(f'keys give {show}, answer {want}')
         (bad if F else good).append((q['id'], F) if F else o)
     OK.mkdir(parents=True, exist_ok=True); (OK / f'{s}.{i}.json').write_text(json.dumps(good, ensure_ascii=False, indent=1), encoding='utf-8')
-    need = 5 + quiz_job.EXAM[s]; sums = sum('keys' in o for o in good); print(f"{x}: {len(good)} of {len(Q)} good (asked {need}), quiz {sum(o['use'] == 'quiz' for o in good)}, sums {sums}, typed {sum('ans' in o for o in good)}, right at {'/'.join(map(str, at))}, right is longest {longest}")
+    need = 5 + quiz_job.exam(s, i); sums = sum('keys' in o for o in good); print(f"{x}: {len(good)} of {len(Q)} good (asked {need}), quiz {sum(o['use'] == 'quiz' for o in good)}, sums {sums}, typed {sum('ans' in o for o in good)}, right at {'/'.join(map(str, at))}, right is longest {longest}")
     for i_, F in bad: print('   ', i_, '; '.join(F))
     d = re.search(r'DOUBTS.*', t, re.S)
     if d and verbose: print(d[0][:600])

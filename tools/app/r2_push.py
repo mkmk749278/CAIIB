@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Puts a class made by hls.sh into our Cloudflare storage, where only the gate (app/stream/worker.js) can read it.
   r2_push.py <folder> <course>/<class>      master.m3u8 goes last, so a half-uploaded class never plays
+  r2_push.py pack <course> <file.json>      the questions of a subject (/pack/<course>)
   r2_push.py rm <course>/<class>            takes it out again
 The key for api.cloudflare.com is added by the session's proxy; it is never in the code."""
 import json, os, re, sys, urllib.request
@@ -19,6 +20,8 @@ def call(url, how='GET', body=None, kind='application/json', size=None):
 
 
 a = sys.argv[1:]
+if len(a) == 3 and a[0] == 'pack' and re.fullmatch('[a-z]{2,8}', a[1]):
+    b = open(a[2], 'rb').read(); json.loads(b); call(f"{API}/{call(API)[0]['id']}/r2/buckets/{BUCKET}/objects/packs/{a[1]}.json", 'PUT', b, 'application/json', len(b)); sys.exit(print('in: the questions of', a[1]))
 if len(a) != 2 or not re.fullmatch(r'[a-z]{2,8}/[A-Za-z0-9]{2,6}', a[1]):
     sys.exit(__doc__)
 at = f"{API}/{call(API)[0]['id']}/r2/buckets/{BUCKET}/objects/{a[1]}/"
