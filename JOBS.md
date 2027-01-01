@@ -16,4 +16,4 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 Nothing here now.
 
-5 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
+2 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
