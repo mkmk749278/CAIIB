@@ -1,0 +1,66 @@
+{
+ "title": "CAIIB BFM Module B, Class 13: Expected Loss (PD, LGD, EAD), Altman Z-Score and CreditMetrics",
+ "intro": "Two companies each ask for a ₹20 crore loan. One has a 1% chance of default, the other 5%. What does each one cost the bank on average, and should capital pay for that?\n\nAt the credit desk:\n• The five places credit risk hides, beyond ordinary loans\n• RMCB, CRMC and CRMD: three names the exam likes to swap\n• Credit rating and credit scoring, and who gets which\n• Expected loss from PD, LGD and EAD, with the recovery-rate trap\n• A borrower with a term loan, cash credit and a guarantee in one sum\n• CreditMetrics, KMV and CreditRisk+ told apart\n• The Altman Z-score worked out, with its three zones\n• Six exam-style questions",
+ "chapters": [
+  [
+   "Warm-up",
+   "VaR, one last time"
+  ],
+  [
+   "Opening",
+   "Two loans of ₹20 crore"
+  ],
+  [
+   "Chapter 1",
+   "Where credit risk lives, who runs it"
+  ],
+  [
+   "Chapter 2",
+   "Rating the borrower"
+  ],
+  [
+   "Chapter 3",
+   "Expected and unexpected loss"
+  ],
+  [
+   "Chapter 4",
+   "CreditMetrics, KMV, Z-score, six questions"
+  ],
+  [
+   "Close",
+   "The credit desk in four boxes"
+  ]
+ ],
+ "outro": "Rules are as at 31 December 2026, the cut-off for the May/June 2027 exam. Expected-credit-loss provisioning starts in April 2027 and is named only as coming. The companies are illustrative. For exam study only. An independent channel, not affiliated with IIBF or RBI.\n\nClass 14 of the Module B playlist follows the loan after the money has gone out.\n\n#CAIIB #BFM #CreditRisk",
+ "tags": [
+  "CAIIB",
+  "CAIIB BFM",
+  "Bank Financial Management",
+  "CAIIB Module B",
+  "expected loss PD LGD EAD",
+  "unexpected loss",
+  "credit risk management",
+  "Altman Z score",
+  "CreditMetrics",
+  "KMV model",
+  "CRMC and CRMD",
+  "credit rating framework",
+  "credit scoring",
+  "exposure at default CCF",
+  "CAIIB 2027",
+  "CAIIB in English"
+ ],
+ "playlist": "B",
+ "pinned": "A loan of ₹50 crore, a 2% chance of default, and 65% is usually recovered. What is the expected loss in lakh? Careful with the 65.",
+ "thumb": {
+  "kick": "CAIIB BFM · MODULE B",
+  "big": "Same ₹20 crore.\n7.5 times the loss?",
+  "hand": "PD × LGD × EAD",
+  "art": "EL",
+  "artsub": "pricing pays, not capital",
+  "pills": [
+   "FREE COURSE",
+   "CLASS 13"
+  ]
+ }
+}
