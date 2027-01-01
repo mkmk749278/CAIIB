@@ -1,0 +1,222 @@
+[
+  {
+    "t0": 0.0,
+    "kind": "cards",
+    "heading": "Organising Data & Frequency Tables"
+  },
+  {
+    "t0": 39.14,
+    "kind": "list",
+    "heading": "Today's Three Skills"
+  },
+  {
+    "t0": 52.02,
+    "kind": "cards",
+    "heading": "Primary vs Secondary Data"
+  },
+  {
+    "t0": 100.36,
+    "kind": "safeEnd",
+    "heading": "One Sharp Distinction"
+  },
+  {
+    "t0": 111.62,
+    "kind": "list",
+    "heading": "Primary Data \u00b7 Modes 1 to 3"
+  },
+  {
+    "t0": 194.98,
+    "kind": "cards",
+    "heading": "Primary Data \u00b7 Modes 4 and 5"
+  },
+  {
+    "t0": 217.4,
+    "kind": "list",
+    "heading": "Four Bases of Classification"
+  },
+  {
+    "t0": 300.86,
+    "kind": "list",
+    "heading": "Eight Parts of a Statistical Table"
+  },
+  {
+    "t0": 379.66,
+    "kind": "cards",
+    "heading": "Table Types by Traits"
+  },
+  {
+    "t0": 402.78,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Data & Basis"
+  },
+  {
+    "t0": 443.0,
+    "kind": "trap",
+    "heading": "Spot the Outlier Early"
+  },
+  {
+    "t0": 495.44,
+    "kind": "calcSum",
+    "heading": "Class Width \u00b7 Worked Sum"
+  },
+  {
+    "t0": 544.34,
+    "kind": "calcSum",
+    "heading": "Your Turn \u00b7 Class Width"
+  },
+  {
+    "t0": 597.48,
+    "kind": "cards",
+    "heading": "Class Limits \u00b7 Where Does Age 50 Go?"
+  },
+  {
+    "t0": 618.487,
+    "kind": "cards",
+    "heading": "Exclusive vs Inclusive Classes"
+  },
+  {
+    "t0": 717.527,
+    "kind": "calcSum",
+    "heading": "True Boundaries (Actual Limits)"
+  },
+  {
+    "t0": 795.287,
+    "kind": "calcSum",
+    "heading": "Class Mark (Midpoint)"
+  },
+  {
+    "t0": 838.467,
+    "kind": "calcSum",
+    "heading": "Your Turn \u00b7 Class Mark"
+  },
+  {
+    "t0": 870.507,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Exclusive Counting"
+  },
+  {
+    "t0": 906.807,
+    "kind": "calcSum",
+    "heading": "Unpack Less-Than Cumulative Table"
+  },
+  {
+    "t0": 1006.467,
+    "kind": "calcSum",
+    "heading": "More-Than & Relative Frequency"
+  },
+  {
+    "t0": 1068.207,
+    "kind": "calcSum",
+    "heading": "Frequency Density \u00b7 Unequal Widths"
+  },
+  {
+    "t0": 1173.727,
+    "kind": "calcSum",
+    "heading": "Quick Check \u00b7 % Freq & Density"
+  },
+  {
+    "t0": 1210.007,
+    "kind": "calcSum",
+    "heading": "Your Turn \u00b7 20\u201330 Lakh Slab"
+  },
+  {
+    "t0": 1281.983,
+    "kind": "freqChart",
+    "heading": "Diagram 1 \u00b7 Histogram"
+  },
+  {
+    "t0": 1340.283,
+    "kind": "freqChart",
+    "heading": "Diagram 2 \u00b7 Frequency Polygon"
+  },
+  {
+    "t0": 1374.283,
+    "kind": "freqChart",
+    "heading": "Diagram 3 \u00b7 Dual Ogives"
+  },
+  {
+    "t0": 1431.183,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Compare Two Branches"
+  },
+  {
+    "t0": 1460.183,
+    "kind": "list",
+    "heading": "Case Study \u00b7 80 Fixed Deposits"
+  },
+  {
+    "t0": 1495.014,
+    "kind": "calcSum",
+    "heading": "Case Q1 \u00b7 10\u201320L Freq & Density"
+  },
+  {
+    "t0": 1549.063,
+    "kind": "calcSum",
+    "heading": "Case Q2 \u00b7 Histogram Bar Ratio"
+  },
+  {
+    "t0": 1615.003,
+    "kind": "calcSum",
+    "heading": "Case Q3 \u00b7 More-Than 10 Lakh"
+  },
+  {
+    "t0": 1648.723,
+    "kind": "question",
+    "heading": "Case Q4 \u00b7 Ogive Crossing"
+  },
+  {
+    "t0": 1700.523,
+    "kind": "question",
+    "heading": "Case Q5 \u00b7 Table Part"
+  },
+  {
+    "t0": 1731.663,
+    "kind": "calcSum",
+    "heading": "Exam Check 1 \u00b7 Number of Classes"
+  },
+  {
+    "t0": 1779.943,
+    "kind": "question",
+    "heading": "Exam Check 2 \u00b7 True Width"
+  },
+  {
+    "t0": 1817.803,
+    "kind": "question",
+    "heading": "Exam Check 3 \u00b7 True Boundaries"
+  },
+  {
+    "t0": 1848.563,
+    "kind": "question",
+    "heading": "Exam Check 4 \u00b7 Survey Mode"
+  },
+  {
+    "t0": 1881.463,
+    "kind": "question",
+    "heading": "Exam Check 5 \u00b7 Stub vs Caption"
+  },
+  {
+    "t0": 1904.803,
+    "kind": "question",
+    "heading": "Exam Check 6 \u00b7 Ogive Axis"
+  },
+  {
+    "t0": 1928.803,
+    "kind": "mindMap",
+    "heading": "Class Mind Map \u00b7 Four Steps"
+  },
+  {
+    "t0": 1971.983,
+    "kind": "list",
+    "heading": "Four Anchors to Keep"
+  },
+  {
+    "t0": 1990.603,
+    "kind": "safeEnd",
+    "heading": "Homework \u00b7 50 Accounts"
+  },
+  {
+    "t0": 2023.603,
+    "kind": "safeEnd",
+    "heading": "End"
+  }
+]
