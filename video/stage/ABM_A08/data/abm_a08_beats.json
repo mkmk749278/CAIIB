@@ -1,0 +1,227 @@
+[
+  {
+    "t0": 0.0,
+    "kind": "cards",
+    "heading": "Homework Check \u00b7 Same CV = 25%"
+  },
+  {
+    "t0": 18.32,
+    "kind": "cards",
+    "heading": "Same Mean & SD \u00b7 Different Risk"
+  },
+  {
+    "t0": 56.86,
+    "kind": "cards",
+    "heading": "Two Measures of Distribution Shape"
+  },
+  {
+    "t0": 96.28,
+    "kind": "cards",
+    "heading": "Picture 1 \u00b7 Symmetrical Curve"
+  },
+  {
+    "t0": 131.88,
+    "kind": "cards",
+    "heading": "Picture 2 \u00b7 Positively Skewed (Right)"
+  },
+  {
+    "t0": 182.64,
+    "kind": "trap",
+    "heading": "Exam Warning \u00b7 Tail vs Hump"
+  },
+  {
+    "t0": 202.5,
+    "kind": "cards",
+    "heading": "Picture 3 \u00b7 Negatively Skewed (Left)"
+  },
+  {
+    "t0": 245.84,
+    "kind": "question",
+    "heading": "Quick Check \u00b7 Skew Direction & Bulk"
+  },
+  {
+    "t0": 287.76,
+    "kind": "cards",
+    "heading": "Karl Pearson's Skewness (Mode Form)"
+  },
+  {
+    "t0": 327.5,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Karl Pearson (Mode)"
+  },
+  {
+    "t0": 382.3,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Karl Pearson (Mode)"
+  },
+  {
+    "t0": 438.16,
+    "kind": "cards",
+    "heading": "Bimodal Series \u00b7 Median Form"
+  },
+  {
+    "t0": 482.16,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Median Form (Forward)"
+  },
+  {
+    "t0": 506.08,
+    "kind": "calcSum",
+    "heading": "Back-Solving the Missing Mean"
+  },
+  {
+    "t0": 565.44,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Back-Solve Mean"
+  },
+  {
+    "t0": 624.401,
+    "kind": "cards",
+    "heading": "Bowley's Quartile Skewness"
+  },
+  {
+    "t0": 713.361,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Bowley's Skewness"
+  },
+  {
+    "t0": 787.101,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Bowley's Skewness"
+  },
+  {
+    "t0": 860.041,
+    "kind": "cards",
+    "heading": "Moment Skewness \u00b7 \u03bc\u2082, \u03bc\u2083 & \u03b2\u2081"
+  },
+  {
+    "t0": 915.681,
+    "kind": "trap",
+    "heading": "Sharpest Trap \u00b7 Sign of Skewness"
+  },
+  {
+    "t0": 952.201,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Moment Skewness"
+  },
+  {
+    "t0": 1038.921,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Moment Skewness"
+  },
+  {
+    "t0": 1111.761,
+    "kind": "cards",
+    "heading": "Kurtosis \u00b7 Peak & Tail Weight"
+  },
+  {
+    "t0": 1195.061,
+    "kind": "cards",
+    "heading": "Three Pictures of Kurtosis"
+  },
+  {
+    "t0": 1280.178,
+    "kind": "calcSum",
+    "heading": "Worked Sum \u00b7 Kurtosis \u03b2\u2082 & \u03b3\u2082"
+  },
+  {
+    "t0": 1348.038,
+    "kind": "question",
+    "heading": "Your Turn \u00b7 Kurtosis \u03b2\u2082 & \u03b3\u2082"
+  },
+  {
+    "t0": 1411.638,
+    "kind": "list",
+    "heading": "Treasury Case \u00b7 Fund Alpha vs Fund Beta"
+  },
+  {
+    "t0": 1463.898,
+    "kind": "question",
+    "heading": "Case Q1 \u00b7 Fund Alpha Skew & Bulk"
+  },
+  {
+    "t0": 1510.398,
+    "kind": "question",
+    "heading": "Case Q2 \u00b7 Fund Alpha Median Skewness"
+  },
+  {
+    "t0": 1551.818,
+    "kind": "question",
+    "heading": "Case Q3 \u00b7 Fund Alpha Kurtosis"
+  },
+  {
+    "t0": 1630.418,
+    "kind": "question",
+    "heading": "Case Q4 \u00b7 Fund Beta Kurtosis"
+  },
+  {
+    "t0": 1680.998,
+    "kind": "question",
+    "heading": "Case Q5 \u00b7 Heavier Tail-Shock Risk"
+  },
+  {
+    "t0": 1722.098,
+    "kind": "question",
+    "heading": "Quick Check 1 \u00b7 Which Statement Is Right?"
+  },
+  {
+    "t0": 1760.0,
+    "kind": "trap",
+    "heading": "Check 1 \u00b7 Definition-Swap Trap"
+  },
+  {
+    "t0": 1775.538,
+    "kind": "question",
+    "heading": "Quick Check 2 \u00b7 Positive Skew Order"
+  },
+  {
+    "t0": 1798.738,
+    "kind": "question",
+    "heading": "Quick Check 3 \u00b7 Kurtosis Formula"
+  },
+  {
+    "t0": 1820.398,
+    "kind": "question",
+    "heading": "Quick Check 4 \u00b7 Normal Curve Benchmarks"
+  },
+  {
+    "t0": 1844.998,
+    "kind": "question",
+    "heading": "Quick Check 5 \u00b7 \u03b2\u2081 Sign Trap"
+  },
+  {
+    "t0": 1869.818,
+    "kind": "question",
+    "heading": "Quick Check 6 \u00b7 Open-Ended Tables"
+  },
+  {
+    "t0": 1904.578,
+    "kind": "question",
+    "heading": "Recall \u00b7 Four Shape Measures"
+  },
+  {
+    "t0": 1924.978,
+    "kind": "mindMap",
+    "heading": "Class Mind Map \u00b7 Skewness & Kurtosis"
+  },
+  {
+    "t0": 1953.618,
+    "kind": "list",
+    "heading": "Four Costly Slips & Take-Home"
+  },
+  {
+    "t0": 1993.058,
+    "kind": "cards",
+    "heading": "One Picture to Remember"
+  },
+  {
+    "t0": 2000.5,
+    "kind": "safeEnd",
+    "heading": "Descriptive Tools Complete"
+  },
+  {
+    "t0": 2013.4,
+    "kind": "safeEnd",
+    "heading": "OfficerOS"
+  }
+]
