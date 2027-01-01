@@ -30,7 +30,7 @@ Five calm themes, three text sizes, and no advertising.
 
 You can study without an account. Sign in with Google or your mobile number only if you want your progress to follow you to a new phone.
 
-Rules are taught as at 31 December 2026, for the May/June 2027 exam. New classes are added as they are ready. Classes play from YouTube and need a connection.
+Rules are taught as at 31 December 2026, for the May/June 2027 exam. New classes are added as they are ready. Save a class on your phone to watch it without internet.
 
 OfficerOS is independent. It is not affiliated with, or approved by, the Indian Institute of Banking and Finance (IIBF) or any bank. A practice score shows where to study, not whether you will pass.
 ```
