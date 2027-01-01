@@ -34,6 +34,8 @@ movement only to pass: no stripes, tints or sweeps behind a card.
 **Run your code through the whole class once before you zip**: call `renderAt(t)` for every 0.3 s from 0 to the end. One undefined name
 stops the render (B01 r2: `t2 is not defined`).
 
+**Never fill a still board with bare words.** ABM_A02 r2 had 117 cards such as "Gives", "Farooq", "End class drawer": words picked out of the sentence. The check `bare_words` now sends such a round back before any render. Every line on the board must be understood without the voice.
+
 **The mean sign x̄:** DM Sans has no bar over a letter, it lands beside the x. In the function that escapes text, replace x + U+0304 by `x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">next letter</tspan>`. **A box of sum lines must end above the line below it** (y 600): make the rows lower when there are four or more. **A see-saw with equal sides stands level** (`tiltDeg ?? 11`, never `||`: 0 is a tilt too). All three were wrong in ABM_A03 r3 and no check saw them.
 
 **Load the font and keep words inside their cards**: naming "DM Sans" is not enough, an `@font-face` must point to `fonts/DMSans.ttf`
