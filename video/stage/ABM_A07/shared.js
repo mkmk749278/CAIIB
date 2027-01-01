@@ -418,8 +418,8 @@
     }
 
     const steps = sc.steps || [];
-    const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 84 : 72;
-    const stepGap = steps.length <= 3 ? 18 : 12;
+    const stepH = steps.length <= 3 ? 114 : 92;
+    const stepGap = 18;
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
       if (t < s.t) continue;
@@ -610,7 +610,8 @@
       if (t < b.t) continue;
       const op = fade(t, b.t, 0.22);
       const pos = positions[i];
-      const st = toneStyle(b.tone || 'gold');
+      const _bt = (b.tone2 && b.tone2At && t >= b.tone2At) ? b.tone2 : (b.tone || 'gold');
+      const st = toneStyle(_bt);
       svg += `<line x1="${cx}" y1="${cy}" x2="${pos.ax}" y2="${pos.ay}" stroke="${st.fg}" stroke-width="4" opacity="${(op * 0.85).toFixed(3)}"/>`;
     }
 
@@ -627,10 +628,13 @@
       if (t < b.t) continue;
       const op = fade(t, b.t, 0.22);
       const pos = positions[i];
+      const _bl = (b.label2 && b.label2At && t >= b.label2At) ? b.label2 : b.label;
+      const _bb = (b.body2 && b.body2At && t >= b.body2At) ? b.body2 : b.body;
+      const _bt2 = (b.tone2 && b.tone2At && t >= b.tone2At) ? b.tone2 : (b.tone || 'gold');
       svg += renderCard(pos.x, pos.y, pos.w, pos.h, {
-        label: b.label,
-        body: (b.stages || []).reduce((x, s) => (t >= s.t ? s.body : x), b.body),
-        tone: b.tone || 'gold',
+        label: _bl,
+        body: _bb,
+        tone: _bt2,
         highlight: true,
       }, op);
     }

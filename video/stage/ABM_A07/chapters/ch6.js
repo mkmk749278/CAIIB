@@ -66,7 +66,7 @@ window.ABM_A07_CHAPTERS[6] = [
         "t": 1728.5,
         "label": "South Wing",
         "big": "CV = 16%",
-        "sub": "Steadier wing",
+        "sub": "Steadier (16% < 18%)",
         "tone": "gold",
         "highlight": true
       },
@@ -74,7 +74,7 @@ window.ABM_A07_CHAPTERS[6] = [
         "t": 1738.5,
         "label": "Exam Trap",
         "big": "Ignore Raw SD",
-        "sub": "₹9L vs ₹12L",
+        "sub": "₹9L < ₹12L misleads",
         "tone": "coral"
       }
     ],
