@@ -1,7 +1,7 @@
 # R01 · Eight people, eight floors: your first puzzle
 
 - Course: bank jobs (clerk and officer) · Reasoning base · pilot class (28 Dec 2026)
-- Status: DRAFT 1, every puzzle solved by `tools/check/bankjobs_pilot.py` (one solution each); two student listens open
+- Status: DRAFT 2 (1 Jan 2027): first student listen (clarity 9, flow 9, live 8.5, speed 7.5, next class 9.5) mended, every puzzle solved by `tools/check/bankjobs_pilot.py`; second listen open
 - Learner can: pick the clue to start with, keep two cases side by side, kill one, and answer five questions from one drawing
 
 ## The house
@@ -9,7 +9,7 @@
 N001 · Kavya's cousin Nikhil can't sleep. He's been sitting on the steps of the saree shop with a sheet of paper for forty minutes. Eight people live in a house with eight floors, he says, and I've got three different houses now. Which one's right?
 > 1 C: "8 PEOPLE · 8 FLOORS · 3 DIFFERENT DRAWINGS ✗"
 
-N002 · A puzzle like this brings five questions at once. If your drawing's right, you've five marks in four minutes. If it's wrong, all five are gone, and a bit more. So it's worth learning properly.
+N002 · One puzzle like this gives you five questions together. Get the drawing right, and you have five marks in four minutes. Get it wrong, and all five are gone, and the minus marks come on top. So it's worth learning properly.
 > 1 C: "1 DRAWING = 5 QUESTIONS"
 
 N003 · Nikhil isn't slow, and he isn't bad at it. He makes just one mistake. He begins with the first sentence.
@@ -35,7 +35,7 @@ N008 · Which floors are still empty? Two, three and five. And Asha is just abov
 N009 · Dev on two, Asha on three. And for Esha, there's only the top.
 > 2 B: "5 ESHA · 4 BALA · 3 ASHA · 2 DEV · 1 CHITRA ✓"
 
-N010 · Did you notice that no sentence spoke about Esha at all? That's normal. The one whom nobody mentions gets what's left.
+N010 · Did you notice that not one sentence spoke about Esha? That's normal. Whoever isn't mentioned gets the last empty floor.
 > 2 C: "NOT MENTIONED = WHAT IS LEFT"
 
 N011 · So the order is, first the nail, then whatever hangs on the nail, and then the rest. Not the order on the paper.
@@ -47,7 +47,7 @@ N012 · Now the big one. Eight floors, one at the bottom, eight at the top. The 
 > 3 S: a house with eight empty floors, numbered 1 to 8 from below · "A Arun · B Bina · C Chand · D Divya · E Ezra · F Farah · G Gopi · H Hema"
 
 N013 · And here are his seven sentences. Read them slowly, and don't solve anything yet. Which one is the nail?
-> 3 C: "1. Arun lives above Chand · 2. Bina lives just above Hema · 3. Ezra is not on the top floor and not next to Divya's floor · 4. Three floors between Gopi and Hema · 5. Farah lives just below Gopi · 6. One floor between Divya and Farah · 7. Divya lives on the 3rd floor" · H: 12 s
+> 3 C: "1. Arun lives above Chand · 2. Bina lives just above Hema · 3. Ezra is not on the top floor and not next to Divya's floor · 4. Three floors between Gopi and Hema · 5. Farah lives just below Gopi · 6. One floor between Divya and Farah · 7. Divya lives on the 3rd floor" · H: 18 s
 
 N014 · Number seven. Divya, three. And now ask again, who hangs on Divya?
 > 3 B: "3: D" · tag "NAIL"
@@ -55,14 +55,14 @@ N014 · Number seven. Divya, three. And now ask again, who hangs on Divya?
 N015 · Farah. One floor between them. And here it gets interesting, because now there's room on both sides. Farah can be on one, or on five.
 > 3 B: "F = 1 or 5"
 
-N016 · This is the moment when Nikhil guesses. Please don't. Draw a second house next to the first. Farah on one in the left house, Farah on five in the right one. Divya stands in both.
+N016 · This is the moment when Nikhil guesses. Please don't. Draw a second house next to the first. In the left house, put Farah on floor one. In the right house, put Farah on floor five. Divya stays on three in both.
 > 3 B: two houses side by side · "LEFT: F1 D3 · RIGHT: D3 F5"
 
 N017 · Two houses aren't more work. They're less, because you never have to rub anything out. And now we feed both with the same sentence. Farah lives just below Gopi. So where's Gopi in each house?
-> 3 C: "FEED BOTH HOUSES: Farah just below Gopi → G = ? | ?" · H: 6 s
+> 3 C: "FEED BOTH HOUSES: Farah just below Gopi → G = ? | ?" · H: 9 s
 
-N018 · On two in the left one, on six in the right one. Next, three floors between Gopi and Hema. In the left house, go up from two. Leave three floors free, and she's on six. And in the right house?
-> 3 B: "LEFT: G2 · H6 · RIGHT: G6 · H = ?" · H: 6 s
+N018 · On two in the left one, on six in the right one. Next sentence, three floors between Gopi and Hema. First only the left house. Go up from two, leave three floors free, and she's on six. Now the right house. Gopi is on six. Where's Hema?
+> 3 B: "LEFT: G2 · H6 · RIGHT: G6 · H = ?" · H: 9 s
 
 N019 · She can't go up from six. So down, over five, four and three. Hema's on two. Both houses are still alive. And now, Bina lives just above Hema. Look at the right house.
 > 3 B: "RIGHT: H2 → B = 3?" · H: 5 s
@@ -93,21 +93,21 @@ N026 · Arun. Two. How many floors are there between Chand and Bina?
 N027 · Two, the fifth and the sixth. Count the floors between them, not the steps. From four to seven it's three steps, and three is surely among the options. Next, who lives just below Ezra?
 > 4 C: "BETWEEN 4 and 7: floors 5, 6 = 2 (✗ 3) · 3. Just below Ezra?" · H: 5 s
 
-N028 · Chand. Four, the odd one out. Farah and Gopi. Gopi and Divya. Chand and Ezra. Hema and Bina. Divya and Ezra. Four of these pairs have something in common, and one hasn't.
-> 4 C: "4. F–G · G–D · C–E · H–B · D–E → ODD ONE?" · H: 10 s
+N028 · Chand. Question four is the odd one out. You see five pairs. Check each one in the drawing. Four of them follow the same pattern, and one breaks it. Which one?
+> 4 C: "4. F–G · G–D · C–E · H–B · D–E → ODD ONE?" · H: 15 s
 
 N029 · The last. In all the others the two are neighbours. Between Divya and Ezra there's Chand.
 > 4 A: "D–E: Chand lives between ✓"
 
 N030 · And five. Which sentence is wrong? Hema lives on an even floor. Bina lives above Ezra. Farah lives at the bottom. Gopi lives just above Divya.
-> 4 C: "5. WRONG: Hema even · Bina above Ezra · Farah at the bottom · Gopi just above Divya?" · H: 9 s
+> 4 C: "5. WRONG: Hema even · Bina above Ezra · Farah at the bottom · Gopi just above Divya?" · H: 13 s
 
 N031 · The last again. Gopi is just below Divya, not above. The words above and below are changed very quickly in such options, so put your finger on the drawing here too.
 > 4 A: "Gopi 2, Divya 3 → BELOW ✓"
 
 ## Now you, with the clock
 
-N032 · Six boxes are standing one on top of the other. Red, blue, green, yellow, white and black. You've two minutes. One drawing, or two, if you need two.
+N032 · Six boxes are standing one on top of the other. Red, blue, green, yellow, white and black. And look, this time number one is at the top, and six is at the bottom. You have two minutes. One drawing, or two, if you need two.
 > 5 S: six empty places, one above the other · "TOP = 1 · BOTTOM = 6"
 
 N033 · Exactly two boxes are above the green one. Black is just above yellow. Two boxes are between green and white. Red doesn't touch green. Blue is above green. Stop the video here, and start the clock.
@@ -124,7 +124,7 @@ N036 · If you had it under two minutes, very good. If it took five, that's just
 
 ## When to walk away
 
-N037 · In the exam there may be three or four such puzzles, and one of them is a beast. How do you recognise it, before it's eaten your time? Read all the sentences once, and look for a nail. No nail, and nearly every sentence only tells you what isn't true? Then go on to the next one.
+N037 · In the exam there may be three or four such puzzles, and one of them is a beast. How do you recognise it, before it eats up your time? Read all the sentences once, and look for a nail. No nail, and nearly every sentence only tells you what isn't true? Then go on to the next one.
 > 6 C: "NO NAIL + many 'NOT' / 'EITHER … OR' → LATER"
 
 N038 · And one more brake. If a third house has to be drawn, stop, and take a different puzzle first. You can come back.

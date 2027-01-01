@@ -102,3 +102,5 @@ Level: `P` first exam (81 classes), `PM` both, `M` main only, `O` officer only. 
 **Leads to check in official papers before we say them:** the 2026 changes of the SBI first exam (English 40, maths 30, reasoning 30), word limits in writing, months of news asked. The teachers' mistakes listed in the answers (S2, I1, M, R) are trap ideas, never facts.
 **No question from an answer is used before our own checker has solved it** (`tools/check/bankjobs_pilot.py`, one right option, no second solution).
 Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answered; now Drive jobs `BANKJOBS_LISTEN_M01` and `BANKJOBS_LISTEN_R01`), mend, then the owner hears and sees one pilot video before anything else is written.
+
+**1 Jan 2027:** both pilots mended after the first listens (M01: two Geminis, clarity 7 and 8; R01: one, 9 / 9 / 8.5). Fresh listens out: Drive `BANKJOBS_LISTEN_M01_3` and `BANKJOBS_LISTEN_R01_2`. All 8 or more, then the owner records one pilot and sees one video.
