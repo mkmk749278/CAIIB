@@ -231,6 +231,14 @@ def handle_ready(name, stage_id, rnd, work: Path):
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}', check=False)
         print(f'READY for {stage_id} r{rnd} already handled (DONE or round PR closed): filed, no wake')
         return
+    if not prs and f'{stage_id}_r{rnd}.zip' not in drive('rclone', 'lsf', '-R', f'gd:{OUTBOX}', check=False):
+        # READY without the zip (ABM_C25 r1, 2 Jan 2027): nothing to gate, so Claude is not woken and the job stays open
+        drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
+        note(stage_id, f'{stage_id}_r{rnd}_ZIP_MISSING.md',
+             f'# {stage_id} r{rnd}: the zip never arrived\n\nYour READY came, but `{stage_id}_r{rnd}.zip` is not in `{OUTBOX}`. '
+             f'Save the zip there and check that it is listed, then write READY again.\n')
+        print(f'READY for {stage_id} r{rnd} without its zip')
+        return
     if not prs:  # Actions may not open PRs here: keep the verdict in Drive; Claude is woken by notify_claude
         drive('move', f'{OUTBOX}/{name}', f'{OUTBOX}/done/{name}')
         note(stage_id, f'{stage_id}_r{rnd}_READY_noted.md',
