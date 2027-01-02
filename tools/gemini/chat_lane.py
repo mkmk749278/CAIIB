@@ -85,6 +85,33 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 ''' if more else ''}"""
 
 
+BOARDS = 'to_gemini_boards.md'  # a request for boards only, by either door (the first try was not usable: D03, 2 Jan 2027)
+
+
+def next_round(i):
+    return 1 + max([int(m[1]) for r in api(f'git/matching-refs/heads/gemini/stage-{i}-r') or [] if (m := re.search(r'-r(\d+)$', r['ref']))], default=0)
+
+
+def drive_boards(st, jobs, read, save, words, outbox):
+    """Boards that were saved in Drive: build their bundle, or ask again with the reason on top."""
+    out = []; built = st.setdefault('built', [])
+    for j in jobs.values():
+        if j['name'] != BOARDS or not j['answer_id'] or j['answer_id'] in built: continue
+        i = j['slug'][6:]; built.append(j['answer_id']); del built[:-200]
+        try: z, _ = boards_job.build(i, read(j), words(i))
+        except (ValueError, KeyError, TypeError, IndexError, AttributeError) as e:
+            save(f"{j['folder']}/{BOARDS}", f'**The last answer could not be used: {str(e)[:600]}. Mend it and save the whole answer again.**\n\n' + boards_job.ask(i, words(i)) + DRIVE_DOOR); continue
+        outbox(f'{i}_r{next_round(i)}.zip', z); out.append(i)
+    return out
+
+
+DRIVE_DOOR = """
+
+## Where to save (from your Drive list)
+One plain text or markdown file with the name `from_gemini_boards.md` in this request's folder. Nothing else: no zip, no code, no READY note. Our tools build the video from your list.
+"""
+
+
 def collect(cfg, st, jobs, save, words=None, outbox=None):
     """Answers on the branches -> their requests in Drive. Returns the names."""
     out = []; seen = st.setdefault('chat_picked', [])
@@ -104,7 +131,7 @@ def collect(cfg, st, jobs, save, words=None, outbox=None):
                     api(f"contents/answers/{key(j)}.md?ref={branch(g)}", dict(message=f'{key(j)}: not usable yet', sha=f['sha'], branch=branch(g)), 'DELETE')
                     put(g, f'jobs/{key(j)}.md', f'**Your last answer could not be used: {str(e)[:600]}. Mend it and save the whole answer again.**\n\n' + boards_job.ask(i, words(i)) + '\n', f'{key(j)}: what to mend')
                     continue
-                outbox(f'{i}_r1.zip', z); save(f"{j['folder']}/working_G{g}.md", f'Gemini {g} wrote the boards in its open chat; the bundle {i}_r1.zip was built from them.')
+                name = f'{i}_r{next_round(i)}.zip'; outbox(name, z); save(f"{j['folder']}/working_G{g}.md", f'Gemini {g} wrote the boards in its open chat; the bundle {name} was built from them.')
                 if k in st['held']: st['held'][k]['g'] = g
                 out.append(f['name']); continue
             x = re.fullmatch(r'to_gemini(.*?)(?:_add\d+)?\.md', j['name'])[1]
@@ -126,6 +153,6 @@ def show(cfg, st, jobs, now, read, words=None):
         if told.get(g) == sign: continue
         ready(g); good = []
         for j in mine:
-            text = request(read(j), words)
+            text = boards_job.ask(j['slug'][6:], words(j['slug'][6:])) + '\n' if j['name'] == BOARDS else request(read(j), words)
             if text: put(g, f'jobs/{key(j)}.md', text, f'job {key(j)}'); good.append(j)
         put(g, 'JOBS.md', page(g, good, now, len(held) - len(good)), f'{len(good)} open jobs of Gemini {g}'); told[g] = sign

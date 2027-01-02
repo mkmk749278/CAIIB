@@ -55,6 +55,21 @@ def two_lines(s):
     return s.replace('renderRowsCard(x, y, w, h, c, activeCfg, t, op, rowMax)', 'renderRowsCard(x, y, w, h, c, activeCfg, t, op, rowsHere, pitch)')
 
 
+LIST_OLD = """        svg += renderCard(130, y0 + i * (h + gap), 1020, h, {
+          text: (it.text3"""
+LIST_NEW = """        const said = [[it.t, it.text], [it.text2At, it.text2], [it.text3At, it.text3]].filter((q) => q[1] && q[0] != null && q[0] <= t).slice(-2);
+        if (said.length > 1) {   // the second line joins the first instead of wiping it out (ABM D02, 2 Jan 2027)
+          const st = toneStyle(it.tone || 'gold'), y = y0 + i * (h + gap);
+          svg += `<g data-card="true" opacity="${op.toFixed(3)}"><rect x="130" y="${y}" width="1020" height="${h}" rx="18" fill="${st.bg}" stroke="${isLatest ? st.fg : st.border}" stroke-width="${isLatest ? 3.5 : 2.5}"/>` + said.map((q, k) => `<text x="640" y="${y + h / 2 + 11 + (k - 0.5) * 42}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${k ? st.fg : P.ink}" opacity="${fade(t, q[0], 0.2).toFixed(3)}">${esc(q[1])}</text>`).join('') + '</g>';
+          continue;
+        }
+"""
+
+
+def lists(s):
+    return s.replace(LIST_OLD, LIST_NEW + LIST_OLD) if s.count(LIST_OLD) == 1 and LIST_NEW not in s else s
+
+
 def bodies(cid):
     """A card that says body, body2, body3 wrote each fact over the one before (ABM C29: "1 crore minimum" gave way to "raised in 2020"). Its lines now stay, one under the other."""
     import glob, json
@@ -145,7 +160,7 @@ def main(cid):
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())
         said.append('calculator with a working % key')
     if bodies(cid): said.append('facts on a card stay')
-    s = two_lines(s)
+    s = lists(two_lines(s))
     open(path, 'w').write(s)
     print(cid, '; '.join(said) or 'nothing to do')
 
