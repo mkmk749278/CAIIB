@@ -1,0 +1,6 @@
+// node tools/stage/spread.js <ID> <out folder> [bundle root]: one picture at the end of every scene and of every thinking pause (2 Jan 2027: a whole class read in a minute, without a render)
+const {chromium}=require('playwright'),path=require('path');const [,,id,out,root='video/stage']=process.argv;require('fs').mkdirSync(out,{recursive:true});
+(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files','--no-sandbox']});const mk=async()=>{const p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:.5});await p.goto(`file://${path.resolve(root,id)}/${id.toLowerCase()}_full.html`);await p.evaluate(()=>document.fonts.ready);return p};
+const ps=await Promise.all([0,1,2].map(mk));const ch=await ps[0].evaluate(i=>Object.values(window[i+'_CHAPTERS']).flat(),id);
+const T=new Set();ch.forEach((s,i)=>{const e=ch[i+1]?ch[i+1].t0:s.t0+6;if(s.hold)T.add(+(s.hold.end-.6).toFixed(1));T.add(+(e-.4).toFixed(1))});
+const L=[...T].sort((a,b)=>a-b);await Promise.all(ps.map(async(p,k)=>{for(let i=k;i<L.length;i+=3){await p.evaluate(t=>window.renderAt(t),L[i]);await p.screenshot({path:`${out}/s_${String(Math.round(L[i]*10)).padStart(6,'0')}.png`})}}));console.log(L.length,'pictures');await b.close()})()

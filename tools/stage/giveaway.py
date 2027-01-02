@@ -1,4 +1,4 @@
-"""python3 tools/stage/early.py ABM_A10 : in every question, the lines that stand on the board before the answer is given (read them for a give-away; ABM A10, 2 Jan 2027)"""
+"""python3 tools/stage/giveaway.py ABM_A10 : in every question, the lines that stand on the board before the answer is given (read them for a give-away; ABM A10, 2 Jan 2027)"""
 import sys, json, glob
 i = sys.argv[1]
 for f in sorted(glob.glob(f'video/stage/{i}/chapters/*.js')):
