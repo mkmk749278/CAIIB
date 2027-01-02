@@ -109,10 +109,11 @@ function classPage(c){
     (c.n.length>1?`<div class="parts" role="group" aria-label="Parts">${c.n.map((_,i)=>`<button data-p="${i+1}" class="${has(c,i+1)?'on':''}" aria-current="${i+1===n}" aria-label="Part ${i+1}${has(c,i+1)?', recorded':''}">${i+1}${has(c,i+1)?TICK:''}</button>`).join('')}</div>`:'<div style="height:22px"></div>')+
     (short?alsoFits(c,n):'')+`<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${credits!=null&&mine&&!on?`<p class="${c.n[n-1]<=credits?'quiet':'live'}">${c.n[n-1]<=credits?num(credits-c.n[n-1])+' credits left after this part':num(c.n[n-1]-credits)+' credits short for this part'}</p>`:''}${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
      <p class="quiet path">Put the recording in the Drive folder Priyanka.<br>Any file name; it is sorted by itself.</p>
+     ${own?'':`<p class="quiet">Nobody records ${esc(modName(c.mod))} yet. Copy a part and it is yours.</p>`}
      <div class="links"><button class="link" id="show" aria-expanded="${showText}">${showText?'Hide the text':'Show the text'}</button><a class="link" href="https://elevenlabs.io/app" target="_blank" rel="noopener">Open ElevenLabs</a>${c.yt?`<a class="link" href="https://youtu.be/${esc(c.yt)}" target="_blank" rel="noopener">Watch the video</a>`:''}</div></section>`+
     (showText?`<p id="script">${tx?esc(tx):'Loading…'}</p>`:'')+
     `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+(given&&!short?alsoFits(c,n):'')+
-    `<div class="dock"><div>${!own?`<button class="big" id="take">Take ${esc(modName(c.mod))}</button>`:!mine?`<a class="big two" style="padding-top:15px" href="#${c.sub.id}-${c.mod.id}">${esc(name(own))} records ${esc(modName(c.mod))}</a>`:`<button class="big ${was?'two':''}" id="copy" ${tx?'':'disabled'}>${tx?(was?'Copy again':'Copy part '+n):'Loading…'}</button><button class="big ${on?'ok':was?'':'two'}" id="rec">${on?'Recorded':'Mark recorded'}</button>`}</div></div>`;
+    `<div class="dock"><div>${own&&!mine?`<a class="big two" style="padding-top:15px" href="#${c.sub.id}-${c.mod.id}">${esc(name(own))} records ${esc(modName(c.mod))}</a>`:`<button class="big ${was?'two':''}" id="copy" ${tx?'':'disabled'}>${tx?(was?'Copy again':'Copy part '+n):'Loading…'}</button><button class="big ${on?'ok':was?'':'two'}" id="rec">${on?'Recorded':'Mark recorded'}</button>`}</div></div>`;
 }
 function results(){const w=query.toLowerCase().split(/\s+/).filter(Boolean);
   const r=ALL.filter(c=>{const h=(c.sub.short.replace(/\W/g,'')+' '+c.sub.short+' '+c.id+' '+c.name).toLowerCase();return w.every(x=>h.includes(x))});
@@ -168,24 +169,25 @@ function advance(c){                            // after "recorded": next part, 
   const l2=c.mod.classes, n=nextIn(l2.slice(l2.indexOf(c)+1))||nextIn(l2)||myNext();
   if(n)go(c.sub.id+'-'+n.id);else go('');
 }
+const claim=c=>{if(ready&&!owner(c.mod))give(c.mod,me)};   // a module nobody has yet belongs to whoever copies or records its first part (owner, 2 Jan 2027: "no click to copy")
 view.addEventListener('click',e=>{
   const r=e.target.closest('a[data-want]'); if(r){want=+r.dataset.want;return}
   const b=e.target.closest('button'); if(!b)return; const {c,sub}=place();
   if(b.dataset.me){me=b.dataset.me;store.set('studio.me',me);myCredits();draw();scrollTo(0,0);return}
-  if(b.dataset.own||b.id==='take'){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own||me; if(owner(m)===w)return;
+  if(b.dataset.own){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own; if(owner(m)===w)return;
     const was=give(m,w); draw(); toast(modName(m)+' is now '+(w===me?'yours':name(w)+"'s"),()=>{give(m,was);draw()}); return}
   if('fits' in b.dataset){fitting=true;scope=openParts().some(p=>p.who===me&&p.len<=credits)&&!/all subjects/.test(b.textContent)?'':'all';go('');scrollTo(0,0)}
   else if(b.dataset.sc){scope=b.dataset.sc;draw()}
   else if(b.dataset.f){filter=b.dataset.f;draw()}
   else if(b.dataset.p){part=+b.dataset.p;copied='';draw()}
   else if(b.id==='show'){showText=!showText;draw();$('#show').focus({preventScroll:true})}
-  else if(b.id==='copy'){
+  else if(b.id==='copy'){ claim(c);
     const t=textNow(c,part); if(!t){b.textContent='Loading…';b.disabled=true;draw();return}
     const ok=()=>{copied=c.key+part;if(!has(c,part))working(c,part);draw();toast('Part '+part+' copied')};
     const no=()=>{showText=true;draw();const r=document.createRange();r.selectNodeContents($('#script'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('The text is selected: hold it and choose Copy')};
     try{navigator.clipboard.writeText(t).then(ok,no)}catch(x){no()}
   }
-  else if(b.id==='rec'){ if(!canSave())return; const n=part;
+  else if(b.id==='rec'){ if(!canSave())return; claim(c); const n=part;
     if(has(c,n)){setPart(c,n,false);draw();toast('Part '+n+' is open again')}
     else{const had=credits; setPart(c,n,true);working(null);toast(`${c.id} part ${n} recorded`,()=>{setPart(c,n,false);if(had!=null)setCredits(had);want=n;go(c.sub.id+'-'+c.id);part=n;draw()});
       if(had!=null){setCredits(had-c.n[n-1]);fitting=true;scope='';go('')}else advance(c)}}   // with credits given: what is left of them, and back to the parts that still fit
