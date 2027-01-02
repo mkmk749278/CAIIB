@@ -1,6 +1,14 @@
 # Reasoning, first exam
 In the exam: look at every puzzle first, take the single questions (signs, statements, series) at once, then the puzzle with the most fixed clues.
 
+### R01 · Floors: one person on each
+- **Asked as:** six to eight people on as many floors, a handful of clues, three to five questions from one drawing.
+- **Know first:** nothing; it is the first puzzle.
+- **Slow way:** from the first sentence on. **Fast way (race winner):** the clue that gives a floor outright first, then any clue that touches somebody already placed, as it is printed. Two places fit: two drawings side by side, and feed both until one breaks. Nobody spoke about a person: that one gets what is left. Before the questions, run through every clue once more.
+- **Slips:** floors between counted as steps (between 4 and 7 lie two, not three); "above" read as "just above"; the lowest floor taken as the top of the list.
+- **Tries** (five floors, 1 is the lowest. A lives just above D. Two floors are between B and C. B lives on floor 4. E lives there too.): 60 s for all: who lives on floor 1? → **C** · who lives on the highest floor? → **E** · who lives just below A? → **D**
+- **Leave it when:** no clue gives a floor, most clues say "not", or a third drawing is needed.
+
 ### R02 · The words of a clue
 - **Asked as:** not a question of its own: it is the language of every puzzle.
 - **Know first:** R01.
