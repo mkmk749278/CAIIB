@@ -39,7 +39,7 @@ import kotlinx.coroutines.delay
         if (b.q.isNotEmpty()) {
             if (me.ready && me.who == null && st.askToKeep()) item { KeepCard(st, nav) } else if (tens > 0 && st.s.prefs.bell == null && !st.s.prefs.noBell) item { BellCard(st) }
             item { Column(Side.padding(top = 14.dp)) {
-                b.parts.forEach { (k, name) -> val n = b.classes.count { it.m == k }; if (n > 0) RowLine("Ten of ${name.lowercase()}", "From ${plural(n, "topic")}") { st.ten(k); go() } }
+                b.parts.forEach { (k, name) -> val n = b.classes.count { it.m == k }; if (n > 0) RowLine("Ten of ${name.low()}", "From ${plural(n, "topic")}") { st.ten(k); go() } }
                 b.exams.forEach { p -> RowLine(p.name, p.rooms.joinToString(", ") { "${it.n} in ${it.minutes} minutes" }) { st.exam(p); go() } }
                 val left = st.s.exam?.let { (it - today()).toInt() }
                 RowLine(if (left == null || left < 0) "Set your exam date" else if (left == 0) "Your exam is today" else "${plural(left, "day")} to your exam", if (left == 0) "Take the easy marks first. Leave what does not open up." else if (left == null || left < 0) "To see the days you have" else "${plural(s.ticks.values.count { it.last == GOOD }, "question")} right and in time so far") { pick = true }
@@ -117,7 +117,7 @@ private fun secs(n: Int) = if (n < 100) "$n seconds" else "${mmss(n)} minutes"
         Column(Modifier.weight(1f).widthIn(max = 640.dp).fillMaxWidth().verticalScroll(scroll).padding(18.dp, 14.dp, 18.dp, 24.dp)) {
             val late = spent.intValue > q.t * 1000 + 3000
             Row(Modifier.padding(bottom = 12.dp).semantics(true) {}, Arrangement.spacedBy(12.dp), Alignment.CenterVertically) { Bar(spent.intValue / (q.t * 1000f), Modifier.width(72.dp), if (late) Soft else Accent); Text(if (late) "Over the time of ${q.t} seconds" else "${q.t} seconds for this one", style = T.tiny) }
-            q.set?.let { Clues(it, x.r to it) }
+            q.set?.let { Clues(it, x.r to it, q.c.startsWith("E")) }
             Text(q.q, Modifier.semantics { heading() }, style = T.ask)
             Column(Modifier.padding(top = 18.dp).semantics { selectableGroup() }, Arrangement.spacedBy(8.dp)) { q.o.forEachIndexed { k, o -> val on = me.v == k; val good = shown && k == q.a; val tone = if (!shown) Strong else if (good) Good else if (on) Bad else Soft
                 Row(Modifier.fillMaxWidth().marked(good).tap(fill = if (on && !shown) Color.Transparent else Panel, edge = if (on && !shown) Strong else null, edgeWidth = 2.dp, enabled = !shown, role = Role.RadioButton, chosen = on) {
@@ -136,10 +136,10 @@ private fun secs(n: Int) = if (n < 100) "$n seconds" else "${mmss(n)} minutes"
         Text("You left ${plural(blank.size, "question")}. A second look often finds one that opens up.", Modifier.padding(bottom = 18.dp)); Main("Look at number ${blank.firstOrNull()?.plus(1) ?: 1}") { end = false; keep(blank.firstOrNull() ?: 0) }; Quiet(if (x.r < x.halls.lastIndex) "Close this room" else "Finish now", Modifier.align(Alignment.CenterHorizontally).padding(top = 6.dp)) { over() } }
     if (list) Sheet("All questions", { list = false }) { Column(Modifier.verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { qs.indices.chunked(6).forEach { row -> Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { row.forEach { k -> val has = (x.a[qs[k].id]?.v ?: -1) >= 0; Box(Modifier.weight(1f).height(48.dp).tap(R12, if (has) Lift else Color.Transparent, if (k == i) Strong else if (has) null else Line) { list = false; keep(k) }, Alignment.Center) { Text("${k + 1}", style = T.bodyM) } }; repeat(6 - row.size) { Spacer(Modifier.weight(1f)) } } } } }
 }
-/** What several questions share; it folds away to make room. */
-@Composable private fun Clues(t: String, key: Any) { var open by rememberSaveable(key.toString()) { mutableStateOf(true) }
-    Column(Modifier.padding(bottom = 16.dp).fillMaxWidth().tap(fill = Panel, label = if (open) null else "Show the clues") { open = !open }.padding(16.dp, 12.dp).animateContentSize(spring(1f, 420f))) {
-        if (open) { t.split("\n").forEachIndexed { i, l -> Text(l, Modifier.padding(vertical = 2.dp), style = if (i == 0) T.bodyM else T.body) }; Text("Draw it on paper first. Tap here to fold the clues.", Modifier.padding(top = 6.dp), style = T.tiny) } else Text("Show the clues again", style = T.bodyM) } }
+/** What several questions share, clues or a passage to read; it folds away to make room. */
+@Composable private fun Clues(t: String, key: Any, read: Boolean = false) { var open by rememberSaveable(key.toString()) { mutableStateOf(true) }
+    Column(Modifier.padding(bottom = 16.dp).fillMaxWidth().tap(fill = Panel, label = if (open) null else if (read) "Show the passage" else "Show the clues") { open = !open }.padding(16.dp, 12.dp).animateContentSize(spring(1f, 420f))) {
+        if (open) { t.split("\n").forEachIndexed { i, l -> Text(l, Modifier.padding(vertical = 2.dp), style = if (i == 0 && !read) T.bodyM else T.body) }; Text(if (read) "Tap here to fold the passage." else "Draw it on paper first. Tap here to fold the clues.", Modifier.padding(top = 6.dp), style = T.tiny) } else Text(if (read) "Show the passage again" else "Show the clues again", style = T.bodyM) } }
 
 /** The right answer, what went wrong, and the working in one line. */
 @Composable private fun Solved(st: Store, nav: Nav, q: Ask, me: Act, modifier: Modifier = Modifier, link: Boolean = true) = Column(modifier.liveRegion()) {
