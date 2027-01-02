@@ -176,7 +176,7 @@ Owner (to the OfficerOS session, 2 Jan): "I checked some tests of bank coaching 
 - **Waiting:** the blind check by a Gemini (`BANKJOBS_LEVEL_1`: solves all 70 without a key, says easier / same / harder block by block; a lead, not a fact) and the owner's word on the two rooms. Then: ten rooms of each into `BANKJOBS/questions/`, English at the same level (ten passages of 350 to 450 words, hard fillers, three-part errors, six sentences with one fixed), then level 5 for the main exams.
 - No new class script before the owner has judged the M01 video.
 
-## HANDOFF 2 Jan 2027, 9:00 PM IST (the owner's plan may end after 9:30 PM; resume here)
+## HANDOFF 2 Jan 2027, 8:50 PM IST (the owner's plan may end after 9:30 PM; resume here)
 **Done**
 - M01's video (percentages) is finished and with the owner: https://drive.google.com/file/d/16cvSpFNH8e2xTxN2Wp7rzBYjjCjWrl9T/view
 - 4,660 practice questions of levels 1 to 3 are on the phones (`BANKJOBS/questions/`).
