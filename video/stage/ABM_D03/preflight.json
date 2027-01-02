@@ -1,0 +1,38 @@
+{
+  "bundle": "video/stage/ABM_D03",
+  "lesson_id": "ABM_D03",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 78,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 861,
+        "beats_checked": 0,
+        "sentences_checked": 201
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    },
+    "bare_words": {
+      "passed": true,
+      "failures": 0
+    },
+    "empty_cards": {
+      "passed": true,
+      "failures": 0
+    },
+    "new_on_board": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}
