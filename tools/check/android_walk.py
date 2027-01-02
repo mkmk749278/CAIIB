@@ -21,7 +21,7 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
             if n == t and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 10 and (b + d) / 2 > H * .94):
-                if k and not any(n2 == t and abs(y[1] - b) < 3 for n2, y in nodes()): break  # still sliding: look again
+                if not any(n2 == t and abs(y[1] - b) < 3 for n2, y in nodes()): break  # still sliding: look again
                 print(f'tap {t} at {(a + c) // 2},{(b + d) // 2}, look {k}'); sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         else:
           if k: sh(f'input swipe 30 {H // 3} 30 {H * 3 // 4} 400' if k < 3 else f'input swipe 30 {H * 2 // 3} 30 {H // 3} 400')  # along the empty edge: on a slow phone a drag over a row can count as a tap; time.sleep(.8)
