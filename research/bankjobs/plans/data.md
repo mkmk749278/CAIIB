@@ -20,7 +20,7 @@ A set is five or six questions on one picture. Look at all sets for ten seconds 
 ### D03 · Pie charts
 - **Asked as:** slices in per cent or in degrees, one total.
 - **Know first:** M01.
-- **Slow way:** degrees over 360 times the total. **Fast way:** 5% is 18 degrees, and 10% is 36; the gap between two slices is often all you need.
+- **Slow way:** degrees over 360 times the total. **Fast way:** 18 degrees is a twentieth (5%), 36 is a tenth; count eighteens (race winner); the gap between two slices is often all you need.
 - **Slips:** degrees read as per cent; in two pies, the total of the wrong pie.
 - **Tries:** 15 s: 18% is how many degrees? → **64.8** · 20 s: a slice of 72 degrees, total 4,500? → **900** · 20 s: slices of 25% and 15% differ by 300: the total? → **3000**
 - **Leave it when:** slices have odd degrees and there is no total.

@@ -123,7 +123,7 @@
 ### M20 · Cost, selling price, profit
 - **Asked as:** profit percent; the selling price for another profit; so many articles for the price of so many.
 - **Know first:** M01.
-- **Slow way:** profit over cost times a hundred. **Fast way:** cost is always 100 parts. A 10% loss is 90 parts, a 10% gain is 110: go from 90 to 110 directly.
+- **Slow way:** profit over cost times a hundred. **Fast way:** cost is always 100 parts. From a loss to a wanted gain: back to the cost first, then up (race winner); straight from 90 to 110 parts only if the price divides by 90.
 - **Slips:** percent counted on the selling price; 12 and 10 articles read as rupees, so a gain looks like a loss.
 - **Tries:** 20 s: bought for ₹480, sold for ₹600: gain per cent? → **25** · 25 s: the cost of 12 pens is the selling price of 10: gain per cent? → **20** · 30 s: at ₹540 there is a 10% loss; which price gives a 10% gain? → **660**
 - **Leave it when:** rarely.
@@ -131,7 +131,7 @@
 ### M21 · Marked price and discount
 - **Asked as:** mark-up and discount together; two discounts; which mark for a wanted profit.
 - **Know first:** M20.
-- **Slow way:** three separate sums. **Fast way:** one chain from cost to mark to sale: 100 → 140 → 105. Two discounts: what stays, of what stays (80% of 90%).
+- **Slow way:** three separate sums. **Fast way:** show the chain once as a picture (100 → 140 → 105); then the quick sum (race winner): mark-up and discount a − b − ab/100, two discounts a + b − ab/100.
 - **Slips:** discount taken on the cost; 20 and 10 added to 30; "marked to 140%" and "marked up by 140%".
 - **Tries:** 20 s: marked 40% above cost, 25% off: gain per cent? → **5** · 15 s: 20% off, then 10% off: one discount of how many per cent? → **28** · 35 s: cost ₹600, 10% off must still leave 20% gain: the marked price? → **800**
 - **Leave it when:** a free article, a discount and a tax come together.
@@ -147,7 +147,7 @@
 ### M24 · Mixing two things
 - **Asked as:** two prices or two strengths and the middle; water added.
 - **Know first:** M16, M19.
-- **Slow way:** an equation. **Fast way:** the crossing: each side takes the other side's distance from the middle. Why: it is the level floor of M19. Water added: the milk does not change, so start from the milk.
+- **Slow way:** an equation. **Fast way:** the crossing: each side takes the other side's distance from the middle. Why: it is the level floor of M19. Water added: pure water is a mixture with 100% water, so the same crossing works (race winner, a third less work than starting from the milk); the milk that stays is the test.
 - **Slips:** the crossing read the wrong way round; percent of water and percent of milk mixed in one line.
 - **Tries:** 20 s: rice at ₹40 and ₹60 for a mix at ₹45: the ratio? → **3:1** · 30 s: 30 litres with 10% sugar; how many litres with 30% sugar make it 15%? → **10** · 35 s: 40 litres of milk and water, 25% water; how many litres of water make it 40% water? → **10**
 - **Leave it when:** three things are mixed.
@@ -163,7 +163,7 @@
 ### M28 · Compound interest as a tree
 - **Asked as:** two or three years, whole rates.
 - **Know first:** M26, M14's chain.
-- **Slow way:** the power formula. **Fast way:** a tree: 10% of the sum each year, and 10% of that once more: 1,000 + 1,000 + 100. Three years: three branches, three small ones, one tiny one.
+- **Slow way:** the power formula. **Fast way:** a tree: 10% of the sum each year, and 10% of that once more: 1,000 + 1,000 + 100. Three years: three branches, three small ones, one tiny one; or one per cent for all three years (10% gives 33.1, 20% gives 72.8; equal in the race).
 - **Slips:** rates added as in simple interest; the amount given instead of the interest; "doubles in 4 years" made four times in 12 (it is eight times).
 - **Tries:** 20 s: ₹10,000 at 10% for 2 years: the interest? → **2100** · 45 s: ₹8,000 at 5% for 3 years: the interest? → **1261** · 20 s: a sum doubles in 4 years; after 12 years it is how many times? → **8**
 - **Leave it when:** the rate is not whole and the options are close.
@@ -171,7 +171,7 @@
 ### M31 · Work as a wall of bricks
 - **Asked as:** A alone, B alone, how long together; or together and one alone.
 - **Know first:** the smallest common multiple.
-- **Slow way:** 1/12 + 1/6 and turn it over. **Fast way:** a wall with as many bricks as the common multiple; each worker lays so many a day.
+- **Slow way:** 1/12 + 1/6 and turn it over. **Fast way:** a wall with as many bricks as the common multiple; each worker lays so many a day. For two people only, times over plus (together known: times over minus) is a little quicker (race winner); bricks show why, and bricks for three.
 - **Slips:** days added (12 + 6 = 18: two people slower than one?); the last turning over forgotten; "three times as fast" given to the wrong one.
 - **Tries:** 20 s: A 12 days, B 6 days, together? → **4** · 25 s: together 8 days, A alone 12: B alone? → **24** · 30 s: A is three times as fast as B; together 9 days; A alone? → **12**
 - **Leave it when:** three pairs are given and the common multiple is above 300.
@@ -179,7 +179,7 @@
 ### M32 · Leaving, joining, taking turns
 - **Asked as:** one leaves after some days; alternate days; the wage shared.
 - **Know first:** M31.
-- **Slow way:** fractions of the work. **Fast way:** count bricks day by day: who was there, for how long. Turns: take two days as one step.
+- **Slow way:** fractions of the work. **Fast way:** one leaves: what A did is a part of the work, all the rest is B's from day one; take off the days already gone (race winner, 20 and 30 days: 7/10 of 30 is 21, less 6). Otherwise count bricks day by day. Turns: take two days as one step.
 - **Slips:** days left given when all days are asked; the last turn given to the wrong person; the wage shared by days, not by bricks.
 - **Tries:** 35 s: A 20 days, B 30 days; after 6 days together A leaves. B needs how many more days? → **15** · 30 s: A 6 days, B 12 days, turn by turn, A first: how many days? → **8** · 40 s: A 10 days, B 15 days; with C they finish in 5 days for ₹6,000. C's wage? → **1000**
 - **Leave it when:** one leaves some days "before the end" and another joins late.
@@ -227,7 +227,7 @@
 ### M39 · Areas: fields and paths
 - **Asked as:** a path round a field; the cost of a fence; sides up and down by percent.
 - **Know first:** M01, M03.
-- **Slow way:** every strip alone. **Fast way:** big rectangle minus small one. Percent changes of the sides: multiply what you get (120% of 90%).
+- **Slow way:** every strip alone. **Fast way:** lay the four strips end to end: (length + breadth + 2 widths) × 2 widths (race winner: 7 against 21 for big rectangle minus small one). Percent changes of the sides: multiply what you get (120% of 90%).
 - **Slips:** the path added once instead of on both sides; area used for a fence; 20 up and 10 down called 10.
 - **Tries:** 35 s: a field 20 m by 15 m, a path 2 m wide outside: the area of the path? → **156** · 25 s: a square field of 625 m²; a fence at ₹12 a metre costs? → **1200** · 15 s: length up 20%, breadth down 10%: the area up by how many per cent? → **8**
 - **Leave it when:** crossing paths with no clean numbers.

@@ -136,8 +136,9 @@ Next: the finished cut comes → final gate → link to the owner → the owner 
 ## 2 Jan 2027: the method race (owner: "build the easiest and fastest way… find them for everything"; yes to start with maths)
 - `tools/check/bankjobs_race.py`: every known way for a kind of question runs on 400 own questions. A wrong answer puts it out; then the least work wins (small sums + numbers held + half a point a digit copied), tested again with other weights. Work is a count, not seconds: real students must confirm it.
 - Words and worked examples: `methods/maths_1.json`; `methods/build.py maths_1 OUT.html` writes `methods/maths_1.md` and the phone page. Page (private): https://claude.ai/artifact/L2aV3T2PzSjHCNPsQTQgCz
-- First ten maths classes done: 24 kinds. Plans M02, M03, M06, M09, M10 corrected by it (M10's "only one multiplier fits" was wrong).
+- **All first-exam maths and data with sums done (2 Jan): 82 kinds, 34 classes**; second half in `bankjobs_race2.py` and `methods/maths_2.json` (M01, M14 to M40, D01, D03, D08). D02, D07, D12 are reading work, nothing to race. Plans M20, M21, M24, M28, M31, M32, M39, D03 corrected.
+- First ten maths classes: 24 kinds. Plans M02, M03, M06, M09, M10 corrected by it (M10's "only one multiplier fits" was wrong).
 - Not raced: choosing by the last digit or digit sum of the options. It depends on the real options, which we do not have.
-- Next: M14 to M28, then M31 to M40 and data, then reasoning (there the race is which clue to use first and which drawing).
+- Next: reasoning (owner, 2 Jan: "Finish the rest of maths first, then reasoning"); there the race is which clue to use first and which drawing.
 - Practice first (owner, 2 Jan 2027: "practicing is more important"). It goes inside OfficerOS as its own section (owner's decision of 2 Jan, 2:05 PM IST, told by the OfficerOS session, which builds it; do not edit `app/` or `tools/app/`).
 - The app reads, so keep these forms: Drive `BANKJOBS/questions/<class>.json` (cls, q, options, answer, work, slips, seconds, kind, set), `methods/*.json` (each kind has `cls`, `way`, `k`, `spot`, `ex`, `steps`, `ans`, `why`, `care`), `course_plan.csv`. Aim at four to six different kinds in a class of 20 (today mostly two). One line to that session when a batch is ready.

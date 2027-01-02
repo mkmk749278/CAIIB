@@ -66,6 +66,7 @@ class Pen:
         x, y = bare(a), abs(int(b))
         while y > 1 and y % 10 == 0: y //= 10
         if y <= 1: return F(a, b)
+        while x % y and x * 10 <= abs(int(a)): x *= 10               # 32,000 by 640 is 320 by 64, not 32 by 64
         if y == 2 and x < 100 and x % 2 == 0: p.s += 1; return F(a, b)
         if y <= 20 and x <= 10 * y and x % y == 0: p.s += 1; return F(a, b)
         r = 0; begun = False
