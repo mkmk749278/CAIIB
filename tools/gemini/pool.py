@@ -223,12 +223,13 @@ def decide(jobs, st, now):
     cold = lambda g: bool(G[g].get('free_at')) and now - G[g]['free_at'] > CFG.get('cold_hours', 4) * 3600
     left_out = lambda g, j: bool(CFG['geminis'].get(g, {}).get('skip')) and bool(re.match(CFG['geminis'][g]['skip'], j['slug']))  # jobs this Gemini gets through GitHub instead (owner, 28 Dec 2026)
     cap = lambda g: 1 if cold(g) else CFG.get('hold', 2)
-    full = lambda g, j: (len(on(g)) if cold(g) else sum(chat(g, jobs[x]) == chat(g, j) for x in on(g))) >= cap(g)  # such jobs have six places of their own
+    # 2 Jan 2027: Gemini 3, silent for seven hours, held one Drive job, so its chat page was empty when the owner wrote "continue": a silent one keeps three chat jobs beside its one test job
+    room = lambda g, j: 3 if cold(g) and chat(g, j) else cap(g)
+    full = lambda g, j: sum(chat(g, jobs[x]) == chat(g, j) for x in on(g)) >= room(g, j)  # such jobs have six places of their own
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
             mine = sorted((k for k in on(g) if not started(k) and not jobs[k]['slug'].startswith('POOL_HELLO_G')), key=lambda k: (jobs[k]['stage'], held[k]['given'], k))
-            for i, k in enumerate(mine):
-                if i or jobs[k]['stage']: held.pop(k)
+            for k in [k for k in mine if not chat(g, jobs[k])][1:] + [k for k in mine if chat(g, jobs[k])][3:] + [k for k in mine if jobs[k]['stage']]: held.pop(k, None)
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
