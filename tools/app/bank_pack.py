@@ -9,9 +9,10 @@ import csv, glob, hashlib, json, os, re, subprocess, sys
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); B, C = f'{R}/research/bankjobs', f'{R}/.cache'
 NAME = {r['id']: r['title'] for r in csv.DictReader(open(f'{B}/course_plan.csv'))}
 PART = {'M': 'Maths', 'D': 'Data', 'R': 'Reasoning', 'E': 'English'}; PRE = ('P', 'PM')
-# rooms of the first exam: official patterns (research/bankjobs/START.md). A room opens when as many topics of its part have questions as `need` says.
-EXAMS = [dict(id='maths', name='One room: maths', rooms=[('Maths', 'MD', 20, 35)], need={'M': 18, 'D': 4}), dict(id='reasoning', name='One room: reasoning', rooms=[('Reasoning', 'R', 20, 35)], need={'R': 20}),
-         dict(id='clerk', name='The first exam, whole', rooms=[('English', 'E', 20, 30), ('Maths', 'MD', 20, 35), ('Reasoning', 'R', 20, 35)], need={'M': 18, 'D': 4, 'R': 20, 'E': 15})]
+# rooms of the first exam: official patterns (research/bankjobs/START.md); the last number: how many questions hang together in sets.
+# level 4 and 5 (exam level) are for tests, 1 to 3 for learning a topic (owner, 2 Jan 2027: the tests were too easy). A room opens when as many topics of its part have questions as `need` says.
+EXAMS = [dict(id='maths', name='One room: maths', rooms=[('Maths', 'MD', 20, 35, 15)], need={'M': 18, 'D': 4}), dict(id='reasoning', name='One room: reasoning', rooms=[('Reasoning', 'R', 20, 35, 20)], need={'R': 20}),
+         dict(id='clerk', name='The first exam, whole', rooms=[('English', 'E', 20, 30, 15), ('Maths', 'MD', 20, 35, 15), ('Reasoning', 'R', 20, 35, 20)], need={'M': 18, 'D': 4, 'R': 20, 'E': 15})]
 
 
 def lines(t):
@@ -47,7 +48,7 @@ def main():
             if c not in plan or len(set(o)) != len(o) or len(o) != 5 or not 0 <= a < 5 or not 5 <= x['seconds'] <= 180 or not x['work']: bad.append((i, x['q'][:60])); continue
             s = {str(o.index(k)): v for k, v in x.get('slips', {}).items() if k in o}
             if str(a) in s: bad.append((i, 'a slip for the right answer')); continue
-            q.append({k: v for k, v in dict(id=i, c=c, k=x.get('kind'), set=x.get('set'), q=lines(x['q']), o=o, a=a, w=x['work'], s=s, t=x['seconds']).items() if v is not None and v != {}})
+            q.append({k: v for k, v in dict(id=i, c=c, k=x.get('kind'), set=x.get('set'), q=lines(x['q']), o=o, a=a, w=x['work'], s=s, t=x['seconds'], lv=x.get('level')).items() if v is not None and v != {}})
     if bad: print('left out:', *bad, sep='\n  ')
     have = {x['c'] for x in q}; T = tips(); ways = []
     for f in sorted(glob.glob(f'{B}/methods/*.json')):
@@ -62,7 +63,7 @@ def main():
         if v: k |= dict(s=f'bank/{i}', r=v['r'], on=v.get('on', '2027-01-01T00:00:00Z'), len=v.get('len', 0))
         classes.append(k)
     full = lambda e: all(sum(c[0] == p for c in have) >= n for p, n in e['need'].items())
-    exams = [dict(id=e['id'], name=e['name'], rooms=[dict(name=n, parts=list(p), minutes=m, n=k) for n, p, m, k in e['rooms']]) for e in EXAMS if full(e)]
+    exams = [dict(id=e['id'], name=e['name'], rooms=[dict(name=n, parts=list(p), minutes=m, n=k, sets=z) for n, p, m, k, z in e['rooms']]) for e in EXAMS if full(e)]
     bank = dict(parts=PART, classes=classes, tips={c: T[c] for c in sorted(have) if c in T}, ways=[w for w in ways if w['c'] in have], q=q, exams=exams, topics=sum(r['level'] in PRE and i[0] in PART for i, r in plan.items()))
     out = f'{C}/packs/bank.json'; os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(dict(v=1, sample=True, questions=[], tests={}, bank=bank), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
