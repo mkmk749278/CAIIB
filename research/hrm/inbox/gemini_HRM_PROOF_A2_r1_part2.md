@@ -1,0 +1,72 @@
+﻿Gemini 1 · Model: not known
+(Part 2 of HRM_PROOF_A2 — continuing from row A2.5-8)
+
+
+### Remaining Audit CSV Rows (`A2.5-8` to `A2.6-6`)
+
+
+```csv
+qid,verdict,answer,fids,missing,right_id,printed_answer_ok
+A2.5-8,NO,Not in facts_1.csv.,,Goleman Coercive (Commanding) style best in crisis for immediate compliance.,,yes
+A2.5-9,NO,Not in facts_1.csv.,,"All 6 Goleman leadership styles (Coercive, Authoritative, Affiliative, Democratic, Pacesetting, Coaching).",,
+A2.5-10,NO,Not in facts_1.csv.,,Authoritative (Visionary) vs Coercive/Autocratic in Goleman's 6 styles.,,
+A2.5-11,NO,Not in facts_1.csv.,,Coercive/Authoritarian for immediate crisis change vs Authoritative/Transformational for vision.,,questionable (distinguish Coercive vs Authoritative)
+A2.5-12,NO,Not in facts_1.csv (A2.4f7 trap only names Telling).,,Hersey-Blanchard S1 Telling (Directing): high direction and low support.,,yes
+A2.5-13,GARBLED,Auto-caption 'Wolf's theory / walf ki theory' is unidentifiable.,,,,
+A2.5-14,NO,Not in facts_1.csv.,,Goleman's leadership model has 6 styles.,,yes
+A2.5-15,NO,Not in facts_1.csv.,,"Hersey-Blanchard (1969): directive/supportive axes; 4 styles (Telling, Selling, Participating, Delegating).",,
+A2.5-16,NO,Not in facts_1.csv.,,Authoritative (Visionary) vs Autocratic (Coercive/Commanding) leadership styles.,,
+A2.5-17,NO,Not in facts_1.csv.,,Delegative/Laissez-faire: hands-off style; lower productivity when direction is needed.,,yes
+A2.5-18,NO,Not in facts_1.csv.,,"Goleman's Pacesetting, Affiliative, Democratic/Participative, and Coaching styles.",,yes
+A2.6-1,YES,"4 Is: idealized influence (charisma), inspirational motivation, intellectual stimulation, individualized consideration (A2.6f3).",A2.6f3,,,
+A2.6-2,YES,"4 Is: idealized influence (charisma), inspirational motivation, intellectual stimulation, individualized consideration (A2.6f3).",A2.6f3,,,
+A2.6-3,YES,"Inspires beyond self-interest (A2.6f2), 4 Is (A2.6f3), Maslow's higher-order needs (A2.6f4), satisfaction/performance/OCB (A2.6f5), visionary leader (A2.6f6).",A2.6f2 A2.6f3 A2.6f4 A2.6f5 A2.6f6,,,yes
+A2.6-4,YES,Transactional = initiating structure + contingent rewards (A2.6f1); Transformational = vision beyond self-interest + 4 Is (A2.6f2 A2.6f3).,A2.6f1 A2.6f2 A2.6f3,,,yes
+A2.6-5,YES,"Transactional = contingent rewards/routine stability (A2.6f1); Transformational = vision, 4 Is, higher-order needs (A2.6f2 A2.6f3 A2.6f4).",A2.6f1 A2.6f2 A2.6f3 A2.6f4,,,yes
+A2.6-6,PARTLY,"4 Is (A2.6f3), beyond self-interest (A2.6f2), higher-order needs (A2.6f4), OCB/performance (A2.6f5), visionary label (A2.6f6).",A2.6f2 A2.6f3 A2.6f4 A2.6f5 A2.6f6,"Operational definitions/behavioral examples distinguishing each of the 4 Is for a 5-mark case study.",,
+```
+
+
+### Section 3: Missing Points as New Fact Rows CSV (37 rows)
+
+
+```csv
+syllabus_id,point,kind,source,quote,other_version,trap
+A1.1,"Arthashastra (Kautilya) is an ancient Indian treatise on statecraft, governance, economics & official screening; Charaka Samhita is Ayurveda; Manusmriti is Dharma Shastra.",concept,https://en.wikipedia.org/wiki/Arthashastra,"Kautilya's Arthashastra is an Ancient Indian Sanskrit treatise on statecraft, politics, economic policy and military strategy.",,Confusing Charaka Samhita (medicine) or Manusmriti (Dharma Shastra) with Arthashastra.
+A1.1,"Human wealth: stock of knowledge, skills, competencies & productive potential embodied in people beyond physical/financial assets.",definition,not opened,not opened,,Equating human wealth solely with headcount or payroll cost.
+A1.1,"HRM is broader/operational (hiring, pay, compliance, retention); HRD is a developmental subset (training, career & org development).",comparison,https://drexel.edu/soe/resources/career-path/hrm-vs-hrd/,"HRM is operational in nature... By contrast, HRD is strategic in nature... a subset of HRM, except with much greater emphasis on training and development.",,Reversing HRM (operational) and HRD (developmental).
+A1.1,"Elton Mayo founded the Human Relations movement via Hawthorne studies, emphasizing informal social groups and worker sentiment.",history,https://en.wikipedia.org/wiki/Elton_Mayo,"Mayo's work helped to lay the foundation for the human relations movement. He emphasized that alongside the formal organization... there exists an informal organizational structure.",,Confusing Mayo (Human Relations) with Taylor (Scientific Management).
+A1.1,"HR role taxonomies (e.g., Ulrich's 4 roles: Strategic Partner, Admin Expert, Employee Champion, Change Agent) apply to case studies.",framework,not opened,not opened,,Assuming HR has only one role.
+A1.2,"Global HRM challenges: diverse labour laws, cultural differences, cross-border talent war, expatriates & compliance regimes.",concept,not opened,not opened,,Treating global HRM as domestic HRM unchanged.
+E22.4,"Modern HR Landscape includes sustainability practices such as Green HRM and paperless HR workflows.",concept,not opened,not opened,,Ignoring Green HRM trends in HR landscape questions.
+A1.2,"MNCs shift HR from a 'cost centre' (overhead) to a strategic 'value/revenue centre' driving business growth.",concept,not opened,not opened,,Viewing HR purely as an overhead cost centre.
+E25.2,"Banking ethics: customer confidentiality, avoiding conflicts of interest, fair lending (no mis-selling) & fiduciary duty.",application,not opened,not opened,,Assuming legal compliance alone exhausts banking ethics.
+A1.3,"Moonlighting = working a second job simultaneously (NOT job-searching). OSHWC Code 2020 s.30 (in force 21 Nov 2025) bars double employment in a factory/mine within preceding 12 hours; outside factories/mines, governed by contract/standing orders.",law,https://indiacode.ecourtsindia.com/occupational-safety-health-working-conditions-code-2020/section/30/,"No worker shall be required or allowed to work in a mine or factory if he has already been working in any other such similar establishment within the preceding twelve hours","Old rule: Factories Act 1948 s.60 (repealed) barred same-day double employment in another factory.","Defining moonlighting as job-searching, claiming a blanket statutory ban, or quoting repealed same-day s.60."
+A2.1,"Moment of Truth: critical employee/org-customer interaction shaping perception of quality and trust.",definition,not opened,not opened,,Limiting Moment of Truth only to sales closing.
+A2.1,"Max Weber's Bureaucratic (mechanistic) model: clear hierarchy, formal rules, division of labour & impersonality.",framework,not opened,not opened,,Confusing mechanistic (rigid) with organic (flexible) structure.
+A2.1,"Matrix structure uses dual reporting (functional + project manager); other types: formal, informal, committee, bureaucratic, mechanistic.",framework,not opened,not opened,,Assuming matrix preserves single-boss unity of command.
+A2.1,"Organisation Chart: graphical/visual representation of formal hierarchy, roles & reporting relationships.",definition,not opened,not opened,,Confusing formal org chart with informal networks.
+A2.1,"Organisational Climate: shared perceptions and feelings employees hold about their work environment.",definition,not opened,not opened,,Equating climate (perceptions/feelings) with deep culture.
+A2.1,"Eric Berne's Transactional Analysis (1950s) uses 3 ego states: Parent (learned authority rules), Adult (rational), Child (emotions/coping).",framework,https://en.wikipedia.org/wiki/Transactional_analysis,"Eric Berne developed the concept and paradigm of transactional analysis in the late 1950s... the ego-state (Parent-Adult-Child) model",,Equating PAC ego states to biological age or directly to Freud's id/ego/superego.
+A2.1,"TA 4 life positions (Harris, 'I'm OK – You're OK', 1967): I'm OK–You're OK (healthiest), OK–not OK, not OK–OK, not OK–not OK (worst).",framework,https://en.wikipedia.org/wiki/Transactional_analysis,"I'm OK and you are OK. This is the healthiest position... I'm not OK and you are not OK. This is the worst position to be in.",,Mixing up healthiest vs arrogant/defensive positions.
+A2.1,"Illusion of control (Ellen Langer): overestimating one's ability to control random or uncontrollable events.",bias,https://en.wikipedia.org/wiki/Illusion_of_control,"The illusion of control is the tendency for people to overestimate their ability to control events. It was named by American psychologist Ellen Langer",,Confusing illusion of control with self-efficacy.
+A2.1,"Pygmalion effect (Rosenthal & Jacobson, 1968): self-fulfilling prophecy where higher expectations improve performance.",effect,https://en.wikipedia.org/wiki/Pygmalion_effect,"The Pygmalion effect is a psychological phenomenon in which high expectations lead to improved performance in a given area",,Confusing Pygmalion (expectations) with halo effect (single-trait bias).
+A2.1,"Hawthorne effect (Western Electric studies, Elton Mayo): people change behavior when aware they are being observed.",effect,https://en.wikipedia.org/wiki/Elton_Mayo,"The Hawthorne effect was later named for the phenomenon where people change their behavior when they are aware that they are being observed.",,Confusing Hawthorne (being observed) with Pygmalion (expectations).
+A2.1,"Mere exposure effect (familiarity principle, Zajonc 1968): preferring stimuli simply from repeated exposure/familiarity.",effect,https://en.wikipedia.org/wiki/Mere-exposure_effect,"The mere-exposure effect is a psychological phenomenon by which people tend to develop a liking or disliking for things merely because they are familiar with them.",,Assuming familiarity requires conscious evaluation.
+A2.3,"Tuckman: Forming = polite uncertainty, reliance on leader; Storming = conflict, opinion clashes, power struggles.",framework,not opened,not opened,,Confusing Forming (polite) with Storming (conflict).
+A2.3,"Group features: interaction, interdependence, goals, roles, norms. Types: formal (command, task) vs informal (interest, friendship).",classification,not opened,not opened,,Ignoring informal groups or mixing them with formal command groups.
+A2.3,"Group cohesiveness: degree members are attracted to each other and motivated to stay in the group.",definition,not opened,not opened,,Assuming high cohesiveness always raises productivity.
+A2.3,"Ringelmann effect (1913 rope study): individual output drops as group size rises, via motivation loss (social loafing) + coordination loss.",effect,https://en.wikipedia.org/wiki/Ringelmann_effect,"tendency for individual members of a group to become increasingly less productive as the size of their group increases... loss of motivation, and coordination problems.",,Thinking Ringelmann is only motivation loss.
+A2.3,"Social Identity Theory (Tajfel & Turner): self-concept derived from group membership (in-group vs out-group).",theory,not opened,not opened,,Confusing Social Identity Theory with social loafing.
+A2.3,"Cohort effect: shared traits/experiences of same time-bound/generational group (some keys loosely use general demographics).",concept,not opened,not opened,,Conflating generational cohort effect with static demographic traits.
+A2.4,"Blake & Mouton Grid: X=Production (1–9), Y=People (1–9); 5 styles: (1,1) Impoverished, (9,1) Produce-or-Perish/Authority-Compliance, (1,9) Country Club, (5,5) Middle-of-the-Road, (9,9) Team Mgmt.",framework,https://www.techtarget.com/news/managerial-grid-model-The-Blake-and-Mouton-Managerial-Grid-model/847345/,"Horizontal axis -- concern for production... Vertical axis -- concern for people... Impoverished... 1/1... Produce-or-perish... 9/1... Middle-of-the-road... 5/5... Country club... 1/9... Team management... 9/9",,"Swapping (1,9) with (9,1) or omitting (1,1)/(5,5)/(9,9)."
+A2.4,"Classical/Lewin styles: Autocratic (unilateral), Democratic/Participative (team input), Laissez-faire/Delegative (hands-off).",classification,not opened,not opened,,Confusing Laissez-faire with Hersey-Blanchard Delegating.
+A2.4,"Emotional intelligence and empathy correlate positively with effective leadership.",trait,https://www.personio.com/hr-lexicon/six-goleman-leadership-styles/,"successful leaders showed strengths in self-awareness, self-regulation, motivation, empathy and social skill.",,Treating EI as unrelated to leadership.
+A2.4,"Behavioural theories: Ohio State (Initiating Structure/Consideration) & Michigan (Production-/Employee-oriented).",theory,not opened,not opened,,Confusing Trait vs Behavioural theories.
+A2.4,"Modern leadership challenges: hybrid/remote work, VUCA/BANI, multigenerational teams, AI/digital change, burnout/ethics.",concept,not opened,not opened,,Listing only traditional supervision issues.
+A2.4,"Style counts depend on model: Lewin 3, Likert 4, Hersey-Blanchard 4, Blake & Mouton 5, Goleman 6.",number,not opened,not opened,,Giving a count without naming the model.
+A2.5,"Goleman's 6 styles: Coercive (crisis/immediate compliance), Authoritative (visionary), Affiliative (people first), Democratic (participative), Pacesetting (high standards), Coaching (development).",framework,https://www.personio.com/hr-lexicon/six-goleman-leadership-styles/,"1. Coercive... 2. Authoritative... 3. Affiliative... 4. Democratic... 5. Pacesetting... 6. Coaching... Coercive... best in emergency or high-pressure situations",,"Confusing Authoritative (visionary) with Coercive (commanding), or 6 styles with 5 EI components."
+A2.5,"Hersey-Blanchard (1969): 4 styles matched to readiness: Telling/Directing (high dir, low supp), Selling/Coaching (high/high), Participating/Supporting (low dir, high supp), Delegating (low/low).",framework,https://online.iimbx.edu.in/blog/situational-leadership,"introduced the Life Cycle Theory of Leadership in 1969... Telling, Selling, Participating, and Delegating... Directing involves high levels of guidance and low levels of supportive behaviour.",,Confusing Hersey-Blanchard (flexible style) with Fiedler (fixed style).
+A2.5,"Adaptive Leadership (Heifetz): separates authority from leadership and technical problems from adaptive challenges.",framework,not opened,not opened,,Treating adaptive challenges as routine technical problems.
+A2.6,"4 Is in case studies: Idealized Influence (role model), Inspirational Motivation (vision), Intellectual Stimulation (challenge assumptions), Individualized Consideration (1-on-1 coaching).",application,not opened,not opened,,Swapping Intellectual Stimulation with Individualized Consideration.
+```
