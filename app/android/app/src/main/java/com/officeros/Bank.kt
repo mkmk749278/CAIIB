@@ -94,7 +94,7 @@ fun Store.lost(day: Long = today()) = s.bank.book.entries.filter { it.value.d <=
 private fun Store.sitDown(kind: String, name: String, q: List<Ask>, secs: Int = pace(q.size)) { if (q.isNotEmpty()) bench { it.copy(sit = Sit(kind, name, listOf(Hall(name, q.map { x -> x.id }, secs)))) } }
 /** Today's ten: at most six to win back, the rest new, the weakest topics first. */
 fun Store.ten(rnd: Random = Random) = sitDown("ten", "Your ten", bank.pick(bank.q, 10, s.bank.ticks, rnd, lost().filter { it.set == null }.take(6)))
-fun Store.ten(part: String, rnd: Random = Random) = sitDown("ten", "Ten of ${bank.parts[part].orEmpty().lowercase()}", bank.pick(bank.q.filter { it.c.startsWith(part) }, 10, s.bank.ticks, rnd))
+fun Store.ten(part: String, rnd: Random = Random) = sitDown("ten", "Ten of ${bank.parts[part].orEmpty().low()}", bank.pick(bank.q.filter { it.c.startsWith(part) }, 10, s.bank.ticks, rnd))
 fun Store.tenOf(topic: String, rnd: Random = Random) = sitDown("ten", bank.name(topic), bank.pick(bank.of[topic].orEmpty(), 10, s.bank.ticks, rnd))
 fun Store.tries(topic: String, rnd: Random = Random) = sitDown("try", bank.name(topic), bank.pick(bank.of[topic].orEmpty().let { q -> if (q.any { it.set != null }) q.filter { it.set == q.minBy { x -> s.bank.ticks[x.id]?.n ?: 0 }.set } else q }, 4, s.bank.ticks, rnd))
 fun Store.winBack(q: List<Ask>) = sitDown("ten", "Your mistakes", q.take(10))
@@ -120,3 +120,5 @@ fun Store.finish(day: Long = today()) {
 /** The same questions again without a clock: what the student can do when nobody hurries. It changes nothing in the book. */
 fun Store.calm() { val x = sit() ?: return; val n = Sum(x.ids.map(bank.by::getValue), x.a).right.size; bench { it.copy(sit = Sit(x.kind, x.name, listOf(Hall(x.name, x.ids, 0)), clock = false, was = n)) } }
 fun Store.because(id: String, w: Int) = bench { b -> b.copy(why = b.why + (id to w), sit = b.sit?.let { x -> if (id in x.a) x.copy(a = x.a + (id to x.a.getValue(id).copy(why = w))) else x }) }
+/** "Maths" inside a sentence is "maths", but English keeps its capital. */
+fun String.low() = if (this == "English") this else lowercase()

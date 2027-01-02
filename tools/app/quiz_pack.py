@@ -6,7 +6,7 @@
   python3 tools/app/quiz_pack.py --save|--load  the working folder to or from Drive (a container does not last)
 
 A class quiz appears as soon as its class is done; module tests, full papers and cases when every class of the modules they need is done."""
-import collections, json, pathlib, re, subprocess, sys
+import collections, json, os, pathlib, re, subprocess, sys
 R = pathlib.Path(__file__).resolve().parents[2]; Q = R / '.cache/quiz'; sys.path[:0] = [str(R / 'tools/app')]; import quiz_job
 MIX = quiz_job.MIX  # BFM as the recalled paper of December 2025; the others 25 from each module
 CASES = 24
@@ -62,7 +62,7 @@ def build(s):
     print(f"{s}: {len(got)} of {len(want)} classes, {len(allq)} questions, {len(qs)} used; quizzes {sum(k.startswith('quiz.') for k in tests)}, tests {' '.join(k for k in tests if not k.startswith('quiz.')) or 'none yet'}; {f.stat().st_size >> 10} KB"); print('  short:', ', '.join(short) or 'nothing') if whole else None
     return f
 if __name__ == '__main__':
-    if '--save' in sys.argv: drive('copy', str(Q), 'gd:OfficerOS/questions', '--exclude', 'drive/**', '--exclude', 'solved/**'); sys.exit()
+    if '--save' in sys.argv: drive('copy', str(Q), 'gd:OfficerOS/questions', '--exclude', 'drive/**', '--exclude', 'solved/**', *(['--exclude', 'said.json'] if os.environ.get('GITHUB_ACTIONS') else [])); sys.exit()  # the hourly job never writes over Claude's decisions
     if '--load' in sys.argv: drive('copy', 'gd:OfficerOS/questions', str(Q)); sys.exit()
     for s in [a for a in sys.argv[1:] if a[0] != '-']:
         f = build(s)

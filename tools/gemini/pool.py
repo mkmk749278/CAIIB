@@ -250,7 +250,7 @@ def decide(jobs, st, now):
         # a class in the making (script, listener, stage video) goes ahead of plans and research (24 Dec 2026: 20 plan jobs)
         # CAIIB and JAIIB classes take turns: the one with fewer jobs in hand goes first (25 Dec 2026: 60 CAIIB listens stood before every JAIIB one)
         track = lambda x: x.split('|')[0] + (':JAIIB' if '/JAIIB_' in x else ''); hand = [track(x) for x in held]
-        k = min(todo, key=lambda k: (k.split('|')[0] in busy, not jobs[k]['stage'], '_COVER_Z' not in jobs[k]['slug'], not re.search(r'_(SCRIPT|LISTEN)_|^STAGE_', jobs[k]['slug']), hand.count(track(k)), jobs[k]['asked'])); todo.remove(k)
+        k = min(todo, key=lambda k: (not re.match(CFG.get('first') or '(?!)', jobs[k]['slug']), k.split('|')[0] in busy, not jobs[k]['stage'], '_COVER_Z' not in jobs[k]['slug'], not re.search(r'_(SCRIPT|LISTEN)_|^STAGE_', jobs[k]['slug']), hand.count(track(k)), jobs[k]['asked'])); todo.remove(k)
         # past-question checks named _COVER_Z go before listens (27 Dec 2026: 14 classes with both listens passed waited behind 199 listens)
         # a stage video goes before listens (25 Dec 2026: AR would have waited behind 200 of them)
         j = jobs[k]; hello = re.fullmatch(r'POOL_HELLO_G(\d)', j['slug'])
@@ -506,9 +506,9 @@ def main(a):
     if '--start' in a: return start()
     if '--hello' in a: return hello(a[a.index('--hello') + 1:])
     if '--watch' not in a: return print(f"open: {round_('--dry' in a)}")
-    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = quiz = time.time(); left = 0
+    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = time.time(); quiz = t0 - 1800; left = 0  # each restart put the hour back to zero: no questions asked from 3:00 to 4:30 PM IST (2 Jan 2027)
     while time.time() - t0 < most * 60:
-        if time.time() - quiz > 3600:  # GitHub's own timer never started quiz-auto (1 Jan 2027: no run in nine hours)
+        if time.time() - quiz > 2400:  # GitHub's own timer never started quiz-auto (1 Jan 2027: no run in nine hours)
             quiz = time.time()
             try: workflow('quiz-auto.yml')
             except Exception as e: print(f'quiz-auto not started: {e}', file=sys.stderr)
