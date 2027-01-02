@@ -14,6 +14,7 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-Nothing here now.
+1. `STAGE_ABM_A20.0201-1723`
+   - Read `jobs/STAGE_ABM_A20.0201-1723.md` · save `answers/STAGE_ABM_A20.0201-1723.md`
 
 6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
