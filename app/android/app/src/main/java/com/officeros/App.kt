@@ -90,6 +90,10 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     @Serializable data class SignIn(val phone: Boolean = false) : Screen  // phone: straight to the mobile number
     @Serializable data object Welcome : Screen
     @Serializable data class Cards(val of: String = "") : Screen
+    // the bank exams (Practice.kt)
+    @Serializable data class Topic(val id: String) : Screen
+    @Serializable data object Sitting : Screen
+    @Serializable data object SitResult : Screen
 }
 
 /** The way through the app. A tab always sits directly on Today, so the back gesture leads home and then out. */
@@ -100,6 +104,8 @@ fun android.content.Context.open(url: String) { runCatching { startActivity(Inte
     fun tab(s: Screen) { stack.add(s); val keep = if (s == Screen.Today) listOf(s) else listOf(Screen.Today, s); while (stack.size > keep.size) stack.removeAt(0); keep.forEachIndexed { i, k -> if (stack[i] != k) stack[i] = k } }
 }
 private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Screen.Classes, "Classes", { Ic.video }), Triple(Screen.Tests, "Tests", { Ic.test }), Triple(Screen.Revise, "Revise", { Ic.cards }))
+/** The bank section has three tabs of its own in the same places. */
+private val BANKTABS = listOf(Triple(Screen.Today, "Practise", { Ic.test }), Triple(Screen.Classes, "Learn", { Ic.read }), Triple(Screen.Revise, "Mistakes", { Ic.cards }))
 
 @Composable fun OfficerOS(store: Store, me: Account = remember { Account(store, null) }, first: List<Screen> = listOf(Screen.Today), shop: Shop = remember { Shop(Purse(), me, null) }, packs: (suspend (String) -> Pack?)? = null) = CompositionLocalProvider(LocalShop provides shop) {
     val nav = remember2(first); val setup = store.c.setup; SideEffect { words = setup.words }
@@ -116,10 +122,10 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
             popTransitionSpec = { (slideInHorizontally(move) { -it / 12 } + fadeIn(fade)) togetherWith (slideOutHorizontally(move) { it / 4 } + fadeOut(fade)) },
             predictivePopTransitionSpec = { (scaleIn(tween(300), .96f) + fadeIn(tween(300))) togetherWith (slideOutHorizontally(tween(300)) { it / 3 } + scaleOut(tween(300), .9f) + fadeOut(tween(300))) },
             entryProvider = entryProvider {
-                entry<Screen.Today> { TodayScreen(store, me, nav, lists[0]) }
-                entry<Screen.Classes> { ClassesScreen(store, nav, lists[1]) }
-                entry<Screen.Tests> { TestsScreen(store, nav, lists[2]) }
-                entry<Screen.Revise> { ReviseScreen(store, nav, lists[3]) }
+                entry<Screen.Today> { if (store.c.id == BANK) BankHome(store, me, nav, lists[0]) else TodayScreen(store, me, nav, lists[0]) }
+                entry<Screen.Classes> { if (store.c.id == BANK) BankLearn(store, nav, lists[1]) else ClassesScreen(store, nav, lists[1]) }
+                entry<Screen.Tests> { if (store.c.id == BANK) LaunchedEffect(Unit) { nav.tab(Screen.Today) } else TestsScreen(store, nav, lists[2]) }
+                entry<Screen.Revise> { if (store.c.id == BANK) BankBook(store, nav, lists[3]) else ReviseScreen(store, nav, lists[3]) }
                 entry<Screen.Lesson> { LessonScreen(store, me, nav, it) }
                 entry<Screen.Test> { TestScreen(store, nav, it.p) }
                 entry<Screen.Result> { ResultScreen(store, nav, it.p) }
@@ -130,18 +136,21 @@ private val TABS = listOf(Triple(Screen.Today, "Today", { Ic.home }), Triple(Scr
                 entry<Screen.You> { YouScreen(store, me, nav) }
                 entry<Screen.SignIn> { SignInScreen(store, me, nav, it.phone) }
                 entry<Screen.Welcome> { WelcomeScreen(store, me, nav) }
+                entry<Screen.Topic> { TopicScreen(store, nav, it.id) }
+                entry<Screen.Sitting> { SittingScreen(store, nav) }
+                entry<Screen.SitResult> { SitResult(store, nav) }
                 entry<Screen.Cards> { CardsScreen(store, nav, it.of) }
             })
-        AnimatedVisibility(tabbed, Modifier.align(Alignment.BottomCenter), slideInVertically(move) { it }, slideOutVertically(move) { it }) { TabBar(top, nav) }
+        AnimatedVisibility(tabbed, Modifier.align(Alignment.BottomCenter), slideInVertically(move) { it }, slideOutVertically(move) { it }) { TabBar(top, nav, if (store.c.id == BANK) BANKTABS else TABS) }
     }
 }
 private val wire = listSaver<Nav, String>(save = { n -> n.stack.map { JSON.encodeToString(Screen.serializer(), it) } }, restore = { l -> Nav(l.map { JSON.decodeFromString(Screen.serializer(), it) }.toMutableStateList()) })
 @Composable private fun remember2(first: List<Screen>) = rememberSaveable(saver = wire) { Nav(first.toMutableStateList()) }
 
-@Composable private fun TabBar(top: Screen, nav: Nav) = Column(Modifier.fillMaxWidth().background(Ground)) {
+@Composable private fun TabBar(top: Screen, nav: Nav, tabs: List<Triple<Screen, String, () -> androidx.compose.ui.graphics.vector.ImageVector>>) = Column(Modifier.fillMaxWidth().background(Ground)) {
     Rule()
     Row(Modifier.fillMaxWidth().navigationBarsPadding().height(64.dp).padding(horizontal = 8.dp).selectableGroup2(), Arrangement.Center, Alignment.CenterVertically) {
-        TABS.forEach { (s, name, icon) ->
+        tabs.forEach { (s, name, icon) ->
             val on = s == top; val k = animateFloatAsState(if (on) 1f else 0f, spring(dampingRatio = .8f, stiffness = 500f), label = "tab")
             Column(Modifier.weight(1f).widthIn(max = 150.dp).fillMaxHeight().tap(R14, role = Role.Tab, chosen = on) { if (!on) nav.tab(s) }, Arrangement.Center, Alignment.CenterHorizontally) {
                 Icon(icon(), null, Modifier.size(25.dp).graphicsLayer { scaleX = 1f + .06f * k.value; scaleY = scaleX }, if (on) Strong else Soft)

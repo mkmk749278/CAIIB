@@ -15,12 +15,12 @@ def nodes():
         time.sleep(1)
     return []
 OURS = next(c['t'] for c in json.loads((pathlib.Path(__file__).parents[2] / 'app/android/app/src/main/assets/content.json').read_text())['classes'] if c['id'] == 'A03')
-TABS = ('Today', 'Classes', 'Tests', 'Revise')
+TABS = {'Today', 'Classes', 'Tests', 'Revise', 'Practise', 'Learn', 'Mistakes'}
 def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(9):
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
-            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 6 and (b + d) / 2 > H * .94): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+            if n == t and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 6 and (b + d) / 2 > H * .94): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
@@ -79,6 +79,12 @@ tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe th
 tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
 tap('Today'); tap('You and settings'); shot('12_you'); tap('Ocean'); shot('13_ocean'); tap('Privacy'); shot('14_privacy'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('settings')
 tap('Classes'); tap('Search', 2); sh('input text TT%srate'); time.sleep(2); shot('19_search'); R['found'] = [n for n, _ in nodes() if 'class ' in n][:5]; sh('input keyevent BACK'); time.sleep(1); [sh('input keyevent BACK') for _ in range(1) if any(n == 'Search' for n, _ in nodes()) and not any(n == 'Revise' for n, _ in nodes())]; time.sleep(1); alive('search')
+# the bank section: its own pages, one round against the clock, and back
+tap('Today'); tap(next(n for n, _ in nodes() if n.endswith('Change the subject'))); [sh(f'input swipe {W // 2} {H * 3 // 4} {W // 2} {H // 3} 250') for _ in range(2)]; time.sleep(1); tap('Bank exams', 5); shot('20_bank')
+tap('Learn'); shot('20b_bank_learn'); tap('Multiplying fast'); shot('20c_bank_topic'); tap('Try four, explained one by one', 2); tap('C'); shot('20d_bank_try'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); tap('Practise'); tap('Start a new ten', 2); shot('20e_bank_ten')
+for k in range(9): tap('B', .4); tap('Next' if k % 3 else 'Leave it', .6)
+shot('20f_bank_last'); R['bank clock'] = [n for n, _ in nodes() if re.match(r'\d+ min left|\d:\d\d', n)]; tap('B', .4); tap('Finish', 2); any(n == 'Finish now' for n, _ in nodes()) and tap('Finish now', 2); shot('20g_bank_result'); alive('the bank section'); tap('Back', 1); tap('Mistakes'); shot('20h_bank_mistakes')
+tap(next(n for n, _ in nodes() if n.endswith('Change the subject'))); tap('CAIIB and JAIIB', 2); tap('Today')
 sh(f'am force-stop {P}'); time.sleep(1); sh(f'am start -W -n {P}/com.officeros.MainActivity'); time.sleep(2); shot('11_after_restart'); alive('restart')
 R['texts after restart'] = [n for n, _ in nodes() if n][:14]; m = sh(f'dumpsys meminfo {P}'); R['memory MB'] = (re.search(r'TOTAL(?: PSS:)?\s+(\d+)', m) or [0, '0'])[1]
 (OUT / 'webview.txt').write_text('\n'.join(l for l in adb('logcat', '-d').split('\n') if re.search(r'chromium|cr_|WebView|YouTube| officeros|AndroidRuntime', l))[-40000:])

@@ -81,8 +81,8 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
             item {
                 Part("Your progress") {
                     val done = st.c.classes.count { st.seen(it.id).done }; val tests = st.papers.count { st.run(it)?.done == true }
-                    Text("${plural(done, "class")} finished, ${plural(tests, "test")} taken, ${plural(st.pool().size, "card")} in revision.", Modifier.padding(bottom = 4.dp), style = T.small)
-                    RowLine("Start again", "Clears classes, tests and cards") { ask = "clear" }
+                    Text(if (st.c.id == BANK) "${plural(st.s.bank.past.size, "round")} done, ${plural(st.s.bank.ticks.size, "question")} met, ${st.s.bank.book.size} to win back." else "${plural(done, "class")} finished, ${plural(tests, "test")} taken, ${plural(st.pool().size, "card")} in revision.", Modifier.padding(bottom = 4.dp), style = T.small)
+                    RowLine("Start again", "Clears classes, tests, cards and practice") { ask = "clear" }
                     if (me.who != null && me.asksGoogle && !me.google) RowLine("Add Google sign-in", said.ifEmpty { "Next time you need no code. Your progress stays." }) { val a = ctx.activity(); if (a != null && !me.busy) { said = ""; scope.launch { try { me.google(a) } catch (e: Said) { said = e.message!! } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) { said = "It did not work. Check the internet and try again." } } } }
                     if (me.who != null) { RowLine("Sign out", "Your progress stays in your account") { ask = "out" }; RowLine("Delete my account", "Removes your details and all we keep") { ask = "delete" } }
                 }
@@ -90,7 +90,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
             item {
                 Part("About") {
                     RowLine("Privacy", "What we keep, and what we never ask") { ask = "privacy" }
-                    Text("OfficerOS ${BuildConfig.VERSION_NAME}. ${st.c.rules} Independent; not affiliated with IIBF.", Modifier.padding(top = 12.dp), style = T.tiny)
+                    Text("OfficerOS ${BuildConfig.VERSION_NAME}. ${st.c.rules} Independent; not affiliated with IIBF, IBPS or any bank.", Modifier.padding(top = 12.dp), style = T.tiny)
                     if (shop.purse.mine.code.isNotEmpty()) Text("Your student number: ${shop.purse.mine.code}. Give it when you write to us.", Modifier.padding(top = 8.dp), style = T.tiny)
                 }
             }

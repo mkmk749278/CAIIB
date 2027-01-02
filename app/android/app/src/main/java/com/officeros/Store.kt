@@ -26,7 +26,7 @@ import kotlin.math.abs
 @Immutable @Serializable data class Box(val b: Int, val d: Long)
 @Immutable @Serializable data class Saved(val runs: Map<String, Run> = emptyMap(), val lasts: Map<String, Int> = emptyMap(), val paper: String = "full", val coach: Boolean = false, val warm: Int? = null,
     val module: String = "A", val course: String = "bfm", val seen: Map<String, Seen> = emptyMap(), val cards: Map<String, Box> = emptyMap(), val deck: List<String> = emptyList(), val days: List<Long> = emptyList(), val exam: Long? = null, val read: List<String> = emptyList(),
-    val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0)
+    val prefs: Prefs = Prefs(), val born: Long = 0, val t: Long = 0, val bank: Bench = Bench())
 
 /** What the student chose in the settings. theme: "auto" or a name in SHADES; bell: minutes after midnight; no, noTill: how often "Not now" was said to signing in, and the day we may ask again. */
 @Immutable @Serializable data class Prefs(val theme: String = "auto", val size: Float = 1f, val feel: Boolean = true, val speed: Float = 1f, val bell: Int? = null, val name: String = "", val no: Int = 0, val noTill: Long = 0, val noBell: Boolean = false,
@@ -77,7 +77,7 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
     fun add(id: String, p: Pack) { if (id == s.course) { pack = id to p; why = ""; c = home.of(id, p) } }
     /** Every subject of the app, in the order of the two exams. */
     fun subjects(): List<Course> = listOf(Course(home.id, home.paper, home.short, home.name, home.modules, home.classes)) + home.courses
-    private fun settle() { if (s.course != c.id && home.courses.any { it.id == s.course } || s.course == home.id && c.id != home.id) { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) } }
+    private fun settle() { if (s.course != c.id && (s.course == BANK || home.courses.any { it.id == s.course }) || s.course == home.id && c.id != home.id) { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) } }
     private fun key(p: String) = if (c.id == "bfm") p else "${c.id}.$p"
     fun last(p: String) = s.lasts[key(p)]
     fun edit(mine: Boolean = true, f: (Saved) -> Saved) { s = f(s).let { if (mine) it.copy(t = System.currentTimeMillis()) else it }; if (s.course != c.id) settle(); write(s) }

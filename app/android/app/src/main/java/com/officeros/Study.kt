@@ -72,23 +72,28 @@ val Side = Modifier.padding(horizontal = 18.dp)
         }
         item {
             Column(Side.padding(top = 28.dp)) {
-                Text("This week", style = T.h2)
-                Row(Modifier.padding(top = 12.dp, bottom = 10.dp), Arrangement.spacedBy(8.dp)) {
-                    val now = today()
-                    (now - 6..now).forEach { d ->
-                        val on = d in s.days
-                        Box(Modifier.weight(1f).height(44.dp).then(if (d == now) Modifier.border(2.dp, Strong, R12) else Modifier).padding(if (d == now && on) 4.dp else 0.dp).clip(if (d == now && on) R8 else R12).background(if (on) Accent else if (d == now) Color.Transparent else Panel)
-                            .clearAndSetSemantics { contentDescription = LocalDate.ofEpochDay(d).dayOfWeek.name.lowercase() + if (on) ", studied" else "" }, Alignment.Center) {
-                            Text("SMTWTFS"[((d + 4) % 7).toInt()].toString(), style = T.small.copy(color = if (on) Ground else Soft, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium))
-                        }
-                    }
-                }
+                Week(st)
                 Text("$done of $total classes finished", style = T.tiny)
             }
         }
         item { Text("${st.c.rules} OfficerOS is independent and not affiliated with IIBF.", Side.padding(top = 28.dp), style = T.tiny) }
     }
     if (pick) ExamDate(s.exam, { pick = false }) { d -> st.edit { it.copy(exam = d) }; pick = false }
+}
+
+/** The last seven days: on which of them did the student study? */
+@Composable fun Week(st: Store) {
+    Text("This week", style = T.h2)
+    Row(Modifier.padding(top = 12.dp, bottom = 10.dp), Arrangement.spacedBy(8.dp)) {
+        val now = today()
+        (now - 6..now).forEach { d ->
+            val on = d in st.s.days
+            Box(Modifier.weight(1f).height(44.dp).then(if (d == now) Modifier.border(2.dp, Strong, R12) else Modifier).padding(if (d == now && on) 4.dp else 0.dp).clip(if (d == now && on) R8 else R12).background(if (on) Accent else if (d == now) Color.Transparent else Panel)
+                .clearAndSetSemantics { contentDescription = LocalDate.ofEpochDay(d).dayOfWeek.name.lowercase() + if (on) ", studied" else "" }, Alignment.Center) {
+                Text("SMTWTFS"[((d + 4) % 7).toInt()].toString(), style = T.small.copy(color = if (on) Ground else Soft, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium))
+            }
+        }
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)

@@ -66,7 +66,7 @@ private class Sheets(f: File) {
     LaunchedEffect(tries) { bad = ""; try { val f = Notes.get(ctx, k, pass = me::pass); pages = withContext(Dispatchers.IO) { Sheets(f) }; file = f } catch (e: CancellationException) { throw e } catch (e: Said) { bad = e.message!! } catch (e: Exception) { Notes.file(ctx, k).delete(); bad = "The notes did not open. Try again." } }
     var ask by rememberSaveable { mutableStateOf(false) }; var busy by remember { mutableStateOf(false) }; var said by remember { mutableStateOf("") }; val scope = rememberCoroutineScope()
     DisposableEffect(Unit) { onDispose { pages?.end() } }
-    val white = st.s.prefs.white; val free = st.c.id == "bfm" || sample(k.id); val w = ctx.activity()?.window
+    val white = st.s.prefs.white; val free = free(k.id); val w = ctx.activity()?.window
     if (!free) DisposableEffect(w) { w?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE); onDispose { w?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) } }
     Column(Modifier.fillMaxSize().background(Panel)) {
         Head("Notes", back = nav::back, modifier = Modifier.background(Ground)) { if (file != null && (free || shadeName() != "paper")) IconBtn(Ic.send, if (free) "Print, save or send" else "How the pages look") { said = ""; ask = true } }

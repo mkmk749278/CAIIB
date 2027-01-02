@@ -35,8 +35,10 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 }
 @Immutable @Serializable data class Warm(val q: String, val opts: List<String>, val a: Int, val board: String, val right: String, val wrong: String)
 @Immutable @Serializable data class Content(val v: Int = 1, val modules: Map<String, String>, val warm: Warm? = null, val classes: List<Clazz>, val cards: List<CardText> = emptyList(), val questions: List<Question> = emptyList(), val ten: List<String> = emptyList(),
-    val courses: List<Course> = emptyList(), val id: String = "bfm", val paper: String = "CAIIB", val short: String = "BFM", val name: String = "Bank Financial Management", val own: Map<String, List<String>> = emptyMap(), val setup: Setup = Setup()) {
-    val label get() = "$paper $short"
+    val courses: List<Course> = emptyList(), val id: String = "bfm", val paper: String = "CAIIB", val short: String = "BFM", val name: String = "Bank Financial Management", val own: Map<String, List<String>> = emptyMap(), val setup: Setup = Setup(),
+    /** The practice of the bank exams; only in the section "bank" ([BANK]). */
+    val bank: Bank? = null) {
+    val label get() = "$paper $short".trim()
     /** Every test of the subject and its questions: full, full2 …, modA, modA2 …, cases, ten, quiz.<class>. */
     val tests: Map<String, List<String>> by lazy {
         val base = if (questions.isEmpty() || own.containsKey("full")) emptyMap() else mapOf("full" to questions.take(100).map { it.id }) + MODS.associate { m -> "mod$m" to questions.take(100).filter { it.module == m }.map { it.id } }
@@ -50,10 +52,11 @@ val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false; explicitNull
 /** One subject as the list of classes names it; its questions come apart, as a [Pack]. */
 @Immutable @Serializable data class Course(val id: String, val paper: String, val short: String, val name: String, val modules: Map<String, String>, val classes: List<Clazz>)
 /** The questions, tests and cards of one subject (app/stream/worker.js, /pack/<subject>). [sample]: only the free part of it. */
-@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList(), val pages: List<Leaf> = emptyList(), val kinds: List<Kind> = emptyList(), val sample: Boolean = false)
+@Immutable @Serializable data class Pack(val v: Int, val questions: List<Question>, val tests: Map<String, List<String>>, val cards: List<CardText> = emptyList(), val pages: List<Leaf> = emptyList(), val kinds: List<Kind> = emptyList(), val sample: Boolean = false, val bank: Bank? = null)
 
 /** The subject [id] as the screens see it. This content is BFM's own, with the list of the others. */
 fun Content.of(id: String, pack: Pack?): Content {
+    if (id == BANK) return Content(modules = pack?.bank?.parts.orEmpty(), classes = pack?.bank?.classes.orEmpty(), id = BANK, paper = "", short = "Bank exams", name = "Clerk and officer", courses = courses, setup = setup, bank = pack?.bank ?: Bank())
     val x = if (id == this.id) this else courses.firstOrNull { it.id == id }?.let { Content(modules = it.modules, classes = it.classes, id = it.id, paper = it.paper, short = it.short, name = it.name, courses = courses, setup = setup) } ?: this
     if (pack == null || x.id != id) return x
     val mine = pack.questions.mapTo(HashSet()) { it.id }

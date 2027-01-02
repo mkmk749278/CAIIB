@@ -31,11 +31,12 @@ fun pace(left: Int, days: Int) = ceil(left / maxOf(1f, days / 7f)).toInt()
         Spacer(Modifier.statusBarsPadding().height(28.dp))
         Column(Modifier.weight(1f).widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(18.dp, 12.dp)) {
             Text("OfficerOS", style = T.row)
-            Text("Made for bankers who study after office", Modifier.padding(top = 28.dp).semantics { heading() }, style = T.title.copy(fontSize = T.title.fontSize * 1.2f, lineHeight = T.title.lineHeight * 1.2f))
-            Text("CAIIB Bank Financial Management, free. New classes are added every week.", Modifier.padding(top = 12.dp, bottom = 26.dp), style = T.body.copy(color = Soft))
-            Said(Ic.video, "Classes in plain words", "One idea at a time, from the start")
-            Said(Ic.test, "Tests like the real exam", "Same time limit, with the reason behind every answer")
-            Said(Ic.cards, "Cards that come back", "What you forget returns until you know it")
+            val bank = st.s.course == BANK
+            Text(if (bank) "The bank exam, ten questions at a time" else "Made for bankers who study after office", Modifier.padding(top = 28.dp).semantics { heading() }, style = T.title.copy(fontSize = T.title.fontSize * 1.2f, lineHeight = T.title.lineHeight * 1.2f))
+            Text(if (bank) "Practice for the clerk and officer exams, free." else "CAIIB Bank Financial Management, free. New classes are added every week.", Modifier.padding(top = 12.dp, bottom = 20.dp), style = T.body.copy(color = Soft))
+            Row(Modifier.padding(bottom = 16.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) { Choice("I work in a bank", "CAIIB and JAIIB", !bank, Modifier.weight(1f).fillMaxHeight()) { st.course("bfm") }; Choice("I want to join one", "Clerk and officer", bank, Modifier.weight(1f).fillMaxHeight()) { st.course(BANK) } }
+            if (bank) { Said(Ic.test, "Against the clock", "Six minutes for ten, as in the exam"); Said(Ic.video, "The fast way", "For every kind of question, with an example"); Said(Ic.cards, "Your own mistakes", "They come back until you win them") }
+            else { Said(Ic.video, "Classes in plain words", "One idea at a time, from the start"); Said(Ic.test, "Tests like the real exam", "Same time limit, with the reason behind every answer"); Said(Ic.cards, "Cards that come back", "What you forget returns until you know it") }
         }
         Column(Modifier.widthIn(max = 640.dp).navigationBarsPadding().padding(14.dp, 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             if (bad.isNotEmpty()) Text(bad, Modifier.padding(4.dp, 0.dp, 4.dp, 12.dp).liveRegion(), style = T.small.copy(color = Bad), textAlign = TextAlign.Center)
@@ -56,7 +57,7 @@ fun pace(left: Int, days: Int) = ceil(left / maxOf(1f, days / 7f)).toInt()
 /** Is there something worth keeping, and is this a good day to ask? After a finished class or test, or on a second day; "Not now" is respected for two weeks, then four, and the third time for good. */
 fun Store.askToKeep(day: Long = today()): Boolean {
     val p = s.prefs; if (p.no >= 3 || day < p.noTill) return false
-    return s.seen.values.any { it.done } || s.runs.values.any { it.done } || s.days.size > 1
+    return s.bank.past.isNotEmpty() || s.seen.values.any { it.done } || s.runs.values.any { it.done } || s.days.size > 1
 }
 fun Store.notNow(day: Long = today()) = edit { it.copy(prefs = it.prefs.copy(no = it.prefs.no + 1, noTill = day + 14L * (it.prefs.no + 1))) }
 

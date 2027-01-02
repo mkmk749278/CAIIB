@@ -143,8 +143,10 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
     Row(Modifier.tap(Pill, Panel, label = "${st.c.label}. Change the subject") { open = true }.heightIn(min = 48.dp).padding(start = 16.dp, end = 12.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
         Text(st.c.short, style = T.small.copy(color = Strong, fontWeight = FontWeight.Medium), maxLines = 1); Icon(Ic.down, null, Modifier.size(18.dp), Soft)
     }
-    if (open) Sheet("Choose a subject", { open = false }) {
+    if (open) Sheet(if (st.c.id == BANK) "What are you studying for?" else "Choose a subject", { open = false }) {
         Column(Modifier.verticalScroll(rememberScrollState())) {
+            @Composable fun way(title: String, sub: String, on: Boolean, id: String) = Row(Modifier.fillMaxWidth().tap(R12, role = Role.RadioButton, chosen = on) { open = false; st.course(id) }.padding(2.dp, 11.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) { Column(Modifier.weight(1f)) { Text(title, style = T.bodyM); Text(sub, style = T.tiny) }; if (on) Icon(Ic.tick, "Chosen", Modifier.size(22.dp), Accent) }
+            if (st.c.id == BANK) { way("Bank exams", "Clerk and officer, practice against the clock, free", true, BANK); way("CAIIB and JAIIB", "For those who already work in a bank", false, "bfm"); return@Column }
             st.subjects().groupBy { it.paper }.forEach { (paper, L) ->
                 Text(paper, Modifier.padding(top = 14.dp, bottom = 6.dp).semantics { heading() }, style = T.small)
                 L.forEach { k -> val on = k.id == st.c.id; val out = k.classes.count { it.out() }
@@ -154,6 +156,7 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
                     }
                 }
             }
+            Text("Want to join a bank?", Modifier.padding(top = 14.dp, bottom = 6.dp).semantics { heading() }, style = T.small); way("Bank exams", "Clerk and officer, practice against the clock, free", false, BANK)
         }
     }
 }
