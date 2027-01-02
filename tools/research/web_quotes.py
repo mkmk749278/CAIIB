@@ -24,13 +24,19 @@ for l in open(p,encoding="utf-8").read().replace("\r","").translate({c:None for 
         for u in re.findall(r'https?://[^\s,"\)]+',l): S[r[0]].add(u)
         continue
     if len(r)>len(H):
-        k=H.index("quote");z=len(H)-k-1;r=r[:k]+[", ".join(r[k:len(r)-z])]+r[len(r)-z:]
-    if len(r)==len(H): F.append(dict(zip(H,r)))
+        # commas without quotation marks: point and quote may both be cut; every possible cut is kept and the page decides below
+        k=H.index("quote");z=len(H)-k-1;e=len(r)-len(H);o=r;j=k-1 if H[k-1]=='point' else k
+        r=o[:k]+[", ".join(o[k:len(o)-z])]+o[len(o)-z:]
+        alt=[(", ".join(o[j:a]),", ".join(o[a:len(o)-z])) for a in range(k+1,k+e+1)] if j<k else []
+    else: alt=[]
+    if len(r)==len(H): F.append(dict(zip(H,r),alt=alt))
 U={u for s in S.values() for u in s}|{u for d in F for u in re.findall(r'https?://[^\s,"\)]+',d['document'])}
 U={u for u in U if 'drive.google' not in u}
 with cf.ThreadPoolExecutor(12) as x: T=dict(zip(U,x.map(get,U)))
 ok=law_=0;bad=[]
 for d in F:
+    for a,b in d.pop('alt'):
+        if len(n(b))>18 and n(d['quote']) not in ' '.join(T.values()) and any(n(b) in t for t in [*law.values(),*T.values()]): d['point'],d['quote']=a,b;break
     q=n(d['quote'])
     if any(q in t for t in law.values()): law_+=1
     elif any(q in t for t in T.values()): ok+=1
@@ -39,5 +45,7 @@ print(len(F),'facts',law_,'in law',ok,'on page',len(bad),'open');print('pages em
 if '-v' in sys.argv:
     for d in bad: print(d['syllabus_id'],'|',d['document'][:60],'|',d['point'][:130],'|',d['quote'][:110])
 import json
+if '--csv' in sys.argv:  # every fact with the word of the check
+    B={id(d) for d in bad};print('CSV'+json.dumps([dict(d,open=id(d) in B) for d in F],ensure_ascii=False))
 if '--json' in sys.argv:
     print('JSON'+json.dumps([dict(id=d['syllabus_id'],doc=d['document'],sec=d.get('section') or '',point=d['point'],quote=d['quote'],links=sorted(re.findall(r'https?://[^\s,"\)]+',d['document']) or S[d['syllabus_id']])) for d in bad],ensure_ascii=False))
