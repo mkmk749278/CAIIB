@@ -1,0 +1,11 @@
+{
+  "id": "ABM_C25",
+  "look": "room",
+  "audio": "ABM/C25/stage/master.wav",
+  "script": "course/abm/C/C25/script_class.md",
+  "entry": "abm_c25_full.html",
+  "duration": 1227.226,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
