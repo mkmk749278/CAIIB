@@ -10,7 +10,7 @@ Changes only the class's shared.js, with the parts taken from video/stage/ABM_C1
   3. the closing map shows each branch's question ("ask", "askAt") until its answer.
 Run tools/stage/fields.js first, and the gate and the pictures after it. It says what it did and what it could not find.
 """
-import os, re, sys
+import difflib, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'video', 'stage')
 
@@ -47,6 +47,15 @@ def main(cid):
         said.append('map shows its questions (give each branch "ask" and "askAt")')
     s = s.replace("const stepH = steps.length <= 3 ? 114 : 92;\n    const stepGap = 18;",
                   "const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 92 : 76;\n    const stepGap = steps.length > 4 ? 10 : 18;")
+    old, big = func(s, 'renderCalcSum'), func(good, 'renderCalcSum')  # boxes of a sum that fill the board (2 Jan 2027)
+    if old and 'fitSize' not in old and 'keptFigures' in old and 'keptFigures' in s:
+        was = open(f'{ROOT}/_shared/calcsum_before.js').read()
+        n = sum(x[0] in '+-' for x in difflib.unified_diff(was.split('\n'), old.split('\n'), n=0))
+        if n <= 8:
+            s = s.replace(old, big)
+            said.append('sums fill the board')
+        else:
+            said.append(f'SUMS: this class draws them its own way ({n} lines differ), look by hand')
     for name in ('pickStage',):  # a helper the brought-in code calls (ABM C19 had none and stopped drawing)
         if name + '(' in s and f'function {name}(' not in s:
             s = s.replace('  function smallLines(', func(good, name) + '\n  function smallLines(', 1)
