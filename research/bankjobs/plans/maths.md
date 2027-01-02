@@ -1,5 +1,13 @@
 # Maths, first exam
 
+### M01 · Percent, without a pen
+- **Asked as:** a percent of a number, alone or inside a longer sum; up and then down by a percent; the old price when the new one is known.
+- **Know first:** the slices by heart: 1/2 = 50%, 1/3 = 33⅓%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16⅔%, 1/8 = 12½%.
+- **Slow way:** times the percent, over a hundred. **Fast way (race winners):** a nice slice: take the slice (37.5% is 3/8). Ends in 0 or 5: build it from 10% and 5%. The number is 25, 50 or 75: turn the two round (64% of 25 is 25% of 64). Part known, whole asked: turn the fraction over.
+- **Slips:** 20% up and 20% down taken as no change (it is 4% down); the percent taken off the new price to find the old one; 40% of the part taken when the part is already 40%.
+- **Tries:** 15 s: 37.5% of 640 → **240** · 15 s: 15% of 460 → **69** · 25 s: after 25% more it is 35,000; before? → **28000**
+- **Leave it when:** no slice, no round percent, and the options lie close together.
+
 ### M02 · Adding and taking away fast
 - **Asked as:** a chain of three to five numbers, some with decimals; it also hides inside every table question.
 - **Know first:** pairs that make 10 and 100; place value.

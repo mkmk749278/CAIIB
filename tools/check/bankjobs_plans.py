@@ -56,6 +56,7 @@ def pairs(a, b): return sum(a(x) and b(y) for x, y in zip(ROW, ROW[1:]))
 dig, let, sig, vow = str.isdigit, str.isalpha, (lambda x: not x.isalnum()), (lambda x: x in 'AEIOU')
 def maths():
     T = {}
+    T['M01'] = F(375, 1000) * 640, F(15, 100) * 460, 35000 / F(125, 100)
     T['M02'] = 398 + 467 - 265, 1249 + 751 - 385, F('72.6') + F('18.45') - F('41.05')
     T['M03'] = 48 * 25, 97 * 96, 36 * 125
     T['M04'] = F(48, 6) * 2, 120 - (F(30, 2 * 5) + 4 * 6), F(75, 100) * 80 + F(12 ** 2, 8)
@@ -146,6 +147,7 @@ def reasoning():
         return only(res)
     opp = lambda d, x, n: at(d, (d[x] + n // 2) % n)
     d, sd = ring('ABCDEF', lambda d, s, n: opp(d, 'A', n) == 'D' and s('A', -1) == 'B' and s('A', 2) == 'E' and (d['C'] - d['B']) % n not in (1, n - 1))
+    h = only(dict(zip(x, range(1, 6))) for x in I.permutations("ABCDE") if x[3] == 'B' and x.index('A') - x.index('D') == 1 and abs(x.index('B') - x.index('C')) == 3); T['R01'] = only(x for x in h if h[x] == 1), only(x for x in h if h[x] == 5), only(x for x in h if h[x] == h['A'] - 1)
     T['R11'] = opp(d, 'B', 6), only(x for x in d if {sd(x, 1), sd(x, -1)} == {'B', 'D'}), sd('A', 1)
     d, sd = ring('PQRS', lambda d, s, n: s('P', -1) == 'Q' and s('Q', 1) == 'R', out='QS')
     T['R12'] = sd('R', -1), opp(d, 'P', 4), sd('S', 1)
@@ -177,7 +179,7 @@ def reasoning():
 def main():
     T = {**maths(), **data(), **reasoning()}; text = ''.join((ROOT / 'plans' / f'{n}.md').read_text() for n in ('start', 'maths', 'data', 'reasoning', 'english'))
     secs = {m[1]: m[0] for m in re.finditer(r'### (\w\d\d) ·.*?(?=\n### |\n# |\Z)', text, re.S)}; bad = n = 0; person = []
-    want = {r['id'] for r in csv.DictReader(open(ROOT / 'course_plan.csv')) if r['level'] == 'P' or r['part'] == 'Start'} - {'M01', 'R01'}
+    want = {r['id'] for r in csv.DictReader(open(ROOT / 'course_plan.csv')) if r['level'] == 'P' or r['part'] == 'Start'}
     if want != set(secs): bad += 1; print('plans missing / too many:', sorted(want - set(secs)), sorted(set(secs) - want))
     for k, s in secs.items():
         if k[0] == 'S': continue
