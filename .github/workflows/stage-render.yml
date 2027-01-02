@@ -174,7 +174,7 @@ jobs:
           meta = json.load(open(f"{bundle_dir}/stage.json"))
           dur = float(meta['duration'])
           total_frames = int(math.ceil(dur * fps))
-          n_seg = min(18, max(1, int(math.ceil(total_frames / 900))))
+          n_seg = min(5, max(1, int(math.ceil(total_frames / 20000))))  # 2 Jan 2027: a still board is photographed once, so 20,000 frames take about 4 minutes; was 18 pieces
           per = int(math.ceil(total_frames / n_seg))
           segs = []
           for i in range(n_seg):
@@ -249,7 +249,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: true
-      max-parallel: 14  # leaves runners for voices, joins and app videos
+      max-parallel: 5  # leaves runners for voices, joins and app videos
       matrix:
         seg: ${{ fromJson(needs.plan.outputs.segments) }}
     steps:
