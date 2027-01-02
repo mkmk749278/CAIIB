@@ -19,3 +19,4 @@ def one(c):
 with ThreadPoolExecutor(3) as pool:
     for c, r, t in pool.map(one, sorted(have & set(sys.argv[1:]) if sys.argv[1:] else have)):
         print(c, t, flush=True)
+import subprocess; subprocess.run(['python3', str(R / 'tools/app/catalog.py')], check=True)  # the app's list of classes names only what this file knows (2 Jan 2027: four classes lay in the store unseen)
