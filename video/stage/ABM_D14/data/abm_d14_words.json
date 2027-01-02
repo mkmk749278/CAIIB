@@ -1,0 +1,12467 @@
+{
+ "duration": 820.97,
+ "fps": 30,
+ "audio": "ABM/D14/stage/master.wav",
+ "words": [
+  {
+   "line_id": "N001",
+   "word": "A",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "line_id": "N001",
+   "word": "young",
+   "start": 0.66,
+   "end": 0.88
+  },
+  {
+   "line_id": "N001",
+   "word": "man",
+   "start": 0.88,
+   "end": 1.18
+  },
+  {
+   "line_id": "N001",
+   "word": "puts",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "line_id": "N001",
+   "word": "a",
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "line_id": "N001",
+   "word": "new",
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "line_id": "N001",
+   "word": "phone",
+   "start": 1.88,
+   "end": 2.16
+  },
+  {
+   "line_id": "N001",
+   "word": "on",
+   "start": 2.16,
+   "end": 2.34
+  },
+  {
+   "line_id": "N001",
+   "word": "the",
+   "start": 2.34,
+   "end": 2.46
+  },
+  {
+   "line_id": "N001",
+   "word": "counter.",
+   "start": 2.46,
+   "end": 2.82
+  },
+  {
+   "line_id": "N001",
+   "word": "It",
+   "start": 3.3,
+   "end": 3.4
+  },
+  {
+   "line_id": "N001",
+   "word": "is",
+   "start": 3.4,
+   "end": 3.54
+  },
+  {
+   "line_id": "N001",
+   "word": "real,",
+   "start": 3.54,
+   "end": 3.88
+  },
+  {
+   "line_id": "N001",
+   "word": "it",
+   "start": 4.22,
+   "end": 4.36
+  },
+  {
+   "line_id": "N001",
+   "word": "works,",
+   "start": 4.36,
+   "end": 4.72
+  },
+  {
+   "line_id": "N001",
+   "word": "and",
+   "start": 5.06,
+   "end": 5.34
+  },
+  {
+   "line_id": "N001",
+   "word": "he",
+   "start": 5.34,
+   "end": 5.56
+  },
+  {
+   "line_id": "N001",
+   "word": "got",
+   "start": 5.56,
+   "end": 5.72
+  },
+  {
+   "line_id": "N001",
+   "word": "it",
+   "start": 5.72,
+   "end": 5.9
+  },
+  {
+   "line_id": "N001",
+   "word": "cheap,",
+   "start": 5.9,
+   "end": 6.16
+  },
+  {
+   "line_id": "N001",
+   "word": "twenty",
+   "start": 6.66,
+   "end": 7.046
+  },
+  {
+   "line_id": "N001",
+   "word": "thousand",
+   "start": 7.046,
+   "end": 7.56
+  },
+  {
+   "line_id": "N001",
+   "word": "rupees.",
+   "start": 7.56,
+   "end": 8.02
+  },
+  {
+   "line_id": "N001",
+   "word": "But",
+   "start": 8.4,
+   "end": 8.62
+  },
+  {
+   "line_id": "N001",
+   "word": "this",
+   "start": 8.62,
+   "end": 8.9
+  },
+  {
+   "line_id": "N001",
+   "word": "morning",
+   "start": 8.9,
+   "end": 9.24
+  },
+  {
+   "line_id": "N001",
+   "word": "the",
+   "start": 9.46,
+   "end": 9.6
+  },
+  {
+   "line_id": "N001",
+   "word": "police",
+   "start": 9.6,
+   "end": 9.9
+  },
+  {
+   "line_id": "N001",
+   "word": "called",
+   "start": 9.9,
+   "end": 10.24
+  },
+  {
+   "line_id": "N001",
+   "word": "him.",
+   "start": 10.24,
+   "end": 10.54
+  },
+  {
+   "line_id": "N001",
+   "word": "Somebody",
+   "start": 10.96,
+   "end": 11.38
+  },
+  {
+   "line_id": "N001",
+   "word": "else",
+   "start": 11.38,
+   "end": 11.76
+  },
+  {
+   "line_id": "N001",
+   "word": "paid",
+   "start": 11.76,
+   "end": 12.02
+  },
+  {
+   "line_id": "N001",
+   "word": "for",
+   "start": 12.02,
+   "end": 12.24
+  },
+  {
+   "line_id": "N001",
+   "word": "this",
+   "start": 12.24,
+   "end": 12.42
+  },
+  {
+   "line_id": "N001",
+   "word": "phone,",
+   "start": 12.42,
+   "end": 12.68
+  },
+  {
+   "line_id": "N001",
+   "word": "they",
+   "start": 12.76,
+   "end": 12.86
+  },
+  {
+   "line_id": "N001",
+   "word": "said,",
+   "start": 12.86,
+   "end": 13.12
+  },
+  {
+   "line_id": "N001",
+   "word": "and",
+   "start": 13.46,
+   "end": 13.68
+  },
+  {
+   "line_id": "N001",
+   "word": "that",
+   "start": 13.68,
+   "end": 13.92
+  },
+  {
+   "line_id": "N001",
+   "word": "somebody",
+   "start": 13.92,
+   "end": 14.36
+  },
+  {
+   "line_id": "N001",
+   "word": "knows",
+   "start": 14.36,
+   "end": 14.76
+  },
+  {
+   "line_id": "N001",
+   "word": "nothing",
+   "start": 14.76,
+   "end": 15.22
+  },
+  {
+   "line_id": "N001",
+   "word": "about",
+   "start": 15.22,
+   "end": 15.58
+  },
+  {
+   "line_id": "N001",
+   "word": "it.",
+   "start": 15.58,
+   "end": 15.98
+  },
+  {
+   "line_id": "N002",
+   "word": "His",
+   "start": 16.28,
+   "end": 16.46
+  },
+  {
+   "line_id": "N002",
+   "word": "name",
+   "start": 16.46,
+   "end": 16.7
+  },
+  {
+   "line_id": "N002",
+   "word": "is",
+   "start": 16.7,
+   "end": 17.02
+  },
+  {
+   "line_id": "N002",
+   "word": "Bikram,",
+   "start": 17.02,
+   "end": 17.42
+  },
+  {
+   "line_id": "N002",
+   "word": "and",
+   "start": 17.64,
+   "end": 17.9
+  },
+  {
+   "line_id": "N002",
+   "word": "he",
+   "start": 17.9,
+   "end": 18.12
+  },
+  {
+   "line_id": "N002",
+   "word": "has",
+   "start": 18.12,
+   "end": 18.3
+  },
+  {
+   "line_id": "N002",
+   "word": "done",
+   "start": 18.3,
+   "end": 18.52
+  },
+  {
+   "line_id": "N002",
+   "word": "nothing",
+   "start": 18.52,
+   "end": 18.98
+  },
+  {
+   "line_id": "N002",
+   "word": "wrong.",
+   "start": 18.98,
+   "end": 19.32
+  },
+  {
+   "line_id": "N002",
+   "word": "Last",
+   "start": 20.14,
+   "end": 20.38
+  },
+  {
+   "line_id": "N002",
+   "word": "time",
+   "start": 20.38,
+   "end": 20.64
+  },
+  {
+   "line_id": "N002",
+   "word": "I",
+   "start": 20.64,
+   "end": 20.8
+  },
+  {
+   "line_id": "N002",
+   "word": "asked",
+   "start": 20.8,
+   "end": 21.06
+  },
+  {
+   "line_id": "N002",
+   "word": "you,",
+   "start": 21.06,
+   "end": 21.34
+  },
+  {
+   "line_id": "N002",
+   "word": "how",
+   "start": 21.6,
+   "end": 21.84
+  },
+  {
+   "line_id": "N002",
+   "word": "can",
+   "start": 21.84,
+   "end": 22.04
+  },
+  {
+   "line_id": "N002",
+   "word": "somebody",
+   "start": 22.04,
+   "end": 22.44
+  },
+  {
+   "line_id": "N002",
+   "word": "reach",
+   "start": 22.44,
+   "end": 22.76
+  },
+  {
+   "line_id": "N002",
+   "word": "your",
+   "start": 22.76,
+   "end": 23.0
+  },
+  {
+   "line_id": "N002",
+   "word": "money",
+   "start": 23.0,
+   "end": 23.26
+  },
+  {
+   "line_id": "N002",
+   "word": "without",
+   "start": 23.26,
+   "end": 23.64
+  },
+  {
+   "line_id": "N002",
+   "word": "a",
+   "start": 23.64,
+   "end": 23.94
+  },
+  {
+   "line_id": "N002",
+   "word": "pen",
+   "start": 23.94,
+   "end": 24.06
+  },
+  {
+   "line_id": "N002",
+   "word": "and",
+   "start": 24.06,
+   "end": 24.4
+  },
+  {
+   "line_id": "N002",
+   "word": "without",
+   "start": 24.4,
+   "end": 24.7
+  },
+  {
+   "line_id": "N002",
+   "word": "a",
+   "start": 24.7,
+   "end": 24.9
+  },
+  {
+   "line_id": "N002",
+   "word": "counter?",
+   "start": 24.9,
+   "end": 25.16
+  },
+  {
+   "line_id": "N002",
+   "word": "Here",
+   "start": 25.74,
+   "end": 26.02
+  },
+  {
+   "line_id": "N002",
+   "word": "is",
+   "start": 26.02,
+   "end": 26.2
+  },
+  {
+   "line_id": "N002",
+   "word": "one",
+   "start": 26.2,
+   "end": 26.4
+  },
+  {
+   "line_id": "N002",
+   "word": "way.",
+   "start": 26.4,
+   "end": 26.62
+  },
+  {
+   "line_id": "N002",
+   "word": "Can",
+   "start": 27.12,
+   "end": 27.22
+  },
+  {
+   "line_id": "N002",
+   "word": "you",
+   "start": 27.22,
+   "end": 27.34
+  },
+  {
+   "line_id": "N002",
+   "word": "guess",
+   "start": 27.34,
+   "end": 27.5
+  },
+  {
+   "line_id": "N002",
+   "word": "what",
+   "start": 27.5,
+   "end": 27.68
+  },
+  {
+   "line_id": "N002",
+   "word": "happened?",
+   "start": 27.68,
+   "end": 28.055
+  },
+  {
+   "line_id": "N003",
+   "word": "There",
+   "start": 34.685,
+   "end": 34.78
+  },
+  {
+   "line_id": "N003",
+   "word": "was",
+   "start": 34.78,
+   "end": 34.92
+  },
+  {
+   "line_id": "N003",
+   "word": "a",
+   "start": 34.92,
+   "end": 35.16
+  },
+  {
+   "line_id": "N003",
+   "word": "false",
+   "start": 35.16,
+   "end": 35.4
+  },
+  {
+   "line_id": "N003",
+   "word": "shop",
+   "start": 35.4,
+   "end": 35.8
+  },
+  {
+   "line_id": "N003",
+   "word": "on",
+   "start": 35.8,
+   "end": 36.06
+  },
+  {
+   "line_id": "N003",
+   "word": "the",
+   "start": 36.06,
+   "end": 36.2
+  },
+  {
+   "line_id": "N003",
+   "word": "internet.",
+   "start": 36.2,
+   "end": 36.56
+  },
+  {
+   "line_id": "N003",
+   "word": "Bikram",
+   "start": 37.22,
+   "end": 37.44
+  },
+  {
+   "line_id": "N003",
+   "word": "paid",
+   "start": 37.44,
+   "end": 37.78
+  },
+  {
+   "line_id": "N003",
+   "word": "twenty",
+   "start": 37.78,
+   "end": 38.174
+  },
+  {
+   "line_id": "N003",
+   "word": "thousand",
+   "start": 38.174,
+   "end": 38.7
+  },
+  {
+   "line_id": "N003",
+   "word": "there.",
+   "start": 38.7,
+   "end": 38.96
+  },
+  {
+   "line_id": "N003",
+   "word": "The",
+   "start": 39.46,
+   "end": 39.62
+  },
+  {
+   "line_id": "N003",
+   "word": "thief",
+   "start": 39.62,
+   "end": 39.92
+  },
+  {
+   "line_id": "N003",
+   "word": "kept",
+   "start": 39.92,
+   "end": 40.24
+  },
+  {
+   "line_id": "N003",
+   "word": "the",
+   "start": 40.24,
+   "end": 40.44
+  },
+  {
+   "line_id": "N003",
+   "word": "money,",
+   "start": 40.44,
+   "end": 40.7
+  },
+  {
+   "line_id": "N003",
+   "word": "went",
+   "start": 40.94,
+   "end": 41.16
+  },
+  {
+   "line_id": "N003",
+   "word": "to",
+   "start": 41.16,
+   "end": 41.36
+  },
+  {
+   "line_id": "N003",
+   "word": "a",
+   "start": 41.36,
+   "end": 41.5
+  },
+  {
+   "line_id": "N003",
+   "word": "real",
+   "start": 41.5,
+   "end": 41.78
+  },
+  {
+   "line_id": "N003",
+   "word": "shop,",
+   "start": 41.78,
+   "end": 42.1
+  },
+  {
+   "line_id": "N003",
+   "word": "and",
+   "start": 42.1,
+   "end": 42.56
+  },
+  {
+   "line_id": "N003",
+   "word": "bought",
+   "start": 42.56,
+   "end": 42.82
+  },
+  {
+   "line_id": "N003",
+   "word": "the",
+   "start": 42.82,
+   "end": 43.04
+  },
+  {
+   "line_id": "N003",
+   "word": "phone",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "line_id": "N003",
+   "word": "with",
+   "start": 43.28,
+   "end": 43.52
+  },
+  {
+   "line_id": "N003",
+   "word": "the",
+   "start": 43.52,
+   "end": 43.72
+  },
+  {
+   "line_id": "N003",
+   "word": "stolen",
+   "start": 43.72,
+   "end": 44.04
+  },
+  {
+   "line_id": "N003",
+   "word": "card",
+   "start": 44.04,
+   "end": 44.42
+  },
+  {
+   "line_id": "N003",
+   "word": "of",
+   "start": 44.42,
+   "end": 44.68
+  },
+  {
+   "line_id": "N003",
+   "word": "a",
+   "start": 44.68,
+   "end": 44.82
+  },
+  {
+   "line_id": "N003",
+   "word": "third",
+   "start": 44.82,
+   "end": 45.06
+  },
+  {
+   "line_id": "N003",
+   "word": "person.",
+   "start": 45.06,
+   "end": 45.46
+  },
+  {
+   "line_id": "N003",
+   "word": "The",
+   "start": 45.98,
+   "end": 46.14
+  },
+  {
+   "line_id": "N003",
+   "word": "real",
+   "start": 46.14,
+   "end": 46.42
+  },
+  {
+   "line_id": "N003",
+   "word": "shop",
+   "start": 46.42,
+   "end": 46.72
+  },
+  {
+   "line_id": "N003",
+   "word": "sent",
+   "start": 46.72,
+   "end": 47.1
+  },
+  {
+   "line_id": "N003",
+   "word": "it",
+   "start": 47.1,
+   "end": 47.28
+  },
+  {
+   "line_id": "N003",
+   "word": "to",
+   "start": 47.28,
+   "end": 47.4
+  },
+  {
+   "line_id": "N003",
+   "word": "Bikram.",
+   "start": 47.4,
+   "end": 47.76
+  },
+  {
+   "line_id": "N004",
+   "word": "Three",
+   "start": 48.3,
+   "end": 48.62
+  },
+  {
+   "line_id": "N004",
+   "word": "sides,",
+   "start": 48.62,
+   "end": 48.9
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 49.5,
+   "end": 49.54
+  },
+  {
+   "line_id": "N004",
+   "word": "buyer,",
+   "start": 49.54,
+   "end": 49.84
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 50.3,
+   "end": 50.38
+  },
+  {
+   "line_id": "N004",
+   "word": "real",
+   "start": 50.38,
+   "end": 50.64
+  },
+  {
+   "line_id": "N004",
+   "word": "shop,",
+   "start": 50.64,
+   "end": 50.98
+  },
+  {
+   "line_id": "N004",
+   "word": "and",
+   "start": 50.98,
+   "end": 51.38
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 51.38,
+   "end": 51.52
+  },
+  {
+   "line_id": "N004",
+   "word": "owner",
+   "start": 51.52,
+   "end": 51.8
+  },
+  {
+   "line_id": "N004",
+   "word": "of",
+   "start": 51.8,
+   "end": 52.06
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 52.06,
+   "end": 52.22
+  },
+  {
+   "line_id": "N004",
+   "word": "card.",
+   "start": 52.22,
+   "end": 52.46
+  },
+  {
+   "line_id": "N004",
+   "word": "That",
+   "start": 52.9,
+   "end": 53.18
+  },
+  {
+   "line_id": "N004",
+   "word": "is",
+   "start": 53.18,
+   "end": 53.36
+  },
+  {
+   "line_id": "N004",
+   "word": "why",
+   "start": 53.36,
+   "end": 53.6
+  },
+  {
+   "line_id": "N004",
+   "word": "it",
+   "start": 53.6,
+   "end": 53.84
+  },
+  {
+   "line_id": "N004",
+   "word": "is",
+   "start": 53.84,
+   "end": 54.0
+  },
+  {
+   "line_id": "N004",
+   "word": "called",
+   "start": 54.0,
+   "end": 54.3
+  },
+  {
+   "line_id": "N004",
+   "word": "triangulation.",
+   "start": 54.3,
+   "end": 55.26
+  },
+  {
+   "line_id": "N004",
+   "word": "We",
+   "start": 55.76,
+   "end": 55.98
+  },
+  {
+   "line_id": "N004",
+   "word": "do",
+   "start": 55.98,
+   "end": 56.2
+  },
+  {
+   "line_id": "N004",
+   "word": "every",
+   "start": 56.2,
+   "end": 56.68
+  },
+  {
+   "line_id": "N004",
+   "word": "trick",
+   "start": 56.68,
+   "end": 56.96
+  },
+  {
+   "line_id": "N004",
+   "word": "like",
+   "start": 56.96,
+   "end": 57.16
+  },
+  {
+   "line_id": "N004",
+   "word": "this",
+   "start": 57.16,
+   "end": 57.38
+  },
+  {
+   "line_id": "N004",
+   "word": "today.",
+   "start": 57.38,
+   "end": 57.68
+  },
+  {
+   "line_id": "N004",
+   "word": "First",
+   "start": 58.22,
+   "end": 58.46
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 58.46,
+   "end": 58.66
+  },
+  {
+   "line_id": "N004",
+   "word": "story,",
+   "start": 58.66,
+   "end": 59.04
+  },
+  {
+   "line_id": "N004",
+   "word": "then",
+   "start": 59.22,
+   "end": 59.52
+  },
+  {
+   "line_id": "N004",
+   "word": "the",
+   "start": 59.52,
+   "end": 59.68
+  },
+  {
+   "line_id": "N004",
+   "word": "name.",
+   "start": 59.68,
+   "end": 59.9
+  },
+  {
+   "line_id": "N005",
+   "word": "And",
+   "start": 60.36,
+   "end": 60.58
+  },
+  {
+   "line_id": "N005",
+   "word": "there",
+   "start": 60.58,
+   "end": 60.7
+  },
+  {
+   "line_id": "N005",
+   "word": "are",
+   "start": 60.7,
+   "end": 60.86
+  },
+  {
+   "line_id": "N005",
+   "word": "only",
+   "start": 60.86,
+   "end": 61.18
+  },
+  {
+   "line_id": "N005",
+   "word": "three",
+   "start": 61.18,
+   "end": 61.6
+  },
+  {
+   "line_id": "N005",
+   "word": "doors",
+   "start": 61.6,
+   "end": 61.9
+  },
+  {
+   "line_id": "N005",
+   "word": "for",
+   "start": 61.9,
+   "end": 62.18
+  },
+  {
+   "line_id": "N005",
+   "word": "a",
+   "start": 62.18,
+   "end": 62.32
+  },
+  {
+   "line_id": "N005",
+   "word": "thief.",
+   "start": 62.32,
+   "end": 62.54
+  },
+  {
+   "line_id": "N005",
+   "word": "The",
+   "start": 62.54,
+   "end": 63.18
+  },
+  {
+   "line_id": "N005",
+   "word": "person,",
+   "start": 63.18,
+   "end": 63.58
+  },
+  {
+   "line_id": "N005",
+   "word": "the",
+   "start": 63.88,
+   "end": 64.08
+  },
+  {
+   "line_id": "N005",
+   "word": "way,",
+   "start": 64.08,
+   "end": 64.38
+  },
+  {
+   "line_id": "N005",
+   "word": "and",
+   "start": 64.38,
+   "end": 64.82
+  },
+  {
+   "line_id": "N005",
+   "word": "the",
+   "start": 64.82,
+   "end": 64.96
+  },
+  {
+   "line_id": "N005",
+   "word": "machine.",
+   "start": 64.96,
+   "end": 65.34
+  },
+  {
+   "line_id": "N005a",
+   "word": "One",
+   "start": 65.9,
+   "end": 66.32
+  },
+  {
+   "line_id": "N005a",
+   "word": "name",
+   "start": 66.32,
+   "end": 66.64
+  },
+  {
+   "line_id": "N005a",
+   "word": "stands",
+   "start": 66.64,
+   "end": 67.0
+  },
+  {
+   "line_id": "N005a",
+   "word": "above",
+   "start": 67.0,
+   "end": 67.32
+  },
+  {
+   "line_id": "N005a",
+   "word": "all",
+   "start": 67.32,
+   "end": 67.76
+  },
+  {
+   "line_id": "N005a",
+   "word": "the",
+   "start": 67.76,
+   "end": 67.94
+  },
+  {
+   "line_id": "N005a",
+   "word": "others.",
+   "start": 67.94,
+   "end": 68.26
+  },
+  {
+   "line_id": "N005a",
+   "word": "A",
+   "start": 68.98,
+   "end": 69.02
+  },
+  {
+   "line_id": "N005a",
+   "word": "cyber",
+   "start": 69.02,
+   "end": 69.42
+  },
+  {
+   "line_id": "N005a",
+   "word": "attack",
+   "start": 69.42,
+   "end": 69.74
+  },
+  {
+   "line_id": "N005a",
+   "word": "is",
+   "start": 69.74,
+   "end": 70.08
+  },
+  {
+   "line_id": "N005a",
+   "word": "every",
+   "start": 70.08,
+   "end": 70.52
+  },
+  {
+   "line_id": "N005a",
+   "word": "attempt,",
+   "start": 70.52,
+   "end": 70.92
+  },
+  {
+   "line_id": "N005a",
+   "word": "through",
+   "start": 70.92,
+   "end": 71.38
+  },
+  {
+   "line_id": "N005a",
+   "word": "a",
+   "start": 71.38,
+   "end": 71.52
+  },
+  {
+   "line_id": "N005a",
+   "word": "computer",
+   "start": 71.52,
+   "end": 71.86
+  },
+  {
+   "line_id": "N005a",
+   "word": "or",
+   "start": 71.86,
+   "end": 72.26
+  },
+  {
+   "line_id": "N005a",
+   "word": "a",
+   "start": 72.26,
+   "end": 72.4
+  },
+  {
+   "line_id": "N005a",
+   "word": "network,",
+   "start": 72.4,
+   "end": 72.74
+  },
+  {
+   "line_id": "N005a",
+   "word": "to",
+   "start": 72.74,
+   "end": 73.22
+  },
+  {
+   "line_id": "N005a",
+   "word": "steal",
+   "start": 73.22,
+   "end": 73.64
+  },
+  {
+   "line_id": "N005a",
+   "word": "data,",
+   "start": 73.64,
+   "end": 74.0
+  },
+  {
+   "line_id": "N005a",
+   "word": "to",
+   "start": 74.42,
+   "end": 74.46
+  },
+  {
+   "line_id": "N005a",
+   "word": "spy",
+   "start": 74.46,
+   "end": 74.82
+  },
+  {
+   "line_id": "N005a",
+   "word": "on",
+   "start": 74.82,
+   "end": 75.0
+  },
+  {
+   "line_id": "N005a",
+   "word": "it,",
+   "start": 75.0,
+   "end": 75.2
+  },
+  {
+   "line_id": "N005a",
+   "word": "to",
+   "start": 75.5,
+   "end": 75.52
+  },
+  {
+   "line_id": "N005a",
+   "word": "damage",
+   "start": 75.52,
+   "end": 75.88
+  },
+  {
+   "line_id": "N005a",
+   "word": "it",
+   "start": 75.88,
+   "end": 76.2
+  },
+  {
+   "line_id": "N005a",
+   "word": "or",
+   "start": 76.2,
+   "end": 76.5
+  },
+  {
+   "line_id": "N005a",
+   "word": "to",
+   "start": 76.5,
+   "end": 76.7
+  },
+  {
+   "line_id": "N005a",
+   "word": "destroy",
+   "start": 76.7,
+   "end": 77.08
+  },
+  {
+   "line_id": "N005a",
+   "word": "it.",
+   "start": 77.08,
+   "end": 77.64
+  },
+  {
+   "line_id": "N006",
+   "word": "The",
+   "start": 77.82,
+   "end": 78.0
+  },
+  {
+   "line_id": "N006",
+   "word": "easiest",
+   "start": 78.0,
+   "end": 78.52
+  },
+  {
+   "line_id": "N006",
+   "word": "door",
+   "start": 78.52,
+   "end": 78.86
+  },
+  {
+   "line_id": "N006",
+   "word": "is",
+   "start": 78.86,
+   "end": 79.22
+  },
+  {
+   "line_id": "N006",
+   "word": "you.",
+   "start": 79.22,
+   "end": 79.56
+  },
+  {
+   "line_id": "N006",
+   "word": "Why",
+   "start": 80.0,
+   "end": 80.36
+  },
+  {
+   "line_id": "N006",
+   "word": "break",
+   "start": 80.36,
+   "end": 80.62
+  },
+  {
+   "line_id": "N006",
+   "word": "a",
+   "start": 80.62,
+   "end": 80.82
+  },
+  {
+   "line_id": "N006",
+   "word": "lock,",
+   "start": 80.82,
+   "end": 81.04
+  },
+  {
+   "line_id": "N006",
+   "word": "when",
+   "start": 81.04,
+   "end": 81.32
+  },
+  {
+   "line_id": "N006",
+   "word": "somebody",
+   "start": 81.32,
+   "end": 81.66
+  },
+  {
+   "line_id": "N006",
+   "word": "opens",
+   "start": 81.66,
+   "end": 82.06
+  },
+  {
+   "line_id": "N006",
+   "word": "it",
+   "start": 82.06,
+   "end": 82.26
+  },
+  {
+   "line_id": "N006",
+   "word": "for",
+   "start": 82.26,
+   "end": 82.48
+  },
+  {
+   "line_id": "N006",
+   "word": "you?",
+   "start": 82.48,
+   "end": 82.8
+  },
+  {
+   "line_id": "N006",
+   "word": "All",
+   "start": 83.14,
+   "end": 83.58
+  },
+  {
+   "line_id": "N006",
+   "word": "tricks",
+   "start": 83.58,
+   "end": 83.88
+  },
+  {
+   "line_id": "N006",
+   "word": "of",
+   "start": 83.88,
+   "end": 84.08
+  },
+  {
+   "line_id": "N006",
+   "word": "this",
+   "start": 84.08,
+   "end": 84.3
+  },
+  {
+   "line_id": "N006",
+   "word": "kind",
+   "start": 84.3,
+   "end": 84.52
+  },
+  {
+   "line_id": "N006",
+   "word": "together",
+   "start": 84.52,
+   "end": 84.94
+  },
+  {
+   "line_id": "N006",
+   "word": "are",
+   "start": 84.94,
+   "end": 85.36
+  },
+  {
+   "line_id": "N006",
+   "word": "called",
+   "start": 85.36,
+   "end": 85.7
+  },
+  {
+   "line_id": "N006",
+   "word": "social",
+   "start": 85.7,
+   "end": 86.26
+  },
+  {
+   "line_id": "N006",
+   "word": "engineering.",
+   "start": 86.26,
+   "end": 86.88
+  },
+  {
+   "line_id": "N007",
+   "word": "An",
+   "start": 87.4,
+   "end": 87.62
+  },
+  {
+   "line_id": "N007",
+   "word": "email",
+   "start": 87.62,
+   "end": 87.94
+  },
+  {
+   "line_id": "N007",
+   "word": "comes,",
+   "start": 87.94,
+   "end": 88.36
+  },
+  {
+   "line_id": "N007",
+   "word": "it",
+   "start": 88.76,
+   "end": 88.9
+  },
+  {
+   "line_id": "N007",
+   "word": "looks",
+   "start": 88.9,
+   "end": 89.14
+  },
+  {
+   "line_id": "N007",
+   "word": "like",
+   "start": 89.14,
+   "end": 89.4
+  },
+  {
+   "line_id": "N007",
+   "word": "your",
+   "start": 89.4,
+   "end": 89.56
+  },
+  {
+   "line_id": "N007",
+   "word": "bank,",
+   "start": 89.56,
+   "end": 89.82
+  },
+  {
+   "line_id": "N007",
+   "word": "and",
+   "start": 89.82,
+   "end": 90.24
+  },
+  {
+   "line_id": "N007",
+   "word": "it",
+   "start": 90.24,
+   "end": 90.36
+  },
+  {
+   "line_id": "N007",
+   "word": "wants",
+   "start": 90.36,
+   "end": 90.6
+  },
+  {
+   "line_id": "N007",
+   "word": "your",
+   "start": 90.6,
+   "end": 90.84
+  },
+  {
+   "line_id": "N007",
+   "word": "password",
+   "start": 90.84,
+   "end": 91.22
+  },
+  {
+   "line_id": "N007",
+   "word": "on",
+   "start": 91.22,
+   "end": 91.62
+  },
+  {
+   "line_id": "N007",
+   "word": "a",
+   "start": 91.62,
+   "end": 91.78
+  },
+  {
+   "line_id": "N007",
+   "word": "page",
+   "start": 91.78,
+   "end": 92.14
+  },
+  {
+   "line_id": "N007",
+   "word": "that",
+   "start": 92.14,
+   "end": 92.38
+  },
+  {
+   "line_id": "N007",
+   "word": "is",
+   "start": 92.38,
+   "end": 92.56
+  },
+  {
+   "line_id": "N007",
+   "word": "also",
+   "start": 92.56,
+   "end": 93.04
+  },
+  {
+   "line_id": "N007",
+   "word": "false.",
+   "start": 93.04,
+   "end": 93.4
+  },
+  {
+   "line_id": "N007",
+   "word": "This",
+   "start": 93.94,
+   "end": 94.2
+  },
+  {
+   "line_id": "N007",
+   "word": "is",
+   "start": 94.2,
+   "end": 94.62
+  },
+  {
+   "line_id": "N007",
+   "word": "phishing.",
+   "start": 94.62,
+   "end": 95.1
+  },
+  {
+   "line_id": "N007",
+   "word": "Like",
+   "start": 95.5,
+   "end": 95.74
+  },
+  {
+   "line_id": "N007",
+   "word": "fishing",
+   "start": 95.74,
+   "end": 96.16
+  },
+  {
+   "line_id": "N007",
+   "word": "with",
+   "start": 96.16,
+   "end": 96.36
+  },
+  {
+   "line_id": "N007",
+   "word": "a",
+   "start": 96.36,
+   "end": 96.48
+  },
+  {
+   "line_id": "N007",
+   "word": "net,",
+   "start": 96.48,
+   "end": 96.68
+  },
+  {
+   "line_id": "N007",
+   "word": "and",
+   "start": 96.98,
+   "end": 97.16
+  },
+  {
+   "line_id": "N007",
+   "word": "somebody",
+   "start": 97.16,
+   "end": 97.6
+  },
+  {
+   "line_id": "N007",
+   "word": "always",
+   "start": 97.6,
+   "end": 98.22
+  },
+  {
+   "line_id": "N007",
+   "word": "bites.",
+   "start": 98.22,
+   "end": 98.54
+  },
+  {
+   "line_id": "N008",
+   "word": "The",
+   "start": 99.16,
+   "end": 99.4
+  },
+  {
+   "line_id": "N008",
+   "word": "same",
+   "start": 99.4,
+   "end": 99.7
+  },
+  {
+   "line_id": "N008",
+   "word": "trick",
+   "start": 99.7,
+   "end": 100.0
+  },
+  {
+   "line_id": "N008",
+   "word": "as",
+   "start": 100.0,
+   "end": 100.24
+  },
+  {
+   "line_id": "N008",
+   "word": "an",
+   "start": 100.24,
+   "end": 100.42
+  },
+  {
+   "line_id": "N008",
+   "word": "SMS",
+   "start": 100.42,
+   "end": 100.88
+  },
+  {
+   "line_id": "N008",
+   "word": "is",
+   "start": 100.88,
+   "end": 101.34
+  },
+  {
+   "line_id": "N008",
+   "word": "smishing.",
+   "start": 101.34,
+   "end": 102.0
+  },
+  {
+   "line_id": "N008",
+   "word": "And",
+   "start": 102.44,
+   "end": 102.68
+  },
+  {
+   "line_id": "N008",
+   "word": "as",
+   "start": 102.68,
+   "end": 102.84
+  },
+  {
+   "line_id": "N008",
+   "word": "a",
+   "start": 102.84,
+   "end": 102.98
+  },
+  {
+   "line_id": "N008",
+   "word": "call,",
+   "start": 102.98,
+   "end": 103.26
+  },
+  {
+   "line_id": "N008",
+   "word": "with",
+   "start": 103.26,
+   "end": 103.7
+  },
+  {
+   "line_id": "N008",
+   "word": "a",
+   "start": 103.7,
+   "end": 103.88
+  },
+  {
+   "line_id": "N008",
+   "word": "friendly",
+   "start": 103.88,
+   "end": 104.16
+  },
+  {
+   "line_id": "N008",
+   "word": "voice,",
+   "start": 104.16,
+   "end": 104.58
+  },
+  {
+   "line_id": "N008",
+   "word": "it",
+   "start": 104.9,
+   "end": 105.04
+  },
+  {
+   "line_id": "N008",
+   "word": "is",
+   "start": 105.04,
+   "end": 105.28
+  },
+  {
+   "line_id": "N008",
+   "word": "vishing.",
+   "start": 105.28,
+   "end": 105.82
+  },
+  {
+   "line_id": "N008",
+   "word": "Listen",
+   "start": 106.38,
+   "end": 106.58
+  },
+  {
+   "line_id": "N008",
+   "word": "to",
+   "start": 106.58,
+   "end": 106.8
+  },
+  {
+   "line_id": "N008",
+   "word": "the",
+   "start": 106.8,
+   "end": 106.94
+  },
+  {
+   "line_id": "N008",
+   "word": "first",
+   "start": 106.94,
+   "end": 107.16
+  },
+  {
+   "line_id": "N008",
+   "word": "letters.",
+   "start": 107.16,
+   "end": 107.62
+  },
+  {
+   "line_id": "N008",
+   "word": "S",
+   "start": 108.14,
+   "end": 108.24
+  },
+  {
+   "line_id": "N008",
+   "word": "for",
+   "start": 108.24,
+   "end": 108.64
+  },
+  {
+   "line_id": "N008",
+   "word": "SMS,",
+   "start": 108.64,
+   "end": 109.16
+  },
+  {
+   "line_id": "N008",
+   "word": "V",
+   "start": 109.82,
+   "end": 109.84
+  },
+  {
+   "line_id": "N008",
+   "word": "for",
+   "start": 109.84,
+   "end": 110.34
+  },
+  {
+   "line_id": "N008",
+   "word": "voice.",
+   "start": 110.34,
+   "end": 110.66
+  },
+  {
+   "line_id": "N009",
+   "word": "With",
+   "start": 111.14,
+   "end": 111.34
+  },
+  {
+   "line_id": "N009",
+   "word": "a",
+   "start": 111.34,
+   "end": 111.5
+  },
+  {
+   "line_id": "N009",
+   "word": "net",
+   "start": 111.5,
+   "end": 111.78
+  },
+  {
+   "line_id": "N009",
+   "word": "you",
+   "start": 112.06,
+   "end": 112.12
+  },
+  {
+   "line_id": "N009",
+   "word": "catch",
+   "start": 112.12,
+   "end": 112.42
+  },
+  {
+   "line_id": "N009",
+   "word": "anybody.",
+   "start": 112.42,
+   "end": 112.98
+  },
+  {
+   "line_id": "N009",
+   "word": "But",
+   "start": 113.42,
+   "end": 113.62
+  },
+  {
+   "line_id": "N009",
+   "word": "this",
+   "start": 113.62,
+   "end": 113.92
+  },
+  {
+   "line_id": "N009",
+   "word": "thief",
+   "start": 113.92,
+   "end": 114.22
+  },
+  {
+   "line_id": "N009",
+   "word": "wants",
+   "start": 114.22,
+   "end": 114.48
+  },
+  {
+   "line_id": "N009",
+   "word": "only",
+   "start": 114.48,
+   "end": 114.88
+  },
+  {
+   "line_id": "N009",
+   "word": "one",
+   "start": 114.88,
+   "end": 115.24
+  },
+  {
+   "line_id": "N009",
+   "word": "person,",
+   "start": 115.24,
+   "end": 115.58
+  },
+  {
+   "line_id": "N009",
+   "word": "and",
+   "start": 116.04,
+   "end": 116.18
+  },
+  {
+   "line_id": "N009",
+   "word": "he",
+   "start": 116.18,
+   "end": 116.44
+  },
+  {
+   "line_id": "N009",
+   "word": "takes",
+   "start": 116.44,
+   "end": 116.74
+  },
+  {
+   "line_id": "N009",
+   "word": "his",
+   "start": 116.74,
+   "end": 117.0
+  },
+  {
+   "line_id": "N009",
+   "word": "time.",
+   "start": 117.0,
+   "end": 117.38
+  },
+  {
+   "line_id": "N009",
+   "word": "He",
+   "start": 117.8,
+   "end": 118.08
+  },
+  {
+   "line_id": "N009",
+   "word": "writes",
+   "start": 118.08,
+   "end": 118.32
+  },
+  {
+   "line_id": "N009",
+   "word": "to",
+   "start": 118.32,
+   "end": 118.56
+  },
+  {
+   "line_id": "N009",
+   "word": "Tenzin.",
+   "start": 118.56,
+   "end": 119.08
+  },
+  {
+   "line_id": "N009",
+   "word": "He",
+   "start": 119.5,
+   "end": 119.68
+  },
+  {
+   "line_id": "N009",
+   "word": "knows",
+   "start": 119.68,
+   "end": 119.86
+  },
+  {
+   "line_id": "N009",
+   "word": "his",
+   "start": 119.86,
+   "end": 120.1
+  },
+  {
+   "line_id": "N009",
+   "word": "name,",
+   "start": 120.1,
+   "end": 120.4
+  },
+  {
+   "line_id": "N009",
+   "word": "his",
+   "start": 120.78,
+   "end": 120.84
+  },
+  {
+   "line_id": "N009",
+   "word": "branch,",
+   "start": 120.84,
+   "end": 121.22
+  },
+  {
+   "line_id": "N009",
+   "word": "and",
+   "start": 121.22,
+   "end": 121.58
+  },
+  {
+   "line_id": "N009",
+   "word": "even",
+   "start": 121.58,
+   "end": 121.96
+  },
+  {
+   "line_id": "N009",
+   "word": "his",
+   "start": 121.96,
+   "end": 122.18
+  },
+  {
+   "line_id": "N009",
+   "word": "boss.",
+   "start": 122.18,
+   "end": 122.54
+  },
+  {
+   "line_id": "N009",
+   "word": "What",
+   "start": 123.16,
+   "end": 123.24
+  },
+  {
+   "line_id": "N009",
+   "word": "do",
+   "start": 123.24,
+   "end": 123.36
+  },
+  {
+   "line_id": "N009",
+   "word": "we",
+   "start": 123.36,
+   "end": 123.48
+  },
+  {
+   "line_id": "N009",
+   "word": "call",
+   "start": 123.48,
+   "end": 123.62
+  },
+  {
+   "line_id": "N009",
+   "word": "that?",
+   "start": 123.62,
+   "end": 123.88
+  },
+  {
+   "line_id": "N010",
+   "word": "Spear",
+   "start": 129.6,
+   "end": 129.76
+  },
+  {
+   "line_id": "N010",
+   "word": "phishing.",
+   "start": 129.76,
+   "end": 130.6
+  },
+  {
+   "line_id": "N010",
+   "word": "One",
+   "start": 130.6,
+   "end": 130.88
+  },
+  {
+   "line_id": "N010",
+   "word": "spear,",
+   "start": 130.88,
+   "end": 131.22
+  },
+  {
+   "line_id": "N010",
+   "word": "for",
+   "start": 131.22,
+   "end": 131.66
+  },
+  {
+   "line_id": "N010",
+   "word": "one",
+   "start": 131.66,
+   "end": 131.94
+  },
+  {
+   "line_id": "N010",
+   "word": "fish.",
+   "start": 131.94,
+   "end": 132.28
+  },
+  {
+   "line_id": "N010",
+   "word": "And",
+   "start": 132.76,
+   "end": 132.96
+  },
+  {
+   "line_id": "N010",
+   "word": "if",
+   "start": 132.96,
+   "end": 133.1
+  },
+  {
+   "line_id": "N010",
+   "word": "he",
+   "start": 133.1,
+   "end": 133.24
+  },
+  {
+   "line_id": "N010",
+   "word": "hunts",
+   "start": 133.24,
+   "end": 133.48
+  },
+  {
+   "line_id": "N010",
+   "word": "the",
+   "start": 133.48,
+   "end": 133.72
+  },
+  {
+   "line_id": "N010",
+   "word": "very",
+   "start": 133.72,
+   "end": 134.06
+  },
+  {
+   "line_id": "N010",
+   "word": "big",
+   "start": 134.06,
+   "end": 134.32
+  },
+  {
+   "line_id": "N010",
+   "word": "fish,",
+   "start": 134.32,
+   "end": 134.62
+  },
+  {
+   "line_id": "N010",
+   "word": "the",
+   "start": 135.04,
+   "end": 135.08
+  },
+  {
+   "line_id": "N010",
+   "word": "head",
+   "start": 135.08,
+   "end": 135.26
+  },
+  {
+   "line_id": "N010",
+   "word": "of",
+   "start": 135.26,
+   "end": 135.4
+  },
+  {
+   "line_id": "N010",
+   "word": "the",
+   "start": 135.4,
+   "end": 135.54
+  },
+  {
+   "line_id": "N010",
+   "word": "bank,",
+   "start": 135.54,
+   "end": 135.86
+  },
+  {
+   "line_id": "N010",
+   "word": "it",
+   "start": 136.2,
+   "end": 136.38
+  },
+  {
+   "line_id": "N010",
+   "word": "is",
+   "start": 136.38,
+   "end": 136.56
+  },
+  {
+   "line_id": "N010",
+   "word": "whaling.",
+   "start": 136.56,
+   "end": 137.7
+  },
+  {
+   "line_id": "N011",
+   "word": "Try",
+   "start": 137.7,
+   "end": 137.86
+  },
+  {
+   "line_id": "N011",
+   "word": "one.",
+   "start": 137.86,
+   "end": 138.12
+  },
+  {
+   "line_id": "N011",
+   "word": "A",
+   "start": 138.62,
+   "end": 138.74
+  },
+  {
+   "line_id": "N011",
+   "word": "woman",
+   "start": 138.74,
+   "end": 138.94
+  },
+  {
+   "line_id": "N011",
+   "word": "gets",
+   "start": 138.94,
+   "end": 139.24
+  },
+  {
+   "line_id": "N011",
+   "word": "a",
+   "start": 139.24,
+   "end": 139.5
+  },
+  {
+   "line_id": "N011",
+   "word": "call.",
+   "start": 139.5,
+   "end": 139.66
+  },
+  {
+   "line_id": "N011",
+   "word": "I",
+   "start": 140.18,
+   "end": 140.38
+  },
+  {
+   "line_id": "N011",
+   "word": "am",
+   "start": 140.38,
+   "end": 140.46
+  },
+  {
+   "line_id": "N011",
+   "word": "from",
+   "start": 140.46,
+   "end": 140.64
+  },
+  {
+   "line_id": "N011",
+   "word": "your",
+   "start": 140.64,
+   "end": 140.8
+  },
+  {
+   "line_id": "N011",
+   "word": "card",
+   "start": 140.8,
+   "end": 141.06
+  },
+  {
+   "line_id": "N011",
+   "word": "department,",
+   "start": 141.06,
+   "end": 141.52
+  },
+  {
+   "line_id": "N011",
+   "word": "there",
+   "start": 141.76,
+   "end": 141.9
+  },
+  {
+   "line_id": "N011",
+   "word": "is",
+   "start": 141.9,
+   "end": 142.02
+  },
+  {
+   "line_id": "N011",
+   "word": "a",
+   "start": 142.02,
+   "end": 142.16
+  },
+  {
+   "line_id": "N011",
+   "word": "penalty,",
+   "start": 142.16,
+   "end": 142.46
+  },
+  {
+   "line_id": "N011",
+   "word": "tell",
+   "start": 142.82,
+   "end": 142.92
+  },
+  {
+   "line_id": "N011",
+   "word": "me",
+   "start": 142.92,
+   "end": 143.1
+  },
+  {
+   "line_id": "N011",
+   "word": "the",
+   "start": 143.1,
+   "end": 143.24
+  },
+  {
+   "line_id": "N011",
+   "word": "OTP",
+   "start": 143.24,
+   "end": 143.56
+  },
+  {
+   "line_id": "N011",
+   "word": "quickly.",
+   "start": 143.56,
+   "end": 143.98
+  },
+  {
+   "line_id": "N011",
+   "word": "Which",
+   "start": 144.7,
+   "end": 144.92
+  },
+  {
+   "line_id": "N011",
+   "word": "name?",
+   "start": 144.92,
+   "end": 145.16
+  },
+  {
+   "line_id": "N012",
+   "word": "Vishing.",
+   "start": 150.76,
+   "end": 151.0
+  },
+  {
+   "line_id": "N012",
+   "word": "And",
+   "start": 151.54,
+   "end": 151.68
+  },
+  {
+   "line_id": "N012",
+   "word": "did",
+   "start": 151.68,
+   "end": 151.8
+  },
+  {
+   "line_id": "N012",
+   "word": "you",
+   "start": 151.8,
+   "end": 151.98
+  },
+  {
+   "line_id": "N012",
+   "word": "hear",
+   "start": 151.98,
+   "end": 152.16
+  },
+  {
+   "line_id": "N012",
+   "word": "the",
+   "start": 152.16,
+   "end": 152.3
+  },
+  {
+   "line_id": "N012",
+   "word": "word",
+   "start": 152.3,
+   "end": 152.56
+  },
+  {
+   "line_id": "N012",
+   "word": "quickly?",
+   "start": 152.56,
+   "end": 152.98
+  },
+  {
+   "line_id": "N012",
+   "word": "They",
+   "start": 153.5,
+   "end": 153.72
+  },
+  {
+   "line_id": "N012",
+   "word": "always",
+   "start": 153.72,
+   "end": 154.18
+  },
+  {
+   "line_id": "N012",
+   "word": "want",
+   "start": 154.18,
+   "end": 154.44
+  },
+  {
+   "line_id": "N012",
+   "word": "you",
+   "start": 154.44,
+   "end": 154.62
+  },
+  {
+   "line_id": "N012",
+   "word": "to",
+   "start": 154.62,
+   "end": 154.78
+  },
+  {
+   "line_id": "N012",
+   "word": "hurry,",
+   "start": 154.78,
+   "end": 155.0
+  },
+  {
+   "line_id": "N012",
+   "word": "so",
+   "start": 155.22,
+   "end": 155.38
+  },
+  {
+   "line_id": "N012",
+   "word": "that",
+   "start": 155.38,
+   "end": 155.52
+  },
+  {
+   "line_id": "N012",
+   "word": "you",
+   "start": 155.52,
+   "end": 155.68
+  },
+  {
+   "line_id": "N012",
+   "word": "do",
+   "start": 155.68,
+   "end": 155.82
+  },
+  {
+   "line_id": "N012",
+   "word": "not",
+   "start": 155.82,
+   "end": 156.02
+  },
+  {
+   "line_id": "N012",
+   "word": "think.",
+   "start": 156.02,
+   "end": 156.34
+  },
+  {
+   "line_id": "N013",
+   "word": "Here",
+   "start": 156.82,
+   "end": 157.1
+  },
+  {
+   "line_id": "N013",
+   "word": "is",
+   "start": 157.1,
+   "end": 157.28
+  },
+  {
+   "line_id": "N013",
+   "word": "another",
+   "start": 157.28,
+   "end": 157.7
+  },
+  {
+   "line_id": "N013",
+   "word": "trick",
+   "start": 157.7,
+   "end": 157.96
+  },
+  {
+   "line_id": "N013",
+   "word": "at",
+   "start": 157.96,
+   "end": 158.14
+  },
+  {
+   "line_id": "N013",
+   "word": "this",
+   "start": 158.14,
+   "end": 158.34
+  },
+  {
+   "line_id": "N013",
+   "word": "door.",
+   "start": 158.34,
+   "end": 158.56
+  },
+  {
+   "line_id": "N013",
+   "word": "Somebody",
+   "start": 159.02,
+   "end": 159.38
+  },
+  {
+   "line_id": "N013",
+   "word": "shows",
+   "start": 159.38,
+   "end": 159.7
+  },
+  {
+   "line_id": "N013",
+   "word": "you",
+   "start": 159.7,
+   "end": 159.98
+  },
+  {
+   "line_id": "N013",
+   "word": "a",
+   "start": 159.98,
+   "end": 160.12
+  },
+  {
+   "line_id": "N013",
+   "word": "QR",
+   "start": 160.12,
+   "end": 160.44
+  },
+  {
+   "line_id": "N013",
+   "word": "code",
+   "start": 160.44,
+   "end": 160.78
+  },
+  {
+   "line_id": "N013",
+   "word": "and",
+   "start": 160.78,
+   "end": 161.02
+  },
+  {
+   "line_id": "N013",
+   "word": "says,",
+   "start": 161.02,
+   "end": 161.26
+  },
+  {
+   "line_id": "N013",
+   "word": "scan",
+   "start": 161.82,
+   "end": 161.82
+  },
+  {
+   "line_id": "N013",
+   "word": "it,",
+   "start": 161.82,
+   "end": 162.06
+  },
+  {
+   "line_id": "N013",
+   "word": "enter",
+   "start": 162.26,
+   "end": 162.44
+  },
+  {
+   "line_id": "N013",
+   "word": "your",
+   "start": 162.44,
+   "end": 162.7
+  },
+  {
+   "line_id": "N013",
+   "word": "PIN,",
+   "start": 162.7,
+   "end": 162.86
+  },
+  {
+   "line_id": "N013",
+   "word": "and",
+   "start": 162.86,
+   "end": 163.12
+  },
+  {
+   "line_id": "N013",
+   "word": "you",
+   "start": 163.12,
+   "end": 163.28
+  },
+  {
+   "line_id": "N013",
+   "word": "will",
+   "start": 163.28,
+   "end": 163.4
+  },
+  {
+   "line_id": "N013",
+   "word": "receive",
+   "start": 163.4,
+   "end": 163.74
+  },
+  {
+   "line_id": "N013",
+   "word": "money.",
+   "start": 163.74,
+   "end": 164.06
+  },
+  {
+   "line_id": "N013",
+   "word": "Is",
+   "start": 164.56,
+   "end": 164.74
+  },
+  {
+   "line_id": "N013",
+   "word": "that",
+   "start": 164.74,
+   "end": 164.92
+  },
+  {
+   "line_id": "N013",
+   "word": "possible?",
+   "start": 164.92,
+   "end": 165.24
+  },
+  {
+   "line_id": "N014",
+   "word": "Never.",
+   "start": 169.8,
+   "end": 170.14
+  },
+  {
+   "line_id": "N014",
+   "word": "A",
+   "start": 170.56,
+   "end": 170.76
+  },
+  {
+   "line_id": "N014",
+   "word": "PIN",
+   "start": 170.76,
+   "end": 171.02
+  },
+  {
+   "line_id": "N014",
+   "word": "is",
+   "start": 171.02,
+   "end": 171.3
+  },
+  {
+   "line_id": "N014",
+   "word": "only",
+   "start": 171.3,
+   "end": 171.68
+  },
+  {
+   "line_id": "N014",
+   "word": "for",
+   "start": 171.68,
+   "end": 171.94
+  },
+  {
+   "line_id": "N014",
+   "word": "paying.",
+   "start": 171.94,
+   "end": 172.28
+  },
+  {
+   "line_id": "N014a",
+   "word": "And",
+   "start": 172.82,
+   "end": 173.06
+  },
+  {
+   "line_id": "N014a",
+   "word": "some",
+   "start": 173.06,
+   "end": 173.28
+  },
+  {
+   "line_id": "N014a",
+   "word": "thieves",
+   "start": 173.28,
+   "end": 173.62
+  },
+  {
+   "line_id": "N014a",
+   "word": "simply",
+   "start": 173.62,
+   "end": 174.2
+  },
+  {
+   "line_id": "N014a",
+   "word": "guess.",
+   "start": 174.2,
+   "end": 174.56
+  },
+  {
+   "line_id": "N014a",
+   "word": "A",
+   "start": 175.04,
+   "end": 175.24
+  },
+  {
+   "line_id": "N014a",
+   "word": "program",
+   "start": 175.24,
+   "end": 175.66
+  },
+  {
+   "line_id": "N014a",
+   "word": "tries",
+   "start": 175.66,
+   "end": 176.1
+  },
+  {
+   "line_id": "N014a",
+   "word": "thousands",
+   "start": 176.1,
+   "end": 176.58
+  },
+  {
+   "line_id": "N014a",
+   "word": "of",
+   "start": 176.58,
+   "end": 176.98
+  },
+  {
+   "line_id": "N014a",
+   "word": "passwords",
+   "start": 176.98,
+   "end": 177.32
+  },
+  {
+   "line_id": "N014a",
+   "word": "in",
+   "start": 177.32,
+   "end": 177.58
+  },
+  {
+   "line_id": "N014a",
+   "word": "a",
+   "start": 177.58,
+   "end": 177.72
+  },
+  {
+   "line_id": "N014a",
+   "word": "minute,",
+   "start": 177.72,
+   "end": 178.02
+  },
+  {
+   "line_id": "N014a",
+   "word": "until",
+   "start": 178.2,
+   "end": 178.5
+  },
+  {
+   "line_id": "N014a",
+   "word": "one",
+   "start": 178.5,
+   "end": 178.86
+  },
+  {
+   "line_id": "N014a",
+   "word": "opens",
+   "start": 178.86,
+   "end": 179.36
+  },
+  {
+   "line_id": "N014a",
+   "word": "the",
+   "start": 179.36,
+   "end": 179.58
+  },
+  {
+   "line_id": "N014a",
+   "word": "door.",
+   "start": 179.58,
+   "end": 179.8
+  },
+  {
+   "line_id": "N014a",
+   "word": "This",
+   "start": 180.18,
+   "end": 180.46
+  },
+  {
+   "line_id": "N014a",
+   "word": "is",
+   "start": 180.46,
+   "end": 180.76
+  },
+  {
+   "line_id": "N014a",
+   "word": "a",
+   "start": 180.76,
+   "end": 181.02
+  },
+  {
+   "line_id": "N014a",
+   "word": "password",
+   "start": 181.02,
+   "end": 181.32
+  },
+  {
+   "line_id": "N014a",
+   "word": "attack.",
+   "start": 181.32,
+   "end": 181.74
+  },
+  {
+   "line_id": "N014a",
+   "word": "If",
+   "start": 182.14,
+   "end": 182.4
+  },
+  {
+   "line_id": "N014a",
+   "word": "they",
+   "start": 182.4,
+   "end": 182.56
+  },
+  {
+   "line_id": "N014a",
+   "word": "try",
+   "start": 182.56,
+   "end": 182.82
+  },
+  {
+   "line_id": "N014a",
+   "word": "every",
+   "start": 182.82,
+   "end": 183.28
+  },
+  {
+   "line_id": "N014a",
+   "word": "possible",
+   "start": 183.28,
+   "end": 183.7
+  },
+  {
+   "line_id": "N014a",
+   "word": "combination,",
+   "start": 183.7,
+   "end": 184.22
+  },
+  {
+   "line_id": "N014a",
+   "word": "it",
+   "start": 184.54,
+   "end": 184.8
+  },
+  {
+   "line_id": "N014a",
+   "word": "is",
+   "start": 184.8,
+   "end": 184.96
+  },
+  {
+   "line_id": "N014a",
+   "word": "called",
+   "start": 184.96,
+   "end": 185.3
+  },
+  {
+   "line_id": "N014a",
+   "word": "brute",
+   "start": 185.3,
+   "end": 185.68
+  },
+  {
+   "line_id": "N014a",
+   "word": "force.",
+   "start": 185.68,
+   "end": 186.04
+  },
+  {
+   "line_id": "N014b",
+   "word": "And",
+   "start": 186.4,
+   "end": 186.62
+  },
+  {
+   "line_id": "N014b",
+   "word": "if",
+   "start": 186.62,
+   "end": 186.74
+  },
+  {
+   "line_id": "N014b",
+   "word": "somebody",
+   "start": 186.74,
+   "end": 187.16
+  },
+  {
+   "line_id": "N014b",
+   "word": "collects",
+   "start": 187.16,
+   "end": 187.54
+  },
+  {
+   "line_id": "N014b",
+   "word": "your",
+   "start": 187.54,
+   "end": 187.76
+  },
+  {
+   "line_id": "N014b",
+   "word": "PAN,",
+   "start": 187.76,
+   "end": 188.26
+  },
+  {
+   "line_id": "N014b",
+   "word": "your",
+   "start": 188.64,
+   "end": 188.76
+  },
+  {
+   "line_id": "N014b",
+   "word": "photo",
+   "start": 188.76,
+   "end": 189.2
+  },
+  {
+   "line_id": "N014b",
+   "word": "and",
+   "start": 189.44,
+   "end": 189.68
+  },
+  {
+   "line_id": "N014b",
+   "word": "your",
+   "start": 189.68,
+   "end": 189.84
+  },
+  {
+   "line_id": "N014b",
+   "word": "birthday,",
+   "start": 189.84,
+   "end": 190.32
+  },
+  {
+   "line_id": "N014b",
+   "word": "and",
+   "start": 190.64,
+   "end": 190.86
+  },
+  {
+   "line_id": "N014b",
+   "word": "opens",
+   "start": 190.86,
+   "end": 191.24
+  },
+  {
+   "line_id": "N014b",
+   "word": "a",
+   "start": 191.24,
+   "end": 191.42
+  },
+  {
+   "line_id": "N014b",
+   "word": "loan",
+   "start": 191.42,
+   "end": 191.7
+  },
+  {
+   "line_id": "N014b",
+   "word": "in",
+   "start": 191.7,
+   "end": 191.9
+  },
+  {
+   "line_id": "N014b",
+   "word": "your",
+   "start": 191.9,
+   "end": 192.06
+  },
+  {
+   "line_id": "N014b",
+   "word": "name,",
+   "start": 192.06,
+   "end": 192.34
+  },
+  {
+   "line_id": "N014b",
+   "word": "he",
+   "start": 192.7,
+   "end": 192.94
+  },
+  {
+   "line_id": "N014b",
+   "word": "has",
+   "start": 192.94,
+   "end": 193.12
+  },
+  {
+   "line_id": "N014b",
+   "word": "stolen",
+   "start": 193.12,
+   "end": 193.46
+  },
+  {
+   "line_id": "N014b",
+   "word": "more",
+   "start": 193.46,
+   "end": 193.96
+  },
+  {
+   "line_id": "N014b",
+   "word": "than",
+   "start": 193.96,
+   "end": 194.16
+  },
+  {
+   "line_id": "N014b",
+   "word": "money.",
+   "start": 194.16,
+   "end": 194.46
+  },
+  {
+   "line_id": "N014b",
+   "word": "He",
+   "start": 194.94,
+   "end": 195.08
+  },
+  {
+   "line_id": "N014b",
+   "word": "has",
+   "start": 195.08,
+   "end": 195.24
+  },
+  {
+   "line_id": "N014b",
+   "word": "stolen",
+   "start": 195.24,
+   "end": 195.58
+  },
+  {
+   "line_id": "N014b",
+   "word": "you.",
+   "start": 195.58,
+   "end": 196.14
+  },
+  {
+   "line_id": "N014b",
+   "word": "Identity",
+   "start": 196.84,
+   "end": 197.24
+  },
+  {
+   "line_id": "N014b",
+   "word": "theft.",
+   "start": 197.24,
+   "end": 197.84
+  },
+  {
+   "line_id": "N015",
+   "word": "Now",
+   "start": 198.56,
+   "end": 198.72
+  },
+  {
+   "line_id": "N015",
+   "word": "a",
+   "start": 198.92,
+   "end": 199.04
+  },
+  {
+   "line_id": "N015",
+   "word": "careful",
+   "start": 199.04,
+   "end": 199.5
+  },
+  {
+   "line_id": "N015",
+   "word": "customer.",
+   "start": 199.5,
+   "end": 200.06
+  },
+  {
+   "line_id": "N015",
+   "word": "She",
+   "start": 200.44,
+   "end": 200.66
+  },
+  {
+   "line_id": "N015",
+   "word": "never",
+   "start": 200.66,
+   "end": 200.98
+  },
+  {
+   "line_id": "N015",
+   "word": "gives",
+   "start": 200.98,
+   "end": 201.28
+  },
+  {
+   "line_id": "N015",
+   "word": "anything",
+   "start": 201.28,
+   "end": 201.86
+  },
+  {
+   "line_id": "N015",
+   "word": "away.",
+   "start": 201.86,
+   "end": 202.24
+  },
+  {
+   "line_id": "N015",
+   "word": "So",
+   "start": 202.46,
+   "end": 202.78
+  },
+  {
+   "line_id": "N015",
+   "word": "the",
+   "start": 202.78,
+   "end": 202.96
+  },
+  {
+   "line_id": "N015",
+   "word": "thief",
+   "start": 202.96,
+   "end": 203.26
+  },
+  {
+   "line_id": "N015",
+   "word": "does",
+   "start": 203.26,
+   "end": 203.54
+  },
+  {
+   "line_id": "N015",
+   "word": "not",
+   "start": 203.54,
+   "end": 203.86
+  },
+  {
+   "line_id": "N015",
+   "word": "go",
+   "start": 203.86,
+   "end": 204.1
+  },
+  {
+   "line_id": "N015",
+   "word": "to",
+   "start": 204.1,
+   "end": 204.3
+  },
+  {
+   "line_id": "N015",
+   "word": "her.",
+   "start": 204.3,
+   "end": 204.54
+  },
+  {
+   "line_id": "N015",
+   "word": "He",
+   "start": 204.94,
+   "end": 205.16
+  },
+  {
+   "line_id": "N015",
+   "word": "waits",
+   "start": 205.16,
+   "end": 205.4
+  },
+  {
+   "line_id": "N015",
+   "word": "somewhere",
+   "start": 205.4,
+   "end": 205.88
+  },
+  {
+   "line_id": "N015",
+   "word": "on",
+   "start": 205.88,
+   "end": 206.18
+  },
+  {
+   "line_id": "N015",
+   "word": "the",
+   "start": 206.18,
+   "end": 206.36
+  },
+  {
+   "line_id": "N015",
+   "word": "way",
+   "start": 206.36,
+   "end": 206.56
+  },
+  {
+   "line_id": "N015",
+   "word": "between",
+   "start": 206.56,
+   "end": 206.9
+  },
+  {
+   "line_id": "N015",
+   "word": "her",
+   "start": 206.9,
+   "end": 207.3
+  },
+  {
+   "line_id": "N015",
+   "word": "and",
+   "start": 207.3,
+   "end": 207.62
+  },
+  {
+   "line_id": "N015",
+   "word": "the",
+   "start": 207.62,
+   "end": 207.78
+  },
+  {
+   "line_id": "N015",
+   "word": "bank.",
+   "start": 207.78,
+   "end": 208.04
+  },
+  {
+   "line_id": "N016",
+   "word": "He",
+   "start": 208.48,
+   "end": 208.74
+  },
+  {
+   "line_id": "N016",
+   "word": "can",
+   "start": 208.74,
+   "end": 208.86
+  },
+  {
+   "line_id": "N016",
+   "word": "put",
+   "start": 208.86,
+   "end": 209.02
+  },
+  {
+   "line_id": "N016",
+   "word": "on",
+   "start": 209.02,
+   "end": 209.18
+  },
+  {
+   "line_id": "N016",
+   "word": "a",
+   "start": 209.18,
+   "end": 209.32
+  },
+  {
+   "line_id": "N016",
+   "word": "mask.",
+   "start": 209.32,
+   "end": 209.68
+  },
+  {
+   "line_id": "N016",
+   "word": "A",
+   "start": 210.12,
+   "end": 210.24
+  },
+  {
+   "line_id": "N016",
+   "word": "call",
+   "start": 210.24,
+   "end": 210.58
+  },
+  {
+   "line_id": "N016",
+   "word": "shows",
+   "start": 210.58,
+   "end": 210.94
+  },
+  {
+   "line_id": "N016",
+   "word": "the",
+   "start": 210.94,
+   "end": 211.18
+  },
+  {
+   "line_id": "N016",
+   "word": "name",
+   "start": 211.18,
+   "end": 211.34
+  },
+  {
+   "line_id": "N016",
+   "word": "of",
+   "start": 211.34,
+   "end": 211.52
+  },
+  {
+   "line_id": "N016",
+   "word": "your",
+   "start": 211.52,
+   "end": 211.72
+  },
+  {
+   "line_id": "N016",
+   "word": "bank,",
+   "start": 211.72,
+   "end": 212.06
+  },
+  {
+   "line_id": "N016",
+   "word": "and",
+   "start": 212.36,
+   "end": 212.52
+  },
+  {
+   "line_id": "N016",
+   "word": "it",
+   "start": 212.52,
+   "end": 212.62
+  },
+  {
+   "line_id": "N016",
+   "word": "is",
+   "start": 212.62,
+   "end": 212.76
+  },
+  {
+   "line_id": "N016",
+   "word": "not",
+   "start": 212.76,
+   "end": 213.08
+  },
+  {
+   "line_id": "N016",
+   "word": "your",
+   "start": 213.08,
+   "end": 213.36
+  },
+  {
+   "line_id": "N016",
+   "word": "bank.",
+   "start": 213.36,
+   "end": 213.7
+  },
+  {
+   "line_id": "N016",
+   "word": "A",
+   "start": 214.1,
+   "end": 214.36
+  },
+  {
+   "line_id": "N016",
+   "word": "false",
+   "start": 214.36,
+   "end": 214.6
+  },
+  {
+   "line_id": "N016",
+   "word": "number,",
+   "start": 214.6,
+   "end": 214.9
+  },
+  {
+   "line_id": "N016",
+   "word": "a",
+   "start": 215.32,
+   "end": 215.52
+  },
+  {
+   "line_id": "N016",
+   "word": "false",
+   "start": 215.52,
+   "end": 215.76
+  },
+  {
+   "line_id": "N016",
+   "word": "address,",
+   "start": 215.76,
+   "end": 216.28
+  },
+  {
+   "line_id": "N016",
+   "word": "a",
+   "start": 216.54,
+   "end": 216.76
+  },
+  {
+   "line_id": "N016",
+   "word": "false",
+   "start": 216.76,
+   "end": 217.04
+  },
+  {
+   "line_id": "N016",
+   "word": "website.",
+   "start": 217.04,
+   "end": 217.62
+  },
+  {
+   "line_id": "N016",
+   "word": "This",
+   "start": 218.14,
+   "end": 218.36
+  },
+  {
+   "line_id": "N016",
+   "word": "is",
+   "start": 218.36,
+   "end": 218.74
+  },
+  {
+   "line_id": "N016",
+   "word": "spoofing.",
+   "start": 218.74,
+   "end": 219.52
+  },
+  {
+   "line_id": "N017",
+   "word": "Or",
+   "start": 219.74,
+   "end": 220.06
+  },
+  {
+   "line_id": "N017",
+   "word": "he",
+   "start": 220.06,
+   "end": 220.34
+  },
+  {
+   "line_id": "N017",
+   "word": "sits",
+   "start": 220.34,
+   "end": 220.58
+  },
+  {
+   "line_id": "N017",
+   "word": "down",
+   "start": 220.58,
+   "end": 220.92
+  },
+  {
+   "line_id": "N017",
+   "word": "in",
+   "start": 220.92,
+   "end": 221.1
+  },
+  {
+   "line_id": "N017",
+   "word": "the",
+   "start": 221.1,
+   "end": 221.22
+  },
+  {
+   "line_id": "N017",
+   "word": "middle,",
+   "start": 221.22,
+   "end": 221.48
+  },
+  {
+   "line_id": "N017",
+   "word": "between",
+   "start": 221.48,
+   "end": 221.96
+  },
+  {
+   "line_id": "N017",
+   "word": "you",
+   "start": 221.96,
+   "end": 222.32
+  },
+  {
+   "line_id": "N017",
+   "word": "and",
+   "start": 222.32,
+   "end": 222.56
+  },
+  {
+   "line_id": "N017",
+   "word": "the",
+   "start": 222.56,
+   "end": 222.7
+  },
+  {
+   "line_id": "N017",
+   "word": "bank,",
+   "start": 222.7,
+   "end": 222.98
+  },
+  {
+   "line_id": "N017",
+   "word": "and",
+   "start": 222.98,
+   "end": 223.4
+  },
+  {
+   "line_id": "N017",
+   "word": "listens",
+   "start": 223.4,
+   "end": 223.74
+  },
+  {
+   "line_id": "N017",
+   "word": "to",
+   "start": 223.74,
+   "end": 224.06
+  },
+  {
+   "line_id": "N017",
+   "word": "both",
+   "start": 224.06,
+   "end": 224.3
+  },
+  {
+   "line_id": "N017",
+   "word": "sides.",
+   "start": 224.3,
+   "end": 224.78
+  },
+  {
+   "line_id": "N017",
+   "word": "That",
+   "start": 225.28,
+   "end": 225.54
+  },
+  {
+   "line_id": "N017",
+   "word": "is",
+   "start": 225.54,
+   "end": 225.82
+  },
+  {
+   "line_id": "N017",
+   "word": "the",
+   "start": 225.82,
+   "end": 226.0
+  },
+  {
+   "line_id": "N017",
+   "word": "man",
+   "start": 226.0,
+   "end": 226.32
+  },
+  {
+   "line_id": "N017",
+   "word": "in",
+   "start": 226.32,
+   "end": 226.58
+  },
+  {
+   "line_id": "N017",
+   "word": "the",
+   "start": 226.58,
+   "end": 226.72
+  },
+  {
+   "line_id": "N017",
+   "word": "middle.",
+   "start": 226.72,
+   "end": 227.0
+  },
+  {
+   "line_id": "N018",
+   "word": "And",
+   "start": 227.4,
+   "end": 227.56
+  },
+  {
+   "line_id": "N018",
+   "word": "from",
+   "start": 227.56,
+   "end": 227.72
+  },
+  {
+   "line_id": "N018",
+   "word": "there",
+   "start": 227.72,
+   "end": 228.1
+  },
+  {
+   "line_id": "N018",
+   "word": "he",
+   "start": 228.1,
+   "end": 228.44
+  },
+  {
+   "line_id": "N018",
+   "word": "can",
+   "start": 228.44,
+   "end": 228.58
+  },
+  {
+   "line_id": "N018",
+   "word": "do",
+   "start": 228.58,
+   "end": 228.76
+  },
+  {
+   "line_id": "N018",
+   "word": "something",
+   "start": 228.76,
+   "end": 229.06
+  },
+  {
+   "line_id": "N018",
+   "word": "worse.",
+   "start": 229.06,
+   "end": 229.52
+  },
+  {
+   "line_id": "N018",
+   "word": "You",
+   "start": 230.12,
+   "end": 230.2
+  },
+  {
+   "line_id": "N018",
+   "word": "have",
+   "start": 230.2,
+   "end": 230.34
+  },
+  {
+   "line_id": "N018",
+   "word": "already",
+   "start": 230.34,
+   "end": 230.84
+  },
+  {
+   "line_id": "N018",
+   "word": "logged",
+   "start": 230.84,
+   "end": 231.18
+  },
+  {
+   "line_id": "N018",
+   "word": "in,",
+   "start": 231.18,
+   "end": 231.54
+  },
+  {
+   "line_id": "N018",
+   "word": "the",
+   "start": 231.72,
+   "end": 231.94
+  },
+  {
+   "line_id": "N018",
+   "word": "door",
+   "start": 231.94,
+   "end": 232.22
+  },
+  {
+   "line_id": "N018",
+   "word": "is",
+   "start": 232.22,
+   "end": 232.48
+  },
+  {
+   "line_id": "N018",
+   "word": "open.",
+   "start": 232.48,
+   "end": 232.9
+  },
+  {
+   "line_id": "N018",
+   "word": "He",
+   "start": 233.4,
+   "end": 233.58
+  },
+  {
+   "line_id": "N018",
+   "word": "takes",
+   "start": 233.58,
+   "end": 233.84
+  },
+  {
+   "line_id": "N018",
+   "word": "over",
+   "start": 233.84,
+   "end": 234.12
+  },
+  {
+   "line_id": "N018",
+   "word": "your",
+   "start": 234.12,
+   "end": 234.34
+  },
+  {
+   "line_id": "N018",
+   "word": "place,",
+   "start": 234.34,
+   "end": 234.66
+  },
+  {
+   "line_id": "N018",
+   "word": "puts",
+   "start": 234.96,
+   "end": 235.14
+  },
+  {
+   "line_id": "N018",
+   "word": "his",
+   "start": 235.14,
+   "end": 235.36
+  },
+  {
+   "line_id": "N018",
+   "word": "own",
+   "start": 235.36,
+   "end": 235.68
+  },
+  {
+   "line_id": "N018",
+   "word": "address",
+   "start": 235.68,
+   "end": 236.02
+  },
+  {
+   "line_id": "N018",
+   "word": "where",
+   "start": 236.02,
+   "end": 236.32
+  },
+  {
+   "line_id": "N018",
+   "word": "yours",
+   "start": 236.32,
+   "end": 236.62
+  },
+  {
+   "line_id": "N018",
+   "word": "was,",
+   "start": 236.62,
+   "end": 237.0
+  },
+  {
+   "line_id": "N018",
+   "word": "and",
+   "start": 237.0,
+   "end": 237.4
+  },
+  {
+   "line_id": "N018",
+   "word": "goes",
+   "start": 237.4,
+   "end": 237.66
+  },
+  {
+   "line_id": "N018",
+   "word": "on",
+   "start": 237.66,
+   "end": 237.96
+  },
+  {
+   "line_id": "N018",
+   "word": "as",
+   "start": 237.96,
+   "end": 238.26
+  },
+  {
+   "line_id": "N018",
+   "word": "if",
+   "start": 238.26,
+   "end": 238.44
+  },
+  {
+   "line_id": "N018",
+   "word": "he",
+   "start": 238.44,
+   "end": 238.62
+  },
+  {
+   "line_id": "N018",
+   "word": "were",
+   "start": 238.62,
+   "end": 238.78
+  },
+  {
+   "line_id": "N018",
+   "word": "you.",
+   "start": 238.78,
+   "end": 239.1
+  },
+  {
+   "line_id": "N018",
+   "word": "This",
+   "start": 239.5,
+   "end": 239.82
+  },
+  {
+   "line_id": "N018",
+   "word": "is",
+   "start": 239.82,
+   "end": 240.2
+  },
+  {
+   "line_id": "N018",
+   "word": "session",
+   "start": 240.2,
+   "end": 240.62
+  },
+  {
+   "line_id": "N018",
+   "word": "hijacking.",
+   "start": 240.62,
+   "end": 241.28
+  },
+  {
+   "line_id": "N019",
+   "word": "So",
+   "start": 241.28,
+   "end": 241.92
+  },
+  {
+   "line_id": "N019",
+   "word": "what",
+   "start": 242.14,
+   "end": 242.3
+  },
+  {
+   "line_id": "N019",
+   "word": "is",
+   "start": 242.3,
+   "end": 242.46
+  },
+  {
+   "line_id": "N019",
+   "word": "the",
+   "start": 242.46,
+   "end": 242.64
+  },
+  {
+   "line_id": "N019",
+   "word": "difference",
+   "start": 242.64,
+   "end": 243.02
+  },
+  {
+   "line_id": "N019",
+   "word": "between",
+   "start": 243.02,
+   "end": 243.5
+  },
+  {
+   "line_id": "N019",
+   "word": "spoofing",
+   "start": 243.5,
+   "end": 244.14
+  },
+  {
+   "line_id": "N019",
+   "word": "and",
+   "start": 244.14,
+   "end": 244.32
+  },
+  {
+   "line_id": "N019",
+   "word": "session",
+   "start": 244.32,
+   "end": 244.72
+  },
+  {
+   "line_id": "N019",
+   "word": "hijacking?",
+   "start": 244.72,
+   "end": 245.3
+  },
+  {
+   "line_id": "N020",
+   "word": "Spoofing",
+   "start": 252.86,
+   "end": 253.4
+  },
+  {
+   "line_id": "N020",
+   "word": "is",
+   "start": 253.4,
+   "end": 253.58
+  },
+  {
+   "line_id": "N020",
+   "word": "a",
+   "start": 253.58,
+   "end": 253.76
+  },
+  {
+   "line_id": "N020",
+   "word": "false",
+   "start": 253.76,
+   "end": 254.02
+  },
+  {
+   "line_id": "N020",
+   "word": "face",
+   "start": 254.02,
+   "end": 254.38
+  },
+  {
+   "line_id": "N020",
+   "word": "at",
+   "start": 254.38,
+   "end": 254.58
+  },
+  {
+   "line_id": "N020",
+   "word": "the",
+   "start": 254.58,
+   "end": 254.74
+  },
+  {
+   "line_id": "N020",
+   "word": "door.",
+   "start": 254.74,
+   "end": 255.02
+  },
+  {
+   "line_id": "N020",
+   "word": "In",
+   "start": 255.44,
+   "end": 255.66
+  },
+  {
+   "line_id": "N020",
+   "word": "session",
+   "start": 255.66,
+   "end": 255.98
+  },
+  {
+   "line_id": "N020",
+   "word": "hijacking",
+   "start": 255.98,
+   "end": 256.6
+  },
+  {
+   "line_id": "N020",
+   "word": "the",
+   "start": 256.82,
+   "end": 257.02
+  },
+  {
+   "line_id": "N020",
+   "word": "door",
+   "start": 257.02,
+   "end": 257.28
+  },
+  {
+   "line_id": "N020",
+   "word": "is",
+   "start": 257.28,
+   "end": 257.5
+  },
+  {
+   "line_id": "N020",
+   "word": "already",
+   "start": 257.5,
+   "end": 258.0
+  },
+  {
+   "line_id": "N020",
+   "word": "open,",
+   "start": 258.0,
+   "end": 258.44
+  },
+  {
+   "line_id": "N020",
+   "word": "and",
+   "start": 258.44,
+   "end": 258.9
+  },
+  {
+   "line_id": "N020",
+   "word": "he",
+   "start": 258.9,
+   "end": 259.08
+  },
+  {
+   "line_id": "N020",
+   "word": "takes",
+   "start": 259.08,
+   "end": 259.32
+  },
+  {
+   "line_id": "N020",
+   "word": "your",
+   "start": 259.32,
+   "end": 259.62
+  },
+  {
+   "line_id": "N020",
+   "word": "chair.",
+   "start": 259.62,
+   "end": 259.92
+  },
+  {
+   "line_id": "N021",
+   "word": "Some",
+   "start": 260.42,
+   "end": 260.68
+  },
+  {
+   "line_id": "N021",
+   "word": "thieves",
+   "start": 260.68,
+   "end": 261.02
+  },
+  {
+   "line_id": "N021",
+   "word": "want",
+   "start": 261.02,
+   "end": 261.3
+  },
+  {
+   "line_id": "N021",
+   "word": "your",
+   "start": 261.3,
+   "end": 261.5
+  },
+  {
+   "line_id": "N021",
+   "word": "phone",
+   "start": 261.5,
+   "end": 261.78
+  },
+  {
+   "line_id": "N021",
+   "word": "number.",
+   "start": 261.78,
+   "end": 262.14
+  },
+  {
+   "line_id": "N021",
+   "word": "They",
+   "start": 262.46,
+   "end": 262.66
+  },
+  {
+   "line_id": "N021",
+   "word": "go",
+   "start": 262.66,
+   "end": 262.84
+  },
+  {
+   "line_id": "N021",
+   "word": "to",
+   "start": 262.84,
+   "end": 263.0
+  },
+  {
+   "line_id": "N021",
+   "word": "the",
+   "start": 263.0,
+   "end": 263.12
+  },
+  {
+   "line_id": "N021",
+   "word": "phone",
+   "start": 263.12,
+   "end": 263.32
+  },
+  {
+   "line_id": "N021",
+   "word": "company",
+   "start": 263.32,
+   "end": 263.68
+  },
+  {
+   "line_id": "N021",
+   "word": "with",
+   "start": 263.68,
+   "end": 263.92
+  },
+  {
+   "line_id": "N021",
+   "word": "your",
+   "start": 263.92,
+   "end": 264.08
+  },
+  {
+   "line_id": "N021",
+   "word": "papers",
+   "start": 264.08,
+   "end": 264.44
+  },
+  {
+   "line_id": "N021",
+   "word": "and",
+   "start": 264.44,
+   "end": 264.78
+  },
+  {
+   "line_id": "N021",
+   "word": "say,",
+   "start": 264.78,
+   "end": 265.02
+  },
+  {
+   "line_id": "N021",
+   "word": "I",
+   "start": 265.26,
+   "end": 265.44
+  },
+  {
+   "line_id": "N021",
+   "word": "have",
+   "start": 265.44,
+   "end": 265.58
+  },
+  {
+   "line_id": "N021",
+   "word": "lost",
+   "start": 265.58,
+   "end": 265.78
+  },
+  {
+   "line_id": "N021",
+   "word": "my",
+   "start": 265.78,
+   "end": 266.06
+  },
+  {
+   "line_id": "N021",
+   "word": "SIM.",
+   "start": 266.06,
+   "end": 266.3
+  },
+  {
+   "line_id": "N021",
+   "word": "They",
+   "start": 266.8,
+   "end": 266.96
+  },
+  {
+   "line_id": "N021",
+   "word": "get",
+   "start": 266.96,
+   "end": 267.08
+  },
+  {
+   "line_id": "N021",
+   "word": "a",
+   "start": 267.08,
+   "end": 267.26
+  },
+  {
+   "line_id": "N021",
+   "word": "new",
+   "start": 267.26,
+   "end": 267.42
+  },
+  {
+   "line_id": "N021",
+   "word": "one,",
+   "start": 267.42,
+   "end": 267.66
+  },
+  {
+   "line_id": "N021",
+   "word": "with",
+   "start": 267.66,
+   "end": 268.04
+  },
+  {
+   "line_id": "N021",
+   "word": "your",
+   "start": 268.04,
+   "end": 268.38
+  },
+  {
+   "line_id": "N021",
+   "word": "number.",
+   "start": 268.38,
+   "end": 268.76
+  },
+  {
+   "line_id": "N021",
+   "word": "What",
+   "start": 269.22,
+   "end": 269.42
+  },
+  {
+   "line_id": "N021",
+   "word": "will",
+   "start": 269.42,
+   "end": 269.58
+  },
+  {
+   "line_id": "N021",
+   "word": "you",
+   "start": 269.58,
+   "end": 269.76
+  },
+  {
+   "line_id": "N021",
+   "word": "notice",
+   "start": 269.76,
+   "end": 270.0
+  },
+  {
+   "line_id": "N021",
+   "word": "first?",
+   "start": 270.0,
+   "end": 270.48
+  },
+  {
+   "line_id": "N022",
+   "word": "Your",
+   "start": 277.0,
+   "end": 277.16
+  },
+  {
+   "line_id": "N022",
+   "word": "phone",
+   "start": 277.16,
+   "end": 277.48
+  },
+  {
+   "line_id": "N022",
+   "word": "goes",
+   "start": 277.48,
+   "end": 277.8
+  },
+  {
+   "line_id": "N022",
+   "word": "silent.",
+   "start": 277.8,
+   "end": 278.28
+  },
+  {
+   "line_id": "N022",
+   "word": "No",
+   "start": 278.6,
+   "end": 278.92
+  },
+  {
+   "line_id": "N022",
+   "word": "network,",
+   "start": 278.92,
+   "end": 279.38
+  },
+  {
+   "line_id": "N022",
+   "word": "although",
+   "start": 279.68,
+   "end": 279.94
+  },
+  {
+   "line_id": "N022",
+   "word": "everybody",
+   "start": 279.94,
+   "end": 280.36
+  },
+  {
+   "line_id": "N022",
+   "word": "around",
+   "start": 280.36,
+   "end": 280.88
+  },
+  {
+   "line_id": "N022",
+   "word": "you",
+   "start": 280.88,
+   "end": 281.1
+  },
+  {
+   "line_id": "N022",
+   "word": "has",
+   "start": 281.1,
+   "end": 281.34
+  },
+  {
+   "line_id": "N022",
+   "word": "it.",
+   "start": 281.34,
+   "end": 281.64
+  },
+  {
+   "line_id": "N022",
+   "word": "And",
+   "start": 281.64,
+   "end": 282.08
+  },
+  {
+   "line_id": "N022",
+   "word": "every",
+   "start": 282.08,
+   "end": 282.54
+  },
+  {
+   "line_id": "N022",
+   "word": "OTP",
+   "start": 282.54,
+   "end": 283.06
+  },
+  {
+   "line_id": "N022",
+   "word": "goes",
+   "start": 283.06,
+   "end": 283.48
+  },
+  {
+   "line_id": "N022",
+   "word": "to",
+   "start": 283.48,
+   "end": 283.76
+  },
+  {
+   "line_id": "N022",
+   "word": "him",
+   "start": 283.76,
+   "end": 283.98
+  },
+  {
+   "line_id": "N022",
+   "word": "now.",
+   "start": 283.98,
+   "end": 284.6
+  },
+  {
+   "line_id": "N022",
+   "word": "This",
+   "start": 284.98,
+   "end": 284.98
+  },
+  {
+   "line_id": "N022",
+   "word": "is",
+   "start": 284.98,
+   "end": 285.3
+  },
+  {
+   "line_id": "N022",
+   "word": "SIM",
+   "start": 285.3,
+   "end": 285.62
+  },
+  {
+   "line_id": "N022",
+   "word": "swapping,",
+   "start": 285.62,
+   "end": 286.0
+  },
+  {
+   "line_id": "N022",
+   "word": "or",
+   "start": 286.0,
+   "end": 286.52
+  },
+  {
+   "line_id": "N022",
+   "word": "SIM",
+   "start": 286.52,
+   "end": 286.9
+  },
+  {
+   "line_id": "N022",
+   "word": "cloning.",
+   "start": 286.9,
+   "end": 287.3
+  },
+  {
+   "line_id": "N023",
+   "word": "Others",
+   "start": 287.88,
+   "end": 288.06
+  },
+  {
+   "line_id": "N023",
+   "word": "want",
+   "start": 288.06,
+   "end": 288.36
+  },
+  {
+   "line_id": "N023",
+   "word": "your",
+   "start": 288.36,
+   "end": 288.58
+  },
+  {
+   "line_id": "N023",
+   "word": "card,",
+   "start": 288.58,
+   "end": 289.0
+  },
+  {
+   "line_id": "N023",
+   "word": "but",
+   "start": 289.24,
+   "end": 289.42
+  },
+  {
+   "line_id": "N023",
+   "word": "not",
+   "start": 289.42,
+   "end": 289.64
+  },
+  {
+   "line_id": "N023",
+   "word": "in",
+   "start": 289.64,
+   "end": 289.82
+  },
+  {
+   "line_id": "N023",
+   "word": "your",
+   "start": 289.82,
+   "end": 289.98
+  },
+  {
+   "line_id": "N023",
+   "word": "pocket.",
+   "start": 289.98,
+   "end": 290.28
+  },
+  {
+   "line_id": "N023",
+   "word": "They",
+   "start": 290.84,
+   "end": 290.96
+  },
+  {
+   "line_id": "N023",
+   "word": "fix",
+   "start": 290.96,
+   "end": 291.2
+  },
+  {
+   "line_id": "N023",
+   "word": "a",
+   "start": 291.2,
+   "end": 291.4
+  },
+  {
+   "line_id": "N023",
+   "word": "small",
+   "start": 291.4,
+   "end": 291.76
+  },
+  {
+   "line_id": "N023",
+   "word": "reader",
+   "start": 291.76,
+   "end": 292.1
+  },
+  {
+   "line_id": "N023",
+   "word": "on",
+   "start": 292.1,
+   "end": 292.32
+  },
+  {
+   "line_id": "N023",
+   "word": "the",
+   "start": 292.32,
+   "end": 292.46
+  },
+  {
+   "line_id": "N023",
+   "word": "ATM,",
+   "start": 292.46,
+   "end": 292.84
+  },
+  {
+   "line_id": "N023",
+   "word": "and",
+   "start": 292.84,
+   "end": 293.38
+  },
+  {
+   "line_id": "N023",
+   "word": "it",
+   "start": 293.38,
+   "end": 293.52
+  },
+  {
+   "line_id": "N023",
+   "word": "copies",
+   "start": 293.52,
+   "end": 293.88
+  },
+  {
+   "line_id": "N023",
+   "word": "the",
+   "start": 293.88,
+   "end": 294.14
+  },
+  {
+   "line_id": "N023",
+   "word": "strip",
+   "start": 294.14,
+   "end": 294.4
+  },
+  {
+   "line_id": "N023",
+   "word": "on",
+   "start": 294.4,
+   "end": 294.58
+  },
+  {
+   "line_id": "N023",
+   "word": "the",
+   "start": 294.58,
+   "end": 294.7
+  },
+  {
+   "line_id": "N023",
+   "word": "back.",
+   "start": 294.7,
+   "end": 294.98
+  },
+  {
+   "line_id": "N023",
+   "word": "A",
+   "start": 295.42,
+   "end": 295.6
+  },
+  {
+   "line_id": "N023",
+   "word": "tiny",
+   "start": 295.6,
+   "end": 295.98
+  },
+  {
+   "line_id": "N023",
+   "word": "camera",
+   "start": 295.98,
+   "end": 296.42
+  },
+  {
+   "line_id": "N023",
+   "word": "watches",
+   "start": 296.42,
+   "end": 296.84
+  },
+  {
+   "line_id": "N023",
+   "word": "your",
+   "start": 296.84,
+   "end": 297.08
+  },
+  {
+   "line_id": "N023",
+   "word": "fingers.",
+   "start": 297.08,
+   "end": 297.5
+  },
+  {
+   "line_id": "N023",
+   "word": "That",
+   "start": 297.92,
+   "end": 298.18
+  },
+  {
+   "line_id": "N023",
+   "word": "is",
+   "start": 298.18,
+   "end": 298.46
+  },
+  {
+   "line_id": "N023",
+   "word": "skimming.",
+   "start": 298.46,
+   "end": 299.02
+  },
+  {
+   "line_id": "N024",
+   "word": "And",
+   "start": 299.46,
+   "end": 299.64
+  },
+  {
+   "line_id": "N024",
+   "word": "at",
+   "start": 299.64,
+   "end": 299.82
+  },
+  {
+   "line_id": "N024",
+   "word": "the",
+   "start": 299.82,
+   "end": 299.96
+  },
+  {
+   "line_id": "N024",
+   "word": "airport",
+   "start": 299.96,
+   "end": 300.38
+  },
+  {
+   "line_id": "N024",
+   "word": "there",
+   "start": 300.62,
+   "end": 300.74
+  },
+  {
+   "line_id": "N024",
+   "word": "is",
+   "start": 300.74,
+   "end": 300.86
+  },
+  {
+   "line_id": "N024",
+   "word": "a",
+   "start": 300.86,
+   "end": 300.96
+  },
+  {
+   "line_id": "N024",
+   "word": "free",
+   "start": 300.96,
+   "end": 301.28
+  },
+  {
+   "line_id": "N024",
+   "word": "charging",
+   "start": 301.28,
+   "end": 301.7
+  },
+  {
+   "line_id": "N024",
+   "word": "point.",
+   "start": 301.7,
+   "end": 302.1
+  },
+  {
+   "line_id": "N024",
+   "word": "You",
+   "start": 302.48,
+   "end": 302.62
+  },
+  {
+   "line_id": "N024",
+   "word": "plug",
+   "start": 302.62,
+   "end": 302.84
+  },
+  {
+   "line_id": "N024",
+   "word": "in",
+   "start": 302.84,
+   "end": 303.0
+  },
+  {
+   "line_id": "N024",
+   "word": "your",
+   "start": 303.0,
+   "end": 303.18
+  },
+  {
+   "line_id": "N024",
+   "word": "phone,",
+   "start": 303.18,
+   "end": 303.44
+  },
+  {
+   "line_id": "N024",
+   "word": "and",
+   "start": 303.44,
+   "end": 303.88
+  },
+  {
+   "line_id": "N024",
+   "word": "along",
+   "start": 303.88,
+   "end": 304.14
+  },
+  {
+   "line_id": "N024",
+   "word": "with",
+   "start": 304.14,
+   "end": 304.34
+  },
+  {
+   "line_id": "N024",
+   "word": "the",
+   "start": 304.34,
+   "end": 304.48
+  },
+  {
+   "line_id": "N024",
+   "word": "power",
+   "start": 304.48,
+   "end": 304.84
+  },
+  {
+   "line_id": "N024",
+   "word": "a",
+   "start": 305.12,
+   "end": 305.24
+  },
+  {
+   "line_id": "N024",
+   "word": "thief",
+   "start": 305.24,
+   "end": 305.54
+  },
+  {
+   "line_id": "N024",
+   "word": "comes",
+   "start": 305.54,
+   "end": 305.84
+  },
+  {
+   "line_id": "N024",
+   "word": "in",
+   "start": 305.84,
+   "end": 306.08
+  },
+  {
+   "line_id": "N024",
+   "word": "through",
+   "start": 306.08,
+   "end": 306.26
+  },
+  {
+   "line_id": "N024",
+   "word": "the",
+   "start": 306.26,
+   "end": 306.46
+  },
+  {
+   "line_id": "N024",
+   "word": "cable.",
+   "start": 306.46,
+   "end": 306.76
+  },
+  {
+   "line_id": "N024",
+   "word": "It",
+   "start": 307.2,
+   "end": 307.3
+  },
+  {
+   "line_id": "N024",
+   "word": "has",
+   "start": 307.3,
+   "end": 307.44
+  },
+  {
+   "line_id": "N024",
+   "word": "a",
+   "start": 307.44,
+   "end": 307.6
+  },
+  {
+   "line_id": "N024",
+   "word": "funny",
+   "start": 307.6,
+   "end": 307.84
+  },
+  {
+   "line_id": "N024",
+   "word": "name,",
+   "start": 307.84,
+   "end": 308.24
+  },
+  {
+   "line_id": "N024",
+   "word": "juice",
+   "start": 308.82,
+   "end": 309.0
+  },
+  {
+   "line_id": "N024",
+   "word": "jacking.",
+   "start": 309.0,
+   "end": 309.42
+  },
+  {
+   "line_id": "N025",
+   "word": "Then",
+   "start": 309.42,
+   "end": 310.1
+  },
+  {
+   "line_id": "N025",
+   "word": "there",
+   "start": 310.2,
+   "end": 310.28
+  },
+  {
+   "line_id": "N025",
+   "word": "is",
+   "start": 310.28,
+   "end": 310.44
+  },
+  {
+   "line_id": "N025",
+   "word": "one",
+   "start": 310.44,
+   "end": 310.66
+  },
+  {
+   "line_id": "N025",
+   "word": "who",
+   "start": 310.66,
+   "end": 310.88
+  },
+  {
+   "line_id": "N025",
+   "word": "does",
+   "start": 310.88,
+   "end": 311.0
+  },
+  {
+   "line_id": "N025",
+   "word": "not",
+   "start": 311.0,
+   "end": 311.28
+  },
+  {
+   "line_id": "N025",
+   "word": "want",
+   "start": 311.28,
+   "end": 311.5
+  },
+  {
+   "line_id": "N025",
+   "word": "to",
+   "start": 311.5,
+   "end": 311.66
+  },
+  {
+   "line_id": "N025",
+   "word": "come",
+   "start": 311.66,
+   "end": 311.84
+  },
+  {
+   "line_id": "N025",
+   "word": "in",
+   "start": 311.84,
+   "end": 312.02
+  },
+  {
+   "line_id": "N025",
+   "word": "at",
+   "start": 312.02,
+   "end": 312.26
+  },
+  {
+   "line_id": "N025",
+   "word": "all.",
+   "start": 312.26,
+   "end": 312.66
+  },
+  {
+   "line_id": "N025",
+   "word": "He",
+   "start": 313.02,
+   "end": 313.22
+  },
+  {
+   "line_id": "N025",
+   "word": "sends",
+   "start": 313.22,
+   "end": 313.48
+  },
+  {
+   "line_id": "N025",
+   "word": "thousands",
+   "start": 313.48,
+   "end": 314.04
+  },
+  {
+   "line_id": "N025",
+   "word": "of",
+   "start": 314.04,
+   "end": 314.32
+  },
+  {
+   "line_id": "N025",
+   "word": "computers",
+   "start": 314.32,
+   "end": 314.68
+  },
+  {
+   "line_id": "N025",
+   "word": "to",
+   "start": 314.68,
+   "end": 315.0
+  },
+  {
+   "line_id": "N025",
+   "word": "the",
+   "start": 315.0,
+   "end": 315.14
+  },
+  {
+   "line_id": "N025",
+   "word": "bank's",
+   "start": 315.14,
+   "end": 315.5
+  },
+  {
+   "line_id": "N025",
+   "word": "website",
+   "start": 315.5,
+   "end": 315.82
+  },
+  {
+   "line_id": "N025",
+   "word": "at",
+   "start": 315.82,
+   "end": 316.08
+  },
+  {
+   "line_id": "N025",
+   "word": "the",
+   "start": 316.08,
+   "end": 316.22
+  },
+  {
+   "line_id": "N025",
+   "word": "same",
+   "start": 316.22,
+   "end": 316.6
+  },
+  {
+   "line_id": "N025",
+   "word": "moment,",
+   "start": 316.6,
+   "end": 317.08
+  },
+  {
+   "line_id": "N025",
+   "word": "until",
+   "start": 317.26,
+   "end": 317.56
+  },
+  {
+   "line_id": "N025",
+   "word": "the",
+   "start": 317.56,
+   "end": 317.74
+  },
+  {
+   "line_id": "N025",
+   "word": "site",
+   "start": 317.74,
+   "end": 318.0
+  },
+  {
+   "line_id": "N025",
+   "word": "crashes,",
+   "start": 318.0,
+   "end": 318.44
+  },
+  {
+   "line_id": "N025",
+   "word": "and",
+   "start": 318.44,
+   "end": 318.88
+  },
+  {
+   "line_id": "N025",
+   "word": "no",
+   "start": 318.88,
+   "end": 319.22
+  },
+  {
+   "line_id": "N025",
+   "word": "customer",
+   "start": 319.22,
+   "end": 319.6
+  },
+  {
+   "line_id": "N025",
+   "word": "gets",
+   "start": 319.6,
+   "end": 319.86
+  },
+  {
+   "line_id": "N025",
+   "word": "through.",
+   "start": 319.86,
+   "end": 320.28
+  },
+  {
+   "line_id": "N025",
+   "word": "Its",
+   "start": 320.74,
+   "end": 320.92
+  },
+  {
+   "line_id": "N025",
+   "word": "name",
+   "start": 320.92,
+   "end": 321.22
+  },
+  {
+   "line_id": "N025",
+   "word": "is",
+   "start": 321.22,
+   "end": 321.64
+  },
+  {
+   "line_id": "N025",
+   "word": "long,",
+   "start": 321.64,
+   "end": 321.86
+  },
+  {
+   "line_id": "N025",
+   "word": "Distributed",
+   "start": 322.42,
+   "end": 323.02
+  },
+  {
+   "line_id": "N025",
+   "word": "Denial",
+   "start": 323.02,
+   "end": 323.58
+  },
+  {
+   "line_id": "N025",
+   "word": "of",
+   "start": 323.58,
+   "end": 323.82
+  },
+  {
+   "line_id": "N025",
+   "word": "Service,",
+   "start": 323.82,
+   "end": 324.3
+  },
+  {
+   "line_id": "N025",
+   "word": "DDoS.",
+   "start": 324.86,
+   "end": 325.72
+  },
+  {
+   "line_id": "N026",
+   "word": "Come",
+   "start": 326.34,
+   "end": 326.42
+  },
+  {
+   "line_id": "N026",
+   "word": "with",
+   "start": 326.42,
+   "end": 326.6
+  },
+  {
+   "line_id": "N026",
+   "word": "me",
+   "start": 326.6,
+   "end": 326.78
+  },
+  {
+   "line_id": "N026",
+   "word": "to",
+   "start": 326.78,
+   "end": 326.92
+  },
+  {
+   "line_id": "N026",
+   "word": "the",
+   "start": 326.92,
+   "end": 327.08
+  },
+  {
+   "line_id": "N026",
+   "word": "server",
+   "start": 327.08,
+   "end": 327.36
+  },
+  {
+   "line_id": "N026",
+   "word": "room.",
+   "start": 327.36,
+   "end": 327.7
+  },
+  {
+   "line_id": "N026",
+   "word": "It",
+   "start": 327.92,
+   "end": 328.08
+  },
+  {
+   "line_id": "N026",
+   "word": "is",
+   "start": 328.08,
+   "end": 328.26
+  },
+  {
+   "line_id": "N026",
+   "word": "cold",
+   "start": 328.26,
+   "end": 328.54
+  },
+  {
+   "line_id": "N026",
+   "word": "here,",
+   "start": 328.54,
+   "end": 328.94
+  },
+  {
+   "line_id": "N026",
+   "word": "and",
+   "start": 328.94,
+   "end": 329.26
+  },
+  {
+   "line_id": "N026",
+   "word": "it",
+   "start": 329.26,
+   "end": 329.38
+  },
+  {
+   "line_id": "N026",
+   "word": "hums.",
+   "start": 329.38,
+   "end": 329.96
+  },
+  {
+   "line_id": "N026",
+   "word": "The",
+   "start": 330.4,
+   "end": 330.62
+  },
+  {
+   "line_id": "N026",
+   "word": "people",
+   "start": 330.62,
+   "end": 330.9
+  },
+  {
+   "line_id": "N026",
+   "word": "here",
+   "start": 330.9,
+   "end": 331.2
+  },
+  {
+   "line_id": "N026",
+   "word": "fear",
+   "start": 331.2,
+   "end": 331.52
+  },
+  {
+   "line_id": "N026",
+   "word": "one",
+   "start": 331.52,
+   "end": 331.9
+  },
+  {
+   "line_id": "N026",
+   "word": "word,",
+   "start": 331.9,
+   "end": 332.32
+  },
+  {
+   "line_id": "N026",
+   "word": "malware,",
+   "start": 332.92,
+   "end": 333.26
+  },
+  {
+   "line_id": "N026",
+   "word": "bad",
+   "start": 333.9,
+   "end": 334.04
+  },
+  {
+   "line_id": "N026",
+   "word": "software.",
+   "start": 334.04,
+   "end": 334.62
+  },
+  {
+   "line_id": "N026",
+   "word": "There",
+   "start": 335.16,
+   "end": 335.26
+  },
+  {
+   "line_id": "N026",
+   "word": "are",
+   "start": 335.26,
+   "end": 335.36
+  },
+  {
+   "line_id": "N026",
+   "word": "many",
+   "start": 335.36,
+   "end": 335.64
+  },
+  {
+   "line_id": "N026",
+   "word": "kinds.",
+   "start": 335.64,
+   "end": 335.96
+  },
+  {
+   "line_id": "N026",
+   "word": "Do",
+   "start": 336.62,
+   "end": 336.74
+  },
+  {
+   "line_id": "N026",
+   "word": "not",
+   "start": 336.74,
+   "end": 336.96
+  },
+  {
+   "line_id": "N026",
+   "word": "learn",
+   "start": 336.96,
+   "end": 337.2
+  },
+  {
+   "line_id": "N026",
+   "word": "how",
+   "start": 337.2,
+   "end": 337.44
+  },
+  {
+   "line_id": "N026",
+   "word": "they",
+   "start": 337.44,
+   "end": 337.62
+  },
+  {
+   "line_id": "N026",
+   "word": "are",
+   "start": 337.62,
+   "end": 337.72
+  },
+  {
+   "line_id": "N026",
+   "word": "built,",
+   "start": 337.72,
+   "end": 337.98
+  },
+  {
+   "line_id": "N026",
+   "word": "only",
+   "start": 338.32,
+   "end": 338.6
+  },
+  {
+   "line_id": "N026",
+   "word": "ask,",
+   "start": 338.6,
+   "end": 338.94
+  },
+  {
+   "line_id": "N026",
+   "word": "what",
+   "start": 339.26,
+   "end": 339.4
+  },
+  {
+   "line_id": "N026",
+   "word": "does",
+   "start": 339.4,
+   "end": 339.58
+  },
+  {
+   "line_id": "N026",
+   "word": "it",
+   "start": 339.58,
+   "end": 339.72
+  },
+  {
+   "line_id": "N026",
+   "word": "do?",
+   "start": 339.72,
+   "end": 340.06
+  },
+  {
+   "line_id": "N027",
+   "word": "The",
+   "start": 340.42,
+   "end": 340.58
+  },
+  {
+   "line_id": "N027",
+   "word": "first",
+   "start": 340.58,
+   "end": 340.82
+  },
+  {
+   "line_id": "N027",
+   "word": "one",
+   "start": 340.82,
+   "end": 341.14
+  },
+  {
+   "line_id": "N027",
+   "word": "brings",
+   "start": 341.14,
+   "end": 341.38
+  },
+  {
+   "line_id": "N027",
+   "word": "a",
+   "start": 341.38,
+   "end": 341.58
+  },
+  {
+   "line_id": "N027",
+   "word": "present.",
+   "start": 341.58,
+   "end": 341.9
+  },
+  {
+   "line_id": "N027",
+   "word": "A",
+   "start": 342.28,
+   "end": 342.44
+  },
+  {
+   "line_id": "N027",
+   "word": "nice",
+   "start": 342.44,
+   "end": 342.72
+  },
+  {
+   "line_id": "N027",
+   "word": "free",
+   "start": 342.72,
+   "end": 343.04
+  },
+  {
+   "line_id": "N027",
+   "word": "game,",
+   "start": 343.04,
+   "end": 343.42
+  },
+  {
+   "line_id": "N027",
+   "word": "or",
+   "start": 343.42,
+   "end": 343.72
+  },
+  {
+   "line_id": "N027",
+   "word": "a",
+   "start": 343.72,
+   "end": 343.84
+  },
+  {
+   "line_id": "N027",
+   "word": "tool.",
+   "start": 343.84,
+   "end": 344.2
+  },
+  {
+   "line_id": "N027",
+   "word": "Inside",
+   "start": 344.7,
+   "end": 345.14
+  },
+  {
+   "line_id": "N027",
+   "word": "sits",
+   "start": 345.14,
+   "end": 345.46
+  },
+  {
+   "line_id": "N027",
+   "word": "something",
+   "start": 345.46,
+   "end": 345.88
+  },
+  {
+   "line_id": "N027",
+   "word": "else,",
+   "start": 345.88,
+   "end": 346.24
+  },
+  {
+   "line_id": "N027",
+   "word": "and",
+   "start": 346.56,
+   "end": 346.7
+  },
+  {
+   "line_id": "N027",
+   "word": "it",
+   "start": 346.7,
+   "end": 346.82
+  },
+  {
+   "line_id": "N027",
+   "word": "opens",
+   "start": 346.82,
+   "end": 347.18
+  },
+  {
+   "line_id": "N027",
+   "word": "the",
+   "start": 347.18,
+   "end": 347.44
+  },
+  {
+   "line_id": "N027",
+   "word": "back",
+   "start": 347.44,
+   "end": 347.72
+  },
+  {
+   "line_id": "N027",
+   "word": "door.",
+   "start": 347.72,
+   "end": 347.96
+  },
+  {
+   "line_id": "N027",
+   "word": "In",
+   "start": 348.42,
+   "end": 348.5
+  },
+  {
+   "line_id": "N027",
+   "word": "an",
+   "start": 348.5,
+   "end": 348.64
+  },
+  {
+   "line_id": "N027",
+   "word": "old",
+   "start": 348.64,
+   "end": 348.92
+  },
+  {
+   "line_id": "N027",
+   "word": "story,",
+   "start": 348.92,
+   "end": 349.44
+  },
+  {
+   "line_id": "N027",
+   "word": "soldiers",
+   "start": 349.74,
+   "end": 349.96
+  },
+  {
+   "line_id": "N027",
+   "word": "came",
+   "start": 349.96,
+   "end": 350.36
+  },
+  {
+   "line_id": "N027",
+   "word": "into",
+   "start": 350.36,
+   "end": 350.6
+  },
+  {
+   "line_id": "N027",
+   "word": "a",
+   "start": 350.6,
+   "end": 350.76
+  },
+  {
+   "line_id": "N027",
+   "word": "city",
+   "start": 350.76,
+   "end": 350.98
+  },
+  {
+   "line_id": "N027",
+   "word": "in",
+   "start": 350.98,
+   "end": 351.22
+  },
+  {
+   "line_id": "N027",
+   "word": "this",
+   "start": 351.22,
+   "end": 351.42
+  },
+  {
+   "line_id": "N027",
+   "word": "way.",
+   "start": 351.42,
+   "end": 351.72
+  },
+  {
+   "line_id": "N027",
+   "word": "What",
+   "start": 352.1,
+   "end": 352.24
+  },
+  {
+   "line_id": "N027",
+   "word": "is",
+   "start": 352.24,
+   "end": 352.36
+  },
+  {
+   "line_id": "N027",
+   "word": "it",
+   "start": 352.36,
+   "end": 352.54
+  },
+  {
+   "line_id": "N027",
+   "word": "called?",
+   "start": 352.54,
+   "end": 352.82
+  },
+  {
+   "line_id": "N028",
+   "word": "The",
+   "start": 358.2,
+   "end": 358.46
+  },
+  {
+   "line_id": "N028",
+   "word": "Trojan,",
+   "start": 358.46,
+   "end": 358.86
+  },
+  {
+   "line_id": "N028",
+   "word": "like",
+   "start": 359.16,
+   "end": 359.4
+  },
+  {
+   "line_id": "N028",
+   "word": "the",
+   "start": 359.4,
+   "end": 359.56
+  },
+  {
+   "line_id": "N028",
+   "word": "wooden",
+   "start": 359.56,
+   "end": 359.8
+  },
+  {
+   "line_id": "N028",
+   "word": "horse",
+   "start": 359.8,
+   "end": 360.12
+  },
+  {
+   "line_id": "N028",
+   "word": "of",
+   "start": 360.12,
+   "end": 360.34
+  },
+  {
+   "line_id": "N028",
+   "word": "Troy.",
+   "start": 360.34,
+   "end": 360.64
+  },
+  {
+   "line_id": "N028",
+   "word": "It",
+   "start": 361.06,
+   "end": 361.3
+  },
+  {
+   "line_id": "N028",
+   "word": "does",
+   "start": 361.3,
+   "end": 361.42
+  },
+  {
+   "line_id": "N028",
+   "word": "not",
+   "start": 361.42,
+   "end": 361.7
+  },
+  {
+   "line_id": "N028",
+   "word": "copy",
+   "start": 361.7,
+   "end": 362.04
+  },
+  {
+   "line_id": "N028",
+   "word": "itself",
+   "start": 362.04,
+   "end": 362.32
+  },
+  {
+   "line_id": "N028",
+   "word": "from",
+   "start": 362.32,
+   "end": 362.68
+  },
+  {
+   "line_id": "N028",
+   "word": "computer",
+   "start": 362.68,
+   "end": 363.04
+  },
+  {
+   "line_id": "N028",
+   "word": "to",
+   "start": 363.04,
+   "end": 363.28
+  },
+  {
+   "line_id": "N028",
+   "word": "computer,",
+   "start": 363.28,
+   "end": 363.76
+  },
+  {
+   "line_id": "N028",
+   "word": "that",
+   "start": 364.02,
+   "end": 364.38
+  },
+  {
+   "line_id": "N028",
+   "word": "is",
+   "start": 364.38,
+   "end": 364.6
+  },
+  {
+   "line_id": "N028",
+   "word": "a",
+   "start": 364.6,
+   "end": 364.82
+  },
+  {
+   "line_id": "N028",
+   "word": "worm.",
+   "start": 364.82,
+   "end": 365.08
+  },
+  {
+   "line_id": "N028",
+   "word": "A",
+   "start": 365.54,
+   "end": 365.78
+  },
+  {
+   "line_id": "N028",
+   "word": "Trojan",
+   "start": 365.78,
+   "end": 366.12
+  },
+  {
+   "line_id": "N028",
+   "word": "waits",
+   "start": 366.12,
+   "end": 366.56
+  },
+  {
+   "line_id": "N028",
+   "word": "until",
+   "start": 366.56,
+   "end": 367.04
+  },
+  {
+   "line_id": "N028",
+   "word": "you",
+   "start": 367.04,
+   "end": 367.38
+  },
+  {
+   "line_id": "N028",
+   "word": "invite",
+   "start": 367.38,
+   "end": 367.78
+  },
+  {
+   "line_id": "N028",
+   "word": "it",
+   "start": 367.78,
+   "end": 368.0
+  },
+  {
+   "line_id": "N028",
+   "word": "in.",
+   "start": 368.0,
+   "end": 368.3
+  },
+  {
+   "line_id": "N028a",
+   "word": "And",
+   "start": 368.6,
+   "end": 368.88
+  },
+  {
+   "line_id": "N028a",
+   "word": "a",
+   "start": 368.88,
+   "end": 369.06
+  },
+  {
+   "line_id": "N028a",
+   "word": "virus?",
+   "start": 369.06,
+   "end": 369.4
+  },
+  {
+   "line_id": "N028a",
+   "word": "It",
+   "start": 369.84,
+   "end": 370.1
+  },
+  {
+   "line_id": "N028a",
+   "word": "needs",
+   "start": 370.1,
+   "end": 370.28
+  },
+  {
+   "line_id": "N028a",
+   "word": "a",
+   "start": 370.28,
+   "end": 370.48
+  },
+  {
+   "line_id": "N028a",
+   "word": "carrier.",
+   "start": 370.48,
+   "end": 370.82
+  },
+  {
+   "line_id": "N028a",
+   "word": "It",
+   "start": 370.82,
+   "end": 371.38
+  },
+  {
+   "line_id": "N028a",
+   "word": "sticks",
+   "start": 371.38,
+   "end": 371.7
+  },
+  {
+   "line_id": "N028a",
+   "word": "to",
+   "start": 371.7,
+   "end": 371.98
+  },
+  {
+   "line_id": "N028a",
+   "word": "another",
+   "start": 371.98,
+   "end": 372.26
+  },
+  {
+   "line_id": "N028a",
+   "word": "file,",
+   "start": 372.26,
+   "end": 372.74
+  },
+  {
+   "line_id": "N028a",
+   "word": "and",
+   "start": 372.74,
+   "end": 373.24
+  },
+  {
+   "line_id": "N028a",
+   "word": "it",
+   "start": 373.24,
+   "end": 373.36
+  },
+  {
+   "line_id": "N028a",
+   "word": "wakes",
+   "start": 373.36,
+   "end": 373.66
+  },
+  {
+   "line_id": "N028a",
+   "word": "up",
+   "start": 373.66,
+   "end": 374.0
+  },
+  {
+   "line_id": "N028a",
+   "word": "when",
+   "start": 374.0,
+   "end": 374.22
+  },
+  {
+   "line_id": "N028a",
+   "word": "you",
+   "start": 374.22,
+   "end": 374.4
+  },
+  {
+   "line_id": "N028a",
+   "word": "open",
+   "start": 374.4,
+   "end": 374.76
+  },
+  {
+   "line_id": "N028a",
+   "word": "that",
+   "start": 374.76,
+   "end": 375.0
+  },
+  {
+   "line_id": "N028a",
+   "word": "file.",
+   "start": 375.0,
+   "end": 375.28
+  },
+  {
+   "line_id": "N028a",
+   "word": "The",
+   "start": 375.82,
+   "end": 376.0
+  },
+  {
+   "line_id": "N028a",
+   "word": "worm",
+   "start": 376.0,
+   "end": 376.28
+  },
+  {
+   "line_id": "N028a",
+   "word": "needs",
+   "start": 376.28,
+   "end": 376.68
+  },
+  {
+   "line_id": "N028a",
+   "word": "nobody,",
+   "start": 376.68,
+   "end": 377.24
+  },
+  {
+   "line_id": "N028a",
+   "word": "it",
+   "start": 377.72,
+   "end": 377.86
+  },
+  {
+   "line_id": "N028a",
+   "word": "walks",
+   "start": 377.86,
+   "end": 378.18
+  },
+  {
+   "line_id": "N028a",
+   "word": "alone.",
+   "start": 378.18,
+   "end": 378.58
+  },
+  {
+   "line_id": "N028b",
+   "word": "And",
+   "start": 379.02,
+   "end": 379.14
+  },
+  {
+   "line_id": "N028b",
+   "word": "sometimes",
+   "start": 379.14,
+   "end": 379.54
+  },
+  {
+   "line_id": "N028b",
+   "word": "you",
+   "start": 379.54,
+   "end": 379.96
+  },
+  {
+   "line_id": "N028b",
+   "word": "only",
+   "start": 379.96,
+   "end": 380.38
+  },
+  {
+   "line_id": "N028b",
+   "word": "open",
+   "start": 380.38,
+   "end": 380.76
+  },
+  {
+   "line_id": "N028b",
+   "word": "a",
+   "start": 380.76,
+   "end": 380.94
+  },
+  {
+   "line_id": "N028b",
+   "word": "bad",
+   "start": 380.94,
+   "end": 381.22
+  },
+  {
+   "line_id": "N028b",
+   "word": "web",
+   "start": 381.22,
+   "end": 381.595
+  },
+  {
+   "line_id": "N028b",
+   "word": "page,",
+   "start": 381.595,
+   "end": 382.22
+  },
+  {
+   "line_id": "N028b",
+   "word": "you",
+   "start": 382.22,
+   "end": 382.28
+  },
+  {
+   "line_id": "N028b",
+   "word": "click",
+   "start": 382.28,
+   "end": 382.52
+  },
+  {
+   "line_id": "N028b",
+   "word": "on",
+   "start": 382.52,
+   "end": 382.7
+  },
+  {
+   "line_id": "N028b",
+   "word": "nothing,",
+   "start": 382.7,
+   "end": 383.06
+  },
+  {
+   "line_id": "N028b",
+   "word": "and",
+   "start": 383.06,
+   "end": 383.62
+  },
+  {
+   "line_id": "N028b",
+   "word": "it",
+   "start": 383.62,
+   "end": 383.76
+  },
+  {
+   "line_id": "N028b",
+   "word": "is",
+   "start": 383.76,
+   "end": 383.92
+  },
+  {
+   "line_id": "N028b",
+   "word": "already",
+   "start": 383.92,
+   "end": 384.44
+  },
+  {
+   "line_id": "N028b",
+   "word": "on",
+   "start": 384.44,
+   "end": 384.74
+  },
+  {
+   "line_id": "N028b",
+   "word": "your",
+   "start": 384.74,
+   "end": 384.9
+  },
+  {
+   "line_id": "N028b",
+   "word": "machine.",
+   "start": 384.9,
+   "end": 385.24
+  },
+  {
+   "line_id": "N028b",
+   "word": "That",
+   "start": 385.66,
+   "end": 386.04
+  },
+  {
+   "line_id": "N028b",
+   "word": "is",
+   "start": 386.04,
+   "end": 386.34
+  },
+  {
+   "line_id": "N028b",
+   "word": "called",
+   "start": 386.34,
+   "end": 386.66
+  },
+  {
+   "line_id": "N028b",
+   "word": "drive-by",
+   "start": 386.66,
+   "end": 387.42
+  },
+  {
+   "line_id": "N028b",
+   "word": "downloading.",
+   "start": 387.42,
+   "end": 387.94
+  },
+  {
+   "line_id": "N029",
+   "word": "Now",
+   "start": 388.52,
+   "end": 388.64
+  },
+  {
+   "line_id": "N029",
+   "word": "the",
+   "start": 388.64,
+   "end": 388.84
+  },
+  {
+   "line_id": "N029",
+   "word": "next",
+   "start": 388.84,
+   "end": 389.14
+  },
+  {
+   "line_id": "N029",
+   "word": "one",
+   "start": 389.14,
+   "end": 389.32
+  },
+  {
+   "line_id": "N029",
+   "word": "on",
+   "start": 389.32,
+   "end": 389.48
+  },
+  {
+   "line_id": "N029",
+   "word": "our",
+   "start": 389.48,
+   "end": 389.66
+  },
+  {
+   "line_id": "N029",
+   "word": "list.",
+   "start": 389.66,
+   "end": 389.9
+  },
+  {
+   "line_id": "N029",
+   "word": "It",
+   "start": 390.44,
+   "end": 390.48
+  },
+  {
+   "line_id": "N029",
+   "word": "breaks",
+   "start": 390.48,
+   "end": 390.94
+  },
+  {
+   "line_id": "N029",
+   "word": "nothing.",
+   "start": 390.94,
+   "end": 391.56
+  },
+  {
+   "line_id": "N029",
+   "word": "It",
+   "start": 391.98,
+   "end": 392.14
+  },
+  {
+   "line_id": "N029",
+   "word": "only",
+   "start": 392.14,
+   "end": 392.4
+  },
+  {
+   "line_id": "N029",
+   "word": "watches,",
+   "start": 392.4,
+   "end": 392.82
+  },
+  {
+   "line_id": "N029",
+   "word": "and",
+   "start": 392.82,
+   "end": 393.34
+  },
+  {
+   "line_id": "N029",
+   "word": "writes",
+   "start": 393.34,
+   "end": 393.62
+  },
+  {
+   "line_id": "N029",
+   "word": "down",
+   "start": 393.62,
+   "end": 393.92
+  },
+  {
+   "line_id": "N029",
+   "word": "every",
+   "start": 393.92,
+   "end": 394.5
+  },
+  {
+   "line_id": "N029",
+   "word": "key",
+   "start": 394.5,
+   "end": 394.8
+  },
+  {
+   "line_id": "N029",
+   "word": "that",
+   "start": 394.8,
+   "end": 395.0
+  },
+  {
+   "line_id": "N029",
+   "word": "you",
+   "start": 395.0,
+   "end": 395.18
+  },
+  {
+   "line_id": "N029",
+   "word": "press.",
+   "start": 395.18,
+   "end": 395.52
+  },
+  {
+   "line_id": "N029",
+   "word": "Spyware.",
+   "start": 396.44,
+   "end": 396.78
+  },
+  {
+   "line_id": "N030",
+   "word": "The",
+   "start": 396.78,
+   "end": 397.34
+  },
+  {
+   "line_id": "N030",
+   "word": "third",
+   "start": 397.34,
+   "end": 397.6
+  },
+  {
+   "line_id": "N030",
+   "word": "one",
+   "start": 397.6,
+   "end": 397.92
+  },
+  {
+   "line_id": "N030",
+   "word": "locks",
+   "start": 397.92,
+   "end": 398.46
+  },
+  {
+   "line_id": "N030",
+   "word": "all",
+   "start": 398.46,
+   "end": 398.9
+  },
+  {
+   "line_id": "N030",
+   "word": "your",
+   "start": 398.9,
+   "end": 399.12
+  },
+  {
+   "line_id": "N030",
+   "word": "files,",
+   "start": 399.12,
+   "end": 399.52
+  },
+  {
+   "line_id": "N030",
+   "word": "and",
+   "start": 399.74,
+   "end": 399.94
+  },
+  {
+   "line_id": "N030",
+   "word": "then",
+   "start": 399.94,
+   "end": 400.18
+  },
+  {
+   "line_id": "N030",
+   "word": "a",
+   "start": 400.18,
+   "end": 400.4
+  },
+  {
+   "line_id": "N030",
+   "word": "letter",
+   "start": 400.4,
+   "end": 400.62
+  },
+  {
+   "line_id": "N030",
+   "word": "comes.",
+   "start": 400.62,
+   "end": 401.12
+  },
+  {
+   "line_id": "N030",
+   "word": "Pay,",
+   "start": 401.62,
+   "end": 401.76
+  },
+  {
+   "line_id": "N030",
+   "word": "and",
+   "start": 402.18,
+   "end": 402.24
+  },
+  {
+   "line_id": "N030",
+   "word": "you",
+   "start": 402.24,
+   "end": 402.34
+  },
+  {
+   "line_id": "N030",
+   "word": "get",
+   "start": 402.34,
+   "end": 402.5
+  },
+  {
+   "line_id": "N030",
+   "word": "the",
+   "start": 402.5,
+   "end": 402.68
+  },
+  {
+   "line_id": "N030",
+   "word": "key.",
+   "start": 402.68,
+   "end": 402.98
+  },
+  {
+   "line_id": "N030",
+   "word": "Ransomware.",
+   "start": 403.64,
+   "end": 403.96
+  },
+  {
+   "line_id": "N030",
+   "word": "This",
+   "start": 404.58,
+   "end": 404.84
+  },
+  {
+   "line_id": "N030",
+   "word": "is",
+   "start": 404.84,
+   "end": 404.98
+  },
+  {
+   "line_id": "N030",
+   "word": "the",
+   "start": 404.98,
+   "end": 405.12
+  },
+  {
+   "line_id": "N030",
+   "word": "one",
+   "start": 405.12,
+   "end": 405.28
+  },
+  {
+   "line_id": "N030",
+   "word": "that",
+   "start": 405.28,
+   "end": 405.46
+  },
+  {
+   "line_id": "N030",
+   "word": "has",
+   "start": 405.46,
+   "end": 405.62
+  },
+  {
+   "line_id": "N030",
+   "word": "come",
+   "start": 405.62,
+   "end": 405.8
+  },
+  {
+   "line_id": "N030",
+   "word": "up",
+   "start": 405.8,
+   "end": 405.98
+  },
+  {
+   "line_id": "N030",
+   "word": "most",
+   "start": 405.98,
+   "end": 406.36
+  },
+  {
+   "line_id": "N030",
+   "word": "in",
+   "start": 406.36,
+   "end": 406.66
+  },
+  {
+   "line_id": "N030",
+   "word": "past",
+   "start": 406.66,
+   "end": 406.88
+  },
+  {
+   "line_id": "N030",
+   "word": "exams.",
+   "start": 406.88,
+   "end": 407.38
+  },
+  {
+   "line_id": "N031",
+   "word": "What",
+   "start": 408.0,
+   "end": 408.08
+  },
+  {
+   "line_id": "N031",
+   "word": "helps",
+   "start": 408.08,
+   "end": 408.42
+  },
+  {
+   "line_id": "N031",
+   "word": "against",
+   "start": 408.42,
+   "end": 408.82
+  },
+  {
+   "line_id": "N031",
+   "word": "ransomware?",
+   "start": 408.82,
+   "end": 409.3
+  },
+  {
+   "line_id": "N031",
+   "word": "Copies",
+   "start": 409.98,
+   "end": 410.22
+  },
+  {
+   "line_id": "N031",
+   "word": "of",
+   "start": 410.22,
+   "end": 410.42
+  },
+  {
+   "line_id": "N031",
+   "word": "all",
+   "start": 410.42,
+   "end": 410.72
+  },
+  {
+   "line_id": "N031",
+   "word": "your",
+   "start": 410.72,
+   "end": 410.9
+  },
+  {
+   "line_id": "N031",
+   "word": "data,",
+   "start": 410.9,
+   "end": 411.26
+  },
+  {
+   "line_id": "N031",
+   "word": "kept",
+   "start": 411.26,
+   "end": 411.68
+  },
+  {
+   "line_id": "N031",
+   "word": "somewhere",
+   "start": 411.68,
+   "end": 412.14
+  },
+  {
+   "line_id": "N031",
+   "word": "else,",
+   "start": 412.14,
+   "end": 412.46
+  },
+  {
+   "line_id": "N031",
+   "word": "and",
+   "start": 412.46,
+   "end": 412.82
+  },
+  {
+   "line_id": "N031",
+   "word": "tested.",
+   "start": 412.82,
+   "end": 413.24
+  },
+  {
+   "line_id": "N031",
+   "word": "Updates",
+   "start": 413.84,
+   "end": 414.16
+  },
+  {
+   "line_id": "N031",
+   "word": "on",
+   "start": 414.16,
+   "end": 414.56
+  },
+  {
+   "line_id": "N031",
+   "word": "time.",
+   "start": 414.56,
+   "end": 414.94
+  },
+  {
+   "line_id": "N031",
+   "word": "And",
+   "start": 415.42,
+   "end": 415.54
+  },
+  {
+   "line_id": "N031",
+   "word": "what",
+   "start": 415.54,
+   "end": 415.72
+  },
+  {
+   "line_id": "N031",
+   "word": "never",
+   "start": 415.72,
+   "end": 416.04
+  },
+  {
+   "line_id": "N031",
+   "word": "helps?",
+   "start": 416.04,
+   "end": 416.52
+  },
+  {
+   "line_id": "N031",
+   "word": "Clicking",
+   "start": 416.9,
+   "end": 417.3
+  },
+  {
+   "line_id": "N031",
+   "word": "on",
+   "start": 417.3,
+   "end": 417.4
+  },
+  {
+   "line_id": "N031",
+   "word": "the",
+   "start": 417.4,
+   "end": 417.54
+  },
+  {
+   "line_id": "N031",
+   "word": "link",
+   "start": 417.54,
+   "end": 417.74
+  },
+  {
+   "line_id": "N031",
+   "word": "in",
+   "start": 417.74,
+   "end": 417.92
+  },
+  {
+   "line_id": "N031",
+   "word": "a",
+   "start": 417.92,
+   "end": 418.08
+  },
+  {
+   "line_id": "N031",
+   "word": "strange",
+   "start": 418.08,
+   "end": 418.5
+  },
+  {
+   "line_id": "N031",
+   "word": "email,",
+   "start": 418.5,
+   "end": 418.88
+  },
+  {
+   "line_id": "N031",
+   "word": "just",
+   "start": 418.88,
+   "end": 419.34
+  },
+  {
+   "line_id": "N031",
+   "word": "to",
+   "start": 419.34,
+   "end": 419.58
+  },
+  {
+   "line_id": "N031",
+   "word": "test",
+   "start": 419.58,
+   "end": 419.84
+  },
+  {
+   "line_id": "N031",
+   "word": "it.",
+   "start": 419.84,
+   "end": 420.12
+  },
+  {
+   "line_id": "N032",
+   "word": "And",
+   "start": 420.44,
+   "end": 420.68
+  },
+  {
+   "line_id": "N032",
+   "word": "the",
+   "start": 420.68,
+   "end": 420.8
+  },
+  {
+   "line_id": "N032",
+   "word": "last",
+   "start": 420.8,
+   "end": 421.06
+  },
+  {
+   "line_id": "N032",
+   "word": "threat",
+   "start": 421.06,
+   "end": 421.44
+  },
+  {
+   "line_id": "N032",
+   "word": "is",
+   "start": 421.44,
+   "end": 421.76
+  },
+  {
+   "line_id": "N032",
+   "word": "the",
+   "start": 421.76,
+   "end": 421.96
+  },
+  {
+   "line_id": "N032",
+   "word": "quiet",
+   "start": 421.96,
+   "end": 422.34
+  },
+  {
+   "line_id": "N032",
+   "word": "one.",
+   "start": 422.34,
+   "end": 422.68
+  },
+  {
+   "line_id": "N032",
+   "word": "He",
+   "start": 423.02,
+   "end": 423.26
+  },
+  {
+   "line_id": "N032",
+   "word": "gets",
+   "start": 423.26,
+   "end": 423.48
+  },
+  {
+   "line_id": "N032",
+   "word": "into",
+   "start": 423.48,
+   "end": 423.74
+  },
+  {
+   "line_id": "N032",
+   "word": "the",
+   "start": 423.74,
+   "end": 423.9
+  },
+  {
+   "line_id": "N032",
+   "word": "network",
+   "start": 423.9,
+   "end": 424.18
+  },
+  {
+   "line_id": "N032",
+   "word": "of",
+   "start": 424.18,
+   "end": 424.38
+  },
+  {
+   "line_id": "N032",
+   "word": "the",
+   "start": 424.38,
+   "end": 424.52
+  },
+  {
+   "line_id": "N032",
+   "word": "bank,",
+   "start": 424.52,
+   "end": 424.82
+  },
+  {
+   "line_id": "N032",
+   "word": "and",
+   "start": 424.82,
+   "end": 425.16
+  },
+  {
+   "line_id": "N032",
+   "word": "stays",
+   "start": 425.16,
+   "end": 425.48
+  },
+  {
+   "line_id": "N032",
+   "word": "for",
+   "start": 425.48,
+   "end": 425.82
+  },
+  {
+   "line_id": "N032",
+   "word": "months.",
+   "start": 425.82,
+   "end": 426.18
+  },
+  {
+   "line_id": "N032",
+   "word": "Nobody",
+   "start": 426.66,
+   "end": 427.1
+  },
+  {
+   "line_id": "N032",
+   "word": "hears",
+   "start": 427.1,
+   "end": 427.42
+  },
+  {
+   "line_id": "N032",
+   "word": "him.",
+   "start": 427.42,
+   "end": 427.72
+  },
+  {
+   "line_id": "N032",
+   "word": "He",
+   "start": 428.12,
+   "end": 428.26
+  },
+  {
+   "line_id": "N032",
+   "word": "takes",
+   "start": 428.26,
+   "end": 428.46
+  },
+  {
+   "line_id": "N032",
+   "word": "a",
+   "start": 428.46,
+   "end": 428.78
+  },
+  {
+   "line_id": "N032",
+   "word": "little",
+   "start": 428.78,
+   "end": 429.08
+  },
+  {
+   "line_id": "N032",
+   "word": "every",
+   "start": 429.08,
+   "end": 429.64
+  },
+  {
+   "line_id": "N032",
+   "word": "day.",
+   "start": 429.64,
+   "end": 430.0
+  },
+  {
+   "line_id": "N032",
+   "word": "Advanced",
+   "start": 431.02,
+   "end": 431.02
+  },
+  {
+   "line_id": "N032",
+   "word": "Persistent",
+   "start": 431.02,
+   "end": 431.64
+  },
+  {
+   "line_id": "N032",
+   "word": "Threat,",
+   "start": 431.64,
+   "end": 432.22
+  },
+  {
+   "line_id": "N032",
+   "word": "APT.",
+   "start": 432.66,
+   "end": 433.22
+  },
+  {
+   "line_id": "N033",
+   "word": "Zubin",
+   "start": 433.7,
+   "end": 433.92
+  },
+  {
+   "line_id": "N033",
+   "word": "says,",
+   "start": 433.92,
+   "end": 434.2
+  },
+  {
+   "line_id": "N033",
+   "word": "an",
+   "start": 434.62,
+   "end": 434.64
+  },
+  {
+   "line_id": "N033",
+   "word": "APT",
+   "start": 434.64,
+   "end": 435.3
+  },
+  {
+   "line_id": "N033",
+   "word": "hits",
+   "start": 435.3,
+   "end": 435.56
+  },
+  {
+   "line_id": "N033",
+   "word": "at",
+   "start": 435.56,
+   "end": 435.78
+  },
+  {
+   "line_id": "N033",
+   "word": "once,",
+   "start": 435.78,
+   "end": 436.18
+  },
+  {
+   "line_id": "N033",
+   "word": "makes",
+   "start": 436.42,
+   "end": 436.6
+  },
+  {
+   "line_id": "N033",
+   "word": "a",
+   "start": 436.6,
+   "end": 436.78
+  },
+  {
+   "line_id": "N033",
+   "word": "lot",
+   "start": 436.78,
+   "end": 436.98
+  },
+  {
+   "line_id": "N033",
+   "word": "of",
+   "start": 436.98,
+   "end": 437.18
+  },
+  {
+   "line_id": "N033",
+   "word": "noise,",
+   "start": 437.18,
+   "end": 437.44
+  },
+  {
+   "line_id": "N033",
+   "word": "and",
+   "start": 437.44,
+   "end": 437.74
+  },
+  {
+   "line_id": "N033",
+   "word": "is",
+   "start": 437.74,
+   "end": 437.9
+  },
+  {
+   "line_id": "N033",
+   "word": "gone",
+   "start": 437.9,
+   "end": 438.1
+  },
+  {
+   "line_id": "N033",
+   "word": "again.",
+   "start": 438.1,
+   "end": 438.44
+  },
+  {
+   "line_id": "N033",
+   "word": "True?",
+   "start": 438.84,
+   "end": 439.06
+  },
+  {
+   "line_id": "N034",
+   "word": "False.",
+   "start": 444.68,
+   "end": 444.9
+  },
+  {
+   "line_id": "N034",
+   "word": "It",
+   "start": 445.6,
+   "end": 445.72
+  },
+  {
+   "line_id": "N034",
+   "word": "is",
+   "start": 445.72,
+   "end": 445.88
+  },
+  {
+   "line_id": "N034",
+   "word": "persistent,",
+   "start": 445.88,
+   "end": 446.56
+  },
+  {
+   "line_id": "N034",
+   "word": "it",
+   "start": 446.98,
+   "end": 447.06
+  },
+  {
+   "line_id": "N034",
+   "word": "stays.",
+   "start": 447.06,
+   "end": 447.5
+  },
+  {
+   "line_id": "N034",
+   "word": "The",
+   "start": 448.04,
+   "end": 448.24
+  },
+  {
+   "line_id": "N034",
+   "word": "noisy",
+   "start": 448.24,
+   "end": 448.6
+  },
+  {
+   "line_id": "N034",
+   "word": "one",
+   "start": 448.6,
+   "end": 448.88
+  },
+  {
+   "line_id": "N034",
+   "word": "is",
+   "start": 448.88,
+   "end": 449.16
+  },
+  {
+   "line_id": "N034",
+   "word": "the",
+   "start": 449.16,
+   "end": 449.36
+  },
+  {
+   "line_id": "N034",
+   "word": "DDoS.",
+   "start": 449.36,
+   "end": 449.96
+  },
+  {
+   "line_id": "N035",
+   "word": "All",
+   "start": 450.66,
+   "end": 450.94
+  },
+  {
+   "line_id": "N035",
+   "word": "three",
+   "start": 450.94,
+   "end": 451.22
+  },
+  {
+   "line_id": "N035",
+   "word": "doors",
+   "start": 451.22,
+   "end": 451.52
+  },
+  {
+   "line_id": "N035",
+   "word": "are",
+   "start": 451.52,
+   "end": 451.76
+  },
+  {
+   "line_id": "N035",
+   "word": "full",
+   "start": 451.76,
+   "end": 452.08
+  },
+  {
+   "line_id": "N035",
+   "word": "now.",
+   "start": 452.08,
+   "end": 452.4
+  },
+  {
+   "line_id": "N035",
+   "word": "In",
+   "start": 452.76,
+   "end": 452.94
+  },
+  {
+   "line_id": "N035",
+   "word": "the",
+   "start": 452.94,
+   "end": 453.08
+  },
+  {
+   "line_id": "N035",
+   "word": "exam",
+   "start": 453.08,
+   "end": 453.44
+  },
+  {
+   "line_id": "N035",
+   "word": "you",
+   "start": 453.6,
+   "end": 453.68
+  },
+  {
+   "line_id": "N035",
+   "word": "may",
+   "start": 453.68,
+   "end": 453.82
+  },
+  {
+   "line_id": "N035",
+   "word": "still",
+   "start": 453.82,
+   "end": 454.16
+  },
+  {
+   "line_id": "N035",
+   "word": "meet",
+   "start": 454.16,
+   "end": 454.4
+  },
+  {
+   "line_id": "N035",
+   "word": "four",
+   "start": 454.4,
+   "end": 454.86
+  },
+  {
+   "line_id": "N035",
+   "word": "rare",
+   "start": 454.86,
+   "end": 455.22
+  },
+  {
+   "line_id": "N035",
+   "word": "names,",
+   "start": 455.22,
+   "end": 455.6
+  },
+  {
+   "line_id": "N035",
+   "word": "and",
+   "start": 455.6,
+   "end": 456.0
+  },
+  {
+   "line_id": "N035",
+   "word": "it",
+   "start": 456.0,
+   "end": 456.12
+  },
+  {
+   "line_id": "N035",
+   "word": "is",
+   "start": 456.12,
+   "end": 456.24
+  },
+  {
+   "line_id": "N035",
+   "word": "enough",
+   "start": 456.24,
+   "end": 456.54
+  },
+  {
+   "line_id": "N035",
+   "word": "to",
+   "start": 456.54,
+   "end": 456.76
+  },
+  {
+   "line_id": "N035",
+   "word": "hear",
+   "start": 456.76,
+   "end": 456.94
+  },
+  {
+   "line_id": "N035",
+   "word": "them",
+   "start": 456.94,
+   "end": 457.14
+  },
+  {
+   "line_id": "N035",
+   "word": "once.",
+   "start": 457.14,
+   "end": 457.56
+  },
+  {
+   "line_id": "N035",
+   "word": "Pharming,",
+   "start": 457.56,
+   "end": 458.96
+  },
+  {
+   "line_id": "N035",
+   "word": "you",
+   "start": 458.96,
+   "end": 459.02
+  },
+  {
+   "line_id": "N035",
+   "word": "type",
+   "start": 459.02,
+   "end": 459.3
+  },
+  {
+   "line_id": "N035",
+   "word": "the",
+   "start": 459.3,
+   "end": 459.48
+  },
+  {
+   "line_id": "N035",
+   "word": "right",
+   "start": 459.48,
+   "end": 459.7
+  },
+  {
+   "line_id": "N035",
+   "word": "address",
+   "start": 459.7,
+   "end": 460.1
+  },
+  {
+   "line_id": "N035",
+   "word": "and",
+   "start": 460.1,
+   "end": 460.44
+  },
+  {
+   "line_id": "N035",
+   "word": "still",
+   "start": 460.44,
+   "end": 460.8
+  },
+  {
+   "line_id": "N035",
+   "word": "land",
+   "start": 460.8,
+   "end": 461.1
+  },
+  {
+   "line_id": "N035",
+   "word": "on",
+   "start": 461.1,
+   "end": 461.3
+  },
+  {
+   "line_id": "N035",
+   "word": "a",
+   "start": 461.3,
+   "end": 461.4
+  },
+  {
+   "line_id": "N035",
+   "word": "false",
+   "start": 461.4,
+   "end": 461.68
+  },
+  {
+   "line_id": "N035",
+   "word": "page.",
+   "start": 461.68,
+   "end": 462.16
+  },
+  {
+   "line_id": "N035",
+   "word": "Malvertising,",
+   "start": 462.78,
+   "end": 463.36
+  },
+  {
+   "line_id": "N035",
+   "word": "the",
+   "start": 463.76,
+   "end": 463.86
+  },
+  {
+   "line_id": "N035",
+   "word": "poison",
+   "start": 463.86,
+   "end": 464.3
+  },
+  {
+   "line_id": "N035",
+   "word": "is",
+   "start": 464.3,
+   "end": 464.6
+  },
+  {
+   "line_id": "N035",
+   "word": "in",
+   "start": 464.6,
+   "end": 464.76
+  },
+  {
+   "line_id": "N035",
+   "word": "an",
+   "start": 464.76,
+   "end": 464.92
+  },
+  {
+   "line_id": "N035",
+   "word": "advertisement.",
+   "start": 464.92,
+   "end": 465.48
+  },
+  {
+   "line_id": "N035",
+   "word": "Sniffing,",
+   "start": 466.16,
+   "end": 466.66
+  },
+  {
+   "line_id": "N035",
+   "word": "somebody",
+   "start": 466.98,
+   "end": 467.22
+  },
+  {
+   "line_id": "N035",
+   "word": "reads",
+   "start": 467.22,
+   "end": 467.64
+  },
+  {
+   "line_id": "N035",
+   "word": "the",
+   "start": 467.64,
+   "end": 467.9
+  },
+  {
+   "line_id": "N035",
+   "word": "data",
+   "start": 467.9,
+   "end": 468.16
+  },
+  {
+   "line_id": "N035",
+   "word": "while",
+   "start": 468.16,
+   "end": 468.44
+  },
+  {
+   "line_id": "N035",
+   "word": "it",
+   "start": 468.44,
+   "end": 468.64
+  },
+  {
+   "line_id": "N035",
+   "word": "travels.",
+   "start": 468.64,
+   "end": 469.02
+  },
+  {
+   "line_id": "N035",
+   "word": "And",
+   "start": 469.46,
+   "end": 469.7
+  },
+  {
+   "line_id": "N035",
+   "word": "zero-day,",
+   "start": 469.7,
+   "end": 470.38
+  },
+  {
+   "line_id": "N035",
+   "word": "a",
+   "start": 470.66,
+   "end": 470.82
+  },
+  {
+   "line_id": "N035",
+   "word": "hole",
+   "start": 470.82,
+   "end": 471.1
+  },
+  {
+   "line_id": "N035",
+   "word": "in",
+   "start": 471.1,
+   "end": 471.26
+  },
+  {
+   "line_id": "N035",
+   "word": "a",
+   "start": 471.26,
+   "end": 471.38
+  },
+  {
+   "line_id": "N035",
+   "word": "program",
+   "start": 471.38,
+   "end": 471.74
+  },
+  {
+   "line_id": "N035",
+   "word": "that",
+   "start": 471.74,
+   "end": 472.04
+  },
+  {
+   "line_id": "N035",
+   "word": "even",
+   "start": 472.04,
+   "end": 472.34
+  },
+  {
+   "line_id": "N035",
+   "word": "its",
+   "start": 472.34,
+   "end": 472.6
+  },
+  {
+   "line_id": "N035",
+   "word": "maker",
+   "start": 472.6,
+   "end": 472.98
+  },
+  {
+   "line_id": "N035",
+   "word": "does",
+   "start": 472.98,
+   "end": 473.26
+  },
+  {
+   "line_id": "N035",
+   "word": "not",
+   "start": 473.26,
+   "end": 473.48
+  },
+  {
+   "line_id": "N035",
+   "word": "know",
+   "start": 473.48,
+   "end": 473.7
+  },
+  {
+   "line_id": "N035",
+   "word": "yet.",
+   "start": 473.7,
+   "end": 474.0
+  },
+  {
+   "line_id": "N036",
+   "word": "Tenzin",
+   "start": 474.52,
+   "end": 474.68
+  },
+  {
+   "line_id": "N036",
+   "word": "asks,",
+   "start": 474.68,
+   "end": 475.1
+  },
+  {
+   "line_id": "N036",
+   "word": "and",
+   "start": 475.52,
+   "end": 475.54
+  },
+  {
+   "line_id": "N036",
+   "word": "what",
+   "start": 475.54,
+   "end": 475.78
+  },
+  {
+   "line_id": "N036",
+   "word": "does",
+   "start": 475.78,
+   "end": 475.98
+  },
+  {
+   "line_id": "N036",
+   "word": "the",
+   "start": 475.98,
+   "end": 476.16
+  },
+  {
+   "line_id": "N036",
+   "word": "bank",
+   "start": 476.16,
+   "end": 476.42
+  },
+  {
+   "line_id": "N036",
+   "word": "do",
+   "start": 476.42,
+   "end": 476.68
+  },
+  {
+   "line_id": "N036",
+   "word": "all",
+   "start": 476.68,
+   "end": 476.98
+  },
+  {
+   "line_id": "N036",
+   "word": "day",
+   "start": 476.98,
+   "end": 477.28
+  },
+  {
+   "line_id": "N036",
+   "word": "against",
+   "start": 477.28,
+   "end": 477.62
+  },
+  {
+   "line_id": "N036",
+   "word": "this?",
+   "start": 477.62,
+   "end": 477.98
+  },
+  {
+   "line_id": "N036",
+   "word": "A",
+   "start": 478.46,
+   "end": 478.62
+  },
+  {
+   "line_id": "N036",
+   "word": "lot.",
+   "start": 478.62,
+   "end": 478.98
+  },
+  {
+   "line_id": "N036",
+   "word": "Since",
+   "start": 479.5,
+   "end": 479.7
+  },
+  {
+   "line_id": "N036",
+   "word": "July",
+   "start": 479.7,
+   "end": 480.06
+  },
+  {
+   "line_id": "N036",
+   "word": "twenty",
+   "start": 480.06,
+   "end": 480.413
+  },
+  {
+   "line_id": "N036",
+   "word": "twenty-six",
+   "start": 480.413,
+   "end": 481.0
+  },
+  {
+   "line_id": "N036",
+   "word": "RBI",
+   "start": 481.42,
+   "end": 481.54
+  },
+  {
+   "line_id": "N036",
+   "word": "has",
+   "start": 481.54,
+   "end": 482.04
+  },
+  {
+   "line_id": "N036",
+   "word": "one",
+   "start": 482.04,
+   "end": 482.48
+  },
+  {
+   "line_id": "N036",
+   "word": "big",
+   "start": 482.48,
+   "end": 482.88
+  },
+  {
+   "line_id": "N036",
+   "word": "rule",
+   "start": 482.88,
+   "end": 483.14
+  },
+  {
+   "line_id": "N036",
+   "word": "book",
+   "start": 483.14,
+   "end": 483.4
+  },
+  {
+   "line_id": "N036",
+   "word": "for",
+   "start": 483.4,
+   "end": 483.64
+  },
+  {
+   "line_id": "N036",
+   "word": "it.",
+   "start": 483.64,
+   "end": 483.88
+  },
+  {
+   "line_id": "N037",
+   "word": "It",
+   "start": 484.1,
+   "end": 484.24
+  },
+  {
+   "line_id": "N037",
+   "word": "begins",
+   "start": 484.24,
+   "end": 484.56
+  },
+  {
+   "line_id": "N037",
+   "word": "at",
+   "start": 484.56,
+   "end": 484.88
+  },
+  {
+   "line_id": "N037",
+   "word": "the",
+   "start": 484.88,
+   "end": 485.06
+  },
+  {
+   "line_id": "N037",
+   "word": "top.",
+   "start": 485.06,
+   "end": 485.32
+  },
+  {
+   "line_id": "N037",
+   "word": "The",
+   "start": 485.32,
+   "end": 485.84
+  },
+  {
+   "line_id": "N037",
+   "word": "Board",
+   "start": 485.84,
+   "end": 486.12
+  },
+  {
+   "line_id": "N037",
+   "word": "has",
+   "start": 486.12,
+   "end": 486.38
+  },
+  {
+   "line_id": "N037",
+   "word": "a",
+   "start": 486.38,
+   "end": 486.52
+  },
+  {
+   "line_id": "N037",
+   "word": "committee",
+   "start": 486.52,
+   "end": 486.8
+  },
+  {
+   "line_id": "N037",
+   "word": "for",
+   "start": 486.8,
+   "end": 487.12
+  },
+  {
+   "line_id": "N037",
+   "word": "I-T,",
+   "start": 487.12,
+   "end": 487.48
+  },
+  {
+   "line_id": "N037",
+   "word": "and",
+   "start": 487.48,
+   "end": 487.94
+  },
+  {
+   "line_id": "N037",
+   "word": "an",
+   "start": 487.94,
+   "end": 488.1
+  },
+  {
+   "line_id": "N037",
+   "word": "independent",
+   "start": 488.1,
+   "end": 488.62
+  },
+  {
+   "line_id": "N037",
+   "word": "director",
+   "start": 488.62,
+   "end": 489.06
+  },
+  {
+   "line_id": "N037",
+   "word": "who",
+   "start": 489.06,
+   "end": 489.4
+  },
+  {
+   "line_id": "N037",
+   "word": "really",
+   "start": 489.4,
+   "end": 489.82
+  },
+  {
+   "line_id": "N037",
+   "word": "understands",
+   "start": 489.82,
+   "end": 490.36
+  },
+  {
+   "line_id": "N037",
+   "word": "computers",
+   "start": 490.36,
+   "end": 490.94
+  },
+  {
+   "line_id": "N037",
+   "word": "leads",
+   "start": 490.94,
+   "end": 491.32
+  },
+  {
+   "line_id": "N037",
+   "word": "it.",
+   "start": 491.32,
+   "end": 491.68
+  },
+  {
+   "line_id": "N037",
+   "word": "It",
+   "start": 491.68,
+   "end": 492.08
+  },
+  {
+   "line_id": "N037",
+   "word": "meets",
+   "start": 492.08,
+   "end": 492.34
+  },
+  {
+   "line_id": "N037",
+   "word": "every",
+   "start": 492.34,
+   "end": 492.88
+  },
+  {
+   "line_id": "N037",
+   "word": "quarter.",
+   "start": 492.88,
+   "end": 493.32
+  },
+  {
+   "line_id": "N038",
+   "word": "Then",
+   "start": 493.32,
+   "end": 493.94
+  },
+  {
+   "line_id": "N038",
+   "word": "there",
+   "start": 493.94,
+   "end": 494.18
+  },
+  {
+   "line_id": "N038",
+   "word": "is",
+   "start": 494.18,
+   "end": 494.32
+  },
+  {
+   "line_id": "N038",
+   "word": "one",
+   "start": 494.32,
+   "end": 494.62
+  },
+  {
+   "line_id": "N038",
+   "word": "person",
+   "start": 494.62,
+   "end": 495.0
+  },
+  {
+   "line_id": "N038",
+   "word": "who",
+   "start": 495.0,
+   "end": 495.28
+  },
+  {
+   "line_id": "N038",
+   "word": "guards",
+   "start": 495.28,
+   "end": 495.6
+  },
+  {
+   "line_id": "N038",
+   "word": "everything,",
+   "start": 495.6,
+   "end": 496.26
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 496.26,
+   "end": 496.8
+  },
+  {
+   "line_id": "N038",
+   "word": "Chief",
+   "start": 496.8,
+   "end": 497.14
+  },
+  {
+   "line_id": "N038",
+   "word": "Information",
+   "start": 497.14,
+   "end": 497.74
+  },
+  {
+   "line_id": "N038",
+   "word": "Security",
+   "start": 497.74,
+   "end": 498.3
+  },
+  {
+   "line_id": "N038",
+   "word": "Officer,",
+   "start": 498.3,
+   "end": 498.88
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 498.88,
+   "end": 499.28
+  },
+  {
+   "line_id": "N038",
+   "word": "CISO.",
+   "start": 499.28,
+   "end": 500.12
+  },
+  {
+   "line_id": "N038",
+   "word": "In",
+   "start": 500.12,
+   "end": 500.58
+  },
+  {
+   "line_id": "N038",
+   "word": "an",
+   "start": 500.58,
+   "end": 500.74
+  },
+  {
+   "line_id": "N038",
+   "word": "earlier",
+   "start": 500.74,
+   "end": 501.02
+  },
+  {
+   "line_id": "N038",
+   "word": "class",
+   "start": 501.02,
+   "end": 501.4
+  },
+  {
+   "line_id": "N038",
+   "word": "we",
+   "start": 501.4,
+   "end": 501.62
+  },
+  {
+   "line_id": "N038",
+   "word": "saw",
+   "start": 501.62,
+   "end": 501.82
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 501.82,
+   "end": 501.98
+  },
+  {
+   "line_id": "N038",
+   "word": "compliance",
+   "start": 501.98,
+   "end": 502.48
+  },
+  {
+   "line_id": "N038",
+   "word": "officer,",
+   "start": 502.48,
+   "end": 502.98
+  },
+  {
+   "line_id": "N038",
+   "word": "who",
+   "start": 502.98,
+   "end": 503.36
+  },
+  {
+   "line_id": "N038",
+   "word": "must",
+   "start": 503.36,
+   "end": 503.62
+  },
+  {
+   "line_id": "N038",
+   "word": "be",
+   "start": 503.62,
+   "end": 503.9
+  },
+  {
+   "line_id": "N038",
+   "word": "free",
+   "start": 503.9,
+   "end": 504.18
+  },
+  {
+   "line_id": "N038",
+   "word": "of",
+   "start": 504.18,
+   "end": 504.32
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 504.32,
+   "end": 504.46
+  },
+  {
+   "line_id": "N038",
+   "word": "business.",
+   "start": 504.46,
+   "end": 504.94
+  },
+  {
+   "line_id": "N038",
+   "word": "Now",
+   "start": 504.94,
+   "end": 505.48
+  },
+  {
+   "line_id": "N038",
+   "word": "guess.",
+   "start": 505.48,
+   "end": 505.78
+  },
+  {
+   "line_id": "N038",
+   "word": "Can",
+   "start": 505.78,
+   "end": 506.36
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 506.36,
+   "end": 506.52
+  },
+  {
+   "line_id": "N038",
+   "word": "CISO",
+   "start": 506.52,
+   "end": 507.2
+  },
+  {
+   "line_id": "N038",
+   "word": "have",
+   "start": 507.2,
+   "end": 507.42
+  },
+  {
+   "line_id": "N038",
+   "word": "sales",
+   "start": 507.42,
+   "end": 507.84
+  },
+  {
+   "line_id": "N038",
+   "word": "targets?",
+   "start": 507.84,
+   "end": 508.24
+  },
+  {
+   "line_id": "N038",
+   "word": "And",
+   "start": 508.28,
+   "end": 508.8
+  },
+  {
+   "line_id": "N038",
+   "word": "can",
+   "start": 508.8,
+   "end": 508.96
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 508.96,
+   "end": 509.12
+  },
+  {
+   "line_id": "N038",
+   "word": "CISO",
+   "start": 509.12,
+   "end": 509.78
+  },
+  {
+   "line_id": "N038",
+   "word": "report",
+   "start": 509.78,
+   "end": 510.14
+  },
+  {
+   "line_id": "N038",
+   "word": "to",
+   "start": 510.14,
+   "end": 510.36
+  },
+  {
+   "line_id": "N038",
+   "word": "the",
+   "start": 510.36,
+   "end": 510.48
+  },
+  {
+   "line_id": "N038",
+   "word": "head",
+   "start": 510.48,
+   "end": 510.68
+  },
+  {
+   "line_id": "N038",
+   "word": "of",
+   "start": 510.68,
+   "end": 510.84
+  },
+  {
+   "line_id": "N038",
+   "word": "I-T?",
+   "start": 510.84,
+   "end": 511.27
+  },
+  {
+   "line_id": "N039",
+   "word": "No,",
+   "start": 520.65,
+   "end": 520.96
+  },
+  {
+   "line_id": "N039",
+   "word": "and",
+   "start": 521.2,
+   "end": 521.42
+  },
+  {
+   "line_id": "N039",
+   "word": "no.",
+   "start": 521.42,
+   "end": 521.76
+  },
+  {
+   "line_id": "N039",
+   "word": "It",
+   "start": 522.1,
+   "end": 522.22
+  },
+  {
+   "line_id": "N039",
+   "word": "is",
+   "start": 522.22,
+   "end": 522.34
+  },
+  {
+   "line_id": "N039",
+   "word": "the",
+   "start": 522.34,
+   "end": 522.48
+  },
+  {
+   "line_id": "N039",
+   "word": "same",
+   "start": 522.48,
+   "end": 522.8
+  },
+  {
+   "line_id": "N039",
+   "word": "idea",
+   "start": 522.8,
+   "end": 523.16
+  },
+  {
+   "line_id": "N039",
+   "word": "as",
+   "start": 523.16,
+   "end": 523.42
+  },
+  {
+   "line_id": "N039",
+   "word": "in",
+   "start": 523.42,
+   "end": 523.58
+  },
+  {
+   "line_id": "N039",
+   "word": "compliance.",
+   "start": 523.58,
+   "end": 524.08
+  },
+  {
+   "line_id": "N039",
+   "word": "Who",
+   "start": 524.5,
+   "end": 524.62
+  },
+  {
+   "line_id": "N039",
+   "word": "guards",
+   "start": 524.62,
+   "end": 525.06
+  },
+  {
+   "line_id": "N039",
+   "word": "must",
+   "start": 525.06,
+   "end": 525.34
+  },
+  {
+   "line_id": "N039",
+   "word": "not",
+   "start": 525.34,
+   "end": 525.68
+  },
+  {
+   "line_id": "N039",
+   "word": "sell,",
+   "start": 525.68,
+   "end": 526.02
+  },
+  {
+   "line_id": "N039",
+   "word": "and",
+   "start": 526.02,
+   "end": 526.38
+  },
+  {
+   "line_id": "N039",
+   "word": "must",
+   "start": 526.38,
+   "end": 526.54
+  },
+  {
+   "line_id": "N039",
+   "word": "not",
+   "start": 526.54,
+   "end": 526.86
+  },
+  {
+   "line_id": "N039",
+   "word": "work",
+   "start": 526.86,
+   "end": 527.22
+  },
+  {
+   "line_id": "N039",
+   "word": "for",
+   "start": 527.22,
+   "end": 527.44
+  },
+  {
+   "line_id": "N039",
+   "word": "the",
+   "start": 527.44,
+   "end": 527.58
+  },
+  {
+   "line_id": "N039",
+   "word": "one",
+   "start": 527.58,
+   "end": 527.72
+  },
+  {
+   "line_id": "N039",
+   "word": "that",
+   "start": 527.72,
+   "end": 527.9
+  },
+  {
+   "line_id": "N039",
+   "word": "he",
+   "start": 527.9,
+   "end": 528.04
+  },
+  {
+   "line_id": "N039",
+   "word": "guards.",
+   "start": 528.04,
+   "end": 528.36
+  },
+  {
+   "line_id": "N041a",
+   "word": "The",
+   "start": 528.86,
+   "end": 529.02
+  },
+  {
+   "line_id": "N041a",
+   "word": "safest",
+   "start": 529.02,
+   "end": 529.38
+  },
+  {
+   "line_id": "N041a",
+   "word": "time",
+   "start": 529.38,
+   "end": 529.72
+  },
+  {
+   "line_id": "N041a",
+   "word": "to",
+   "start": 529.72,
+   "end": 529.92
+  },
+  {
+   "line_id": "N041a",
+   "word": "think",
+   "start": 529.92,
+   "end": 530.08
+  },
+  {
+   "line_id": "N041a",
+   "word": "about",
+   "start": 530.08,
+   "end": 530.34
+  },
+  {
+   "line_id": "N041a",
+   "word": "risk",
+   "start": 530.34,
+   "end": 530.7
+  },
+  {
+   "line_id": "N041a",
+   "word": "is",
+   "start": 530.7,
+   "end": 531.02
+  },
+  {
+   "line_id": "N041a",
+   "word": "before",
+   "start": 531.02,
+   "end": 531.54
+  },
+  {
+   "line_id": "N041a",
+   "word": "the",
+   "start": 531.54,
+   "end": 531.74
+  },
+  {
+   "line_id": "N041a",
+   "word": "bank",
+   "start": 531.74,
+   "end": 531.98
+  },
+  {
+   "line_id": "N041a",
+   "word": "builds",
+   "start": 531.98,
+   "end": 532.36
+  },
+  {
+   "line_id": "N041a",
+   "word": "something.",
+   "start": 532.36,
+   "end": 532.86
+  },
+  {
+   "line_id": "N041a",
+   "word": "Say",
+   "start": 533.18,
+   "end": 533.44
+  },
+  {
+   "line_id": "N041a",
+   "word": "the",
+   "start": 533.66,
+   "end": 533.74
+  },
+  {
+   "line_id": "N041a",
+   "word": "bank",
+   "start": 533.74,
+   "end": 533.96
+  },
+  {
+   "line_id": "N041a",
+   "word": "wants",
+   "start": 533.96,
+   "end": 534.16
+  },
+  {
+   "line_id": "N041a",
+   "word": "to",
+   "start": 534.16,
+   "end": 534.38
+  },
+  {
+   "line_id": "N041a",
+   "word": "start",
+   "start": 534.38,
+   "end": 534.64
+  },
+  {
+   "line_id": "N041a",
+   "word": "a",
+   "start": 534.64,
+   "end": 534.82
+  },
+  {
+   "line_id": "N041a",
+   "word": "new",
+   "start": 534.82,
+   "end": 535.04
+  },
+  {
+   "line_id": "N041a",
+   "word": "loan",
+   "start": 535.04,
+   "end": 535.32
+  },
+  {
+   "line_id": "N041a",
+   "word": "app.",
+   "start": 535.32,
+   "end": 535.64
+  },
+  {
+   "line_id": "N041a",
+   "word": "Which",
+   "start": 535.98,
+   "end": 536.18
+  },
+  {
+   "line_id": "N041a",
+   "word": "risks",
+   "start": 536.18,
+   "end": 536.56
+  },
+  {
+   "line_id": "N041a",
+   "word": "come",
+   "start": 536.56,
+   "end": 536.84
+  },
+  {
+   "line_id": "N041a",
+   "word": "with",
+   "start": 536.84,
+   "end": 537.04
+  },
+  {
+   "line_id": "N041a",
+   "word": "it?",
+   "start": 537.04,
+   "end": 537.24
+  },
+  {
+   "line_id": "N041a",
+   "word": "People",
+   "start": 537.56,
+   "end": 537.8
+  },
+  {
+   "line_id": "N041a",
+   "word": "who",
+   "start": 537.8,
+   "end": 537.98
+  },
+  {
+   "line_id": "N041a",
+   "word": "do",
+   "start": 537.98,
+   "end": 538.1
+  },
+  {
+   "line_id": "N041a",
+   "word": "not",
+   "start": 538.1,
+   "end": 538.26
+  },
+  {
+   "line_id": "N041a",
+   "word": "pay",
+   "start": 538.26,
+   "end": 538.48
+  },
+  {
+   "line_id": "N041a",
+   "word": "back,",
+   "start": 538.48,
+   "end": 538.82
+  },
+  {
+   "line_id": "N041a",
+   "word": "that",
+   "start": 539.2,
+   "end": 539.28
+  },
+  {
+   "line_id": "N041a",
+   "word": "is",
+   "start": 539.28,
+   "end": 539.48
+  },
+  {
+   "line_id": "N041a",
+   "word": "credit",
+   "start": 539.7,
+   "end": 539.8
+  },
+  {
+   "line_id": "N041a",
+   "word": "risk.",
+   "start": 539.8,
+   "end": 540.24
+  },
+  {
+   "line_id": "N041a",
+   "word": "A",
+   "start": 540.58,
+   "end": 540.78
+  },
+  {
+   "line_id": "N041a",
+   "word": "system",
+   "start": 540.78,
+   "end": 541.04
+  },
+  {
+   "line_id": "N041a",
+   "word": "that",
+   "start": 541.04,
+   "end": 541.3
+  },
+  {
+   "line_id": "N041a",
+   "word": "fails,",
+   "start": 541.3,
+   "end": 541.68
+  },
+  {
+   "line_id": "N041a",
+   "word": "or",
+   "start": 541.98,
+   "end": 542.26
+  },
+  {
+   "line_id": "N041a",
+   "word": "a",
+   "start": 542.26,
+   "end": 542.44
+  },
+  {
+   "line_id": "N041a",
+   "word": "hacker,",
+   "start": 542.44,
+   "end": 542.72
+  },
+  {
+   "line_id": "N041a",
+   "word": "that",
+   "start": 543.24,
+   "end": 543.28
+  },
+  {
+   "line_id": "N041a",
+   "word": "is",
+   "start": 543.28,
+   "end": 543.46
+  },
+  {
+   "line_id": "N041a",
+   "word": "operational",
+   "start": 543.46,
+   "end": 544.02
+  },
+  {
+   "line_id": "N041a",
+   "word": "risk.",
+   "start": 544.02,
+   "end": 544.52
+  },
+  {
+   "line_id": "N041b",
+   "word": "Too",
+   "start": 544.92,
+   "end": 545.06
+  },
+  {
+   "line_id": "N041b",
+   "word": "many",
+   "start": 545.06,
+   "end": 545.26
+  },
+  {
+   "line_id": "N041b",
+   "word": "loans",
+   "start": 545.26,
+   "end": 545.58
+  },
+  {
+   "line_id": "N041b",
+   "word": "at",
+   "start": 545.58,
+   "end": 545.76
+  },
+  {
+   "line_id": "N041b",
+   "word": "the",
+   "start": 545.76,
+   "end": 545.92
+  },
+  {
+   "line_id": "N041b",
+   "word": "same",
+   "start": 545.92,
+   "end": 546.14
+  },
+  {
+   "line_id": "N041b",
+   "word": "time,",
+   "start": 546.14,
+   "end": 546.54
+  },
+  {
+   "line_id": "N041b",
+   "word": "and",
+   "start": 546.54,
+   "end": 546.78
+  },
+  {
+   "line_id": "N041b",
+   "word": "no",
+   "start": 546.78,
+   "end": 547.06
+  },
+  {
+   "line_id": "N041b",
+   "word": "cash",
+   "start": 547.06,
+   "end": 547.34
+  },
+  {
+   "line_id": "N041b",
+   "word": "left,",
+   "start": 547.34,
+   "end": 547.7
+  },
+  {
+   "line_id": "N041b",
+   "word": "that",
+   "start": 547.98,
+   "end": 548.26
+  },
+  {
+   "line_id": "N041b",
+   "word": "is",
+   "start": 548.26,
+   "end": 548.56
+  },
+  {
+   "line_id": "N041b",
+   "word": "liquidity",
+   "start": 548.56,
+   "end": 549.02
+  },
+  {
+   "line_id": "N041b",
+   "word": "risk.",
+   "start": 549.02,
+   "end": 549.42
+  },
+  {
+   "line_id": "N041b",
+   "word": "And",
+   "start": 549.84,
+   "end": 550.0
+  },
+  {
+   "line_id": "N041b",
+   "word": "if",
+   "start": 550.0,
+   "end": 550.12
+  },
+  {
+   "line_id": "N041b",
+   "word": "nobody",
+   "start": 550.12,
+   "end": 550.52
+  },
+  {
+   "line_id": "N041b",
+   "word": "wants",
+   "start": 550.52,
+   "end": 550.86
+  },
+  {
+   "line_id": "N041b",
+   "word": "the",
+   "start": 550.86,
+   "end": 551.12
+  },
+  {
+   "line_id": "N041b",
+   "word": "app,",
+   "start": 551.12,
+   "end": 551.32
+  },
+  {
+   "line_id": "N041b",
+   "word": "it",
+   "start": 551.58,
+   "end": 551.7
+  },
+  {
+   "line_id": "N041b",
+   "word": "was",
+   "start": 551.7,
+   "end": 551.84
+  },
+  {
+   "line_id": "N041b",
+   "word": "the",
+   "start": 551.84,
+   "end": 552.06
+  },
+  {
+   "line_id": "N041b",
+   "word": "wrong",
+   "start": 552.06,
+   "end": 552.3
+  },
+  {
+   "line_id": "N041b",
+   "word": "road",
+   "start": 552.3,
+   "end": 552.6
+  },
+  {
+   "line_id": "N041b",
+   "word": "from",
+   "start": 552.6,
+   "end": 552.84
+  },
+  {
+   "line_id": "N041b",
+   "word": "the",
+   "start": 552.84,
+   "end": 553.0
+  },
+  {
+   "line_id": "N041b",
+   "word": "beginning.",
+   "start": 553.0,
+   "end": 553.28
+  },
+  {
+   "line_id": "N041b",
+   "word": "That",
+   "start": 553.74,
+   "end": 553.92
+  },
+  {
+   "line_id": "N041b",
+   "word": "is",
+   "start": 553.92,
+   "end": 554.26
+  },
+  {
+   "line_id": "N041b",
+   "word": "strategic",
+   "start": 554.26,
+   "end": 554.74
+  },
+  {
+   "line_id": "N041b",
+   "word": "risk.",
+   "start": 554.74,
+   "end": 555.28
+  },
+  {
+   "line_id": "N041d",
+   "word": "And",
+   "start": 555.66,
+   "end": 555.76
+  },
+  {
+   "line_id": "N041d",
+   "word": "one",
+   "start": 555.76,
+   "end": 555.96
+  },
+  {
+   "line_id": "N041d",
+   "word": "more,",
+   "start": 555.96,
+   "end": 556.24
+  },
+  {
+   "line_id": "N041d",
+   "word": "if",
+   "start": 556.62,
+   "end": 556.88
+  },
+  {
+   "line_id": "N041d",
+   "word": "prices",
+   "start": 556.88,
+   "end": 557.24
+  },
+  {
+   "line_id": "N041d",
+   "word": "move",
+   "start": 557.24,
+   "end": 557.64
+  },
+  {
+   "line_id": "N041d",
+   "word": "against",
+   "start": 557.64,
+   "end": 558.24
+  },
+  {
+   "line_id": "N041d",
+   "word": "the",
+   "start": 558.24,
+   "end": 558.52
+  },
+  {
+   "line_id": "N041d",
+   "word": "bank,",
+   "start": 558.52,
+   "end": 558.8
+  },
+  {
+   "line_id": "N041d",
+   "word": "interest",
+   "start": 559.22,
+   "end": 559.48
+  },
+  {
+   "line_id": "N041d",
+   "word": "rates",
+   "start": 559.48,
+   "end": 559.82
+  },
+  {
+   "line_id": "N041d",
+   "word": "for",
+   "start": 559.82,
+   "end": 560.08
+  },
+  {
+   "line_id": "N041d",
+   "word": "example.",
+   "start": 560.08,
+   "end": 560.5
+  },
+  {
+   "line_id": "N041d",
+   "word": "That",
+   "start": 560.9,
+   "end": 561.26
+  },
+  {
+   "line_id": "N041d",
+   "word": "is",
+   "start": 561.26,
+   "end": 561.62
+  },
+  {
+   "line_id": "N041d",
+   "word": "market",
+   "start": 561.62,
+   "end": 562.04
+  },
+  {
+   "line_id": "N041d",
+   "word": "risk.",
+   "start": 562.04,
+   "end": 562.48
+  },
+  {
+   "line_id": "N041d",
+   "word": "So",
+   "start": 562.92,
+   "end": 563.16
+  },
+  {
+   "line_id": "N041d",
+   "word": "one",
+   "start": 563.16,
+   "end": 563.5
+  },
+  {
+   "line_id": "N041d",
+   "word": "small",
+   "start": 563.5,
+   "end": 564.0
+  },
+  {
+   "line_id": "N041d",
+   "word": "app",
+   "start": 564.0,
+   "end": 564.3
+  },
+  {
+   "line_id": "N041d",
+   "word": "can",
+   "start": 564.3,
+   "end": 564.64
+  },
+  {
+   "line_id": "N041d",
+   "word": "carry",
+   "start": 564.64,
+   "end": 564.96
+  },
+  {
+   "line_id": "N041d",
+   "word": "all",
+   "start": 564.96,
+   "end": 565.42
+  },
+  {
+   "line_id": "N041d",
+   "word": "five.",
+   "start": 565.42,
+   "end": 565.9
+  },
+  {
+   "line_id": "N040",
+   "word": "The",
+   "start": 566.34,
+   "end": 566.68
+  },
+  {
+   "line_id": "N040",
+   "word": "bank",
+   "start": 566.68,
+   "end": 566.92
+  },
+  {
+   "line_id": "N040",
+   "word": "also",
+   "start": 566.92,
+   "end": 567.36
+  },
+  {
+   "line_id": "N040",
+   "word": "tests",
+   "start": 567.36,
+   "end": 567.78
+  },
+  {
+   "line_id": "N040",
+   "word": "its",
+   "start": 567.78,
+   "end": 568.12
+  },
+  {
+   "line_id": "N040",
+   "word": "own",
+   "start": 568.12,
+   "end": 568.44
+  },
+  {
+   "line_id": "N040",
+   "word": "walls",
+   "start": 568.44,
+   "end": 568.82
+  },
+  {
+   "line_id": "N040",
+   "word": "by",
+   "start": 568.82,
+   "end": 569.1
+  },
+  {
+   "line_id": "N040",
+   "word": "attacking",
+   "start": 569.1,
+   "end": 569.58
+  },
+  {
+   "line_id": "N040",
+   "word": "itself.",
+   "start": 569.58,
+   "end": 570.1
+  },
+  {
+   "line_id": "N040",
+   "word": "Every",
+   "start": 570.72,
+   "end": 571.06
+  },
+  {
+   "line_id": "N040",
+   "word": "six",
+   "start": 571.06,
+   "end": 571.38
+  },
+  {
+   "line_id": "N040",
+   "word": "months",
+   "start": 571.38,
+   "end": 571.7
+  },
+  {
+   "line_id": "N040",
+   "word": "it",
+   "start": 571.84,
+   "end": 572.04
+  },
+  {
+   "line_id": "N040",
+   "word": "looks",
+   "start": 572.04,
+   "end": 572.24
+  },
+  {
+   "line_id": "N040",
+   "word": "for",
+   "start": 572.24,
+   "end": 572.46
+  },
+  {
+   "line_id": "N040",
+   "word": "holes",
+   "start": 572.46,
+   "end": 572.8
+  },
+  {
+   "line_id": "N040",
+   "word": "in",
+   "start": 572.8,
+   "end": 573.04
+  },
+  {
+   "line_id": "N040",
+   "word": "its",
+   "start": 573.04,
+   "end": 573.18
+  },
+  {
+   "line_id": "N040",
+   "word": "most",
+   "start": 573.18,
+   "end": 573.6
+  },
+  {
+   "line_id": "N040",
+   "word": "important",
+   "start": 573.6,
+   "end": 574.18
+  },
+  {
+   "line_id": "N040",
+   "word": "systems,",
+   "start": 574.18,
+   "end": 574.68
+  },
+  {
+   "line_id": "N040",
+   "word": "this",
+   "start": 575.18,
+   "end": 575.5
+  },
+  {
+   "line_id": "N040",
+   "word": "is",
+   "start": 575.5,
+   "end": 575.78
+  },
+  {
+   "line_id": "N040",
+   "word": "the",
+   "start": 575.78,
+   "end": 575.98
+  },
+  {
+   "line_id": "N040",
+   "word": "vulnerability",
+   "start": 575.98,
+   "end": 576.54
+  },
+  {
+   "line_id": "N040",
+   "word": "assessment.",
+   "start": 576.54,
+   "end": 577.24
+  },
+  {
+   "line_id": "N040",
+   "word": "And",
+   "start": 577.76,
+   "end": 578.02
+  },
+  {
+   "line_id": "N040",
+   "word": "once",
+   "start": 578.02,
+   "end": 578.22
+  },
+  {
+   "line_id": "N040",
+   "word": "a",
+   "start": 578.22,
+   "end": 578.4
+  },
+  {
+   "line_id": "N040",
+   "word": "year",
+   "start": 578.4,
+   "end": 578.66
+  },
+  {
+   "line_id": "N040",
+   "word": "friendly",
+   "start": 579.14,
+   "end": 579.36
+  },
+  {
+   "line_id": "N040",
+   "word": "hackers",
+   "start": 579.36,
+   "end": 579.76
+  },
+  {
+   "line_id": "N040",
+   "word": "really",
+   "start": 579.76,
+   "end": 580.32
+  },
+  {
+   "line_id": "N040",
+   "word": "try",
+   "start": 580.32,
+   "end": 580.66
+  },
+  {
+   "line_id": "N040",
+   "word": "to",
+   "start": 580.66,
+   "end": 580.82
+  },
+  {
+   "line_id": "N040",
+   "word": "get",
+   "start": 580.82,
+   "end": 580.98
+  },
+  {
+   "line_id": "N040",
+   "word": "in,",
+   "start": 580.98,
+   "end": 581.22
+  },
+  {
+   "line_id": "N040",
+   "word": "this",
+   "start": 581.64,
+   "end": 581.9
+  },
+  {
+   "line_id": "N040",
+   "word": "is",
+   "start": 581.9,
+   "end": 582.2
+  },
+  {
+   "line_id": "N040",
+   "word": "the",
+   "start": 582.2,
+   "end": 582.4
+  },
+  {
+   "line_id": "N040",
+   "word": "penetration",
+   "start": 582.4,
+   "end": 582.92
+  },
+  {
+   "line_id": "N040",
+   "word": "test.",
+   "start": 582.92,
+   "end": 583.42
+  },
+  {
+   "line_id": "N041",
+   "word": "And",
+   "start": 583.96,
+   "end": 584.08
+  },
+  {
+   "line_id": "N041",
+   "word": "if",
+   "start": 584.08,
+   "end": 584.2
+  },
+  {
+   "line_id": "N041",
+   "word": "it",
+   "start": 584.2,
+   "end": 584.5
+  },
+  {
+   "line_id": "N041",
+   "word": "still",
+   "start": 584.5,
+   "end": 584.7
+  },
+  {
+   "line_id": "N041",
+   "word": "happens,",
+   "start": 584.7,
+   "end": 585.24
+  },
+  {
+   "line_id": "N041",
+   "word": "one",
+   "start": 585.68,
+   "end": 585.92
+  },
+  {
+   "line_id": "N041",
+   "word": "night,",
+   "start": 585.92,
+   "end": 586.26
+  },
+  {
+   "line_id": "N041",
+   "word": "at",
+   "start": 586.26,
+   "end": 586.6
+  },
+  {
+   "line_id": "N041",
+   "word": "two?",
+   "start": 586.6,
+   "end": 586.94
+  },
+  {
+   "line_id": "N041",
+   "word": "Then",
+   "start": 587.36,
+   "end": 587.68
+  },
+  {
+   "line_id": "N041",
+   "word": "a",
+   "start": 587.68,
+   "end": 587.92
+  },
+  {
+   "line_id": "N041",
+   "word": "very",
+   "start": 587.92,
+   "end": 588.34
+  },
+  {
+   "line_id": "N041",
+   "word": "short",
+   "start": 588.34,
+   "end": 588.78
+  },
+  {
+   "line_id": "N041",
+   "word": "clock",
+   "start": 588.78,
+   "end": 589.1
+  },
+  {
+   "line_id": "N041",
+   "word": "runs.",
+   "start": 589.1,
+   "end": 589.48
+  },
+  {
+   "line_id": "N041",
+   "word": "Within",
+   "start": 589.9,
+   "end": 590.2
+  },
+  {
+   "line_id": "N041",
+   "word": "six",
+   "start": 590.2,
+   "end": 590.56
+  },
+  {
+   "line_id": "N041",
+   "word": "hours",
+   "start": 590.56,
+   "end": 590.94
+  },
+  {
+   "line_id": "N041",
+   "word": "the",
+   "start": 591.22,
+   "end": 591.32
+  },
+  {
+   "line_id": "N041",
+   "word": "bank",
+   "start": 591.32,
+   "end": 591.5
+  },
+  {
+   "line_id": "N041",
+   "word": "must",
+   "start": 591.5,
+   "end": 591.92
+  },
+  {
+   "line_id": "N041",
+   "word": "report",
+   "start": 591.92,
+   "end": 592.36
+  },
+  {
+   "line_id": "N041",
+   "word": "it",
+   "start": 592.36,
+   "end": 592.58
+  },
+  {
+   "line_id": "N041",
+   "word": "to",
+   "start": 592.58,
+   "end": 592.7
+  },
+  {
+   "line_id": "N041",
+   "word": "RBI,",
+   "start": 592.7,
+   "end": 593.16
+  },
+  {
+   "line_id": "N041",
+   "word": "on",
+   "start": 593.6,
+   "end": 593.78
+  },
+  {
+   "line_id": "N041",
+   "word": "the",
+   "start": 593.78,
+   "end": 593.88
+  },
+  {
+   "line_id": "N041",
+   "word": "platform",
+   "start": 593.88,
+   "end": 594.34
+  },
+  {
+   "line_id": "N041",
+   "word": "DAKSH.",
+   "start": 594.34,
+   "end": 595.18
+  },
+  {
+   "line_id": "N041",
+   "word": "The",
+   "start": 595.18,
+   "end": 595.62
+  },
+  {
+   "line_id": "N041",
+   "word": "national",
+   "start": 595.62,
+   "end": 596.0
+  },
+  {
+   "line_id": "N041",
+   "word": "computer",
+   "start": 596.0,
+   "end": 596.54
+  },
+  {
+   "line_id": "N041",
+   "word": "emergency",
+   "start": 596.54,
+   "end": 597.14
+  },
+  {
+   "line_id": "N041",
+   "word": "team,",
+   "start": 597.14,
+   "end": 597.68
+  },
+  {
+   "line_id": "N041",
+   "word": "CERT-In,",
+   "start": 597.68,
+   "end": 598.54
+  },
+  {
+   "line_id": "N041",
+   "word": "must",
+   "start": 598.54,
+   "end": 598.66
+  },
+  {
+   "line_id": "N041",
+   "word": "be",
+   "start": 598.66,
+   "end": 598.88
+  },
+  {
+   "line_id": "N041",
+   "word": "told",
+   "start": 598.88,
+   "end": 599.1
+  },
+  {
+   "line_id": "N041",
+   "word": "as",
+   "start": 599.1,
+   "end": 599.28
+  },
+  {
+   "line_id": "N041",
+   "word": "well.",
+   "start": 599.28,
+   "end": 599.56
+  },
+  {
+   "line_id": "N041c",
+   "word": "For",
+   "start": 599.92,
+   "end": 600.22
+  },
+  {
+   "line_id": "N041c",
+   "word": "CERT-In",
+   "start": 600.22,
+   "end": 600.92
+  },
+  {
+   "line_id": "N041c",
+   "word": "the",
+   "start": 600.92,
+   "end": 601.04
+  },
+  {
+   "line_id": "N041c",
+   "word": "clock",
+   "start": 601.04,
+   "end": 601.24
+  },
+  {
+   "line_id": "N041c",
+   "word": "is",
+   "start": 601.24,
+   "end": 601.5
+  },
+  {
+   "line_id": "N041c",
+   "word": "also",
+   "start": 601.5,
+   "end": 601.92
+  },
+  {
+   "line_id": "N041c",
+   "word": "six",
+   "start": 601.92,
+   "end": 602.24
+  },
+  {
+   "line_id": "N041c",
+   "word": "hours.",
+   "start": 602.24,
+   "end": 602.6
+  },
+  {
+   "line_id": "N041c",
+   "word": "And",
+   "start": 602.6,
+   "end": 603.22
+  },
+  {
+   "line_id": "N041c",
+   "word": "it",
+   "start": 603.22,
+   "end": 603.34
+  },
+  {
+   "line_id": "N041c",
+   "word": "wants",
+   "start": 603.34,
+   "end": 603.58
+  },
+  {
+   "line_id": "N041c",
+   "word": "one",
+   "start": 603.58,
+   "end": 603.96
+  },
+  {
+   "line_id": "N041c",
+   "word": "more",
+   "start": 603.96,
+   "end": 604.24
+  },
+  {
+   "line_id": "N041c",
+   "word": "thing.",
+   "start": 604.24,
+   "end": 604.54
+  },
+  {
+   "line_id": "N041c",
+   "word": "The",
+   "start": 604.9,
+   "end": 605.2
+  },
+  {
+   "line_id": "N041c",
+   "word": "bank",
+   "start": 605.2,
+   "end": 605.42
+  },
+  {
+   "line_id": "N041c",
+   "word": "must",
+   "start": 605.42,
+   "end": 605.84
+  },
+  {
+   "line_id": "N041c",
+   "word": "keep",
+   "start": 605.84,
+   "end": 606.14
+  },
+  {
+   "line_id": "N041c",
+   "word": "the",
+   "start": 606.14,
+   "end": 606.34
+  },
+  {
+   "line_id": "N041c",
+   "word": "logs",
+   "start": 606.34,
+   "end": 606.54
+  },
+  {
+   "line_id": "N041c",
+   "word": "of",
+   "start": 606.54,
+   "end": 606.74
+  },
+  {
+   "line_id": "N041c",
+   "word": "its",
+   "start": 606.74,
+   "end": 606.88
+  },
+  {
+   "line_id": "N041c",
+   "word": "computers",
+   "start": 606.88,
+   "end": 607.32
+  },
+  {
+   "line_id": "N041c",
+   "word": "for",
+   "start": 607.32,
+   "end": 607.72
+  },
+  {
+   "line_id": "N041c",
+   "word": "a",
+   "start": 607.72,
+   "end": 607.72
+  },
+  {
+   "line_id": "N041c",
+   "word": "hundred",
+   "start": 607.72,
+   "end": 607.72
+  },
+  {
+   "line_id": "N041c",
+   "word": "and",
+   "start": 607.72,
+   "end": 607.72
+  },
+  {
+   "line_id": "N041c",
+   "word": "eighty",
+   "start": 607.72,
+   "end": 608.36
+  },
+  {
+   "line_id": "N041c",
+   "word": "days,",
+   "start": 608.36,
+   "end": 609.12
+  },
+  {
+   "line_id": "N041c",
+   "word": "and",
+   "start": 609.52,
+   "end": 609.86
+  },
+  {
+   "line_id": "N041c",
+   "word": "it",
+   "start": 609.86,
+   "end": 610.22
+  },
+  {
+   "line_id": "N041c",
+   "word": "must",
+   "start": 610.22,
+   "end": 610.54
+  },
+  {
+   "line_id": "N041c",
+   "word": "keep",
+   "start": 610.54,
+   "end": 610.82
+  },
+  {
+   "line_id": "N041c",
+   "word": "them",
+   "start": 610.82,
+   "end": 611.06
+  },
+  {
+   "line_id": "N041c",
+   "word": "in",
+   "start": 611.06,
+   "end": 611.38
+  },
+  {
+   "line_id": "N041c",
+   "word": "India.",
+   "start": 611.38,
+   "end": 611.88
+  },
+  {
+   "line_id": "N042",
+   "word": "So",
+   "start": 612.36,
+   "end": 612.58
+  },
+  {
+   "line_id": "N042",
+   "word": "much",
+   "start": 612.58,
+   "end": 612.76
+  },
+  {
+   "line_id": "N042",
+   "word": "for",
+   "start": 612.76,
+   "end": 613.04
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 613.04,
+   "end": 613.16
+  },
+  {
+   "line_id": "N042",
+   "word": "bank.",
+   "start": 613.16,
+   "end": 613.4
+  },
+  {
+   "line_id": "N042",
+   "word": "And",
+   "start": 613.9,
+   "end": 614.0
+  },
+  {
+   "line_id": "N042",
+   "word": "what",
+   "start": 614.0,
+   "end": 614.14
+  },
+  {
+   "line_id": "N042",
+   "word": "about",
+   "start": 614.14,
+   "end": 614.32
+  },
+  {
+   "line_id": "N042",
+   "word": "you,",
+   "start": 614.32,
+   "end": 614.7
+  },
+  {
+   "line_id": "N042",
+   "word": "when",
+   "start": 614.7,
+   "end": 615.12
+  },
+  {
+   "line_id": "N042",
+   "word": "you",
+   "start": 615.12,
+   "end": 615.4
+  },
+  {
+   "line_id": "N042",
+   "word": "are",
+   "start": 615.4,
+   "end": 615.56
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 615.56,
+   "end": 615.7
+  },
+  {
+   "line_id": "N042",
+   "word": "customer?",
+   "start": 615.7,
+   "end": 616.02
+  },
+  {
+   "line_id": "N042",
+   "word": "No",
+   "start": 616.48,
+   "end": 616.76
+  },
+  {
+   "line_id": "N042",
+   "word": "link",
+   "start": 616.76,
+   "end": 617.0
+  },
+  {
+   "line_id": "N042",
+   "word": "from",
+   "start": 617.0,
+   "end": 617.32
+  },
+  {
+   "line_id": "N042",
+   "word": "a",
+   "start": 617.32,
+   "end": 617.48
+  },
+  {
+   "line_id": "N042",
+   "word": "stranger.",
+   "start": 617.48,
+   "end": 617.86
+  },
+  {
+   "line_id": "N042",
+   "word": "No",
+   "start": 618.24,
+   "end": 618.56
+  },
+  {
+   "line_id": "N042",
+   "word": "OTP",
+   "start": 618.56,
+   "end": 619.0
+  },
+  {
+   "line_id": "N042",
+   "word": "and",
+   "start": 619.0,
+   "end": 619.52
+  },
+  {
+   "line_id": "N042",
+   "word": "no",
+   "start": 619.52,
+   "end": 619.84
+  },
+  {
+   "line_id": "N042",
+   "word": "PIN",
+   "start": 619.84,
+   "end": 620.1
+  },
+  {
+   "line_id": "N042",
+   "word": "to",
+   "start": 620.1,
+   "end": 620.42
+  },
+  {
+   "line_id": "N042",
+   "word": "anybody.",
+   "start": 620.42,
+   "end": 620.96
+  },
+  {
+   "line_id": "N042",
+   "word": "And",
+   "start": 621.42,
+   "end": 621.64
+  },
+  {
+   "line_id": "N042",
+   "word": "if",
+   "start": 621.64,
+   "end": 621.76
+  },
+  {
+   "line_id": "N042",
+   "word": "your",
+   "start": 621.76,
+   "end": 621.92
+  },
+  {
+   "line_id": "N042",
+   "word": "money",
+   "start": 621.92,
+   "end": 622.1
+  },
+  {
+   "line_id": "N042",
+   "word": "goes,",
+   "start": 622.1,
+   "end": 622.5
+  },
+  {
+   "line_id": "N042",
+   "word": "block",
+   "start": 622.82,
+   "end": 623.06
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 623.06,
+   "end": 623.3
+  },
+  {
+   "line_id": "N042",
+   "word": "card",
+   "start": 623.3,
+   "end": 623.58
+  },
+  {
+   "line_id": "N042",
+   "word": "and",
+   "start": 623.58,
+   "end": 623.88
+  },
+  {
+   "line_id": "N042",
+   "word": "call",
+   "start": 623.88,
+   "end": 624.18
+  },
+  {
+   "line_id": "N042",
+   "word": "nineteen",
+   "start": 624.18,
+   "end": 624.479
+  },
+  {
+   "line_id": "N042",
+   "word": "thirty.",
+   "start": 624.479,
+   "end": 624.74
+  },
+  {
+   "line_id": "N042",
+   "word": "The",
+   "start": 625.4,
+   "end": 625.72
+  },
+  {
+   "line_id": "N042",
+   "word": "faster",
+   "start": 625.72,
+   "end": 626.02
+  },
+  {
+   "line_id": "N042",
+   "word": "you",
+   "start": 626.02,
+   "end": 626.3
+  },
+  {
+   "line_id": "N042",
+   "word": "call,",
+   "start": 626.3,
+   "end": 626.6
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 626.8,
+   "end": 626.94
+  },
+  {
+   "line_id": "N042",
+   "word": "better",
+   "start": 626.94,
+   "end": 627.28
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 627.28,
+   "end": 627.48
+  },
+  {
+   "line_id": "N042",
+   "word": "chance",
+   "start": 627.48,
+   "end": 627.7
+  },
+  {
+   "line_id": "N042",
+   "word": "that",
+   "start": 627.7,
+   "end": 627.98
+  },
+  {
+   "line_id": "N042",
+   "word": "the",
+   "start": 627.98,
+   "end": 628.1
+  },
+  {
+   "line_id": "N042",
+   "word": "money",
+   "start": 628.1,
+   "end": 628.28
+  },
+  {
+   "line_id": "N042",
+   "word": "can",
+   "start": 628.28,
+   "end": 628.54
+  },
+  {
+   "line_id": "N042",
+   "word": "still",
+   "start": 628.54,
+   "end": 628.9
+  },
+  {
+   "line_id": "N042",
+   "word": "be",
+   "start": 628.9,
+   "end": 629.1
+  },
+  {
+   "line_id": "N042",
+   "word": "stopped.",
+   "start": 629.1,
+   "end": 629.46
+  },
+  {
+   "line_id": "N043",
+   "word": "One",
+   "start": 629.46,
+   "end": 630.2
+  },
+  {
+   "line_id": "N043",
+   "word": "more",
+   "start": 630.2,
+   "end": 630.48
+  },
+  {
+   "line_id": "N043",
+   "word": "warning,",
+   "start": 630.48,
+   "end": 630.8
+  },
+  {
+   "line_id": "N043",
+   "word": "for",
+   "start": 630.8,
+   "end": 631.24
+  },
+  {
+   "line_id": "N043",
+   "word": "your",
+   "start": 631.24,
+   "end": 631.4
+  },
+  {
+   "line_id": "N043",
+   "word": "children",
+   "start": 631.4,
+   "end": 631.74
+  },
+  {
+   "line_id": "N043",
+   "word": "too.",
+   "start": 631.74,
+   "end": 632.2
+  },
+  {
+   "line_id": "N043",
+   "word": "Somebody",
+   "start": 632.82,
+   "end": 633.08
+  },
+  {
+   "line_id": "N043",
+   "word": "offers",
+   "start": 633.08,
+   "end": 633.42
+  },
+  {
+   "line_id": "N043",
+   "word": "you",
+   "start": 633.42,
+   "end": 633.64
+  },
+  {
+   "line_id": "N043",
+   "word": "a",
+   "start": 633.64,
+   "end": 633.8
+  },
+  {
+   "line_id": "N043",
+   "word": "small",
+   "start": 633.8,
+   "end": 634.12
+  },
+  {
+   "line_id": "N043",
+   "word": "commission",
+   "start": 634.12,
+   "end": 634.52
+  },
+  {
+   "line_id": "N043",
+   "word": "for",
+   "start": 634.52,
+   "end": 634.86
+  },
+  {
+   "line_id": "N043",
+   "word": "letting",
+   "start": 634.86,
+   "end": 635.1
+  },
+  {
+   "line_id": "N043",
+   "word": "his",
+   "start": 635.1,
+   "end": 635.48
+  },
+  {
+   "line_id": "N043",
+   "word": "money",
+   "start": 635.48,
+   "end": 635.76
+  },
+  {
+   "line_id": "N043",
+   "word": "pass",
+   "start": 635.76,
+   "end": 636.12
+  },
+  {
+   "line_id": "N043",
+   "word": "through",
+   "start": 636.12,
+   "end": 636.42
+  },
+  {
+   "line_id": "N043",
+   "word": "your",
+   "start": 636.42,
+   "end": 636.74
+  },
+  {
+   "line_id": "N043",
+   "word": "account.",
+   "start": 636.74,
+   "end": 637.16
+  },
+  {
+   "line_id": "N043",
+   "word": "Say",
+   "start": 637.74,
+   "end": 637.94
+  },
+  {
+   "line_id": "N043",
+   "word": "no.",
+   "start": 637.94,
+   "end": 638.46
+  },
+  {
+   "line_id": "N043",
+   "word": "You",
+   "start": 638.78,
+   "end": 639.08
+  },
+  {
+   "line_id": "N043",
+   "word": "would",
+   "start": 639.08,
+   "end": 639.2
+  },
+  {
+   "line_id": "N043",
+   "word": "be",
+   "start": 639.2,
+   "end": 639.42
+  },
+  {
+   "line_id": "N043",
+   "word": "a",
+   "start": 639.42,
+   "end": 639.66
+  },
+  {
+   "line_id": "N043",
+   "word": "money",
+   "start": 639.66,
+   "end": 640.0
+  },
+  {
+   "line_id": "N043",
+   "word": "mule,",
+   "start": 640.0,
+   "end": 640.32
+  },
+  {
+   "line_id": "N043",
+   "word": "and",
+   "start": 640.32,
+   "end": 640.78
+  },
+  {
+   "line_id": "N043",
+   "word": "the",
+   "start": 640.78,
+   "end": 640.9
+  },
+  {
+   "line_id": "N043",
+   "word": "police",
+   "start": 640.9,
+   "end": 641.24
+  },
+  {
+   "line_id": "N043",
+   "word": "come",
+   "start": 641.24,
+   "end": 641.68
+  },
+  {
+   "line_id": "N043",
+   "word": "to",
+   "start": 641.68,
+   "end": 641.86
+  },
+  {
+   "line_id": "N043",
+   "word": "you",
+   "start": 641.86,
+   "end": 642.16
+  },
+  {
+   "line_id": "N043",
+   "word": "first.",
+   "start": 642.16,
+   "end": 642.52
+  },
+  {
+   "line_id": "N044",
+   "word": "Two",
+   "start": 643.08,
+   "end": 643.18
+  },
+  {
+   "line_id": "N044",
+   "word": "numbers,",
+   "start": 643.18,
+   "end": 643.5
+  },
+  {
+   "line_id": "N044",
+   "word": "quickly.",
+   "start": 643.5,
+   "end": 643.98
+  },
+  {
+   "line_id": "N044",
+   "word": "How",
+   "start": 644.6,
+   "end": 644.76
+  },
+  {
+   "line_id": "N044",
+   "word": "often",
+   "start": 644.76,
+   "end": 645.1
+  },
+  {
+   "line_id": "N044",
+   "word": "is",
+   "start": 645.1,
+   "end": 645.34
+  },
+  {
+   "line_id": "N044",
+   "word": "the",
+   "start": 645.34,
+   "end": 645.48
+  },
+  {
+   "line_id": "N044",
+   "word": "vulnerability",
+   "start": 645.48,
+   "end": 645.98
+  },
+  {
+   "line_id": "N044",
+   "word": "assessment?",
+   "start": 645.98,
+   "end": 646.56
+  },
+  {
+   "line_id": "N044",
+   "word": "And",
+   "start": 647.2,
+   "end": 647.36
+  },
+  {
+   "line_id": "N044",
+   "word": "after",
+   "start": 647.36,
+   "end": 647.74
+  },
+  {
+   "line_id": "N044",
+   "word": "an",
+   "start": 647.88,
+   "end": 647.96
+  },
+  {
+   "line_id": "N044",
+   "word": "attack,",
+   "start": 647.96,
+   "end": 648.28
+  },
+  {
+   "line_id": "N044",
+   "word": "how",
+   "start": 648.66,
+   "end": 648.78
+  },
+  {
+   "line_id": "N044",
+   "word": "many",
+   "start": 648.78,
+   "end": 649.0
+  },
+  {
+   "line_id": "N044",
+   "word": "hours",
+   "start": 649.0,
+   "end": 649.36
+  },
+  {
+   "line_id": "N044",
+   "word": "does",
+   "start": 649.36,
+   "end": 649.6
+  },
+  {
+   "line_id": "N044",
+   "word": "the",
+   "start": 649.6,
+   "end": 649.76
+  },
+  {
+   "line_id": "N044",
+   "word": "bank",
+   "start": 649.76,
+   "end": 649.96
+  },
+  {
+   "line_id": "N044",
+   "word": "have",
+   "start": 649.96,
+   "end": 650.26
+  },
+  {
+   "line_id": "N044",
+   "word": "to",
+   "start": 650.26,
+   "end": 650.44
+  },
+  {
+   "line_id": "N044",
+   "word": "tell",
+   "start": 650.44,
+   "end": 650.72
+  },
+  {
+   "line_id": "N044",
+   "word": "RBI?",
+   "start": 650.72,
+   "end": 651.12
+  },
+  {
+   "line_id": "N045",
+   "word": "Six",
+   "start": 660.9,
+   "end": 661.12
+  },
+  {
+   "line_id": "N045",
+   "word": "months,",
+   "start": 661.12,
+   "end": 661.46
+  },
+  {
+   "line_id": "N045",
+   "word": "and",
+   "start": 661.46,
+   "end": 661.98
+  },
+  {
+   "line_id": "N045",
+   "word": "six",
+   "start": 661.98,
+   "end": 662.3
+  },
+  {
+   "line_id": "N045",
+   "word": "hours.",
+   "start": 662.3,
+   "end": 662.74
+  },
+  {
+   "line_id": "N046",
+   "word": "Now",
+   "start": 663.114,
+   "end": 663.354
+  },
+  {
+   "line_id": "N046",
+   "word": "you",
+   "start": 663.354,
+   "end": 663.754
+  },
+  {
+   "line_id": "N046",
+   "word": "sit",
+   "start": 663.754,
+   "end": 663.974
+  },
+  {
+   "line_id": "N046",
+   "word": "at",
+   "start": 663.974,
+   "end": 664.154
+  },
+  {
+   "line_id": "N046",
+   "word": "the",
+   "start": 664.154,
+   "end": 664.274
+  },
+  {
+   "line_id": "N046",
+   "word": "desk,",
+   "start": 664.274,
+   "end": 664.594
+  },
+  {
+   "line_id": "N046",
+   "word": "and",
+   "start": 664.594,
+   "end": 664.974
+  },
+  {
+   "line_id": "N046",
+   "word": "I",
+   "start": 664.974,
+   "end": 665.274
+  },
+  {
+   "line_id": "N046",
+   "word": "only",
+   "start": 665.274,
+   "end": 665.654
+  },
+  {
+   "line_id": "N046",
+   "word": "tell",
+   "start": 665.654,
+   "end": 665.954
+  },
+  {
+   "line_id": "N046",
+   "word": "the",
+   "start": 665.954,
+   "end": 666.134
+  },
+  {
+   "line_id": "N046",
+   "word": "story.",
+   "start": 666.134,
+   "end": 666.414
+  },
+  {
+   "line_id": "N046",
+   "word": "We",
+   "start": 667.234,
+   "end": 667.254
+  },
+  {
+   "line_id": "N046",
+   "word": "are",
+   "start": 667.254,
+   "end": 667.394
+  },
+  {
+   "line_id": "N046",
+   "word": "at",
+   "start": 667.394,
+   "end": 667.674
+  },
+  {
+   "line_id": "N046",
+   "word": "Dhansiri",
+   "start": 667.674,
+   "end": 668.074
+  },
+  {
+   "line_id": "N046",
+   "word": "Bank",
+   "start": 668.074,
+   "end": 668.374
+  },
+  {
+   "line_id": "N046",
+   "word": "in",
+   "start": 668.374,
+   "end": 668.674
+  },
+  {
+   "line_id": "N046",
+   "word": "Silchar,",
+   "start": 668.674,
+   "end": 669.134
+  },
+  {
+   "line_id": "N046",
+   "word": "on",
+   "start": 669.134,
+   "end": 669.574
+  },
+  {
+   "line_id": "N046",
+   "word": "a",
+   "start": 669.574,
+   "end": 669.734
+  },
+  {
+   "line_id": "N046",
+   "word": "Friday",
+   "start": 669.734,
+   "end": 670.054
+  },
+  {
+   "line_id": "N046",
+   "word": "afternoon.",
+   "start": 670.054,
+   "end": 670.574
+  },
+  {
+   "line_id": "N047",
+   "word": "Tripti",
+   "start": 671.294,
+   "end": 671.574
+  },
+  {
+   "line_id": "N047",
+   "word": "gets",
+   "start": 671.574,
+   "end": 671.814
+  },
+  {
+   "line_id": "N047",
+   "word": "an",
+   "start": 671.814,
+   "end": 672.054
+  },
+  {
+   "line_id": "N047",
+   "word": "SMS.",
+   "start": 672.054,
+   "end": 672.474
+  },
+  {
+   "line_id": "N047",
+   "word": "Your",
+   "start": 673.254,
+   "end": 673.254
+  },
+  {
+   "line_id": "N047",
+   "word": "account",
+   "start": 673.254,
+   "end": 673.534
+  },
+  {
+   "line_id": "N047",
+   "word": "closes",
+   "start": 673.534,
+   "end": 673.934
+  },
+  {
+   "line_id": "N047",
+   "word": "in",
+   "start": 673.934,
+   "end": 674.214
+  },
+  {
+   "line_id": "N047",
+   "word": "two",
+   "start": 674.214,
+   "end": 674.434
+  },
+  {
+   "line_id": "N047",
+   "word": "hours,",
+   "start": 674.434,
+   "end": 674.794
+  },
+  {
+   "line_id": "N047",
+   "word": "click",
+   "start": 675.174,
+   "end": 675.314
+  },
+  {
+   "line_id": "N047",
+   "word": "here.",
+   "start": 675.314,
+   "end": 675.614
+  },
+  {
+   "line_id": "N047",
+   "word": "She",
+   "start": 676.074,
+   "end": 676.214
+  },
+  {
+   "line_id": "N047",
+   "word": "clicks,",
+   "start": 676.214,
+   "end": 676.514
+  },
+  {
+   "line_id": "N047",
+   "word": "and",
+   "start": 676.514,
+   "end": 676.974
+  },
+  {
+   "line_id": "N047",
+   "word": "types",
+   "start": 676.974,
+   "end": 677.274
+  },
+  {
+   "line_id": "N047",
+   "word": "in",
+   "start": 677.274,
+   "end": 677.474
+  },
+  {
+   "line_id": "N047",
+   "word": "her",
+   "start": 677.474,
+   "end": 677.634
+  },
+  {
+   "line_id": "N047",
+   "word": "login.",
+   "start": 677.634,
+   "end": 677.874
+  },
+  {
+   "line_id": "N047",
+   "word": "What",
+   "start": 678.394,
+   "end": 678.514
+  },
+  {
+   "line_id": "N047",
+   "word": "was",
+   "start": 678.514,
+   "end": 678.674
+  },
+  {
+   "line_id": "N047",
+   "word": "that?",
+   "start": 678.674,
+   "end": 678.954
+  },
+  {
+   "line_id": "N048",
+   "word": "Smishing.",
+   "start": 684.494,
+   "end": 684.814
+  },
+  {
+   "line_id": "N049",
+   "word": "An",
+   "start": 685.354,
+   "end": 685.514
+  },
+  {
+   "line_id": "N049",
+   "word": "hour",
+   "start": 685.514,
+   "end": 685.794
+  },
+  {
+   "line_id": "N049",
+   "word": "later",
+   "start": 685.794,
+   "end": 686.214
+  },
+  {
+   "line_id": "N049",
+   "word": "her",
+   "start": 686.214,
+   "end": 686.554
+  },
+  {
+   "line_id": "N049",
+   "word": "phone",
+   "start": 686.554,
+   "end": 686.834
+  },
+  {
+   "line_id": "N049",
+   "word": "has",
+   "start": 686.834,
+   "end": 687.094
+  },
+  {
+   "line_id": "N049",
+   "word": "no",
+   "start": 687.094,
+   "end": 687.454
+  },
+  {
+   "line_id": "N049",
+   "word": "network",
+   "start": 687.454,
+   "end": 687.814
+  },
+  {
+   "line_id": "N049",
+   "word": "any",
+   "start": 687.814,
+   "end": 687.957
+  },
+  {
+   "line_id": "N049",
+   "word": "more,",
+   "start": 687.957,
+   "end": 688.194
+  },
+  {
+   "line_id": "N049",
+   "word": "and",
+   "start": 688.194,
+   "end": 688.714
+  },
+  {
+   "line_id": "N049",
+   "word": "four",
+   "start": 688.714,
+   "end": 689.034
+  },
+  {
+   "line_id": "N049",
+   "word": "and",
+   "start": 689.034,
+   "end": 689.174
+  },
+  {
+   "line_id": "N049",
+   "word": "a",
+   "start": 689.174,
+   "end": 689.414
+  },
+  {
+   "line_id": "N049",
+   "word": "half",
+   "start": 689.414,
+   "end": 689.514
+  },
+  {
+   "line_id": "N049",
+   "word": "lakh",
+   "start": 689.514,
+   "end": 689.894
+  },
+  {
+   "line_id": "N049",
+   "word": "rupees",
+   "start": 689.894,
+   "end": 690.374
+  },
+  {
+   "line_id": "N049",
+   "word": "leave",
+   "start": 690.374,
+   "end": 690.614
+  },
+  {
+   "line_id": "N049",
+   "word": "her",
+   "start": 690.614,
+   "end": 690.794
+  },
+  {
+   "line_id": "N049",
+   "word": "account.",
+   "start": 690.794,
+   "end": 691.154
+  },
+  {
+   "line_id": "N049",
+   "word": "How",
+   "start": 691.574,
+   "end": 691.814
+  },
+  {
+   "line_id": "N049",
+   "word": "did",
+   "start": 691.814,
+   "end": 691.954
+  },
+  {
+   "line_id": "N049",
+   "word": "they",
+   "start": 691.954,
+   "end": 692.114
+  },
+  {
+   "line_id": "N049",
+   "word": "get",
+   "start": 692.114,
+   "end": 692.254
+  },
+  {
+   "line_id": "N049",
+   "word": "the",
+   "start": 692.254,
+   "end": 692.414
+  },
+  {
+   "line_id": "N049",
+   "word": "OTP?",
+   "start": 692.414,
+   "end": 692.754
+  },
+  {
+   "line_id": "N050",
+   "word": "With",
+   "start": 699.254,
+   "end": 699.374
+  },
+  {
+   "line_id": "N050",
+   "word": "a",
+   "start": 699.374,
+   "end": 699.554
+  },
+  {
+   "line_id": "N050",
+   "word": "second",
+   "start": 699.554,
+   "end": 699.954
+  },
+  {
+   "line_id": "N050",
+   "word": "SIM.",
+   "start": 699.954,
+   "end": 700.294
+  },
+  {
+   "line_id": "N050",
+   "word": "SIM",
+   "start": 700.934,
+   "end": 701.054
+  },
+  {
+   "line_id": "N050",
+   "word": "swapping.",
+   "start": 701.054,
+   "end": 701.394
+  },
+  {
+   "line_id": "N051",
+   "word": "She",
+   "start": 701.894,
+   "end": 702.054
+  },
+  {
+   "line_id": "N051",
+   "word": "wants",
+   "start": 702.054,
+   "end": 702.234
+  },
+  {
+   "line_id": "N051",
+   "word": "to",
+   "start": 702.234,
+   "end": 702.454
+  },
+  {
+   "line_id": "N051",
+   "word": "look",
+   "start": 702.454,
+   "end": 702.574
+  },
+  {
+   "line_id": "N051",
+   "word": "at",
+   "start": 702.574,
+   "end": 702.734
+  },
+  {
+   "line_id": "N051",
+   "word": "her",
+   "start": 702.734,
+   "end": 702.854
+  },
+  {
+   "line_id": "N051",
+   "word": "account",
+   "start": 702.854,
+   "end": 703.134
+  },
+  {
+   "line_id": "N051",
+   "word": "from",
+   "start": 703.134,
+   "end": 703.354
+  },
+  {
+   "line_id": "N051",
+   "word": "another",
+   "start": 703.354,
+   "end": 703.674
+  },
+  {
+   "line_id": "N051",
+   "word": "computer,",
+   "start": 703.674,
+   "end": 704.114
+  },
+  {
+   "line_id": "N051",
+   "word": "but",
+   "start": 704.454,
+   "end": 704.574
+  },
+  {
+   "line_id": "N051",
+   "word": "the",
+   "start": 704.574,
+   "end": 704.734
+  },
+  {
+   "line_id": "N051",
+   "word": "bank's",
+   "start": 704.734,
+   "end": 705.134
+  },
+  {
+   "line_id": "N051",
+   "word": "website",
+   "start": 705.134,
+   "end": 705.514
+  },
+  {
+   "line_id": "N051",
+   "word": "is",
+   "start": 705.514,
+   "end": 705.834
+  },
+  {
+   "line_id": "N051",
+   "word": "dead.",
+   "start": 705.834,
+   "end": 706.194
+  },
+  {
+   "line_id": "N051",
+   "word": "Thousands",
+   "start": 706.754,
+   "end": 706.954
+  },
+  {
+   "line_id": "N051",
+   "word": "of",
+   "start": 706.954,
+   "end": 707.294
+  },
+  {
+   "line_id": "N051",
+   "word": "machines",
+   "start": 707.294,
+   "end": 707.614
+  },
+  {
+   "line_id": "N051",
+   "word": "call",
+   "start": 707.614,
+   "end": 707.934
+  },
+  {
+   "line_id": "N051",
+   "word": "it",
+   "start": 707.934,
+   "end": 708.074
+  },
+  {
+   "line_id": "N051",
+   "word": "at",
+   "start": 708.074,
+   "end": 708.214
+  },
+  {
+   "line_id": "N051",
+   "word": "the",
+   "start": 708.214,
+   "end": 708.374
+  },
+  {
+   "line_id": "N051",
+   "word": "same",
+   "start": 708.374,
+   "end": 708.614
+  },
+  {
+   "line_id": "N051",
+   "word": "time.",
+   "start": 708.614,
+   "end": 709.054
+  },
+  {
+   "line_id": "N051",
+   "word": "Is",
+   "start": 709.294,
+   "end": 709.414
+  },
+  {
+   "line_id": "N051",
+   "word": "this",
+   "start": 709.414,
+   "end": 709.614
+  },
+  {
+   "line_id": "N051",
+   "word": "an",
+   "start": 709.614,
+   "end": 709.854
+  },
+  {
+   "line_id": "N051",
+   "word": "APT?",
+   "start": 709.854,
+   "end": 710.354
+  },
+  {
+   "line_id": "N052",
+   "word": "No,",
+   "start": 715.714,
+   "end": 716.054
+  },
+  {
+   "line_id": "N052",
+   "word": "a",
+   "start": 716.534,
+   "end": 716.554
+  },
+  {
+   "line_id": "N052",
+   "word": "DDoS.",
+   "start": 716.554,
+   "end": 717.214
+  },
+  {
+   "line_id": "N052",
+   "word": "An",
+   "start": 717.774,
+   "end": 717.874
+  },
+  {
+   "line_id": "N052",
+   "word": "APT",
+   "start": 717.874,
+   "end": 718.454
+  },
+  {
+   "line_id": "N052",
+   "word": "would",
+   "start": 718.454,
+   "end": 718.674
+  },
+  {
+   "line_id": "N052",
+   "word": "not",
+   "start": 718.674,
+   "end": 718.954
+  },
+  {
+   "line_id": "N052",
+   "word": "make",
+   "start": 718.954,
+   "end": 719.174
+  },
+  {
+   "line_id": "N052",
+   "word": "a",
+   "start": 719.174,
+   "end": 719.354
+  },
+  {
+   "line_id": "N052",
+   "word": "sound.",
+   "start": 719.354,
+   "end": 719.694
+  },
+  {
+   "line_id": "N053",
+   "word": "In",
+   "start": 720.074,
+   "end": 720.194
+  },
+  {
+   "line_id": "N053",
+   "word": "the",
+   "start": 720.194,
+   "end": 720.294
+  },
+  {
+   "line_id": "N053",
+   "word": "back",
+   "start": 720.294,
+   "end": 720.494
+  },
+  {
+   "line_id": "N053",
+   "word": "office",
+   "start": 720.494,
+   "end": 720.914
+  },
+  {
+   "line_id": "N053",
+   "word": "Partha",
+   "start": 721.234,
+   "end": 721.474
+  },
+  {
+   "line_id": "N053",
+   "word": "opens",
+   "start": 721.474,
+   "end": 721.834
+  },
+  {
+   "line_id": "N053",
+   "word": "an",
+   "start": 721.834,
+   "end": 722.074
+  },
+  {
+   "line_id": "N053",
+   "word": "email.",
+   "start": 722.074,
+   "end": 722.354
+  },
+  {
+   "line_id": "N053",
+   "word": "New",
+   "start": 722.974,
+   "end": 723.134
+  },
+  {
+   "line_id": "N053",
+   "word": "salary",
+   "start": 723.134,
+   "end": 723.494
+  },
+  {
+   "line_id": "N053",
+   "word": "list.",
+   "start": 723.494,
+   "end": 723.934
+  },
+  {
+   "line_id": "N053",
+   "word": "He",
+   "start": 724.314,
+   "end": 724.434
+  },
+  {
+   "line_id": "N053",
+   "word": "clicks",
+   "start": 724.434,
+   "end": 724.674
+  },
+  {
+   "line_id": "N053",
+   "word": "on",
+   "start": 724.674,
+   "end": 724.894
+  },
+  {
+   "line_id": "N053",
+   "word": "it,",
+   "start": 724.894,
+   "end": 725.074
+  },
+  {
+   "line_id": "N053",
+   "word": "and",
+   "start": 725.214,
+   "end": 725.374
+  },
+  {
+   "line_id": "N053",
+   "word": "all",
+   "start": 725.374,
+   "end": 725.694
+  },
+  {
+   "line_id": "N053",
+   "word": "files",
+   "start": 725.694,
+   "end": 726.074
+  },
+  {
+   "line_id": "N053",
+   "word": "are",
+   "start": 726.074,
+   "end": 726.314
+  },
+  {
+   "line_id": "N053",
+   "word": "locked.",
+   "start": 726.314,
+   "end": 726.554
+  },
+  {
+   "line_id": "N053",
+   "word": "On",
+   "start": 726.974,
+   "end": 727.094
+  },
+  {
+   "line_id": "N053",
+   "word": "his",
+   "start": 727.094,
+   "end": 727.234
+  },
+  {
+   "line_id": "N053",
+   "word": "screen",
+   "start": 727.234,
+   "end": 727.674
+  },
+  {
+   "line_id": "N053",
+   "word": "there",
+   "start": 727.794,
+   "end": 728.054
+  },
+  {
+   "line_id": "N053",
+   "word": "is",
+   "start": 728.054,
+   "end": 728.174
+  },
+  {
+   "line_id": "N053",
+   "word": "a",
+   "start": 728.174,
+   "end": 728.334
+  },
+  {
+   "line_id": "N053",
+   "word": "price.",
+   "start": 728.334,
+   "end": 728.594
+  },
+  {
+   "line_id": "N053",
+   "word": "And",
+   "start": 729.094,
+   "end": 729.214
+  },
+  {
+   "line_id": "N053",
+   "word": "this",
+   "start": 729.214,
+   "end": 729.374
+  },
+  {
+   "line_id": "N053",
+   "word": "one?",
+   "start": 729.374,
+   "end": 729.609
+  },
+  {
+   "line_id": "N054",
+   "word": "Ransomware.",
+   "start": 735.919,
+   "end": 736.674
+  },
+  {
+   "line_id": "N055",
+   "word": "Close",
+   "start": 737.154,
+   "end": 737.354
+  },
+  {
+   "line_id": "N055",
+   "word": "the",
+   "start": 737.354,
+   "end": 737.594
+  },
+  {
+   "line_id": "N055",
+   "word": "three",
+   "start": 737.594,
+   "end": 737.914
+  },
+  {
+   "line_id": "N055",
+   "word": "doors",
+   "start": 737.914,
+   "end": 738.174
+  },
+  {
+   "line_id": "N055",
+   "word": "with",
+   "start": 738.174,
+   "end": 738.434
+  },
+  {
+   "line_id": "N055",
+   "word": "me.",
+   "start": 738.434,
+   "end": 738.654
+  },
+  {
+   "line_id": "N055",
+   "word": "Who",
+   "start": 738.914,
+   "end": 739.134
+  },
+  {
+   "line_id": "N055",
+   "word": "comes",
+   "start": 739.134,
+   "end": 739.354
+  },
+  {
+   "line_id": "N055",
+   "word": "through",
+   "start": 739.354,
+   "end": 739.634
+  },
+  {
+   "line_id": "N055",
+   "word": "the",
+   "start": 739.634,
+   "end": 739.814
+  },
+  {
+   "line_id": "N055",
+   "word": "person?",
+   "start": 739.814,
+   "end": 740.194
+  },
+  {
+   "line_id": "N055",
+   "word": "Who",
+   "start": 740.474,
+   "end": 740.774
+  },
+  {
+   "line_id": "N055",
+   "word": "waits",
+   "start": 740.774,
+   "end": 740.994
+  },
+  {
+   "line_id": "N055",
+   "word": "on",
+   "start": 740.994,
+   "end": 741.194
+  },
+  {
+   "line_id": "N055",
+   "word": "the",
+   "start": 741.194,
+   "end": 741.314
+  },
+  {
+   "line_id": "N055",
+   "word": "way?",
+   "start": 741.314,
+   "end": 741.554
+  },
+  {
+   "line_id": "N055",
+   "word": "And",
+   "start": 741.914,
+   "end": 742.074
+  },
+  {
+   "line_id": "N055",
+   "word": "who",
+   "start": 742.074,
+   "end": 742.334
+  },
+  {
+   "line_id": "N055",
+   "word": "sits",
+   "start": 742.334,
+   "end": 742.594
+  },
+  {
+   "line_id": "N055",
+   "word": "in",
+   "start": 742.594,
+   "end": 742.914
+  },
+  {
+   "line_id": "N055",
+   "word": "the",
+   "start": 742.914,
+   "end": 743.014
+  },
+  {
+   "line_id": "N055",
+   "word": "machine?",
+   "start": 743.014,
+   "end": 743.394
+  },
+  {
+   "line_id": "N055",
+   "word": "Say",
+   "start": 743.854,
+   "end": 744.074
+  },
+  {
+   "line_id": "N055",
+   "word": "as",
+   "start": 744.074,
+   "end": 744.394
+  },
+  {
+   "line_id": "N055",
+   "word": "many",
+   "start": 744.394,
+   "end": 744.654
+  },
+  {
+   "line_id": "N055",
+   "word": "names",
+   "start": 744.654,
+   "end": 744.914
+  },
+  {
+   "line_id": "N055",
+   "word": "as",
+   "start": 744.914,
+   "end": 745.094
+  },
+  {
+   "line_id": "N055",
+   "word": "you",
+   "start": 745.094,
+   "end": 745.234
+  },
+  {
+   "line_id": "N055",
+   "word": "can.",
+   "start": 745.234,
+   "end": 745.494
+  },
+  {
+   "line_id": "N056",
+   "word": "Through",
+   "start": 765.814,
+   "end": 766.074
+  },
+  {
+   "line_id": "N056",
+   "word": "the",
+   "start": 766.074,
+   "end": 766.234
+  },
+  {
+   "line_id": "N056",
+   "word": "person",
+   "start": 766.234,
+   "end": 766.594
+  },
+  {
+   "line_id": "N056",
+   "word": "come",
+   "start": 766.594,
+   "end": 766.954
+  },
+  {
+   "line_id": "N056",
+   "word": "phishing,",
+   "start": 766.954,
+   "end": 767.734
+  },
+  {
+   "line_id": "N056",
+   "word": "smishing,",
+   "start": 767.734,
+   "end": 768.134
+  },
+  {
+   "line_id": "N056",
+   "word": "vishing",
+   "start": 768.514,
+   "end": 768.814
+  },
+  {
+   "line_id": "N056",
+   "word": "and",
+   "start": 768.814,
+   "end": 769.174
+  },
+  {
+   "line_id": "N056",
+   "word": "spear",
+   "start": 769.174,
+   "end": 769.553
+  },
+  {
+   "line_id": "N056",
+   "word": "phishing.",
+   "start": 769.553,
+   "end": 770.234
+  },
+  {
+   "line_id": "N056",
+   "word": "On",
+   "start": 770.234,
+   "end": 770.394
+  },
+  {
+   "line_id": "N056",
+   "word": "the",
+   "start": 770.394,
+   "end": 770.534
+  },
+  {
+   "line_id": "N056",
+   "word": "way",
+   "start": 770.534,
+   "end": 770.794
+  },
+  {
+   "line_id": "N056",
+   "word": "wait",
+   "start": 771.134,
+   "end": 771.134
+  },
+  {
+   "line_id": "N056",
+   "word": "spoofing,",
+   "start": 771.134,
+   "end": 771.834
+  },
+  {
+   "line_id": "N056",
+   "word": "session",
+   "start": 772.114,
+   "end": 772.334
+  },
+  {
+   "line_id": "N056",
+   "word": "hijacking,",
+   "start": 772.334,
+   "end": 772.934
+  },
+  {
+   "line_id": "N056",
+   "word": "SIM",
+   "start": 773.274,
+   "end": 773.374
+  },
+  {
+   "line_id": "N056",
+   "word": "swapping,",
+   "start": 773.374,
+   "end": 773.754
+  },
+  {
+   "line_id": "N056",
+   "word": "skimming",
+   "start": 774.134,
+   "end": 774.414
+  },
+  {
+   "line_id": "N056",
+   "word": "and",
+   "start": 774.414,
+   "end": 774.814
+  },
+  {
+   "line_id": "N056",
+   "word": "DDoS.",
+   "start": 774.814,
+   "end": 775.334
+  },
+  {
+   "line_id": "N056b",
+   "word": "And",
+   "start": 775.874,
+   "end": 776.014
+  },
+  {
+   "line_id": "N056b",
+   "word": "in",
+   "start": 776.014,
+   "end": 776.234
+  },
+  {
+   "line_id": "N056b",
+   "word": "the",
+   "start": 776.234,
+   "end": 776.374
+  },
+  {
+   "line_id": "N056b",
+   "word": "machine",
+   "start": 776.374,
+   "end": 776.694
+  },
+  {
+   "line_id": "N056b",
+   "word": "sit",
+   "start": 776.694,
+   "end": 777.054
+  },
+  {
+   "line_id": "N056b",
+   "word": "the",
+   "start": 777.054,
+   "end": 777.254
+  },
+  {
+   "line_id": "N056b",
+   "word": "Trojan,",
+   "start": 777.254,
+   "end": 777.574
+  },
+  {
+   "line_id": "N056b",
+   "word": "spyware,",
+   "start": 777.994,
+   "end": 778.554
+  },
+  {
+   "line_id": "N056b",
+   "word": "ransomware,",
+   "start": 778.894,
+   "end": 779.134
+  },
+  {
+   "line_id": "N056b",
+   "word": "and",
+   "start": 779.134,
+   "end": 779.834
+  },
+  {
+   "line_id": "N056b",
+   "word": "the",
+   "start": 779.834,
+   "end": 779.994
+  },
+  {
+   "line_id": "N056b",
+   "word": "quiet",
+   "start": 779.994,
+   "end": 780.374
+  },
+  {
+   "line_id": "N056b",
+   "word": "APT.",
+   "start": 780.374,
+   "end": 781.074
+  },
+  {
+   "line_id": "N056b",
+   "word": "If",
+   "start": 781.414,
+   "end": 781.614
+  },
+  {
+   "line_id": "N056b",
+   "word": "you",
+   "start": 781.614,
+   "end": 781.754
+  },
+  {
+   "line_id": "N056b",
+   "word": "found",
+   "start": 781.754,
+   "end": 781.974
+  },
+  {
+   "line_id": "N056b",
+   "word": "more",
+   "start": 781.974,
+   "end": 782.194
+  },
+  {
+   "line_id": "N056b",
+   "word": "than",
+   "start": 782.194,
+   "end": 782.434
+  },
+  {
+   "line_id": "N056b",
+   "word": "ten,",
+   "start": 782.434,
+   "end": 782.674
+  },
+  {
+   "line_id": "N056b",
+   "word": "you",
+   "start": 782.934,
+   "end": 783.214
+  },
+  {
+   "line_id": "N056b",
+   "word": "are",
+   "start": 783.214,
+   "end": 783.394
+  },
+  {
+   "line_id": "N056b",
+   "word": "ready",
+   "start": 783.394,
+   "end": 783.674
+  },
+  {
+   "line_id": "N056b",
+   "word": "for",
+   "start": 783.674,
+   "end": 783.914
+  },
+  {
+   "line_id": "N056b",
+   "word": "this",
+   "start": 783.914,
+   "end": 784.094
+  },
+  {
+   "line_id": "N056b",
+   "word": "topic.",
+   "start": 784.094,
+   "end": 784.414
+  },
+  {
+   "line_id": "N056c",
+   "word": "So",
+   "start": 784.414,
+   "end": 785.034
+  },
+  {
+   "line_id": "N056c",
+   "word": "your",
+   "start": 785.154,
+   "end": 785.274
+  },
+  {
+   "line_id": "N056c",
+   "word": "picture",
+   "start": 785.274,
+   "end": 785.514
+  },
+  {
+   "line_id": "N056c",
+   "word": "is",
+   "start": 785.514,
+   "end": 785.974
+  },
+  {
+   "line_id": "N056c",
+   "word": "easy",
+   "start": 785.974,
+   "end": 786.354
+  },
+  {
+   "line_id": "N056c",
+   "word": "today.",
+   "start": 786.354,
+   "end": 786.694
+  },
+  {
+   "line_id": "N056c",
+   "word": "A",
+   "start": 787.094,
+   "end": 787.194
+  },
+  {
+   "line_id": "N056c",
+   "word": "house",
+   "start": 787.194,
+   "end": 787.474
+  },
+  {
+   "line_id": "N056c",
+   "word": "with",
+   "start": 787.474,
+   "end": 787.814
+  },
+  {
+   "line_id": "N056c",
+   "word": "three",
+   "start": 787.814,
+   "end": 788.134
+  },
+  {
+   "line_id": "N056c",
+   "word": "doors.",
+   "start": 788.134,
+   "end": 788.454
+  },
+  {
+   "line_id": "N056c",
+   "word": "On",
+   "start": 788.894,
+   "end": 789.054
+  },
+  {
+   "line_id": "N056c",
+   "word": "each",
+   "start": 789.054,
+   "end": 789.334
+  },
+  {
+   "line_id": "N056c",
+   "word": "door",
+   "start": 789.334,
+   "end": 789.634
+  },
+  {
+   "line_id": "N056c",
+   "word": "you",
+   "start": 789.794,
+   "end": 789.854
+  },
+  {
+   "line_id": "N056c",
+   "word": "hang",
+   "start": 789.854,
+   "end": 790.074
+  },
+  {
+   "line_id": "N056c",
+   "word": "the",
+   "start": 790.074,
+   "end": 790.254
+  },
+  {
+   "line_id": "N056c",
+   "word": "names,",
+   "start": 790.254,
+   "end": 790.634
+  },
+  {
+   "line_id": "N056c",
+   "word": "with",
+   "start": 790.634,
+   "end": 790.954
+  },
+  {
+   "line_id": "N056c",
+   "word": "the",
+   "start": 790.954,
+   "end": 791.094
+  },
+  {
+   "line_id": "N056c",
+   "word": "weapon",
+   "start": 791.094,
+   "end": 791.374
+  },
+  {
+   "line_id": "N056c",
+   "word": "beside",
+   "start": 791.374,
+   "end": 791.794
+  },
+  {
+   "line_id": "N056c",
+   "word": "it.",
+   "start": 791.794,
+   "end": 792.154
+  },
+  {
+   "line_id": "N056c",
+   "word": "And",
+   "start": 792.314,
+   "end": 792.474
+  },
+  {
+   "line_id": "N056c",
+   "word": "on",
+   "start": 792.474,
+   "end": 792.594
+  },
+  {
+   "line_id": "N056c",
+   "word": "the",
+   "start": 792.594,
+   "end": 792.754
+  },
+  {
+   "line_id": "N056c",
+   "word": "roof",
+   "start": 792.754,
+   "end": 792.994
+  },
+  {
+   "line_id": "N056c",
+   "word": "sits",
+   "start": 792.994,
+   "end": 793.294
+  },
+  {
+   "line_id": "N056c",
+   "word": "the",
+   "start": 793.294,
+   "end": 793.554
+  },
+  {
+   "line_id": "N056c",
+   "word": "guard,",
+   "start": 793.554,
+   "end": 793.834
+  },
+  {
+   "line_id": "N056c",
+   "word": "the",
+   "start": 794.194,
+   "end": 794.274
+  },
+  {
+   "line_id": "N056c",
+   "word": "CISO,",
+   "start": 794.274,
+   "end": 795.034
+  },
+  {
+   "line_id": "N056c",
+   "word": "with",
+   "start": 795.174,
+   "end": 795.354
+  },
+  {
+   "line_id": "N056c",
+   "word": "three",
+   "start": 795.354,
+   "end": 795.694
+  },
+  {
+   "line_id": "N056c",
+   "word": "numbers",
+   "start": 795.694,
+   "end": 795.974
+  },
+  {
+   "line_id": "N056c",
+   "word": "on",
+   "start": 795.974,
+   "end": 796.254
+  },
+  {
+   "line_id": "N056c",
+   "word": "his",
+   "start": 796.254,
+   "end": 796.434
+  },
+  {
+   "line_id": "N056c",
+   "word": "cap.",
+   "start": 796.434,
+   "end": 796.694
+  },
+  {
+   "line_id": "N056c",
+   "word": "Every",
+   "start": 797.014,
+   "end": 797.254
+  },
+  {
+   "line_id": "N056c",
+   "word": "six",
+   "start": 797.254,
+   "end": 797.554
+  },
+  {
+   "line_id": "N056c",
+   "word": "months,",
+   "start": 797.554,
+   "end": 797.854
+  },
+  {
+   "line_id": "N056c",
+   "word": "once",
+   "start": 798.214,
+   "end": 798.434
+  },
+  {
+   "line_id": "N056c",
+   "word": "a",
+   "start": 798.434,
+   "end": 798.614
+  },
+  {
+   "line_id": "N056c",
+   "word": "year,",
+   "start": 798.614,
+   "end": 798.834
+  },
+  {
+   "line_id": "N056c",
+   "word": "six",
+   "start": 799.154,
+   "end": 799.394
+  },
+  {
+   "line_id": "N056c",
+   "word": "hours.",
+   "start": 799.394,
+   "end": 799.794
+  },
+  {
+   "line_id": "N057",
+   "word": "And",
+   "start": 800.314,
+   "end": 800.434
+  },
+  {
+   "line_id": "N057",
+   "word": "now",
+   "start": 800.434,
+   "end": 800.694
+  },
+  {
+   "line_id": "N057",
+   "word": "something",
+   "start": 800.854,
+   "end": 801.134
+  },
+  {
+   "line_id": "N057",
+   "word": "for",
+   "start": 801.134,
+   "end": 801.454
+  },
+  {
+   "line_id": "N057",
+   "word": "tonight.",
+   "start": 801.454,
+   "end": 801.694
+  },
+  {
+   "line_id": "N057",
+   "word": "The",
+   "start": 802.234,
+   "end": 802.334
+  },
+  {
+   "line_id": "N057",
+   "word": "thief",
+   "start": 802.334,
+   "end": 802.594
+  },
+  {
+   "line_id": "N057",
+   "word": "is",
+   "start": 802.594,
+   "end": 802.814
+  },
+  {
+   "line_id": "N057",
+   "word": "gone,",
+   "start": 802.814,
+   "end": 803.074
+  },
+  {
+   "line_id": "N057",
+   "word": "and",
+   "start": 803.074,
+   "end": 803.514
+  },
+  {
+   "line_id": "N057",
+   "word": "so",
+   "start": 803.514,
+   "end": 803.794
+  },
+  {
+   "line_id": "N057",
+   "word": "is",
+   "start": 803.794,
+   "end": 803.954
+  },
+  {
+   "line_id": "N057",
+   "word": "the",
+   "start": 803.954,
+   "end": 804.094
+  },
+  {
+   "line_id": "N057",
+   "word": "money.",
+   "start": 804.094,
+   "end": 804.334
+  },
+  {
+   "line_id": "N057",
+   "word": "The",
+   "start": 804.694,
+   "end": 804.834
+  },
+  {
+   "line_id": "N057",
+   "word": "bank",
+   "start": 804.834,
+   "end": 805.074
+  },
+  {
+   "line_id": "N057",
+   "word": "has",
+   "start": 805.074,
+   "end": 805.314
+  },
+  {
+   "line_id": "N057",
+   "word": "found",
+   "start": 805.314,
+   "end": 805.534
+  },
+  {
+   "line_id": "N057",
+   "word": "it",
+   "start": 805.534,
+   "end": 805.674
+  },
+  {
+   "line_id": "N057",
+   "word": "out.",
+   "start": 805.674,
+   "end": 805.934
+  },
+  {
+   "line_id": "N057",
+   "word": "Who",
+   "start": 806.294,
+   "end": 806.474
+  },
+  {
+   "line_id": "N057",
+   "word": "must",
+   "start": 806.474,
+   "end": 806.654
+  },
+  {
+   "line_id": "N057",
+   "word": "be",
+   "start": 806.654,
+   "end": 806.854
+  },
+  {
+   "line_id": "N057",
+   "word": "told,",
+   "start": 806.854,
+   "end": 807.114
+  },
+  {
+   "line_id": "N057",
+   "word": "and",
+   "start": 807.114,
+   "end": 807.494
+  },
+  {
+   "line_id": "N057",
+   "word": "how",
+   "start": 807.494,
+   "end": 807.734
+  },
+  {
+   "line_id": "N057",
+   "word": "fast?",
+   "start": 807.734,
+   "end": 808.174
+  },
+  {
+   "line_id": "N058",
+   "word": "Bikram's",
+   "start": 808.714,
+   "end": 809.174
+  },
+  {
+   "line_id": "N058",
+   "word": "phone",
+   "start": 809.174,
+   "end": 809.374
+  },
+  {
+   "line_id": "N058",
+   "word": "stays",
+   "start": 809.374,
+   "end": 809.694
+  },
+  {
+   "line_id": "N058",
+   "word": "with",
+   "start": 809.694,
+   "end": 809.934
+  },
+  {
+   "line_id": "N058",
+   "word": "the",
+   "start": 809.934,
+   "end": 810.094
+  },
+  {
+   "line_id": "N058",
+   "word": "police",
+   "start": 810.094,
+   "end": 810.334
+  },
+  {
+   "line_id": "N058",
+   "word": "for",
+   "start": 810.334,
+   "end": 810.574
+  },
+  {
+   "line_id": "N058",
+   "word": "now.",
+   "start": 810.574,
+   "end": 810.774
+  },
+  {
+   "line_id": "N058",
+   "word": "He",
+   "start": 811.114,
+   "end": 811.254
+  },
+  {
+   "line_id": "N058",
+   "word": "goes",
+   "start": 811.254,
+   "end": 811.474
+  },
+  {
+   "line_id": "N058",
+   "word": "home",
+   "start": 811.474,
+   "end": 811.714
+  },
+  {
+   "line_id": "N058",
+   "word": "with",
+   "start": 811.714,
+   "end": 811.894
+  },
+  {
+   "line_id": "N058",
+   "word": "an",
+   "start": 811.894,
+   "end": 812.054
+  },
+  {
+   "line_id": "N058",
+   "word": "old",
+   "start": 812.054,
+   "end": 812.314
+  },
+  {
+   "line_id": "N058",
+   "word": "one",
+   "start": 812.314,
+   "end": 812.534
+  },
+  {
+   "line_id": "N058",
+   "word": "that",
+   "start": 812.534,
+   "end": 812.754
+  },
+  {
+   "line_id": "N058",
+   "word": "has",
+   "start": 812.754,
+   "end": 812.954
+  },
+  {
+   "line_id": "N058",
+   "word": "real",
+   "start": 812.954,
+   "end": 813.314
+  },
+  {
+   "line_id": "N058",
+   "word": "buttons,",
+   "start": 813.314,
+   "end": 813.734
+  },
+  {
+   "line_id": "N058",
+   "word": "and",
+   "start": 813.734,
+   "end": 814.114
+  },
+  {
+   "line_id": "N058",
+   "word": "says",
+   "start": 814.114,
+   "end": 814.354
+  },
+  {
+   "line_id": "N058",
+   "word": "it",
+   "start": 814.354,
+   "end": 814.714
+  },
+  {
+   "line_id": "N058",
+   "word": "is",
+   "start": 814.714,
+   "end": 814.854
+  },
+  {
+   "line_id": "N058",
+   "word": "not",
+   "start": 814.854,
+   "end": 814.994
+  },
+  {
+   "line_id": "N058",
+   "word": "so",
+   "start": 814.994,
+   "end": 815.214
+  },
+  {
+   "line_id": "N058",
+   "word": "bad.",
+   "start": 815.214,
+   "end": 815.494
+  },
+  {
+   "line_id": "N058",
+   "word": "Put",
+   "start": 815.934,
+   "end": 816.054
+  },
+  {
+   "line_id": "N058",
+   "word": "yours",
+   "start": 816.054,
+   "end": 816.294
+  },
+  {
+   "line_id": "N058",
+   "word": "away",
+   "start": 816.294,
+   "end": 816.574
+  },
+  {
+   "line_id": "N058",
+   "word": "too,",
+   "start": 816.574,
+   "end": 816.874
+  },
+  {
+   "line_id": "N058",
+   "word": "and",
+   "start": 816.874,
+   "end": 817.274
+  },
+  {
+   "line_id": "N058",
+   "word": "charge",
+   "start": 817.274,
+   "end": 817.574
+  },
+  {
+   "line_id": "N058",
+   "word": "it",
+   "start": 817.574,
+   "end": 817.754
+  },
+  {
+   "line_id": "N058",
+   "word": "with",
+   "start": 817.754,
+   "end": 817.894
+  },
+  {
+   "line_id": "N058",
+   "word": "your",
+   "start": 817.894,
+   "end": 818.054
+  },
+  {
+   "line_id": "N058",
+   "word": "own",
+   "start": 818.054,
+   "end": 818.354
+  },
+  {
+   "line_id": "N058",
+   "word": "plug.",
+   "start": 818.354,
+   "end": 818.634
+  }
+ ],
+ "lines": [
+  {
+   "line_id": "N001",
+   "start": 0.5,
+   "end": 15.98
+  },
+  {
+   "line_id": "N002",
+   "start": 16.28,
+   "end": 28.055
+  },
+  {
+   "line_id": "N003",
+   "start": 34.685,
+   "end": 47.76
+  },
+  {
+   "line_id": "N004",
+   "start": 48.3,
+   "end": 59.9
+  },
+  {
+   "line_id": "N005",
+   "start": 60.36,
+   "end": 65.34
+  },
+  {
+   "line_id": "N005a",
+   "start": 65.9,
+   "end": 77.64
+  },
+  {
+   "line_id": "N006",
+   "start": 77.82,
+   "end": 86.88
+  },
+  {
+   "line_id": "N007",
+   "start": 87.4,
+   "end": 98.54
+  },
+  {
+   "line_id": "N008",
+   "start": 99.16,
+   "end": 110.66
+  },
+  {
+   "line_id": "N009",
+   "start": 111.14,
+   "end": 123.88
+  },
+  {
+   "line_id": "N010",
+   "start": 129.6,
+   "end": 137.7
+  },
+  {
+   "line_id": "N011",
+   "start": 137.7,
+   "end": 145.16
+  },
+  {
+   "line_id": "N012",
+   "start": 150.76,
+   "end": 156.34
+  },
+  {
+   "line_id": "N013",
+   "start": 156.82,
+   "end": 165.24
+  },
+  {
+   "line_id": "N014",
+   "start": 169.8,
+   "end": 172.28
+  },
+  {
+   "line_id": "N014a",
+   "start": 172.82,
+   "end": 186.04
+  },
+  {
+   "line_id": "N014b",
+   "start": 186.4,
+   "end": 197.84
+  },
+  {
+   "line_id": "N015",
+   "start": 198.56,
+   "end": 208.04
+  },
+  {
+   "line_id": "N016",
+   "start": 208.48,
+   "end": 219.52
+  },
+  {
+   "line_id": "N017",
+   "start": 219.74,
+   "end": 227.0
+  },
+  {
+   "line_id": "N018",
+   "start": 227.4,
+   "end": 241.28
+  },
+  {
+   "line_id": "N019",
+   "start": 241.28,
+   "end": 245.3
+  },
+  {
+   "line_id": "N020",
+   "start": 252.86,
+   "end": 259.92
+  },
+  {
+   "line_id": "N021",
+   "start": 260.42,
+   "end": 270.48
+  },
+  {
+   "line_id": "N022",
+   "start": 277.0,
+   "end": 287.3
+  },
+  {
+   "line_id": "N023",
+   "start": 287.88,
+   "end": 299.02
+  },
+  {
+   "line_id": "N024",
+   "start": 299.46,
+   "end": 309.42
+  },
+  {
+   "line_id": "N025",
+   "start": 309.42,
+   "end": 325.72
+  },
+  {
+   "line_id": "N026",
+   "start": 326.34,
+   "end": 340.06
+  },
+  {
+   "line_id": "N027",
+   "start": 340.42,
+   "end": 352.82
+  },
+  {
+   "line_id": "N028",
+   "start": 358.2,
+   "end": 368.3
+  },
+  {
+   "line_id": "N028a",
+   "start": 368.6,
+   "end": 378.58
+  },
+  {
+   "line_id": "N028b",
+   "start": 379.02,
+   "end": 387.94
+  },
+  {
+   "line_id": "N029",
+   "start": 388.52,
+   "end": 396.78
+  },
+  {
+   "line_id": "N030",
+   "start": 396.78,
+   "end": 407.38
+  },
+  {
+   "line_id": "N031",
+   "start": 408.0,
+   "end": 420.12
+  },
+  {
+   "line_id": "N032",
+   "start": 420.44,
+   "end": 433.22
+  },
+  {
+   "line_id": "N033",
+   "start": 433.7,
+   "end": 439.06
+  },
+  {
+   "line_id": "N034",
+   "start": 444.68,
+   "end": 449.96
+  },
+  {
+   "line_id": "N035",
+   "start": 450.66,
+   "end": 474.0
+  },
+  {
+   "line_id": "N036",
+   "start": 474.52,
+   "end": 483.88
+  },
+  {
+   "line_id": "N037",
+   "start": 484.1,
+   "end": 493.32
+  },
+  {
+   "line_id": "N038",
+   "start": 493.32,
+   "end": 511.27
+  },
+  {
+   "line_id": "N039",
+   "start": 520.65,
+   "end": 528.36
+  },
+  {
+   "line_id": "N041a",
+   "start": 528.86,
+   "end": 544.52
+  },
+  {
+   "line_id": "N041b",
+   "start": 544.92,
+   "end": 555.28
+  },
+  {
+   "line_id": "N041d",
+   "start": 555.66,
+   "end": 565.9
+  },
+  {
+   "line_id": "N040",
+   "start": 566.34,
+   "end": 583.42
+  },
+  {
+   "line_id": "N041",
+   "start": 583.96,
+   "end": 599.56
+  },
+  {
+   "line_id": "N041c",
+   "start": 599.92,
+   "end": 611.88
+  },
+  {
+   "line_id": "N042",
+   "start": 612.36,
+   "end": 629.46
+  },
+  {
+   "line_id": "N043",
+   "start": 629.46,
+   "end": 642.52
+  },
+  {
+   "line_id": "N044",
+   "start": 643.08,
+   "end": 651.12
+  },
+  {
+   "line_id": "N045",
+   "start": 660.9,
+   "end": 662.74
+  },
+  {
+   "line_id": "N046",
+   "start": 663.114,
+   "end": 670.574
+  },
+  {
+   "line_id": "N047",
+   "start": 671.294,
+   "end": 678.954
+  },
+  {
+   "line_id": "N048",
+   "start": 684.494,
+   "end": 684.814
+  },
+  {
+   "line_id": "N049",
+   "start": 685.354,
+   "end": 692.754
+  },
+  {
+   "line_id": "N050",
+   "start": 699.254,
+   "end": 701.394
+  },
+  {
+   "line_id": "N051",
+   "start": 701.894,
+   "end": 710.354
+  },
+  {
+   "line_id": "N052",
+   "start": 715.714,
+   "end": 719.694
+  },
+  {
+   "line_id": "N053",
+   "start": 720.074,
+   "end": 729.609
+  },
+  {
+   "line_id": "N054",
+   "start": 735.919,
+   "end": 736.674
+  },
+  {
+   "line_id": "N055",
+   "start": 737.154,
+   "end": 745.494
+  },
+  {
+   "line_id": "N056",
+   "start": 765.814,
+   "end": 775.334
+  },
+  {
+   "line_id": "N056b",
+   "start": 775.874,
+   "end": 784.414
+  },
+  {
+   "line_id": "N056c",
+   "start": 784.414,
+   "end": 799.794
+  },
+  {
+   "line_id": "N057",
+   "start": 800.314,
+   "end": 808.174
+  },
+  {
+   "line_id": "N058",
+   "start": 808.714,
+   "end": 818.634
+  }
+ ],
+ "holds": [
+  {
+   "after": "N002",
+   "start": 28.37,
+   "dur": 6.0
+  },
+  {
+   "after": "N009",
+   "start": 124.24,
+   "dur": 5.0
+  },
+  {
+   "after": "N011",
+   "start": 145.46,
+   "dur": 5.0
+  },
+  {
+   "after": "N013",
+   "start": 165.52,
+   "dur": 4.0
+  },
+  {
+   "after": "N019",
+   "start": 245.58,
+   "dur": 7.0
+  },
+  {
+   "after": "N021",
+   "start": 270.74,
+   "dur": 6.0
+  },
+  {
+   "after": "N027",
+   "start": 353.01,
+   "dur": 5.0
+  },
+  {
+   "after": "N033",
+   "start": 439.37,
+   "dur": 5.0
+  },
+  {
+   "after": "N038",
+   "start": 511.46,
+   "dur": 9.0
+  },
+  {
+   "after": "N044",
+   "start": 651.51,
+   "dur": 9.0
+  },
+  {
+   "after": "N047",
+   "start": 679.224,
+   "dur": 5.0
+  },
+  {
+   "after": "N049",
+   "start": 693.004,
+   "dur": 6.0
+  },
+  {
+   "after": "N051",
+   "start": 710.534,
+   "dur": 5.0
+  },
+  {
+   "after": "N053",
+   "start": 729.764,
+   "dur": 6.0
+  },
+  {
+   "after": "N055",
+   "start": 745.654,
+   "dur": 20.0
+  }
+ ]
+}
