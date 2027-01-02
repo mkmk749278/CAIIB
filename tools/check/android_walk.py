@@ -24,7 +24,7 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
                 if k and not any(n2 == t and abs(y[1] - b) < 3 for n2, y in nodes()): break  # still sliding: look again
                 print(f'tap {t} at {(a + c) // 2},{(b + d) // 2}, look {k}'); sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         else:
-          if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
+          if k: sh(f'input swipe 30 {H // 3} 30 {H * 3 // 4} 400' if k < 3 else f'input swipe 30 {H * 2 // 3} 30 {H // 3} 400')  # along the empty edge: on a slow phone a drag over a row can count as a tap; time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
     if not sh(f'pidof {P}').strip(): (OUT / 'crash.txt').write_text(adb('logcat', '-d', '-b', 'crash')); raise SystemExit(f'the app died at: {where}')
@@ -83,7 +83,7 @@ tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; sho
 tap('Today'); tap('You and settings'); shot('12_you'); tap('Ocean'); shot('13_ocean'); tap('Privacy'); shot('14_privacy'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('settings')
 tap('Classes'); tap('Search', 2); sh('input text TT%srate'); time.sleep(2); shot('19_search'); R['found'] = [n for n, _ in nodes() if 'class ' in n][:5]; sh('input keyevent BACK'); time.sleep(1); [sh('input keyevent BACK') for _ in range(1) if any(n == 'Search' for n, _ in nodes()) and not any(n == 'Revise' for n, _ in nodes())]; time.sleep(1); alive('search')
 # the bank section: its own pages, one round against the clock, and back
-tap('Today'); tap(next(n for n, _ in nodes() if n.endswith('Change the subject'))); [sh(f'input swipe {W // 2} {H * 3 // 4} {W // 2} {H // 3} 250') for _ in range(2)]; time.sleep(1); tap('Bank exams', 5); shot('20_bank')
+sh(f'am force-stop {P}'); time.sleep(1); sh(f'am start -W -n {P}/com.officeros.MainActivity'); time.sleep(4); tap(next(n for n, _ in nodes() if n.endswith('Change the subject'))); [sh(f'input swipe {W // 2} {H * 3 // 4} {W // 2} {H // 3} 250') for _ in range(2)]; time.sleep(1); tap('Bank exams', 5); shot('20_bank')
 tap('Learn'); shot('20b_bank_learn'); tap('Multiplying fast'); shot('20c_bank_topic'); tap('Try four, explained one by one', 2); tap('C'); shot('20d_bank_try'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); tap('Practise'); tap('Start a new ten', 2); shot('20e_bank_ten')
 for k in range(9): tap('B', .4); tap('Next' if k % 3 else 'Leave it', .6)
 shot('20f_bank_last'); R['bank clock'] = [n for n, _ in nodes() if re.match(r'\d+ min left|\d:\d\d', n)]; tap('B', .4); tap('Finish', 2); any(n == 'Finish now' for n, _ in nodes()) and tap('Finish now', 2); shot('20g_bank_result'); alive('the bank section'); tap('Back', 1); tap('Mistakes'); shot('20h_bank_mistakes')
