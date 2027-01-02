@@ -438,7 +438,7 @@
   }
   function keptFigures(o, t) {   // the figures the student needs in the pause, each figure once
     const seen = saidLines(o, t), cur = seen.pop();
-    let keep = seen.filter((x) => x !== cur && isFig(x));
+    let keep = seen.filter((x) => x !== cur && (isFig(x) || numsOf(x).length > 1));
     for (const x of keep.slice()) {
       const rest = new Set(keep.filter((y) => y !== x).concat(cur).flatMap(numsOf));
       if (numsOf(x).every((n) => rest.has(n))) keep = keep.filter((y) => y !== x);
@@ -453,7 +453,7 @@
 
     let yCur = 122;
     if (sc.given && sc.hold && t < sc.hold.end) {
-      const keptGiven = keptFigures(sc.given, t);
+      const keptGiven = (sc.steps || []).some((x) => t >= x.t) ? keptFigures(sc.given, t).slice(-1) : keptFigures(sc.given, t);
       for (const x of keptGiven) {
         svg += `<g data-skip-word-count="1"><rect x="${leftX}" y="${yCur}" width="${leftW}" height="64" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/><text x="${leftX + leftW / 2}" y="${yCur + 43}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(x)}</text></g>`;
         yCur += 74;
@@ -479,8 +479,8 @@
     }
 
     const steps = sc.steps || [];
-    const stepH = steps.length <= 3 ? 114 : 92;
-    const stepGap = 18;
+    const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 92 : 76;
+    const stepGap = steps.length > 4 ? 10 : 18;
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
       if (t < s.t) continue;

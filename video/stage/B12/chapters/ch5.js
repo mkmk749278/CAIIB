@@ -73,7 +73,7 @@ window.B12_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1035.701,
+      "t": 1035.701,
       "presses": [
         {
           "t": 1035.701,
@@ -172,7 +172,7 @@ window.B12_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1072.032,
+      "t": 1072.032,
       "presses": [
         {
           "t": 1072.032,

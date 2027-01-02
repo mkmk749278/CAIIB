@@ -6,6 +6,7 @@
 Changes only the class's shared.js, with the parts taken from video/stage/ABM_C11/shared.js:
   1. the small lines of a card stay and build up, the newest one lit (before: each new line wiped out the last);
   2. the figures of a sum stay above the question in the student's pause, also when they came as "stages";
+  4. the % key of the calculator works (check with tools/stage/calc.js);
   3. the closing map shows each branch's question ("ask", "askAt") until its answer.
 Run tools/stage/fields.js first, and the gate and the pictures after it. It says what it did and what it could not find.
 """
@@ -44,6 +45,10 @@ def main(cid):
     if old and 'b.ask' not in old:
         s = s.replace(old, func(good, 'renderMindMap'))
         said.append('map shows its questions (give each branch "ask" and "askAt")')
+    calc = f'{ROOT}/{cid}/room/calculator.js'
+    if os.path.exists(calc) and "k === '%'" not in open(calc).read():
+        open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())
+        said.append('calculator with a working % key')
     open(path, 'w').write(s)
     print(cid, '; '.join(said) or 'nothing to do')
 

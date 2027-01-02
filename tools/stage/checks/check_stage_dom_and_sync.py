@@ -18,14 +18,19 @@ def fmt_ts(sec: float) -> str:
 def calc_expected(typed: str):
     """What a basic 12-digit calculator shows after these keys: one number at a time, worked left to right.
     Returns the set of right displays (after an operator the last number and the running result are both right)."""
-    toks = re.findall(r'\d*\.?\d+|\d+\.|[+\-−×x*÷/=]', typed.replace(' ', '').replace(',', ''))
+    toks = re.findall(r'\d*\.?\d+|\d+\.|[+\-−×x*÷/=%√]', typed.replace(' ', '').replace(',', ''))
     ops = {'+': lambda a, b: a + b, '-': lambda a, b: a - b, '*': lambda a, b: a * b, '/': lambda a, b: a / b}
     same = {'−': '-', '×': '*', 'x': '*', '÷': '/'}
     acc = op = last = None
     shown = {''}
     for k in toks:
         k = same.get(k, k)
-        if k in '+-*/=':
+        if k in '%√':  # 200 × 15 % shows 30; the next key goes on from there
+            v = float(last) if last is not None else (acc or 0.0)
+            acc = v ** .5 if k == '√' else {None: lambda: v / 100, '*': lambda: acc * v / 100, '/': lambda: acc / v * 100 if v else 0.0,
+                                            '+': lambda: acc * (1 + v / 100), '-': lambda: acc * (1 - v / 100)}[op]()
+            op, last, shown = None, repr(acc), {acc}
+        elif k in '+-*/=':
             if last is not None:
                 acc = float(last) if op is None else ops[op](acc, float(last))
             shown = {acc} if k == '=' or last is None else {acc, last}

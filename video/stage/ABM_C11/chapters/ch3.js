@@ -141,7 +141,7 @@ window.ABM_C11_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "showAt": 1033.754,
+      "t": 1033.754,
       "presses": [
         {
           "t": 1033.754,
@@ -199,9 +199,7 @@ window.ABM_C11_CHAPTERS[3] = [
           "t": 1080.294,
           "k": "="
         }
-      ],
-      "result": "123",
-      "resultAt": 1080.294
+      ]
     },
     "foot": {
       "t": 1080.294,
@@ -299,7 +297,7 @@ window.ABM_C11_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "showAt": 1204.154,
+      "t": 1204.154,
       "presses": [
         {
           "t": 1204.154,
@@ -353,9 +351,7 @@ window.ABM_C11_CHAPTERS[3] = [
           "t": 1225.794,
           "k": "="
         }
-      ],
-      "result": "96",
-      "resultAt": 1225.794
+      ]
     },
     "foot": {
       "t": 1227.634,
