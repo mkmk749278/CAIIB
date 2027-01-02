@@ -190,9 +190,11 @@ def main():
         if go and not dry and not VIDEO:
             for i in stale:
                 if i in go: rc('moveto', f'gd:{drv_of(c)}/voice_enhanced/part_{i}.wav', f'gd:{drv_of(c)}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
+            byp = {}
             for i in go:
-                place = next(k for k in slots if slots[k] > 0); slots[place] -= 1
-                gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[takes]={c}:{i}', '-f', f'inputs[place]={place}')  # one run a part: each end frees its machine at once
+                place = next(k for k in slots if slots[k] > 0); slots[place] -= 1; byp.setdefault(place if place.startswith('modal') else (place, i), []).append(f'{c}:{i}')
+            for k, ts in byp.items():  # parts of a class that go to Modal share one run; every other part has its own machine
+                gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[takes]={" ".join(ts)}', '-f', f'inputs[place]={k if isinstance(k, str) else k[0]}')
         P = lambda L: 'part ' + ', '.join(map(str, L)) if len(L) < 2 else 'parts ' + ', '.join(map(str, L))
         t = []
         if old: t.append(f'READ AGAIN {P(old)}: the recording had old or wrong words; take the text from the voice studio')

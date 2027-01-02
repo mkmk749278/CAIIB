@@ -23,7 +23,29 @@ permissions:
 env:
   GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
 jobs:
+  gpu:  # all parts of this run on Modal, from one machine, no list and no second wait
+    if: startsWith(inputs.place, 'modal')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: { contents: read, actions: write }
+    env:
+      ACCOUNT: ${{ inputs.place }}
+      RE_ARGS: ${{ inputs.args }}
+      TAKES: ${{ inputs.takes }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MODAL_TOKEN_ID: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_ID || secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_SECRET || secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          pip install -q modal==1.6.3
+          tools/drive/drive.sh ls BFM/_shared >/dev/null  # sets rclone up once, before the parts run side by side
+          bash tools/voice/gpu_parts.sh "$TAKES"
+      - if: always()
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/voice-auto.yml/dispatches" -f ref=main
   list:
+    if: ${{ !startsWith(inputs.place, 'modal') }}
     runs-on: ubuntu-24.04
     outputs:
       parts: ${{ steps.l.outputs.parts }}
@@ -78,21 +100,6 @@ jobs:
           mkdir -p raw in out
           GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
           ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
-      - name: Clean the voice on a Modal GPU
-        id: gpu
-        if: startsWith(inputs.place, 'modal')
-        continue-on-error: true
-        timeout-minutes: 45
-        env:
-          ACCOUNT: ${{ inputs.place }}
-          MODAL_TOKEN_ID: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_ID || secrets.MODAL_TOKEN_ID }}
-          MODAL_TOKEN_SECRET: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_SECRET || secrets.MODAL_TOKEN_SECRET }}
-        run: |
-          python3 -c "import sys; sys.exit(float('$(python3 tools/modal/book.py left)') < 0.5)" || { echo "the month's free credit is used"; exit 1; }
-          pip install -q modal==1.6.3
-          modal run tools/modal/voice.py --src "in/part_$N.wav" --dst "out/part_$N.wav" --args "$RE_ARGS" | tee gpu.txt
-          python3 tools/modal/book.py add "$SUBJECT-$ID-$N" "$(sed -n 's/^USD //p' gpu.txt)"
-          test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
       - name: Clean the voice on a Kaggle GPU
         id: kag
         if: inputs.place == 'kaggle'
@@ -105,7 +112,7 @@ jobs:
           python3 tools/voice/kaggle_enhance.py one "$SUBJECT-$ID-$N" --src "in/part_$N.wav" --dst "out/part_$N.wav" --minutes 60
           test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
       - name: Tools
-        if: steps.gpu.outputs.done != 'yes' && steps.kag.outputs.done != 'yes'
+        if: steps.kag.outputs.done != 'yes'
         run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q uv
@@ -125,7 +132,7 @@ jobs:
           p.write_text(t)
           PY
       - name: Clean the voice on this machine
-        if: steps.gpu.outputs.done != 'yes' && steps.kag.outputs.done != 'yes'
+        if: steps.kag.outputs.done != 'yes'
         run: |
           re/bin/resemble-enhance in out --device cpu $RE_ARGS
       - name: Same length and sound as the recording, then to Drive
@@ -139,7 +146,7 @@ jobs:
   # GitHub does not wake voice-auto by itself for a run that a job started (1 Jan 2027: three cleaned classes stood still for hours)
   next:
     needs: [list, enhance]
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && !startsWith(inputs.place, 'modal') }}
     runs-on: ubuntu-24.04
     permissions: { actions: write }
     steps:
