@@ -20,11 +20,11 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(12):
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
-            if n == t and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 10 and (b + d) / 2 > H * .94):
+            if n == t and c > a and d > b and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 10 and (b + d) / 2 > H * .94):
                 if not any(n2 == t and abs(y[1] - b) < 3 for n2, y in nodes()): break  # still sliding: look again
                 print(f'tap {t} at {(a + c) // 2},{(b + d) // 2}, look {k}'); sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         else:
-          if k: sh(f'input swipe 30 {H // 3} 30 {H * 3 // 4} 400' if k < 3 else f'input swipe 30 {H * 2 // 3} 30 {H // 3} 400')  # along the empty edge: on a slow phone a drag over a row can count as a tap; time.sleep(.8)
+          if k: sh(f'input swipe 30 {H // 3} 30 {H * 3 // 4} 400' if k < 3 else f'input swipe 30 {H * 2 // 3} 30 {H // 3} 400'); time.sleep(.8)  # along the empty edge: on a slow phone a drag over a row can count as a tap
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
     if not sh(f'pidof {P}').strip(): (OUT / 'crash.txt').write_text(adb('logcat', '-d', '-b', 'crash')); raise SystemExit(f'the app died at: {where}')

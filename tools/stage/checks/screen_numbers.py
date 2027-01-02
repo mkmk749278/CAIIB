@@ -72,4 +72,4 @@ for(const k in window)if(/CHAPTERS/.test(k))for(const a of Object.values(window[
                 bad.append(m + ("" if any(abs(v - q) < 1e-6 for q in allsp) else "!"))
             if bad: n += 1; print(f"{t:8.1f} {lines[i][0]:6} {','.join(bad):14} {s[:90]}")
         print("  ", n, "to look at (! = never spoken in the whole class)")
-main()
+if __name__ == '__main__': main()
