@@ -1,0 +1,231 @@
+{
+  "lesson": "ABM_C10",
+  "duration": 954.771,
+  "beats": [
+    {
+      "t": 0.5,
+      "kind": "question",
+      "heading": "Working Capital: Cash Flow"
+    },
+    {
+      "t": 25.46,
+      "kind": "reveal",
+      "heading": "Working Capital: Cash Flow"
+    },
+    {
+      "t": 47.62,
+      "kind": "cards",
+      "heading": "Gross Cycle: Store & Shop Floor"
+    },
+    {
+      "t": 62.42,
+      "kind": "card",
+      "heading": "Stage 2 \u00b7 WIP"
+    },
+    {
+      "t": 70.5,
+      "kind": "cards",
+      "heading": "Gross Cycle: Dispatch & Debtors"
+    },
+    {
+      "t": 86.32,
+      "kind": "card",
+      "heading": "Stage 4 \u00b7 Debtors"
+    },
+    {
+      "t": 111.7,
+      "kind": "question",
+      "heading": "Supplier Credit: Add or Subtract?"
+    },
+    {
+      "t": 137.16,
+      "kind": "reveal",
+      "heading": "Supplier Credit: Add or Subtract?"
+    },
+    {
+      "t": 163.82,
+      "kind": "cards",
+      "heading": "Working Capital: Cost & Cycles"
+    },
+    {
+      "t": 191.8,
+      "kind": "card",
+      "heading": "Cycles per Year"
+    },
+    {
+      "t": 208.88,
+      "kind": "cards",
+      "heading": "Working Capital Needed (60d)"
+    },
+    {
+      "t": 233.46,
+      "kind": "cards",
+      "heading": "Faster Collection: \u221215 Days"
+    },
+    {
+      "t": 258.34,
+      "kind": "card",
+      "heading": "New WC Needed"
+    },
+    {
+      "t": 264.82,
+      "kind": "cards",
+      "heading": "Cash Freed by Faster Collection"
+    },
+    {
+      "t": 286.32,
+      "kind": "question",
+      "heading": "Practice: Spinning Mill (365d)"
+    },
+    {
+      "t": 358.46,
+      "kind": "reveal",
+      "heading": "Practice: Spinning Mill (365d)"
+    },
+    {
+      "t": 387.2,
+      "kind": "question",
+      "heading": "Gross vs. Net Working Capital"
+    },
+    {
+      "t": 426.36,
+      "kind": "reveal",
+      "heading": "Gross vs. Net Working Capital"
+    },
+    {
+      "t": 430.2,
+      "kind": "question",
+      "heading": "Long-Term Side of NWC"
+    },
+    {
+      "t": 486.84,
+      "kind": "reveal",
+      "heading": "Long-Term Side of NWC"
+    },
+    {
+      "t": 497.18,
+      "kind": "question",
+      "heading": "Permanent vs. Seasonal WC"
+    },
+    {
+      "t": 552.24,
+      "kind": "reveal",
+      "heading": "Permanent vs. Seasonal WC"
+    },
+    {
+      "t": 563.1,
+      "kind": "cards",
+      "heading": "25% Cushion & 1.33 Current Ratio"
+    },
+    {
+      "t": 576.1,
+      "kind": "card",
+      "heading": "Liquidity Yardstick"
+    },
+    {
+      "t": 590.46,
+      "kind": "cards",
+      "heading": "Branch Case: File 1 Baseline"
+    },
+    {
+      "t": 616.98,
+      "kind": "card",
+      "heading": "Net Cycle & WC"
+    },
+    {
+      "t": 634.08,
+      "kind": "question",
+      "heading": "Case Q1: Tighten Which Stage?"
+    },
+    {
+      "t": 650.63,
+      "kind": "reveal",
+      "heading": "Case Q1: Tighten Which Stage?"
+    },
+    {
+      "t": 663.32,
+      "kind": "question",
+      "heading": "Case Q2: Credit Cut 30d \u2192 15d"
+    },
+    {
+      "t": 696.32,
+      "kind": "reveal",
+      "heading": "Case Q2: Credit Cut 30d \u2192 15d"
+    },
+    {
+      "t": 720.74,
+      "kind": "question",
+      "heading": "Case Q3: Dairy vs. Jeweller"
+    },
+    {
+      "t": 740.15,
+      "kind": "reveal",
+      "heading": "Case Q3: Dairy vs. Jeweller"
+    },
+    {
+      "t": 753.01,
+      "kind": "question",
+      "heading": "Case Q4: Misleading 2:1 Ratio"
+    },
+    {
+      "t": 782.05,
+      "kind": "reveal",
+      "heading": "Case Q4: Misleading 2:1 Ratio"
+    },
+    {
+      "t": 798.75,
+      "kind": "question",
+      "heading": "Case Q5: Max Extra ST Debt"
+    },
+    {
+      "t": 840.84,
+      "kind": "reveal",
+      "heading": "Case Q5: Max Extra ST Debt"
+    },
+    {
+      "t": 857.24,
+      "kind": "question",
+      "heading": "Recall 1: Creditors Period"
+    },
+    {
+      "t": 878.82,
+      "kind": "reveal",
+      "heading": "Recall 1: Creditors Period"
+    },
+    {
+      "t": 885.36,
+      "kind": "question",
+      "heading": "Recall 2: Long-Term NWC"
+    },
+    {
+      "t": 900.86,
+      "kind": "reveal",
+      "heading": "Recall 2: Long-Term NWC"
+    },
+    {
+      "t": 908.51,
+      "kind": "question",
+      "heading": "Recall 3: Shorter Cycle"
+    },
+    {
+      "t": 923.29,
+      "kind": "reveal",
+      "heading": "Recall 3: Shorter Cycle"
+    },
+    {
+      "t": 927.89,
+      "kind": "safeEnd",
+      "heading": "Class Mind Map"
+    },
+    {
+      "t": 938.5,
+      "kind": "safeEnd",
+      "heading": "One Picture to Remember"
+    },
+    {
+      "t": 943.32,
+      "kind": "safeEnd",
+      "heading": "endCard"
+    }
+  ]
+}
