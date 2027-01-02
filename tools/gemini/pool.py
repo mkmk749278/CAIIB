@@ -229,7 +229,7 @@ def decide(jobs, st, now):
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
             mine = sorted((k for k in on(g) if not started(k) and not jobs[k]['slug'].startswith('POOL_HELLO_G')), key=lambda k: (jobs[k]['stage'], held[k]['given'], k))
-            for k in [k for k in mine if not chat(g, jobs[k])][1:] + [k for k in mine if chat(g, jobs[k])][3:] + [k for k in mine if jobs[k]['stage']]: held.pop(k, None)
+            for k in [k for k in mine if not chat(g, jobs[k])][1:] + [k for k in mine if chat(g, jobs[k])][3:] + [k for k in mine if jobs[k]['stage'] and not chat(g, jobs[k])]: held.pop(k, None)
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
@@ -268,7 +268,7 @@ def decide(jobs, st, now):
             # the class was mended since; one that did not pass it may hear the new words, one that passed it never counts as the second
             if not new_ears or now - j['asked'] > FRESH: old = set(PASSED[cls(j['slug'])])
         elif not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and not full(g, j) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and not full(g, j) and not (j['stage'] and not chat(g, j) and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -442,6 +442,15 @@ def load():
     return st
 
 
+def words(i):
+    """The spoken words of a class with their times (its stage audio in Drive)."""
+    return json.loads(rc('cat', f'gd:CAIIB/{chat_lane.ids.drv(i)}/stage/words.json'))
+
+
+def to_outbox(name, data):
+    p = Path('/tmp') / name; p.write_bytes(data); rc('copyto', str(p), f'gd:CAIIB/_gemini/stage_outbox/{name}')
+
+
 def round_(dry=False):
     now = time.time(); st, jobs = load(), scan(); before = json.dumps(st, sort_keys=True)
     try:
@@ -449,7 +458,7 @@ def round_(dry=False):
         for g, i, name, folder in ([] if dry else new): fetch(CFG['geminis'][g]['box'], i, name, folder); print(f'collected {name} of Gemini {g}')
         if new and not dry: jobs = scan()
         if CFG['live'] and not dry:
-            got = chat_lane.collect(CFG, st, jobs, put)
+            got = chat_lane.collect(CFG, st, jobs, put, words, to_outbox)
             for name in got: print(f'collected {name} from GitHub')
             if got: jobs = scan()
     except (RuntimeError, OSError) as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
@@ -466,7 +475,7 @@ def round_(dry=False):
         with cf.ThreadPoolExecutor(3) as ex:
             list(ex.map(lambda g: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now)), CFG['geminis']))
         if CFG['live']:
-            try: chat_lane.show(CFG, st, jobs, now, lambda j: rc('backend', 'copyid', 'gd:', j['id'], '/tmp/chat_lane.md') or Path('/tmp/chat_lane.md').read_text(encoding='utf-8'))
+            try: chat_lane.show(CFG, st, jobs, now, lambda j: rc('backend', 'copyid', 'gd:', j['id'], '/tmp/chat_lane.md') or Path('/tmp/chat_lane.md').read_text(encoding='utf-8'), words)
             except (RuntimeError, OSError) as e: print(f'page on GitHub not written, next round: {e}', file=sys.stderr)
         put(f'{POOL}/state.json', json.dumps(st, indent=1))  # before the mails: a crash must not send them twice
         ids = {f['Name']: f['ID'] for f in ls(POOL)}
