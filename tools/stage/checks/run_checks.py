@@ -146,6 +146,12 @@ def main():
         if not ok:
             report['failures'] += [{'check': 'whole_thoughts', 'time': 0, 'ts': '-', 'detail': f'Card cut out of a spoken sentence: {x}. Write a short whole thought instead (rule, figure or example of that moment); a "Key Point · …" heading is never one.'} for x in bad]
 
+    if stage_meta.get('look') == 'room':
+        import clipped
+        bad = clipped.spoken_sums(args.bundle); ok = len(bad) <= clipped.SPOKEN
+        report['summary']['spoken_sums'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
+        if not ok: report['failures'] += [{'check': 'spoken_sums', 'time': 0, 'ts': '-', 'detail': f'Figures written as spoken words {x}. Write the whole step in figures, as on paper: "23 × 4 = 92", "95 ÷ 3 = 31.67".'} for x in bad]
+
     # 2d. Cards that say nothing (1 Jan 2027)
     if stage_meta.get('look') == 'room':
         import clipped
