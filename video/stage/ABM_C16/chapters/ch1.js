@@ -21,7 +21,7 @@ window.ABM_C16_CHAPTERS[1] = [
             "text": "Cash covers bank yearly?"
           },
           {
-            "t": 31,
+            "t": 31.0,
             "text": "One 4-year table, 5 tests"
           }
         ]
@@ -83,11 +83,11 @@ window.ABM_C16_CHAPTERS[1] = [
         "highlightAt": 86.9
       },
       {
-        "t": 76,
+        "t": 76.0,
         "label": "2. Market",
         "body": "Machine or buyer fails",
         "body2": "Buyers, price, rivals",
-        "body2At": 96,
+        "body2At": 96.0,
         "tone": "teal",
         "highlightAt": 95.82
       },
@@ -98,7 +98,7 @@ window.ABM_C16_CHAPTERS[1] = [
         "body2": "Track record & skill",
         "body2At": 104.2,
         "body3": "Mohite, Tejal, supervisor",
-        "body3At": 108,
+        "body3At": 108.0,
         "tone": "gold",
         "highlightAt": 104.04
       },
@@ -131,7 +131,7 @@ window.ABM_C16_CHAPTERS[1] = [
         "tone": "gold",
         "cues": [
           {
-            "t": 140,
+            "t": 140.0,
             "text": "Jobs, forex & pollution"
           }
         ]
@@ -151,7 +151,7 @@ window.ABM_C16_CHAPTERS[1] = [
     "hold": {
       "start": 156.18,
       "end": 162.18,
-      "dur": 6
+      "dur": 6.0
     }
   },
   {
@@ -177,7 +177,7 @@ window.ABM_C16_CHAPTERS[1] = [
     "hold": {
       "start": 175.54,
       "end": 180.54,
-      "dur": 5
+      "dur": 5.0
     }
   },
   {
@@ -187,8 +187,8 @@ window.ABM_C16_CHAPTERS[1] = [
     "given": {
       "t": 190.6,
       "text": "₹100 L loan · 4 × ₹25 L",
-      "text2": "12% interest on reducing balance",
-      "text2At": 199
+      "text2": "12% reducing balance",
+      "text2At": 199.0
     },
     "steps": [
       {
@@ -198,17 +198,17 @@ window.ABM_C16_CHAPTERS[1] = [
       },
       {
         "t": 218.2,
-        "text": "Why interest top & bottom?",
+        "text": "Why interest both sides?",
         "tone": "coral"
       },
       {
-        "t": 225,
-        "text": "PAT cut interest → add back",
+        "t": 225.0,
+        "text": "Add Dep & Int back",
         "tone": "neutral"
       },
       {
-        "t": 232,
-        "text": "(PAT+Dep+Int) ÷ (Int+Prin)",
+        "t": 232.0,
+        "text": "Gross = (PAT+Dep+Int) ÷ Dues",
         "tone": "teal"
       }
     ]
@@ -262,10 +262,10 @@ window.ABM_C16_CHAPTERS[1] = [
         "tone": "coral"
       },
       {
-        "t": 307,
+        "t": 307.0,
         "text": "Yr 3: 56 ÷ 31 · Yr 4: 61 ÷ 28",
         "text2": "Yr 3 = 1.81 · Yr 4 = 2.18",
-        "text2At": 313,
+        "text2At": 313.0,
         "tone": "teal"
       },
       {
@@ -275,10 +275,10 @@ window.ABM_C16_CHAPTERS[1] = [
       }
     ],
     "calc": {
-      "t": 256,
+      "t": 256.0,
       "presses": [
         {
-          "t": 258,
+          "t": 258.0,
           "k": "1"
         },
         {
@@ -286,7 +286,7 @@ window.ABM_C16_CHAPTERS[1] = [
           "k": "5"
         },
         {
-          "t": 259,
+          "t": 259.0,
           "k": "+"
         },
         {
@@ -310,11 +310,11 @@ window.ABM_C16_CHAPTERS[1] = [
           "k": "2"
         },
         {
-          "t": 262,
+          "t": 262.0,
           "k": "="
         },
         {
-          "t": 272,
+          "t": 272.0,
           "k": "/"
         },
         {
@@ -322,7 +322,7 @@ window.ABM_C16_CHAPTERS[1] = [
           "k": "3"
         },
         {
-          "t": 273,
+          "t": 273.0,
           "k": "7"
         },
         {
@@ -334,28 +334,50 @@ window.ABM_C16_CHAPTERS[1] = [
   },
   {
     "t0": 321.86,
+    "kind": "calcSum",
+    "heading": "Average DSCR · Never Simple Mean",
+    "given": {
+      "t": 321.86,
+      "text": "Never average the 4 yearly ratios"
+    },
+    "steps": [
+      {
+        "t": 326.5,
+        "text": "Sum 4 numerators = ₹195 L",
+        "tone": "gold"
+      },
+      {
+        "t": 330.6,
+        "text": "Sum 4 denominators = ₹130 L",
+        "tone": "neutral"
+      },
+      {
+        "t": 334.5,
+        "text": "Avg DSCR = 195 ÷ 130 = 1.50",
+        "tone": "teal"
+      }
+    ]
+  },
+  {
+    "t0": 337.2,
     "kind": "trap",
     "heading": "DSCR Trap · Average vs Worst Year",
     "myth": {
-      "t": 321.86,
-      "label": "Avg DSCR = 195 ÷ 130 = 1.50",
-      "body": "Never simple mean of ratios",
-      "body2": "1.50 looks safe — sanction now?",
-      "body2At": 337.2,
+      "t": 337.2,
+      "label": "Avg DSCR = 1.50",
+      "body": "1.50 looks safe — sanction?",
       "strikeAt": 344.4
     },
     "truth": {
       "t": 344.4,
       "label": "Check Every Year",
       "body": "Yr 2 = 0.91 → Default!",
-      "body2": "Cut Yr 2 principal; lift Yr 3–4",
+      "body2": "Cut Yr 2; lift Yr 3–4",
       "body2At": 356.6
     },
     "foot": {
-      "t": 330,
-      "text": "Sum all cash (195) ÷ sum all dues (130)",
-      "text2": "Every single year must stay > 1.0",
-      "text2At": 350,
+      "t": 350.0,
+      "text": "Every year must stay > 1.0",
       "tone": "teal"
     }
   },
@@ -382,7 +404,7 @@ window.ABM_C16_CHAPTERS[1] = [
     "hold": {
       "start": 377.67,
       "end": 382.67,
-      "dur": 5
+      "dur": 5.0
     }
   },
   {
@@ -418,7 +440,7 @@ window.ABM_C16_CHAPTERS[1] = [
     "hold": {
       "start": 409.92,
       "end": 429.92,
-      "dur": 20
+      "dur": 20.0
     }
   },
   {
@@ -429,9 +451,11 @@ window.ABM_C16_CHAPTERS[1] = [
       "t": 449.14,
       "text": "DSCR cousin: Vanquish Ratio",
       "text2": "Vanquish Ratio = Term Loan ÷ EBITDA",
-      "text2At": 455,
-      "text3": "Loan ₹120 L · PAT 14 · Tax 6 · Int 9 · Dep 11",
-      "text3At": 461.86
+      "text2At": 455.0,
+      "text3": "Term Loan = ₹120 L",
+      "text3At": 461.86,
+      "text4": "PAT 14 · Tax 6 · Int 9 · Dep 11",
+      "text4At": 465.5
     },
     "prompt": {
       "t": 472.6,
@@ -451,8 +475,10 @@ window.ABM_C16_CHAPTERS[1] = [
       },
       {
         "t": 498.8,
-        "text": "3 yrs to repay · Lower is better",
-        "tone": "neutral"
+        "text": "3 yrs to repay",
+        "tone": "neutral",
+        "text2": "Smaller ratio = better",
+        "text2At": 502.1
       },
       {
         "t": 504.2,
@@ -463,7 +489,7 @@ window.ABM_C16_CHAPTERS[1] = [
     "hold": {
       "start": 474.89,
       "end": 489.89,
-      "dur": 15
+      "dur": 15.0
     }
   }
 ];

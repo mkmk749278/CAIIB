@@ -251,36 +251,6 @@
   }
 
   // 2. CARDS
-  function pickStage(base, stages, t) {
-    let out = base;
-    if (Array.isArray(stages)) {
-      for (const st of stages) {
-        if (st && typeof st.t === 'number' && t >= st.t && st.text) out = st.text;
-      }
-    }
-    return out;
-  }
-
-  function smallLines(c) {   // every small line a card gets, in order, however it was written down
-    const all = [[c.t, c.sub]];
-    for (const n of [2, 3, 4, 5, 6, 7, 8]) if (c['sub' + n] && c['sub' + n + 'At']) all.push([c['sub' + n + 'At'], c['sub' + n]]);
-    for (const q of [...(c.cues || []), ...(c.subStages || [])]) all.push([q.t, q.text]);
-    return all.filter((q) => q[1]).sort((x, y) => x[0] - y[0]);
-  }
-  function renderRowsCard(x, y, w, h, c, cfg, t, op, rowMax) {
-    const st = toneStyle(c.tone || 'neutral'), big = String(cfg.big || ''), mid = x + w / 2;
-    const all = smallLines(c).filter((q) => q[0] <= t).slice(-rowMax);
-    const size = Math.min(big.length > 12 ? 42 : 54, Math.floor((w - 40) / (0.60 * Math.max(1, big.length))));
-    let g = `<g data-card="true" opacity="${op.toFixed(3)}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${st.bg}" stroke="${st.border}" stroke-width="2.5"/>`;
-    g += `<text x="${mid}" y="${y + 54}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(c.label)}</text>`;
-    g += `<text x="${mid}" y="${y + 128}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${size}" font-weight="800" fill="${c.tone === 'neutral' ? P.ink : st.fg}">${esc(big)}</text>`;
-    all.forEach((q, i) => {
-      const ry = y + 166 + i * 76, now = i === all.length - 1, ro = fade(t, q[0], 0.22);
-      g += `<g ${now ? '' : 'data-skip-word-count="1"'} opacity="${ro.toFixed(3)}"><rect x="${x + 10}" y="${ry}" width="${w - 20}" height="64" rx="12" fill="${now ? st.border : P.panelSoft}" fill-opacity="${now ? 0.45 : 0.6}" stroke="${now ? st.fg : P.neutralBorder}" stroke-width="${now ? 2.5 : 1.5}"/><text x="${mid}" y="${ry + 43}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="${now ? 700 : 600}" fill="${now ? P.ink : P.muted}">${esc(q[1])}</text></g>`;
-    });
-    return g + '</g>';
-  }
-
   function renderCards(t, sc) {
     let svg = renderHeading(t, sc);
     const cards = sc.cards || [];
@@ -288,8 +258,6 @@
     const hasFoot = Boolean(sc.foot && t >= sc.foot.t);
     const topY = sc.heading ? 124 : 90;
     const availH = hasFoot ? 450 : 500;
-    const rows = cards.some((c) => smallLines(c).length > 1) && n <= 3;
-    const rowMax = Math.min(hasFoot ? 3 : 4, Math.max(3, ...cards.map((c) => smallLines(c).length)));
 
     for (let i = 0; i < n; i++) {
       const c = cards[i];
@@ -312,23 +280,17 @@
         x = 105 + col * 555;
         y = topY + 12 + row * 230;
       }
-      if (rows && n === 3) { w = 396; x = 30 + i * 412; } // long lines need the room
-      if (rows) { h = 174 + rowMax * 76; y = topY + (availH - h) / 2; }
       const strikeProg = c.strikeAt && t >= c.strikeAt ? (t - c.strikeAt) / 0.35 : 0;
       const activeCfg = Object.assign({}, c);
       if (c.body2 && c.body2At && t >= c.body2At) activeCfg.body = c.body2;
       if (c.body3 && c.body3At && t >= c.body3At) activeCfg.body = c.body3;
-      if (c.sub2 && c.sub2At && t >= c.sub2At) activeCfg.sub = c.sub2;
-      if (c.sub3 && c.sub3At && t >= c.sub3At) activeCfg.sub = c.sub3;
-      if (c.sub4 && c.sub4At && t >= c.sub4At) activeCfg.sub = c.sub4;
-      if (c.subStages) activeCfg.sub = pickStage(activeCfg.sub, c.subStages, t);
+      activeCfg.sub = pickTimed(t, c.sub, [[c.sub2At,c.sub2],[c.sub3At,c.sub3],[c.sub4At,c.sub4],[c.sub5At,c.sub5],[c.sub6At,c.sub6],[c.sub7At,c.sub7],[c.sub8At,c.sub8]], c.cues);
       if (c.big2 && c.big2At && t >= c.big2At) activeCfg.big = c.big2;
       if (c.highlightAt && t >= c.highlightAt) {
         activeCfg.highlight = true;
         if (c.highlightTone) activeCfg.tone = c.highlightTone;
       }
       if (c.dimAt && t >= c.dimAt) activeCfg.dim = true;
-      if (rows) svg += renderRowsCard(x, y, w, h, c, activeCfg, t, op, rowMax); else
       svg += renderCard(x, y, w, h, activeCfg, op, { strikeProg });
     }
 
@@ -339,8 +301,6 @@
       if (sc.foot.text2 && sc.foot.text2At && t >= sc.foot.text2At) fText = sc.foot.text2;
       if (sc.foot.text3 && sc.foot.text3At && t >= sc.foot.text3At) fText = sc.foot.text3;
       if (sc.foot.text4 && sc.foot.text4At && t >= sc.foot.text4At) fText = sc.foot.text4;
-      if (sc.foot.text4 && sc.foot.text4At && t >= sc.foot.text4At) fText = sc.foot.text4;
-      if (sc.foot.stages) fText = pickStage(fText, sc.foot.stages, t);
       svg += `<text x="640" y="646" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="800" fill="${ft}" opacity="${op.toFixed(3)}">${esc(fText)}</text>`;
     }
 
@@ -435,26 +395,11 @@
   }
 
   // 5. CALCSUM: Single-line step strips (no data-card on 1-line bars) + RoomCalculator
-  function saidLines(o, t) {   // every line this box has shown so far, in order
-    const all = [[-1, o.text]];
-    for (const n of [2, 3, 4, 5, 6, 7]) if (o['text' + n] && o['text' + n + 'At']) all.push([o['text' + n + 'At'], o['text' + n]]);
-    for (const x of [...(o.cues || []), ...(o.stages || [])]) all.push([x.t, x.text]);
-    return all.filter((x) => x[0] <= t && x[1]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
-  }
-  const isFig = (x) => /[=₹%]|\d\s*[−+×÷]\s*\d/.test(x || '');
-  const numsOf = (x) => String(x).match(/\d[\d.,]*/g) || [];
   function figOf(o, t) {
-    const seen = saidLines(o, t), cur = seen.pop();
-    return seen.filter((x) => x !== cur && isFig(x)).pop() || '';
-  }
-  function keptFigures(o, t) {   // the figures the student needs in the pause, each figure once
-    const seen = saidLines(o, t), cur = seen.pop();
-    let keep = seen.filter((x) => x !== cur && (isFig(x) || numsOf(x).length > 1));
-    for (const x of keep.slice()) {
-      const rest = new Set(keep.filter((y) => y !== x).concat(cur).flatMap(numsOf));
-      if (numsOf(x).every((n) => rest.has(n))) keep = keep.filter((y) => y !== x);
-    }
-    return keep.slice(-3);
+    const all = [[-1, o.text]]; for (const n of [2, 3, 4, 5, 6, 7]) if (o['text' + n] && o['text' + n + 'At']) all.push([o['text' + n + 'At'], o['text' + n]]);
+    for (const q of [...(o.cues || []), ...(o.stages || [])]) if (q && q.text) all.push([q.t, q.text]);
+    const seen = all.filter((x) => x[0] <= t).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
+    const cur = seen.pop(); return seen.filter((x) => x !== cur && /[=₹%]|\d\s*[−+×÷]\s*\d/.test(x || '')).pop() || '';
   }
   function renderCalcSum(t, sc) {
     let svg = renderHeading(t, sc);
@@ -462,12 +407,11 @@
     const leftX = hasCalc ? 90 : 140;
     const leftW = hasCalc ? 670 : 1000;
 
-    // 2 Jan 2027: the boxes of a sum fill the board (they stood small at the top of an empty page); the letters are as big as the line allows
-    const fitSize = (txt, most) => Math.max(32, Math.min(most, Math.floor((leftW - 48) / (String(txt).length * 0.56))));
-    const givenH = (sc.steps || []).length <= 3 ? 108 : 82;
     let yCur = 122;
     if (sc.given && sc.hold && t < sc.hold.end) {
-      const keptGiven = (sc.steps || []).some((x) => t >= x.t) ? keptFigures(sc.given, t).slice(-1) : keptFigures(sc.given, t);
+      const g = sc.given, keptGiven = [];
+      let cur = g.text;
+      for (const n of [2, 3, 4]) if (g['text' + n] && g['text' + n + 'At'] && t >= g['text' + n + 'At']) { if (/\d/.test(cur || '') && /[+%₹=]|\d.*\d/.test(cur)) keptGiven.push(cur); cur = g['text' + n]; }
       for (const x of keptGiven) {
         svg += `<g data-skip-word-count="1"><rect x="${leftX}" y="${yCur}" width="${leftW}" height="64" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/><text x="${leftX + leftW / 2}" y="${yCur + 43}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(x)}</text></g>`;
         yCur += 74;
@@ -478,10 +422,10 @@
       let gText = sc.given.text;
       gText = pickTimed(t, sc.given.text, [[sc.given.text2At,sc.given.text2],[sc.given.text3At,sc.given.text3],[sc.given.text4At,sc.given.text4],[sc.given.text5At,sc.given.text5],[sc.given.text6At,sc.given.text6],[sc.given.text7At,sc.given.text7]], sc.given.cues);
       svg += `<g opacity="${op.toFixed(3)}">
-        <rect x="${leftX}" y="${yCur}" width="${leftW}" height="${givenH}" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
-        ${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${yCur + (givenH > 82 ? 46 : 36)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${givenH > 82 ? fitSize(figOf(sc.given, t), 38) : 32}" font-weight="700" fill="${P.muted}">${esc(figOf(sc.given, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${yCur + (figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? (givenH > 82 ? 91 : 72) : givenH > 82 ? 68 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${givenH > 82 ? fitSize(gText, figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 36 : 44) : 32}" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
+        <rect x="${leftX}" y="${yCur}" width="${leftW}" height="82" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
+        ${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${yCur + 36}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(figOf(sc.given, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${yCur + (figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 72 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 32 : 32}" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
       </g>`;
-      yCur += givenH + 18;
+      yCur += 102;
     }
 
     if (sc.prompt && t >= sc.prompt.t && (!sc.prompt.until || t < sc.prompt.until)) {
@@ -493,8 +437,8 @@
     }
 
     const steps = sc.steps || [];
-    const stepGap = steps.length > 4 ? 10 : 18;
-    const top0 = 122 + (sc.given ? givenH + 18 : 0), stepH = steps.length > 3 ? (steps.length === 4 ? 92 : 76) : Math.max(108, Math.min(sc.foot ? 146 : 160, Math.floor(((sc.foot ? 612 : 650) - top0 - stepGap * (steps.length - 1)) / Math.max(1, steps.length))));
+    const stepH = steps.length <= 3 ? 114 : 92;
+    const stepGap = 18;
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
       if (t < s.t) continue;
@@ -506,10 +450,10 @@
       const sy = yCur + i * (stepH + stepGap);
       let sText = s.text;
       sText = pickTimed(t, s.text, [[s.text2At,s.text2],[s.text3At,s.text3]], s.cues);
-      const big = stepH > 92, fSize = big ? fitSize(sText, 46) : String(sText).length > 32 ? 32 : 36;
+      const fSize = String(sText).length > 32 ? 32 : 36;
       svg += `<g opacity="${dimOp.toFixed(3)}">
         <rect x="${leftX}" y="${sy}" width="${leftW}" height="${stepH}" rx="14" fill="${st.bg}" stroke="${isLatest ? st.fg : st.border}" stroke-width="${isLatest ? 3 : 2}"/>
-        ${figOf(s, t) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${sy + stepH / 2 - (big ? 10 : 7)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${big ? fitSize(figOf(s, t), 42) : String(figOf(s, t)).length > 32 ? 32 : 34}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(figOf(s, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + (figOf(s, t) ? (big ? 38 : 32) : big ? 15 : 12)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(s, t) ? (big ? fitSize(sText, 36) : 32) : fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
+        ${figOf(s, t) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${sy + stepH / 2 - 7}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${String(figOf(s, t)).length > 32 ? 32 : 34}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(figOf(s, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + (figOf(s, t) ? 32 : 12)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(s, t) ? 32 : fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
       </g>`;
     }
 
@@ -529,7 +473,7 @@
     if (sc.foot && t >= sc.foot.t) {
       const op = fade(t, sc.foot.t, 0.20);
       let fText = pickTimed(t, sc.foot.text, [[sc.foot.text2At,sc.foot.text2]], sc.foot.cues);
-      svg += `<text x="640" y="${steps.filter((x) => t >= x.t).length >= 4 ? 694 : 660}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="800" fill="${toneStyle(sc.foot.tone || 'coral').fg}" opacity="${op.toFixed(3)}">${esc(fText)}</text>`;
+      svg += `<text x="640" y="660" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="800" fill="${toneStyle(sc.foot.tone || 'coral').fg}" opacity="${op.toFixed(3)}">${esc(fText)}</text>`;
     }
 
     svg += renderHoldOverlay(t, sc.hold);
@@ -715,10 +659,7 @@
 
     for (let i = 0; i < branches.length && i < 4; i++) {
       const b = branches[i];
-      if (t < b.t) {   // the question to answer from memory, until the answer comes
-        if (b.ask && t >= b.askAt) { const p = positions[i]; svg += renderCard(p.x, p.y, p.w, i > 1 ? 145 : p.h, { label: b.label, body: b.ask, tone: 'neutral' }, fade(t, b.askAt, 0.22)); }
-        continue;
-      }
+      if (t < b.t) continue;
       const op = fade(t, b.t, 0.22);
       const pos = positions[i];
       svg += renderCard(pos.x, pos.y, pos.w, pos.h, {

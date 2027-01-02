@@ -10,8 +10,11 @@
 
   function formatNum(n, maxDec = 4) {
     if (n === null || n === undefined || Number.isNaN(n)) return '0';
-    const fixed = Number(n).toFixed(maxDec);
-    return fixed.replace(/\.?0+$/, '') || '0';
+    const num = Number(n);
+    const fixed = num.toFixed(maxDec);
+    const trimmed = fixed.replace(/\.?0+$/, '') || '0';
+    if (maxDec >= 4 && Math.abs(num - parseFloat(trimmed)) >= 1e-9) return fixed;
+    return trimmed;
   }
 
   /**
@@ -57,19 +60,6 @@
         op = null;
         cur = display;
         justEquals = true;
-      } else if (k === '%' || k === '√') {
-        // as on a real basic calculator: 200 × 15 % shows 30, and the next key goes on from there (2 Jan 2027)
-        const val = cur !== '' ? parseFloat(cur) : (acc || 0);
-        if (k === '√') acc = Math.sqrt(val);
-        else if (op === '×' || op === '*') acc = acc * val / 100;
-        else if (op === '÷' || op === '/') acc = val === 0 ? 0 : acc / val * 100;
-        else if (op === '+') acc = acc + acc * val / 100;
-        else if (op === '−' || op === '-') acc = acc - acc * val / 100;
-        else acc = val / 100;
-        display = formatNum(acc, maxDec);
-        op = null;
-        cur = String(acc);
-        justEquals = true;
       } else if (ops[k]) {
         justEquals = false;
         if (cur !== '') {
@@ -100,7 +90,6 @@
   }
 
   const KEY_ROWS = [
-    ['C', 'AC', '√', '%'],
     ['7', '8', '9', '÷'],
     ['4', '5', '6', '×'],
     ['1', '2', '3', '−'],
@@ -121,13 +110,13 @@
     const lcdInk = st.justEquals ? PALETTE.goldBright : '#B8F0D2';
 
     let keysSvg = '';
-    const kx0 = 18, ky0 = 106, kw = 56, kh = 40, gap = 8;
+    const kx0 = 18, ky0 = 112, kw = 56, kh = 48, gap = 8;
     for (let r = 0; r < KEY_ROWS.length; r++) {
       for (let c = 0; c < KEY_ROWS[r].length; c++) {
         const k = KEY_ROWS[r][c];
         const kx = kx0 + c * (kw + gap);
         const ky = ky0 + r * (kh + gap);
-        const isOp = '÷×−+=%√CAC'.includes(k);
+        const isOp = '÷×−+='.includes(k);
         const isLit = st.activeKey === k;
         const isEqPulse = (k === '=' && highlightEquals && !st.justEquals);
         const fill = isLit

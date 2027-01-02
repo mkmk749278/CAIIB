@@ -176,7 +176,13 @@ window.ABM_C16_CHAPTERS[4] = [
     "t0": 1658.76,
     "kind": "question",
     "heading": "Rapid Fire 1 · Target Profit Units",
-    "question": "Five quick past-paper rules",
+    "question": "Spice mill's file is closed",
+    "question2": "Five quick past-paper rules",
+    "question2At": 1661.5,
+    "question3": "Guess each one before you hear it",
+    "question3At": 1664.2,
+    "question4": "Units for ₹2 L profit: what on top?",
+    "question4At": 1666.8,
     "revealAt": 1680.42,
     "answer": "(Fixed Cost + Target Profit) ÷ Contribution",
     "answerTone": "teal",
@@ -184,9 +190,7 @@ window.ABM_C16_CHAPTERS[4] = [
       "start": 1675.139,
       "end": 1680.139,
       "dur": 5
-    },
-    "question2": "Units for ₹2 L profit: what on top?",
-    "question2At": 1666.8
+    }
   },
   {
     "t0": 1685.08,
@@ -263,14 +267,34 @@ window.ABM_C16_CHAPTERS[4] = [
     "question": "Which non-cash cost leaves Fixed Cost?",
     "revealAt": 1764.94,
     "answer": "Remove Depreciation (non-cash)",
-    "answer2": "BEP aids price, mix & volume",
-    "answer2At": 1775.5,
     "answerTone": "teal",
     "hold": {
       "start": 1759.679,
       "end": 1764.679,
       "dur": 5
     }
+  },
+  {
+    "t0": 1769.68,
+    "kind": "cards",
+    "heading": "Break-Even · Strategic Planning",
+    "cards": [
+      {
+        "t": 1769.68,
+        "label": "Exam Gap-Fill",
+        "big": "Strategic Planning",
+        "sub": "Final use of BEP",
+        "tone": "gold"
+      },
+      {
+        "t": 1775.32,
+        "label": "Three Decisions",
+        "big": "Price · Mix · Output",
+        "sub": "How much to produce",
+        "tone": "teal",
+        "highlightAt": 1775.32
+      }
+    ]
   },
   {
     "t0": 1781.9,
