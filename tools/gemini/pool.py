@@ -71,7 +71,7 @@ def requests_in(files, box=(), done=()):
             ans = [(at, ai) for an, at, ai in fs if at > t and (re.match(rf'from_gemini{re.escape(x)}([._]|$)', an, re.I) or re.fullmatch(r'from_gemini(\.\w+)*', an, re.I))]
             if stage: ans += [(b[1], '') for b in box if b[1] > t and re.match(rf'{re.escape(stage)}_r\d+(_READY\.md.*|\.zip)$', b[0])
                               and ('_READY' not in b[0] or b[0].split('_READY')[0] + '.zip' in {q[0] for q in box})]  # READY without its zip is no answer (ABM_C25, 2 Jan 2027)
-            if stage in done and stage and (not isinstance(done, dict) or done[stage] > t): ans.append((t + 1, ''))  # a request newer than DONE is open again (boards from the start)
+            if stage in done and stage and (x != '_boards' or not isinstance(done, dict) or done[stage] > t): ans.append((t + 1, ''))  # a request newer than DONE is open again (boards from the start)
             work = max([wt for wn, wt, _ in fs if wn.startswith('working') and wt > t], default=0)
             a = max(ans, default=(0, ''))
             out.append((d, n, t, i, a[0], a[1], work))
