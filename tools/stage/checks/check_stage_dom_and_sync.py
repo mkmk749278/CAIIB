@@ -447,7 +447,7 @@ async def run_dom_and_sync_checks(bundle_dir: str, step_sec: float = 1.0):
                 for tx in texts:
                     if tx['isCaption']:
                         continue
-                    if tx['text'].strip() != '¯':  # the bar of x̄ belongs to its letter
+                    if tx['text'].strip() not in ('¯', 'ˆ'):  # the bar of x̄ belongs to its letter
                         non_cap_texts.append(tx)
                     if not tx['isHeader'] and not tx['skipWordCount']:
                         # Count only words of 2+ letters (skips single chars, calculator digits/ops, currency symbols)

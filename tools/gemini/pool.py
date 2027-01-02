@@ -71,7 +71,7 @@ def requests_in(files, box=(), done=()):
             ans = [(at, ai) for an, at, ai in fs if at > t and (re.match(rf'from_gemini{re.escape(x)}([._]|$)', an, re.I) or re.fullmatch(r'from_gemini(\.\w+)*', an, re.I))]
             if stage: ans += [(b[1], '') for b in box if b[1] > t and re.match(rf'{re.escape(stage)}_r\d+(_READY\.md.*|\.zip)$', b[0])
                               and ('_READY' not in b[0] or b[0].split('_READY')[0] + '.zip' in {q[0] for q in box})]  # READY without its zip is no answer (ABM_C25, 2 Jan 2027)
-            if stage in done and stage: ans.append((t + 1, ''))
+            if stage in done and stage and (x != '_boards' or not isinstance(done, dict) or done[stage] > t): ans.append((t + 1, ''))  # a request newer than DONE is open again (boards from the start)
             work = max([wt for wn, wt, _ in fs if wn.startswith('working') and wt > t], default=0)
             a = max(ans, default=(0, ''))
             out.append((d, n, t, i, a[0], a[1], work))
@@ -97,7 +97,7 @@ def scan(days=2):
         done = ex.submit(ls, 'CAIIB/_gemini/stage_reports', '-R', '--include', '*/DONE.md')
         trees = [(p, ex.submit(quick, p['root'], days) if p['repo'] == 'CAIIB' else ex.submit(ls, p['root'], '-R', '--include', p['glob'], *age)) for p in CFG['projects']]
     box = [(f['Path'].rpartition('/')[2], f['t']) for f in box.result()]
-    done = {f['Path'].split('/')[0] for f in done.result()}
+    done = {f['Path'].split('/')[0]: f['t'] for f in done.result()}
     for p, tree in trees:
         for d, n, t, i, a, ai, w in requests_in(tree.result(), box, done):
             if t < now - days * 86400: continue
@@ -229,7 +229,7 @@ def decide(jobs, st, now):
     for g in G:
         if cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G):
             mine = sorted((k for k in on(g) if not started(k) and not jobs[k]['slug'].startswith('POOL_HELLO_G')), key=lambda k: (jobs[k]['stage'], held[k]['given'], k))
-            for k in [k for k in mine if not chat(g, jobs[k])][1:] + [k for k in mine if chat(g, jobs[k])][3:] + [k for k in mine if jobs[k]['stage']]: held.pop(k, None)
+            for k in [k for k in mine if not chat(g, jobs[k])][1:] + [k for k in mine if chat(g, jobs[k])][3:] + [k for k in mine if jobs[k]['stage'] and not chat(g, jobs[k])]: held.pop(k, None)
     # a job that waits behind another one goes to a Gemini that has become free
     for k in list(held):
         g = held[k]['g']
@@ -268,7 +268,7 @@ def decide(jobs, st, now):
             # the class was mended since; one that did not pass it may hear the new words, one that passed it never counts as the second
             if not new_ears or now - j['asked'] > FRESH: old = set(PASSED[cls(j['slug'])])
         elif not new_ears or now - j['asked'] > 8 * 3600: old = set()  # everybody has heard it, or nobody else woke up for 8 hours
-        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and not full(g, j) and not (j['stage'] and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
+        can = [g for g in G if not (G[g].get('box') and (j['stage'] or j['repo'] != 'CAIIB')) and ready(g) and not left_out(g, j) and not full(g, j) and not (j['stage'] and not chat(g, j) and cold(g) and any(not cold(x) and G[x].get('signed_in') for x in G)) and g not in old and not (j['stage'] and any(jobs[x]['stage'] for x in on(g)))]  # as many as a list holds, and one stage video each (25 Dec 2026: AR and B01 both lay with Gemini 4)
         free = [g for g in can if not on(g)]
         fresh = [g for g in free if g not in tried]
         if not fresh and not [g for g in G if ready(g) and g not in tried and g not in old]: fresh = free  # back to one that left it only when nobody else is awake
@@ -442,6 +442,21 @@ def load():
     return st
 
 
+def words(i):
+    """The spoken words of a class with their times (its stage audio in Drive)."""
+    return json.loads(rc('cat', f'gd:CAIIB/{chat_lane.ids.drv(i)}/stage/words.json'))
+
+
+def answer_text(j):
+    """An answer in Drive as text, also when it was saved as a Google Doc."""
+    f = next(f for f in ls(j['folder']) if f['ID'] == j['answer_id']); n = f['Name']
+    return rc('cat', '--drive-export-formats', 'txt', f"gd:{j['folder']}/{n[:-5] + '.txt' if n.endswith('.docx') else n}")
+
+
+def to_outbox(name, data):
+    p = Path('/tmp') / name; p.write_bytes(data); rc('copyto', str(p), f'gd:CAIIB/_gemini/stage_outbox/{name}')
+
+
 def round_(dry=False):
     now = time.time(); st, jobs = load(), scan(); before = json.dumps(st, sort_keys=True)
     try:
@@ -449,8 +464,10 @@ def round_(dry=False):
         for g, i, name, folder in ([] if dry else new): fetch(CFG['geminis'][g]['box'], i, name, folder); print(f'collected {name} of Gemini {g}')
         if new and not dry: jobs = scan()
         if CFG['live'] and not dry:
-            got = chat_lane.collect(CFG, st, jobs, put)
+            got = chat_lane.collect(CFG, st, jobs, put, words, to_outbox)
             for name in got: print(f'collected {name} from GitHub')
+            more = chat_lane.drive_boards(st, jobs, answer_text, put, words, to_outbox); got += more
+            for name in more: print(f'built {name} from the boards in Drive')
             if got: jobs = scan()
     except (RuntimeError, OSError) as e: print(f'collecting failed, next round: {e}', file=sys.stderr); st = load()
     if not CFG['live']: jobs = {k: j for k, j in jobs.items() if j['slug'].startswith('POOL_HELLO_G')}
@@ -466,7 +483,7 @@ def round_(dry=False):
         with cf.ThreadPoolExecutor(3) as ex:
             list(ex.map(lambda g: put(f'{POOL}/jobs_G{g}.md', list_text(g, jobs, st, now)), CFG['geminis']))
         if CFG['live']:
-            try: chat_lane.show(CFG, st, jobs, now, lambda j: rc('backend', 'copyid', 'gd:', j['id'], '/tmp/chat_lane.md') or Path('/tmp/chat_lane.md').read_text(encoding='utf-8'))
+            try: chat_lane.show(CFG, st, jobs, now, lambda j: rc('backend', 'copyid', 'gd:', j['id'], '/tmp/chat_lane.md') or Path('/tmp/chat_lane.md').read_text(encoding='utf-8'), words)
             except (RuntimeError, OSError) as e: print(f'page on GitHub not written, next round: {e}', file=sys.stderr)
         put(f'{POOL}/state.json', json.dumps(st, indent=1))  # before the mails: a crash must not send them twice
         ids = {f['Name']: f['ID'] for f in ls(POOL)}

@@ -1,0 +1,11 @@
+{
+  "id": "ABM_C27",
+  "look": "room",
+  "audio": "ABM/C27/stage/master.wav",
+  "script": "course/abm/C/C27/script_class.md",
+  "entry": "abm_c27_full.html",
+  "duration": 1000.056,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}

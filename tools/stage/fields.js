@@ -13,6 +13,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   for(const o of [...A(s.cards),...A(s.rows),...A(s.items),...A(s.branches),...A(s.steps),...A(s.options),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
   if(s.kind==='question'&&Array.isArray(s.questionStages)&&!s.question2){s.questionStages.slice(0,4).forEach((q,i)=>{s['question'+(i+2)]=q.text;s['question'+(i+2)+'At']=q.t});delete s.questionStages;n++} // ABM C04: no stage was ever drawn
   if(s.kind==='question'&&Array.isArray(s.qCues)&&s.qCues.length&&s.qCues.length<=5&&!s.question2&&!s.foot&&!s.foots){s.qCues.forEach((q,i)=>{s['question'+(i+2)]=q.text;s['question'+(i+2)+'At']=q.t});delete s.qCues;n++} // ABM C23, C30: the lines of a question never came (2 Jan 2027)
+  if(s.kind==='question'&&s.answer&&s.answer2&&!s.aCues){s.aCues=[];for(let i=2;s['answer'+i];i++){if(s['answer'+i]!==s.answer)s.aCues.push({t:s['answer'+i+'At'],text:s['answer'+i]});delete s['answer'+i];delete s['answer'+i+'At']}n++} // each part of an answer stays above the next (ABM C26)
   (function tones(o){if(o&&typeof o==='object')for(const k in o){if(/^tone$|Tone$/.test(k)&&{rose:1,red:1,slate:1,green:1,blue:1}[o[k]]){o[k]={rose:'coral',red:'coral',slate:'neutral',green:'teal',blue:'teal'}[o[k]];n++}else tones(o[k])}})(s); // colour names the board does not know came out grey (ABM D01)
   if(s.kind==='mindMap')for(const b of s.branches||[])if(b.cues&&b.cues.length&&!b.body2){const q=b.cues[b.cues.length-1];b.body2=b.body&&b.body.length+q.text.length<44?b.body+' · '+q.text:q.text;b.body2At=q.t;delete b.cues;n++} // ABM C31: place (e) never came on the map
   if(s.kind==='calcSum'&&s.hold&&s.given){const g=s.given,q=[g.text,...[2,3,4,5,6,7].map(k=>g['text'+k]),...(g.cues||[]).map(x=>x.text),...(g.stages||[]).map(x=>x.text)].filter(x=>/\d/.test(x||''));if(q.length>4)console.log(`FIGURES ${id} ${Math.floor(s.t0)}s "${s.heading}": ${q.length} lines of figures, the board keeps the last four in the pause. Put them on four cards (as ABM_C31 324 s)`)}
@@ -27,6 +28,8 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   if(s.kind==='mindMap'&&!s.branches&&Array.isArray(s.nodes)){s.branches=s.nodes.map(o=>({t:o.t,label:o.label||o.title,body:o.body||o.sub,tone:o.tone}));delete s.nodes;n++} // B04b: an empty map
   if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
    if(s.hub||s.center){s.hubTitle=s.hub||s.center;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
+  if(s.kind==='question'&&s.answerAt!==undefined&&s.revealAt===undefined){s.revealAt=s.answerAt;delete s.answerAt;n++} // ABM D09: no answer and no clock in 14 questions (2 Jan 2027)
+  if(s.countdown&&s.countdown.start!==undefined&&s.countdown.dur&&!s.hold){s.hold=s.countdown;delete s.countdown;n++}
   if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
   if(s.title&&!s.heading&&!/safeEnd|card$/i.test(s.kind)){s.heading=s.title;n++} // the title of the board itself never came on screen (ABM C24, 2 Jan 2027)
   for(const c of s.cards||[]){if(c.subSeq&&!c.subStages){c.subStages=c.subSeq;delete c.subSeq;n++} /* ABM C19: 71 lines never on the board */ if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
@@ -53,7 +56,9 @@ let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by =
  .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 :');
 // the class font has no x-bar: the bar slid beside the x ("x⁻") in the finished video (ABM A07, 1 Jan 2027). Draw the bar over it.
 const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);// the strip of short lines lay over the third sum row, and the strike-through ran between heading and sentence (ABM A09, 2 Jan 2027)
-let t3=t2;const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
+// p-hat and theta-hat in the same way (ABM A16: "E(θ) = θ")
+const HAT=".replace(/([p\\u03b8])\\u0302(&\\w+;|.)?/g, (_, h, c) => h + '<tspan dx=\"-0.46em\" dy=\"' + (h === 'p' ? '-0.02' : '-0.19') + 'em\">\\u02c6</tspan><tspan dx=\"0.13em\" dy=\"' + (h === 'p' ? '0.02' : '0.19') + 'em\">' + (c || '') + '</tspan>')", BAR=`'</tspan>');\n  }`;
+let t3=t2.includes('\\u0302')||!t2.includes(BAR)?t2:t2.replace(BAR,()=>`'</tspan>')`+HAT+`;\n  }`);const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
 if(!t3.includes("sc.kind === 'calcSum' ? 584")&&t3.includes('y="452" width="1104"')){
  put("const stepH = steps.length <= 3 ? 114 : 92;","const stepH = steps.length > 3 ? 82 : (sc.subBeats && sc.subBeats.length) ? 100 : 114;");
  put("    const op = fade(t, active.t, 0.22);\n    const isAlt","    if (sc.kind === 'calcSum' && sc.foot && t >= sc.foot.t) return '';\n    const by = sc.kind === 'calcSum' ? 584 : 452;\n    const op = fade(t, active.t, 0.22);\n    const isAlt");
