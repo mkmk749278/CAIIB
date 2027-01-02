@@ -13,6 +13,8 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   for(const o of [...A(s.cards),...A(s.rows),...A(s.items),...A(s.branches),...A(s.steps),...A(s.options),s.myth,s.truth,s.rule])if(o)set(o,'tone',o.accent);
   if(s.kind==='question'&&Array.isArray(s.questionStages)&&!s.question2){s.questionStages.slice(0,4).forEach((q,i)=>{s['question'+(i+2)]=q.text;s['question'+(i+2)+'At']=q.t});delete s.questionStages;n++} // ABM C04: no stage was ever drawn
   if(s.kind==='question'&&Array.isArray(s.qCues)&&s.qCues.length&&s.qCues.length<=5&&!s.question2&&!s.foot&&!s.foots){s.qCues.forEach((q,i)=>{s['question'+(i+2)]=q.text;s['question'+(i+2)+'At']=q.t});delete s.qCues;n++} // ABM C23, C30: the lines of a question never came (2 Jan 2027)
+  if(s.kind==='mindMap')for(const b of s.branches||[])if(b.cues&&b.cues.length&&!b.body2){const q=b.cues[b.cues.length-1];b.body2=b.body&&b.body.length+q.text.length<44?b.body+' · '+q.text:q.text;b.body2At=q.t;delete b.cues;n++} // ABM C31: place (e) never came on the map
+  if(s.kind==='calcSum'&&s.hold&&s.given){const g=s.given,q=[g.text,...[2,3,4,5,6,7].map(k=>g['text'+k]),...(g.cues||[]).map(x=>x.text),...(g.stages||[]).map(x=>x.text)].filter(x=>/\d/.test(x||''));if(q.length>4)console.log(`FIGURES ${id} ${Math.floor(s.t0)}s "${s.heading}": ${q.length} lines of figures, the board keeps the last four in the pause. Put them on four cards (as ABM_C31 324 s)`)}
   if(s.kind==='mindMap')for(const b of s.branches||[])if(b.big&&!b.body){b.body=b.big;delete b.big;n++} // ABM C30: four branches without their answers
   if(s.kind==='calcSum'&&s.hold&&s.given&&Array.isArray(s.given.stages)&&!s.prompt){const g=s.given,q=g.stages[g.stages.length-1];if(/\?\s*$/.test(q.text)&&q.t<=s.hold.start){g.stages.pop();s.prompt={t:q.t,text:q.text,until:((s.steps||[])[0]||{}).t||s.hold.end};n++}}
   if(typeof s.given==='string'){s.given={t:s.t0,text:s.given};n++}
@@ -83,6 +85,7 @@ if(!t3.includes('function figOf')&&t3.includes('  function renderCalcSum(t, sc) 
  t3=t3.replace(/^( *)(<text x="[^\n]*?" y=")\$\{sy \+ stepH \/ 2 \+ 12\}("[^\n]*?font-size=")\$\{fSize\}([^\n]*?)\$\{esc\(sText\)\}<\/text>$/m,(_,i,a,b,c)=>i+'${figOf(s, t) ? `<g data-skip-word-count="1">'+a+'${sy + stepH / 2 - 7}'+b+'${String(figOf(s, t)).length > 32 ? 32 : 34}'+c+'${esc(figOf(s, t))}</text></g>` : ""}'+a+'${sy + stepH / 2 + (figOf(s, t) ? 32 : 12)}'+b+'${figOf(s, t) ? 32 : fSize}'+c+'${esc(sText)}</text>');
  t3=t3.replace(/^( *)(<text x="[^\n]*?" y=")\$\{yCur \+ ([^\n]*?)\}(" text-anchor[^\n]*?font-size=")32("[^\n]*?)\$\{esc\(gText\)\}<\/text>$/m,(_,i,a,y,b,c)=>{const q='figOf(sc.given, t) && !(sc.hold && t < sc.hold.end)';return i+'${'+q+' ? `<g data-skip-word-count="1">'+a+'${yCur + 36}'+b+'32'+c+'${esc(figOf(sc.given, t))}</text></g>` : ""}'+a+'${yCur + ('+q+' ? 72 : '+y+')}'+b+'${'+q+' ? 32 : 32}'+c+'${esc(gText)}</text>'});
 }
+if(!t3.includes('b.body2At')){const k=t3.indexOf('function renderMindMap');if(k>0)t3=t3.slice(0,k)+t3.slice(k).replace(/(\n\s+)body: b\.body,/,(_,w)=>w+'body: (b.body2 && t >= b.body2At) ? b.body2 : b.body,')}
 if(t3!==s)fs.writeFileSync(p,t3);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');
 // a page that asks for font files the builder does not have is drawn in another font (ABM A10, 2 Jan 2027): one DM Sans, all weights
