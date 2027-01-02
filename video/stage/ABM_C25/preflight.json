@@ -1,0 +1,19 @@
+{
+  "id": "ABM_C25",
+  "round": 1,
+  "look": "room",
+  "status": "PASS",
+  "duration": 1227.226,
+  "fps": 30,
+  "scenes": 40,
+  "holds": 16,
+  "checks": {
+    "holds_aligned": true,
+    "no_early_reveal": true,
+    "stillness_under_14s": true,
+    "screen_sync_sentence_static": 0,
+    "never_shown": 0,
+    "word_budget_clean": true,
+    "no_lesson_code_on_end_card": true
+  }
+}
