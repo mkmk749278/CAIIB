@@ -3,7 +3,7 @@
  "live": true,
  "hold": 6,
  "first": "STAGE_BANKJOBS_",
- "chat": "STAGE_ABM_|NOTES_|NOTESCHECK_|(HRM|RURAL|ITDB)_FACTS|.*_LISTEN_",
+ "chat": "STAGE_(ABM|ABFM|BRBL)_|NOTES_|NOTESCHECK_|(HRM|RURAL|ITDB)_FACTS|.*_LISTEN_",
  "geminis": {
   "1": {"tag": "GEMINI-1", "to": "HANDOFF_TO", "box": "Gemini1_Answers", "chat": true},
   "2": {"tag": "GEMINI-2", "to": "GEMINI2_TO", "box": "Gemini2_Answers", "chat": true},
