@@ -20,7 +20,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R05 · Boxes in a stack
 - **Asked as:** boxes one on top of the other, often without a fixed number at the start.
 - **Know first:** R02.
-- **Slow way:** draw all places and try. **Fast way:** build little blocks (Q on P) that float, and hang the longest block first.
+- **Slow way:** draw all places and try. **Fast way (race winner):** join two clues that share a person into one block beside the drawing, then see where the block fits; after that, any clue that touches somebody placed.
 - **Slips:** counting from the top while the clue counts from below; a block turned round.
 - **Tries** (six boxes, P to U. Q is just above P. Three boxes are between Q and T. T is above P. S is just below T. U is above R.): 90 s for all: the top box? → **T** · how many boxes between Q and S? → **2** · which is just above R? → **U**
 - **Leave it when:** three floating blocks and no clue that joins two of them.
@@ -60,7 +60,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R11 · A round table
 - **Asked as:** six or eight people, all looking to the centre.
 - **Know first:** R09.
-- **Slow way:** imagine yourself on every chair. **Fast way:** all looking in: right is against the clock, left is with the clock. Seat one person anywhere; a circle has no first chair. Opposite seats next.
+- **Slow way:** imagine yourself on every chair. **Fast way:** all looking in: right is against the clock, left is with the clock. Seat one person anywhere; a circle has no first chair. Then any clue that touches somebody seated, as printed (the race: whom you seat first and sorting the clues hardly matter; a clue that touches nobody costs three times the work).
 - **Slips:** left and right as on a clock; opposite with an odd number of chairs (there is none).
 - **Tries** (A to F, looking in. A sits opposite D. B is on A's immediate right. E is second to the left of A. C does not sit next to B.): 80 s for all: who sits opposite B? → **E** · who sits between B and D? → **F** · who is on A's immediate left? → **C**
 - **Leave it when:** no "opposite" and no two people fixed together.
@@ -84,7 +84,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R17 · All, some, no
 - **Asked as:** two or three statements, two conclusions: which follow?
 - **Know first:** nothing; this is the start.
-- **Slow way:** every picture that could be true. **Fast way:** draw the plainest circles; a conclusion follows only if you cannot draw the statements without it.
+- **Slow way:** every picture that could be true. **Fast way:** teach with the picture: a conclusion follows only if you cannot draw the statements without it. Then the quick check for two statements (race winner, never wrong): (1) one statement speaks of ALL of the middle word; (2) minus words: none and none, or one and one; two minus statements give nothing; (3) a word spoken of whole in the conclusion is spoken of whole in its statement. Whole: "all A" A; "no" both; "some not" the second; "some" none.
 - **Slips:** real life used instead of the statements; "all books are pens" turned round; two "some" joined to a third "some".
 - **Tries:** 20 s: All pens are books. Some books are maps. I: Some pens are maps. II: Some books are pens. → **only II** · 20 s: No apple is a brick. All cars are apples. I: No car is a brick. II: Some bricks are cars. → **only I** · 20 s: Some cups are plates. All plates are bowls. I: Some cups are bowls. II: All cups are bowls. → **only I**
 - **Leave it when:** rarely; these are 20-second marks.
@@ -100,7 +100,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R19 · It could be
 - **Asked as:** conclusions with "is a possibility", "can be".
 - **Know first:** R17, R18.
-- **Slow way:** every picture. **Fast way:** now look for **one** picture that fits. One is enough.
+- **Slow way:** every picture. **Fast way:** now look for **one** picture that fits. One is enough. Quicker still (race winner): turn it round; only if the opposite is certain can it not be (opposites: all and some-not, some and no).
 - **Slips:** the plain rule used for a possibility; a part that is already shut out (some A are B, no B is C: those A can never be C).
 - **Tries:** 25 s: Some apples are balls. No ball is a cup. I: All apples being cups is a possibility. II: Some apples are not cups. → **only II** · 15 s: All xylophones are yellow things. I: All yellow things being xylophones is a possibility. II: Some xylophones are not yellow things. → **only I** · 25 s: Some apples are balls. Some balls are cups. I: All apples being cups is a possibility. II: No apple being a cup is a possibility. → **both**
 - **Leave it when:** four statements and three conclusions, if you are behind the clock.
@@ -116,7 +116,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R22 · Bigger, smaller, equal
 - **Asked as:** a chain of signs, two conclusions.
 - **Know first:** the four signs.
-- **Slow way:** put numbers in. **Fast way:** walk from one letter to the other: signs that open the same way carry you; one sign against you stops the walk. If a strict sign was on the way, the result is strict.
+- **Slow way:** put numbers in. **Fast way:** between the two letters look first for one sign against you: it ends the question (race winner); signs that open the same way carry you. If a strict sign was on the way, the result is strict.
 - **Slips:** ≥ given where > is certain; equals taken as a stop; the walk started at the wrong letter.
 - **Tries:** 15 s: A > B ≥ C = D. I: A > D. II: B ≥ D. → **both** · 15 s: P < Q ≤ R > S. I: P < R. II: Q > S. → **only I** · 15 s: E ≤ F = G < H. I: E = H. II: G ≥ E. → **only II**
 - **Leave it when:** never; five sure marks in two minutes.
@@ -132,7 +132,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R26 · A family in signs
 - **Asked as:** "P + Q means P is the father of Q" and a chain of letters.
 - **Know first:** the English words of the family, in-laws too.
-- **Slow way:** sentence after sentence. **Fast way:** a tree: parents up, children down, brother and sister on a level; plus for a man, minus for a woman, a question mark when nothing is said.
+- **Slow way:** sentence after sentence. **Fast way:** in a short chain join two links at a time (brother of a son is a son), and strike options by steps up and down and man or woman (left one option in 80 of 100). Longer: a tree: parents up, children down, brother and sister on a level; plus for a man, minus for a woman, a question mark when nothing is said.
 - **Slips:** a man or woman guessed from the letter or the name; the relation given the wrong way round: say "stand at B, who is A to me?"
 - **Tries** (+ father, − mother, × brother, ÷ sister; the first is that to the second): 20 s: P + Q × R: P to R? → **father** · 25 s: M ÷ N − K: M to K? → **aunt** · 25 s: T × S + U: T to U? → **uncle**
 - **Leave it when:** the last person is neither man nor woman and "cannot be said" is not offered: read again, you missed a word.
@@ -164,7 +164,7 @@ In the exam: look at every puzzle first, take the single questions (signs, state
 ### R32 · Words in code
 - **Asked as:** three or four sentences with code words; which code is which word?
 - **Know first:** nothing.
-- **Slow way:** all words at once. **Fast way:** take two lines with exactly one common word; that gives one code; strike it everywhere; go on.
+- **Slow way:** all words at once. **Fast way:** one word asked: in which lines is it? Its code is in the same lines and no others (race winner). A whole set: take two lines with exactly one common word; that gives one code; strike it everywhere; go on.
 - **Slips:** the first word thought to have the first code (the order is mixed); two common words taken as one.
 - **Tries** ("rain falls here" is "ka po mi"; "rain comes late" is "ti ka su"; "here comes sun" is "po su ne"): 50 s for all: rain? → **ka** · comes? → **su** · "falls late here", in any order? → **mi po ti**
 - **Leave it when:** every pair of lines has two common words.

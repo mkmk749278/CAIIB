@@ -13,7 +13,7 @@ for name in names:
         assert share or not w['wrong'], k['k']
         md += [f"## {t['cls']} · {k['k']}", f"**Winner: {w['name']}** ({w['effort']} against {u['effort']} for \"{u['name']}\"" + ('; close: ' + ', '.join(t['second']) if t['second'] else '') + ')' + (f", fits {w['cover']:.0%} of this kind" if w['cover'] < 1 else ''), f"- See it: {k['spot']}", f"- {k['ex']}: " + '; '.join(k['steps']) + f" → **{k['ans']}**", f"- Why: {k['why']}", f"- Care: {k['care']}", '', '| way | effort | can be used | wrong of 400 |', '|---|---|---|---|'] + [f"| {x['name']} | {x['effort']} | {x['cover']:.0%} | {x['wrong']} |" for x in t['rows']] + ['']
     open(H / f'{name}.md', 'w').write('\n'.join(md))
-cls = dict(sorted(cls.items(), key=lambda c: (c[0][0] != 'M', c[0])))
+cls = dict(sorted(cls.items(), key=lambda c: ('MDR'.index(c[0][0]), c[0])))
 def row(x, k, top):
     bad = x['wrong'] > 0 and not k['share']; win = x is k['w']
     note = f"found within two tries in {(400 - x['wrong']) / 4:.0f}%" if k['share'] else f"wrong {x['wrong']} times in 400" if bad else '' if x['cover'] == 1 else f"fits {x['cover']:.0%} of these"
