@@ -170,6 +170,26 @@ const LINKS = {
   "on": "2027-01-03T13:30:00Z",
   "t": "Class 14: SMA"
  },
+ "B11b": {
+  "v": "qiryVFfUVK4",
+  "on": "2027-01-04T01:30:00Z",
+  "t": "Class 15: Securitisation MRR and MHP"
+ },
+ "B12": {
+  "v": "TJh_nFpi_gE",
+  "on": "2027-01-04T04:30:00Z",
+  "t": "Class 16: Operational Risk"
+ },
+ "B13b": {
+  "v": "DPRei_-JCFc",
+  "on": "2027-01-04T10:30:00Z",
+  "t": "Class 18: Structural Liquidity Statement"
+ },
+ "B14": {
+  "v": "vQ3Bs2_IMk0",
+  "on": "2027-01-04T13:30:00Z",
+  "t": "Class 19: LCR Calculation"
+ },
  "C03": {
   "v": "_d2fJqTKv4U",
   "on": "2026-12-30T16:00:00Z",
@@ -216,4 +236,4 @@ const LINKS = {
   "t": "Class 9: Duration"
  }
 };
-const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382, "cv": 707, "volscale": 1674, "dsib": 1091, "icaap": 1222, "leverage": 1693, "tier2": 281, "rwa": 2150, "ccf": 2077, "crwa": 1768, "crar": 1930, "payout": 618, "fxcharge": 1806, "bia": 1390, "kmv": 1275, "var": 1926, "backtest": 1803, "el": 1790, "ulcapital": 1829, "smacc": 1760, "lef": 817, "auction": 423, "backoffice": 1624, "noop": 1669, "cp": 1710, "callcap": 1667, "saron": 1349, "corridor": 138, "noncomp": 1303, "cmb": 1260, "cd": 1347, "crr": 1625, "slr": 742, "sgl": 1287, "dvp": 1486, "dirty": 1406, "reinvest": 1347, "md": 1320, "bpv": 1362, "stoploss": 1453};
+const AT = {"nostro": 170, "spot": 64, "cross": 275, "lcgoods": 182, "five": 260, "cif": 123, "premium": 499, "cancel": 102, "pclimit": 183, "pcdraw": 297, "perunit": 2307, "billbuy": 1382, "billsell": 1463, "crystal": 1327, "shipyard": 1238, "fwdimport": 1291, "eefc": 1134, "country": 426, "confirmed": 1205, "ecgcdate": 1322, "lrs": 1202, "nrigift": 1107, "student": 1288, "inherit": 1318, "ecb": 185, "fdi": 1394, "ibu": 1181, "fedai": 763, "opdef": 2412, "strategic": 2445, "fxbook": 2349, "retain": 2382, "cv": 707, "volscale": 1674, "dsib": 1091, "icaap": 1222, "leverage": 1693, "tier2": 281, "rwa": 2150, "ccf": 2077, "crwa": 1768, "crar": 1930, "payout": 618, "fxcharge": 1806, "bia": 1390, "kmv": 1275, "var": 1926, "backtest": 1803, "el": 1790, "ulcapital": 1829, "smacc": 1760, "lef": 817, "mrr": 307, "cds": 1394, "fatfinger": 1124, "mismatch": 527, "lcr": 1744, "auction": 423, "backoffice": 1624, "noop": 1669, "cp": 1710, "callcap": 1667, "saron": 1349, "corridor": 138, "noncomp": 1303, "cmb": 1260, "cd": 1347, "crr": 1625, "slr": 742, "sgl": 1287, "dvp": 1486, "dirty": 1406, "reinvest": 1347, "md": 1320, "bpv": 1362, "stoploss": 1453};
