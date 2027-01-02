@@ -448,6 +448,46 @@
    "uploadedAt": "2027-01-01T13:31:57.091584+05:30",
    "pinned": "A cash credit account has been over its drawing power for 20 days in a row. Which SMA bucket is it in?",
    "comment": null
+  },
+  "B11b": {
+   "videoId": "qiryVFfUVK4",
+   "title": "CAIIB BFM Module B, Class 15: Securitisation MRR and MHP, CDS vs TRS vs CLN, 2026 RBI Rules",
+   "publishAt": "2027-01-04T01:30:00Z",
+   "uploadedAt": "2027-01-02T13:39:51.078080+05:30",
+   "pinned": "A bank securitises ₹500 crore of 20-year home loans. What is the least it must retain: ₹25 crore or ₹50 crore? Say why.",
+   "comment": null
+  },
+  "B12": {
+   "videoId": "TJh_nFpi_gE",
+   "title": "CAIIB BFM Module B, Class 16: Operational Risk, 7 Event Types, 8 Business Lines, RCSA and KRI",
+   "publishAt": "2027-01-04T04:30:00Z",
+   "uploadedAt": "2027-01-02T13:40:02.211194+05:30",
+   "pinned": "A dealer is told to sell euros and keys in a buy by mistake. Which of the seven Basel event types is this?",
+   "comment": null
+  },
+  "B13": {
+   "videoId": "kMbB3NfGOS8",
+   "title": "CAIIB BFM Module B, Class 17: Liquidity Risk, Funding Time and Call Risk, Stress Tests, CFP",
+   "publishAt": "2027-01-04T07:30:00Z",
+   "uploadedAt": "2027-01-02T13:40:12.789945+05:30",
+   "pinned": "A customer suddenly invokes a bank guarantee that your branch issued. Is this funding risk, time risk or call risk?",
+   "comment": null
+  },
+  "B13b": {
+   "videoId": "DPRei_-JCFc",
+   "title": "CAIIB BFM Module B, Class 18: Structural Liquidity Statement, 5-10-15-20% Limits, Stock Ratios",
+   "publishAt": "2027-01-04T10:30:00Z",
+   "uploadedAt": "2027-01-02T13:40:23.789007+05:30",
+   "pinned": "Cumulative outflows up to day 14 are ₹2,000 crore and the cumulative gap is minus ₹340 crore. Is the bank inside the limit?",
+   "comment": null
+  },
+  "B14": {
+   "videoId": "vQ3Bs2_IMk0",
+   "title": "CAIIB BFM Module B, Class 19: LCR Calculation, HQLA Levels, Haircuts, FALLCR, April 2026 Rules",
+   "publishAt": "2027-01-04T13:30:00Z",
+   "uploadedAt": "2027-01-02T13:40:33.321648+05:30",
+   "pinned": "Gross outflows ₹1,000 crore, expected inflows ₹900 crore, HQLA ₹300 crore. What is the LCR? Watch the inflows.",
+   "comment": null
   }
  },
  "replaced": [
