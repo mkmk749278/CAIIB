@@ -139,4 +139,5 @@ Next: the finished cut comes → final gate → link to the owner → the owner 
 - First ten maths classes done: 24 kinds. Plans M02, M03, M06, M09, M10 corrected by it (M10's "only one multiplier fits" was wrong).
 - Not raced: choosing by the last digit or digit sum of the options. It depends on the real options, which we do not have.
 - Next: M14 to M28, then M31 to M40 and data, then reasoning (there the race is which clue to use first and which drawing).
-- Practice first (owner, 2 Jan 2027: "practicing is more important"). Still open: inside OfficerOS or a separate app.
+- Practice first (owner, 2 Jan 2027: "practicing is more important"). It goes inside OfficerOS as its own section (owner's decision of 2 Jan, 2:05 PM IST, told by the OfficerOS session, which builds it; do not edit `app/` or `tools/app/`).
+- The app reads, so keep these forms: Drive `BANKJOBS/questions/<class>.json` (cls, q, options, answer, work, slips, seconds, kind, set), `methods/*.json` (each kind has `cls`, `way`, `k`, `spot`, `ex`, `steps`, `ans`, `why`, `care`), `course_plan.csv`. Aim at four to six different kinds in a class of 20 (today mostly two). One line to that session when a batch is ready.
