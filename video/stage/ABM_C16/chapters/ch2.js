@@ -8,7 +8,7 @@ window.ABM_C16_CHAPTERS[2] = [
       "t": 509.12,
       "text": "Mohite's question: Payback Period",
       "text2": "Years to earn back ₹125 L outlay?",
-      "text2At": 512,
+      "text2At": 512.0,
       "text3": "Inflows: Yr1 47 · Yr2 31 · Yr3 56 · Yr4 61",
       "text3At": 521.5
     },
@@ -48,7 +48,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 598.15,
       "end": 603.15,
-      "dur": 5
+      "dur": 5.0
     }
   },
   {
@@ -84,7 +84,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 624.71,
       "end": 634.71,
-      "dur": 10
+      "dur": 10.0
     }
   },
   {
@@ -95,7 +95,7 @@ window.ABM_C16_CHAPTERS[2] = [
       "t": 657.56,
       "text": "Discount future ₹ at 10% CoC",
       "text2": "No power key? Divide by 1.10",
-      "text2At": 671
+      "text2At": 671.0
     },
     "steps": [
       {
@@ -159,7 +159,7 @@ window.ABM_C16_CHAPTERS[2] = [
           "k": "1"
         },
         {
-          "t": 693,
+          "t": 693.0,
           "k": "/"
         },
         {
@@ -167,7 +167,7 @@ window.ABM_C16_CHAPTERS[2] = [
           "k": "1"
         },
         {
-          "t": 694,
+          "t": 694.0,
           "k": "."
         },
         {
@@ -175,7 +175,7 @@ window.ABM_C16_CHAPTERS[2] = [
           "k": "1"
         },
         {
-          "t": 698,
+          "t": 698.0,
           "k": "/"
         },
         {
@@ -183,7 +183,7 @@ window.ABM_C16_CHAPTERS[2] = [
           "k": "1"
         },
         {
-          "t": 699,
+          "t": 699.0,
           "k": "."
         },
         {
@@ -224,7 +224,7 @@ window.ABM_C16_CHAPTERS[2] = [
         "tone": "gold"
       },
       {
-        "t": 731,
+        "t": 731.0,
         "text": "NPV = 152.08 − 125 = +₹27.08 L",
         "tone": "teal"
       }
@@ -237,8 +237,10 @@ window.ABM_C16_CHAPTERS[2] = [
     "given": {
       "t": 742.86,
       "text": "Annuity: same amount every year",
-      "text2": "Factors (10%): 0.9091 + 0.8264 + 0.7513",
-      "text2At": 754.5
+      "text2": "Add the 3 yearly factors first",
+      "text2At": 753.3,
+      "text3": "10% PVFs: 0.9091 + 0.8264 + 0.7513",
+      "text3At": 755.8
     },
     "prompt": {
       "t": 763.6,
@@ -257,7 +259,7 @@ window.ABM_C16_CHAPTERS[2] = [
         "tone": "teal"
       },
       {
-        "t": 796,
+        "t": 796.0,
         "text": "Annuity due (today): multiply × 1.10",
         "tone": "neutral"
       }
@@ -265,7 +267,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 767.221,
       "end": 789.221,
-      "dur": 22
+      "dur": 22.0
     }
   },
   {
@@ -276,11 +278,11 @@ window.ABM_C16_CHAPTERS[2] = [
       "t": 801.04,
       "text": "IRR = Discount rate where NPV = 0",
       "text2": "Try higher rate (20%) till NPV < 0",
-      "text2At": 810
+      "text2At": 810.0
     },
     "steps": [
       {
-        "t": 817,
+        "t": 817.0,
         "text": "At 20%: Total PV = ₹122.53 L",
         "text2": "At 20%: NPV = −₹2.47 L (10–20%)",
         "text2At": 826.5,
@@ -290,15 +292,18 @@ window.ABM_C16_CHAPTERS[2] = [
         "t": 837.5,
         "text": "Swing = 27.08 + 2.47 = 29.55",
         "text2": "(27.08 ÷ 29.55) × 10 = +9.16%",
-        "text2At": 847,
+        "text2At": 847.0,
         "tone": "gold"
       },
       {
-        "t": 854,
+        "t": 854.0,
         "text": "IRR = 10 + 9.16 = 19.16%",
-        "text2": "19.16% > 10%, yet Yr 2 DSCR failed!",
-        "text2At": 861.5,
         "tone": "teal"
+      },
+      {
+        "t": 861.5,
+        "text": "19.16% > 10%, yet Yr 2 failed!",
+        "tone": "coral"
       }
     ]
   },
@@ -325,7 +330,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 876.531,
       "end": 881.531,
-      "dur": 5
+      "dur": 5.0
     }
   },
   {
@@ -367,7 +372,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 911.921,
       "end": 951.921,
-      "dur": 40
+      "dur": 40.0
     }
   },
   {
@@ -378,7 +383,7 @@ window.ABM_C16_CHAPTERS[2] = [
       "t": 996.02,
       "text": "One more discounting use:",
       "text2": "Bond NPV (asked in 2026 paper)",
-      "text2At": 999,
+      "text2At": 999.0,
       "text3": "Inflows: coupon interest + face value",
       "text3At": 1005.8,
       "text4": "₹1,000 bond · 8% half-yearly · 2 yrs",
@@ -387,14 +392,20 @@ window.ABM_C16_CHAPTERS[2] = [
       "text5At": 1015.6,
       "text6": "Market price: ₹950 · ₹40 × 4 @ 5%",
       "text6At": 1017.2,
-      "text7": "5% PVAF(4)=3.546 · PVF(4)=0.8227",
-      "text7At": 1025.5
+      "text7": "5% PVAF (4 yrs) = 3.546",
+      "text7At": 1025.5,
+      "cues": [
+        {
+          "t": 1029.3,
+          "text": "Year-4 PVF = 0.8227"
+        }
+      ]
     },
     "prompt": {
       "t": 1020.2,
       "text": "4 half-years × ₹40 @ 5% discount",
       "text2": "Find Bond PV and NPV",
-      "text2At": 1033,
+      "text2At": 1033.0,
       "until": 1066.48
     },
     "steps": [
@@ -404,12 +415,12 @@ window.ABM_C16_CHAPTERS[2] = [
         "tone": "neutral"
       },
       {
-        "t": 1072,
+        "t": 1072.0,
         "text": "PV Face = 1,000 × 0.8227 = ₹822.70",
         "tone": "gold"
       },
       {
-        "t": 1078,
+        "t": 1078.0,
         "text": "₹964.54 − ₹950 = +₹14.54 NPV",
         "tone": "teal"
       }
@@ -417,7 +428,7 @@ window.ABM_C16_CHAPTERS[2] = [
     "hold": {
       "start": 1036.171,
       "end": 1066.171,
-      "dur": 30
+      "dur": 30.0
     }
   }
 ];

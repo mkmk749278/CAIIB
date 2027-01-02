@@ -10,7 +10,7 @@ window.ABM_C16_CHAPTERS[3] = [
       "text2": "Break-Even: no-profit, no-loss point",
       "text2At": 1098.2,
       "text3": "Contribution = Price − Variable Cost",
-      "text3At": 1106
+      "text3At": 1106.0
     },
     "steps": [
       {
@@ -45,7 +45,7 @@ window.ABM_C16_CHAPTERS[3] = [
         "tone": "gold"
       },
       {
-        "t": 1157,
+        "t": 1157.0,
         "text": "BEP ₹ = ₹80 L ÷ 0.40 = ₹200 L",
         "tone": "neutral"
       },
@@ -53,7 +53,7 @@ window.ABM_C16_CHAPTERS[3] = [
         "t": 1163.5,
         "text": "Installed Capacity: 10,000 motors",
         "text2": "4,000 ÷ 10,000 = 40% of capacity",
-        "text2At": 1171,
+        "text2At": 1171.0,
         "tone": "teal"
       }
     ]
@@ -71,7 +71,7 @@ window.ABM_C16_CHAPTERS[3] = [
         "tone": "gold",
         "cues": [
           {
-            "t": 1185,
+            "t": 1185.0,
             "text": "85%+ = heavy risk"
           }
         ]
@@ -92,7 +92,7 @@ window.ABM_C16_CHAPTERS[3] = [
             "text": "Sales can halve safely"
           },
           {
-            "t": 1214,
+            "t": 1214.0,
             "text": "Stress: sales −10% / cost +5%"
           }
         ]
@@ -106,7 +106,7 @@ window.ABM_C16_CHAPTERS[3] = [
     "question": "Which pump maker is safer?",
     "options": [
       {
-        "t": 1225,
+        "t": 1225.0,
         "text": "Unit 1: 35% BEP",
         "correct": true
       },
@@ -122,7 +122,7 @@ window.ABM_C16_CHAPTERS[3] = [
     "hold": {
       "start": 1234.061,
       "end": 1239.061,
-      "dur": 5
+      "dur": 5.0
     }
   },
   {
@@ -137,7 +137,7 @@ window.ABM_C16_CHAPTERS[3] = [
       "text3": "FC ₹12 L · Price ₹250 · VC ₹150",
       "text3At": 1253.4,
       "text4": "Cap 20k units · Sales 16k (₹40 L)",
-      "text4At": 1262
+      "text4At": 1262.0
     },
     "prompt": {
       "t": 1268.84,
@@ -160,15 +160,18 @@ window.ABM_C16_CHAPTERS[3] = [
       {
         "t": 1333.6,
         "text": "MoS = 40 L − 30 L = ₹10 L",
-        "text2": "MoS = ₹10 L (25% of sales)",
-        "text2At": 1341,
         "tone": "teal"
+      },
+      {
+        "t": 1341.0,
+        "text": "MoS % = 10 ÷ 40 = 25% of sales",
+        "tone": "gold"
       }
     ],
     "hold": {
       "start": 1279.511,
       "end": 1309.511,
-      "dur": 30
+      "dur": 30.0
     }
   }
 ];
