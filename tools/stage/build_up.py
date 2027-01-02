@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Give a class the board that builds up (2 Jan 2027, first done by hand in ABM_C11).
+
+  python3 tools/stage/build_up.py ABM_C14
+
+Changes only the class's shared.js, with the parts taken from video/stage/ABM_C11/shared.js:
+  1. the small lines of a card stay and build up, the newest one lit (before: each new line wiped out the last);
+  2. the figures of a sum stay above the question in the student's pause, also when they came as "stages";
+  3. the closing map shows each branch's question ("ask", "askAt") until its answer.
+Run tools/stage/fields.js first, and the gate and the pictures after it. It says what it did and what it could not find.
+"""
+import os, re, sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'video', 'stage')
+
+
+def func(s, name):
+    """The text of one function of shared.js (two spaces in front), or ''."""
+    m = re.search(r'  function ' + name + r'\(.*?\n  \}\n', s, re.S)
+    return m.group(0) if m else ''
+
+
+def main(cid):
+    good = open(f'{ROOT}/ABM_C11/shared.js').read()
+    path = f'{ROOT}/{cid}/shared.js'
+    s = open(path).read()
+    said = []
+    if 'renderRowsCard' not in s:
+        old = func(s, 'renderCards')
+        if old:
+            s = s.replace(old, func(good, 'smallLines') + func(good, 'renderRowsCard') + '\n' + func(good, 'renderCards'))
+            said.append('cards build up')
+    if 'keptFigures' not in s:
+        old = func(s, 'figOf')
+        a = good.index('  function saidLines('); b = good.index('  function renderCalcSum(')
+        new = s.replace(old, good[a:b], 1) if old else s
+        x = re.search(r"      const g = sc\.given, keptGiven = \[\];.*?(?=      for \(const x of keptGiven\))", new, re.S)
+        if old and x:
+            s = new[:x.start()] + '      const keptGiven = keptFigures(sc.given, t);\n' + new[x.end():]
+            said.append('figures stay')
+        else:
+            said.append('FIGURES: no place found, look by hand')
+    old = func(s, 'renderMindMap')
+    if old and 'b.ask' not in old:
+        s = s.replace(old, func(good, 'renderMindMap'))
+        said.append('map shows its questions (give each branch "ask" and "askAt")')
+    open(path, 'w').write(s)
+    print(cid, '; '.join(said) or 'nothing to do')
+
+
+for c in sys.argv[1:]:
+    main(c)
