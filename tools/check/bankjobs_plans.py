@@ -147,7 +147,7 @@ def reasoning():
         return only(res)
     opp = lambda d, x, n: at(d, (d[x] + n // 2) % n)
     d, sd = ring('ABCDEF', lambda d, s, n: opp(d, 'A', n) == 'D' and s('A', -1) == 'B' and s('A', 2) == 'E' and (d['C'] - d['B']) % n not in (1, n - 1))
-    h = only(dict(zip(x, range(1, 6))) for x in itertools.permutations('ABCDE') if x[3] == 'B' and x.index('A') - x.index('D') == 1 and abs(x.index('B') - x.index('C')) == 3); T['R01'] = only(x for x in h if h[x] == 1), only(x for x in h if h[x] == 5), only(x for x in h if h[x] == h['A'] - 1)
+    h = only(dict(zip(x, range(1, 6))) for x in I.permutations("ABCDE") if x[3] == 'B' and x.index('A') - x.index('D') == 1 and abs(x.index('B') - x.index('C')) == 3); T['R01'] = only(x for x in h if h[x] == 1), only(x for x in h if h[x] == 5), only(x for x in h if h[x] == h['A'] - 1)
     T['R11'] = opp(d, 'B', 6), only(x for x in d if {sd(x, 1), sd(x, -1)} == {'B', 'D'}), sd('A', 1)
     d, sd = ring('PQRS', lambda d, s, n: s('P', -1) == 'Q' and s('Q', 1) == 'R', out='QS')
     T['R12'] = sd('R', -1), opp(d, 'P', 4), sd('S', 1)
