@@ -104,14 +104,14 @@ function subject(sub,mod){
 function classPage(c){
   if(!c.n.length)return `<h1 tabindex="-1">${esc(c.name)}</h1><p class="quiet" style="margin-top:14px">This class is still being finished. Its text appears here when it is ready to record.</p>`;
   if(!part||part>c.n.length)part=left(c)[0]||1;
-  const n=part, on=has(c,n), t=T(c), tx=textNow(c,n), was=copied===c.key+n, own=owner(c.mod), mine=own===me, x=other(), busy=x&&stats(x.id).now;
+  const n=part, on=has(c,n), t=T(c), tx=textNow(c,n), was=copied===c.key+n, own=owner(c.mod), mine=own===me, x=other(), busy=x&&stats(x.id).now, given=credits!=null&&mine, short=given&&!on&&c.n[n-1]>credits;
   return `<h1 tabindex="-1">${esc(c.name)}</h1>`+
     (c.n.length>1?`<div class="parts" role="group" aria-label="Parts">${c.n.map((_,i)=>`<button data-p="${i+1}" class="${has(c,i+1)?'on':''}" aria-current="${i+1===n}" aria-label="Part ${i+1}${has(c,i+1)?', recorded':''}">${i+1}${has(c,i+1)?TICK:''}</button>`).join('')}</div>`:'<div style="height:22px"></div>')+
-    `<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${credits!=null&&mine&&!on?`<p class="${c.n[n-1]<=credits?'quiet':'live'}">${c.n[n-1]<=credits?num(credits-c.n[n-1])+' credits left after this part':num(c.n[n-1]-credits)+' credits short for this part'}</p>`:''}${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
+    (short?alsoFits(c,n):'')+`<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${credits!=null&&mine&&!on?`<p class="${c.n[n-1]<=credits?'quiet':'live'}">${c.n[n-1]<=credits?num(credits-c.n[n-1])+' credits left after this part':num(c.n[n-1]-credits)+' credits short for this part'}</p>`:''}${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
      <p class="quiet path">Put the recording in the Drive folder Priyanka.<br>Any file name; it is sorted by itself.</p>
      <div class="links"><button class="link" id="show" aria-expanded="${showText}">${showText?'Hide the text':'Show the text'}</button><a class="link" href="https://elevenlabs.io/app" target="_blank" rel="noopener">Open ElevenLabs</a>${c.yt?`<a class="link" href="https://youtu.be/${esc(c.yt)}" target="_blank" rel="noopener">Watch the video</a>`:''}</div></section>`+
     (showText?`<p id="script">${tx?esc(tx):'Loading…'}</p>`:'')+
-    `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+
+    `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+(given&&!short?alsoFits(c,n):'')+
     `<div class="dock"><div>${!own?`<button class="big" id="take">Take ${esc(modName(c.mod))}</button>`:!mine?`<a class="big two" style="padding-top:15px" href="#${c.sub.id}-${c.mod.id}">${esc(name(own))} records ${esc(modName(c.mod))}</a>`:`<button class="big ${was?'two':''}" id="copy" ${tx?'':'disabled'}>${tx?(was?'Copy again':'Copy part '+n):'Loading…'}</button><button class="big ${on?'ok':was?'':'two'}" id="rec">${on?'Recorded':'Mark recorded'}</button>`}</div></div>`;
 }
 function results(){const w=query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -130,13 +130,21 @@ function fits(){
   const list=(s==='mine'?A:B).sort((a,b)=>b.len-a.len), least=Math.min(...pool.map(p=>p.len));
   return `<h1 tabindex="-1">${credits?num(credits)+' credits left':'No credits left'}</h1><p class="quiet" style="margin-top:8px">${list.length?parts(list.length)+' you can still record, longest first.':pool.length?'No part fits. The shortest open one needs '+num(least)+'.':'Every part here is recorded.'}</p>`+
     `<div class="tabs" role="group" aria-label="Whose parts">${[['mine','My modules '+A.length],['all','All subjects '+B.length]].map(f=>`<button data-sc="${f[0]}" aria-current="${s===f[0]}">${f[1]}</button>`).join('')}</div>`+
-    `<div style="margin-top:12px">${list.slice(0,60).map(p=>`<a class="row" data-want="${p.n}" href="#${p.c.sub.id}-${esc(p.c.id)}"><span><b><span class="id">${esc(p.c.sub.short)} ${esc(p.c.id)}</span>${esc(p.c.name)}</b><span class="quiet">Part ${p.n} of ${p.c.n.length}${s==='all'&&p.who&&p.who!==me?' · '+esc(name(p.who))+' has this module':''}</span></span><span class="end">${num(p.len)}</span></a>`).join('')}</div>${list.length>60?`<p class="quiet">First 60 of ${list.length} shown.</p>`:''}`;
+    `<div style="margin-top:12px">${list.slice(0,60).map(p=>fitRow(p,s==='all')).join('')}</div>${list.length>60?`<p class="quiet">First 60 of ${list.length} shown.</p>`:''}`;
 }
 /* Each person's credits are kept on this phone, so they are still there after ElevenLabs was open or the page was closed (owner, 2 Jan 2027). */
 const keepCredits=()=>store.set('studio.credits.'+me,credits==null?'':String(credits));
 function setCredits(n){credits=n==null?null:Math.max(0,n);$('#cr').value=credits==null?'':String(+(credits/1000).toFixed(3));$('#crx').hidden=credits==null;keepCredits()}
 function myCredits(){const v=store.get('studio.credits.'+me);setCredits(v?+v:null);fitting=false}
 const openParts=()=>{const x=other(), o=x&&stats(x.id).now;return ALL.flatMap(c=>left(c).filter(n=>!(o&&o.key===c.key&&o.n===n)).map(n=>({c,n,len:c.n[n-1],who:owner(c.mod)})))};
+const fitRow=(p,all)=>`<a class="row" data-want="${p.n}" href="#${p.c.sub.id}-${esc(p.c.id)}"><span><b><span class="id">${esc(p.c.sub.short)} ${esc(p.c.id)}</span>${esc(p.c.name)}</b><span class="quiet">Part ${p.n} of ${p.c.n.length}${all&&p.who&&p.who!==me?' · '+esc(name(p.who))+' has this module':''}</span></span><span class="end">${num(p.len)}</span></a>`;
+/* On the class page too, at once: with 800 credits and a part of 9,598 open, "8,798 short" alone did not say what to record (owner, 2 Jan 2027). */
+function alsoFits(c,n){
+  if(!ready)return ''; const pool=openParts().filter(p=>p.who===me&&!(p.c===c&&p.n===n)), l=pool.filter(p=>p.len<=credits).sort((a,b)=>b.len-a.len);
+  return `<section class="also"><h2>${l.length?`With ${num(credits)} credits you can record`:`Nothing in your modules fits ${num(credits)}`}</h2>`+
+    (l.length?l.slice(0,5).map(p=>fitRow(p)).join(''):`<p class="quiet">${pool.length?'The shortest open part needs '+num(Math.min(...pool.map(p=>p.len)))+'.':'Every other part of your modules is recorded.'}</p>`)+
+    `<button class="row" data-fits><span><b>${l.length>5?'Show all '+l.length:'Look in all subjects'}</b></span></button></section>`;
+}
 const fitLink=()=>{if(credits==null||!ready)return '';const k=openParts().filter(p=>p.who===me&&p.len<=credits).length;return `<button class="row" data-fits style="width:100%;text-align:left"><span><b>${num(credits)} credits left</b><span class="quiet">${k?parts(k)+' of your modules '+(k===1?'fits':'fit'):'No part of your modules fits'}</span></span><span class="end">Show</span></button>`};
 function draw(){
   if(!CAT)return; const {sub,mod,c,who}=place(), ask=!name(me);
@@ -166,7 +174,7 @@ view.addEventListener('click',e=>{
   if(b.dataset.me){me=b.dataset.me;store.set('studio.me',me);myCredits();draw();scrollTo(0,0);return}
   if(b.dataset.own||b.id==='take'){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own||me; if(owner(m)===w)return;
     const was=give(m,w); draw(); toast(modName(m)+' is now '+(w===me?'yours':name(w)+"'s"),()=>{give(m,was);draw()}); return}
-  if('fits' in b.dataset){fitting=true;scope='';draw();scrollTo(0,0)}
+  if('fits' in b.dataset){fitting=true;scope=openParts().some(p=>p.who===me&&p.len<=credits)&&!/all subjects/.test(b.textContent)?'':'all';go('');scrollTo(0,0)}
   else if(b.dataset.sc){scope=b.dataset.sc;draw()}
   else if(b.dataset.f){filter=b.dataset.f;draw()}
   else if(b.dataset.p){part=+b.dataset.p;copied='';draw()}
