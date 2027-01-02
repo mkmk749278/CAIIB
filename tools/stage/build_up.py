@@ -21,6 +21,40 @@ def func(s, name):
     return m.group(0) if m else ''
 
 
+ROWS = r"""  function renderRowsCard(x, y, w, h, c, cfg, t, op, rowMax, pitch) {   // a long fact takes two lines, never smaller letters (ABM C25)
+    const st = toneStyle(c.tone || 'neutral'), big = String(cfg.big || ''), mid = x + w / 2, two = pitch > 80, rh = pitch - 12;
+    const all = smallLines(c).filter((q) => q[0] <= t).slice(-rowMax);
+    const size = Math.min(big.length > 12 ? 42 : 54, Math.floor((w - 40) / (0.60 * Math.max(1, big.length))));
+    let g = `<g data-card="true" opacity="${op.toFixed(3)}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="${st.bg}" stroke="${st.border}" stroke-width="2.5"/>`;
+    if (c.label) g += `<text x="${mid}" y="${y + 48}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(c.label)}</text>`;
+    g += `<text x="${mid}" y="${y + (c.label ? 112 : 84)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${size}" font-weight="800" fill="${c.tone === 'neutral' ? P.ink : st.fg}">${esc(big)}</text>`;
+    all.forEach((q, i) => {
+      const ry = y + (c.label ? 136 : 116) + i * pitch, now = i === all.length - 1, ro = fade(t, q[0], 0.22), L = rowLines(q[1], w);
+      g += `<g ${now ? '' : 'data-skip-word-count="1"'} opacity="${ro.toFixed(3)}"><rect x="${x + 10}" y="${ry}" width="${w - 20}" height="${rh}" rx="12" fill="${now ? st.border : P.panelSoft}" fill-opacity="${now ? 0.45 : 0.6}" stroke="${now ? st.fg : P.neutralBorder}" stroke-width="${now ? 2.5 : 1.5}"/><text text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="${now ? 700 : 600}" fill="${now ? P.ink : P.muted}">${L.map((l, k) => `<tspan x="${mid}" y="${ry + rh / 2 + 11 + (k - (L.length - 1) / 2) * 40}">${esc(l)}</tspan>`).join('')}</text></g>`;
+    });
+    return g + '</g>';
+  }
+  function rowLines(text, w) {
+    const s = String(text), room = Math.floor((w - 36) / 16.2);
+    if (s.length <= room || !s.includes(' ')) return [s];
+    let best = 0;
+    const dot = [...s.matchAll(/ [·→—] /g)].map((m) => m.index).filter((i) => i <= room && s.length - i - 3 <= room).sort((a, b) => Math.abs(a - s.length / 2) - Math.abs(b - s.length / 2))[0];
+    if (dot) return s[dot + 1] === '→' ? [s.slice(0, dot), s.slice(dot + 1)] : [s.slice(0, dot + 2), s.slice(dot + 3)];
+    for (let i = 0; i < s.length; i++) if (s[i] === ' ' && Math.abs(i - s.length / 2) < Math.abs(best - s.length / 2)) best = i;
+    return [s.slice(0, best), s.slice(best + 1)];
+  }
+"""
+
+
+def two_lines(s):
+    if 'function renderRowsCard(' not in s or 'function rowLines(' in s: return s
+    a = s.index('  function renderRowsCard('); b = s.index('  function renderCards(', a); s = s[:a] + ROWS + '\n' + s[b:]
+    old = 'if (rows) { h = 174 + rowMax * 76; y = topY + (availH - h) / 2; }'
+    assert s.count(old) == 1
+    s = s.replace(old, 'const pitch = rows && cards.some((k) => smallLines(k).some((q) => rowLines(q[1], w).length > 1)) ? 98 : 76, rowsHere = pitch > 80 ? Math.min(3, rowMax) : rowMax;\n      if (rows) { h = (cards.some((k) => k.label) ? 148 : 128) + rowsHere * pitch; y = topY + (availH - h) / 2; }')
+    return s.replace('renderRowsCard(x, y, w, h, c, activeCfg, t, op, rowMax)', 'renderRowsCard(x, y, w, h, c, activeCfg, t, op, rowsHere, pitch)')
+
+
 def bodies(cid):
     """A card that says body, body2, body3 wrote each fact over the one before (ABM C29: "1 crore minimum" gave way to "raised in 2020"). Its lines now stay, one under the other."""
     import glob, json
@@ -35,7 +69,7 @@ def bodies(cid):
         for x in scenes:
             k = x.get('cards') or []
             if x.get('kind') != 'cards' or not 0 < len(k) < 4 or not any('body2At' in c for c in k) or any('big' in c or 'sub' in c for c in k): continue
-            room = 32 if len(k) < 3 else 24
+            room = 52 if len(k) < 3 else 42
             for c in k:
                 c['big'], c['label'] = c['label'], ''
                 for a in ('', '2', '3', '4'):
@@ -111,9 +145,7 @@ def main(cid):
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())
         said.append('calculator with a working % key')
     if bodies(cid): said.append('facts on a card stay')
-    if 'function renderRowsCard(' in s and 'c.label ? 128 : 104' not in s:
-        s = s.replace('y="${y + 128}" text-anchor="middle"', 'y="${y + (c.label ? 128 : 104)}" text-anchor="middle"')
-        s = s.replace('font-size="32" font-weight="${now ? 700 : 600}"', 'font-size="${Math.min(32, Math.floor((w - 40) / (0.485 * q[1].length)))}" font-weight="${now ? 700 : 600}"')
+    s = two_lines(s)
     open(path, 'w').write(s)
     print(cid, '; '.join(said) or 'nothing to do')
 
