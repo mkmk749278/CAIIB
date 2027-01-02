@@ -83,6 +83,18 @@ def main():
     stage_json = os.path.join(args.bundle, 'stage.json')
     stage_meta = json.load(open(stage_json, encoding='utf-8')) if os.path.exists(stage_json) else {}
     script_path = args.script or stage_meta.get('script')
+    # the spoken words, for the checks on clipped and bare words: the script, or the bundle's own words.json. Without the script (always so with the
+    # Geminis) those checks used to pass with 0 faults: ABM_A13 came as PASS with 223 clipped cards (2 Jan 2027)
+    spoken = script_path if script_path and os.path.exists(script_path) else None
+    if not spoken:
+        import glob, tempfile
+        for w in glob.glob(os.path.join(args.bundle, 'data', '*words.json')):
+            L = {}
+            for x in json.load(open(w, encoding='utf-8'))['words']: L.setdefault(x.get('line_id') or 'N0', []).append(x['word'])
+            fd, spoken = tempfile.mkstemp(suffix='.md'); os.close(fd)
+            open(spoken, 'w', encoding='utf-8').write('\n'.join(f'{k} · ' + ' '.join(v) for k, v in L.items()))
+    if stage_meta.get('look') == 'room' and not spoken:
+        report['failures'] += [{'check': 'bare_words', 'time': 0, 'ts': '-', 'detail': 'No data/<id>_words.json in the bundle, so the words on the board cannot be checked. Put it there and run again.'}]
 
     report = {
         'bundle': args.bundle,
@@ -127,9 +139,9 @@ def main():
         report['failures'].extend(extra)
 
     # 2c. Cards cut out of a spoken sentence (30 Dec 2026: six classes passed everything else with 60 to 135 of them each)
-    if stage_meta.get('look') == 'room' and script_path and os.path.exists(script_path):
+    if stage_meta.get('look') == 'room' and spoken:
         import clipped
-        bad = clipped.scan(args.bundle, script_path); ok = len(bad) <= clipped.LIMIT
+        bad = clipped.scan(args.bundle, spoken); ok = len(bad) <= clipped.LIMIT
         report['summary']['whole_thoughts'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
         if not ok:
             report['failures'] += [{'check': 'whole_thoughts', 'time': 0, 'ts': '-', 'detail': f'Card cut out of a spoken sentence: {x}. Write a short whole thought instead (rule, figure or example of that moment); a "Key Point · …" heading is never one.'} for x in bad]
@@ -137,7 +149,7 @@ def main():
     # 2d. Cards that say nothing (1 Jan 2027)
     if stage_meta.get('look') == 'room':
         import clipped
-        bad = clipped.stumps(args.bundle, script_path) if script_path and os.path.exists(script_path) else []; ok = len(bad) <= clipped.STUMPS
+        bad = clipped.stumps(args.bundle, spoken) if spoken else []; ok = len(bad) <= clipped.STUMPS
         report['summary']['bare_words'] = {'passed': ok, 'failures': 0 if ok else len(bad)}
         if not ok: report['failures'] += [{'check': 'bare_words', 'time': 0, 'ts': '-', 'detail': f'Bare word {x}. {clipped.WHY}'} for x in bad]
         bad = clipped.empty(args.bundle); ok = len(bad) <= 2
