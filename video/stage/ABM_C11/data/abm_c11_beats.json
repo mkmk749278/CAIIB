@@ -1,0 +1,261 @@
+{
+  "lesson": "ABM_C11",
+  "duration": 1814.796,
+  "beats": [
+    {
+      "t": 0.5,
+      "kind": "cards",
+      "heading": "Sizing a Working Capital Limit"
+    },
+    {
+      "t": 68.24,
+      "kind": "card",
+      "heading": "Four Tools"
+    },
+    {
+      "t": 125.36,
+      "kind": "cards",
+      "heading": "Nayak Committee Turnover Method (\u2264 \u20b95 Cr)"
+    },
+    {
+      "t": 164.86,
+      "kind": "card",
+      "heading": "Bank vs Owner"
+    },
+    {
+      "t": 183.14,
+      "kind": "cards",
+      "heading": "Foundry Example: \u20b9400 Lakh Sales"
+    },
+    {
+      "t": 218.38,
+      "kind": "card",
+      "heading": "Owner Margin"
+    },
+    {
+      "t": 266.16,
+      "kind": "cards",
+      "heading": "Digital Turnover Enhancement (IBA / Bank)"
+    },
+    {
+      "t": 322.12,
+      "kind": "card",
+      "heading": "Split Limit"
+    },
+    {
+      "t": 369.96,
+      "kind": "question",
+      "heading": "Practice: Nayak Method (\u20b9300L Sales)"
+    },
+    {
+      "t": 404.5,
+      "kind": "reveal",
+      "heading": "Practice: Nayak Method (\u20b9300L Sales)"
+    },
+    {
+      "t": 455.26,
+      "kind": "cards",
+      "heading": "Tandon Method: Working Capital Gap"
+    },
+    {
+      "t": 554.2,
+      "kind": "card",
+      "heading": "Example Gap"
+    },
+    {
+      "t": 578.78,
+      "kind": "cards",
+      "heading": "Tandon Method I (25% of Gap)"
+    },
+    {
+      "t": 603.37,
+      "kind": "card",
+      "heading": "MPBF (Method I)"
+    },
+    {
+      "t": 645.33,
+      "kind": "cards",
+      "heading": "Tandon Method II (25% of TCA \u00b7 Chore)"
+    },
+    {
+      "t": 680.77,
+      "kind": "card",
+      "heading": "MPBF (Method II)"
+    },
+    {
+      "t": 742.81,
+      "kind": "cards",
+      "heading": "NWC Shortfall, Excess & Method III"
+    },
+    {
+      "t": 787.17,
+      "kind": "card",
+      "heading": "Method III"
+    },
+    {
+      "t": 811.93,
+      "kind": "question",
+      "heading": "Practice: Tandon I vs II"
+    },
+    {
+      "t": 857.03,
+      "kind": "reveal",
+      "heading": "Practice: Tandon I vs II"
+    },
+    {
+      "t": 899.19,
+      "kind": "cards",
+      "heading": "Monthly Drawing Power: Two Clean Pools"
+    },
+    {
+      "t": 979.03,
+      "kind": "card",
+      "heading": "Eligible Debtors"
+    },
+    {
+      "t": 1013.39,
+      "kind": "cards",
+      "heading": "Drawing Power Calculation (Example)"
+    },
+    {
+      "t": 1045.89,
+      "kind": "card",
+      "heading": "Debtors & Total DP"
+    },
+    {
+      "t": 1082.19,
+      "kind": "question",
+      "heading": "Operative Limit Gate"
+    },
+    {
+      "t": 1103.01,
+      "kind": "reveal",
+      "heading": "Operative Limit Gate"
+    },
+    {
+      "t": 1130.09,
+      "kind": "question",
+      "heading": "Practice: Drawing Power & Limit"
+    },
+    {
+      "t": 1197.37,
+      "kind": "reveal",
+      "heading": "Practice: Drawing Power & Limit"
+    },
+    {
+      "t": 1242.2,
+      "kind": "cards",
+      "heading": "Cash Budget Method (Seasonal & Projects)"
+    },
+    {
+      "t": 1325.56,
+      "kind": "card",
+      "heading": "Cumulative Peak"
+    },
+    {
+      "t": 1381.04,
+      "kind": "question",
+      "heading": "Practice: Tea Unit Cash Budget"
+    },
+    {
+      "t": 1439.51,
+      "kind": "reveal",
+      "heading": "Practice: Tea Unit Cash Budget"
+    },
+    {
+      "t": 1466.24,
+      "kind": "question",
+      "heading": "Case Q1: Working Capital Gap"
+    },
+    {
+      "t": 1509.72,
+      "kind": "reveal",
+      "heading": "Case Q1: Working Capital Gap"
+    },
+    {
+      "t": 1516.36,
+      "kind": "question",
+      "heading": "Case Q2: Tandon Method I MPBF"
+    },
+    {
+      "t": 1531.84,
+      "kind": "reveal",
+      "heading": "Case Q2: Tandon Method I MPBF"
+    },
+    {
+      "t": 1545.94,
+      "kind": "question",
+      "heading": "Case Q3: Method II & NWC Shortfall"
+    },
+    {
+      "t": 1575.5,
+      "kind": "reveal",
+      "heading": "Case Q3: Method II & NWC Shortfall"
+    },
+    {
+      "t": 1608.08,
+      "kind": "question",
+      "heading": "Case Q4: Monthly Drawing Power"
+    },
+    {
+      "t": 1672.63,
+      "kind": "reveal",
+      "heading": "Case Q4: Monthly Drawing Power"
+    },
+    {
+      "t": 1698.3,
+      "kind": "question",
+      "heading": "Case Q5: Operative Limit"
+    },
+    {
+      "t": 1710.44,
+      "kind": "reveal",
+      "heading": "Case Q5: Operative Limit"
+    },
+    {
+      "t": 1720.52,
+      "kind": "question",
+      "heading": "Recall 1: Method II Committee"
+    },
+    {
+      "t": 1740.18,
+      "kind": "reveal",
+      "heading": "Recall 1: Method II Committee"
+    },
+    {
+      "t": 1748.04,
+      "kind": "question",
+      "heading": "Recall 2: Sugar & Tea Units"
+    },
+    {
+      "t": 1761.08,
+      "kind": "reveal",
+      "heading": "Recall 2: Sugar & Tea Units"
+    },
+    {
+      "t": 1766.56,
+      "kind": "question",
+      "heading": "Recall 3: Nayak Percentages"
+    },
+    {
+      "t": 1788.4,
+      "kind": "reveal",
+      "heading": "Recall 3: Nayak Percentages"
+    },
+    {
+      "t": 1794.7,
+      "kind": "safeEnd",
+      "heading": "Class Mind Map"
+    },
+    {
+      "t": 1802.0,
+      "kind": "safeEnd",
+      "heading": "One Picture to Remember"
+    },
+    {
+      "t": 1806.74,
+      "kind": "safeEnd",
+      "heading": "endCard"
+    }
+  ]
+}
