@@ -175,3 +175,21 @@ Owner (to the OfficerOS session, 2 Jan): "I checked some tests of bank coaching 
 - **Makers are private** (Drive `BANKJOBS/questions/source/`: `puz.py`, `read.py`, `sets.py`, `single.py`, `maths.py`, `data.py`, `code.py`, `rooms.py`; pull them into `.cache/ex/`, `pip install ortools`). `python3 .cache/ex/rooms.py 1 11 out.json` makes ten rooms of each in about a minute, so more is never the problem; the level is.
 - **Waiting:** the blind check by a Gemini (`BANKJOBS_LEVEL_1`: solves all 70 without a key, says easier / same / harder block by block; a lead, not a fact) and the owner's word on the two rooms. Then: ten rooms of each into `BANKJOBS/questions/`, English at the same level (ten passages of 350 to 450 words, hard fillers, three-part errors, six sentences with one fixed), then level 5 for the main exams.
 - No new class script before the owner has judged the M01 video.
+
+## HANDOFF 2 Jan 2027, 9:00 PM IST (the owner's plan may end after 9:30 PM; resume here)
+**Done**
+- M01's video (percentages) is finished and with the owner: https://drive.google.com/file/d/16cvSpFNH8e2xTxN2Wp7rzBYjjCjWrl9T/view
+- 4,660 practice questions of levels 1 to 3 are on the phones (`BANKJOBS/questions/`).
+- Exam level: three trial rooms, 35 reasoning, 35 maths, 30 English (`BANKJOBS/questions/trial/trial.json`, page https://claude.ai/artifact/JE6dE9HDWCfSSt5RV38yxh).
+- Ten more reasoning and ten more maths rooms, 700 questions, checked by program, **not yet read by eye and not in the app**: `BANKJOBS/questions_draft/rooms_1_to_10.json` (keys R1 to R10, M1 to M10). One short "Is it enough" question stands twice: change one.
+- No question type fails any more.
+
+**Waits for the owner:** is the M01 style right for the whole course; are the trial rooms hard enough; R01 to record. Nobody has answered yet.
+
+**Waits for a Gemini:** `BANKJOBS_LEVEL_1`, `BANKJOBS_LEVEL_2` (reasoning and maths, the same request to two of them), `BANKJOBS_LEVEL_E` (English); answers in Drive `_gemini/handoff/<name>/`.
+
+**Next commands**
+1. `pip install ortools; mkdir -p .cache/ex`, then `tools/drive/drive.sh pull` every file of `BANKJOBS/questions/source` into `.cache/ex/` (also `eng.py`, the English room, written by hand).
+2. Compare each Gemini's answers with the key in `trial.json`; read its easier / same / harder table; mend the kinds it calls easier in `rooms.py`.
+3. When the owner says the level is right: read the draft rooms with `python3 .cache/ex/show.py <file> R1`, put them into `BANKJOBS/questions/` (each question carries `cls`, `level` 4, and `n` / `of` in a set), and send the OfficerOS session one line.
+4. Write more English rooms in the form of `eng.py` (a room is 30 questions; nine more are needed), then level 5.
