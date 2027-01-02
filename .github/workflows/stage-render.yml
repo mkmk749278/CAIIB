@@ -426,6 +426,14 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git fetch -q origin main && git checkout FETCH_HEAD -- tools/stage/start_next.py tools/stage/boards_job.py tools/gemini/chat_lane.py tools/stage/ids.py tools/stage/notify_gemini.py tools/gemini/open_jobs.py tools/gemini/pool.py tools/gemini/pool.json video/stage/ORDER.txt
           python3 tools/stage/start_next.py --done "${{ needs.plan.outputs.stage_name }}"
+      - name: Make the app's copy of a finished master (job app-video; it waits in Drive app/hls until it is taken into our store)
+        if: needs.plan.outputs.mode == 'master'
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}", I: "${{ needs.plan.outputs.stage_name }}" }
+        run: |
+          S=BFM; C=$I; case "$I" in *_*) S=${I%%_*}; C=${I#*_};; esac
+          case "$S" in BFM|ABM|ABFM|BRBL) ;; *) echo "no app copy for $S"; exit 0;; esac
+          curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/app-video.yml/dispatches" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"classes\":\"${S,,}/$C\"}}" -w 'app-video HTTP %{http_code}\n' || true
       - name: Post PR report comment
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
