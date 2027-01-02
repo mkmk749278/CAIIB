@@ -54,7 +54,9 @@ let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by =
  .replace('const ay = opts.length ? 635 :','const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 :');
 // the class font has no x-bar: the bar slid beside the x ("x⁻") in the finished video (ABM A07, 1 Jan 2027). Draw the bar over it.
 const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);// the strip of short lines lay over the third sum row, and the strike-through ran between heading and sentence (ABM A09, 2 Jan 2027)
-let t3=t2;const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
+// p-hat and theta-hat in the same way (ABM A16: "E(θ) = θ")
+const HAT=".replace(/([p\\u03b8])\\u0302(&\\w+;|.)?/g, (_, h, c) => h + '<tspan dx=\"-0.46em\" dy=\"' + (h === 'p' ? '-0.02' : '-0.19') + 'em\">\\u02c6</tspan><tspan dx=\"0.13em\" dy=\"' + (h === 'p' ? '0.02' : '0.19') + 'em\">' + (c || '') + '</tspan>')", BAR=`'</tspan>');\n  }`;
+let t3=t2.includes('\\u0302')||!t2.includes(BAR)?t2:t2.replace(BAR,()=>`'</tspan>')`+HAT+`;\n  }`);const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
 if(!t3.includes("sc.kind === 'calcSum' ? 584")&&t3.includes('y="452" width="1104"')){
  put("const stepH = steps.length <= 3 ? 114 : 92;","const stepH = steps.length > 3 ? 82 : (sc.subBeats && sc.subBeats.length) ? 100 : 114;");
  put("    const op = fade(t, active.t, 0.22);\n    const isAlt","    if (sc.kind === 'calcSum' && sc.foot && t >= sc.foot.t) return '';\n    const by = sc.kind === 'calcSum' ? 584 : 452;\n    const op = fade(t, active.t, 0.22);\n    const isAlt");
