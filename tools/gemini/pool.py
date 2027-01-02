@@ -502,16 +502,22 @@ def round_(dry=False):
     return len(open_) + len(st['notify'])
 
 
+# GitHub's own timer fires only every few hours in this repo, so the pool, which is always awake, starts the other timed jobs: {workflow: (first after, then every … minutes)}.
+# The first wait is short because every new request restarts the watcher (2 Jan 2027: no questions asked from 3:00 to 4:30 PM IST). Nothing here needs Claude (owner, 2 Jan 2027).
+ALONG = {'quiz-auto.yml': (10, 40), 'youtube-comments.yml': (3, 30), 'voice-auto.yml': (20, 120)}
+
+
 def main(a):
     if '--start' in a: return start()
     if '--hello' in a: return hello(a[a.index('--hello') + 1:])
     if '--watch' not in a: return print(f"open: {round_('--dry' in a)}")
-    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = time.time(); quiz = t0 - 1800; left = 0  # each restart put the hour back to zero: no questions asked from 3:00 to 4:30 PM IST (2 Jan 2027)
+    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = time.time(); left = 0; due = {n: t0 + w * 60 for n, (w, _) in ALONG.items()}
     while time.time() - t0 < most * 60:
-        if time.time() - quiz > 2400:  # GitHub's own timer never started quiz-auto (1 Jan 2027: no run in nine hours)
-            quiz = time.time()
-            try: workflow('quiz-auto.yml')
-            except Exception as e: print(f'quiz-auto not started: {e}', file=sys.stderr)
+        for n, (_, every) in ALONG.items():
+            if time.time() < due[n]: continue
+            due[n] = time.time() + every * 60
+            try: workflow(n)
+            except Exception as e: print(f'{n} not started: {e}', file=sys.stderr)
         try: left = round_()
         except Exception as e: print(f'round failed, trying again: {e}', file=sys.stderr); left = left or 1
         if left: busy = time.time()
