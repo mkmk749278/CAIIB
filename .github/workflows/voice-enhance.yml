@@ -16,7 +16,7 @@ on:
         description: "Extra resemble-enhance options, e.g. '--tau 0.1'"
         default: ""
       place:
-        description: "github = this machine's processor; modal = a Modal GPU, back to this machine if that fails"
+        description: "github = this machine's processor; modal / kaggle = a GPU there, back to this machine if that fails"
         default: "github"
 permissions:
   contents: read
@@ -92,8 +92,19 @@ jobs:
           modal run tools/modal/voice.py --src "in/part_$N.wav" --dst "out/part_$N.wav" --args "$RE_ARGS" | tee gpu.txt
           python3 tools/modal/book.py add "$SUBJECT-$ID-$N" "$(sed -n 's/^USD //p' gpu.txt)"
           test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
+      - name: Clean the voice on a Kaggle GPU
+        id: kag
+        if: inputs.place == 'kaggle'
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+        run: |
+          pip install -q kaggle
+          python3 tools/voice/kaggle_enhance.py one "$SUBJECT-$ID-$N" --src "in/part_$N.wav" --dst "out/part_$N.wav" --minutes 60
+          test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
       - name: Tools
-        if: steps.gpu.outputs.done != 'yes'
+        if: steps.gpu.outputs.done != 'yes' && steps.kag.outputs.done != 'yes'
         run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q uv
@@ -113,7 +124,7 @@ jobs:
           p.write_text(t)
           PY
       - name: Clean the voice on this machine
-        if: steps.gpu.outputs.done != 'yes'
+        if: steps.gpu.outputs.done != 'yes' && steps.kag.outputs.done != 'yes'
         run: |
           re/bin/resemble-enhance in out --device cpu $RE_ARGS
       - name: Same length and sound as the recording, then to Drive
