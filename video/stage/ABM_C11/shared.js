@@ -450,6 +450,9 @@
     const leftX = hasCalc ? 90 : 140;
     const leftW = hasCalc ? 670 : 1000;
 
+    // 2 Jan 2027: the boxes of a sum fill the board (they stood small at the top of an empty page); the letters are as big as the line allows
+    const fitSize = (txt, most) => Math.max(32, Math.min(most, Math.floor((leftW - 48) / (String(txt).length * 0.56))));
+    const givenH = (sc.steps || []).length <= 3 ? 108 : 82;
     let yCur = 122;
     if (sc.given && sc.hold && t < sc.hold.end) {
       const keptGiven = (sc.steps || []).some((x) => t >= x.t) ? keptFigures(sc.given, t).slice(-1) : keptFigures(sc.given, t);
@@ -466,10 +469,10 @@
       if (sc.given.text4 && sc.given.text4At && t >= sc.given.text4At) gText = sc.given.text4;
       if (sc.given.stages) gText = pickStage(gText, sc.given.stages, t);
       svg += `<g opacity="${op.toFixed(3)}">
-        <rect x="${leftX}" y="${yCur}" width="${leftW}" height="82" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
-        ${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${yCur + 36}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(figOf(sc.given, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${yCur + (figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 72 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 32 : 32}" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
+        <rect x="${leftX}" y="${yCur}" width="${leftW}" height="${givenH}" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
+        ${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${yCur + (givenH > 82 ? 46 : 36)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${givenH > 82 ? fitSize(figOf(sc.given, t), 38) : 32}" font-weight="700" fill="${P.muted}">${esc(figOf(sc.given, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${yCur + (figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? (givenH > 82 ? 91 : 72) : givenH > 82 ? 68 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${givenH > 82 ? fitSize(gText, figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 36 : 44) : 32}" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
       </g>`;
-      yCur += 102;
+      yCur += givenH + 18;
     }
 
     if (sc.prompt && t >= sc.prompt.t && (!sc.prompt.until || t < sc.prompt.until)) {
@@ -481,8 +484,8 @@
     }
 
     const steps = sc.steps || [];
-    const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 92 : 76;
     const stepGap = steps.length > 4 ? 10 : 18;
+    const top0 = 122 + (sc.given ? givenH + 18 : 0), stepH = steps.length > 3 ? (steps.length === 4 ? 92 : 76) : Math.max(108, Math.min(sc.foot ? 146 : 160, Math.floor(((sc.foot ? 612 : 650) - top0 - stepGap * (steps.length - 1)) / Math.max(1, steps.length))));
     for (let i = 0; i < steps.length; i++) {
       const s = steps[i];
       if (t < s.t) continue;
@@ -496,10 +499,10 @@
       if (s.text2 && s.text2At && t >= s.text2At) sText = s.text2;
       if (s.text3 && s.text3At && t >= s.text3At) sText = s.text3;
       if (s.stages) sText = pickStage(sText, s.stages, t);
-      const fSize = String(sText).length > 32 ? 32 : 36;
+      const big = stepH > 92, fSize = big ? fitSize(sText, 46) : String(sText).length > 32 ? 32 : 36;
       svg += `<g opacity="${dimOp.toFixed(3)}">
         <rect x="${leftX}" y="${sy}" width="${leftW}" height="${stepH}" rx="14" fill="${st.bg}" stroke="${isLatest ? st.fg : st.border}" stroke-width="${isLatest ? 3 : 2}"/>
-        ${figOf(s, t) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${sy + stepH / 2 - 7}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${String(figOf(s, t)).length > 32 ? 32 : 34}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(figOf(s, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + (figOf(s, t) ? 32 : 12)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(s, t) ? 32 : fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
+        ${figOf(s, t) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${sy + stepH / 2 - (big ? 10 : 7)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${big ? fitSize(figOf(s, t), 42) : String(figOf(s, t)).length > 32 ? 32 : 34}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(figOf(s, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + (figOf(s, t) ? (big ? 38 : 32) : big ? 15 : 12)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(s, t) ? (big ? fitSize(sText, 36) : 32) : fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
       </g>`;
     }
 
