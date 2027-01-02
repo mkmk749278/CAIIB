@@ -1,0 +1,16 @@
+{
+  "id": "ABM_D01",
+  "round": "r1",
+  "look": "room",
+  "duration": 991.078,
+  "scenes": 39,
+  "holds_aligned": "20/20",
+  "node_syntax": "PASS",
+  "fields_js": "0 fixes, 0 warnings",
+  "stills_js": [],
+  "never_shown": 0,
+  "static_spoken_sentences": "0/265",
+  "three_card_label_overflows": 0,
+  "end_card_lesson_code": false,
+  "notes": "Playwright not installed in sandbox; verified via node -c, fields.js, stills.js, and full shared.js SVG render audit across all 39 scenes and 265 sentences."
+}
