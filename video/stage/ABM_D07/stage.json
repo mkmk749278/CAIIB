@@ -1,0 +1,11 @@
+{
+  "id": "ABM_D07",
+  "look": "room",
+  "audio": "ABM/D07/stage/master.wav",
+  "script": "course/abm/D/D07/script_class.md",
+  "entry": "abm_d07_full.html",
+  "duration": 887.385,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
