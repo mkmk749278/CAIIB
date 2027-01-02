@@ -34,7 +34,7 @@ def scan(bundle, script):
                 if why: out.append(f'{why} {p.split("/")[-1]}:{k} {m[1]}: {t}')
     return out
 # Empty cards (1 Jan 2027): ABM_A03 r2 passed every check with 113 cards such as "Follow the board" and "Next step on board", put there only to have a change in every sentence
-EMPTY = re.compile(r"^((follow|look at|see|watch) the (board|screen|sum|steps?)|next step( on (the )?board)?|(check|verify|note|read) (each|every|the|all)( \w+)? (figures?|steps?|numbers?|mean|data|board)|verify on (the )?calculator|key (step|point|idea)( here)?|(add|subtract|multiply|divide|solve|read|look|watch|calculate|listen)( it)? (carefully|closely)|(add|check|solve|work) (it )?on (the |your )?calculator|solve step by step|step by step|divide by total count|compute the total|use class midpoint|note each group.?s data|pause if needed|keep going|stay with (me|this)|think carefully|remember this|important( point)?)[.!]?$", re.I)
+EMPTY = re.compile(r"^((follow|look at|see|watch) the (board|screen|sum|steps?)|next step( on (the )?board)?|(check|verify|note|read) (each|every|the|all)( \w+)? (figures?|steps?|numbers?|mean|data|board)|verify on (the )?calculator|key (exam |case |class )?(step|point|idea)( here)?|(add|subtract|multiply|divide|solve|read|look|watch|calculate|listen)( it)? (carefully|closely)|(add|check|solve|work) (it )?on (the |your )?calculator|solve step by step|step by step|divide by total count|compute the total|use class midpoint|note each group.?s data|pause if needed|keep going|stay with (me|this)|think carefully|remember this|important( point)?)[.!]?$", re.I)
 PAIR = re.compile(r"^[A-Z][\w'’-]*, [A-Z][\w'’-]*$")  # "Back, Gomti", "Alka, Opens": ABM_A04 r3 had 217 of them
 def empty(bundle):
     out = []
@@ -42,6 +42,17 @@ def empty(bundle):
         for k, l in enumerate(open(p, encoding='utf8'), 1):
             for m in re.finditer(r'"?(text|note|sub|footer|label|hint)"?:\s*"((?:[^"\\]|\\.)+)"', l):
                 if EMPTY.match(m[2].strip()) or PAIR.match(m[2].strip()): out.append(f'{p.split("/")[-1]}:{k} "{m[2]}"')
+    return out
+# Sums written as they are spoken (2 Jan 2027): ABM_A20 r2 passed everything with 21 lines such as "Times four equals ninety-two then plus". Finished classes have 0 to 3 ("Two minuses = plus")
+SPOKEN = 6
+_N = set('one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand lakh crore zero point'.split())
+_O = set('plus minus times divided equals press square'.split())
+def spoken_sums(bundle):
+    out = []
+    for p in sorted(glob.glob(f'{bundle}/chapters/*.js')):
+        for m in re.finditer(r'"?(text|sub|sub2|body|body2|answer)"?:\s*"((?:[^"\\]|\\.)+)"', open(p, encoding='utf8').read()):
+            q = re.findall(r'[a-z]+', m[2].lower()); n = sum(w in _N for w in q); o = sum(w in _O for w in q)
+            if not re.search(r'[0-9₹]', m[2]) and (n >= 2 or n and o): out.append(f'{p.split("/")[-1]}: "{m[2]}"')
     return out
 # Stumps (1 Jan 2027): told that its boards stood still, a Gemini filled ABM_A02 r2 with 200 bare words picked out of the sentence being said ("Gives", "Farooq", "End class drawer")
 STUMPS = 25  # the 76 finished classes have 0 to 15 (Yes / No, True / False, a name)
