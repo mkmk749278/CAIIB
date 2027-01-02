@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Maths method race</title>
+<meta name="claude:search" content="Results of a race between ways to solve bank exam maths questions. Each kind of sum shows one worked example, the winning method, why it works, what to take care of, and bars comparing every method. Black, white and vermilion page to read on a phone. A cheat sheet of fast maths methods.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#14110f,#f6f0ec);--hot:#ff4a1c;--hotink:light-dark(#b52c06,#ff8360);--soft:light-dark(#f1efed,#241c18);--bar:light-dark(#b9b2ac,#6d615a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--hot);color:#14110f;padding:36px max(5vw,16px) 32px}
+h1,h2,h3,.ex,.ans{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,8vw,64px);max-width:16ch}header p{max-width:60ch;margin:16px 0 0}
+.two{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px}.two div{max-width:30ch}.two b{display:block;font:800 52px/1 "Sofia Sans Condensed","Arial Narrow",sans-serif}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,16px);background:#14110f}nav a{flex:none;color:#fff;text-decoration:none;padding:11px 14px;border:1px solid #6d615a;border-radius:4px;font-size:15px}
+nav a:focus-visible{outline:3px solid var(--hot)}
+section{padding:40px max(5vw,16px) 8px}h2{font-size:38px;border-bottom:6px solid var(--hot);padding-bottom:8px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 48px;max-width:1240px}
+article{padding:28px 0;border-bottom:1px solid var(--bar)}h3{font-size:25px}article p{margin:10px 0}.spot{opacity:.8;margin-top:4px!important}
+.ex{font-size:30px;background:var(--soft);padding:16px 16px 8px;margin:14px 0 0!important;overflow-wrap:break-word}
+ol{margin:0;background:var(--soft);padding:4px 16px 8px 38px}ol li{padding:3px 0}
+.ans{background:var(--soft);margin:0 0 14px!important;padding:4px 16px 16px;font-size:36px;color:var(--hotink)}
+.race{list-style:none;margin:16px 0 0;padding:0;font-size:15px}.race li{display:grid;grid-template-columns:minmax(0,1fr) 34% 30px;gap:10px;align-items:center;padding:5px 0}
+.race small{display:block;font-size:13px;opacity:.85}.race i{height:14px;display:block}.race i b{display:block;height:100%;background:var(--bar)}.race em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.win{font-weight:700}.win i b{background:var(--hot)}.bad span{text-decoration:line-through}.bad small{text-decoration:none;display:inline-block;color:var(--hotink)}
+footer{padding:36px max(5vw,16px) 60px;max-width:75ch}footer h2{font-size:30px;margin-bottom:12px}
+</style></head><body>
+<header><h1>One fast way for every kind of sum</h1><p>Every method ran on 400 questions of our own for each kind. One wrong answer and it was out. Of those left, the one with the least work won.</p>
+<div class="two"><div><b>{{N}}</b>kinds of sum from the first ten maths classes</div><div><b>{{HALF}}</b>of them need half the work of the usual way or less, by our count</div></div></header>
+<nav aria-label="Classes">{{NAV}}</nav>{{BODY}}
+<footer><h2>How the work is counted</h2><p>The number beside each bar counts small sums, carries and numbers to hold, and half a point for every digit copied from the screen. It is a count made by our program, not seconds of a real student. Real students must still show that the winner is also the quickest in the hand.</p><p>The questions are our own, made for each kind. How often each kind comes in the exam is not shown here.</p></footer></body></html>

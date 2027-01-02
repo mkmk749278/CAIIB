@@ -3,7 +3,7 @@
 ### M02 · Adding and taking away fast
 - **Asked as:** a chain of three to five numbers, some with decimals; it also hides inside every table question.
 - **Know first:** pairs that make 10 and 100; place value.
-- **Slow way:** column by column, with carries. **Fast way:** look for partners first (1,249 and 751), or round and repair (398 is 400 less 2). It works because order does not matter in adding.
+- **Slow way:** column by column, with carries. **Fast way (race winner):** partners first (1,249 and 751); otherwise the hundreds alone, then the last two digits, and join; a number just under a round one goes off as the round one and the little comes back among the last two digits. Round number minus an awkward one: climb up. It works because order does not matter in adding, and hundreds and the rest never mix.
 - **Slips:** the repair goes the wrong way (take 2 away, not add 2); decimal points not under each other; a minus lost when the order is changed: a number moves together with its sign.
 - **Tries:** 15 s: 398 + 467 − 265 → **600** · 15 s: 1,249 + 751 − 385 → **1615** · 20 s: 72.6 + 18.45 − 41.05 → **50**
 - **Leave it when:** never; these are the sure marks.
@@ -11,7 +11,7 @@
 ### M03 · Multiplying fast
 - **Asked as:** one product, or a product inside a longer sum.
 - **Know first:** tables to 20; 25 × 4 = 100 and 125 × 8 = 1,000.
-- **Slow way:** the school column. **Fast way:** halve one side and double the other (48 × 25 = 12 × 100); near a hundred, use the two gaps (97 × 96: 100 − 3 − 4 = 93, and 3 × 4 = 12). Show the gap rule once as a picture of a square with two strips cut off.
+- **Slow way:** the school column. **Fast way (race winners):** first look for a pattern: times 25 is a hundred over 4; 15, 35, 45, 75 with an even number: halve and double; same tens with last digits making ten (43 × 47 = 20|21); the middle a full ten (51 × 69 = 60² − 9²). No pattern: round one and repair (58 × 69 = 58 × 70 − 58). Near a hundred, use the two gaps (97 × 96: 100 − 3 − 4 = 93, and 3 × 4 = 12). Show the gap rule once as a picture of a square with two strips cut off.
 - **Slips:** the gap product written with one digit (98 × 99 is 9,702, not 972); ending digits checked when two options end the same way.
 - **Tries:** 15 s: 48 × 25 → **1200** · 15 s: 97 × 96 → **9312** · 15 s: 36 × 125 → **4500**
 - **Leave it when:** both numbers have three digits and no easy partner, and the options are close.
@@ -35,7 +35,7 @@
 ### M06 · Squares, cubes and their roots
 - **Asked as:** roots inside a sum; a missing number under a root.
 - **Know first:** squares to 30, cubes to 15 (learn five a day; the list goes on a slip).
-- **Slow way:** split into prime factors. **Fast way:** the two tens around it, then the last digit (1,764 lies between 40² and 50², ends in 4: 42 or 48; 45² is 2,025, so 42). Difference of squares: 37² − 33² = 4 × 70.
+- **Slow way:** split into prime factors. **Fast way:** the two tens around it, then the last digit (1,764 lies between 40² and 50², ends in 4: 42 or 48; 45² is 2,025, so 42). Difference of squares: 37² − 33² = 4 × 70. A square above 30: to the full ten and back (47² = 50 × 44 + 9; race winner); ends in 5, near 50 and near 100 are quicker still.
 - **Slips:** x² = 49 has two answers, √49 has one; the last digit alone never decides, and a number that is no square can also end in 4.
 - **Tries:** 25 s: √1764 + ∛2744 → **56** · 15 s: 37² − 33² → **280** · 15 s: √x + 15 = 40, x → **625**
 - **Leave it when:** the root does not come out whole and the options are close.
@@ -59,7 +59,7 @@
 ### M09 · Number series: look at the gaps
 - **Asked as:** five or six numbers and a question mark.
 - **Know first:** squares, cubes, primes to 50.
-- **Slow way:** try rule after rule. **Fast way:** numbers that grow slowly: write the gaps, then the gaps of the gaps; gaps that jump (1, 8, 27) are squares or cubes.
+- **Slow way:** try rule after rule. **Fast way:** first one look at the size: the last number about double the one before (1.6 to 2 times) or a row that falls is M10; the rest are gaps (race winner). Numbers that grow slowly: write the gaps, then the gaps of the gaps; gaps that jump (1, 8, 27) are squares or cubes.
 - **Slips:** a rule believed after two steps; 3, 5, 7 then 9 or 11 (odd numbers or primes? one more gap decides); gap lines drawn for ever although the numbers themselves are primes.
 - **Tries:** 20 s: 7, 10, 15, 22, 31, ? → **42** · 30 s: 5, 6, 14, 41, 105, ? → **230** · 25 s: 12, 14, 20, 32, 52, ? → **82**
 - **Leave it when:** two rows of gaps show nothing in 40 seconds.
@@ -67,7 +67,7 @@
 ### M10 · Number series: times and a half
 - **Asked as:** numbers that explode, or fall and then rise.
 - **Know first:** M09.
-- **Slow way:** guess from the first two numbers. **Fast way:** start at the two biggest numbers, where only one multiplier fits; then walk back. Fall, stay, rise means × ½, × 1, × 1½.
+- **Slow way:** guess from the first two numbers. **Fast way:** start at the two biggest numbers: the multiplier is the whole number just below (something added) or just above (something taken away); try both on one more pair. (The race: found within two tries every time; from the first two numbers only in about 79%. "Only one fits" was wrong.) Fall, stay, rise means × ½, × 1, × 1½.
 - **Slips:** the rule taken from the small front numbers, where everything fits; the added number forgotten in the last step.
 - **Tries:** 35 s: 6, 7, 16, 51, 208, ? → **1045** · 25 s: 48, 24, 24, 36, 72, ? → **180** · 35 s: 5, 9, 16, 29, 54, ? → **103**
 - **Leave it when:** the biggest pair gives no multiplier with a small rest.
