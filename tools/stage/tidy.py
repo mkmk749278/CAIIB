@@ -7,7 +7,17 @@ from screen_numbers import spoken, U, T
 STAND = 1.9  # seconds an answer stands before the next board
 
 
+UP = str.maketrans('0123456789+-−n', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻ⁿ')
+
+
+def maths(s):  # "sqrt(lambda) <= 0.9^5" reads like computer code (2 Jan 2027, ABM A11): λ, √, ≤, 0.9⁵
+    s = re.sub(r'\bsqrt(?=\()', '√', s); s = re.sub(r'√\((\d[\d,.]*|λ|[a-z])\)', r'√\1', re.sub(r'\blambda\b', 'λ', s)); s = re.sub(r'(?<=× )pi\b', 'π', s)
+    s = s.replace('<=', '≤').replace('>=', '≥').replace('beta-2', 'β₂')
+    return re.sub(r'\^(\(([-−]?[\dn]+)\)|[\dn]+(?![\w.]))', lambda m: (m[2] or m[1]).translate(UP), s)
+
+
 def words(s):
+    s = maths(s)
     s = re.sub(r'\s*->\s*', ' → ', s).replace('₹ ', '₹').strip()
     return re.sub(r'^(ABM|BFM|ABFM|BRBL)?\s*[A-D]\d\d[a-d]?\s*[—:·-]+\s*', '', s)
 

@@ -8,16 +8,18 @@ import kotlin.random.Random
 /** The section for the bank exams (clerk and officer): short practice against the clock. Everything it knows comes from outside as a pack (tools/app/bank_pack.py): topics, questions, ways, rooms. */
 const val BANK = "bank"
 
-/** One question with five options. [set]: the clues or the row it shares with its neighbours; [a]: the right option; [w]: the working in one line; [s]: what went wrong with a wrong option; [t]: the seconds it deserves. */
-@Immutable @Serializable data class Ask(val id: String, val c: String, val q: String, val o: List<String>, val a: Int, val w: String, val t: Int, val k: String? = null, val set: String? = null, val s: Map<String, String> = emptyMap())
+/** One question with five options. [set]: the clues or the row it shares with its neighbours; [a]: the right option; [w]: the working in one line; [s]: what went wrong with a wrong option; [t]: the seconds it deserves; [lv]: 1 to 3 to learn the topic, 4 as in the first exam, 5 as in the main exam. */
+@Immutable @Serializable data class Ask(val id: String, val c: String, val q: String, val o: List<String>, val a: Int, val w: String, val t: Int, val k: String? = null, val set: String? = null, val s: Map<String, String> = emptyMap(), val lv: Int = 0)
 @Immutable @Serializable data class Tip(val asked: String = "", val fast: String = "", val care: String = "", val leave: String = "")
 @Immutable @Serializable data class Way(val c: String, val k: String, val spot: String, val ex: String, val steps: List<String>, val ans: String, val why: String = "", val care: String = "")
-/** A room of the exam: [n] questions of [parts] in [minutes]; it shuts by itself, and what is left of its time is lost. */
-@Immutable @Serializable data class Room(val name: String, val parts: List<String>, val minutes: Int, val n: Int)
+/** A room of the exam: [n] questions of [parts] in [minutes]; it shuts by itself, and what is left of its time is lost. [sets]: how many of them hang together in sets (a puzzle, a table, a passage). */
+@Immutable @Serializable data class Room(val name: String, val parts: List<String>, val minutes: Int, val n: Int, val sets: Int = n / 2)
 @Immutable @Serializable data class Paper(val id: String, val name: String, val rooms: List<Room>)
 @Immutable @Serializable data class Bank(val parts: Map<String, String> = emptyMap(), val classes: List<Clazz> = emptyList(), val tips: Map<String, Tip> = emptyMap(), val ways: List<Way> = emptyList(), val q: List<Ask> = emptyList(), val exams: List<Paper> = emptyList(), val topics: Int = 0) {
     val by: Map<String, Ask> by lazy { q.associateBy { it.id } }
     val of: Map<String, List<Ask>> by lazy { q.groupBy { it.c } }
+    /** What a test is made of: questions as hard as the exam; while there are too few of them, at least not the easiest ones. */
+    fun test(of: List<Ask>, n: Int) = of.filter { it.lv >= 4 }.takeIf { it.size >= n * 2 } ?: of.filter { it.lv != 1 }.takeIf { it.size >= n * 2 } ?: of
 }
 
 /** What became of a question. */
@@ -65,15 +67,15 @@ class Sum(val q: List<Ask>, a: Map<String, Act>) {
 }
 
 /** The questions of a sitting: topics take turns, those the student has not seen or has not seen for long come first, and a set of clues stays whole at the end. */
-fun Bank.pick(of: List<Ask>, n: Int, ticks: Map<String, Tick>, rnd: Random, first: List<Ask> = emptyList()): List<Ask> {
+fun Bank.pick(of: List<Ask>, n: Int, ticks: Map<String, Tick>, rnd: Random, first: List<Ask> = emptyList(), share: Int = (n + 1) / 2): List<Ask> {
     val out = first.take(n).toMutableList(); val sets = ArrayList<List<Ask>>(); fun room() = n - out.size - sets.sumOf { it.size }
     val piles = of.filter { it !in out }.groupBy { it.c }.values.shuffled(rnd)
-        .map { L -> L.groupBy { it.set.orEmpty().ifEmpty { it.id } }.values.shuffled(rnd).sortedBy { g -> g.sumOf { (ticks[it.id]?.d ?: 0) } / g.size } }
+        .map { L -> L.groupBy { it.set.orEmpty().ifEmpty { it.id } }.values.flatMap { it.chunked(5) }.shuffled(rnd).sortedBy { g -> g.sumOf { (ticks[it.id]?.d ?: 0) } / g.size } }
         .map { L -> ArrayDeque(if (L.any { it.size > 1 }) L else spread(L).sortedBy { ticks[it[0].id]?.d ?: 0 }) }.sortedBy { p -> p.flatten().let { x -> x.sumOf { ticks[it.id]?.ok ?: 0 } * 10 / x.size } }
     val many = piles.size > 1
     while (room() > 0) { var any = false
         for (p in piles) { if (room() <= 0) break; val g = p.firstOrNull() ?: continue
-            if (g.size > 1) { if (g.size > room() || many && (sets.sumOf { it.size } + g.size) * 5 > n * 2 + 2) continue; sets += p.removeFirst() } else out += p.removeFirst().single()
+            if (g.size > 1) { if (g.size > room() || many && sets.sumOf { it.size } + g.size > share) continue; sets += p.removeFirst() } else out += p.removeFirst().single()
             any = true }
         if (!any) break }
     return out + sets.flatten()
@@ -93,12 +95,16 @@ fun Store.act(id: String, f: (Act) -> Act) = sit { it.copy(a = it.a + (id to f(i
 fun Store.lost(day: Long = today()) = s.bank.book.entries.filter { it.value.d <= day && it.key in bank.by }.sortedBy { it.value.d }.map { bank.by.getValue(it.key) }
 private fun Store.sitDown(kind: String, name: String, q: List<Ask>, secs: Int = pace(q.size)) { if (q.isNotEmpty()) bench { it.copy(sit = Sit(kind, name, listOf(Hall(name, q.map { x -> x.id }, secs)))) } }
 /** Today's ten: at most six to win back, the rest new, the weakest topics first. */
-fun Store.ten(rnd: Random = Random) = sitDown("ten", "Your ten", bank.pick(bank.q, 10, s.bank.ticks, rnd, lost().filter { it.set == null }.take(6)))
-fun Store.ten(part: String, rnd: Random = Random) = sitDown("ten", "Ten of ${bank.parts[part].orEmpty().low()}", bank.pick(bank.q.filter { it.c.startsWith(part) }, 10, s.bank.ticks, rnd))
-fun Store.tenOf(topic: String, rnd: Random = Random) = sitDown("ten", bank.name(topic), bank.pick(bank.of[topic].orEmpty(), 10, s.bank.ticks, rnd))
-fun Store.tries(topic: String, rnd: Random = Random) = sitDown("try", bank.name(topic), bank.pick(bank.of[topic].orEmpty().let { q -> if (q.any { it.set != null }) q.filter { it.set == q.minBy { x -> s.bank.ticks[x.id]?.n ?: 0 }.set } else q }, 4, s.bank.ticks, rnd))
+fun Store.ten(rnd: Random = Random) = sitDown("ten", "Your ten", bank.pick(bank.test(bank.q, 10), 10, s.bank.ticks, rnd, lost().filter { it.set == null }.take(6)))
+fun Store.ten(part: String, rnd: Random = Random) = sitDown("ten", "Ten of ${bank.parts[part].orEmpty().low()}", bank.pick(bank.test(bank.q.filter { it.c.startsWith(part) }, 10), 10, s.bank.ticks, rnd))
+fun Store.tenOf(topic: String, rnd: Random = Random) = sitDown("ten", bank.name(topic), bank.pick(bank.test(bank.of[topic].orEmpty(), 10), 10, s.bank.ticks, rnd))
+fun Store.tries(topic: String, rnd: Random = Random) {  // learning goes from easy to hard: the lowest level the student has not finished
+    val all = bank.of[topic].orEmpty(); val t = s.bank.ticks; val of = all.filter { it.lv < 4 }.ifEmpty { all }
+    val one = of.filter { it.set != null }.groupBy { it.set }.values.minWithOrNull(compareBy({ g -> g.sumOf { t[it.id]?.n ?: 0 } }, { g -> g.maxOf { it.lv } }))
+    sitDown("try", bank.name(topic), one?.sortedBy { t[it.id]?.n ?: 0 }?.take(5) ?: bank.pick(of, 4, t, rnd).sortedBy { it.lv })
+}
 fun Store.winBack(q: List<Ask>) = sitDown("ten", "Your mistakes", q.take(10))
-fun Store.exam(p: Paper, rnd: Random = Random) = bench { it.copy(sit = Sit("room", p.name, p.rooms.map { r -> Hall(r.name, bank.pick(bank.q.filter { q -> q.c.take(1) in r.parts }, r.n, it.ticks, rnd).map { q -> q.id }, r.minutes * 60) }.filter { h -> h.ids.isNotEmpty() })) }
+fun Store.exam(p: Paper, rnd: Random = Random) = bench { it.copy(sit = Sit("room", p.name, p.rooms.map { r -> Hall(r.name, bank.pick(bank.test(bank.q.filter { q -> q.c.take(1) in r.parts }, r.n), r.n, it.ticks, rnd, share = r.sets).map { q -> q.id }, r.minutes * 60) }.filter { h -> h.ids.isNotEmpty() })) }
 fun Bank.name(topic: String) = classes.firstOrNull { it.id == "$BANK.$topic" }?.t ?: topic
 
 /** The room shuts: on to the next one, or the end. */

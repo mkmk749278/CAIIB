@@ -76,7 +76,7 @@ private fun secs(n: Int) = if (n < 100) "$n seconds" else "${mmss(n)} minutes"
         Page(rememberLazyListState(), 28.dp, false) {
             item { Column(Side, Arrangement.spacedBy(10.dp)) { Text(k.t, Modifier.semantics { heading() }, style = T.title); Text(k.h, Modifier.padding(bottom = 8.dp), style = T.body.copy(color = Soft))
                 if (k.out()) Note(if (st.seen(k.id).done) "Watch the class again" else "Watch the class", mins(k.len)) { nav.go(Screen.Lesson(k.id)) }
-                Main("Try four, explained one by one") { st.tries(id); nav.go(Screen.Sitting) }
+                Main("Try a few, explained one by one") { st.tries(id); nav.go(Screen.Sitting) }
                 Box(Modifier.fillMaxWidth().tap(edge = Line) { st.tenOf(id); nav.go(Screen.Sitting) }.heightIn(min = 54.dp), Alignment.Center) { Text("Ten against the clock", style = T.row) } } }
             if (tip != null) item { Column(Side.padding(top = 26.dp), Arrangement.spacedBy(16.dp)) { listOf("How it is asked" to tip.asked, "The fast way" to tip.fast, "Where marks are lost" to tip.care, "Leave it when" to tip.leave).forEach { (h, t) -> if (t.isNotEmpty()) Column { Text(h, style = T.bodyB); Text(t, Modifier.padding(top = 2.dp)) } } } }
             if (ways.isNotEmpty()) item { Text("Shown on an example", Side.padding(top = 30.dp).semantics { heading() }, style = T.h1) }

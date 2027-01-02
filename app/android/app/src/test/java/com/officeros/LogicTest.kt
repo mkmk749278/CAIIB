@@ -45,6 +45,16 @@ class LogicTest {
         assertEquals(60, st.s.bank.past.size); assertTrue(JSON.encodeToString(st.s.bank).length < 60_000)
         bankPack(true).bank!!.let { b -> assertTrue(b.q.all { it.a in it.o.indices && it.o.size == 5 && it.c in b.of && b.classes.any { k -> k.id == "bank.${it.c}" } }); assertEquals(b.q.size, b.by.size) }
     }
+    /** The owner, 2 Jan 2027: the tests were too easy. A test takes questions as hard as the exam and keeps their sets whole; a topic is learned with the easy ones. */
+    @Test fun testsAreAsHardAsTheExam() {
+        fun ask(c: String, lv: Int, i: Int, set: String? = null) = Ask("$c.$lv.$i", c, "q $i", listOf("1", "2", "3", "4", "5"), 0, "w", 40, k = "k${i % 3}", set = set, lv = lv)
+        val q = listOf("M02", "M03", "M04").flatMap { c -> (0 until 30).map { ask(c, it % 3 + 1, it) } + (100 until 130).map { ask(c, 4, it) } } + listOf("R01", "R05").flatMap { c -> (0 until 20).map { ask(c, 2, it, "$c easy ${it / 4}") } + (100 until 150).map { ask(c, 4, it, "$c hard ${it / 5}") } } + (200 until 240).map { ask("R22", 4, it) }
+        val b = Bank(mapOf("M" to "Maths", "R" to "Reasoning"), emptyList(), q = q, exams = listOf(Paper("x", "Room", listOf(Room("Reasoning", listOf("R"), 20, 35, 20)))))
+        val st = Store(CONTENT, Saved(), { id -> if (id == BANK) Pack(1, emptyList(), emptyMap(), sample = true, bank = b) else null }).also { it.course(BANK) }
+        for (i in 1..50) { val r = kotlin.random.Random(i); st.ten(r); var x = st.sit()!!.ids.map(b.by::getValue); assertEquals(10, x.size); assertTrue(x.all { it.lv == 4 }); x.filter { it.set != null }.groupBy { it.set }.values.forEach { assertEquals(5, it.size) }
+            st.exam(b.exams[0], r); x = st.sit()!!.ids.map(b.by::getValue); assertEquals(35, x.size); assertEquals(20, x.count { it.set != null }); assertTrue(x.all { it.lv == 4 }) }
+        st.tries("R01"); assertTrue(st.sit()!!.ids.map(b.by::getValue).let { x -> x.size == 4 && x.all { it.lv == 2 } }); st.tries("M02"); assertTrue(st.sit()!!.ids.map(b.by::getValue).all { it.lv < 4 }); st.tenOf("R05"); assertEquals(10, st.sit()!!.ids.size)
+    }
     @Test fun aSubjectClosesOnItsDay() {
         val now = System.currentTimeMillis() / 1000; var told = emptySet<String>(); val p = Purse(Mine(has = mapOf("abm" to Own(now + 99), "ppb" to Own(now - 1)))) { _, c -> told = c }
         assertTrue(p.open("bfm") && p.open("abm") && !p.open("ppb") && !p.open("brbl")); p.set(Mine(has = mapOf("brbl" to Own(now + 99)))); assertEquals(setOf("abm", "brbl"), told)
