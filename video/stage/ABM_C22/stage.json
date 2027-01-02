@@ -1,0 +1,11 @@
+{
+  "id": "ABM_C22",
+  "look": "room",
+  "audio": "ABM/C22/stage/master.wav",
+  "script": "course/abm/C/C22/script_class.md",
+  "entry": "abm_c22_full.html",
+  "duration": 1261.994,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
