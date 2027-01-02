@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280, initial-scale=1.0" />
+<title>ABM_C27 — Stressed Asset Recovery &amp; Resolution</title>
+<link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+<div id="stage">
+  <svg id="scene" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+
+<script src="room/tokens.js"></script>
+<script src="room/countdown.js"></script>
+<script src="room/calculator.js"></script>
+<script src="room/props.js"></script>
+<script src="data/abm_c27_captions.js"></script>
+<script src="shared.js"></script>
+<script src="chapters/ch1.js"></script>
+<script src="chapters/ch2.js"></script>
+<script src="chapters/ch3.js"></script>
+<script src="chapters/ch4.js"></script>
+<script>
+(function () {
+  const DURATION = 1000.056;
+  const svg = document.getElementById('scene');
+  const allScenes = [];
+  for (let c = 1; c <= 4; c++) {
+    const arr = (window.ABM_C27_CHAPTERS && window.ABM_C27_CHAPTERS[c]) || [];
+    for (const sc of arr) allScenes.push(sc);
+  }
+  allScenes.sort((a, b) => a.t0 - b.t0);
+
+  function findScene(t) {
+    if (!allScenes.length) return null;
+    if (t < allScenes[0].t0) return allScenes[0];
+    let lo = 0, hi = allScenes.length - 1, ans = 0;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (allScenes[mid].t0 <= t) {
+        ans = mid;
+        lo = mid + 1;
+      } else {
+        hi = mid - 1;
+      }
+    }
+    return allScenes[ans];
+  }
+
+  window.DURATION = DURATION;
+  window.renderAt = function renderAt(t) {
+    const clamped = Math.max(0, Math.min(DURATION, Number(t) || 0));
+    const sc = findScene(clamped);
+    if (!sc) return;
+    svg.innerHTML = window.ABM_C27Shared.renderScene(clamped, sc);
+  };
+
+  window.renderAt(0.6);
+})();
+</script>
+</body>
+</html>
