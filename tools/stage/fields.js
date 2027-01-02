@@ -28,6 +28,8 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   if(s.kind==='mindMap'&&!s.branches&&Array.isArray(s.nodes)){s.branches=s.nodes.map(o=>({t:o.t,label:o.label||o.title,body:o.body||o.sub,tone:o.tone}));delete s.nodes;n++} // B04b: an empty map
   if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
    if(s.hub||s.center){s.hubTitle=s.hub||s.center;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
+  if(s.kind==='question'&&s.answerAt!==undefined&&s.revealAt===undefined){s.revealAt=s.answerAt;delete s.answerAt;n++} // ABM D09: no answer and no clock in 14 questions (2 Jan 2027)
+  if(s.countdown&&s.countdown.start!==undefined&&s.countdown.dur&&!s.hold){s.hold=s.countdown;delete s.countdown;n++}
   if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
   if(s.title&&!s.heading&&!/safeEnd|card$/i.test(s.kind)){s.heading=s.title;n++} // the title of the board itself never came on screen (ABM C24, 2 Jan 2027)
   for(const c of s.cards||[]){if(c.subSeq&&!c.subStages){c.subStages=c.subSeq;delete c.subSeq;n++} /* ABM C19: 71 lines never on the board */ if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
