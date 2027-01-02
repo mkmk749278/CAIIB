@@ -16,5 +16,15 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 1. `HRM_FACTS_GAP_B6A.0201-1125`
    - Read `jobs/HRM_FACTS_GAP_B6A.0201-1125.md` · save `answers/HRM_FACTS_GAP_B6A.0201-1125.md`
+2. `HRM_FACTS_GAP_B10.0201-1127`
+   - Read `jobs/HRM_FACTS_GAP_B10.0201-1127.md` · save `answers/HRM_FACTS_GAP_B10.0201-1127.md`
+3. `HRM_FACTS_GAP_B8.0201-1127`
+   - Read `jobs/HRM_FACTS_GAP_B8.0201-1127.md` · save `answers/HRM_FACTS_GAP_B8.0201-1127.md`
+4. `HRM_FACTS_GAP_B9B.0201-1127`
+   - Read `jobs/HRM_FACTS_GAP_B9B.0201-1127.md` · save `answers/HRM_FACTS_GAP_B9B.0201-1127.md`
+5. `HRM_FACTS_GAP_C14_2.0201-1127`
+   - Read `jobs/HRM_FACTS_GAP_C14_2.0201-1127.md` · save `answers/HRM_FACTS_GAP_C14_2.0201-1127.md`
+6. `HRM_FACTS_GAP_C12_2.0201-1127`
+   - Read `jobs/HRM_FACTS_GAP_C12_2.0201-1127.md` · save `answers/HRM_FACTS_GAP_C12_2.0201-1127.md`
 
 6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
