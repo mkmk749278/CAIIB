@@ -45,6 +45,8 @@ def main(cid):
     if old and 'b.ask' not in old:
         s = s.replace(old, func(good, 'renderMindMap'))
         said.append('map shows its questions (give each branch "ask" and "askAt")')
+    s = s.replace("const stepH = steps.length <= 3 ? 114 : 92;\n    const stepGap = 18;",
+                  "const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 92 : 76;\n    const stepGap = steps.length > 4 ? 10 : 18;")
     calc = f'{ROOT}/{cid}/room/calculator.js'
     if os.path.exists(calc) and "k === '%'" not in open(calc).read():
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())

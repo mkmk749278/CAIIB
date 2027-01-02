@@ -313,6 +313,7 @@
         x = 105 + col * 555;
         y = topY + 12 + row * 230;
       }
+      if (rows && n === 3) { w = 396; x = 30 + i * 412; } // long lines need the room
       if (rows) { h = 174 + rowMax * 76; y = topY + (availH - h) / 2; }
       const strikeProg = c.strikeAt && t >= c.strikeAt ? (t - c.strikeAt) / 0.35 : 0;
       const activeCfg = Object.assign({}, c);
