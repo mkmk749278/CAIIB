@@ -1,0 +1,24 @@
+# One class whose parts are all cleaned: its words are checked, the stage audio is built and a Gemini gets the video (auto.py --one). Started by voice-auto.
+name: voice-video
+run-name: voice-video ${{ inputs.class }}
+on:
+  workflow_dispatch:
+    inputs:
+      class: { description: "class, e.g. ABM_D05", required: true }
+permissions: { contents: read, actions: write, issues: write, pull-requests: write }
+concurrency: { group: "voice-video-${{ inputs.class }}", cancel-in-progress: false }
+jobs:
+  start:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      CLASS: ${{ inputs.class }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          pip install -q faster-whisper numpy soundfile
+          python3 tools/voice/auto.py --one "$CLASS"
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/voice-auto.yml/dispatches" -f ref=main  # the next class, and the status

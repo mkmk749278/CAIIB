@@ -485,7 +485,9 @@ jobs:
           # board faults stay in the report (2 Jan 2027: each good master raised an alarm for lines kept on the board on purpose).
           python3 - <<'PY' && exit 0
           import json, sys
-          c = (json.load(open('final_out/report.json')).get('summary') or {}).get('cut') or {}; print('cut:', c); sys.exit(0 if c.get('passed') else 1)
+          r = json.load(open('final_out/report.json')); c = (r.get('summary') or {}).get('cut')
+          bad = [f for f in r['failures'] if f['check'] in json.load(open('tools/stage/checks/file_faults.json'))]
+          print('cut:', c, 'faults of the file:', bad[:5]); sys.exit(0 if c and not bad else 1)
           PY
           echo "::error::Stage checks failed (see report above and PR comment)"
           exit 1
