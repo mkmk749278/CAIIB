@@ -128,3 +128,7 @@ Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answer
 **Timed practice in the app:** proposal `app_proposal.md`; the other session owns the app.
 
 **Next:** 1. a pilot is recorded → the video comes by itself → final gate → the owner judges. 2. Questions for the remaining classes, in the order of the plan (M17 to M40, D, R02, R03, R05, R06, R07, R10, R12, R14); English by hand. 3. Plans for `PM`, `M` and `O` classes. 4. The IBPS calendar from the middle of January.
+
+## 2 Jan 2027, 1:35 PM IST: pilot M01 recorded
+The owner sent the whole take of M01 (one part, 7:59) in the chat. Heard against the script: nothing missing, no wrong figure. Put into Drive `Priyanka/M01_part_1.mp3`, so the cleaning and the video start by themselves (`voice-auto`, class id `BANKJOBS_M01`).
+Next: the finished cut comes → final gate → link to the owner → the owner judges. R01 may still be recorded; no new class script before the judgement.
