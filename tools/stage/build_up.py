@@ -47,6 +47,9 @@ def main(cid):
         said.append('map shows its questions (give each branch "ask" and "askAt")')
     s = s.replace("const stepH = steps.length <= 3 ? 114 : 92;\n    const stepGap = 18;",
                   "const stepH = steps.length <= 3 ? 114 : steps.length === 4 ? 92 : 76;\n    const stepGap = steps.length > 4 ? 10 : 18;")
+    for name in ('pickStage',):  # a helper the brought-in code calls (ABM C19 had none and stopped drawing)
+        if name + '(' in s and f'function {name}(' not in s:
+            s = s.replace('  function smallLines(', func(good, name) + '\n  function smallLines(', 1)
     calc = f'{ROOT}/{cid}/room/calculator.js'
     if os.path.exists(calc) and "k === '%'" not in open(calc).read():
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())

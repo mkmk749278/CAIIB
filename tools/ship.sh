@@ -15,5 +15,6 @@ N=$(gh api repos/mkmk749278/caiib/pulls -f title="$T" -f head=claude/serene-darw
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 https://claude.ai/code/session_017FkceVxErZxRaRGnJzZb4k" --jq .number); sleep 3
+case "$N" in ''|*[!0-9]*) echo "NO PR WAS MADE: run ship.sh again, send no render yet"; exit 1;; esac  # GitHub answered nothing on 2 Jan 2027 and two masters went out without their class
 gh api -X PUT repos/mkmk749278/caiib/pulls/$N/merge -f merge_method=squash --jq .merged; echo PR $N; git status --short | head
 git fetch -q origin main; if git diff --quiet HEAD origin/main && [ -z "$(git status --porcelain)" ]; then git checkout -qB claude/serene-darwin-7qkjmy origin/main; git push -q --force-with-lease origin claude/serene-darwin-7qkjmy 2>/dev/null; echo even with main; else echo "NOT even with main: look"; fi  # the squash on main is this same work: the next round starts from it
