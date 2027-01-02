@@ -14,9 +14,6 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 ## Jobs, the longest waiting first
 
-1. `HRM_FACTS_GAP_D_3.0201-1127` · **waiting 3 hours**
-   - Read `jobs/HRM_FACTS_GAP_D_3.0201-1127.md` · save `answers/HRM_FACTS_GAP_D_3.0201-1127.md`
-2. `HRM_FACTS_GAP_E22_2.0201-1127` · **waiting 3 hours**
-   - Read `jobs/HRM_FACTS_GAP_E22_2.0201-1127.md` · save `answers/HRM_FACTS_GAP_E22_2.0201-1127.md`
+Nothing here now.
 
 6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
