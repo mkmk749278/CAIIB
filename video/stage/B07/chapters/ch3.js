@@ -17,7 +17,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 491.51,
       "end": 494.51,
-      "dur": 3.0
+      "dur": 3
     }
   },
   {
@@ -112,7 +112,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 601.09,
       "end": 611.09,
-      "dur": 10.0,
+      "dur": 10,
       "pauseSign": true
     }
   },
@@ -139,7 +139,7 @@ window.B07_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "startAt": 611.46,
+      "t": 611.46,
       "presses": [
         {
           "t": 611.46,
@@ -193,7 +193,7 @@ window.B07_CHAPTERS[3] = [
     }
   },
   {
-    "t0": 631.0,
+    "t0": 631,
     "kind": "question",
     "heading": "Long vs Short in Same Band",
     "question": "Long & short in same band cancel 100%?",
@@ -216,7 +216,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 651.78,
       "end": 655.78,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -271,7 +271,7 @@ window.B07_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "startAt": 696.718,
+      "t": 696.718,
       "presses": [
         {
           "t": 696.718,
@@ -312,13 +312,11 @@ window.B07_CHAPTERS[3] = [
       "t": 710.679,
       "strikeAt": 717.479,
       "label": "Basel Maturity Method",
-      "big": "10%",
       "body": "Not used in India"
     },
     "truth": {
       "t": 717.479,
       "label": "India Duration Method",
-      "big": "5%",
       "body": "5% of matched in each band"
     }
   },
@@ -445,7 +443,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 795.929,
       "end": 803.929,
-      "dur": 8.0,
+      "dur": 8,
       "pauseSign": true
     }
   },
@@ -472,7 +470,7 @@ window.B07_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "startAt": 806.379,
+      "t": 806.379,
       "presses": [
         {
           "t": 806.379,
@@ -537,7 +535,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 845.979,
       "end": 855.979,
-      "dur": 10.0,
+      "dur": 10,
       "pauseSign": true
     }
   },
@@ -588,7 +586,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 888.319,
       "end": 894.319,
-      "dur": 6.0
+      "dur": 6
     }
   },
   {
@@ -609,7 +607,7 @@ window.B07_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "startAt": 894.559,
+      "t": 894.559,
       "presses": [
         {
           "t": 894.559,
@@ -731,7 +729,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 939.739,
       "end": 947.739,
-      "dur": 8.0,
+      "dur": 8,
       "pauseSign": true
     }
   },
@@ -753,7 +751,7 @@ window.B07_CHAPTERS[3] = [
       }
     ],
     "calc": {
-      "startAt": 952.719,
+      "t": 952.719,
       "presses": [
         {
           "t": 952.719,
@@ -814,7 +812,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 961.929,
       "end": 965.929,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -848,7 +846,7 @@ window.B07_CHAPTERS[3] = [
     "hold": {
       "start": 985.769,
       "end": 986.769,
-      "dur": 1.0
+      "dur": 1
     }
   }
 ];

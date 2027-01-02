@@ -140,7 +140,7 @@ window.B07_CHAPTERS[2] = [
       }
     ],
     "calc": {
-      "startAt": 407.14,
+      "t": 407.14,
       "presses": [
         {
           "t": 407.14,

@@ -32,7 +32,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1394.609,
       "end": 1395.609,
-      "dur": 1.0
+      "dur": 1
     }
   },
   {
@@ -65,7 +65,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1412.239,
       "end": 1427.239,
-      "dur": 15.0,
+      "dur": 15,
       "pauseSign": true
     }
   },
@@ -92,7 +92,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1432.249,
+      "t": 1432.249,
       "presses": [
         {
           "t": 1432.249,
@@ -167,7 +167,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1453.619,
       "end": 1465.619,
-      "dur": 12.0,
+      "dur": 12,
       "pauseSign": true
     }
   },
@@ -196,7 +196,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1478.197,
+      "t": 1478.197,
       "presses": [
         {
           "t": 1478.197,
@@ -258,7 +258,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1488.549,
       "end": 1496.549,
-      "dur": 8.0,
+      "dur": 8,
       "pauseSign": true
     }
   },
@@ -280,7 +280,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1496.869,
+      "t": 1496.869,
       "presses": [
         {
           "t": 1496.869,
@@ -325,13 +325,11 @@ window.B07_CHAPTERS[5] = [
       "t": 1511.849,
       "strikeAt": 1513.449,
       "label": "Common Slips",
-      "big": "60 cr / Early ×12.5",
       "body": "Using 60 cr actual or ×12.5 before scaling"
     },
     "truth": {
       "t": 1513.449,
       "label": "Correct Order",
-      "big": "Limit → Scale → ×12.5",
       "body": "Use ₹100 cr limit · Scale before ×12.5"
     }
   },
@@ -373,7 +371,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1546.239,
       "end": 1571.239,
-      "dur": 25.0,
+      "dur": 25,
       "pauseSign": true
     }
   },
@@ -402,7 +400,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1589.049,
+      "t": 1589.049,
       "presses": [
         {
           "t": 1589.049,
@@ -491,7 +489,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1598.369,
       "end": 1623.369,
-      "dur": 25.0,
+      "dur": 25,
       "pauseSign": true
     }
   },
@@ -520,7 +518,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1630.089,
+      "t": 1630.089,
       "presses": [
         {
           "t": 1630.089,
@@ -576,7 +574,7 @@ window.B07_CHAPTERS[5] = [
     "hold": {
       "start": 1654.409,
       "end": 1674.409,
-      "dur": 20.0,
+      "dur": 20,
       "pauseSign": true
     }
   },
@@ -603,7 +601,7 @@ window.B07_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "startAt": 1677.689,
+      "t": 1677.689,
       "presses": [
         {
           "t": 1677.689,

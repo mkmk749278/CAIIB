@@ -62,7 +62,7 @@ window.B08_CHAPTERS[2] = [
       }
     ],
     "calc": {
-      "startAt": 363.58,
+      "t": 363.58,
       "presses": [
         {
           "t": 363.58,
@@ -273,7 +273,7 @@ window.B08_CHAPTERS[2] = [
       }
     ],
     "calc": {
-      "startAt": 521.17,
+      "t": 521.17,
       "presses": [
         {
           "t": 521.17,
@@ -376,7 +376,7 @@ window.B08_CHAPTERS[2] = [
       }
     ],
     "calc": {
-      "startAt": 600.23,
+      "t": 600.23,
       "presses": [
         {
           "t": 600.23,

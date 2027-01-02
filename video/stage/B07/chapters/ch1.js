@@ -48,7 +48,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 28.06,
       "end": 32.06,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -135,7 +135,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 106.7,
       "end": 110.7,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -233,7 +233,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 177.83,
       "end": 181.83,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -294,16 +294,14 @@ window.B07_CHAPTERS[1] = [
       "t": 226.74,
       "strikeAt": 234.7,
       "label": "Abolished (Basel 1996)",
-      "big": "Tier 3 Capital",
-      "sub": "Once allowed only for market risk"
+      "body": "Tier 3 Capital · Once allowed only for market risk"
     },
     "truth": {
       "t": 234.7,
       "label": "Basel III Rule",
-      "big": "Same Stack",
-      "sub": "Tier 3 abolished under Basel III",
-      "sub2": "Met from Tier 1 & Tier 2 stack",
-      "sub2At": 236.16
+      "body2": "Met from Tier 1 & Tier 2",
+      "body2At": 236.16,
+      "body": "Same Stack · Tier 3 abolished under Basel III"
     }
   },
   {
@@ -330,7 +328,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 250.85,
       "end": 254.85,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -359,7 +357,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 261.79,
       "end": 265.79,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -379,7 +377,7 @@ window.B07_CHAPTERS[1] = [
     "hold": {
       "start": 281.52,
       "end": 282.52,
-      "dur": 1.0
+      "dur": 1
     }
   }
 ];
