@@ -17,4 +17,4 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 1. `HRM_FACTS_GAP_D_4.0201-1637`
    - Read `jobs/HRM_FACTS_GAP_D_4.0201-1637.md` · save `answers/HRM_FACTS_GAP_D_4.0201-1637.md`
 
-6 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
+5 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
