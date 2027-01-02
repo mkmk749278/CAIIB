@@ -506,9 +506,9 @@ def main(a):
     if '--start' in a: return start()
     if '--hello' in a: return hello(a[a.index('--hello') + 1:])
     if '--watch' not in a: return print(f"open: {round_('--dry' in a)}")
-    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = quiz = time.time(); left = 0
+    idle, most = (int(x) for x in a[a.index('--watch') + 1:][:2]); t0 = busy = time.time(); quiz = t0 - 1800; left = 0  # each restart put the hour back to zero: no questions asked from 3:00 to 4:30 PM IST (2 Jan 2027)
     while time.time() - t0 < most * 60:
-        if time.time() - quiz > 3600:  # GitHub's own timer never started quiz-auto (1 Jan 2027: no run in nine hours)
+        if time.time() - quiz > 2400:  # GitHub's own timer never started quiz-auto (1 Jan 2027: no run in nine hours)
             quiz = time.time()
             try: workflow('quiz-auto.yml')
             except Exception as e: print(f'quiz-auto not started: {e}', file=sys.stderr)
