@@ -45,11 +45,15 @@ CODE = r'''
 '''
 
 
-def put(p):
-    s = open(p, encoding='utf8').read()
+def into(s):
     if 'function renderBell' in s: a = s.index('\n  function renderBell'); s = s[:a] + s[s.index('  function renderScene', a):]
     else: s = s.replace("      case 'safeEnd':", "      case 'bell':     body += renderBell(t, sc); break;\n      case 'safeEnd':", 1)
-    s = s.replace('  function renderScene', CODE.rstrip('\n')[0:] + '\n\n  function renderScene', 1); open(p, 'w', encoding='utf8').write(s)
+    s = s.replace('  function renderScene', CODE.rstrip('\n')[0:] + '\n\n  function renderScene', 1)
+    return s
+
+
+def put(p):
+    s = into(open(p, encoding='utf8').read()); open(p, 'w', encoding='utf8').write(s)
 
 
 if __name__ == '__main__':
