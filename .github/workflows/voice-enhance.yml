@@ -2,7 +2,7 @@
 # session is idle, and Kaggle queues for hours). A part is about 10 minutes of voice and takes 1 to 3 hours on 4 cores.
 # Only parts whose cleaned take is not in Drive yet are done. The voice never becomes an artifact: Drive only.
 name: voice-enhance
-run-name: voice-enhance ${{ inputs.takes }}
+run-name: voice-enhance ${{ inputs.takes }} ${{ inputs.place }}
 on:
   workflow_dispatch:
     inputs:
@@ -15,6 +15,9 @@ on:
       args:
         description: "Extra resemble-enhance options, e.g. '--tau 0.1'"
         default: ""
+      place:
+        description: "github = this machine's processor; modal = a Modal GPU, back to this machine if that fails"
+        default: "github"
 permissions:
   contents: read
 env:
@@ -69,7 +72,28 @@ jobs:
       DS_BUILD_OPS: "0"
     steps:
       - uses: actions/checkout@v4.2.2
+      - name: The recording
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          mkdir -p raw in out
+          GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
+          ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
+      - name: Clean the voice on a Modal GPU
+        id: gpu
+        if: inputs.place == 'modal'
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          python3 -c "import sys; sys.exit(float('$(python3 tools/modal/book.py left)') < 0.5)" || { echo "the month's free credit is used"; exit 1; }
+          pip install -q modal==1.6.3
+          modal run tools/modal/voice.py --src "in/part_$N.wav" --dst "out/part_$N.wav" --args "$RE_ARGS" | tee gpu.txt
+          python3 tools/modal/book.py add "$SUBJECT-$ID-$N" "$(sed -n 's/^USD //p' gpu.txt)"
+          test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
       - name: Tools
+        if: steps.gpu.outputs.done != 'yes'
         run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q uv
@@ -88,11 +112,9 @@ jobs:
           assert t != s
           p.write_text(t)
           PY
-      - name: Clean the voice
+      - name: Clean the voice on this machine
+        if: steps.gpu.outputs.done != 'yes'
         run: |
-          mkdir -p raw in out
-          GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
-          ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
           re/bin/resemble-enhance in out --device cpu $RE_ARGS
       - name: Same length and sound as the recording, then to Drive
         run: |
