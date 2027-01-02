@@ -481,6 +481,12 @@ jobs:
       - name: Fail job if independent checks failed
         if: steps.checks.outputs.exit_code != '0'
         run: |
+          # The bundle was judged and mended before the master started, so only a fault of the rendered file itself (the `cut` group) fails the run and wakes Claude;
+          # board faults stay in the report (2 Jan 2027: each good master raised an alarm for lines kept on the board on purpose).
+          python3 - <<'PY' && exit 0
+          import json, sys
+          c = (json.load(open('final_out/report.json')).get('summary') or {}).get('cut') or {}; print('cut:', c); sys.exit(0 if c.get('passed') else 1)
+          PY
           echo "::error::Stage checks failed (see report above and PR comment)"
           exit 1
 
