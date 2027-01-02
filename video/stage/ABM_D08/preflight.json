@@ -1,0 +1,13 @@
+{
+  "id": "ABM_D08",
+  "look": "room",
+  "round": "r1",
+  "scenes": 27,
+  "holds_aligned": "15/15",
+  "fields_js": "0 fields named right, 0 word pairs taken out",
+  "stills_js": [],
+  "never_shown": 0,
+  "static_lines": "0/69",
+  "render_errors": 0,
+  "builder": "Gemini 5"
+}
