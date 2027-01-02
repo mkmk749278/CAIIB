@@ -132,3 +132,11 @@ Next: both pilots heard by a Gemini (the GitHub jobs of 28 Dec were never answer
 ## 2 Jan 2027, 1:35 PM IST: pilot M01 recorded
 The owner sent the whole take of M01 (one part, 7:59) in the chat. Heard against the script: nothing missing, no wrong figure. Put into Drive `Priyanka/M01_part_1.mp3`, so the cleaning and the video start by themselves (`voice-auto`, class id `BANKJOBS_M01`).
 Next: the finished cut comes → final gate → link to the owner → the owner judges. R01 may still be recorded; no new class script before the judgement.
+
+## 2 Jan 2027: the method race (owner: "build the easiest and fastest way… find them for everything"; yes to start with maths)
+- `tools/check/bankjobs_race.py`: every known way for a kind of question runs on 400 own questions. A wrong answer puts it out; then the least work wins (small sums + numbers held + half a point a digit copied), tested again with other weights. Work is a count, not seconds: real students must confirm it.
+- Words and worked examples: `methods/maths_1.json`; `methods/build.py maths_1 OUT.html` writes `methods/maths_1.md` and the phone page. Page (private): https://claude.ai/artifact/L2aV3T2PzSjHCNPsQTQgCz
+- First ten maths classes done: 24 kinds. Plans M02, M03, M06, M09, M10 corrected by it (M10's "only one multiplier fits" was wrong).
+- Not raced: choosing by the last digit or digit sum of the options. It depends on the real options, which we do not have.
+- Next: M14 to M28, then M31 to M40 and data, then reasoning (there the race is which clue to use first and which drawing).
+- Practice first (owner, 2 Jan 2027: "practicing is more important"). Still open: inside OfficerOS or a separate app.
