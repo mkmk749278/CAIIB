@@ -60,7 +60,7 @@ for src in sorted(s for s in srcs if os.path.isdir(s)):
             sh(f"{PY} -c \"import soundfile as s; a,r=s.read('{f}'); s.write('{out}',a,r)\"")
     print(name, len(files), "files", flush=True)
     t = time.time()
-    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device cuda __ARGS__")
+    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device __DEV__ __ARGS__")
     print("ENHANCED", name, round(time.time() - t), "s", flush=True)
 sh("ls -la /kaggle/working/enh/*")
 print("DONE", flush=True)
@@ -131,10 +131,10 @@ def state(slug):
 def run(slug, kernels, datasets):
     d = tempfile.mkdtemp()
     # RE_ARGS: extra resemble-enhance options for a re-enhance of damaged clips, e.g. "--tau 0.1" (PLAYBOOK §5f)
-    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB.replace("__ARGS__", os.environ.get("RE_ARGS", "")))
+    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB.replace("__DEV__", "cpu" if os.environ.get("KAGGLE_CPU") == "1" else "cuda").replace("__ARGS__", os.environ.get("RE_ARGS", "")))
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python",
-               "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_tpu": False,
-               "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
+               "kernel_type": "script", "is_private": True, "enable_gpu": os.environ.get("KAGGLE_CPU") != "1", "enable_tpu": False,
+               "enable_internet": True, **({} if os.environ.get("KAGGLE_CPU") == "1" else {"machine_shape": "NvidiaTeslaT4"}),
                "dataset_sources": [f"{USER}/{x}" for x in datasets],
                "kernel_sources": [f"{USER}/{x}" for x in kernels],
                "competition_sources": [], "model_sources": []}, open(f"{d}/kernel-metadata.json", "w"))

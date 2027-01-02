@@ -16,7 +16,7 @@ on:
         description: "Extra resemble-enhance options, e.g. '--tau 0.1'"
         default: ""
       place:
-        description: "github = this machine's processor; modal / kaggle = a GPU there, back to this machine if that fails"
+        description: "github = this machine's processor; modal / modal2 / kaggle = a GPU there, back to this machine if that fails"
         default: "github"
 permissions:
   contents: read
@@ -80,12 +80,13 @@ jobs:
           ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
       - name: Clean the voice on a Modal GPU
         id: gpu
-        if: inputs.place == 'modal'
+        if: startsWith(inputs.place, 'modal')
         continue-on-error: true
         timeout-minutes: 45
         env:
-          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
-          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+          ACCOUNT: ${{ inputs.place }}
+          MODAL_TOKEN_ID: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_ID || secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_SECRET || secrets.MODAL_TOKEN_SECRET }}
         run: |
           python3 -c "import sys; sys.exit(float('$(python3 tools/modal/book.py left)') < 0.5)" || { echo "the month's free credit is used"; exit 1; }
           pip install -q modal==1.6.3

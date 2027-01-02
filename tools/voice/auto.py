@@ -141,12 +141,17 @@ def tell(say, n, far, w):
 def free_places(live, drv):
     """Who can take a part now, the quickest first (owner, 2 Jan 2027: "whichever gets free, the job is allotted to that"). Modal and Kaggle clean on a graphics card in minutes, a GitHub machine in 30 to 100.
     Modal: only inside the free credit (tools/modal/book.py). Kaggle: once the repo secret KAGGLE_TOKEN is there. A place that fails hands the part back to its GitHub machine in the same run."""
-    at = {'modal': 0, 'kaggle': 0, 'github': 0}
+    at = {'modal': 0, 'modal2': 0, 'kaggle': 0, 'github': 0}
     for x in live:
         t = x['display_title'].split(); place = t[-1] if t[-1] in at else 'github'
         at[place] += sum(int(i) not in drv.get(c, {}).get('voice_enhanced', {}) for c, i in re.findall(r'(\w+):(\d+)', x['display_title']))
-    left = subprocess.run([sys.executable, 'tools/modal/book.py', 'left'], capture_output=True, text=True).stdout.strip() or 0
-    return {'modal': max(0, 4 - at['modal']) if float(left) > 1 else 0, 'kaggle': max(0, 2 - at['kaggle']) if os.environ.get('KAGGLE') == 'yes' else 0, 'github': max(0, 8 - at['github'])}
+    def paid(a):  # has this Modal account free credit left this month? modal2 = Priyanka's own account, once the repo has its key
+        if a == 'modal2' and os.environ.get('MODAL2') != 'yes': return False
+        r = subprocess.run([sys.executable, 'tools/modal/book.py', 'left'], capture_output=True, text=True, env={**os.environ, 'ACCOUNT': a}).stdout.strip()
+        return float(r or 0) > 1
+    m, m2 = paid('modal'), paid('modal2')
+    return {'modal': max(0, 4 - at['modal']) if m else 0, 'modal2': max(0, 4 - at['modal2']) if m2 else 0, 'kaggle': max(0, 2 - at['kaggle']) if os.environ.get('KAGGLE') == 'yes' else 0,
+            'github': max(0, (4 if m or m2 else 8) - at['github'])}  # while Modal has credit GitHub keeps its machines for the videos
 
 
 def main():
