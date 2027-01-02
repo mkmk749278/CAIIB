@@ -21,6 +21,10 @@ Every line on a board is a pair [sentence number, text]. If a line belongs to a 
 - `"map"`: the closing mind map of the class. "center" (up to 12 letters), "branches": up to 4, each {"label": up to 18 letters, "ask": [sentence, "question"] if the voice asks first, "tell": [sentence, "the answer"]}.
 - `"end"`: the homework or the last words of the story. "title", "lines": pairs. The OfficerOS card on the last sentence is added by us.
 
+- `"table"`: whenever the voice reads a table, columns or rows of figures, or says "on the board" about them. "head": ["Month", "1", "2", "Total"], "rows": 2 to 8 pairs [sentence, ["X (₹ lakh)", "2", "4", "6"]], at most 8 short cells; a total spoken later: ["13", "30"] in place of the cell.
+- `"scatter"`: dots on two axes. "x", "y": the names of the axes; "dots": up to 4 of {"at": sentence, "shape": "rising" | "falling" | "cloud" | "flat" | "u" | "outlier"} or {"at": sentence, "pts": [[0.1, 0.2], …]} (each from 0 to 1), one replaces the other; "rows": 1 to 4 pairs beside them, up to 40 letters.
+- `"bell"`: the normal curve, for Z, tails, areas and intervals. "marks": [sentence, z, "label under the line"]; "shade": [sentence, from z, to z, "6.68%"]; "rows": 1 to 5 pairs beside it, up to 40 letters.
+
 "tone" is "gold", "teal" or "coral" (coral for a danger, a trap or a wrong answer).
 
 ```json
@@ -38,7 +42,8 @@ Every line on a board is a pair [sentence number, text]. If a line belongs to a 
 2. No answer, also not in a heading or a label, stands on the board before the pause is over.
 3. In a question all the figures the student needs stand in "lines".
 4. Solve every sum yourself once more, and compare each figure with the sentence.
-5. Nothing is longer than the letters allowed: phones are small.
+5. Nothing is longer than the letters allowed: phones are small. The question itself takes two lines at most; an answer in the map at most 32 letters.
+6. Each line belongs to the sentence that says it: never two lines on one sentence when the voice says the second one later.
 6. The block is valid JSON: straight quotes, no comments, no comma after the last item.
 
 ## The spoken sentences
