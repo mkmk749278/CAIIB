@@ -121,10 +121,20 @@ function arg(name, def) {
     const t0 = Date.now();
     const shotOpts = format === 'jpeg' ? { type: 'jpeg', quality } : { type: 'png' };
 
+    // 2 Jan 2027: a board stands still most of the time, yet every frame was photographed anew. A frame whose page is
+    // the same as the one before is sent again. Not with a canvas or a video on the page: their pictures are not in the page text.
+    const reuse = arg('reuse', '1') !== '0';
+    let buf = null, shots = 0;
     for (let f = fromFrame; f < toFrame; f++) {
       const t = f / fps;
-      await page.evaluate((sec) => window.renderAt(sec), t);
-      const buf = await page.screenshot(shotOpts);
+      const same = await page.evaluate((sec) => {
+        window.renderAt(sec);
+        const now = document.querySelector('canvas,video') || (document.getAnimations && document.getAnimations().length) ? null : document.documentElement.outerHTML;
+        const eq = now !== null && now === window.__lastPage;
+        window.__lastPage = now;
+        return eq;
+      }, t);
+      if (!(reuse && same && buf)) { buf = await page.screenshot(shotOpts); shots++; }
       if (!ff.stdin.write(buf)) {
         await new Promise((r) => ff.stdin.once('drain', r));
       }
@@ -137,6 +147,7 @@ function arg(name, def) {
 
     ff.stdin.end();
     await ffDone;
+    console.log(`${shots} pictures taken for ${total} frames`);
     console.log(`OK: ${outPath} ([${fromFrame}, ${toFrame}) @ ${fps} fps, scale=${scale}, crf=${crf}, fmt=${format})`);
   } finally {
     await browser.close();
