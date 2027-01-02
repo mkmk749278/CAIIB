@@ -10,6 +10,7 @@
 # Gemini's scheduled runs can read it without GitHub.
 # Drive access via tools/drive/drive.sh using repo secret GDRIVE_RCLONE_TOKEN (never printed or committed).
 name: stage-render
+run-name: "stage-render ${{ inputs.id || github.event.pull_request.title }} ${{ inputs.fps }}"
 
 on:
   push:
