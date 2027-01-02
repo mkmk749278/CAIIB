@@ -53,6 +53,10 @@ Every line on a board is a pair [sentence number, text]. If a line belongs to a 
 - `"map"`: the closing mind map of the class. "center" (up to 12 letters), "branches": up to 4, each {{"label": up to {LONG['label']} letters, "ask": [sentence, "question"] if the voice asks first, "tell": [sentence, "the answer"]}}.
 - `"end"`: the homework or the last words of the story. "title", "lines": pairs. The OfficerOS card on the last sentence is added by us.
 
+- `"table"`: whenever the voice reads a table, columns or rows of figures, or says "on the board" about them. "head": ["Month", "1", "2", "Total"], "rows": 2 to 8 pairs [sentence, ["X (₹ lakh)", "2", "4", "6"]], at most 8 short cells; a total spoken later: ["13", "30"] in place of the cell.
+- `"scatter"`: dots on two axes. "x", "y": the names of the axes; "dots": up to 4 of {{"at": sentence, "shape": "rising" | "falling" | "cloud" | "flat" | "u" | "outlier"}} or {{"at": sentence, "pts": [[0.1, 0.2], …]}} (each from 0 to 1), one replaces the other; "rows": 1 to 4 pairs beside them, up to 40 letters.
+- `"bell"`: the normal curve, for Z, tails, areas and intervals. "marks": [sentence, z, "label under the line"]; "shade": [sentence, from z, to z, "6.68%"]; "rows": 1 to 5 pairs beside it, up to 40 letters.
+
 "tone" is "gold", "teal" or "coral" (coral for a danger, a trap or a wrong answer).
 
 ```json
@@ -76,6 +80,12 @@ Every line on a board is a pair [sentence number, text]. If a line belongs to a 
 
 ## The spoken sentences
 """ + '\n'.join(rows)
+
+
+RISE = [[.08, .1], [.2, .24], [.3, .27], [.42, .45], [.55, .52], [.66, .69], [.78, .75], [.92, .93]]
+SHAPES = dict(rising=RISE, falling=[[a, round(1 - b, 2)] for a, b in RISE], flat=[[k / 10, .45] for k in range(1, 10)], u=[[k / 10, round(.1 + 3.4 * (k / 10 - .5) ** 2, 3)] for k in range(1, 10)],
+              cloud=[[.1, .35], [.18, .7], [.28, .15], [.35, .55], [.45, .85], [.5, .3], [.6, .62], [.68, .2], [.75, .9], [.85, .5], [.92, .78], [.4, .1]],
+              outlier=[[.1, .2], [.17, .33], [.25, .22], [.3, .4], [.38, .3], [.2, .12], [.9, .95, 1]])
 
 
 def scenes(answer, w):
@@ -153,6 +163,27 @@ def scenes(answer, w):
             first = min(ts); y['doneAt'] = max(ts)
             h = [q['hold'] for q in S if q.get('hold') and first <= q['hold']['start'] <= max(ts)]
             if h: y['hold'] = dict(start=h[0]['start'], end=round(h[0]['start'] + h[0]['dur'], 2), dur=h[0]['dur'])
+        elif kind == 'table':
+            r = []
+            for p in x.get('rows') or []:
+                if not (isinstance(p, list) and len(p) == 2 and isinstance(p[1], list)): raise ValueError(f'{where}: a row of a table must be [sentence, [cells]]')
+                t = at(p[0], where)[1]
+                if r and t <= r[-1]['t']: t = round(r[-1]['t'] + 0.6, 2)
+                r.append(dict(t=t, tone=('gold', 'teal', 'coral')[len(r) % 3], cells=[[at(c[0], where)[1], str(c[1])] if isinstance(c, list) else str(c) for c in p[1]]))
+            if not 1 <= len(r) <= 8 or max(len(q['cells']) for q in r) > 9: raise ValueError(f'{where}: a table has 1 to 8 rows of at most 9 cells')
+            y.update(rows=r, **({'head': [str(c) for c in x['head']]} if x.get('head') else {})); first = min(q['t'] for q in r)
+        elif kind in ('scatter', 'bell'):
+            r = pairs(x.get('rows'), where, 40)
+            if not 1 <= len(r) <= 5: raise ValueError(f'{where}: {len(r)} rows')
+            y['steps'] = [dict(t=t, text=s, tone=('gold', 'teal', 'coral')[j % 3]) for j, (_, t, s) in enumerate(r)]; first = r[0][1]
+            if kind == 'bell':
+                M = [dict(t=at(m[0], where)[1], z=float(m[1]), text=str(m[2])) for m in x.get('marks') or []]; H = [dict(t=at(m[0], where)[1], a=max(-3.3, float(m[1])), b=min(3.3, float(m[2])), text=str(m[3]), tone='teal', ty=0.3) for m in x.get('shade') or []]
+                first = min([first] + [m['t'] for m in M + H]); y['bell'] = dict(t=first, marks=M, shade=H)
+            else:
+                D = [dict(t=at(d['at'], where)[1], pts=d.get('pts') or SHAPES[d['shape']], tone=('teal', 'gold', 'coral', 'teal')[j % 4]) for j, d in enumerate(x.get('dots') or [])]
+                if not D: raise ValueError(f'{where}: no dots')
+                for a, b in zip(D, D[1:]): a['to'] = b['t']
+                first = min([first] + [d['t'] for d in D]); y['scatter'] = dict(t=first, x=str(x.get('x') or 'X'), y=str(x.get('y') or 'Y'), sets=D)
         elif kind == 'end':
             r = pairs(x.get('lines'), where, 60)
             if not r: raise ValueError(f'{where}: no lines')
@@ -185,6 +216,8 @@ def build(i, answer, w):
         for n in names:
             if n in ('package.json', 'package-lock.json') or n.endswith(('.png', '.md')): continue
             p = os.path.normpath(os.path.join(rel, n)); f[p.replace(mlow, low)] = open(os.path.join(d, n), encoding='utf-8').read().replace(MODEL, i).replace(mlow, low)
+    import bell, draw  # the curve, the dots and the table
+    f['shared.js'] = draw.into(bell.into(f['shared.js']))
     title = re.sub(r'^# *', '', open(os.path.join(ROOT, ids.script(i)), encoding='utf-8').readline()).strip()
     page = f'{low}_full.html'; h = f[page]
     h = re.sub(r'<title>.*?</title>', lambda _: f'<title>{i}</title>', h); h = re.sub(r'DURATION = [\d.]+', f"DURATION = {w['duration']}", h)
