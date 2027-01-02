@@ -31,7 +31,7 @@
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/"/g, '&quot;').replace(/x\u0304(&\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');
   }
 
   function clamp(v, lo, hi) {
@@ -152,7 +152,7 @@
       const p = easeOut(extra.strikeProg);
       const x1 = x + 28;
       const x2 = x + 28 + (w - 56) * p;
-      const my = y + h / 2;
+      const my = y + h / 2 + (cfg.label && cfg.body && !cfg.big ? 24 : 0);
       strikeSvg = `<line x1="${x1}" y1="${my}" x2="${x2}" y2="${my}" stroke="${P.coral}" stroke-width="6" stroke-linecap="round"/>`;
     }
 
@@ -315,7 +315,7 @@
     if (myth && t >= myth.t) {
       const op = fade(t, myth.t, 0.20);
       const sp = myth.strikeAt && t >= myth.strikeAt ? (t - myth.strikeAt) / 0.32 : 0;
-      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 }, myth);
+      const cfg = Object.assign({ tone: 'coral', strikeLine: sp > 0 && !(myth.body2 && t >= myth.body2At) }, myth);
       if (myth.body2 && myth.body2At && t >= myth.body2At) cfg.body = myth.body2;
       if (myth.sub2 && myth.sub2At && t >= myth.sub2At) cfg.sub = myth.sub2;
       svg += renderCard(150, 140, 980, 175, cfg, op, { strikeProg: sp });
@@ -379,6 +379,12 @@
   }
 
   // 5. CALCSUM: Single-line step strips (no data-card on 1-line bars) + RoomCalculator
+  function figOf(o, t) {
+    const all = [[-1, o.text]]; for (const n of [2, 3, 4, 5, 6, 7]) if (o['text' + n] && o['text' + n + 'At']) all.push([o['text' + n + 'At'], o['text' + n]]);
+    for (const q of [...(o.cues || []), ...(o.stages || [])]) if (q && q.text) all.push([q.t, q.text]);
+    const seen = all.filter((x) => x[0] <= t).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
+    const cur = seen.pop(); return seen.filter((x) => x !== cur && /[=₹%]|\d\s*[−+×÷]\s*\d/.test(x || '')).pop() || '';
+  }
   function renderCalcSum(t, sc) {
     let svg = renderHeading(t, sc);
     const hasCalc = Boolean(sc.calc && t >= sc.calc.t);
@@ -386,12 +392,21 @@
     const leftW = hasCalc ? 670 : 1000;
 
     let yCur = 122;
+    if (sc.given && sc.hold && t < sc.hold.end) {
+      const g = sc.given, keptGiven = [];
+      let cur = g.text;
+      for (const n of [2, 3, 4]) if (g['text' + n] && g['text' + n + 'At'] && t >= g['text' + n + 'At']) { if (/\d/.test(cur || '') && /[+%₹=]|\d.*\d/.test(cur)) keptGiven.push(cur); cur = g['text' + n]; }
+      for (const x of keptGiven) {
+        svg += `<g data-skip-word-count="1"><rect x="${leftX}" y="${yCur}" width="${leftW}" height="64" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/><text x="${leftX + leftW / 2}" y="${yCur + 43}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(x)}</text></g>`;
+        yCur += 74;
+      }
+    }
     if (sc.given && t >= sc.given.t) {
       const op = fade(t, sc.given.t, 0.20);
       const gText = (sc.given.text2 && sc.given.text2At && t >= sc.given.text2At) ? sc.given.text2 : sc.given.text;
       svg += `<g opacity="${op.toFixed(3)}">
         <rect x="${leftX}" y="${yCur}" width="${leftW}" height="82" rx="14" fill="${P.panelSoft}" stroke="${P.neutralBorder}" stroke-width="2"/>
-        <text x="${leftX + leftW / 2}" y="${yCur + 52}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
+        ${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${yCur + 36}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${P.muted}">${esc(figOf(sc.given, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${yCur + (figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 72 : 52)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(sc.given, t) && !(sc.hold && t < sc.hold.end) ? 32 : 32}" font-weight="700" fill="${P.muted}">${esc(gText)}</text>
       </g>`;
       yCur += 102;
     }
@@ -422,7 +437,7 @@
       const fSize = String(sText).length > 32 ? 32 : 36;
       svg += `<g opacity="${dimOp.toFixed(3)}">
         <rect x="${leftX}" y="${sy}" width="${leftW}" height="${stepH}" rx="14" fill="${st.bg}" stroke="${isLatest ? st.fg : st.border}" stroke-width="${isLatest ? 3 : 2}"/>
-        <text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + 12}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
+        ${figOf(s, t) ? `<g data-skip-word-count="1"><text x="${leftX + leftW / 2}" y="${sy + stepH / 2 - 7}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${String(figOf(s, t)).length > 32 ? 32 : 34}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(figOf(s, t))}</text></g>` : ""}<text x="${leftX + leftW / 2}" y="${sy + stepH / 2 + (figOf(s, t) ? 32 : 12)}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${figOf(s, t) ? 32 : fSize}" font-weight="800" fill="${tone === 'neutral' ? P.ink : st.fg}">${esc(sText)}</text>
       </g>`;
     }
 
@@ -454,9 +469,25 @@
     const qAt = sc.questionAt != null ? sc.questionAt : sc.t0;
     const qOp = fade(t, qAt, 0.20);
     const movedOn = Boolean(sc.answer2 && sc.answer2At && t >= sc.answer2At && !(sc.options || []).length);
-    const qStr = (sc.question2 && sc.question2At && t >= sc.question2At) ? sc.question2 : (sc.question || '');
+    let qStr = (sc.question2 && sc.question2At && t >= sc.question2At) ? sc.question2 : (sc.question || '');
+    const keptLines = []; let show1 = 0;
+    if (!sc.foots && !sc.foot) {
+      let cur = sc.question || '';
+      for (const n of [2, 3, 4, 5]) {
+        const q = sc['question' + n], at = sc['question' + n + 'At'];
+        if (q && at != null && t >= at) { if (cur && cur !== q) keptLines.push(cur); cur = q; }
+      }
+      if (cur) qStr = cur;
+      const gone = sc.answer2 && sc.answer2At && t >= sc.answer2At && !(sc.options || []).length;
+      const show = gone ? [] : (sc.options || []).length ? keptLines.filter((x) => /\d/.test(x)).slice(-1) : keptLines.slice(-3);
+      show.forEach((x, i) => {
+        const y = (sc.options || []).length ? 112 : 202 - (show.length - 1 - i) * 40;
+        if ((sc.options || []).length) show1 = 1;
+        svg += `<text data-skip-word-count="1" x="640" y="${y}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="${x.length > 84 ? 28 : 32}" font-weight="600" fill="${P.muted}">${esc(x)}</text>`;
+      });
+    }
     const qLines = wrapText(qStr, 42);
-    const qStartY = sc.options && sc.options.length ? 156 : 240;
+    const qStartY = sc.options && sc.options.length ? (show1 ? 168 : 156) : keptLines.length ? 264 : 240;
     if (qOp > 0.01 && !movedOn) {
       svg += renderTextLines(qLines, 640, qStartY, 48, {
         size: 38,
@@ -468,7 +499,7 @@
 
     if (sc.subPrompt && t >= sc.subPrompt.t && (!sc.revealAt || t < sc.revealAt)) {
       const spOp = fade(t, sc.subPrompt.t, 0.20);
-      svg += `<text x="640" y="365" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="700" fill="${P.gold}" opacity="${spOp.toFixed(3)}">${esc(sc.subPrompt.text)}</text>`;
+      svg += `<text x="640" y="${(sc.options || []).length === 2 ? 545 : 365}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="34" font-weight="700" fill="${P.gold}" opacity="${spOp.toFixed(3)}">${esc(sc.subPrompt.text)}</text>`;
     }
 
     const revealed = sc.revealAt != null && t >= sc.revealAt;
@@ -514,7 +545,7 @@
       if (sc.answer2 && sc.answer2At && t >= sc.answer2At) aText = sc.answer2;
       if (sc.answer3 && sc.answer3At && t >= sc.answer3At) aText = sc.answer3;
       if (sc.answer4 && sc.answer4At && t >= sc.answer4At) aText = sc.answer4;
-      const ay = opts.length ? 635 : 445;
+      const ay = opts.length === 3 && (sc.subBeats || []).length ? 690 : opts.length ? 635 : 445;
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;

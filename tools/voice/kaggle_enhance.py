@@ -60,7 +60,7 @@ for src in sorted(s for s in srcs if os.path.isdir(s)):
             sh(f"{PY} -c \"import soundfile as s; a,r=s.read('{f}'); s.write('{out}',a,r)\"")
     print(name, len(files), "files", flush=True)
     t = time.time()
-    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device cuda __ARGS__")
+    sh(f"/kaggle/tmp/re/bin/resemble-enhance {d} /kaggle/working/enh/{name} --device __DEV__ __ARGS__")
     print("ENHANCED", name, round(time.time() - t), "s", flush=True)
 sh("ls -la /kaggle/working/enh/*")
 print("DONE", flush=True)
@@ -100,13 +100,41 @@ def from_drive(video):
     print(drive("push", f"BFM/{video}/voice_enhanced", *enh))
 
 
+def one(src, dst, name, minutes):
+    """One recorded part, for voice-enhance.yml (place = kaggle). Kaggle may let a job wait for hours: after `minutes` it is given up (exit 3) and the caller's machine does the part."""
+    tag = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") + f"-{int(time.time()) % 10**7}"  # a new name each time: an old upload of the same part would be cleaned again
+    ds, slug = f"caiib-{tag}-voice", f"caiib-{tag}-enh"
+    d = tempfile.mkdtemp(); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, f"{d}/{tag}.wav"], check=True)
+    json.dump({"title": ds, "id": f"{USER}/{ds}", "licenses": [{"name": "other"}]}, open(f"{d}/dataset-metadata.json", "w"))
+    kaggle("datasets", "create", "-p", d); time.sleep(60)
+    run(slug, [], [ds]); end = time.time() + minutes * 60; said = ""
+    while time.time() < end:
+        time.sleep(120); said = state(slug)  # asking more often made Kaggle refuse (28 Dec 2026)
+        if "COMPLETE" in said.upper(): break
+        if "ERROR" in said.upper() or "CANCEL" in said.upper(): sys.exit(f"Kaggle: {said}")
+    else: print("Kaggle did not finish in time:", said); sys.exit(3)
+    o = tempfile.mkdtemp(); kaggle("kernels", "output", f"{USER}/{slug}", "-p", o)
+    w = glob.glob(f"{o}/enh/*/{tag}.wav")
+    if not w: sys.exit("Kaggle: no cleaned file came back")
+    os.makedirs(os.path.dirname(dst) or ".", exist_ok=True); __import__("shutil").copy(w[0], dst); print("cleaned on Kaggle")
+
+
+def state(slug):
+    import contextlib, io
+    b = io.StringIO()
+    with contextlib.redirect_stdout(b), contextlib.redirect_stderr(b):
+        try: kaggle("kernels", "status", f"{USER}/{slug}")
+        except Exception as e: print(e)
+    return b.getvalue().strip()[-200:]
+
+
 def run(slug, kernels, datasets):
     d = tempfile.mkdtemp()
     # RE_ARGS: extra resemble-enhance options for a re-enhance of damaged clips, e.g. "--tau 0.1" (PLAYBOOK §5f)
-    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB.replace("__ARGS__", os.environ.get("RE_ARGS", "")))
+    open(f"{d}/{slug}.py", "w", encoding="utf-8").write(JOB.replace("__DEV__", "cpu" if os.environ.get("KAGGLE_CPU") == "1" else "cuda").replace("__ARGS__", os.environ.get("RE_ARGS", "")))
     json.dump({"id": f"{USER}/{slug}", "title": slug, "code_file": f"{slug}.py", "language": "python",
-               "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_tpu": False,
-               "enable_internet": True, "machine_shape": "NvidiaTeslaT4",
+               "kernel_type": "script", "is_private": True, "enable_gpu": os.environ.get("KAGGLE_CPU") != "1", "enable_tpu": False,
+               "enable_internet": True, **({} if os.environ.get("KAGGLE_CPU") == "1" else {"machine_shape": "NvidiaTeslaT4"}),
                "dataset_sources": [f"{USER}/{x}" for x in datasets],
                "kernel_sources": [f"{USER}/{x}" for x in kernels],
                "competition_sources": [], "model_sources": []}, open(f"{d}/kernel-metadata.json", "w"))
@@ -115,9 +143,11 @@ def run(slug, kernels, datasets):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["run", "from-drive"])
+    ap.add_argument("cmd", choices=["run", "from-drive", "one"])
     ap.add_argument("slug", help="job slug (run) or video id (from-drive)")
     ap.add_argument("--kernels", nargs="*", default=[])
     ap.add_argument("--datasets", nargs="*", default=[])
+    ap.add_argument("--src"); ap.add_argument("--dst"); ap.add_argument("--minutes", type=int, default=60)
     a = ap.parse_args()
+    if a.cmd == "one": sys.exit(one(a.src, a.dst, a.slug, a.minutes))
     from_drive(a.slug) if a.cmd == "from-drive" else run(a.slug, a.kernels, a.datasets)

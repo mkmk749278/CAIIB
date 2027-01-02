@@ -8,7 +8,7 @@ AGAIN = '--again' in sys.argv; sys.argv = [a for a in sys.argv if a != '--again'
 S, PAPER = sys.argv[1:3]; N = int(sys.argv[3]) if len(sys.argv) > 3 else 240; R = f'research/{S}/'; U = S.upper()
 rd = lambda f: list(csv.DictReader(open(R + f, encoding='utf-8')))
 key = lambda i: (i[0], *map(int, i[1:].split('.')))
-P = {r['qid']: r for r in rd('recalls/proof.csv')}; done = {q for q, r in P.items() if not (AGAIN and r['verdict'] in ('PARTLY', 'NO'))}
+P = {r['qid']: r for r in (rd('recalls/proof.csv') if pathlib.Path(R + 'recalls/proof.csv').exists() else [])}; done = {q for q, r in P.items() if not (AGAIN and r['verdict'] in ('PARTLY', 'NO'))}
 if AGAIN: done |= {r['qid'] for r in rd('recalls/bank.csv') if r['qid'] not in P}
 if not AGAIN: done |= {r['qid'] for f in glob.glob(f'.cache/proof_{S}/*_PROOF_*/questions_*.csv') for r in csv.DictReader(open(f, encoding='utf-8'))}  # last jobs, perhaps still open
 Q = [r for r in rd('recalls/bank.csv') if r['qid'] not in done and re.match(r'[A-F]\d', r['syllabus_id'])]
@@ -26,8 +26,12 @@ def split(rows, cols, base, d):
         L.append(f'`{base}_{k}.csv` ({len(p)} rows, {p[0][0]} to {p[-1][0]})')
     return ', '.join(L)
 T = open('tools/research/proof_task.md', encoding='utf-8').read()
+if S == 'hrm':   # other laws, other library; the syllabus lies beside the request (not every Gemini has GitHub)
+    T = T.replace('`CAIIB/{U}/_law/`', '`CAIIB/HRM/_downloads/law/`').replace('`research/{S}/syllabus_official.md` in the GitHub repository `mkmk749278/CAIIB`', '`syllabus_official.md` in this folder')
+    T = re.sub(r'In 2026 these changed: .*', 'All four Labour Codes are in force since 21 November 2025 (the Industrial Disputes, Trade Unions, Standing Orders, Payment of Bonus, Gratuity, Maternity Benefit and Wages Acts are replaced), the central Rules came on 8 May 2026.', T)
+    T = T.replace("official text or textbook author's own page first", "official text, the author's own page or a university text first")
 if AGAIN: T = T.replace('These {N} questions are new: they come from exam reviews on YouTube. Before we plan any class we test our facts.', 'In an earlier test our facts could not fully answer these {N} questions (`missing_before` says why). New points were added since. You are the second examiner: test again from zero, and do not trust the first verdict. If the gap is still there, write the missing point so that the next learner can answer it. A bare topic is YES when the facts give definition, parts, numbers, exceptions and one example; do not ask for a longer case story.')
-for m in 'ABCD':
+for m in 'ABCDEF':
     q = [r for r in Q if r['syllabus_id'][0] == m]
     if not q: continue
     units = sorted({r['syllabus_id'] for r in q}, key=key); jobs = [[]]; want = len(q) / max(1, round(len(q) / N)); n = 0

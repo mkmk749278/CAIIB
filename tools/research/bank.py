@@ -45,9 +45,11 @@ for f in sorted(glob.glob(R + f'inbox/*_{S.upper()}_*')):
     H = None
     for l in open(f, encoding='utf-8').read().replace('\r', '').split('\n'):
         l = l.strip()
-        if 'syllabus_id' in l and 'quote' in l: md = l[0] == '|'; H = [c.strip() for c in (l.strip('|').split('|') if md else l.split(','))]; continue
+        if 'syllabus_id' in l and 'quote' in l: md = l[0] == '|'; H = [c.strip() for c in (l.strip('|').split('|') if md else next(csv.reader(io.StringIO(l))))]; continue
         if not H or not l: continue
         r = [c.strip() for c in l.strip('|').split('|')] if md else next(csv.reader(io.StringIO(l)))
+        if not md and len(r) > len(H): k = H.index('quote'); z = len(H) - k - 1; r = r[:k] + [', '.join(r[k:len(r) - z])] + r[len(r) - z:]   # a comma in an unquoted quote
+        if not r: continue
         m = re.match(r'\**([A-F]\d+\.\d+)', r[0])
         if not m or len(r) != len(H): continue
         d = dict(zip(H, r)); p = d.get('point') or d.get('formula_or_point') or ''; k = (m[1], re.sub(r'\W+', '', p.lower())[:90])

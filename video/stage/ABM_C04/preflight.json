@@ -1,0 +1,42 @@
+{
+  "bundle": "video/stage/ABM_C04",
+  "lesson_id": "ABM_C04",
+  "passed": true,
+  "summary": {
+    "captions": {
+      "passed": true,
+      "cues_checked": 608,
+      "failures": 0
+    },
+    "dom_and_sync": {
+      "passed": true,
+      "metrics": {
+        "frames_audited": 1536,
+        "beats_checked": 260,
+        "sentences_checked": 249
+      },
+      "failures": 0
+    },
+    "fit_and_results": {
+      "passed": true,
+      "failures": 0
+    },
+    "whole_thoughts": {
+      "passed": true,
+      "failures": 0
+    },
+    "bare_words": {
+      "passed": true,
+      "failures": 0
+    },
+    "empty_cards": {
+      "passed": true,
+      "failures": 0
+    },
+    "new_on_board": {
+      "passed": true,
+      "failures": 0
+    }
+  },
+  "failures": []
+}

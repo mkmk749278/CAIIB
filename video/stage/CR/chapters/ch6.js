@@ -8,7 +8,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1016.632,
       "end": 1021.632,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1021.832,
     "answer": "2 to 14 days",
@@ -28,7 +28,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1026.812,
       "end": 1031.812,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1032.052,
     "answer": "No — only if RBI allows",
@@ -48,7 +48,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1038.802,
       "end": 1044.802,
-      "dur": 6.0
+      "dur": 6
     },
     "revealAt": 1045.012,
     "answer": "Last day of 2nd preceding fortnight",
@@ -68,7 +68,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1052.232,
       "end": 1057.232,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1057.412,
     "answer": "IDRBT, Hyderabad",
@@ -88,7 +88,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1064.582,
       "end": 1069.582,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1069.852,
     "answer": "Never — only interest difference"
@@ -101,7 +101,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1076.172,
       "end": 1080.172,
-      "dur": 4.0
+      "dur": 4
     },
     "revealAt": 1080.372,
     "answer": "Only on the last day (expiry)",
@@ -126,7 +126,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1087.102,
       "end": 1092.102,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1092.292,
     "answer": "No (ended May 2026) · SFBs keep it",
@@ -151,7 +151,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1103.342,
       "end": 1108.342,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1108.612,
     "answer": "Confirmation (for that deal)",
@@ -171,7 +171,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1114.472,
       "end": 1119.472,
-      "dur": 5.0
+      "dur": 5
     },
     "revealAt": 1119.772,
     "answer": "5% of annual business",
@@ -191,7 +191,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1125.132,
       "end": 1129.132,
-      "dur": 4.0
+      "dur": 4
     },
     "revealAt": 1129.282,
     "answer": "No — a referee does not play",
@@ -216,7 +216,7 @@ window.CR_CHAPTERS[6] = [
     "hold": {
       "start": 1141.062,
       "end": 1171.062,
-      "dur": 30.0,
+      "dur": 30,
       "pauseSign": true
     },
     "foots": [
@@ -236,7 +236,7 @@ window.CR_CHAPTERS[6] = [
     "t0": 1171.292,
     "kind": "mindMap",
     "heading": "Module C · 10 Branches",
-    "hub": "Module C",
+    "hubTitle": "Module C",
     "doneAt": 1182.252,
     "branches": [
       {
@@ -263,7 +263,8 @@ window.CR_CHAPTERS[6] = [
         "body": "Derivatives · FX · Checks",
         "tone": "teal"
       }
-    ]
+    ],
+    "center": "Module C"
   },
   {
     "t0": 1184.152,

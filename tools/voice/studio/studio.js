@@ -6,7 +6,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 let CAT=null, SUB=[], ALL=[], BY={};          // subjects, classes, class by "bfm.A01"
 let me=null, plan={}, now={};                   // who is on this phone, who has which module, who records what right now
 let ticks={}, ready=false, dbase=null, note='Loading your ticks…';
-let credits=0, scope='', want=0;                 // ElevenLabs credits left (one a character), whose parts are listed, the part a row opens
+let credits=null, fitting=false, scope='', want=0; // ElevenLabs credits left (one a character; null = not given), the list of what fits is open, whose parts it shows, the part a row opens
 let part=0, showText=false, filter='todo', query='', lastKey='', lastSub=null, copied='';
 const texts={}, chain={};
 
@@ -86,7 +86,7 @@ function person(w){const o=stats(w), when=t=>{const d=new Date(t);return d.toLoc
     <h2>Modules</h2>${o.mods.map(m=>`<a class="row" href="#${m.sub.id}-${m.id}"><span><b>${esc(modName(m))}: ${esc(m.name)}</b>${meter(m.got,m.of)}</span><span class="end">${m.got} of ${m.of}</span></a>`).join('')||'<p class="quiet">No module yet. Open a subject, open a module and tap the name there.</p>'}
     <h2>Last recorded</h2>${o.log.slice(0,20).map(x=>`<a class="row" href="#${x[1].sub.id}-${esc(x[1].id)}"><span><b><span class="id">${esc(x[1].sub.short)} ${esc(x[1].id)}</span>part ${x[2]}</b></span><span class="end">${when(x[0])}</span></a>`).join('')||'<p class="quiet">Nothing with a date yet.</p>'}`}
 function home(){
-  return nowCard(myNext())+(note?`<p class="quiet" style="margin-top:14px">${esc(note)}</p>`:'')+people()+
+  return nowCard(myNext())+fitLink()+(note?`<p class="quiet" style="margin-top:14px">${esc(note)}</p>`:'')+people()+
     CAT.courses.map(c=>`<section><h2>${esc(c.name)}</h2>`+c.subjects.map(s=>{const a=s.all.filter(isDone).length;
       return `<a class="row" href="#${s.id}"><span><b>${esc(s.name)}</b>${meter(a,s.all.length)}</span><span class="end">${a} of ${s.all.length}</span></a>`}).join('')+'</section>').join('');
 }
@@ -104,15 +104,16 @@ function subject(sub,mod){
 function classPage(c){
   if(!c.n.length)return `<h1 tabindex="-1">${esc(c.name)}</h1><p class="quiet" style="margin-top:14px">This class is still being finished. Its text appears here when it is ready to record.</p>`;
   if(!part||part>c.n.length)part=left(c)[0]||1;
-  const n=part, on=has(c,n), t=T(c), tx=textNow(c,n), was=copied===c.key+n, own=owner(c.mod), mine=own===me, x=other(), busy=x&&stats(x.id).now;
+  const n=part, on=has(c,n), t=T(c), tx=textNow(c,n), was=copied===c.key+n, own=owner(c.mod), mine=own===me, x=other(), busy=x&&stats(x.id).now, given=credits!=null&&mine, short=given&&!on&&c.n[n-1]>credits;
   return `<h1 tabindex="-1">${esc(c.name)}</h1>`+
     (c.n.length>1?`<div class="parts" role="group" aria-label="Parts">${c.n.map((_,i)=>`<button data-p="${i+1}" class="${has(c,i+1)?'on':''}" aria-current="${i+1===n}" aria-label="Part ${i+1}${has(c,i+1)?', recorded':''}">${i+1}${has(c,i+1)?TICK:''}</button>`).join('')}</div>`:'<div style="height:22px"></div>')+
-    `<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
+    (short?alsoFits(c,n):'')+`<section class="stage"><strong>Part ${n}${c.n.length>1?' of '+c.n.length:''}</strong><p class="quiet">${c.n[n-1].toLocaleString('en-IN')} characters${on?' · recorded by '+esc(name(by(c,n))):''}</p>${credits!=null&&mine&&!on?`<p class="${c.n[n-1]<=credits?'quiet':'live'}">${c.n[n-1]<=credits?num(credits-c.n[n-1])+' credits left after this part':num(c.n[n-1]-credits)+' credits short for this part'}</p>`:''}${busy&&busy.key===c.key&&busy.n===n?`<p class="live">${esc(x.name)} is recording this part now</p>`:''}
      <p class="quiet path">Put the recording in the Drive folder Priyanka.<br>Any file name; it is sorted by itself.</p>
+     ${own?'':`<p class="quiet">Nobody records ${esc(modName(c.mod))} yet. Copy a part and it is yours.</p>`}
      <div class="links"><button class="link" id="show" aria-expanded="${showText}">${showText?'Hide the text':'Show the text'}</button><a class="link" href="https://elevenlabs.io/app" target="_blank" rel="noopener">Open ElevenLabs</a>${c.yt?`<a class="link" href="https://youtu.be/${esc(c.yt)}" target="_blank" rel="noopener">Watch the video</a>`:''}</div></section>`+
     (showText?`<p id="script">${tx?esc(tx):'Loading…'}</p>`:'')+
-    `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+
-    `<div class="dock"><div>${!own?`<button class="big" id="take">Take ${esc(modName(c.mod))}</button>`:!mine?`<a class="big two" style="padding-top:15px" href="#${c.sub.id}-${c.mod.id}">${esc(name(own))} records ${esc(modName(c.mod))}</a>`:`<button class="big ${was?'two':''}" id="copy" ${tx?'':'disabled'}>${tx?(was?'Copy again':'Copy part '+n):'Loading…'}</button><button class="big ${on?'ok':was?'':'two'}" id="rec">${on?'Recorded':'Mark recorded'}</button>`}</div></div>`;
+    `<div class="pair">${[['enh','Voice enhanced'],['vid','Video made']].map(k=>`<button data-k="${k[0]}" aria-pressed="${!!t[k[0]]}">${t[k[0]]?TICK:''}${k[1]}</button>`).join('')}</div>`+(given&&!short?alsoFits(c,n):'')+
+    `<div class="dock"><div>${own&&!mine?`<a class="big two" style="padding-top:15px" href="#${c.sub.id}-${c.mod.id}">${esc(name(own))} records ${esc(modName(c.mod))}</a>`:`<button class="big ${was?'two':''}" id="copy" ${tx?'':'disabled'}>${tx?(was?'Copy again':'Copy part '+n):'Loading…'}</button><button class="big ${on?'ok':was?'':'two'}" id="rec">${on?'Recorded':'Mark recorded'}</button>`}</div></div>`;
 }
 function results(){const w=query.toLowerCase().split(/\s+/).filter(Boolean);
   const r=ALL.filter(c=>{const h=(c.sub.short.replace(/\W/g,'')+' '+c.sub.short+' '+c.id+' '+c.name).toLowerCase();return w.every(x=>h.includes(x))});
@@ -125,21 +126,34 @@ function toCredits(v){
 const num=n=>n.toLocaleString('en-IN');
 function fits(){
   if(!ready)return `<p class="quiet">${esc(note||'Your ticks are still loading.')}</p>`;
-  const x=other(), o=x&&stats(x.id).now, open=ALL.flatMap(c=>left(c).filter(n=>!(o&&o.key===c.key&&o.n===n)).map(n=>({c,n,len:c.n[n-1],who:owner(c.mod)})));
+  const open=openParts();
   const mine=open.filter(p=>p.who===me), ok=p=>p.len<=credits, A=mine.filter(ok), B=open.filter(ok), s=scope||(mine.length?'mine':'all'), pool=s==='mine'?mine:open;
   const list=(s==='mine'?A:B).sort((a,b)=>b.len-a.len), least=Math.min(...pool.map(p=>p.len));
-  return `<h1 tabindex="-1">${list.length?parts(list.length)+(list.length===1?' fits ':' fit ')+num(credits):'Nothing fits '+num(credits)}</h1><p class="quiet" style="margin-top:8px">${list.length?'Not recorded yet, longest first. One credit for each character.':pool.length?'The shortest open part needs '+num(least)+' credits.':'Every part here is recorded.'}</p>`+
+  return `<h1 tabindex="-1">${credits?num(credits)+' credits left':'No credits left'}</h1><p class="quiet" style="margin-top:8px">${list.length?parts(list.length)+' you can still record, longest first.':pool.length?'No part fits. The shortest open one needs '+num(least)+'.':'Every part here is recorded.'}</p>`+
     `<div class="tabs" role="group" aria-label="Whose parts">${[['mine','My modules '+A.length],['all','All subjects '+B.length]].map(f=>`<button data-sc="${f[0]}" aria-current="${s===f[0]}">${f[1]}</button>`).join('')}</div>`+
-    `<div style="margin-top:12px">${list.slice(0,60).map(p=>`<a class="row" data-want="${p.n}" href="#${p.c.sub.id}-${esc(p.c.id)}"><span><b><span class="id">${esc(p.c.sub.short)} ${esc(p.c.id)}</span>${esc(p.c.name)}</b><span class="quiet">Part ${p.n} of ${p.c.n.length}${s==='all'&&p.who&&p.who!==me?' · '+esc(name(p.who))+' has this module':''}</span></span><span class="end">${num(p.len)}</span></a>`).join('')}</div>${list.length>60?`<p class="quiet">First 60 of ${list.length} shown.</p>`:''}`;
+    `<div style="margin-top:12px">${list.slice(0,60).map(p=>fitRow(p,s==='all')).join('')}</div>${list.length>60?`<p class="quiet">First 60 of ${list.length} shown.</p>`:''}`;
 }
-function setCredits(n){credits=Math.max(0,n);$('#cr').value=credits?String(+(credits/1000).toFixed(3)):'';$('#crx').hidden=!$('#cr').value}
+/* Each person's credits are kept on this phone, so they are still there after ElevenLabs was open or the page was closed (owner, 2 Jan 2027). */
+const keepCredits=()=>store.set('studio.credits.'+me,credits==null?'':String(credits));
+function setCredits(n){credits=n==null?null:Math.max(0,n);$('#cr').value=credits==null?'':String(+(credits/1000).toFixed(3));$('#crx').hidden=credits==null;keepCredits()}
+function myCredits(){const v=store.get('studio.credits.'+me);setCredits(v?+v:null);fitting=false}
+const openParts=()=>{const x=other(), o=x&&stats(x.id).now;return ALL.flatMap(c=>left(c).filter(n=>!(o&&o.key===c.key&&o.n===n)).map(n=>({c,n,len:c.n[n-1],who:owner(c.mod)})))};
+const fitRow=(p,all)=>`<a class="row" data-want="${p.n}" href="#${p.c.sub.id}-${esc(p.c.id)}"><span><b><span class="id">${esc(p.c.sub.short)} ${esc(p.c.id)}</span>${esc(p.c.name)}</b><span class="quiet">Part ${p.n} of ${p.c.n.length}${all&&p.who&&p.who!==me?' · '+esc(name(p.who))+' has this module':''}</span></span><span class="end">${num(p.len)}</span></a>`;
+/* On the class page too, at once: with 800 credits and a part of 9,598 open, "8,798 short" alone did not say what to record (owner, 2 Jan 2027). */
+function alsoFits(c,n){
+  if(!ready)return ''; const pool=openParts().filter(p=>p.who===me&&!(p.c===c&&p.n===n)), l=pool.filter(p=>p.len<=credits).sort((a,b)=>b.len-a.len);
+  return `<section class="also"><h2>${l.length?`With ${num(credits)} credits you can record`:`Nothing in your modules fits ${num(credits)}`}</h2>`+
+    (l.length?l.slice(0,5).map(p=>fitRow(p)).join(''):`<p class="quiet">${pool.length?'The shortest open part needs '+num(Math.min(...pool.map(p=>p.len)))+'.':'Every other part of your modules is recorded.'}</p>`)+
+    `<button class="row" data-fits><span><b>${l.length>5?'Show all '+l.length:'Look in all subjects'}</b></span></button></section>`;
+}
+const fitLink=()=>{if(credits==null||!ready)return '';const k=openParts().filter(p=>p.who===me&&p.len<=credits).length;return `<button class="row" data-fits style="width:100%;text-align:left"><span><b>${num(credits)} credits left</b><span class="quiet">${k?parts(k)+' of your modules '+(k===1?'fits':'fit'):'No part of your modules fits'}</span></span><span class="end">Show</span></button>`};
 function draw(){
   if(!CAT)return; const {sub,mod,c,who}=place(), ask=!name(me);
   $('#me').hidden=ask; $('#me').textContent=name(me); $('#find').hidden=ask;
-  $('#back').hidden=ask||!(sub||who); $('#logo').hidden=!ask&&!!(sub||who);
+  $('#back').hidden=ask||!(sub||who||(fitting&&credits!=null)); $('#logo').hidden=!ask&&!!(sub||who);
   $('#where').textContent=c?c.sub.short+' · '+c.id:sub?sub.course.name+' · '+sub.short:who?'Progress':'Voice studio';
-  view.innerHTML=ask?pick():query?results():c?classPage(c):sub?subject(sub,mod):who?person(who):credits?fits():home();
-  $('#creditbox').hidden=ask||!!query||!!(c||sub||who);
+  view.innerHTML=ask?pick():query?results():c?classPage(c):sub?subject(sub,mod):who?person(who):credits!=null&&fitting?fits():home();
+  $('#creditbox').hidden=ask||!!query||!!((sub&&!(c&&owner(c.mod)===me))||who);
   if(c&&!query&&!ask){const need=c.n.length&&!textNow(c,part);if(need)load(c).then(()=>{const p=place();if(p.c===c)draw()},()=>{const b=$('#copy');if(b){b.textContent='Load again';b.disabled=false}})}
 }
 function route(){
@@ -155,42 +169,44 @@ function advance(c){                            // after "recorded": next part, 
   const l2=c.mod.classes, n=nextIn(l2.slice(l2.indexOf(c)+1))||nextIn(l2)||myNext();
   if(n)go(c.sub.id+'-'+n.id);else go('');
 }
+const claim=c=>{if(ready&&!owner(c.mod))give(c.mod,me)};   // a module nobody has yet belongs to whoever copies or records its first part (owner, 2 Jan 2027: "no click to copy")
 view.addEventListener('click',e=>{
   const r=e.target.closest('a[data-want]'); if(r){want=+r.dataset.want;return}
   const b=e.target.closest('button'); if(!b)return; const {c,sub}=place();
-  if(b.dataset.me){me=b.dataset.me;store.set('studio.me',me);draw();scrollTo(0,0);return}
-  if(b.dataset.own||b.id==='take'){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own||me; if(owner(m)===w)return;
+  if(b.dataset.me){me=b.dataset.me;store.set('studio.me',me);myCredits();draw();scrollTo(0,0);return}
+  if(b.dataset.own){ if(!canSave())return; const m=c?c.mod:sub.modules.find(m=>m.id===b.dataset.m), w=b.dataset.own; if(owner(m)===w)return;
     const was=give(m,w); draw(); toast(modName(m)+' is now '+(w===me?'yours':name(w)+"'s"),()=>{give(m,was);draw()}); return}
-  if(b.dataset.sc){scope=b.dataset.sc;draw()}
+  if('fits' in b.dataset){fitting=true;scope=openParts().some(p=>p.who===me&&p.len<=credits)&&!/all subjects/.test(b.textContent)?'':'all';go('');scrollTo(0,0)}
+  else if(b.dataset.sc){scope=b.dataset.sc;draw()}
   else if(b.dataset.f){filter=b.dataset.f;draw()}
   else if(b.dataset.p){part=+b.dataset.p;copied='';draw()}
   else if(b.id==='show'){showText=!showText;draw();$('#show').focus({preventScroll:true})}
-  else if(b.id==='copy'){
+  else if(b.id==='copy'){ claim(c);
     const t=textNow(c,part); if(!t){b.textContent='Loading…';b.disabled=true;draw();return}
     const ok=()=>{copied=c.key+part;if(!has(c,part))working(c,part);draw();toast('Part '+part+' copied')};
     const no=()=>{showText=true;draw();const r=document.createRange();r.selectNodeContents($('#script'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('The text is selected: hold it and choose Copy')};
     try{navigator.clipboard.writeText(t).then(ok,no)}catch(x){no()}
   }
-  else if(b.id==='rec'){ if(!canSave())return; const n=part;
+  else if(b.id==='rec'){ if(!canSave())return; claim(c); const n=part;
     if(has(c,n)){setPart(c,n,false);draw();toast('Part '+n+' is open again')}
-    else{const had=credits; setPart(c,n,true);working(null);toast(`${c.id} part ${n} recorded`,()=>{setPart(c,n,false);if(had)setCredits(had);want=n;go(c.sub.id+'-'+c.id);part=n;draw()});
-      if(had){setCredits(had-c.n[n-1]);go('')}else advance(c)}}   // with credits given: what is left of them, and back to the parts that still fit
+    else{const had=credits; setPart(c,n,true);working(null);toast(`${c.id} part ${n} recorded`,()=>{setPart(c,n,false);if(had!=null)setCredits(had);want=n;go(c.sub.id+'-'+c.id);part=n;draw()});
+      if(had!=null){setCredits(had-c.n[n-1]);fitting=true;scope='';go('')}else advance(c)}}   // with credits given: what is left of them, and back to the parts that still fit
   else if(b.dataset.k){ if(!canSave())return; const k=b.dataset.k; save(c,{[k]:T(c)[k]?0:1});draw()}
 });
-$('#back').onclick=()=>{const p=place();go(p.c&&!credits?p.sub.id+'-'+p.c.mod.id:'')};
+$('#back').onclick=()=>{const p=place();if(!p.sub&&!p.who){fitting=false;draw();scrollTo(0,0);return}go(p.c&&!(fitting&&credits!=null)?p.sub.id+'-'+p.c.mod.id:'')};
 $('#me').onclick=()=>{me=null;draw();scrollTo(0,0)};
 $('#find').onclick=()=>{const s=$('#searchbox'),o=s.hidden;s.hidden=!o;$('#find').setAttribute('aria-expanded',o);if(o)$('#q').focus();else if(query){query='';$('#q').value='';draw()}};
 $('#q').oninput=e=>{query=e.target.value.trim();draw()};
-$('#cr').oninput=e=>{credits=toCredits(e.target.value);$('#crx').hidden=!e.target.value;draw()};
+$('#cr').oninput=e=>{const v=e.target.value.trim();credits=v?toCredits(v):null;keepCredits();$('#crx').hidden=!v;if(!place().c)fitting=credits!=null;draw()};
 $('#cr').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
-$('#crx').onclick=()=>{setCredits(0);draw();$('#cr').focus()};
+$('#crx').onclick=()=>{setCredits(null);fitting=false;draw();$('#cr').focus()};
 addEventListener('hashchange',route);
 
 /* ---------- start ---------- */
 const start=async kept=>{
   try{CAT=await(await fetch('catalog.json')).json()}catch(e){view.innerHTML='<p>The class list did not load. Close the page and open it again.</p>';return}
   for(const co of CAT.courses)for(const s of co.subjects){s.course=co;s.all=[];SUB.push(s);for(const m of s.modules)m.sub=s;for(const m of s.modules)for(const c of m.classes){c.sub=s;c.mod=m;c.key=s.id+'.'+c.id;BY[c.key]=c;s.all.push(c);ALL.push(c)}}
-  me=store.get('studio.me'); if(!name(me))me=null;
+  me=store.get('studio.me'); if(!name(me))me=null;if(me)myCredits();
   if(kept&&kept.q){query=kept.q;$('#q').value=query;$('#searchbox').hidden=false}
   lastKey=location.hash; draw();
   if(kept&&kept.part&&place().c){part=kept.part;showText=!!kept.show;draw()}

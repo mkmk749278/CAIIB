@@ -20,7 +20,7 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(9):
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
-            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+            if n == t and not (len(tabs) == 4 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 6 and (b + d) / 2 > H * .94): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
         if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
@@ -57,14 +57,24 @@ tap('Notes of this class', 5); shot('17_notes'); flings(2, W // 2, H * 3 // 4, W
 sh('cmd uimode night yes'); time.sleep(4); shot('17e_notes_night'); tap('Print, save or send'); shot('17f_sheet_night'); tap('Pages in my theme', 2) if any(n.startswith('Pages in my theme') for n, _ in nodes()) or int(sh('getprop ro.build.version.sdk').strip()) > 28 else None; sh('input keyevent BACK'); time.sleep(2); shot('17g_white_pages'); alive('notes in the theme'); sh('cmd uimode night no'); time.sleep(3)
 sh('input keyevent BACK'); time.sleep(1.5)
 # kept on the phone, then played with no internet at all
-tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = [n for n, _ in nodes() if 'aved' in n]
+tap('Save to watch offline', 12); shot('18_saved'); R['saved'] = []
+for _ in range(8):  # the download may still run, and a slow phone reads its screen late
+    R['saved'] = [n for n, _ in nodes() if 'aved' in n]
+    if R['saved']: break
+    time.sleep(2)
 if not R['saved']: raise SystemExit('the class was not saved')
-sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(2); tap(OURS, 2); L = nodes(); tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
+sh('input keyevent BACK'); time.sleep(1); sh('svc wifi disable; svc data disable'); adb('reverse', '--remove-all'); adb('logcat', '-c'); time.sleep(3)
+for _ in range(4):  # the list is still sliding back on a slow phone: be sure it is our class that opened
+    tap(OURS, 3); L = nodes()
+    if any(n == OURS for n, _ in L) and not any(n == 'Revise' for n, _ in L): break
+    sh('input keyevent BACK'); time.sleep(3)
+tap(next(n for n, _ in L if n.startswith('Play')), 8); shot('18b_offline'); alive('offline')
 if 'playing true' not in adb('logcat', '-d', '-s', 'officeros'): raise SystemExit('the saved class did not play without internet')
 sh('svc wifi enable; svc data enable'); adb('reverse', 'tcp:8787', 'tcp:8787'); time.sleep(4)
 R['webview'] = (re.search(r'com\S*webview\S*, [\d.]+', sh('dumpsys webviewupdate')) or ['?'])[0]
 sh('input keyevent BACK'); time.sleep(1.5); alive('leaving the video'); s = adb('exec-out', 'run-as', P, 'cat', 'files/state.json'); shot('06_place_kept')
-tap('Tests'); tap('Dearer', 2); shot('07_warm'); tap('Quick ten'); tap('Coach'); tap('Start the test', 2); shot('08_question')
+tap('Tests'); tap('Dearer', 4); shot('07_warm'); tap('Quick ten', 2); tap('Quick ten');  # the explanation unfolds and moves the page: a slow phone is touched twice
+tap('Coach'); tap('Start the test', 2); shot('08_question')
 tap('Vostro'); tap('Sure'); tap('Check', 2.5); shot('09_told'); frames('swipe the questions', lambda: [flings(6, W * 9 // 10, H // 2, W // 10, H // 2), flings(6, W // 10, H // 2, W * 9 // 10, H // 2)])
 tap('Calculator'); [tap(k, .3) for k in ('8', '5', 'Times', '9', 'Equals')]; shot('10_calculator'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('test')
 tap('Today'); tap('You and settings'); shot('12_you'); tap('Ocean'); shot('13_ocean'); tap('Privacy'); shot('14_privacy'); sh('input keyevent BACK'); time.sleep(1); sh('input keyevent BACK'); time.sleep(1); alive('settings')

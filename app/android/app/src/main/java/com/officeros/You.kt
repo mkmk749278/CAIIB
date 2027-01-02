@@ -32,7 +32,8 @@ private val PRIVACY = listOf(
     "Without signing in" to "Your answers, progress and name stay on this phone. If your phone’s own Google backup is on, Android may keep a copy in your Google account.",
     "When you sign in" to "With Google, we get your name, email address and profile picture link from Google. With a phone code, we get your mobile number. We keep these and your progress, so that it reaches your next phone. Google Firebase stores them for us and sends the code. We never see your Google password or your messages.",
     "If you buy a subject" to "Google Play takes the payment; we never see your card, bank or UPI details. We keep the order number, its time and your subjects with your account, and a random number made on this phone, because paid subjects are open on one phone at a time.",
-    "Class videos" to "BFM plays from YouTube, under YouTube’s own terms; nothing is asked of YouTube until you press play. Classes of other subjects come from our own store: for a bought class our server checks that the subject is yours. To find new classes the app asks our own server, and tells it nothing about you.",
+    "Class videos" to "Classes come from our own store: for a bought class our server checks that the subject is yours. A class or its notes that you save stay inside the app on this phone. To find new classes the app asks our own server, and tells it nothing about you.",
+    "When you report a mistake" to "We get your words and the class or question they are about, without your name.",
     "What we never do" to "No advertising, no selling of your details, no reading of your contacts, photos or messages.",
     "Leaving" to "Delete your account on this page at any time. Your details and all we keep are removed at once. If you bought a subject, only the order number, its time and the subjects stay, without your name.")
 fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2, '0')} ${if (m < 720) "AM" else "PM"}"
@@ -65,7 +66,7 @@ fun clock(m: Int) = "${(m / 60 + 11) % 12 + 1}:${(m % 60).toString().padStart(2,
                     RowLine(if (left == null || left < 0) "Set your exam date" else "Exam on ${DAY.format(java.time.LocalDate.ofEpochDay(st.s.exam!!))}", if (left == null || left < 0) "See how many classes a week you need" else plural(left.toInt(), "day") + " to go") { ask = "exam" }
                     RowLine("Speed of the classes", rate(p.speed)) { ask = "speed" }
                     Switch("Captions", "The words under the picture as they are spoken", p.caps) { on -> set { it.copy(caps = on) } }
-                    if (st.subjects().any { s -> s.id != "bfm" && s.classes.any { it.s != null } }) RowLine("Video quality", SHARP.first { it.first == p.sharp }.let { (h, t, s) -> if (h == 0) s else t } + ". BFM classes follow YouTube") { ask = "sharp" }
+                    if (st.subjects().any { s -> s.classes.any { it.s != null } }) RowLine("Video quality", SHARP.first { it.first == p.sharp }.let { (h, t, s) -> if (h == 0) s else t }) { ask = "sharp" }
                     if (Offline.kept.isNotEmpty()) RowLine("Saved classes", "${plural(Offline.kept.size, "class")}, ${mb(Offline.kept.values.sum())} on this phone") { ask = "kept" }
                     Switch("Vibrate on touch", "A light tick when you press", p.feel) { on -> set { it.copy(feel = on) } }
                 }

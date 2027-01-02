@@ -1,0 +1,265 @@
+{
+  "id": "ABM_C02",
+  "beats": [
+    {
+      "t": 0.5,
+      "label": "Why Legal Form Matters",
+      "kind": "cards"
+    },
+    {
+      "t": 21.9,
+      "label": "Three Things Legal Form Decides",
+      "kind": "list"
+    },
+    {
+      "t": 36.42,
+      "label": "Two Files on the Desk",
+      "kind": "cards"
+    },
+    {
+      "t": 75.22,
+      "label": "Today's Class Map",
+      "kind": "list"
+    },
+    {
+      "t": 86.42,
+      "label": "Individual Borrowers",
+      "kind": "cards"
+    },
+    {
+      "t": 106.38,
+      "label": "Who Can Sign a Binding Loan?",
+      "kind": "list"
+    },
+    {
+      "t": 119.36,
+      "label": "Four Laws & Exam Years",
+      "kind": "list"
+    },
+    {
+      "t": 134.7,
+      "label": "Minor (Under 18) · Void From Start",
+      "kind": "trap"
+    },
+    {
+      "t": 165.42,
+      "label": "Quick Check · Minor's Loan",
+      "kind": "question"
+    },
+    {
+      "t": 192.82,
+      "label": "Sole Proprietorship",
+      "kind": "cards"
+    },
+    {
+      "t": 249.48,
+      "label": "Traditional Partnership Firm",
+      "kind": "cards"
+    },
+    {
+      "t": 295.24,
+      "label": "Partnership Act · Section 19",
+      "kind": "cards"
+    },
+    {
+      "t": 331.46,
+      "label": "Partnership Act · Section 22",
+      "kind": "cards"
+    },
+    {
+      "t": 357.86,
+      "label": "Quick Check · Section 19",
+      "kind": "question"
+    },
+    {
+      "t": 390.44,
+      "label": "Limited Liability Partnership (LLP)",
+      "kind": "cards"
+    },
+    {
+      "t": 426.98,
+      "label": "LLP Headcount & Agency",
+      "kind": "cards"
+    },
+    {
+      "t": 455.52,
+      "label": "LLP Act · Section 5 Bar",
+      "kind": "trap"
+    },
+    {
+      "t": 470.98,
+      "label": "Company Borrower · MOA & AOA",
+      "kind": "cards"
+    },
+    {
+      "t": 496.58,
+      "label": "Section 179 · Board Resolution",
+      "kind": "cards"
+    },
+    {
+      "t": 519.06,
+      "label": "Section 180(1)(c) · Borrowing Limit",
+      "kind": "question"
+    },
+    {
+      "t": 561.02,
+      "label": "Equity Ceiling · Three Components",
+      "kind": "list"
+    },
+    {
+      "t": 575.04,
+      "label": "Excluded vs Counted Borrowings",
+      "kind": "cards"
+    },
+    {
+      "t": 611.22,
+      "label": "Revaluation Reserve Never Counts",
+      "kind": "trap"
+    },
+    {
+      "t": 624.28,
+      "label": "Worked Example · Public Company",
+      "kind": "calcSum"
+    },
+    {
+      "t": 686.18,
+      "label": "Private Company · MCA Exemption",
+      "kind": "cards"
+    },
+    {
+      "t": 724.44,
+      "label": "Your Turn · Public Company",
+      "kind": "calcSum"
+    },
+    {
+      "t": 804.5,
+      "label": "Hindu Undivided Family (HUF)",
+      "kind": "cards"
+    },
+    {
+      "t": 844.12,
+      "label": "HUF · Hindu Succession Act Trap",
+      "kind": "trap"
+    },
+    {
+      "t": 859.1,
+      "label": "Trusts & Registered Societies",
+      "kind": "cards"
+    },
+    {
+      "t": 875.92,
+      "label": "Quick Check · HUF Liability",
+      "kind": "question"
+    },
+    {
+      "t": 902.52,
+      "label": "Fund vs Non-Fund",
+      "kind": "cards"
+    },
+    {
+      "t": 940.34,
+      "label": "CC, OD & Bills",
+      "kind": "cards"
+    },
+    {
+      "t": 975.54,
+      "label": "Non-Fund & Tenure",
+      "kind": "cards"
+    },
+    {
+      "t": 1022.02,
+      "label": "Quick Check · BD vs BG",
+      "kind": "question"
+    },
+    {
+      "t": 1049.44,
+      "label": "Credit Policy · Guardrails 1 to 3",
+      "kind": "list"
+    },
+    {
+      "t": 1104.5,
+      "label": "Credit Policy · 4 to 6",
+      "kind": "list"
+    },
+    {
+      "t": 1158.26,
+      "label": "Quick Check · Credit Policy",
+      "kind": "question"
+    },
+    {
+      "t": 1182.68,
+      "label": "Case Study · Khandesh Precision",
+      "kind": "cards"
+    },
+    {
+      "t": 1225.34,
+      "label": "Case Q1 · Private Exemption",
+      "kind": "question"
+    },
+    {
+      "t": 1252.82,
+      "label": "Case Q2 · Resolutions",
+      "kind": "question"
+    },
+    {
+      "t": 1277.24,
+      "label": "Case Q3 · Promise Letter",
+      "kind": "question"
+    },
+    {
+      "t": 1308.0,
+      "label": "Case Q4 · BG & LC",
+      "kind": "question"
+    },
+    {
+      "t": 1333.2,
+      "label": "Case Q5 · Splitting Files",
+      "kind": "question"
+    },
+    {
+      "t": 1363.48,
+      "label": "Rapid Fire 1 · LLP Partner",
+      "kind": "question"
+    },
+    {
+      "t": 1384.42,
+      "label": "Rapid Fire 2 · Section 22",
+      "kind": "question"
+    },
+    {
+      "t": 1401.88,
+      "label": "Rapid Fire 3 · Trust Deed",
+      "kind": "question"
+    },
+    {
+      "t": 1420.02,
+      "label": "Rapid Fire 4 · Temporary Loans",
+      "kind": "question"
+    },
+    {
+      "t": 1446.42,
+      "label": "Four Things From Memory",
+      "kind": "list"
+    },
+    {
+      "t": 1479.92,
+      "label": "Class Mind Map · Borrowers & Credit",
+      "kind": "mindMap"
+    },
+    {
+      "t": 1499.54,
+      "label": "Picture to Remember · Loan File",
+      "kind": "cards"
+    },
+    {
+      "t": 1509.8,
+      "label": "Next Class Question",
+      "kind": "safeEnd"
+    },
+    {
+      "t": 1521.36,
+      "label": "OfficerOS",
+      "kind": "safeEnd"
+    }
+  ]
+}

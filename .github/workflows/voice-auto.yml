@@ -1,11 +1,8 @@
 # From a recording to a video in work, with no Claude (tools/voice/auto.py; owner, 29 Dec 2026). Started by the phone worker when a file lands in
-# Drive Priyanka/ or Kishore/, and again when a cleaning run ends. GitHub's own timer is only the backstop: it fires a few times a day.
+# Drive Priyanka/ or Kishore/, and again by voice-enhance when a cleaning run ends. GitHub's own timer is only the backstop: it fires a few times a day.
 name: voice-auto
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: [voice-enhance]
-    types: [completed]
   schedule:
     - cron: '41 */2 * * *'
 permissions:
@@ -22,6 +19,8 @@ jobs:
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MODAL2: ${{ secrets.MODAL2_TOKEN_ID != '' && secrets.MODAL2_TOKEN_SECRET != '' && 'yes' || 'no' }}
+      KAGGLE: ${{ secrets.KAGGLE_TOKEN != '' && 'yes' || 'no' }}
     steps:
       - &code
         uses: actions/checkout@v4.2.2

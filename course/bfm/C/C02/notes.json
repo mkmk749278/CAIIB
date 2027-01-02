@@ -60,7 +60,7 @@
    "t": "Commercial Paper (CP)",
    "at": 853,
    "b": [
-    { "head": [ "CP feature", "RBI 2024 rule" ], "row": [ [ "Form, tenor & lot", "Unsecured demat discount note; 7d to 1yr; ₹5 lakh multiples; T+4" ], [ "Eligible issuers", "Companies, NBFCs, InvITs/REITs, AIFIs; co-ops/LLPs (₹100 cr+ NW); no trusts; all loans Standard" ], [ "Rating & IPA", "Min A3 (dual-rating dropped); bank IPA funded by 3 pm (no grace); F-TRAC" ], [ "Buyback & caps", "Buyback after 7 days (not 30); individuals/HUFs max 25% primary" ], [ "Default bar", "No fresh CP until repayment or 6 months, whichever is earlier" ] ]
+    { "head": [ "CP feature", "RBI 2024 rule" ], "row": [ [ "Form, tenor & lot", "Unsecured demat discount note; 7d to 1yr; ₹5 lakh multiples; T+4" ], [ "Eligible issuers", "Companies, NBFCs, InvITs/REITs, AIFIs; co-ops/LLPs (₹100 cr+ NW); no general trusts; all fund based credit facilities Standard" ], [ "Rating & IPA", "Min A3 (dual-rating dropped); bank IPA funded by 3 pm (no grace); F-TRAC" ], [ "Buyback & caps", "Buyback after 7 days (not 30); individuals/HUFs max 25% primary" ], [ "Default bar", "No fresh CP until repayment or 6 months, whichever is earlier" ] ]
     }
    ]
   },
@@ -120,7 +120,7 @@
    "t": "The night before the exam",
    "at": 1815,
    "b": [
-    { "gaps": [ [ "Call, Notice, Term tenors?", "1d; 2 to 14d; 15d to 1yr (365-day year)" ], [ "SCB & SFB call borrowing cap?", "Board-approved limits (not 100%/125%)" ], [ "PD & NBFC borrowing caps?", "PD 225% Call/Notice, 400% Term; NBFC 200%" ], [ "Repo haircuts (Muni & CP/CD)?", "Municipal 2%; CP/CD 1.5%; no related bonds" ], [ "G-sec repo two day-counts?", "360d bond accrued; 365d repo interest" ], [ "CP/CD min lot & buyback?", "₹5 lakh; 7d lock-in (AIFI CDs no buyback)" ], [ "CP individuals/HUF cap?", "25% primary; default bar 6m/repaid earlier" ], [ "Bill rediscounting eligible?", "Genuine usance bills held by other banks" ], [ "OMO inject vs absorb?", "Buy outright injects; sell outright absorbs" ] ]
+    { "gaps": [ [ "Call, Notice, Term tenors?", "1d; 2 to 14d; 15d to 1yr (365-day year)" ], [ "SCB & SFB call borrowing cap?", "Board-approved limits (not 100%/125%)" ], [ "PD & NBFC borrowing caps?", "PD 225% NOF Call/Notice, 400% NOF Term plus ICDs; NBFC 200% NOF" ], [ "Repo haircuts (Muni & CP/CD)?", "Municipal 2%; CP/CD 1.5%; no related bonds" ], [ "G-sec repo two day-counts?", "360d bond accrued; 365d repo interest" ], [ "CP/CD min lot & buyback?", "₹5 lakh; 7d lock-in (AIFI CDs no buyback)" ], [ "CP individuals/HUF cap?", "25% primary; default bar 6m/repaid earlier" ], [ "Bill rediscounting eligible?", "Genuine usance bills held by other banks" ], [ "OMO inject vs absorb?", "Buy outright injects; sell outright absorbs" ] ]
     }
    ]
   }

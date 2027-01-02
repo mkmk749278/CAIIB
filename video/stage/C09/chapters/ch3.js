@@ -26,7 +26,7 @@ window.C09_CHAPTERS[3] = [
     "hold": {
       "start": 609.45,
       "end": 613.45,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -208,7 +208,7 @@ window.C09_CHAPTERS[3] = [
         },
         {
           "t": 725.016,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 725.908,
@@ -220,7 +220,7 @@ window.C09_CHAPTERS[3] = [
         },
         {
           "t": 727.691,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 728.583,
@@ -330,7 +330,7 @@ window.C09_CHAPTERS[3] = [
         },
         {
           "t": 795.03,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 795.358,
@@ -346,7 +346,7 @@ window.C09_CHAPTERS[3] = [
         },
         {
           "t": 796.339,
-          "k": "-"
+          "k": "−"
         },
         {
           "t": 796.666,
@@ -381,7 +381,7 @@ window.C09_CHAPTERS[3] = [
     "hold": {
       "start": 783.469,
       "end": 793.469,
-      "dur": 10.0,
+      "dur": 10,
       "pauseSign": true
     }
   },
@@ -411,7 +411,7 @@ window.C09_CHAPTERS[3] = [
     "hold": {
       "start": 815.249,
       "end": 823.249,
-      "dur": 8.0,
+      "dur": 8,
       "pauseSign": true
     }
   },
@@ -441,7 +441,7 @@ window.C09_CHAPTERS[3] = [
     "hold": {
       "start": 839.449,
       "end": 843.449,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -475,7 +475,7 @@ window.C09_CHAPTERS[3] = [
     "hold": {
       "start": 852.579,
       "end": 856.579,
-      "dur": 4.0
+      "dur": 4
     }
   }
 ];

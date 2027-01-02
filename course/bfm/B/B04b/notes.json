@@ -18,7 +18,7 @@
    "b": [
     { "p": "Pillar One covers only credit, market, and operational risk. Pillar Two covers all material risks across three gaps:"
     },
-    { "head": [ "Gap", "Examples" ], "row": [ [ "Partly covered", "Credit concentration" ], [ "Not covered", "IRRBB, liquidity, strategic, reputational, cyber" ], [ "External forces", "Business cycle shifts" ] ]
+    { "head": [ "Gap", "Examples" ], "row": [ [ "Partly covered", "Credit concentration" ], [ "Not covered", "Interest rate risk in the banking book (IRRBB), liquidity, strategic, reputational, cyber" ], [ "External forces", "Business cycle shifts" ] ]
     },
     { "p": "Supervisors also re-check internal models. Capital alone cannot fix weak controls: tighten limits and provisions too."
     },
@@ -46,7 +46,7 @@
     },
     { "p": "The Board of Directors (CEO for foreign branches) bears ultimate responsibility and reviews it yearly, backed by an independent CRO and timely MIS (including off-balance-sheet items)."
     },
-    { "p": "Must quantify currency-induced credit risk (unhedged FX borrowers). Proportionality: small banks need no complex model; 3 to 5 years of main losses suffice."
+    { "p": "Must quantify currency-induced credit risk (unhedged FX borrowers). Five elements of a serious ICAAP: Board oversight, sound capital assessment, all risks counted, results reported, and internal review. Proportionality: small banks need no complex model; 3 to 5 years of main losses suffice."
     }
    ]
   },
@@ -56,7 +56,7 @@
    "b": [
     { "p": "Stress depth scales by risk-weighted assets (1 billion = 100 crore; 1 crore = 10 million):"
     },
-    { "head": [ "Group", "RWA size", "Minimum test" ], "row": [ [ "Group A", "Above ₹2,000B (₹2 lakh cr)", "Full suite + regular reverse stress" ], [ "Group B", "₹500B to ₹2,000B", "Intermediate stress programme" ], [ "Group C", "Below ₹500B (₹50,000 cr)", "Simple sensitivity tests" ] ]
+    { "head": [ "Group", "RWA size", "Minimum test" ], "row": [ [ "Group A", "Above ₹2,000B (₹2 lakh cr)", "Full suite + regular reverse stress" ], [ "Group B", "₹500B to ₹2,000B", "In between: learn its size" ], [ "Group C", "Below ₹500B (₹50,000 cr)", "Simple sensitivity tests" ] ]
     },
     { "p": "Send the 8-section Board-approved ICAAP to RBI’s Department of Supervision by end of June (Q1). Failing to use it daily fails the use test."
     }
@@ -90,7 +90,7 @@
    "t": "Disclosure tables and archive",
    "at": 802,
    "b": [
-    { "head": [ "Item", "Frequency" ], "row": [ [ "General Pillar Three", "At least half-yearly" ], [ "DF-2, DF-3, DF-4", "Quarterly (capital, credit, standardised)" ], [ "DF-13 (instrument terms)", "Updated at once on issue/repay/change" ], [ "Leverage (DF-17, 18)", "Half-yearly; Tier 1, exposure, ratio quarterly" ] ]
+    { "head": [ "Item", "Frequency" ], "row": [ [ "General Pillar Three (written summaries annual under Basel base rule)", "At least half-yearly" ], [ "DF-2, DF-3, DF-4", "Quarterly (capital, credit, standardised)" ], [ "DF-13 (instrument terms)", "Updated at once on issue/repay/change" ], [ "Leverage (DF-17, 18)", "Half-yearly; Tier 1, exposure, ratio quarterly" ] ]
     },
     { "p": "Publish on website under Regulatory Disclosures Section, linked prominently from home page, with a 3-year archive. Five Basel principles: clear, comprehensive, meaningful, consistent, comparable."
     }

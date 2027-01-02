@@ -54,7 +54,7 @@
    "b": [
     { "head": [ "Layer", "India floor", "With CCB" ], "row": [ [ "CET1", "5.5%", "8.0%" ], [ "Tier 1", "7.0%", "9.5%" ], [ "Total CRAR", "9.0%", "11.5%" ] ]
     },
-    { "p": "Capital Conservation Buffer (**CCB**) adds **2.5%** CET1 on top. Global Basel floors are 1 point lower: 4.5%, 6%, 8% (10.5% with CCB). AT1 fills at most **1.5%** and Tier 2 **2%** of the minimum; extra CET1 fills lower gaps, never the reverse."
+    { "p": "Capital Conservation Buffer (**CCB**) adds **2.5%** CET1 on top. Global Basel floors are 1 point lower: 4.5%, 6%, 8% (10.5% with CCB). AT1 fills at most **1.5%** and Tier 2 **2%** of the minimum; extra CET1 fills Tier 1 or total gaps and extra AT1 fills Tier 2 gaps, never the reverse."
     },
     { "p": "Test every line separately. Old 100% Tier 2 and 15% PDI caps no longer apply under current RBI rules."
     }
@@ -96,7 +96,7 @@
     },
     { "head": [ "D-SIB (Nov 2026)", "Bucket", "Extra (Total CET1)" ], "row": [ [ "State Bank of India", "Bucket 4", "0.80% (8.8%)" ], [ "HDFC Bank", "Bucket 2", "0.40% (8.4%)" ], [ "ICICI Bank", "Bucket 1", "0.20% (8.2%)" ] ]
     },
-    { "p": "Scored since 2014 on size, interconnectedness, substitutability, and complexity; Bucket 5 (1.0%) stays empty. Foreign G-SIB branches hold pro-rata home surcharge (or higher D-SIB); wholly owned subsidiaries follow domestic rules."
+    { "p": "Scored since 2014 on size, interconnectedness, substitutability, and complexity; Bucket 5 (1.0%) stays empty. Older notes showing SBI at 0.60% and HDFC at 0.20% applied only until March 2025; new buckets began 1 April 2025. Foreign G-SIB branches hold pro-rata home surcharge (or higher D-SIB); wholly owned subsidiaries follow domestic rules."
     }
    ]
   },

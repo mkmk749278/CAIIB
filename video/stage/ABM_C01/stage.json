@@ -1,0 +1,16 @@
+{
+  "id": "ABM_C01",
+  "paper": "ABM",
+  "module": "C",
+  "title": "Overview of Credit Management",
+  "look": "room",
+  "audio": "ABM/C01/stage/master.wav",
+  "script": "course/abm/C/C01/script_class.md",
+  "duration": 1475.453,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "abm_c01_full.html",
+  "words": "data/abm_c01_words.json",
+  "beats": "data/abm_c01_beats.json"
+}

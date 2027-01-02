@@ -1,0 +1,9 @@
+{
+  "id": "ABM_A09",
+  "look": "room",
+  "audio": "ABM/A09/stage/master.wav",
+  "script": "course/abm/A/A09/script_class.md",
+  "entry": "abm_a09_full.html",
+  "duration": 2158.591,
+  "fps": 30
+}

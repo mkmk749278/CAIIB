@@ -30,7 +30,7 @@
    "b": [
     { "sides": [ [ "Squared units", "Variance", "Average of squared deviations. No square root. Branch A: 10 ÷ 5 = 2." ], [ "Real units", "Standard deviation (SD)", "Square root of variance (sigma). Branch A: √2 = 1.41; Branch B: √14 = 3.74." ] ]
     },
-    { "key": "When variance is below 1, its square root (SD) is larger than the variance."
+    { "key": "When variance is between 0 and 1, its square root (SD) is larger than the variance."
     },
     { "trap": "“Variance is in rupees.” No. Variance is in squared units; take √ to get real units."
     }
@@ -78,7 +78,7 @@
    "t": "The bell curve and one tail",
    "at": 768,
    "b": [
-    { "head": [ "Band / Tail", "Coverage or SDs" ], "row": [ [ "Mean ± 1 SD", "About 68% of outcomes" ], [ "Mean ± 2 SD", "About 95% of outcomes" ], [ "Mean ± 3 SD", "About 99.7% of outcomes" ], [ "One-tail 95% / 99%", "1.65 SD / 2.33 SD (Basel 1996 VaR)" ] ]
+    { "head": [ "Band / Tail", "Coverage or SDs" ], "row": [ [ "Mean ± 1 SD", "About 68% of outcomes" ], [ "Mean ± 2 SD", "About 95% of outcomes" ], [ "Mean ± 3 SD", "About 99.7% of outcomes" ], [ "One-tail 95% / 99%", "1.65 SD / 2.33 SD (Basel 1996 VaR uses 99%)" ] ]
     },
     { "p": "Downside potential looks only at the loss tail; it combines sensitivity and volatility. Example: mean ₹5,000, SD ₹2,000 gives 95% range ₹1,000 to ₹9,000."
     }

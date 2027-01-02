@@ -75,3 +75,5 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 #cr{flex:1;height:52px;border-radius:16px;border:1px solid var(--line);background:var(--slate);padding:0 18px;font-size:19px;font-weight:600}
 #cr::placeholder{color:var(--soft);font-weight:400;font-size:17px}
 #crx{width:48px;display:grid;place-items:center;border-radius:14px;flex:none;margin-left:-6px}
+/* what the credits allow, on the class page */
+.also{margin:18px 0 22px}.also h2{margin:0 0 6px;font-size:20px}.also .row:first-of-type{border-top:0}

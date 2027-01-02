@@ -138,6 +138,23 @@ def tell(say, n, far, w):
     rc('copyto', str(w / 'news.json'), at)
 
 
+def free_places(live, drv):
+    """Who can take a part now, the quickest first (owner, 2 Jan 2027: "whichever gets free, the job is allotted to that"). Modal and Kaggle clean on a graphics card in minutes, a GitHub machine in 30 to 100.
+    Modal: only inside the free credit (tools/modal/book.py). Kaggle: once the repo secret KAGGLE_TOKEN is there. A place that fails hands the part back to its GitHub machine in the same run."""
+    at = {'modal': 0, 'modal2': 0, 'kaggle': 0, 'github': 0}
+    for x in live:
+        t = x['display_title'].split(); place = t[-1] if t[-1] in at else 'github'
+        at[place] += sum(int(i) not in drv.get(c, {}).get('voice_enhanced', {}) for c, i in re.findall(r'(\w+):(\d+)', x['display_title']))
+    def paid(a):  # has this Modal account free credit left this month? modal2 = Priyanka's own account, once the repo has its key
+        if a == 'modal2' and os.environ.get('MODAL2') != 'yes': return False
+        r = subprocess.run([sys.executable, 'tools/modal/book.py', 'left'], capture_output=True, text=True, env={**os.environ, 'ACCOUNT': a}).stdout.strip()
+        return float(r or 0) > 1
+    m, m2 = paid('modal'), paid('modal2')
+    return {'modal': max(0, 4 - at['modal']) if m else 0, 'modal2': max(0, 4 - at['modal2']) if m2 else 0, 'kaggle': max(0, 2 - at['kaggle']) if os.environ.get('KAGGLE') == 'yes' and not (m or m2) else 0,  # the reserve: its graphics cards queue for an hour or more, and a GitHub machine has to wait with it
+           
+            'github': max(0, (4 if m or m2 else 8) - at['github'])}  # while Modal has credit GitHub keeps its machines for the videos
+
+
 def main():
     subprocess.run([sys.executable, 'tools/voice/studio/build.py'], check=True, stdout=subprocess.DEVNULL)
     sorted_ok = True
@@ -156,7 +173,8 @@ def main():
     failed = lambda t: sum(x['conclusion'] == 'failure' and t in x['display_title'].split() for x in runs)
     say, work = [], []; CL = classes()
     # 20 GitHub machines in all, and a video render wants 18: on 29 Dec 2026 seventeen cleanings kept three videos waiting for 50 minutes
-    room = 10 - sum(int(i) not in drv.get(c, {}).get('voice_enhanced', {}) for x in live for c, i in re.findall(r'(\w+):(\d+)', x['display_title']))
+    slots = free_places(live, drv)
+    room = sum(slots.values())
     for c, (folder, n) in sorted(CL.items(), key=lambda x: (split(x[0])[0] != 'BFM', x[0])):
         d = drv.get(c, {}); raw, enh, st = d.get('voice', {}), d.get('voice_enhanced', {}), d.get('stage', {}); parts = range(1, n + 1)
         if c in begun: continue
@@ -172,7 +190,11 @@ def main():
         if go and not dry and not VIDEO:
             for i in stale:
                 if i in go: rc('moveto', f'gd:{drv_of(c)}/voice_enhanced/part_{i}.wav', f'gd:{drv_of(c)}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
-            for i in go: gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[takes]={c}:{i}')  # one run a part: each end frees its machine at once
+            byp = {}
+            for i in go:
+                place = next(k for k in slots if slots[k] > 0); slots[place] -= 1; byp.setdefault(place if place.startswith('modal') else (place, i), []).append(f'{c}:{i}')
+            for k, ts in byp.items():  # parts of a class that go to Modal share one run; every other part has its own machine
+                gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-enhance.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[takes]={" ".join(ts)}', '-f', f'inputs[place]={k if isinstance(k, str) else k[0]}')
         P = lambda L: 'part ' + ', '.join(map(str, L)) if len(L) < 2 else 'parts ' + ', '.join(map(str, L))
         t = []
         if old: t.append(f'READ AGAIN {P(old)}: the recording had old or wrong words; take the text from the voice studio')

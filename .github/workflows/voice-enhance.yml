@@ -2,7 +2,7 @@
 # session is idle, and Kaggle queues for hours). A part is about 10 minutes of voice and takes 1 to 3 hours on 4 cores.
 # Only parts whose cleaned take is not in Drive yet are done. The voice never becomes an artifact: Drive only.
 name: voice-enhance
-run-name: voice-enhance ${{ inputs.takes }}
+run-name: voice-enhance ${{ inputs.takes }} ${{ inputs.place }}
 on:
   workflow_dispatch:
     inputs:
@@ -15,12 +15,37 @@ on:
       args:
         description: "Extra resemble-enhance options, e.g. '--tau 0.1'"
         default: ""
+      place:
+        description: "github = this machine's processor; modal / modal2 / kaggle = a GPU there, back to this machine if that fails"
+        default: "github"
 permissions:
   contents: read
 env:
   GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
 jobs:
+  gpu:  # all parts of this run on Modal, from one machine, no list and no second wait
+    if: startsWith(inputs.place, 'modal')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: { contents: read, actions: write }
+    env:
+      ACCOUNT: ${{ inputs.place }}
+      RE_ARGS: ${{ inputs.args }}
+      TAKES: ${{ inputs.takes }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MODAL_TOKEN_ID: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_ID || secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ inputs.place == 'modal2' && secrets.MODAL2_TOKEN_SECRET || secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          pip install -q modal==1.6.3
+          tools/drive/drive.sh ls BFM/_shared >/dev/null  # sets rclone up once, before the parts run side by side
+          bash tools/voice/gpu_parts.sh "$TAKES"
+      - if: always()
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/voice-auto.yml/dispatches" -f ref=main
   list:
+    if: ${{ !startsWith(inputs.place, 'modal') }}
     runs-on: ubuntu-24.04
     outputs:
       parts: ${{ steps.l.outputs.parts }}
@@ -69,7 +94,25 @@ jobs:
       DS_BUILD_OPS: "0"
     steps:
       - uses: actions/checkout@v4.2.2
+      - name: The recording
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          mkdir -p raw in out
+          GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
+          ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
+      - name: Clean the voice on a Kaggle GPU
+        id: kag
+        if: inputs.place == 'kaggle'
+        continue-on-error: true
+        timeout-minutes: 75
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+        run: |
+          pip install -q kaggle
+          python3 tools/voice/kaggle_enhance.py one "$SUBJECT-$ID-$N" --src "in/part_$N.wav" --dst "out/part_$N.wav" --minutes 60
+          test -s "out/part_$N.wav" && echo "done=yes" >> "$GITHUB_OUTPUT"
       - name: Tools
+        if: steps.kag.outputs.done != 'yes'
         run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q uv
@@ -88,11 +131,9 @@ jobs:
           assert t != s
           p.write_text(t)
           PY
-      - name: Clean the voice
+      - name: Clean the voice on this machine
+        if: steps.kag.outputs.done != 'yes'
         run: |
-          mkdir -p raw in out
-          GDRIVE_INCLUDE="part_$N.mp3" tools/drive/drive.sh pull "$SUBJECT/$ID/voice" raw
-          ffmpeg -v error -y -i "raw/part_$N.mp3" -c:a pcm_s16le "in/part_$N.wav"
           re/bin/resemble-enhance in out --device cpu $RE_ARGS
       - name: Same length and sound as the recording, then to Drive
         run: |
@@ -102,3 +143,13 @@ jobs:
           echo "raw $a s, cleaned $b s, mean $v dB"
           python3 -c "import sys;a,b,v=map(float,sys.argv[1:]);sys.exit(abs(a-b)>0.5 or v<-45)" "$a" "$b" "$v"
           tools/drive/drive.sh push "$SUBJECT/$ID/voice_enhanced" "out/part_$N.wav"
+  # GitHub does not wake voice-auto by itself for a run that a job started (1 Jan 2027: three cleaned classes stood still for hours)
+  next:
+    needs: [list, enhance]
+    if: ${{ !cancelled() && !startsWith(inputs.place, 'modal') }}
+    runs-on: ubuntu-24.04
+    permissions: { actions: write }
+    steps:
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/voice-auto.yml/dispatches" -f ref=main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

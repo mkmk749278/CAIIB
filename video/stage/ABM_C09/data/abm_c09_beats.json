@@ -1,0 +1,1187 @@
+{
+  "lesson": "ABM_C09",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "At",
+      "what": "Beyond 31st March Ratios"
+    },
+    {
+      "t": 10.74,
+      "line_id": "N002",
+      "word": "This",
+      "what": "Foundry renewal"
+    },
+    {
+      "t": 20.94,
+      "line_id": "N003",
+      "word": "Remember",
+      "what": "Real or dressed?"
+    },
+    {
+      "t": 31.58,
+      "line_id": "N004",
+      "word": "The",
+      "what": "CHECKS"
+    },
+    {
+      "t": 40.4,
+      "line_id": "N004",
+      "word": "compare",
+      "what": "Profit vs cash"
+    },
+    {
+      "t": 43.02,
+      "line_id": "N005",
+      "word": "Omkar",
+      "what": "Not done yet"
+    },
+    {
+      "t": 46.04,
+      "line_id": "N005",
+      "word": "Let",
+      "what": "Check both now"
+    },
+    {
+      "t": 47.88,
+      "line_id": "N006",
+      "word": "Today:",
+      "what": "TODAY"
+    },
+    {
+      "t": 58.96,
+      "line_id": "N007",
+      "word": "Omkar",
+      "what": "Window Dressing · 28 Mar to 5 Apr"
+    },
+    {
+      "t": 70.52,
+      "line_id": "N008",
+      "word": "Vaishali",
+      "what": "Pull CC statement: 28 Mar – 5 Apr"
+    },
+    {
+      "t": 79.18,
+      "line_id": "N009",
+      "word": "On",
+      "what": "29 Mar: +₹100L cash → CL ₹300L"
+    },
+    {
+      "t": 92.52,
+      "line_id": "N010",
+      "word": "Then",
+      "what": "2 Apr: ₹100L drawn back out"
+    },
+    {
+      "t": 101.98,
+      "line_id": "N011",
+      "word": "This",
+      "what": "Window Dressing: closing-date illusion"
+    },
+    {
+      "t": 112.28,
+      "line_id": "N012",
+      "word": "Why",
+      "what": "Goal: renew or raise CC limit"
+    },
+    {
+      "t": 114.5,
+      "line_id": "N012",
+      "word": "higher",
+      "what": "Higher CR helps renew limits"
+    },
+    {
+      "t": 122.42,
+      "line_id": "N013",
+      "word": "Let",
+      "what": "True Current Ratio on 5 April"
+    },
+    {
+      "t": 133.92,
+      "line_id": "N014",
+      "word": "Take",
+      "what": "Divide 480 by 400"
+    },
+    {
+      "t": 151.72,
+      "line_id": "N015",
+      "word": "Four",
+      "what": "480 ÷ 400 = 1.20 (True CR)"
+    },
+    {
+      "t": 158.56,
+      "line_id": "N016",
+      "word": "One",
+      "what": "4-day deposit inflated CR by +0.40"
+    },
+    {
+      "t": 164.06,
+      "line_id": "N016",
+      "word": "zero",
+      "what": "Zero real liquidity created"
+    },
+    {
+      "t": 169.66,
+      "line_id": "N017",
+      "word": "Omkar",
+      "what": "Window Dressing vs Fraud"
+    },
+    {
+      "t": 171.92,
+      "line_id": "N017",
+      "word": "Does",
+      "what": "Does window dressing mean a crime?"
+    },
+    {
+      "t": 182.4,
+      "line_id": "N018",
+      "word": "Not",
+      "what": "Not always — grey areas"
+    },
+    {
+      "t": 184.82,
+      "line_id": "N018",
+      "word": "grey",
+      "what": "Often stays in accounting grey areas"
+    },
+    {
+      "t": 187.98,
+      "line_id": "N018",
+      "word": "Fraud",
+      "what": "Fraud: deliberate false facts / forgery"
+    },
+    {
+      "t": 192.94,
+      "line_id": "N020",
+      "word": "For",
+      "what": "Both hide true repayment capacity"
+    },
+    {
+      "t": 199.02,
+      "line_id": "N021",
+      "word": "Vaishali",
+      "what": "Channel Stuffing & AS 9"
+    },
+    {
+      "t": 209.14,
+      "line_id": "N022",
+      "word": "First,",
+      "what": "March spike ≠ GST"
+    },
+    {
+      "t": 221.5,
+      "line_id": "N023",
+      "word": "Why",
+      "what": "AS 9"
+    },
+    {
+      "t": 233.34,
+      "line_id": "N023",
+      "word": "collection",
+      "what": "Collection certain"
+    },
+    {
+      "t": 236.08,
+      "line_id": "N024",
+      "word": "Pushing",
+      "what": "STUFFING"
+    },
+    {
+      "t": 246.86,
+      "line_id": "N025",
+      "word": "Next,",
+      "what": "Sharpest Warning on Any File"
+    },
+    {
+      "t": 257.6,
+      "line_id": "N027",
+      "word": "Profit",
+      "what": "Profit up, OCF negative"
+    },
+    {
+      "t": 260.64,
+      "line_id": "N027",
+      "word": "What",
+      "what": "What should an officer suspect first?"
+    },
+    {
+      "t": 269.1,
+      "line_id": "N028",
+      "word": "Paper",
+      "what": "Paper sales or unpaid debtors"
+    },
+    {
+      "t": 272.34,
+      "line_id": "N028",
+      "word": "Real",
+      "what": "Real sales bring cash into bank"
+    },
+    {
+      "t": 275.16,
+      "line_id": "N028",
+      "word": "Paper",
+      "what": "Paper sales pile up bills & stock"
+    },
+    {
+      "t": 280.72,
+      "line_id": "N028",
+      "word": "sharpest",
+      "what": "Sharpest warning on any file"
+    },
+    {
+      "t": 283.32,
+      "line_id": "N029",
+      "word": "Omkar",
+      "what": "Three Classic Balance-Sheet Tricks"
+    },
+    {
+      "t": 289.68,
+      "line_id": "N030",
+      "word": "First,",
+      "what": "1. Repairs in fixed assets · cut depreciation"
+    },
+    {
+      "t": 301.0,
+      "line_id": "N031",
+      "word": "Under",
+      "what": "1. AS 10 (ex-AS 6): repairs → P&L"
+    },
+    {
+      "t": 304.92,
+      "line_id": "N031",
+      "word": "absorbed",
+      "what": "AS 10 absorbed withdrawn AS 6"
+    },
+    {
+      "t": 317.32,
+      "line_id": "N032",
+      "word": "Second,",
+      "what": "2. Dead rusted stock priced at full cost"
+    },
+    {
+      "t": 327.08,
+      "line_id": "N032",
+      "word": "inflating",
+      "what": "Inflates closing stock & profit"
+    },
+    {
+      "t": 330.08,
+      "line_id": "N033",
+      "word": "Third,",
+      "what": "3. Evergreening debtors + hidden tax demand"
+    },
+    {
+      "t": 342.38,
+      "line_id": "N034",
+      "word": "Under",
+      "what": "3. AS 29: probable → provision"
+    },
+    {
+      "t": 355.78,
+      "line_id": "N034",
+      "word": "possible",
+      "what": "3. AS 29: possible → contingent note"
+    },
+    {
+      "t": 361.36,
+      "line_id": "N034",
+      "word": "remote.",
+      "what": "Disclose unless outflow is remote"
+    },
+    {
+      "t": 362.4,
+      "line_id": "N035",
+      "word": "Let",
+      "what": "Two-Part Standards Check"
+    },
+    {
+      "t": 383.56,
+      "line_id": "N036",
+      "word": "Accounting",
+      "what": "AS 9 (Revenue) · AS 29 (Provisions)"
+    },
+    {
+      "t": 393.68,
+      "line_id": "N037",
+      "word": "Omkar",
+      "what": "Why Related Parties Matter"
+    },
+    {
+      "t": 405.18,
+      "line_id": "N038",
+      "word": "A",
+      "what": "Brother is director"
+    },
+    {
+      "t": 418.48,
+      "line_id": "N039",
+      "word": "Why",
+      "what": "THE RISK"
+    },
+    {
+      "t": 422.54,
+      "line_id": "N039",
+      "word": "Because",
+      "what": "Prices rigged, funds leak"
+    },
+    {
+      "t": 431.76,
+      "line_id": "N040",
+      "word": "In",
+      "what": "Sec 2(76), CA 2013"
+    },
+    {
+      "t": 439.72,
+      "line_id": "N041",
+      "word": "Start",
+      "what": "Related Party · Section 2(76)"
+    },
+    {
+      "t": 442.2,
+      "line_id": "N041",
+      "word": "directors,",
+      "what": "1. Directors, KMP (MD, CFO)"
+    },
+    {
+      "t": 451.62,
+      "line_id": "N041",
+      "word": "relatives",
+      "what": "1. Directors, KMP & relatives"
+    },
+    {
+      "t": 453.08,
+      "line_id": "N041a",
+      "word": "Then",
+      "what": "2. Businesses they sit in"
+    },
+    {
+      "t": 455.9,
+      "line_id": "N041a",
+      "word": "partnership",
+      "what": "2. Partnership firm (partner)"
+    },
+    {
+      "t": 461.14,
+      "line_id": "N041a",
+      "word": "private",
+      "what": "2. Private Co (director/member)"
+    },
+    {
+      "t": 465.66,
+      "line_id": "N041a",
+      "word": "calls",
+      "what": "2. Pvt Co director or member"
+    },
+    {
+      "t": 468.0,
+      "line_id": "N041b",
+      "word": "A",
+      "what": "3. Public Co needs more"
+    },
+    {
+      "t": 470.32,
+      "line_id": "N041b",
+      "word": "director",
+      "what": "3. Public Co: Dir + >2%"
+    },
+    {
+      "t": 478.5,
+      "line_id": "N042",
+      "word": "Last,",
+      "what": "4. Holding, sub, associate"
+    },
+    {
+      "t": 488.34,
+      "line_id": "N043",
+      "word": "So",
+      "what": "4. Sister Pvt Co is related"
+    },
+    {
+      "t": 499.612,
+      "line_id": "N043a",
+      "word": "One",
+      "what": "Closed List of Relatives"
+    },
+    {
+      "t": 501.42,
+      "line_id": "N043a",
+      "word": "Suppose",
+      "what": "Director is his wife's brother"
+    },
+    {
+      "t": 507.06,
+      "line_id": "N043a",
+      "word": "relative",
+      "what": "Is a brother-in-law a relative under Sec 2(76)?"
+    },
+    {
+      "t": 515.48,
+      "line_id": "N043b",
+      "word": "No.",
+      "what": "No — not a relative under Act"
+    },
+    {
+      "t": 517.1,
+      "line_id": "N043b",
+      "word": "closed",
+      "what": "Closed list excludes brother-in-law"
+    },
+    {
+      "t": 520.32,
+      "line_id": "N043b",
+      "word": "spouse,",
+      "what": "In: spouse, parents, children, siblings"
+    },
+    {
+      "t": 528.28,
+      "line_id": "N043b",
+      "word": "auditor",
+      "what": "Still ask credit questions anyway"
+    },
+    {
+      "t": 531.96,
+      "line_id": "N044",
+      "word": "The",
+      "what": "Lending Bank & Shared Director"
+    },
+    {
+      "t": 537.22,
+      "line_id": "N044",
+      "word": "Bhima",
+      "what": "Bank lends to the foundry"
+    },
+    {
+      "t": 539.98,
+      "line_id": "N044",
+      "word": "one",
+      "what": "Director sits on another Board"
+    },
+    {
+      "t": 545.0,
+      "line_id": "N044",
+      "word": "bank",
+      "what": "Is the bank or workshop related?"
+    },
+    {
+      "t": 555.78,
+      "line_id": "N045",
+      "word": "It",
+      "what": "Check which rule book is named"
+    },
+    {
+      "t": 564.46,
+      "line_id": "N045",
+      "word": "Ind",
+      "what": "Ind AS 24 & AS 18"
+    },
+    {
+      "t": 568.18,
+      "line_id": "N045",
+      "word": "Both",
+      "what": "Both: Related Party Disclosures"
+    },
+    {
+      "t": 571.34,
+      "line_id": "N046",
+      "word": "Ind",
+      "what": "Ind AS 24 / AS 18 vs Companies Act"
+    },
+    {
+      "t": 576.98,
+      "line_id": "N047",
+      "word": "So",
+      "what": "Shared director: out"
+    },
+    {
+      "t": 582.86,
+      "line_id": "N047",
+      "word": "joint",
+      "what": "JV partners: out"
+    },
+    {
+      "t": 587.0,
+      "line_id": "N048",
+      "word": "A",
+      "what": "Lending bank: not related"
+    },
+    {
+      "t": 592.38,
+      "line_id": "N048",
+      "word": "union,",
+      "what": "Union · Utility · 1 Buyer"
+    },
+    {
+      "t": 598.78,
+      "line_id": "N050",
+      "word": "But",
+      "what": "COMPANIES ACT"
+    },
+    {
+      "t": 603.72,
+      "line_id": "N050",
+      "word": "private",
+      "what": "Shared director in Pvt Co = related"
+    },
+    {
+      "t": 609.16,
+      "line_id": "N050",
+      "word": "first",
+      "what": "Check which law is named"
+    },
+    {
+      "t": 612.162,
+      "line_id": "N053",
+      "word": "Now",
+      "what": "Section 188 · Core Rule & Carve-Out"
+    },
+    {
+      "t": 622.402,
+      "line_id": "N054",
+      "word": "Careful",
+      "what": "Strike myth"
+    },
+    {
+      "t": 626.982,
+      "line_id": "N054",
+      "word": "transaction",
+      "what": "RPTs are NOT illegal"
+    },
+    {
+      "t": 630.942,
+      "line_id": "N055",
+      "word": "Section",
+      "what": "SECTION 188"
+    },
+    {
+      "t": 641.302,
+      "line_id": "N055",
+      "word": "main",
+      "what": "Goods, property, leasing, services"
+    },
+    {
+      "t": 645.522,
+      "line_id": "N055",
+      "word": "Paid",
+      "what": "Posts, agents & underwriting"
+    },
+    {
+      "t": 649.122,
+      "line_id": "N055",
+      "word": "Each",
+      "what": "Board resolution at meeting"
+    },
+    {
+      "t": 653.522,
+      "line_id": "N056",
+      "word": "However,",
+      "what": "Exempt: Ordinary + Arm's-Length"
+    },
+    {
+      "t": 666.122,
+      "line_id": "N057",
+      "word": "What",
+      "what": "Arm's-length = priced like strangers"
+    },
+    {
+      "t": 670.122,
+      "line_id": "N057",
+      "word": "priced",
+      "what": "Arm's-length = like strangers"
+    },
+    {
+      "t": 678.022,
+      "line_id": "N058",
+      "word": "What",
+      "what": "Shareholder Limits & Penalties"
+    },
+    {
+      "t": 686.942,
+      "line_id": "N059",
+      "word": "Then",
+      "what": "Ordinary Resolution above limits"
+    },
+    {
+      "t": 692.502,
+      "line_id": "N059",
+      "word": "simple",
+      "what": "Ordinary Resolution = simple majority"
+    },
+    {
+      "t": 694.042,
+      "line_id": "N059a",
+      "word": "A",
+      "what": "Related shareholder cannot vote"
+    },
+    {
+      "t": 699.502,
+      "line_id": "N059a",
+      "word": "private",
+      "what": "Private company: no voting bar"
+    },
+    {
+      "t": 703.062,
+      "line_id": "N059a",
+      "word": "ninety",
+      "what": "Exceptions: Pvt Co or ≥90% relatives"
+    },
+    {
+      "t": 708.162,
+      "line_id": "N060",
+      "word": "Now",
+      "what": "Rule thresholds under Sec 188"
+    },
+    {
+      "t": 709.782,
+      "line_id": "N060",
+      "word": "goods,",
+      "what": "Goods / lease / services: ≥10% turnover"
+    },
+    {
+      "t": 714.282,
+      "line_id": "N060",
+      "word": "property:",
+      "what": "Property: ≥10% NW · Post: >₹2.5L/mo"
+    },
+    {
+      "t": 725.702,
+      "line_id": "N061",
+      "word": "Omkar",
+      "what": "What if approval is skipped?"
+    },
+    {
+      "t": 731.862,
+      "line_id": "N062",
+      "word": "If",
+      "what": "Voidable if not ratified in 3 mo"
+    },
+    {
+      "t": 736.622,
+      "line_id": "N062",
+      "word": "cancel",
+      "what": "Company can cancel unapproved deal"
+    },
+    {
+      "t": 741.142,
+      "line_id": "N062",
+      "word": "twenty-five",
+      "what": "Penalty: ₹25L listed · ₹5L other"
+    },
+    {
+      "t": 745.042,
+      "line_id": "N063",
+      "word": "Let",
+      "what": "Testing the 10% Turnover Limit"
+    },
+    {
+      "t": 751.422,
+      "line_id": "N063",
+      "word": "audited",
+      "what": "Turnover ₹3,000L · Non-arm's-length ₹360L"
+    },
+    {
+      "t": 762.102,
+      "line_id": "N064",
+      "word": "Take",
+      "what": "10% of ₹3,000L — shareholder vote needed?"
+    },
+    {
+      "t": 783.702,
+      "line_id": "N065",
+      "word": "Ten",
+      "what": "10% of ₹3,000L = ₹300L limit"
+    },
+    {
+      "t": 789.148,
+      "line_id": "N065",
+      "word": "sixty",
+      "what": "₹360L > ₹300L → Ordinary Resolution"
+    },
+    {
+      "t": 798.842,
+      "line_id": "N066",
+      "word": "Now",
+      "what": "Exempt Approval vs AS 18 Disclosure"
+    },
+    {
+      "t": 801.722,
+      "line_id": "N066",
+      "word": "ordinary",
+      "what": "Ordinary course + market price"
+    },
+    {
+      "t": 809.622,
+      "line_id": "N066",
+      "word": "leave",
+      "what": "Can the company omit it from notes?"
+    },
+    {
+      "t": 819.142,
+      "line_id": "N067",
+      "word": "No.",
+      "what": "No — disclosure is NEVER excused"
+    },
+    {
+      "t": 823.722,
+      "line_id": "N067",
+      "word": "Accounting",
+      "what": "AS 18 goes even further"
+    },
+    {
+      "t": 827.302,
+      "line_id": "N067",
+      "word": "controls",
+      "what": "Disclose control even with 0 deals"
+    },
+    {
+      "t": 834.702,
+      "line_id": "N068",
+      "word": "Where",
+      "what": "Show name, relation, type, amount, balance"
+    },
+    {
+      "t": 845.322,
+      "line_id": "N068",
+      "word": "above",
+      "what": "Deals >10% of type shown separately"
+    },
+    {
+      "t": 850.002,
+      "line_id": "N071",
+      "word": "Finally,",
+      "what": "Round-Trip Sales (Circular Trading)"
+    },
+    {
+      "t": 862.062,
+      "line_id": "N071",
+      "word": "matched",
+      "what": "₹360L scrap loop"
+    },
+    {
+      "t": 869.082,
+      "line_id": "N071",
+      "word": "trucks",
+      "what": "No goods move"
+    },
+    {
+      "t": 871.042,
+      "line_id": "N072",
+      "word": "That",
+      "what": "NAME"
+    },
+    {
+      "t": 883.522,
+      "line_id": "N073",
+      "word": "Why",
+      "what": "MOTIVE"
+    },
+    {
+      "t": 887.382,
+      "line_id": "N073",
+      "word": "inflate",
+      "what": "Inflate sales/DP"
+    },
+    {
+      "t": 896.582,
+      "line_id": "N074",
+      "word": "Vaishali",
+      "what": "Illusion exposed"
+    },
+    {
+      "t": 903.202,
+      "line_id": "N074",
+      "word": "five",
+      "what": "5-day bank check"
+    },
+    {
+      "t": 912.242,
+      "line_id": "N075",
+      "word": "Another",
+      "what": "Case Study · Public Co Renewal"
+    },
+    {
+      "t": 925.982,
+      "line_id": "N076",
+      "word": "Keep",
+      "what": "1. Keep 4 facts + 1 side detail"
+    },
+    {
+      "t": 931.122,
+      "line_id": "N076",
+      "word": "First,",
+      "what": "1. P&L reported sales: ₹4,000L"
+    },
+    {
+      "t": 936.882,
+      "line_id": "N076",
+      "word": "GST",
+      "what": "1. P&L ₹4,000L vs GST ₹3,000L"
+    },
+    {
+      "t": 939.982,
+      "line_id": "N077",
+      "word": "Second,",
+      "what": "2. ₹180L repairs in fixed assets"
+    },
+    {
+      "t": 947.262,
+      "line_id": "N078",
+      "word": "Third,",
+      "what": "3. Turnover ₹4,000L · spouse firm"
+    },
+    {
+      "t": 952.442,
+      "line_id": "N078",
+      "word": "signed",
+      "what": "3. ₹480L non-arm's-length service"
+    },
+    {
+      "t": 962.002,
+      "line_id": "N079",
+      "word": "Fourth,",
+      "what": "4. ₹500L loop trade (no goods)"
+    },
+    {
+      "t": 973.602,
+      "line_id": "N079",
+      "word": "side",
+      "what": "Side: 100% power utility, bill overdue"
+    },
+    {
+      "t": 979.782,
+      "line_id": "N080",
+      "word": "Question",
+      "what": "Case Q1 · Missing GST Sales %"
+    },
+    {
+      "t": 989.902,
+      "line_id": "N080",
+      "word": "what",
+      "what": "% of P&L sales missing from GST?"
+    },
+    {
+      "t": 1010.762,
+      "line_id": "N081",
+      "word": "Subtract",
+      "what": "Gap = 4,000 − 3,000 = ₹1,000L"
+    },
+    {
+      "t": 1016.122,
+      "line_id": "N081",
+      "word": "divide",
+      "what": "1,000 ÷ 4,000 × 100 = 25%"
+    },
+    {
+      "t": 1026.582,
+      "line_id": "N082",
+      "word": "The",
+      "what": "Trap: 1,000 ÷ 3,000 = 33.33% (wrong base)"
+    },
+    {
+      "t": 1037.862,
+      "line_id": "N083",
+      "word": "Question",
+      "what": "Case Q2 · Repairs in Fixed Assets"
+    },
+    {
+      "t": 1061.557,
+      "line_id": "N084",
+      "word": "It",
+      "what": "Capitalising routine revenue expenses"
+    },
+    {
+      "t": 1067.102,
+      "line_id": "N084",
+      "word": "inflates",
+      "what": "Inflates BOTH net profit AND net worth"
+    },
+    {
+      "t": 1074.022,
+      "line_id": "N085",
+      "word": "Do",
+      "what": "Not the same as low depreciation"
+    },
+    {
+      "t": 1083.222,
+      "line_id": "N086",
+      "word": "Question",
+      "what": "Case Q3 · Sec 188 Approval & Voting"
+    },
+    {
+      "t": 1091.282,
+      "line_id": "N086",
+      "word": "against",
+      "what": "Service ₹480L vs Turnover ₹4,000L"
+    },
+    {
+      "t": 1098.062,
+      "line_id": "N086",
+      "word": "what",
+      "what": "Approval needed & who cannot vote?"
+    },
+    {
+      "t": 1117.382,
+      "line_id": "N087",
+      "word": "Ten",
+      "what": "480 ÷ 4,000 × 100 = 12% (>10% limit)"
+    },
+    {
+      "t": 1130.022,
+      "line_id": "N087",
+      "word": "ordinary",
+      "what": "Ordinary Resolution · Related party barred"
+    },
+    {
+      "t": 1135.862,
+      "line_id": "N088",
+      "word": "Many",
+      "what": "Trap: NOT special resolution"
+    },
+    {
+      "t": 1147.782,
+      "line_id": "N089",
+      "word": "Question",
+      "what": "Case Q4 · No-Movement Loop"
+    },
+    {
+      "t": 1154.022,
+      "line_id": "N089",
+      "word": "buys",
+      "what": "Buys ₹500L copper back — no goods move"
+    },
+    {
+      "t": 1159.562,
+      "line_id": "N089",
+      "word": "what",
+      "what": "Name this pattern & why it's a red flag?"
+    },
+    {
+      "t": 1171.862,
+      "line_id": "N090",
+      "word": "It",
+      "what": "Round-trip sales / circular trading"
+    },
+    {
+      "t": 1177.962,
+      "line_id": "N090",
+      "word": "fabricates",
+      "what": "Fabricates turnover & debtors for limits"
+    },
+    {
+      "t": 1185.482,
+      "line_id": "N091",
+      "word": "Do",
+      "what": "Channel stuffing ships real goods in March"
+    },
+    {
+      "t": 1194.862,
+      "line_id": "N092",
+      "word": "Question",
+      "what": "Case Q5 · Public Utility (100% Power)"
+    },
+    {
+      "t": 1202.682,
+      "line_id": "N092",
+      "word": "overdue",
+      "what": "Bill overdue — related party under Ind AS 24?"
+    },
+    {
+      "t": 1213.897,
+      "line_id": "N093",
+      "word": "No,",
+      "what": "No — public utilities are excluded"
+    },
+    {
+      "t": 1225.762,
+      "line_id": "N094",
+      "word": "Avoid",
+      "what": "Operational dependence ≠ related party"
+    },
+    {
+      "t": 1238.361,
+      "line_id": "N095",
+      "word": "Usha",
+      "what": "Rapid Fire 1 of 6 · Withdrawn AS 6"
+    },
+    {
+      "t": 1240.341,
+      "line_id": "N095",
+      "word": "six",
+      "what": "Six quick rules & numbers"
+    },
+    {
+      "t": 1243.701,
+      "line_id": "N096",
+      "word": "First,",
+      "what": "What did withdrawn AS 6 deal with?"
+    },
+    {
+      "t": 1260.161,
+      "line_id": "N097",
+      "word": "Accounting",
+      "what": "Depreciation Accounting (now in AS 10)"
+    },
+    {
+      "t": 1267.181,
+      "line_id": "N098",
+      "word": "Second:",
+      "what": "Rapid Fire 2 of 6 · AS 18 Control"
+    },
+    {
+      "t": 1285.181,
+      "line_id": "N099",
+      "word": "Yes,",
+      "what": "Yes — disclose name & relationship"
+    },
+    {
+      "t": 1296.581,
+      "line_id": "N100",
+      "word": "Third:",
+      "what": "Rapid Fire 3 of 6 · Office of Profit"
+    },
+    {
+      "t": 1314.821,
+      "line_id": "N101",
+      "word": "Two",
+      "what": "Above ₹2.5 lakh per month"
+    },
+    {
+      "t": 1323.761,
+      "line_id": "N102",
+      "word": "Fourth:",
+      "what": "Rapid Fire 4 of 6 · Ratification Window"
+    },
+    {
+      "t": 1332.901,
+      "line_id": "N102",
+      "word": "ratified",
+      "what": "Ratify within how many months before voidable?"
+    },
+    {
+      "t": 1343.001,
+      "line_id": "N103",
+      "word": "Within",
+      "what": "Within 3 months (else voidable)"
+    },
+    {
+      "t": 1347.761,
+      "line_id": "N104",
+      "word": "Fifth:",
+      "what": "Rapid Fire 5 of 6 · Sec 188(5) Penalty"
+    },
+    {
+      "t": 1367.141,
+      "line_id": "N105",
+      "word": "Twenty-five",
+      "what": "₹25 lakh (listed) · ₹5 lakh (other)"
+    },
+    {
+      "t": 1372.081,
+      "line_id": "N106",
+      "word": "Sixth:",
+      "what": "Rapid Fire 6 of 6 · 80% Buyer"
+    },
+    {
+      "t": 1378.861,
+      "line_id": "N106",
+      "word": "under",
+      "what": "Related party under AS 18 / Ind AS 24?"
+    },
+    {
+      "t": 1391.381,
+      "line_id": "N107",
+      "word": "No,",
+      "what": "No — economic dependence is excluded"
+    },
+    {
+      "t": 1405.141,
+      "line_id": "N108",
+      "word": "Name",
+      "what": "Four Things From Memory"
+    },
+    {
+      "t": 1407.701,
+      "line_id": "N108",
+      "word": "cash-flow",
+      "what": "1. Paper profit warning?"
+    },
+    {
+      "t": 1410.9,
+      "line_id": "N108",
+      "word": "conditions",
+      "what": "2. Two exempt conditions?"
+    },
+    {
+      "t": 1413.6,
+      "line_id": "N108",
+      "word": "Section",
+      "what": "Section 188 approval"
+    },
+    {
+      "t": 1416.5,
+      "line_id": "N108",
+      "word": "party",
+      "what": "3. One party left out?"
+    },
+    {
+      "t": 1435.731,
+      "line_id": "N109",
+      "word": "Net",
+      "what": "Four Anchors"
+    },
+    {
+      "t": 1441.501,
+      "line_id": "N109",
+      "word": "ordinary",
+      "what": "2. Exempt: Ordinary + Arm's"
+    },
+    {
+      "t": 1448.281,
+      "line_id": "N109",
+      "word": "never",
+      "what": "3. AS 18: Always Disclose"
+    },
+    {
+      "t": 1452.541,
+      "line_id": "N109",
+      "word": "shared",
+      "what": "4. Out: Bank · Utility"
+    },
+    {
+      "t": 1461.101,
+      "line_id": "N110",
+      "word": "The",
+      "what": "Pull 5 April First"
+    },
+    {
+      "t": 1470.921,
+      "line_id": "N111",
+      "word": "Now",
+      "what": "Now You Can Trust the Numbers"
+    },
+    {
+      "t": 1475.421,
+      "line_id": "N111",
+      "word": "stands",
+      "what": "Balance Sheet Stands Still"
+    },
+    {
+      "t": 1477.141,
+      "line_id": "N111",
+      "word": "money",
+      "what": "Raw material, production, stock & debtors"
+    },
+    {
+      "t": 1482.541,
+      "line_id": "N112",
+      "word": "Ask",
+      "what": "OfficerOS end card"
+    },
+    {
+      "t": 1487.101,
+      "line_id": "N112",
+      "word": "Kolhapur,",
+      "what": "See you in the next class"
+    }
+  ]
+}

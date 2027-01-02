@@ -95,38 +95,39 @@ window.B04b_CHAPTERS[6] = [
     "t0": 1478.161,
     "kind": "mindMap",
     "heading": "Class Mind Map · Pillars Two & Three",
+    "hubTitle": "Pillars 2 & 3",
     "center": "Pillars 2 & 3",
-    "nodes": [
-      {
-        "t": 1479.581,
-        "title": "Pillar 2",
-        "sub": "All material risks",
-        "tone": "gold"
-      },
-      {
-        "t": 1482.241,
-        "title": "4 Principles",
-        "sub": "P1,3 Bank · P2,4 RBI",
-        "tone": "teal"
-      },
-      {
-        "t": 1484.061,
-        "title": "ICAAP & SREP",
-        "sub": "June · Add-on",
-        "tone": "gold"
-      },
-      {
-        "t": 1488.041,
-        "title": "Pillar 3",
-        "sub": "DF-2,3,4 Qtr · 5 rules",
-        "tone": "teal"
-      }
-    ],
     "hold": {
       "start": 1490.141,
       "end": 1491.141,
       "dur": 1
-    }
+    },
+    "branches": [
+      {
+        "t": 1479.581,
+        "label": "Pillar 2",
+        "body": "All material risks",
+        "tone": "gold"
+      },
+      {
+        "t": 1482.241,
+        "label": "4 Principles",
+        "body": "P1,3 Bank · P2,4 RBI",
+        "tone": "teal"
+      },
+      {
+        "t": 1484.061,
+        "label": "ICAAP & SREP",
+        "body": "June · Add-on",
+        "tone": "gold"
+      },
+      {
+        "t": 1488.041,
+        "label": "Pillar 3",
+        "body": "DF-2,3,4 Qtr · 5 rules",
+        "tone": "teal"
+      }
+    ]
   },
   {
     "t0": 1491.141,

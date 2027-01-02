@@ -1,0 +1,16 @@
+{
+  "id": "ABM_C02",
+  "paper": "ABM",
+  "module": "C",
+  "title": "Who May Sign? Types of Borrowers, Types of Credit, and Credit Management",
+  "look": "room",
+  "audio": "ABM/C02/stage/master.wav",
+  "script": "course/abm/C/C02/script_class.md",
+  "duration": 1530.519,
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "entry": "abm_c02_full.html",
+  "words": "data/abm_c02_words.json",
+  "beats": "data/abm_c02_beats.json"
+}
