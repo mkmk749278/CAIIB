@@ -18,7 +18,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   {const g=s.given,d=x=>/\d.*\d/.test(x||'');if(g&&g.text3&&s.hold&&!s.prompt&&!s.facts&&!((s.steps||[]).some(x=>x.t<g.text3At))&&!Array.isArray(g)&&d(g.text2||g.text)){
     s.prompt={t:g.text3At,text:g.text3,until:((s.steps||[])[0]||{}).t||s.hold.end};if(g.text4){s.prompt.text2=g.text4;s.prompt.text2At=g.text4At}
     for(const k of ['text3','text3At','text4','text4At'])delete g[k];n++}}
-  if(s.calc)set(s.calc,'t',s.calc.t0);
+  if(s.calc)set(s.calc,'t',s.calc.t0??s.calc.showAt??s.calc.startAt); // showAt / startAt: the calculator was never drawn (ABM C11 to C13, B07, B08, B11, B12)
   if(s.kind==='mindMap'&&!s.branches&&Array.isArray(s.nodes)){s.branches=s.nodes.map(o=>({t:o.t,label:o.label||o.title,body:o.body||o.sub,tone:o.tone}));delete s.nodes;n++} // B04b: an empty map
   if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
    if(s.hub){s.hubTitle=s.hub;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
@@ -37,6 +37,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
    for(const o of s.options||[])if(/^[A-D]$/.test(o.k))o.correct=o.k===s.correct;
    delete s.answerText;delete s.answerSub;delete s.answerT}
   for(const k of (s.calc||{}).presses||[])if(k.k==='-'){k.k='−';n++}
+  {const P=(s.calc||{}).presses;if(P&&P.some((x,i)=>i&&x.t<P[i-1].t)){const T=P.map(x=>x.t).sort((a,b)=>a-b);P.forEach((x,i)=>x.t=T[i]);n++}} // keys that ran backwards (ABM C15)
   if(s.kind==='list'&&s.subBeats&&(s.items||[]).length>4){delete s.subBeats;n++}
   if(s.subBeats){const b=s.subBeats.filter(x=>!/^[A-Z][\w'’-]*, [A-Z][\w'’-]*$/.test(x.text)&&x.text!=='Check value');cut+=s.subBeats.length-b.length;if(b.length)s.subBeats=b;else delete s.subBeats}});
  if(JSON.stringify(L)!==was)fs.writeFileSync(`${dir}/chapters/${f}`,src.slice(0,src.indexOf('window.'))+`window.${id}_CHAPTERS = window.${id}_CHAPTERS || {};\nwindow.${id}_CHAPTERS[${no}] = ${JSON.stringify(L,null,2)};\n`)}

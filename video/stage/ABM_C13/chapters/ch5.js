@@ -110,7 +110,7 @@ window.ABM_C13_CHAPTERS[5] = [
       }
     ],
     "calc": {
-      "showAt": 1093.465,
+      "t": 1093.465,
       "presses": [
         {
           "t": 1093.465,
@@ -164,9 +164,7 @@ window.ABM_C13_CHAPTERS[5] = [
           "t": 1103.135,
           "k": "="
         }
-      ],
-      "result": "36000",
-      "resultAt": 1103.135
+      ]
     },
     "foot": {
       "t": 1105.915,

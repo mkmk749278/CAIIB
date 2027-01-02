@@ -1,0 +1,2532 @@
+window.ABM_C15_CAPTIONS = [
+  {
+    "t0": 0.5,
+    "t1": 2.46,
+    "text": "Morning sun hits the Shiroli road"
+  },
+  {
+    "t0": 2.46,
+    "t1": 5.6,
+    "text": "outside Bhima Bank's Kolhapur branch. Today"
+  },
+  {
+    "t0": 6.18,
+    "t1": 8.48,
+    "text": "nobody talks about sixty days. Today"
+  },
+  {
+    "t0": 8.88,
+    "t1": 9.92,
+    "text": "we talk about years."
+  },
+  {
+    "t0": 11.02,
+    "t1": 12.84,
+    "text": "Last class left one sharp question"
+  },
+  {
+    "t0": 12.84,
+    "t1": 15.24,
+    "text": "on the desk: working capital finances"
+  },
+  {
+    "t0": 15.74,
+    "t1": 18.82,
+    "text": "day-to-day inventory and receivables, so what"
+  },
+  {
+    "t0": 18.82,
+    "t1": 20.78,
+    "text": "changes when a borrower asks for"
+  },
+  {
+    "t0": 20.78,
+    "t1": 22.1,
+    "text": "a term loan for a machine?"
+  },
+  {
+    "t0": 27.74,
+    "t1": 30.16,
+    "text": "The whole source of repayment changes:"
+  },
+  {
+    "t0": 30.8,
+    "t1": 32.24,
+    "text": "instead of cash coming back in"
+  },
+  {
+    "t0": 32.24,
+    "t1": 33.94,
+    "text": "sixty days when stock is sold,"
+  },
+  {
+    "t0": 34.36,
+    "t1": 36.16,
+    "text": "the bank waits for years of"
+  },
+  {
+    "t0": 36.16,
+    "t1": 38.92,
+    "text": "future operating profits and depreciation to"
+  },
+  {
+    "t0": 38.92,
+    "t1": 39.76,
+    "text": "pay the loan back."
+  },
+  {
+    "t0": 40.42,
+    "t1": 42.42,
+    "text": "Today, Mr. Mohite and his daughter"
+  },
+  {
+    "t0": 42.42,
+    "t1": 44.82,
+    "text": "Tejal from Sarang Pumps Private Limited"
+  },
+  {
+    "t0": 44.82,
+    "t1": 47.12,
+    "text": "bring two requests to Vaishali and"
+  },
+  {
+    "t0": 47.12,
+    "t1": 49.64,
+    "text": "Omkar: a one-crore term loan for"
+  },
+  {
+    "t0": 49.64,
+    "t1": 51.46,
+    "text": "a new winding machine, and a"
+  },
+  {
+    "t0": 51.46,
+    "t1": 53.7,
+    "text": "guarantee for one German testing machine"
+  },
+  {
+    "t0": 53.7,
+    "t1": 55.2,
+    "text": "bought on supplier credit."
+  },
+  {
+    "t0": 55.82,
+    "t1": 57.76,
+    "text": "Half an hour later, a brand-new"
+  },
+  {
+    "t0": 57.76,
+    "t1": 59.9,
+    "text": "company called Varna Paper Mills walks"
+  },
+  {
+    "t0": 59.9,
+    "t1": 62.38,
+    "text": "in asking for forty crore rupees"
+  },
+  {
+    "t0": 62.38,
+    "t1": 64.04,
+    "text": "to build a greenfield paper mill"
+  },
+  {
+    "t0": 64.04,
+    "t1": 65.02,
+    "text": "from bare land."
+  },
+  {
+    "t0": 65.84,
+    "t1": 67.58,
+    "text": "Omkar takes out one checklist for"
+  },
+  {
+    "t0": 67.58,
+    "t1": 70.3,
+    "text": "all three. Vaishali stops him gently."
+  },
+  {
+    "t0": 70.88,
+    "t1": 72.6,
+    "text": "These three are not the same"
+  },
+  {
+    "t0": 72.6,
+    "t1": 74.58,
+    "text": "kind of loan, she says, and"
+  },
+  {
+    "t0": 74.58,
+    "t1": 75.96,
+    "text": "today we see why."
+  },
+  {
+    "t0": 76.54,
+    "t1": 78.56,
+    "text": "Start with Sarang Pumps' first request:"
+  },
+  {
+    "t0": 78.98,
+    "t1": 80.56,
+    "text": "a one crore rupee term loan"
+  },
+  {
+    "t0": 80.56,
+    "t1": 82.04,
+    "text": "at twelve per cent for a"
+  },
+  {
+    "t0": 82.04,
+    "t1": 84.1,
+    "text": "new winding machine, to be repaid"
+  },
+  {
+    "t0": 84.1,
+    "t1": 87.26,
+    "text": "in four equal yearly instalments. The"
+  },
+  {
+    "t0": 87.26,
+    "t1": 89.32,
+    "text": "family puts in twenty-five lakh rupees"
+  },
+  {
+    "t0": 89.32,
+    "t1": 89.94,
+    "text": "of its own."
+  },
+  {
+    "t0": 90.44,
+    "t1": 92.82,
+    "text": "Omkar asks a natural beginner's question:"
+  },
+  {
+    "t0": 93.48,
+    "t1": 95.04,
+    "text": "if the machine costs more than"
+  },
+  {
+    "t0": 95.04,
+    "t1": 96.7,
+    "text": "the loan, can the bank relax,"
+  },
+  {
+    "t0": 96.7,
+    "t1": 98.46,
+    "text": "because it can always sell the"
+  },
+  {
+    "t0": 98.46,
+    "t1": 99.56,
+    "text": "machine if trouble hits?"
+  },
+  {
+    "t0": 100.18,
+    "t1": 102.7,
+    "text": "Vaishali shakes her head. A term"
+  },
+  {
+    "t0": 102.7,
+    "t1": 105.9,
+    "text": "loan funds fixed assets, land, buildings,"
+  },
+  {
+    "t0": 105.9,
+    "t1": 108.36,
+    "text": "or machinery, that stay bolted to"
+  },
+  {
+    "t0": 108.36,
+    "t1": 110.06,
+    "text": "the factory floor to produce goods"
+  },
+  {
+    "t0": 110.06,
+    "t1": 111.38,
+    "text": "year after year."
+  },
+  {
+    "t0": 112.02,
+    "t1": 114.26,
+    "text": "Careful here: the machine is never"
+  },
+  {
+    "t0": 114.26,
+    "t1": 116.44,
+    "text": "sold to repay the loan. The"
+  },
+  {
+    "t0": 116.44,
+    "t1": 118.64,
+    "text": "machine earns the money; you never"
+  },
+  {
+    "t0": 118.64,
+    "t1": 119.98,
+    "text": "sell the machine to pay the"
+  },
+  {
+    "t0": 119.98,
+    "t1": 120.2,
+    "text": "loan."
+  },
+  {
+    "t0": 120.7,
+    "t1": 122.94,
+    "text": "So what actually repays a term"
+  },
+  {
+    "t0": 122.94,
+    "t1": 125.96,
+    "text": "loan? Future cash accruals generated by"
+  },
+  {
+    "t0": 125.96,
+    "t1": 126.44,
+    "text": "the business."
+  },
+  {
+    "t0": 126.98,
+    "t1": 129.3,
+    "text": "In plain words, cash accruals equal"
+  },
+  {
+    "t0": 129.3,
+    "t1": 131.62,
+    "text": "net profit after tax, PAT for"
+  },
+  {
+    "t0": 131.62,
+    "t1": 133.36,
+    "text": "short, plus depreciation."
+  },
+  {
+    "t0": 134.04,
+    "t1": 136.02,
+    "text": "Why add depreciation back to net"
+  },
+  {
+    "t0": 136.02,
+    "t1": 138.98,
+    "text": "profit? Because depreciation is an accounting"
+  },
+  {
+    "t0": 138.98,
+    "t1": 141.2,
+    "text": "expense that lowered profit on paper,"
+  },
+  {
+    "t0": 141.52,
+    "t1": 143.76,
+    "text": "yet zero cash actually left the"
+  },
+  {
+    "t0": 143.76,
+    "t1": 144.72,
+    "text": "company's bank account."
+  },
+  {
+    "t0": 144.72,
+    "t1": 147.22,
+    "text": "One clean reminder for your notebook:"
+  },
+  {
+    "t0": 147.96,
+    "t1": 150.34,
+    "text": "cash accruals are strictly net profit"
+  },
+  {
+    "t0": 150.34,
+    "t1": 153.5,
+    "text": "plus depreciation: we add term-loan interest"
+  },
+  {
+    "t0": 153.5,
+    "t1": 155.34,
+    "text": "back only in the Debt Service"
+  },
+  {
+    "t0": 155.34,
+    "t1": 157.36,
+    "text": "Coverage Ratio next class."
+  },
+  {
+    "t0": 157.36,
+    "t1": 159.02,
+    "text": "Let us check Sarang Pumps' own"
+  },
+  {
+    "t0": 159.02,
+    "t1": 161.46,
+    "text": "accounts from our Kolhapur file: net"
+  },
+  {
+    "t0": 161.46,
+    "t1": 163.239,
+    "text": "profit after tax is one hundred"
+  },
+  {
+    "t0": 163.239,
+    "t1": 165.78,
+    "text": "fifty lakh rupees, and depreciation is"
+  },
+  {
+    "t0": 165.78,
+    "t1": 167.86,
+    "text": "eighty lakh rupees. What are its"
+  },
+  {
+    "t0": 167.86,
+    "t1": 169.17,
+    "text": "annual cash accruals?"
+  },
+  {
+    "t0": 176.39,
+    "t1": 178.48,
+    "text": "Add one hundred fifty and eighty:"
+  },
+  {
+    "t0": 178.48,
+    "t1": 181.148,
+    "text": "Sarang Pumps generates two hundred thirty"
+  },
+  {
+    "t0": 181.148,
+    "t1": 183.44,
+    "text": "lakh rupees of annual cash accruals"
+  },
+  {
+    "t0": 183.44,
+    "t1": 185.68,
+    "text": "to support its business and debt."
+  },
+  {
+    "t0": 186.14,
+    "t1": 188.28,
+    "text": "Now Tejal asks a practical question:"
+  },
+  {
+    "t0": 188.82,
+    "t1": 190.24,
+    "text": "the machine may take six months"
+  },
+  {
+    "t0": 190.24,
+    "t1": 192.5,
+    "text": "to arrive and settle, so can"
+  },
+  {
+    "t0": 192.5,
+    "t1": 194.54,
+    "text": "Sarang Pumps wait before it starts"
+  },
+  {
+    "t0": 194.54,
+    "t1": 195.32,
+    "text": "repaying the loan?"
+  },
+  {
+    "t0": 195.78,
+    "t1": 198.26,
+    "text": "That waiting time before principal repayment"
+  },
+  {
+    "t0": 198.26,
+    "t1": 201.2,
+    "text": "begins is called a moratorium, or"
+  },
+  {
+    "t0": 201.2,
+    "t1": 204.68,
+    "text": "repayment holiday, covering construction and initial"
+  },
+  {
+    "t0": 204.68,
+    "t1": 205.52,
+    "text": "stabilisation."
+  },
+  {
+    "t0": 206.04,
+    "t1": 207.6,
+    "text": "Careful here on a common exam"
+  },
+  {
+    "t0": 207.6,
+    "t1": 210.46,
+    "text": "mistake: a moratorium is not a"
+  },
+  {
+    "t0": 210.46,
+    "t1": 213.08,
+    "text": "gift of the interest. Moratorium pauses"
+  },
+  {
+    "t0": 213.08,
+    "t1": 215.52,
+    "text": "principal, never pauses interest."
+  },
+  {
+    "t0": 216.02,
+    "t1": 218.4,
+    "text": "Unless interest is separately funded under"
+  },
+  {
+    "t0": 218.4,
+    "t1": 220.74,
+    "text": "a special sanction, the borrower must"
+  },
+  {
+    "t0": 220.74,
+    "t1": 222.94,
+    "text": "still pay interest every month or"
+  },
+  {
+    "t0": 222.94,
+    "t1": 225.14,
+    "text": "quarter during the moratorium period."
+  },
+  {
+    "t0": 225.68,
+    "t1": 227.46,
+    "text": "Suppose the bank gives a six-month"
+  },
+  {
+    "t0": 227.46,
+    "t1": 229.4,
+    "text": "moratorium on the one crore rupee"
+  },
+  {
+    "t0": 229.4,
+    "t1": 231.52,
+    "text": "loan, with simple interest at twelve"
+  },
+  {
+    "t0": 231.52,
+    "t1": 233.08,
+    "text": "per cent a year. How much"
+  },
+  {
+    "t0": 233.08,
+    "t1": 235.26,
+    "text": "interest falls due every month, and"
+  },
+  {
+    "t0": 235.26,
+    "t1": 236.74,
+    "text": "how much over the six months?"
+  },
+  {
+    "t0": 247.28,
+    "t1": 249.54,
+    "text": "On your basic calculator, one crore"
+  },
+  {
+    "t0": 249.54,
+    "t1": 251.676,
+    "text": "is one hundred lakh. Type one"
+  },
+  {
+    "t0": 251.676,
+    "t1": 254.88,
+    "text": "hundred, multiply by twelve, press per"
+  },
+  {
+    "t0": 254.88,
+    "t1": 256.68,
+    "text": "cent: twelve lakh rupees for a"
+  },
+  {
+    "t0": 256.68,
+    "t1": 259.04,
+    "text": "year. Divide by twelve: one lakh"
+  },
+  {
+    "t0": 259.04,
+    "t1": 261.5,
+    "text": "rupees every month. Over six months"
+  },
+  {
+    "t0": 261.88,
+    "t1": 263.6,
+    "text": "that is six lakh rupees, while"
+  },
+  {
+    "t0": 263.6,
+    "t1": 264.96,
+    "text": "no principal is repaid."
+  },
+  {
+    "t0": 265.48,
+    "t1": 267.54,
+    "text": "Once the moratorium ends, how can"
+  },
+  {
+    "t0": 267.54,
+    "t1": 269.98,
+    "text": "the principal be repaid? Banks match"
+  },
+  {
+    "t0": 269.98,
+    "t1": 272.0,
+    "text": "the repayment schedule to the borrower's"
+  },
+  {
+    "t0": 272.0,
+    "t1": 272.56,
+    "text": "cash flow."
+  },
+  {
+    "t0": 272.96,
+    "t1": 275.12,
+    "text": "The simplest method is equal principal"
+  },
+  {
+    "t0": 275.12,
+    "t1": 277.6,
+    "text": "instalments plus interest on the reducing"
+  },
+  {
+    "t0": 277.6,
+    "t1": 281.22,
+    "text": "balance, or Equated Monthly Instalments, EMI"
+  },
+  {
+    "t0": 281.22,
+    "t1": 283.58,
+    "text": "for short, where every monthly payment"
+  },
+  {
+    "t0": 283.58,
+    "t1": 284.46,
+    "text": "is identical."
+  },
+  {
+    "t0": 285.02,
+    "t1": 286.5,
+    "text": "When a new project ramps up"
+  },
+  {
+    "t0": 286.5,
+    "t1": 289.28,
+    "text": "slowly, banks often use step-up or"
+  },
+  {
+    "t0": 289.28,
+    "t1": 292.32,
+    "text": "ballooning instalments: smaller principal payments in"
+  },
+  {
+    "t0": 292.32,
+    "t1": 294.6,
+    "text": "early years and larger payments once"
+  },
+  {
+    "t0": 294.6,
+    "t1": 295.96,
+    "text": "full production kicks in."
+  },
+  {
+    "t0": 295.96,
+    "t1": 298.64,
+    "text": "Alongside repayment, the bank takes a"
+  },
+  {
+    "t0": 298.64,
+    "t1": 301.56,
+    "text": "margin, the promoter's own contribution, and"
+  },
+  {
+    "t0": 301.56,
+    "t1": 303.8,
+    "text": "primary security over the fixed assets,"
+  },
+  {
+    "t0": 304.2,
+    "t1": 305.9,
+    "text": "such as hypothecation of the machine,"
+  },
+  {
+    "t0": 305.9,
+    "t1": 307.96,
+    "text": "or a mortgage where land and"
+  },
+  {
+    "t0": 307.96,
+    "t1": 309.02,
+    "text": "a building are financed."
+  },
+  {
+    "t0": 309.64,
+    "t1": 311.08,
+    "text": "When must the promoter bring that"
+  },
+  {
+    "t0": 311.08,
+    "t1": 313.92,
+    "text": "money? Banks accept three ways. All"
+  },
+  {
+    "t0": 313.92,
+    "t1": 315.48,
+    "text": "of it before the bank gives"
+  },
+  {
+    "t0": 315.48,
+    "t1": 317.8,
+    "text": "a rupee. Or about half first,"
+  },
+  {
+    "t0": 317.8,
+    "t1": 319.94,
+    "text": "and the rest in stages. Or"
+  },
+  {
+    "t0": 319.94,
+    "t1": 321.38,
+    "text": "side by side with the loan,"
+  },
+  {
+    "t0": 321.64,
+    "t1": 323.16,
+    "text": "in the same proportion from the"
+  },
+  {
+    "t0": 323.16,
+    "t1": 323.7,
+    "text": "first day."
+  },
+  {
+    "t0": 323.7,
+    "t1": 325.56,
+    "text": "So if an exam question asks"
+  },
+  {
+    "t0": 325.56,
+    "t1": 327.86,
+    "text": "which timing banks allow, and one"
+  },
+  {
+    "t0": 327.86,
+    "t1": 329.88,
+    "text": "option says any of these, pick"
+  },
+  {
+    "t0": 329.88,
+    "t1": 330.66,
+    "text": "that option."
+  },
+  {
+    "t0": 331.2,
+    "t1": 332.7,
+    "text": "Remember too that a term or"
+  },
+  {
+    "t0": 332.7,
+    "t1": 334.78,
+    "text": "project loan is not restricted to"
+  },
+  {
+    "t0": 334.78,
+    "t1": 337.5,
+    "text": "companies alone. A proprietor, a partnership,"
+  },
+  {
+    "t0": 337.88,
+    "t1": 339.98,
+    "text": "a trust, any business entity can"
+  },
+  {
+    "t0": 339.98,
+    "t1": 341.88,
+    "text": "get one, if the project itself"
+  },
+  {
+    "t0": 341.88,
+    "t1": 342.56,
+    "text": "is sound."
+  },
+  {
+    "t0": 343.44,
+    "t1": 345.66,
+    "text": "Finally, Vaishali reminds Omkar about the"
+  },
+  {
+    "t0": 345.66,
+    "t1": 348.1,
+    "text": "bank's own balance sheet: when a"
+  },
+  {
+    "t0": 348.1,
+    "t1": 350.12,
+    "text": "bank funds a four-year term loan"
+  },
+  {
+    "t0": 350.12,
+    "t1": 353.04,
+    "text": "using one-year customer deposits, it faces"
+  },
+  {
+    "t0": 353.04,
+    "t1": 357.28,
+    "text": "Asset-Liability Mismatch, ALM for short, so"
+  },
+  {
+    "t0": 357.28,
+    "t1": 359.9,
+    "text": "long-term pricing and liquidity must be"
+  },
+  {
+    "t0": 359.9,
+    "t1": 360.82,
+    "text": "managed carefully."
+  },
+  {
+    "t0": 361.44,
+    "t1": 363.76,
+    "text": "Now Vaishali opens Sarang Pumps' second"
+  },
+  {
+    "t0": 363.76,
+    "t1": 366.36,
+    "text": "request. Mr. Mohite wants to import"
+  },
+  {
+    "t0": 366.36,
+    "t1": 368.82,
+    "text": "one precision testing machine from Germany"
+  },
+  {
+    "t0": 368.82,
+    "t1": 370.82,
+    "text": "costing one hundred lakh rupees."
+  },
+  {
+    "t0": 371.3,
+    "t1": 372.969,
+    "text": "Instead of paying all one hundred"
+  },
+  {
+    "t0": 372.969,
+    "t1": 375.46,
+    "text": "lakh rupees upfront, the German supplier"
+  },
+  {
+    "t0": 375.46,
+    "t1": 377.06,
+    "text": "agrees to take ten per cent"
+  },
+  {
+    "t0": 377.06,
+    "t1": 379.06,
+    "text": "down payment today and collect the"
+  },
+  {
+    "t0": 379.06,
+    "t1": 381.36,
+    "text": "remaining ninety lakh rupees over three"
+  },
+  {
+    "t0": 381.36,
+    "t1": 385.38,
+    "text": "annual instalments: provided Bhima Bank guarantees"
+  },
+  {
+    "t0": 385.38,
+    "t1": 386.9,
+    "text": "every instalment."
+  },
+  {
+    "t0": 386.9,
+    "t1": 388.86,
+    "text": "That bank promise is called a"
+  },
+  {
+    "t0": 388.86,
+    "t1": 391.96,
+    "text": "Deferred Payment Guarantee, DPG for short."
+  },
+  {
+    "t0": 392.58,
+    "t1": 394.08,
+    "text": "Let us pause and ask the"
+  },
+  {
+    "t0": 394.08,
+    "t1": 396.32,
+    "text": "single most tested question on this"
+  },
+  {
+    "t0": 396.32,
+    "t1": 398.62,
+    "text": "topic: what is the main difference"
+  },
+  {
+    "t0": 398.62,
+    "t1": 400.52,
+    "text": "between a direct term loan and"
+  },
+  {
+    "t0": 400.52,
+    "t1": 401.88,
+    "text": "a Deferred Payment Guarantee?"
+  },
+  {
+    "t0": 407.4,
+    "t1": 409.62,
+    "text": "Outlay of funds. In a term"
+  },
+  {
+    "t0": 409.62,
+    "t1": 411.56,
+    "text": "loan, the bank pays cash out"
+  },
+  {
+    "t0": 411.56,
+    "t1": 413.4,
+    "text": "on day one; in a Deferred"
+  },
+  {
+    "t0": 413.4,
+    "t1": 415.74,
+    "text": "Payment Guarantee, no cash leaves the"
+  },
+  {
+    "t0": 415.74,
+    "t1": 417.34,
+    "text": "bank on day one: it is"
+  },
+  {
+    "t0": 417.34,
+    "t1": 419.84,
+    "text": "a non-fund-based contingent liability."
+  },
+  {
+    "t0": 420.48,
+    "t1": 422.56,
+    "text": "Omkar looks relieved and says that"
+  },
+  {
+    "t0": 422.56,
+    "t1": 424.6,
+    "text": "since no cash leaves today, he"
+  },
+  {
+    "t0": 424.6,
+    "t1": 426.04,
+    "text": "can clear it quickly like a"
+  },
+  {
+    "t0": 426.04,
+    "t1": 427.46,
+    "text": "routine performance guarantee."
+  },
+  {
+    "t0": 428.04,
+    "t1": 430.22,
+    "text": "Vaishali stops his hand. Why must"
+  },
+  {
+    "t0": 430.22,
+    "t1": 432.06,
+    "text": "a bank appraise a Deferred Payment"
+  },
+  {
+    "t0": 432.06,
+    "t1": 434.06,
+    "text": "Guarantee as carefully as a Term"
+  },
+  {
+    "t0": 434.06,
+    "t1": 434.26,
+    "text": "Loan?"
+  },
+  {
+    "t0": 441.68,
+    "t1": 443.48,
+    "text": "Both pay for fixed assets over"
+  },
+  {
+    "t0": 443.48,
+    "t1": 445.9,
+    "text": "several years. And a bank guarantee"
+  },
+  {
+    "t0": 445.9,
+    "t1": 448.64,
+    "text": "is unconditional. When the supplier claims,"
+  },
+  {
+    "t0": 449.06,
+    "t1": 450.54,
+    "text": "RBI wants the bank to pay"
+  },
+  {
+    "t0": 450.54,
+    "t1": 453.22,
+    "text": "at once, without argument. If the"
+  },
+  {
+    "t0": 453.22,
+    "t1": 455.56,
+    "text": "buyer misses even one instalment, the"
+  },
+  {
+    "t0": 455.56,
+    "t1": 456.16,
+    "text": "bank pays."
+  },
+  {
+    "t0": 456.66,
+    "t1": 458.82,
+    "text": "The moment the buyer defaults, a"
+  },
+  {
+    "t0": 458.82,
+    "t1": 461.24,
+    "text": "non-fund guarantee turns into a funded"
+  },
+  {
+    "t0": 461.24,
+    "t1": 463.88,
+    "text": "cash outlay. No cash leaves today,"
+  },
+  {
+    "t0": 464.48,
+    "t1": 466.12,
+    "text": "full cash leaves on default."
+  },
+  {
+    "t0": 466.7,
+    "t1": 469.14,
+    "text": "Therefore, before issuing a Deferred Payment"
+  },
+  {
+    "t0": 469.14,
+    "t1": 471.8,
+    "text": "Guarantee, Bhima Bank must check cash"
+  },
+  {
+    "t0": 471.8,
+    "t1": 475.56,
+    "text": "accruals, promoter margin, fixed-asset security, its"
+  },
+  {
+    "t0": 475.56,
+    "t1": 477.3,
+    "text": "own lending limit for one borrower,"
+  },
+  {
+    "t0": 477.68,
+    "t1": 479.78,
+    "text": "and ALM: just like a Term"
+  },
+  {
+    "t0": 479.78,
+    "t1": 480.02,
+    "text": "Loan."
+  },
+  {
+    "t0": 480.52,
+    "t1": 482.8,
+    "text": "Also notice a neat structural feature:"
+  },
+  {
+    "t0": 483.3,
+    "t1": 485.88,
+    "text": "unlike a revolving cash-credit limit, the"
+  },
+  {
+    "t0": 485.88,
+    "t1": 488.02,
+    "text": "bank's liability under a Deferred Payment"
+  },
+  {
+    "t0": 488.02,
+    "t1": 490.66,
+    "text": "Guarantee shrinks step by step as"
+  },
+  {
+    "t0": 490.66,
+    "t1": 492.72,
+    "text": "each instalment is paid on time."
+  },
+  {
+    "t0": 493.3,
+    "t1": 494.8,
+    "text": "Let us work out Sarang Pumps'"
+  },
+  {
+    "t0": 494.8,
+    "t1": 497.46,
+    "text": "German machine instalment by instalment on"
+  },
+  {
+    "t0": 497.46,
+    "t1": 498.62,
+    "text": "your basic calculator."
+  },
+  {
+    "t0": 499.16,
+    "t1": 500.897,
+    "text": "Total machine cost is one hundred"
+  },
+  {
+    "t0": 500.897,
+    "t1": 503.4,
+    "text": "lakh rupees. Sarang Pumps pays ten"
+  },
+  {
+    "t0": 503.4,
+    "t1": 505.36,
+    "text": "per cent down payment upfront, which"
+  },
+  {
+    "t0": 505.36,
+    "t1": 507.448,
+    "text": "is ten lakh rupees, leaving ninety"
+  },
+  {
+    "t0": 507.448,
+    "t1": 509.32,
+    "text": "lakh rupees as deferred principal."
+  },
+  {
+    "t0": 509.64,
+    "t1": 511.68,
+    "text": "That ninety lakh rupees is payable"
+  },
+  {
+    "t0": 511.68,
+    "t1": 514.7,
+    "text": "in three equal annual principal instalments,"
+  },
+  {
+    "t0": 515.34,
+    "t1": 517.548,
+    "text": "ninety divided by three is thirty"
+  },
+  {
+    "t0": 517.548,
+    "t1": 519.54,
+    "text": "lakh rupees of principal each year,"
+  },
+  {
+    "t0": 520.0,
+    "t1": 521.92,
+    "text": "plus ten per cent per annum"
+  },
+  {
+    "t0": 521.92,
+    "t1": 524.0,
+    "text": "simple interest on the reducing balance."
+  },
+  {
+    "t0": 524.7,
+    "t1": 526.38,
+    "text": "Let us compute Year One together."
+  },
+  {
+    "t0": 526.96,
+    "t1": 528.88,
+    "text": "Outstanding principal at the start of"
+  },
+  {
+    "t0": 528.88,
+    "t1": 530.88,
+    "text": "Year One is ninety lakh rupees."
+  },
+  {
+    "t0": 531.36,
+    "t1": 534.04,
+    "text": "Type ninety, multiply by ten, press"
+  },
+  {
+    "t0": 534.04,
+    "t1": 536.44,
+    "text": "per cent: Year One interest is"
+  },
+  {
+    "t0": 536.44,
+    "t1": 537.5,
+    "text": "nine lakh rupees."
+  },
+  {
+    "t0": 537.94,
+    "t1": 539.74,
+    "text": "Add thirty lakh rupees of principal"
+  },
+  {
+    "t0": 539.74,
+    "t1": 541.72,
+    "text": "and nine lakh rupees of interest:"
+  },
+  {
+    "t0": 542.3,
+    "t1": 544.733,
+    "text": "Year One total instalment is thirty-nine"
+  },
+  {
+    "t0": 544.733,
+    "t1": 546.98,
+    "text": "lakh rupees, and the remaining principal"
+  },
+  {
+    "t0": 546.98,
+    "t1": 549.18,
+    "text": "drops from ninety to sixty lakh"
+  },
+  {
+    "t0": 549.18,
+    "t1": 549.62,
+    "text": "rupees."
+  },
+  {
+    "t0": 549.62,
+    "t1": 551.98,
+    "text": "Now you compute Year Two and"
+  },
+  {
+    "t0": 551.98,
+    "t1": 554.08,
+    "text": "Year Three, plus the bank's total"
+  },
+  {
+    "t0": 554.08,
+    "t1": 557.22,
+    "text": "initial DPG liability covering both principal"
+  },
+  {
+    "t0": 557.22,
+    "t1": 558.2,
+    "text": "and interest."
+  },
+  {
+    "t0": 598.72,
+    "t1": 600.72,
+    "text": "In Year Two, interest is ten"
+  },
+  {
+    "t0": 600.72,
+    "t1": 602.44,
+    "text": "per cent of sixty lakh rupees,"
+  },
+  {
+    "t0": 602.68,
+    "t1": 604.68,
+    "text": "which is six lakh rupees; add"
+  },
+  {
+    "t0": 604.68,
+    "t1": 606.62,
+    "text": "thirty lakh rupees principal to get"
+  },
+  {
+    "t0": 606.62,
+    "t1": 609.34,
+    "text": "thirty-six lakh rupees, leaving thirty lakh"
+  },
+  {
+    "t0": 609.34,
+    "t1": 610.28,
+    "text": "rupees outstanding."
+  },
+  {
+    "t0": 610.84,
+    "t1": 612.9,
+    "text": "In Year Three, interest is ten"
+  },
+  {
+    "t0": 612.9,
+    "t1": 614.6,
+    "text": "per cent of thirty lakh rupees,"
+  },
+  {
+    "t0": 614.82,
+    "t1": 616.78,
+    "text": "which is three lakh rupees; add"
+  },
+  {
+    "t0": 616.78,
+    "t1": 618.7,
+    "text": "thirty lakh rupees principal to get"
+  },
+  {
+    "t0": 618.7,
+    "t1": 621.22,
+    "text": "thirty-three lakh rupees, bringing the balance"
+  },
+  {
+    "t0": 621.22,
+    "t1": 621.84,
+    "text": "to zero."
+  },
+  {
+    "t0": 622.38,
+    "t1": 625.54,
+    "text": "Add all three guaranteed instalments: thirty-nine"
+  },
+  {
+    "t0": 625.54,
+    "t1": 628.781,
+    "text": "plus thirty-six plus thirty-three equals one"
+  },
+  {
+    "t0": 628.781,
+    "t1": 631.14,
+    "text": "hundred eight lakh rupees of total"
+  },
+  {
+    "t0": 631.14,
+    "t1": 632.72,
+    "text": "initial DPG liability."
+  },
+  {
+    "t0": 633.32,
+    "t1": 635.28,
+    "text": "Double-check it a second way: total"
+  },
+  {
+    "t0": 635.28,
+    "t1": 637.84,
+    "text": "principal is ninety lakh rupees, total"
+  },
+  {
+    "t0": 637.84,
+    "t1": 640.18,
+    "text": "interest is nine plus six plus"
+  },
+  {
+    "t0": 640.18,
+    "t1": 642.46,
+    "text": "three which is eighteen lakh rupees,"
+  },
+  {
+    "t0": 642.86,
+    "t1": 645.152,
+    "text": "and ninety plus eighteen equals one"
+  },
+  {
+    "t0": 645.152,
+    "t1": 646.72,
+    "text": "hundred eight lakh rupees."
+  },
+  {
+    "t0": 647.014,
+    "t1": 649.574,
+    "text": "Now Vaishali places Sarang Pumps' folder"
+  },
+  {
+    "t0": 649.574,
+    "t1": 651.834,
+    "text": "beside the thick proposal from Varna"
+  },
+  {
+    "t0": 651.834,
+    "t1": 654.134,
+    "text": "Paper Mills, which wants forty crore"
+  },
+  {
+    "t0": 654.134,
+    "t1": 656.774,
+    "text": "rupees to build a brand-new greenfield"
+  },
+  {
+    "t0": 656.774,
+    "t1": 658.814,
+    "text": "paper mill from bare land."
+  },
+  {
+    "t0": 658.814,
+    "t1": 661.434,
+    "text": "Both want long-term money, yet bankers"
+  },
+  {
+    "t0": 661.434,
+    "t1": 663.534,
+    "text": "use two distinct names for what"
+  },
+  {
+    "t0": 663.534,
+    "t1": 665.834,
+    "text": "happens next: Term Loan Appraisal on"
+  },
+  {
+    "t0": 665.834,
+    "t1": 668.074,
+    "text": "the left, and Project Appraisal on"
+  },
+  {
+    "t0": 668.074,
+    "t1": 668.474,
+    "text": "the right."
+  },
+  {
+    "t0": 669.154,
+    "t1": 670.914,
+    "text": "Let us name and understand Term"
+  },
+  {
+    "t0": 670.914,
+    "t1": 673.074,
+    "text": "Loan Appraisal first. It is used"
+  },
+  {
+    "t0": 673.074,
+    "t1": 675.654,
+    "text": "when an existing, running business, like"
+  },
+  {
+    "t0": 675.654,
+    "t1": 678.374,
+    "text": "Sarang Pumps, buys an individual fixed"
+  },
+  {
+    "t0": 678.374,
+    "t1": 680.814,
+    "text": "asset, such as one shed, one"
+  },
+  {
+    "t0": 680.814,
+    "t1": 682.514,
+    "text": "machine, or a delivery van."
+  },
+  {
+    "t0": 683.074,
+    "t1": 684.794,
+    "text": "Why is Term Loan Appraisal narrower"
+  },
+  {
+    "t0": 684.794,
+    "t1": 687.194,
+    "text": "in scope? Because the business already"
+  },
+  {
+    "t0": 687.194,
+    "t1": 689.554,
+    "text": "exists: its product sells in the"
+  },
+  {
+    "t0": 689.554,
+    "t1": 691.894,
+    "text": "market, its factory runs, and its"
+  },
+  {
+    "t0": 691.894,
+    "t1": 694.354,
+    "text": "audited balance sheets already prove what"
+  },
+  {
+    "t0": 694.354,
+    "t1": 695.454,
+    "text": "the management can do."
+  },
+  {
+    "t0": 695.454,
+    "t1": 697.854,
+    "text": "So in Term Loan Appraisal, the"
+  },
+  {
+    "t0": 697.854,
+    "t1": 700.374,
+    "text": "banker focuses mainly on the existing"
+  },
+  {
+    "t0": 700.374,
+    "t1": 704.114,
+    "text": "firm's historical financials, cash accruals, existing"
+  },
+  {
+    "t0": 704.114,
+    "t1": 707.074,
+    "text": "debt level, repayment capacity, and security"
+  },
+  {
+    "t0": 707.074,
+    "t1": 708.214,
+    "text": "for the new asset."
+  },
+  {
+    "t0": 708.834,
+    "t1": 710.114,
+    "text": "Now look at Varna Paper Mills"
+  },
+  {
+    "t0": 710.114,
+    "t1": 711.814,
+    "text": "on the right. There is no"
+  },
+  {
+    "t0": 711.814,
+    "t1": 714.394,
+    "text": "existing mill, no past sales ledger,"
+  },
+  {
+    "t0": 714.634,
+    "t1": 716.874,
+    "text": "and no proven cash flow: only"
+  },
+  {
+    "t0": 716.874,
+    "t1": 718.454,
+    "text": "blueprints and projections."
+  },
+  {
+    "t0": 718.454,
+    "t1": 721.734,
+    "text": "Under RBI's project finance rules, a"
+  },
+  {
+    "t0": 721.734,
+    "t1": 724.134,
+    "text": "project finance exposure is one where"
+  },
+  {
+    "t0": 724.134,
+    "t1": 725.974,
+    "text": "at least fifty-one per cent of"
+  },
+  {
+    "t0": 725.974,
+    "t1": 728.234,
+    "text": "repayment must come from the future"
+  },
+  {
+    "t0": 728.234,
+    "t1": 729.834,
+    "text": "cash flows of the new project"
+  },
+  {
+    "t0": 729.834,
+    "t1": 730.314,
+    "text": "itself."
+  },
+  {
+    "t0": 730.814,
+    "t1": 732.634,
+    "text": "That is why a greenfield project"
+  },
+  {
+    "t0": 732.634,
+    "t1": 734.914,
+    "text": "or a major expansion demands a"
+  },
+  {
+    "t0": 734.914,
+    "t1": 737.453,
+    "text": "full Project Appraisal: a three hundred"
+  },
+  {
+    "t0": 737.453,
+    "t1": 740.014,
+    "text": "sixty degree feasibility study built on"
+  },
+  {
+    "t0": 740.014,
+    "t1": 741.334,
+    "text": "four formal pillars."
+  },
+  {
+    "t0": 741.814,
+    "t1": 744.474,
+    "text": "The first is technical feasibility. Will"
+  },
+  {
+    "t0": 744.474,
+    "t1": 746.474,
+    "text": "the technology work? Is the place"
+  },
+  {
+    "t0": 746.474,
+    "t1": 749.374,
+    "text": "right? Are land, power, water and"
+  },
+  {
+    "t0": 749.374,
+    "t1": 751.734,
+    "text": "raw material really available, and can"
+  },
+  {
+    "t0": 751.734,
+    "t1": 753.354,
+    "text": "it be built in time? A"
+  },
+  {
+    "t0": 753.354,
+    "t1": 755.474,
+    "text": "paper mill without water is only"
+  },
+  {
+    "t0": 755.474,
+    "t1": 756.014,
+    "text": "a building."
+  },
+  {
+    "t0": 756.654,
+    "t1": 759.034,
+    "text": "The second is market viability. Will"
+  },
+  {
+    "t0": 759.034,
+    "t1": 760.714,
+    "text": "people buy this paper at this"
+  },
+  {
+    "t0": 760.714,
+    "t1": 762.394,
+    "text": "price, and how much can the"
+  },
+  {
+    "t0": 762.394,
+    "t1": 764.334,
+    "text": "mill sell? And if sales fall"
+  },
+  {
+    "t0": 764.334,
+    "t1": 765.834,
+    "text": "or costs go up a little,"
+  },
+  {
+    "t0": 766.234,
+    "t1": 768.234,
+    "text": "does it still survive? That last"
+  },
+  {
+    "t0": 768.234,
+    "t1": 770.354,
+    "text": "test is called sensitivity analysis."
+  },
+  {
+    "t0": 770.974,
+    "t1": 773.594,
+    "text": "The third is managerial competence. Can"
+  },
+  {
+    "t0": 773.594,
+    "t1": 775.374,
+    "text": "these people build and run a"
+  },
+  {
+    "t0": 775.374,
+    "t1": 777.254,
+    "text": "forty crore rupee mill? We look"
+  },
+  {
+    "t0": 777.254,
+    "t1": 779.534,
+    "text": "at their honesty, their experience and"
+  },
+  {
+    "t0": 779.534,
+    "t1": 780.034,
+    "text": "their team."
+  },
+  {
+    "t0": 780.534,
+    "t1": 783.054,
+    "text": "The fourth is financial viability. What"
+  },
+  {
+    "t0": 783.054,
+    "t1": 784.934,
+    "text": "will the whole project cost, and"
+  },
+  {
+    "t0": 784.934,
+    "t1": 786.134,
+    "text": "how much of it is debt?"
+  },
+  {
+    "t0": 786.494,
+    "t1": 787.754,
+    "text": "And does it pass the three"
+  },
+  {
+    "t0": 787.754,
+    "t1": 789.614,
+    "text": "tests of our next class: the"
+  },
+  {
+    "t0": 789.614,
+    "t1": 791.894,
+    "text": "Debt Service Coverage Ratio, Net Present"
+  },
+  {
+    "t0": 791.894,
+    "t1": 793.694,
+    "text": "Value and the Internal Rate of"
+  },
+  {
+    "t0": 793.694,
+    "t1": 794.034,
+    "text": "Return?"
+  },
+  {
+    "t0": 794.434,
+    "t1": 796.154,
+    "text": "Two numbers bankers like to see:"
+  },
+  {
+    "t0": 796.414,
+    "t1": 798.614,
+    "text": "a debt-to-equity ratio not above two"
+  },
+  {
+    "t0": 798.614,
+    "t1": 800.674,
+    "text": "to one, and a DSCR around"
+  },
+  {
+    "t0": 800.674,
+    "t1": 802.294,
+    "text": "one and a half. For big"
+  },
+  {
+    "t0": 802.294,
+    "t1": 804.714,
+    "text": "infrastructure they accept more debt, often"
+  },
+  {
+    "t0": 804.714,
+    "t1": 806.374,
+    "text": "three to one. This is banking"
+  },
+  {
+    "t0": 806.374,
+    "t1": 808.294,
+    "text": "habit, not an RBI rule."
+  },
+  {
+    "t0": 808.734,
+    "t1": 810.514,
+    "text": "One Government scheme can lift a"
+  },
+  {
+    "t0": 810.514,
+    "t1": 812.794,
+    "text": "factory's numbers, so it belongs here."
+  },
+  {
+    "t0": 813.134,
+    "t1": 816.594,
+    "text": "The Production Linked Incentive scheme, PLI"
+  },
+  {
+    "t0": 816.594,
+    "t1": 818.674,
+    "text": "for short. A factory that makes"
+  },
+  {
+    "t0": 818.674,
+    "t1": 821.034,
+    "text": "phones or medicines sells more than"
+  },
+  {
+    "t0": 821.034,
+    "t1": 822.634,
+    "text": "before, and gets a part of"
+  },
+  {
+    "t0": 822.634,
+    "t1": 824.394,
+    "text": "the extra sales as a reward."
+  },
+  {
+    "t0": 824.834,
+    "t1": 826.514,
+    "text": "In a bank the same three"
+  },
+  {
+    "t0": 826.514,
+    "t1": 828.274,
+    "text": "letters mean the staff's bonus."
+  },
+  {
+    "t0": 828.274,
+    "t1": 831.574,
+    "text": "PLI covers fourteen sectors of manufacturing,"
+  },
+  {
+    "t0": 831.954,
+    "t1": 833.434,
+    "text": "and the Government has set aside"
+  },
+  {
+    "t0": 833.434,
+    "t1": 835.558,
+    "text": "about one point nine seven lakh"
+  },
+  {
+    "t0": 835.558,
+    "t1": 836.814,
+    "text": "crore rupees for it."
+  },
+  {
+    "t0": 837.274,
+    "t1": 839.094,
+    "text": "Back to our four pillars. Where"
+  },
+  {
+    "t0": 839.094,
+    "t1": 841.874,
+    "text": "do break-even and sensitivity analysis sit?"
+  },
+  {
+    "t0": 842.314,
+    "t1": 844.694,
+    "text": "In financial appraisal. They use the"
+  },
+  {
+    "t0": 844.694,
+    "t1": 846.554,
+    "text": "sales figures of the commercial side,"
+  },
+  {
+    "t0": 846.774,
+    "t1": 848.214,
+    "text": "but they are never part of"
+  },
+  {
+    "t0": 848.214,
+    "t1": 849.174,
+    "text": "technical feasibility."
+  },
+  {
+    "t0": 849.834,
+    "t1": 851.674,
+    "text": "Hold the contrast in one clean"
+  },
+  {
+    "t0": 851.674,
+    "t1": 854.514,
+    "text": "line: existing firm buying one asset"
+  },
+  {
+    "t0": 854.514,
+    "t1": 857.314,
+    "text": "means Term Loan Appraisal; brand-new mill"
+  },
+  {
+    "t0": 857.314,
+    "t1": 860.354,
+    "text": "from scratch means four-pillar Project Appraisal."
+  },
+  {
+    "t0": 860.834,
+    "t1": 862.834,
+    "text": "Put another way: a Project Appraisal"
+  },
+  {
+    "t0": 862.834,
+    "t1": 864.654,
+    "text": "usually ends in a Term Loan,"
+  },
+  {
+    "t0": 864.974,
+    "t1": 866.734,
+    "text": "but not every Term Loan needs"
+  },
+  {
+    "t0": 866.734,
+    "t1": 868.994,
+    "text": "a full greenfield Project Appraisal."
+  },
+  {
+    "t0": 869.554,
+    "t1": 870.954,
+    "text": "Quick desk check before our case"
+  },
+  {
+    "t0": 870.954,
+    "t1": 873.514,
+    "text": "study: an established bakery with ten"
+  },
+  {
+    "t0": 873.514,
+    "t1": 875.614,
+    "text": "years of audited profits wants a"
+  },
+  {
+    "t0": 875.614,
+    "t1": 877.554,
+    "text": "twenty-five lakh rupee term loan to"
+  },
+  {
+    "t0": 877.554,
+    "t1": 879.594,
+    "text": "buy one new oven. Does it"
+  },
+  {
+    "t0": 879.594,
+    "t1": 882.014,
+    "text": "need a full four-pillar greenfield Project"
+  },
+  {
+    "t0": 882.014,
+    "t1": 884.274,
+    "text": "Appraisal or a standalone Term Loan"
+  },
+  {
+    "t0": 884.274,
+    "t1": 884.754,
+    "text": "Appraisal?"
+  },
+  {
+    "t0": 890.334,
+    "t1": 892.714,
+    "text": "A standalone Term Loan Appraisal, because"
+  },
+  {
+    "t0": 892.714,
+    "t1": 895.594,
+    "text": "the bakery's market, technology, and management"
+  },
+  {
+    "t0": 895.594,
+    "t1": 898.374,
+    "text": "are already proven: the bank focuses"
+  },
+  {
+    "t0": 898.374,
+    "t1": 900.854,
+    "text": "on its cash accruals, leverage, and"
+  },
+  {
+    "t0": 900.854,
+    "t1": 901.394,
+    "text": "security."
+  },
+  {
+    "t0": 902.034,
+    "t1": 903.554,
+    "text": "Let us move to Vashishti Bank"
+  },
+  {
+    "t0": 903.554,
+    "t1": 905.894,
+    "text": "in Chiplun, where Senior Credit Manager"
+  },
+  {
+    "t0": 905.894,
+    "t1": 908.614,
+    "text": "Shrikant and Credit Analyst Roshni are"
+  },
+  {
+    "t0": 908.614,
+    "t1": 910.494,
+    "text": "reviewing two files before lunch."
+  },
+  {
+    "t0": 910.494,
+    "t1": 912.934,
+    "text": "File One is Lote Auto Parts,"
+  },
+  {
+    "t0": 913.254,
+    "t1": 916.194,
+    "text": "a profitable ten-year-old manufacturer with net"
+  },
+  {
+    "t0": 916.194,
+    "t1": 918.274,
+    "text": "profit after tax of fifty-five lakh"
+  },
+  {
+    "t0": 918.274,
+    "t1": 920.754,
+    "text": "rupees, depreciation of twenty-five lakh rupees,"
+  },
+  {
+    "t0": 920.754,
+    "t1": 923.746,
+    "text": "and existing term-loan interest of twelve"
+  },
+  {
+    "t0": 923.746,
+    "t1": 924.681,
+    "text": "lakh rupees."
+  },
+  {
+    "t0": 924.681,
+    "t1": 926.574,
+    "text": "Lote Auto Parts wants a Deferred"
+  },
+  {
+    "t0": 926.574,
+    "t1": 928.731,
+    "text": "Payment Guarantee to import a two"
+  },
+  {
+    "t0": 928.731,
+    "t1": 930.934,
+    "text": "hundred lakh rupee robotic welder on"
+  },
+  {
+    "t0": 930.934,
+    "t1": 933.214,
+    "text": "supplier credit: fifteen per cent down"
+  },
+  {
+    "t0": 933.214,
+    "t1": 935.214,
+    "text": "payment, with the balance in four"
+  },
+  {
+    "t0": 935.214,
+    "t1": 938.314,
+    "text": "equal half-yearly principal instalments and eight"
+  },
+  {
+    "t0": 938.314,
+    "t1": 939.974,
+    "text": "per cent per annum simple interest,"
+  },
+  {
+    "t0": 940.394,
+    "t1": 942.074,
+    "text": "four per cent per half-year, on"
+  },
+  {
+    "t0": 942.074,
+    "t1": 943.114,
+    "text": "the reducing balance."
+  },
+  {
+    "t0": 943.774,
+    "t1": 945.814,
+    "text": "File Two is Greenleaf Paper Mills,"
+  },
+  {
+    "t0": 946.214,
+    "t1": 948.554,
+    "text": "a brand-new company seeking forty crore"
+  },
+  {
+    "t0": 948.554,
+    "t1": 950.774,
+    "text": "rupees of total project funding at"
+  },
+  {
+    "t0": 950.774,
+    "t1": 953.554,
+    "text": "a three-to-one debt-to-equity ratio to build"
+  },
+  {
+    "t0": 953.554,
+    "t1": 955.154,
+    "text": "a greenfield paper plant."
+  },
+  {
+    "t0": 955.674,
+    "t1": 957.742,
+    "text": "Question one: what are Lote Auto"
+  },
+  {
+    "t0": 957.742,
+    "t1": 959.454,
+    "text": "Parts' annual cash accruals?"
+  },
+  {
+    "t0": 966.914,
+    "t1": 968.594,
+    "text": "Add net profit after tax of"
+  },
+  {
+    "t0": 968.594,
+    "t1": 971.214,
+    "text": "fifty-five lakh rupees and depreciation of"
+  },
+  {
+    "t0": 971.214,
+    "t1": 973.994,
+    "text": "twenty-five lakh rupees: cash accruals equal"
+  },
+  {
+    "t0": 973.994,
+    "t1": 976.294,
+    "text": "eighty lakh rupees. Do not add"
+  },
+  {
+    "t0": 976.294,
+    "t1": 978.014,
+    "text": "the twelve lakh rupees of interest:"
+  },
+  {
+    "t0": 979.054,
+    "t1": 980.734,
+    "text": "interest enters only in the Debt"
+  },
+  {
+    "t0": 980.734,
+    "t1": 983.114,
+    "text": "Service Coverage Ratio next class."
+  },
+  {
+    "t0": 983.574,
+    "t1": 985.674,
+    "text": "Question two: on Lote Auto Parts'"
+  },
+  {
+    "t0": 985.674,
+    "t1": 987.854,
+    "text": "two hundred lakh rupee robotic welder"
+  },
+  {
+    "t0": 987.854,
+    "t1": 989.794,
+    "text": "with fifteen per cent down payment,"
+  },
+  {
+    "t0": 990.114,
+    "t1": 992.214,
+    "text": "what is the deferred principal covered"
+  },
+  {
+    "t0": 992.214,
+    "t1": 994.154,
+    "text": "by the DPG, and how much"
+  },
+  {
+    "t0": 994.154,
+    "t1": 996.074,
+    "text": "is each of the four half-yearly"
+  },
+  {
+    "t0": 996.074,
+    "t1": 997.374,
+    "text": "principal instalments?"
+  },
+  {
+    "t0": 1013.834,
+    "t1": 1016.194,
+    "text": "Type two hundred, multiply by fifteen,"
+  },
+  {
+    "t0": 1016.534,
+    "t1": 1018.674,
+    "text": "press per cent: the down payment"
+  },
+  {
+    "t0": 1018.674,
+    "t1": 1021.514,
+    "text": "is thirty lakh rupees. Subtract thirty"
+  },
+  {
+    "t0": 1021.514,
+    "t1": 1024.014,
+    "text": "from two hundred: deferred principal is"
+  },
+  {
+    "t0": 1024.014,
+    "t1": 1026.634,
+    "text": "one hundred seventy lakh rupees. Divide"
+  },
+  {
+    "t0": 1026.634,
+    "t1": 1029.114,
+    "text": "one hundred seventy by four: each"
+  },
+  {
+    "t0": 1029.114,
+    "t1": 1032.135,
+    "text": "half-yearly principal instalment is forty-two point"
+  },
+  {
+    "t0": 1032.135,
+    "t1": 1033.554,
+    "text": "five zero lakh rupees."
+  },
+  {
+    "t0": 1034.114,
+    "t1": 1036.094,
+    "text": "Question three: what is the total"
+  },
+  {
+    "t0": 1036.094,
+    "t1": 1039.694,
+    "text": "first half-yearly DPG instalment: principal plus"
+  },
+  {
+    "t0": 1039.694,
+    "t1": 1041.954,
+    "text": "four per cent half-yearly interest on"
+  },
+  {
+    "t0": 1041.954,
+    "t1": 1043.714,
+    "text": "the full one hundred seventy lakh"
+  },
+  {
+    "t0": 1043.714,
+    "t1": 1044.274,
+    "text": "rupees?"
+  },
+  {
+    "t0": 1060.274,
+    "t1": 1062.974,
+    "text": "Type one hundred seventy, multiply by"
+  },
+  {
+    "t0": 1062.974,
+    "t1": 1065.754,
+    "text": "four, press per cent: first half-year"
+  },
+  {
+    "t0": 1065.754,
+    "t1": 1067.619,
+    "text": "interest is six point eight zero"
+  },
+  {
+    "t0": 1067.619,
+    "t1": 1070.209,
+    "text": "lakh rupees. Add forty-two point five"
+  },
+  {
+    "t0": 1070.209,
+    "t1": 1072.374,
+    "text": "zero lakh rupees of principal: the"
+  },
+  {
+    "t0": 1072.374,
+    "t1": 1075.259,
+    "text": "first guaranteed instalment is forty-nine point"
+  },
+  {
+    "t0": 1075.259,
+    "t1": 1076.734,
+    "text": "three zero lakh rupees."
+  },
+  {
+    "t0": 1077.194,
+    "t1": 1079.074,
+    "text": "Question four: what is the main"
+  },
+  {
+    "t0": 1079.074,
+    "t1": 1081.354,
+    "text": "difference between this DPG and a"
+  },
+  {
+    "t0": 1081.354,
+    "t1": 1083.254,
+    "text": "direct Term Loan, and why must"
+  },
+  {
+    "t0": 1083.254,
+    "t1": 1085.094,
+    "text": "Shrikant appraise it like a Term"
+  },
+  {
+    "t0": 1085.094,
+    "t1": 1085.334,
+    "text": "Loan?"
+  },
+  {
+    "t0": 1092.834,
+    "t1": 1094.774,
+    "text": "The main difference is outlay of"
+  },
+  {
+    "t0": 1094.774,
+    "t1": 1097.434,
+    "text": "funds: no cash leaves Vashishti Bank"
+  },
+  {
+    "t0": 1097.434,
+    "t1": 1099.174,
+    "text": "on the first day. But it"
+  },
+  {
+    "t0": 1099.174,
+    "t1": 1100.874,
+    "text": "pays for a fixed asset over"
+  },
+  {
+    "t0": 1100.874,
+    "t1": 1103.014,
+    "text": "years, and if Lote Auto Parts"
+  },
+  {
+    "t0": 1103.014,
+    "t1": 1104.914,
+    "text": "does not pay, the bank must."
+  },
+  {
+    "t0": 1105.434,
+    "t1": 1107.054,
+    "text": "So he appraises it like a"
+  },
+  {
+    "t0": 1107.054,
+    "t1": 1107.474,
+    "text": "term loan."
+  },
+  {
+    "t0": 1108.094,
+    "t1": 1109.994,
+    "text": "Question five: which of the two"
+  },
+  {
+    "t0": 1109.994,
+    "t1": 1112.474,
+    "text": "borrowers needs a full four-pillar Project"
+  },
+  {
+    "t0": 1112.474,
+    "t1": 1114.354,
+    "text": "Appraisal rather than a Term Loan"
+  },
+  {
+    "t0": 1114.354,
+    "t1": 1116.994,
+    "text": "Appraisal, and in Greenleaf Paper Mills'"
+  },
+  {
+    "t0": 1116.994,
+    "t1": 1118.914,
+    "text": "forty crore rupee project at a"
+  },
+  {
+    "t0": 1118.914,
+    "t1": 1121.714,
+    "text": "three-to-one debt-to-equity ratio, what is the"
+  },
+  {
+    "t0": 1121.714,
+    "t1": 1123.174,
+    "text": "debt and equity split?"
+  },
+  {
+    "t0": 1133.654,
+    "t1": 1135.574,
+    "text": "Greenleaf Paper Mills needs a full"
+  },
+  {
+    "t0": 1135.574,
+    "t1": 1137.974,
+    "text": "four-pillar Project Appraisal because it is"
+  },
+  {
+    "t0": 1137.974,
+    "t1": 1141.094,
+    "text": "a brand-new greenfield factory, whereas Lote"
+  },
+  {
+    "t0": 1141.094,
+    "t1": 1143.194,
+    "text": "Auto Parts needs a standalone Term"
+  },
+  {
+    "t0": 1143.194,
+    "t1": 1145.514,
+    "text": "Loan Appraisal. With three parts debt"
+  },
+  {
+    "t0": 1145.514,
+    "t1": 1147.794,
+    "text": "and one part equity, four parts"
+  },
+  {
+    "t0": 1147.794,
+    "t1": 1150.274,
+    "text": "total, divide forty crore rupees by"
+  },
+  {
+    "t0": 1150.274,
+    "t1": 1152.094,
+    "text": "four to get ten crore rupees"
+  },
+  {
+    "t0": 1152.094,
+    "t1": 1154.314,
+    "text": "of equity, and multiply by three"
+  },
+  {
+    "t0": 1154.314,
+    "t1": 1156.074,
+    "text": "to get thirty crore rupees of"
+  },
+  {
+    "t0": 1156.074,
+    "t1": 1156.414,
+    "text": "debt."
+  },
+  {
+    "t0": 1157.014,
+    "t1": 1158.534,
+    "text": "Close your notebook for one minute"
+  },
+  {
+    "t0": 1158.534,
+    "t1": 1160.614,
+    "text": "and answer three sharp checks from"
+  },
+  {
+    "t0": 1160.614,
+    "t1": 1160.934,
+    "text": "memory."
+  },
+  {
+    "t0": 1160.934,
+    "t1": 1163.714,
+    "text": "First: what two items make up"
+  },
+  {
+    "t0": 1163.714,
+    "t1": 1165.774,
+    "text": "cash accruals, and is a financed"
+  },
+  {
+    "t0": 1165.774,
+    "t1": 1167.934,
+    "text": "machine ever sold to repay a"
+  },
+  {
+    "t0": 1167.934,
+    "t1": 1168.494,
+    "text": "term loan?"
+  },
+  {
+    "t0": 1177.174,
+    "t1": 1179.534,
+    "text": "Net profit after tax plus depreciation:"
+  },
+  {
+    "t0": 1180.254,
+    "t1": 1182.154,
+    "text": "and never, a term loan is"
+  },
+  {
+    "t0": 1182.154,
+    "t1": 1184.634,
+    "text": "repaid from future cash accruals, not"
+  },
+  {
+    "t0": 1184.634,
+    "t1": 1185.714,
+    "text": "from selling the machine."
+  },
+  {
+    "t0": 1186.274,
+    "t1": 1188.554,
+    "text": "Second: during a term loan moratorium"
+  },
+  {
+    "t0": 1188.554,
+    "t1": 1190.874,
+    "text": "period, what is deferred and what"
+  },
+  {
+    "t0": 1190.874,
+    "t1": 1192.594,
+    "text": "normally still has to be paid?"
+  },
+  {
+    "t0": 1200.869,
+    "t1": 1204.314,
+    "text": "Principal repayment is deferred; interest normally"
+  },
+  {
+    "t0": 1204.314,
+    "t1": 1205.834,
+    "text": "still has to be paid as"
+  },
+  {
+    "t0": 1205.834,
+    "t1": 1206.634,
+    "text": "it falls due."
+  },
+  {
+    "t0": 1207.274,
+    "t1": 1209.334,
+    "text": "Third: what is the main difference"
+  },
+  {
+    "t0": 1209.334,
+    "t1": 1211.054,
+    "text": "between a Term Loan and a"
+  },
+  {
+    "t0": 1211.054,
+    "t1": 1213.574,
+    "text": "Deferred Payment Guarantee, and what happens"
+  },
+  {
+    "t0": 1213.574,
+    "t1": 1215.814,
+    "text": "to the bank's DPG liability as"
+  },
+  {
+    "t0": 1215.814,
+    "t1": 1216.894,
+    "text": "instalments are paid?"
+  },
+  {
+    "t0": 1225.494,
+    "t1": 1227.314,
+    "text": "Outlay of funds on day one:"
+  },
+  {
+    "t0": 1227.674,
+    "t1": 1230.114,
+    "text": "and the bank's DPG liability reduces"
+  },
+  {
+    "t0": 1230.114,
+    "t1": 1232.994,
+    "text": "progressively with every instalment paid on"
+  },
+  {
+    "t0": 1232.994,
+    "t1": 1233.334,
+    "text": "schedule."
+  },
+  {
+    "t0": 1233.334,
+    "t1": 1236.654,
+    "text": "Sarang Pumps' winding machine promises extra"
+  },
+  {
+    "t0": 1236.654,
+    "t1": 1238.854,
+    "text": "cash for four years. How does"
+  },
+  {
+    "t0": 1238.854,
+    "t1": 1240.494,
+    "text": "an officer test, on a basic"
+  },
+  {
+    "t0": 1240.494,
+    "t1": 1243.114,
+    "text": "calculator, whether that cash covers the"
+  },
+  {
+    "t0": 1243.114,
+    "t1": 1245.414,
+    "text": "bank every single year? And whether"
+  },
+  {
+    "t0": 1245.414,
+    "t1": 1246.774,
+    "text": "the machine is worth buying at"
+  },
+  {
+    "t0": 1246.774,
+    "t1": 1247.034,
+    "text": "all?"
+  },
+  {
+    "t0": 1247.614,
+    "t1": 1249.334,
+    "text": "Leave the winding machine's file open"
+  },
+  {
+    "t0": 1249.334,
+    "t1": 1251.734,
+    "text": "on Vaishali's desk; next time we"
+  },
+  {
+    "t0": 1251.734,
+    "t1": 1252.914,
+    "text": "put it through every number."
+  }
+];

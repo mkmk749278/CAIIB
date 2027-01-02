@@ -83,7 +83,7 @@ window.B11_CHAPTERS[4] = [
       }
     ],
     "calc": {
-      "startAt": 1190.459,
+      "t": 1190.459,
       "presses": [
         {
           "t": 1190.459,
@@ -157,7 +157,7 @@ window.B11_CHAPTERS[4] = [
     "steps": [
       {
         "t": 1244.634,
-        "text": "1,550 + 300 = ₹1,850 cr (> ₹1,750 cr by ₹100 cr)",
+        "text": "₹1,850 cr (₹100 cr over ₹1,750 cr)",
         "tone": "coral",
         "highlight": true
       },
@@ -168,7 +168,7 @@ window.B11_CHAPTERS[4] = [
       }
     ],
     "calc": {
-      "startAt": 1256.359,
+      "t": 1256.359,
       "presses": [
         {
           "t": 1256.359,

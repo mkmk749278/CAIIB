@@ -160,7 +160,7 @@ window.ABM_C12_CHAPTERS[1] = [
       }
     ],
     "calc": {
-      "showAt": 159.42,
+      "t": 159.42,
       "presses": [
         {
           "t": 160.82,
@@ -182,9 +182,7 @@ window.ABM_C12_CHAPTERS[1] = [
           "t": 165.94,
           "k": "%"
         }
-      ],
-      "result": "1.6",
-      "resultAt": 166.18
+      ]
     },
     "foot": {
       "t": 169.518,
