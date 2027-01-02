@@ -31,7 +31,7 @@ private fun dayOf(s: String) = runCatching { LocalDate.parse(s).toEpochDay() }.g
 /** [least]: the oldest version that may still be used. [words]: a fixed sentence of the app, and what it should say instead. [rules]: the line about the rules, for one subject or "all". */
 @Immutable @Serializable data class Setup(val news: List<News> = emptyList(), val kinds: List<Kind> = emptyList(), val pages: List<Leaf> = emptyList(), val rules: Map<String, String> = emptyMap(), val least: Int = 0, val words: Map<String, String> = emptyMap(), val same: Map<String, String> = emptyMap())
 
-val Content.rules get() = setup.rules[id] ?: setup.rules["all"] ?: "Rules as at 31 December 2026, for the May/June 2027 exam."
+val Content.rules get() = setup.rules[id] ?: (if (id == BANK) "The questions are our own. They follow the official pattern of the exams, never a past paper." else null) ?: setup.rules["all"] ?: "Rules as at 31 December 2026, for the May/June 2027 exam."
 var words by mutableStateOf(emptyMap<String, String>())
 
 /** Every text of the app goes through here, so that a fixed sentence can be mended from outside. */
@@ -47,7 +47,7 @@ fun Nav.link(l: String, st: Store, open: (String) -> Unit): (() -> Unit)? {
         l.startsWith("class:") && st.c.klass[x]?.out() == true -> ({ go(Screen.Lesson(x)) })
         l.startsWith("test:") && x in st.c.tests -> ({ st.edit { it.copy(paper = x) }; tab(Screen.Tests) })
         l.startsWith("page:") && st.c.setup.pages.any { it.id == x } -> ({ go(Screen.Read(x)) })
-        l.startsWith("subject:") && st.subjects().any { it.id == x } -> ({ st.course(x) })
+        l.startsWith("subject:") && (x == BANK || st.subjects().any { it.id == x }) -> ({ st.course(x) })
         l.startsWith("tab:") -> mapOf("classes" to Screen.Classes, "tests" to Screen.Tests, "revise" to Screen.Revise)[x]?.let { s -> { tab(s) } }
         else -> null
     }

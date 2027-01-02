@@ -27,6 +27,7 @@ class Bell : BroadcastReceiver() {
         fun allowed(ctx: Context) = ctx.getSystemService(NotificationManager::class.java).areNotificationsEnabled() && (Build.VERSION.SDK_INT < 33 || ctx.checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED)
         fun text(st: Store): Pair<String, String>? {
             if (st.s.days.lastOrNull() == today()) return null
+            if (st.c.id == BANK) return "Your ten for today" to "Six minutes, then you know what to look at."
             val due = st.due().size; val k = st.going() ?: st.next()
             return if (due > 0) "${plural(due, "card")} to revise" to "About ${mins(maxOf(60, minOf(due, Store.SESSION) * 20))}." else k?.let { (if (st.going() != null) "${mins(it.len - st.seen(it.id).at)} left in your class" else "Your next class, ${mins(it.len)}") to it.t }
         }
