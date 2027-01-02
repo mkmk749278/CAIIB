@@ -40,7 +40,7 @@ def empty(bundle):
     out = []
     for p in sorted(glob.glob(f'{bundle}/chapters/*.js')):
         for k, l in enumerate(open(p, encoding='utf8'), 1):
-            for m in re.finditer(r'"?(text|note|sub|footer|label|hint)"?:\s*"((?:[^"\\]|\\.)+)"', l):
+            for m in re.finditer(r'"?(text|note|sub|sub2|body|footer|label|hint)"?:\s*"((?:[^"\\]|\\.)+)"', l):
                 if EMPTY.match(m[2].strip()) or PAIR.match(m[2].strip()): out.append(f'{p.split("/")[-1]}:{k} "{m[2]}"')
     return out
 # Sums written as they are spoken (2 Jan 2027): ABM_A20 r2 passed everything with 21 lines such as "Times four equals ninety-two then plus". Finished classes have 0 to 3 ("Two minuses = plus")

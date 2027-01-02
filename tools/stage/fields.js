@@ -58,7 +58,10 @@ let p=dir+'/shared.js',s=fs.readFileSync(p,'utf8');const t=s.replace('const by =
 const t2=t.includes('x\\u0304')?t:t.replace(`.replace(/"/g, '&quot;');`,()=>`.replace(/"/g, '&quot;').replace(/x\\u0304(&\\w+;|.)?/g, (_, c) => 'x<tspan dx="-0.53em" dy="-0.07em">¯</tspan><tspan dx="0.13em" dy="0.07em">' + (c || '') + '</tspan>');`);// the strip of short lines lay over the third sum row, and the strike-through ran between heading and sentence (ABM A09, 2 Jan 2027)
 // p-hat and theta-hat in the same way (ABM A16: "E(θ) = θ")
 const HAT=".replace(/([p\\u03b8])\\u0302(&\\w+;|.)?/g, (_, h, c) => h + '<tspan dx=\"-0.46em\" dy=\"' + (h === 'p' ? '-0.02' : '-0.19') + 'em\">\\u02c6</tspan><tspan dx=\"0.13em\" dy=\"' + (h === 'p' ? '0.02' : '0.19') + 'em\">' + (c || '') + '</tspan>')", BAR=`'</tspan>');\n  }`;
-let t3=t2.includes('\\u0302')||!t2.includes(BAR)?t2:t2.replace(BAR,()=>`'</tspan>')`+HAT+`;\n  }`);const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
+let t3=t2.includes('\\u0302')||!t2.includes(BAR)?t2:t2.replace(BAR,()=>`'</tspan>')`+HAT+`;\n  }`);
+// capital X with a bar or a hat (ABM A19: "X‾ = 6", 2 Jan 2027)
+{const CAP=".replace(/X([\\u0304\\u0302])(&\\w+;|.)?/g, (_, m, c) => 'X<tspan dx=\"-0.56em\" dy=\"' + (m === '\\u0304' ? '-0.22' : '-0.19') + 'em\">' + (m === '\\u0304' ? '¯' : '\\u02c6') + '</tspan><tspan dx=\"0.16em\" dy=\"' + (m === '\\u0304' ? '0.22' : '0.19') + 'em\">' + (c || '') + '</tspan>')",A=".replace(/x\\u0304(";if(!t3.includes("replace(/X([")&&t3.includes(A))t3=t3.replace(A,()=>CAP+A)}
+const put=(a,b)=>{if(t3.includes(a))t3=t3.split(a).join(b)};
 if(!t3.includes("sc.kind === 'calcSum' ? 584")&&t3.includes('y="452" width="1104"')){
  put("const stepH = steps.length <= 3 ? 114 : 92;","const stepH = steps.length > 3 ? 82 : (sc.subBeats && sc.subBeats.length) ? 100 : 114;");
  put("    const op = fade(t, active.t, 0.22);\n    const isAlt","    if (sc.kind === 'calcSum' && sc.foot && t >= sc.foot.t) return '';\n    const by = sc.kind === 'calcSum' ? 584 : 452;\n    const op = fade(t, active.t, 0.22);\n    const isAlt");
