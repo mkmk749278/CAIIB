@@ -23,7 +23,7 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
    if(s.hub){s.hubTitle=s.hub;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
   if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
-  for(const c of s.cards||[]){if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
+  for(const c of s.cards||[]){if(c.subSeq&&!c.subStages){c.subStages=c.subSeq;delete c.subSeq;n++} /* ABM C19: 71 lines never on the board */ if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
    if(c.big&&(s.cards.length>2||low(c.sub||'').length>27)&&c.label&&!c.body&&c.tag){set(c,'body',[c.big,c.sub].filter(Boolean).join(' · '));delete c.big;delete c.sub}}
   for(const c of s.steps||[])if(c.text===undefined&&c.val!==undefined){const a=`${c.label}: ${c.val}`;c.text=c.label&&a.length<=35?a:c.val;if(c.text===a||c.text===c.val)delete c.label;delete c.val;n++}
   if(s.rows&&s.kind==='list'&&!s.items){s.items=s.rows.map(r=>({t:r.t,label:r.k,body:r.v,tone:r.tone}));delete s.rows;n++}
