@@ -23,7 +23,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 992.709,
       "end": 995.709,
-      "dur": 3.0
+      "dur": 3
     }
   },
   {
@@ -78,7 +78,7 @@ window.B07_CHAPTERS[4] = [
       }
     ],
     "calc": {
-      "startAt": 1014.659,
+      "t": 1014.659,
       "presses": [
         {
           "t": 1014.659,
@@ -131,13 +131,11 @@ window.B07_CHAPTERS[4] = [
       "t": 1034.539,
       "strikeAt": 1039.719,
       "label": "Banking Book (Credit)",
-      "big": "Subs / Unlisted",
       "body": "Subsidiaries, associates, JVs, unlisted"
     },
     "truth": {
       "t": 1031.119,
       "label": "Trading Book (Market)",
-      "big": "Listed HFT",
       "body": "Listed shares held for trading only"
     }
   },
@@ -211,7 +209,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 1100.849,
       "end": 1106.849,
-      "dur": 6.0
+      "dur": 6
     }
   },
   {
@@ -232,7 +230,7 @@ window.B07_CHAPTERS[4] = [
       }
     ],
     "calc": {
-      "startAt": 1110.519,
+      "t": 1110.519,
       "presses": [
         {
           "t": 1110.519,
@@ -390,12 +388,11 @@ window.B07_CHAPTERS[4] = [
     "truth": {
       "t": 1197.999,
       "label": "Current RBI Rule (1 / 8%)",
-      "big": "× 12.5",
-      "sub": "Scaled Charge × 12.5 = RWA",
-      "sub2": "1 ÷ 8% Basel minimum",
-      "sub2At": 1204.219,
-      "sub3": "Always pick 12.5 if both appear",
-      "sub3At": 1222.979
+      "body2": "× 12.5 = 1 ÷ 8% Basel minimum",
+      "body2At": 1204.219,
+      "body3": "Both in the options? Pick 12.5",
+      "body3At": 1222.979,
+      "body": "× 12.5 · Scaled Charge × 12.5 = RWA"
     }
   },
   {
@@ -430,7 +427,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 1241.499,
       "end": 1253.499,
-      "dur": 12.0,
+      "dur": 12,
       "pauseSign": true
     }
   },
@@ -457,7 +454,7 @@ window.B07_CHAPTERS[4] = [
       }
     ],
     "calc": {
-      "startAt": 1270.319,
+      "t": 1270.319,
       "presses": [
         {
           "t": 1270.319,
@@ -580,7 +577,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 1338.829,
       "end": 1342.829,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -607,7 +604,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 1350.709,
       "end": 1354.709,
-      "dur": 4.0
+      "dur": 4
     }
   },
   {
@@ -641,7 +638,7 @@ window.B07_CHAPTERS[4] = [
     "hold": {
       "start": 1370.949,
       "end": 1371.949,
-      "dur": 1.0
+      "dur": 1
     }
   }
 ];
