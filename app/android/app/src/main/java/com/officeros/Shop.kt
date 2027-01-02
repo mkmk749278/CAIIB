@@ -176,14 +176,14 @@ private const val ENDS = 30
                 G.forEach { k -> val yes = k.id in on
                     Row(Modifier.fillMaxWidth().tap(R12, role = Role.Checkbox, chosen = yes) { bad = ""; if (yes) pick = pick - k.id else if (on.size < Shop.MOST) pick = on + k.id else bad = "Four at once is the most. The others can be added later." }.padding(2.dp, 12.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
                         Box(Modifier.size(26.dp).clip(R8).background(if (yes) Strong else Color.Transparent).border(2.dp, if (yes) Strong else Soft, R8), Alignment.Center) { if (yes) Icon(Ic.tick, null, Modifier.size(18.dp), Ground) }
-                        Column(Modifier.weight(1f)) { Text(k.name, style = T.bodyM); Text("${k.short} · " + (mine.has[k.id]?.let { (if (it.until > now) "open until " else "ended on ") + day(it.until) } ?: plural(k.classes.size, "class")), style = T.tiny) }
+                        Column(Modifier.weight(1f)) { Paper(k); Text(mine.has[k.id]?.let { (if (it.until > now) "open until " else "ended on ") + day(it.until) } ?: plural(k.classes.size, "class"), style = T.tiny) }
                     }; Rule() }
             } } }
             if (!to.again) item { Column(Side.fillMaxWidth()) {
-                if (mine.sale.isNotEmpty()) Text("Bank Financial Management is free for everyone, and so is the first class of every subject. Chose the wrong subject? You can change it once within 7 days, if you have watched no more than two of its classes.", Modifier.padding(top = 16.dp), style = T.tiny)
+                if (mine.sale.isNotEmpty()) Text("BFM is free for everyone, and so is the first class of every subject. Chose the wrong subject? You can change it once within 7 days, if you have watched no more than two of its classes.", Modifier.padding(top = 16.dp), style = T.tiny)
                 if (mine.has.isNotEmpty()) { Text("Yours", Modifier.padding(top = 28.dp, bottom = 4.dp).semantics { heading() }, style = T.h2)
                     mine.has.entries.sortedBy { it.value.until }.forEach { (id, o) -> val live = o.until > now; val end = (o.until - now) / 86400 <= ENDS && shop.sold(id)
-                        Column(Modifier.padding(vertical = 10.dp)) { Text(st.subjects().firstOrNull { it.id == id }?.name ?: id, style = T.bodyM); Text((if (live) "Open until " else "Ended on ") + day(o.until), style = T.tiny)
+                        Column(Modifier.padding(vertical = 10.dp)) { st.subjects().firstOrNull { it.id == id }?.let { Paper(it) }; Text((if (live) "Open until " else "Ended on ") + day(o.until), style = T.tiny)
                             Row { if (o.swap && mine.sale.any { !purse.open(it) }) Quiet("Change this subject", Modifier.offset((-12).dp)) { change = id }; if (end) Quiet("Six more months", Modifier.offset((-12).dp)) { nav.go(Screen.Shop(id, true)) } } }; Rule() } }
             } }
         } }
@@ -198,7 +198,7 @@ private const val ENDS = 30
             else Main(if (shop.busy) "One moment" else if (on.isEmpty()) "Tick your subjects" else if (me.who == null) "Sign in to go on" else if (sum == null) "One moment" else "Pay ${sum.text}") { if (on.isEmpty()) Unit else if (me.who == null) nav.go(Screen.SignIn()) else if (sum != null) pay() }
         } }
     }
-    if (change.isNotEmpty() && into.isEmpty()) Sheet("Change ${name(change)} for", { change = "" }) { Column(Modifier.verticalScroll(rememberScrollState())) { st.subjects().filter { shop.sold(it.id) && !purse.open(it.id) }.forEach { k -> RowLine(k.name, k.short) { into = k.id } } } }
+    if (change.isNotEmpty() && into.isEmpty()) Sheet("Change ${name(change)} for", { change = "" }) { Column(Modifier.verticalScroll(rememberScrollState())) { st.subjects().filter { shop.sold(it.id) && !purse.open(it.id) }.forEach { k -> RowLine(k.short, k.name) { into = k.id } } } }
     if (into.isNotEmpty()) Sure("Change ${name(change)} for ${name(into)}?", "${name(change)} closes, and ${name(into)} is open until ${day(mine.has[change]?.until ?: now)}. This can be done once.", "Change it", { into = ""; change = "" }) { shop.swap(change, into); into = ""; change = ""; null }
 }
 private val R8 = androidx.compose.foundation.shape.RoundedCornerShape(8.dp)

@@ -50,7 +50,7 @@ class ScreensTest {
         ui.onNodeWithContentDescription("Back").performClick(); shot("32_tests_after"); tap("Today"); shot("33_today_after"); tap("Revise"); shot("34_revise_after"); ui.onNodeWithText("Start with 20").performClick(); shot("35_missed_card")
     }
     @Test fun anotherSubject() {
-        val st = open(); ui.onNodeWithContentDescription("CAIIB BFM. Change the subject").performClick(); shot("80_subjects"); ui.onNodeWithText("Advanced Business and Financial Management").performClick(); ui.waitForIdle(); shot("81_abm_today"); tap("See the classes"); shot("82_abm_classes"); tap("Tests"); shot("83_abm_no_tests")
+        val st = open(); ui.onNodeWithContentDescription("CAIIB BFM. Change the subject").performClick(); shot("80_subjects"); ui.onNodeWithText("Advanced Business and Financial Management", substring = true).performClick(); ui.waitForIdle(); shot("81_abm_today"); tap("See the classes"); shot("82_abm_classes"); tap("Tests"); shot("83_abm_no_tests")
         ui.runOnIdle { st.add("abfm", fakePack("abfm")) }; shot("84_abm_tests"); tap("One module"); shot("85_abm_module"); tap("Long cases"); shot("86_abm_cases"); tap("Full papers"); tap("2"); tap("Start the test"); shot("87_abm_paper"); Assert.assertNotNull(st.run("full2"))
     }
     @Test fun fromOutside() {
@@ -98,7 +98,7 @@ class ScreensTest {
     @Test fun buyingTwoSubjects() {
         val door = Fake().apply { who = "asha@example.com" }; val play = Play(); val g = Gatekeeper(Mine("K7F3QDX", listOf("abm", "brbl", "ppb"))) { mapOf("abm" to Own(soon, true), "brbl" to Own(soon, true)) }
         val st = Store(CONTENT, Saved(course = "abm", t = 1)); val me = Account(st, door); val purse = Purse(); val shop = Shop(purse, me, play, g::ask); ui.setContent { Look { OfficerOS(st, me, shop = shop) } }; ui.waitForIdle()
-        shot("a0_offer"); tap("Open all of ABM"); shot("a1_shop"); ui.onNodeWithText("Banking Regulations and Business Laws").performClick(); shot("a2_two"); ui.onNodeWithText("₹199 less than one by one").assertExists()
+        shot("a0_offer"); tap("Open all of ABM"); shot("a1_shop"); ui.onNodeWithText("Banking Regulations and Business Laws", substring = true).performClick(); shot("a2_two"); ui.onNodeWithText("₹199 less than one by one").assertExists()
         tap("Pay ₹1,799"); ui.waitForIdle(); Assert.assertEquals("subjects_2 abm.brbl 64", play.bought); ui.onNodeWithText("Pay ₹1,799").assertExists(); Assert.assertTrue("closing Google's window buys nothing", purse.now().isEmpty())
         // UPI: not confirmed yet, then it arrives by itself
         play.next = { listOf(Paid("d", "s", true, "t1")) }; tap("Pay ₹1,799"); shot("a3_pending"); Assert.assertTrue(purse.now().isEmpty()); Assert.assertTrue("POST /buy" !in g.asked); play.waiting[0] = Paid("d", "s", false, "t1"); ui.runOnIdle { play.late() }; ui.waitForIdle()

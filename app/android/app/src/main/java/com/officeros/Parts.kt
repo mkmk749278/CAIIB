@@ -137,6 +137,8 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
 @Composable fun Note(title: String, sub: String, onClick: () -> Unit) = Row(Modifier.fillMaxWidth().tap(fill = Panel, onClick = onClick).padding(16.dp, 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
     Column(Modifier.weight(1f)) { Text(title, style = T.bodyM); Text(sub, style = T.tiny) }; Icon(Ic.go, null, Modifier.size(20.dp), Soft)
 }
+/** A subject as students say it, its full name in brackets behind it (2 Jan 2027: "they don't read the full subject name"). */
+@Composable fun Paper(k: Course) = Text(androidx.compose.ui.text.buildAnnotatedString { pushStyle(androidx.compose.ui.text.SpanStyle(fontWeight = FontWeight.Bold)); append(k.short); pop(); append("  "); pushStyle(androidx.compose.ui.text.SpanStyle(Soft, T.small.fontSize, FontWeight.Normal)); append("(${k.name})"); pop() }, style = T.bodyM)
 /** The subject being studied, and the way to another one. */
 @Composable fun Subject(st: Store) {
     var open by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }; val shop = LocalShop.current
@@ -151,7 +153,7 @@ fun String.capital() = replaceFirstChar { it.titlecase() }
                 Text(paper, Modifier.padding(top = 14.dp, bottom = 6.dp).semantics { heading() }, style = T.small)
                 L.forEach { k -> val on = k.id == st.c.id; val out = k.classes.count { it.out() }
                     Row(Modifier.fillMaxWidth().tap(R12, role = Role.RadioButton, chosen = on) { open = false; st.course(k.id) }.padding(2.dp, 11.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) { Text(k.name, style = T.bodyM); Text("${k.short} · " + if (k.id != "bfm" && shop?.purse?.open(k.id) == true) "open until ${day(shop.purse.mine.has.getValue(k.id).until)}" else if (out > 0) "$out of ${k.classes.size} classes open${if (k.id == "bfm") ", free" else ""}" else "${k.classes.size} classes, being made", style = T.tiny) }
+                        Column(Modifier.weight(1f)) { Paper(k); Text(if (k.id != "bfm" && shop?.purse?.open(k.id) == true) "open until ${day(shop.purse.mine.has.getValue(k.id).until)}" else if (out > 0) "$out of ${k.classes.size} classes open${if (k.id == "bfm") ", free" else ""}" else "${k.classes.size} classes, being made", style = T.tiny) }
                         if (on) Icon(Ic.tick, "Chosen", Modifier.size(22.dp), Accent)
                     }
                 }
