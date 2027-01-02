@@ -1,0 +1,11 @@
+{
+  "id": "ABM_A20",
+  "look": "room",
+  "round": "r2",
+  "whole_thoughts_fixed": 54,
+  "never_shown_fixed": 42,
+  "fields_js": "0 fields named right, 0 word pairs taken out",
+  "stills_js": [],
+  "render_errors": 0,
+  "builder": "Gemini 5"
+}
