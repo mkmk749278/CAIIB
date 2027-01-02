@@ -110,7 +110,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 | tens times the next | 2.7 | 100% | 0 |
 
 ## M03 · Times 5, 25, 50 or 125
-**Winner: divide and add zeros** (3.3 against 7.6 for "school way")
+**Winner: divide and add zeros** (3.2 against 7.6 for "school way")
 - See it: × 25 or × 125
 - 37 × 25: 25 is a hundred over 4; 37 ÷ 4 = 9, rest 1; 9 hundreds, and a rest of 1 is 25 → **925**
 - Why: Dividing by 4 is one line; multiplying by 25 is two.
@@ -119,11 +119,11 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 | way | effort | can be used | wrong of 400 |
 |---|---|---|---|
 | school way | 7.6 | 100% | 0 |
-| divide and add zeros | 3.3 | 100% | 0 |
-| half and double | 7.7 | 100% | 0 |
+| divide and add zeros | 3.2 | 100% | 0 |
+| half and double | 7.6 | 100% | 0 |
 
 ## M03 · An even number times one ending in 5
-**Winner: half and double** (5.5 against 9.9 for "school way"), fits 50% of this kind
+**Winner: half and double** (5.3 against 9.9 for "school way"), fits 50% of this kind
 - See it: 15, 35, 45 or 75 with an even number
 - 18 × 35: Half of 18 is 9; Double of 35 is 70; 9 × 70 → **630**
 - Why: One side half, the other double: the product stays.
@@ -134,7 +134,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 | school way | 9.9 | 100% | 0 |
 | crosswise | 8.8 | 100% | 0 |
 | round one, repair | 8.1 | 100% | 0 |
-| half and double | 5.5 | 50% | 0 |
+| half and double | 5.3 | 50% | 0 |
 
 ## M04 · Divide, then times; the first divide comes out
 **Winner: from the left** (4.9 against 4.9 for "from the left"; close: all in one fraction)
@@ -176,7 +176,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 | as decimals | 11.4 | 48% | 0 |
 
 ## M05 · Mixed numbers multiplied
-**Winner: cross out first** (11.0 against 15.0 for "multiply, then make small")
+**Winner: cross out first** (11.0 against 15.1 for "multiply, then make small")
 - See it: × or ÷ between mixed numbers
 - 3 4/7 × 1 2/5: 25/7 × 7/5; 7 cancels 7; 25 and 5 give 5 → **5**
 - Why: Crossing out first keeps the numbers small.
@@ -184,7 +184,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 
 | way | effort | can be used | wrong of 400 |
 |---|---|---|---|
-| multiply, then make small | 15.0 | 100% | 0 |
+| multiply, then make small | 15.1 | 100% | 0 |
 | cross out first | 11.0 | 100% | 0 |
 | four small products | 12.8 | 100% | 0 |
 | whole × whole, part × part | 0.0 | 100% | 400 |
@@ -206,7 +206,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 | ends in 5 | 1.9 | 9% | 0 |
 
 ## M06 · Square root of a perfect square of four digits
-**Winner: two tens, last digit, middle five** (3.5 against 29.1 for "prime factors")
+**Winner: two tens, last digit, middle five** (3.5 against 29.0 for "prime factors")
 - See it: √ of four digits
 - √1,764: Between 40 and 50; Ends in 4: 42 or 48; 45² = 2,025 is more, so the smaller one → **42**
 - Why: Only two last digits give a 4, and 45 stands between them.
@@ -214,13 +214,13 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 
 | way | effort | can be used | wrong of 400 |
 |---|---|---|---|
-| prime factors | 29.1 | 100% | 0 |
+| prime factors | 29.0 | 100% | 0 |
 | long division | 10.7 | 100% | 0 |
 | two tens, last digit, middle five | 3.5 | 100% | 0 |
 | last digit only | 2.0 | 100% | 156 |
 
 ## M06 · Cube root of a perfect cube
-**Winner: last digit and the front** (3.0 against 41.9 for "prime factors")
+**Winner: last digit and the front** (3.0 against 41.8 for "prime factors")
 - See it: ∛ of five or six digits
 - ∛54,872: Ends in 2, so the root ends in 8; Cover 872: 54 lies between 27 and 64, so 3 → **38**
 - Why: Every last digit has its own cube ending. 2 and 8 swap, 3 and 7 swap, the rest stay.
@@ -228,7 +228,7 @@ Made by `build.py` from `tools/check/bankjobs_race.py` (400 own questions a kind
 
 | way | effort | can be used | wrong of 400 |
 |---|---|---|---|
-| prime factors | 41.9 | 100% | 0 |
+| prime factors | 41.8 | 100% | 0 |
 | last digit and the front | 3.0 | 100% | 0 |
 
 ## M06 · Square minus square
