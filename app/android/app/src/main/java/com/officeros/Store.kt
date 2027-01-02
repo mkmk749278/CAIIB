@@ -76,7 +76,8 @@ class Store(private var home: Content, start: Saved, private val packs: (String)
     fun again() { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) }
     fun add(id: String, p: Pack) { if (id == s.course) { pack = id to p; why = ""; c = home.of(id, p) } }
     /** Every subject of the app, in the order of the two exams. */
-    fun subjects(): List<Course> = listOf(Course(home.id, home.paper, home.short, home.name, home.modules, home.classes)) + home.courses
+    /** In the order of the papers in the exam: ABM, BFM, ABFM, BRBL, then the electives; JAIIB comes in its own order from the content. */
+    fun subjects(): List<Course> = Course(home.id, home.paper, home.short, home.name, home.modules, home.classes).let { b -> val L = home.courses; val at = L.indexOfFirst { it.id == "abm" } + 1; L.take(at) + b + L.drop(at) }
     private fun settle() { if (s.course != c.id && (s.course == BANK || home.courses.any { it.id == s.course }) || s.course == home.id && c.id != home.id) { pack = s.course to packs(s.course); c = home.of(s.course, pack.second) } }
     private fun key(p: String) = if (c.id == "bfm") p else "${c.id}.$p"
     fun last(p: String) = s.lasts[key(p)]
