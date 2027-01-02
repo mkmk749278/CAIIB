@@ -70,6 +70,15 @@ def main(cid):
     for name in ('pickStage',):  # a helper the brought-in code calls (ABM C19 had none and stopped drawing)
         if name + '(' in s and f'function {name}(' not in s:
             s = s.replace('  function smallLines(', func(good, name) + '\n  function smallLines(', 1)
+    steps = '// the steps of an answer stay and build up'
+    if 'sc.aCues' in s and steps not in s and cid != 'ABM_C22' and os.path.exists(f'{ROOT}/ABM_C22/shared.js'):  # only the last line of an answer stood on the board: the figure itself was gone (ABM C22)
+        from22 = open(f'{ROOT}/ABM_C22/shared.js').read()
+        i = from22.index('      } else if ((sc.aCues || []).length) {')
+        block = from22[i:from22.index('      } else {\n        svg += renderCard(170, movedOn', i)]
+        place = '      } else {\n        svg += renderCard(170, movedOn'
+        if s.count(place) == 1 and 'pickTimed(' in s:
+            s = s.replace(place, block + place)
+            said.append('steps of an answer stay')
     calc = f'{ROOT}/{cid}/room/calculator.js'
     if os.path.exists(calc) and "k === '%'" not in open(calc).read():
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())
