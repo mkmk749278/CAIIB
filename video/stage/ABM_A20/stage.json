@@ -1,0 +1,11 @@
+{
+  "id": "ABM_A20",
+  "look": "room",
+  "audio": "ABM/A20/stage/master.wav",
+  "script": "course/abm/A/A20/script_class.md",
+  "entry": "abm_a20_full.html",
+  "duration": 1918.12,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
