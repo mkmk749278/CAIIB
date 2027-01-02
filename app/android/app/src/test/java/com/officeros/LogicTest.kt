@@ -12,7 +12,39 @@ fun fakePack(sub: String = "abm"): Pack { val cl = CONTENT.courses.first { it.id
     val q = CONTENT.questions.mapIndexed { i, q -> val m = cl.filter { it.m == "ABCD"[i % 4].toString() }; q.copy(id = "$sub.q$i", c = m[i % m.size].id) }; fun ids(f: (Question) -> Boolean) = q.filter(f).map { it.id }
     return Pack(1, q, mapOf("full" to q.map { it.id }, "full2" to q.reversed().map { it.id }, "full3" to q.map { it.id }, "full4" to q.map { it.id }, "cases" to q.take(20).map { it.id }, "ten" to q.take(10).map { it.id }, "quiz.$sub.A01" to q.take(5).map { it.id }) + MODS.flatMap { m -> listOf("mod$m" to ids { it.module == m }, "mod${m}2" to ids { it.module == m }.reversed()) })
 }
+/** A bank pack: the real one if tools/app/bank_pack.py has just made it, else one made up here (the questions never lie in this repo). */
+fun bankPack(real: Boolean = false): Pack { val f = File("../../../.cache/packs/bank.json"); if (real && f.exists()) return JSON.decodeFromString(f.readText())
+    val q = listOf("M02", "M03", "R17", "R22").flatMap { c -> (0 until 20).map { i -> Ask("$c.$i", c, "$c, number $i: ${i + 2} × 25 = ?", listOf("5", "7", "${(i + 2) * 25}", "9", "11"), 2, "a quarter of a hundred", 20, k = "k${i % 3}", s = mapOf("0" to "a zero lost")) } } + (0 until 20).map { i -> Ask("R01.$i", "R01", "Who lives on floor ${i % 8 + 1}?", listOf("A", "B", "C", "D", "E"), i % 5, "from the top: A B C", 35, set = "Eight people live on eight floors.\nNote ${i / 4}") }
+    return Pack(1, emptyList(), emptyMap(), sample = true, bank = Bank(mapOf("M" to "Maths", "R" to "Reasoning"), listOf("M02" to "Adding fast", "M03" to "Multiplying fast", "R01" to "Eight floors", "R17" to "All, some, no", "R22" to "Bigger, smaller").map { (c, t) -> Clazz("bank.$c", c.take(1), c.drop(1).toInt(), t, h = "One way") }, mapOf("M02" to Tip("A chain", "Partners first", "The wrong way", "Never")), listOf(Way("M02", "Two plus", "Three numbers", "1 + 2", listOf("Add"), "3", "So it is", "Look twice")), q,
+        listOf(Paper("all", "Two rooms", listOf(Room("Maths", listOf("M"), 1, 5), Room("Reasoning", listOf("R"), 1, 12)))), 110)) }
 class LogicTest {
+    private fun bench(s: Saved = Saved()) = Store(CONTENT, s, { id -> if (id == BANK) bankPack() else null }).also { it.course(BANK) }
+    private fun Store.say(f: (Int, Ask) -> Act) = sit()!!.ids.forEachIndexed { i, id -> act(id) { f(i, bank.by.getValue(id)) } }
+    @Test fun theBankSection() {
+        val st = bench(); assertEquals("Bank exams", st.c.label); assertEquals(100, st.bank.q.size); assertTrue(st.subjects().none { it.id == BANK }); assertTrue(free("bank.M02") && !free("abm.A02"))
+        st.ten(kotlin.random.Random(1)); val x = st.sit()!!; val q = x.ids.map(st.bank.by::getValue); assertEquals(10, q.toSet().size); assertEquals(360, x.hall.left); assertEquals("one set, whole, at the end", 4, q.takeLast(4).map { it.set }.toSet().let { s -> q.count { it.set in s && it.set != null } }); assertEquals(5, q.map { it.c }.toSet().size)
+        // 5 right, 2 slow, 1 wrong with a slip, 1 wrong guess, 1 left
+        st.say { i, k -> when { i < 5 -> Act(k.a, 9_000); i < 7 -> Act(k.a, 90_000); i == 7 -> Act((k.a + 3) % 5, 9_000); i == 8 -> Act((k.a + 1) % 5, 9_000, guess = true); else -> Act(-1, 5_000) } }
+        val m = Sum(q, st.sit()!!.a); assertEquals(7 * 4 - 2, m.marks); assertEquals("6½", quarters(m.marks)); assertEquals(-1, m.won); assertEquals("−¼", quarters(m.won)); assertEquals(1, m.inTime); assertTrue(m.over > 100)
+        st.finish(100); assertTrue(st.sit()!!.done); assertEquals(5, st.s.bank.book.size); assertEquals(1, st.s.bank.past.size); assertEquals(0, st.lost(100).size); assertEquals(5, st.lost(101).size); assertEquals(2, st.s.bank.why[q[5].id]); st.finish(100); assertEquals("once only", 1, st.s.bank.past.size)
+        st.because(q[9].id, 3); assertEquals(3, st.s.bank.why[q[9].id])
+        // the same without a clock leaves the book alone
+        st.calm(); assertFalse(st.sit()!!.clock); assertEquals(7, st.sit()!!.was); st.say { _, k -> Act(k.a, 99_000) }; st.finish(100); assertEquals(5, st.s.bank.book.size); assertEquals(1, st.s.bank.past.size); assertEquals(10, st.sit()!!.calm)
+        // won back: twice, on two days
+        fun win(day: Long) { st.winBack(st.lost(day)); st.say { _, k -> Act(k.a, 1_000) }; st.finish(day) }
+        win(101); assertEquals(5, st.s.bank.book.size); assertEquals(0, st.lost(102).size); win(104); assertEquals(0, st.s.bank.book.size); assertTrue(st.s.bank.why.isEmpty())
+        // from a file, and from another phone
+        val back = JSON.decodeFromString<Saved>(JSON.encodeToString(st.s)); assertEquals(st.s, back); val far = back.copy(bank = back.bank.copy(book = mapOf(q[5].id to Box(0, 9)), ticks = back.bank.ticks - q[5].id, t = 1)); assertTrue("what was won back stays so", join(st.s, far).bank.book.isEmpty()); assertEquals(3, join(st.s, far).bank.past.size)
+        st.course("bfm"); assertEquals("BFM", st.c.short); assertEquals(3, st.s.bank.past.size); st.edit { it.copy(course = BANK) }; assertEquals(BANK, st.c.id)
+    }
+    @Test fun aTopicAndTheRooms() {
+        val st = bench(); st.tenOf("M02", kotlin.random.Random(2)); assertEquals(3, st.sit()!!.ids.take(3).map { st.bank.by.getValue(it).k }.toSet().size); assertEquals("Adding fast", st.sit()!!.name)
+        val one = st.sit()!!.ids.toSet(); st.say { _, k -> Act(k.a, 1) }; st.finish(); st.tenOf("M02"); assertTrue("new ones first", st.sit()!!.ids.none { it in one }); st.tries("R01"); assertEquals(1, st.sit()!!.ids.map { st.bank.by.getValue(it).set }.toSet().size); st.tenOf("R01"); assertEquals(8, st.sit()!!.ids.size)
+        st.exam(st.bank.exams[0]); val x = st.sit()!!; assertEquals(listOf(5, 12), x.halls.map { it.ids.size }); assertTrue(x.halls[1].ids.all { it[0] == 'R' }); st.shut(); assertEquals(1, st.sit()!!.r); assertFalse(st.sit()!!.done); st.shut(); assertTrue(st.sit()!!.done); assertEquals(0, st.s.bank.past.last().marks)
+        for (i in 1..200) { val r = kotlin.random.Random(i); st.ten(r); val q = st.sit()!!.ids.map(st.bank.by::getValue); assertEquals(10, q.toSet().size); st.say { _, k -> Act(r.nextInt(-1, 5), r.nextInt(60_000)) }; st.finish(i.toLong()); q.filter { it.set != null }.groupBy { it.set }.values.forEach { assertEquals(4, it.size) } }
+        assertEquals(60, st.s.bank.past.size); assertTrue(JSON.encodeToString(st.s.bank).length < 60_000)
+        bankPack(true).bank!!.let { b -> assertTrue(b.q.all { it.a in it.o.indices && it.o.size == 5 && it.c in b.of && b.classes.any { k -> k.id == "bank.${it.c}" } }); assertEquals(b.q.size, b.by.size) }
+    }
     @Test fun aSubjectClosesOnItsDay() {
         val now = System.currentTimeMillis() / 1000; var told = emptySet<String>(); val p = Purse(Mine(has = mapOf("abm" to Own(now + 99), "ppb" to Own(now - 1)))) { _, c -> told = c }
         assertTrue(p.open("bfm") && p.open("abm") && !p.open("ppb") && !p.open("brbl")); p.set(Mine(has = mapOf("brbl" to Own(now + 99)))); assertEquals(setOf("abm", "brbl"), told)

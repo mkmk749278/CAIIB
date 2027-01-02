@@ -47,7 +47,7 @@ import kotlin.coroutines.resume
 }
 /** The first class of every subject is free. */
 /** Open to everybody: all of BFM, and the first class of every other subject. */
-fun free(id: String) = '.' !in id || sample(id)
+fun free(id: String) = '.' !in id || sample(id) || id.startsWith("$BANK.")
 fun sample(id: String) = id.substringAfter('.') == "A01"
 private val DATE = DateTimeFormatter.ofPattern("d MMMM yyyy", Locale.ENGLISH).withZone(ZoneId.of("Asia/Kolkata"))
 fun day(seconds: Long): String = DATE.format(Instant.ofEpochSecond(seconds))

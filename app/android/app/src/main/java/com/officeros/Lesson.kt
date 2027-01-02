@@ -96,7 +96,7 @@ setInterval(function(){if(y&&y.getPlayerState&&y.getPlayerState()==1)App.time(y.
     val scope = rememberCoroutineScope(); val lock = bad ?: if (k.s?.startsWith("https") == false && !free(k.id) && !shop.purse.open(st.c.id)) Said("This class is part of the full course.", 402) else null
     val here = remember(now, k) { if (now > 0) k.ch.indexOfLast { it.at <= now } else -1 }
     Column(Modifier.fillMaxSize().background(if (wide) Color.Black else Ground), horizontalAlignment = Alignment.CenterHorizontally) {
-        if (!wide) Head("Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
+        if (!wide) Head(if (st.c.id == BANK) st.c.modules[k.m].orEmpty() else "Module ${k.m}, class ${k.n}", mins(k.len), back = nav::back)
         // the player stays in view while the chapters scroll under it
         BoxWithConstraints(if (wide) Modifier.fillMaxSize() else Modifier.fillMaxWidth(), Alignment.Center) {
             Box((if (wide) Modifier.fillMaxSize() else Modifier.heightIn(max = 420.dp).aspectRatio(16f / 9f, matchHeightConstraintsFirst = maxWidth > 740.dp)).background(Color.Black)) {

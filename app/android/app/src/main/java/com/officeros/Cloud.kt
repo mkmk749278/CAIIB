@@ -125,7 +125,7 @@ fun join(a: Saved, b: Saved): Saved {
     return new.copy(born = maxOf(a.born, b.born), t = new.t,
         runs = old.runs + new.runs.mapValues { (p, r) -> old.runs[p]?.takeIf { it.ids == r.ids && it.far() > r.far() } ?: r }, lasts = old.lasts + new.lasts, read = (old.read + new.read).distinct().takeLast(60),
         seen = old.seen + new.seen.mapValues { (k, v) -> old.seen[k]?.takeIf { it.t > v.t } ?: v }, cards = old.cards + new.cards, deck = (old.deck + new.deck).distinct(),
-        days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, warm = new.warm ?: old.warm, prefs = new.prefs.copy(name = new.prefs.name.ifEmpty { old.prefs.name }))
+        days = (old.days + new.days).distinct().sorted().takeLast(60), exam = new.exam ?: old.exam, bank = join(new.bank, old.bank), warm = new.warm ?: old.warm, prefs = new.prefs.copy(name = new.prefs.name.ifEmpty { old.prefs.name }))
 }
 
 /** The words for a failure on our side, with Firebase's own short reason in brackets, so that a picture of the screen is enough to find it. Never the full text: it may hold keys or a number. */
