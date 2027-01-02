@@ -621,6 +621,14 @@
       const aTone = sc.answerTone || 'gold';
       if (opts.length) {
         svg += `<text x="640" y="${ay}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="36" font-weight="800" fill="${toneStyle(aTone).fg}" opacity="${aOp.toFixed(3)}">${esc(aText)}</text>`;
+      } else if ((sc.aCues || []).length) {  // the steps of an answer stay and build up (2 Jan 2027)
+        const rows = [{ t: sc.revealAt, text: sc.answer }].concat(sc.aCues), h = Math.min(66, 350 / rows.length), y0 = movedOn ? 270 : 335;
+        rows.forEach((r, i) => {
+          if (t < r.t) return;
+          const last = !rows[i + 1] || t < rows[i + 1].t, op = fade(t, r.t, 0.22), T = toneStyle(aTone);
+          svg += `<rect x="230" y="${y0 + i * h}" width="820" height="${h - 10}" rx="12" fill="${T.bg || 'none'}" stroke="${T.fg}" stroke-opacity="${last ? 1 : 0.3}" stroke-width="2" opacity="${op.toFixed(3)}"/>`
+            + `<text x="640" y="${y0 + i * h + (h - 10) / 2 + 11}" text-anchor="middle" font-family=${JSON.stringify(FONT)} font-size="32" font-weight="700" fill="${last ? T.fg : P.ink}" opacity="${op.toFixed(3)}">${esc(r.text)}</text>`;
+        });
       } else {
         svg += renderCard(170, movedOn ? 270 : 390, 940, 165, {
           text: aText,
