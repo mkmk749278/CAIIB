@@ -34,7 +34,7 @@ CODE = r'''
     const live = rows.filter((r) => t >= r.t).length - 1;
     rows.forEach((r, i) => {
       if (t < r.t) return;
-      const now = i === live, L = wrapText(r.text, 25), y = 126 + i * (h + gap);
+      const now = i === live, L = String(r.text).split('\n').flatMap((x) => wrapText(x, 25)), y = 126 + i * (h + gap);
       svg += renderCard(780, y, 450, h, { text: '', tone: now ? r.tone || 'gold' : 'neutral' }, fade(t, r.t, 0.2));
       const one = renderTextLines(L, 1005, y + h / 2 + 11 - (L.length - 1) * 18, 36, { size: 32, weight: 700, fill: now ? P.ink : P.muted, opacity: fade(t, r.t, 0.2) });
       svg += now ? one : `<g data-skip-word-count="1">${one}</g>`;

@@ -70,7 +70,8 @@ Every line on a board is a pair [sentence number, text]. If a line belongs to a 
 2. No answer, also not in a heading or a label, stands on the board before the pause is over.
 3. In a question all the figures the student needs stand in "lines".
 4. Solve every sum yourself once more, and compare each figure with the sentence.
-5. Nothing is longer than the letters allowed: phones are small.
+5. Nothing is longer than the letters allowed: phones are small. The question itself takes two lines at most; an answer in the map at most 32 letters.
+6. Each line belongs to the sentence that says it: never two lines on one sentence when the voice says the second one later.
 6. The block is valid JSON: straight quotes, no comments, no comma after the last item.
 
 ## The spoken sentences
