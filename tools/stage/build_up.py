@@ -21,6 +21,33 @@ def func(s, name):
     return m.group(0) if m else ''
 
 
+def bodies(cid):
+    """A card that says body, body2, body3 wrote each fact over the one before (ABM C29: "1 crore minimum" gave way to "raised in 2020"). Its lines now stay, one under the other."""
+    import glob, json
+    n = 0
+    for f in sorted(glob.glob(f'{ROOT}/{cid}/chapters/*.js')):
+        t = open(f).read()
+        if '] = ' not in t: continue
+        i = t.index('] = ') + 4
+        try: scenes = json.loads(t[i:].rstrip().rstrip(';'))
+        except ValueError: continue
+        was = n
+        for x in scenes:
+            k = x.get('cards') or []
+            if x.get('kind') != 'cards' or not 0 < len(k) < 4 or not any('body2At' in c for c in k) or any('big' in c or 'sub' in c for c in k): continue
+            room = 32 if len(k) < 3 else 24
+            for c in k:
+                c['big'], c['label'] = c['label'], ''
+                for a in ('', '2', '3', '4'):
+                    if 'body' + a in c:
+                        c['sub' + a] = c.pop('body' + a)
+                        if len(c['sub' + a]) > room: print(f"LONG {cid} {x['t0']}: \"{c['sub' + a]}\" ({len(c['sub' + a])} letters, room for {room})")
+                        if a: c[f'sub{a}At'] = c.pop(f'body{a}At')
+                n += 1
+        if n > was: open(f, 'w').write(t[:i] + json.dumps(scenes, ensure_ascii=False, indent=2) + ';\n')
+    return n
+
+
 def main(cid):
     good = open(f'{ROOT}/ABM_C11/shared.js').read()
     path = f'{ROOT}/{cid}/shared.js'
@@ -83,6 +110,10 @@ def main(cid):
     if os.path.exists(calc) and "k === '%'" not in open(calc).read():
         open(calc, 'w').write(open(f'{ROOT}/ABM_C11/room/calculator.js').read())
         said.append('calculator with a working % key')
+    if bodies(cid): said.append('facts on a card stay')
+    if 'function renderRowsCard(' in s and 'c.label ? 128 : 104' not in s:
+        s = s.replace('y="${y + 128}" text-anchor="middle"', 'y="${y + (c.label ? 128 : 104)}" text-anchor="middle"')
+        s = s.replace('font-size="32" font-weight="${now ? 700 : 600}"', 'font-size="${Math.min(32, Math.floor((w - 40) / (0.485 * q[1].length)))}" font-weight="${now ? 700 : 600}"')
     open(path, 'w').write(s)
     print(cid, '; '.join(said) or 'nothing to do')
 
