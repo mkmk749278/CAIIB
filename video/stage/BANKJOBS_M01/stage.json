@@ -1,0 +1,11 @@
+{
+  "id": "BANKJOBS_M01",
+  "look": "room",
+  "audio": "BANKJOBS/M01/stage/master.wav",
+  "script": "course/bankjobs/M/M01/script_class.md",
+  "entry": "bankjobs_m01_full.html",
+  "duration": 649.887,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
