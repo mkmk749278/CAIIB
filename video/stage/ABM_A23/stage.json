@@ -1,0 +1,11 @@
+{
+  "id": "ABM_A23",
+  "look": "room",
+  "audio": "ABM/A23/stage/master.wav",
+  "script": "course/abm/A/A23/script_class.md",
+  "entry": "abm_a23_full.html",
+  "duration": 1262.98,
+  "fps": 30,
+  "width": 1280,
+  "height": 720
+}
