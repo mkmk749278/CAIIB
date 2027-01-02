@@ -1,0 +1,1343 @@
+{
+  "lesson": "ABM_C12",
+  "beats": [
+    {
+      "t": 0.5,
+      "line_id": "N001",
+      "word": "At",
+      "what": "Working Capital Without Stock"
+    },
+    {
+      "t": 11.1,
+      "line_id": "N001",
+      "word": "visiting",
+      "what": "No warehouse"
+    },
+    {
+      "t": 20.78,
+      "line_id": "N001",
+      "word": "thirty",
+      "what": "30 engineers"
+    },
+    {
+      "t": 25.54,
+      "line_id": "N002",
+      "word": "Omkar",
+      "what": "Nothing to count"
+    },
+    {
+      "t": 36.2,
+      "line_id": "N003",
+      "word": "That",
+      "what": "METHOD"
+    },
+    {
+      "t": 45.92,
+      "line_id": "N003",
+      "word": "monthly",
+      "what": "Cash budget"
+    },
+    {
+      "t": 53.92,
+      "line_id": "N004",
+      "word": "Three",
+      "what": "TODAY"
+    },
+    {
+      "t": 56.62,
+      "line_id": "N004",
+      "word": "appraise",
+      "what": "1. IT appraisal"
+    },
+    {
+      "t": 60.78,
+      "line_id": "N004",
+      "word": "How",
+      "what": "2. 60/40 loan split"
+    },
+    {
+      "t": 65.66,
+      "line_id": "N004",
+      "word": "undrawn",
+      "what": "3. CCF & CP rules"
+    },
+    {
+      "t": 68.7,
+      "line_id": "N005",
+      "word": "Stay",
+      "what": "Software Working Capital Rules"
+    },
+    {
+      "t": 72.14,
+      "line_id": "N005",
+      "word": "Why",
+      "what": "Blank stock sheet"
+    },
+    {
+      "t": 82.42,
+      "line_id": "N005",
+      "word": "skilled",
+      "what": "Paid on 1st"
+    },
+    {
+      "t": 88.12,
+      "line_id": "N006",
+      "word": "Prasad,",
+      "what": "CASH GAP"
+    },
+    {
+      "t": 98.22,
+      "line_id": "N006",
+      "word": "Even",
+      "what": "2-month wait"
+    },
+    {
+      "t": 108.82,
+      "line_id": "N007",
+      "word": "Omkar",
+      "what": "No stock norms"
+    },
+    {
+      "t": 117.76,
+      "line_id": "N007",
+      "word": "Reserve",
+      "what": "RBI yardstick"
+    },
+    {
+      "t": 125.46,
+      "line_id": "N007",
+      "word": "Board",
+      "what": "Bank Board policy"
+    },
+    {
+      "t": 130.56,
+      "line_id": "N008",
+      "word": "A",
+      "what": "LIMIT ≤ ₹2 CR"
+    },
+    {
+      "t": 137.36,
+      "line_id": "N008",
+      "word": "simply",
+      "what": "Share of turnover"
+    },
+    {
+      "t": 145.38,
+      "line_id": "N008",
+      "word": "twenty",
+      "what": "Projected turnover"
+    },
+    {
+      "t": 148.48,
+      "line_id": "N009",
+      "word": "Let",
+      "what": "Turnover Yardstick · Limit ≤ ₹2 Cr"
+    },
+    {
+      "t": 151.92,
+      "line_id": "N009",
+      "word": "Suppose",
+      "what": "Projected sales = ₹8 Cr"
+    },
+    {
+      "t": 160.82,
+      "line_id": "N009",
+      "word": "press",
+      "what": "₹8 Cr × 20% = ₹1.60 Cr"
+    },
+    {
+      "t": 169.518,
+      "line_id": "N009",
+      "word": "hundred",
+      "what": "Assessed Limit = ₹160 Lakh"
+    },
+    {
+      "t": 172.04,
+      "line_id": "N010",
+      "word": "Check",
+      "what": "Check: ₹800L ÷ 5 = ₹160L"
+    },
+    {
+      "t": 182.44,
+      "line_id": "N010",
+      "word": "promoter",
+      "what": "Margin + receivables charge"
+    },
+    {
+      "t": 189.84,
+      "line_id": "N011",
+      "word": "Now",
+      "what": "Above ₹2 Cr · Monthly Cash Budget"
+    },
+    {
+      "t": 196.48,
+      "line_id": "N011",
+      "word": "flat",
+      "what": "20% hides swings"
+    },
+    {
+      "t": 208.22,
+      "line_id": "N011",
+      "word": "budget",
+      "what": "Monthly budget"
+    },
+    {
+      "t": 209.44,
+      "line_id": "N012",
+      "word": "Under",
+      "what": "Inflows vs outflows"
+    },
+    {
+      "t": 221.86,
+      "line_id": "N012",
+      "word": "peak",
+      "what": "Peak deficit · Qtrly"
+    },
+    {
+      "t": 226.92,
+      "line_id": "N013",
+      "word": "Faizan",
+      "what": "3 RISKS"
+    },
+    {
+      "t": 238.3,
+      "line_id": "N013",
+      "word": "three",
+      "what": "3 IT lending risks"
+    },
+    {
+      "t": 241.76,
+      "line_id": "N013",
+      "word": "attrition",
+      "what": "Staff attrition"
+    },
+    {
+      "t": 244.82,
+      "line_id": "N013",
+      "word": "client",
+      "what": "Client concentration"
+    },
+    {
+      "t": 248.62,
+      "line_id": "N013",
+      "word": "milestone",
+      "what": "IP / milestone disputes"
+    },
+    {
+      "t": 252.98,
+      "line_id": "N014",
+      "word": "For",
+      "what": "COVER"
+    },
+    {
+      "t": 264.3,
+      "line_id": "N014",
+      "word": "concessional",
+      "what": "Export credit rates"
+    },
+    {
+      "t": 267.34,
+      "line_id": "N015",
+      "word": "This",
+      "what": "Desk Check · Software Limit"
+    },
+    {
+      "t": 273.52,
+      "line_id": "N015",
+      "word": "exporter",
+      "what": "Zero stock · Needs ₹3 Cr"
+    },
+    {
+      "t": 279.62,
+      "line_id": "N015",
+      "word": "suggests",
+      "what": "20% turnover or cash budget?"
+    },
+    {
+      "t": 284.16,
+      "line_id": "N015",
+      "word": "Which",
+      "what": "Which method fits above ₹2 Cr?"
+    },
+    {
+      "t": 293.02,
+      "line_id": "N016",
+      "word": "The",
+      "what": "Monthly Cash Budget"
+    },
+    {
+      "t": 295.14,
+      "line_id": "N016",
+      "word": "Up",
+      "what": "≤ ₹2 Cr: 20% · > ₹2 Cr: Cash Budget"
+    },
+    {
+      "t": 307.56,
+      "line_id": "N017",
+      "word": "Just",
+      "what": "Why Not 100% Cash Credit?"
+    },
+    {
+      "t": 319.36,
+      "line_id": "N017",
+      "word": "aggregate",
+      "what": "₹250 Cr system limit"
+    },
+    {
+      "t": 325.24,
+      "line_id": "N018",
+      "word": "Warna's",
+      "what": "All in flexible Cash Credit"
+    },
+    {
+      "t": 337.9,
+      "line_id": "N018",
+      "word": "Omkar",
+      "what": "Convenient for client, risky for bank"
+    },
+    {
+      "t": 345.42,
+      "line_id": "N019",
+      "word": "Vaishali",
+      "what": "RBI RULE"
+    },
+    {
+      "t": 354.04,
+      "line_id": "N019",
+      "word": "fifty",
+      "what": "₹50–100 Cr drawn in one afternoon"
+    },
+    {
+      "t": 359.06,
+      "line_id": "N019",
+      "word": "sudden,",
+      "what": "Hurts liquidity & discipline"
+    },
+    {
+      "t": 366.14,
+      "line_id": "N020",
+      "word": "To",
+      "what": "Credit Risk Directions (2025/26)"
+    },
+    {
+      "t": 375.66,
+      "line_id": "N020",
+      "word": "came",
+      "what": "Updated Oct 2026 · Loan System"
+    },
+    {
+      "t": 383.52,
+      "line_id": "N021",
+      "word": "Here",
+      "what": "RBI Loan System · Threshold & Split"
+    },
+    {
+      "t": 386.04,
+      "line_id": "N021",
+      "word": "Past",
+      "what": "Exam favourite"
+    },
+    {
+      "t": 391.1,
+      "line_id": "N021",
+      "word": "aggregate",
+      "what": "Banking system total"
+    },
+    {
+      "t": 400.58,
+      "line_id": "N022",
+      "word": "Careful",
+      "what": "Careful on scope"
+    },
+    {
+      "t": 402.78,
+      "line_id": "N022",
+      "word": "every",
+      "what": "Not every branch loan"
+    },
+    {
+      "t": 404.74,
+      "line_id": "N022",
+      "word": "small",
+      "what": "₹20 Cr firm exempt"
+    },
+    {
+      "t": 410.58,
+      "line_id": "N022",
+      "word": "old",
+      "what": "Old ₹10 Cr / 80% gone"
+    },
+    {
+      "t": 416.02,
+      "line_id": "N023",
+      "word": "Now",
+      "what": "LOAN FLOOR"
+    },
+    {
+      "t": 421.96,
+      "line_id": "N023",
+      "word": "sixty",
+      "what": "Incl. ad-hoc & TOD"
+    },
+    {
+      "t": 431.18,
+      "line_id": "N023",
+      "word": "Working",
+      "what": "Working Capital Loan"
+    },
+    {
+      "t": 436.68,
+      "line_id": "N023",
+      "word": "Demand",
+      "what": "Also called WCDL"
+    },
+    {
+      "t": 439.92,
+      "line_id": "N024",
+      "word": "Only",
+      "what": "CC / OD CAP"
+    },
+    {
+      "t": 446.66,
+      "line_id": "N024",
+      "word": "Drawings",
+      "what": "First 60% only WCL"
+    },
+    {
+      "t": 453.44,
+      "line_id": "N025",
+      "word": "Omkar",
+      "what": "Exclusions, Tenor & Consortium"
+    },
+    {
+      "t": 462.06,
+      "line_id": "N025",
+      "word": "Because",
+      "what": "Before 60/40: exclude 2 limits"
+    },
+    {
+      "t": 471.62,
+      "line_id": "N026",
+      "word": "You",
+      "what": "Exclude Export + Inland Bills"
+    },
+    {
+      "t": 481.1,
+      "line_id": "N026",
+      "word": "balance",
+      "what": "Split ONLY the balance 60/40"
+    },
+    {
+      "t": 490.56,
+      "line_id": "N027",
+      "word": "One",
+      "what": "Exclude Export & Bills → 60/40"
+    },
+    {
+      "t": 500.46,
+      "line_id": "N028",
+      "word": "Before",
+      "what": "Two quick rules"
+    },
+    {
+      "t": 506.1,
+      "line_id": "N028",
+      "word": "First,",
+      "what": "Min WCL tenor: 7 days"
+    },
+    {
+      "t": 511.3,
+      "line_id": "N029",
+      "word": "Banks",
+      "what": "≥ 7d · Tranches, bullet, rollover"
+    },
+    {
+      "t": 523.12,
+      "line_id": "N030",
+      "word": "Second,",
+      "what": "Consortium: 60/40 per bank"
+    },
+    {
+      "t": 534.48,
+      "line_id": "N030",
+      "word": "individual",
+      "what": "Each bank keeps 60/40 split"
+    },
+    {
+      "t": 539.38,
+      "line_id": "N031",
+      "word": "Four",
+      "what": "4 exempt exposures"
+    },
+    {
+      "t": 549.16,
+      "line_id": "N031",
+      "word": "Central",
+      "what": "Intra-day, Food, CCP, Overseas"
+    },
+    {
+      "t": 557.0,
+      "line_id": "N032",
+      "word": "Now",
+      "what": "Worked Sum · ₹250 Cr Split"
+    },
+    {
+      "t": 562.8,
+      "line_id": "N032",
+      "word": "total",
+      "what": "₹250 Cr − ₹30 Cr − ₹20 Cr"
+    },
+    {
+      "t": 572.6,
+      "line_id": "N033",
+      "word": "Step",
+      "what": "1. Base: 250 − 30 − 20 = ₹200 Cr"
+    },
+    {
+      "t": 577.4,
+      "line_id": "N033",
+      "word": "basic",
+      "what": "Eligible base = ₹200 Cr"
+    },
+    {
+      "t": 587.914,
+      "line_id": "N034",
+      "word": "Step",
+      "what": "2. Min WCL: 200 × 60% = ₹120 Cr"
+    },
+    {
+      "t": 592.614,
+      "line_id": "N034",
+      "word": "Press",
+      "what": "200 × 60% = ₹120 Cr WCL"
+    },
+    {
+      "t": 600.674,
+      "line_id": "N035",
+      "word": "Step",
+      "what": "3. Max CC: 200 − 120 = ₹80 Cr"
+    },
+    {
+      "t": 609.954,
+      "line_id": "N035",
+      "word": "verify",
+      "what": "Check: 200 × 40% = ₹80 Cr"
+    },
+    {
+      "t": 623.014,
+      "line_id": "N036",
+      "word": "Now",
+      "what": "Your Turn · Minimum WCL"
+    },
+    {
+      "t": 625.574,
+      "line_id": "N036",
+      "word": "Suppose",
+      "what": "₹200 Cr total · ₹20 Cr bills · ₹0 export"
+    },
+    {
+      "t": 636.974,
+      "line_id": "N036",
+      "word": "Using",
+      "what": "Find minimum Working Capital Loan"
+    },
+    {
+      "t": 652.134,
+      "line_id": "N037",
+      "word": "Let",
+      "what": "₹108 Crore"
+    },
+    {
+      "t": 653.794,
+      "line_id": "N037",
+      "word": "First",
+      "what": "Base: 200 − 20 = ₹180 Cr"
+    },
+    {
+      "t": 661.174,
+      "line_id": "N037",
+      "word": "Multiply",
+      "what": "180 × 60% = ₹108 Cr WCL"
+    },
+    {
+      "t": 669.954,
+      "line_id": "N038",
+      "word": "Verify",
+      "what": "Check: 40% CC = ₹72 Cr"
+    },
+    {
+      "t": 683.754,
+      "line_id": "N038a",
+      "word": "Our",
+      "what": "Export Credit · Packing Credit"
+    },
+    {
+      "t": 686.174,
+      "line_id": "N038a",
+      "word": "export",
+      "what": "Carved out first"
+    },
+    {
+      "t": 689.954,
+      "line_id": "N038a",
+      "word": "Before",
+      "what": "Before ship leaves"
+    },
+    {
+      "t": 694.754,
+      "line_id": "N038a",
+      "word": "order",
+      "what": "Order / LC to make goods"
+    },
+    {
+      "t": 700.334,
+      "line_id": "N038a",
+      "word": "buyer's",
+      "what": "Buyer money closes first"
+    },
+    {
+      "t": 704.034,
+      "line_id": "N038b",
+      "word": "How",
+      "what": "DEADLINE"
+    },
+    {
+      "t": 706.054,
+      "line_id": "N038b",
+      "word": "decides,",
+      "what": "Bank sets tenor"
+    },
+    {
+      "t": 711.954,
+      "line_id": "N038b",
+      "word": "three",
+      "what": "No papers → lose rate"
+    },
+    {
+      "t": 718.554,
+      "line_id": "N038c",
+      "word": "An",
+      "what": "OPTIONS"
+    },
+    {
+      "t": 725.974,
+      "line_id": "N038c",
+      "word": "oldest",
+      "what": "Oldest closed first"
+    },
+    {
+      "t": 729.334,
+      "line_id": "N038c",
+      "word": "foreign",
+      "what": "Foreign currency (USD)"
+    },
+    {
+      "t": 736.314,
+      "line_id": "N038d",
+      "word": "How",
+      "what": "Your Turn · Packing Credit"
+    },
+    {
+      "t": 738.114,
+      "line_id": "N038d",
+      "word": "Only",
+      "what": "Only the goods count"
+    },
+    {
+      "t": 740.094,
+      "line_id": "N038d",
+      "word": "freight",
+      "what": "Deduct sea freight & insurance"
+    },
+    {
+      "t": 745.854,
+      "line_id": "N038d",
+      "word": "exporter",
+      "what": "Order ₹100L · Freight ₹10L"
+    },
+    {
+      "t": 752.854,
+      "line_id": "N038d",
+      "word": "keeps",
+      "what": "Margin 10% on ₹90L"
+    },
+    {
+      "t": 755.554,
+      "line_id": "N038d",
+      "word": "packing",
+      "what": "What is the packing credit?"
+    },
+    {
+      "t": 771.674,
+      "line_id": "N038e",
+      "word": "First",
+      "what": "₹81 Lakh"
+    },
+    {
+      "t": 776.894,
+      "line_id": "N038e",
+      "word": "Ninety",
+      "what": "100 − 10 = ₹90L"
+    },
+    {
+      "t": 778.294,
+      "line_id": "N038e",
+      "word": "Minus",
+      "what": "90 − 10% = ₹81 Lakh"
+    },
+    {
+      "t": 785.954,
+      "line_id": "N039",
+      "word": "Warna's",
+      "what": "Undrawn Cash Credit · 20% CCF"
+    },
+    {
+      "t": 797.774,
+      "line_id": "N039",
+      "word": "leaves",
+      "what": "₹30 Cr undrawn CC"
+    },
+    {
+      "t": 805.674,
+      "line_id": "N040",
+      "word": "Omkar",
+      "what": "Zero capital charge"
+    },
+    {
+      "t": 812.574,
+      "line_id": "N040",
+      "word": "corrects",
+      "what": "Strike myth"
+    },
+    {
+      "t": 826.414,
+      "line_id": "N041",
+      "word": "Under",
+      "what": "Capital Adequacy Directions 2025"
+    },
+    {
+      "t": 840.374,
+      "line_id": "N041",
+      "word": "twenty",
+      "what": "≥ ₹150 Cr → 20% CCF on undrawn"
+    },
+    {
+      "t": 850.594,
+      "line_id": "N041",
+      "word": "Factor,",
+      "what": "20% Credit Conversion Factor (CCF)"
+    },
+    {
+      "t": 853.234,
+      "line_id": "N042",
+      "word": "Many",
+      "what": "Managing Undrawn Limits"
+    },
+    {
+      "t": 863.114,
+      "line_id": "N043",
+      "word": "To",
+      "what": "OTHER TOOLS"
+    },
+    {
+      "t": 876.534,
+      "line_id": "N044",
+      "word": "Now",
+      "what": "Commercial Paper · RBI 2024"
+    },
+    {
+      "t": 884.854,
+      "line_id": "N044",
+      "word": "Commercial",
+      "what": "Short-term money market"
+    },
+    {
+      "t": 891.314,
+      "line_id": "N044",
+      "word": "counts",
+      "what": "Counts in 60% WCL?"
+    },
+    {
+      "t": 894.754,
+      "line_id": "N045",
+      "word": "Vaishali",
+      "what": "Yes — counts in WCL"
+    },
+    {
+      "t": 896.914,
+      "line_id": "N045",
+      "word": "Credit",
+      "what": "If sanctioned in WC limit"
+    },
+    {
+      "t": 909.124,
+      "line_id": "N046",
+      "word": "Since",
+      "what": "NATURE"
+    },
+    {
+      "t": 922.724,
+      "line_id": "N046",
+      "word": "call",
+      "what": "Effective Apr 2024"
+    },
+    {
+      "t": 925.884,
+      "line_id": "N047",
+      "word": "First,",
+      "what": "Demat promissory note"
+    },
+    {
+      "t": 937.064,
+      "line_id": "N047",
+      "word": "discount",
+      "what": "Issued at discount"
+    },
+    {
+      "t": 943.144,
+      "line_id": "N048",
+      "word": "Second,",
+      "what": "DENOMINATION"
+    },
+    {
+      "t": 948.144,
+      "line_id": "N048",
+      "word": "minimum",
+      "what": "₹5L & multiples"
+    },
+    {
+      "t": 953.884,
+      "line_id": "N048a",
+      "word": "And",
+      "what": "Who may issue CP?"
+    },
+    {
+      "t": 961.704,
+      "line_id": "N048a",
+      "word": "gone;",
+      "what": "Old ₹4 Cr rule gone"
+    },
+    {
+      "t": 969.984,
+      "line_id": "N048a",
+      "word": "hundred",
+      "what": "LLP / Co-op: ₹100 Cr"
+    },
+    {
+      "t": 971.684,
+      "line_id": "N049",
+      "word": "Third,",
+      "what": "Commercial Paper · Core Rules"
+    },
+    {
+      "t": 980.424,
+      "line_id": "N049",
+      "word": "seven",
+      "what": "Min 7 days · Max 1 year"
+    },
+    {
+      "t": 983.764,
+      "line_id": "N049a",
+      "word": "Exam",
+      "what": "7d–1yr (NOT 270 days)"
+    },
+    {
+      "t": 992.784,
+      "line_id": "N050",
+      "word": "Fourth,",
+      "what": "Quality floor for CP"
+    },
+    {
+      "t": 1001.744,
+      "line_id": "N050",
+      "word": "floor:",
+      "what": "Strict RBI quality floor"
+    },
+    {
+      "t": 1009.924,
+      "line_id": "N050",
+      "word": "Standard,",
+      "what": "All facilities Standard"
+    },
+    {
+      "t": 1011.884,
+      "line_id": "N050",
+      "word": "rating",
+      "what": "Standard + Min A3 rating"
+    },
+    {
+      "t": 1016.676,
+      "line_id": "N051",
+      "word": "Four",
+      "what": "4 safeguards beside A3"
+    },
+    {
+      "t": 1019.304,
+      "line_id": "N051",
+      "word": "Scheduled",
+      "what": "SCB must act as IPA"
+    },
+    {
+      "t": 1025.724,
+      "line_id": "N051",
+      "word": "underwrite",
+      "what": "No underwriting / co-accept"
+    },
+    {
+      "t": 1028.744,
+      "line_id": "N051",
+      "word": "call",
+      "what": "No call or put option"
+    },
+    {
+      "t": 1033.324,
+      "line_id": "N051",
+      "word": "grace",
+      "what": "No grace period on repay"
+    },
+    {
+      "t": 1035.484,
+      "line_id": "N051a",
+      "word": "Keep",
+      "what": "Indiv ≤ 25% · T+4 · Buyback >7d"
+    },
+    {
+      "t": 1038.764,
+      "line_id": "N051a",
+      "word": "First,",
+      "what": "Individuals ≤ 25% of issue"
+    },
+    {
+      "t": 1044.564,
+      "line_id": "N051a",
+      "word": "Second,",
+      "what": "Settle in 4 working days"
+    },
+    {
+      "t": 1048.544,
+      "line_id": "N051a",
+      "word": "Third,",
+      "what": "Buyback only after 7 days"
+    },
+    {
+      "t": 1056.044,
+      "line_id": "N051b",
+      "word": "And",
+      "what": "If issuer defaults on CP"
+    },
+    {
+      "t": 1058.464,
+      "line_id": "N051b",
+      "word": "door",
+      "what": "Door shut: pay or 6m"
+    },
+    {
+      "t": 1067.804,
+      "line_id": "N051b",
+      "word": "Earlier,",
+      "what": "Earlier, not later"
+    },
+    {
+      "t": 1070.484,
+      "line_id": "N052",
+      "word": "Keep",
+      "what": "Hook: 7d–1yr · ₹5L · A3"
+    },
+    {
+      "t": 1077.684,
+      "line_id": "N053",
+      "word": "Let",
+      "what": "Desk Check · Commercial Paper"
+    },
+    {
+      "t": 1087.004,
+      "line_id": "N053",
+      "word": "Which",
+      "what": "Which 2 rules does it break?"
+    },
+    {
+      "t": 1098.109,
+      "line_id": "N054",
+      "word": "It",
+      "what": "Min Tenor (7d) & Rating (A3)"
+    },
+    {
+      "t": 1107.504,
+      "line_id": "N054",
+      "word": "lowest",
+      "what": "≥ 7 days (not 5) · ≥ A3 (not A4)"
+    },
+    {
+      "t": 1112.324,
+      "line_id": "N055",
+      "word": "Now",
+      "what": "5-Mark Case · Consortium Borrower"
+    },
+    {
+      "t": 1114.484,
+      "line_id": "N055",
+      "word": "Credit",
+      "what": "5-mark case study"
+    },
+    {
+      "t": 1120.964,
+      "line_id": "N056",
+      "word": "Their",
+      "what": "Aggregate FB WC"
+    },
+    {
+      "t": 1132.864,
+      "line_id": "N056",
+      "word": "own",
+      "what": "OUR SHARE"
+    },
+    {
+      "t": 1141.544,
+      "line_id": "N057",
+      "word": "Out",
+      "what": "ASKED SPLIT"
+    },
+    {
+      "t": 1152.704,
+      "line_id": "N057",
+      "word": "Keep",
+      "what": "300 total · 100 share"
+    },
+    {
+      "t": 1162.904,
+      "line_id": "N057",
+      "word": "walk",
+      "what": "5 questions ahead"
+    },
+    {
+      "t": 1165.224,
+      "line_id": "N058",
+      "word": "Question",
+      "what": "Case Q1 · Does 60% Rule Apply?"
+    },
+    {
+      "t": 1175.224,
+      "line_id": "N058",
+      "word": "only",
+      "what": "Indrayani share ₹100 Cr < ₹150 Cr"
+    },
+    {
+      "t": 1179.904,
+      "line_id": "N058",
+      "word": "Does",
+      "what": "Does 60% apply to our share?"
+    },
+    {
+      "t": 1195.779,
+      "line_id": "N059",
+      "word": "Yes,",
+      "what": "Yes · System ₹300 Cr ≥ ₹150 Cr"
+    },
+    {
+      "t": 1206.664,
+      "line_id": "N059",
+      "word": "three",
+      "what": "System total = ₹300 Cr (≥ ₹150 Cr)"
+    },
+    {
+      "t": 1213.784,
+      "line_id": "N059",
+      "word": "individual",
+      "what": "Applied per bank in consortium"
+    },
+    {
+      "t": 1216.888,
+      "line_id": "N060",
+      "word": "The",
+      "what": "Don't exempt ₹100 Cr share"
+    },
+    {
+      "t": 1224.428,
+      "line_id": "N060",
+      "word": "Always",
+      "what": "Check system total first"
+    },
+    {
+      "t": 1230.948,
+      "line_id": "N061",
+      "word": "Question",
+      "what": "Case Q2 · Base & Min WCL"
+    },
+    {
+      "t": 1240.868,
+      "line_id": "N061",
+      "word": "What",
+      "what": "Eligible base & minimum WCL?"
+    },
+    {
+      "t": 1263.548,
+      "line_id": "N062",
+      "word": "Subtract",
+      "what": "Base ₹80 Cr · WCL ₹48 Cr"
+    },
+    {
+      "t": 1269.268,
+      "line_id": "N062",
+      "word": "Multiply",
+      "what": "80 × 60% = ₹48 Cr WCL"
+    },
+    {
+      "t": 1276.908,
+      "line_id": "N063",
+      "word": "Check",
+      "what": "40% CC = ₹32 Cr (48 + 32 = 80)"
+    },
+    {
+      "t": 1287.928,
+      "line_id": "N063",
+      "word": "sixty",
+      "what": "Not ₹60 Cr — exclude trade first"
+    },
+    {
+      "t": 1296.388,
+      "line_id": "N063",
+      "word": "cent.",
+      "what": "Case Q3 · Cash Credit Cut"
+    },
+    {
+      "t": 1307.968,
+      "line_id": "N064",
+      "word": "By",
+      "what": "Cut in Cash Credit request?"
+    },
+    {
+      "t": 1320.768,
+      "line_id": "N065",
+      "word": "Eighteen",
+      "what": "Cut by ₹18 Crore"
+    },
+    {
+      "t": 1321.948,
+      "line_id": "N065",
+      "word": "Subtract",
+      "what": "50 − 32 = ₹18 Cr (WCL 30 → 48)"
+    },
+    {
+      "t": 1331.928,
+      "line_id": "N065",
+      "word": "Many",
+      "what": "Not ₹10 Cr (avoid 40% of 100)"
+    },
+    {
+      "t": 1338.068,
+      "line_id": "N066",
+      "word": "Question",
+      "what": "Case Q4 · Undrawn CC Capital"
+    },
+    {
+      "t": 1350.408,
+      "line_id": "N066",
+      "word": "Under",
+      "what": "20% CCF credit equivalent?"
+    },
+    {
+      "t": 1365.648,
+      "line_id": "N067",
+      "word": "Four",
+      "what": "₹4 Crore (20 × 20%)"
+    },
+    {
+      "t": 1367.328,
+      "line_id": "N067",
+      "word": "basic",
+      "what": "20 × 20% = ₹4 Cr (20 ÷ 5)"
+    },
+    {
+      "t": 1377.248,
+      "line_id": "N068",
+      "word": "A",
+      "what": "20% applies even if cancellable"
+    },
+    {
+      "t": 1389.268,
+      "line_id": "N069",
+      "word": "Question",
+      "what": "Case Q5 · CP Proposal"
+    },
+    {
+      "t": 1397.308,
+      "line_id": "N069",
+      "word": "Why",
+      "what": "Why will IPA reject it?"
+    },
+    {
+      "t": 1406.068,
+      "line_id": "N070",
+      "word": "Because",
+      "what": "Not a Multiple of ₹5 Lakh"
+    },
+    {
+      "t": 1415.868,
+      "line_id": "N070",
+      "word": "Watch",
+      "what": "90d & A2 pass · ₹12L fails"
+    },
+    {
+      "t": 1421.948,
+      "line_id": "N071",
+      "word": "Let",
+      "what": "Quick Check 1 · Software Startup"
+    },
+    {
+      "t": 1431.908,
+      "line_id": "N071",
+      "word": "startup",
+      "what": "₹5 Cr turnover · Limit < ₹2 Cr"
+    },
+    {
+      "t": 1439.708,
+      "line_id": "N071",
+      "word": "Under",
+      "what": "20% yardstick: bank finance?"
+    },
+    {
+      "t": 1451.708,
+      "line_id": "N072",
+      "word": "One",
+      "what": "₹1 Crore (₹100 Lakh)"
+    },
+    {
+      "t": 1455.648,
+      "line_id": "N072",
+      "word": "Press",
+      "what": "5 × 20% = ₹1 Cr (500L ÷ 5)"
+    },
+    {
+      "t": 1467.908,
+      "line_id": "N073",
+      "word": "Question",
+      "what": "Quick Check 2 · WCL Tenor"
+    },
+    {
+      "t": 1481.008,
+      "line_id": "N074",
+      "word": "Seven",
+      "what": "7 Days"
+    },
+    {
+      "t": 1482.348,
+      "line_id": "N075",
+      "word": "Question",
+      "what": "Quick Check 3 · CP Max Maturity"
+    },
+    {
+      "t": 1492.588,
+      "line_id": "N075",
+      "word": "right",
+      "what": "270 days or 1 year in India?"
+    },
+    {
+      "t": 1502.228,
+      "line_id": "N076",
+      "word": "That",
+      "what": "No · 1 Year in India"
+    },
+    {
+      "t": 1511.668,
+      "line_id": "N076",
+      "word": "United",
+      "what": "270 days is the US rule"
+    },
+    {
+      "t": 1514.908,
+      "line_id": "N077",
+      "word": "Question",
+      "what": "Quick Check 4 · Bank CP Slot"
+    },
+    {
+      "t": 1533.588,
+      "line_id": "N078",
+      "word": "The",
+      "what": "The Loan Component (60%)"
+    },
+    {
+      "t": 1535.168,
+      "line_id": "N079",
+      "word": "Question",
+      "what": "Quick Check 5 · CP Safeguards"
+    },
+    {
+      "t": 1546.528,
+      "line_id": "N080",
+      "word": "No",
+      "what": "No to Both"
+    },
+    {
+      "t": 1549.248,
+      "line_id": "N080",
+      "word": "unsecured",
+      "what": "Unsecured · No call/put"
+    },
+    {
+      "t": 1554.048,
+      "line_id": "N081",
+      "word": "Pull",
+      "what": "Class Mind Map · 3 Anchors"
+    },
+    {
+      "t": 1562.348,
+      "line_id": "N081",
+      "word": "threshold",
+      "what": "Recall 3 Anchors"
+    },
+    {
+      "t": 1595.048,
+      "line_id": "N082",
+      "word": "Check",
+      "what": "Check Your Answers"
+    },
+    {
+      "t": 1602.023,
+      "line_id": "N082",
+      "word": "hundred",
+      "what": "2. Loan System: ≥ ₹150 Cr → 60% WCL"
+    },
+    {
+      "t": 1610.428,
+      "line_id": "N082",
+      "word": "Commercial",
+      "what": "3. CP Rules: 7d–1yr · A3 Floor"
+    },
+    {
+      "t": 1614.728,
+      "line_id": "N083",
+      "word": "Next",
+      "what": "Check System Total First"
+    },
+    {
+      "t": 1628.208,
+      "line_id": "N084",
+      "word": "All",
+      "what": "Lending Against Book Debts"
+    },
+    {
+      "t": 1633.808,
+      "line_id": "N084",
+      "word": "sale",
+      "what": "Or Sale on a Trade Bill"
+    },
+    {
+      "t": 1636.308,
+      "line_id": "N084",
+      "word": "How",
+      "what": "Next: Trade Bills & TReDS"
+    },
+    {
+      "t": 1643.308,
+      "line_id": "N085",
+      "word": "The",
+      "what": "OfficerOS end card"
+    },
+    {
+      "t": 1646.828,
+      "line_id": "N085",
+      "word": "Next",
+      "what": "See you in the next class"
+    }
+  ]
+}
