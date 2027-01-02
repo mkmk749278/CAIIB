@@ -21,7 +21,7 @@ def read(files):
             num = {s: i + 1 for i, s in enumerate(p)}; st = 'Five sentences, mixed up:\n' + '\n'.join(f'{i + 1}: {S[s]}' for i, s in enumerate(p)); a = r.randint(1, 3); w = 'right order: ' + ' '.join(str(num[i]) for i in range(5)) + '; ' + why
             for q, v in (('Which sentence comes first?', 0), ('Which sentence comes last?', 4), ('Which sentence comes second?', 1), ('Which sentence comes third?', 2), (f'Which sentence comes just after sentence {num[2]}?', 3)): out[cls].append(dict(cls=cls, q=q, options=list('12345'), answer=num[v] - 1, work=w, slips={}, seconds=25, level=2, kind=cls + '_order', set=st))
             continue
-        if k == 'g': q, ans, *ws, work = f; ws, sl = split(ws)
+        if k == 'g': q, ans, *ws, work = f; q = q.replace('\\n', '\n'); ws, sl = split(ws)
         elif k == 'p': q, ans, *ws, work = f; q = f'Two words must change places. Which two?\n{q}'
         elif k == 'c':
             s, ans, *ws, work = f; q = f'Which is best for the words in [ ]?\n{s}'; assert s.count('[') == 1 == s.count(']'), s
