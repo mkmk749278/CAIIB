@@ -150,7 +150,8 @@ def free_places(live, drv):
         r = subprocess.run([sys.executable, 'tools/modal/book.py', 'left'], capture_output=True, text=True, env={**os.environ, 'ACCOUNT': a}).stdout.strip()
         return float(r or 0) > 1
     m, m2 = paid('modal'), paid('modal2')
-    return {'modal': max(0, 4 - at['modal']) if m else 0, 'modal2': max(0, 4 - at['modal2']) if m2 else 0, 'kaggle': max(0, 2 - at['kaggle']) if os.environ.get('KAGGLE') == 'yes' else 0,
+    return {'modal': max(0, 4 - at['modal']) if m else 0, 'modal2': max(0, 4 - at['modal2']) if m2 else 0, 'kaggle': max(0, 2 - at['kaggle']) if os.environ.get('KAGGLE') == 'yes' and not (m or m2) else 0,  # the reserve: its graphics cards queue for an hour or more, and a GitHub machine has to wait with it
+           
             'github': max(0, (4 if m or m2 else 8) - at['github'])}  # while Modal has credit GitHub keeps its machines for the videos
 
 
