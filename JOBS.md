@@ -16,5 +16,3 @@ no question, no plan, no "shall I go on".** With the chat closed nothing is lost
 
 1. `STAGE_ABM_D12.0201-1416`
    - Read `jobs/STAGE_ABM_D12.0201-1416.md` · save `answers/STAGE_ABM_D12.0201-1416.md`
-
-1 more of your jobs stand only in your Drive list (point 6): they need files from Drive or may not be public.
