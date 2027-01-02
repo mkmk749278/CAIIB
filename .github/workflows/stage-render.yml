@@ -59,7 +59,7 @@ jobs:
        github.event.comment.author_association == 'OWNER' &&
        startsWith(github.event.comment.body, '/master '))
     outputs:
-      run_pipeline: ${{ steps.early.outputs.stop == 'yes' && 'false' || steps.resolve.outputs.run_pipeline }}
+      run_pipeline: ${{ steps.resolve.outputs.mode == 'master' && steps.resolve.outputs.run_pipeline || 'false' }}  # only a master is rendered
       bundle_dir: ${{ steps.resolve.outputs.bundle_dir }}
       lesson_id: ${{ steps.resolve.outputs.lesson_id }}
       stage_name: ${{ steps.resolve.outputs.stage_name }}
@@ -199,14 +199,46 @@ jobs:
           emit('segments', json.dumps(segs))
           PY
 
-      - name: Send a board that stands still back before any render
-        # 1 Jan 2027: the first rounds of ABM_A02 and A04 cost 18 runners each only to say "the board stands still"
-        id: early
-        if: steps.resolve.outputs.mode == 'review'
+  round_check:
+    # 2 Jan 2027: a review round is judged from its boards on ONE runner, never rendered. 18 pieces a round had filled all 20 runners
+    # GitHub gives us, so finished videos and voices waited for hours, and no one can watch a review cut anyway.
+    needs: plan
+    if: needs.plan.outputs.mode == 'review'
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.52.0-noble
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with:
+          ref: ${{ needs.plan.outputs.checkout_ref }}
+      - name: Mend, check, picture sheet, report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUM: ${{ steps.resolve.outputs.pr_number }}
-        run: python3 tools/stage/early.py "${{ steps.resolve.outputs.stage_name }}" || true
+          PR_NUM: ${{ needs.plan.outputs.pr_number }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HANDOFF_TO: ${{ secrets.HANDOFF_TO }}
+        run: |
+          apt-get update -qq && apt-get install -y -qq unzip curl python3-numpy python3-pil python3-websockets
+          bash video/stage/_shared/ensure_fonts.sh "${{ needs.plan.outputs.bundle_dir }}"
+          (cd video/stage/_shared && npm install --no-audit --no-fund)
+          export NODE_PATH=$(pwd)/video/stage/_shared/node_modules
+          python3 tools/stage/round_check.py "${{ needs.plan.outputs.stage_name }}"
+      - name: Start the bridge watcher (picks up Gemini's next zip)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          API="https://api.github.com/repos/${{ github.repository }}/actions/workflows/stage-bridge.yml"
+          H=(-sS -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json")
+          BUSY=0
+          for S in in_progress queued; do
+            N=$(curl "${H[@]}" "$API/runs?status=$S&per_page=1" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("total_count",0))')
+            BUSY=$((BUSY + N))
+          done
+          if [ "$BUSY" -gt 0 ]; then echo "a bridge run is already going"; exit 0; fi
+          curl "${H[@]}" -X POST "$API/dispatches" -d '{"ref":"main","inputs":{"watch":true}}' -w 'dispatch HTTP %{http_code}\n' || true
 
   render_segment:
     needs: plan
@@ -217,6 +249,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: true
+      max-parallel: 14  # leaves runners for voices, joins and app videos
       matrix:
         seg: ${{ fromJson(needs.plan.outputs.segments) }}
     steps:

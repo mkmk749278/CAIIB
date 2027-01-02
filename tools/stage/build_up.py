@@ -50,6 +50,17 @@ def main(cid):
     old, big = func(s, 'renderCalcSum'), func(good, 'renderCalcSum')  # boxes of a sum that fill the board (2 Jan 2027)
     if old and 'fitSize' not in old and 'keptFigures' in old and 'keptFigures' in s:
         was = open(f'{ROOT}/_shared/calcsum_before.js').read()
+        if 'pickTimed(' in old:  # the newer form of the kit picks its timed texts in one line: keep those lines
+            for a, b, var in ((r"      if \(sc\.given\.text2 && .*?pickStage\(gText, sc\.given\.stages, t\);\n", None, 'gText'),
+                              (r"      if \(s\.text2 && .*?pickStage\(sText, s\.stages, t\);\n", None, 'sText'),
+                              (r"      let fText = .*?pickStage\(fText, sc\.foot\.stages, t\);\n", None, 'fText')):
+                line = re.search(r'      (?:let )?' + var + r' = pickTimed\(.*\n', old)[0]
+                for which in ('was', 'big'):
+                    t = was if which == 'was' else big
+                    t, k = re.subn(a, lambda m: line, t, count=1, flags=re.S)
+                    assert k == 1, (cid, var, which)
+                    if which == 'was': was = t
+                    else: big = t
         n = sum(x[0] in '+-' for x in difflib.unified_diff(was.split('\n'), old.split('\n'), n=0))
         if n <= 8:
             s = s.replace(old, big)

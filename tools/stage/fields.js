@@ -21,9 +21,11 @@ for(const f of fs.readdirSync(dir+'/chapters').filter(f=>/^ch\d+\.js$/.test(f)))
   if(s.calc)set(s.calc,'t',s.calc.t0??s.calc.showAt??s.calc.startAt); // showAt / startAt: the calculator was never drawn (ABM C11 to C13, B07, B08, B11, B12)
   if(s.kind==='mindMap'&&!s.branches&&Array.isArray(s.nodes)){s.branches=s.nodes.map(o=>({t:o.t,label:o.label||o.title,body:o.body||o.sub,tone:o.tone}));delete s.nodes;n++} // B04b: an empty map
   if(s.kind==='mindMap'&&!s.hubTitle){ // else the map carries the title of another class (CR: "Derivatives", ABM C02: "Arithmetic Mean")
-   if(s.hub){s.hubTitle=s.hub;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
+   if(s.hub||s.center){s.hubTitle=s.hub||s.center;n++} else console.log(`TITLE the closing map (${s.heading}) has no hubTitle: write one`)}
   if(s.hold&&s.hold.end===undefined&&s.hold.dur){s.hold.end=+(s.hold.start+s.hold.dur).toFixed(3);n++} // else the countdown reads "NaNs" (ABM A05)
+  if(s.title&&!s.heading&&!/safeEnd|card$/i.test(s.kind)){s.heading=s.title;n++} // the title of the board itself never came on screen (ABM C24, 2 Jan 2027)
   for(const c of s.cards||[]){if(c.subSeq&&!c.subStages){c.subStages=c.subSeq;delete c.subSeq;n++} /* ABM C19: 71 lines never on the board */ if(c.title)set(c,'label',c.title);if(c.tag)set(c,'label',c.tag);
+   if(c.text&&c.label&&!c.big&&!c.body&&c.text!==c.label){c.body=c.text;delete c.text;n++} // the title of a card never came on screen (ABM C24, C26, C27, 2 Jan 2027)
    if(c.big&&(s.cards.length>2||low(c.sub||'').length>27)&&c.label&&!c.body&&c.tag){set(c,'body',[c.big,c.sub].filter(Boolean).join(' · '));delete c.big;delete c.sub}}
   for(const c of s.steps||[])if(c.text===undefined&&c.val!==undefined){const a=`${c.label}: ${c.val}`;c.text=c.label&&a.length<=35?a:c.val;if(c.text===a||c.text===c.val)delete c.label;delete c.val;n++}
   if(s.rows&&s.kind==='list'&&!s.items){s.items=s.rows.map(r=>({t:r.t,label:r.k,body:r.v,tone:r.tone}));delete s.rows;n++}
