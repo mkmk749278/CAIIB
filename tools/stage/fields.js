@@ -69,7 +69,9 @@ put("body += renderBeatPulse(t, sc);","body += ''; // no reading bar");
 // a remark wiped out the figure it was about ("Goodwill −₹120 L" became "Paper reputation only"; ABM C05, 2 Jan 2027): the figure stays in its box, the remark stands under it
 if(!t3.includes('function figOf')&&t3.includes('  function renderCalcSum(t, sc) {')){
  put('  function renderCalcSum(t, sc) {',`  function figOf(o, t) {
-    const seen = [o.text]; for (const n of [2, 3, 4, 5]) if (o['text' + n] && o['text' + n + 'At'] && t >= o['text' + n + 'At']) seen.push(o['text' + n]);
+    const all = [[-1, o.text]]; for (const n of [2, 3, 4, 5, 6, 7]) if (o['text' + n] && o['text' + n + 'At']) all.push([o['text' + n + 'At'], o['text' + n]]);
+    for (const q of [...(o.cues || []), ...(o.stages || [])]) if (q && q.text) all.push([q.t, q.text]);
+    const seen = all.filter((x) => x[0] <= t).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
     const cur = seen.pop(); return seen.filter((x) => x !== cur && /[=₹%]|\\d\\s*[−+×÷]\\s*\\d/.test(x || '')).pop() || '';
   }
   function renderCalcSum(t, sc) {`);
