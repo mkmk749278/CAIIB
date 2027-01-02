@@ -20,8 +20,11 @@ def tap(t, wait=1.2):  # what lies under the tab bar is scrolled into view first
     for k in range(12):
         L = nodes(); tabs = [n for n, (a, b, c, d) in L if n in TABS and b > H * .85]
         for n, (a, b, c, d) in L:
-            if n == t and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 10 and (b + d) / 2 > H * .94): sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
-        if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
+            if n == t and not (len(tabs) > 2 and t not in TABS and (b + d) / 2 > H * .88) and not (not tabs and k < 10 and (b + d) / 2 > H * .94):
+                if k and not any(n2 == t and abs(y[1] - b) < 3 for n2, y in nodes()): break  # still sliding: look again
+                print(f'tap {t} at {(a + c) // 2},{(b + d) // 2}, look {k}'); sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(wait); return
+        else:
+          if k: sh(f'input swipe {W // 2} {H // 3} {W // 2} {H * 3 // 4} 250' if k < 3 else f'input swipe {W // 2} {H * 2 // 3} {W // 2} {H // 3} 250'); time.sleep(.8)
     shot('missing'); raise SystemExit(f'"{t}" is not on the screen: {[n for n, _ in nodes() if n]}')
 def alive(where):
     if not sh(f'pidof {P}').strip(): (OUT / 'crash.txt').write_text(adb('logcat', '-d', '-b', 'crash')); raise SystemExit(f'the app died at: {where}')
