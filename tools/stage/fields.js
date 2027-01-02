@@ -66,6 +66,16 @@ put('const fText = (sc.foot.text2 && sc.foot.text2At && t >= sc.foot.text2At) ? 
 put('if (sc.foot.stages) fText = pickStage(fText, sc.foot.stages, t);\n      svg += `<text x="640" y="660"','if (sc.foot.stages) fText = pickStage(fText, sc.foot.stages, t);\n      svg += `<text x="640" y="${steps.filter((x) => t >= x.t).length >= 4 ? 694 : 660}"');
 // a reading bar that steps on every sentence hides a board that stands still from the checks, and touches the first box (ABM A04: 70 sentences)
 put("body += renderBeatPulse(t, sc);","body += ''; // no reading bar");
+// a remark wiped out the figure it was about ("Goodwill −₹120 L" became "Paper reputation only"; ABM C05, 2 Jan 2027): the figure stays in its box, the remark stands under it
+if(!t3.includes('function figOf')&&t3.includes('  function renderCalcSum(t, sc) {')){
+ put('  function renderCalcSum(t, sc) {',`  function figOf(o, t) {
+    const seen = [o.text]; for (const n of [2, 3, 4, 5]) if (o['text' + n] && o['text' + n + 'At'] && t >= o['text' + n + 'At']) seen.push(o['text' + n]);
+    const cur = seen.pop(); return seen.filter((x) => x !== cur && /[=₹%]|\\d\\s*[−+×÷]\\s*\\d/.test(x || '')).pop() || '';
+  }
+  function renderCalcSum(t, sc) {`);
+ t3=t3.replace(/^( *)(<text x="[^\n]*?" y=")\$\{sy \+ stepH \/ 2 \+ 12\}("[^\n]*?font-size=")\$\{fSize\}([^\n]*?)\$\{esc\(sText\)\}<\/text>$/m,(_,i,a,b,c)=>i+'${figOf(s, t) ? `<g data-skip-word-count="1">'+a+'${sy + stepH / 2 - 7}'+b+'${String(figOf(s, t)).length > 32 ? 32 : 34}'+c+'${esc(figOf(s, t))}</text></g>` : ""}'+a+'${sy + stepH / 2 + (figOf(s, t) ? 32 : 12)}'+b+'${figOf(s, t) ? 32 : fSize}'+c+'${esc(sText)}</text>');
+ t3=t3.replace(/^( *)(<text x="[^\n]*?" y=")\$\{yCur \+ ([^\n]*?)\}(" text-anchor[^\n]*?font-size=")32("[^\n]*?)\$\{esc\(gText\)\}<\/text>$/m,(_,i,a,y,b,c)=>{const q='figOf(sc.given, t) && !(sc.hold && t < sc.hold.end)';return i+'${'+q+' ? `<g data-skip-word-count="1">'+a+'${yCur + 36}'+b+'32'+c+'${esc(figOf(sc.given, t))}</text></g>` : ""}'+a+'${yCur + ('+q+' ? 72 : '+y+')}'+b+'${'+q+' ? 32 : 32}'+c+'${esc(gText)}</text>'});
+}
 if(t3!==s)fs.writeFileSync(p,t3);
 console.log(id,n,'fields named right,',cut,'word pairs taken out',t!==s?', strip moved':'');
 // a page that asks for font files the builder does not have is drawn in another font (ABM A10, 2 Jan 2027): one DM Sans, all weights
