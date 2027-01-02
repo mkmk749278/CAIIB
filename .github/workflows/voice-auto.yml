@@ -10,7 +10,7 @@ permissions:
   actions: write
   issues: write
   pull-requests: write
-# two jobs side by side (1 Jan 2027): starting a video takes half an hour and must not keep the next recordings waiting
+# starting a video is its own job, one a class (voice-video.yml), so neither recordings nor classes wait for each other
 jobs:
   clean:
     runs-on: ubuntu-24.04
@@ -22,25 +22,10 @@ jobs:
       MODAL2: ${{ secrets.MODAL2_TOKEN_ID != '' && secrets.MODAL2_TOKEN_SECRET != '' && 'yes' || 'no' }}
       KAGGLE: ${{ secrets.KAGGLE_TOKEN != '' && 'yes' || 'no' }}
     steps:
-      - &code
-        uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v4.2.2
         with:
           ref: main
-      - &tools
-        run: |
+      - run: |
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
           pip install -q faster-whisper numpy soundfile
-      - run: python3 tools/voice/auto.py --clean
-  video:
-    needs: clean
-    if: ${{ !cancelled() }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 350
-    concurrency: { group: voice-video, cancel-in-progress: false }
-    env:
-      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    steps:
-      - *code
-      - *tools
-      - run: python3 tools/voice/auto.py --video
+      - run: python3 tools/voice/auto.py

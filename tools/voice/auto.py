@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""auto.py [--clean | --video] [--dry]: from a recording to a video in work, with no Claude (owner, 29 Dec 2026: "when I add recordings to the Priyanka folder then auto
+"""auto.py [--one <class>] [--dry]: from a recording to a video in work, with no Claude (owner, 29 Dec 2026: "when I add recordings to the Priyanka folder then auto
 enhance, auto start video work; final decision and 1080p wait for you"). GitHub job `voice-auto`; the phone worker starts it when a recording arrives.
 
 1. sort_takes.py files every new recording under its class and part.
@@ -8,7 +8,8 @@ enhance, auto start video work; final decision and 1080p wait for you"). GitHub 
    another one the recording to listen to. Two lines in a row that nobody said = the class waits and the status says which.
 4. Status in plain words: Drive CAIIB/VOICE_STATUS.txt. The phone (Studio-Queue/worker/voice_note.txt) is told only what is new, and how far all is
    (1 Jan 2027: with 29 classes waiting, the whole list came again and again and always began with the same lines).
---clean does 1, 2 and 4, --video does 3, as two jobs side by side: on 1 Jan 2027 two videos being started kept free machines idle for an hour.
+Step 3 runs as `auto.py --one <class>` in the GitHub job `voice-video`, up to six classes side by side: on 2 Jan 2027 one job took one class after
+the other and eight cleaned classes waited behind it.
 For Claude at the final gate: Drive BFM/<ID>/stage/voice_check.txt (weak lines, words that differ from the raw take) and
 _gemini/handoff/VOICE_BFM_<ID>/from_gemini_r1. A class whose video was already started is never touched again here.
 """
@@ -18,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; os.chdir(ROOT); sys.path[:0] = [str(ROOT / 'tools/stage'), str(ROOT / 'tools/video'), str(ROOT / 'tools/voice')]
 from ids import split, drv as drv_of
 seen_as = lambda c: c.replace('_', ':')  # how sort_takes.py writes it
-D = 'tools/drive/drive.sh'; dry = '--dry' in sys.argv; CLEAN, VIDEO = '--clean' in sys.argv, '--video' in sys.argv; REPO = os.environ.get('GITHUB_REPOSITORY', 'mkmk749278/CAIIB')
+D = 'tools/drive/drive.sh'; dry = '--dry' in sys.argv; ONE = sys.argv[sys.argv.index('--one') + 1] if '--one' in sys.argv else ''; REPO = os.environ.get('GITHUB_REPOSITORY', 'mkmk749278/CAIIB')
 NUM = set('zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty '
           'fifty sixty seventy eighty ninety hundred thousand lakh lakhs crore crores million billion point percent per cent rupees dollars'.split())
 toks = lambda t: [w for w in re.findall(r'[a-z]+', t.lower().replace("'", '').replace('’', '').replace('^', '')) if w not in NUM]
@@ -155,13 +156,18 @@ def free_places(live, drv):
             'github': max(0, (4 if m or m2 else 8) - at['github'])}  # while Modal has credit GitHub keeps its machines for the videos
 
 
+def one(c):  # its own GitHub job `voice-video`, so that ready classes do not wait for each other
+    video(c, *classes()[c])
+    if Path(f'.cache/auto/{c}/voice_hold.txt').exists(): print(f'{c}: some lines are missing or have old words, see voice_check.txt')
+
+
 def main():
+    if ONE: return one(ONE)
     subprocess.run([sys.executable, 'tools/voice/studio/build.py'], check=True, stdout=subprocess.DEVNULL)
     sorted_ok = True
-    if not VIDEO:
-        r = subprocess.run([sys.executable, 'tools/voice/sort_takes.py', 'bfm', *(['--dry'] if dry else [])], capture_output=True, text=True)
-        print(r.stdout, r.stderr[-1500:], flush=True)
-        sorted_ok = r.returncode == 0 or 'No new recordings' in r.stderr
+    r = subprocess.run([sys.executable, 'tools/voice/sort_takes.py', 'bfm', *(['--dry'] if dry else [])], capture_output=True, text=True)
+    print(r.stdout, r.stderr[-1500:], flush=True)
+    sorted_ok = r.returncode == 0 or 'No new recordings' in r.stderr
     drv = {}  # {class: {folder: {part: (time, id)}}}, the newest of two files with one name
     for s, x in [(s, x) for s in ['BFM', *MORE] for x in json.loads(rc('lsjson', '-R', '--files-only', f'gd:{s}', '--include', '/*/{voice,voice_enhanced,stage}/*'))]:
         c, f, name = x['Path'].split('/'); c = c if s == 'BFM' else f'{s}_{c}'; k = drv.setdefault(c, {}).setdefault(f, {}); m = re.fullmatch(r'part_(\d+)\.(mp3|wav)', name); key = int(m[1]) if m else name
@@ -171,6 +177,8 @@ def main():
     runs = json.loads(gh(f'repos/{REPO}/actions/workflows/voice-enhance.yml/runs?per_page=60'))['workflow_runs']
     live = [x for x in runs if x['status'] != 'completed']; blind = any(':' not in x['display_title'] for x in live)
     failed = lambda t: sum(x['conclusion'] == 'failure' and t in x['display_title'].split() for x in runs)
+    made = json.loads(gh(f'repos/{REPO}/actions/workflows/voice-video.yml/runs?per_page=60'))['workflow_runs']  # the classes whose stage audio is being built, one run each
+    making = {x['display_title'].split()[-1] for x in made if x['status'] != 'completed'}; spoilt = lambda c: sum(x['conclusion'] == 'failure' and x['display_title'].split()[-1] == c for x in made)
     say, work = [], []; CL = classes()
     # 20 GitHub machines in all, and a video render wants 18: on 29 Dec 2026 seventeen cleanings kept three videos waiting for 50 minutes
     slots = free_places(live, drv)
@@ -187,7 +195,7 @@ def main():
         busy = [i for i in need if blind or any(f'{c}:{i}' in x['display_title'].split() for x in live)]
         dead = [i for i in need if i not in busy and failed(f'{c}:{i}') >= 2]
         go = [i for i in need if i not in busy and i not in dead]; wait = go[max(room, 0):]; go = go[:max(room, 0)]; room -= len(go)
-        if go and not dry and not VIDEO:
+        if go and not dry:
             for i in stale:
                 if i in go: rc('moveto', f'gd:{drv_of(c)}/voice_enhanced/part_{i}.wav', f'gd:{drv_of(c)}/voice_enhanced/_earlier/part_{i}_{int(time.time())}.wav')
             byp = {}
@@ -205,6 +213,9 @@ def main():
         if not t:
             if 'voice_hold.txt' in st and st['voice_hold.txt'] > max(enh[i] for i in parts):
                 t.append('READ AGAIN ' + rc('cat', f'gd:{drv_of(c)}/stage/voice_hold.txt') + ': some lines are missing or have old words')
+            elif c in making: t.append('all parts cleaned; the video is being started')
+            elif spoilt(c) >= 2: t.append('the video could not be started twice: Claude looks at it')
+            elif len(making) + len(work) >= 6: t.append('all parts cleaned; waits for a free machine')  # renders need machines too
             else: work.append(c); t.append('all parts cleaned; the video is being started')
         say.append([c, '; '.join(t)])
     # other subjects (29 Dec 2026): their takes are only filed until the subject is in MORE
@@ -218,13 +229,9 @@ def main():
     print('\n'.join(': '.join(x) for x in say), flush=True)
     if dry: return
     errs = []
-    for c in [] if CLEAN else work:
-        try: video(c, *CL[c])
+    for c in work:
+        try: gh('-X', 'POST', f'repos/{REPO}/actions/workflows/voice-video.yml/dispatches', '-f', 'ref=main', '-f', f'inputs[class]={c}')
         except Exception as e: errs.append(c); print(f'{c}: {e!r}', file=sys.stderr, flush=True)
-        t = next(x for x in say if x[0] == c)
-        if c in errs: t[1] = 'the video could not be started; it is tried again'
-        elif Path(f'.cache/auto/{c}/voice_hold.txt').exists(): t[1] = 'READ AGAIN ' + Path(f'.cache/auto/{c}/voice_hold.txt').read_text() + ': some lines are missing or have old words'
-        else: t[1] = 'recording complete; a Gemini is making the video'
     ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30); w = Path('.cache/auto'); w.mkdir(parents=True, exist_ok=True)
     mine = [(c, i) for c, d in drv.items() if c in CL and split(c)[0] in MORE for i in d.get('voice', {}) if isinstance(i, int)]; clean = sum(i in drv[c].get('voice_enhanced', {}) for c, i in mine); now = sum(t.count(',') + 1 for _, x in say for t in re.findall(r'cleaning (parts? [\d, ]+)', x) if 'waits' not in t)
     far = f'{clean} of {len(mine)} recorded parts are clean' + (f', {now} are being cleaned now.' if now else '.')
