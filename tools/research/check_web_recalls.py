@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check HRM_RECALLS r1 (web pages): ids, repeats, words that stand on no page; writes research/hrm/recalls/r1.csv.  check_web_recalls.py <folder with from_gemini.txt and web/>"""
+"""Check HRM_RECALLS r1 (web pages): ids, repeats, words that stand on no page; writes research/hrm/recalls/recalls_web.csv.  check_web_recalls.py <folder with from_gemini.txt and web/>"""
 import csv,re,sys,glob,collections
 d=sys.argv[1];t=open(d+'/from_gemini.txt').read();i=t.index('cycle,exam_date');R=[]
 ids=set(re.findall(r'\b([A-E]\d+\.\d+)\b',open('research/hrm/syllabus_official.md').read()))
@@ -22,5 +22,5 @@ for r in csv.reader(t[i:].split('\n')[1:]):
     if w and len(miss)>len(w)*.4: bad.append(('not on page',q['question'][:110],miss[:6]))
     cov[u].append(q['question'])
 print(len(R),collections.Counter(b[0] for b in bad));[print(b) for b in bad[:45]]
-csv.writer(open('research/hrm/recalls/r1.csv','w')).writerows([C]+R)
+csv.writer(open('research/hrm/recalls/recalls_web.csv','w')).writerows([C]+R)
 import json;json.dump(cov,open(d+'/cov.json','w'))
