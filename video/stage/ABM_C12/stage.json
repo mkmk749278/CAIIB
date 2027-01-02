@@ -1,0 +1,9 @@
+{
+  "id": "ABM_C12",
+  "look": "room",
+  "audio": "ABM/C12/stage/master.wav",
+  "script": "course/abm/C/C12/script_class.md",
+  "entry": "abm_c12_full.html",
+  "duration": 1651.502,
+  "fps": 30
+}
